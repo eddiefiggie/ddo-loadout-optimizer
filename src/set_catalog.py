@@ -35,6 +35,7 @@ from src import natural_armor_sets
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 CATALOG_PATH = os.path.join(HERE, "..", "data", "seed", "compendium", "raw", "gearplanner_sets.json")
+WIKI_DEFINITIONS_PATH = os.path.join(HERE, "..", "data", "seed", "compendium", "wiki_set_definitions.json")
 WIKI_URL = "https://ddowiki.com/page/Named_item_sets"
 
 _SET_INFIX = re.compile(r" Set( \([^)]+\))$")  # "X Set (Legendary)" -> "X (Legendary)"
@@ -164,24 +165,28 @@ def _synthesize(tiers: list):
 
 
 def load_raw(path: str = CATALOG_PATH) -> dict:
-    """The gear-planner set catalog verbatim: `{set_name: [{threshold, affixes}]}`.
+    """Planner records still used by the production catalog and its vocabulary checks."""
+    with open(path, encoding="utf-8") as fh:
+        planner = json.load(fh)
+    wiki = load_wiki_definitions()
+    return {name: tiers for name, tiers in planner.items() if canonical(name) not in wiki}
 
-    Split out of `load_catalog` so a pipeline stage can rewrite the catalog's own
-    affix dicts BEFORE `_synthesize` renders them (#374). `load_catalog` already
-    returns synthesized `piece_bonuses` TEXT, so a rename applied to its output
-    would find no `affixes` list to touch and be a permanent silent no-op — the
-    set channel is only reachable here.
-    """
-    with open(path, "r", encoding="utf-8") as fh:
+
+def load_wiki_definitions():
+    with open(WIKI_DEFINITIONS_PATH, encoding="utf-8") as fh:
         return json.load(fh)
 
 
 def catalog_from_raw(raw: dict, *, require_complete=False) -> dict:
     """Synthesize the catalog from an already-loaded (and possibly corrected) raw."""
     natural_armor_sets.check_catalog(raw, require_complete=require_complete)
-    out = {}
+    wiki = load_wiki_definitions()
+    out = {name: {"set_bonus": {"set": name, "type": "set", **definition}, "flagged": []}
+           for name, definition in wiki.items()}
     for name, tiers in raw.items():
         ckey = canonical(name)
+        if ckey in wiki:
+            continue
         quarantined = []
         if ckey in SLICE_DICE_PAIRS:
             tiers, quarantined = _slice_dice_verified_tiers(ckey, tiers)

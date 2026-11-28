@@ -49,6 +49,18 @@ def test_adamancy_luck_round_trips_from_the_real_catalog():
             for a in tier["affixes"]] == [("Sheltering", "Luck", 5, "flat")]
 
 
+def test_wiki_adamancy_survives_missing_and_conflicting_planner_definitions():
+    name = "Unbreakable Adamancy"
+    planner = SC.load_raw()
+    assert name not in planner
+    expected = SC.catalog_from_raw(planner)[name]
+    assert expected["set_bonus"]["wiki_url"].endswith("oldid=723530")
+    assert "DDO Wiki" in expected["set_bonus"]["source"]
+    wrong = [{"threshold": 1, "affixes": [{"name": "Strength", "type": "Artifact", "value": 99}]}]
+    for key in (name, name + " Set"):
+        assert SC.catalog_from_raw({key: wrong})[name] == expected
+
+
 def test_unknown_bonus_type_is_flagged_not_minted():
     # The provenance gate (KTD5): an unknown type must be flagged, never folded into
     # the stat as a bogus 'Deflection bonus to Armor Class'.
