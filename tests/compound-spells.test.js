@@ -45,7 +45,8 @@ const vendor = path.join(__dirname, "../web/vendor/");
     assert.equal((await solve([staff, belt], { targets: [fire] })).perTarget[fire], 20);
     assert.equal((await solve([staff], { targets: [source] })).perTarget[source], 1);
     assert.deepStrictEqual(D.migratePriorities([fire, source], vocab).priorities, [fire, source]);
-    assert.ok(R.equippedBody(staff, -1, null, new Map()).includes("Summer&#39;s Impertenence +20%"));
+    assert.match(R.equippedBody(staff, -1, null, new Map()), /Summer&#39;s Impertenence[^<]*Fire Intensity \+20%/);
+    assert.equal(D.expandedAwayFor(vocab, source), null);
     const skipped = await solve([staff, belt], { targets: [fire],
       excludedTypes: [{ stat: source, bonus_type: "Enhancement" }] });
     assert.equal(skipped.perTarget[fire], 12);
