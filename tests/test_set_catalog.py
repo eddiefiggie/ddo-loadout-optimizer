@@ -177,3 +177,15 @@ def test_374_catalog_from_raw_reads_the_corrected_raw_not_the_file():
                      for t in e["set_bonus"]["piece_bonuses"].values())
     assert "Renamed In Memory" not in fresh
     assert f"bonus to {probe}" in fresh
+
+
+def test_captain_and_griffon_tiers_are_independent_of_planner():
+    # These names are canonical catalog keys. Source item memberships retain " Set".
+    for name, value, stat in [("Captain's", 1, "Strength"), ("Epic Captain's", 2, "Strength"),
+                              ("Griffon", 1, "Constitution"), ("Epic Griffon", 2, "Constitution")]:
+        assert name + " Set" not in SC.load_raw()
+        forged = [{"threshold": 1, "affixes": [{"name": "Dexterity", "type": "Quality", "value": "99"}]}]
+        entry = SC.catalog_from_raw({name + " Set": forged})[name]
+        assert entry == SC.catalog_from_raw({})[name]
+        assert entry["set_bonus"]["piece_bonuses"] == {"2 Pieces": f"+{value} Quality bonus to {stat}"}
+        assert "723530" in entry["set_bonus"]["wiki_url"]
