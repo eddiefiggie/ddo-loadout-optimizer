@@ -1,6 +1,6 @@
 {
  "schema_note": "U8 forward golden guard — ratified post-overhaul accepted solves (perTarget, effective, chosen slot+variant). Regenerate with: node tests/parity/capture_golden.js",
- "generated": "2026-10-17",
+ "generated": "2026-11-28",
  "dataset": "web/data/items.json (9173 items)",
  "fixture_count": 24,
  "solves": {
@@ -222,19 +222,19 @@
   "endgame-dex-ml36": {
    "status": "optimal",
    "perTarget": {
-    "Dexterity": 37,
+    "Dexterity": 38,
     "Dodge": 36,
-    "Physical Sheltering": 138
+    "Physical Sheltering": 136
    },
    "effective": {
-    "Dexterity": 37,
+    "Dexterity": 38,
     "Dodge": 36,
-    "Physical Sheltering": 138
+    "Physical Sheltering": 136
    },
    "chosen": [
     {
      "slot": "Armor",
-     "variant": "Epic Chain of Conviction"
+     "variant": "Legendary Duergarcraft Docent"
     },
     {
      "slot": "Belt",
@@ -254,7 +254,7 @@
     },
     {
      "slot": "Helmet",
-     "variant": "Epic Emerald Gaze"
+     "variant": "The Skull of the Horned King"
     },
     {
      "slot": "Main Hand",
@@ -1365,12 +1365,12 @@
   "aug-ceiling-32-int-caster-ml36": {
    "status": "optimal",
    "perTarget": {
-    "Intelligence": 37,
+    "Intelligence": 38,
     "Spell Penetration": 31,
     "Universal Spell Power": 54
    },
    "effective": {
-    "Intelligence": 37,
+    "Intelligence": 38,
     "Spell Penetration": 31,
     "Universal Spell Power": 54
    },
@@ -1393,7 +1393,7 @@
     },
     {
      "slot": "Helmet",
-     "variant": "Legendary Cowl of the Drow Devotee"
+     "variant": "The Skull of the Horned King"
     },
     {
      "slot": "Main Hand",
@@ -1410,6 +1410,10 @@
     {
      "slot": "Ring",
      "variant": "Celestial Topaz Ring"
+    },
+    {
+     "slot": "Ring",
+     "variant": "Legendary Neglected Wedding Ring"
     },
     {
      "slot": "Trinket",
