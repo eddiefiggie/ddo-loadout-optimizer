@@ -105,8 +105,8 @@ test("the index covers every stamped option row and nothing else", () => {
   // key widened to (tier, skill group) in the same commit; without that the 40 new
   // rows collapsed 12 options onto 6 keys and blocking one would have blocked another.
   // #1000 adds six independently blockable Skull ability crafts.
-  assert.strictEqual(idx.length, 1452, "index size is the stamped population");
-  assert.strictEqual(new Set(idx.map((r) => r.id)).size, 1452, "ids stay unique through the index");
+  assert.strictEqual(idx.length, 1458, "index size is the stamped population");
+  assert.strictEqual(new Set(idx.map((r) => r.id)).size, 1458, "ids stay unique through the index");
   for (const r of idx) {
     assert.ok(r.id.startsWith("craft:"), r.id);
     assert.ok(r.name, `row with no display name: ${r.id}`);

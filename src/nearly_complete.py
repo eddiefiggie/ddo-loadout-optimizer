@@ -37,6 +37,13 @@ CATEGORIES = {
 SKULL_HOST = "The Skull of the Horned King"
 SKULL_CATEGORY = "Ability Score (Skull of the Horned King)"
 SKULL_WIKI = "https://ddowiki.com/index.php?title=Item:The_Skull_of_the_Horned_King&oldid=714102"
+VOLLEY_HOST = "The Volley's Aria"
+VOLLEY_CATEGORY = "Ability Score (The Volley's Aria)"
+ABILITY_MENUS = {
+    SKULL_HOST: (SKULL_CATEGORY, SKULL_WIKI),
+    VOLLEY_HOST: (VOLLEY_CATEGORY, "https://ddowiki.com/page/Item:The_Volley%27s_Aria"),
+}
+
 
 # Native menu-pool key per category in gearplanner_crafting.json.
 _NATIVE_NC_KEY = {c: f"Nearly Complete: {c}" for c in CATEGORIES}
@@ -322,11 +329,12 @@ def build_nearly_complete(catalog: dict = None) -> dict:
                             "affixes": affixes})
 
     if _NATIVE_NC_KEY["Ability Score"] in catalog:
-        for ability in ("Strength", "Dexterity", "Constitution", "Intelligence", "Wisdom", "Charisma"):
-            source_options += 1
-            records.append({"category": SKULL_CATEGORY, "tier": "legendary", "wiki_url": SKULL_WIKI,
-                            "affixes": [{"stat": ability, "bonus_type": "Enhancement",
-                                         "value": 16, "unit": "flat"}]})
+        for category, wiki_url in ABILITY_MENUS.values():
+            for ability in ("Strength", "Dexterity", "Constitution", "Intelligence", "Wisdom", "Charisma"):
+                source_options += 1
+                records.append({"category": category, "tier": "legendary", "wiki_url": wiki_url,
+                                "affixes": [{"stat": ability, "bonus_type": "Enhancement",
+                                             "value": 16, "unit": "flat"}]})
 
     # -- per-item path (kept SEPARATE from the category path) ----------------
     per_item = {}

@@ -30,10 +30,11 @@ const vendor = path.join(__dirname, "../web/vendor/");
   const flameLore = "Purifying Flame Lore";
   const flameTargets = ["Combustion", "Radiance", "Fire Lore", "Radiance Lore"];
 
-  await test("Luminous Truth grants both Equipment powers and lores at each Wiki magnitude", async () => {
+  await test("All six Purity carriers grant both Equipment powers and lores at each Wiki magnitude", async () => {
     for (const [name, magnitude, chance, implement] of [
       ["Luminous Truth", 97, 14, 15], ["Epic Luminous Truth", 111, 16, 20],
-      ["Legendary Luminous Truth", 146, 21, 30],
+      ["Legendary Luminous Truth", 146, 21, 30], ["Staff of Irian", 145, 21, 28],
+      ["Staff of the Summer Solstice", 148, 22, 29], ["Page Regalia: Divinity's Hand", 158, 23, 0],
     ]) {
       const staff = data.items.find(v => v.variant_id === name);
       assert.ok(staff, name);
