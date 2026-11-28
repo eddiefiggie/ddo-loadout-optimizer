@@ -278,5 +278,194 @@
     "piece_bonuses": {
       "2 Pieces": "+30 Artifact bonus to Combustion; +30 Artifact bonus to Glaciation; +3 Artifact bonus to Evocation Focus"
     }
+  },
+  "The Desert's Starless Nights": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+2 Artifact bonus to Void Lore; +10 Artifact bonus to Nullification; +5 Artifact bonus to Damage to helpless enemies"
+    }
+  },
+  "The Desert's Writhing Storm": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+2 Artifact bonus to Lightning Lore; +10 Artifact bonus to Magnetism; +10 Artifact bonus to Magical Sheltering"
+    }
+  },
+  "Vulkoor's Chosen": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+10 Artifact bonus to Poison Resistance; +1 Artifact bonus to Sneak Attack Dice; +1 Artifact bonus to Saving Throws; +1 Artifact bonus to Dexterity; +1 Artifact bonus to Constitution"
+    }
+  },
+  "Epic Oasis of Morality": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+4 Artifact bonus to Healing Lore; +20 Artifact bonus to Devotion; +10 Artifact bonus to Armor-Piercing"
+    }
+  },
+  "Epic Vulkoor's Chosen": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+20 Artifact bonus to Poison Resistance; +2 Artifact bonus to Sneak Attack Dice; +2 Artifact bonus to Saving Throws; +2 Artifact bonus to Dexterity; +2 Artifact bonus to Constitution"
+    }
+  },
+  "Epic Menechtarun Scavenger": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+10 Artifact bonus to Sheltering; +20 Artifact bonus to Healing Amplification; +20 Artifact bonus to Negative Amplification; +20 Artifact bonus to Repair Amplification"
+    }
+  },
+  "Epic Soul of the Red Dragon": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+10 Artifact bonus to Melee Power; +10 Artifact bonus to Ranged Power; +20 Artifact bonus to Physical Sheltering"
+    }
+  },
+  "The Epic Desert's Writhing Storm": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+4 Artifact bonus to Lightning Lore; +20 Artifact bonus to Magnetism; +20 Artifact bonus to Magical Sheltering"
+    }
+  },
+  "Oasis of Morality": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+2 Artifact bonus to Healing Lore; +10 Artifact bonus to Devotion; +5 Artifact bonus to Armor-Piercing"
+    }
+  },
+  "The Epic Desert's Starless Nights": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+4 Artifact bonus to Void Lore; +20 Artifact bonus to Nullification; +10 Artifact bonus to Damage to helpless enemies"
+    }
+  },
+  "Windlasher's Ferocity": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+5 Artifact bonus to Doublestrike; +5 Artifact bonus to Doubleshot; +5 Artifact bonus to Melee Power; +5 Artifact bonus to Ranged Power"
+    }
+  },
+  "Epic Windlasher's Ferocity": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+10 Artifact bonus to Doublestrike; +10 Artifact bonus to Doubleshot; +10 Artifact bonus to Melee Power; +10 Artifact bonus to Ranged Power"
+    }
+  },
+  "Legendary Soul of the Red Dragon": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+15 Artifact bonus to Melee Power; +15 Artifact bonus to Ranged Power; +30 Artifact bonus to Physical Sheltering"
+    }
+  },
+  "Legendary Menechtarun Scavenger": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+15 Artifact bonus to Sheltering; +30 Artifact bonus to Healing Amplification; +30 Artifact bonus to Negative Amplification; +30 Artifact bonus to Repair Amplification"
+    }
+  },
+  "Legendary Windlasher's Ferocity": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+15 Artifact bonus to Doublestrike; +15 Artifact bonus to Doubleshot; +15 Artifact bonus to Melee Power; +15 Artifact bonus to Ranged Power"
+    }
+  },
+  "The Legendary Desert's Starless Nights": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+6 Artifact bonus to Void Lore; +30 Artifact bonus to Nullification; +15 Artifact bonus to Damage to helpless enemies"
+    }
+  },
+  "Legendary Oasis of Morality": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+6 Artifact bonus to Healing Lore; +30 Artifact bonus to Devotion; +15 Artifact bonus to Armor-Piercing"
+    }
+  },
+  "Legendary Vulkoor's Chosen": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+30 Artifact bonus to Poison Resistance; +3 Artifact bonus to Sneak Attack Dice; +3 Artifact bonus to Saving Throws; +3 Artifact bonus to Dexterity; +3 Artifact bonus to Constitution"
+    }
+  },
+  "The Legendary Desert's Writhing Storm": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+6 Artifact bonus to Lightning Lore; +30 Artifact bonus to Magnetism; +30 Artifact bonus to Magical Sheltering"
+    }
+  },
+  "Temple's Tempest": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+5 Artifact bonus to Melee Power; +5 Artifact bonus to Ranged Power; +10 Artifact bonus to Magnetism; +10 Artifact bonus to Magical Sheltering"
+    }
+  },
+  "Legendary Temple's Tempest": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+15 Artifact bonus to Melee Power; +15 Artifact bonus to Ranged Power; +30 Artifact bonus to Magnetism; +30 Artifact bonus to Magical Sheltering"
+    }
+  },
+  "Temple's Tide": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+5 Artifact bonus to Melee Power; +5 Artifact bonus to Ranged Power; +10 Artifact bonus to Glaciation; +10 Artifact bonus to Melee Diversion; +10 Artifact bonus to Mystic Diversion; +10 Artifact bonus to Ranged Diversion"
+    }
+  },
+  "Legendary Temple's Tide": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+15 Artifact bonus to Melee Power; +15 Artifact bonus to Ranged Power; +30 Artifact bonus to Glaciation; +20 Artifact bonus to Melee Diversion; +20 Artifact bonus to Mystic Diversion; +20 Artifact bonus to Ranged Diversion"
+    }
+  },
+  "Temple's Monolith": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+5 Artifact bonus to Melee Power; +5 Artifact bonus to Ranged Power; +10 Artifact bonus to Corrosion; +10 Artifact bonus to Physical Sheltering"
+    }
+  },
+  "Temple's Inferno": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+5 Artifact bonus to Melee Power; +5 Artifact bonus to Ranged Power; +10 Artifact bonus to Combustion; +5 Artifact bonus to Damage to helpless enemies"
+    }
+  },
+  "Legendary Temple's Monolith": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+15 Artifact bonus to Melee Power; +15 Artifact bonus to Ranged Power; +30 Artifact bonus to Corrosion; +30 Artifact bonus to Physical Sheltering"
+    }
+  },
+  "Legendary Temple's Inferno": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+15 Artifact bonus to Melee Power; +15 Artifact bonus to Ranged Power; +30 Artifact bonus to Combustion; +15 Artifact bonus to Damage to helpless enemies"
+    }
   }
 }

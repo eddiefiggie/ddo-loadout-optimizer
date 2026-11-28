@@ -599,13 +599,14 @@ def test_374_the_dino_pool_inherits_the_crafting_rename():
 
 
 def test_374_the_sets_channel_renames_every_flipped_name():
-    """The 121 protected-name occurrences in gearplanner_sets.json. Applied to the
+    """Protected-name occurrences in the remaining planner definitions. Applied to the
     RAW catalog — `load_catalog` returns synthesized TEXT, so a rename on its output
     would be a permanent no-op (the seam the first design missed)."""
     raw = _flip(set_catalog.load_raw())
     before = [n for n in _names(raw) if n in set(FLIPPED.values())]
-    assert len(before) >= 100, len(before)
-    name_corrections.apply(raw, _shard())
+    assert before, "the remaining planner catalog must exercise the rename"
+    coverage = name_corrections.apply(raw, _shard())
+    assert coverage["affixes_renamed"] >= len(before)
     assert [n for n in _names(raw) if n in set(FLIPPED.values())] == []
     # And the rename reaches the synthesized text every downstream consumer reads.
     catalog = set_catalog.catalog_from_raw(raw)

@@ -121,3 +121,34 @@ test("#1000 and #1013 Skull and Volley select-one ability craft, same-type cloak
     for (const other of targets.slice(1)) assert.equal(result.effective[other], 0);
   }
 });
+
+test("Gem suffix activates one Desert tier and loses it on a suppressed host", async () => {
+  for (const [prefix, value] of [["", 2], ["Epic ", 4], ["Legendary ", 6]]) {
+    const gem = record(prefix + "Gem of Many Facets");
+    const chosen = "The " + prefix + "Desert's Starless Nights";
+    const other = "The " + prefix + "Desert's Writhing Storm";
+    const anchors = ["Bracers of the Demon's Consort", "Cloak of the Zephyr"].map(name =>
+      ({ ...record(prefix + name), augment_slots_norm: { colors: [] } }));
+    assert.ok([chosen, other].every(set => gem.joker_set_groups[1].includes(set)));
+    const model = { worn: [gem, ...anchors].map(slot), mlCap: 36, targets: ["Void Lore", "Lightning Lore"] };
+    const result = await S.solveLexicographic(model, await engine);
+    assert.equal(result.status, "optimal");
+    assert.deepStrictEqual(result.jokerPlaced.map(p => p.set), [chosen]);
+    assert.deepStrictEqual(result.setsActive.map(t => t.set), [chosen]);
+    assert.deepStrictEqual(result.breakdown["Void Lore"].filter(r => r.sourceKind === "set").map(r => r.value), [value]);
+    if (prefix === "Legendary ") {
+      const suppressed = await S.solveLexicographic({ ...model,
+        worn: [...model.worn, ...["Boots", "Belt"].map(name => slot(emptyHost(name)))],
+        pinnedSets: [bulwark], augment_set_defs: defs }, await engine);
+      assert.equal(suppressed.status, "optimal");
+      assert.ok(suppressed.setAugmentsPlaced.some(copy => copy.host === gem.variant_id));
+      assert.deepStrictEqual(suppressed.setsActive.map(t => t.set), [bulwark]);
+    }
+    if (prefix === "") {
+      const ring = await S.solveLexicographic({ ...model,
+        worn: [record("Mysterious Ring"), ...anchors].map(slot) }, await engine);
+      assert.equal(ring.status, "optimal");
+      assert.deepStrictEqual(ring.setsActive, []);
+    }
+  }
+});
