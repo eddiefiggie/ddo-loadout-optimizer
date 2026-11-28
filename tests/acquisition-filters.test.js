@@ -1,0 +1,124 @@
+"use strict";
+const assert = require("assert");
+const path = require("path");
+const { test } = require("./_harness");
+const D = require("../web/dataset");
+const M = require("../web/model");
+const S = require("../web/solver");
+const Store = require("../web/persist");
+const X = require("../web/exporters");
+const d = D.normalizeDataset(require("../web/data/items.json"));
+const item = name => {
+  const v = d.items.find(v => v.variant_id === name);
+  assert.ok(v, name);
+  return v;
+};
+const raid = item("The Volley's Aria");
+const event = item("Spectral Great Axe (level 32)");
+const q = { mlCap: 36, craftingRung: "everything", targets: ["Constitution"] };
+
+test("raid and event filters preserve alternative routes and six Festive exceptions", () => {
+  const r = { ...q, excludeRaidGear: true };
+  const e = { ...q, excludeEventGear: true };
+  const both = { ...r, ...e };
+  assert.match(M.pinConflict(raid, r), /raid acquisition filter/);
+  assert.equal(M.pinConflict(raid, e), null);
+  assert.match(M.pinConflict(event, e), /event acquisition filter/);
+  assert.equal(M.pinConflict(event, r), null);
+  const mixed = { ...raid, acquisition_routes: ["raid", "event"] };
+  assert.equal(M.pinConflict(mixed, r), null);
+  assert.equal(M.pinConflict(mixed, e), null);
+  assert.match(M.pinConflict(mixed, both), /raid and event/);
+  assert.equal(M.pinConflict({ ...raid, acquisition_routes: ["raid", "unclassified"] }, both), null);
+  const alternate = item("Emerald of Arcane Empowerment");
+  assert.deepStrictEqual(alternate.augment_locations.map(row => row.place).sort(), ["Hunt or Be Hunted", "Hunter Rune"]);
+  assert.equal(M.pinConflict(alternate, both), null, "unclassified barter route");
+  const festive = d.items.filter(v => /^Diamond of Festive .* \+2$/.test(v.variant_id));
+  assert.equal(festive.length, 6);
+  for (const v of festive) assert.equal(M.pinConflict(v, both), null);
+  assert.match(M.pinConflict(item("Sapphire of Snowpeaks Speed"), e), /event acquisition filter/);
+  const set = "Legendary Bulwark";
+  assert.match(M.setAugmentGateReasons([], r, { [set]: d.augment_set_defs[set] }).get(set).reason, /raid/);
+});
+
+test("raid materials and stations restrict specific crafting choices", () => {
+  const query = { ...q, targets: ["Seeker", "Armor-Piercing", "Constitution"], excludeRaidGear: true };
+  const model = M.buildModel([], query, [], [], d.viktranium, d.seal);
+  const unrestricted = M.buildModel([], { ...query, excludeRaidGear: false }, [], [], d.viktranium, d.seal);
+  assert.ok(unrestricted.viktranium.some(o => o.name === "Woeful: Quality Seeker"));
+  assert.ok(!model.viktranium.some(o => o.name === "Woeful: Quality Seeker"));
+  assert.ok(model.viktranium.some(o => o.name === "Woeful Armor Piercing (legendary)"));
+  assert.ok(model.viktranium.some(o => o.slot_type === "Miserable"));
+  assert.ok(unrestricted.seal.some(o => o.seal_type === "Undeath"));
+  assert.deepStrictEqual(model.seal, []);
+  assert.match(M.pinConflict(item("Legendary Cataclysmic Dart"), query), /raid/);
+  assert.equal(M.acquisitionConflict(item("Legendary Calamitous Dart"), query), null);
+  for (const name of ["Ophael's Cincture", "Rocard, Champion's Cuffs"]) {
+    assert.match(M.acquisitionConflict(item(name), query), /raid/);
+  }
+});
+
+test("actual solver, persistence and shared result retain an explicit acquisition exclusion", async () => {
+  const highs = await require("../web/vendor/highs")({ locateFile: f => path.join(__dirname, "../web/vendor", f) });
+  const solve = query => S.solveLexicographic(M.buildModel([raid, item("Legendary Burrowing Claws")],
+    query, [], d.nearly_complete), highs);
+  const original = await solve(q);
+  assert.equal(original.perTarget.Constitution, 16);
+  const defaults = await solve({ ...q, excludeRaidGear: false, excludeEventGear: false });
+  assert.deepStrictEqual(original.perTarget, defaults.perTarget);
+  const inputs = Store.pickInputs({ excludeRaidGear: true, excludeEventGear: false });
+  const query = { ...q, ...inputs };
+  const result = await solve(query);
+  assert.equal(result.perTarget.Constitution, 15);
+  assert.deepStrictEqual(result.acquisitionFilters, ["raid"]);
+  const saved = Store.serializeCharacter("Filter test", inputs, { query, result });
+  const shared = JSON.parse(JSON.stringify(X.toPortableJSON(saved))).core;
+  assert.equal(shared.inputs.excludeRaidGear, true);
+  assert.equal(shared.inputs.excludeEventGear, false);
+  assert.deepStrictEqual(shared.snapshot.acquisitionFilters, ["raid"]);
+  assert.match(X.toMarkdown({ name: "Filter test", inputs, query, snapshot: result }), /excluded reviewed raid sources/);
+});
+
+test("reviewed event reward and augment census survives normalization", () => {
+  const query = { ...q, excludeEventGear: true };
+  for (const [source, count] of Object.entries({
+    "The Night Revels": 139, "Timeline Fragment Exchange": 108, "Treasure of Crystal Cove": 234,
+    "Anniversary Party": 115, "Mimic Hunt": 21, "Snowpeaks Festival": 4, Festivult: 1,
+  })) {
+    const rewards = d.items.filter(v => v.location_quest === source);
+    assert.equal(rewards.length, count, source);
+    for (const v of rewards) assert.match(M.pinConflict(v, query), /event/, v.variant_id);
+  }
+  for (const name of ["Sapphire of Snowpeaks Speed", "Ruby of Ghostbane", "Ruby of the Adamantine Blessing",
+    "Ruby of the Endless Night", "Ruby of the Iron Hand", "Ruby of the Snowpeaks", "Ruby of the Surging Tide",
+    "Ruby of the Vampire Slayer", "Green Steel Greatclub"]) {
+    assert.match(M.pinConflict(item(name), query), /event/, name);
+  }
+  assert.equal(M.acquisitionConflict(item("Green Steel Light Hammer"), query), null);
+});
+
+test("raid census includes Von, Dryad and Legendary Vision rewards", () => {
+  const raidOnly = { ...q, excludeRaidGear: true };
+  assert.equal(d.items.filter(v => v.acquisition_routes?.includes("raid")).length, 818);
+  for (const name of ["Dirge's Bulwark", "Azure Necklace of Prophecy", "Blightstaff", "Aerania, the Boltbow"]) {
+    assert.match(M.pinConflict(item(name), raidOnly), /raid/, name);
+  }
+  assert.equal(M.pinConflict(item("Emerald of Arcane Empowerment"), raidOnly), null);
+});
+
+test("Madstone Boots upgraded state obeys the base raid restriction in the solver", async () => {
+  const highs = await require("../web/vendor/highs")({ locateFile: f => path.join(__dirname, "../web/vendor", f) });
+  const boots = [item("Madstone Boots"), item("Madstone Boots [Upgraded]"), item("Boots of the Woodsman")];
+  const solve = async flags => {
+    const query = { ...q, targets: ["Dexterity"], ...flags };
+    const model = M.buildModel(boots, query, [], d.nearly_complete);
+    return (await S.solveLexicographic(model, highs)).perTarget.Dexterity;
+  };
+  assert.equal(await solve({}), 6);
+  assert.equal(await solve({ excludeRaidGear: false, excludeEventGear: false }), 6);
+  assert.equal(await solve({ excludeEventGear: true }), 6);
+  assert.equal(await solve({ excludeRaidGear: true }), 2);
+  const states = d.items.filter(v => v.upgraded_from);
+  assert.equal(states.length, 24);
+  for (const v of states) assert.deepStrictEqual(v.acquisition_routes, item(v.upgraded_from.item).acquisition_routes);
+});

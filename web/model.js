@@ -889,11 +889,23 @@ function craftedMlOf(v, g) {
 // B4 inline flag therefore reports exactly the gates the solver enforces (alignment
 // included) — no hand-mirrored copy that can drift. Order and predicates mirror the
 // former inline `eligible()` body verbatim; behavior is preserved.
+function acquisitionConflict(v, query) {
+  if (!v || !v.acquisition_routes || (!query.excludeRaidGear && !query.excludeEventGear)) return null;
+  const routes = v.acquisition_routes;
+  if (routes.length && routes.every(kind => (kind === "raid" && query.excludeRaidGear === true)
+      || (kind === "event" && query.excludeEventGear === true))) {
+    return "excluded by your " + routes.join(" and ") + " acquisition filter";
+  }
+  return null;
+}
+
 function variantConflict(v, query, gates) {
   const g = gates || queryGates(query);
   // Verification: a gate for the solver's filter. Never surfaces from a pin because
   // the picker only offers verified items (KTD3), but kept here for eligible() parity.
   if (v.verification !== "verified") return "this item isn't verified";
+  const sourceConflict = acquisitionConflict(v, query);
+  if (sourceConflict) return sourceConflict;
   const _ml = craftedMlOf(v, g);   // #611 — a crafting choice for essence hosts
   if (_ml != null && _ml > g.cap) return `above your ML ${g.cap} cap`;
   // R8 — the mlFloor is a soft "hide low-ML gear" filter, so an explicit pin overrides
@@ -1458,7 +1470,7 @@ function setAugmentGateReasons(variants, query, augmentSetDefs) {
     const def = augmentSetDefs[name];
     if (seen.has(name) || !def || typeof def.ml !== "number") continue;
     const standIn = { variant_id: `Set Augment: ${name}`, category: "augment", set_augment: true,
-      set: name, ml: def.ml, verification: "verified", aug_color: { color: "Colorless" } };
+      acquisition_routes: def.acquisition_routes, set: name, ml: def.ml, verification: "verified", aug_color: { color: "Colorless" } };
     const reason = variantConflict(standIn, asOwned, g);
     if (reason != null) out.set(name, { ml: def.ml, reason });
   }
@@ -2069,6 +2081,12 @@ function originExclusionView(exclusions) {
 }
 
 function buildModel(variants, query, dinoInserts = [], nearlyComplete = [], viktranium = [], seal = [], membershipSetDefs = {}, legendaryGreenSteel = [], augmentSetDefs = {}, utilityCountingSet = null, nearlyCompletePerItem = {}, essenceCrafting = [], slavers = []) {
+  // Both seal stations require raid access; a few Viktranium recipes also
+  // require raid-only materials even at the accessible wilderness station.
+  if (query.excludeRaidGear === true) {
+    seal = seal.filter(o => !["Gloom", "Mist", "Fire", "Undeath"].includes(o.seal_type));
+    viktranium = viktranium.filter(o => !acquisitionConflict(o, query));
+  }
   const originView = originExclusionView(query.excludedTypes);
   [variants, dinoInserts, nearlyComplete, viktranium, seal, membershipSetDefs,
     legendaryGreenSteel, augmentSetDefs, nearlyCompletePerItem, essenceCrafting, slavers] =
@@ -2591,6 +2609,8 @@ function buildModel(variants, query, dinoInserts = [], nearlyComplete = [], vikt
     // the disclosure's attribution. Never re-enters any pool below.
     setExcluded,
     excludedSets: excludedSets ? [...excludedSets].sort() : null,
+    acquisitionPinConflicts: query.acquisitionPinConflicts || [],
+    acquisitionFilters: ["raid", "event"].filter(kind => kind === "raid" ? query.excludeRaidGear === true : query.excludeEventGear === true),
     packExcluded,
     packUncheckable: packUncheckable.count,
     ownedPacks: ownedPacks ? [...ownedPacks].sort() : null,
@@ -2859,7 +2879,7 @@ if (typeof module !== "undefined" && module.exports) {
     intrinsicCapFor, statCeilingHintFor, CEILING_DISCLOSURES, MRR_CAP_BY_ARMOR, setEssenceCoverage, essenceCoverage, craftedMlOf, queryGates, DUPLICABLE_RINGS, twinIdOf, isTwinId, originalIdOf, isTwinEligible, isWeaponTwinEligible,
     buildModel, originExclusionView, normalizeCredits, normalizeExclusions, CREDIT_BONUS_TYPES, MAX_CREDIT_VALUE, eligible, variantConflict,
     slotReachabilityFor, slotReachabilityReport, filterEligiblePool,
-    classifySetPins, setAugmentGateReasons, lowestSetTier, intrinsicPieceSlots, pinConflict, pinnedVariantIds, pinnedAugmentIds, dominanceFilter, dominates,
+    classifySetPins, setAugmentGateReasons, lowestSetTier, intrinsicPieceSlots, acquisitionConflict, pinConflict, pinnedVariantIds, pinnedAugmentIds, dominanceFilter, dominates,
     offHandItemsExcluded, twfDeclaredButInert, allowedOffHandWeaponTypes, pinSlotConflict,
     variantBuckets, variantSets, setItemIdentity, requiredSetItems, setRequirementsMet, scaledValue, ncTier, NC_HEROIC_ML, NC_LEGENDARY_ML,
     NICHE_CRAFTING_POOLS, nicheCraftingClause,

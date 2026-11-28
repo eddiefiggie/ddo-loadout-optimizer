@@ -1169,7 +1169,7 @@ function buildQuery(state, vocab, items) {
       (v) => ((typeof TroveImport !== "undefined" && TroveImport.ownedHasCatalogName)
         ? TroveImport.ownedHasCatalogName(state.ownedNames, v.source_item || v.variant_id)
         : state.ownedNames.has(v.source_item || v.variant_id)),
-      state.pinnedAugments, !!state.ownedAugments),
+      state.pinnedAugments, !!state.ownedAugments, state),
     // #346 (U1, KTD4) — a rung that excludes augments forces the ceiling to null
     // in the SOLVED query. The control keeps the player's typed value so it comes
     // back when they climb the ladder again (U2), but a solve that placed no
@@ -1212,6 +1212,8 @@ function buildQuery(state, vocab, items) {
     blocklist: Array.isArray(state.blocklist) ? state.blocklist.slice() : [],
     // #246 — NULL, not [], when the player has not answered. An empty array would
     // mean "I own nothing" and empty the pool; absent means "do not filter".
+    excludeRaidGear: state.excludeRaidGear === true,
+    excludeEventGear: state.excludeEventGear === true,
     ownedPacks: Array.isArray(state.ownedPacks) ? state.ownedPacks.slice() : null,
     // #539 — the set pins, copied so the solve reads a snapshot rather than live
     // state, exactly as the blocklist above does.
@@ -1320,7 +1322,7 @@ function ownedPoolAdmits(v, owns, pinnedIds, ownedAugments) {
 /** #721 — the disclosure's fact: pinned items the owned-gear import does not
  *  carry, by display name. Empty off the owned pool (nothing is being filtered),
  *  which is what keeps the notice from firing on a full-catalog solve. */
-function pinnedUnownedNames(pool, ownedNames, slotConstraints, items, owns, pinnedAugments, ownedAugments) {
+function pinnedUnownedNames(pool, ownedNames, slotConstraints, items, owns, pinnedAugments, ownedAugments, query) {
   if (pool !== "owned" || !ownedNames) return [];
   // #851 — augment pins count only when the owned-augments filter is ON: with it
   // off the augment pool is the full catalog and nothing overrode anything.
@@ -1331,6 +1333,7 @@ function pinnedUnownedNames(pool, ownedNames, slotConstraints, items, owns, pinn
   for (const v of items || []) {
     const id = pinIdOf(v);
     if (!pinned.has(id) || seen.has(id) || owns(v)) continue;
+    if (query && _acquisitionConflict(v, query)) continue;
     // #773 — a player-authored item is owned BY CONSTRUCTION: the player typed it
     // in because they have it. It is absent from every Trove export by definition
     // (the export lists what the catalog knows), so without this it would be
@@ -1345,6 +1348,7 @@ function pinnedUnownedNames(pool, ownedNames, slotConstraints, items, owns, pinn
 
 // R4a — same cross-runtime resolve for the legality gate (browser global vs Node
 // require), so reconcilePinLegality works in tests and in the app.
+var _acquisitionConflict = typeof acquisitionConflict !== "undefined" ? acquisitionConflict : require("./model.js").acquisitionConflict;
 var _pinConflict = (typeof pinConflict !== "undefined")
   ? pinConflict
   // eslint-disable-next-line global-require
@@ -3242,6 +3246,8 @@ if (typeof window !== "undefined" && window.App) {
       // #246 — null until the player says otherwise: an unanswered question must
       // not narrow the roster.
       ownedPacks: null,
+      excludeRaidGear: false,
+      excludeEventGear: false,
       excludedSets: [],
       pinnedSets: [],
       // #773 — the player's own items, as ENTRIES (see persist.js). Born empty:
@@ -3579,6 +3585,8 @@ if (typeof window !== "undefined" && window.App) {
           const c = n(state.blocklist);
           return c ? `${c} blocked` : "nothing blocked";
         }
+        case "acquisition":
+          return [state.excludeRaidGear && "raid", state.excludeEventGear && "event"].filter(Boolean).join(" and ") || "no exclusions";
         case "packs": {
           if (!Array.isArray(state.ownedPacks)) return "searching everything";
           return `${state.ownedPacks.length} pack${state.ownedPacks.length === 1 ? "" : "s"} ticked`;
@@ -3636,7 +3644,7 @@ if (typeof window !== "undefined" && window.App) {
       return `<section class="wz-card">
         <p class="wz-eyebrow">Step 2 of 4 · Which gear should we search?</p>
         <h2>Optimize over everything, or only what you own</h2>
-        <p class="wz-lead">Crafting options always come from the full catalog. Owned mode restricts your base
+        <p class="wz-lead">Crafting options come from the catalog and respect your filters. Owned mode restricts your base
           gear, and — if you turn it on below — your augments too.</p>
         <div class="wz-seg wz-pool">
           <button class="wz-chip big ${!owned ? "on" : ""}" data-pool="all"><strong>All gear in the game</strong><small>Every wiki-sourced named item — theoretical best-in-slot.</small></button>
@@ -3708,6 +3716,10 @@ if (typeof window !== "undefined" && window.App) {
           </div>
           <p id="wz-packs-stat" class="wz-help wz-pack-stat"></p>
           <div id="wz-packs-list" class="wz-pack-list"></div>`)}
+        ${poolFold("acquisition", "Acquisition filters", poolStatus("acquisition"), `
+          <label><input type="checkbox" id="wz-exclude-raid" ${state.excludeRaidGear ? "checked" : ""}> Exclude verified raid-exclusive gear</label>
+          <label><input type="checkbox" id="wz-exclude-event" ${state.excludeEventGear ? "checked" : ""}> Exclude verified limited-time event gear</label>
+          <p class="wz-adv-note">Coverage in this catalog: ${dataset.items.filter(v => v.acquisition_routes?.includes("raid")).length} raid and ${dataset.items.filter(v => v.acquisition_routes?.includes("event")).length} event item or augment records, including raid-crafted set augments. An owned or pinned item is excluded if every recorded route is filtered. An unclassified or alternative accessible route keeps it eligible. The raid filter also excludes raid altar seal upgrades and Wicked Woeful accessory recipes. All six Festive ability diamonds stay available.</p>`)}
         ${poolFold("setpin", "Require a set", poolStatus("setpin"), `
           <p class="wz-adv-note">Ranking the stats a set grants does not force it — the solver takes those
             stats from wherever they are cheapest. Pin the set instead and it has to appear.</p>
@@ -6559,7 +6571,9 @@ ${(() => {
         // (a race/alignment/floor toggle-and-revert must never silently erase a pin).
         // The pin-list advisory already shows the conflict via pinConflict.
         query.slotConstraints = { ...state.slotConstraints };
-        reconcilePinLegality(query.slotConstraints, itemByPinId, query, slotCardOf);
+        const dropped = reconcilePinLegality(query.slotConstraints, itemByPinId, query, slotCardOf);
+        query.acquisitionPinConflicts = dropped.map(pin => pin.id)
+          .filter(id => _acquisitionConflict(itemByPinId(id), query));
         // U6/U7 — owned-mode signal for the empty-slot note + recommended-augment
         // marking (view layer). Which worn slots the owned base pool covers, so an empty
         // slot can distinguish "you own no item for this slot" from "owned items don't
@@ -6854,6 +6868,8 @@ ${(() => {
       // null means "not answered", which filters nothing, while `[]` means the
       // player ticked no packs and owns none. Collapsing the two would silently
       // empty the roster for every pre-feature save.
+      state.excludeRaidGear = i.excludeRaidGear === true;
+      state.excludeEventGear = i.excludeEventGear === true;
       state.ownedPacks = Array.isArray(i.ownedPacks)
         ? i.ownedPacks.filter((x) => typeof x === "string" && x) : null;
       // Keyed `stat||bonusType` like `declaredCredits`, and reset in the same
@@ -8069,6 +8085,17 @@ ${(() => {
         if (setAugAll || setAugNone) syncSetAug();
         const sx = document.getElementById("wz-setex-search");
         if (sx) sx.oninput = renderSetExResults;
+        for (const [id, key] of [["wz-exclude-raid", "excludeRaidGear"], ["wz-exclude-event", "excludeEventGear"]]) {
+          const box = document.getElementById(id);
+          if (box) box.onchange = () => {
+            state[key] = box.checked;
+            state.constraintsDirty = true;
+            markDirty();
+            refreshPoolStatus("acquisition");
+            renderPinList();
+            renderPinResults();
+          };
+        }
         const pAll = document.getElementById("wz-packs-all");
         const pNone = document.getElementById("wz-packs-none");
         // "Select all" clears the answer back to NULL rather than ticking every box.

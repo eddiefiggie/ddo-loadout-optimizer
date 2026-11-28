@@ -1141,6 +1141,16 @@
     return lines;
   }
 
+  function acquisitionFilterNoticeLines(result) {
+    const kinds = (result && result.acquisitionFilters) || [];
+    if (!kinds.length) return [];
+    const lines = [`Gear Pool excluded reviewed ${kinds.join(" and ")} sources. Unknown sources and accessible alternatives stayed eligible.`];
+    if (result.acquisitionPinConflicts?.length) {
+      lines.push(`Pinned gear excluded for this solve: ${result.acquisitionPinConflicts.join(", ")}.`);
+    }
+    return lines;
+  }
+
   function packFilterNoticeLines(result) {
     const f = result && result.packFilter;
     if (!f) return [];
@@ -3172,6 +3182,7 @@
         blockNotice: blockNoticeLines(snap),
         // #246 — same channel and same reason: a recipient must not read a build as
         // a full-roster optimum when a content filter narrowed the pool.
+        acquisitionFilterNotice: acquisitionFilterNoticeLines(snap),
         packFilterNotice: packFilterNoticeLines(snap),
         setFilterNotice: setFilterNoticeLines(snap),
         essenceNotice: essenceNoticeLines(snap),
@@ -3862,7 +3873,7 @@
     // #245 — craft-carried disclosure + the opt-out notice line
     craftCarried, craftingExcludedLine,
     // #339 — the augment-ceiling scope disclosure line
-    augCeilingLine, dodgeMaxDexLine, jumpSoftCapLine, softCapLines, mrrCapLine, conditionalNoticeLines, tierRenameNoticeLines, splitMechanicLine, capSurplusLines, capOpportunityLines, CAP_OPPORTUNITY_MIN_PICKS, slotReachabilityLines, slotReachabilitySummary, REACH_SUMMARY_NAME_LIMIT, packFilterNoticeLines, setFilterNoticeLines,
+    augCeilingLine, dodgeMaxDexLine, jumpSoftCapLine, softCapLines, mrrCapLine, conditionalNoticeLines, tierRenameNoticeLines, splitMechanicLine, capSurplusLines, capOpportunityLines, CAP_OPPORTUNITY_MIN_PICKS, slotReachabilityLines, slotReachabilitySummary, REACH_SUMMARY_NAME_LIMIT, acquisitionFilterNoticeLines, packFilterNoticeLines, setFilterNoticeLines,
     essenceNoticeLines, greenSteelNoticeLines,
     // #262 — the one no-drop-source disclosure wording (results/browse/wizard
     // and every exporter read it from here; never respell it)

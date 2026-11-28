@@ -74,7 +74,7 @@
     // shipped again on 2026-08-29: the notice rendered on a fresh solve and went
     // silent on reload, so a restored build presented a content-FILTERED optimum as
     // if it were a full-roster one. That is the disclosure this field exists to make.
-    "packFilter",
+    "packFilter", "acquisitionFilters", "acquisitionPinConflicts",
     // #239 U1 — the saturation disclosure, for the same reason as creditReport
     // directly above: it is computed from `program.zByBucket`, `program` is
     // dropped by omission, and a restored character is never re-solved. Without
@@ -214,7 +214,7 @@
     // rather than being re-entered per solve. ABSENT means "not answered", which
     // reads as no filter — a build saved before this shipped reloads solving exactly
     // what it solved before, the same contract `ownedAugments` and `augCeiling` set.
-    "ownedPacks",
+    "ownedPacks", "excludeRaidGear", "excludeEventGear",
     "targetCaps", "targetFloors",
     // U2/U5 — declared stat credits, keyed `stat||bonusType`. Plain JSON, so it
     // needs no special serialization the way the two Sets above do.

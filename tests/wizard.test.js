@@ -1162,7 +1162,7 @@ test("Gear pool: every subsection is the same fold, and none is left flat", () =
   const folds = step.match(/poolFold\("([a-z]+)"/g) || [];
   const keys = folds.map((m) => m.slice('poolFold("'.length, -1));
   assert.deepStrictEqual(keys.sort(),
-    ["block", "custom", "overrides", "packs", "pin", "setaug", "setex", "setpin"],
+    ["acquisition", "block", "custom", "overrides", "packs", "pin", "setaug", "setex", "setpin"],
     "every Gear pool subsection goes through poolFold (#773 added the player's own items)");
   assert.ok(!/class="wz-pinbox/.test(step),
     "no subsection is still a flat wz-pinbox — that is the shape this replaced");
@@ -1172,7 +1172,7 @@ test("Gear pool: every fold states its own condition while closed", () => {
   // A fold that names itself and nothing else hides a setting the player made.
   // Each key must have a status branch, and none may fall through to "".
   const fn = srcBetween(WIZARD_SRC, "function poolStatus(key)", "function stepPool()", "poolStatus");
-  for (const key of ["pin", "block", "packs", "setaug", "setpin", "setex", "overrides", "custom"]) {
+  for (const key of ["acquisition", "pin", "block", "packs", "setaug", "setpin", "setex", "overrides", "custom"]) {
     assert.ok(new RegExp(`case "${key}":`).test(fn), `${key} has no status branch`);
   }
 });
