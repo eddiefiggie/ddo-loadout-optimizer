@@ -133,12 +133,13 @@ def test_real_epic_storm_data_grants_both_components_with_engraving():
             assert a.get('origin_stat') == a['via']
 
 
-def test_luminous_components_are_confined_to_the_three_reviewed_carriers():
+def test_luminous_components_are_confined_to_the_six_reviewed_carriers():
     rows = json.loads((ROOT / 'web/data/items.json').read_text())['items']
     labels = {'Power of the Flames of Purity', 'Purifying Flame Lore'}
     covered = {v['variant_id'] for v in rows
                if any(a.get('origin_stat') in labels for a in v['affixes'])}
-    assert covered == {'Luminous Truth', 'Epic Luminous Truth', 'Legendary Luminous Truth'}
+    assert covered == {'Luminous Truth', 'Epic Luminous Truth', 'Legendary Luminous Truth',
+                       "Staff of Irian", "Staff of the Summer Solstice", "Page Regalia: Divinity's Hand"}
     for v in rows:
         if v['variant_id'] in covered:
             for name in labels:

@@ -224,29 +224,29 @@
    "perTarget": {
     "Dexterity": 38,
     "Dodge": 36,
-    "Physical Sheltering": 136
+    "Physical Sheltering": 138
    },
    "effective": {
     "Dexterity": 38,
     "Dodge": 36,
-    "Physical Sheltering": 136
+    "Physical Sheltering": 138
    },
    "chosen": [
     {
      "slot": "Armor",
-     "variant": "Legendary Duergarcraft Docent"
+     "variant": "Epic Chain of Conviction"
     },
     {
      "slot": "Belt",
      "variant": "Legendary Braided Cutcord"
     },
     {
-     "slot": "Bracers",
-     "variant": "Bracelets of Flourishing Fauna"
-    },
-    {
      "slot": "Cloak",
      "variant": "The Queen of Rot"
+    },
+    {
+     "slot": "Gloves",
+     "variant": "The Volley's Aria"
     },
     {
      "slot": "Goggles",
@@ -254,7 +254,7 @@
     },
     {
      "slot": "Helmet",
-     "variant": "The Skull of the Horned King"
+     "variant": "Epic Emerald Gaze"
     },
     {
      "slot": "Main Hand",
@@ -267,6 +267,10 @@
     {
      "slot": "Off Hand",
      "variant": "Legendary Cataclysmic Buckler"
+    },
+    {
+     "slot": "Ring",
+     "variant": "Legendary Nocturne Ring"
     },
     {
      "slot": "Ring",
@@ -355,32 +359,32 @@
    "status": "optimal",
    "perTarget": {
     "Universal Spell Power": 54,
-    "Combustion": 411,
-    "Corrosion": 387,
+    "Combustion": 416,
+    "Corrosion": 389,
     "Devotion": 382,
-    "Glaciation": 345,
-    "Impulse": 290,
-    "Magnetism": 345,
+    "Glaciation": 334,
+    "Impulse": 238,
+    "Magnetism": 334,
     "Nullification": 352,
-    "Radiance": 290,
-    "Reconstruction": 290,
-    "Resonance": 290,
-    "Wisdom": 27,
+    "Radiance": 350,
+    "Reconstruction": 238,
+    "Resonance": 238,
+    "Wisdom": 28,
     "Charisma": 25
    },
    "effective": {
     "Universal Spell Power": 54,
-    "Combustion": 411,
-    "Corrosion": 387,
+    "Combustion": 416,
+    "Corrosion": 389,
     "Devotion": 382,
-    "Glaciation": 345,
-    "Impulse": 290,
-    "Magnetism": 345,
+    "Glaciation": 334,
+    "Impulse": 238,
+    "Magnetism": 334,
     "Nullification": 352,
-    "Radiance": 290,
-    "Reconstruction": 290,
-    "Resonance": 290,
-    "Wisdom": 27,
+    "Radiance": 350,
+    "Reconstruction": 238,
+    "Resonance": 238,
+    "Wisdom": 28,
     "Charisma": 25
    },
    "chosen": [
@@ -390,19 +394,19 @@
     },
     {
      "slot": "Belt",
-     "variant": "Belt of the Burrower"
+     "variant": "Legendary Thrummingspark Cord"
     },
     {
      "slot": "Boots",
-     "variant": "Legendary Boots of Corrosion"
+     "variant": "Legendary Sunken Slippers"
     },
     {
      "slot": "Bracers",
-     "variant": "Legendary Mystic Wrappings"
+     "variant": "Palescale Bracers"
     },
     {
      "slot": "Cloak",
-     "variant": "Dread Pirate's Cloak (level 32)"
+     "variant": "Page Regalia: Divinity's Hand"
     },
     {
      "slot": "Gloves",
@@ -410,7 +414,7 @@
     },
     {
      "slot": "Goggles",
-     "variant": "Legendary Dusk Lenses"
+     "variant": "Scientist's Sights"
     },
     {
      "slot": "Helmet",
@@ -1217,11 +1221,11 @@
   "cross-add-combustion-usp-ml32": {
    "status": "optimal",
    "perTarget": {
-    "Combustion": 411,
+    "Combustion": 416,
     "Universal Spell Power": 54
    },
    "effective": {
-    "Combustion": 411,
+    "Combustion": 416,
     "Universal Spell Power": 54
    },
    "chosen": [
@@ -1235,7 +1239,7 @@
     },
     {
      "slot": "Cloak",
-     "variant": "Cloak of Balance"
+     "variant": "Page Regalia: Divinity's Hand"
     },
     {
      "slot": "Goggles",
@@ -1256,6 +1260,10 @@
     {
      "slot": "Off Hand",
      "variant": "Dethek Runestone"
+    },
+    {
+     "slot": "Ring",
+     "variant": "Legendary Neglected Wedding Ring"
     },
     {
      "slot": "Ring",

@@ -36,7 +36,7 @@ import re
 
 from src.seal import normalize_seal_type
 from src import slavers as slavers_mod
-from src.nearly_complete import SKULL_CATEGORY, SKULL_HOST
+from src.nearly_complete import ABILITY_MENUS
 from src import essence_pool
 from src import set_catalog
 
@@ -322,8 +322,9 @@ def _record(it, verified_seal_types, nc_per_item_hosts=None):
         rec["essence_slots"] = ess
     nc = _nearly_complete(it.get("crafting"))
     if nc:
-        rec["nearly_complete"] = (SKULL_CATEGORY if it.get("name") == SKULL_HOST
-                                  and nc == "Ability Score" else nc)
+        rec["nearly_complete"] = nc
+        if nc == "Ability Score" and it.get("name") in ABILITY_MENUS:
+            rec["nearly_complete"] = ABILITY_MENUS[it["name"]][0]
     ncp = _nc_per_item_slots(it.get("crafting"), it.get("name"), nc_per_item_hosts)
     if ncp:
         rec["nc_per_item_slots"] = ncp

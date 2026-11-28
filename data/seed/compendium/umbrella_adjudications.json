@@ -151,7 +151,7 @@
     },
     "Purifying Flame Lore": {
       "disposition": "atomic",
-      "evidence": "Scoped #928 ruling: the three Luminous Truth staves credit Fire Lore and Radiance Lore. Preserve the native priority across carriers. The other carriers' lore magnitudes are absent from our item Wiki harvest and retain their existing scoring pending verification. See docs/wiki-evidence/compound-spell-attribution.md.",
+      "evidence": "Scoped #928 ruling: all six reviewed carriers credit Fire Lore and Radiance Lore. Preserve their native priority. See docs/wiki-evidence/compound-spell-attribution.md.",
       "source_invocation": "https://ddowiki.com/page/Spell_Lore#Combined_Spell_Lore",
       "harvested": "2026-08-18"
     },
