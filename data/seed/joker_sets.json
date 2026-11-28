@@ -101,6 +101,19 @@
      "Epic Windlasher's Ferocity"
     ]
    ]
+  },
+  "Mysterious Ring": {
+   "wiki_url": "https://ddowiki.com/index.php?title=Item:Mysterious_Ring&oldid=699547",
+   "source": "One set rolled when the item drops",
+   "drop_roll": true,
+   "groups": [
+    [
+     "The Desert's Biting Sands",
+     "The Desert's Burning Sun",
+     "The Desert's Starless Nights",
+     "The Desert's Writhing Storm"
+    ]
+   ]
   }
  }
 }

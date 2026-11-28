@@ -2063,7 +2063,7 @@
         const c = ((build && build.chosen) || []).find((x) => x.variant.variant_id === pick.host);
         if (!c) continue;
         const list = out.get(keyOf(c));
-        if (list && !list.some((e) => e.set === pick.set && e.kind === kind)) list.push({ set: pick.set, kind });
+        if (list && !list.some((e) => e.set === pick.set && e.kind === kind)) list.push({ set: pick.set, kind: pick.origin === "drop" ? "dropRoll" : kind });
       }
     };
     attach(build && build.membershipPlaced, "membership");
@@ -2092,6 +2092,7 @@
   function setMemberLabel(m) {
     const where = m.slot ? ` (${m.slot})` : "";
     if (m.kind === "augmentset") return `Set Augment in ${m.item}${where}`;
+    if (m.kind === "dropRoll") return `${m.item}${where} — required drop roll`;
     if (m.kind === "wildcard") return `${m.item}${where} — wildcard`;
     if (m.kind === "membership") return `${m.item}${where} — set-bonus pick`;
     return `${m.item}${where}`;
@@ -2549,6 +2550,7 @@
       // half the `Part of set:` line above them does NOT carry — that line says you
       // are in the set, and says nothing about the trip to the Cannith Repurposing
       // Station that puts you there.
+      case "dropRoll": return { where: "Drop roll", what: o.set, system: "Drop roll", title: "Required random set on this copy when it drops" };
       case "joker": return { where: "Wildcard", what: o.set, system: sys(family),
         title: "a Gem of Many Facets slotted here counts this item as a member of the set" };
       case "membership": {
@@ -2612,7 +2614,7 @@
     // #472 — the set-yielding families. `membership` is a fallback only: that case
     // reads its system name from the CraftingSystems registry, because the two
     // stations behind the one primitive are two different systems.
-    joker: "Gem of Many Facets", membership: "Set membership", augmentset: "Set Augment",
+    dropRoll: "Drop roll", joker: "Gem of Many Facets", membership: "Set membership", augmentset: "Set Augment",
   };
 
   /** #455 — the affixes a placed craft actually grants, as affix records.
@@ -2682,6 +2684,7 @@
       // Magical Sheltering +11 Enhancement`); a single reads exactly as before.
       case "essence": return `Essence Crafting ${o.menu}: `
         + (o.effect && o.effect !== o.stat ? `${o.effect}, ` : "") + craftAffixes(o);
+      case "dropRoll": return `Required drop roll: ${o.set}`;
       case "joker": return `Wildcard set: ${o.set}`;
       case "augmentset": {
         // A solver-placed Set Augment (host is solver-DECIDED, read from
@@ -2953,7 +2956,9 @@
         : { family: "slaversEmpty", label: craftLabel(r, "slaversEmpty"), slot: r.slot, tier: r.tier });
     }
     for (const n of (maps.essByItem && maps.essByItem.get(v.variant_id)) || []) out.push({ family: "essence", label: craftLabel(n, "essence") });
-    for (const j of maps.jokerByHost.get(v.variant_id) || []) out.push({ family: "joker", label: craftLabel(j, "joker") });
+    for (const j of maps.jokerByHost.get(v.variant_id) || []) {
+      if (j.origin !== "drop") out.push({ family: "joker", label: craftLabel(j, "joker") });
+    }
     for (const m of maps.membershipByHost.get(v.variant_id) || []) out.push({ family: "membership", label: craftLabel(m, "membership"), station: m.station || null });
     // Solver-placed Set Augments on this host (KTD-6: host read from the solve, not
     // reconstructed). Each of the (up to 3) copies lives on a different item, so a
@@ -2989,6 +2994,7 @@
     const craftedIdx = craftedMlIndex(snap);
     const loadout = chosen.map((c, idx) => {
       const v = c.variant || {};
+      const dropRoll = (maps.jokerByHost.get(v.variant_id) || []).find(j => j.origin === "drop");
       return {
         slot: c.slot,
         // #902 — the item's own name; a weapon's second copy is still that weapon.
@@ -3009,6 +3015,7 @@
         affixes: collapseExpansions(v.affixes || []),
         // #866 — where the item comes from, the same model the Loadout card reads.
         source: itemSource(v),
+        ...(dropRoll ? { dropRoll } : {}),
         augments: (augAssign.byIndex.get(idx) || []).map(augView),
         crafting: craftingForItem(v, idx, maps),
         // The item's own named set(s) suppressed because it hosts a placed Set Augment

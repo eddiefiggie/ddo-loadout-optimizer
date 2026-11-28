@@ -2550,8 +2550,8 @@ const _RE566 = JSON.parse(fs.readFileSync(
 test("#566: the built catalog widens the twin gate well past the fallback allowlist", () => {
   const rings = realData.items.filter((i) => i.slot === "Ring");
   const eligible = rings.filter((r) => _M566.isTwinEligible(r));
-  assert.strictEqual(eligible.length, 97,
-    "the shipped stamp count — see tests/test_ring_exclusivity.py for why 97 and not 100");
+  assert.strictEqual(eligible.length, 98,
+    "the shipped stamp count includes the Mysterious Ring drop roll");
   const viaFallback = rings.filter((r) => _M566.DUPLICABLE_RINGS.has(r.source_item)
     && (r.set_bonus || []).length);
   assert.strictEqual(viaFallback.length, 2,

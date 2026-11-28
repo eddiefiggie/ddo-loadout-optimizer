@@ -1348,6 +1348,8 @@ def build() -> dict:
         spec = _joker.get(si) or _joker.get(si.replace(" [Crafted]", ""))
         if spec is None:
             continue
+        if spec.get("drop_roll"):
+            v["set_drop_roll_source"] = spec["wiki_url"]
         v["joker_set_groups"] = [[set_catalog_mod.canonical(s) for s in group]
                                  for group in spec.get("groups", [])]
         v["set_bonus"] = []
@@ -2815,6 +2817,16 @@ def build() -> dict:
     # compound must not evade the source census just because it is not worn.
     out["metadata"]["compound_spell_evidence"] = compound_spell_evidence_mod.check_compound_evidence(
         _compound_source_names + [name for name, _ in _every_carrier_affix(out)])
+
+    # Two independently rolled Rings can activate a tier without an ordinary host.
+    # Reference the final parsed definitions without granting a passive membership.
+    for host in (v for v in variants if v.get("set_drop_roll_source")):
+        names = set(host["joker_set_groups"][0])
+        tiers = {t["set"]: t for v in variants for t in v.get("parsed_set_bonuses", [])
+                 if t["set"] in names}
+        if tiers.keys() != names:
+            raise ValueError("Missing Mysterious Ring set definition")
+        host["drop_roll_tiers"] = [tiers[name] for name in sorted(names)]
 
     # build_id hashes the full assembled dataset (everything except metadata) so
     # drift in sets, augments, or crafting inputs — not just base variants —

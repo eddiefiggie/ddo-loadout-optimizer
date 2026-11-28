@@ -76,7 +76,7 @@ function originalIdOf(id) {
  *  wiki-confirmed allowlist above. */
 function isTwinEligible(variant) {
   if (!variant || variant.slot !== "Ring") return false;
-  if (!((variant.set_bonus || []).length)) return false;
+  if (!(variant.set_bonus || []).length && !variant.set_drop_roll_source) return false;
   // #442 — the build-stamped field first. FAIL-CLOSED in both branches: an
   // unstamped ring falls back to the two confirmed names and is otherwise
   // refused, never allowed. Reading silence as permission would hand the player
@@ -1494,7 +1494,10 @@ function classifySetPins(query, elig, augmentSetDefs, membershipSetDefs, setAugG
     seen.add(set);
 
     const isAugmentSet = !!(augmentSetDefs && augmentSetDefs[set]);
-    const tier = lowestSetTier(set, elig, augmentSetDefs, membershipSetDefs);
+    const rollHost = !query.ownedMode && !(query.excludedSets || []).includes(set)
+      && elig.find(v => (v.drop_roll_tiers || []).some(t => t.set === set));
+    const rollTier = rollHost && rollHost.drop_roll_tiers.find(t => t.set === set);
+    const tier = lowestSetTier(set, elig, augmentSetDefs, membershipSetDefs) ?? (rollTier ? rollTier.pieces_required : null);
 
     if (tier == null) {
       report.push({ set, verdict: "unknown", pieces_required: null,
@@ -1527,7 +1530,8 @@ function classifySetPins(query, elig, augmentSetDefs, membershipSetDefs, setAugG
       continue;
     }
     if (!craftSupplied && !requiredItems.length) {
-      const slots = intrinsicPieceSlots(set, elig);
+      const slots = intrinsicPieceSlots(set, elig)
+        + (rollHost ? (isTwinEligible(rollHost) && !(query.blocklist || []).includes(twinIdOf(variantKey(rollHost))) ? 2 : 1) : 0);
       if (slots < tier) {
         report.push({ set, verdict: "unreachable", pieces_required: tier, available: slots,
           why: `only ${slots} slot${slots === 1 ? "" : "s"} in this pool can carry a piece, `
@@ -1882,7 +1886,7 @@ function dominanceFilter(slotVariants, targetSet, mlCap, cardinality = 1, pinned
     // survive the pre-filter even if a same-slot peer dominates it — otherwise
     // its pick var wouldn't exist for the `= 1` constraint to reference.
     if (pinnedIds && pinnedIds.has(variantKey(A))) { kept.push(A); continue; }
-    const isSetContributor = (A.set_bonus || []).length
+    const isSetContributor = A.set_drop_roll_source || (A.set_bonus || []).length
       || ((A.set_membership_slot || {}).pool || []).length;
     if (cardinality > 1 && isSetContributor) { kept.push(A); continue; }
     let dominated = false;
@@ -2652,6 +2656,7 @@ function buildModel(variants, query, dinoInserts = [], nearlyComplete = [], vikt
     nearlyCompletePerItem: ncPerItemPool,
     legendaryGreenSteel: lgsPool, slavers: slaversPool, essenceCrafting: essencePool,
     essenceCoverage: _ESSENCE_COVERAGE,
+    ownedMode: !!query.ownedMode,
     membershipSetDefs: membershipSetDefs || {},
     // U6 — set-augment definitions (piece thresholds + affixes), forwarded like
     // membershipSetDefs so the solver's set-augment family reads model.augment_set_defs.

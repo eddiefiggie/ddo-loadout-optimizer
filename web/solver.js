@@ -343,7 +343,7 @@ function buildProgram(model) {
   // duplicate affix can never be co-selected.
   const twinOf = new Map();          // twin x-var name -> original x-var name
   for (const xv of xVars.slice()) {
-    if (!_isTwinEligible(xv.variant)) continue;
+    if (!_isTwinEligible(xv.variant) || (model.ownedMode && xv.variant.set_drop_roll_source)) continue;
     const copy = Object.assign({}, xv.variant,
       { variant_id: _twinIdOf(xv.variant.variant_id || xv.variant.source_item) });
     const tw = { name: "x" + xVars.length, variant: copy, slot: xv.slot, cardinality: xv.cardinality, twinOf: xv.name };
@@ -1403,7 +1403,11 @@ function buildProgram(model) {
       if (!setPieces.has(sb.set)) setPieces.set(sb.set, []);
       setPieces.get(sb.set).push(xv.name);
     }
-    for (const tier of xv.variant.parsed_set_bonuses || []) {
+    const rollTiers = model.ownedMode ? [] : (xv.variant.drop_roll_tiers || []);
+    for (const tier of rollTiers) {
+      if (!setPieces.has(tier.set)) setPieces.set(tier.set, []);
+    }
+    for (const tier of [...(xv.variant.parsed_set_bonuses || []), ...rollTiers]) {
       if (tier.pieces_required == null || !(tier.affixes || []).length) continue;
       if (!setTiers.has(tier.set)) setTiers.set(tier.set, new Map());
       const byLabel = setTiers.get(tier.set);
@@ -1423,9 +1427,12 @@ function buildProgram(model) {
   for (const xv of xVars) {
     const hostSets = new Set();  // a wildcard contributes at most one piece to a given set,
                                  // even if the pools ever overlap (guard the disjoint-pool invariant)
+    const rollSource = xv.variant.set_drop_roll_source;
+    if (rollSource && model.ownedMode) continue; // A Trove name verifies neither roll nor quantity.
     (xv.variant.joker_set_groups || []).forEach((group, gi) => {
       const opts = [];
       for (const setName of group) {
+        if (rollSource && (model.excludedSets || []).includes(setName)) continue;
         if (!setTiers.has(setName) || !setPieces.has(setName)) continue; // no reachable threshold
         if (hostSets.has(setName)) continue;                   // already fed by another group — no double-count
         hostSets.add(setName);
@@ -1435,7 +1442,8 @@ function buildProgram(model) {
         opts.push(j);
         extraConstraints.push(`${j} - ${xv.name} <= 0`);       // only if the Gem is equipped
         setPieces.get(setName).push(j);                        // counts toward the set's threshold
-        jokerMeta.set(j, { host: xv.variant.variant_id, group: gi, set: setName });
+        jokerMeta.set(j, { host: xv.variant.variant_id, group: gi, set: setName,
+          ...(rollSource ? { origin: "drop", wiki_url: rollSource } : {}) });
       }
       if (opts.length) {
         // A slotted set augment replaces every existing set on this Gem.
@@ -2604,6 +2612,7 @@ function readSolution(res, program, precomputedVisible) {
   // crafting slots, so "no active set" does not make it free; it stays.
   chosen = chosen.filter((c) => {
     if (!c._twinOf || c.slot !== "Ring") return true;
+    if (jokerPlaced.some(p => p.host === c.variant.variant_id)) return true;
     return ((c.variant.set_bonus || []).some((sb) => sb && activeSetNames.has(sb.set)));
   }).map((c) => ({ slot: c.slot, variant: c.variant }));
   // U3 — placed Set Augment copies (each {set, host, slot_color, wiki_url}).

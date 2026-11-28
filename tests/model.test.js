@@ -2927,9 +2927,9 @@ test("#648/real data: the niche-crafting rung restores the pre-fix prune", () =>
   for (const w of m.worn || []) {
     for (const x of w.variants || []) if ((x.essence_slots || []).length) survivors.push(x);
   }
-  assert.strictEqual(survivors.length, 3, "only the three Gem tiers survive");
+  assert.strictEqual(survivors.length, 4, "three Gem tiers and the Ring have non-crafting set rolls");
   for (const x of survivors) {
-    assert.ok(/Gem of Many Facets/.test(x.variant_id), x.variant_id);
+    assert.ok(/Gem of Many Facets/.test(x.variant_id) || x.variant_id === "Mysterious Ring", x.variant_id);
     assert.ok((x.joker_set_groups || []).length > 0,
               `${x.variant_id} survives the emptied pool for no non-crafting reason`);
   }

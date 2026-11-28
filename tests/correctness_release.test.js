@@ -146,9 +146,59 @@ test("Gem suffix activates one Desert tier and loses it on a suppressed host", a
     }
     if (prefix === "") {
       const ring = await S.solveLexicographic({ ...model,
-        worn: [record("Mysterious Ring"), ...anchors].map(slot) }, await engine);
+        ownedMode: true, worn: [record("Mysterious Ring"), ...anchors].map(slot) }, await engine);
       assert.equal(ring.status, "optimal");
       assert.deepStrictEqual(ring.setsActive, []);
     }
   }
+});
+
+test("#1035 each Ring copy contributes one farmed heroic set roll", async () => {
+  const ring = record("Mysterious Ring");
+  const names = ring.joker_set_groups[0];
+  assert.equal(names.length, 4);
+  assert.ok(ring.duplicable_ring);
+  for (const [index, stat] of ["Kinetic Lore", "Fire Lore", "Void Lore", "Lightning Lore"].entries()) {
+    const partner = dataset.items.find(i => i.slot !== "Ring" && i.parsed_set_bonuses.some(t => t.set === names[index]));
+    assert.ok(partner, names[index]);
+    const model = { worn: [ring, partner].map(slot), mlCap: 36, targets: [stat] };
+    const result = await S.solveLexicographic(model, await engine);
+    assert.deepStrictEqual(result.setsActive.map(s => s.set), [names[index]]);
+    assert.deepStrictEqual(result.jokerPlaced.map(p => [p.host, p.origin, p.set]), [[ring.variant_id, "drop", names[index]]]);
+    const owned = await S.solveLexicographic({ ...model, ownedMode: true }, await engine);
+    assert.deepStrictEqual(owned.setsActive, []);
+  }
+  const gem = record("Gem of Many Facets");
+  const coexist = await S.solveLexicographic({ worn: [ring, gem].map(slot), mlCap: 36,
+    targets: ["Void Lore"] }, await engine);
+  assert.deepStrictEqual(coexist.setsActive.map(t => t.set), [names[2]]);
+  assert.deepStrictEqual(coexist.jokerPlaced.map(p => p.origin || "gem").sort(), ["drop", "gem"]);
+
+  const partner = { ...record("Bracers of the Demon's Consort"), augment_slots_norm: { colors: [] } };
+  const suppress = await S.solveLexicographic({ worn: [ring, partner, emptyHost("Belt"), emptyHost("Boots")].map(slot),
+    mlCap: 36, targets: ["Void Lore"], pinnedSets: [bulwark], augment_set_defs: defs }, await engine);
+  assert.deepStrictEqual(suppress.setsActive.map(t => t.set), [bulwark]);
+  assert.deepStrictEqual(suppress.jokerPlaced, []);
+  assert.ok(suppress.setAugmentsPlaced.some(p => p.host === ring.variant_id));
+
+  const cap = { mlCap: 3, targets: ["Void Lore"], craftingRung: "everything" };
+  assert.equal(M.craftedMlOf(ring, M.queryGates(cap)), 3);
+  assert.equal(M.eligible([ring], { ...cap, craftingRung: "printed-only" }).length, 0);
+  const model = { worn: [{ ...slot(ring), cardinality: 2 }], mlCap: 36, targets: ["Void Lore"] };
+  const result = await S.solveLexicographic(model, await engine);
+  assert.equal(result.chosen.length, 2);
+  assert.deepStrictEqual(new Set(result.jokerPlaced.map(p => p.host)), new Set(["Mysterious Ring", "Mysterious Ring::twin"]));
+  assert.deepStrictEqual(result.setsActive.map(s => s.set), [names[2]]);
+  const persist = require("../web/persist");
+  const exports = require("../web/exporters");
+  const rec = { name: "Rings", inputs: { priorities: ["Void Lore"] },
+    snapshot: JSON.parse(JSON.stringify(persist.stripResult(result))) };
+  const portable = exports.toPortableJSON(rec);
+  assert.deepStrictEqual(portable.resolved.loadout.map(row => row.dropRoll.host).sort(),
+    ["Mysterious Ring", "Mysterious Ring::twin"]);
+  assert.ok(portable.resolved.loadout.every(row => row.dropRoll.set === names[2] && !row.crafting.length));
+  assert.ok(exports.toMarkdown(rec).includes("Required drop roll"));
+  const farm = require("../web/farming").farmingPlan(rec);
+  assert.equal(farm.sources.flatMap(s => s.items).filter(i => i.item.includes(names[2])).length, 2);
+  assert.ok(!farm.crafts.some(c => c.family === "dropRoll"));
 });

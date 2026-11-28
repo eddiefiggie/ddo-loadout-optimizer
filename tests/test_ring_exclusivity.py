@@ -33,7 +33,7 @@ DATASET_PATH = os.path.join(ROOT, "web", "data", "items.json")
 #: summons and hirelings, which the optimizer does not model — so the built
 #: records carry no `set_bonus` and a second copy could never pay for itself.
 #: The two numbers describe different populations; this is the one that ships.
-SHIPPED_STAMPED = 97
+SHIPPED_STAMPED = 98
 
 
 def _ring(name, **over):
@@ -315,7 +315,7 @@ def test_the_stamp_reaches_only_set_carrying_rings():
     for i in data["items"]:
         if i.get("duplicable_ring"):
             assert i.get("slot") == "Ring", i.get("source_item")
-            assert i.get("set_bonus"), i.get("source_item")
+            assert i.get("set_bonus") or i.get("set_drop_roll_source"), i.get("source_item")
             assert not i.get("artifact"), i.get("source_item")
             n += 1
     assert n == SHIPPED_STAMPED, f"expected {SHIPPED_STAMPED} stamped records, saw {n}"

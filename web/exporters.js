@@ -321,7 +321,8 @@ const _expIsPresenceType = (typeof Projection !== "undefined" && Projection.isPr
   function itemSourceStr(it, fmt, esc) {
     const s = it && it.source;
     if (!s) return "";
-    if (!s.quest || fmt === "plain") return esc(s.text);
+    const roll = it.dropRoll ? ` · Required drop roll: ${esc(it.dropRoll.set)}` : "";
+    if (!s.quest || fmt === "plain") return esc(s.text) + roll;
     const link = (name, url) => {
       if (!url) return esc(name);
       if (fmt === "md") return `[${esc(name)}](${url.replace(/[()\s]/g, encodeURIComponent)})`;
@@ -331,7 +332,7 @@ const _expIsPresenceType = (typeof Projection !== "undefined" && Projection.isPr
     };
     return link(s.quest, s.questUrl)
       + (s.pack ? ` · ${link(s.pack, s.packUrl)}` : "")
-      + (s.note ? ` (${esc(s.note)})` : "");
+      + (s.note ? ` (${esc(s.note)})` : "") + roll;
   }
 
   // ---- Markdown ----

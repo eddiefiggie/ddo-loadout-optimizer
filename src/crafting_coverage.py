@@ -119,13 +119,8 @@ UNSERVED_ALLOWLIST = frozenset({
     # pools keyed by host — the second shape `crafting_catalog` documents — and every
     # option is fully typed. What was missing was a reader, not a harvest.
     #
-    # TWO remain, for reasons that are not "no pool":
-    #
-    # `One of the following sets, at random` carries SET grants, not stat affixes
-    # (`Mysterious Ring` rolls one of four Desert sets). That is the chosen-
-    # membership primitive, not a stat roll, and serving it here would mean reading
-    # a set name as a stat. It wants `set_membership_slot`, which is a different
-    # change on a different pool.
+    # The Ring is served as a random drop membership (#1035), outside the
+    # crafting pools, just as the Gem labels below are.
     "One of the following sets, at random",
     # `One of the following combinations` is the label doing what its name says:
     # ALL FIVE of `Belashyrra's Cleansed Scepter`'s options grant two or three
