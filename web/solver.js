@@ -2581,19 +2581,24 @@ function readSolution(res, program, precomputedVisible) {
   // they are spent independently.
   const essPlaced = [];
   for (const [n, meta] of program.essMeta || []) if (prim(n) > 0.5 && fired.has(n)) essPlaced.push(meta);
-  // Wildcard joker picks — report a group's chosen set only when the joker is truly
-  // load-bearing: the set is active AND its real (non-joker) equipped pieces fall short
-  // of the threshold, so the Gem is the completing piece. This holds regardless of solve
-  // path (not only the tie-break), so the Gem never claims a set it did not complete.
-  const realShort = new Map();  // set name -> was it short on real pieces for some active tier
+  // Alternate solves can select surplus wildcard rolls. Keep just enough selected
+  // hosts to reach the highest active threshold, accounting for suppressed members.
+  const missingPieces = new Map();
   for (const [s, meta] of program.setMeta || []) {
     if (prim(s) <= 0.5) continue;
-    const realCount = (meta.realPieces || []).reduce((n, p) => n + (prim(p) > 0.5 ? 1 : 0), 0);
-    if (realCount < meta.pieces_required) realShort.set(meta.set, true);
+    const realCount = meta.realPieces.filter(p => {
+      const suppression = program.hostsVar.get(p);
+      return prim(p) > 0.5 && !(suppression && prim(suppression) > 0.5);
+    }).length;
+    missingPieces.set(meta.set, Math.max(missingPieces.get(meta.set) || 0, meta.pieces_required - realCount));
   }
   const jokerPlaced = [];
   for (const [j, meta] of program.jokerMeta || []) {
-    if (prim(j) > 0.5 && realShort.has(meta.set)) jokerPlaced.push(meta);
+    const missing = missingPieces.get(meta.set) || 0;
+    if (missing > 0 && prim(j) > 0.5) {
+      jokerPlaced.push(meta);
+      missingPieces.set(meta.set, missing - 1);
+    }
   }
   // Set-membership picks (Cannith Repurposing Station / Dino Set-Bonus).
   // Guard on the set being ACTIVE, mirroring the joker's load-bearing guard: on a

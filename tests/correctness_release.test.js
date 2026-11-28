@@ -269,3 +269,21 @@ test("#1035 a floated second Ring is reported only for required socket capacity"
     assert.equal(result.chosen.length, 1);
   }
 });
+
+test("#1035 an ordinary Starless member needs only one farmed Ring roll", async () => {
+  const ring = record("Mysterious Ring");
+  const bracers = record("Bracers of the Demon's Consort");
+  const model = { worn: [{ ...slot(ring), cardinality: 2 }, slot(bracers)],
+    mlCap: 36, targets: ["Void Lore"] };
+  const optimum = await S.solveLexicographic(model, await engine);
+  const alternate = S.solveConstrained(optimum.program, await engine, { objectiveStat: "Void Lore", tieBreak: false });
+  for (const result of [optimum, alternate]) {
+    assert.equal(result.effective["Void Lore"], optimum.effective["Void Lore"]);
+    assert.deepStrictEqual(result.chosen.map(c => c.variant.variant_id).sort(), [bracers.variant_id, ring.variant_id]);
+    assert.deepStrictEqual(result.jokerPlaced.map(p => p.host), [ring.variant_id]);
+    assert.equal(result.setsActive[0].set, ring.joker_set_groups[0][2]);
+    const snapshot = require("../web/persist").stripResult(result);
+    const farm = require("../web/farming").farmingPlan({ inputs: {}, snapshot });
+    assert.equal(farm.sources.flatMap(s => s.items).filter(i => i.item.includes(ring.variant_id)).length, 1);
+  }
+});
