@@ -337,12 +337,19 @@ def build_viktranium(catalog: dict = None) -> dict:
     qs_options_identical = 0
 
     def _record(slot_type, category, opt, affixes):
-        return {
+        record = {
             "slot_type": slot_type, "category": category,
             "name": (opt.get("name") or "").strip(),
             "tier": _vik_tier_from_ml(opt.get("ml")),
             "affixes": affixes, "wiki_url": "",
         }
+
+        # Wiki Wicked Woeful accessory recipes consume raid-only Legendary Bleak
+        # Mementos. The ordinary legendary menu shares the slot but not the recipe.
+        if (category == "Accessory" and slot_type == "Woeful" and record["tier"] == "legendary"
+                and opt.get("quests") == ["Wicked Viktranium Experiment Crafting"]):
+            record["acquisition_routes"] = ["raid"]
+        return record
 
     for slot_type in sorted(SLOT_TYPES):
         for category in sorted(CATEGORIES):

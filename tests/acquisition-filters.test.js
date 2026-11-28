@@ -41,6 +41,23 @@ test("raid and event filters preserve alternative routes and six Festive excepti
   assert.match(M.setAugmentGateReasons([], r, { [set]: d.augment_set_defs[set] }).get(set).reason, /raid/);
 });
 
+test("raid materials and stations restrict specific crafting choices", () => {
+  const query = { ...q, targets: ["Seeker", "Armor-Piercing", "Constitution"], excludeRaidGear: true };
+  const model = M.buildModel([], query, [], [], d.viktranium, d.seal);
+  const unrestricted = M.buildModel([], { ...query, excludeRaidGear: false }, [], [], d.viktranium, d.seal);
+  assert.ok(unrestricted.viktranium.some(o => o.name === "Woeful: Quality Seeker"));
+  assert.ok(!model.viktranium.some(o => o.name === "Woeful: Quality Seeker"));
+  assert.ok(model.viktranium.some(o => o.name === "Woeful Armor Piercing (legendary)"));
+  assert.ok(model.viktranium.some(o => o.slot_type === "Miserable"));
+  assert.ok(unrestricted.seal.some(o => o.seal_type === "Undeath"));
+  assert.deepStrictEqual(model.seal, []);
+  assert.match(M.pinConflict(item("Legendary Cataclysmic Dart"), query), /raid/);
+  assert.equal(M.acquisitionConflict(item("Legendary Calamitous Dart"), query), null);
+  for (const name of ["Ophael's Cincture", "Rocard, Champion's Cuffs"]) {
+    assert.match(M.acquisitionConflict(item(name), query), /raid/);
+  }
+});
+
 test("actual solver, persistence and shared result retain an explicit acquisition exclusion", async () => {
   const highs = await require("../web/vendor/highs")({ locateFile: f => path.join(__dirname, "../web/vendor", f) });
   const solve = query => S.solveLexicographic(M.buildModel([raid, item("Legendary Burrowing Claws")],

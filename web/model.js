@@ -2081,8 +2081,12 @@ function originExclusionView(exclusions) {
 }
 
 function buildModel(variants, query, dinoInserts = [], nearlyComplete = [], viktranium = [], seal = [], membershipSetDefs = {}, legendaryGreenSteel = [], augmentSetDefs = {}, utilityCountingSet = null, nearlyCompletePerItem = {}, essenceCrafting = [], slavers = []) {
-  // These two recipes use the Augmentation Altar inside the Den of Vipers raid.
-  if (query.excludeRaidGear === true) seal = seal.filter(o => o.seal_type !== "Gloom" && o.seal_type !== "Mist");
+  // Both seal stations require raid access; a few Viktranium recipes also
+  // require raid-only materials even at the accessible wilderness station.
+  if (query.excludeRaidGear === true) {
+    seal = seal.filter(o => !["Gloom", "Mist", "Fire", "Undeath"].includes(o.seal_type));
+    viktranium = viktranium.filter(o => !acquisitionConflict(o, query));
+  }
   const originView = originExclusionView(query.excludedTypes);
   [variants, dinoInserts, nearlyComplete, viktranium, seal, membershipSetDefs,
     legendaryGreenSteel, augmentSetDefs, nearlyCompletePerItem, essenceCrafting, slavers] =

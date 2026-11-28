@@ -59,7 +59,13 @@ def apply(variants, item_meta, pack_mapping, set_recipes, quest_corrections=None
             # Require the item's Wiki source and the emitted candidate to agree.
             # A craft predecessor is a second route we have not adjudicated.
             if source and quests == [source] and not v.get("location_lineage"):
-                if source in raids:
+                # The Wiki recipe is specifically the Legendary Cataclysmic weapon
+                # and shield family. Calamitous shares the same four sockets.
+                meta = item_meta.get(name, {})
+                cataclysmic = (source == "Viktranium Experiment crafting"
+                               and name.startswith("Legendary Cataclysmic ")
+                               and meta.get("ml") == 34 and meta.get("slot") in ("Weapon", "Offhand"))
+                if source in raids or cataclysmic:
                     routes.add("raid")
                 elif source in SEASONAL_SOURCES:
                     routes.add("event")
