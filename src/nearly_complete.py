@@ -366,7 +366,7 @@ def build_nearly_complete(catalog: dict = None) -> dict:
         "quarantined": [],
         "by_category": by_category,
         "source": "gearplanner_crafting.json: Nearly Complete: <category> menus "
-                  "(category path), Skull item Wiki revision 714102, and Nearly Finished / Almost There (per-item path)",
+                  "(category path), Skull item Wiki revision 714102 and The Volley's Aria item Wiki, and Nearly Finished / Almost There (per-item path)",
         # Category-path host disclosure is still pending the U81 named-item pages;
         # the per-item path DOES carry real hosts (counted separately, not conflated).
         "item_hosts": "pending — U81 named-item pages not yet published (category path)",

@@ -48,6 +48,12 @@ const vendor = path.join(__dirname, "../web/vendor/");
         assert.deepStrictEqual(receipt.map(r => [r.source, r.via, r.value]),
           [[name, isLore ? flameLore : flamePower, value]]);
       }
+      const legacy = await solve([staff], { targets: [flamePower, flameLore] });
+      assert.deepStrictEqual(legacy.perTarget, { [flamePower]: magnitude, [flameLore]: chance });
+      const excludedTypes = [flamePower, flameLore].map(stat => ({ stat, bonus_type: "Equipment" }));
+      const skipped = await solve([staff], { targets: flameTargets, excludedTypes });
+      assert.deepStrictEqual(skipped.perTarget, { Combustion: implement, Radiance: implement,
+        "Fire Lore": 0, "Radiance Lore": 0 });
       const rendered = R.equippedBody(result.chosen[0].variant, -1, null, new Map());
       for (const [label, value] of [[flamePower, magnitude], [flameLore, chance]]) {
         assert.ok(rendered.includes(label + " +" + value), label);
