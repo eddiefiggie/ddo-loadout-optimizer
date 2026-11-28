@@ -71,7 +71,12 @@ RAID_SOURCES = {
 
 def apply(variants, item_meta, pack_mapping, set_recipes, quest_corrections=None):
     quest_corrections = quest_corrections or {}
+    upgraded_states = []
+    classified = {}
     for v in variants:
+        if v.get("upgraded_from"):
+            upgraded_states.append(v)
+            continue
         name = v["variant_id"]
         routes = set()
         if v.get("set_augment") and v.get("set") in set_recipes:
@@ -124,3 +129,10 @@ def apply(variants, item_meta, pack_mapping, set_recipes, quest_corrections=None
                     routes.add("event")
         if routes:
             v["acquisition_routes"] = sorted(routes)
+            classified[name] = v["acquisition_routes"]
+
+    # A fixed upgrade needs its base item. Resolve after all base routes are known.
+    for state in upgraded_states:
+        routes = classified.get(state["upgraded_from"]["item"])
+        if routes:
+            state["acquisition_routes"] = list(routes)

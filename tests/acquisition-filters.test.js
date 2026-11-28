@@ -99,9 +99,26 @@ test("reviewed event reward and augment census survives normalization", () => {
 
 test("raid census includes Von, Dryad and Legendary Vision rewards", () => {
   const raidOnly = { ...q, excludeRaidGear: true };
-  assert.equal(d.items.filter(v => v.acquisition_routes?.includes("raid")).length, 794);
+  assert.equal(d.items.filter(v => v.acquisition_routes?.includes("raid")).length, 818);
   for (const name of ["Dirge's Bulwark", "Azure Necklace of Prophecy", "Blightstaff", "Aerania, the Boltbow"]) {
     assert.match(M.pinConflict(item(name), raidOnly), /raid/, name);
   }
   assert.equal(M.pinConflict(item("Emerald of Arcane Empowerment"), raidOnly), null);
+});
+
+test("Madstone Boots upgraded state obeys the base raid restriction in the solver", async () => {
+  const highs = await require("../web/vendor/highs")({ locateFile: f => path.join(__dirname, "../web/vendor", f) });
+  const boots = [item("Madstone Boots"), item("Madstone Boots [Upgraded]"), item("Boots of the Woodsman")];
+  const solve = async flags => {
+    const query = { ...q, targets: ["Dexterity"], ...flags };
+    const model = M.buildModel(boots, query, [], d.nearly_complete);
+    return (await S.solveLexicographic(model, highs)).perTarget.Dexterity;
+  };
+  assert.equal(await solve({}), 6);
+  assert.equal(await solve({ excludeRaidGear: false, excludeEventGear: false }), 6);
+  assert.equal(await solve({ excludeEventGear: true }), 6);
+  assert.equal(await solve({ excludeRaidGear: true }), 2);
+  const states = d.items.filter(v => v.upgraded_from);
+  assert.equal(states.length, 24);
+  for (const v of states) assert.deepStrictEqual(v.acquisition_routes, item(v.upgraded_from.item).acquisition_routes);
 });

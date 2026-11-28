@@ -48,3 +48,16 @@ def test_revels_rewards_preserve_alternate_routes_and_check_predecessors():
     alternate = reward("Crystallized Eternity (level 4)")
     apply([alternate], {name: {"quests": ["The Night Revels", "Other quest"]}}, {}, {})
     assert "acquisition_routes" not in alternate
+
+
+def test_fixed_state_inherits_only_established_base_routes():
+    def state(base):
+        return {"variant_id": base + " state", "upgraded_from": {"item": base}}
+    states = [state(base) for base in ("mixed", "accessible", "unknown")]
+    bases = [{"variant_id": name, "category": "augment",
+              "augment_locations": [{"place": place} for place in places]}
+             for name, places in (("mixed", ["Plane of Night", "The Night Revels"]),
+                                  ("accessible", ["Plane of Night", "Other vendor"]))]
+    apply(states + bases, {}, {"The Night Revels": {"kind": "event"}}, {})
+    assert states[0]["acquisition_routes"] == ["event", "raid"]
+    assert all("acquisition_routes" not in v for v in states[1:])
