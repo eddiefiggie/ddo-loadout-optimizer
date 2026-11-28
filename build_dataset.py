@@ -1825,6 +1825,7 @@ def build() -> dict:
     acquisition_filters.apply(
         variants, harvest_meta_mod.load()["records"], _pack_mapping,
         vocabulary_mod._load(membership_mod.AUGMENT_SETS_PATH)["sets"],
+        planner_mod.load_ml_corrections(),
     )
 
     # U81 Nearly Complete: expose the parametric choice-slot effect pool. Items

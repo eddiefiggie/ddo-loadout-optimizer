@@ -14,13 +14,20 @@ NIGHT_REVELS_ITEMS = {
 }
 
 
-def apply(variants, item_meta, pack_mapping, set_recipes):
-    # The Named item sets table identifies the raids and original gear for the
-    # Cauldron recipes. Most ordinary item metadata stores only the first quest;
-    # a match on that single field is insufficient to exclude arbitrary gear.
+# Only explicit seasonal programs. Generic and historical source labels (including
+# Timeline Fragment Exchange) do not establish a currently event-exclusive route.
+SEASONAL_SOURCES = {
+    "The Night Revels", "Treasure of Crystal Cove", "Anniversary Party",
+    "Mimic Hunt", "Snowpeaks Festival", "Festivult",
+}
+
+
+def apply(variants, item_meta, pack_mapping, set_recipes, quest_corrections=None):
+    # Drop sites are the Wiki table's raid column. The other three raid pages
+    # are independently identified in the source ruling.
     raids = {recipe["drop_site"] for recipe in set_recipes.values()}
-    raids.add("Terror of the Demon Lords")
-    originals = {recipe["original_item"]: recipe["drop_site"] for recipe in set_recipes.values()}
+    raids.update(("Terror of the Demon Lords", "Threats Old and New", "Den of Vipers"))
+    quest_corrections = quest_corrections or {}
     for v in variants:
         name = v["variant_id"]
         routes = set()
@@ -33,7 +40,7 @@ def apply(variants, item_meta, pack_mapping, set_recipes):
                 place = row["place"]
                 if place in raids:
                     routes.add("raid")
-                elif pack_mapping.get(place, {}).get("kind") == "event":
+                elif place in SEASONAL_SOURCES and pack_mapping.get(place, {}).get("kind") == "event":
                     routes.add("event")
                 elif row.get("detail", "").split(" ; ")[0] in (
                     "The Night Revels event craftable augment", "Snowpeaks Festival event craftable augment",
@@ -47,12 +54,14 @@ def apply(variants, item_meta, pack_mapping, set_recipes):
         elif name in NIGHT_REVELS_ITEMS:
             routes.add("event")
         else:
-            quests = item_meta.get(name, {}).get("quests") or []
-            if len(quests) == 1 and quests[0] == v.get("location_quest"):
-                vipers_host = quests[0] == "Den of Vipers" and any(
-                    slot.get("seal_type") in ("Gloom", "Mist") for slot in v.get("seal_slots", [])
-                )
-                if vipers_host or quests[0] == "Terror of the Demon Lords" or originals.get(name) == quests[0]:
+            source = v.get("location_quest")
+            quests = item_meta.get(name, {}).get("quests") or quest_corrections.get(name, {}).get("quests")
+            # Require the item's Wiki source and the emitted candidate to agree.
+            # A craft predecessor is a second route we have not adjudicated.
+            if source and quests == [source] and not v.get("location_lineage"):
+                if source in raids:
                     routes.add("raid")
+                elif source in SEASONAL_SOURCES:
+                    routes.add("event")
         if routes:
             v["acquisition_routes"] = sorted(routes)
