@@ -1171,7 +1171,8 @@ function _craftingAffixTriples(ds) {
   // absent from `known` — not merely unsuggested, but impossible to type, which
   // is the one state the picker treats as "no such affix". Measured: ranking
   // `Magical Resistance Rating Cap` solves to 30 via Arcane Barrier and
-  // `Maximum Hit Points` to 10 via Legendary Bulwark, so the gap was purely the
+  // the former `Maximum Hit Points` target scored 10 via Bulwark (now
+  // Conditioning, #1005), so the gap was purely the
   // vocabulary's, and the crafting union is where it belongs — a Set Augment is
   // reached by slotting it, exactly like every other pool in this function.
   for (const defs of [ds.membership_set_defs, ds.augment_set_defs]) {
@@ -1232,6 +1233,7 @@ function _provenanceScan(ds) {
         const name = a.name != null ? a.name : a.stat;
         const via = consider(name, a[PROVENANCE_KEY]);
         if (!via) continue;
+        if (via === name && a.origin_stat === name) native.add(name);
         if (!groups.has(via)) groups.set(via, []);
         const group = groups.get(via);
         if (!group.includes(String(name))) group.push(String(name));
@@ -1261,7 +1263,9 @@ function _allAffixNames(ds) {
 function buildPickerVocabulary(dataset) {
   const ds = dataset || {};
   const meta = ds.metadata || {};
-  const aliases = ds._affixAliases || meta.affix_aliases || {};
+  // Before #1005 the picker exposed Bulwark's percentage under this label.
+  // Migrate player input only. A raw item or flat HP affix keeps its own name.
+  const aliases = { "Maximum Hit Points": "Conditioning", ...(ds._affixAliases || meta.affix_aliases || {}) };
   const canonical = (name) => {
     const n = String(name == null ? "" : name).trim();
     return (aliases[n] != null) ? aliases[n] : n;
@@ -1473,6 +1477,14 @@ function buildPickerVocabulary(dataset) {
   // in THIS file). Every source is a scan of stamped data, never a family list — an
   // eighth family is included the moment it stamps its first affix.
   const scanned = _provenanceScan(ds);
+  // These two engravings stay live priorities on other carriers. Use the
+  // actual staff components for the Advanced panel's source-exclusion badge,
+  // independently of priority substitution (including on a cached dataset).
+  const carrierCompoundTargets = {};
+  for (const label of ["Power of the Flames of Purity", "Purifying Flame Lore"]) {
+    const group = scanned.labels[label] || [];
+    if (group.includes(label)) carrierCompoundTargets[label.toLowerCase()] = group.filter(s => s !== label);
+  }
   const metaLabels = (meta.provenance_labels && typeof meta.provenance_labels === "object")
     ? meta.provenance_labels : {};
   const provenanceLabels = {};
@@ -1554,7 +1566,7 @@ function buildPickerVocabulary(dataset) {
            // fall back to counting, so a vocab built from a raw dataset (the parity
            // harness does exactly that) still has numbers.
            familyCounts: ds._familyCarrierCounts || familyCarrierCounts(ds.items),
-           expandedAway, provenanceLabels: labelMap, retiredLabels };
+           expandedAway, provenanceLabels: labelMap, retiredLabels, carrierCompoundTargets };
 }
 
 /** U10 — is this name an enchantment label an expansion stamps (as opposed to a bare
@@ -1810,8 +1822,10 @@ var COMPOUND_SPELL_NAMES = new Set([
 ]);
 
 function compoundSpellTargets(vocab, name) {
-  return COMPOUND_SPELL_NAMES.has(String(name || "").trim().toLowerCase())
-    ? expandedAwayFor(vocab, name) : null;
+  const key = String(name || "").trim().toLowerCase();
+  const scoped = vocab && vocab.carrierCompoundTargets;
+  if (scoped && Object.prototype.hasOwnProperty.call(scoped, key)) return scoped[key];
+  return COMPOUND_SPELL_NAMES.has(key) ? expandedAwayFor(vocab, name) : null;
 }
 
 var CREDIT_SPLITTABLE = new Set([

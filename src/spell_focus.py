@@ -256,9 +256,8 @@ INTENSITY_TARGETS = [
 # bonus type and magnitude survive unchanged; these are ordinary same-type
 # grants, not Universal cross-add sources. See
 # docs/wiki-evidence/compound-spell-attribution.md for sources and exclusions.
-# Blight, Moonlit Haunt and Flames of Purity deliberately remain outside: their
-# Evil-only, Force-only and Light-only portions cannot fill Radiance/Impulse's
-# broader buckets. Expanding just part would silently discard the remainder.
+# Blight and Moonlit Haunt have narrower damage scopes. Flames of Purity
+# attribution is limited to the three reviewed Luminous Truth item pages below.
 COMPOUND_SPELLPOWERS = {
     "power of creeping dust": ["Glaciation", "Corrosion"],
     "power of the dark restoration": ["Nullification", "Devotion"],
@@ -548,6 +547,31 @@ def check_set_channel(label: str, stats) -> int:
     return checked
 
 
+# Item revisions 633302, 640382 and 632567. Other carriers of these names
+# still have a native, rankable compound. Keep the engraved target available
+# on these three too, so a saved priority retains its original meaning.
+_LUMINOUS_TRUTH = {"Luminous Truth", "Epic Luminous Truth", "Legendary Luminous Truth"}
+_LUMINOUS_COMPONENTS = {
+    "Power of the Flames of Purity": ("Combustion", "Radiance"),
+    "Purifying Flame Lore": ("Fire Lore", "Radiance Lore"),
+}
+
+
+def _luminous_affixes(affixes):
+    rows = []
+    for a in affixes:
+        name = a.get("stat")
+        components = _LUMINOUS_COMPONENTS.get(name)
+        if not components or a.get("origin_stat") or a.get("bonus_type") != "Equipment":
+            rows.append(a)
+            continue
+        # The legacy target and its components share one engraving for display
+        # and source exclusions. Each requested stat receives one typed grant.
+        for target in (name, *components):
+            rows.append({**a, "stat": target, PROVENANCE_KEY: name, "origin_stat": name})
+    return rows
+
+
 def expand_variants(variants) -> dict:
     """In place: expand both affix channels on every variant. Returns counts.
 
@@ -566,6 +590,8 @@ def expand_variants(variants) -> dict:
         if v.get("affixes"):
             before = sum(1 for a in v["affixes"] if is_universal(a.get("stat")))
             v["affixes"] = _expand_list(v["affixes"])
+            if v.get("variant_id") in _LUMINOUS_TRUTH:
+                v["affixes"] = _luminous_affixes(v["affixes"])
             stats["items"] += before
         for tier in v.get("parsed_set_bonuses") or []:
             if tier.get("affixes"):

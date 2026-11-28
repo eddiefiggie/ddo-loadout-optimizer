@@ -151,7 +151,7 @@
     },
     "Purifying Flame Lore": {
       "disposition": "atomic",
-      "evidence": "Scope retained for #928: the compound is a real multi-element grant, but cannot be fully represented by existing target buckets. Light-only is narrower than Radiance Lore (Light and all alignment). The known portions are also left unchanged to avoid dropping the residual when replacing the compound. This does not claim the compound is mechanically indivisible; see docs/wiki-evidence/compound-spell-attribution.md and its retained rendered tooltip in affix_tooltip.json.",
+      "evidence": "Scoped #928 ruling: the three Luminous Truth staves credit Fire Lore and Radiance Lore. Preserve the native priority across carriers. The other carriers' lore magnitudes are absent from our item Wiki harvest and retain their existing scoring pending verification. See docs/wiki-evidence/compound-spell-attribution.md.",
       "source_invocation": "https://ddowiki.com/page/Spell_Lore#Combined_Spell_Lore",
       "harvested": "2026-08-18"
     },

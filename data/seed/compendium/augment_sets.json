@@ -17,7 +17,6 @@
       "_note": "U9: these bonus stats have NO canonical target in the optimizer's scoring vocabulary today, so their set bonuses safely do NOT score. Left as-is deliberately (adding them to the target vocabulary is out of scope — it would expand what the optimizer optimizes). Disclosed here so the gap is transparent, not a silent miss; a future vocab addition must be a deliberate change (guarded by tests/test_augment_sets.py). The other 3 formerly-unreconciled stats (Magical/Physical Resistance Rating, Fortification Bypass) WERE canonicalized to Magical Sheltering / Physical Sheltering / Armor-Piercing (see affix_aliases.json) and now score. #702: Magical Resistance Rating Cap left this list the same way (canonical Magical Sheltering Cap, rankable since the Solar Gems of MRR Cap shipped) — a dated no-canonical claim cannot notice its canonical arriving, so build_dataset.py now fails when any def stat is an alias VARIANT.",
       "stats": [
         "Assassinate DCs",
-        "Maximum Hit Points",
         "Spell DCs",
         "Tactical DCs"
       ]
@@ -91,7 +90,7 @@
     },
     "Legendary Bulwark": {
       "pieces_required": 3,
-      "affixes": [{"stat": "Maximum Hit Points", "bonus_type": "Legendary", "value": 10, "unit": "pct"}],
+      "affixes": [{"stat": "Conditioning", "bonus_type": "Legendary", "value": 10, "unit": "pct"}],
       "original_item": "The Stablestone",
       "drop_site": "Hunt or Be Hunted"
     },
