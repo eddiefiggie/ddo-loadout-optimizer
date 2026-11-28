@@ -26,6 +26,7 @@ from src import verify as verify_mod
 from src import colors as colors_mod
 from src import set_parser as set_mod
 from src import dino as dino_mod
+from src import acquisition_filters
 from src import adventure_packs as packs_mod
 from src import wiki_links as wiki_links_mod
 from src import crafting_lineage as lineage_mod
@@ -1819,6 +1820,12 @@ def build() -> dict:
     # (stamped at the variant loop from src.colors) onto its def; this guard
     # fails the build if any def was left matrix-less by join drift.
     augment_sets_mod.assert_def_matrix_join(augment_set_defs, variants)
+    for definition in augment_set_defs.values():
+        definition["acquisition_routes"] = ["raid"]
+    acquisition_filters.apply(
+        variants, harvest_meta_mod.load()["records"], _pack_mapping,
+        vocabulary_mod._load(membership_mod.AUGMENT_SETS_PATH)["sets"],
+    )
 
     # U81 Nearly Complete: expose the parametric choice-slot effect pool. Items
     # carrying a `nearly_complete: <category>` field draw one option from it (host

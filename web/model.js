@@ -894,6 +894,13 @@ function variantConflict(v, query, gates) {
   // Verification: a gate for the solver's filter. Never surfaces from a pin because
   // the picker only offers verified items (KTD3), but kept here for eligible() parity.
   if (v.verification !== "verified") return "this item isn't verified";
+  if (query.excludeRaidGear === true || query.excludeEventGear === true) {
+    const routes = v.acquisition_routes || [];
+    if (routes.length && routes.every(kind => (kind === "raid" && query.excludeRaidGear === true)
+        || (kind === "event" && query.excludeEventGear === true))) {
+      return "excluded by your " + routes.join(" and ") + " acquisition filter";
+    }
+  }
   const _ml = craftedMlOf(v, g);   // #611 — a crafting choice for essence hosts
   if (_ml != null && _ml > g.cap) return `above your ML ${g.cap} cap`;
   // R8 — the mlFloor is a soft "hide low-ML gear" filter, so an explicit pin overrides
@@ -1458,7 +1465,7 @@ function setAugmentGateReasons(variants, query, augmentSetDefs) {
     const def = augmentSetDefs[name];
     if (seen.has(name) || !def || typeof def.ml !== "number") continue;
     const standIn = { variant_id: `Set Augment: ${name}`, category: "augment", set_augment: true,
-      set: name, ml: def.ml, verification: "verified", aug_color: { color: "Colorless" } };
+      acquisition_routes: def.acquisition_routes, set: name, ml: def.ml, verification: "verified", aug_color: { color: "Colorless" } };
     const reason = variantConflict(standIn, asOwned, g);
     if (reason != null) out.set(name, { ml: def.ml, reason });
   }
@@ -2069,6 +2076,8 @@ function originExclusionView(exclusions) {
 }
 
 function buildModel(variants, query, dinoInserts = [], nearlyComplete = [], viktranium = [], seal = [], membershipSetDefs = {}, legendaryGreenSteel = [], augmentSetDefs = {}, utilityCountingSet = null, nearlyCompletePerItem = {}, essenceCrafting = [], slavers = []) {
+  // These two recipes use the Augmentation Altar inside the Den of Vipers raid.
+  if (query.excludeRaidGear === true) seal = seal.filter(o => o.seal_type !== "Gloom" && o.seal_type !== "Mist");
   const originView = originExclusionView(query.excludedTypes);
   [variants, dinoInserts, nearlyComplete, viktranium, seal, membershipSetDefs,
     legendaryGreenSteel, augmentSetDefs, nearlyCompletePerItem, essenceCrafting, slavers] =
@@ -2591,6 +2600,7 @@ function buildModel(variants, query, dinoInserts = [], nearlyComplete = [], vikt
     // the disclosure's attribution. Never re-enters any pool below.
     setExcluded,
     excludedSets: excludedSets ? [...excludedSets].sort() : null,
+    acquisitionFilters: ["raid", "event"].filter(kind => kind === "raid" ? query.excludeRaidGear === true : query.excludeEventGear === true),
     packExcluded,
     packUncheckable: packUncheckable.count,
     ownedPacks: ownedPacks ? [...ownedPacks].sort() : null,

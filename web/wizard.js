@@ -1212,6 +1212,8 @@ function buildQuery(state, vocab, items) {
     blocklist: Array.isArray(state.blocklist) ? state.blocklist.slice() : [],
     // #246 — NULL, not [], when the player has not answered. An empty array would
     // mean "I own nothing" and empty the pool; absent means "do not filter".
+    excludeRaidGear: state.excludeRaidGear === true,
+    excludeEventGear: state.excludeEventGear === true,
     ownedPacks: Array.isArray(state.ownedPacks) ? state.ownedPacks.slice() : null,
     // #539 — the set pins, copied so the solve reads a snapshot rather than live
     // state, exactly as the blocklist above does.
@@ -3242,6 +3244,8 @@ if (typeof window !== "undefined" && window.App) {
       // #246 — null until the player says otherwise: an unanswered question must
       // not narrow the roster.
       ownedPacks: null,
+      excludeRaidGear: false,
+      excludeEventGear: false,
       excludedSets: [],
       pinnedSets: [],
       // #773 — the player's own items, as ENTRIES (see persist.js). Born empty:
@@ -3579,6 +3583,8 @@ if (typeof window !== "undefined" && window.App) {
           const c = n(state.blocklist);
           return c ? `${c} blocked` : "nothing blocked";
         }
+        case "acquisition":
+          return [state.excludeRaidGear && "raid", state.excludeEventGear && "event"].filter(Boolean).join(" and ") || "no exclusions";
         case "packs": {
           if (!Array.isArray(state.ownedPacks)) return "searching everything";
           return `${state.ownedPacks.length} pack${state.ownedPacks.length === 1 ? "" : "s"} ticked`;
@@ -3636,7 +3642,7 @@ if (typeof window !== "undefined" && window.App) {
       return `<section class="wz-card">
         <p class="wz-eyebrow">Step 2 of 4 · Which gear should we search?</p>
         <h2>Optimize over everything, or only what you own</h2>
-        <p class="wz-lead">Crafting options always come from the full catalog. Owned mode restricts your base
+        <p class="wz-lead">Crafting options come from the catalog and respect your filters. Owned mode restricts your base
           gear, and — if you turn it on below — your augments too.</p>
         <div class="wz-seg wz-pool">
           <button class="wz-chip big ${!owned ? "on" : ""}" data-pool="all"><strong>All gear in the game</strong><small>Every wiki-sourced named item — theoretical best-in-slot.</small></button>
@@ -3708,6 +3714,10 @@ if (typeof window !== "undefined" && window.App) {
           </div>
           <p id="wz-packs-stat" class="wz-help wz-pack-stat"></p>
           <div id="wz-packs-list" class="wz-pack-list"></div>`)}
+        ${poolFold("acquisition", "Acquisition filters", poolStatus("acquisition"), `
+          <label><input type="checkbox" id="wz-exclude-raid" ${state.excludeRaidGear ? "checked" : ""}> Exclude verified raid-exclusive gear</label>
+          <label><input type="checkbox" id="wz-exclude-event" ${state.excludeEventGear ? "checked" : ""}> Exclude verified limited-time event gear</label>
+          <p class="wz-adv-note">Coverage in this catalog: ${dataset.items.filter(v => v.acquisition_routes?.includes("raid")).length} raid and ${dataset.items.filter(v => v.acquisition_routes?.includes("event")).length} event item or augment records, including raid-crafted set augments. An owned or pinned item is excluded if every recorded route is filtered. An unclassified or alternative accessible route keeps it eligible. The raid filter also excludes Gloom and Mist altar recipes. All six Festive ability diamonds stay available.</p>`)}
         ${poolFold("setpin", "Require a set", poolStatus("setpin"), `
           <p class="wz-adv-note">Ranking the stats a set grants does not force it — the solver takes those
             stats from wherever they are cheapest. Pin the set instead and it has to appear.</p>
@@ -6854,6 +6864,8 @@ ${(() => {
       // null means "not answered", which filters nothing, while `[]` means the
       // player ticked no packs and owns none. Collapsing the two would silently
       // empty the roster for every pre-feature save.
+      state.excludeRaidGear = i.excludeRaidGear === true;
+      state.excludeEventGear = i.excludeEventGear === true;
       state.ownedPacks = Array.isArray(i.ownedPacks)
         ? i.ownedPacks.filter((x) => typeof x === "string" && x) : null;
       // Keyed `stat||bonusType` like `declaredCredits`, and reset in the same
@@ -8069,6 +8081,17 @@ ${(() => {
         if (setAugAll || setAugNone) syncSetAug();
         const sx = document.getElementById("wz-setex-search");
         if (sx) sx.oninput = renderSetExResults;
+        for (const [id, key] of [["wz-exclude-raid", "excludeRaidGear"], ["wz-exclude-event", "excludeEventGear"]]) {
+          const box = document.getElementById(id);
+          if (box) box.onchange = () => {
+            state[key] = box.checked;
+            state.constraintsDirty = true;
+            markDirty();
+            refreshPoolStatus("acquisition");
+            renderPinList();
+            renderPinResults();
+          };
+        }
         const pAll = document.getElementById("wz-packs-all");
         const pNone = document.getElementById("wz-packs-none");
         // "Select all" clears the answer back to NULL rather than ticking every box.

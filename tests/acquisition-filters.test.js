@@ -1,0 +1,55 @@
+"use strict";
+const assert = require("assert");
+const path = require("path");
+const { test } = require("./_harness");
+const D = require("../web/dataset");
+const M = require("../web/model");
+const S = require("../web/solver");
+const Store = require("../web/persist");
+const X = require("../web/exporters");
+const d = D.normalizeDataset(require("../web/data/items.json"));
+const item = name => {
+  const v = d.items.find(v => v.variant_id === name);
+  assert.ok(v, name);
+  return v;
+};
+const raid = item("The Volley's Aria");
+const event = item("Spectral Great Axe (level 32)");
+const q = { mlCap: 36, craftingRung: "everything", targets: ["Constitution"] };
+
+test("raid and event filters preserve alternative routes and six Festive exceptions", () => {
+  const r = { ...q, excludeRaidGear: true };
+  const e = { ...q, excludeEventGear: true };
+  const both = { ...r, ...e };
+  assert.match(M.pinConflict(raid, r), /raid acquisition filter/);
+  assert.equal(M.pinConflict(raid, e), null);
+  assert.match(M.pinConflict(event, e), /event acquisition filter/);
+  assert.equal(M.pinConflict(event, r), null);
+  const mixed = { ...raid, acquisition_routes: ["raid", "event"] };
+  assert.equal(M.pinConflict(mixed, r), null);
+  assert.equal(M.pinConflict(mixed, e), null);
+  assert.match(M.pinConflict(mixed, both), /raid and event/);
+  assert.equal(M.pinConflict({ ...raid, acquisition_routes: ["raid", "unclassified"] }, both), null);
+  const festive = d.items.filter(v => /^Diamond of Festive .* \+2$/.test(v.variant_id));
+  assert.equal(festive.length, 6);
+  for (const v of festive) assert.equal(M.pinConflict(v, both), null);
+  assert.match(M.pinConflict(item("Sapphire of Snowpeaks Speed"), e), /event acquisition filter/);
+  const set = "Legendary Bulwark";
+  assert.match(M.setAugmentGateReasons([], r, { [set]: d.augment_set_defs[set] }).get(set).reason, /raid/);
+});
+
+test("actual solver, persistence and shared result retain an explicit acquisition exclusion", async () => {
+  const highs = await require("../web/vendor/highs")({ locateFile: f => path.join(__dirname, "../web/vendor", f) });
+  const solve = query => S.solveLexicographic(M.buildModel([raid, item("Legendary Burrowing Claws")],
+    query, [], d.nearly_complete), highs);
+  const original = await solve(q);
+  assert.equal(original.perTarget.Constitution, 16);
+  const defaults = await solve({ ...q, excludeRaidGear: false, excludeEventGear: false });
+  assert.deepStrictEqual(original.perTarget, defaults.perTarget);
+  const inputs = Store.pickInputs({ excludeRaidGear: true, excludeEventGear: false });
+  const query = { ...q, ...inputs };
+  const result = await solve(query);
+  assert.equal(result.perTarget.Constitution, 15);
+  assert.deepStrictEqual(result.acquisitionFilters, ["raid"]);
+  assert.match(X.toMarkdown({ name: "Filter test", inputs, query, snapshot: result }), /excluded reviewed raid sources/);
+});

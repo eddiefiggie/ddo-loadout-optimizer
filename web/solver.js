@@ -3419,6 +3419,7 @@ async function solveLexicographic(model, highs, opts = {}) {
     setFilter: model.excludedSets
       ? { sets: model.excludedSets, excluded: (model.setExcluded || []).length }
       : null,
+    acquisitionFilters: model.acquisitionFilters || [],
     packFilter: model.ownedPacks
       ? { owned: model.ownedPacks, excluded: (model.packExcluded || []).length,
           uncheckable: model.packUncheckable || 0,

@@ -2711,6 +2711,7 @@ test("#449 U5 (KTD5): the classification table is asserted entry by entry", () =
       blockNotice: ["BLOCKED GEAR", "actionable"],
       // #246 — actionable, unlike #573's disclosure: the player CAN resolve it, by
       // ticking a pack they do own.
+      acquisitionFilterNotice: ["ACQUISITION FILTERS", "actionable"],
       packFilterNotice: ["CONTENT NOT OWNED", "actionable"],
       // Actionable for the same reason: the player can un-exclude a set.
       setFilterNotice: ["SETS EXCLUDED", "actionable"],
@@ -2777,7 +2778,7 @@ test("#448: the registry is the ONLY source — nothing classifies a notice but 
 
   assert.deepStrictEqual(Object.keys(R.NOTICE_TABLE), single.map((n) => n.name),
     "NOTICE_TABLE is derived from the registry, in registry order");
-  assert.strictEqual(single.length, 25, "the twenty-five single-fact notices (#459 added the cap-surplus disclosure, #194 the Legendary Green Steel one, #701 the MRR cap one, #747 the cap-opportunity one, #850 the tier-rename one, #851 the two pin disclosures, #888 the soft-cap one)");
+  assert.strictEqual(single.length, 26, "the single-fact notices including acquisition filters (#459 added the cap-surplus disclosure, #194 the Legendary Green Steel one, #701 the MRR cap one, #747 the cap-opportunity one, #850 the tier-rename one, #851 the two pin disclosures, #888 the soft-cap one)");
   assert.deepStrictEqual(split.map((n) => n.name),
     ["artifactNotice", "pinnedUnownedNotice", "playerAuthoredNotice", "boundNotice", "zeroSourceNotice"],
     "and the five multi-fact notices come through their U10 entry functions "
@@ -2809,7 +2810,7 @@ test("#448: registry ORDER is the on-screen order within a class, and splits lea
     "artifactNotice", "pinnedUnownedNotice", "playerAuthoredNotice", "boundNotice", "zeroSourceNotice",
     "staleSnapshotNotice", "outbidNotice", "saturationNotice", "emptySlotNotice",
     "absorptionQuarantineNotice", "craftingExcludedNotice", "augCeilingNotice",
-    "dodgeMaxDexNotice", "softCapNotice", "jumpSoftCapNotice", "mrrCapNotice", "conditionalNotice", "tierRenameNotice", "splitMechanicNotice", "capSurplusNotice", "capOpportunityNotice", "essenceNotice", "greenSteelNotice", "blockNotice", "packFilterNotice", "setFilterNotice", "setPinNotice", "augPinNotice", "pinnedThroughNotice", "upgradeNotice",
+    "dodgeMaxDexNotice", "softCapNotice", "jumpSoftCapNotice", "mrrCapNotice", "conditionalNotice", "tierRenameNotice", "splitMechanicNotice", "capSurplusNotice", "capOpportunityNotice", "essenceNotice", "greenSteelNotice", "blockNotice", "acquisitionFilterNotice", "packFilterNotice", "setFilterNotice", "setPinNotice", "augPinNotice", "pinnedThroughNotice", "upgradeNotice",
   ]);
 });
 

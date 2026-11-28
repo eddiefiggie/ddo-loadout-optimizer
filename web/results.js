@@ -2034,6 +2034,9 @@ const NOTICES = [
     render: (c) => blockNotice(c.result) },
   // #246 — ACTIONABLE, unlike the #573 disclosure: the player CAN resolve it, by
   // ticking a pack they do own. The jump goes to the same step the control lives on.
+  { name: "acquisitionFilterNotice", id: "acquisition-filters", title: "ACQUISITION FILTERS", subject: "acquisition filters",
+    cls: NOTICE_ACTIONABLE, jump: { label: "Review acquisition filters →", step: "pool", anchor: "#wz-exclude-raid" },
+    render: (c) => Proj.acquisitionFilterNoticeLines(c.result).map(line => `<p class="scope-note">${esc(line)}</p>`).join("") },
   { name: "packFilterNotice", id: "content-not-owned", title: "CONTENT NOT OWNED", subject: "content not owned",
     cls: NOTICE_ACTIONABLE, jump: { label: "Review your content →", step: "pool", anchor: "#wz-packs" },
     render: (c) => packFilterNotice(c.result) },

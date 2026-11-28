@@ -2133,6 +2133,7 @@ const ALL_NOTICES_REC = {
     emptySlots: { count: 1, slots: ["Trinket"] },
     absorptionQuarantine: [{ item: "Q", effect: "E", reason: "unconfirmed" }],
     blockReport: [{ id: "X", name: "X", pool: "Ring", bestAvailable: false }],
+    acquisitionFilters: ["raid"],
     packFilter: { owned: ["A"], excluded: 3, uncheckable: 2, packsExcluded: ["Ruins of Gianthold"] },
     setFilter: { excluded: 2, sets: ["Alpha"] },
     setPinReport: [{ set: "Beta", verdict: "pinned" }, { set: "Gamma", verdict: "conflict" }],

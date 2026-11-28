@@ -72,6 +72,7 @@ const _expIsPresenceType = (typeof Projection !== "undefined" && Projection.isPr
     // "your cap is wasting gear" versus "you have no cap and this stat took N picks".
     { key: "capOpportunityNotice", csv: "Slots per stat" },
     { key: "blockNotice", csv: "Blocked" },
+    { key: "acquisitionFilterNotice", csv: "Acquisition filters" },
     { key: "packFilterNotice", csv: "Content not owned" },
     { key: "setFilterNotice", csv: "Excluded sets" },
     { key: "setPinNotice", csv: "Required sets" },
