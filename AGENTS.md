@@ -31,3 +31,4 @@ Use the owner's current task and global collaboration preferences as the authori
 - Run appropriate focused regressions and the documented suites as needed: `python3 tests/run_tests.py` and `./scripts/run_js_tests.sh`. Use `tests/_harness.js` for JS tests; verify that tests actually run and new regressions fail appropriately before the fix. Deliberately review changed golden/parity results rather than blindly accepting them.
 - Work through PRs and squash merges; respect CI and repository controls. Verify the scope, checks, and publication before claiming completion. For player-facing changes, advance matching build stamps in `web/index.html`, `web/app.js`, and `README.md`; docs-only changes are exempt. Existing build and test safeguards remain in force.
 - Keep fixes focused, accessible and maintainable. Use descriptive commits, preserve unrelated work, and report actual checks, results and limitations. No secrets or private data in GitHub.
+
