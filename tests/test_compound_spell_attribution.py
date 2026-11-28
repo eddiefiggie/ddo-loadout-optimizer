@@ -131,3 +131,18 @@ def test_real_epic_storm_data_grants_both_components_with_engraving():
     for a in storm['affixes']:
         if a.get('via') in ['Power of the Thunderstorm', 'Thunderstorm Lore']:
             assert a.get('origin_stat') == a['via']
+
+
+def test_luminous_components_are_confined_to_the_three_reviewed_carriers():
+    rows = json.loads((ROOT / 'web/data/items.json').read_text())['items']
+    labels = {'Power of the Flames of Purity', 'Purifying Flame Lore'}
+    covered = {v['variant_id'] for v in rows
+               if any(a.get('origin_stat') in labels for a in v['affixes'])}
+    assert covered == {'Luminous Truth', 'Epic Luminous Truth', 'Legendary Luminous Truth'}
+    for v in rows:
+        if v['variant_id'] in covered:
+            for name in labels:
+                group = [a for a in v['affixes'] if a.get('origin_stat') == name]
+                components = {'Fire Lore', 'Radiance Lore'} if name == 'Purifying Flame Lore' else {'Combustion', 'Radiance'}
+                assert {a['name'] for a in group} == components | {name}
+                assert len(group) == 3 and all(a['type'] == 'Equipment' and a['via'] == name for a in group)

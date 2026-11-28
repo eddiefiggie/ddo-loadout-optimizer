@@ -79,3 +79,9 @@ Supersedes the "Colorless slots" placement reading in confirmed fact 3 and the "
 - **Activation is exactly at 3** copies (one tier); fewer than 3 grants nothing. Consumes 3 augment slots of any standard color (per the 2026-08-14 placement ruling above; the solver prefers Colorless on ties) — an opportunity cost against other augments.
 - **Suppression:** placing a Set Augment on a set-bearing item suppresses that item's sets — a real trade-off the solver must weigh to stay correct. This is the hard modeling piece.
 - The set-bonus values are wiki-sourced above; data would be seeded (exclude-until-verified), mirroring joker/Vecna/Dino.
+
+## Legendary Bulwark and the Gem of Many Facets
+
+The November 27, 2026 Wiki reads recorded in [#1005](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/1005) identify the three-piece Bulwark bonus as the same +10% Legendary maximum HP channel as Conditioning. A +15% Legendary Conditioning source wins that bucket. The change applies to Bulwark's percentage only. [Bulwark revision 738143](https://ddowiki.com/index.php?title=Item:Set_Augment:_Legendary_Bulwark&oldid=738143) · [Conditioning](https://ddowiki.com/page/Conditioning)
+
+The same day's reads recorded in [#1006](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/1006) confirm that a set augment suppresses all existing sets on its host. The Legendary Gem has Green and Yellow sockets and two wildcard groups. Both groups can contribute when the Gem is unsuppressed. Hosting a copy disables both groups and contributes one piece toward the augment set. [Augment Slot](https://ddowiki.com/page/Augment_Slot#Set_augments) · [Legendary Gem](https://ddowiki.com/page/Item:Legendary_Gem_of_Many_Facets)

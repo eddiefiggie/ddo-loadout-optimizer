@@ -31,6 +31,13 @@ CATEGORIES = {
     "Healing Amplification", "Skill", "Spell Focus",
 }
 
+# The Skull's own menu (Wiki revision 714102) overrides the generic Legendary
+# menu (705751). A separate category keeps selection, dominance and previews
+# on the same host-specific pool through their existing category lookup.
+SKULL_HOST = "The Skull of the Horned King"
+SKULL_CATEGORY = "Ability Score (Skull of the Horned King)"
+SKULL_WIKI = "https://ddowiki.com/index.php?title=Item:The_Skull_of_the_Horned_King&oldid=714102"
+
 # Native menu-pool key per category in gearplanner_crafting.json.
 _NATIVE_NC_KEY = {c: f"Nearly Complete: {c}" for c in CATEGORIES}
 # Per-item Nearly Complete pools — keyed by HOST NAME, not category. These are a
@@ -314,6 +321,13 @@ def build_nearly_complete(catalog: dict = None) -> dict:
                             **({"name": name} if name else {}),
                             "affixes": affixes})
 
+    if _NATIVE_NC_KEY["Ability Score"] in catalog:
+        for ability in ("Strength", "Dexterity", "Constitution", "Intelligence", "Wisdom", "Charisma"):
+            source_options += 1
+            records.append({"category": SKULL_CATEGORY, "tier": "legendary", "wiki_url": SKULL_WIKI,
+                            "affixes": [{"stat": ability, "bonus_type": "Enhancement",
+                                         "value": 16, "unit": "flat"}]})
+
     # -- per-item path (kept SEPARATE from the category path) ----------------
     per_item = {}
     per_item_source_options = 0
@@ -344,7 +358,7 @@ def build_nearly_complete(catalog: dict = None) -> dict:
         "quarantined": [],
         "by_category": by_category,
         "source": "gearplanner_crafting.json: Nearly Complete: <category> menus "
-                  "(category path) + Nearly Finished / Almost There (per-item path)",
+                  "(category path), Skull item Wiki revision 714102, and Nearly Finished / Almost There (per-item path)",
         # Category-path host disclosure is still pending the U81 named-item pages;
         # the per-item path DOES carry real hosts (counted separately, not conflated).
         "item_hosts": "pending — U81 named-item pages not yet published (category path)",
