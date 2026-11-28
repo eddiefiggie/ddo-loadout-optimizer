@@ -1,6 +1,6 @@
 ---
 name: optimizer-update-check
-description: Audit the DDO Loadout Optimizer GitHub backlog, monitor its DDO forum thread and relevant public feedback, verify game mechanics directly against DDO Wiki and actual current Optimizer behavior, and maintain deduplicated issues with reporter credit.
+description: Audit the DDO Loadout Optimizer GitHub backlog, monitor its DDO forum thread and relevant public feedback, verify game mechanics directly against DDO Wiki and actual current Optimizer behavior, and track verified defects, feature proposals and research leads in GitHub with reporter credit.
 ---
 
 # Optimizer Update Check
@@ -26,14 +26,25 @@ Use for scheduled or requested Optimizer issue audits, release/update triage and
 ## 2. Scan actual player feedback
 
 - Primary thread: https://forums.ddo.com/index.php?threads/ddo-loadout-optimizer-your-best-in-slot-gear-proven-by-math.29709/
-- Start from last reviewed post/date and include pending older reports; inspect actual replies, not the index. Review relevant public r/ddo reports where useful; do not confuse other gear planners with this project.
-- Check `data/bug_reports.txt`, open/closed GitHub issues, existing comments and release notes for duplicates. A new report of an existing defect is reporter-credit evidence, not a duplicate issue.
+- For a daily incremental check, resume after the last reviewed post, check edits and follow-ups to pending reports, and record the new checkpoint. For a requested historical or full scan, start at the first post in the requested range (the beginning of the thread for a full scan), paginate chronologically and include older resolved reports in the review. If interrupted, save the last contiguous page/post/date, unreviewed ranges and pending leads. Resume at the first unchecked post and claim completion only after covering the requested range.
+- For both modes, inspect actual replies, not the index. Review relevant public r/ddo reports where useful; do not confuse other gear planners with this project.
+- Before filing, search `data/bug_reports.txt`, open and closed GitHub issues and comments, merged and pending PRs, changelogs and release history. Search by item, mechanic, symptom and alternate names. Compare the report date and affected build with the shipped fix. A new report of an existing defect is reporter-credit evidence, not a duplicate issue.
 - Preserve public forum handle exactly, date/time if available, post number and permalink, and concise report description. If multiple independent reporters contributed, credit each without assuming identities or collecting personal information.
 - Reproduce ordinary functional/data discrepancies with the smallest relevant fixture or verified current behavior. Disclose edge cases and constraints. If the report cannot be reproduced or source evidence is missing, keep it pending, not confirmed. Do not ask the reporter directly or post to forums without separate authorization.
 
 ## 3. Maintain GitHub
 
-Use existing issues where possible. For a newly Wiki-confirmed mechanics defect with an observed mismatch, create one issue including:
+Use the existing labels and choose the record according to what the evidence supports.
+
+| Finding | GitHub action |
+|---|---|
+| Verified mechanics or data defect | Use `bug` when a direct Wiki rule and a demonstrated discrepancy in the current Optimizer establish the defect. Record the evidence below. |
+| Software behavior under investigation | Use `question` for an actionable report awaiting reproduction. Record the workflow, reported symptom, build if known, expected behavior and smallest next reproduction check. Once verified, update the same record and use `bug` if appropriate. |
+| Mechanics research or conflicting evidence | Use `question` for a concrete unresolved question. Link the available sources, identify the missing evidence and state the observation that would settle it. |
+| Feature request | Use `enhancement`. Describe the player’s goal, current workflow, proposed change and a way to assess it. Keep prioritization and implementation separate from tracking. |
+| Duplicate, shipped fix or expected behavior | Link the existing issue, resolving release or documented ruling in the audit. Append new evidence and independent reporter credit once to the existing record, including a closed record when relevant. Open a distinct regression only when evidence demonstrates the problem on a build containing the fix. |
+
+For each actionable proposal or investigation, update the matching issue or create one if none exists. Include the reporter’s handle, date, post number and permalink whenever available. For a newly verified mechanics defect, include:
 
 - **Reported by:** exact public handle(s), date, post link, original report summary.
 - **DDO Wiki evidence:** precise verified page(s), observation date/revision, item/variant, effect, type/value, relevant rule and source-to-claim explanation.
@@ -45,4 +56,4 @@ Verify each GitHub write by reading it back. Append evidence and reporter credit
 
 ## 4. Report and follow through
 
-Provide a concise audit: total open issues reviewed; confirmed existing and newly confirmed bugs, updated/created/closed issue links, unresolved source conflicts, engineering items, forum coverage (page/post range/date), pending leads and access limits. Identify reporter handles in issue records so Ed can independently credit them in a future forum changelog. Deduplicate notifications on future checks; report material changes and newly verified bugs promptly. On scheduled runs, remain quiet when no material change. Preserve last reviewed post and pending evidence in the task record and use actual access/CI results, not assumptions.
+Provide a concise audit: total open issues reviewed; verified bugs, software investigations, research leads, enhancement proposals, duplicates and already-addressed or expected behavior, updated/created/closed issue links, unresolved source conflicts, engineering items, forum coverage (page/post range/date), pending leads and access limits. Identify reporter handles in issue records so Ed can independently credit them in a future forum changelog. Deduplicate notifications on future checks; report material changes and newly verified bugs promptly. On scheduled runs, remain quiet when no material change. Preserve last reviewed post and pending evidence in the task record and use actual access/CI results, not assumptions.
