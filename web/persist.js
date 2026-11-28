@@ -74,7 +74,7 @@
     // shipped again on 2026-08-29: the notice rendered on a fresh solve and went
     // silent on reload, so a restored build presented a content-FILTERED optimum as
     // if it were a full-roster one. That is the disclosure this field exists to make.
-    "packFilter", "acquisitionFilters",
+    "packFilter", "acquisitionFilters", "acquisitionPinConflicts",
     // #239 U1 — the saturation disclosure, for the same reason as creditReport
     // directly above: it is computed from `program.zByBucket`, `program` is
     // dropped by omission, and a restored character is never re-solved. Without

@@ -6569,7 +6569,9 @@ ${(() => {
         // (a race/alignment/floor toggle-and-revert must never silently erase a pin).
         // The pin-list advisory already shows the conflict via pinConflict.
         query.slotConstraints = { ...state.slotConstraints };
-        reconcilePinLegality(query.slotConstraints, itemByPinId, query, slotCardOf);
+        const dropped = reconcilePinLegality(query.slotConstraints, itemByPinId, query, slotCardOf);
+        query.acquisitionPinConflicts = dropped.map(pin => pin.id)
+          .filter(id => acquisitionConflict(itemByPinId(id), query));
         // U6/U7 — owned-mode signal for the empty-slot note + recommended-augment
         // marking (view layer). Which worn slots the owned base pool covers, so an empty
         // slot can distinguish "you own no item for this slot" from "owned items don't

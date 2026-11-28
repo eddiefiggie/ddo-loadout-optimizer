@@ -1143,7 +1143,12 @@
 
   function acquisitionFilterNoticeLines(result) {
     const kinds = (result && result.acquisitionFilters) || [];
-    return kinds.length ? [`Gear Pool excluded reviewed ${kinds.join(" and ")} sources. Unknown sources and accessible alternatives stayed eligible.`] : [];
+    if (!kinds.length) return [];
+    const lines = [`Gear Pool excluded reviewed ${kinds.join(" and ")} sources. Unknown sources and accessible alternatives stayed eligible.`];
+    if (result.acquisitionPinConflicts?.length) {
+      lines.push(`Pinned gear excluded for this solve: ${result.acquisitionPinConflicts.join(", ")}.`);
+    }
+    return lines;
   }
 
   function packFilterNoticeLines(result) {

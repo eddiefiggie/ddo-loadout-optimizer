@@ -30,6 +30,9 @@ test("raid and event filters preserve alternative routes and six Festive excepti
   assert.equal(M.pinConflict(mixed, e), null);
   assert.match(M.pinConflict(mixed, both), /raid and event/);
   assert.equal(M.pinConflict({ ...raid, acquisition_routes: ["raid", "unclassified"] }, both), null);
+  const alternate = item("Emerald of Arcane Empowerment");
+  assert.deepStrictEqual(alternate.augment_locations.map(row => row.place).sort(), ["Hunt or Be Hunted", "Hunter Rune"]);
+  assert.equal(M.pinConflict(alternate, both), null, "unclassified barter route");
   const festive = d.items.filter(v => /^Diamond of Festive .* \+2$/.test(v.variant_id));
   assert.equal(festive.length, 6);
   for (const v of festive) assert.equal(M.pinConflict(v, both), null);
@@ -51,5 +54,10 @@ test("actual solver, persistence and shared result retain an explicit acquisitio
   const result = await solve(query);
   assert.equal(result.perTarget.Constitution, 15);
   assert.deepStrictEqual(result.acquisitionFilters, ["raid"]);
+  const saved = Store.serializeCharacter("Filter test", inputs, { query, result });
+  const shared = JSON.parse(JSON.stringify(X.toPortableJSON(saved))).core;
+  assert.equal(shared.inputs.excludeRaidGear, true);
+  assert.equal(shared.inputs.excludeEventGear, false);
+  assert.deepStrictEqual(shared.snapshot.acquisitionFilters, ["raid"]);
   assert.match(X.toMarkdown({ name: "Filter test", inputs, query, snapshot: result }), /excluded reviewed raid sources/);
 });
