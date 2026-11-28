@@ -505,7 +505,7 @@ function resolveSetGranted(v, defs) {
     if (!names.length) continue;
     const stats = new Set();
     for (const n of names) for (const t of defs.get(n) || []) _tierAffixNames(t).forEach((s) => stats.add(s));
-    out.push({ set: names.join(", "), pieces_label: "", stats: [...stats], kind: "wildcard", choiceOf: names.length });
+    out.push({ set: names.join(", "), pieces_label: "", stats: [...stats], kind: v.set_drop_roll_source ? "dropRoll" : "wildcard", choiceOf: names.length });
   }
   return out;
 }
@@ -515,6 +515,7 @@ function resolveSetGranted(v, defs) {
  *  alone, which fails colourblind players, print, and screen readers. The `✓`
  *  prefix is NOT reused: affixText already means "boolean presence" by it. */
 function setChipText(e) {
+  if (e.kind === "dropRoll") return `Random drop roll: one of ${e.set}`;
   if (e.kind === "wildcard") {
     return `Wildcard set: 1 of ${e.choiceOf}${e.stats.length ? ` — ${e.stats.slice(0, 3).join(", ")}${e.stats.length > 3 ? "…" : ""}` : ""}`;
   }

@@ -254,7 +254,7 @@ def apply(variants, shard: dict, identity: dict | None = None) -> dict:
     for v in variants or []:
         if v.get("slot") != "Ring" or _wiki_name(v, identity) not in names:
             continue
-        if not (v.get("set_bonus") or []):
+        if not (v.get("set_bonus") or v.get("set_drop_roll_source")):
             setless += 1
             continue
         v["duplicable_ring"] = True

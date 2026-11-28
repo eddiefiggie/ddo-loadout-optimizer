@@ -1,0 +1,3 @@
+# Platinum Knuckles equipment slots
+
+On November 28, 2026 the coordinating reviewer directly checked the heroic and legendary DDO Wiki item pages in internal Chrome. Both handwraps occupy the weapon and Gloves slots simultaneously. Equipping another pair of gloves removes the handwraps, and equipping the handwraps removes other gloves. One equipped item contributes one Part of the Family piece. [Heroic revision 672400](https://ddowiki.com/index.php?title=Item:Platinum_Knuckles&oldid=672400) · [Legendary revision 672384](https://ddowiki.com/index.php?title=Item:Legendary_Platinum_Knuckles&oldid=672384) · [Named item sets, revision 730838](https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838)

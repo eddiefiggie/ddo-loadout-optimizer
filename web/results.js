@@ -287,7 +287,7 @@ function contribGlow(contribs, satisfied) {
 // label must not imply they are.
 function contribSetLabel(contribs) {
   return [...new Set(contribs.map((e) =>
-    e.kind === "wildcard" ? `${e.set} (wildcard)`
+    e.kind === "dropRoll" ? `${e.set} (required drop roll)` : e.kind === "wildcard" ? `${e.set} (wildcard)`
       : e.kind === "membership" ? `${e.set} (set-bonus pick)`
         : e.set))].join(", ");
 }
@@ -1114,7 +1114,7 @@ function setRowsFor(v, maps) {
   if (!maps) return [];
   const rows = [];
   for (const j of (maps.jokerByHost && maps.jokerByHost.get(v.variant_id)) || []) {
-    rows.push({ family: "joker", o: j, set: j.set });
+    rows.push({ family: j.origin === "drop" ? "dropRoll" : "joker", o: j, set: j.set });
   }
   for (const m of (maps.membershipByHost && maps.membershipByHost.get(v.variant_id)) || []) {
     rows.push({ family: "membership", o: m, set: m.set });

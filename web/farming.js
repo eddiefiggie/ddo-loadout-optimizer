@@ -62,10 +62,11 @@
       // same judgement the owned-pool disclosure makes when it declines to
       // report a described item as "pinned, not owned".
       if (v.player_authored === true) continue;
+      const roll = (snapshot.jokerPlaced || []).find(j => j.host === id && j.origin === "drop");
       const prev = out.get(id);
       if (prev) { prev.copies += 1; prev.slots.push(c.slot); continue; }
       out.set(id, {
-        item: id,
+        item: roll ? `${v.source_item || id}${id.endsWith("::twin") ? " (second copy)" : ""} — required drop roll: ${roll.set}` : id,
         slots: [c.slot],
         copies: 1,
         ml: v.minimum_level ?? v.ml ?? null,

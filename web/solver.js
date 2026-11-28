@@ -236,7 +236,8 @@ function slotConstraintBodies(xVars, slotConstraints) {
     if (!c || c.type === "free") continue;
     const group = bySlot.get(slot) || [];
     if (c.type === "empty") {
-      if (group.length) bodies.push(`${group.map((x) => x.name).join(" + ")} = 0`);
+      const occupying = group.concat(xVars.filter(x => x.variant.also_occupies === slot));
+      if (occupying.length) bodies.push(`${occupying.map(x => x.name).join(" + ")} = 0`);
     } else if (c.type === "pin") {
       // One `x = 1` per pinned variant present in the slot group. Single-cardinality
       // slots have one; the Ring slot may pin two different rings (B5). A pinned id
@@ -343,7 +344,7 @@ function buildProgram(model) {
   // duplicate affix can never be co-selected.
   const twinOf = new Map();          // twin x-var name -> original x-var name
   for (const xv of xVars.slice()) {
-    if (!_isTwinEligible(xv.variant)) continue;
+    if (!_isTwinEligible(xv.variant) || (model.ownedMode && xv.variant.set_drop_roll_source)) continue;
     const copy = Object.assign({}, xv.variant,
       { variant_id: _twinIdOf(xv.variant.variant_id || xv.variant.source_item) });
     const tw = { name: "x" + xVars.length, variant: copy, slot: xv.slot, cardinality: xv.cardinality, twinOf: xv.name };
@@ -1403,7 +1404,11 @@ function buildProgram(model) {
       if (!setPieces.has(sb.set)) setPieces.set(sb.set, []);
       setPieces.get(sb.set).push(xv.name);
     }
-    for (const tier of xv.variant.parsed_set_bonuses || []) {
+    const rollTiers = model.ownedMode ? [] : (xv.variant.drop_roll_tiers || []);
+    for (const tier of rollTiers) {
+      if (!setPieces.has(tier.set)) setPieces.set(tier.set, []);
+    }
+    for (const tier of [...(xv.variant.parsed_set_bonuses || []), ...rollTiers]) {
       if (tier.pieces_required == null || !(tier.affixes || []).length) continue;
       if (!setTiers.has(tier.set)) setTiers.set(tier.set, new Map());
       const byLabel = setTiers.get(tier.set);
@@ -1423,9 +1428,12 @@ function buildProgram(model) {
   for (const xv of xVars) {
     const hostSets = new Set();  // a wildcard contributes at most one piece to a given set,
                                  // even if the pools ever overlap (guard the disjoint-pool invariant)
+    const rollSource = xv.variant.set_drop_roll_source;
+    if (rollSource && model.ownedMode) continue; // A Trove name verifies neither roll nor quantity.
     (xv.variant.joker_set_groups || []).forEach((group, gi) => {
       const opts = [];
       for (const setName of group) {
+        if (rollSource && (model.excludedSets || []).includes(setName)) continue;
         if (!setTiers.has(setName) || !setPieces.has(setName)) continue; // no reachable threshold
         if (hostSets.has(setName)) continue;                   // already fed by another group — no double-count
         hostSets.add(setName);
@@ -1435,7 +1443,8 @@ function buildProgram(model) {
         opts.push(j);
         extraConstraints.push(`${j} - ${xv.name} <= 0`);       // only if the Gem is equipped
         setPieces.get(setName).push(j);                        // counts toward the set's threshold
-        jokerMeta.set(j, { host: xv.variant.variant_id, group: gi, set: setName });
+        jokerMeta.set(j, { host: xv.variant.variant_id, group: gi, set: setName,
+          ...(rollSource ? { origin: "drop", wiki_url: rollSource } : {}) });
       }
       if (opts.length) {
         // A slotted set augment replaces every existing set on this Gem.
@@ -1911,6 +1920,10 @@ function encodeStage(program, { objectiveStat, objTerms, sense, locks, tieBreak,
     if (!bySlot.has(xv.slot)) bySlot.set(xv.slot, { card: xv.cardinality, names: [] });
     bySlot.get(xv.slot).names.push(xv.name);
   });
+  for (const xv of program.xVars) {
+    const extra = xv.variant.also_occupies;
+    if (extra && bySlot.has(extra)) bySlot.get(extra).names.push(xv.name);
+  }
   for (const [, g] of bySlot) L.push(` c${c++}: ${g.names.join(" + ")} <= ${g.card}`);
 
   // #335 U2 (KTD3) — a duplicate-ring twin is takeable only alongside its
@@ -2568,19 +2581,24 @@ function readSolution(res, program, precomputedVisible) {
   // they are spent independently.
   const essPlaced = [];
   for (const [n, meta] of program.essMeta || []) if (prim(n) > 0.5 && fired.has(n)) essPlaced.push(meta);
-  // Wildcard joker picks — report a group's chosen set only when the joker is truly
-  // load-bearing: the set is active AND its real (non-joker) equipped pieces fall short
-  // of the threshold, so the Gem is the completing piece. This holds regardless of solve
-  // path (not only the tie-break), so the Gem never claims a set it did not complete.
-  const realShort = new Map();  // set name -> was it short on real pieces for some active tier
+  // Alternate solves can select surplus wildcard rolls. Keep just enough selected
+  // hosts to reach the highest active threshold, accounting for suppressed members.
+  const missingPieces = new Map();
   for (const [s, meta] of program.setMeta || []) {
     if (prim(s) <= 0.5) continue;
-    const realCount = (meta.realPieces || []).reduce((n, p) => n + (prim(p) > 0.5 ? 1 : 0), 0);
-    if (realCount < meta.pieces_required) realShort.set(meta.set, true);
+    const realCount = meta.realPieces.filter(p => {
+      const suppression = program.hostsVar.get(p);
+      return prim(p) > 0.5 && !(suppression && prim(suppression) > 0.5);
+    }).length;
+    missingPieces.set(meta.set, Math.max(missingPieces.get(meta.set) || 0, meta.pieces_required - realCount));
   }
   const jokerPlaced = [];
   for (const [j, meta] of program.jokerMeta || []) {
-    if (prim(j) > 0.5 && realShort.has(meta.set)) jokerPlaced.push(meta);
+    const missing = missingPieces.get(meta.set) || 0;
+    if (missing > 0 && prim(j) > 0.5) {
+      jokerPlaced.push(meta);
+      missingPieces.set(meta.set, missing - 1);
+    }
   }
   // Set-membership picks (Cannith Repurposing Station / Dino Set-Bonus).
   // Guard on the set being ACTIVE, mirroring the joker's load-bearing guard: on a
@@ -2593,19 +2611,6 @@ function readSolution(res, program, precomputedVisible) {
   for (const [m, meta] of program.memberMeta || []) {
     if (prim(m) > 0.5 && activeSetNames.has(meta.set)) membershipPlaced.push(meta);
   }
-  // #335 U2 (KTD6) — duplicate-ring twins get the same load-bearing guard, for the
-  // same reason. A twin carries a tie-break coefficient by virtue of being an
-  // x-var, so the OPTIMUM path already minimizes it — but every alternatives
-  // generator re-solves with tieBreak:false, which returns from phase 1 with no
-  // minimizing solve, and a twin can then float to 1 for free while consuming the
-  // second Ring slot. Report a doubled pick only when one of its ring's sets is
-  // actually active; otherwise the second copy buys nothing.
-  // #902 — ring twins only. A weapon twin also pays through its own augment and
-  // crafting slots, so "no active set" does not make it free; it stays.
-  chosen = chosen.filter((c) => {
-    if (!c._twinOf || c.slot !== "Ring") return true;
-    return ((c.variant.set_bonus || []).some((sb) => sb && activeSetNames.has(sb.set)));
-  }).map((c) => ({ slot: c.slot, variant: c.variant }));
   // U3 — placed Set Augment copies (each {set, host, slot_color, wiki_url}).
   // Load-bearing guard (mirrors jokers/memberships): the tie-break minimizes y
   // vars on the optimum path, but ALTERNATIVES re-solve with tieBreak:false, so
@@ -2632,6 +2637,33 @@ function readSolution(res, program, precomputedVisible) {
       setAugmentsPlaced.push({ ...meta, slot_color: setAugColorByY.get(y) || "Colorless" });
     }
   }
+  // #335 U2 (KTD6) — duplicate-ring twins get the same load-bearing guard, for the
+  // same reason. A twin carries a tie-break coefficient by virtue of being an
+  // x-var, so the OPTIMUM path already minimizes it — but every alternatives
+  // generator re-solves with tieBreak:false, which returns from phase 1 with no
+  // minimizing solve, and a twin can then float to 1 for free while consuming the
+  // second Ring slot. Report a doubled pick only when one of its ring's sets is
+  // actually active; otherwise the second copy buys nothing.
+  // #902 — ring twins only. A weapon twin also pays through its own augment and
+  // crafting slots, so "no active set" does not make it free; it stays.
+  chosen = chosen.filter((c) => {
+    if (!c._twinOf || c.slot !== "Ring") return true;
+    const id = c.variant.variant_id;
+    if (c.variant.set_drop_roll_source) {
+      if (jokerPlaced.some(p => p.host === id) || setAugmentsPlaced.some(p => p.host === id)
+          || essPlaced.some(p => p.item === id)) return true;
+      // Ordinary placements bind a socket color, not a host. Keep this copy
+      // only if the other worn items cannot seat all reported placements.
+      for (const color of (c.variant.augment_slots_norm || {}).colors || []) {
+        const demand = augmentsPlaced.filter(p => p.slot_color === color).length
+          + setAugmentsPlaced.filter(p => p.slot_color === color).length;
+        const otherCapacity = chosen.reduce((sum, other) => other === c ? sum
+          : sum + ((other.variant.augment_slots_norm || {}).colors || []).filter(s => s === color).length, 0);
+        if (demand > otherCapacity) return true;
+      }
+    }
+    return ((c.variant.set_bonus || []).some((sb) => sb && activeSetNames.has(sb.set)));
+  }).map((c) => ({ slot: c.slot, variant: c.variant }));
   const out = { chosen, effective, augmentsPlaced, setsActive,
     // #742 — pins the pool could not satisfy. Reported, never erased.
     augPinReport: program.augPinReport || [],
@@ -3041,6 +3073,19 @@ async function solveLexicographic(model, highs, opts = {}) {
       : `stage ${stat}: the solver returned ${highsStatus}`,
   });
 
+  const locksBySlot = (model.query && model.query.slotConstraints) || {};
+  for (const xv of program.xVars) {
+    const extra = xv.variant.also_occupies;
+    if (!extra) continue;
+    const pin = locksBySlot[xv.slot];
+    const other = locksBySlot[extra];
+    if (pin && pin.type === "pin" && _pinnedVariantIds(pin).includes(xv.variant.variant_id)
+        && other && (other.type === "empty" || (other.type === "pin" && program.xVars.some(x =>
+          x.slot === extra && _pinnedVariantIds(other).includes(x.variant.variant_id))))) {
+      return { status: "infeasible", failure: "infeasible",
+        reason: `${xv.variant.variant_id} occupies both the weapon and ${extra} slots. Release one of the conflicting slot constraints.` };
+    }
+  }
   if (!program.xVars.length) {
     return { status: "infeasible", failure: "infeasible", reason: "no eligible items for these constraints" };
   }
