@@ -44,6 +44,13 @@ const vendor = path.join(__dirname, "../web/vendor/");
         acid ? chance : 0, implement, 0,
       ]);
       assert.ok(result.breakdown.Nullification.some(r => r.source === id && r.via === power && r.value === amount));
+      const clean = W.cleanExclusionMap({ power: { stat: power, bonus_type: "Equipment" },
+        lore: { stat: lore, bonus_type: "Equipment" } }, vocab, {});
+      const saved = { priorities: ["Nullification", "Void Lore"], excludedTypes: clean };
+      for (const [stat, label] of [["Nullification", power], ["Void Lore", lore]]) {
+        assert.deepStrictEqual(W.advancedRowModel(stat, saved, vocab).originSkipped.map(e => e.stat), [label]);
+      }
+      assert.equal(W.advancedRowModel(unsupported, saved, vocab).originSkipped.length, 0);
       const overlap = copy(host);
       overlap.affixes.push(aff("Nullification", "Equipment", amount + 1), aff("Void Lore", "Equipment", 5));
       const sameType = await solve([overlap], { targets: stats });
