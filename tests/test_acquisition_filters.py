@@ -34,3 +34,17 @@ def test_wiki_named_source_agreement_and_alternate_gear_routes():
     apply(variants, item_meta, {}, {}, {"vendor recipe": {"quests": ["The Night Revels"]}})
     assert [v.get("acquisition_routes") for v in variants] == [
         ["event"], ["event"], ["event"], ["raid"], None, None, None, None, None]
+
+
+def test_revels_rewards_preserve_alternate_routes_and_check_predecessors():
+    name = "Crystallized Eternity (level 8)"
+    def reward(predecessor):
+        return {"variant_id": name, "location_quest": "The Night Revels",
+                "location_lineage": {"from": predecessor}}
+    rows = [reward("Crystallized Eternity (level 4)"), reward("Unknown item")]
+    apply(rows, {}, {}, {})
+    assert rows[0]["acquisition_routes"] == ["event"]
+    assert "acquisition_routes" not in rows[1]
+    alternate = reward("Crystallized Eternity (level 4)")
+    apply([alternate], {name: {"quests": ["The Night Revels", "Other quest"]}}, {}, {})
+    assert "acquisition_routes" not in alternate

@@ -78,3 +78,21 @@ test("actual solver, persistence and shared result retain an explicit acquisitio
   assert.deepStrictEqual(shared.snapshot.acquisitionFilters, ["raid"]);
   assert.match(X.toMarkdown({ name: "Filter test", inputs, query, snapshot: result }), /excluded reviewed raid sources/);
 });
+
+test("reviewed event reward and augment census survives normalization", () => {
+  const query = { ...q, excludeEventGear: true };
+  for (const [source, count] of Object.entries({
+    "The Night Revels": 139, "Timeline Fragment Exchange": 108, "Treasure of Crystal Cove": 234,
+    "Anniversary Party": 115, "Mimic Hunt": 21, "Snowpeaks Festival": 4, Festivult: 1,
+  })) {
+    const rewards = d.items.filter(v => v.location_quest === source);
+    assert.equal(rewards.length, count, source);
+    for (const v of rewards) assert.match(M.pinConflict(v, query), /event/, v.variant_id);
+  }
+  for (const name of ["Sapphire of Snowpeaks Speed", "Ruby of Ghostbane", "Ruby of the Adamantine Blessing",
+    "Ruby of the Endless Night", "Ruby of the Iron Hand", "Ruby of the Snowpeaks", "Ruby of the Surging Tide",
+    "Ruby of the Vampire Slayer", "Green Steel Greatclub"]) {
+    assert.match(M.pinConflict(item(name), query), /event/, name);
+  }
+  assert.equal(M.acquisitionConflict(item("Green Steel Light Hammer"), query), null);
+});
