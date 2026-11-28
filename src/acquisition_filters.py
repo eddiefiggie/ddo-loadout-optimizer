@@ -23,10 +23,10 @@ SEASONAL_SOURCES = {
 
 
 def apply(variants, item_meta, pack_mapping, set_recipes, quest_corrections=None):
-    # Drop sites are the Wiki table's raid column. The other three raid pages
+    # Drop sites are the Wiki table's raid column. The additional raids
     # are independently identified in the source ruling.
     raids = {recipe["drop_site"] for recipe in set_recipes.values()}
-    raids.update(("Terror of the Demon Lords", "Threats Old and New", "Den of Vipers"))
+    raids.update(("Terror of the Demon Lords", "Threats Old and New", "Den of Vipers", "Relentless"))
     quest_corrections = quest_corrections or {}
     for v in variants:
         name = v["variant_id"]
@@ -51,6 +51,9 @@ def apply(variants, item_meta, pack_mapping, set_recipes, quest_corrections=None
                     # A vendor, unclassified location or other route may be accessible.
                     routes.clear()
                     break
+        elif (name == "The Admiral of Bling" and v.get("location_quest") == "Special event items"):
+            # Its own page gives an explicit Crystal Cove crafting route (#262).
+            routes.add("event")
         elif name in NIGHT_REVELS_ITEMS:
             routes.add("event")
         else:
