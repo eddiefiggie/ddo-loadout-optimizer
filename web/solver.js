@@ -1437,7 +1437,11 @@ function buildProgram(model) {
         setPieces.get(setName).push(j);                        // counts toward the set's threshold
         jokerMeta.set(j, { host: xv.variant.variant_id, group: gi, set: setName });
       }
-      if (opts.length) extraConstraints.push(`${opts.join(" + ")} <= 1`); // at most one per group
+      if (opts.length) {
+        // A slotted set augment replaces every existing set on this Gem.
+        const h = hostsVar.get(xv.name);
+        extraConstraints.push(`${opts.join(" + ")}${h ? ` + ${h}` : ""} <= 1`);
+      }
     });
   }
 

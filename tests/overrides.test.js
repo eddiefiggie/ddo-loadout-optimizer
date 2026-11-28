@@ -764,7 +764,7 @@ test("switching characters leaves no trace of the previous one's overrides", () 
 
 // ---- #88 U6 (R8) — crafted-pool override keying -----------------------------
 // Crafted options live outside item variants and no pool entry carries a name
-// that is both present and unique — all 48 `seal` and all 68 `nearly_complete`
+// that is both present and unique — all 48 `seal` and all 74 `nearly_complete`
 // rows carry none — so they are addressed by a composed key instead.
 
 test("#88 U6: every eligible pool row is addressable, and keys are unique across all seven channels", () => {
@@ -815,10 +815,11 @@ test("#88 U6: every eligible pool row is addressable, and keys are unique across
   // 397c673 — 900 not 867: +33 eligible pool rows, from the 40 Legendary Green
   // Steel skill-group options the refresh added (the remainder are `via`-stamped
   // component skills, which R7 excludes exactly as it excludes the receipts above).
-  assert.strictEqual(rows, 900, "the eligible pool-row population");
+  // #1000 adds six Skull ability rows, each with its own override key.
+  assert.strictEqual(rows, 906, "the eligible pool-row population");
   // 397c673 — 877 not 844: +33, matching the +33 eligible rows above exactly, so
   // every one of the new Green Steel rows is addressable under its own key.
-  assert.strictEqual(seen.size, 877, "distinct keys");
+  assert.strictEqual(seen.size, 883, "distinct keys");
 });
 
 test("#88 U6: three same-stat seal entries at different bonus types get three distinct keys", () => {

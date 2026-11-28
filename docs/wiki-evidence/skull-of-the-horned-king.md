@@ -1,0 +1,3 @@
+# Skull of the Horned King ability menu
+
+The Skull's own Nearly Complete menu lists six alternatives. Each grants +16 Enhancement to one ability. The generic Legendary ability menu lists +15. The item's own menu applies only to the Skull. These values come from published Wiki descriptions, recorded November 5 and rechecked November 27, 2026 in the internal guide audit. [Item revision 714102](https://ddowiki.com/index.php?title=Item:The_Skull_of_the_Horned_King&oldid=714102) · [Generic menu revision 705751](https://ddowiki.com/index.php?title=Nearly_Complete&oldid=705751) · [Audit and recheck](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/1000#issuecomment-7232081241)

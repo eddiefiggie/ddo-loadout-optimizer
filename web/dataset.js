@@ -1171,7 +1171,8 @@ function _craftingAffixTriples(ds) {
   // absent from `known` — not merely unsuggested, but impossible to type, which
   // is the one state the picker treats as "no such affix". Measured: ranking
   // `Magical Resistance Rating Cap` solves to 30 via Arcane Barrier and
-  // `Maximum Hit Points` to 10 via Legendary Bulwark, so the gap was purely the
+  // the former `Maximum Hit Points` target scored 10 via Bulwark (now
+  // Conditioning, #1005), so the gap was purely the
   // vocabulary's, and the crafting union is where it belongs — a Set Augment is
   // reached by slotting it, exactly like every other pool in this function.
   for (const defs of [ds.membership_set_defs, ds.augment_set_defs]) {
@@ -1261,7 +1262,9 @@ function _allAffixNames(ds) {
 function buildPickerVocabulary(dataset) {
   const ds = dataset || {};
   const meta = ds.metadata || {};
-  const aliases = ds._affixAliases || meta.affix_aliases || {};
+  // Before #1005 the picker exposed Bulwark's percentage under this label.
+  // Migrate player input only. A raw item or flat HP affix keeps its own name.
+  const aliases = { "Maximum Hit Points": "Conditioning", ...(ds._affixAliases || meta.affix_aliases || {}) };
   const canonical = (name) => {
     const n = String(name == null ? "" : name).trim();
     return (aliases[n] != null) ? aliases[n] : n;
