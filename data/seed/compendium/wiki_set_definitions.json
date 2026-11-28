@@ -33,5 +33,82 @@
     "piece_bonuses": {
       "2 Pieces": "+2 Quality bonus to Constitution"
     }
+  },
+  "Air Savant": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+2 Artifact bonus to Lightning Lore"
+    }
+  },
+  "Earth Savant": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+2 Artifact bonus to Acid Lore"
+    }
+  },
+  "Fire Savant": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+2 Artifact bonus to Fire Lore"
+    }
+  },
+  "Water Savant": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+2 Artifact bonus to Ice Lore"
+    }
+  },
+  "Anger of the Avalanche": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+6 Artifact bonus to Ice Lore; +6 Artifact bonus to Sonic Lore; +6 Artifact bonus to Lightning Lore; +30 Artifact bonus to Glaciation; +30 Artifact bonus to Resonance; +30 Artifact bonus to Magnetism"
+    }
+  },
+  "Chained Elementals": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+6 Artifact bonus to Fire Lore; +6 Artifact bonus to Ice Lore; +6 Artifact bonus to Acid Lore; +6 Artifact bonus to Lightning Lore; +30 Artifact bonus to Combustion; +30 Artifact bonus to Glaciation; +30 Artifact bonus to Corrosion; +30 Artifact bonus to Magnetism"
+    }
+  },
+  "Fastidious Fabricator": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+30 Artifact bonus to Magical Sheltering; +30 Artifact bonus to Magical Sheltering Cap; +5 Artifact bonus to Balance; +5 Artifact bonus to Repair"
+    }
+  },
+  "Mantle of Suulomades": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+15 Artifact bonus to Doublestrike; +15 Artifact bonus to Doubleshot; +30 Artifact bonus to Sheltering"
+    }
+  },
+  "Masterful Magewright": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+3 Artifact bonus to Spell Focus Mastery; +3 Artifact bonus to Intelligence; +3 Artifact bonus to Wisdom; +3 Artifact bonus to Charisma; +5 Artifact bonus to Perform; +5 Artifact bonus to Concentration"
+    }
+  },
+  "Mind and Matter": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+30 Artifact bonus to Sheltering; +30 Artifact bonus to Magical Sheltering Cap"
+    }
+  },
+  "Tyrannical Tinkerer": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+15 Artifact bonus to Melee Power; +15 Artifact bonus to Ranged Power; +30 Artifact bonus to Armor-Piercing; +5 Artifact bonus to Open Lock; +5 Artifact bonus to Disable Device"
+    }
   }
 }
