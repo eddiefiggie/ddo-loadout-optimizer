@@ -467,5 +467,131 @@
     "piece_bonuses": {
       "2 Pieces": "+15 Artifact bonus to Melee Power; +15 Artifact bonus to Ranged Power; +30 Artifact bonus to Combustion; +15 Artifact bonus to Damage to helpless enemies"
     }
+  },
+  "Silent Avenger (Legendary)": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "3 Pieces": "+15 Artifact bonus to Doublestrike; +15 Artifact bonus to Doubleshot; +3 Artifact bonus to Sneak Attack Dice; +30 Artifact bonus to Armor-Piercing; +15 Artifact bonus to Damage to helpless enemies"
+    }
+  },
+  "Knight of the Shadows (Legendary)": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "3 Pieces": "+30 Artifact bonus to Sheltering; +50 Artifact bonus to Incite; +15% Artifact bonus to Armor Class"
+    }
+  },
+  "Knight of the Shadows (Heroic)": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "3 Pieces": "+5 Artifact bonus to Sheltering; +50 Artifact bonus to Incite; +10% Artifact bonus to Armor Class"
+    }
+  },
+  "Beacon of Magic (Legendary)": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "3 Pieces": "+25 Artifact bonus to Universal Spell Power; +3 Artifact bonus to Spell Focus Mastery; +30 Artifact bonus to Magical Sheltering; +30 Artifact bonus to Magical Sheltering Cap; +5 Artifact bonus to Missile Deflection"
+    }
+  },
+  "Silent Avenger (Heroic)": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "3 Pieces": "+5 Artifact bonus to Doublestrike; +5 Artifact bonus to Doubleshot; +1 Artifact bonus to Sneak Attack Dice; +10 Artifact bonus to Armor-Piercing; +5 Artifact bonus to Damage to helpless enemies"
+    }
+  },
+  "Beacon of Magic (Heroic)": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "3 Pieces": "+20 Artifact bonus to Universal Spell Power; +2 Artifact bonus to Spell Focus Mastery; +20 Artifact bonus to Magical Sheltering; +20 Artifact bonus to Magical Sheltering Cap; +2 Artifact bonus to Missile Deflection"
+    }
+  },
+  "Wallwatch": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "3 Pieces": "+1 Artifact bonus to Sneak Attack Dice; +15 Artifact bonus to Armor-Piercing; +10 Artifact bonus to Doubleshot; +10 Artifact bonus to Ranged Power"
+    }
+  },
+  "Legendary Part of the Family": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "3 Pieces": "+15 Artifact bonus to Doublestrike; +15 Artifact bonus to Melee Power; +15 Artifact bonus to Damage to helpless enemies; +30 Artifact bonus to Armor-Piercing"
+    }
+  },
+  "Guardian of the Gates": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "3 Pieces": "+10% Artifact bonus to Armor Class; +5 Artifact bonus to Physical Sheltering; +15 Artifact bonus to Magical Sheltering; +75 Artifact bonus to Incite; +10 Artifact bonus to Fire Absorption; +10 Artifact bonus to Cold Absorption; +10 Artifact bonus to Acid Absorption; +10 Artifact bonus to Electric Absorption"
+    }
+  },
+  "Hruit's Influence": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "3 Pieces": "+25 Artifact bonus to Combustion; +25 Artifact bonus to Glaciation; +25 Artifact bonus to Magnetism; +25 Artifact bonus to Devotion; +5 Artifact bonus to Fire Lore; +5 Artifact bonus to Ice Lore; +5 Artifact bonus to Lightning Lore; +5 Artifact bonus to Healing Lore; +2 Artifact bonus to Wisdom; +1 Artifact bonus to Spell Focus Mastery"
+    }
+  },
+  "Esoteric Initiate": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "3 Pieces": "+25 Artifact bonus to Universal Spell Power; +2 Artifact bonus to Intelligence; +2 Artifact bonus to Wisdom; +2 Artifact bonus to Charisma; +2 Artifact bonus to Spell Focus Mastery; +10 Artifact bonus to Magical Sheltering Cap"
+    }
+  },
+  "Part of the Family": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "3 Pieces": "+10 Artifact bonus to Doublestrike; +10 Artifact bonus to Melee Power; +5 Artifact bonus to Damage to helpless enemies; +5 Artifact bonus to Armor-Piercing"
+    }
+  },
+  "Legendary Hruit's Influence": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "3 Pieces": "+30 Artifact bonus to Combustion; +30 Artifact bonus to Glaciation; +30 Artifact bonus to Magnetism; +30 Artifact bonus to Devotion; +6 Artifact bonus to Fire Lore; +6 Artifact bonus to Ice Lore; +6 Artifact bonus to Lightning Lore; +6 Artifact bonus to Healing Lore; +3 Artifact bonus to Wisdom; +3 Artifact bonus to Spell Focus Mastery"
+    }
+  },
+  "Legendary Guardian of the Gates": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "3 Pieces": "+15% Artifact bonus to Armor Class; +30 Artifact bonus to Sheltering; +75 Artifact bonus to Incite; +10 Artifact bonus to Fire Absorption; +10 Artifact bonus to Cold Absorption; +10 Artifact bonus to Acid Absorption; +10 Artifact bonus to Electric Absorption"
+    }
+  },
+  "Legendary Wallwatch": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "3 Pieces": "+3 Artifact bonus to Sneak Attack Dice; +30 Artifact bonus to Armor-Piercing; +15 Artifact bonus to Doubleshot; +15 Artifact bonus to Ranged Power"
+    }
+  },
+  "Legendary Esoteric Initiate": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "3 Pieces": "+25 Artifact bonus to Universal Spell Power; +3 Artifact bonus to Intelligence; +3 Artifact bonus to Wisdom; +3 Artifact bonus to Charisma; +3 Artifact bonus to Spell Focus Mastery; +30 Artifact bonus to Magical Sheltering Cap"
+    }
+  },
+  "Profane Experiment": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "3 Pieces": "+10 Artifact bonus to Doublestrike; +10 Artifact bonus to Doubleshot; +2 Artifact bonus to Constitution; +2 Artifact bonus to Intelligence; +25 Artifact bonus to Universal Spell Power; +1 Artifact bonus to Imbue Dice"
+    }
+  },
+  "Legendary Profane Experiment": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "3 Pieces": "+15 Artifact bonus to Doublestrike; +15 Artifact bonus to Doubleshot; +3 Artifact bonus to Constitution; +3 Artifact bonus to Intelligence; +25 Artifact bonus to Universal Spell Power; +3 Artifact bonus to Imbue Dice"
+    }
   }
 }
