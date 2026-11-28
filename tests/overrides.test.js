@@ -428,7 +428,8 @@ test("the classified affix population matches the reviewed dataset census", () =
   // #928: four canonical component rows on each of three Luminous Truth staves.
   // Their six source rows now share the provenance of their components.
   // #928: one typed Fire Intensity grant on Staff of the Summer Solstice.
-  assert.strictEqual(total, 45869, "post-normalize pool size");
+  // #928: 32 Wiki-matched Blight and Moonlit component grants on 12 items.
+  assert.strictEqual(total, 45901, "post-normalize pool size");
   // 20,578 not 20,774: the earlier figure was derived with a `via`-only test,
   // which counts the unstamped composite components (161 then, 565 now) as engraved. Applying all
   // five classes through the real predicate is what produces this number.

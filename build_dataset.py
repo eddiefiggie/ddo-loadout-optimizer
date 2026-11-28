@@ -797,7 +797,8 @@ def build() -> dict:
     # the corrections it retired. (load_planner_items applies the same overlays to its
     # own read; both are idempotent.)
     _raw_items, _ = harvest_meta_mod.apply(_raw_items, harvest_meta_mod.load(), harvest_meta_mod.load_rulings())
-    _raw_items, _ = harvest_affixes_mod.apply(_raw_items, harvest_affixes_mod.load())
+    _wiki_affixes = harvest_affixes_mod.load()
+    _raw_items, _ = harvest_affixes_mod.apply(_raw_items, _wiki_affixes)
     dino_blanks, dino_inserts, dino_sets, dino_cov = dino_mod.build_dino(
         dino_seed, crafting, sets_catalog=_set_catalog, planner_items=_raw_items)
     _host_pipeline_names = {b.get("source_item") for b in dino_blanks}
@@ -865,7 +866,7 @@ def build() -> dict:
         # (own item harvest, #911), laid over the vendored records.
         harvest_meta=(harvest_meta_mod.load(), harvest_meta_mod.load_rulings()),
         # #907 — the switched families' enchantments from our own wiki harvest.
-        harvest_affixes=harvest_affixes_mod.load())
+        harvest_affixes=_wiki_affixes)
     set_catalog_mod.check_slice_dice_members(planner_records)
     # #262 — the "no known live drop source" evidence shard. check() runs HERE,
     # against the planner records pre-variant-expansion, because the staleness
@@ -1446,7 +1447,7 @@ def build() -> dict:
                                for tier in v.get("parsed_set_bonuses", [])
                                for a in tier.get("affixes", [])]
     compound_spell_evidence_mod.check_compound_evidence(_compound_source_names)
-    _spell_focus_counts = spell_focus_mod.expand_variants(variants)
+    _spell_focus_counts = spell_focus_mod.expand_variants(variants, _wiki_affixes["records"])
     # The crafting/choice pools are a THIRD channel the variant pass cannot reach:
     # their options live in their own top-level arrays, not on a variant. Because
     # the universal names leave the picker, an unexpanded option here would target a

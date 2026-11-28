@@ -147,3 +147,23 @@ def test_luminous_components_are_confined_to_the_six_reviewed_carriers():
                 components = {'Fire Lore', 'Radiance Lore'} if name == 'Purifying Flame Lore' else {'Combustion', 'Radiance'}
                 assert {a['name'] for a in group} == components | {name}
                 assert len(group) == 3 and all(a['type'] == 'Equipment' and a['via'] == name for a in group)
+
+
+def test_partial_compounds_require_a_matching_typed_item_receipt():
+    rows = json.loads((ROOT / 'web/data/items.json').read_text())['items']
+    wiki = json.loads((ROOT / 'data/seed/compendium/wiki_item_affixes.json').read_text())['records']
+    scopes = {'Power of the Blight': {'Corrosion', 'Nullification'}, 'Blighted Lore': {'Acid Lore', 'Void Lore'},
+              'Power of the Moonlit Haunt': {'Nullification'}, 'Moonlit Haunt Lore': {'Void Lore'}}
+    grants = 0
+    for v in rows:
+        receipts = wiki.get(v['variant_id'], {}).get('affixes', [])
+        for label, components in scopes.items():
+            named = [a for a in v['affixes'] if a['name'] == label]
+            actual = [a for a in v['affixes'] if a.get('origin_stat') == label and a['name'] != label]
+            expected = { (component, 'Equipment', a['value'], label) for a in named
+                         if [label, 'Equipment', int(a['value'])] in receipts and a['type'] == 'Equipment'
+                         for component in components }
+            assert {(a['name'], a['type'], a['value'], a['via']) for a in actual} == expected
+            assert len(actual) == len(expected)
+            grants += len(actual)
+    assert grants == 32
