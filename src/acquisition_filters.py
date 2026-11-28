@@ -54,11 +54,22 @@ SEASONAL_SOURCES = {
 }
 
 
+# Exact titles in DDO Wiki Category:Raids, reviewed November 28, 2026.
+RAID_SOURCES = {
+    "A Vision of Destruction", "Ascension Chamber", "Caught in the Web", "Defiler of the Just",
+    "Den of Vipers", "Fire on Thunder Peak", "Fire Over Morgrave", "Hound of Xoriat",
+    "Hunt or Be Hunted", "Killing Time", "Legendary Hound of Xoriat", "Legendary Lord of Blades",
+    "Legendary Master Artificer", "Legendary Tempest's Spine", "Legendary Vision of Destruction",
+    "Old Baba's Hut", "Plane of Night", "Project Nemesis", "Relentless", "Riding the Storm Out",
+    "Skeletons in the Closet", "Tempest's Spine", "Temple of the Deathwyrm", "Terror of the Demon Lords",
+    "The Chronoscope", "The Chronoscope (Legendary)", "The Codex and the Shroud", "The Curse of Strahd",
+    "The Dryad and the Demigod", "The Fall of Truth", "The Lord of Blades", "The Mark of Death",
+    "The Master Artificer", "The Reaver's Fate", "The Shroud", "The Titan Awakes", "The Twilight Forge",
+    "The Vault of Night", "Threats Old and New", "Too Hot to Handle", "Tower of Despair", "Zawabi's Revenge",
+}
+
+
 def apply(variants, item_meta, pack_mapping, set_recipes, quest_corrections=None):
-    # Drop sites are the Wiki table's raid column. The additional raids
-    # are independently identified in the source ruling.
-    raids = {recipe["drop_site"] for recipe in set_recipes.values()}
-    raids.update(("Terror of the Demon Lords", "Threats Old and New", "Den of Vipers", "Relentless"))
     quest_corrections = quest_corrections or {}
     for v in variants:
         name = v["variant_id"]
@@ -73,7 +84,7 @@ def apply(variants, item_meta, pack_mapping, set_recipes, quest_corrections=None
                                     "The Night Revels event craftable augment" for row in locations)
             for row in locations:
                 place = row["place"]
-                if place in raids:
+                if place in RAID_SOURCES:
                     routes.add("raid")
                 elif place == "Mabar Endless Night Festival" and has_revels_recipe:
                     routes.add("event")
@@ -107,7 +118,7 @@ def apply(variants, item_meta, pack_mapping, set_recipes, quest_corrections=None
                 cataclysmic = (source == "Viktranium Experiment crafting"
                                and name.startswith("Legendary Cataclysmic ")
                                and meta.get("ml") == 34 and meta.get("slot") in ("Weapon", "Offhand"))
-                if source in raids or cataclysmic:
+                if source in RAID_SOURCES or cataclysmic:
                     routes.add("raid")
                 elif source in SEASONAL_SOURCES or (source == "Timeline Fragment Exchange" and name in TIMELINE_REWARDS):
                     routes.add("event")

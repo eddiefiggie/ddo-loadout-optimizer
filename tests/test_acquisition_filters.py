@@ -7,11 +7,11 @@ def test_augment_alternate_routes_are_never_discarded():
         return {"variant_id": name, "category": "augment",
                 "augment_locations": [{"place": p} for p in places]}
 
-    rows = [augment("mixed", ["Reviewed raid", "The Night Revels"]),
+    rows = [augment("mixed", ["Plane of Night", "The Night Revels"]),
             augment("other last", ["The Night Revels", "Ordinary vendor"]),
             augment("unknown first", ["Unknown", "The Night Revels"]), augment("unknown", [])]
     apply(rows, {}, {"The Night Revels": {"kind": "event"}}, {
-        "recipe": {"drop_site": "Reviewed raid", "original_item": "Original"}})
+        "recipe": {"drop_site": "Plane of Night", "original_item": "Original"}})
     assert rows[0]["acquisition_routes"] == ["event", "raid"]
     assert all("acquisition_routes" not in v for v in rows[1:])
 

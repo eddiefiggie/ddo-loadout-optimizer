@@ -96,3 +96,12 @@ test("reviewed event reward and augment census survives normalization", () => {
   }
   assert.equal(M.acquisitionConflict(item("Green Steel Light Hammer"), query), null);
 });
+
+test("raid census includes Von, Dryad and Legendary Vision rewards", () => {
+  const raidOnly = { ...q, excludeRaidGear: true };
+  assert.equal(d.items.filter(v => v.acquisition_routes?.includes("raid")).length, 794);
+  for (const name of ["Dirge's Bulwark", "Azure Necklace of Prophecy", "Blightstaff", "Aerania, the Boltbow"]) {
+    assert.match(M.pinConflict(item(name), raidOnly), /raid/, name);
+  }
+  assert.equal(M.pinConflict(item("Emerald of Arcane Empowerment"), raidOnly), null);
+});
