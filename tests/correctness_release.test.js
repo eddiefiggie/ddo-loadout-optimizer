@@ -256,3 +256,16 @@ test("#1037 Platinum Knuckles occupy Gloves and count once toward Part of the Fa
   assert.equal(result.status, "optimal");
   assert.equal(result.chosen.length, 2);
 });
+
+test("#1035 a floated second Ring is reported only for required socket capacity", async () => {
+  const ring = record("Mysterious Ring");
+  const aug = record("Arrowbound Topaz");
+  const model = { worn: [{ ...slot(ring), cardinality: 2 }], targets: ["Doubleshot"], mlCap: 36, augments: [aug] };
+  const optimum = await S.solveLexicographic(model, await engine);
+  const alternate = S.solveConstrained(optimum.program, await engine, { objectiveStat: "Doubleshot", tieBreak: false });
+  for (const result of [optimum, alternate]) {
+    assert.equal(result.effective.Doubleshot, 4);
+    assert.equal(result.augmentsPlaced.length, 1);
+    assert.equal(result.chosen.length, 1);
+  }
+});

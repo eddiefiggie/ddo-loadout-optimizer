@@ -2644,9 +2644,19 @@ function readSolution(res, program, precomputedVisible) {
   chosen = chosen.filter((c) => {
     if (!c._twinOf || c.slot !== "Ring") return true;
     const id = c.variant.variant_id;
-    if (c.variant.set_drop_roll_source && (augmentsPlaced.length
-      || jokerPlaced.some(p => p.host === id) || setAugmentsPlaced.some(p => p.host === id)
-      || essPlaced.some(p => p.item === id))) return true;
+    if (c.variant.set_drop_roll_source) {
+      if (jokerPlaced.some(p => p.host === id) || setAugmentsPlaced.some(p => p.host === id)
+          || essPlaced.some(p => p.item === id)) return true;
+      // Ordinary placements bind a socket color, not a host. Keep this copy
+      // only if the other worn items cannot seat all reported placements.
+      for (const color of (c.variant.augment_slots_norm || {}).colors || []) {
+        const demand = augmentsPlaced.filter(p => p.slot_color === color).length
+          + setAugmentsPlaced.filter(p => p.slot_color === color).length;
+        const otherCapacity = chosen.reduce((sum, other) => other === c ? sum
+          : sum + ((other.variant.augment_slots_norm || {}).colors || []).filter(s => s === color).length, 0);
+        if (demand > otherCapacity) return true;
+      }
+    }
     return ((c.variant.set_bonus || []).some((sb) => sb && activeSetNames.has(sb.set)));
   }).map((c) => ({ slot: c.slot, variant: c.variant }));
   const out = { chosen, effective, augmentsPlaced, setsActive,
