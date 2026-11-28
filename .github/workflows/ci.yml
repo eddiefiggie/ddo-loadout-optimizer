@@ -1,6 +1,6 @@
 name: CI
 
-# Runs the full gate on every pull request. Deploy (deploy.yml) repeats the dataset
+# Runs the required job on every pull request. Only reviewed administrative paths skip the full gate. Deploy (deploy.yml) repeats the dataset
 # build and both test suites on push to main; the Utility perf and directional stamp
 # checks below are PR CI-only.
 #
@@ -34,25 +34,44 @@ jobs:
           # it needs real history. The default depth-1 checkout cannot see the base
           # and the check would exit 2 rather than quietly passing.
           fetch-depth: 0
+      - name: Classify administrative documentation
+        id: scope
+        if: github.event_name == 'pull_request'
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          scope=full
+          # The reviewed base decides eligibility, even if the PR edits or removes
+          # the classifier. Its first rollout (base lacks the script) takes all gates.
+          if git show "$BASE_SHA:scripts/admin_docs_only.py" > "$RUNNER_TEMP/admin_docs_only.py"; then
+            scope=$(python3 "$RUNNER_TEMP/admin_docs_only.py" "$BASE_SHA" "$GITHUB_SHA") || scope=full
+          fi
+          echo "scope=$scope" >> "$GITHUB_OUTPUT"
+          echo "Verification scope: $scope" >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/setup-python@v6
+        if: steps.scope.outputs.scope != 'docs'
         with:
           python-version: "3.12"
 
       # web/data/items.json is generated and gitignored, so it must be built before
       # either suite: several Python tests assert against the file on disk.
       - name: Build dataset (parse -> expand -> verify)
+        if: steps.scope.outputs.scope != 'docs'
         run: python3 build_dataset.py
 
       - name: Run Python tests
+        if: steps.scope.outputs.scope != 'docs'
         run: python3 tests/run_tests.py
 
       - uses: actions/setup-node@v5
+        if: steps.scope.outputs.scope != 'docs'
         with:
           node-version: "20"
 
       # One file per invocation. `node a.js b.js` runs ONLY the first and silently
       # skips the rest, which has hidden the golden solver check before.
       - name: Run JS tests (one file per invocation)
+        if: steps.scope.outputs.scope != 'docs'
         run: |
           set -e
           for t in tests/*.test.js; do echo "== $t =="; node "$t"; done
@@ -72,6 +91,7 @@ jobs:
       # the measurements behind both budgets. It exits 1 over either budget, so
       # this step blocks the build.
       - name: Run the Utility perf gate (outside the glob — invoked by path)
+        if: steps.scope.outputs.scope != 'docs'
         run: node tests/perf_utility.js
 
       # #467 — the build stamp must move FORWARD, not merely agree with itself.
@@ -84,4 +104,5 @@ jobs:
       # 2026-08-24 — a stamp that did not move at all, which merges with NO
       # conflict when two branches independently claim the same next value.
       - name: Build stamp must advance (outside the suite — needs history)
+        if: steps.scope.outputs.scope != 'docs'
         run: python3 scripts/check_stamp_advanced.py "${{ github.event.pull_request.base.sha }}"
