@@ -110,5 +110,173 @@
     "piece_bonuses": {
       "2 Pieces": "+15 Artifact bonus to Melee Power; +15 Artifact bonus to Ranged Power; +30 Artifact bonus to Armor-Piercing; +5 Artifact bonus to Open Lock; +5 Artifact bonus to Disable Device"
     }
+  },
+  "Mroranon's Might": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+1 Artifact bonus to Strength; +5 Artifact bonus to Melee Power; +5 Artifact bonus to Ranged Power"
+    }
+  },
+  "Epic Mroranon's Might": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+2 Artifact bonus to Strength; +10 Artifact bonus to Melee Power; +10 Artifact bonus to Ranged Power"
+    }
+  },
+  "Legendary Mroranon's Might": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+3 Artifact bonus to Strength; +15 Artifact bonus to Melee Power; +15 Artifact bonus to Ranged Power"
+    }
+  },
+  "Silver Concord's Subtlety": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+10 Artifact bonus to Armor-Piercing; +5 Artifact bonus to Melee Power; +5 Artifact bonus to Ranged Power"
+    }
+  },
+  "Epic Silver Concord's Subtlety": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+20 Artifact bonus to Armor-Piercing; +10 Artifact bonus to Melee Power; +10 Artifact bonus to Ranged Power"
+    }
+  },
+  "Legendary Silver Concord's Subtlety": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+30 Artifact bonus to Armor-Piercing; +15 Artifact bonus to Melee Power; +15 Artifact bonus to Ranged Power"
+    }
+  },
+  "Wards of House Kundarak": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+5% Artifact bonus to Armor Class; +10 Artifact bonus to Physical Sheltering"
+    }
+  },
+  "Epic Wards of House Kundarak": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+10% Artifact bonus to Armor Class; +20 Artifact bonus to Physical Sheltering"
+    }
+  },
+  "Legendary Wards of House Kundarak": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+15% Artifact bonus to Armor Class; +30 Artifact bonus to Physical Sheltering"
+    }
+  },
+  "Shaman's Fury": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+2 Artifact bonus to Fire Lore; +2 Artifact bonus to Ice Lore; +2 Artifact bonus to Lightning Lore; +2 Artifact bonus to Acid Lore; +10 Artifact bonus to Combustion; +10 Artifact bonus to Glaciation; +10 Artifact bonus to Magnetism; +10 Artifact bonus to Corrosion"
+    }
+  },
+  "Epic Shaman's Fury": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+4 Artifact bonus to Fire Lore; +4 Artifact bonus to Ice Lore; +4 Artifact bonus to Lightning Lore; +4 Artifact bonus to Acid Lore; +20 Artifact bonus to Combustion; +20 Artifact bonus to Glaciation; +20 Artifact bonus to Magnetism; +20 Artifact bonus to Corrosion"
+    }
+  },
+  "Legendary Shaman's Fury": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+6 Artifact bonus to Fire Lore; +6 Artifact bonus to Ice Lore; +6 Artifact bonus to Lightning Lore; +6 Artifact bonus to Acid Lore; +30 Artifact bonus to Combustion; +30 Artifact bonus to Glaciation; +30 Artifact bonus to Magnetism; +30 Artifact bonus to Corrosion"
+    }
+  },
+  "Elder's Knowledge": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+2 Artifact bonus to Universal Spell Lore; +5 Legendary bonus to Spell Critical Damage"
+    }
+  },
+  "Epic Elder's Knowledge": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+4 Artifact bonus to Universal Spell Lore; +10 Legendary bonus to Spell Critical Damage"
+    }
+  },
+  "Legendary Elder's Knowledge": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+6 Artifact bonus to Universal Spell Lore; +15 Legendary bonus to Spell Critical Damage"
+    }
+  },
+  "Divine Blessing": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+2 Artifact bonus to Radiance Lore; +2 Artifact bonus to Healing Lore; +10 Artifact bonus to Radiance; +10 Artifact bonus to Devotion"
+    }
+  },
+  "Legendary Divine Blessing": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+6 Artifact bonus to Radiance Lore; +6 Artifact bonus to Healing Lore; +30 Artifact bonus to Radiance; +30 Artifact bonus to Devotion"
+    }
+  },
+  "Draconic Prophecy": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+5 Artifact bonus to Universal Spell Power; +10 Artifact bonus to Magical Sheltering Cap"
+    }
+  },
+  "Epic Draconic Prophecy": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+10 Artifact bonus to Universal Spell Power; +20 Artifact bonus to Magical Sheltering Cap"
+    }
+  },
+  "Legendary Draconic Prophecy": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+15 Artifact bonus to Universal Spell Power; +30 Artifact bonus to Magical Sheltering Cap"
+    }
+  },
+  "Heavy Warfare": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+5 Artifact bonus to Melee Power; +5 Artifact bonus to Doublestrike"
+    }
+  },
+  "Heavy Warfare (Legendary)": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+15 Artifact bonus to Melee Power; +15 Artifact bonus to Doublestrike"
+    }
+  },
+  "Seasons of Change": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+10 Artifact bonus to Combustion; +10 Artifact bonus to Glaciation; +1 Artifact bonus to Evocation Focus"
+    }
+  },
+  "Seasons of Change (Legendary)": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+30 Artifact bonus to Combustion; +30 Artifact bonus to Glaciation; +3 Artifact bonus to Evocation Focus"
+    }
   }
 }
