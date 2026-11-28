@@ -40,7 +40,12 @@ jobs:
         env:
           BASE_SHA: ${{ github.event.pull_request.base.sha }}
         run: |
-          scope=$(python3 scripts/admin_docs_only.py "$BASE_SHA" "$GITHUB_SHA")
+          scope=full
+          # The reviewed base decides eligibility, even if the PR edits or removes
+          # the classifier. Its first rollout (base lacks the script) takes all gates.
+          if git show "$BASE_SHA:scripts/admin_docs_only.py" > "$RUNNER_TEMP/admin_docs_only.py"; then
+            scope=$(python3 "$RUNNER_TEMP/admin_docs_only.py" "$BASE_SHA" "$GITHUB_SHA") || scope=full
+          fi
           echo "scope=$scope" >> "$GITHUB_OUTPUT"
           echo "Verification scope: $scope" >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/setup-python@v6
