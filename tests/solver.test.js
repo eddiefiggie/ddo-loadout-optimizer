@@ -2543,13 +2543,16 @@ async function withCrossAdd(map, fn) {
         if (!(a.value > 35) || !(a.value > itemMax(a.stat))) continue;
         const heroic = data.viktranium.find((h) => h.tier === "heroic" && h.slot_type === o.slot_type
           && h.category === o.category && affixesOf(h).some((b) => b.stat === a.stat && b.value < a.value));
-        if (heroic) cands.push({ stat: a.stat, value: a.value, heroic });
+        if (heroic) cands.push({ stat: a.stat, value: a.value, heroic, option: o });
       }
     }
     const pick = cands.sort((a, b) => b.value - a.value || (a.stat < b.stat ? -1 : 1))[0];
     assert.ok(pick, "the native pool offers a hostable legendary option for the regression guard");
     const query = { mlCap: GUARD_CAP, targets: [pick.stat], armorType: null, weaponSetup: null, classRace: null };
-    const model = buildModel(data.items, query, data.dino_inserts, data.nearly_complete, data.viktranium);
+    // Isolate the tier test from competing loadouts with additive Implement power.
+    const hosts = data.items.filter(it => (it.lamordia_slots || []).some(slot =>
+      slot.type === pick.option.slot_type && slot.category === pick.option.category));
+    const model = buildModel(hosts, query, data.dino_inserts, data.nearly_complete, data.viktranium);
     const res = await S.solveLexicographic(model, highs);
     assert.strictEqual(res.status, "optimal");
     assert.ok((res.vikPlaced || []).length > 0, "at least one Viktranium craft was placed onto a host");

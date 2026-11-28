@@ -81,7 +81,7 @@ def test_built_dataset_carries_nearly_complete_pool():
     assert "nearly_complete" in dataset
     assert len(dataset["nearly_complete"]) >= 60
     nc_cov = dataset["metadata"]["nc_coverage"]
-    assert set(nc_cov["categories_sourced"]) == nearly_complete.CATEGORIES | {nearly_complete.SKULL_CATEGORY}
+    assert set(nc_cov["categories_sourced"]) == nearly_complete.CATEGORIES | {nearly_complete.SKULL_CATEGORY, nearly_complete.VOLLEY_CATEGORY}
     assert "pending" in nc_cov["item_hosts"]
 
 

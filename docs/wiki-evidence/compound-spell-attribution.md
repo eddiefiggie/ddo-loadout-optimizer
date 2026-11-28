@@ -76,7 +76,15 @@ The retained item Wiki harvest records both Equipment values on each staff. The 
 | [Epic Luminous Truth, ML20](https://ddowiki.com/index.php?title=Item:Epic_Luminous_Truth&oldid=640382) | 111 | 16% | 20 |
 | [Legendary Luminous Truth, ML30](https://ddowiki.com/index.php?title=Item:Legendary_Luminous_Truth&oldid=632567) | 146 | 21% | 30 |
 
-The item-specific expansion retains the source name as a rankable target for existing saves and tags all four canonical contributions with their engraving. Only three item records change. The item harvest for Staff of Irian, Staff of the Summer Solstice and Page Regalia: Divinity’s Hand records the power, but lacks the lore magnitude. Their existing values use a catalog fallback, so their scoring stays outside this carrier-specific ruling.
+The item-specific expansion retains the source name as a rankable target for existing saves and tags all four canonical contributions with their engraving.
+
+The [follow-up tooltip and category checks](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/928#issuecomment-7233957569) verify three more carriers. The retained harvest omits their lore magnitudes. The rendered item pages confirm both Equipment values and all four categories.
+
+| Carrier | Combustion and Radiance | Fire Lore and Radiance Lore | Implement power |
+|---|---:|---:|---:|
+| [Staff of Irian](https://ddowiki.com/page/Item:Staff_of_Irian) | 145 | 21% | 28 |
+| [Staff of the Summer Solstice](https://ddowiki.com/page/Item:Staff_of_the_Summer_Solstice) | 148 | 22% | 29 |
+| [Page Regalia: Divinity's Hand](https://ddowiki.com/page/Item:Page_Regalia:_Divinity%27s_Hand) | 158 | 23% | — |
 
 ## Deliberately unchanged compounds
 

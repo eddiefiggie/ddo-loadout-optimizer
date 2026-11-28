@@ -74,15 +74,17 @@ test("#1005 Bulwark and worn Legendary Conditioning use one percentage maximum",
   }
 });
 
-test("#1000 Skull select-one ability craft, same-type cloak and generic nonraid control", async () => {
+test("#1000 and #1013 Skull and Volley select-one ability craft, same-type cloak and generic nonraid control", async () => {
   const skull = record("The Skull of the Horned King");
+  const volley = record("The Volley's Aria");
   const cloak = record("Cloak of Summer's End (level 36)");
   const gloves = record("Legendary Burrowing Claws");
   const abilities = ["Constitution", "Strength", "Dexterity", "Intelligence", "Wisdom", "Charisma"];
   for (const [items, targets, expected] of [
     ...abilities.map(ability => [[skull], [ability], 16]),
     [[skull, cloak], ["Constitution"], 16], [[gloves], ["Constitution"], 15],
-    [[skull], abilities, 16],
+    ...abilities.map(ability => [[volley], [ability], 16]),
+    [[volley], abilities, 16], [[skull], abilities, 16],
   ]) {
     const query = { mlCap: 36, race: "Human", armorTypes: ["light"], style: "ranged",
       targets, includeArtifact: false, craftingRung: "everything",

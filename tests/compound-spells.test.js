@@ -30,10 +30,11 @@ const vendor = path.join(__dirname, "../web/vendor/");
   const flameLore = "Purifying Flame Lore";
   const flameTargets = ["Combustion", "Radiance", "Fire Lore", "Radiance Lore"];
 
-  await test("Luminous Truth grants both Equipment powers and lores at each Wiki magnitude", async () => {
+  await test("All six Purity carriers grant both Equipment powers and lores at each Wiki magnitude", async () => {
     for (const [name, magnitude, chance, implement] of [
       ["Luminous Truth", 97, 14, 15], ["Epic Luminous Truth", 111, 16, 20],
-      ["Legendary Luminous Truth", 146, 21, 30],
+      ["Legendary Luminous Truth", 146, 21, 30], ["Staff of Irian", 145, 21, 28],
+      ["Staff of the Summer Solstice", 148, 22, 29], ["Page Regalia: Divinity's Hand", 158, 23, 0],
     ]) {
       const staff = data.items.find(v => v.variant_id === name);
       assert.ok(staff, name);
@@ -47,6 +48,12 @@ const vendor = path.join(__dirname, "../web/vendor/");
         assert.deepStrictEqual(receipt.map(r => [r.source, r.via, r.value]),
           [[name, isLore ? flameLore : flamePower, value]]);
       }
+      const legacy = await solve([staff], { targets: [flamePower, flameLore] });
+      assert.deepStrictEqual(legacy.perTarget, { [flamePower]: magnitude, [flameLore]: chance });
+      const excludedTypes = [flamePower, flameLore].map(stat => ({ stat, bonus_type: "Equipment" }));
+      const skipped = await solve([staff], { targets: flameTargets, excludedTypes });
+      assert.deepStrictEqual(skipped.perTarget, { Combustion: implement, Radiance: implement,
+        "Fire Lore": 0, "Radiance Lore": 0 });
       const rendered = R.equippedBody(result.chosen[0].variant, -1, null, new Map());
       for (const [label, value] of [[flamePower, magnitude], [flameLore, chance]]) {
         assert.ok(rendered.includes(label + " +" + value), label);

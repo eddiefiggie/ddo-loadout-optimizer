@@ -257,7 +257,7 @@ INTENSITY_TARGETS = [
 # grants, not Universal cross-add sources. See
 # docs/wiki-evidence/compound-spell-attribution.md for sources and exclusions.
 # Blight and Moonlit Haunt have narrower damage scopes. Flames of Purity
-# attribution is limited to the three reviewed Luminous Truth item pages below.
+# attribution is limited to the six reviewed item pages below.
 COMPOUND_SPELLPOWERS = {
     "power of creeping dust": ["Glaciation", "Corrosion"],
     "power of the dark restoration": ["Nullification", "Devotion"],
@@ -547,10 +547,11 @@ def check_set_channel(label: str, stats) -> int:
     return checked
 
 
-# Item revisions 633302, 640382 and 632567. Other carriers of these names
-# still have a native, rankable compound. Keep the engraved target available
-# on these three too, so a saved priority retains its original meaning.
-_LUMINOUS_TRUTH = {"Luminous Truth", "Epic Luminous Truth", "Legendary Luminous Truth"}
+# Explicit Wiki carrier checks are recorded in docs/wiki-evidence/compound-spell-attribution.md.
+_PURITY_CARRIERS = {
+    "Luminous Truth", "Epic Luminous Truth", "Legendary Luminous Truth",
+    "Staff of Irian", "Staff of the Summer Solstice", "Page Regalia: Divinity's Hand",
+}
 _LUMINOUS_COMPONENTS = {
     "Power of the Flames of Purity": ("Combustion", "Radiance"),
     "Purifying Flame Lore": ("Fire Lore", "Radiance Lore"),
@@ -590,7 +591,7 @@ def expand_variants(variants) -> dict:
         if v.get("affixes"):
             before = sum(1 for a in v["affixes"] if is_universal(a.get("stat")))
             v["affixes"] = _expand_list(v["affixes"])
-            if v.get("variant_id") in _LUMINOUS_TRUTH:
+            if v.get("variant_id") in _PURITY_CARRIERS:
                 v["affixes"] = _luminous_affixes(v["affixes"])
             stats["items"] += before
         for tier in v.get("parsed_set_bonuses") or []:
