@@ -168,3 +168,7 @@ digests detect definition drift without coupling this ruling to unrelated toolti
 edits. The stamped `metadata.compound_spell_evidence` reports the inspected
 population rather than presenting a dated claim as future completeness. Corruption
 tests deliberately exercise those failures.
+
+### Summer's Impertenence on Staff of the Summer Solstice
+
+The coordinating reviewer read the exact ML29 staff tooltip and item categories during the November 2026 review. The enchantment grants +20% Enhancement critical damage with Fire and Light spells. Its categories include Fire Intensity and Radiance Intensity at +20%. The Fire channel matches exactly. The Wiki's Radiance Intensity definition also includes Alignment, while the item tooltip names only Light. The optimizer has no Light-only critical-damage channel. The staff therefore contributes +20% Fire Intensity and retains the named presence priority. Light critical damage remains unscored pending scope confirmation. The existing Equipment spell power and lore entries are separate grants. This internal follow-up grew out of compound-spell research inspired by Fluky and galvarian. [Staff tooltip and categories](https://ddowiki.com/page/Item:Staff_of_the_Summer_Solstice) · [Intensity definitions](https://ddowiki.com/page/Intensity) · [Recorded evidence](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/928#issuecomment-7234040988)

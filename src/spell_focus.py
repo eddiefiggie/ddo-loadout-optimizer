@@ -593,6 +593,17 @@ def expand_variants(variants) -> dict:
             v["affixes"] = _expand_list(v["affixes"])
             if v.get("variant_id") in _PURITY_CARRIERS:
                 v["affixes"] = _luminous_affixes(v["affixes"])
+            if v.get("variant_id") == "Staff of the Summer Solstice":
+                # The tooltip supports Fire and Light. The existing Radiance
+                # Intensity stat also covers Alignment, which is unconfirmed.
+                source = "Summer's Impertenence"
+                for a in v["affixes"]:
+                    if a.get("stat") == source and a.get("bonus_type") == "Bool" and not a.get("origin_stat"):
+                        a.update({PROVENANCE_KEY: source, "origin_stat": source})
+                        v["affixes"].append({"stat": "Fire Intensity", "bonus_type": "Enhancement",
+                                             "value": 20, "unit": "pct", "eligible": True,
+                                             PROVENANCE_KEY: source, "origin_stat": source})
+                        break
             stats["items"] += before
         for tier in v.get("parsed_set_bonuses") or []:
             if tier.get("affixes"):

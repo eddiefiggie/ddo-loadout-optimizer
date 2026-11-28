@@ -30,6 +30,28 @@ const vendor = path.join(__dirname, "../web/vendor/");
   const flameLore = "Purifying Flame Lore";
   const flameTargets = ["Combustion", "Radiance", "Fire Lore", "Radiance Lore"];
 
+  await test("Summer's Impertenence credits the verified Fire critical damage channel", async () => {
+    const staff = data.items.find(v => v.variant_id === "Staff of the Summer Solstice");
+    const belt = data.items.find(v => v.variant_id === "Flamewhip Belt");
+    const source = "Summer's Impertenence";
+    const fire = "Fire Intensity";
+    const radiance = "Radiance Intensity";
+    const result = await solve([staff], { targets: [fire, radiance] });
+    assert.equal(result.perTarget[fire], 20);
+    assert.equal(result.perTarget[radiance], 0);
+    assert.deepStrictEqual(result.breakdown[fire].map(r => [r.source, r.via, r.bonus_type]),
+      [[staff.variant_id, source, "Enhancement"]]);
+    assert.equal((await solve([belt], { targets: [fire] })).perTarget[fire], 12);
+    assert.equal((await solve([staff, belt], { targets: [fire] })).perTarget[fire], 20);
+    assert.equal((await solve([staff], { targets: [source] })).perTarget[source], 1);
+    assert.deepStrictEqual(D.migratePriorities([fire, source], vocab).priorities, [fire, source]);
+    assert.match(R.equippedBody(staff, -1, null, new Map()), /Summer&#39;s Impertenence[^<]*Fire Intensity \+20%/);
+    assert.equal(D.expandedAwayFor(vocab, source), null);
+    const skipped = await solve([staff, belt], { targets: [fire],
+      excludedTypes: [{ stat: source, bonus_type: "Enhancement" }] });
+    assert.equal(skipped.perTarget[fire], 12);
+  });
+
   await test("All six Purity carriers grant both Equipment powers and lores at each Wiki magnitude", async () => {
     for (const [name, magnitude, chance, implement] of [
       ["Luminous Truth", 97, 14, 15], ["Epic Luminous Truth", 111, 16, 20],
