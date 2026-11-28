@@ -60,6 +60,8 @@ const vendor = path.join(__dirname, "../web/vendor/");
     const result = await solve([staff], { targets: flameTargets });
     assert.deepStrictEqual(result.perTarget, { Combustion: 115, Radiance: 112, "Fire Lore": 14, "Radiance Lore": 14 });
     assert.deepStrictEqual(D.migratePriorities([flamePower, flameLore], vocab).priorities, [flamePower, flameLore]);
+    const onlyStaff = D.buildPickerVocabulary({ ...data, items: [staff] });
+    assert.strictEqual(D.expandedAwayFor(onlyStaff, flamePower), null);
     const legacy = await solve([staff], { targets: [flamePower, flameLore] });
     assert.deepStrictEqual(legacy.perTarget, { [flamePower]: 97, [flameLore]: 14 });
     const saved = { old: { stat: flameLore, bonus_type: "Equipment" } };

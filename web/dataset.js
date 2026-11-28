@@ -1233,6 +1233,7 @@ function _provenanceScan(ds) {
         const name = a.name != null ? a.name : a.stat;
         const via = consider(name, a[PROVENANCE_KEY]);
         if (!via) continue;
+        if (via === name && a.origin_stat === name) native.add(name);
         if (!groups.has(via)) groups.set(via, []);
         const group = groups.get(via);
         if (!group.includes(String(name))) group.push(String(name));
