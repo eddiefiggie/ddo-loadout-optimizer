@@ -86,13 +86,11 @@ The [follow-up tooltip and category checks](https://github.com/eddiefiggie/ddo-l
 | [Staff of the Summer Solstice](https://ddowiki.com/page/Item:Staff_of_the_Summer_Solstice) | 148 | 22% | 29 |
 | [Page Regalia: Divinity's Hand](https://ddowiki.com/page/Item:Page_Regalia:_Divinity%27s_Hand) | 158 | 23% | — |
 
-## Deliberately unchanged compounds
+## Retained compound priorities and partial coverage
 
-No partial expansion is made. Removing a compound after crediting only its
-representable portion would lose the remainder and change the meaning of a saved
-compound priority. These gaps remain within #928.
+The November 4 ruling kept the following engravings solely under their original names. The November 28 review added the complete, Wiki-supported component channels shown below for Blight and Moonlit Haunt. Their original names still carry the full value for saved priorities and for damage types without an exact component channel. The remaining effects await direct definitions under #928.
 
-| Names | Reason the entire compound remains unchanged |
+| Names | Current component coverage and evidence limits |
 |---|---|
 | Power of the Blight; Blighted Lore | Acid, Negative, Poison **and Evil only**. Corrosion/Acid Lore and Nullification/Void Lore fit, but Evil cannot fill Radiance/Radiance Lore, which also cover Light and other alignments. November 28: grant those complete channels when the exact typed amount matches the item harvest, keeping the original name. |
 | Power of the Moonlit Haunt; Moonlit Haunt Lore | Negative, Poison **and Force only**. November 28: grant Nullification/Void Lore under the same item-harvest check. Impulse and Kinetic Lore additionally cover Physical and Untyped; no such credit is justified. |
