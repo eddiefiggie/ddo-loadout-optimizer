@@ -131,14 +131,16 @@ def test_parse_rate_reports_applied_and_membership_only():
 
 def test_374_load_raw_exposes_the_affix_dicts_that_load_catalog_synthesizes_away():
     """`load_catalog` renders `piece_bonuses` TEXT, so a pipeline rename applied to
-    its output finds no `affixes` list and is a permanent silent no-op. The 121
-    protected-name occurrences in gearplanner_sets.json are reachable only here."""
+    its output finds no `affixes` list and is a permanent silent no-op. The remaining
+    planner affixes are reachable only here."""
     import sys as _sys, os as _os
     _sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))))
     from src import name_corrections
 
     raw = SC.load_raw()
-    assert len(list(name_corrections._iter_affix_dicts(raw))) > 1000
+    expected = [affix for tiers in raw.values() for tier in tiers for affix in tier["affixes"]]
+    assert expected
+    assert sorted(map(id, name_corrections._iter_affix_dicts(raw))) == sorted(map(id, expected))
     assert list(name_corrections._iter_affix_dicts(SC.load_catalog())) == []
 
 

@@ -48,6 +48,25 @@ test("#1006 pinning a set augment suppresses both Gem wildcard groups on its hos
   }
 });
 
+test("Gem random set 1 completes only the selected Wiki tier", async () => {
+  for (const prefix of ["", "Epic ", "Legendary "]) {
+    const gem = record(prefix + "Gem of Many Facets");
+    const belt = record(prefix + "Belt of the Mroranon");
+    const cloak = record(prefix + "Cloak of the Silver Concord");
+    const chosen = prefix + "Mroranon's Might";
+    const other = prefix + "Silver Concord's Subtlety";
+    assert.ok([chosen, other].every(set => gem.joker_set_groups[0].includes(set)));
+    const result = await S.solveLexicographic({
+      worn: [gem, belt, cloak].map(slot), mlCap: 36, targets: ["Strength", "Armor-Piercing"],
+    }, await engine);
+    assert.strictEqual(result.status, "optimal");
+    assert.deepStrictEqual(result.jokerPlaced.map(pick => pick.set), [chosen]);
+    assert.deepStrictEqual(result.setsActive.map(tier => tier.set), [chosen]);
+    const bonuses = result.breakdown.Strength.filter(row => row.sourceKind === "set");
+    assert.deepStrictEqual(bonuses.map(row => row.value), [prefix === "" ? 1 : prefix === "Epic " ? 2 : 3]);
+  }
+});
+
 test("#1005 Bulwark and worn Legendary Conditioning use one percentage maximum", async () => {
   const vocab = D.buildPickerVocabulary(dataset);
   assert.deepEqual(D.migratePriorities(["Maximum Hit Points", "Conditioning"], vocab).priorities, ["Conditioning"]);
