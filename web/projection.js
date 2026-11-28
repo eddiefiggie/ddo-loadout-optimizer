@@ -2615,7 +2615,7 @@
     // #472 — the set-yielding families. `membership` is a fallback only: that case
     // reads its system name from the CraftingSystems registry, because the two
     // stations behind the one primitive are two different systems.
-    dropRoll: "Drop roll", joker: "Gem of Many Facets", membership: "Set membership", augmentset: "Set Augment",
+    joker: "Gem of Many Facets", membership: "Set membership", augmentset: "Set Augment",
   };
 
   /** #455 — the affixes a placed craft actually grants, as affix records.
@@ -2685,7 +2685,6 @@
       // Magical Sheltering +11 Enhancement`); a single reads exactly as before.
       case "essence": return `Essence Crafting ${o.menu}: `
         + (o.effect && o.effect !== o.stat ? `${o.effect}, ` : "") + craftAffixes(o);
-      case "dropRoll": return `Required drop roll: ${o.set}`;
       case "joker": return `Wildcard set: ${o.set}`;
       case "augmentset": {
         // A solver-placed Set Augment (host is solver-DECIDED, read from
