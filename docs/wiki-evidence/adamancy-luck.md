@@ -92,3 +92,11 @@ against the old dataset using the current solver before ratification:
   Gaze complete Adamancy.
 
 Only those two golden entries are re-ratified. The other 22 are identical.
+
+## Production source switch, November 28, 2026
+
+The set definition now comes from the project's Wiki set shard. The coordinating reviewer reconfirmed the ruling in internal Chrome. The revision links above establish the two-piece threshold, +5 Luck to both ratings and two distinct members. Production emits the template revision with the bonus. The pinned planner file remains available for historical comparison; the loader excludes its Adamancy row before production vocabulary and catalog processing. Membership on the seven existing item records remains a separate data dependency.
+
+At baseline `25a02b2a8f1af8d8788a3dd660d4651701193058`, all 9,173 variants were compared. Only source attribution on the seven Adamancy members changes, alongside the build stamp. The other 281 planner set definitions remain in use. For the next cohort, the retained comparison counts (112 exact template matches and 32 exact page matches) are candidate lists with overlap. Recheck individual names, complete tier text, conditions and current revisions in internal Chrome before switching their source. Unresolved thresholds, names and conflicting values remain tracked in #908, #951, #953 and #956 under #911.
+
+Independent item discovery is still outstanding. The full item harvest currently takes planner URLs as its initial population. Confirm the Item namespace via Wiki site information in internal Chrome, enumerate all pages there with resumable continuation, and reconcile canonical page IDs, redirects, non-item pages, unread pages and recent changes including moves/deletions. Record coverage and the time window of each pass before using the result as an inventory.

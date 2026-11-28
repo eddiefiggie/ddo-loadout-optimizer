@@ -111,7 +111,9 @@ def iter_affixes(obj):
 def _sources(items=None, crafting=None, sets=None):
     items = _load(ITEMS_PATH) if items is None else items
     crafting = _load(CRAFTING_PATH) if crafting is None else crafting
-    sets = _load(SETS_PATH) if sets is None else sets
+    if sets is None:
+        from src.set_catalog import load_raw
+        sets = load_raw(SETS_PATH)
     return items, crafting, sets
 
 
