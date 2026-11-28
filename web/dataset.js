@@ -1477,11 +1477,12 @@ function buildPickerVocabulary(dataset) {
   // in THIS file). Every source is a scan of stamped data, never a family list — an
   // eighth family is included the moment it stamps its first affix.
   const scanned = _provenanceScan(ds);
-  // These two engravings stay live priorities on their carriers. Use the
+  // These engravings stay live priorities on their carriers. Use the
   // actual carrier components for the Advanced panel's source-exclusion badge,
   // independently of priority substitution (including on a cached dataset).
   const carrierCompoundTargets = {};
-  for (const label of ["Power of the Flames of Purity", "Purifying Flame Lore"]) {
+  for (const label of ["Power of the Flames of Purity", "Purifying Flame Lore",
+    "Power of the Blight", "Blighted Lore", "Power of the Moonlit Haunt", "Moonlit Haunt Lore"]) {
     const group = scanned.labels[label] || [];
     if (group.includes(label)) carrierCompoundTargets[label.toLowerCase()] = group.filter(s => s !== label);
   }

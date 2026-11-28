@@ -558,11 +558,21 @@ _LUMINOUS_COMPONENTS = {
 }
 
 
-def _luminous_affixes(affixes):
+_PARTIAL_COMPONENTS = {
+    "Power of the Blight": ("Corrosion", "Nullification"),
+    "Blighted Lore": ("Acid Lore", "Void Lore"),
+    "Power of the Moonlit Haunt": ("Nullification",),
+    "Moonlit Haunt Lore": ("Void Lore",),
+}
+
+
+def _retained_compound_affixes(affixes, purity_carrier, wiki_affixes):
     rows = []
     for a in affixes:
         name = a.get("stat")
-        components = _LUMINOUS_COMPONENTS.get(name)
+        components = _LUMINOUS_COMPONENTS.get(name) if purity_carrier else None
+        if name in _PARTIAL_COMPONENTS and [name, a.get("bonus_type"), a.get("value")] in wiki_affixes:
+            components = _PARTIAL_COMPONENTS[name]
         if not components or a.get("origin_stat") or a.get("bonus_type") != "Equipment":
             rows.append(a)
             continue
@@ -573,7 +583,7 @@ def _luminous_affixes(affixes):
     return rows
 
 
-def expand_variants(variants) -> dict:
+def expand_variants(variants, wiki_records=None) -> dict:
     """In place: expand both affix channels on every variant. Returns counts.
 
     Both channels are handled here because the in-memory pipeline carries item
@@ -591,8 +601,9 @@ def expand_variants(variants) -> dict:
         if v.get("affixes"):
             before = sum(1 for a in v["affixes"] if is_universal(a.get("stat")))
             v["affixes"] = _expand_list(v["affixes"])
-            if v.get("variant_id") in _PURITY_CARRIERS:
-                v["affixes"] = _luminous_affixes(v["affixes"])
+            item_id = v.get("variant_id")
+            wiki_affixes = (wiki_records or {}).get(item_id, {}).get("affixes", [])
+            v["affixes"] = _retained_compound_affixes(v["affixes"], item_id in _PURITY_CARRIERS, wiki_affixes)
             if v.get("variant_id") == "Staff of the Summer Solstice":
                 # The tooltip supports Fire and Light. The existing Radiance
                 # Intensity stat also covers Alignment, which is unconfirmed.

@@ -30,6 +30,41 @@ const vendor = path.join(__dirname, "../web/vendor/");
   const flameLore = "Purifying Flame Lore";
   const flameTargets = ["Combustion", "Radiance", "Fire Lore", "Radiance Lore"];
 
+  await test("Blight and Moonlit Haunt retain their scores and credit only complete channels", async () => {
+    for (const [id, power, lore, amount, chance, implement, acid, unsupported] of [
+      ["Bramble-Casters", "Power of the Blight", "Blighted Lore", 80, 12, 0, true, "Radiance"],
+      ["Staff of the Winter Solstice", "Power of the Moonlit Haunt", "Moonlit Haunt Lore", 148, 22, 29, false, "Impulse"],
+    ]) {
+      const host = data.items.find(v => v.variant_id === id);
+      const stats = [power, lore, "Nullification", "Void Lore", "Corrosion", "Acid Lore", unsupported,
+        acid ? "Radiance Lore" : "Kinetic Lore"];
+      const result = await solve([host], { targets: stats });
+      assert.deepStrictEqual(stats.map(stat => result.perTarget[stat]), [
+        amount, chance, amount + implement, chance, (acid ? amount : 0) + implement,
+        acid ? chance : 0, implement, 0,
+      ]);
+      assert.ok(result.breakdown.Nullification.some(r => r.source === id && r.via === power && r.value === amount));
+      const clean = W.cleanExclusionMap({ power: { stat: power, bonus_type: "Equipment" },
+        lore: { stat: lore, bonus_type: "Equipment" } }, vocab, {});
+      const saved = { priorities: ["Nullification", "Void Lore"], excludedTypes: clean };
+      for (const [stat, label] of [["Nullification", power], ["Void Lore", lore]]) {
+        assert.deepStrictEqual(W.advancedRowModel(stat, saved, vocab).originSkipped.map(e => e.stat), [label]);
+      }
+      assert.equal(W.advancedRowModel(unsupported, saved, vocab).originSkipped.length, 0);
+      const overlap = copy(host);
+      overlap.affixes.push(aff("Nullification", "Equipment", amount + 1), aff("Void Lore", "Equipment", 5));
+      const sameType = await solve([overlap], { targets: stats });
+      assert.equal(sameType.perTarget.Nullification, amount + 1 + implement);
+      assert.equal(sameType.perTarget[power], amount);
+      const excluded = await solve([overlap], { targets: stats,
+        excludedTypes: [power, lore].map(stat => ({ stat, bonus_type: "Equipment" })) });
+      assert.equal(excluded.perTarget["Void Lore"], 5);
+      assert.equal(excluded.perTarget[power], 0);
+      assert.equal(excluded.perTarget.Nullification, amount + 1 + implement);
+      assert.deepStrictEqual(D.migratePriorities([power, lore], vocab).priorities, [power, lore]);
+    }
+  });
+
   await test("Summer's Impertenence credits the verified Fire critical damage channel", async () => {
     const staff = data.items.find(v => v.variant_id === "Staff of the Summer Solstice");
     const belt = data.items.find(v => v.variant_id === "Flamewhip Belt");

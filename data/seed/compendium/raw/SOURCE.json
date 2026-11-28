@@ -29,10 +29,10 @@
   },
   "_held_upstream": {
     "_why": "#932 — the last upstream commit evaluated for a re-vendor and HELD. scripts/check_upstream_freshness.py stays quiet while upstream's latest commit is this one, and for RETEST_AFTER_DAYS after `held_on` while upstream's daily [auto-update] commits move past it; then it asks for a re-test, not a re-vendor. Update `commit`, `commit_date` and `held_on` on every held re-test; delete the key when a re-vendor lands. Underscored so it stays out of metadata.provenance.",
-    "commit": "0412da1eee3e7b1235273375fd1747307befa8fe",
-    "commit_date": "2026-10-25",
-    "held_on": "2026-10-26",
+    "commit": "9262f3ec4267f7bfa97b43724627afd87316a89c",
+    "commit_date": "2026-11-28",
+    "held_on": "2026-11-28",
     "issue": 933,
-    "reason": "ddowiki template-migration parse damage: 2,974 junk affix names reach the catalog, 125 variants lose location_quest, vocabulary gate red"
+    "reason": "Full snapshot and base-roster scratch builds both fail the frozen crafting-slot gate on Alchemical Tier 1 (Alchemical Bastard Sword). Raw roster: 12 added names, 15 removed; 118 shared records lose nonempty quests. No candidate dataset or downstream vocabulary verdict."
   }
 }

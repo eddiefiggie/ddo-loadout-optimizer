@@ -86,16 +86,14 @@ The [follow-up tooltip and category checks](https://github.com/eddiefiggie/ddo-l
 | [Staff of the Summer Solstice](https://ddowiki.com/page/Item:Staff_of_the_Summer_Solstice) | 148 | 22% | 29 |
 | [Page Regalia: Divinity's Hand](https://ddowiki.com/page/Item:Page_Regalia:_Divinity%27s_Hand) | 158 | 23% | — |
 
-## Deliberately unchanged compounds
+## Retained compound priorities and partial coverage
 
-No partial expansion is made. Removing a compound after crediting only its
-representable portion would lose the remainder and change the meaning of a saved
-compound priority. These gaps remain within #928.
+The November 4 ruling kept the following engravings solely under their original names. The November 28 review added the complete, Wiki-supported component channels shown below for Blight and Moonlit Haunt. Their original names still carry the full value for saved priorities and for damage types without an exact component channel. The remaining effects await direct definitions under #928.
 
-| Names | Reason the entire compound remains unchanged |
+| Names | Current component coverage and evidence limits |
 |---|---|
-| Power of the Blight; Blighted Lore | Acid, Negative, Poison **and Evil only**. Corrosion/Acid Lore and Nullification/Void Lore fit, but Evil cannot fill Radiance/Radiance Lore, which also cover Light and other alignments. Even the safe portions remain unexpanded to preserve the original whole name. |
-| Power of the Moonlit Haunt; Moonlit Haunt Lore | Negative, Poison **and Force only**. Nullification/Void Lore fit, but Impulse and Kinetic Lore additionally cover Physical and Untyped; no such credit is justified. |
+| Power of the Blight; Blighted Lore | Acid, Negative, Poison **and Evil only**. Corrosion/Acid Lore and Nullification/Void Lore fit, but Evil cannot fill Radiance/Radiance Lore, which also cover Light and other alignments. November 28: grant those complete channels when the exact typed amount matches the item harvest, keeping the original name. |
+| Power of the Moonlit Haunt; Moonlit Haunt Lore | Negative, Poison **and Force only**. November 28: grant Nullification/Void Lore under the same item-harvest check. Impulse and Kinetic Lore additionally cover Physical and Untyped; no such credit is justified. |
 | Power of the Flames of Darkness; Power of the Sacred Ground | No direct retained component definition. |
 | Frozen Thunderstorm Lore; Sacred Ground Lore | No direct retained lore definition; the power names do not establish one. |
 
@@ -172,3 +170,9 @@ tests deliberately exercise those failures.
 ### Summer's Impertenence on Staff of the Summer Solstice
 
 The coordinating reviewer read the exact ML29 staff tooltip and item categories during the November 2026 review. The enchantment grants +20% Enhancement critical damage with Fire and Light spells. Its categories include Fire Intensity and Radiance Intensity at +20%. The Fire channel matches exactly. The Wiki's Radiance Intensity definition also includes Alignment, while the item tooltip names only Light. The optimizer has no Light-only critical-damage channel. The staff therefore contributes +20% Fire Intensity and retains the named presence priority. Light critical damage remains unscored pending scope confirmation. The existing Equipment spell power and lore entries are separate grants. This internal follow-up grew out of compound-spell research inspired by Fluky and galvarian. [Staff tooltip and categories](https://ddowiki.com/page/Item:Staff_of_the_Summer_Solstice) · [Intensity definitions](https://ddowiki.com/page/Intensity) · [Recorded evidence](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/928#issuecomment-7234040988)
+
+### November 28, 2026 — partial Blight and Moonlit Haunt attribution
+
+The coordinating reviewer independently read the [ML11 Bramble-Casters tooltip and categories](https://ddowiki.com/index.php?title=Item:Bramble-Casters&oldid=628747) (80 Equipment power, 12% Equipment lore) and [ML29 Staff of the Winter Solstice](https://ddowiki.com/index.php?title=Item:Staff_of_the_Winter_Solstice&oldid=691458) (148 and 22%). Each family retains its named grant. The [Blight definition](https://ddowiki.com/page/Power_of_the_Blight), [Moonlit definition](https://ddowiki.com/page/Power_of_the_Moonlit_Haunt), [Nullification](https://ddowiki.com/page/Nullification), [combined and individual lores](https://ddowiki.com/page/Spell_Lore) and [Impulse](https://ddowiki.com/page/Impulse) support the scoped components above. No partial Evil or Force effect supplies a full Radiance or Kinetic channel.
+
+Each expanded occurrence matches an exact item, enchantment, Equipment type and magnitude in the retained item-page harvest. Across 9,173 variants this adds 32 grants on 12 carriers. The ordinary and Legendary Staff of the Demonic Resurrector have Wiki-matched power; their planner-only Blighted Lore remains solely under the original name. Before the change the real solver returned 0 Corrosion and 0 Void Lore on Bramble-Casters, and only the Winter staff's separate 29 Implement bonus for Nullification. The corrected totals are 80 and 12 on the gloves, 177 Nullification and 22 Void Lore on the staff. Same-type maxima, named priorities and source-specific exclusions use the existing typed grant mechanism. This work follows the broader compound reports credited above.
