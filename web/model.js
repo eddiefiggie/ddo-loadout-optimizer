@@ -1548,6 +1548,7 @@ function classifySetPins(query, elig, augmentSetDefs, membershipSetDefs, setAugG
 /** Does A dominate B in the same slot? A must be >= on every bucket, superset
  *  of sets, and >= augment colors. Dominated variants are never optimal. */
 function dominates(A, B, targetSet, mlCap, ncPerItemLiveHosts = null, essencePool = null) {
+  if (A.also_occupies && A.also_occupies !== B.also_occupies) return false;
   const ba = variantBuckets(A, targetSet, mlCap);
   const bb = variantBuckets(B, targetSet, mlCap);
   for (const [key, vb] of bb) {

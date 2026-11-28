@@ -236,7 +236,8 @@ function slotConstraintBodies(xVars, slotConstraints) {
     if (!c || c.type === "free") continue;
     const group = bySlot.get(slot) || [];
     if (c.type === "empty") {
-      if (group.length) bodies.push(`${group.map((x) => x.name).join(" + ")} = 0`);
+      const occupying = group.concat(xVars.filter(x => x.variant.also_occupies === slot));
+      if (occupying.length) bodies.push(`${occupying.map(x => x.name).join(" + ")} = 0`);
     } else if (c.type === "pin") {
       // One `x = 1` per pinned variant present in the slot group. Single-cardinality
       // slots have one; the Ring slot may pin two different rings (B5). A pinned id
@@ -1919,6 +1920,10 @@ function encodeStage(program, { objectiveStat, objTerms, sense, locks, tieBreak,
     if (!bySlot.has(xv.slot)) bySlot.set(xv.slot, { card: xv.cardinality, names: [] });
     bySlot.get(xv.slot).names.push(xv.name);
   });
+  for (const xv of program.xVars) {
+    const extra = xv.variant.also_occupies;
+    if (extra && bySlot.has(extra)) bySlot.get(extra).names.push(xv.name);
+  }
   for (const [, g] of bySlot) L.push(` c${c++}: ${g.names.join(" + ")} <= ${g.card}`);
 
   // #335 U2 (KTD3) — a duplicate-ring twin is takeable only alongside its
@@ -2601,20 +2606,6 @@ function readSolution(res, program, precomputedVisible) {
   for (const [m, meta] of program.memberMeta || []) {
     if (prim(m) > 0.5 && activeSetNames.has(meta.set)) membershipPlaced.push(meta);
   }
-  // #335 U2 (KTD6) — duplicate-ring twins get the same load-bearing guard, for the
-  // same reason. A twin carries a tie-break coefficient by virtue of being an
-  // x-var, so the OPTIMUM path already minimizes it — but every alternatives
-  // generator re-solves with tieBreak:false, which returns from phase 1 with no
-  // minimizing solve, and a twin can then float to 1 for free while consuming the
-  // second Ring slot. Report a doubled pick only when one of its ring's sets is
-  // actually active; otherwise the second copy buys nothing.
-  // #902 — ring twins only. A weapon twin also pays through its own augment and
-  // crafting slots, so "no active set" does not make it free; it stays.
-  chosen = chosen.filter((c) => {
-    if (!c._twinOf || c.slot !== "Ring") return true;
-    if (jokerPlaced.some(p => p.host === c.variant.variant_id)) return true;
-    return ((c.variant.set_bonus || []).some((sb) => sb && activeSetNames.has(sb.set)));
-  }).map((c) => ({ slot: c.slot, variant: c.variant }));
   // U3 — placed Set Augment copies (each {set, host, slot_color, wiki_url}).
   // Load-bearing guard (mirrors jokers/memberships): the tie-break minimizes y
   // vars on the optimum path, but ALTERNATIVES re-solve with tieBreak:false, so
@@ -2641,6 +2632,23 @@ function readSolution(res, program, precomputedVisible) {
       setAugmentsPlaced.push({ ...meta, slot_color: setAugColorByY.get(y) || "Colorless" });
     }
   }
+  // #335 U2 (KTD6) — duplicate-ring twins get the same load-bearing guard, for the
+  // same reason. A twin carries a tie-break coefficient by virtue of being an
+  // x-var, so the OPTIMUM path already minimizes it — but every alternatives
+  // generator re-solves with tieBreak:false, which returns from phase 1 with no
+  // minimizing solve, and a twin can then float to 1 for free while consuming the
+  // second Ring slot. Report a doubled pick only when one of its ring's sets is
+  // actually active; otherwise the second copy buys nothing.
+  // #902 — ring twins only. A weapon twin also pays through its own augment and
+  // crafting slots, so "no active set" does not make it free; it stays.
+  chosen = chosen.filter((c) => {
+    if (!c._twinOf || c.slot !== "Ring") return true;
+    const id = c.variant.variant_id;
+    if (c.variant.set_drop_roll_source && (augmentsPlaced.length
+      || jokerPlaced.some(p => p.host === id) || setAugmentsPlaced.some(p => p.host === id)
+      || essPlaced.some(p => p.item === id))) return true;
+    return ((c.variant.set_bonus || []).some((sb) => sb && activeSetNames.has(sb.set)));
+  }).map((c) => ({ slot: c.slot, variant: c.variant }));
   const out = { chosen, effective, augmentsPlaced, setsActive,
     // #742 — pins the pool could not satisfy. Reported, never erased.
     augPinReport: program.augPinReport || [],
@@ -3050,6 +3058,19 @@ async function solveLexicographic(model, highs, opts = {}) {
       : `stage ${stat}: the solver returned ${highsStatus}`,
   });
 
+  const locksBySlot = (model.query && model.query.slotConstraints) || {};
+  for (const xv of program.xVars) {
+    const extra = xv.variant.also_occupies;
+    if (!extra) continue;
+    const pin = locksBySlot[xv.slot];
+    const other = locksBySlot[extra];
+    if (pin && pin.type === "pin" && _pinnedVariantIds(pin).includes(xv.variant.variant_id)
+        && other && (other.type === "empty" || (other.type === "pin" && program.xVars.some(x =>
+          x.slot === extra && _pinnedVariantIds(other).includes(x.variant.variant_id))))) {
+      return { status: "infeasible", failure: "infeasible",
+        reason: `${xv.variant.variant_id} occupies both the weapon and ${extra} slots. Release one of the conflicting slot constraints.` };
+    }
+  }
   if (!program.xVars.length) {
     return { status: "infeasible", failure: "infeasible", reason: "no eligible items for these constraints" };
   }

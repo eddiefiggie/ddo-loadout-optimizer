@@ -449,7 +449,8 @@
     const quest = v.location_quest;
     if (quest) {
       const pack = (v.location_pack && v.location_pack !== quest) ? v.location_pack : null;
-      const note = (!v.location_pack && SOURCE_KIND_NOTE[v.location_kind]) || null;
+      const note = v.also_occupies ? `also occupies ${v.also_occupies}`
+        : (!v.location_pack && SOURCE_KIND_NOTE[v.location_kind]) || null;
       return {
         quest, questUrl: _wikiUrl(v.location_url),
         ...(pack ? { pack, packUrl: _wikiUrl(v.location_pack_url) } : {}),

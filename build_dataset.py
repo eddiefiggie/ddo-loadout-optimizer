@@ -1344,6 +1344,10 @@ def build() -> dict:
             _joker = json.load(_jfh).get("items", {})
     for v in variants:
         si = v.get("source_item") or ""
+        # Only these two handwraps occupy Gloves at the same time as Weapon.
+        # Verified item-page revisions 672400 and 672384 (see Wiki evidence).
+        if si in {"Platinum Knuckles", "Legendary Platinum Knuckles"}:
+            v["also_occupies"] = "Gloves"
         # A crafted-tier variant carries a " [Crafted]" suffix but is the same wildcard.
         spec = _joker.get(si) or _joker.get(si.replace(" [Crafted]", ""))
         if spec is None:
