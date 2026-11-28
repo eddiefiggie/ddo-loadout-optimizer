@@ -51,16 +51,26 @@ test("#1006 pinning a set augment suppresses both Gem wildcard groups on its hos
 test("#1005 Bulwark and worn Legendary Conditioning use one percentage maximum", async () => {
   const vocab = D.buildPickerVocabulary(dataset);
   assert.deepEqual(D.migratePriorities(["Maximum Hit Points", "Conditioning"], vocab).priorities, ["Conditioning"]);
-  const hosts = ["Boots", "Belt", "Helmet"].map(emptyHost);
-  for (const [items, expected] of [[hosts.slice(0, 2), 0], [hosts, 10], [[...hosts, record("Baphomet's Reign")], 15]]) {
-    const result = await S.solveLexicographic({
-      worn: items.map(slot), mlCap: 36, targets: ["Conditioning", "False Life"], augment_set_defs: defs,
-      pinnedSets: expected === 15 ? [bulwark] : [],
-    }, await engine);
+  const gem = record("Legendary Gem of Many Facets");
+  const ring = record("Legendary Sacred Band");
+  const gloves = record("Legendary Burrowing Claws");
+  for (const [mlCap, items, expected] of [
+    [5, [record("Gem of Many Facets")], 0], [20, [record("Epic Gem of Many Facets")], 0],
+    [36, [gem, ring], 0], [36, [gem, ring, gloves], 10],
+    [36, [gem, ring, record("Baphomet's Reign")], 15],
+  ]) {
+    const query = { mlCap, race: "Human", armorTypes: ["light"], style: "ranged",
+      targets: ["Conditioning", "False Life"], craftingRung: "everything", includeArtifact: true,
+      ownedSetAugments: [bulwark], pinnedSets: expected === 10 ? [] : [bulwark],
+      slotConstraints: Object.fromEntries(items.map(i => [i.slot, { type: "pin", variant_id: i.variant_id }])) };
+    const model = M.buildModel(items, query, [], [], [], [], {}, [], defs);
+    const result = await S.solveLexicographic(model, await engine);
     assert.equal(result.status, "optimal");
     assert.equal(result.effective.Conditioning, expected);
     assert.equal(result.effective["False Life"], 0);
-    if (expected > 0) assert.equal(result.setAugmentsPlaced.length, 3);
+    if (expected === 15) assert.equal(result.setPinReport[0].verdict, "pinned");
+    assert.equal(result.setAugmentsPlaced.length, expected ? 3 : 0);
+    if (mlCap < 30) assert.match(result.setPinReport[0].why, /ML 30/);
   }
 });
 
