@@ -26,6 +26,52 @@ const vendor = path.join(__dirname, "../web/vendor/");
   const H = await require(vendor + "highs.js")({ locateFile: (f) => vendor + f });
   const solve = (items, extra = {}) => S.solveLexicographic(M.buildModel(items, query(extra)), H);
 
+  const flamePower = "Power of the Flames of Purity";
+  const flameLore = "Purifying Flame Lore";
+  const flameTargets = ["Combustion", "Radiance", "Fire Lore", "Radiance Lore"];
+
+  await test("Luminous Truth grants both Equipment powers and lores at each Wiki magnitude", async () => {
+    for (const [name, magnitude, chance, implement] of [
+      ["Luminous Truth", 97, 14, 15], ["Epic Luminous Truth", 111, 16, 20],
+      ["Legendary Luminous Truth", 146, 21, 30],
+    ]) {
+      const staff = data.items.find(v => v.variant_id === name);
+      assert.ok(staff, name);
+      const result = await solve([staff], { targets: flameTargets });
+      assert.strictEqual(result.status, "optimal");
+      for (const stat of flameTargets) {
+        const isLore = stat.endsWith("Lore");
+        const value = isLore ? chance : magnitude;
+        assert.strictEqual(result.perTarget[stat], value + (isLore ? 0 : implement), name + " " + stat);
+        const receipt = result.breakdown[stat].filter(r => r.bonus_type === "Equipment");
+        assert.deepStrictEqual(receipt.map(r => [r.source, r.via, r.value]),
+          [[name, isLore ? flameLore : flamePower, value]]);
+      }
+      const rendered = R.equippedBody(result.chosen[0].variant, -1, null, new Map());
+      for (const [label, value] of [[flamePower, magnitude], [flameLore, chance]]) {
+        assert.ok(rendered.includes(label + " +" + value), label);
+      }
+    }
+  });
+
+  await test("Luminous Truth uses the Equipment maximum and source-specific saved exclusions", async () => {
+    const staff = copy(data.items.find(v => v.variant_id === "Luminous Truth"));
+    staff.affixes.push(aff("Combustion", "Equipment", 100), aff("Radiance Lore", "Equipment", 10));
+    const result = await solve([staff], { targets: flameTargets });
+    assert.deepStrictEqual(result.perTarget, { Combustion: 115, Radiance: 112, "Fire Lore": 14, "Radiance Lore": 14 });
+    assert.deepStrictEqual(D.migratePriorities([flamePower, flameLore], vocab).priorities, [flamePower, flameLore]);
+    const legacy = await solve([staff], { targets: [flamePower, flameLore] });
+    assert.deepStrictEqual(legacy.perTarget, { [flamePower]: 97, [flameLore]: 14 });
+    const saved = { old: { stat: flameLore, bonus_type: "Equipment" } };
+    const clean = W.cleanExclusionMap(saved, vocab, {});
+    const row = W.advancedRowModel("Fire Lore", { priorities: flameTargets, excludedTypes: clean }, vocab);
+    assert.strictEqual(row.originSkipped.length, 1);
+    assert.strictEqual(row.originSkipped[0].stat, flameLore);
+    const excludedTypes = Object.values(clean);
+    const skipped = await solve([staff], { targets: flameTargets, excludedTypes });
+    assert.deepStrictEqual(skipped.perTarget, { Combustion: 115, Radiance: 112, "Fire Lore": 0, "Radiance Lore": 10 });
+  });
+
   await test("compound: actual Epic Storm credits both powers and lores with original receipts", async () => {
     const result = await solve([original]);
     assert.strictEqual(result.status, "optimal");
@@ -178,8 +224,8 @@ const vendor = path.join(__dirname, "../web/vendor/");
   });
 
   await test("compound unchanged guard: narrow and unverified damage scopes stay unexpanded", () => {
-    for (const name of ["Power of the Blight", "Power of the Moonlit Haunt", "Power of the Flames of Purity",
-      "Blighted Lore", "Moonlit Haunt Lore", "Purifying Flame Lore", "Frozen Thunderstorm Lore", "Sacred Ground Lore"]) {
+    for (const name of ["Power of the Blight", "Power of the Moonlit Haunt",
+      "Blighted Lore", "Moonlit Haunt Lore", "Frozen Thunderstorm Lore", "Sacred Ground Lore"]) {
       assert.strictEqual(D.expandedAwayFor(vocab, name), null, name);
     }
     const blight = data.items.find((v) => v.variant_id === "Blightstaff");

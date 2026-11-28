@@ -62,6 +62,22 @@ there is no default-to-Equipment rewrite.
 | Silver Flame Lore | Healing Lore, Radiance Lore | [Epic Pillar of Light](https://ddowiki.com/page/Item:Epic_Pillar_of_Light) |
 | Thunderstorm Lore | Sonic Lore, Lightning Lore | [Epic Storm](https://ddowiki.com/page/Item:Epic_Storm) |
 
+## Luminous Truth follow-up, November 28 UTC
+
+[Fluky’s report](https://forums.ddo.com/index.php?threads/ddo-loadout-optimizer-your-best-in-slot-gear-proven-by-math.29709/post-464551) reproduced on all three staves. Ranking Combustion, Radiance, Fire Lore and Radiance Lore on the previous build credited only the separate Implement power and zero lore.
+
+The [direct heroic tooltip check](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/928#issuecomment-7232970602) confirms the September Epic wording: Fire and Light for both engravings. The heroic item page also identifies the individual bonuses by their canonical names. For power, the [combined effect](https://ddowiki.com/page/Power_of_the_Flames_of_Purity) and [Radiance definition](https://ddowiki.com/page/Radiance_(spell_boost)) place Light and Alignment in the same Radiance channel. For critical chance, the [combined Spell Lore table](https://ddowiki.com/page/Spell_Lore#Combined_Spell_Lore) and [Radiance Lore definition](https://ddowiki.com/page/Radiance_Lore) establish the corresponding Fire Lore and Radiance Lore channels independently. This resolves the November 4 objection to those two mappings. Exact in-game damage against individual alignment types was not tested.
+
+The retained item Wiki harvest records both Equipment values on each staff. The Implement bonus remains additive and separate from Equipment.
+
+| Wiki carrier revision | Combustion and Radiance | Fire Lore and Radiance Lore | Implement power |
+|---|---:|---:|---:|
+| [Luminous Truth, ML16](https://ddowiki.com/index.php?title=Item:Luminous_Truth&oldid=633302) | 97 | 14% | 15 |
+| [Epic Luminous Truth, ML20](https://ddowiki.com/index.php?title=Item:Epic_Luminous_Truth&oldid=640382) | 111 | 16% | 20 |
+| [Legendary Luminous Truth, ML30](https://ddowiki.com/index.php?title=Item:Legendary_Luminous_Truth&oldid=632567) | 146 | 21% | 30 |
+
+The item-specific expansion retains the source name as a rankable target for existing saves and tags all four canonical contributions with their engraving. Only three item records change. The item harvest for Staff of Irian, Staff of the Summer Solstice and Page Regalia: Divinity’s Hand records the power, but lacks the lore magnitude. Their existing values use a catalog fallback, so their scoring stays outside this carrier-specific ruling.
+
 ## Deliberately unchanged compounds
 
 No partial expansion is made. Removing a compound after crediting only its
@@ -72,7 +88,6 @@ compound priority. These gaps remain within #928.
 |---|---|
 | Power of the Blight; Blighted Lore | Acid, Negative, Poison **and Evil only**. Corrosion/Acid Lore and Nullification/Void Lore fit, but Evil cannot fill Radiance/Radiance Lore, which also cover Light and other alignments. Even the safe portions remain unexpanded to preserve the original whole name. |
 | Power of the Moonlit Haunt; Moonlit Haunt Lore | Negative, Poison **and Force only**. Nullification/Void Lore fit, but Impulse and Kinetic Lore additionally cover Physical and Untyped; no such credit is justified. |
-| Power of the Flames of Purity; Purifying Flame Lore | Retained definitions say Fire **and Light only**. Combustion/Fire Lore fit, but Radiance/Radiance Lore additionally cover Alignment. |
 | Power of the Flames of Darkness; Power of the Sacred Ground | No direct retained component definition. |
 | Frozen Thunderstorm Lore; Sacred Ground Lore | No direct retained lore definition; the power names do not establish one. |
 

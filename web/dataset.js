@@ -1476,6 +1476,14 @@ function buildPickerVocabulary(dataset) {
   // in THIS file). Every source is a scan of stamped data, never a family list — an
   // eighth family is included the moment it stamps its first affix.
   const scanned = _provenanceScan(ds);
+  // These two engravings stay live priorities on other carriers. Use the
+  // actual staff components for the Advanced panel's source-exclusion badge,
+  // independently of priority substitution (including on a cached dataset).
+  const carrierCompoundTargets = {};
+  for (const label of ["Power of the Flames of Purity", "Purifying Flame Lore"]) {
+    const group = scanned.labels[label] || [];
+    if (group.includes(label)) carrierCompoundTargets[label.toLowerCase()] = group.filter(s => s !== label);
+  }
   const metaLabels = (meta.provenance_labels && typeof meta.provenance_labels === "object")
     ? meta.provenance_labels : {};
   const provenanceLabels = {};
@@ -1557,7 +1565,7 @@ function buildPickerVocabulary(dataset) {
            // fall back to counting, so a vocab built from a raw dataset (the parity
            // harness does exactly that) still has numbers.
            familyCounts: ds._familyCarrierCounts || familyCarrierCounts(ds.items),
-           expandedAway, provenanceLabels: labelMap, retiredLabels };
+           expandedAway, provenanceLabels: labelMap, retiredLabels, carrierCompoundTargets };
 }
 
 /** U10 — is this name an enchantment label an expansion stamps (as opposed to a bare
@@ -1813,8 +1821,10 @@ var COMPOUND_SPELL_NAMES = new Set([
 ]);
 
 function compoundSpellTargets(vocab, name) {
-  return COMPOUND_SPELL_NAMES.has(String(name || "").trim().toLowerCase())
-    ? expandedAwayFor(vocab, name) : null;
+  const key = String(name || "").trim().toLowerCase();
+  const scoped = vocab && vocab.carrierCompoundTargets;
+  if (scoped && Object.prototype.hasOwnProperty.call(scoped, key)) return scoped[key];
+  return COMPOUND_SPELL_NAMES.has(key) ? expandedAwayFor(vocab, name) : null;
 }
 
 var CREDIT_SPLITTABLE = new Set([
