@@ -1169,7 +1169,7 @@ function buildQuery(state, vocab, items) {
       (v) => ((typeof TroveImport !== "undefined" && TroveImport.ownedHasCatalogName)
         ? TroveImport.ownedHasCatalogName(state.ownedNames, v.source_item || v.variant_id)
         : state.ownedNames.has(v.source_item || v.variant_id)),
-      state.pinnedAugments, !!state.ownedAugments),
+      state.pinnedAugments, !!state.ownedAugments, state),
     // #346 (U1, KTD4) — a rung that excludes augments forces the ceiling to null
     // in the SOLVED query. The control keeps the player's typed value so it comes
     // back when they climb the ladder again (U2), but a solve that placed no
@@ -1322,7 +1322,7 @@ function ownedPoolAdmits(v, owns, pinnedIds, ownedAugments) {
 /** #721 — the disclosure's fact: pinned items the owned-gear import does not
  *  carry, by display name. Empty off the owned pool (nothing is being filtered),
  *  which is what keeps the notice from firing on a full-catalog solve. */
-function pinnedUnownedNames(pool, ownedNames, slotConstraints, items, owns, pinnedAugments, ownedAugments) {
+function pinnedUnownedNames(pool, ownedNames, slotConstraints, items, owns, pinnedAugments, ownedAugments, query) {
   if (pool !== "owned" || !ownedNames) return [];
   // #851 — augment pins count only when the owned-augments filter is ON: with it
   // off the augment pool is the full catalog and nothing overrode anything.
@@ -1333,6 +1333,7 @@ function pinnedUnownedNames(pool, ownedNames, slotConstraints, items, owns, pinn
   for (const v of items || []) {
     const id = pinIdOf(v);
     if (!pinned.has(id) || seen.has(id) || owns(v)) continue;
+    if (query && _acquisitionConflict(v, query)) continue;
     // #773 — a player-authored item is owned BY CONSTRUCTION: the player typed it
     // in because they have it. It is absent from every Trove export by definition
     // (the export lists what the catalog knows), so without this it would be
@@ -1347,6 +1348,7 @@ function pinnedUnownedNames(pool, ownedNames, slotConstraints, items, owns, pinn
 
 // R4a — same cross-runtime resolve for the legality gate (browser global vs Node
 // require), so reconcilePinLegality works in tests and in the app.
+var _acquisitionConflict = typeof acquisitionConflict !== "undefined" ? acquisitionConflict : require("./model.js").acquisitionConflict;
 var _pinConflict = (typeof pinConflict !== "undefined")
   ? pinConflict
   // eslint-disable-next-line global-require
@@ -6571,7 +6573,7 @@ ${(() => {
         query.slotConstraints = { ...state.slotConstraints };
         const dropped = reconcilePinLegality(query.slotConstraints, itemByPinId, query, slotCardOf);
         query.acquisitionPinConflicts = dropped.map(pin => pin.id)
-          .filter(id => acquisitionConflict(itemByPinId(id), query));
+          .filter(id => _acquisitionConflict(itemByPinId(id), query));
         // U6/U7 — owned-mode signal for the empty-slot note + recommended-augment
         // marking (view layer). Which worn slots the owned base pool covers, so an empty
         // slot can distinguish "you own no item for this slot" from "owned items don't

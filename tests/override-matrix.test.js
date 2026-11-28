@@ -52,6 +52,7 @@ const CLASSIFY = {
   excludeCraftingSystems: "other",           // legacy read-only key, folded into craftingRung on load
   race: "filter", alignment: "filter", armorTypes: "filter", armor: "filter", oath: "filter",
   style: "filter", weaponTypes: "filter", offHand: "filter", offHandWeapons: "filter", twoWeaponFighting: "filter",
+  excludeRaidGear: "filter", excludeEventGear: "filter", acquisitionPinConflicts: "other",
   ownedSetAugments: "filter", ownedPacks: "filter", excludedSets: "filter",
   pool: "filter", ownedNames: "filter", ownedMode: "filter", ownedAugments: "filter",
   // ---- overrides: a player naming an entity or a number the solve must respect
@@ -68,6 +69,7 @@ const COLUMN_OF = {
   mlCap: "ml-cap", ml: "ml-cap", mlFloor: "ml-floor", augCeiling: "aug-ceiling", includeArtifact: "artifact",
   craftingRung: "rung", race: "race", alignment: "alignment", armorTypes: "armor-type", armor: "armor-type", oath: "oath",
   style: "weapon-style", weaponTypes: "weapon-style", offHand: "weapon-style", offHandWeapons: "weapon-style", twoWeaponFighting: "weapon-style",
+  excludeRaidGear: "acquisition", excludeEventGear: "acquisition",
   ownedSetAugments: "set-augment-gate", ownedPacks: "content", excludedSets: "excluded-sets",
   pool: "owned-pool", ownedNames: "owned-pool", ownedMode: "owned-pool", ownedAugments: "owned-augments",
 };
@@ -120,6 +122,7 @@ const REASON_TO_COLUMN = [
   [/druid/, "oath"],
   [/alignment/, "alignment"],
   [/Include an Artifact/, "artifact"],
+  [/acquisition filter/, "acquisition"],
   [/Set Augment/, "set-augment-gate"],
 ];
 function conflictReasonsFromCode() {
@@ -176,6 +179,8 @@ const refusedByGate = (v, q, re, slot) => {
 
 const MATRIX = {
   pin: {
+    acquisition: { ruling: "refused", why: "acquisition exclusions apply to a pin and the wizard retains its saved identity",
+      assert: () => refusedByGate(V({ acquisition_routes: ["raid"] }), pinQ("X", "Ring", { excludeRaidGear: true }), /raid acquisition filter/) },
     "ml-cap": { ruling: "refused", why: "an item above the cap cannot be worn; the advisory says so and the pin is dropped for the solve, never erased",
       assert: () => refusedByGate(V({ ml: 34 }), pinQ("X", "Ring", { mlCap: 30 }), /above your ML 30 cap/) },
     "ml-floor": { ruling: "honored", why: "R8 — the floor hides outleveled gear; a pin is the more specific instruction",
@@ -241,6 +246,8 @@ const MATRIX = {
   cap: {},            // filled below: a cap clamps credit and never touches candidacy
   credit: {},         // filled below: a declared credit is a slot-agnostic contribution, not a candidate
   "custom-item": {
+    acquisition: { ruling: "n/a", why: "a player-authored item has no verified acquisition restriction",
+      assert: () => assert.strictEqual(M.pinConflict(V({ player_authored: true }), { mlCap: 30, excludeRaidGear: true }), null) },
     "ml-cap": { ruling: "refused", why: "a player-authored item above the cap is excluded like any item; its ML is the player's own number",
       assert: () => assert.match(M.variantConflict(V({ player_authored: true, ml: 34 }), { mlCap: 30 }), /above your ML 30 cap/) },
     "ml-floor": { ruling: "refused", why: "same as the cap — unless pinned, which the pin row covers",
@@ -268,6 +275,9 @@ const MATRIX = {
   },
   "set-pin": {},      // filled below
   "augment-pin": {
+    acquisition: { ruling: "refused", why: "an explicit event exclusion refuses the pinned augment and records its reason",
+      assert: () => assert.match(build([V(), AUG({ acquisition_routes: ["event"] })],
+        augPinQ("G", { excludeEventGear: true })).augPinExcluded[0].reason, /event acquisition filter/) },
     "ml-cap": { ruling: "refused", why: "an augment above the cap cannot be slotted; #851 reports it as PINNED AUGMENT NOT PLACED instead of dropping it in silence",
       assert: () => { const g = AUG({ ml: 34 }); const m = build([V(), g], augPinQ("G", { mlCap: 30 }));
         assert.deepStrictEqual(m.augPinExcluded, [{ variant_id: "G", color: "Green", reason: "above your ML 30 cap" }]);
