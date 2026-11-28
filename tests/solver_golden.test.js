@@ -10,6 +10,13 @@
 //   node tests/parity/capture_golden.js
 //
 // Ratifications:
+//   #1000 — the Skull's own +16 Enhancement craft raises first-ranked
+//   Dexterity or Intelligence from 37 to 38 in exactly two ML36 fixtures.
+//   Dodge stays 36. Lower-ranked Physical Sheltering moves 138 -> 136:
+//   Quality rises 11 -> 14, and the new loadout loses Adamancy's Luck +5.
+//   The caster retains Spell Penetration 31 and Universal Spell Power 54.
+//   Restoring just the Skull's generic menu reproduces both previous golden
+//   records exactly, including equipment. See correctness_release.test.js.
 //   Compound spell attribution (2026-11-04) — exactly THREE fixtures improve.
 //   Alaric's Grim Gauntlets' retained Power of the Dark Restoration supplies
 //   Equipment 155 Devotion: caster 377 -> 382, additive pair 422/410 -> 424/412.

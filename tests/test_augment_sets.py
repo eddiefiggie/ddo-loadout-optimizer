@@ -76,7 +76,7 @@ def test_legendary_bulwark_is_a_legendary_bonus_not_artifact():
     assert len(affixes) == 1
     a = affixes[0]
     assert a["bonus_type"] == "Legendary", "Legendary Bulwark is a LEGENDARY bonus"
-    assert (a["stat"], a["value"]) == ("Maximum Hit Points", 10)
+    assert (a["stat"], a["value"]) == ("Conditioning", 10)
     # and nothing else in the roster leaks a Legendary type onto an Artifact set
     for name, d in defs.items():
         if name == "Legendary Bulwark":
@@ -327,7 +327,7 @@ FORMER_RAW_NAMES = {
     "Magical Resistance Rating Cap", "MRR Cap",
 }
 
-# The 4 bonus stats with NO canonical scoring target today. They safely do not
+# The remaining bonus stats with NO canonical scoring target today. They safely do not
 # score and are DISCLOSED in the seed _meta.unscored_stats. Locking this set here
 # makes any future vocab addition a DELIBERATE change (update both places).
 # `Magical Resistance Rating Cap` left this set in #702: its canonical
@@ -335,7 +335,7 @@ FORMER_RAW_NAMES = {
 # noticed — see docs/solutions/conventions/a-dated-coverage-claim-cannot-notice-its-own-staleness.md.
 KNOWN_UNSCORED = {
     "Assassinate DCs",
-    "Maximum Hit Points", "Spell DCs", "Tactical DCs",
+    "Spell DCs", "Tactical DCs",
 }
 
 

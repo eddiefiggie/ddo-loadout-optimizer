@@ -104,8 +104,9 @@ test("the index covers every stamped option row and nothing else", () => {
   // 397c673 — 1446 not 1406: +40 Legendary Green Steel skill-group rows. The pool
   // key widened to (tier, skill group) in the same commit; without that the 40 new
   // rows collapsed 12 options onto 6 keys and blocking one would have blocked another.
-  assert.strictEqual(idx.length, 1446, "index size is the stamped population");
-  assert.strictEqual(new Set(idx.map((r) => r.id)).size, 1446, "ids stay unique through the index");
+  // #1000 adds six independently blockable Skull ability crafts.
+  assert.strictEqual(idx.length, 1452, "index size is the stamped population");
+  assert.strictEqual(new Set(idx.map((r) => r.id)).size, 1452, "ids stay unique through the index");
   for (const r of idx) {
     assert.ok(r.id.startsWith("craft:"), r.id);
     assert.ok(r.name, `row with no display name: ${r.id}`);

@@ -1,0 +1,102 @@
+"use strict";
+const assert = require("assert");
+const path = require("path");
+const { test } = require("./_harness");
+const D = require("../web/dataset");
+const M = require("../web/model");
+const S = require("../web/solver");
+const dataset = D.normalizeDataset(require("../web/data/items.json"));
+const engine = require("../web/vendor/highs")({ locateFile: f => path.resolve(__dirname, "../web/vendor", f) });
+function record(id) {
+  const item = dataset.items.find(i => i.variant_id === id);
+  assert.ok(item, id);
+  return item;
+}
+function slot(item) {
+  return { slot: item.slot, cardinality: 1, variants: [item] };
+}
+function emptyHost(name) {
+  return { slot: name, variant_id: name, affixes: [], augment_slots_norm: { colors: ["Yellow"] } };
+}
+const bulwark = "Legendary Bulwark";
+const defs = { [bulwark]: dataset.augment_set_defs[bulwark] };
+
+test("#1006 pinning a set augment suppresses both Gem wildcard groups on its host", async () => {
+  const gem = record("Legendary Gem of Many Facets");
+  const partners = ["Legendary Sacred Band", "Legendary Green Blade"].map(record);
+  const sets = partners.map(p => p.parsed_set_bonuses[0].set);
+  sets.forEach((name, i) => assert.ok(gem.joker_set_groups[i].includes(name)));
+  // Isolate the placement decision: preserve both real tiers with socketless
+  // anchors so only the Gem or an alternate host can take the third copy.
+  const anchors = partners.map(p => ({ ...p, augment_slots_norm: { colors: [] } }));
+  for (const alternate of [false, true]) {
+    const hosts = ["Boots", "Belt"].map(emptyHost);
+    if (alternate) hosts.push(emptyHost("Helmet"));
+    const result = await S.solveLexicographic({
+      worn: [...anchors, gem, ...hosts].map(slot), mlCap: 36,
+      targets: ["Radiance", "Impulse"], pinnedSets: [bulwark], augment_set_defs: defs,
+    }, await engine);
+    assert.equal(result.status, "optimal");
+    const copies = result.setAugmentsPlaced;
+    assert.equal(new Set(copies.map(c => c.host)).size, 3);
+    const gemCopy = copies.find(c => c.host === gem.variant_id);
+    assert.equal(Boolean(gemCopy), !alternate);
+    if (gemCopy) assert.ok(["Green", "Yellow"].includes(gemCopy.slot_color));
+    const active = result.setsActive.map(s => s.set);
+    assert.ok(active.includes(bulwark));
+    for (const set of sets) assert.equal(active.includes(set), alternate, set);
+  }
+});
+
+test("#1005 Bulwark and worn Legendary Conditioning use one percentage maximum", async () => {
+  const vocab = D.buildPickerVocabulary(dataset);
+  assert.deepEqual(D.migratePriorities(["Maximum Hit Points", "Conditioning"], vocab).priorities, ["Conditioning"]);
+  const gem = record("Legendary Gem of Many Facets");
+  const ring = record("Legendary Sacred Band");
+  const gloves = record("Legendary Burrowing Claws");
+  for (const [mlCap, items, expected] of [
+    [5, [record("Gem of Many Facets")], 0], [20, [record("Epic Gem of Many Facets")], 0],
+    [36, [gem, ring], 0], [36, [gem, ring, gloves], 10],
+    [36, [gem, ring, record("Baphomet's Reign")], 15],
+  ]) {
+    const query = { mlCap, race: "Human", armorTypes: ["light"], style: "ranged",
+      targets: ["Conditioning", "False Life"], craftingRung: "everything", includeArtifact: true,
+      ownedSetAugments: [bulwark], pinnedSets: expected === 10 ? [] : [bulwark],
+      slotConstraints: Object.fromEntries(items.map(i => [i.slot, { type: "pin", variant_id: i.variant_id }])) };
+    const model = M.buildModel(items, query, [], [], [], [], {}, [], defs);
+    const result = await S.solveLexicographic(model, await engine);
+    assert.equal(result.status, "optimal");
+    assert.equal(result.effective.Conditioning, expected);
+    assert.equal(result.effective["False Life"], 0);
+    if (expected === 15) assert.equal(result.setPinReport[0].verdict, "pinned");
+    assert.equal(result.setAugmentsPlaced.length, expected ? 3 : 0);
+    if (mlCap < 30) assert.match(result.setPinReport[0].why, /ML 30/);
+  }
+});
+
+test("#1000 Skull select-one ability craft, same-type cloak and generic nonraid control", async () => {
+  const skull = record("The Skull of the Horned King");
+  const cloak = record("Cloak of Summer's End (level 36)");
+  const gloves = record("Legendary Burrowing Claws");
+  const abilities = ["Constitution", "Strength", "Dexterity", "Intelligence", "Wisdom", "Charisma"];
+  for (const [items, targets, expected] of [
+    ...abilities.map(ability => [[skull], [ability], 16]),
+    [[skull, cloak], ["Constitution"], 16], [[gloves], ["Constitution"], 15],
+    [[skull], abilities, 16],
+  ]) {
+    const query = { mlCap: 36, race: "Human", armorTypes: ["light"], style: "ranged",
+      targets, includeArtifact: false, craftingRung: "everything",
+      slotConstraints: Object.fromEntries(items.map(i => [i.slot, { type: "pin", variant_id: i.variant_id }])) };
+    const model = M.buildModel(items, query, [], dataset.nearly_complete, [], [], {}, [], {}, null,
+      dataset.nearly_complete_per_item, [], []);
+    const result = await S.solveLexicographic(model, await engine);
+    assert.equal(result.status, "optimal");
+    assert.equal(result.effective[targets[0]], items.includes(cloak) ? 23 : expected);
+    assert.equal(result.ncPlaced.length, 1);
+    const craft = result.ncPlaced[0];
+    assert.equal(craft.item, items[0].variant_id);
+    assert.equal(craft.bonus_type, "Enhancement");
+    assert.equal(craft.value, expected);
+    for (const other of targets.slice(1)) assert.equal(result.effective[other], 0);
+  }
+});
