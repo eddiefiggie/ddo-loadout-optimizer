@@ -69,6 +69,7 @@ def label_expansions(variants) -> dict:
     the item states itself never contributes.
     """
     best: dict = {}
+    retained_targets = set()
     for v in variants or []:
         # Per item, per label, the ordered de-duplicated group that item emitted.
         groups: dict = {}
@@ -83,6 +84,10 @@ def label_expansions(variants) -> dict:
                 stat = _stat_of(a)
                 if not label or not stat:
                     continue
+                # An engraving that still scores under its own name is a live
+                # target. Keep the item receipt, without publishing a picker alias.
+                if stat == label and a.get("origin_stat") == stat:
+                    retained_targets.add(stat)
                 group = groups.setdefault(label, [])
                 if stat not in group:
                     group.append(stat)
@@ -91,4 +96,5 @@ def label_expansions(variants) -> dict:
             # partial groups). Deterministic for a given build.
             if len(group) > len(best.get(label, ())):
                 best[label] = group
-    return {label: list(group) for label, group in sorted(best.items())}
+    return {label: list(group) for label, group in sorted(best.items())
+            if label not in retained_targets}
