@@ -1,0 +1,5 @@
+# Chaos in a Bottle
+
+The coordinating reviewer checked both public DDO Wiki item infoboxes in internal Chrome on November 28, 2026 (Pacific). Both trinkets drop from the end chest of An Element of Chaos. The ML12 bottle has Equipment Potency 52, Enhancement Wizardry 129, Enhancement Magical Sheltering 16 and a Green socket. The ML29 bottle has the corresponding values 98, 269 and 33 and a Blue socket. Optional Mythic rolls are excluded from guaranteed enchantments. [Heroic revision 628937](https://ddowiki.com/index.php?oldid=628937) · [Legendary revision 631928](https://ddowiki.com/index.php?oldid=631928)
+
+Spell Turmoil has a chance to grant +20 Alchemical spell power to one of Fire, Cold, Acid or Electric for 30 seconds after casting a qualifying damaging spell. Potency supplies the bottles’ persistent Equipment spell power. Taint of Chaos gives a lawful wearer a temporary negative level while equipped. Each effect contributes one presence when explicitly ranked. The model does not calculate proc uptime or the lawful penalty. [Spell Turmoil](https://ddowiki.com/page/Spell_Turmoil) · [Taint of Chaos](https://ddowiki.com/page/Taint_of_Chaos)

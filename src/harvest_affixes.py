@@ -39,6 +39,9 @@ _TACTICS_RECEIPTS = {
 }
 
 
+# See docs/wiki-evidence/chaos-in-a-bottle.md for the two conditional effects.
+_CHAOS_BOTTLE_REVISIONS = {"Chaos in a Bottle": 628937, "Legendary Chaos in a Bottle": 631928}
+
 # Four verified item infoboxes; see docs/wiki-evidence/phiarlan-shields.md.
 BATTERED_SHIELDS = {"Battered Phiarlan Shield (angular)": 677539, "Battered Phiarlan Shield (round)": 677528}
 PHIARLAN_SHIELDS = {*BATTERED_SHIELDS, "Enhanced Phiarlan Veil Shield (angular)", "Enhanced Phiarlan Veil Shield (round)"}
@@ -142,6 +145,16 @@ def apply(raw_items, shard: dict, switched=SWITCHED):
                 raise ValueError("Recheck Epic Golden Guile: qualified enchantment harvest changed")
             affixes = [{"name": n, "type": t, "value": fmt(n, v, t)} for n, t, v in h["affixes"]]
             affixes.append({"name": "Bluff", "type": "Enhancement", "value": "5", "via": "Epic Golden Guile’s Improved Deception"})
+            out.append(dict(it, affixes=affixes))
+            stats["complete_records"] = stats.get("complete_records", 0) + 1
+            continue
+        if it["name"] in _CHAOS_BOTTLE_REVISIONS:
+            if h.get("revid") != _CHAOS_BOTTLE_REVISIONS[it["name"]] or h.get("unread") != ["SpellPower"]:
+                raise ValueError(f"Recheck complete Chaos bottle enchantments for {it['name']}: harvest changed")
+            # The proc and alignment drawback are printed presences. The harvest
+            # supplies the three persistent numerical bonuses between them.
+            complete = [("Spell Turmoil", "Bool", 1), *h["affixes"], ("Taint of Chaos", "Bool", 1)]
+            affixes = [{"name": n, "type": t, "value": fmt(n, v, t)} for n, t, v in complete]
             out.append(dict(it, affixes=affixes))
             stats["complete_records"] = stats.get("complete_records", 0) + 1
             continue

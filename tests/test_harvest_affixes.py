@@ -111,8 +111,8 @@ def test_the_build_stamps_the_switch():
     # 12 items (13 variants) freed, 23 affixes confirmed.
     # The #907 close-out read Eidolon's `29<u></u>` and declined Exceptional Resistance
     # (Reflex): 2 freed, 6 confirmed. The 18 still whole are accepted (evidence doc).
-    assert ha["replaced"] == 126 and ha["added"] == 32 and ha["kept_whole"] == 19
-    assert ha["complete_records"] == 6
+    assert ha["replaced"] == 126 and ha["added"] == 32 and ha["kept_whole"] == 17
+    assert ha["complete_records"] == 8
     assert ha["unchanged"] == 24225
     assert ha["weapon_kind_on_non_weapon"] == 7
 
@@ -154,3 +154,18 @@ def test_epic_golden_guile_complete_affixes_survive_planner_removal():
         ("Ghostly", "Bool", 1), ("Bluff", "Competence", "17"), ("Diplomacy", "Competence", "17"),
         ("Alluring Skills Bonus", "Exceptional", "8"), ("Bluff", "Enhancement", "5"),
     ]
+
+
+def test_chaos_bottles_use_complete_wiki_affixes_without_planner_rows():
+    shard = HA.load()
+    for name, potency, wizardry, sheltering in [
+        ("Chaos in a Bottle", 52, 129, 16), ("Legendary Chaos in a Bottle", 98, 269, 33),
+    ]:
+        raw = {"name": name, "slot": "Trinket", "affixes": []}
+        result, stats = HA.apply([raw], shard)
+        assert [(a["name"], a["type"], a["value"]) for a in result[0]["affixes"]] == [
+            ("Spell Turmoil", "Bool", 1), ("Potency", "Equipment", str(potency)),
+            ("Wizardry", "Enhancement", str(wizardry)), ("Magical Sheltering", "Enhancement", str(sheltering)),
+            ("Taint of Chaos", "Bool", 1),
+        ]
+        assert stats["complete_records"] == 1
