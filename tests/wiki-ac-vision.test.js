@@ -41,6 +41,22 @@ const paths = [
       assert.equal(stronger.effective[targets[0]], 20);
     });
   }
+  await test("Station and Winter maximum HP keep their Legendary percentage channel", async () => {
+    for (const [name, hp] of [["Armaments of the Archons", 5], ["Legendary Armaments of the Archons", 10]]) {
+      const def = dataset.membership_set_defs[name];
+      const used = new Set();
+      const hosts = dataset.items.filter(v => v.set_membership_slot?.pool.includes(name)
+        && !used.has(v.slot) && used.add(v.slot));
+      const r = await solve(hosts, ["Conditioning", "Physical Sheltering", "Magical Sheltering"],
+        {membershipSetDefs: {[name]: def}, pinnedSets: [name]});
+      for (const [stat, expected] of [["Conditioning", hp], ["Physical Sheltering", hp === 5 ? 10 : 30],
+        ["Magical Sheltering", hp === 5 ? 10 : 30]]) {
+        assert.deepStrictEqual(r.breakdown[stat].filter(b => b.sourceKind === "set").map(b => b.value), [expected]);
+      }
+    }
+    const tier = get("Adamantine Bracers").parsed_set_bonuses.find(t => t.set === "Eminence of Winter" && t.pieces_required === 4);
+    assert.deepStrictEqual(tier.affixes.map(a => [a.stat, a.bonus_type, a.value]), [["Conditioning", "Legendary", 10]]);
+  });
   await test("DM's Vision requires the Mantle and either Voice for one True Seeing presence", async () => {
     const names = ["Mantle of the Worldshaper", "Voice of the Master", "Epic Voice of the Master"];
     assert.deepStrictEqual(dataset.items.filter(i => i.sets?.includes("DM's Vision")).map(i => i.variant_id).sort(),
