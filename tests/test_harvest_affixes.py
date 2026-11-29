@@ -111,6 +111,23 @@ def test_the_build_stamps_the_switch():
     # 12 items (13 variants) freed, 23 affixes confirmed.
     # The #907 close-out read Eidolon's `29<u></u>` and declined Exceptional Resistance
     # (Reflex): 2 freed, 6 confirmed. The 18 still whole are accepted (evidence doc).
-    assert ha["replaced"] == 126 and ha["added"] == 32 and ha["kept_whole"] == 25
+    assert ha["replaced"] == 126 and ha["added"] == 32 and ha["kept_whole"] == 22
+    assert ha["complete_records"] == 3
     assert ha["unchanged"] == 24225
     assert ha["weapon_kind_on_non_weapon"] == 7
+
+
+def test_reviewed_tactics_lists_do_not_depend_on_planner_affixes():
+    shard = HA.load()
+    for name, duration in (("Belt of Whirling Blades", 6), ("Legendary Belt of Whirling Blades", 11),
+                           ("The Brass Admiral", 11)):
+        slot = "Helm" if name == "The Brass Admiral" else "Belt"
+        for old in ([], [{"name": "obsolete", "type": "Insight", "value": "99"}]):
+            result, stats = HA.apply([{"slot": slot, "name": name, "affixes": old}], shard)
+            affixes = {a["name"]: (a["type"], a["value"]) for a in result[0]["affixes"]}
+            assert affixes["Tendon Slice"] == ("Untyped", str(duration))
+            assert affixes["Combat Mastery"] == ("Insight", "3" if duration == 6 else "6")
+            assert "obsolete" not in affixes
+            assert stats["complete_records"] == 1
+            if slot == "Helm":
+                assert affixes["Max Filigree Slots"] == ("Untyped", "3")
