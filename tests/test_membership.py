@@ -19,7 +19,7 @@ def test_build_membership_set_defs_shape():
     # tier; the pools' `Slave Lord's Endurance` resolves to no def and is disclosed).
     # #769 — six Slaver's sets, not four: the Endurance set resolves at both tiers
     # now that the crafting pool carries the wiki's spelling of its name.
-    assert len(defs) == 34, f"expected 34 set defs (22 Vecna + 6 Dino + 6 Slaver's), got {len(defs)}"
+    assert len(defs) == 36, f"expected 36 set defs (22 Vecna + 6 Dino + 6 Slaver's + 2 Sovereign), got {len(defs)}"
     vol = defs["Legendary Vol's Influence"]
     assert vol["tier"] == "legendary"
     stats = {(a["stat"], a["bonus_type"], a["value"]) for t in vol["tiers"] for a in t["affixes"]}
@@ -93,9 +93,9 @@ def test_items_json_exports_membership_set_defs():
     # `Slave Lord's Endurance` and the catalog defined `Slave's Endurance`, so the
     # name was dropped and its def never exported. The pool now carries the wiki's
     # spelling, and all three Slaver's sets resolve at both tiers.
-    assert m and len(m) == 34, "items.json exports all 34 membership set defs (22 Vecna + 6 Dino + 6 Slaver's)"
+    assert m and len(m) == 36, "items.json exports all 36 membership set defs (22 Vecna + 6 Dino + 6 Slaver's + 2 Sovereign)"
     cov = data["metadata"].get("membership_coverage")
-    assert cov and cov["sets"] == 34 and cov["tiers"] >= 30   # #766/#769: +6 Slaver's sets
+    assert cov and cov["sets"] == 36 and cov["tiers"] >= 30   # #766/#769: +6 Slaver's sets
 
 
 def test_fire_over_morgrave_raid_gear_are_forbidden_knowledge_members():

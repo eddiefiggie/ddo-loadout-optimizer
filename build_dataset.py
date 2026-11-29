@@ -1758,6 +1758,7 @@ def build() -> dict:
     # offer that resolved to no set def are returned here and disclosed in
     # `slavers_coverage` below, never mapped onto a near-miss.
     _slv_membership = membership_mod.attach_slavers_set_bonus_slots(variants, membership_defs)
+    membership_mod.attach_sovereign_slots(variants, membership_defs)
     acquisition_origins.expand(variants)
     _pack_coverage = packs_mod.check(variants, _pack_mapping)
     variants, cov = verify_mod.apply(variants)          # per-affix verification gate
