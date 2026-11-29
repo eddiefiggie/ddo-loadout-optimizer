@@ -3,8 +3,8 @@ const assert = require("assert");
 const {solveEnv} = require("./parity/capture_golden");
 const {solveLexicographic} = require("../web/solver");
 const {ownedHasCatalogName} = require("../web/import");
-const {serializeCharacter} = require("../web/persist");
-const {toPortableJSON} = require("../web/exporters");
+const {serializeCharacter, saveCharacter, loadCharacter} = require("../web/persist");
+const {toPortableJSON, toMarkdown, mdEsc} = require("../web/exporters");
 const {equippedEntries} = require("../web/farming");
 
 (async () => {
@@ -45,7 +45,12 @@ const {equippedEntries} = require("../web/farming");
       assert(!copies[1].affixes.some(a => a.name === stat));
     }
     const rec = serializeCharacter("Origin", {}, {result:r}, "test");
-    const portable = JSON.parse(JSON.stringify(toPortableJSON(rec)));
+    const values = new Map();
+    const storage = {getItem: key => values.get(key), setItem: (key, value) => values.set(key, value)};
+    saveCharacter(rec, storage);
+    const reopened = loadCharacter("Origin", storage);
+    assert(toMarkdown(reopened).includes(mdEsc(selected.variant_id)));
+    const portable = JSON.parse(JSON.stringify(toPortableJSON(reopened)));
     assert.strictEqual(portable.core.snapshot.chosen[0].variant.variant_id, selected.variant_id);
     assert.strictEqual(equippedEntries(portable.core.snapshot)[0].source, selected.acquisition_source);
   }
