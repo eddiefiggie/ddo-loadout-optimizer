@@ -1,8 +1,8 @@
 """Slave Lords four-slot crafting pools and host labels.
 
 Wiki station revision 715666 supplies Prefix options. The six verified blanks
-supply their own Prefix identity. Suffix, Extra and Bonus still read the raw
-catalog and host markers. Membership is handled separately in src/membership.py.
+supply their own Prefix identity. Other slots combine verified station recipes
+with residual catalog options and retain their existing host markers. Membership is handled separately in src/membership.py.
 Each option stays atomic, keyed by tier and slot. The build expands umbrella
 affixes within the option, preserving its exclusion key and displayed name.
 """
@@ -49,6 +49,47 @@ def prefix_options(tier):
     index = TIERS.index(tier)
     return [{"affixes": [{"name": stat, "type": "Enhancement", "value": values[index]}]}
             for stat, values in PREFIX_VALUES.items()]
+
+
+# Wiki station 715666. Positions preserve the existing picker order, including
+# interleaved options still supplied by the planner. Names below are canonical.
+# (position, stat, bonus type, heroic value, legendary value)
+OWNED = {
+    "Bonus": [
+        (2, "Charisma", "Quality", 1, 3), (4, "Constitution", "Quality", 1, 3),
+        (5, "Dexterity", "Quality", 1, 3), (8, "False Life", "Quality", 4, 12),
+        (9, "Fortification", "Quality", 17, 35), (13, "Intelligence", "Quality", 1, 3),
+        (17, "Magical Sheltering", "Quality", 2, 8), (21, "Physical Sheltering", "Quality", 2, 8),
+        (26, "Strength", "Quality", 1, 3), (29, "Wisdom", "Quality", 1, 3),
+    ],
+    "Extra": [(16, "Shatter", "Enhancement", 6, 15), (17, "Spell Focus Mastery", "Equipment", 2, 6),
+              (18, "Spell Penetration", "Equipment", 3, 8), (26, "Vertigo", "Enhancement", 6, 15)],
+    "Suffix": [
+        (0, "Accuracy", "Competence", 8, 20), (21, "Resistance", "Resistance", 4, 10),
+        (22, "Seeker", "Enhancement", 5, 13),
+        *((pos, stat, "Equipment", 10, 21) for pos, stat in (
+            (1, "Acid Lore"), (4, "Ice Lore"), (9, "Fire Lore"), (12, "Healing Lore"),
+            (13, "Lightning Lore"), (14, "Void Lore"), (18, "Radiance Lore"),
+            (20, "Repair Lore"), (23, "Sonic Lore"))),
+        *((pos, stat, "Equipment", 70, 142) for pos, stat in (
+            (2, "Corrosion"), (5, "Glaciation"), (8, "Magnetism"), (10, "Combustion"),
+            (11, "Impulse"), (15, "Nullification"), (16, "Devotion"), (17, "Radiance"),
+            (19, "Reconstruction"), (24, "Resonance"))),
+    ],
+}
+
+
+def slot_options(slot, tier, catalog):
+    if slot == "Prefix":
+        return prefix_options(tier)
+    options = list(crafting_catalog.menu_options(pool_key(slot, tier), catalog))
+    rows = list(OWNED[slot])
+    if slot == "Suffix" and tier == "heroic":
+        rows.append((6, "Deadly", "Competence", 4, None))
+    for pos, name, bonus, heroic, legendary in sorted(rows):
+        value = heroic if tier == "heroic" else legendary
+        options.insert(pos, {"affixes": [{"name": name, "type": bonus, "value": value}]})
+    return options
 
 
 def crafting_labels(item):
@@ -114,15 +155,28 @@ def build_slavers(catalog: dict = None) -> dict:
         by_tier[tier] = {"source_options": 0, "options_eligible": 0}
         for slot in SLOTS:
             key = POOL_KEYS[(slot, tier)]
-            opts = prefix_options(tier) if slot == "Prefix" else crafting_catalog.menu_options(key, catalog)
+            opts = slot_options(slot, tier, catalog)
             eligible = 0
+            names = set()
             for opt in opts:
                 affixes = [crafting_catalog.legacy_affix(aff)
                            for aff in crafting_catalog.iter_affixes(opt)]
                 if not affixes:
                     continue   # an option may be DROPPED (nothing to craft), never split
+                name = opt.get("name") or _option_name(affixes)
+                if name in names:
+                    raise crafting_catalog.CraftingCatalogError(f"Duplicate recipe {name} in {key}")
+                names.add(name)
+                affix = affixes[0]
+                stat = affix["stat"]
+                if stat == "Fortification" or (slot == "Suffix" and stat.endswith(" Lore")):
+                    affix["unit"] = "pct"
+                elif slot == "Extra" and stat == "Tendon Slice":
+                    # This recipe grants proc probability. Worn Tendon Slice can
+                    # instead rank duration in seconds. Keep the old option key.
+                    affix.update(stat="Tendon Slice Proc Chance", unit="pct")
                 records.append({
-                    "name": opt.get("name") or _option_name(affixes),
+                    "name": name,
                     "slot": slot,
                     "tier": tier,
                     "pool_key": key,
@@ -141,7 +195,7 @@ def build_slavers(catalog: dict = None) -> dict:
         "options_split": 0,
         "by_pool": by_pool,
         "by_tier": by_tier,
-        "source": "Prefix: https://ddowiki.com/?oldid=715666; Suffix/Extra/Bonus: gearplanner_crafting.json",
+        "source": "Wiki recipes: https://ddowiki.com/?oldid=715666; remaining Suffix/Extra/Bonus options: gearplanner_crafting.json",
     }
     return {"records": records, "quarantined": [], "coverage": coverage,
             "source_options": source_options}

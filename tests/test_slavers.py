@@ -196,3 +196,22 @@ def test_wiki_prefix_options_and_dual_slot_host_identities():
         for name in ("Chains", "Five Rings", "Shackles"):
             assert slavers.crafting_labels({"name": prefix + name}) == [key]
         assert slavers.crafting_labels({"name": "Other", "crafting": [key]}) == []
+
+
+def test_verified_partial_menus_build_without_residual_rows():
+    from src import crafting_catalog
+    catalog = crafting_catalog.load_catalog()
+    for tier in slavers.TIERS:
+        for slot, remaining in (("Bonus", 20), ("Extra", 23), ("Suffix", 2 if tier == "heroic" else 3)):
+            options = catalog[slavers.pool_key(slot, tier)]["*"]
+            assert len(options) == remaining
+            options.clear()
+    result = slavers.build_slavers(catalog)
+    assert len(result["records"]) == 93  # 20 existing Prefix and 73 additional Wiki recipes
+    for tier in slavers.TIERS:
+        choices = [r for r in result["records"] if r["tier"] == tier]
+        assert len([r for r in choices if r["slot"] == "Bonus"]) == 10
+        assert len([r for r in choices if r["slot"] == "Extra"]) == 4
+        lore = [r for r in choices if r["name"].split(" +")[0].endswith(" Lore")]
+        assert len(lore) == 9
+        assert all(r["affixes"][0]["unit"] == "pct" for r in lore)

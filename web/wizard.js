@@ -1898,7 +1898,8 @@ function craftOptionIndex(dataset) {
     if (!rec || !rec.block_key) return;   // unstamped => not offerable
     out.push({
       id: rec.block_key,
-      name: craftOptionName(rec),
+      name: pool === "slavers" && rec.affixes?.[0]?.unit === "pct"
+        ? _affixLabel(rec.affixes[0]) : craftOptionName(rec),
       family: CRAFT_FAMILY_LABEL[pool] || pool,
       where: craftOptionWhere(pool, rec, host),
       quarterstaff: !!rec.quarterstaff,

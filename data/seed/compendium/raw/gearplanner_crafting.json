@@ -9829,36 +9829,9 @@
             {
                 "affixes": [
                     {
-                        "name": "Charisma",
-                        "type": "Quality",
-                        "value": 3
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Concentration",
                         "type": "Quality",
                         "value": 5
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Constitution",
-                        "type": "Quality",
-                        "value": 3
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Dexterity",
-                        "type": "Quality",
-                        "value": 3
                     }
                 ]
             },
@@ -9877,24 +9850,6 @@
                         "name": "Disable Device",
                         "type": "Quality",
                         "value": 5
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "False Life",
-                        "type": "Quality",
-                        "value": 12
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Fortification",
-                        "type": "Quality",
-                        "value": 35.0
                     }
                 ]
             },
@@ -9928,15 +9883,6 @@
             {
                 "affixes": [
                     {
-                        "name": "Intelligence",
-                        "type": "Quality",
-                        "value": 3
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Intimidate",
                         "type": "Quality",
                         "value": 5
@@ -9964,15 +9910,6 @@
             {
                 "affixes": [
                     {
-                        "name": "Magical Sheltering",
-                        "type": "Quality",
-                        "value": 8
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Move Silently",
                         "type": "Quality",
                         "value": 5
@@ -9994,15 +9931,6 @@
                         "name": "Perform",
                         "type": "Quality",
                         "value": 5
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Physical Sheltering",
-                        "type": "Quality",
-                        "value": 8
                     }
                 ]
             },
@@ -10045,15 +9973,6 @@
             {
                 "affixes": [
                     {
-                        "name": "Strength",
-                        "type": "Quality",
-                        "value": 3
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Swim",
                         "type": "Quality",
                         "value": 5
@@ -10066,15 +9985,6 @@
                         "name": "Tumble",
                         "type": "Quality",
                         "value": 5
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Wisdom",
-                        "type": "Quality",
-                        "value": 3
                     }
                 ]
             }
@@ -10229,33 +10139,6 @@
             {
                 "affixes": [
                     {
-                        "name": "Shatter",
-                        "type": "Enhancement",
-                        "value": 15
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Spell Focus Mastery",
-                        "type": "Equipment",
-                        "value": 6
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Spell Penetration",
-                        "type": "Equipment",
-                        "value": 8
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Spellcraft",
                         "type": "Competence",
                         "value": 20
@@ -10315,15 +10198,6 @@
                         "value": 5
                     }
                 ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Vertigo",
-                        "type": "Enhancement",
-                        "value": 15
-                    }
-                ]
             }
         ]
     },
@@ -10332,54 +10206,9 @@
             {
                 "affixes": [
                     {
-                        "name": "Accuracy",
-                        "type": "Competence",
-                        "value": 20
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Acid Lore",
-                        "type": "Equipment",
-                        "value": 21
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Acid Spell Power",
-                        "type": "Equipment",
-                        "value": 142
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Armor-Piercing",
                         "type": "Enhancement",
                         "value": 20
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Cold Lore",
-                        "type": "Equipment",
-                        "value": 21
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Cold Spell Power",
-                        "type": "Equipment",
-                        "value": 142
                     }
                 ]
             },
@@ -10398,159 +10227,6 @@
                         "name": "Deception",
                         "type": "Enhancement",
                         "value": 10
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Electric Spell Power",
-                        "type": "Equipment",
-                        "value": 142
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Fire Lore",
-                        "type": "Equipment",
-                        "value": 21
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Fire Spell Power",
-                        "type": "Equipment",
-                        "value": 142
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Force Spell Power",
-                        "type": "Equipment",
-                        "value": 142
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Healing Lore",
-                        "type": "Equipment",
-                        "value": 21
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Lightning Lore",
-                        "type": "Equipment",
-                        "value": 21
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Negative Lore",
-                        "type": "Equipment",
-                        "value": 21
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Negative Spell Power",
-                        "type": "Equipment",
-                        "value": 142
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Positive Spell Power",
-                        "type": "Equipment",
-                        "value": 142
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Radiance",
-                        "type": "Equipment",
-                        "value": 142
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Radiance Lore",
-                        "type": "Equipment",
-                        "value": 21
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Reconstruction",
-                        "type": "Equipment",
-                        "value": 142
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Repair Lore",
-                        "type": "Equipment",
-                        "value": 21
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Resistance",
-                        "type": "Resistance",
-                        "value": 10
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Seeker",
-                        "type": "Enhancement",
-                        "value": 13
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Sonic Lore",
-                        "type": "Equipment",
-                        "value": 21
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Sonic Spell Power",
-                        "type": "Equipment",
-                        "value": 142
                     }
                 ]
             }
@@ -40496,36 +40172,9 @@
             {
                 "affixes": [
                     {
-                        "name": "Charisma",
-                        "type": "Quality",
-                        "value": 1
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Concentration",
                         "type": "Quality",
                         "value": 2
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Constitution",
-                        "type": "Quality",
-                        "value": 1
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Dexterity",
-                        "type": "Quality",
-                        "value": 1
                     }
                 ]
             },
@@ -40544,24 +40193,6 @@
                         "name": "Disable Device",
                         "type": "Quality",
                         "value": 2
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "False Life",
-                        "type": "Quality",
-                        "value": 4
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Fortification",
-                        "type": "Quality",
-                        "value": 17.0
                     }
                 ]
             },
@@ -40595,15 +40226,6 @@
             {
                 "affixes": [
                     {
-                        "name": "Intelligence",
-                        "type": "Quality",
-                        "value": 1
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Intimidate",
                         "type": "Quality",
                         "value": 2
@@ -40631,15 +40253,6 @@
             {
                 "affixes": [
                     {
-                        "name": "Magical Sheltering",
-                        "type": "Quality",
-                        "value": 2
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Move Silently",
                         "type": "Quality",
                         "value": 2
@@ -40659,15 +40272,6 @@
                 "affixes": [
                     {
                         "name": "Perform",
-                        "type": "Quality",
-                        "value": 2
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Physical Sheltering",
                         "type": "Quality",
                         "value": 2
                     }
@@ -40712,15 +40316,6 @@
             {
                 "affixes": [
                     {
-                        "name": "Strength",
-                        "type": "Quality",
-                        "value": 1
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Swim",
                         "type": "Quality",
                         "value": 2
@@ -40733,15 +40328,6 @@
                         "name": "Tumble",
                         "type": "Quality",
                         "value": 2
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Wisdom",
-                        "type": "Quality",
-                        "value": 1
                     }
                 ]
             }
@@ -40896,33 +40482,6 @@
             {
                 "affixes": [
                     {
-                        "name": "Shatter",
-                        "type": "Enhancement",
-                        "value": 6
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Spell Focus Mastery",
-                        "type": "Equipment",
-                        "value": 2
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Spell Penetration",
-                        "type": "Equipment",
-                        "value": 3
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Spellcraft",
                         "type": "Competence",
                         "value": 10
@@ -40982,47 +40541,11 @@
                         "value": 1
                     }
                 ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Vertigo",
-                        "type": "Enhancement",
-                        "value": 6
-                    }
-                ]
             }
         ]
     },
     "Slaver's Suffix Slot": {
         "*": [
-            {
-                "affixes": [
-                    {
-                        "name": "Accuracy",
-                        "type": "Competence",
-                        "value": 8
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Acid Lore",
-                        "type": "Equipment",
-                        "value": 10
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Acid Spell Power",
-                        "type": "Equipment",
-                        "value": 70
-                    }
-                ]
-            },
             {
                 "affixes": [
                     {
@@ -41035,189 +40558,9 @@
             {
                 "affixes": [
                     {
-                        "name": "Cold Lore",
-                        "type": "Equipment",
-                        "value": 10
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Cold Spell Power",
-                        "type": "Equipment",
-                        "value": 70
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Deadly",
-                        "type": "Competence",
-                        "value": 4
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Deception",
                         "type": "Enhancement",
                         "value": 3
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Electric Spell Power",
-                        "type": "Equipment",
-                        "value": 70
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Fire Lore",
-                        "type": "Equipment",
-                        "value": 10
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Fire Spell Power",
-                        "type": "Equipment",
-                        "value": 70
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Force Spell Power",
-                        "type": "Equipment",
-                        "value": 70
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Healing Lore",
-                        "type": "Equipment",
-                        "value": 10
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Lightning Lore",
-                        "type": "Equipment",
-                        "value": 10
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Negative Lore",
-                        "type": "Equipment",
-                        "value": 10
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Negative Spell Power",
-                        "type": "Equipment",
-                        "value": 70
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Positive Spell Power",
-                        "type": "Equipment",
-                        "value": 70
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Radiance",
-                        "type": "Equipment",
-                        "value": 70
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Radiance Lore",
-                        "type": "Equipment",
-                        "value": 10
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Reconstruction",
-                        "type": "Equipment",
-                        "value": 70
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Repair Lore",
-                        "type": "Equipment",
-                        "value": 10
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Resistance",
-                        "type": "Resistance",
-                        "value": 4
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Seeker",
-                        "type": "Enhancement",
-                        "value": 5
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Sonic Lore",
-                        "type": "Equipment",
-                        "value": 10
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Sonic Spell Power",
-                        "type": "Equipment",
-                        "value": 70
                     }
                 ]
             }

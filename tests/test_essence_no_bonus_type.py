@@ -100,7 +100,7 @@ def test_835_tendon_slice_is_not_on_the_roster_and_slavers_is_why():
     with open(DATASET, encoding="utf-8") as fh:
         d = json.load(fh)
     typed = [o["name"] for o in (d.get("slavers") or [])
-             if any(a.get("stat") == "Tendon Slice" and a.get("bonus_type")
+             if any(a.get("stat") == "Tendon Slice Proc Chance" and a.get("bonus_type")
                     for a in (o.get("affixes") or []))]
     assert len(typed) == 2, typed
     assert all("Enhancement" in n for n in typed), typed
@@ -209,7 +209,7 @@ def test_835_the_guard_walks_the_same_population_the_app_does():
     assert len(named) > 1000, (
         f"only {len(named)} named affix(es) — the key spelling is wrong again")
     # The exact carriers that caught the wrong ruling must be reachable.
-    assert ("Tendon Slice", "Enhancement") in pairs, (
+    assert ("Tendon Slice Proc Chance", "Enhancement") in pairs, (
         "Slaver's `Tendon Slice +N (Enhancement)` is not in the walked "
         "population — the guard is back to answering over the item roster alone")
     # And the item-roster half is still there.
