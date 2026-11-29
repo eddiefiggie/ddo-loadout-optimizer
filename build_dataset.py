@@ -2876,7 +2876,12 @@ def _serialize_item(it: dict) -> dict:
     Only `items[]` variant affixes go native (uniform across all sources); the
     other pools (dino_inserts, membership set defs, legendary_green_steel, …) keep their
     legacy structured shape and their own consumers, so they are untouched."""
-    return {**it, "affixes": [_native_affix(a) for a in (it.get("affixes") or [])]}
+    affixes = [_native_affix(a) for a in (it.get("affixes") or [])]
+    if it.get("variant_id") in harvest_affixes_mod.PHIARLAN_SHIELDS:
+        for affix in affixes:
+            if affix["name"] == harvest_affixes_mod.ABSORB_ENCHANTMENTS:
+                affix.update(charges=5, recharge_per_day=5)
+    return {**it, "affixes": affixes}
 
 
 def write(dataset: dict, path: str = OUT_PATH) -> None:

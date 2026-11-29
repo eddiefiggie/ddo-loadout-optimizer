@@ -1265,7 +1265,11 @@ function buildPickerVocabulary(dataset) {
   const meta = ds.metadata || {};
   // Before #1005 the picker exposed Bulwark's percentage under this label.
   // Migrate player input only. A raw item or flat HP affix keeps its own name.
-  const aliases = { "Maximum Hit Points": "Conditioning", ...(ds._affixAliases || meta.affix_aliases || {}) };
+  const aliases = {
+    "Maximum Hit Points": "Conditioning",
+    "Absorb Enchantment Spells clicky": "Absorb Enchantment Spells",
+    ...(ds._affixAliases || meta.affix_aliases || {}),
+  };
   const canonical = (name) => {
     const n = String(name == null ? "" : name).trim();
     return (aliases[n] != null) ? aliases[n] : n;

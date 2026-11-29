@@ -111,8 +111,8 @@ def test_the_build_stamps_the_switch():
     # 12 items (13 variants) freed, 23 affixes confirmed.
     # The #907 close-out read Eidolon's `29<u></u>` and declined Exceptional Resistance
     # (Reflex): 2 freed, 6 confirmed. The 18 still whole are accepted (evidence doc).
-    assert ha["replaced"] == 126 and ha["added"] == 32 and ha["kept_whole"] == 22
-    assert ha["complete_records"] == 3
+    assert ha["replaced"] == 126 and ha["added"] == 32 and ha["kept_whole"] == 20
+    assert ha["complete_records"] == 5
     assert ha["unchanged"] == 24225
     assert ha["weapon_kind_on_non_weapon"] == 7
 
@@ -131,3 +131,16 @@ def test_reviewed_tactics_lists_do_not_depend_on_planner_affixes():
             assert stats["complete_records"] == 1
             if slot == "Helm":
                 assert affixes["Max Filigree Slots"] == ("Untyped", "3")
+
+
+def test_battered_shield_affixes_survive_planner_removal():
+    shard = HA.load()
+    for name in HA.BATTERED_SHIELDS:
+        raw = {"name": name, "slot": "Offhand", "affixes": []}
+        result, stats = HA.apply([raw], shard)
+        assert stats["complete_records"] == 1
+        assert [(a["name"], a["type"], a["value"]) for a in result[0]["affixes"]] == [
+            ("Armor Class", "Shield", "6"), ("Enhancement Bonus (Armor)", "Enhancement", "+3"),
+            ("Acid Guard", "Bool", 1), ("Acid Absorption", "Enhancement", "15"),
+            ("Absorb Enchantment Spells", "Bool", 1),
+        ]
