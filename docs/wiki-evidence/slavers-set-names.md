@@ -131,3 +131,39 @@ Each blank has two equip locations. The same Prefix applies in either location.
 | Chains | Neck, waist | [ML8](https://ddowiki.com/?oldid=628933) | [ML28](https://ddowiki.com/?oldid=631926) |
 | Five Rings | Finger, trinket | [ML8](https://ddowiki.com/?oldid=630873) | [ML28](https://ddowiki.com/?oldid=632250) |
 | Shackles | Wrist, feet | [ML8](https://ddowiki.com/?oldid=634571) | [ML28](https://ddowiki.com/?oldid=632838) |
+
+### Slave Lords Bonus, Extra and Suffix (.40 candidate)
+
+The coordinating reviewer inspected the current station table, revision 715666,
+and its linked effect pages in internal Chrome. Heroic/Legendary values below
+are for the ML8/ML28 blanks. Both tiers retain the existing station, one choice
+per slot, and their existing option identities and order.
+[Station table](https://ddowiki.com/page/Slave_Lords_Crafting)
+
+| Newly Wiki-owned choices | Both tiers unless specified |
+|---|---|
+| Bonus (20) | Quality STR/DEX/CON/INT/WIS/CHA 1/3, False Life 4/12, Fortification 17%/35%, MRR and PRR 2/8. |
+| Extra (8) | Enhancement Shatter and Vertigo 6/15, Equipment Spell Focus Mastery 2/6 and Spell Penetration 3/8. |
+| Suffix (45) | Ten single spellpower choices 70/142 Equipment and nine already present single lore choices 10%/21% Equipment. Accuracy 8/20 Competence, Seeker 5/13 Enhancement, Resistance 4/10 Resistance. Heroic Deadly 4 Competence. |
+
+The canonical spellpower names and typed lore channels follow the linked effect
+pages. Radiance Lore covers Light and Alignment; Void Lore covers Negative and
+Poison. Kinetic Lore occurs in the general lore taxonomy. The exact station
+selection and damage guard menu remain unverified. Quality skill membership,
+particularly UMD, is also unresolved. Legendary Deadly's 10 at the station
+conflicts with 14 on the effect page. Remaining planner options preserve the
+prior types for Stunning, Armor-Piercing, skills, Deception and Tendon Slice.
+[Spell Power](https://ddowiki.com/?oldid=695517) · [Spell Lore](https://ddowiki.com/?oldid=682774) ·
+[Skills](https://ddowiki.com/?oldid=701579) · [Deadly](https://ddowiki.com/?oldid=682765) ·
+[Accuracy](https://ddowiki.com/?oldid=682766) · [Seeker](https://ddowiki.com/?oldid=682718) ·
+[Shatter](https://ddowiki.com/?oldid=637837) · [Vertigo](https://ddowiki.com/?oldid=682728) ·
+[Spell Focus Mastery](https://ddowiki.com/?oldid=612763) · [Spell Penetration](https://ddowiki.com/?oldid=702640)
+
+On .39, pinning Legendary Chains and Belt of Whirling Blades credited 16 to
+Tendon Slice: ten percentage points of crafted proc chance added to six
+seconds of worn duration. The two crafted recipes now score their chance
+separately, retaining their original exclusion keys and existing bonus type.
+Saved result snapshots keep the figures from their original solve. Native
+percent units now reach the result, farming plan, exclusion picker and exports
+for these two recipes, all 18 lore recipes, and four Fortification recipes.
+[Tendon Slice](https://ddowiki.com/?oldid=673271) · [Worn duration receipts](tactics-affix-ownership.md)

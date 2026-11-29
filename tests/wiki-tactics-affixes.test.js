@@ -21,3 +21,36 @@ test("printed Tendon Slice duration and Insight tactical DCs take their respecti
     assert.deepStrictEqual(targets.map(t => result.effective[t]), [duration, dc, dc, dc]);
   }
 });
+
+test("Slaver's crafted proc chance and worn duration score independently; percent recipes retain their keys", async () => {
+  const { dataset, highs } = await solveEnv();
+  const { craftOptionIndex } = require("../web/wizard");
+  const { stripResult, migrateResult } = require("../web/persist");
+  const { farmingPlan } = require("../web/farming");
+  const { toPortableJSON } = require("../web/exporters");
+  const index = craftOptionIndex(dataset);
+  for (const [tier, hostName, chance, lore, fort] of [
+    ["heroic", "Chains", 4, 10, 87], ["legendary", "Legendary Chains", 10, 21, 177],
+  ]) {
+    const hosts = [hostName, "Belt of Whirling Blades"].map(name => dataset.items.find(i => i.variant_id === name));
+    const targets = ["Tendon Slice", "Tendon Slice Proc Chance", "Acid Lore", "Fortification"];
+    const slotConstraints = Object.fromEntries(hosts.map(i => [i.slot, { type: "pin", variant_id: i.variant_id }]));
+    async function solve(blocklist) {
+      const model = buildModel(hosts, { mlCap: 34, targets, slotConstraints, blocklist, craftingRung: "everything" },
+        [], [], [], [], {}, [], {}, null, {}, [], dataset.slavers);
+      return solveLexicographic(model, highs);
+    }
+    const result = await solve([]);
+    assert.equal(result.status, "optimal");
+    assert.deepStrictEqual(targets.map(k => result.effective[k]), [6, chance, lore, fort]);
+    const key = "craft:slavers:Extra|" + tier + ":Tendon Slice +" + chance + " (Enhancement)";
+    assert.equal(index.find(row => row.id === key).name, "Tendon Slice Proc Chance +" + chance + "%");
+    assert.equal((await solve([key])).effective["Tendon Slice Proc Chance"], 0);
+    const snapshot = migrateResult(JSON.parse(JSON.stringify(stripResult(result))));
+    const rec = { name: "Slaver", inputs: {}, snapshot };
+    for (const label of ["Tendon Slice Proc Chance +" + chance + "%", "Acid Lore +" + lore + "%"]) {
+      assert(JSON.stringify(farmingPlan(rec)).includes(label));
+      assert(JSON.stringify(toPortableJSON(rec).resolved.loadout).includes(label));
+    }
+  }
+});
