@@ -23,21 +23,12 @@ keys; #687 folded them into one family once #194 made both reachable.
 """
 from __future__ import annotations
 
-from src import crafting_catalog, lgs_weapon
+from src import crafting_catalog, lgs_weapon, lgs_equipment
 
 CLASSES = crafting_catalog.LEGENDARY_GREEN_STEEL_CLASSES
 TIERS = (1, 2, 3)
 
 
-# Individual equipment augment tooltips, grouped by guard and altar tier.
-_GUARDS = {
-    "Lightning Guard": ("electric", (737265, 737301, 737337)),
-    "Acid Guard": ("acid", (737271, 737307, 737343)),
-    "Fire Guard": ("fire", (737277, 737313, 737349)),
-    "Ice Guard": ("cold", (737295, 737331, 737367)),
-    "Evil Guard": ("evil", (737283, 737319, 737355)),
-    "Good Guard": ("good", (737289, 737325, 737361)),
-}
 _AUTOHEAL_LEGACY = ". Only the highest value of each Autoheal type applies"
 
 
@@ -45,14 +36,8 @@ def _equipment_tooltip(record):
     if record["item_class"] != "accessory":
         return
     index = record["tier"] - 1
-    guard = _GUARDS.get(record["name"])
     affixes = record["affixes"]
-    if guard and len(affixes) == 1 and affixes[0]["stat"] == record["name"]:
-        damage, revisions = guard
-        dice = (10, 14, 15)[index]
-        affixes[0].update(bonus_type="Bool", value=1)
-        record["effect_detail"] = f"{record['name']}: chance to deal {dice}d6 {damage} damage when hit"
-    elif len(affixes) == 2 and affixes[1]["stat"] == _AUTOHEAL_LEGACY:
+    if len(affixes) == 2 and affixes[1]["stat"] == _AUTOHEAL_LEGACY:
         revisions = (737293, 737329, 737365)
         record["legacy_secondary"] = _AUTOHEAL_LEGACY
         affixes[1]["stat"] = "Positive Autoheal"
@@ -90,13 +75,13 @@ def build_legendary_green_steel(catalog=None):
             by_tier[r["tier"]] = by_tier.get(r["tier"], 0) + 1
         by_class[item_class] = {
             "source_options": (sum(len(lgs_weapon.options(t)) for t in TIERS) if item_class == "weapon"
-                               else crafting_catalog.count_menu_options(keys, catalog)),
+                               else len(TIERS) * len(lgs_equipment.GUARDS) + crafting_catalog.count_menu_options(keys, catalog)),
             "options_eligible": len(recs),
             "by_tier": by_tier,
             "tiers_sourced": sorted(by_tier),
             "tiers_pending": sorted(t for t in TIERS if by_tier.get(t, 0) == 0),
             "source": (", ".join(f"https://ddowiki.com/?oldid={rev}" for rev in lgs_weapon.REVISIONS.values())
-                       if item_class == "weapon" else "gearplanner_crafting.json: " + ", ".join(keys)),
+                       if item_class == "weapon" else "Wiki Material Dominion Guard augments and gearplanner_crafting.json: " + ", ".join(keys)),
         }
     source_options = sum(c["source_options"] for c in by_class.values())
     coverage = {

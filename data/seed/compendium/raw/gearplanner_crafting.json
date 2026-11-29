@@ -43464,18 +43464,6 @@
             {
                 "affixes": [
                     {
-                        "name": "Acid Guard",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "quests": [
-                    "Legendary Altar of Invasion"
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Acid Intensity",
                         "type": "Enhancement",
                         "value": "20"
@@ -43541,18 +43529,6 @@
             {
                 "affixes": [
                     {
-                        "name": "Evil Guard",
-                        "type": "Untyped",
-                        "value": "10"
-                    }
-                ],
-                "quests": [
-                    "Legendary Altar of Invasion"
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "False Life",
                         "type": "Profane",
                         "value": "28"
@@ -43604,18 +43580,6 @@
             {
                 "affixes": [
                     {
-                        "name": "Fire Guard",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "quests": [
-                    "Legendary Altar of Invasion"
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Fire Intensity",
                         "type": "Enhancement",
                         "value": "20"
@@ -43652,18 +43616,6 @@
             {
                 "affixes": [
                     {
-                        "name": "Good Guard",
-                        "type": "Untyped",
-                        "value": "10"
-                    }
-                ],
-                "quests": [
-                    "Legendary Altar of Invasion"
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Healing Intensity",
                         "type": "Enhancement",
                         "value": "20"
@@ -43676,33 +43628,9 @@
             {
                 "affixes": [
                     {
-                        "name": "Ice Guard",
-                        "type": "Untyped",
-                        "value": "10"
-                    }
-                ],
-                "quests": [
-                    "Legendary Altar of Invasion"
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Ice Intensity",
                         "type": "Enhancement",
                         "value": "20"
-                    }
-                ],
-                "quests": [
-                    "Legendary Altar of Invasion"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Lightning Guard",
-                        "type": "Untyped",
-                        "value": "10"
                     }
                 ],
                 "quests": [
@@ -43842,33 +43770,9 @@
             {
                 "affixes": [
                     {
-                        "name": "Acid Guard",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "quests": [
-                    "Legendary Altar of Subjugation"
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Acid Intensity",
                         "type": "Insight",
                         "value": "10"
-                    }
-                ],
-                "quests": [
-                    "Legendary Altar of Subjugation"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Evil Guard",
-                        "type": "Untyped",
-                        "value": "14"
                     }
                 ],
                 "quests": [
@@ -43929,18 +43833,6 @@
             {
                 "affixes": [
                     {
-                        "name": "Fire Guard",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "quests": [
-                    "Legendary Altar of Subjugation"
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Fire Intensity",
                         "type": "Insight",
                         "value": "10"
@@ -43965,33 +43857,9 @@
             {
                 "affixes": [
                     {
-                        "name": "Good Guard",
-                        "type": "Untyped",
-                        "value": "14"
-                    }
-                ],
-                "quests": [
-                    "Legendary Altar of Subjugation"
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Healing Intensity",
                         "type": "Insight",
                         "value": "10"
-                    }
-                ],
-                "quests": [
-                    "Legendary Altar of Subjugation"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Ice Guard",
-                        "type": "Untyped",
-                        "value": "14"
                     }
                 ],
                 "quests": [
@@ -44069,18 +43937,6 @@
                         "name": "Inherent Fire Resistance -",
                         "type": "Insight",
                         "value": "25"
-                    }
-                ],
-                "quests": [
-                    "Legendary Altar of Subjugation"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Lightning Guard",
-                        "type": "Untyped",
-                        "value": "14"
                     }
                 ],
                 "quests": [
@@ -44220,18 +44076,6 @@
             {
                 "affixes": [
                     {
-                        "name": "Acid Guard",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "quests": [
-                    "Legendary Altar of Devastation"
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Acid Intensity",
                         "type": "Quality",
                         "value": "5"
@@ -44252,18 +44096,6 @@
                         "name": "Negative Resistance",
                         "type": "Enhancement",
                         "value": "25"
-                    }
-                ],
-                "quests": [
-                    "Legendary Altar of Devastation"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Evil Guard",
-                        "type": "Untyped",
-                        "value": "15"
                     }
                 ],
                 "quests": [
@@ -44324,18 +44156,6 @@
             {
                 "affixes": [
                     {
-                        "name": "Fire Guard",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "quests": [
-                    "Legendary Altar of Devastation"
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Fire Intensity",
                         "type": "Quality",
                         "value": "5"
@@ -44360,33 +44180,9 @@
             {
                 "affixes": [
                     {
-                        "name": "Good Guard",
-                        "type": "Untyped",
-                        "value": "15"
-                    }
-                ],
-                "quests": [
-                    "Legendary Altar of Subjugation"
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Healing Intensity",
                         "type": "Quality",
                         "value": "5"
-                    }
-                ],
-                "quests": [
-                    "Legendary Altar of Devastation"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Ice Guard",
-                        "type": "Untyped",
-                        "value": "15"
                     }
                 ],
                 "quests": [
@@ -44447,18 +44243,6 @@
                         "name": "Inherent Fire Resistance -",
                         "type": "Competence",
                         "value": "17"
-                    }
-                ],
-                "quests": [
-                    "Legendary Altar of Devastation"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Lightning Guard",
-                        "type": "Untyped",
-                        "value": "15"
                     }
                 ],
                 "quests": [

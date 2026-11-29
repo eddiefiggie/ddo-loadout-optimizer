@@ -104,3 +104,19 @@ def test_wiki_weapon_options_are_independent_and_keep_verified_ability_values():
         for ability in ("Strength", "Dexterity", "Constitution", "Intelligence", "Wisdom", "Charisma"):
             choice = next(r for r in choices if r["name"] == ability)
             assert choice["affixes"] == [{"stat": ability, "bonus_type": bonus, "value": value, "unit": "flat"}]
+
+
+def test_material_dominion_guards_are_sourced_independently_of_equipment_menus():
+    catalog = CC.load_catalog()
+    for tier in (1, 2, 3):
+        menu = catalog[f"T{tier} (Equipment)"]["*"]
+        assert len(menu) == 21
+        assert not any(r["affixes"][0]["name"].endswith(" Guard") for r in menu)
+        menu.clear()
+    records = lgs.build_legendary_green_steel(catalog)["records"]
+    for tier, station in enumerate(("Invasion", "Subjugation", "Devastation"), start=1):
+        guards = [r for r in records if r["item_class"] == "accessory" and r["tier"] == tier]
+        assert [r["name"] for r in guards] == [
+            "Acid Guard", "Evil Guard", "Fire Guard", "Good Guard", "Ice Guard", "Lightning Guard"]
+        assert all(r["source_stations"] == ["Legendary Altar of " + station] for r in guards)
+        assert len({r["wiki_url"] for r in guards}) == 6
