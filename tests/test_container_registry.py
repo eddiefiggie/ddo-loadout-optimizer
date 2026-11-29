@@ -445,7 +445,7 @@ def _shipped_source_options():
         "dino_inserts": dino_inserts_source,
         "nearly_complete": nc["source_options"],
         "nearly_complete_per_item": nc["per_item_source_options"],
-        "seal": seal.build_seal(catalog)["source_options"],
+        "seal": seal.build_seal()["source_options"],
         "legendary_green_steel": legendary_green_steel.build_legendary_green_steel(catalog)["source_options"],
         "slavers": slavers.build_slavers(catalog)["source_options"],
         # #765 — recomputed from the catalog like every sibling here, so the count
