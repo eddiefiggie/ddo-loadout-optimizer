@@ -143,3 +143,17 @@ Widening that list is a **harvest, in this order**: re-read the page per
 `harvest-method.md`, amend the ruling and table above with the verbatim text, then
 add the name. Adding the name first is the edit that makes a red build green while
 shipping an unsourced value — exactly what the gate exists to prevent.
+
+### Ordinary accessory and armor inserts (.33)
+
+The Accessories and Armor tables independently supply 17 Scale and 17 Claw
+ordinary accessory choices, six armor Scales and three armor Fangs. Each insert
+is one choice. Silverscale grants three differently typed amplifications, and
+the two raid fragments each grant four effects. Slot categories, raid acquisition,
+menu order and saved exclusion keys retain their existing representation.
+[Dinosaur Bone crafting, revision 704041](https://ddowiki.com/?oldid=704041)
+
+The current insert selector consumes ordinary accessory menus. Artifact-specific
+raw menus have no separate selector path. Horn’s Enhanced Ghostly carries
+additional effects, and Fang’s Deception tooltip gives both attack and damage.
+Their menus remain outside this transfer. [Deception insert](https://ddowiki.com/?oldid=737238)

@@ -22,6 +22,8 @@ in the solver model, so their blanks are disclosed-deferred rather than dropped.
 """
 from __future__ import annotations
 
+from src import dino_wiki_menus
+
 import json
 
 from src import dino_parser
@@ -92,12 +94,13 @@ def _native_insert_records(catalog):
             unit["name"] = opt["name"]
         return unit
 
+    wiki_menus = dino_wiki_menus.menus()
     for dino_type in _DINO_TYPES:
         for category in _DINO_CATEGORIES:
             keys = _pool_keys(dino_type, category)
             key = keys[0]
             qs_key = keys[1] if len(keys) > 1 else None
-            if key not in catalog:
+            if key not in wiki_menus and key not in catalog:
                 continue  # not every (type, category) pool exists (e.g. Claw Armor)
             # #283 — the quarterstaff sibling pool, when gear-planner ships one.
             # Indexed by option name for the merge below.
@@ -109,7 +112,8 @@ def _native_insert_records(catalog):
                     source_options += 1
                     qs_options += 1
                     qs_by_name[(opt.get("name") or "").strip()] = opt
-            for opt in crafting_catalog.menu_options(key, catalog):
+            options = wiki_menus[key] if key in wiki_menus else crafting_catalog.menu_options(key, catalog)
+            for opt in options:
                 source_options += 1
                 affixes = [crafting_catalog.legacy_affix(a)
                            for a in crafting_catalog.iter_affixes(opt)]
@@ -426,7 +430,7 @@ def native_dino_hosts(planner_items=None, catalog=None, blank_source_items=None)
             continue                      # names a quarterstaff pool: #283's
         slots = []
         for raw, (dino_type, category, _qs) in parsed:
-            if str(raw).strip() not in cat:
+            if str(raw).strip() not in cat and str(raw).strip() not in dino_wiki_menus.KEYS:
                 raise SystemExit(
                     f"dino native hosts: {name!r} draws from {str(raw).strip()!r}, "
                     "which the crafting catalog does not define. Upstream dropped "
@@ -761,7 +765,8 @@ def build_dino(seed, catalog=None, sets_catalog=None, planner_items=None):
     # What the native pools OFFERED, for the fan-out gate's cardinality rule.
     coverage["insert_source_options"] = insert_source_options
     coverage["inserts_quarantined"] = 0
-    coverage["insert_source"] = "gearplanner_crafting.json: <Type> (<Category>) menus"
+    coverage["insert_source"] = f"{dino_wiki_menus.SOURCE} and remaining gearplanner_crafting.json menus"
+    coverage["wiki_insert_menus"] = sorted(dino_wiki_menus.KEYS)
     coverage["by_type"] = {t: sum(1 for r in insert_records if r["dino_type"] == t)
                            for t in _DINO_TYPES}
     _by_key = {}
