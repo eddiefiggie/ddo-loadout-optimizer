@@ -29,6 +29,16 @@ SWITCHED = ("Weapon", "Armor", "Offhand", "Ring", "Necklace", "Trinket", "Bracer
             "Helm", "Cloak", "Belt", "Gloves", "Boots", "Quiver")
 
 
+# Complete enchantment lists reviewed in docs/wiki-evidence/tactics-affix-ownership.md.
+# The retained template harvest supplies the ordinary affixes. The item tooltip
+# supplies the Tendon Slice duration and the Admiral's artifact capacity.
+_TACTICS_RECEIPTS = {
+    "Belt of Whirling Blades": (628527, 6),
+    "Legendary Belt of Whirling Blades": (631813, 11),
+    "The Brass Admiral": (635304, 11),
+}
+
+
 def load(path: str = SHARD_PATH) -> dict:
     with open(path, encoding="utf-8") as fh:
         shard = json.load(fh)
@@ -96,6 +106,19 @@ def apply(raw_items, shard: dict, switched=SWITCHED):
             out.append(it)
             continue
         stats["records"] += 1
+        if it["name"] in _TACTICS_RECEIPTS:
+            revision, duration = _TACTICS_RECEIPTS[it["name"]]
+            if h.get("revid") != revision or h.get("unread") != ["Tactics"]:
+                raise ValueError(f"Recheck complete Wiki enchantments for {it['name']}: harvest changed")
+            tendon = ("Tendon Slice", "Untyped", duration)
+            if it["name"] == "The Brass Admiral":
+                complete = [("Max Filigree Slots", "Untyped", 3), *h["affixes"], tendon]
+            else:
+                complete = [tendon, *h["affixes"]]
+            affixes = [{"name": n, "type": t, "value": fmt(n, v, t)} for n, t, v in complete]
+            out.append(dict(it, affixes=affixes))
+            stats["complete_records"] = stats.get("complete_records", 0) + 1
+            continue
         if h.get("unread"):
             stats["kept_whole"] += 1
             out.append(it)
