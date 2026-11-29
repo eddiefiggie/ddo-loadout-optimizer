@@ -120,6 +120,10 @@ def _native_insert_records(catalog):
                 if not affixes:
                     continue
                 unit = _unit(dino_type, category, opt, affixes)
+                if category == "Accessory" and key in wiki_menus and len(affixes) == 1:
+                    artifact_value = dino_wiki_menus.ARTIFACT_VALUES.get(affixes[0]["stat"])
+                    if artifact_value is not None:
+                        unit["artifact_value"] = artifact_value
                 if not has_qs:
                     records.append(unit)
                     continue

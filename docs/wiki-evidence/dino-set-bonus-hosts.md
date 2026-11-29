@@ -157,3 +157,13 @@ The current insert selector consumes ordinary accessory menus. Artifact-specific
 raw menus have no separate selector path. Horn’s Enhanced Ghostly carries
 additional effects, and Fang’s Deception tooltip gives both attack and damage.
 Their menus remain outside this transfer. [Deception insert](https://ddowiki.com/?oldid=737238)
+
+### Minor-artifact values (#1069)
+
+For accessory Scales, the minor-artifact column gives 58 Enhancement HP and
+15 Enhancement for each of the six abilities. Accessory Claws grant 38
+Enhancement PRR or MRR, 17 Enhancement Assassinate, or 10 Equipment Spell
+Penetration on these hosts. The six artifact blanks are Belt, Boots, Bracers,
+Gloves, Necklace and Ring. Helmet and Cloak take ordinary values. The two
+versions share the player's insert exclusion. Solved placements retain the
+selected host and granted values when saved. [Wiki table](https://ddowiki.com/?oldid=704041)

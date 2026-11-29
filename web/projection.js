@@ -692,6 +692,9 @@
       const key = dinoInsertKey(ins);
       let placed = false;
       for (let i = 0; i < chosen.length; i++) {
+        const host = chosen[i];
+        if (ins.hostId && (ins.hostId !== (host.variant.variant_id || host.variant.source_item)
+            || ins.hostSlot !== host.slot)) continue;
         if ((remaining[i].get(key) || 0) > 0) {
           remaining[i].set(key, remaining[i].get(key) - 1);
           if (!byIndex.has(i)) byIndex.set(i, []);

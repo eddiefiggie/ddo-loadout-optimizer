@@ -907,6 +907,9 @@ function buildProgram(model) {
   // on either.
   const dinoQsOnly = new Map();    // -> placement vars needing a quarterstaff host
   const dinoBaseOnly = new Map();  // -> placement vars needing a NON-quarterstaff host
+  const hostBoundKeys = new Set((model.dinoInserts || [])
+    .filter(ins => Number.isFinite(ins.artifact_value)).map(dinoSlotKey));
+  const dinoHostSlots = new Map();
   let qc = 0;
   for (const ins of model.dinoInserts || []) {
     const affixes = (ins.affixes && ins.affixes.length)
@@ -915,28 +918,48 @@ function buildProgram(model) {
       : (ins.stat ? [{ stat: ins.stat, bonus_type: ins.bonus_type, value: ins.value, unit: ins.unit }] : []);
     const onTarget = affixes.filter((a) => targetSet.has(a.stat) && a.value > 0);
     if (!ins.dino_type || onTarget.length === 0) continue;
-    const q = "q" + qc++;
-    extraVars.push(q);
-    dinoMeta.set(q, {
-      dino_type: ins.dino_type, category: ins.category || "Accessory",
-      name: ins.name, affixes, wiki_url: ins.wiki_url,
-    });
     const key = dinoSlotKey(ins);
-    if (!dinoByKey.has(key)) dinoByKey.set(key, []);
-    dinoByKey.get(key).push(q);
-    if (ins.quarterstaff === true || ins.quarterstaff === false) {
-      const side = ins.quarterstaff === true ? dinoQsOnly : dinoBaseOnly;
-      if (!side.has(key)) side.set(key, []);
-      side.get(key).push(q);
+    // Affected accessory slots use a placement bound to the actual worn variant.
+    // All choices for those slots share that host's physical capacity, including
+    // the equal-value alternatives. Other Dino pools keep their aggregate model.
+    const hostBound = hostBoundKeys.has(key);
+    const hosts = hostBound ? xVars.filter(x => (x.variant.dino_slots_norm || []).includes(key)) : [null];
+    for (const host of hosts) {
+      const q = "q" + qc++;
+      extraVars.push(q);
+      const grants = host && host.variant.artifact && Number.isFinite(ins.artifact_value)
+        ? affixes.map(a => ({ ...a, value: ins.artifact_value })) : affixes;
+      dinoMeta.set(q, {
+        dino_type: ins.dino_type, category: ins.category || "Accessory",
+        name: ins.name, affixes: grants, wiki_url: ins.wiki_url,
+        ...(host ? { hostId: host.variant.variant_id || host.variant.source_item, hostSlot: host.slot } : {}),
+      });
+      if (host) {
+        const hostKey = host.name + "|" + key;
+        if (!dinoHostSlots.has(hostKey)) {
+          const capacity = host.variant.dino_slots_norm.filter(s => s === key).length;
+          dinoHostSlots.set(hostKey, { vars: [], hostVar: host.name, capacity });
+        }
+        dinoHostSlots.get(hostKey).vars.push(q);
+      } else {
+        if (!dinoByKey.has(key)) dinoByKey.set(key, []);
+        dinoByKey.get(key).push(q);
+        if (ins.quarterstaff === true || ins.quarterstaff === false) {
+          const side = ins.quarterstaff === true ? dinoQsOnly : dinoBaseOnly;
+          if (!side.has(key)) side.set(key, []);
+          side.get(key).push(q);
+        }
+      }
+      for (const a of grants) {
+        if (!targetSet.has(a.stat) || !(a.value > 0)) continue;
+        const k = `${a.stat}||${_equivType(a.bonus_type)}`;
+        if (!zByBucket.has(k)) zByBucket.set(k, []);
+        zByBucket.get(k).push(zOf([q], a.value, a, ins.name || ins.dino_type));
+      }
     }
-    // Gate ONLY the on-target affixes into buckets (off-target affixes of the same
-    // unit ride along physically but add no objective terms); one shared gate [q]
-    // keeps the multi-affix placement all-or-nothing.
-    for (const a of onTarget) {
-      const k = `${a.stat}||${_equivType(a.bonus_type)}`;
-      if (!zByBucket.has(k)) zByBucket.set(k, []);
-      zByBucket.get(k).push(zOf([q], a.value, a, ins.name || ins.dino_type));
-    }
+  }
+  for (const { vars, capacity, hostVar } of dinoHostSlots.values()) {
+    extraConstraints.push(`${vars.join(" + ")} - ${capacity} ${hostVar} <= 0`);
   }
   // capacity: sum(q of key) - sum(open_dino_slots_of_key(item) * x_item) <= 0,
   // where the host sum is restricted to the hosts that placement is allowed on.
@@ -2649,6 +2672,7 @@ function readSolution(res, program, precomputedVisible) {
   // crafting slots, so "no active set" does not make it free; it stays.
   chosen = chosen.filter((c) => {
     if (!c._twinOf || c.slot !== "Ring") return true;
+    if (dinoPlaced.some(p => p.hostId === c.variant.variant_id)) return true;
     const id = c.variant.variant_id;
     if (c.variant.set_drop_roll_source) {
       if (jokerPlaced.some(p => p.host === id) || setAugmentsPlaced.some(p => p.host === id)
