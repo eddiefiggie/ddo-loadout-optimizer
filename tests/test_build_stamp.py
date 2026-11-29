@@ -167,3 +167,19 @@ def test_only_player_facing_paths_oblige_a_bump():
     # player-facing" is not an actionable failure message.
     assert B.requires_stamp_bump(["docs/a.md", "web/results.js", "web/solver.js"]) == [
         "web/results.js", "web/solver.js"]
+
+
+def test_pacific_release_numbering():
+    from datetime import datetime
+    from scripts.check_stamp_advanced import check_next
+
+    for previous, instant, expected, rejected in [
+        ("11282026.28", "2026-11-29T07:59:59+00:00", "11282026.29", "11282026.30"),
+        ("11282026.28", "2026-11-29T08:00:00+00:00", "11292026.1", "11282026.29"),
+        ("07032026.8", "2026-07-04T07:00:00+00:00", "07042026.1", "07042026.9"),
+        ("10312026.2", "2026-11-01T08:30:00+00:00", "11012026.1", "11012026.2"),
+        ("11012026.1", "2026-11-01T09:30:00+00:00", "11012026.2", "11012026.02"),
+    ]:
+        at = datetime.fromisoformat(instant)
+        assert check_next(previous, expected, at) == 0
+        assert check_next(previous, rejected, at) == 1
