@@ -179,3 +179,20 @@ def test_attach_drops_unresolved_names_and_discloses_them():
     assert out["set_names_unresolved"] == {
         "heroic": ["Slave Lord's Sorcery", "Slave's Endurance"],
         "legendary": ["Legendary Slave Lord's Might", "Legendary Slave's Endurance"]}
+
+
+def test_wiki_prefix_options_and_dual_slot_host_identities():
+    from src import crafting_catalog
+    catalog = crafting_catalog.load_catalog()
+    for tier, prefix, values in [
+        ("heroic", "", [5, 5, 5, 18, 70, 5, 12, 5, 5, 96]),
+        ("legendary", "Legendary ", [13, 13, 13, 50, 142, 13, 33, 13, 13, 269]),
+    ]:
+        key = slavers.pool_key("Prefix", tier)
+        assert key not in catalog
+        records = [r for r in slavers.build_slavers(catalog)["records"] if r["pool_key"] == key]
+        assert [r["affixes"][0]["value"] for r in records] == values
+        assert all(r["affixes"][0]["bonus_type"] == "Enhancement" for r in records)
+        for name in ("Chains", "Five Rings", "Shackles"):
+            assert slavers.crafting_labels({"name": prefix + name}) == [key]
+        assert slavers.crafting_labels({"name": "Other", "crafting": [key]}) == []

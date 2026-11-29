@@ -10879,100 +10879,6 @@
             }
         ]
     },
-    "Legendary Slaver's Prefix Slot": {
-        "*": [
-            {
-                "affixes": [
-                    {
-                        "name": "Charisma",
-                        "type": "Enhancement",
-                        "value": 13
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Constitution",
-                        "type": "Enhancement",
-                        "value": 13
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Dexterity",
-                        "type": "Enhancement",
-                        "value": 13
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "False Life",
-                        "type": "Enhancement",
-                        "value": 50
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Fortification",
-                        "type": "Enhancement",
-                        "value": 142.0
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Intelligence",
-                        "type": "Enhancement",
-                        "value": 13
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Sheltering",
-                        "type": "Enhancement",
-                        "value": 33
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Strength",
-                        "type": "Enhancement",
-                        "value": 13
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Wisdom",
-                        "type": "Enhancement",
-                        "value": 13
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Wizardry",
-                        "type": "Enhancement",
-                        "value": 269
-                    }
-                ]
-            }
-        ]
-    },
     "Legendary Slaver's Suffix Slot": {
         "*": [
             {
@@ -37257,26 +37163,6 @@
             }
         ]
     },
-    "One of the following sets, at random": {
-        "Mysterious Ring": [
-            {
-                "name": "The Desert's Biting Sands",
-                "set": "The Desert's Biting Sands"
-            },
-            {
-                "name": "The Desert's Burning Sun",
-                "set": "The Desert's Burning Sun"
-            },
-            {
-                "name": "The Desert's Starless Nights",
-                "set": "The Desert's Starless Nights"
-            },
-            {
-                "name": "The Desert's Writhing Storm",
-                "set": "The Desert's Writhing Storm"
-            }
-        ]
-    },
     "One of the following tactics bonuses": {
         "Hide of the Goristro": [
             {
@@ -42298,100 +42184,6 @@
             }
         ]
     },
-    "Slaver's Prefix Slot": {
-        "*": [
-            {
-                "affixes": [
-                    {
-                        "name": "Charisma",
-                        "type": "Enhancement",
-                        "value": 5
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Constitution",
-                        "type": "Enhancement",
-                        "value": 5
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Dexterity",
-                        "type": "Enhancement",
-                        "value": 5
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "False Life",
-                        "type": "Enhancement",
-                        "value": 18
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Fortification",
-                        "type": "Enhancement",
-                        "value": 70.0
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Intelligence",
-                        "type": "Enhancement",
-                        "value": 5
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Sheltering",
-                        "type": "Enhancement",
-                        "value": 12
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Strength",
-                        "type": "Enhancement",
-                        "value": 5
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Wisdom",
-                        "type": "Enhancement",
-                        "value": 5
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Wizardry",
-                        "type": "Enhancement",
-                        "value": 96
-                    }
-                ]
-            }
-        ]
-    },
     "Slaver's Suffix Slot": {
         "*": [
             {
@@ -46917,12 +46709,6 @@
                 ]
             }
         ]
-    },
-    "Upgradeable - Primary Augment": {
-        "*": []
-    },
-    "Upgradeable - Secondary Augment": {
-        "*": []
     },
     "Upgradeable Item": {
         "Amulet of the Stormreaver": [

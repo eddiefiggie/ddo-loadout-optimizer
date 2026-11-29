@@ -63,7 +63,6 @@ ROLL_POOL_KEYS = (
     "One of the following effects",
     "One of the following Spell Power bonuses",
     "One of the following tactics bonuses",
-    "One of the following sets, at random",
     "Random effect",
 )
 

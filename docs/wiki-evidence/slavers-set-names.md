@@ -115,3 +115,19 @@ The set's headline defensive affix would have scored zero for every player who
 ranked it by the name items engrave, and nothing would have looked wrong. The
 umbrella detector found it within one build of the set becoming reachable, which
 is the case for guards that fail on a population rather than on a date.
+
+### Slave Lords Prefix
+
+The station offers one locked Prefix selection per blank. Both tiers use Enhancement.
+The six abilities grant +5/+13, False Life +18/+50, Fortification +70%/+142%,
+Sheltering +12/+33 to PRR and MRR, and Wizardry +96/+269. The existing option
+names, order, values and exclusion keys are retained. The remaining three ordinary
+slots still use the planner menus. [Station table](https://ddowiki.com/?oldid=715666)
+
+Each blank has two equip locations. The same Prefix applies in either location.
+
+| Blank | Locations | Heroic | Legendary |
+|---|---|---|---|
+| Chains | Neck, waist | [ML8](https://ddowiki.com/?oldid=628933) | [ML28](https://ddowiki.com/?oldid=631926) |
+| Five Rings | Finger, trinket | [ML8](https://ddowiki.com/?oldid=630873) | [ML28](https://ddowiki.com/?oldid=632250) |
+| Shackles | Wrist, feet | [ML8](https://ddowiki.com/?oldid=634571) | [ML28](https://ddowiki.com/?oldid=632838) |

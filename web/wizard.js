@@ -2827,7 +2827,13 @@ function bundleBoxHTML(group, label, count, bodyHTML) {
 function bundleContainerHTML(group, label, keys) {
   const e = _escAttr;
   const list = Array.isArray(keys) ? keys : [];
-  return bundleBoxHTML(group, label, list.length, `<div class="wz-bundle-row">
+  const shortcut = {
+    spellpower: ["Potency", "Potency (all elements)"],
+    schools: ["Spell Focus Mastery", "Spell Focus Mastery (all schools)"],
+  }[group];
+  const button = shortcut ? `<button type="button" class="wz-bundle" data-priority-alias="${e(shortcut[0])}">${e(shortcut[1])}</button>` : "";
+  return bundleBoxHTML(group, label, list.length + (shortcut ? 1 : 0), `<div class="wz-bundle-row">
+        ${button}
         ${list.map((k) => `<button type="button" class="wz-bundle" data-bundle="${e(k)}">${e(k)}</button>`).join("")}
       </div>`);
 }
@@ -8195,6 +8201,11 @@ ${(() => {
         // Composable bundle buttons: append the bundle's affixes to the priority
         // list (deduped); the picked selection lands in the priority order, editable
         // after. Every row is on screen from the start, so nothing reveals anything.
+        root.querySelectorAll("[data-priority-alias]").forEach((btn) => {
+          btn.onclick = () => {
+            if (addPriority(btn.dataset.priorityAlias)) renderRanked();
+          };
+        });
         root.querySelectorAll(".wz-bundle[data-bundle]").forEach((btn) => {
           btn.onclick = () => {
             markDirty();

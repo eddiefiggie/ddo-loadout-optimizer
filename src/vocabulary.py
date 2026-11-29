@@ -174,7 +174,7 @@ def generate_crafting_slot_registry(crafting=None, items=None):
     if items is None:
         items = _load(ITEMS_PATH)
     item_list = items.get("items", items) if isinstance(items, dict) else items
-    from src.seal import crafting_labels
+    from src.slavers import crafting_labels
     for it in item_list or []:
         for c in crafting_labels(it):
             key = c if isinstance(c, str) else (c.get("name") if isinstance(c, dict) else None)
