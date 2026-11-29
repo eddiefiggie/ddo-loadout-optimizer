@@ -105,4 +105,4 @@ jobs:
       # conflict when two branches independently claim the same next value.
       - name: Build stamp must advance (outside the suite — needs history)
         if: steps.scope.outputs.scope != 'docs'
-        run: python3 scripts/check_stamp_advanced.py "${{ github.event.pull_request.base.sha }}"
+        run: python3 scripts/check_stamp_advanced.py "${{ github.event.pull_request.base.sha }}" --release-ref "${{ github.event.pull_request.head.sha }}"

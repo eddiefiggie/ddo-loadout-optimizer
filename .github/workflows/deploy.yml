@@ -49,5 +49,13 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
+      - uses: actions/checkout@v5
+      - name: Verify Pacific release number against the published site
+        run: |
+          curl --fail --silent --show-error --location --retry 3 --max-time 30 \
+            -H 'Cache-Control: no-cache' \
+            "https://eddiefiggie.github.io/ddo-loadout-optimizer/app.js?release-check=${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}" \
+            -o "$RUNNER_TEMP/published-app.js"
+          python3 scripts/check_stamp_advanced.py --published-app "$RUNNER_TEMP/published-app.js"
       - id: deployment
         uses: actions/deploy-pages@v5

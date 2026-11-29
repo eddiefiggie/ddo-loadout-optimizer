@@ -1,37 +1,9 @@
 #!/usr/bin/env python3
-"""#467 — the build stamp must move FORWARD, not merely agree with itself.
-
-`tests/test_build_stamp.py` pins the three stamp locations against EACH OTHER. It
-pins none of them against the previously deployed value, and it cannot: that needs
-history, and a unit test that reads git is a unit test that breaks in a shallow
-clone. So this lives outside the suite and `.github/workflows/ci.yml` invokes it BY
-PATH — the same split, and the same reasoning, as the Utility perf gate (#443).
-
-WHAT IT CATCHES, and why "agreement" was never enough:
-
-  1. A REVERTED stamp. `08232026.3` -> `08222026.3` across all three files is
-     internally consistent, green, and deploys a footer reporting an older build
-     than what is serving. One careless "take ours" on a merge conflict does it,
-     and all three locations are conflict sites in exactly the merges most likely
-     to hit this.
-
-  2. A stamp that did not move AT ALL — the variant that actually fired, on
-     2026-08-24, and the dangerous one because there is no conflict to resolve.
-     Three branches each took `main` at `.7` and each bumped to `.8`, correctly,
-     from the same base. The first merged. Merging `main` into the second produced
-     NO CONFLICT on any stamp file: both sides held `.8`, git saw agreement and
-     said nothing. A second player-facing change was one merge from shipping on an
-     unmoved stamp with every assertion green. Nothing would have asked anyone to
-     look.
-
-WHEN A BUMP IS OWED: only when the diff touches player-facing paths
-(`src/build_stamp.py` owns that list). A tests-only or docs-only PR owes nothing —
-#506 and #510 were exactly that. But NO diff may move the stamp backwards, so the
-directional check runs either way.
-
-Usage:  python3 scripts/check_stamp_advanced.py <base-ref>
-Exit:   0 pass, 1 the stamp did not advance (or regressed), 2 could not compare.
-"""
+"""Validate a PR stamp against its base, or a Pages candidate against the live stamp."""
+from datetime import datetime, timezone
+from pathlib import Path
+from zoneinfo import ZoneInfo
+import argparse
 import os
 import subprocess
 import sys
@@ -39,7 +11,7 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
-from src.build_stamp import parse_stamp, requires_stamp_bump, stamp_is_after  # noqa: E402
+from src.build_stamp import parse_stamp, requires_stamp_bump  # noqa: E402
 from tests.test_build_stamp import BUILD_RE  # noqa: E402
 
 
@@ -62,16 +34,42 @@ def _current_stamp():
     return m.group(1) if m else None
 
 
-def main(argv):
-    if len(argv) != 2:
-        print(__doc__.strip().splitlines()[-3], file=sys.stderr)
-        return 2
-    base = argv[1]
+def next_stamp(previous, instant):
+    parsed = parse_stamp(previous)
+    if parsed is None or instant.utcoffset() is None:
+        raise ValueError("expected a valid prior stamp and timezone-aware release instant")
+    year, month, day, counter = parsed
+    prior_date = datetime(year, month, day).date()
+    release_date = instant.astimezone(ZoneInfo("America/Los_Angeles")).date()
+    if release_date < prior_date:
+        raise ValueError("release date precedes the previous build")
+    iteration = counter + 1 if release_date == prior_date else 1
+    return f"{release_date:%m%d%Y}.{iteration}"
 
+
+def main(argv):
+    parser = argparse.ArgumentParser(description=__doc__)
+    mode = parser.add_mutually_exclusive_group(required=True)
+    mode.add_argument("base", nargs="?")
+    mode.add_argument("--published-app", type=Path)
+    parser.add_argument("--release-ref", default="HEAD")
+    args = parser.parse_args(argv[1:])
+    base = args.base
     current = _current_stamp()
     if parse_stamp(current) is None:
         print(f"FAIL: web/app.js ships an unparseable stamp: {current!r}", file=sys.stderr)
         return 1
+
+    if args.published_app:
+        match = BUILD_RE.search(args.published_app.read_text(encoding="utf-8"))
+        if not match:
+            print("FAIL: cannot establish the published build", file=sys.stderr)
+            return 2
+        previous = match.group(1)
+        if previous == current:
+            print(f"Re-publishing existing release {current}")
+            return 0
+        return check_next(previous, current, datetime.now(timezone.utc))
 
     previous = _stamp_at(base)
     if previous is None:
@@ -105,15 +103,24 @@ def main(argv):
               file=sys.stderr)
         return 1
 
-    if not stamp_is_after(current, previous):
-        print(f"FAIL: the stamp went BACKWARDS: {previous} -> {current}."
-              "\nA consistently-reverted stamp passes every tree-only assertion and"
-              " deploys a footer reporting an older build than what is serving."
-              "\nNote the ordering is numeric, not lexicographic: .10 follows .9.",
-              file=sys.stderr)
-        return 1
+    result = _git("show", "-s", "--format=%cI", args.release_ref)
+    if result.returncode:
+        print(result.stderr, file=sys.stderr)
+        return 2
+    return check_next(previous, current, datetime.fromisoformat(result.stdout.strip()))
 
-    print("PASS: the stamp advanced.")
+
+def check_next(previous, current, instant):
+    try:
+        expected = next_stamp(previous, instant)
+    except ValueError as error:
+        print(f"FAIL: {error}", file=sys.stderr)
+        return 1
+    if current != expected:
+        print(f"FAIL: previous {previous}, release instant {instant.isoformat()}, "
+              f"expected {expected}, found {current}", file=sys.stderr)
+        return 1
+    print(f"PASS: {previous} -> {expected}")
     return 0
 
 
