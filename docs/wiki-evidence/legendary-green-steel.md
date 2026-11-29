@@ -85,3 +85,20 @@ one by analogy.
 - `tests/test_container_registry.py` — both containers reachable, 8 / 40 hosts,
   the accessory pool's expansion pass left its stamp.
 - `build_dataset.py` — fails when either pool has options and no verified host.
+
+## Wiki-owned ordinary weapon options (.32)
+
+Each detailed table lists 36 weapon recipes. At a single altar, several recipes
+grant identical ordinary effects. The picker preserves 25 choices per altar:
+six spell powers, six damage triggers, six abilities, one MRR, five absorptions
+and one healing amplification. Positive damage carries Good Aligned on the same
+choice. The tier-three dual-focus bonus is a separate recipe condition.
+[System](https://ddowiki.com/?oldid=668146) · [Tier 1](https://ddowiki.com/?oldid=698273) · [Tier 2](https://ddowiki.com/?oldid=698095) · [Tier 3](https://ddowiki.com/?oldid=697644)
+
+The detailed recipes specify +12 Enhancement, +6 Insight and +2 Exceptional
+ability bonuses. The individual ML26 weapon augment tooltips corroborate the
+first two tiers where the overview differs. [Air CHA tier 1](https://ddowiki.com/?oldid=737374) · [Water STR tier 1](https://ddowiki.com/?oldid=737405) · [Air CHA tier 2](https://ddowiki.com/?oldid=737410) · [Water STR tier 2](https://ddowiki.com/?oldid=737441)
+
+The 81 equipment choices and item declarations for the 40 weapon blanks still
+depend on planner data. Conditional weapon damage retains its existing presence
+representation. Option order, names, station and exclusion keys remain stable.

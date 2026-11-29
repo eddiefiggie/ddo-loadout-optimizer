@@ -22,6 +22,8 @@ mirrors the pipeline's percent/flat split for callers that need the legacy
 """
 from __future__ import annotations
 
+from src import lgs_weapon
+
 import json
 import os
 
@@ -215,7 +217,7 @@ def count_menu_options(keys, catalog: dict = None) -> int:
 
 def legendary_green_steel_records(catalog: dict = None) -> list:
     """ATOMIC Legendary Green Steel option records (#194, unified by #687), sourced
-    natively from the six ``T<n> (Equipment|Weapon)`` menu pools: ONE record per
+    from the Wiki weapon tables and the three raw equipment menus: ONE record per
     craftable option, tagged with its ``item_class`` (``accessory`` / ``weapon``)
     and integer ``tier`` (1/2/3), carrying its own ``affixes`` list. No gate —
     Bool/Untyped options pass through.
@@ -225,7 +227,7 @@ def legendary_green_steel_records(catalog: dict = None) -> list:
     host tier, so a player crafting an effect that grants three things would have
     been offered exactly one of them — the reported Viktranium symptom verbatim
     (`src/container_registry.py` opens with it). 24 of the 81 accessory options and
-    1 of the 35 weapon options are genuinely multi-affix.
+    3 of the 75 weapon options are genuinely multi-affix.
 
     Shape mirrors `viktranium._record`, the container this repo already models
     atomically, so `model.js` and `solver.js` read it through the same
@@ -237,7 +239,8 @@ def legendary_green_steel_records(catalog: dict = None) -> list:
     for item_class in LEGENDARY_GREEN_STEEL_CLASSES:
         for tier in (1, 2, 3):
             tier_key = LEGENDARY_GREEN_STEEL_KEYS[(item_class, tier)]
-            for opt in menu_options(tier_key, catalog):
+            options = lgs_weapon.options(tier) if item_class == "weapon" else menu_options(tier_key, catalog)
+            for opt in options:
                 affixes = [legacy_affix(aff) for aff in iter_affixes(opt)]
                 if not affixes:
                     continue   # an option may be DROPPED (nothing to craft), never split

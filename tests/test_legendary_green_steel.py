@@ -16,7 +16,7 @@ from src import crafting_catalog as CC  # noqa: E402
 ITEMS = os.path.join(os.path.dirname(__file__), "..", "web", "data", "items.json")
 
 
-def test_native_build_sources_both_classes_from_the_catalog():
+def test_build_sources_both_classes():
     out = lgs.build_legendary_green_steel()
     recs = out["records"]
     # 397c673 — upstream grew Legendary Green Steel 116 -> 156 by adding skill-group
@@ -89,3 +89,18 @@ def test_dataset_exposes_one_pool_and_the_hosts_by_class():
             and not it.get("green_steel_slot"), it["source_item"]
         if "Thunder-Forged" in it["source_item"]:
             assert not it.get("legendary_green_steel_tiers"), it["source_item"]
+
+
+def test_wiki_weapon_options_are_independent_and_keep_verified_ability_values():
+    catalog = CC.load_catalog()
+    for tier in (1, 2, 3):
+        key = CC.LEGENDARY_GREEN_STEEL_KEYS["weapon", tier]
+        assert key not in catalog
+        catalog[key] = {"*": []}
+    records = CC.legendary_green_steel_records(catalog)
+    for tier, bonus, value in ((1, "Enhancement", 12), (2, "Insight", 6), (3, "Exceptional", 2)):
+        choices = [r for r in records if r["item_class"] == "weapon" and r["tier"] == tier]
+        assert len(choices) == 25
+        for ability in ("Strength", "Dexterity", "Constitution", "Intelligence", "Wisdom", "Charisma"):
+            choice = next(r for r in choices if r["name"] == ability)
+            assert choice["affixes"] == [{"stat": ability, "bonus_type": bonus, "value": value, "unit": "flat"}]
