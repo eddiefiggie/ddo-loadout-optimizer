@@ -23,6 +23,7 @@ import re
 
 from src.variants import expand_dataset
 from src import verify as verify_mod
+from src import acquisition_origins
 from src import colors as colors_mod
 from src import set_parser as set_mod
 from src import dino as dino_mod
@@ -1757,6 +1758,8 @@ def build() -> dict:
     # offer that resolved to no set def are returned here and disclosed in
     # `slavers_coverage` below, never mapped onto a near-miss.
     _slv_membership = membership_mod.attach_slavers_set_bonus_slots(variants, membership_defs)
+    acquisition_origins.expand(variants)
+    _pack_coverage = packs_mod.check(variants, _pack_mapping)
     variants, cov = verify_mod.apply(variants)          # per-affix verification gate
 
     # U4 — Dino Set-Bonus: activate the chosen-set-membership slot on the Dinosaur
@@ -2894,6 +2897,15 @@ def _serialize_item(it: dict) -> dict:
         for affix in affixes:
             if affix["name"] == harvest_affixes_mod.ABSORB_ENCHANTMENTS:
                 affix.update(charges=5, recharge_per_day=5)
+    if it.get("acquisition_origin") and it["variant_id"].startswith("Jeweled Cloak"):
+        heroic = it["ml"] == 12
+        for affix in affixes:
+            if affix["name"] in ("Spell Absorption", "Spell Absorption clicky"):
+                affix.update(charges=5 if heroic else 20, recharge_per_day=5 if heroic else 10)
+    if it.get("variant_id") in ("Divinity, the Morninglord's Goal", "Sanctity, the Morninglord's Keep"):
+        requirement = "Paladin" if it["variant_id"].startswith("Divinity,") else "20 Paladin levels"
+        return {**it, "affixes": affixes, "effect_note":
+                f"Coruscating 6 requires {requirement}. Metalline requires 20 Paladin levels."}
     if it.get("variant_id") == "Epic Golden Guile":
         return {**it, "affixes": affixes, "effect_note":
                 "Improved Deception: 10% chance on hit to make the target temporarily vulnerable to sneak attacks."}

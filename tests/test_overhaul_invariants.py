@@ -94,7 +94,7 @@ def test_no_legacy_affix_keys_at_rest():
     # #901 — 9173: -82, the whole #631/#640 tier-gap shard retired. Every one of its
     # Epic (ML 20) Lunar/Solar gems is a red link in the ML20 column of the wiki's
     # Lunar_and_Solar_Gems tables, which the page defines as "not yet released".
-    assert len(items) == 9173, f"expected 9173 items, saw {len(items)}"
+    assert len(items) == 9179, f"expected 9179 items, saw {len(items)}"
     gems = [it for it in items
             if "(Epic)" in (it.get("source_item") or "")
             and (it.get("source_item", "").startswith("Lunar Gem")
@@ -126,6 +126,11 @@ def test_no_legacy_affix_keys_at_rest():
                     "Battered Phiarlan Shield (angular)", "Battered Phiarlan Shield (round)",
                     "Enhanced Phiarlan Veil Shield (angular)", "Enhanced Phiarlan Veil Shield (round)"}):
                 assert (a.get("charges"), a.get("recharge_per_day")) == (5, 5)
+                allowed = allowed | {"charges", "recharge_per_day"}
+            if it.get("acquisition_origin") and a.get("name") in {"Spell Absorption", "Spell Absorption clicky"}:
+                base = it.get("acquisition_base", it["variant_id"])
+                charges = {"Jeweled Cloak (level 12)": (5, 5), "Jeweled Cloak (level 23)": (20, 10)}
+                assert (a.get("charges"), a.get("recharge_per_day")) == charges[base]
                 allowed = allowed | {"charges", "recharge_per_day"}
             extra |= keys - allowed
     assert not offenders, f"{len(offenders)} item(s) still carry legacy affix keys: {offenders[:5]}"
