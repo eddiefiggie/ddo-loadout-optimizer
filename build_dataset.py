@@ -1148,7 +1148,11 @@ def build() -> dict:
     cooking_members = {"Legendary " + item for item in (
         "Capelet of Cuisine", "Cook's Coat", "Feast of the Four Fighters Commemorative Cookbook",
         "First Course Finder", "Fried Sword Fish", "Frozen Sword Fish", "Hat of the Head Chef", "Sword Fish")}
+    vision_members = {"Mantle of the Worldshaper", "Voice of the Master", "Epic Voice of the Master"}
     for it in enriched_items:
+        if it["name"] in vision_members and "DM's Vision" not in it["sets"]:
+            it["sets"].append("DM's Vision")
+            it["enhancements"].append("DM's Vision (set)")
         if it["name"] in cooking_members and "Legendary Cooking by the Book" not in it["sets"]:
             it["sets"].append("Legendary Cooking by the Book")
             it["enhancements"].append("Legendary Cooking by the Book (set)")

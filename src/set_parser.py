@@ -118,6 +118,18 @@ def parse_piece_text(text: str) -> tuple[list, list]:
     return affixes, flagged
 
 
+# Exact Wiki-confirmed thresholds. Some other tiers grant flat Armor Class.
+_PERCENT_AC = {
+    "Eminence of Winter": 7,
+    "Armaments of the Archons": 3, "Legendary Armaments of the Archons": 3,
+    "Wards of House Kundarak": 2, "Epic Wards of House Kundarak": 2, "Legendary Wards of House Kundarak": 2,
+    "Knight of the Shadows (Heroic)": 3, "Knight of the Shadows (Legendary)": 3,
+    "Guardian of the Gates": 3, "Legendary Guardian of the Gates": 3,
+    "Epic Siren's Ward": 2, "Legendary Siren's Ward": 2,
+    "Legacy of Levikk": 2, "Devotion of the Firemouth": 3,
+}
+
+
 def parse_set_bonuses(set_bonus_list) -> list:
     """Parse every tier of every set a variant belongs to.
 
@@ -132,7 +144,10 @@ def parse_set_bonuses(set_bonus_list) -> list:
         for label, text in (s.get("piece_bonuses") or {}).items():
             n = _pieces_required(label)
             affixes, flagged = parse_piece_text(text)
-            if name == "Eminence of Winter" and n == 7:
+            if name == "DM's Vision" and n == 2 and text == "True Seeing":
+                affixes = [{"stat": "True Seeing", "bonus_type": "Bool", "value": 1, "unit": "flat", "raw": text}]
+                flagged = []
+            if name in _PERCENT_AC and n == _PERCENT_AC[name]:
                 for grant in affixes:
                     if (grant["stat"], grant["bonus_type"], grant["unit"]) == ("Armor Class", "Artifact", "pct"):
                         grant["stat"] = "Armor Class (%)"
