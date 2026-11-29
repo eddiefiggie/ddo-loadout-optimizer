@@ -42,6 +42,9 @@ _TACTICS_RECEIPTS = {
 # See docs/wiki-evidence/chaos-in-a-bottle.md for the two conditional effects.
 _CHAOS_BOTTLE_REVISIONS = {"Chaos in a Bottle": 628937, "Legendary Chaos in a Bottle": 631928}
 
+# Item infobox Armor Bonus is independent evidence from the enhancement enchantment.
+_DISSONANCE_ROBES = {"Epic Robe of Dissonance": (630342, 6), "Legendary Robe of Dissonance": (632780, 15)}
+
 # Four verified item infoboxes; see docs/wiki-evidence/phiarlan-shields.md.
 BATTERED_SHIELDS = {"Battered Phiarlan Shield (angular)": 677539, "Battered Phiarlan Shield (round)": 677528}
 PHIARLAN_SHIELDS = {*BATTERED_SHIELDS, "Enhanced Phiarlan Veil Shield (angular)", "Enhanced Phiarlan Veil Shield (round)"}
@@ -154,6 +157,19 @@ def apply(raw_items, shard: dict, switched=SWITCHED):
             # The proc and alignment drawback are printed presences. The harvest
             # supplies the three persistent numerical bonuses between them.
             complete = [("Spell Turmoil", "Bool", 1), *h["affixes"], ("Taint of Chaos", "Bool", 1)]
+            affixes = [{"name": n, "type": t, "value": fmt(n, v, t)} for n, t, v in complete]
+            out.append(dict(it, affixes=affixes))
+            stats["complete_records"] = stats.get("complete_records", 0) + 1
+            continue
+        if it["name"] in _DISSONANCE_ROBES:
+            revision, armor_bonus = _DISSONANCE_ROBES[it["name"]]
+            if h.get("revid") != revision or h.get("unread") != ["SpellPower"]:
+                raise ValueError(f"Recheck complete robe enchantments for {it['name']}: harvest changed")
+            complete = [("Armor Class", "Armor", armor_bonus)]
+            for affix in h["affixes"]:
+                complete.append(affix)
+                if affix[0] == "Enhancement Bonus (Armor)":
+                    complete.append(("Spell Resonance", "Bool", 1))
             affixes = [{"name": n, "type": t, "value": fmt(n, v, t)} for n, t, v in complete]
             out.append(dict(it, affixes=affixes))
             stats["complete_records"] = stats.get("complete_records", 0) + 1

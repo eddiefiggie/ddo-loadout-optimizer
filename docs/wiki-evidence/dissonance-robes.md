@@ -1,0 +1,7 @@
+# Robes of Dissonance
+
+The coordinating reviewer inspected both public DDO Wiki infoboxes in internal Chrome. The ML20 Epic robe has Armor Bonus +6 and a separate +6 enhancement enchantment. Its Equipment Resonance and Impulse are both 111, and its Enhancement Sonic Resistance is 36. The ML30 Legendary robe has Armor Bonus +15, a separate +15 enhancement, Equipment Resonance and Impulse 146, and Enhancement Sonic Resistance 51. Both are clothing with a Blue augment slot. The solver counts the Armor Bonus once toward Armor Class. [Epic revision 630342](https://ddowiki.com/index.php?oldid=630342) · [Legendary revision 632780](https://ddowiki.com/index.php?oldid=632780)
+
+Spell Resonance can grant +20 Alchemical spell power for 30 seconds when casting a Force or Sonic spell, in the corresponding channel. Soundproof protects against stun, daze and disorientation from sound-based spells such as Soundburst and Greater Shout. The solver represents each effect as a presence. Persistent Sonic and Force spell power come from the printed Equipment bonuses. [Spell Resonance](https://ddowiki.com/page/Spell_Resonance) · [Soundproof](https://ddowiki.com/page/Soundproof)
+
+The Epic robe is crafted from the heroic robe, and the Legendary robe from the Epic. This affix migration preserves the existing acquisition fields: the Epic quest field is empty and the Legendary field says Legendary Crafting. The Wiki crafting lineage remains evidence for a separate acquisition migration.

@@ -111,8 +111,8 @@ def test_the_build_stamps_the_switch():
     # 12 items (13 variants) freed, 23 affixes confirmed.
     # The #907 close-out read Eidolon's `29<u></u>` and declined Exceptional Resistance
     # (Reflex): 2 freed, 6 confirmed. The 18 still whole are accepted (evidence doc).
-    assert ha["replaced"] == 126 and ha["added"] == 32 and ha["kept_whole"] == 17
-    assert ha["complete_records"] == 8
+    assert ha["replaced"] == 126 and ha["added"] == 32 and ha["kept_whole"] == 15
+    assert ha["complete_records"] == 10
     assert ha["unchanged"] == 24225
     assert ha["weapon_kind_on_non_weapon"] == 7
 
@@ -167,5 +167,20 @@ def test_chaos_bottles_use_complete_wiki_affixes_without_planner_rows():
             ("Spell Turmoil", "Bool", 1), ("Potency", "Equipment", str(potency)),
             ("Wizardry", "Enhancement", str(wizardry)), ("Magical Sheltering", "Enhancement", str(sheltering)),
             ("Taint of Chaos", "Bool", 1),
+        ]
+        assert stats["complete_records"] == 1
+
+
+def test_dissonance_robes_have_complete_wiki_lists_without_planner_affixes():
+    shard = HA.load()
+    for name, armor, power, resist in [
+        ("Epic Robe of Dissonance", 6, 111, 36), ("Legendary Robe of Dissonance", 15, 146, 51),
+    ]:
+        result, stats = HA.apply([{"name": name, "slot": "Armor", "affixes": []}], shard)
+        assert [(a["name"], a["type"], a["value"]) for a in result[0]["affixes"]] == [
+            ("Armor Class", "Armor", str(armor)), ("Enhancement Bonus (Armor)", "Enhancement", f"+{armor}"),
+            ("Spell Resonance", "Bool", 1), ("Soundproof", "Bool", 1),
+            ("Sonic Spell Power", "Equipment", str(power)), ("Force Spell Power", "Equipment", str(power)),
+            ("Sonic Resistance", "Enhancement", str(resist)),
         ]
         assert stats["complete_records"] == 1
