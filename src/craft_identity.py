@@ -98,7 +98,7 @@ POOL_KEY = {
     # Wizardry at tiers 1-3), so blocking one skill group would silently block the
     # other two. The first SECONDARY affix names the group and separates all 156.
     "legendary_green_steel": lambda r: "{}|{}".format(
-        r.get("tier"), _secondary(r)),
+        r.get("tier"), r.get("legacy_secondary") or _secondary(r)),
     # #766 — the slot and the tier locate a Slaver's option in its pool.
     "slavers": lambda r: f"{r.get('slot')}|{r.get('tier')}",
     # #764 — (family, menu), not menu alone. The pool served Trinkets only until

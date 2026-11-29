@@ -1,0 +1,57 @@
+"use strict";
+const assert = require("assert");
+const { test } = require("./_harness");
+const { solveEnv } = require("./parity/capture_golden");
+const { buildModel } = require("../web/model");
+const { solveLexicographic } = require("../web/solver");
+const { buildPickerVocabulary, migratePriorities } = require("../web/dataset");
+const { stripResult, migrateResult } = require("../web/persist");
+const { farmingPlan } = require("../web/farming");
+const { toPortableJSON } = require("../web/exporters");
+
+test("LGS equipment guards and periodic healing retain recipe identity through solve and export", async () => {
+  const { dataset, highs } = await solveEnv();
+  const pool = dataset.legendary_green_steel;
+  const vocab = buildPickerVocabulary(dataset);
+  const old = ". Only the highest value of each Autoheal type applies";
+  assert(!vocab.suggestions.includes(old));
+  assert.deepStrictEqual(migratePriorities([old], vocab).priorities, ["Positive Autoheal"]);
+  const belt = dataset.items.find(i => i.variant_id === "Legendary Green Steel Belt");
+  const bracers = dataset.items.find(i => i.variant_id === "Legendary Green Steel Bracers");
+  async function solve(hosts, targets, blocklist = []) {
+    const slotConstraints = Object.fromEntries(hosts.map(i => [i.slot, { type:"pin", variant_id:i.variant_id }]));
+    const m = buildModel(hosts, { targets, mlCap: 34, slotConstraints, blocklist, craftingRung:"everything" },
+      [], [], [], [], {}, pool);
+    const r = await solveLexicographic(m, highs);
+    assert.equal(r.status, "optimal");
+    return r;
+  }
+  const guards = ["Lightning Guard", "Acid Guard", "Fire Guard", "Ice Guard", "Evil Guard", "Good Guard"];
+  for (const tier of [1, 2, 3]) {
+    const onlyTier = { ...belt, legendary_green_steel_tiers: belt.legendary_green_steel_tiers.filter(t => t.tier === tier) };
+    for (const stat of [...guards, "Positive Autoheal"]) {
+      const healing = stat === "Positive Autoheal";
+      const value = healing ? [16, 8, 4][tier-1] : 1;
+      const r = await solve([onlyTier], [stat]);
+      assert.equal(r.effective[stat], value);
+      const pick = r.lgsPlaced[0];
+      assert.equal(pick.tier, tier);
+      const detail = pick.effect_detail;
+      assert(detail.includes(healing ? value + " HP every 10 seconds" : [10, 14, 15][tier-1] + "d6"));
+      const snapshot = migrateResult(JSON.parse(JSON.stringify(stripResult(r))));
+      const rec = { name:"LGS", inputs:{}, snapshot };
+      assert(farmingPlan(rec).crafts.some(c => c.label.includes(detail)));
+      assert(JSON.stringify(toPortableJSON(rec).resolved.loadout).includes(detail));
+      if (healing) {
+        assert.equal(pick.affixes[0].value, [128,64,32][tier-1]);
+        const key = 'craft:legendary_green_steel:' + tier + '|' + old + ':Unconsciousness Range';
+        assert.equal((await solve([onlyTier], [stat], [key])).effective[stat], 0);
+      }
+    }
+  }
+  for (const [stat, expected] of [["Positive Autoheal",16],["Evil Guard",1]]) {
+    assert.equal((await solve([belt, bracers], [stat])).effective[stat], expected);
+  }
+  const legacy = {lgsPlaced:[{item:belt.variant_id, tier:1, stat:old, value:16}]};
+  assert.deepStrictEqual(migrateResult(JSON.parse(JSON.stringify(legacy))).lgsPlaced, legacy.lgsPlaced);
+});

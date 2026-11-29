@@ -102,3 +102,23 @@ first two tiers where the overview differs. [Air CHA tier 1](https://ddowiki.com
 The 81 equipment choices and item declarations for the 40 weapon blanks still
 depend on planner data. Conditional weapon damage retains its existing presence
 representation. Option order, names, station and exclusion keys remain stable.
+
+## Equipment Guards and Positive Autoheal (.36)
+
+Each named Guard supplies presence. The equipment augment deals damage of its
+own type on a chance when hit. The individual augment tooltips give 10d6, 14d6
+and 15d6 at tiers one through three. Proc probability is unspecified. The
+recipe carries the individual revision link for its element and tier.
+[Earth tier one](https://ddowiki.com/?oldid=737271) ·
+[Negative tier two](https://ddowiki.com/?oldid=737319) ·
+[Earth tier three](https://ddowiki.com/?oldid=737349)
+
+Positive Opposition pairs Undying (128/64/32 unconsciousness range) with
+16/8/4 positive healing every ten seconds. Tier one specifies Enhancement.
+The other two augment names and expanded tooltips disagree on type. The
+optimizer retains the highest single healing amount across these three recipes.
+Old priorities resolve to Positive Autoheal on the next solve. Old exclusions
+retain the recorded recipe keys.
+[Tier one](https://ddowiki.com/?oldid=737293) ·
+[Tier two](https://ddowiki.com/?oldid=737329) ·
+[Tier three](https://ddowiki.com/?oldid=737365)

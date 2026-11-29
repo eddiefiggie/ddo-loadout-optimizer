@@ -1301,6 +1301,7 @@ function buildProgram(model) {
         const lead = onTarget[0];
         lgsMeta.set(n, {
           item: xv.variant.variant_id, tier: slot.tier, item_class: slot.item_class, name: opt.name,
+          ...(opt.effect_detail ? { effect_detail: opt.effect_detail } : {}),
           // The whole option rides along, so a placement is self-describing and a
           // multi-affix craft is findable by any affix it grants (Viktranium's rule).
           affixes: originView.restore(affixes).map((a) => ({

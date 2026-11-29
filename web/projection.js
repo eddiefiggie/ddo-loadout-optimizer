@@ -2538,7 +2538,7 @@
       // since #687), and the declared tiers the solve left empty (same identity
       // rule as `vikEmpty`: a blank that ships with three altars must never read
       // as a two-altar item).
-      case "lgs": return { where: `Tier ${o.tier}`, what: craftValue(o), system: sys(family),
+      case "lgs": return { where: `Tier ${o.tier}`, what: o.effect_detail || craftValue(o), system: sys(family),
         title: `Legendary Green Steel ${o.item_class || "blank"} tier — craft at the Legendary Altar` };
       case "lgsEmpty": return { where: `Tier ${o.tier}`, what: "left empty",
         system: sys(family), title: craftLabel(o, family) };
@@ -2675,7 +2675,7 @@
       case "seal": return `Sealed in ${o.seal_type}: ${craftValue(o)}`;
       // #194 — a Legendary Green Steel craft names its tier: the tier is the
       // altar the player goes to, and each altar takes exactly one effect.
-      case "lgs": return `Legendary Green Steel T${o.tier}: ${craftValue(o)}`;
+      case "lgs": return `Legendary Green Steel T${o.tier}: ${o.effect_detail || craftValue(o)}`;
       // A declared tier the solve left empty — same disclosure as `vikEmpty`, and
       // for the same reason: an empty altar must not vanish from the item.
       case "lgsEmpty":

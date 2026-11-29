@@ -1207,7 +1207,7 @@ function craftSection(v, idx, maps, contribIdx, ranked) {
     // and which were what it gives. A single-affix craft keeps its one line.
     const records = r.empty ? [] : Proj.craftAffixRecords(r.o);
     let what = `${esc(parts.what)}${note}`;
-    if (!r.empty && r.o.name && records.length > 1) {
+    if (!r.empty && !r.o.effect_detail && r.o.name && records.length > 1) {
       what = `<span class="craft-name">${esc(r.o.name)}</span>${note}${craftSubLines(records, contribIdx, ranked)}`;
     } else if (!r.empty && r.family === "dino" && r.o.name && parts.what.startsWith(`${r.o.name}, `)) {
       // Dino's label is "Name, stat" in one string; the name is split off so it
