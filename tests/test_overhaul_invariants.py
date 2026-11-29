@@ -94,7 +94,7 @@ def test_no_legacy_affix_keys_at_rest():
     # #901 — 9173: -82, the whole #631/#640 tier-gap shard retired. Every one of its
     # Epic (ML 20) Lunar/Solar gems is a red link in the ML20 column of the wiki's
     # Lunar_and_Solar_Gems tables, which the page defines as "not yet released".
-    assert len(items) == 9197, f"expected 9197 items, saw {len(items)}"
+    assert len(items) == 9233, f"expected 9233 items, saw {len(items)}"
     gems = [it for it in items
             if "(Epic)" in (it.get("source_item") or "")
             and (it.get("source_item", "").startswith("Lunar Gem")

@@ -25,3 +25,34 @@ def test_legacy_cove_tiers():
                 else:
                     assert sum(a["name"] == "Use Magic Device" for a in item["affixes"]) == 1
                     assert stats["Use Magic Device"] == ("Enhancement" if tier == 3 else "Competence", 3 if level == 20 else 4)
+
+
+def test_heroic_legacy_grants_and_acquisition():
+    catalog = json.loads((Path(__file__).resolve().parents[1] / "web/data/items.json").read_text())
+    items = {item["variant_id"]: item for item in catalog["items"]}
+    for index, level in enumerate((4, 8, 12, 16)):
+        for tier in (1, 2, 3):
+            def stats(family):
+                row = items[f"{family} (legacy) (level {level}) (tier {tier})"]
+                assert row["acquisition_routes"] == ["event"]
+                assert not row["augment_slots"]
+                return {(a["name"], a["type"]): int(a["value"]) for a in row["affixes"]}
+
+            gloves = stats("Brawling Gloves")
+            assert gloves["Strength", "Enhancement"] == 2 + index + (tier == 3)
+            assert gloves["Spike-Studded", "Bool"] == 1
+            assert (("Glass Jaw Strike", "Bool") in gloves) == (level >= 12)
+            assert gloves.get(("Deception", "Enhancement")) == (index + 1 if tier >= 2 else None)
+            ring = stats("Ring of the Buccaneer")
+            assert ring["Dexterity", "Enhancement"] == 2 + index + (tier == 3)
+            assert ring["Swim", "Competence"] == (5, 7, 11, 13)[index]
+            assert ring.get(("Armor Class", "Deflection")) == (index + 1 if tier >= 2 else None)
+            assert (("Underwater Action", "Bool") in ring) == (level >= 8)
+            glass = stats("Treasure Hunter's Spyglass")
+            skill = ((5, 7, 11, 13) if tier == 1 else (7, 11, 13, 15))[index]
+            assert glass["Spot", "Competence"] == glass["Search", "Competence"] == skill
+            assert glass.get(("Use Magic Device", "Competence")) == (None, 1, 1, 3)[index]
+            assert (("Detect Secret Doors clicky", "Bool") in glass) == (level < 16)
+            assert (("True Seeing", "Bool") in glass) == (level == 16)
+            assert glass.get(("Intelligence", "Exceptional" if level == 16 else "Enhancement")) == (
+                (3, 4, 5, 1)[index] if tier == 3 else None)
