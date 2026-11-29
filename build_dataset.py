@@ -2881,6 +2881,9 @@ def _serialize_item(it: dict) -> dict:
         for affix in affixes:
             if affix["name"] == harvest_affixes_mod.ABSORB_ENCHANTMENTS:
                 affix.update(charges=5, recharge_per_day=5)
+    if it.get("variant_id") == "Epic Golden Guile":
+        return {**it, "affixes": affixes, "effect_note":
+                "Improved Deception: 10% chance on hit to make the target temporarily vulnerable to sneak attacks."}
     return {**it, "affixes": affixes}
 
 

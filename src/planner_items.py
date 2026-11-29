@@ -120,7 +120,8 @@ def _category(slot):
 
 
 def _native_affixes(affixes):
-    return [{"name": a.get("name"), "type": a.get("type"), "value": a.get("value")}
+    return [{"name": a.get("name"), "type": a.get("type"), "value": a.get("value"),
+             **({"via": a["via"]} if "via" in a else {})}
             for a in affixes or []]
 
 
