@@ -118,12 +118,12 @@ def test_normalize_seal_type_folds_prefix_and_case():
     assert seal.normalize_seal_type("") is None
 
 
-# --- native host detection (planner_items reads crafting[] "Sealed in X") ---
+# --- exact Wiki host eligibility through the roster reader ---
 
-def test_native_record_detects_crafting_seal():
-    it = {"name": "Test Trinket", "slot": "Trinket", "ml": 33,
+def test_verified_host_gets_seal_without_upstream_declaration():
+    it = {"name": "Bauble of Draconic Resistance", "slot": "Trinket", "ml": 33,
           "affixes": [{"name": "Dodge", "type": "Enhancement", "value": 15}],
-          "crafting": ["Sealed in Undeath", "Green Augment Slot"]}
+          "crafting": ["Green Augment Slot"]}
     rec = planner_items._record(it, {"Undeath"})
     assert rec["seal_slots"] == [{"seal_type": "Undeath", "category": "Trinket"}]
     assert "Green" in rec["augment_slots"]
@@ -132,7 +132,7 @@ def test_native_record_detects_crafting_seal():
 def test_native_record_gates_unsourced_seal_type():
     # A seal type absent from the verified set is not a live host — the gate
     # that kept Fire/Gloom/Mist hosts inert until each pool was verified.
-    it = {"name": "Misty", "slot": "Trinket", "ml": 33, "affixes": [],
+    it = {"name": "Clank, the Echo of Despair", "slot": "Weapon", "ml": 33, "affixes": [],
           "crafting": ["Sealed in Mist"]}
     rec = planner_items._record(it, {"Undeath"})
     assert "seal_slots" not in rec
