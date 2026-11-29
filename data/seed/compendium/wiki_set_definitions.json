@@ -866,5 +866,171 @@
     "piece_bonuses": {
       "3 Pieces": "+20 Artifact bonus to Universal Spell Power; +5 Artifact bonus to Physical Sheltering; +3 Artifact bonus to Accuracy; +3 Artifact bonus to Deadly; +1 Artifact bonus to Imbue Dice"
     }
+  },
+  "Delight of the Devourer": {
+    "source": "DDO Wiki: Lost Purpose, observed November 29, 2026",
+    "wiki_url": "https://ddowiki.com/page/Lost_Purpose",
+    "piece_bonuses": {
+      "3 Pieces": "+20 Artifact bonus to Universal Spell Power; +2 Artifact bonus to Universal Spell Lore; +5 Legendary bonus to Spell Critical Damage; +5 Artifact bonus to Damage to helpless enemies"
+    }
+  },
+  "Devils' Infernal Dance": {
+    "source": "DDO Wiki: Lost Purpose, observed November 29, 2026",
+    "wiki_url": "https://ddowiki.com/page/Lost_Purpose",
+    "piece_bonuses": {
+      "3 Pieces": "+1 Artifact bonus to Well Rounded; +5 Artifact bonus to Doublestrike; +5 Artifact bonus to Doubleshot; +10 Artifact bonus to Armor-Piercing; +5 Artifact bonus to Melee Power; +5 Artifact bonus to Ranged Power"
+    }
+  },
+  "Heart of Blades": {
+    "source": "DDO Wiki: Lost Purpose, observed November 29, 2026",
+    "wiki_url": "https://ddowiki.com/page/Lost_Purpose",
+    "piece_bonuses": {
+      "3 Pieces": "+10 Artifact bonus to Healing Amplification; +10 Artifact bonus to Repair Amplification; +10 Artifact bonus to Reconstruction; +5 Artifact bonus to Strikethrough Chance; +5 Artifact bonus to Melee Power; +5 Artifact bonus to Ranged Power"
+    }
+  },
+  "Minion of the Mockery": {
+    "source": "DDO Wiki: Lost Purpose, observed November 29, 2026",
+    "wiki_url": "https://ddowiki.com/page/Lost_Purpose",
+    "piece_bonuses": {
+      "3 Pieces": "+5 Artifact bonus to Melee Power; +5 Artifact bonus to Ranged Power; +1 Artifact bonus to Assassinate; +3 Artifact bonus to Dodge; +1 Artifact bonus to Sneak Attack Damage"
+    }
+  },
+  "The Fury's Rage": {
+    "source": "DDO Wiki: Lost Purpose, observed November 29, 2026",
+    "wiki_url": "https://ddowiki.com/page/Lost_Purpose",
+    "piece_bonuses": {
+      "3 Pieces": "+10 Artifact bonus to Physical Sheltering; +50 Artifact bonus to Incite; +5 Artifact bonus to Damage to helpless enemies; +5 Artifact bonus to Melee Power; +5 Artifact bonus to Ranged Power"
+    }
+  },
+  "The Keeper's Coffin": {
+    "source": "DDO Wiki: Lost Purpose, observed November 29, 2026",
+    "wiki_url": "https://ddowiki.com/page/Lost_Purpose",
+    "piece_bonuses": {
+      "3 Pieces": "+1 Artifact bonus to Spell Focus Mastery; +3 Artifact bonus to Spell Penetration; +10 Artifact bonus to Healing Amplification; +10 Artifact bonus to Negative Amplification; +1 Artifact bonus to Well Rounded"
+    }
+  },
+  "The Shadow's Emptiness": {
+    "source": "DDO Wiki: Lost Purpose, observed November 29, 2026",
+    "wiki_url": "https://ddowiki.com/page/Lost_Purpose",
+    "piece_bonuses": {
+      "3 Pieces": "+5 Artifact bonus to Doublestrike; +5 Artifact bonus to Doubleshot; +1 Artifact bonus to Imbue Dice; +20 Artifact bonus to Universal Spell Power; +10 Artifact bonus to Magical Sheltering"
+    }
+  },
+  "The Traveler's Guidance": {
+    "source": "DDO Wiki: Lost Purpose, observed November 29, 2026",
+    "wiki_url": "https://ddowiki.com/page/Lost_Purpose",
+    "piece_bonuses": {
+      "3 Pieces": "+1 Artifact bonus to all Saving Throws; +1 Artifact bonus to Combat Mastery; +5 Artifact bonus to Melee Power; +5 Artifact bonus to Ranged Power; +5 Artifact bonus to Damage to helpless enemies"
+    }
+  },
+  "Vol's Influence": {
+    "source": "DDO Wiki: Lost Purpose, observed November 29, 2026",
+    "wiki_url": "https://ddowiki.com/page/Lost_Purpose",
+    "piece_bonuses": {
+      "3 Pieces": "+20 Artifact bonus to Universal Spell Power; +2 Artifact bonus to Universal Spell Lore; +5 Legendary bonus to Spell Critical Damage; +1 Artifact bonus to Spell Focus Mastery"
+    }
+  },
+  "Legendary Delight of the Devourer": {
+    "source": "DDO Wiki: Lost Purpose, observed November 29, 2026",
+    "wiki_url": "https://ddowiki.com/page/Lost_Purpose",
+    "piece_bonuses": {
+      "3 Pieces": "+25 Artifact bonus to Universal Spell Power; +6 Artifact bonus to Universal Spell Lore; +15 Legendary bonus to Spell Critical Damage; +15 Artifact bonus to Damage to helpless enemies"
+    }
+  },
+  "Legendary Devils' Infernal Dance": {
+    "source": "DDO Wiki: Lost Purpose, observed November 29, 2026",
+    "wiki_url": "https://ddowiki.com/page/Lost_Purpose",
+    "piece_bonuses": {
+      "3 Pieces": "+3 Artifact bonus to Well Rounded; +15 Artifact bonus to Doublestrike; +15 Artifact bonus to Doubleshot; +30 Artifact bonus to Armor-Piercing; +15 Artifact bonus to Melee Power; +15 Artifact bonus to Ranged Power"
+    }
+  },
+  "Legendary Heart of Blades": {
+    "source": "DDO Wiki: Lost Purpose, observed November 29, 2026",
+    "wiki_url": "https://ddowiki.com/page/Lost_Purpose",
+    "piece_bonuses": {
+      "3 Pieces": "+30 Artifact bonus to Healing Amplification; +30 Artifact bonus to Repair Amplification; +30 Artifact bonus to Reconstruction; +15 Artifact bonus to Strikethrough Chance; +15 Artifact bonus to Melee Power; +15 Artifact bonus to Ranged Power"
+    }
+  },
+  "Legendary Minion of the Mockery": {
+    "source": "DDO Wiki: Lost Purpose, observed November 29, 2026",
+    "wiki_url": "https://ddowiki.com/page/Lost_Purpose",
+    "piece_bonuses": {
+      "3 Pieces": "+15 Artifact bonus to Melee Power; +15 Artifact bonus to Ranged Power; +3 Artifact bonus to Assassinate; +10 Artifact bonus to Dodge; +3 Artifact bonus to Sneak Attack Damage"
+    }
+  },
+  "Legendary The Fury's Rage": {
+    "source": "DDO Wiki: Lost Purpose, observed November 29, 2026",
+    "wiki_url": "https://ddowiki.com/page/Lost_Purpose",
+    "piece_bonuses": {
+      "3 Pieces": "+30 Artifact bonus to Physical Sheltering; +100 Artifact bonus to Incite; +15 Artifact bonus to Damage to helpless enemies; +15 Artifact bonus to Melee Power; +15 Artifact bonus to Ranged Power"
+    }
+  },
+  "Legendary The Keeper's Coffin": {
+    "source": "DDO Wiki: Lost Purpose, observed November 29, 2026",
+    "wiki_url": "https://ddowiki.com/page/Lost_Purpose",
+    "piece_bonuses": {
+      "3 Pieces": "+3 Artifact bonus to Spell Focus Mastery; +10 Artifact bonus to Spell Penetration; +30 Artifact bonus to Healing Amplification; +30 Artifact bonus to Negative Amplification; +3 Artifact bonus to Well Rounded"
+    }
+  },
+  "Legendary The Shadow's Emptiness": {
+    "source": "DDO Wiki: Lost Purpose, observed November 29, 2026",
+    "wiki_url": "https://ddowiki.com/page/Lost_Purpose",
+    "piece_bonuses": {
+      "3 Pieces": "+15 Artifact bonus to Doublestrike; +15 Artifact bonus to Doubleshot; +3 Artifact bonus to Imbue Dice; +25 Artifact bonus to Universal Spell Power; +30 Artifact bonus to Magical Sheltering"
+    }
+  },
+  "Legendary The Traveler's Guidance": {
+    "source": "DDO Wiki: Lost Purpose, observed November 29, 2026",
+    "wiki_url": "https://ddowiki.com/page/Lost_Purpose",
+    "piece_bonuses": {
+      "3 Pieces": "+3 Artifact bonus to all Saving Throws; +3 Artifact bonus to Combat Mastery; +15 Artifact bonus to Melee Power; +15 Artifact bonus to Ranged Power; +15 Artifact bonus to Damage to helpless enemies"
+    }
+  },
+  "Legendary Vol's Influence": {
+    "source": "DDO Wiki: Lost Purpose, observed November 29, 2026",
+    "wiki_url": "https://ddowiki.com/page/Lost_Purpose",
+    "piece_bonuses": {
+      "3 Pieces": "+25 Artifact bonus to Universal Spell Power; +6 Artifact bonus to Universal Spell Lore; +15 Legendary bonus to Spell Critical Damage; +3 Artifact bonus to Spell Focus Mastery"
+    }
+  },
+  "Slave Lord's Might": {
+    "source": "DDO Wiki: Slave Lords Crafting, observed November 29, 2026",
+    "wiki_url": "https://ddowiki.com/page/Slave_Lords_Crafting",
+    "piece_bonuses": {
+      "3 Pieces": "+1 Artifact bonus to Ranged Power; +1 Artifact bonus to Melee Power; +1 Artifact bonus to Deadly",
+      "5 Pieces": "+2 Artifact bonus to Ranged Power; +2 Artifact bonus to Melee Power; +2 Artifact bonus to Deadly; +1 Artifact bonus to Strength; +1 Artifact bonus to Dexterity"
+    }
+  },
+  "Slave's Endurance": {
+    "source": "DDO Wiki: Slave Lords Crafting, observed November 29, 2026",
+    "wiki_url": "https://ddowiki.com/page/Slave_Lords_Crafting",
+    "piece_bonuses": {
+      "3 Pieces": "+1 Artifact bonus to Magical Sheltering; +1 Artifact bonus to Physical Sheltering; +1 Artifact bonus to Resistance; +1 Artifact bonus to Spell Save",
+      "5 Pieces": "+1 Artifact bonus to Constitution; +2 Artifact bonus to Magical Sheltering; +2 Artifact bonus to Physical Sheltering; +2 Artifact bonus to Resistance; +2 Artifact bonus to Spell Save"
+    }
+  },
+  "Legendary Slave Lord's Might": {
+    "source": "DDO Wiki: Slave Lords Crafting, observed November 29, 2026",
+    "wiki_url": "https://ddowiki.com/page/Slave_Lords_Crafting",
+    "piece_bonuses": {
+      "3 Pieces": "+2 Artifact bonus to Ranged Power; +2 Artifact bonus to Melee Power; +2 Artifact bonus to Deadly",
+      "5 Pieces": "+4 Artifact bonus to Ranged Power; +4 Artifact bonus to Melee Power; +4 Artifact bonus to Deadly; +2 Artifact bonus to Strength; +2 Artifact bonus to Dexterity"
+    }
+  },
+  "Legendary Slave's Endurance": {
+    "source": "DDO Wiki: Slave Lords Crafting, observed November 29, 2026",
+    "wiki_url": "https://ddowiki.com/page/Slave_Lords_Crafting",
+    "piece_bonuses": {
+      "3 Pieces": "+2 Artifact bonus to Magical Sheltering; +2 Artifact bonus to Physical Sheltering; +2 Artifact bonus to Resistance; +2 Artifact bonus to Spell Save",
+      "5 Pieces": "+2 Artifact bonus to Constitution; +4 Artifact bonus to Magical Sheltering; +4 Artifact bonus to Physical Sheltering; +4 Artifact bonus to Resistance; +4 Artifact bonus to Spell Save"
+    }
+  },
+  "Legendary Cooking by the Book": {
+    "source": "DDO Wiki: Legendary Cook’s Coat and Legendary Cooking By the Book category, November 29, 2026",
+    "wiki_url": "https://ddowiki.com/page/Item:Legendary_Cook%27s_Coat",
+    "piece_bonuses": {
+      "3 Pieces": "+25 Artifact bonus to Universal Spell Power; +6 Artifact bonus to Universal Spell Lore; +3 Artifact bonus to Imbue Dice",
+      "4 Pieces": "+15 Artifact bonus to Melee Power; +15 Artifact bonus to Ranged Power; +15 Legendary bonus to Spell Critical Damage"
+    }
   }
 }

@@ -1143,9 +1143,15 @@ def build() -> dict:
     # canonical name so cross-source spelling drift (the " Set" infix) resolves.
     _set_base_defs = {}  # no base seed anymore; all defs come from the catalog
     # _set_catalog was loaded once above (before build_dino) and is reused here.
-    _KNOWN_UNDEFINED_SETS = ["Legendary Cooking By the Book"]  # novelty set, no catalog def
     _enriched_set_names = set()
+    # Terminal Wiki category, cross-checked against the Legendary item tooltip.
+    cooking_members = {"Legendary " + item for item in (
+        "Capelet of Cuisine", "Cook's Coat", "Feast of the Four Fighters Commemorative Cookbook",
+        "First Course Finder", "Fried Sword Fish", "Frozen Sword Fish", "Hat of the Head Chef", "Sword Fish")}
     for it in enriched_items:
+        if it["name"] in cooking_members and "Legendary Cooking by the Book" not in it["sets"]:
+            it["sets"].append("Legendary Cooking by the Book")
+            it["enhancements"].append("Legendary Cooking by the Book (set)")
         if it.get("set_bonus"):
             continue  # already defined (shouldn't happen for enriched, but never override)
         seen_sets, defs = set(), []
@@ -1170,7 +1176,7 @@ def build() -> dict:
             it["set_bonus"] = [set_catalog_mod.copy_def(d) for d in defs]
     # Fail loudly on unresolved name drift (KTD4) rather than silently splitting a set.
     _set_problems = set_catalog_mod.reconciliation_audit(
-        _set_base_defs, _set_catalog, _enriched_set_names, known_undefined=_KNOWN_UNDEFINED_SETS)
+        _set_base_defs, _set_catalog, _enriched_set_names)
     if _set_problems:
         raise SystemExit("set-name reconciliation failed (unresolved drift): "
                          + "; ".join(p["canonical"] for p in _set_problems))
@@ -1181,7 +1187,7 @@ def build() -> dict:
         "distinct_enriched_sets": len(_distinct_enriched_sets),
         **set_catalog_mod.parse_rate(
             _set_catalog, [set_catalog_mod.canonical(n) for n in _enriched_set_names]),
-        "known_undefined_sets": _KNOWN_UNDEFINED_SETS,
+        "known_undefined_sets": [],
     }
 
     # Legendary augment pool — sourced NATIVELY from the `<Color> Augment Slot`

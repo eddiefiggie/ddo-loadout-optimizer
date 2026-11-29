@@ -132,6 +132,10 @@ def parse_set_bonuses(set_bonus_list) -> list:
         for label, text in (s.get("piece_bonuses") or {}).items():
             n = _pieces_required(label)
             affixes, flagged = parse_piece_text(text)
+            if name == "Eminence of Winter" and n == 7:
+                for grant in affixes:
+                    if (grant["stat"], grant["bonus_type"], grant["unit"]) == ("Armor Class", "Artifact", "pct"):
+                        grant["stat"] = "Armor Class (%)"
             flagged += list((s.get("quarantined") or {}).get(label) or [])
             if n is None:
                 flagged = flagged + [{"raw": label, "reason": "no numeric piece count"}]

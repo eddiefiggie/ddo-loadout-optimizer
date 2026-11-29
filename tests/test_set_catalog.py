@@ -98,10 +98,10 @@ def test_definition_for_resolves_name_drift_against_catalog():
     assert d["set"] == "Adherent of the Mists (Legendary)"
 
 
-def test_definition_for_none_for_undefined_novelty_set():
+def test_definition_for_none_for_unknown_set():
     base = {}  # base seed purged (U7)
     cat = _catalog()
-    assert SC.definition_for("Legendary Cooking By the Book", base, cat) is None
+    assert SC.definition_for("Unknown novelty set", base, cat) is None
 
 
 def test_reconciliation_audit_flags_unresolvable_and_passes_real_data():
@@ -112,17 +112,16 @@ def test_reconciliation_audit_flags_unresolvable_and_passes_real_data():
     assert any(p["canonical"] == "Totally Nonexistent Cabal (Legendary)" for p in problems)
     # The real Adherent " Set" drift canonicalizes into a catalog def -> NOT flagged.
     assert SC.reconciliation_audit(base, cat, ["Adherent of the Mists Set (Legendary)"]) == []
-    # The known novelty set is allowed (disclosed membership-only), not flagged.
-    assert SC.reconciliation_audit(base, cat, ["Legendary Cooking By the Book"],
-                                   known_undefined=["Legendary Cooking By the Book"]) == []
+    # The Wiki category capitalization resolves to the catalog identity.
+    assert SC.reconciliation_audit(base, cat, ["Legendary Cooking By the Book"]) == []
 
 
 def test_parse_rate_reports_applied_and_membership_only():
     cat = _catalog()
-    r = SC.parse_rate(cat, ["The Legendary Dread Isle's Curse", "Legendary Cooking By the Book"])
+    cat["Unknown novelty set"] = {"set_bonus": None, "flagged": []}
+    r = SC.parse_rate(cat, ["The Legendary Dread Isle's Curse", "Unknown novelty set"])
     assert r["sets_with_applied_affixes"] >= 1
-    assert "Legendary Cooking By the Book" in r["membership_only_sets"] or \
-        "The Legendary Dread Isle's Curse" not in r["membership_only_sets"]
+    assert "Unknown novelty set" in r["membership_only_sets"]
 
 
 # ---------------------------------------------------------------------------

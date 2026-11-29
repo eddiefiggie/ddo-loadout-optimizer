@@ -195,7 +195,7 @@ def test_the_shipping_shard_renames_ki_and_cites_the_wiki():
     #     stat. Upstream's T2/T3 (Equipment) pools carry the engraved label with the
     #     magnitude stripped, leaving a trailing " -"; the wiki sentence names the
     #     stat outright ("...provides a +5 Insight bonus to your Acid Resistance").
-    assert len(entries) == 30
+    assert len(entries) == 29
     e = next(x for x in entries if x["source_name"] == "Ki")
     assert e["source_name"] == "Ki"
     assert e["canonical_name"] == "Enhanced Ki"
@@ -237,7 +237,7 @@ def test_the_shipping_shard_applies_cleanly_to_the_real_roster():
     # it is asserted just below). Of the five new entries only `Power Store` reaches
     # items; the four `Inherent <element> Resistance -` folds are crafting-only,
     # which assert_all_reached covers across channels.
-    assert cov["names_corrected"] == 30
+    assert cov["names_corrected"] == 29
     shard = name_corrections.load(SHARD)
     raw_names = {a.get("name") for a in name_corrections._iter_affix_dicts(
         vocabulary._load(vocabulary.ITEMS_PATH))}
@@ -256,7 +256,7 @@ def test_the_shipping_shard_applies_cleanly_to_the_real_roster():
     # CRAFTING pools, never on an item. assert_all_reached is what proves they reach
     # a channel at all; a per-channel miss is expected and by design.
     assert set(cov["hit_names"]) == {e["source_name"] for e in shard} - \
-        {"Damage vs. the Helpless", "Spell Intensity", "Spell Saves",
+        {"Damage vs. the Helpless", "Spell Intensity",
          "Inherent Acid Resistance -", "Inherent Cold Resistance -",
          "Inherent Electric Resistance -", "Inherent Fire Resistance -"}
     # #632 — 1,394: +3, the two `Weighty Asset` carriers (Stone Shoes, Legendary
@@ -434,7 +434,7 @@ def test_374_the_shard_declares_thirteen_and_marks_the_canon_defence():
     # those two set tiers are the plural's only carriers in the corpus — and the
     # umbrella detector flagged it immediately. Neither canon defence nor a merge:
     # the canonical is absent from the sets channel, so nothing collapses.
-    assert len(entries) == 30
+    assert len(entries) == 29
     merges = [e for e in entries if e.get("merge_into_existing")]
     # #649 added `Undying` itself, so the three unconsciousness sources are all
     # merges now rather than two merges into a native third.
@@ -532,7 +532,7 @@ def test_374_every_canonical_survives_split_type_with_a_stat_left():
     # elemental resistances (the `Inherent <element> Resistance -` folds).
     assert canonicals == (set(FLIPPED) | {"Enhanced Ki", "Legendary Conditioning",
                                           "Unconsciousness Range", "Spell Critical Damage",
-                                          "Spell Save", "Magical Efficiency",
+                                          "Magical Efficiency",
                                           "Acid Resistance", "Cold Resistance",
                                           "Electric Resistance", "Fire Resistance"}
                           | ABILITY_MERGES | SP_MERGES), sorted(canonicals)

@@ -47,6 +47,8 @@ def canonical(name: str) -> str:
     (the one systematic base-vs-enriched divergence); tier prefixes stay intact so
     genuine tiers remain distinct."""
     name = (name or "").strip()
+    if name == "Legendary Cooking By the Book":
+        return "Legendary Cooking by the Book"
     name = _SET_INFIX.sub(r"\1", name)
     name = _SET_SUFFIX.sub("", name)
     return name
@@ -169,7 +171,13 @@ def load_raw(path: str = CATALOG_PATH) -> dict:
     with open(path, encoding="utf-8") as fh:
         planner = json.load(fh)
     wiki = load_wiki_definitions()
-    return {name: tiers for name, tiers in planner.items() if canonical(name) not in wiki}
+    # Set Augment bonuses are served independently from this Wiki shard.
+    # Keeping their planner duplicates in the ordinary catalog creates a
+    # second, inactive definition of the same three-copy mechanic.
+    with open(os.path.join(os.path.dirname(WIKI_DEFINITIONS_PATH), "augment_sets.json"), encoding="utf-8") as fh:
+        augment_only = json.load(fh)["sets"]
+    return {name: tiers for name, tiers in planner.items()
+            if canonical(name) not in wiki and name not in augment_only}
 
 
 def load_wiki_definitions():
