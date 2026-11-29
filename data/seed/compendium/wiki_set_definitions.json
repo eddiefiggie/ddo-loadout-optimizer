@@ -1098,5 +1098,12 @@
     "piece_bonuses": {
       "2 Pieces": "+15 Competence bonus to Open Lock; +15 Competence bonus to Disable Device; +2 Exceptional bonus to all Dexterity based Skills"
     }
+  },
+  "Arcane Archer": {
+    "source": "DDO Wiki: Gilvaenor’s Necklace and Ring, revisions 631085 and 631086",
+    "wiki_url": "https://ddowiki.com/index.php?title=Item:Gilvaenor%27s_Necklace&oldid=631085",
+    "piece_bonuses": {
+      "2 Pieces": "+10 Competence bonus to Ranged Alacrity"
+    }
   }
 }
