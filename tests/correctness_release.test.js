@@ -67,6 +67,21 @@ test("Gem random set 1 completes only the selected Wiki tier", async () => {
   }
 });
 
+test("Gem prefix supplies the third Kundarak piece while a competing Raven roll stays inactive", async () => {
+  for (const prefix of ["", "Epic ", "Legendary "]) {
+    const gem = record(prefix + "Gem of Many Facets");
+    const partners = ["Kundarak Delving Boots", "Kundarak Delving Suit", "Raven's Sight"].map(n => record(prefix + n));
+    const set = prefix + "Kundarak Delving Equipment";
+    assert.ok([set, prefix + "Raven's Eye"].every(n => gem.joker_set_groups[0].includes(n)));
+    const result = await S.solveLexicographic({
+      worn: [gem, ...partners].map(slot), mlCap: 36, targets: ["Sneak Attack Dice", "Search"],
+    }, await engine);
+    assert.strictEqual(result.status, "optimal");
+    assert.deepStrictEqual(result.jokerPlaced.map(pick => pick.set), [set]);
+    assert.deepStrictEqual(result.setsActive.map(tier => tier.set), [set]);
+  }
+});
+
 test("#1005 Bulwark and worn Legendary Conditioning use one percentage maximum", async () => {
   const vocab = D.buildPickerVocabulary(dataset);
   assert.deepEqual(D.migratePriorities(["Maximum Hit Points", "Conditioning"], vocab).priorities, ["Conditioning"]);
