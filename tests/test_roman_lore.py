@@ -73,23 +73,17 @@ def test_an_entry_whose_numbers_break_the_template_rule_fails():
 
 # ---- the shipped shard ---------------------------------------------------------------
 
-def test_the_shipped_shard_is_internally_consistent_and_populated():
+def test_all_shipped_roman_lore_corrections_have_retired():
     shard = L.load()
+    assert shard["items"] == {}
     assert L.check_shard(shard) == []
-    # #907 — 90/103 before: every switched family (all of them) now takes its lores from
-    # our own wiki harvest; one entry remains, on an item kept whole by the overlay.
-    # (Was: the 48 weapons, 55 entries, now take their lores from our own wiki harvest, whose Spelllore mapper applies the template's +10 itself; each
-    # entry fired its stale guard and moved to `_retired`.
-    assert len(shard["items"]) == 1 and sum(len(v) for v in shard["items"].values()) == 1
-    assert all(e["stat"].endswith(" Lore") and e["stat"] != "Spell Lore"
-               for v in shard["items"].values() for e in v), "element lores only; Spell Lore is the +0 case"
 
 
 def test_every_exclusion_says_why():
     shard = L.load()
     assert len(shard["no_catalog_affix"]) == 9 and all(x.get("why") for x in shard["no_catalog_affix"])
     assert sum(len(v) for v in shard["not_in_catalog"].values()) == 14
-    assert [h["item"] for h in shard["handled_elsewhere"]] == ["Wretched Twilight"]
+    assert [h["item"] for h in shard["handled_elsewhere"]] == ["Wretched Twilight", "Regalia of the Phoenix"]
 
 
 # ---- the built dataset -----------------------------------------------------------------
@@ -122,4 +116,5 @@ def test_the_built_catalog_credits_the_template_value():
     assert sorted(mu, key=str) == sorted([("17", None), ("8", "Spell Lore")], key=str), mu
     # #907 — the weapon entries retired (see the shard test); their values are now the
     # harvest's, which the per-item assertions above still pin.
-    assert data["metadata"]["roman_element_lore_coverage"] == {"items": 1, "values_changed": 1, "entries": 1}
+    assert _own(data, "Regalia of the Phoenix", "Fire Lore") == ["13"]
+    assert data["metadata"]["roman_element_lore_coverage"] == {"items": 0, "values_changed": 0, "entries": 0}

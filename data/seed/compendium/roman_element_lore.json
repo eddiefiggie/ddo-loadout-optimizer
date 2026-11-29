@@ -6,17 +6,7 @@
     "upstream": "gear-planner c36b45e reads every one of these as the bare numeral (Void Lore VI -> 6). src/roman_lore.py raises each by 10 and FAILS THE BUILD unless the record still holds exactly `from`, so the day upstream fixes its parser every entry goes stale loudly and is deleted rather than double-applied.",
     "shape": "`items`: record name -> entries {stat (canonical, post name-correction), numeral, from, to, category}. Also applied to the record's `[Upgraded]` twin (#879), which copies the base's affixes. `no_catalog_affix`: page lores with no affix on the record to correct — recorded, never added. `not_in_catalog`: member pages with no catalog record. `handled_elsewhere`: lores already corrected by another mechanism."
   },
-  "items": {
-    "Regalia of the Phoenix": [
-      {
-        "stat": "Fire Lore",
-        "numeral": "III",
-        "from": "3",
-        "to": "13",
-        "category": "Category:Fire Lore III items"
-      }
-    ]
-  },
+  "items": {},
   "no_catalog_affix": [
     {
       "item": "Belashyrra's Cleansed Scepter",
@@ -26,7 +16,7 @@
     {
       "item": "Regalia of the Phoenix",
       "lore": "Fire Lore V",
-      "why": "The page engraves Fire Lore III and Fire Lore V (two states); the catalog record carries one Fire Lore, at 3, which the III entry corrects. No affix exists for V to correct, and none is added."
+      "why": "Fire Lore V belongs to the unlocked state. The modeled base robe carries Fire Lore III."
     },
     {
       "item": "Belashyrra's Cleansed Scepter",
@@ -93,6 +83,11 @@
       "item": "Wretched Twilight",
       "lore": "Void Lore V",
       "why": "The lore is added by the item's upgrade, not its base; data/seed/compendium/upgradeable_items.json credits 15 on the [Upgraded] twin through an `emit` (#884)."
+    },
+    {
+      "item": "Regalia of the Phoenix",
+      "lore": "Fire Lore III",
+      "why": "The complete Wiki base record supplies 13 from the harvested Spelllore template."
     }
   ],
   "_retired": {

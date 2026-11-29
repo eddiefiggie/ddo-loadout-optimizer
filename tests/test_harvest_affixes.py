@@ -111,8 +111,8 @@ def test_the_build_stamps_the_switch():
     # 12 items (13 variants) freed, 23 affixes confirmed.
     # The #907 close-out read Eidolon's `29<u></u>` and declined Exceptional Resistance
     # (Reflex): 2 freed, 6 confirmed. The 18 still whole are accepted (evidence doc).
-    assert ha["replaced"] == 126 and ha["added"] == 32 and ha["kept_whole"] == 15
-    assert ha["complete_records"] == 10
+    assert ha["replaced"] == 126 and ha["added"] == 32 and ha["kept_whole"] == 13
+    assert ha["complete_records"] == 12
     assert ha["unchanged"] == 24225
     assert ha["weapon_kind_on_non_weapon"] == 7
 
@@ -183,4 +183,25 @@ def test_dissonance_robes_have_complete_wiki_lists_without_planner_affixes():
             ("Sonic Spell Power", "Equipment", str(power)), ("Force Spell Power", "Equipment", str(power)),
             ("Sonic Resistance", "Enhancement", str(resist)),
         ]
+        assert stats["complete_records"] == 1
+
+
+def test_charged_robes_have_complete_wiki_lists_without_planner_affixes():
+    expected = {
+        "Epic Ironweave Robe": [
+            ("Armor Class", "Armor", "6"), ("Greater Spark clicky", "Bool", 1),
+            ("Enhancement Bonus (Armor)", "Enhancement", "+6"), ("Wizardry", "Enhancement", "195"),
+            ("Lightning Lore", "Equipment", "16"), ("Electric Spell Power", "Equipment", "111"),
+            ("Armor Class", "Deflection", "8"),
+        ],
+        "Regalia of the Phoenix": [
+            ("Greater Inferno clicky", "Bool", 1), ("Evocation Focus", "Equipment", "1"),
+            ("Fire Spell Power", "Equipment", "78"), ("Fire Lore", "Equipment", "13"),
+            ("Feather Falling", "Bool", 1), ("Suppressed Power", "Bool", 1),
+        ],
+    }
+    shard = HA.load()
+    for name, affixes in expected.items():
+        result, stats = HA.apply([{"name": name, "slot": "Armor", "affixes": []}], shard)
+        assert [(a["name"], a["type"], a["value"]) for a in result[0]["affixes"]] == affixes
         assert stats["complete_records"] == 1
