@@ -1495,6 +1495,7 @@ function buildProgram(model) {
     const intrinsicSets = new Set();
     for (const sb of xv.variant.set_bonus || []) if (sb.set) intrinsicSets.add(sb.set);
     for (const setName of mslot.pool) {
+      if (mslot.requires_definition && !membershipDefs[setName]) continue;
       if (hostSets.has(setName)) continue;
       if (intrinsicSets.has(setName)) continue;   // #337 — already a piece of this set
       // self-seed: register the set's tiers from the def even with no fixed member.

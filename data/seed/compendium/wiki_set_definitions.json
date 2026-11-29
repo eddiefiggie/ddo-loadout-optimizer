@@ -1075,5 +1075,28 @@
     "required_items": [
       "Mantle of the Worldshaper"
     ]
+  },
+  "Glacial Assault": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+72 Equipment bonus to Glaciation",
+      "3 Pieces": "+78 Equipment bonus to Glaciation"
+    }
+  },
+  "Lorikk's Champion": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+72 Equipment bonus to Devotion",
+      "3 Pieces": "+78 Equipment bonus to Devotion"
+    }
+  },
+  "Mechanic": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+15 Competence bonus to Open Lock; +15 Competence bonus to Disable Device; +2 Exceptional bonus to all Dexterity based Skills"
+    }
   }
 }

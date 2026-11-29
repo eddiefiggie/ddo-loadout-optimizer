@@ -115,12 +115,30 @@ def slavers_set_names_for_tier(tier: str, catalog: dict = None) -> list:
     return names
 
 
+# Six ML16 blanks and their single Sovereign slot, Dragontouched Armor rev. 723199.
+_SOVEREIGN_HOSTS = {
+    "Dragontouched Plate Armor", "Dragontouched Breastplate", "Dragontouched Leather Armor",
+    "Dragontouched Docent", "Dragontouched Shroud", "Dragontouched Vestments",
+}
+_SOVEREIGN_SETS = ("Glacial Assault", "Lorikk's Champion")
+
+
+def attach_sovereign_slots(variants, defs):
+    for variant in variants:
+        if variant["variant_id"] in _SOVEREIGN_HOSTS:
+            if variant.get("set_membership_slot") or not all(name in defs for name in _SOVEREIGN_SETS):
+                raise ValueError("Recheck Dragontouched Sovereign membership options")
+            variant["set_membership_slot"] = {
+                "pool": list(_SOVEREIGN_SETS), "station": "Dragontouched Sovereign Altar", "requires_definition": True,
+            }
+
+
 def all_set_names() -> list:
     """Every set the chosen-membership primitive can grant: the 22 Vecna (Heroic +
     Legendary), the 6 Isle of Dread Dino sets, and the Slaver's Set Bonus sets
     (#766) the catalog defines."""
     return (set_names_for_tier("heroic") + set_names_for_tier("legendary") + list(_DINO_SETS)
-            + slavers_set_names_for_tier("heroic") + slavers_set_names_for_tier("legendary"))
+            + slavers_set_names_for_tier("heroic") + slavers_set_names_for_tier("legendary") + list(_SOVEREIGN_SETS))
 
 
 def dino_pool(defs: dict = None) -> list:

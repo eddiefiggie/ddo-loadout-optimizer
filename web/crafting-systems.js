@@ -68,6 +68,13 @@
       result_label: "Slaver's crafting option",
       slot_types: ["Prefix", "Suffix", "Extra", "Bonus"], station_name: null,
     },
+    "dragontouched-sovereign": {
+      system_id: "dragontouched-sovereign", system_name: "Dragontouched Sovereign Rune",
+      expansion: "Reaver’s Reach", mechanism_kind: "selectable_set_membership",
+      action_label: "Apply Sovereign Rune for {set_name} at the Dragontouched Sovereign Altar",
+      result_label: "Sovereign Rune", slot_type: "Sovereign",
+      station_name: "Dragontouched Sovereign Altar",
+    },
     "slavers-set-bonus": {
       system_id: "slavers-set-bonus", system_name: "Slaver's Set Bonus",
       expansion: "The Slave Lords", mechanism_kind: "selectable_set_membership",
@@ -96,6 +103,7 @@
   const STATION_TO_SYSTEM = {
     "Cannith Repurposing Station": "vecna-lost-purpose",
     "Dinosaur Bone crafting": "isle-of-dread-set-bonus",
+    "Dragontouched Sovereign Altar": "dragontouched-sovereign",
     "Slaver's crafting": "slavers-set-bonus",   // #766
   };
 

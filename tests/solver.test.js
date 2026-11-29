@@ -3313,7 +3313,7 @@ async function withCrossAdd(map, fn) {
     // #769 — SIX of them, not four. Both tiers of the Endurance set were unreachable
     // while the crafting pool spelled it `Slave Lord's Endurance` and the catalog
     // defined `Slave's Endurance`: the name was dropped and its def never exported.
-    assert.ok(Object.keys(defs).length === 34, "items.json exports all 34 membership set defs (22 Vecna + 6 Dino + 6 Slaver's)");
+    assert.ok(Object.keys(defs).length === 36, "items.json exports all 36 membership set defs (22 Vecna + 6 Dino + 6 Slaver's + 2 Sovereign)");
     const SET = "Legendary Vol's Influence";
     assert.ok(defs[SET], "the real Legendary Vol's Influence def is present");
     const lp = (slotName) => memberHost(`LP-${slotName}`, slotName, [SET]);
