@@ -593,5 +593,112 @@
     "piece_bonuses": {
       "3 Pieces": "+15 Artifact bonus to Doublestrike; +15 Artifact bonus to Doubleshot; +3 Artifact bonus to Constitution; +3 Artifact bonus to Intelligence; +25 Artifact bonus to Universal Spell Power; +3 Artifact bonus to Imbue Dice"
     }
+  },
+  "Date With a Mind Flayer": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "3 Pieces": "+1 Artifact bonus to Spell Focus Mastery; +3 Artifact bonus to Spell Penetration; +10 Artifact bonus to Magical Sheltering Cap; +1 Artifact bonus to Saving Throws"
+    }
+  },
+  "Double Helix": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+2 Insight bonus to Sheltering"
+    }
+  },
+  "Epic Kundarak Delving Equipment": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "3 Pieces": "+2 Artifact bonus to Sneak Attack Dice; +10 Artifact bonus to Damage to helpless enemies; +10 Artifact bonus to Doublestrike; +10 Artifact bonus to Doubleshot"
+    }
+  },
+  "Epic Raven's Eye": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+3 Artifact bonus to Accuracy; +3 Artifact bonus to Deadly; +3 Artifact bonus to Seeker; +5 Artifact bonus to Search; +5 Artifact bonus to Spot"
+    }
+  },
+  "Epic Vulkoor's Might": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+20 Artifact bonus to Incite; +20 Artifact bonus to Mystic Incite; +20 Artifact bonus to Distant Incite; +3 Artifact bonus to Accuracy; +3 Artifact bonus to Deadly; +3 Artifact bonus to Seeker"
+    }
+  },
+  "Kundarak Delving Equipment": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "3 Pieces": "+1 Artifact bonus to Sneak Attack Dice; +5 Artifact bonus to Damage to helpless enemies; +5 Artifact bonus to Doublestrike; +5 Artifact bonus to Doubleshot"
+    }
+  },
+  "Legendary Date With a Mind Flayer": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "3 Pieces": "+3 Artifact bonus to Spell Focus Mastery; +10 Artifact bonus to Spell Penetration; +30 Artifact bonus to Magical Sheltering Cap; +3 Artifact bonus to Saving Throws"
+    }
+  },
+  "Legendary Kundarak Delving Equipment": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "3 Pieces": "+3 Artifact bonus to Sneak Attack Dice; +15 Artifact bonus to Damage to helpless enemies; +15 Artifact bonus to Doublestrike; +15 Artifact bonus to Doubleshot"
+    }
+  },
+  "Legendary Remodeling Renegade": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "3 Pieces": "+30 Artifact bonus to Armor-Piercing; +15 Artifact bonus to Doublestrike; +15 Artifact bonus to Doubleshot; +30 Artifact bonus to Physical Sheltering",
+      "4 Pieces": "+15 Artifact bonus to Melee Power; +15 Artifact bonus to Ranged Power; +15 Artifact bonus to Damage to helpless enemies"
+    }
+  },
+  "Raven's Eye": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+3 Artifact bonus to Accuracy; +3 Artifact bonus to Deadly; +3 Artifact bonus to Search; +3 Artifact bonus to Spot"
+    }
+  },
+  "Remodeling Renegade": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "3 Pieces": "+10 Artifact bonus to Armor-Piercing; +5 Artifact bonus to Doublestrike; +5 Artifact bonus to Doubleshot; +10 Artifact bonus to Physical Sheltering",
+      "4 Pieces": "+5 Artifact bonus to Melee Power; +5 Artifact bonus to Ranged Power; +5 Artifact bonus to Damage to helpless enemies"
+    }
+  },
+  "Siren's Ward": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+3 Artifact bonus to Armor Class; +3 Artifact bonus to all Saving Throws"
+    }
+  },
+  "Vulkoor's Might": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+20 Artifact bonus to Incite; +20 Artifact bonus to Mystic Incite; +20 Artifact bonus to Distant Incite; +3 Artifact bonus to Accuracy; +3 Artifact bonus to Deadly"
+    }
+  },
+  "Wayward Warrior": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+2 Artifact bonus to Armor Class; +1 Artifact bonus to Constitution"
+    }
+  },
+  "Wayward Warrior (Legendary)": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+5 Artifact bonus to Armor Class; +3 Artifact bonus to Constitution"
+    }
   }
 }

@@ -8,7 +8,7 @@ NAMES = ("Might of the Abishai", "Epic Might of the Abishai",
 
 
 def catalog_rows(*, ac_only=False):
-    raw = SC.load_raw()
+    raw = json.loads(Path(SC.CATALOG_PATH).read_text())
     rows = {name: raw[name] for name in NAMES}
     if ac_only:
         # Old CLI fixtures isolate other phrases. Supply the complete guarded

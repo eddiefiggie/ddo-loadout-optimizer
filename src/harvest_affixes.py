@@ -43,6 +43,10 @@ _TACTICS_RECEIPTS = {
 _CHAOS_BOTTLE_REVISIONS = {"Chaos in a Bottle": 628937, "Legendary Chaos in a Bottle": 631928}
 
 # Item infobox Armor Bonus is independent evidence from the enhancement enchantment.
+_CHARGED_ROBES = {
+    "Epic Ironweave Robe": (686723, [("Armor Class", "Armor", 6), ("Greater Spark clicky", "Bool", 1)], []),
+    "Regalia of the Phoenix": (708668, [("Greater Inferno clicky", "Bool", 1)], [("Suppressed Power", "Bool", 1)]),
+}
 _DISSONANCE_ROBES = {"Epic Robe of Dissonance": (630342, 6), "Legendary Robe of Dissonance": (632780, 15)}
 
 # Four verified item infoboxes; see docs/wiki-evidence/phiarlan-shields.md.
@@ -157,6 +161,15 @@ def apply(raw_items, shard: dict, switched=SWITCHED):
             # The proc and alignment drawback are printed presences. The harvest
             # supplies the three persistent numerical bonuses between them.
             complete = [("Spell Turmoil", "Bool", 1), *h["affixes"], ("Taint of Chaos", "Bool", 1)]
+            affixes = [{"name": n, "type": t, "value": fmt(n, v, t)} for n, t, v in complete]
+            out.append(dict(it, affixes=affixes))
+            stats["complete_records"] = stats.get("complete_records", 0) + 1
+            continue
+        if it["name"] in _CHARGED_ROBES:
+            revision, prefix, suffix = _CHARGED_ROBES[it["name"]]
+            if h.get("revid") != revision or h.get("unread") != ["SpellPower"]:
+                raise ValueError(f"Recheck charged robe enchantments for {it['name']}: harvest changed")
+            complete = [*prefix, *h["affixes"], *suffix]
             affixes = [{"name": n, "type": t, "value": fmt(n, v, t)} for n, t, v in complete]
             out.append(dict(it, affixes=affixes))
             stats["complete_records"] = stats.get("complete_records", 0) + 1

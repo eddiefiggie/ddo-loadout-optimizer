@@ -179,8 +179,9 @@ def load_wiki_definitions():
 
 def catalog_from_raw(raw: dict, *, require_complete=False) -> dict:
     """Synthesize the catalog from an already-loaded (and possibly corrected) raw."""
-    natural_armor_sets.check_catalog(raw, require_complete=require_complete)
     wiki = load_wiki_definitions()
+    natural_armor_sets.check_catalog({k: v for k, v in raw.items() if canonical(k) not in wiki},
+                                    require_complete=require_complete, wiki_owned=wiki)
     out = {name: {"set_bonus": {"set": name, "type": "set", **definition}, "flagged": []}
            for name, definition in wiki.items()}
     for name, tiers in raw.items():

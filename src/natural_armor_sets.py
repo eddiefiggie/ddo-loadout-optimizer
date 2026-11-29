@@ -23,14 +23,15 @@ def canonical_type(stat, bonus_type):
     return TYPES.get(bonus_type, bonus_type) if stat == "Armor Class" else bonus_type
 
 
-def catalog_review(raw, *, require_complete=False):
+def catalog_review(raw, *, require_complete=False, wiki_owned=()):
     """Guard the reviewed rows plus any new occurrence of either native type.
 
     Small synthetic consumers can omit entire reviewed sets. Production callers
-    require all five sets, so zero/missing populations cannot pass the build.
+    require every reviewed set still supplied by the planner. The historical
+    source comparison requires all five, including the two migrated Wiki tiers.
     Present sets must always carry their complete reviewed rows, verbatim.
     """
-    applicable = sorted(REVIEWED if require_complete else set(raw).intersection(REVIEWED))
+    applicable = sorted(set(REVIEWED).difference(wiki_owned) if require_complete else set(raw).intersection(REVIEWED))
     expected = Counter((name, count, "Armor Class", ty, str(value))
                        for name in applicable for count, ty, value in REVIEWED[name])
     actual = Counter((name, tier.get("threshold"), a.get("name"), a.get("type"), str(a.get("value")))
@@ -44,7 +45,7 @@ def catalog_review(raw, *, require_complete=False):
             "missing": missing, "extra": extra}
 
 
-def check_catalog(raw, *, require_complete=False):
-    review = catalog_review(raw, require_complete=require_complete)
+def check_catalog(raw, *, require_complete=False, wiki_owned=()):
+    review = catalog_review(raw, require_complete=require_complete, wiki_owned=wiki_owned)
     if not review["complete"]:
         raise ValueError("Natural Armor set source changed; recheck Wiki evidence: " + repr(review))
