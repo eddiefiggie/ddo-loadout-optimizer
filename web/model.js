@@ -1807,7 +1807,11 @@ function dinoWeaponVariant(v) {
 function dinoSlotKeys(v) {
   const variant = dinoWeaponVariant(v);
   return ((v && v.dino_slots_norm) || []).map(
-    (k) => (String(k).endsWith("||Weapon") ? `${k}||${variant}` : k));
+    (k) => {
+      if (String(k).endsWith("||Weapon")) return `${k}||${variant}`;
+      if (v.artifact && (k === "Scale||Accessory" || k === "Claw||Accessory")) return `${k}||artifact`;
+      return k;
+    });
 }
 
 /** A host's typed Lamordia slots as a `type||category||tier` multiset key list,

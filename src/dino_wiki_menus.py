@@ -16,6 +16,14 @@ def _option(name, *grants):
                                       for stat, kind, value in grants]}
 
 
+# Only explicitly documented differences on minor-artifact accessories (704041).
+ARTIFACT_VALUES = {
+    "Strength": 15, "Dexterity": 15, "Constitution": 15, "Intelligence": 15,
+    "Wisdom": 15, "Charisma": 15, "False Life": 58, "Physical Sheltering": 38,
+    "Magical Sheltering": 38, "Assassinate": 17, "Spell Penetration": 10,
+}
+
+
 def _accessory(slot):
     if slot == "Scale":
         rows = [(ability, ability, "Enhancement", 14) for ability in

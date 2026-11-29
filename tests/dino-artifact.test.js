@@ -1,0 +1,55 @@
+"use strict";
+const assert = require("assert");
+const { test } = require("./_harness");
+const { solveEnv } = require("./parity/capture_golden");
+const { buildModel } = require("../web/model");
+const { solveLexicographic } = require("../web/solver");
+const { assignDinoInserts } = require("../web/projection");
+const { stripResult, migrateResult } = require("../web/persist");
+
+test("#1069: artifact and ordinary Dino capacities, scores and saved placements", async () => {
+  const { dataset, highs } = await solveEnv();
+  const cloak = dataset.items.find(i => i.variant_id === "Dinosaur Bone Cloak");
+  const belt = dataset.items.find(i => i.variant_id === "Dinosaur Bone Belt");
+  const pool = dataset.dino_inserts;
+  async function solve(hosts, targets, { blocklist = [], pin = true } = {}) {
+    const slotConstraints = pin ? Object.fromEntries(hosts.map(i =>
+      [i.slot, { type: "pin", variant_id: i.variant_id }])) : {};
+    const model = buildModel(hosts, { mlCap: 31, includeArtifact: true, craftingRung: "everything",
+      targets, blocklist, slotConstraints }, pool);
+    const r = await solveLexicographic(model, highs);
+    assert.strictEqual(r.status, "optimal");
+    return r;
+  }
+  const targets = ["Intelligence", "Physical Sheltering"];
+  for (const [host, expected] of [[cloak, [14, 35]], [belt, [15, 38]]]) {
+    const r = await solve([host], targets);
+    assert.deepStrictEqual(targets.map(t => r.effective[t]), expected);
+    assert(r.dinoPlaced.every(p => p.hostId === host.variant_id));
+  }
+  const both = await solve([cloak, belt], [...targets, "Constitution", "Magical Sheltering"]);
+  assert.deepStrictEqual(Object.values(both.effective), [15, 38, 14, 35]);
+  const snapshot = JSON.parse(JSON.stringify(stripResult(both)));
+  const saved = migrateResult(snapshot);
+  const chosen = saved.chosen.slice().reverse();
+  const assignment = assignDinoInserts(chosen, saved.dinoPlaced);
+  assert.strictEqual(assignment.unplaced.length, 0);
+  assert.strictEqual(saved.dinoPlaced.length, 4);
+  for (const [index, inserts] of assignment.byIndex) {
+    assert.strictEqual(inserts.length, 2);
+    assert(inserts.every(i => i.hostId === chosen[index].variant.variant_id));
+  }
+  const legacy = { ...saved.dinoPlaced[0], affixes: [{stat:"Intelligence", bonus_type:"Enhancement", value:14}] };
+  delete legacy.hostId;
+  delete legacy.hostSlot;
+  assert.strictEqual(assignDinoInserts([ {slot: belt.slot, variant: belt} ], [legacy])
+    .byIndex.get(0)[0].affixes[0].value, 14);
+  const blocked = await solve([cloak, belt], targets, {
+    blocklist: [pool.find(r => r.name === "Scale: Intelligence").block_key],
+  });
+  assert.strictEqual(blocked.effective.Intelligence, 0);
+  assert.strictEqual(blocked.effective["Physical Sheltering"], 38);
+  const best = await solve([cloak, belt], targets, {pin:false});
+  assert.deepStrictEqual(targets.map(t => best.effective[t]), [15, 38]);
+  assert(best.dinoPlaced.every(i => i.hostId === belt.variant_id));
+});
