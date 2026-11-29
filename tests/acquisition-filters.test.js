@@ -82,7 +82,7 @@ test("actual solver, persistence and shared result retain an explicit acquisitio
 test("reviewed event reward and augment census survives normalization", () => {
   const query = { ...q, excludeEventGear: true };
   for (const [source, count] of Object.entries({
-    "The Night Revels": 139, "Timeline Fragment Exchange": 108, "Treasure of Crystal Cove": 234,
+    "The Night Revels": 139, "Timeline Fragment Exchange": 108, "Treasure of Crystal Cove": 252,
     "Anniversary Party": 115, "Mimic Hunt": 21, "Snowpeaks Festival": 4, Festivult: 1,
   })) {
     const rewards = d.items.filter(v => v.location_quest === source);
@@ -121,4 +121,13 @@ test("Madstone Boots upgraded state obeys the base raid restriction in the solve
   const states = d.items.filter(v => v.upgraded_from);
   assert.equal(states.length, 24);
   for (const v of states) assert.deepStrictEqual(v.acquisition_routes, item(v.upgraded_from.item).acquisition_routes);
+});
+
+test("legacy Cove ownership needs a matching level and upgrade tier", () => {
+  const Import = require("../web/import");
+  const page = "Epic Brawling Gloves (legacy) (level 24)";
+  const name = page + " (tier 3)";
+  assert.equal(Import.ownedHasCatalogName(new Set([page]), name), false);
+  assert.equal(Import.ownedHasCatalogName(new Set([page + " (tier 1)"]), name), false);
+  assert.equal(Import.ownedHasCatalogName(new Set([name]), name), true);
 });
