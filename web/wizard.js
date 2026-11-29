@@ -6328,7 +6328,8 @@ ${(() => {
         return dataset.items.filter((v) => ownedPoolAdmits(v, owns, pinned, state.ownedAugments))
           .concat(customVariants());
       }
-      return poolItems();
+      const pinned = pinnedIdSet(state.slotConstraints, state.pinnedAugments);
+      return poolItems().filter(v => v.acquisition_origin !== "Unknown" || pinned.has(pinIdOf(v)));
     }
     // #846 — `opts.stop === false` hides the Stop control for the run. The
     // on-demand solves in the results panel (upgrades search, set-pin price,

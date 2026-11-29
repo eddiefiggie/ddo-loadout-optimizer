@@ -1317,8 +1317,6 @@ const WORD_CAP_CASUALTIES = [
   "Inflicts a Negative Level on vorpal hits",
   "Item becomes a Spellcasting Implement",
   "Legendary Cooking By the Book",
-  "Magnetism +108 (only from chest)",
-  "Magnetism +66 (only from chest)",
   "Nut-hull Toffee Surprise (Lasting Stoneskin, CL 10, 10 minutes)",
   "Second Litany of the Crimson Covenant",
   // Re-ratified 2026-08-18 (#374/U6, cause #380). The item is not new; its
@@ -1330,7 +1328,6 @@ const WORD_CAP_CASUALTIES = [
   // as the cap intends. The population moved; the cap did not.
   "The Dragging of the Depths",
   "Third Litany of the Crimson Covenant",
-  "Vitality +20 (only from chain end reward)",
   "You also gain immunity to Mind-Altering Enchantments as if you were under the effects of the Protection from Evil spell",
   "item becomes a Spellcasting Implement",
   "ward against the Knockdowns and Slows of an Air Elemental",

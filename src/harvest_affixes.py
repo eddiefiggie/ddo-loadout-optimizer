@@ -62,6 +62,10 @@ _OFFHAND_RECEIPTS = {
     "Thunder-Forged Orb": (635532, None, [(1, "Thunder-Forged", "Bool", 1)]),
 }
 
+_QUALIFIED_REVISIONS = {"Divinity, the Morninglord's Goal": 654106,
+                               "Sanctity, the Morninglord's Keep": 654045,
+                               "Arkat's Cord (level 12)": 648818, "Jeweled Cloak (level 12)": 650013}
+
 # Four verified item infoboxes; see docs/wiki-evidence/phiarlan-shields.md.
 BATTERED_SHIELDS = {"Battered Phiarlan Shield (angular)": 677539, "Battered Phiarlan Shield (round)": 677528}
 PHIARLAN_SHIELDS = {*BATTERED_SHIELDS, "Enhanced Phiarlan Veil Shield (angular)", "Enhanced Phiarlan Veil Shield (round)"}
@@ -154,6 +158,20 @@ def apply(raw_items, shard: dict, switched=SWITCHED):
             complete = [("Armor Class", "Shield", 6), ("Enhancement Bonus (Armor)", "Enhancement", 3),
                         ("Acid Guard", "Bool", 1), ("Acid Absorption", "Enhancement", 15),
                         (ABSORB_ENCHANTMENTS, "Bool", 1)]
+            affixes = [{"name": n, "type": t, "value": fmt(n, v, t)} for n, t, v in complete]
+            out.append(dict(it, affixes=affixes))
+            stats["complete_records"] = stats.get("complete_records", 0) + 1
+            continue
+        if it["name"] in _QUALIFIED_REVISIONS:
+            if h.get("revid") != _QUALIFIED_REVISIONS[it["name"]] or h.get("unread") != ["<qualified>"]:
+                raise ValueError(f"Recheck acquisition or class requirements for {it['name']}")
+            complete = list(h["affixes"])
+            if it["name"].startswith(("Divinity,", "Sanctity,")):
+                complete.insert(3, ("Cold Iron", "Bool", 1))
+            elif it["name"].startswith("Arkat"):
+                complete.append(("Reinforced Fists", "Bool", 1))
+            else:
+                complete.append(("Spell Absorption", "Bool", 1))
             affixes = [{"name": n, "type": t, "value": fmt(n, v, t)} for n, t, v in complete]
             out.append(dict(it, affixes=affixes))
             stats["complete_records"] = stats.get("complete_records", 0) + 1

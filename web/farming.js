@@ -70,7 +70,7 @@
         slots: [c.slot],
         copies: 1,
         ml: v.minimum_level ?? v.ml ?? null,
-        source: v.location_quest || NO_SOURCE,
+        source: v.acquisition_source || v.location_quest || NO_SOURCE,
         // #495 — the curated, wiki-sourced join. `pack` is null when the mapping
         // could not source one; `kind` says WHY, so the view can group a vendor
         // apart from a quest instead of filing both under one heading.
