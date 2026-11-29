@@ -39,6 +39,12 @@ _TACTICS_RECEIPTS = {
 }
 
 
+# Four verified item infoboxes; see docs/wiki-evidence/phiarlan-shields.md.
+BATTERED_SHIELDS = {"Battered Phiarlan Shield (angular)": 677539, "Battered Phiarlan Shield (round)": 677528}
+PHIARLAN_SHIELDS = {*BATTERED_SHIELDS, "Enhanced Phiarlan Veil Shield (angular)", "Enhanced Phiarlan Veil Shield (round)"}
+ABSORB_ENCHANTMENTS = "Absorb Enchantment Spells"
+
+
 def load(path: str = SHARD_PATH) -> dict:
     with open(path, encoding="utf-8") as fh:
         shard = json.load(fh)
@@ -119,6 +125,16 @@ def apply(raw_items, shard: dict, switched=SWITCHED):
             out.append(dict(it, affixes=affixes))
             stats["complete_records"] = stats.get("complete_records", 0) + 1
             continue
+        if it["name"] in BATTERED_SHIELDS:
+            if h.get("revid") != BATTERED_SHIELDS[it["name"]] or h.get("unread") != ["Absorption"]:
+                raise ValueError(f"Recheck shield enchantments for {it['name']}: harvest changed")
+            complete = [("Armor Class", "Shield", 6), ("Enhancement Bonus (Armor)", "Enhancement", 3),
+                        ("Acid Guard", "Bool", 1), ("Acid Absorption", "Enhancement", 15),
+                        (ABSORB_ENCHANTMENTS, "Bool", 1)]
+            affixes = [{"name": n, "type": t, "value": fmt(n, v, t)} for n, t, v in complete]
+            out.append(dict(it, affixes=affixes))
+            stats["complete_records"] = stats.get("complete_records", 0) + 1
+            continue
         if h.get("unread"):
             stats["kept_whole"] += 1
             out.append(it)
@@ -133,5 +149,11 @@ def apply(raw_items, shard: dict, switched=SWITCHED):
             continue
         affixes, ours = _merge([dict(a) for a in it.get("affixes") or []],
                                [(n, t, fmt(n, v, t)) for n, t, v in h.get("affixes") or []], stats)
+        if it["name"] in PHIARLAN_SHIELDS:
+            # Enhanced shields retain their ordinary overlay and have no passive Acid Absorption.
+            matches = [a for a in affixes if a.get("name") == ABSORB_ENCHANTMENTS + " clicky" and a.get("type") == "Bool"]
+            if len(matches) != 1:
+                raise ValueError(f"Recheck absorption on {it['name']}: expected one legacy presence")
+            matches[0]["name"] = ABSORB_ENCHANTMENTS
         out.append(dict(it, affixes=affixes))
     return out, stats

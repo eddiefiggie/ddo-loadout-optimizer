@@ -292,7 +292,9 @@ function affixEntries(v) {
     const name = affixName(a), bt = affixType(a);
     if (_browseIsPresenceType(bt)) {
       // U4: presence, not a magnitude.
-      return { text: `✓ ${name}`, presenceName: name, markName: name };
+      const detail = a.charges != null && a.recharge_per_day != null
+        ? ` (passive, ${a.charges} charges, recharges ${a.recharge_per_day} per day)` : "";
+      return { text: `✓ ${name}${detail}`, presenceName: name, markName: name };
     }
     const type = bt && bt !== "Enhancement" ? ` ${bt}` : "";
     const unit = a.unit === "pct" ? "%" : "";
