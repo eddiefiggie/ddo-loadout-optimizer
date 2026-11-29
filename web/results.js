@@ -687,8 +687,9 @@ function statChipRow(entries, cover, idx, ranked) {
     // #471 — the WHERE column. `source` is the provenance tag #455 introduced;
     // absent it, the affix is printed on the item itself.
     const where = source || "item";
+    const note = Proj.carrierPresenceNote(a);
     return stackLine(cls, where,
-      `${esc(affixLabel(a, { mark: false }))}${chipQualifiers(contrib)}`,
+      `${esc(affixLabel(a, { mark: false }))}${chipQualifiers(contrib)}${note ? ` <small class="muted">${esc(note)}</small>` : ""}`,
       // A row's appearance must not depend on how high its stat sits (#487)
       // in the list. The #1 priority used to take a glow (and, before that, a
       // hue) on its marker.

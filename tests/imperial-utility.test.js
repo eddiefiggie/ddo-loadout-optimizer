@@ -77,3 +77,34 @@ test('Imperial Utility compatibility: saved selection survives real serializatio
     assert.strictEqual(m.utilityCountingSet.has(NAME), !!utilityContainer?.includes(NAME));
   }
 });
+
+test("Pinned Syne discloses conditional sonic bonuses in the card, Browse and exports", async () => {
+  const R = require("../web/results");
+  const B = require("../web/browse");
+  const E = require("../web/exporters");
+  const P = require("../web/projection");
+  const highs = await require("../web/vendor/highs.js")({locateFile: f => require("path").join(__dirname, "../web/vendor", f)});
+  const syne = carriers.find(i => i.source_item === "Syne, the Way of the Melody");
+  const note = "Requires 15 or more bonus effective Bard levels. Totals exclude the conditional +30 Exceptional Sonic Spell Power and +15% Exceptional Sonic Lore.";
+  for (const targets of [["Resonance", "Sonic Lore"], [NAME, "Resonance", "Sonic Lore"]]) {
+    const query = {mlCap: 34, includeArtifact: true, targets,
+      slotConstraints: {Goggles: {type: "pin", variant_id: syne.variant_id}}};
+    const result = await S.solveLexicographic(M.buildModel([syne], query), highs);
+    assert.strictEqual(result.status, "optimal");
+    assert.strictEqual(result.chosen[0].variant.variant_id, syne.variant_id);
+    assert.strictEqual(result.perTarget.Resonance, 0);
+    assert.strictEqual(result.perTarget["Sonic Lore"], 0);
+    if (targets.includes(NAME)) assert.strictEqual(result.perTarget[NAME], 1);
+    const rec = {snapshot: result, query, inputs: {priorities: targets}};
+    assert(R.equippedBody(syne, 0, {}, {}).includes(note));
+    assert(B.affixText(syne).some(text => text.includes(note)));
+    assert(E.toCsv(rec).includes(note));
+    assert(E.toMarkdown(rec).includes(note));
+    assert(E.toBBCode(rec).includes(note));
+    assert(E.toPrintHtml(rec).includes(note));
+    assert.strictEqual(P.conditionalNoticeLines(rec).filter(line => line.includes(note)).length, 1);
+  }
+  const control = ds.items.find(i => i.source_item === "Epic Siren's Charm");
+  assert(!R.equippedBody(control, 0, {}, {}).includes(note));
+  assert.deepStrictEqual(P.conditionalNoticeLines({chosen: [{variant: control}]}), []);
+});

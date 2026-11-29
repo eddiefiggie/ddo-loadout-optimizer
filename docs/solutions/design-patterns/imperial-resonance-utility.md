@@ -32,3 +32,7 @@ priority targeting remains available.
 Tests exercise the actual catalog, model, and HiGHS solver, including both carriers,
 deduplication, missing carriers, default-program compatibility and absence of added
 sonic buckets. Colon noise and compound-stat exclusions remain intact.
+
+## Equipped effect disclosure, November 29, 2026
+
+Galvarian reported that forcing Syne into Goggles showed Imperial Resonance in white while its sonic bonuses were absent. The coordinator verified the rendered Syne tooltip in internal Chrome. The effect requires at least 15 bonus effective Bard levels and grants +30 Exceptional Sonic Spell Power and +15% Exceptional Sonic Lore when qualified. Song charges do not count toward that threshold. Ranking the effect can secure a carrier. The optimizer does not evaluate the prerequisite or add these two bonuses. The equipped result, Item Browser and human-readable export notices disclose this distinction. [Syne, revision 691393](https://ddowiki.com/?oldid=691393) · [Galvarian’s report, post 417](https://forums.ddo.com/index.php?threads/ddo-loadout-optimizer-your-best-in-slot-gear-proven-by-math.29709/post-464886) · [Tracking discussion](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/928#issuecomment-7257767304)
