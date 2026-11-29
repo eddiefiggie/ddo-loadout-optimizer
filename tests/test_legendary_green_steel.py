@@ -109,8 +109,8 @@ def test_wiki_weapon_options_are_independent_and_keep_verified_ability_values():
 def test_material_dominion_guards_are_sourced_independently_of_equipment_menus():
     catalog = CC.load_catalog()
     for tier in (1, 2, 3):
-        menu = catalog[f"T{tier} (Equipment)"]["*"]
-        assert len(menu) == {1: 14, 2: 7, 3: 8}[tier]
+        menu = catalog.get(f"T{tier} (Equipment)", {"*": []})["*"]
+        assert len(menu) == {1: 0, 2: 1, 3: 2}[tier]
         assert not any(r["affixes"][0]["name"].endswith(" Guard") for r in menu)
         menu.clear()
     records = lgs.build_legendary_green_steel(catalog)["records"]
@@ -127,14 +127,14 @@ def test_material_dominion_guards_are_sourced_independently_of_equipment_menus()
 def test_wiki_opposition_choices_survive_removing_residual_raw_options():
     catalog = CC.load_catalog()
     for tier in (2, 3):
-        catalog[f"T{tier} (Equipment)"]["*"].clear()
+        catalog.get(f"T{tier} (Equipment)", {"*": []})["*"].clear()
     records = lgs.build_legendary_green_steel(catalog)["records"]
     for tier, save_type, save, resist_type, resist, altar in (
         (2, "Insight", 7, "Insight", 25, "Subjugation"),
         (3, "Quality", 2, "Competence", 17, "Devastation"),
     ):
         choices = {r["name"]: r for r in records if r["tier"] == tier and r["item_class"] == "accessory"}
-        assert len(choices) == (16 if tier == 2 else 15)
+        assert len(choices) == (22 if tier == 2 else 21)
         for stat in ("Fortitude Save", "Reflex Save", "Will Save", "Acid Resistance",
                      "Cold Resistance", "Electric Resistance", "Fire Resistance"):
             bonus, points = (save_type, save) if stat.endswith(" Save") else (resist_type, resist)
@@ -146,7 +146,7 @@ def test_wiki_opposition_choices_survive_removing_residual_raw_options():
 def test_bundled_skill_recipes_survive_removing_every_raw_equipment_option():
     catalog = CC.load_catalog()
     for tier in (1, 2, 3):
-        catalog[f"T{tier} (Equipment)"]["*"].clear()
+        catalog.get(f"T{tier} (Equipment)", {"*": []})["*"].clear()
     records = lgs.build_legendary_green_steel(catalog)["records"]
     for tier in (1, 2, 3):
         choices = [r for r in records if r["tier"] == tier and r["item_class"] == "accessory"]

@@ -170,3 +170,38 @@ The first two Negative Material Opposition recipes give blindness immunity with
 Tier-three Negative resistance and the three periodic-healing recipes remain
 planner-backed. In total 34 choices transfer, leaving 29 across three raw menus.
 [Tier one, revision 698273](https://ddowiki.com/?oldid=698273)
+
+## Remaining confirmed equipment choices (.39)
+
+On November 29, 2026 the coordinator inspected the public tier tables and their
+linked equipment augment pages in internal Chrome. The numbers below identify
+the observed revisions. Opening historical revisions separately required login.
+The station is Invasion, Subjugation or Devastation for tiers 1, 2 and 3 respectively.
+The inserts list ML26. The host retains its existing level requirement.
+
+| Equipment focus | Critical damage channel | Tier 1 revision | Tier 2 revision | Tier 3 revision |
+|---|---|---:|---:|---:|
+| Air | Electric | 737264 | 737300 | 737336 |
+| Earth | Acid | 737270 | 737306 | 737342 |
+| Fire | Fire | 737276 | 737312 | 737348 |
+| Water | Cold | 737294 | 737330 | 737366 |
+| Negative | Negative Energy and Poison (one Void Intensity priority) | 737282 | 737318 | 737354 |
+| Positive | Positive | 737288 | 737324 | 737360 |
+
+The 18 recipes grant 20% Enhancement, 10% Insight or 5% Quality spell critical
+damage. On .38 a pinned belt scored 35 across the three tiers and printed the
+three amounts without percent signs (#1077). The wizard already assigns both
+Negative and Poison to Void Intensity. The corrected unit preserves their shared
+score and the stable recipe identities.
+
+Tier-one +13 Resistance saves are Reflex (Air 737268, Fire 737280), Fortitude
+(Earth 737274, Negative 737286) and Will (Water 737298, Positive 737292).
+Tier-one +50 Enhancement resistances are Electric 737269, Acid 737275,
+Fire 737281 and Cold 737299. Positive Opposition 737293 grants +128 Enhancement
+unconsciousness range and 16 positive autohealing every ten seconds. Its old
+exclusion key and display detail are retained. The two higher-tier Autoheal
+type disputes and tier-three Negative resistance type dispute remain open.
+
+[Current Tier 1 table and linked item pages](https://ddowiki.com/page/Legendary_Green_Steel_items/Tier_1) ·
+[Current Tier 2 table](https://ddowiki.com/page/Legendary_Green_Steel_items/Tier_2) ·
+[Current Tier 3 table](https://ddowiki.com/page/Legendary_Green_Steel_items/Tier_3)

@@ -239,7 +239,14 @@ def legendary_green_steel_records(catalog: dict = None) -> list:
     for item_class in LEGENDARY_GREEN_STEEL_CLASSES:
         for tier in (1, 2, 3):
             tier_key = LEGENDARY_GREEN_STEEL_KEYS[(item_class, tier)]
-            options = lgs_weapon.options(tier) if item_class == "weapon" else menu_options(tier_key, catalog)
+            if item_class == "weapon":
+                options = lgs_weapon.options(tier)
+            elif tier == 1:
+                if tier_key in catalog:
+                    raise CraftingCatalogError(f"Unexpected raw menu for Wiki-owned {tier_key}")
+                options = []
+            else:
+                options = menu_options(tier_key, catalog)
             tier_records = []
             for opt in options:
                 affixes = [legacy_affix(aff) for aff in iter_affixes(opt)]
