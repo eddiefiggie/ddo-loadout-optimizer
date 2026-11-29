@@ -18,7 +18,7 @@ def _raises(exc, fn, *args, **kwargs):
 def test_remaining_upstream_pool_inventory():
     cat = CC.load_catalog()
     assert isinstance(cat, dict)
-    assert len(cat) == 57
+    assert len(cat) == 51
     assert {k for k in cat if k.endswith("(Accessory) (artifact)")} == {
         "Fang (Accessory) (artifact)", "Horn (Accessory) (artifact)",
     }
@@ -29,13 +29,13 @@ def test_remaining_upstream_pool_inventory():
 
 def test_menu_pool_shape_parses():
     cat = CC.load_catalog()
-    key = "Nearly Complete: Ability Score"
+    key = "Slaver's Suffix Slot"
     assert CC.is_menu(key, cat)
     opts = CC.menu_options(key, cat)
-    assert len(opts) == 12
+    assert len(opts) == 2
     triples = {(a["name"], a["type"], str(a["value"]))
                for o in opts for a in CC.iter_affixes(o)}
-    assert ("Charisma", "Enhancement", "6") in triples
+    assert ("Deception", "Enhancement", "3") in triples
 
 
 def test_per_item_pool_shape_parses():
@@ -50,15 +50,15 @@ def test_per_item_pool_shape_parses():
 
 
 def test_nc_category_pool_vs_per_item_not_conflated():
-    # The 6 "Nearly Complete: <category>" pools are '*' MENU pools (category path);
+    # The six category menus now come from the Wiki seed.
     # "Nearly Finished" / "Almost There" are PER-ITEM pools (host-name path). They
     # are distinct mechanics and must dispatch differently (review F5).
     cat = CC.load_catalog()
-    assert CC.is_menu("Nearly Complete: Ability Score", cat) is True
+    assert not any(k.startswith("Nearly Complete: ") for k in cat)
     assert CC.is_menu("Nearly Finished", cat) is False
     assert CC.is_menu("Almost There", cat) is False
     # calling the wrong accessor on either shape errors loudly, not silently empty
-    _raises(CC.CraftingCatalogError, CC.peritem_options, "Nearly Complete: Ability Score", cat)
+    _raises(CC.CraftingCatalogError, CC.peritem_options, "Slaver's Suffix Slot", cat)
     _raises(CC.CraftingCatalogError, CC.menu_options, "Nearly Finished", cat)
 
 
