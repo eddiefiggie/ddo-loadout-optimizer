@@ -22,4 +22,4 @@ Expanded item tooltips establish +4/+6 and +5/+8 Enhancement to qualifying sneak
 
 Each tier has a separate selectable catalog name. A tier-unspecified name does not identify the upgraded item. Modern versions retain their original names, stats and sockets.
 
-Spike-Studded and Glass Jaw Strike are included at ML20. Confirmation is pending for ML24, where only the supplied Strength, Sneak Attack Bonus and tier-3 socket are recorded.
+Both glove pages list Spike-Studded and Glass Jaw Strike at tier 1. All three tiers retain both named effects as presence only.

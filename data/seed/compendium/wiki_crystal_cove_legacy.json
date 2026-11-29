@@ -120,6 +120,16 @@
         "name": "Deception",
         "type": "Enhancement",
         "value": "4"
+      },
+      {
+        "name": "Spike-Studded",
+        "type": "Bool",
+        "value": "1"
+      },
+      {
+        "name": "Glass Jaw Strike",
+        "type": "Bool",
+        "value": "1"
       }
     ]
   },
@@ -143,6 +153,16 @@
         "name": "Deception",
         "type": "Enhancement",
         "value": "4"
+      },
+      {
+        "name": "Spike-Studded",
+        "type": "Bool",
+        "value": "1"
+      },
+      {
+        "name": "Glass Jaw Strike",
+        "type": "Bool",
+        "value": "1"
       }
     ]
   },
@@ -168,6 +188,16 @@
         "name": "Deception",
         "type": "Enhancement",
         "value": "5"
+      },
+      {
+        "name": "Spike-Studded",
+        "type": "Bool",
+        "value": "1"
+      },
+      {
+        "name": "Glass Jaw Strike",
+        "type": "Bool",
+        "value": "1"
       }
     ]
   },

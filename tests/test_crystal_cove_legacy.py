@@ -17,6 +17,8 @@ def test_legacy_cove_tiers():
                 assert item["augment_slots"] == (slots if tier == 3 else [])
                 stats = {a["name"]: (a["type"], int(a["value"])) for a in item["affixes"]}
                 if family == "Brawling Gloves":
+                    for effect in ("Spike-Studded", "Glass Jaw Strike"):
+                        assert stats[effect] == ("Bool", 1)
                     assert stats["Deception"] == ("Enhancement", 5 if (level, tier) == (24, 3) else 4)
                 elif family == "Ring of the Buccaneer":
                     assert any(a["name"] == "Swim" and a["type"] == "Competence" and int(a["value"]) == (15 if level == 20 else 17) for a in item["affixes"])
