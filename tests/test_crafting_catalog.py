@@ -18,9 +18,9 @@ def _raises(exc, fn, *args, **kwargs):
 def test_remaining_upstream_pool_inventory():
     cat = CC.load_catalog()
     assert isinstance(cat, dict)
-    # 397c673 — 84 not 83: upstream added the `Active` pool.
-    # c36b45e (#871) — 87: upstream added the three `Upgradeable` keys.
-    assert len(cat) == 83
+    assert len(cat) == 72
+    assert not any(k.startswith("Random set ") or "Lost Purpose" in k or "Set Bonus" in k
+                   for k in cat)
     assert not any(key.startswith("Sealed in ") for key in cat)
 
 

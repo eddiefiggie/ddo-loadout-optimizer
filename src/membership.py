@@ -25,7 +25,6 @@ from src.set_parser import parse_set_bonuses
 from src.affix_parser import BONUS_TYPES
 from src import umbrella
 from src import set_catalog
-from src import crafting_catalog
 from src import slavers
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -62,57 +61,25 @@ _DINO_SETS = [
     "The Legendary Dread Isle's Curse",
 ]
 
-# The Vecna Unleashed "Lost Purpose" set-membership pool is now sourced NATIVELY
-# (U4b-ii) from the gear-planner crafting catalog: the ``Lost Purpose`` (Heroic)
-# and ``Legendary Lost Purpose`` menu pools list the set names an awakened Lost
-# Purpose item can join. Each option's native ``set`` field IS the set name; the
-# set DEFINITIONS still come from the gear-planner set catalog (single source of
-# truth). Lost Purpose items awaken one of these at the Cannith Repurposing
-# Station. Forbidden Knowledge also has intrinsic raid members; the others are
-# Lost-Purpose-only (wiki-confirmed).
+# Lost Purpose, DDO Wiki revision 594782. Keep the existing public option order.
 _LOST_PURPOSE_KEY = {"heroic": "Lost Purpose", "legendary": "Legendary Lost Purpose"}
-_VECNA_NAME_CACHE = {}  # tier -> [set names], memoized off the native catalog
+_LOST_PURPOSE_CHOICES = (
+    "Armaments of the Archons", "Delight of the Devourer", "Devils' Infernal Dance",
+    "Forbidden Knowledge", "Heart of Blades", "Minion of the Mockery", "The Fury's Rage",
+    "The Keeper's Coffin", "The Shadow's Emptiness", "The Traveler's Guidance", "Vol's Influence",
+)
+SLAVERS_STATION = slavers.STATION
+_SLAVERS_SET_KEY = dict(slavers.SET_BONUS_KEYS)
+slavers_set_names_for_tier = slavers.set_names_for_tier
 
 
 def _tier_of(name: str) -> str:
     return "legendary" if name.startswith("Legendary ") else "heroic"
 
 
-def set_names_for_tier(tier: str, catalog: dict = None) -> list:
-    """The Vecna set names of a tier ('heroic'|'legendary'), sourced from the
-    native ``(Legendary )Lost Purpose`` crafting menu pool. Deterministic
-    (native pool order). Memoized when reading the default catalog."""
-    if catalog is None and tier in _VECNA_NAME_CACHE:
-        return list(_VECNA_NAME_CACHE[tier])
-    cat = catalog if catalog is not None else crafting_catalog.load_catalog()
-    names = [o.get("set") for o in crafting_catalog.menu_options(_LOST_PURPOSE_KEY[tier], cat)
-             if o.get("set")]
-    if catalog is None:
-        _VECNA_NAME_CACHE[tier] = list(names)
-    return names
-
-
-# #766 — Slaver's crafting. The `(Legendary )Slaver's Set Bonus` menu pools name
-# the three Slave Lord's sets a host may join, the same way the Lost Purpose
-# menus name the Vecna sets. Definitions come from the set catalog, and a pool
-# name the catalog does not define is DROPPED and disclosed, never mapped: today
-# the heroic and legendary pools each say `Slave Lord's Endurance` where the
-# catalog defines `Slave's Endurance`, and mapping one onto the other is an
-# unsourced rename (plan 2026-09-14-007).
-SLAVERS_STATION = slavers.STATION
-_SLAVERS_SET_KEY = dict(slavers.SET_BONUS_KEYS)
-_SLAVERS_NAME_CACHE = {}
-
-
-def slavers_set_names_for_tier(tier: str, catalog: dict = None) -> list:
-    """The Slaver's Set Bonus pool's set names for a tier, native order, memoized
-    off the default catalog like `set_names_for_tier`."""
-    if catalog is None and tier in _SLAVERS_NAME_CACHE:
-        return list(_SLAVERS_NAME_CACHE[tier])
-    names = slavers.set_names_for_tier(tier, catalog)
-    if catalog is None:
-        _SLAVERS_NAME_CACHE[tier] = list(names)
-    return names
+def set_names_for_tier(tier: str) -> list:
+    prefix = {"heroic": "", "legendary": "Legendary "}[tier]
+    return [prefix + name for name in _LOST_PURPOSE_CHOICES]
 
 
 # Six ML16 blanks and their single Sovereign slot, Dragontouched Armor rev. 723199.

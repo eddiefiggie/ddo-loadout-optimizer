@@ -1,11 +1,4 @@
-"""Seal-slot crafting: NATIVE pool (gearplanner_crafting.json), strict quarantine,
-coverage, and native host detection.
-
-All four pools are sourced: Undeath and Gloom carry 18 ability options each
-(6 stats x 3 bonus tiers); Fire and Mist carry 6 unique-enchantment procs each
-(presence). Host detection is native — the reader recovers "Sealed in X" markers
-from the gear-planner item crafting[] list (U7: the legacy seal.json seed + the
-enrich_from_planner import script were purged)."""
+"""Wiki seal menus, exact host membership and native solver-facing records."""
 import os
 import sys
 
@@ -125,12 +118,12 @@ def test_normalize_seal_type_folds_prefix_and_case():
     assert seal.normalize_seal_type("") is None
 
 
-# --- native host detection (planner_items reads crafting[] "Sealed in X") ---
+# --- exact Wiki host eligibility through the roster reader ---
 
-def test_native_record_detects_crafting_seal():
-    it = {"name": "Test Trinket", "slot": "Trinket", "ml": 33,
+def test_verified_host_gets_seal_without_upstream_declaration():
+    it = {"name": "Bauble of Draconic Resistance", "slot": "Trinket", "ml": 33,
           "affixes": [{"name": "Dodge", "type": "Enhancement", "value": 15}],
-          "crafting": ["Sealed in Undeath", "Green Augment Slot"]}
+          "crafting": ["Green Augment Slot"]}
     rec = planner_items._record(it, {"Undeath"})
     assert rec["seal_slots"] == [{"seal_type": "Undeath", "category": "Trinket"}]
     assert "Green" in rec["augment_slots"]
@@ -139,7 +132,7 @@ def test_native_record_detects_crafting_seal():
 def test_native_record_gates_unsourced_seal_type():
     # A seal type absent from the verified set is not a live host — the gate
     # that kept Fire/Gloom/Mist hosts inert until each pool was verified.
-    it = {"name": "Misty", "slot": "Trinket", "ml": 33, "affixes": [],
+    it = {"name": "Clank, the Echo of Despair", "slot": "Weapon", "ml": 33, "affixes": [],
           "crafting": ["Sealed in Mist"]}
     rec = planner_items._record(it, {"Undeath"})
     assert "seal_slots" not in rec
@@ -231,3 +224,13 @@ def test_undeath_hosts_reach_the_solver_natively():
     undeath = {key(it) for it in out["items"]
                if any(s.get("seal_type") == "Undeath" for s in (it.get("seal_slots") or []))}
     assert len(undeath) == 9, f"expected 9 Undeath hosts, got {len(undeath)}: {sorted(undeath)}"
+
+
+def test_exact_wiki_roster_controls_declarations_without_upstream_markers():
+    from collections import Counter
+    assert Counter(seal.SEAL_BY_HOST.values()) == {
+        "Fire": 64, "Mist": 18, "Gloom": 4, "Undeath": 9}
+    for name, family in seal.SEAL_BY_HOST.items():
+        assert seal.crafting_labels({"name": name, "crafting": ["Blue Augment Slot"]}) == [
+            f"Sealed in {family}", "Blue Augment Slot"]
+    assert seal.crafting_labels({"name": "Unverified host", "crafting": ["Sealed in Fire"]}) == []

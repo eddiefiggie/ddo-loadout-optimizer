@@ -34,7 +34,7 @@ import json
 import os
 import re
 
-from src.seal import normalize_seal_type
+from src.seal import SEAL_BY_HOST, crafting_labels
 from src import slavers as slavers_mod
 from src.nearly_complete import ABILITY_MENUS
 from src import essence_pool
@@ -150,20 +150,6 @@ def _augment_slots(crafting, upgrades=None):
         elif c in UPGRADE_AUGMENT_KEYS:
             choices = list((upgrades or {}).get(c) or [])
             out.append(choices[0] if len(choices) == 1 else " or ".join(choices) or c)
-    return out
-
-
-def _seal_slots(crafting, slot, verified_seal_types):
-    """Recover "Sealed in X" seal-slot host markers from the crafting[] list.
-    Gated on `verified_seal_types` (seal types with a non-empty pool) so
-    Mist/Gloom — present in the dump but not yet sourced — stay excluded."""
-    out = []
-    for c in crafting or []:
-        if not (isinstance(c, str) and c.lower().startswith("sealed in ")):
-            continue
-        st = normalize_seal_type(c)
-        if st and st in verified_seal_types:
-            out.append({"seal_type": st, "category": slot})
     return out
 
 
@@ -295,7 +281,7 @@ def _record(it, verified_seal_types, nc_per_item_hosts=None):
         "url": it.get("url"),
         "quests": list(quests),
         "affixes": _native_affixes(it.get("affixes")),
-        "crafting": list(it.get("crafting") or []),
+        "crafting": crafting_labels(it),
         "sets": list(it.get("sets") or []),
         "artifact": bool(it.get("artifact")),
         # --- derived-from-native fields the rest of the pipeline reads ---------
@@ -312,9 +298,9 @@ def _record(it, verified_seal_types, nc_per_item_hosts=None):
         "_source": "gear-planner",
         "_enriched": True,
     }
-    seals = _seal_slots(it.get("crafting"), slot, verified_seal_types)
-    if seals:
-        rec["seal_slots"] = seals
+    seal = SEAL_BY_HOST.get(it.get("name"))
+    if seal in verified_seal_types:
+        rec["seal_slots"] = [{"seal_type": seal, "category": slot}]
     lam = _lamordia_slots(it.get("crafting"))
     if lam:
         rec["lamordia_slots"] = lam
@@ -381,8 +367,8 @@ def load_planner_items(path: str = RAW_PATH, verified_seal_types=None,
                        exclude_names=None, nc_per_item_hosts=None,
                        ml_corrections=None, extra_raw=None, harvest_meta=None, harvest_affixes=None):
     """Load and map the gear-planner raw dump into native pipeline records.
-    `verified_seal_types` (seal types with a non-empty pool) gates which "Sealed
-    in X" crafting entries become seal-slot hosts; default empty -> none.
+    `verified_seal_types` (seal types with a non-empty pool) gates which verified Wiki
+    host families receive seal slots; default empty -> none.
 
     `exclude_names` are names owned by a host-pipeline seed that generates its own
     synthetic bodies *after* the build's name-keyed dedup (the Dinosaur Bone
