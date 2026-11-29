@@ -22,6 +22,9 @@ empty for ddowiki).
 """
 from __future__ import annotations
 
+import json
+from pathlib import Path
+
 from src.affix_parser import BONUS_TYPES
 from src import crafting_catalog
 
@@ -45,8 +48,6 @@ ABILITY_MENUS = {
 }
 
 
-# Native menu-pool key per category in gearplanner_crafting.json.
-_NATIVE_NC_KEY = {c: f"Nearly Complete: {c}" for c in CATEGORIES}
 # Per-item Nearly Complete pools — keyed by HOST NAME, not category. These are a
 # DISTINCT mechanism from the category menu path (review F5: never conflated).
 _NC_PER_ITEM_KEYS = ["Nearly Finished", "Almost There"]
@@ -79,41 +80,6 @@ _LEGENDARY_NAME_PREFIX = "Legendary "
 
 def _nc_tier_from_ml(ml):
     return "legendary" if (ml or 0) >= NC_LEGENDARY_ML else "heroic"
-
-
-def assert_option_mls_are_the_two_recipe_tiers(catalog: dict) -> int:
-    """Every Nearly Complete OPTION sits on one of the two recipe MLs.
-
-    `_nc_tier_from_ml` folds an option's ML to a tier with `>=`, so an option at
-    any ML above the boundary reads legendary and any below reads heroic. That is
-    only safe while the pool is the documented two-point population. An option
-    arriving at ML20 would be silently filed heroic and handed the heroic
-    magnitude, with nothing anywhere saying so.
-
-    Refuses to pass over an empty pool: a guard that inspects zero records
-    reports success for a build that produced nothing.
-    """
-    seen = {}
-    for category in sorted(CATEGORIES):
-        key = _NATIVE_NC_KEY[category]
-        if key not in catalog:
-            continue
-        for opt in crafting_catalog.menu_options(key, catalog):
-            seen.setdefault(opt.get("ml"), []).append(category)
-    if not seen:
-        raise SystemExit(
-            "Nearly Complete tier gate: no options walked — this guard would "
-            "pass vacuously on a pool that failed to load")
-    stray = {ml: sorted(set(cs)) for ml, cs in seen.items()
-             if ml not in (NC_HEROIC_ML, NC_LEGENDARY_ML)}
-    if stray:
-        raise SystemExit(
-            "Nearly Complete tier gate: option(s) at an ML that is neither "
-            f"recipe tier (Heroic {NC_HEROIC_ML} / Legendary {NC_LEGENDARY_ML}): "
-            f"{stray}. `_nc_tier_from_ml` would fold each to a tier by >= and "
-            "hand it that tier's magnitude with nothing disclosing the guess. "
-            "Source the new tier rather than letting the boundary absorb it.")
-    return sum(len(v) for v in seen.values())
 
 
 def assert_tier_boundary_is_real(items) -> dict:
@@ -280,61 +246,27 @@ def parse_nearly_complete(seed):
 
 
 def build_nearly_complete(catalog: dict = None) -> dict:
-    """Native path (U4b-ii): source the Nearly Complete pools from
-    ``gearplanner_crafting.json`` via ``crafting_catalog`` instead of the legacy
-    ``nearly_complete.json`` seed. The strict parser gate is REMOVED, not swapped
-    (F1) — native affixes flow through verbatim via ``legacy_affix``.
-
-    TWO distinct pools (never conflated — review F5):
-      * the 6 ``Nearly Complete: <category>`` MENU pools -> category ``records``
-        (tier from the option's native ``ml``), the solver-consumed category path;
-      * the ``Nearly Finished`` / ``Almost There`` PER-ITEM pools keyed by host
-        name -> ``per_item`` ``{host: [{stat, bonus_type, value, unit, name?,
-        pool}]}``, a separate per-host mechanism.
-
-    Returns ``{records, per_item, quarantined, coverage}`` (superset of
-    ``parse_nearly_complete``'s shape)."""
+    """Build Wiki category options and the separate planner per-item recipes."""
     catalog = crafting_catalog.load_catalog() if catalog is None else catalog
-    # The option pool sits on the two recipe MLs before anything folds one to a
-    # tier by `>=`. Checked HERE, where the pool is still in its source shape:
-    # `records` keeps only the folded `tier`, so an ML that never belonged is
-    # unrecoverable one line later.
-    assert_option_mls_are_the_two_recipe_tiers(catalog)
-
-    # -- category menu path --------------------------------------------------
-    # ATOMIC since #211: one record per craftable OPTION, carrying its own
-    # `affixes` list — the same UNIT shape as a Viktranium option or a Dino
-    # insert. The pool was FLAT (one record per affix) while every option
-    # carried exactly one affix; the ability-skills umbrellas broke that
-    # invariant, because their single stored affix expands into four-to-six
-    # skills that one craft grants TOGETHER. A flat pool under the solver's
-    # Sigma <= 1 would tell the player they get one skill of the six — the
-    # exact Viktranium defect (src/container_registry.py) one channel over.
+    with (Path(__file__).resolve().parents[1] / "data/seed/nearly_complete.json").open() as src:
+        recipes = json.load(src)
+    options, quarantined = parse_categories(recipes["categories"])
+    if {opt["category"] for opt in options} != CATEGORIES:
+        raise ValueError("Nearly Complete Wiki seed must supply all six categories")
+    if quarantined:
+        raise ValueError(f"Invalid Nearly Complete Wiki recipes: {quarantined}")
     records = []
-    source_options = 0
-    for category in sorted(CATEGORIES):
-        key = _NATIVE_NC_KEY[category]
-        if key not in catalog:
-            continue
-        for opt in crafting_catalog.menu_options(key, catalog):
-            source_options += 1
-            tier = _nc_tier_from_ml(opt.get("ml"))
-            affixes = [crafting_catalog.legacy_affix(aff)
-                       for aff in crafting_catalog.iter_affixes(opt)]
-            if not affixes:
-                continue
-            name = (opt.get("name") or "").strip()
-            records.append({"category": category, "tier": tier, "wiki_url": "",
-                            **({"name": name} if name else {}),
-                            "affixes": affixes})
-
-    if _NATIVE_NC_KEY["Ability Score"] in catalog:
-        for category, wiki_url in ABILITY_MENUS.values():
-            for ability in ("Strength", "Dexterity", "Constitution", "Intelligence", "Wisdom", "Charisma"):
-                source_options += 1
-                records.append({"category": category, "tier": "legendary", "wiki_url": wiki_url,
-                                "affixes": [{"stat": ability, "bonus_type": "Enhancement",
-                                             "value": 16, "unit": "flat"}]})
+    for option in options:
+        records.append({
+            "category": option["category"], "tier": option["tier"], "wiki_url": option["wiki_url"],
+            "affixes": [{k: option[k] for k in ("stat", "bonus_type", "value", "unit")}],
+        })
+    for category, wiki_url in ABILITY_MENUS.values():
+        for ability in ("Strength", "Dexterity", "Constitution", "Intelligence", "Wisdom", "Charisma"):
+            records.append({"category": category, "tier": "legendary", "wiki_url": wiki_url,
+                            "affixes": [{"stat": ability, "bonus_type": "Enhancement",
+                                         "value": 16, "unit": "flat"}]})
+    source_options = sum(2 * len(c["options"]) for c in recipes["categories"]) + 6 * len(ABILITY_MENUS)
 
     # -- per-item path (kept SEPARATE from the category path) ----------------
     per_item = {}
@@ -365,11 +297,11 @@ def build_nearly_complete(catalog: dict = None) -> dict:
         "options_quarantined": 0,
         "quarantined": [],
         "by_category": by_category,
-        "source": "gearplanner_crafting.json: Nearly Complete: <category> menus "
-                  "(category path), Skull item Wiki revision 714102 and The Volley's Aria item Wiki, and Nearly Finished / Almost There (per-item path)",
+        "source": "Nearly Complete Wiki revision 705751 "
+                  "(category path), Skull item Wiki revision 714102 and The Volley's Aria item Wiki, and gearplanner_crafting.json Nearly Finished / Almost There (per-item path)",
         # Category-path host disclosure is still pending the U81 named-item pages;
         # the per-item path DOES carry real hosts (counted separately, not conflated).
-        "item_hosts": "pending — U81 named-item pages not yet published (category path)",
+        "item_hosts": "Category assignments from the retained item roster; Skull and Volley use item-specific menus.",
         "per_item_hosts": len(per_item),
         "per_item_options": sum(len(v) for v in per_item.values()),
         "per_item_pools": list(_NC_PER_ITEM_KEYS),

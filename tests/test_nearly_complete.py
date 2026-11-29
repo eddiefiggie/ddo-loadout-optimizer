@@ -82,7 +82,7 @@ def test_built_dataset_carries_nearly_complete_pool():
     assert len(dataset["nearly_complete"]) >= 60
     nc_cov = dataset["metadata"]["nc_coverage"]
     assert set(nc_cov["categories_sourced"]) == nearly_complete.CATEGORIES | {nearly_complete.SKULL_CATEGORY, nearly_complete.VOLLEY_CATEGORY}
-    assert "pending" in nc_cov["item_hosts"]
+    assert "retained item roster" in nc_cov["item_hosts"]
 
 
 def test_pass2_grafts_nc_and_lamordia_markers_onto_the_winner():
@@ -262,28 +262,26 @@ def test_823_the_host_guard_refuses_to_inspect_zero_hosts():
             raise AssertionError("zero hosts must not read as success")
 
 
-def test_823_the_option_guard_refuses_to_inspect_zero_options():
-    try:
-        nearly_complete.assert_option_mls_are_the_two_recipe_tiers({})
-    except SystemExit as e:
-        assert "pass vacuously" in str(e)
-    else:
-        raise AssertionError("an empty pool must not read as success")
+def test_wiki_options_have_two_verified_tiers_and_survive_deleting_raw_menus():
+    from collections import Counter
+    result = nearly_complete.build_nearly_complete({})["records"]
+    generic = [r for r in result if r["category"] in nearly_complete.CATEGORIES]
+    assert len(generic) == 68 and len(result) == 80
+    for category in nearly_complete.CATEGORIES:
+        counts = Counter(r["tier"] for r in generic if r["category"] == category)
+        assert counts["heroic"] == counts["legendary"] > 0
+    assert all(r["wiki_url"].endswith("705751") for r in generic)
 
 
-def test_823_an_option_off_the_two_recipe_mls_fails():
-    cat = {nearly_complete._NATIVE_NC_KEY["Ability Score"]: {
-        "*": [{"ml": 11, "affixes": []}, {"ml": 20, "affixes": []}]}}
-    try:
-        nearly_complete.assert_option_mls_are_the_two_recipe_tiers(cat)
-    except SystemExit as e:
-        assert "neither recipe tier" in str(e) and "20" in str(e)
-    else:
-        raise AssertionError("an off-tier option must fail the build")
-
-
-def test_823_the_real_option_pool_sits_on_the_two_recipe_mls():
-    from src import crafting_catalog
-    walked = nearly_complete.assert_option_mls_are_the_two_recipe_tiers(
-        crafting_catalog.load_catalog())
-    assert walked > 0
+def test_category_skill_components_match_the_six_expanded_wiki_tooltips():
+    import json
+    from pathlib import Path
+    data = json.loads((Path(__file__).resolve().parents[1] / "web/data/items.json").read_text())
+    groups = [("Bluff", "Diplomacy", "Haggle", "Intimidate", "Perform", "Use Magic Device"),
+              ("Concentration",), ("Balance", "Hide", "Move Silently", "Open Lock", "Tumble"),
+              ("Disable Device", "Repair", "Search", "Spellcraft"), ("Jump",), ("Heal", "Listen", "Spot")]
+    for tier, value in (("heroic", 6), ("legendary", 11)):
+        choices = [r for r in data["nearly_complete"] if r["tier"] == tier and r["category"] == "Skill"]
+        assert [tuple(a["stat"] for a in r["affixes"]) for r in choices] == groups
+        assert all((a["bonus_type"], a["value"]) == ("Exceptional", value)
+                   for r in choices for a in r["affixes"])
