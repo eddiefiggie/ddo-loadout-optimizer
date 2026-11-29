@@ -1268,6 +1268,7 @@ function buildPickerVocabulary(dataset) {
   const aliases = {
     "Maximum Hit Points": "Conditioning",
     "Improved Deception +17 (Bug: Provides +5 to bluff, not": "Bluff",
+    ". Only the highest value of each Autoheal type applies": "Positive Autoheal",
     "Absorb Enchantment Spells clicky": "Absorb Enchantment Spells",
     ...(ds._affixAliases || meta.affix_aliases || {}),
   };

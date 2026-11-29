@@ -29,6 +29,45 @@ CLASSES = crafting_catalog.LEGENDARY_GREEN_STEEL_CLASSES
 TIERS = (1, 2, 3)
 
 
+# Individual equipment augment tooltips, grouped by guard and altar tier.
+_GUARDS = {
+    "Lightning Guard": ("electric", (737265, 737301, 737337)),
+    "Acid Guard": ("acid", (737271, 737307, 737343)),
+    "Fire Guard": ("fire", (737277, 737313, 737349)),
+    "Ice Guard": ("cold", (737295, 737331, 737367)),
+    "Evil Guard": ("evil", (737283, 737319, 737355)),
+    "Good Guard": ("good", (737289, 737325, 737361)),
+}
+_AUTOHEAL_LEGACY = ". Only the highest value of each Autoheal type applies"
+
+
+def _equipment_tooltip(record):
+    if record["item_class"] != "accessory":
+        return
+    index = record["tier"] - 1
+    guard = _GUARDS.get(record["name"])
+    affixes = record["affixes"]
+    if guard and len(affixes) == 1 and affixes[0]["stat"] == record["name"]:
+        damage, revisions = guard
+        dice = (10, 14, 15)[index]
+        affixes[0].update(bonus_type="Bool", value=1)
+        record["effect_detail"] = f"{record['name']}: chance to deal {dice}d6 {damage} damage when hit"
+    elif len(affixes) == 2 and affixes[1]["stat"] == _AUTOHEAL_LEGACY:
+        revisions = (737293, 737329, 737365)
+        record["legacy_secondary"] = _AUTOHEAL_LEGACY
+        affixes[1]["stat"] = "Positive Autoheal"
+        # Preserve the existing common scoring bucket. The tier 2/3 names
+        # conflict with their expanded tooltips, so avoid asserting a type.
+        note = ("Enhancement" if index == 0 else "bonus type disputed")
+        record["effect_detail"] = (
+            f"Undying +{affixes[0]['value']} unconsciousness range; "
+            f"Positive Autoheal: {affixes[1]['value']} HP every 10 seconds ({note})"
+        )
+    else:
+        return
+    record["wiki_url"] = f"https://ddowiki.com/?oldid={revisions[index]}"
+
+
 def build_legendary_green_steel(catalog=None):
     """Build both ordinary altar pools and record their sources.
 
@@ -37,6 +76,8 @@ def build_legendary_green_steel(catalog=None):
     per-class breakdown so the two blank populations stay individually visible.
     """
     records = crafting_catalog.legendary_green_steel_records(catalog)
+    for record in records:
+        _equipment_tooltip(record)
     # The SOURCE option count, per class and in total, so the fan-out gate can
     # judge option -> record cardinality (one record per OPTION; a multi-affix
     # option is never split — see the registry entry).
