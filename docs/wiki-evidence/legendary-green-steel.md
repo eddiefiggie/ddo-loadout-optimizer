@@ -122,3 +122,24 @@ retain the recorded recipe keys.
 [Tier one](https://ddowiki.com/?oldid=737293) ·
 [Tier two](https://ddowiki.com/?oldid=737329) ·
 [Tier three](https://ddowiki.com/?oldid=737365)
+
+## Material Dominion equipment recipe ownership (.37)
+
+The equipment column of each tier table pairs Material Dominion with six foci.
+Air, Earth, Fire, Water, Negative and Positive produce the electric, acid, fire,
+cold, evil and good Guards respectively. Each individual augment revision
+listed in the source module establishes the trigger, damage type and dice.
+The three tier tables establish the altar sequence (Invasion, Subjugation,
+Devastation). [Tier one](https://ddowiki.com/?oldid=698273) ·
+[Tier two](https://ddowiki.com/?oldid=698095) · [Tier three](https://ddowiki.com/?oldid=697644)
+
+Tier-three Good Guard retains the .36 station label, Subjugation, as legacy
+metadata. This conflicts with the tier table’s Devastation altar. The retained
+individual effect receipt does not resolve that station discrepancy.
+
+The picker retains its pre-normalization order and stable tier/name
+keys as application compatibility metadata. Its recipe records identify the
+altar and effect. They do not contain an ingredient shopping list or an
+individual insert ML. The retained receipts do not establish exact ingredient
+quantities for these 18 recipes. The remaining equipment menus supply 21
+choices per altar, 63 in total. The 75 Wiki weapon choices are separate.

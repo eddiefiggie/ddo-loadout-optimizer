@@ -22,7 +22,7 @@ mirrors the pipeline's percent/flat split for callers that need the legacy
 """
 from __future__ import annotations
 
-from src import lgs_weapon
+from src import lgs_weapon, lgs_equipment
 
 import json
 import os
@@ -240,11 +240,12 @@ def legendary_green_steel_records(catalog: dict = None) -> list:
         for tier in (1, 2, 3):
             tier_key = LEGENDARY_GREEN_STEEL_KEYS[(item_class, tier)]
             options = lgs_weapon.options(tier) if item_class == "weapon" else menu_options(tier_key, catalog)
+            tier_records = []
             for opt in options:
                 affixes = [legacy_affix(aff) for aff in iter_affixes(opt)]
                 if not affixes:
                     continue   # an option may be DROPPED (nothing to craft), never split
-                out.append({
+                tier_records.append({
                     "name": opt.get("name") or affixes[0].get("stat") or "",
                     # The altar this option is crafted at, and which blank class
                     # takes it: the solver keys the pool by BOTH, and a host's
@@ -257,6 +258,13 @@ def legendary_green_steel_records(catalog: dict = None) -> list:
                     # #653 — provenance from the option itself, not from the menu key.
                     "source_stations": source_stations(opt),
                 })
+            if item_class == "accessory":
+                if any(r["name"] in lgs_equipment.GUARDS for r in tier_records):
+                    raise CraftingCatalogError(f"Duplicate Wiki-owned Guard in {tier_key}")
+                guards = sorted(lgs_equipment.guard_records(tier), key=lambda r: r["name"])
+                for position, guard in zip(lgs_equipment.PICKER_POSITIONS[tier], guards):
+                    tier_records.insert(position, guard)
+            out.extend(tier_records)
     return out
 
 
