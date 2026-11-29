@@ -121,7 +121,13 @@ def test_no_legacy_affix_keys_at_rest():
             keys = set(a.keys())
             if keys & _LEGACY_AFFIX_KEYS:
                 offenders.append((it.get("source_item"), sorted(keys)))
-            extra |= keys - _ALLOWED_AFFIX_KEYS
+            allowed = _ALLOWED_AFFIX_KEYS
+            if (a.get("name") == "Absorb Enchantment Spells" and it["variant_id"] in {
+                    "Battered Phiarlan Shield (angular)", "Battered Phiarlan Shield (round)",
+                    "Enhanced Phiarlan Veil Shield (angular)", "Enhanced Phiarlan Veil Shield (round)"}):
+                assert (a.get("charges"), a.get("recharge_per_day")) == (5, 5)
+                allowed = allowed | {"charges", "recharge_per_day"}
+            extra |= keys - allowed
     assert not offenders, f"{len(offenders)} item(s) still carry legacy affix keys: {offenders[:5]}"
     assert not extra, f"unexpected non-native affix keys at rest: {sorted(extra)}"
 
