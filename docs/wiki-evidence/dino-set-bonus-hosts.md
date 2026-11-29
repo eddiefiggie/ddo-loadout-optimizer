@@ -167,3 +167,7 @@ Penetration on these hosts. The six artifact blanks are Belt, Boots, Bracers,
 Gloves, Necklace and Ring. Helmet and Cloak take ordinary values. The two
 versions share the player's insert exclusion. Solved placements retain the
 selected host and granted values when saved. [Wiki table](https://ddowiki.com/?oldid=704041)
+
+Build .35 retires the two planner artifact Scale and Claw menus (17 choices
+each). Removing both from the .34 inputs produced byte-identical dataset JSON.
+The ordinary Wiki menus and the host-specific values above supply all 34 choices.
