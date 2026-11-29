@@ -700,5 +700,171 @@
     "piece_bonuses": {
       "2 Pieces": "+5 Artifact bonus to Armor Class; +3 Artifact bonus to Constitution"
     }
+  },
+  "Adherent of the Mists (Heroic)": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "5 Pieces": "+5 Profane bonus to Physical Sheltering; +10 Profane bonus to Healing Amplification; +10 Profane bonus to Negative Amplification; +10 Profane bonus to Repair Amplification; +5 Profane bonus to Melee Power; +5 Profane bonus to Ranged Power; +10 Profane bonus to Universal Spell Power"
+    }
+  },
+  "Adherent of the Mists (Legendary)": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "5 Pieces": "+30 Profane bonus to Physical Sheltering; +30 Profane bonus to Healing Amplification; +30 Profane bonus to Negative Amplification; +30 Profane bonus to Repair Amplification; +15 Profane bonus to Melee Power; +15 Profane bonus to Ranged Power; +15 Profane bonus to Universal Spell Power"
+    }
+  },
+  "Defender of Tanaroa": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "3 Pieces": "+30 Artifact bonus to Healing Amplification; +30 Artifact bonus to Negative Amplification; +30 Artifact bonus to Repair Amplification; +6 Artifact bonus to Universal Spell Lore; +25 Artifact bonus to Universal Spell Power; +30 Artifact bonus to Magical Sheltering"
+    }
+  },
+  "Draconic Mind": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+15 Artifact bonus to Universal Spell Power"
+    }
+  },
+  "Draconic Resilience": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+50 Artifact bonus to False Life"
+    }
+  },
+  "Dread Stalker": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "3 Pieces": "+3 Artifact bonus to Sneak Attack Dice; +15 Artifact bonus to Melee Power; +15 Artifact bonus to Ranged Power; +15 Artifact bonus to Doublestrike; +15 Artifact bonus to Doubleshot; +15 Artifact bonus to Damage to helpless enemies"
+    }
+  },
+  "Echoes of the Walking Ancestors": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "3 Pieces": "+3 Artifact bonus to Spell Focus Mastery; +3 Artifact bonus to Combat Mastery; +3 Artifact bonus to Assassinate; +3 Artifact bonus to Well Rounded; +3 Artifact bonus to Imbue Dice"
+    }
+  },
+  "Eminence of Autumn": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+25 Artifact bonus to Universal Spell Power",
+      "3 Pieces": "+6 Artifact bonus to Universal Spell Lore",
+      "4 Pieces": "+10 Legendary bonus to Maximum Spellpoints",
+      "5 Pieces": "+3 Artifact bonus to Intelligence; +3 Artifact bonus to Wisdom; +3 Artifact bonus to Charisma",
+      "6 Pieces": "+3 Artifact bonus to Spell Focus Mastery",
+      "7 Pieces": "+15 Legendary bonus to Universal Spell Critical Damage"
+    }
+  },
+  "Eminence of Summer": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+30 Artifact bonus to Magical Sheltering",
+      "3 Pieces": "+30 Artifact bonus to Armor-Piercing",
+      "4 Pieces": "+5 Artifact bonus to Combat Mastery",
+      "5 Pieces": "+15 Artifact bonus to Damage to helpless enemies",
+      "6 Pieces": "+15 Artifact bonus to Doublestrike; +15 Artifact bonus to Doubleshot",
+      "7 Pieces": "+15 Artifact bonus to Melee Power; +15 Artifact bonus to Ranged Power"
+    }
+  },
+  "Epic Saltmarsh Explorer": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "5 Pieces": "+20 Artifact bonus to Sheltering; +10 Artifact bonus to Melee Power; +10 Artifact bonus to Ranged Power; +10 Artifact bonus to Universal Spell Power; +2 Artifact bonus to Well Rounded; +20 Artifact bonus to Healing Amplification; +20 Artifact bonus to Negative Amplification; +20 Artifact bonus to Repair Amplification"
+    }
+  },
+  "Forbidden Knowledge": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "3 Pieces": "+10 Profane bonus to Physical Sheltering",
+      "4 Pieces": "+1 Profane bonus to Well Rounded; +1 Profane bonus to Accuracy; +1 Profane bonus to Deadly",
+      "5 Pieces": "+5 Profane bonus to Melee Power; +5 Profane bonus to Ranged Power; +10 Profane bonus to Universal Spell Power; +1 Profane bonus to Spell Focus Mastery"
+    }
+  },
+  "Huntmaster's Favor": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+3 Artifact bonus to Sneak Attack Dice",
+      "3 Pieces": "+15 Artifact bonus to Doublestrike",
+      "4 Pieces": "+15 Artifact bonus to Damage to helpless enemies"
+    }
+  },
+  "Legacy of Lorikk": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+30 Artifact bonus to Devotion; +30 Artifact bonus to Radiance; +6 Artifact bonus to Healing Lore; +6 Artifact bonus to Radiance Lore"
+    }
+  },
+  "Legacy of Tharne": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+15 Artifact bonus to Doublestrike; +15 Artifact bonus to Doubleshot; +3 Artifact bonus to Sneak Attack Dice; +5 Artifact bonus to Spot; +5 Artifact bonus to Search"
+    }
+  },
+  "Legendary Perfected Wrath": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "3 Pieces": "+3 Artifact bonus to Well Rounded; +15 Artifact bonus to Damage to helpless enemies"
+    }
+  },
+  "Legendary Saltmarsh Explorer": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "5 Pieces": "+30 Artifact bonus to Sheltering; +15 Artifact bonus to Melee Power; +15 Artifact bonus to Ranged Power; +15 Artifact bonus to Universal Spell Power; +3 Artifact bonus to Well Rounded; +30 Artifact bonus to Healing Amplification; +30 Artifact bonus to Negative Amplification; +30 Artifact bonus to Repair Amplification"
+    }
+  },
+  "Legendary Wrath of Sora Kell": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "3 Pieces": "+25 Artifact bonus to Universal Spell Power; +30 Artifact bonus to Physical Sheltering; +3 Artifact bonus to Accuracy; +3 Artifact bonus to Deadly; +3 Artifact bonus to Imbue Dice"
+    }
+  },
+  "Saltmarsh Explorer": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "5 Pieces": "+5 Artifact bonus to Sheltering; +1 Artifact bonus to Well Rounded"
+    }
+  },
+  "Seasons of the Feywild": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+10 Artifact bonus to False Life",
+      "3 Pieces": "+50 Artifact bonus to Wizardry",
+      "4 Pieces": "+1 Artifact bonus to Well Rounded",
+      "5 Pieces": "+1 Artifact bonus to Dodge",
+      "6 Pieces": "+1 Artifact bonus to Spell Focus Mastery",
+      "7 Pieces": "+5 Artifact bonus to Sheltering"
+    }
+  },
+  "The Legendary Dread Isle's Curse": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "5 Pieces": "+15 Profane bonus to Melee Power; +15 Profane bonus to Ranged Power; +25 Profane bonus to Universal Spell Power; +30 Profane bonus to Physical Sheltering; +2 Profane bonus to Spell Focus Mastery; +2 Profane bonus to Well Rounded; +4 Profane bonus to Accuracy; +4 Profane bonus to Deadly"
+    }
+  },
+  "Wrath of Sora Kell": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "3 Pieces": "+20 Artifact bonus to Universal Spell Power; +5 Artifact bonus to Physical Sheltering; +3 Artifact bonus to Accuracy; +3 Artifact bonus to Deadly; +1 Artifact bonus to Imbue Dice"
+    }
   }
 }

@@ -302,3 +302,48 @@ test("#1035 an ordinary Starless member needs only one farmed Ring roll", async 
     assert.equal(farm.sources.flatMap(s => s.items).filter(i => i.item.includes(ring.variant_id)).length, 1);
   }
 });
+
+test("Sphere of Souls offers one Feytwisted season, with no inferred owned roll", async () => {
+  const sphere = record("Sphere of Souls");
+  const seasons = ["Autumn", "Spring", "Summer", "Winter"].map(s => "Eminence of " + s);
+  assert.deepStrictEqual(sphere.joker_set_groups, [seasons]);
+  assert.equal(sphere.set_bonus.length, 0);
+  for (const season of seasons) {
+    const partner = dataset.items.find(i => i.variant_id !== sphere.variant_id && i.slot !== sphere.slot
+      && i.parsed_set_bonuses.some(t => t.set === season));
+    const tiers = sphere.drop_roll_tiers.filter(t => t.set === season);
+    assert.deepStrictEqual(tiers.map(t => t.pieces_required), [2, 3, 4, 5, 6, 7]);
+    assert.deepStrictEqual(tiers, partner.parsed_set_bonuses.filter(t => t.set === season));
+    const model = { worn: [sphere, partner].map(slot), targets: [tiers[0].affixes[0].stat], mlCap: 36 };
+    const result = await S.solveLexicographic(model, await engine);
+    assert.deepStrictEqual(result.jokerPlaced.map(p => [p.set, p.origin]), [[season, "drop"]]);
+    const snapshot = JSON.parse(JSON.stringify(require("../web/persist").stripResult(result)));
+    const rec = {name: "Season", inputs: {}, snapshot};
+    const output = require("../web/exporters").toPortableJSON(rec);
+    const row = output.resolved.loadout.find(r => r.dropRoll);
+    assert.equal(row.dropRoll.set, season);
+    assert.equal(row.dropRoll.wiki_url, sphere.set_drop_roll_source);
+    assert.ok(require("../web/farming").farmingPlan(rec).sources.flatMap(s => s.items)
+      .some(i => i.item.includes("Sphere of Souls") && i.item.includes(season)));
+    for (const constraint of [{ownedMode: true}, {excludedSets: [season]}]) {
+      const restricted = await S.solveLexicographic({...model, ...constraint}, await engine);
+      assert.deepStrictEqual(restricted.jokerPlaced, []);
+    }
+  }
+});
+
+test("Wiki cohort preserves each ordinary member and every typed threshold", () => {
+  const expected = require("./fixtures/wiki-batch-20.json");
+  assert.equal(Object.keys(expected).length, 21);
+  for (const [name, entry] of Object.entries(expected)) {
+    const members = dataset.items.filter(i => i.set_bonus.some(b => b.set === name));
+    assert.deepStrictEqual(members.map(i => i.variant_id).sort(), entry.members, name);
+    for (const member of members) {
+      const actual = Object.fromEntries(member.parsed_set_bonuses.filter(t => t.set === name).map(t => {
+        assert.ok(t.wiki_url.includes("oldid=730838"), name);
+        return [t.pieces_required, t.affixes.map(a => [a.stat, a.bonus_type, a.value, a.unit])];
+      }));
+      assert.deepStrictEqual(actual, entry.tiers, name);
+    }
+  }
+});

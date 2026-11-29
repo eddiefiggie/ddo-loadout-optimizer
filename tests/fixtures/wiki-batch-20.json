@@ -1,0 +1,147 @@
+{
+  "Adherent of the Mists (Heroic)": {
+    "members": ["Adversion", "Blight Inferno", "Bracers of the Fallen Hero", "Crumbling Gloves", "Cursebane Ring", "Dawn's Herald-Charm", "Deathwarden", "Flightfoot Greaves", "Garstone's Lenses", "Gauntlets of Innate Arcanum", "Keylock Ring", "Kindred Pendant", "Knifepalm", "Lore-Fueled Packbanner", "Mantle of Fury", "Mirrorplate Tower", "Negotiator's Spectacles", "Perfect Pinnacle", "Phasecloak", "Reflective Bloodstone", "Ring of Nightfall", "Scarlet Scale Cloak", "Shadow's Footsteps", "Silverthread Cloak", "Skulled Ring", "Softsole Slippers", "Summoner's Spectacles", "Suppressive Fire", "Symphonic Lenses", "The Best Defense", "The Mistfallen", "Twisthallow Cloak", "Van Richten's Cane", "Vistani Fighter's Sash", "Warsword Shield"],
+    "tiers": {
+      "5": [["Physical Sheltering", "Profane", 5, "flat"], ["Healing Amplification", "Profane", 10, "flat"], ["Negative Amplification", "Profane", 10, "flat"], ["Repair Amplification", "Profane", 10, "flat"], ["Melee Power", "Profane", 5, "flat"], ["Ranged Power", "Profane", 5, "flat"], ["Combustion", "Profane", 10, "flat"], ["Corrosion", "Profane", 10, "flat"], ["Devotion", "Profane", 10, "flat"], ["Glaciation", "Profane", 10, "flat"], ["Impulse", "Profane", 10, "flat"], ["Magnetism", "Profane", 10, "flat"], ["Nullification", "Profane", 10, "flat"], ["Radiance", "Profane", 10, "flat"], ["Reconstruction", "Profane", 10, "flat"], ["Resonance", "Profane", 10, "flat"]]
+    }
+  },
+  "Adherent of the Mists (Legendary)": {
+    "members": ["Bell of Warding", "Echo of Ravenkind", "Echo of the Icon", "Fleetfoot Necklace", "Hands of the Dawn Healer", "Legendary Adversion", "Legendary Blight Inferno", "Legendary Bracers of the Fallen Hero", "Legendary Crumbling Gloves", "Legendary Cursebane Ring", "Legendary Dawn's Herald-Charm", "Legendary Deathwarden", "Legendary Flightfoot Greaves", "Legendary Garstone's Lenses", "Legendary Gauntlets of Innate Arcanum", "Legendary Keylock Ring", "Legendary Kindred Pendant", "Legendary Knifepalm", "Legendary Lore-Fueled Packbanner", "Legendary Mantle of Fury", "Legendary Mirrorplate Tower", "Legendary Negotiator's Spectacles", "Legendary Perfect Pinnacle", "Legendary Phasecloak", "Legendary Reflective Bloodstone", "Legendary Ring of Nightfall", "Legendary Scarlet Scale Cloak", "Legendary Shadow's Footsteps", "Legendary Silverthread Cloak", "Legendary Skulled Ring", "Legendary Softsole Slippers", "Legendary Summoner's Spectacles", "Legendary Suppressive Fire", "Legendary Symphonic Lenses", "Legendary Twisthallow Cloak", "Legendary Vistani Fighter's Sash", "Legendary Warsword Shield", "Molten Silver Gauntlets", "The Legendary Best Defense", "The Legendary Mistfallen", "Van Richten's Legendary Cane", "Van Richten's Spectacles"],
+    "tiers": {
+      "5": [["Physical Sheltering", "Profane", 30, "flat"], ["Healing Amplification", "Profane", 30, "flat"], ["Negative Amplification", "Profane", 30, "flat"], ["Repair Amplification", "Profane", 30, "flat"], ["Melee Power", "Profane", 15, "flat"], ["Ranged Power", "Profane", 15, "flat"], ["Combustion", "Profane", 15, "flat"], ["Corrosion", "Profane", 15, "flat"], ["Devotion", "Profane", 15, "flat"], ["Glaciation", "Profane", 15, "flat"], ["Impulse", "Profane", 15, "flat"], ["Magnetism", "Profane", 15, "flat"], ["Nullification", "Profane", 15, "flat"], ["Radiance", "Profane", 15, "flat"], ["Reconstruction", "Profane", 15, "flat"], ["Resonance", "Profane", 15, "flat"]]
+    }
+  },
+  "Defender of Tanaroa": {
+    "members": ["Legendary Defender's Cloak", "Legendary Defender's Masque", "Legendary Firemouth's Bulwark", "Legendary Roughcut Armor", "Legendary Tanaroa Sneaking Suit"],
+    "tiers": {
+      "3": [["Healing Amplification", "Artifact", 30, "flat"], ["Negative Amplification", "Artifact", 30, "flat"], ["Repair Amplification", "Artifact", 30, "flat"], ["Acid Lore", "Artifact", 6, "flat"], ["Fire Lore", "Artifact", 6, "flat"], ["Ice Lore", "Artifact", 6, "flat"], ["Lightning Lore", "Artifact", 6, "flat"], ["Healing Lore", "Artifact", 6, "flat"], ["Kinetic Lore", "Artifact", 6, "flat"], ["Radiance Lore", "Artifact", 6, "flat"], ["Repair Lore", "Artifact", 6, "flat"], ["Sonic Lore", "Artifact", 6, "flat"], ["Void Lore", "Artifact", 6, "flat"], ["Combustion", "Artifact", 25, "flat"], ["Corrosion", "Artifact", 25, "flat"], ["Devotion", "Artifact", 25, "flat"], ["Glaciation", "Artifact", 25, "flat"], ["Impulse", "Artifact", 25, "flat"], ["Magnetism", "Artifact", 25, "flat"], ["Nullification", "Artifact", 25, "flat"], ["Radiance", "Artifact", 25, "flat"], ["Reconstruction", "Artifact", 25, "flat"], ["Resonance", "Artifact", 25, "flat"], ["Magical Sheltering", "Artifact", 30, "flat"]]
+    }
+  },
+  "Draconic Mind": {
+    "members": ["Flawless Blue Dragonhide Armor", "Flawless Blue Dragonplate Armor", "Flawless Blue Dragonscale Armor", "Flawless Blue Dragonscale Docent", "Flawless Blue Dragonscale Robe", "Helm of the Blue Dragon (level 23)", "Helm of the Blue Dragon (level 24)", "Helm of the Blue Dragon (level 25)"],
+    "tiers": {
+      "2": [["Combustion", "Artifact", 15, "flat"], ["Corrosion", "Artifact", 15, "flat"], ["Devotion", "Artifact", 15, "flat"], ["Glaciation", "Artifact", 15, "flat"], ["Impulse", "Artifact", 15, "flat"], ["Magnetism", "Artifact", 15, "flat"], ["Nullification", "Artifact", 15, "flat"], ["Radiance", "Artifact", 15, "flat"], ["Reconstruction", "Artifact", 15, "flat"], ["Resonance", "Artifact", 15, "flat"]]
+    }
+  },
+  "Draconic Resilience": {
+    "members": ["Flawless White Dragonhide Armor", "Flawless White Dragonplate Armor", "Flawless White Dragonscale Armor", "Flawless White Dragonscale Docent", "Flawless White Dragonscale Robe", "Helm of the White Dragon (level 23)", "Helm of the White Dragon (level 24)", "Helm of the White Dragon (level 25)"],
+    "tiers": {
+      "2": [["False Life", "Artifact", 50, "flat"]]
+    }
+  },
+  "Dread Stalker": {
+    "members": ["Legendary Dread Stalker's Cloak", "Legendary Dread Stalker's Skullcap", "Legendary Firestalker Docent", "Legendary Stalker's Outfit", "Legendary Tanaroa Sneaking Suit"],
+    "tiers": {
+      "3": [["Sneak Attack Dice", "Artifact", 3, "flat"], ["Melee Power", "Artifact", 15, "flat"], ["Ranged Power", "Artifact", 15, "flat"], ["Doublestrike", "Artifact", 15, "flat"], ["Doubleshot", "Artifact", 15, "flat"], ["Damage to helpless enemies", "Artifact", 15, "flat"]]
+    }
+  },
+  "Echoes of the Walking Ancestors": {
+    "members": ["Legendary Docent of the Locus", "Legendary Manaweave Armor", "Legendary Robe of the Locus", "Legendary Walking Ancestor's Helmet", "Legendary Walking Ancestor's Shroud"],
+    "tiers": {
+      "3": [["Abjuration Focus", "Artifact", 3, "flat"], ["Conjuration Focus", "Artifact", 3, "flat"], ["Enchantment Focus", "Artifact", 3, "flat"], ["Evocation Focus", "Artifact", 3, "flat"], ["Illusion Focus", "Artifact", 3, "flat"], ["Necromancy Focus", "Artifact", 3, "flat"], ["Transmutation Focus", "Artifact", 3, "flat"], ["Stunning", "Artifact", 3, "flat"], ["Vertigo", "Artifact", 3, "flat"], ["Shatter", "Artifact", 3, "flat"], ["Assassinate", "Artifact", 3, "flat"], ["Strength", "Artifact", 3, "flat"], ["Dexterity", "Artifact", 3, "flat"], ["Constitution", "Artifact", 3, "flat"], ["Intelligence", "Artifact", 3, "flat"], ["Wisdom", "Artifact", 3, "flat"], ["Charisma", "Artifact", 3, "flat"], ["Imbue Dice", "Artifact", 3, "flat"]]
+    }
+  },
+  "Eminence of Autumn": {
+    "members": ["Bottled Rainstorm", "Celestial Insignia", "Cladding of Dead Leaves", "Driftwood", "Faedark Faerielights", "Gloryborne Gloves", "Legendary Amber Pendant", "Legendary Cloak of Autumn", "Legendary Crown of Leaves", "Legendary Darkmoss", "Legendary Deadringers", "Legendary Duskbone Ring", "Legendary Green Dragonscale Bracers", "Legendary Hallowsphere", "Legendary Ring of Fall's Decay", "Legendary Robe of the Autumn Winds", "Legendary Windriders", "Rosethorn Necklace", "Strap of Autumn Leaves", "The Legendary Leaf Mail"],
+    "tiers": {
+      "2": [["Combustion", "Artifact", 25, "flat"], ["Corrosion", "Artifact", 25, "flat"], ["Devotion", "Artifact", 25, "flat"], ["Glaciation", "Artifact", 25, "flat"], ["Impulse", "Artifact", 25, "flat"], ["Magnetism", "Artifact", 25, "flat"], ["Nullification", "Artifact", 25, "flat"], ["Radiance", "Artifact", 25, "flat"], ["Reconstruction", "Artifact", 25, "flat"], ["Resonance", "Artifact", 25, "flat"]],
+      "3": [["Acid Lore", "Artifact", 6, "flat"], ["Fire Lore", "Artifact", 6, "flat"], ["Ice Lore", "Artifact", 6, "flat"], ["Lightning Lore", "Artifact", 6, "flat"], ["Healing Lore", "Artifact", 6, "flat"], ["Kinetic Lore", "Artifact", 6, "flat"], ["Radiance Lore", "Artifact", 6, "flat"], ["Repair Lore", "Artifact", 6, "flat"], ["Sonic Lore", "Artifact", 6, "flat"], ["Void Lore", "Artifact", 6, "flat"]],
+      "4": [["Maximum Spell Points (%)", "Legendary", 10, "flat"]],
+      "5": [["Intelligence", "Artifact", 3, "flat"], ["Wisdom", "Artifact", 3, "flat"], ["Charisma", "Artifact", 3, "flat"]],
+      "6": [["Abjuration Focus", "Artifact", 3, "flat"], ["Conjuration Focus", "Artifact", 3, "flat"], ["Enchantment Focus", "Artifact", 3, "flat"], ["Evocation Focus", "Artifact", 3, "flat"], ["Illusion Focus", "Artifact", 3, "flat"], ["Necromancy Focus", "Artifact", 3, "flat"], ["Transmutation Focus", "Artifact", 3, "flat"]],
+      "7": [["Fire Intensity", "Legendary", 15, "flat"], ["Acid Intensity", "Legendary", 15, "flat"], ["Healing Intensity", "Legendary", 15, "flat"], ["Ice Intensity", "Legendary", 15, "flat"], ["Kinetic Intensity", "Legendary", 15, "flat"], ["Lightning Intensity", "Legendary", 15, "flat"], ["Void Intensity", "Legendary", 15, "flat"], ["Radiance Intensity", "Legendary", 15, "flat"], ["Repair Intensity", "Legendary", 15, "flat"], ["Sonic Intensity", "Legendary", 15, "flat"]]
+    }
+  },
+  "Eminence of Summer": {
+    "members": ["Aspect of the Wild Hunt", "Firefly Garb", "Legendary Belt of the Ram", "Legendary Brightsun", "Legendary Cloak of Summer", "Legendary Crown of Fireflies", "Legendary Ferrocrystal Shield", "Legendary Lionheart Ring", "Legendary Necklace of Bottled Sunlight", "Legendary Plate of the Summer Solstice", "Legendary Red Dragonscale Boots", "Legendary Ring of Summer's Heat", "Legendary Sunscale", "Legendary Vambrace of the Summer Court", "Magmatic Grasp", "Pendant of Bottled Moonlight", "The Changestone", "The Prince's Gauntlet", "Titania's Glory"],
+    "tiers": {
+      "2": [["Magical Sheltering", "Artifact", 30, "flat"]],
+      "3": [["Armor-Piercing", "Artifact", 30, "flat"]],
+      "4": [["Stunning", "Artifact", 5, "flat"], ["Vertigo", "Artifact", 5, "flat"], ["Shatter", "Artifact", 5, "flat"]],
+      "5": [["Damage to helpless enemies", "Artifact", 15, "flat"]],
+      "6": [["Doublestrike", "Artifact", 15, "flat"], ["Doubleshot", "Artifact", 15, "flat"]],
+      "7": [["Melee Power", "Artifact", 15, "flat"], ["Ranged Power", "Artifact", 15, "flat"]]
+    }
+  },
+  "Epic Saltmarsh Explorer": {
+    "members": ["Epic Amethyst Loupe", "Epic Anchorchain", "Epic Belt of Myriad Pockets", "Epic Cinderfingers", "Epic Corroded Iron Lenses", "Epic Crocodile Skin Boots", "Epic Crocodile Tooth", "Epic Dockworker's Outfit", "Epic Driftwood Bracers", "Epic Ethereal Ring", "Epic Gloves of the Tinkerer", "Epic Immaculate Globe", "Epic Lizardfolk Tooth Necklace", "Epic Marshreed Cloak", "Epic Privateer's Leathers", "Epic Sailcloth Cloak", "Epic Salt-Pearl Ring", "Epic Saltiron Bracer", "Epic Saltiron Docent", "Epic Saltiron Plate", "Epic Saltiron Targe", "Epic Ship-Mage's Attire", "Epic Silver Pocketwatch", "Epic Skull of the Sea", "Epic Skullduggery Cap", "Epic Smash 'n Grabber", "Epic Smuggler's Cap", "Epic Smuggler's Gear", "Epic Snakeskin Belt", "Epic Sparksoles", "Epic Wind-Swept Buckler", "Sir Squilliam IV, Esq."],
+    "tiers": {
+      "5": [["Physical Sheltering", "Artifact", 20, "flat"], ["Magical Sheltering", "Artifact", 20, "flat"], ["Melee Power", "Artifact", 10, "flat"], ["Ranged Power", "Artifact", 10, "flat"], ["Combustion", "Artifact", 10, "flat"], ["Corrosion", "Artifact", 10, "flat"], ["Devotion", "Artifact", 10, "flat"], ["Glaciation", "Artifact", 10, "flat"], ["Impulse", "Artifact", 10, "flat"], ["Magnetism", "Artifact", 10, "flat"], ["Nullification", "Artifact", 10, "flat"], ["Radiance", "Artifact", 10, "flat"], ["Reconstruction", "Artifact", 10, "flat"], ["Resonance", "Artifact", 10, "flat"], ["Strength", "Artifact", 2, "flat"], ["Dexterity", "Artifact", 2, "flat"], ["Constitution", "Artifact", 2, "flat"], ["Intelligence", "Artifact", 2, "flat"], ["Wisdom", "Artifact", 2, "flat"], ["Charisma", "Artifact", 2, "flat"], ["Healing Amplification", "Artifact", 20, "flat"], ["Negative Amplification", "Artifact", 20, "flat"], ["Repair Amplification", "Artifact", 20, "flat"]]
+    }
+  },
+  "Forbidden Knowledge": {
+    "members": ["Absorption Gauntlet", "Azure Buckler", "Azure Rotella", "Azure Targe", "Azure Tower", "Blademark Amulet", "Bladesworn Bandolier", "Book-Cover Beltstrap", "Buckle of Transformation", "Control Gauntlet", "Core of a War Machine", "Crystalline Wristlet", "Defiled Azure Buckler", "Defiled Azure Rotella", "Defiled Azure Targe", "Defiled Azure Tower", "Eyes of Enlightenment", "Forgotten Tome", "Library Card", "Lightning Railworker's Boots", "Liturgy of the Dark Six", "Morgrave Skeleton Key", "Mystic Monocle", "Prototype I: Siren Test", "Prototype II: Cooling Mechanism", "Prototype III: Propulsion Module", "Prototype IV: Discharge System", "Prototype V: Byproduct Disposal", "Prototype VI: Impact Redistributor", "Prototype VII: Flash Transferal", "Skymage's Shoes", "Song-Chime Locket", "Steel-Toed Steps", "Steps' Lenses of Seein' Hidden Hand Secrets", "Study Spectacles", "The Binding of the Blood", "The Dark Six-Fingered Glove", "War-Rune Pendant", "World-Weary Wrappings", "Wristbound Register"],
+    "tiers": {
+      "3": [["Physical Sheltering", "Profane", 10, "flat"]],
+      "4": [["Strength", "Profane", 1, "flat"], ["Dexterity", "Profane", 1, "flat"], ["Constitution", "Profane", 1, "flat"], ["Intelligence", "Profane", 1, "flat"], ["Wisdom", "Profane", 1, "flat"], ["Charisma", "Profane", 1, "flat"], ["Accuracy", "Profane", 1, "flat"], ["Deadly", "Profane", 1, "flat"]],
+      "5": [["Melee Power", "Profane", 5, "flat"], ["Ranged Power", "Profane", 5, "flat"], ["Combustion", "Profane", 10, "flat"], ["Corrosion", "Profane", 10, "flat"], ["Devotion", "Profane", 10, "flat"], ["Glaciation", "Profane", 10, "flat"], ["Impulse", "Profane", 10, "flat"], ["Magnetism", "Profane", 10, "flat"], ["Nullification", "Profane", 10, "flat"], ["Radiance", "Profane", 10, "flat"], ["Reconstruction", "Profane", 10, "flat"], ["Resonance", "Profane", 10, "flat"], ["Abjuration Focus", "Profane", 1, "flat"], ["Conjuration Focus", "Profane", 1, "flat"], ["Enchantment Focus", "Profane", 1, "flat"], ["Evocation Focus", "Profane", 1, "flat"], ["Illusion Focus", "Profane", 1, "flat"], ["Necromancy Focus", "Profane", 1, "flat"], ["Transmutation Focus", "Profane", 1, "flat"]]
+    }
+  },
+  "Huntmaster's Favor": {
+    "members": ["Cloak of the Hunter", "Helm of the Hunter", "Hide of the Hunter", "Shield of the Hunter", "Spear of the Hunter"],
+    "tiers": {
+      "2": [["Sneak Attack Dice", "Artifact", 3, "flat"]],
+      "3": [["Doublestrike", "Artifact", 15, "flat"]],
+      "4": [["Damage to helpless enemies", "Artifact", 15, "flat"]]
+    }
+  },
+  "Legacy of Lorikk": {
+    "members": ["Champion of the Twins", "Legendary Lorik's Necklace"],
+    "tiers": {
+      "2": [["Devotion", "Artifact", 30, "flat"], ["Radiance", "Artifact", 30, "flat"], ["Healing Lore", "Artifact", 6, "flat"], ["Radiance Lore", "Artifact", 6, "flat"]]
+    }
+  },
+  "Legacy of Tharne": {
+    "members": ["Legendary Tharne's Bracers", "Legendary Tharne's Goggles"],
+    "tiers": {
+      "2": [["Doublestrike", "Artifact", 15, "flat"], ["Doubleshot", "Artifact", 15, "flat"], ["Sneak Attack Dice", "Artifact", 3, "flat"], ["Spot", "Artifact", 5, "flat"], ["Search", "Artifact", 5, "flat"]]
+    }
+  },
+  "Legendary Perfected Wrath": {
+    "members": ["Legendary Katra's Razor Wit", "Legendary Maenya's Iron Fists", "Legendary Night Hag's Heartstone", "Legendary Teraza's Perfect Sight"],
+    "tiers": {
+      "3": [["Strength", "Artifact", 3, "flat"], ["Dexterity", "Artifact", 3, "flat"], ["Constitution", "Artifact", 3, "flat"], ["Intelligence", "Artifact", 3, "flat"], ["Wisdom", "Artifact", 3, "flat"], ["Charisma", "Artifact", 3, "flat"], ["Damage to helpless enemies", "Artifact", 15, "flat"]]
+    }
+  },
+  "Legendary Saltmarsh Explorer": {
+    "members": ["Black Pearl Ring", "Explorer of the Depths", "Legendary Amethyst Loupe", "Legendary Anchorchain", "Legendary Belt of Myriad Pockets", "Legendary Cinderfingers", "Legendary Corroded Iron Lenses", "Legendary Crocodile Skin Boots", "Legendary Crocodile Tooth", "Legendary Dockworker's Outfit", "Legendary Driftwood Bracers", "Legendary Ethereal Ring", "Legendary Gloves of the Tinkerer", "Legendary Immaculate Globe", "Legendary Lizardfolk Tooth Necklace", "Legendary Marshreed Cloak", "Legendary Privateer's Leathers", "Legendary Sailcloth Cloak", "Legendary Salt-Pearl Ring", "Legendary Saltiron Bracer", "Legendary Saltiron Docent", "Legendary Saltiron Plate", "Legendary Saltiron Targe", "Legendary Ship-Mage's Attire", "Legendary Silver Pocketwatch", "Legendary Skull of the Sea", "Legendary Skullduggery Cap", "Legendary Smash 'n Grabber", "Legendary Smuggler's Cap", "Legendary Smuggler's Gear", "Legendary Snakeskin Belt", "Legendary Sparksoles", "Legendary Wind-Swept Buckler", "Perfected Cinderfingers", "Perfected Salt-Pearl Ring", "Ring of the Kraken", "Sapphire Spyglass", "Sir Squilliam V, Esq.", "The Brass Admiral", "The Two-Headed Platinum Piece"],
+    "tiers": {
+      "5": [["Physical Sheltering", "Artifact", 30, "flat"], ["Magical Sheltering", "Artifact", 30, "flat"], ["Melee Power", "Artifact", 15, "flat"], ["Ranged Power", "Artifact", 15, "flat"], ["Combustion", "Artifact", 15, "flat"], ["Corrosion", "Artifact", 15, "flat"], ["Devotion", "Artifact", 15, "flat"], ["Glaciation", "Artifact", 15, "flat"], ["Impulse", "Artifact", 15, "flat"], ["Magnetism", "Artifact", 15, "flat"], ["Nullification", "Artifact", 15, "flat"], ["Radiance", "Artifact", 15, "flat"], ["Reconstruction", "Artifact", 15, "flat"], ["Resonance", "Artifact", 15, "flat"], ["Strength", "Artifact", 3, "flat"], ["Dexterity", "Artifact", 3, "flat"], ["Constitution", "Artifact", 3, "flat"], ["Intelligence", "Artifact", 3, "flat"], ["Wisdom", "Artifact", 3, "flat"], ["Charisma", "Artifact", 3, "flat"], ["Healing Amplification", "Artifact", 30, "flat"], ["Negative Amplification", "Artifact", 30, "flat"], ["Repair Amplification", "Artifact", 30, "flat"]]
+    }
+  },
+  "Legendary Wrath of Sora Kell": {
+    "members": ["Legendary Katra's Razor Wit", "Legendary Katra's Wit", "Legendary Maenya's Fists", "Legendary Maenya's Iron Fists", "Legendary Night Hag's Heartstone", "Legendary Teraza's Perfect Sight", "Legendary Teraza's Sight"],
+    "tiers": {
+      "3": [["Combustion", "Artifact", 25, "flat"], ["Corrosion", "Artifact", 25, "flat"], ["Devotion", "Artifact", 25, "flat"], ["Glaciation", "Artifact", 25, "flat"], ["Impulse", "Artifact", 25, "flat"], ["Magnetism", "Artifact", 25, "flat"], ["Nullification", "Artifact", 25, "flat"], ["Radiance", "Artifact", 25, "flat"], ["Reconstruction", "Artifact", 25, "flat"], ["Resonance", "Artifact", 25, "flat"], ["Physical Sheltering", "Artifact", 30, "flat"], ["Accuracy", "Artifact", 3, "flat"], ["Deadly", "Artifact", 3, "flat"], ["Imbue Dice", "Artifact", 3, "flat"]]
+    }
+  },
+  "Saltmarsh Explorer": {
+    "members": ["Amethyst Loupe", "Anchorchain", "Belt of Myriad Pockets", "Cinderfingers", "Corroded Iron Lenses", "Crocodile Skin Boots", "Crocodile Tooth", "Dockworker's Outfit", "Driftwood Bracers", "Ethereal Ring", "Gloves of the Tinkerer", "Immaculate Globe", "Lizardfolk Tooth Necklace", "Marshreed Cloak", "Privateer's Leathers", "Sailcloth Cloak", "Salt-Pearl Ring", "Saltiron Bracer", "Saltiron Docent", "Saltiron Plate", "Saltiron Targe", "Ship-Mage's Attire", "Silver Pocketwatch", "Sir Squilliam III, Esq.", "Skull of the Sea", "Skullduggery Cap", "Smash 'n Grabber", "Smuggler's Cap", "Smuggler's Gear", "Snakeskin Belt", "Sparksoles", "Wind-Swept Buckler"],
+    "tiers": {
+      "5": [["Physical Sheltering", "Artifact", 5, "flat"], ["Magical Sheltering", "Artifact", 5, "flat"], ["Strength", "Artifact", 1, "flat"], ["Dexterity", "Artifact", 1, "flat"], ["Constitution", "Artifact", 1, "flat"], ["Intelligence", "Artifact", 1, "flat"], ["Wisdom", "Artifact", 1, "flat"], ["Charisma", "Artifact", 1, "flat"]]
+    }
+  },
+  "Seasons of the Feywild": {
+    "members": ["Amber Pendant", "Belt of the Ram", "Bittersnow", "Black Dragonscale Tasset", "Brightsun", "Bulwark of Snow", "Clearwater", "Cloak of Autumn", "Cloak of Spring", "Cloak of Summer", "Cloak of Winter", "Cold Iron Bracers", "Crown of Butterflies", "Crown of Fireflies", "Crown of Leaves", "Crown of Snow", "Darkmoss", "Deadringers", "Deepsnow Boots", "Direbear Belt", "Duskbone Ring", "Ferrocrystal Shield", "Garb of the Spring Winds", "Gloves of Tranquility", "Green Dragonscale Bracers", "Hallowsphere", "Hexbreaker", "Lionheart Ring", "Necklace of Bottled Sunlight", "Necronomicannon", "Nocturne Ring", "Plate of the Summer Solstice", "Plate of the Winter Solstice", "Red Dragonscale Boots", "Ring of Fall's Decay", "Ring of Spring's Storms", "Ring of Summer's Heat", "Ring of Winter's Chill", "Robe of the Autumn Winds", "Rockslide Ring", "Snowscale", "Sunscale", "The Leaf Mail", "The Lotus Mail", "Thorn Boots", "Vambrace of the Summer Court", "Vinelash Bracers", "Windriders", "Winter Court Necklace"],
+    "tiers": {
+      "2": [["False Life", "Artifact", 10, "flat"]],
+      "3": [["Wizardry", "Artifact", 50, "flat"]],
+      "4": [["Strength", "Artifact", 1, "flat"], ["Dexterity", "Artifact", 1, "flat"], ["Constitution", "Artifact", 1, "flat"], ["Intelligence", "Artifact", 1, "flat"], ["Wisdom", "Artifact", 1, "flat"], ["Charisma", "Artifact", 1, "flat"]],
+      "5": [["Dodge", "Artifact", 1, "flat"]],
+      "6": [["Abjuration Focus", "Artifact", 1, "flat"], ["Conjuration Focus", "Artifact", 1, "flat"], ["Enchantment Focus", "Artifact", 1, "flat"], ["Evocation Focus", "Artifact", 1, "flat"], ["Illusion Focus", "Artifact", 1, "flat"], ["Necromancy Focus", "Artifact", 1, "flat"], ["Transmutation Focus", "Artifact", 1, "flat"]],
+      "7": [["Physical Sheltering", "Artifact", 5, "flat"], ["Magical Sheltering", "Artifact", 5, "flat"]]
+    }
+  },
+  "The Legendary Dread Isle's Curse": {
+    "members": ["Alaric's Grim Gauntlets", "Attuned Bone Bastard Sword", "Attuned Bone Battle Axe", "Attuned Bone Club", "Attuned Bone Dagger", "Attuned Bone Dart", "Attuned Bone Dwarven Waraxe", "Attuned Bone Falchion", "Attuned Bone Great Crossbow", "Attuned Bone Greataxe", "Attuned Bone Greatclub", "Attuned Bone Greatsword", "Attuned Bone Hand Axe", "Attuned Bone Handwraps", "Attuned Bone Heavy Crossbow", "Attuned Bone Heavy Mace", "Attuned Bone Heavy Pick", "Attuned Bone Kama", "Attuned Bone Khopesh", "Attuned Bone Kukri", "Attuned Bone Light Crossbow", "Attuned Bone Light Hammer", "Attuned Bone Light Mace", "Attuned Bone Light Pick", "Attuned Bone Longbow", "Attuned Bone Longsword", "Attuned Bone Maul", "Attuned Bone Morningstar", "Attuned Bone Quarterstaff", "Attuned Bone Rapier", "Attuned Bone Repeating Heavy Crossbow", "Attuned Bone Repeating Light Crossbow", "Attuned Bone Scimitar", "Attuned Bone Shortbow", "Attuned Bone Shortsword", "Attuned Bone Shuriken", "Attuned Bone Sickle", "Attuned Bone Throwing Axe", "Attuned Bone Throwing Dagger", "Attuned Bone Throwing Hammer", "Attuned Bone Warhammer", "Dinosaur Bone Belt", "Dinosaur Bone Boots", "Dinosaur Bone Bracers", "Dinosaur Bone Buckler", "Dinosaur Bone Gloves", "Dinosaur Bone Large Shield", "Dinosaur Bone Necklace", "Dinosaur Bone Orb", "Dinosaur Bone Ring", "Dinosaur Bone Rune Arm", "Dinosaur Bone Runearm", "Dinosaur Bone Small Shield", "Dinosaur Bone Tower Shield", "Doctor Lifestone's Hunting Horn", "Gorth's Mage Hand", "Kelas' Volatile Mixture", "Legendary Admiral's Cummerbund", "Legendary Admiral's Gloves", "Legendary Admiral's Gumshoes", "Legendary Admiral's Wristwatch", "Legendary Beachcombers", "Legendary Belt of the Black Sands", "Legendary Birchlore Gauntlets", "Legendary Blue Raptor Feather", "Legendary Bottle o' Rum", "Legendary Bronzed Bracers", "Legendary Captain's Spyglass", "Legendary Commodore Alaina's Cutlass", "Legendary Fimbric, Lost Longsword", "Legendary Firesplitter", "Legendary Greenpine Gauntlets", "Legendary Kopru Bracers", "Legendary Magma Waders", "Legendary Masthead", "Legendary Naildriver", "Legendary Ol' Ironsides", "Legendary Ol' Reliable", "Legendary Pendant of the Earth", "Legendary Pendant of the Sea", "Legendary Pendant of the Sky", "Legendary Powder-Packed Barrel", "Legendary Red Raptor Feather", "Legendary Rope and Pulley", "Legendary Seaweed-woven Belt", "Legendary Shipbreaker", "Legendary Signet Ring of the Earth", "Legendary Signet Ring of the Sea", "Legendary Signet Ring of the Sky", "Legendary Spearfisher", "Legendary Twinchopper", "Legendary Wheel of the St. Marie", "Legendary Wreckage of the Beachcomber", "Legendary Wreckage of the Drowned Rat", "Legendary Wreckage of the Tabernack", "Lindal's Mighty Belt", "Osfield's Lightning Boots", "The Legendary Compass Rose"],
+    "tiers": {
+      "5": [["Melee Power", "Profane", 15, "flat"], ["Ranged Power", "Profane", 15, "flat"], ["Combustion", "Profane", 25, "flat"], ["Corrosion", "Profane", 25, "flat"], ["Devotion", "Profane", 25, "flat"], ["Glaciation", "Profane", 25, "flat"], ["Impulse", "Profane", 25, "flat"], ["Magnetism", "Profane", 25, "flat"], ["Nullification", "Profane", 25, "flat"], ["Radiance", "Profane", 25, "flat"], ["Reconstruction", "Profane", 25, "flat"], ["Resonance", "Profane", 25, "flat"], ["Physical Sheltering", "Profane", 30, "flat"], ["Abjuration Focus", "Profane", 2, "flat"], ["Conjuration Focus", "Profane", 2, "flat"], ["Enchantment Focus", "Profane", 2, "flat"], ["Evocation Focus", "Profane", 2, "flat"], ["Illusion Focus", "Profane", 2, "flat"], ["Necromancy Focus", "Profane", 2, "flat"], ["Transmutation Focus", "Profane", 2, "flat"], ["Strength", "Profane", 2, "flat"], ["Dexterity", "Profane", 2, "flat"], ["Constitution", "Profane", 2, "flat"], ["Intelligence", "Profane", 2, "flat"], ["Wisdom", "Profane", 2, "flat"], ["Charisma", "Profane", 2, "flat"], ["Accuracy", "Profane", 4, "flat"], ["Deadly", "Profane", 4, "flat"]]
+    }
+  },
+  "Wrath of Sora Kell": {
+    "members": ["Katra's Razor Wit", "Katra's Wit", "Maenya's Fists", "Maenya's Iron Fists", "Teraza's Perfect Sight", "Teraza's Sight"],
+    "tiers": {
+      "3": [["Combustion", "Artifact", 20, "flat"], ["Corrosion", "Artifact", 20, "flat"], ["Devotion", "Artifact", 20, "flat"], ["Glaciation", "Artifact", 20, "flat"], ["Impulse", "Artifact", 20, "flat"], ["Magnetism", "Artifact", 20, "flat"], ["Nullification", "Artifact", 20, "flat"], ["Radiance", "Artifact", 20, "flat"], ["Reconstruction", "Artifact", 20, "flat"], ["Resonance", "Artifact", 20, "flat"], ["Physical Sheltering", "Artifact", 5, "flat"], ["Accuracy", "Artifact", 3, "flat"], ["Deadly", "Artifact", 3, "flat"], ["Imbue Dice", "Artifact", 1, "flat"]]
+    }
+  }
+}

@@ -111,10 +111,10 @@ def test_the_build_stamps_the_switch():
     # 12 items (13 variants) freed, 23 affixes confirmed.
     # The #907 close-out read Eidolon's `29<u></u>` and declined Exceptional Resistance
     # (Reflex): 2 freed, 6 confirmed. The 18 still whole are accepted (evidence doc).
-    assert ha["replaced"] == 126 and ha["added"] == 32 and ha["kept_whole"] == 13
-    assert ha["complete_records"] == 12
+    assert ha["replaced"] == 126 and ha["added"] == 32 and ha["kept_whole"] == 5
+    assert ha["complete_records"] == 20
     assert ha["unchanged"] == 24225
-    assert ha["weapon_kind_on_non_weapon"] == 7
+    assert ha.get("weapon_kind_on_non_weapon", 0) == 0
 
 
 def test_reviewed_tactics_lists_do_not_depend_on_planner_affixes():

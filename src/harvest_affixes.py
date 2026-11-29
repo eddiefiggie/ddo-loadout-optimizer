@@ -49,6 +49,19 @@ _CHARGED_ROBES = {
 }
 _DISSONANCE_ROBES = {"Epic Robe of Dissonance": (630342, 6), "Legendary Robe of Dissonance": (632780, 15)}
 
+# Current infobox revisions, printed shield AC and enchantments omitted by
+# the generic template reader. Insertions use final tooltip order.
+_OFFHAND_RECEIPTS = {
+    "Bijio": (628561, 11, [(3, "Proof Against Poison", "Enhancement", 6), (4, "Proof Against Disease", "Enhancement", 6), (6, "Efficient Metamagic - Empower Healing", "Enhancement", 1)]),
+    "Crystalline Ward": (653028, 12, [(3, "Arcane Casting Dexterity", "Untyped", 5)]),
+    "Legendary Crystalline Ward": (653030, 27, [(3, "Arcane Casting Dexterity", "Untyped", 10)]),
+    "Dalorent's Seal": (629302, 8, [(3, "Sacred", "Bool", 1), (6, "Lesser Turning", "Bool", 1)]),
+    "Dethek Runestone": (681142, 23, [(3, "Permanent Efficacy", "Bool", 1), (6, "Stone Paws", "Bool", 1), (7, "Runic Revitalization", "Bool", 1)]),
+    "Shield of Tireless Aid": (653027, 10, []),
+    "Sphere of Waves": (634977, None, [(2, "Paragon Cerulean Wave", "Bool", 1)]),
+    "Thunder-Forged Orb": (635532, None, [(1, "Thunder-Forged", "Bool", 1)]),
+}
+
 # Four verified item infoboxes; see docs/wiki-evidence/phiarlan-shields.md.
 BATTERED_SHIELDS = {"Battered Phiarlan Shield (angular)": 677539, "Battered Phiarlan Shield (round)": 677528}
 PHIARLAN_SHIELDS = {*BATTERED_SHIELDS, "Enhanced Phiarlan Veil Shield (angular)", "Enhanced Phiarlan Veil Shield (round)"}
@@ -184,6 +197,22 @@ def apply(raw_items, shard: dict, switched=SWITCHED):
                 if affix[0] == "Enhancement Bonus (Armor)":
                     complete.append(("Spell Resonance", "Bool", 1))
             affixes = [{"name": n, "type": t, "value": fmt(n, v, t)} for n, t, v in complete]
+            out.append(dict(it, affixes=affixes))
+            stats["complete_records"] = stats.get("complete_records", 0) + 1
+            continue
+        if it["name"] in _OFFHAND_RECEIPTS:
+            revision, shield_ac, insertions = _OFFHAND_RECEIPTS[it["name"]]
+            if h.get("revid") != revision:
+                raise ValueError(f"Recheck offhand enchantments for {it['name']}: revision changed")
+            complete = [("Armor Class", "Shield", shield_ac)] if shield_ac is not None else []
+            for name, kind, value in h["affixes"]:
+                if name == "Enhancement Bonus (Weapon)":
+                    name = "Enhancement Bonus (Armor)" if shield_ac is not None else "Enhancement Bonus"
+                complete.append((name, kind, value))
+            for index, name, kind, value in insertions:
+                complete.insert(index, (name, kind, value))
+            affixes = [{"name": n, "type": t, "value": f"+{v}" if n == "Enhancement Bonus" else fmt(n, v, t)}
+                       for n, t, v in complete]
             out.append(dict(it, affixes=affixes))
             stats["complete_records"] = stats.get("complete_records", 0) + 1
             continue

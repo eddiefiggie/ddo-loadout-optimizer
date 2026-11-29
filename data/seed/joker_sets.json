@@ -114,6 +114,19 @@
      "The Desert's Writhing Storm"
     ]
    ]
+  },
+  "Sphere of Souls": {
+   "wiki_url": "https://ddowiki.com/page/Item:Sphere_of_Souls",
+   "source": "One season rolled when the item drops from a Feytwisted chest",
+   "drop_roll": true,
+   "groups": [
+    [
+     "Eminence of Autumn",
+     "Eminence of Spring",
+     "Eminence of Summer",
+     "Eminence of Winter"
+    ]
+   ]
   }
  }
 }

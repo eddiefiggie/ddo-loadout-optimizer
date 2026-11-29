@@ -8131,6 +8131,7 @@ ${(() => {
                 // a player to conclude the import had failed.
                 stat.innerHTML = `✓ Parsed <strong>${rowCount.toLocaleString()}</strong> entries · <strong>${m.ownedCount}</strong> distinct names · matched <strong>${m.matched}</strong> named items.`
                   + (ownedNames.has("Mysterious Ring") ? " The import does not identify its random set or a second copy. Owned-only solves give it no random set credit." : "")
+                  + (ownedNames.has("Sphere of Souls") ? " The import does not identify its season. Owned-only solves give the Sphere no random set credit." : "")
                   + (m.unrecognized
                     ? ` <span class="wz-sub">The other ${m.unrecognized.toLocaleString()} are mostly things this tool doesn't optimize over — filigrees, collectables, consumables and randomly-generated loot. Only named gear is searched.</span>`
                     : "")

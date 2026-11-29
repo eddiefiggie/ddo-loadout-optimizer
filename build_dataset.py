@@ -301,6 +301,8 @@ def _local_synonym_corpus():
                 exact.add(a["stat"])
     free_text = [sa.get("tier_text") for sa
                  in dino_native_mod.native_dino_seed().get("set_augments") or []]
+    for definition in set_catalog_mod.load_wiki_definitions().values():
+        free_text.extend(definition["piece_bonuses"].values())
     return exact, [t for t in free_text if isinstance(t, str)]
 
 
@@ -2826,11 +2828,12 @@ def build() -> dict:
     # Reference the final parsed definitions without granting a passive membership.
     for host in (v for v in variants if v.get("set_drop_roll_source")):
         names = set(host["joker_set_groups"][0])
-        tiers = {t["set"]: t for v in variants for t in v.get("parsed_set_bonuses", [])
-                 if t["set"] in names}
-        if tiers.keys() != names:
-            raise ValueError("Missing Mysterious Ring set definition")
-        host["drop_roll_tiers"] = [tiers[name] for name in sorted(names)]
+        tiers = {(t["set"], t["pieces_required"]): t for v in variants
+                 for t in v.get("parsed_set_bonuses", []) if t["set"] in names}
+        thresholds = range(2, 8) if host["variant_id"] == "Sphere of Souls" else (2,)
+        if tiers.keys() != {(name, count) for name in names for count in thresholds}:
+            raise ValueError(f"Incomplete drop roll tiers for {host['variant_id']}")
+        host["drop_roll_tiers"] = [tiers[key] for key in sorted(tiers)]
 
     # build_id hashes the full assembled dataset (everything except metadata) so
     # drift in sets, augments, or crafting inputs — not just base variants —
