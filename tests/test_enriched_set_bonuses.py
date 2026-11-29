@@ -50,23 +50,22 @@ def test_overlap_set_shares_one_canonical_name():
     assert names == {"Adherent of the Mists (Legendary)"}, f"Adherent split across names: {names}"
 
 
-def test_novelty_set_member_gets_membership_but_no_bonus():
+def test_legendary_cooking_members_resolve_to_one_catalog_definition():
     ds = _build()
-    # Legendary Cooking By the Book has no catalog def -> members carry no set_bonus for it.
-    for it in ds["items"]:
-        for s in it.get("set_bonus", []):
-            assert s.get("set") != "Legendary Cooking By the Book"
+    members = [it for it in ds["items"] if "Legendary Cooking by the Book" in (it.get("sets") or [])]
+    assert len(members) == 8
+    for item in members:
+        assert sum(s["set"] == "Legendary Cooking by the Book" for s in item["set_bonus"]) == 1
 
 
 def test_no_enriched_item_gains_a_set_it_is_not_a_member_of():
     ds = _build()
     catalog = SC.load_catalog()
     base = {}  # base seed purged (U7); all defs come from the catalog
-    known = {SC.canonical(n) for n in ["Legendary Cooking By the Book"]}
     for it in ds["items"]:
         for s in it.get("set_bonus", []):
             ck = SC.canonical(s["set"])
-            assert ck in base or ck in catalog or ck in known, f"phantom set {s['set']!r} on {_key(it)}"
+            assert ck in base or ck in catalog, f"phantom set {s['set']!r} on {_key(it)}"
 
 
 def test_set_only_piece_survives_verification():

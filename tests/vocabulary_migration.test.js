@@ -157,10 +157,7 @@ test("#374: the correction roster is the declaration, and every entry is armed",
   //   the magnitude stripped off the end, leaving a trailing " -"; the wiki sentence
   //   names the stat outright ("...provides a +5 Insight bonus to your Acid
   //   Resistance"). Crafting-channel only, which is why they reach no item.
-  assert.strictEqual(CORRECTIONS.length, 30,
-    "30 armed variants — 13 upstream-spelling corrections (#374), 15 " +
-    "evidence-bound merges (#632, #615, #639, #649, 397c673) and 2 wiki-name " +
-    "corrections (#672, #769); a new entry needs its own assertion, not a bump");
+  assert.strictEqual(CORRECTIONS.length, 29, "Endurance now sources Spell Save directly");
   assert.strictEqual(CORRECTIONS.filter((c) => c.merge_into_existing).length, 15,
     "fifteen entries are merges, and a merge must cite the wiki page that says the " +
     "two names are one stat");
@@ -196,15 +193,7 @@ test("#374: the correction roster is the declaration, and every entry is armed",
     "`via` would invent a distinction the wiki does not draw");
   // #769, asserted by name for the sharpest version of the same reason: this source
   // lives ONLY in two set tiers, so nothing in the items channel can keep it honest.
-  const setsOnly = CORRECTIONS.find((c) => c.source_name === "Spell Saves");
-  assert.ok(setsOnly, "the sets-channel spelling of the spell-save stat is declared");
-  assert.strictEqual(setsOnly.canonical_name, "Spell Save");
-  assert.ok(setsOnly.evidence && /Resistance_\(enchantment\)/.test(setsOnly.wiki_url || ""),
-    "it cites the page that states the mechanic in the singular, which is also where " +
-    "`Spell Save` redirects — not the set page that merely carries the plural");
-  assert.ok(!setsOnly.merge_into_existing,
-    "it is NOT a merge — the canonical is absent from the sets channel, so nothing " +
-    "collapses and stamping `via` would invent a distinction the wiki does not draw");
+  assert.ok(!CORRECTIONS.some(c => c.source_name === "Spell Saves"));
   for (const c of CORRECTIONS) {
     assert.ok(!c.pending_upstream,
       `${c.source_name} still carries a pending_upstream marker — it is not armed`);
@@ -624,10 +613,10 @@ const MIGRATED = new Set([
     const setNames = new Set(setTiers.map(([n]) => n));
     // Eight as before, plus Eminence of Autumn, whose `Universal Spell Critical
     // Damage` was record-only until #876 made it per-element too.
-    assert.strictEqual(setNames.size, 9,
-      `nine distinct sets grant spell critical damage; got ${JSON.stringify([...setNames].sort())}`);
+    assert.strictEqual(setNames.size, 10,
+      `ten distinct sets grant spell critical damage; got ${JSON.stringify([...setNames].sort())}`);
     for (const chain of ["Elder's Knowledge", "Epic Elder's Knowledge", "Legendary Elder's Knowledge",
-                         "Deacon of the Auricular Sacrarium", "Eminence of Autumn"]) {
+                         "Deacon of the Auricular Sacrarium", "Eminence of Autumn", "Legendary Cooking by the Book"]) {
       assert.ok(setNames.has(chain), `${chain} grants spell critical damage`);
     }
     for (const [where, , type] of [...setTiers, ...[...gems].flatMap(([g, r]) => r.map(([n, ty]) => [g, n, ty]))]) {
