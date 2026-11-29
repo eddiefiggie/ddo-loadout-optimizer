@@ -1,0 +1,63 @@
+"""Dinosaur Bone ordinary accessory and armor inserts, Wiki revision 704041."""
+
+SOURCE = "https://ddowiki.com/?oldid=704041"
+KEYS = {"Scale (Accessory)", "Claw (Accessory)", "Scale (Armor)", "Fang (Armor)"}
+
+# Display name and scoring channel for the ten independent spell damage families.
+INTENSITIES = {
+    "Acid": "Acid", "Cold": "Ice", "Electric": "Lightning", "Fire": "Fire",
+    "Force": "Kinetic", "Light": "Radiance", "Negative": "Void", "Positive": "Healing",
+    "Repair": "Repair", "Sonic": "Sonic",
+}
+
+
+def _option(name, *grants):
+    return {"name": name, "affixes": [{"name": stat, "type": kind, "value": value}
+                                      for stat, kind, value in grants]}
+
+
+def _accessory(slot):
+    if slot == "Scale":
+        rows = [(ability, ability, "Enhancement", 14) for ability in
+                ("Strength", "Dexterity", "Constitution", "Intelligence", "Wisdom", "Charisma")]
+        rows.append(("False Life", "False Life", "Enhancement", 53))
+        kind, intensity = "Enhancement", 20
+    else:
+        rows = [
+            ("Physical Resistance Rating", "Physical Sheltering", "Enhancement", 35),
+            ("Magical Resistance Rating", "Magical Sheltering", "Enhancement", 35),
+            ("Stunning", "Stunning", "Enhancement", 15), ("Trip", "Vertigo", "Enhancement", 15),
+            ("Sunder", "Shatter", "Enhancement", 15), ("Assassinate", "Assassinate", "Enhancement", 15),
+            ("Spell Penetration", "Spell Penetration", "Equipment", 9),
+        ]
+        kind, intensity = "Quality", 5
+    rows.extend((element + " Spell Crit Damage", channel + " Intensity", kind, intensity)
+                for element, channel in INTENSITIES.items())
+    return [_option(f"{slot}: {label}", (stat, bonus, value))
+            for label, stat, bonus, value in sorted(rows)]
+
+
+def menus():
+    return {
+        "Scale (Accessory)": _accessory("Scale"),
+        "Claw (Accessory)": _accessory("Claw"),
+        "Scale (Armor)": [
+            _option("Bronzescale", ("Deathblock", "Bool", 1), ("Ghostly", "Bool", 1)),
+            _option("Fragment of Extraplanar Alignment",
+                    *((alignment + " Absorption", "Enhancement", 23)
+                      for alignment in ("Chaos", "Evil", "Good", "Law"))),
+            _option("Fragment of Extraplanar Shadow", ("Doublestrike", "Profane", 3),
+                    ("Doubleshot", "Profane", 3), ("Melee Alacrity", "Enhancement", 15),
+                    ("Ranged Alacrity", "Enhancement", 20)),
+            _option("Goldscale", ("Fortification", "Enhancement", 150)),
+            _option("Silverscale", ("Healing Amplification", "Competence", 56),
+                    ("Repair Amplification", "Enhancement", 56), ("Negative Amplification", "Profane", 56)),
+            _option("Voidscale", ("Universal Spell Lore", "Exceptional", 5)),
+        ],
+        "Fang (Armor)": [
+            _option("Goldfang", ("Sneak Attack Dice", "Profane", 2)),
+            _option("Silverfang", ("Spell Focus Mastery", "Profane", 2), ("Combat Mastery", "Profane", 2),
+                    ("Assassinate", "Profane", 2)),
+            _option("Voidfang", ("Potency", "Exceptional", 15)),
+        ],
+    }

@@ -70,7 +70,7 @@ def test_coverage_reports_blank_hosts_and_native_inserts():
     # insert coverage now reflects the NATIVE pool, not the seed's inserts
     assert cov["inserts_eligible"] == len(inserts)
     assert cov["by_type"]["Scale"] > 1       # native Scale pool has many options
-    assert cov["insert_source"].startswith("gearplanner_crafting.json")
+    assert "704041" in cov["insert_source"]
 
 
 def test_weapon_crafted_host_maps_to_main_hand():
@@ -927,3 +927,18 @@ def test_the_dict_shaped_crafting_field_still_reads():
               "crafting": {"Scale (Weapon)": {}, "Fang (Weapon)": {}}}]
     hosts = dino.native_dino_hosts(items, catalog=_NATIVE_CATALOG)
     assert hosts["Dict Shaped Blade"] == ["Fang||Weapon", "Scale||Weapon"]
+
+
+def test_wiki_insert_menus_survive_raw_deletion_and_preserve_multi_grants():
+    from src import dino_wiki_menus
+    from src import crafting_catalog
+    catalog = crafting_catalog.load_catalog()
+    assert dino_wiki_menus.KEYS.isdisjoint(catalog)
+    records, _, _ = dino._native_insert_records({})
+    assert len(records) == 43
+    assert len({(r["category"], r["name"]) for r in records}) == 43
+    counts = {key: len(rows) for key, rows in dino_wiki_menus.menus().items()}
+    assert counts == {"Scale (Accessory)": 17, "Claw (Accessory)": 17, "Scale (Armor)": 6, "Fang (Armor)": 3}
+    silver = next(r for r in records if r["name"] == "Silverscale")
+    assert [(a["bonus_type"], a["value"]) for a in silver["affixes"]] == [
+        ("Competence", 56), ("Enhancement", 56), ("Profane", 56)]

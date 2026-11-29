@@ -18,7 +18,7 @@ def _raises(exc, fn, *args, **kwargs):
 def test_remaining_upstream_pool_inventory():
     cat = CC.load_catalog()
     assert isinstance(cat, dict)
-    assert len(cat) == 64
+    assert len(cat) == 60
     assert not any(k.startswith("Random set ") or "Lost Purpose" in k or "Set Bonus" in k
                    for k in cat)
     assert not any(key.startswith("Sealed in ") for key in cat)
