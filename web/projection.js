@@ -110,6 +110,11 @@
   // legacy `{stat,bonus_type}` fallback, because it formats native item affixes AND
   // the not-yet-native crafting-pool / set-bonus / Dino affixes (and any pre-overhaul
   // persisted item).
+  function carrierPresenceNote(affix) {
+    if (affixOwnName(affix) !== "Melody: Imperial Resonance" || !isPresence(affix)) return "";
+    return "Requires 15 or more bonus effective Bard levels. Totals exclude the conditional +30 Exceptional Sonic Spell Power and +15% Exceptional Sonic Lore.";
+  }
+
   function affixLabel(a, opts) {
     if (!a) return "";
     const name = a.name != null ? a.name : a.stat;
@@ -1581,6 +1586,8 @@
       notedSets.add(sb.set);
       out.push(`${sb.set}: ${sb.verification_note}`);
     }
+    const melody = (snap.chosen || []).flatMap(c => c.variant.affixes || []).find(a => carrierPresenceNote(a));
+    if (melody) out.push(affixOwnName(melody) + ": " + carrierPresenceNote(melody));
     if (typeof forStat !== "function") return out;
     for (const stat of targets) {
       const d = forStat(stat);
@@ -3865,7 +3872,7 @@
     // model.js; re-exported so exporters can recognize the sentinel row)
     utilityLine, utilityPriceLine, utilityUnsecuredLines, UTILITY_SENTINEL: UTILITY_NAME,
     // pure primitives (results.js binds these; single definition, no drift)
-    affixLabel, isPresence, isPresenceType, utilityExcludedLine, utilityExcludedFor, outbidNoticeLines, collapseExpansions, affixStatCoverage, affixCoverageKey, affixOwnName, craftStepLabel, craftAffixRecords, itemMl, wornMl, craftedMlIndex, displayItemName, contributingAffixes, assignAugments, canonicalSetAugments, choiceMembers, slotPick, slotWords, upgradeNoteText, itemSource, dinoInsertKey, assignDinoInserts,
+    carrierPresenceNote, affixLabel, isPresence, isPresenceType, utilityExcludedLine, utilityExcludedFor, outbidNoticeLines, collapseExpansions, affixStatCoverage, affixCoverageKey, affixOwnName, craftStepLabel, craftAffixRecords, itemMl, wornMl, craftedMlIndex, displayItemName, contributingAffixes, assignAugments, canonicalSetAugments, choiceMembers, slotPick, slotWords, upgradeNoteText, itemSource, dinoInsertKey, assignDinoInserts,
     attributionByTarget, whyThis, itemContributions, saturatedStats, saturationLineFor,
     // #449 (U2) — the achieved/ceiling fraction: numbers, state and wording from
     // one place, plus the once-per-document full statement.

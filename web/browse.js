@@ -22,6 +22,8 @@ var _browseIsPresenceType = (typeof Projection !== "undefined" && Projection.isP
   ? Projection.isPresenceType
   : (typeof require !== "undefined" ? require("./projection.js").isPresenceType : null);
 
+var _browseCarrierNote = (typeof Projection !== "undefined" ? Projection : require("./projection.js")).carrierPresenceNote;
+
 // plan 2026-08-12-003 (U4, #262) — the no-drop-source disclosure. The wording is
 // owned by projection.js (NO_DROP_SOURCE_WORDING: one constant, every surface);
 // bridged here browser-global-first, require() under node. `var` for the shared
@@ -274,7 +276,9 @@ function presenceMarker(name, sets) {
   const counting = sets.counting;
   if (counting && typeof counting.has === "function" && counting.has(name)) {
     return { cls: "counted", glyph: "★",
-      title: "Counted by the Utility effects priority — this effect earns a point toward that priority's total. Effects without this mark can still be ranked on their own; the Utility priority just does not count them." };
+      title: name === "Melody: Imperial Resonance"
+        ? "Selecting this effect in Utility favors an item carrying it. Its conditional sonic bonuses are excluded from totals."
+        : "Counted by the Utility effects priority — this effect earns a point toward that priority's total. Effects without this mark can still be ranked on their own; the Utility priority just does not count them." };
   }
   // #380 — there is deliberately NO second glyph for "rankable, not counted".
   // The set is 821 names against the counting set's 20, so marking it reached
@@ -294,7 +298,8 @@ function affixEntries(v) {
       // U4: presence, not a magnitude.
       const detail = a.charges != null && a.recharge_per_day != null
         ? ` (passive, ${a.charges} charges, recharges ${a.recharge_per_day} per day)` : "";
-      return { text: `✓ ${name}${detail}`, presenceName: name, markName: name };
+      const note = _browseCarrierNote(a);
+      return { text: `✓ ${name}${detail}${note ? " · " + note : ""}`, presenceName: name, markName: name };
     }
     const type = bt && bt !== "Enhancement" ? ` ${bt}` : "";
     const unit = a.unit === "pct" ? "%" : "";
