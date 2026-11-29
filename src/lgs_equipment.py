@@ -13,6 +13,12 @@ GUARDS = {
 }
 
 
+# Picker positions in .36, before the builder canonicalizes resistance labels.
+# These offsets preserve application order and do not encode game mechanics.
+PICKER_POSITIONS = {1: (0, 6, 10, 14, 16, 18), 2: (0, 2, 6, 9, 11, 18),
+                    3: (0, 3, 7, 10, 12, 18)}
+
+
 def guard_records(tier):
     index = tier - 1
     dice = (10, 14, 15)[index]
@@ -23,7 +29,8 @@ def guard_records(tier):
         "tier_key": f"T{tier} (Equipment)",
         "ml": None,
         "affixes": [{"stat": name, "bonus_type": "Bool", "value": 1, "unit": "flat"}],
-        "source_stations": ["Legendary Altar of " + ALTARS[tier]],
+        "source_stations": ["Legendary Altar of " + (
+            "Subjugation" if tier == 3 and name == "Good Guard" else ALTARS[tier])],
         "effect_detail": f"{name}: chance to deal {dice}d6 {damage} damage when hit",
         "wiki_url": f"https://ddowiki.com/?oldid={revisions[index]}",
     } for name, (damage, revisions) in GUARDS.items()]

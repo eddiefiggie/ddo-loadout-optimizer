@@ -118,5 +118,7 @@ def test_material_dominion_guards_are_sourced_independently_of_equipment_menus()
         guards = [r for r in records if r["item_class"] == "accessory" and r["tier"] == tier]
         assert [r["name"] for r in guards] == [
             "Acid Guard", "Evil Guard", "Fire Guard", "Good Guard", "Ice Guard", "Lightning Guard"]
-        assert all(r["source_stations"] == ["Legendary Altar of " + station] for r in guards)
+        for r in guards:
+            expected = "Subjugation" if tier == 3 and r["name"] == "Good Guard" else station
+            assert r["source_stations"] == ["Legendary Altar of " + expected]
         assert len({r["wiki_url"] for r in guards}) == 6

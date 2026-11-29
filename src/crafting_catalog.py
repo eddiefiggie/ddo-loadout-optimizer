@@ -261,10 +261,9 @@ def legendary_green_steel_records(catalog: dict = None) -> list:
             if item_class == "accessory":
                 if any(r["name"] in lgs_equipment.GUARDS for r in tier_records):
                     raise CraftingCatalogError(f"Duplicate Wiki-owned Guard in {tier_key}")
-                tier_records.extend(lgs_equipment.guard_records(tier))
-                # Existing equipment menus sort by primary label; preserve relative
-                # order among the multi-affix choices sharing a primary label.
-                tier_records.sort(key=lambda r: r["name"])
+                guards = sorted(lgs_equipment.guard_records(tier), key=lambda r: r["name"])
+                for position, guard in zip(lgs_equipment.PICKER_POSITIONS[tier], guards):
+                    tier_records.insert(position, guard)
             out.extend(tier_records)
     return out
 
