@@ -21,7 +21,7 @@ def expand(variants):
         for route in ("End chest", "Chain end reward"):
             copy = deepcopy(item)
             qualified = f"{name} [{route}]"
-            copy.update(variant_id=qualified, source_item=qualified, acquisition_origin=route)
+            copy.update(variant_id=qualified, source_item=qualified, acquisition_base=name, acquisition_origin=route)
             if route == "Chain end reward":
                 copy.pop("location_url", None)
                 copy["location_quest"] = None

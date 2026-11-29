@@ -1,4 +1,6 @@
 "use strict";
+const {test} = require("./_harness");
+const {filterEligiblePool} = require("../web/model");
 const assert = require("assert");
 const {solveEnv} = require("./parity/capture_golden");
 const {solveLexicographic} = require("../web/solver");
@@ -7,7 +9,7 @@ const {serializeCharacter, saveCharacter, loadCharacter} = require("../web/persi
 const {toPortableJSON, toMarkdown, mdEsc} = require("../web/exporters");
 const {equippedEntries} = require("../web/farming");
 
-(async () => {
+test("Gianthold acquisition identity and Paladin qualification survive solve and export", async () => {
   const {dataset, highs} = await solveEnv();
   const get = id => dataset.items.find(v => v.variant_id === id);
   const solve = (variants, targets) => solveLexicographic({
@@ -29,6 +31,8 @@ const {equippedEntries} = require("../web/farming");
   ]) {
     const unknown = get(base);
     const copies = ["End chest", "Chain end reward"].map(r => get(base + " [" + r + "]"));
+    assert.deepStrictEqual(filterEligiblePool(copies, {blocklist:[base]}).elig, []);
+    assert.deepStrictEqual(filterEligiblePool(copies, {blocklist:[copies[0].variant_id]}).elig, [copies[1]]);
     const owned = new Set([base.replace(/ \(level \d+\)$/, "")]);
     assert(ownedHasCatalogName(owned, unknown.source_item));
     for (const v of copies) assert(!ownedHasCatalogName(owned, v.source_item));
@@ -54,5 +58,4 @@ const {equippedEntries} = require("../web/farming");
     assert.strictEqual(portable.core.snapshot.chosen[0].variant.variant_id, selected.variant_id);
     assert.strictEqual(equippedEntries(portable.core.snapshot)[0].source, selected.acquisition_source);
   }
-  console.log("Wiki acquisition origins, class qualifications and portable results passed");
-})().catch(e => { console.error(e); process.exitCode = 1; });
+});

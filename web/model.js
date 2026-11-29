@@ -1993,6 +1993,7 @@ function filterEligiblePool(eligAll, query) {
     elig = [];
     for (const cand of eligAll) {
       const hit = blockedIds.has(variantKey(cand))
+        || (cand.acquisition_base && blockedIds.has(cand.acquisition_base))
         || (cand.block_identity && blockedIdentities.has(cand.block_identity));
       (hit ? blocked : elig).push(cand);
     }
