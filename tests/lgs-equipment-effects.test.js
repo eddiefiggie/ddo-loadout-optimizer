@@ -29,6 +29,15 @@ test("LGS equipment guards and periodic healing retain recipe identity through s
   const guards = ["Lightning Guard", "Acid Guard", "Fire Guard", "Ice Guard", "Evil Guard", "Good Guard"];
   for (const tier of [1, 2, 3]) {
     const onlyTier = { ...belt, legendary_green_steel_tiers: belt.legendary_green_steel_tiers.filter(t => t.tier === tier) };
+    for (const stat of ["Lightning", "Acid", "Fire", "Ice", "Void", "Healing"].map(s => s + " Intensity")) {
+      const result = await solve([onlyTier], [stat]);
+      const affix = result.lgsPlaced[0].affixes[0];
+      assert.equal(affix.unit, "pct");
+      assert.equal(result.effective[stat], [20, 10, 5][tier-1]);
+      assert(require("../web/projection").affixLabel(affix).includes(affix.value + "%"));
+      const key = "craft:legendary_green_steel:" + tier + "|:" + stat;
+      assert.equal((await solve([onlyTier], [stat], [key])).effective[stat], 0);
+    }
     for (const [primary, skill] of [["False Life", "Balance"], ["False Life", "Concentration"],
       ["False Life", "Jump"], ["Wizardry", "Use Magic Device"], ["Wizardry", "Spot"], ["Wizardry", "Spellcraft"]]) {
       const result = await solve([onlyTier], [primary, skill]);
@@ -42,15 +51,15 @@ test("LGS equipment guards and periodic healing retain recipe identity through s
       assert.equal(result.effective[pair[0]], 1);
       assert.equal(result.effective[pair[1]], 4);
     }
-    if (tier >= 2) {
+    {
       for (const stat of ["Fortitude Save", "Reflex Save", "Will Save", "Acid Resistance",
                           "Cold Resistance", "Electric Resistance", "Fire Resistance"]) {
         const save = stat.endsWith(" Save");
-        const expected = tier === 2 ? (save ? 7 : 25) : (save ? 2 : 17);
+        const expected = tier === 1 ? (save ? 13 : 50) : tier === 2 ? (save ? 7 : 25) : (save ? 2 : 17);
         const result = await solve([onlyTier], [stat]);
         assert.equal(result.effective[stat], expected);
         assert.equal(result.lgsPlaced[0].affixes[0].bonus_type,
-          tier === 2 ? "Insight" : (save ? "Quality" : "Competence"));
+          tier === 1 ? (save ? "Resistance" : "Enhancement") : tier === 2 ? "Insight" : (save ? "Quality" : "Competence"));
       }
     }
     for (const stat of [...guards, "Positive Autoheal"]) {
@@ -73,7 +82,7 @@ test("LGS equipment guards and periodic healing retain recipe identity through s
       }
     }
   }
-  for (const [stat, expected] of [["Positive Autoheal",16],["Evil Guard",1]]) {
+  for (const [stat, expected] of [["Void Intensity",35],["Positive Autoheal",16],["Evil Guard",1]]) {
     assert.equal((await solve([belt, bracers], [stat])).effective[stat], expected);
   }
   const legacy = {lgsPlaced:[{item:belt.variant_id, tier:1, stat:old, value:16}]};

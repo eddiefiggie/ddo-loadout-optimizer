@@ -37,7 +37,7 @@ def _equipment_tooltip(record):
         return
     index = record["tier"] - 1
     affixes = record["affixes"]
-    if len(affixes) == 2 and affixes[1]["stat"] == _AUTOHEAL_LEGACY:
+    if len(affixes) == 2 and affixes[1]["stat"] in (_AUTOHEAL_LEGACY, "Positive Autoheal"):
         revisions = (737293, 737329, 737365)
         record["legacy_secondary"] = _AUTOHEAL_LEGACY
         affixes[1]["stat"] = "Positive Autoheal"
@@ -82,7 +82,7 @@ def build_legendary_green_steel(catalog=None):
             "tiers_sourced": sorted(by_tier),
             "tiers_pending": sorted(t for t in TIERS if by_tier.get(t, 0) == 0),
             "source": (", ".join(f"https://ddowiki.com/?oldid={rev}" for rev in lgs_weapon.REVISIONS.values())
-                       if item_class == "weapon" else "Wiki Material Dominion Guards and T2/T3 Opposition saves/resistances (revisions 698095, 697644), plus gearplanner_crafting.json: " + ", ".join(keys)),
+                       if item_class == "weapon" else "Wiki tier recipes (698273, 698095, 697644) plus gearplanner_crafting.json: " + ", ".join(keys[1:])),
         }
     source_options = sum(c["source_options"] for c in by_class.values())
     coverage = {

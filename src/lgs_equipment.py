@@ -98,5 +98,42 @@ def bundled_records(tier):
     return records
 
 
+# Each column follows the existing picker, before insertion of the six Guards.
+_INTENSITY = (
+    ("Acid Intensity", (0, 0, 0), (737270, 737306, 737342)),
+    ("Fire Intensity", (8, 4, 5), (737276, 737312, 737348)),
+    ("Healing Intensity", (11, 6, 7), (737288, 737324, 737360)),
+    ("Ice Intensity", (12, 7, 8), (737294, 737330, 737366)),
+    ("Lightning Intensity", (13, 13, 13), (737264, 737300, 737336)),
+    ("Void Intensity", (16, 16, 16), (737282, 737318, 737354)),
+)
+
+
+def remaining_verified_rows(tier):
+    index = tier - 1
+
+    def single(name, bonus, amount, unit="flat"):
+        return {"name": name, "item_class": "accessory", "tier": tier,
+                "tier_key": f"T{tier} (Equipment)", "ml": None,
+                "affixes": [{"stat": name, "bonus_type": bonus, "value": amount, "unit": unit}],
+                "source_stations": ["Legendary Altar of " + ALTARS[tier]]}
+
+    rows = []
+    for name, positions, revisions in _INTENSITY:
+        recipe = single(name, ("Enhancement", "Insight", "Quality")[index], (20, 10, 5)[index], "pct")
+        recipe["wiki_url"] = f"https://ddowiki.com/?oldid={revisions[index]}"
+        rows.append((positions[index], recipe))
+    if tier == 1:
+        for position, element in ((1, "Acid"), (3, "Cold"), (4, "Electric"), (9, "Fire")):
+            rows.append((position, single(element + " Resistance", "Enhancement", 50)))
+        for position, save in ((10, "Fortitude"), (14, "Reflex"), (17, "Will")):
+            rows.append((position, single(save + " Save", "Resistance", 13)))
+        heal = single("Unconsciousness Range", "Enhancement", 128)
+        heal["affixes"].append({"stat": "Positive Autoheal", "bonus_type": "Enhancement",
+                                "value": 16, "unit": "flat"})
+        rows.append((15, heal))
+    return rows
+
+
 def verified_equipment_rows(tier):
-    return sorted(opposition_records(tier) + bundled_records(tier), key=lambda entry: entry[0])
+    return sorted(opposition_records(tier) + bundled_records(tier) + remaining_verified_rows(tier), key=lambda entry: entry[0])
