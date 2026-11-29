@@ -127,6 +127,11 @@ def test_no_legacy_affix_keys_at_rest():
                     "Enhanced Phiarlan Veil Shield (angular)", "Enhanced Phiarlan Veil Shield (round)"}):
                 assert (a.get("charges"), a.get("recharge_per_day")) == (5, 5)
                 allowed = allowed | {"charges", "recharge_per_day"}
+            if it.get("acquisition_origin") and a.get("name") in {"Spell Absorption", "Spell Absorption clicky"}:
+                base = it.get("acquisition_base", it["variant_id"])
+                charges = {"Jeweled Cloak (level 12)": (5, 5), "Jeweled Cloak (level 23)": (20, 10)}
+                assert (a.get("charges"), a.get("recharge_per_day")) == charges[base]
+                allowed = allowed | {"charges", "recharge_per_day"}
             extra |= keys - allowed
     assert not offenders, f"{len(offenders)} item(s) still carry legacy affix keys: {offenders[:5]}"
     assert not extra, f"unexpected non-native affix keys at rest: {sorted(extra)}"
