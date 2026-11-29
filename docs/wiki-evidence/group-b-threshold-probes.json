@@ -1,0 +1,672 @@
+{
+ "Adherent of the Mists Set (Heroic)": [
+  [
+   4,
+   5,
+   "optimal",
+   [],
+   [
+    "Adversion",
+    "Blight Inferno",
+    "Bracers of the Fallen Hero",
+    "Crumbling Gloves"
+   ]
+  ],
+  [
+   5,
+   5,
+   "optimal",
+   [
+    5
+   ],
+   [
+    "Adversion",
+    "Blight Inferno",
+    "Bracers of the Fallen Hero",
+    "Crumbling Gloves",
+    "Dawn's Herald-Charm"
+   ]
+  ]
+ ],
+ "Adherent of the Mists Set (Legendary)": [
+  [
+   4,
+   5,
+   "optimal",
+   [],
+   [
+    "Bell of Warding",
+    "Fleetfoot Necklace",
+    "Legendary Adversion",
+    "Legendary Blight Inferno"
+   ]
+  ],
+  [
+   5,
+   5,
+   "optimal",
+   [
+    5
+   ],
+   [
+    "Bell of Warding",
+    "Fleetfoot Necklace",
+    "Legendary Adversion",
+    "Legendary Blight Inferno",
+    "Legendary Bracers of the Fallen Hero"
+   ]
+  ]
+ ],
+ "Defender of Tanaroa": [
+  [
+   2,
+   3,
+   "optimal",
+   [],
+   [
+    "Legendary Defender's Cloak",
+    "Legendary Defender's Masque"
+   ]
+  ],
+  [
+   3,
+   3,
+   "optimal",
+   [
+    3
+   ],
+   [
+    "Legendary Defender's Cloak",
+    "Legendary Defender's Masque",
+    "Legendary Firemouth's Bulwark"
+   ]
+  ]
+ ],
+ "Dread Stalker": [
+  [
+   2,
+   3,
+   "optimal",
+   [],
+   [
+    "Legendary Dread Stalker's Cloak",
+    "Legendary Dread Stalker's Skullcap"
+   ]
+  ],
+  [
+   3,
+   3,
+   "optimal",
+   [
+    3
+   ],
+   [
+    "Legendary Dread Stalker's Cloak",
+    "Legendary Dread Stalker's Skullcap",
+    "Legendary Stalker's Outfit"
+   ]
+  ]
+ ],
+ "Echoes of the Walking Ancestors": [
+  [
+   2,
+   3,
+   "optimal",
+   [],
+   [
+    "Legendary Manaweave Armor",
+    "Legendary Walking Ancestor's Helmet"
+   ]
+  ],
+  [
+   3,
+   3,
+   "optimal",
+   [
+    3
+   ],
+   [
+    "Legendary Manaweave Armor",
+    "Legendary Walking Ancestor's Helmet",
+    "Legendary Walking Ancestor's Shroud"
+   ]
+  ]
+ ],
+ "Epic The Devil's Handiwork": [
+  [
+   4,
+   5,
+   "optimal",
+   [],
+   [
+    "Epic Barbette's Bracer",
+    "Epic Dice",
+    "Epic Eagle's Eye",
+    "Epic Ivy Helix"
+   ]
+  ],
+  [
+   5,
+   5,
+   "optimal",
+   [
+    5
+   ],
+   [
+    "Epic Barbette's Bracer",
+    "Epic Dice",
+    "Epic Eagle's Eye",
+    "Epic Ivy Helix",
+    "Epic Lion's Mane"
+   ]
+  ]
+ ],
+ "Forbidden Knowledge": [
+  [
+   2,
+   3,
+   "optimal",
+   [],
+   [
+    "Absorption Gauntlet",
+    "Azure Buckler"
+   ]
+  ],
+  [
+   3,
+   3,
+   "optimal",
+   [
+    3
+   ],
+   [
+    "Absorption Gauntlet",
+    "Azure Buckler",
+    "Blademark Amulet"
+   ]
+  ],
+  [
+   3,
+   4,
+   "optimal",
+   [],
+   [
+    "Absorption Gauntlet",
+    "Azure Buckler",
+    "Blademark Amulet"
+   ]
+  ],
+  [
+   4,
+   4,
+   "optimal",
+   [
+    4
+   ],
+   [
+    "Absorption Gauntlet",
+    "Azure Buckler",
+    "Blademark Amulet",
+    "Bladesworn Bandolier"
+   ]
+  ],
+  [
+   4,
+   5,
+   "optimal",
+   [],
+   [
+    "Absorption Gauntlet",
+    "Azure Buckler",
+    "Blademark Amulet",
+    "Bladesworn Bandolier"
+   ]
+  ],
+  [
+   5,
+   5,
+   "optimal",
+   [
+    5
+   ],
+   [
+    "Absorption Gauntlet",
+    "Azure Buckler",
+    "Blademark Amulet",
+    "Bladesworn Bandolier",
+    "Crystalline Wristlet"
+   ]
+  ]
+ ],
+ "Huntmaster's Favor": [
+  [
+   1,
+   2,
+   "optimal",
+   [],
+   [
+    "Cloak of the Hunter"
+   ]
+  ],
+  [
+   2,
+   2,
+   "optimal",
+   [
+    2
+   ],
+   [
+    "Cloak of the Hunter",
+    "Helm of the Hunter"
+   ]
+  ],
+  [
+   2,
+   3,
+   "optimal",
+   [],
+   [
+    "Cloak of the Hunter",
+    "Helm of the Hunter"
+   ]
+  ],
+  [
+   3,
+   3,
+   "optimal",
+   [
+    3
+   ],
+   [
+    "Cloak of the Hunter",
+    "Helm of the Hunter",
+    "Hide of the Hunter"
+   ]
+  ],
+  [
+   3,
+   4,
+   "optimal",
+   [],
+   [
+    "Cloak of the Hunter",
+    "Helm of the Hunter",
+    "Hide of the Hunter"
+   ]
+  ],
+  [
+   4,
+   4,
+   "optimal",
+   [
+    4
+   ],
+   [
+    "Cloak of the Hunter",
+    "Helm of the Hunter",
+    "Hide of the Hunter",
+    "Shield of the Hunter"
+   ]
+  ]
+ ],
+ "Legacy of Lorikk": [
+  [
+   1,
+   2,
+   "optimal",
+   [],
+   [
+    "Champion of the Twins"
+   ]
+  ],
+  [
+   2,
+   2,
+   "optimal",
+   [
+    2
+   ],
+   [
+    "Champion of the Twins",
+    "Legendary Lorik's Necklace"
+   ]
+  ]
+ ],
+ "Legacy of Tharne": [
+  [
+   1,
+   2,
+   "optimal",
+   [],
+   [
+    "Legendary Tharne's Bracers"
+   ]
+  ],
+  [
+   2,
+   2,
+   "optimal",
+   [
+    2
+   ],
+   [
+    "Legendary Tharne's Bracers",
+    "Legendary Tharne's Goggles"
+   ]
+  ]
+ ],
+ "Legendary Perfected Wrath": [
+  [
+   2,
+   3,
+   "optimal",
+   [],
+   [
+    "Legendary Katra's Razor Wit",
+    "Legendary Maenya's Iron Fists"
+   ]
+  ],
+  [
+   3,
+   3,
+   "optimal",
+   [
+    3
+   ],
+   [
+    "Legendary Katra's Razor Wit",
+    "Legendary Maenya's Iron Fists",
+    "Legendary Night Hag's Heartstone"
+   ]
+  ]
+ ],
+ "Legendary Wrath of Sora Kell": [
+  [
+   2,
+   3,
+   "optimal",
+   [],
+   [
+    "Legendary Katra's Razor Wit",
+    "Legendary Maenya's Fists"
+   ]
+  ],
+  [
+   3,
+   3,
+   "optimal",
+   [
+    3
+   ],
+   [
+    "Legendary Katra's Razor Wit",
+    "Legendary Maenya's Fists",
+    "Legendary Night Hag's Heartstone"
+   ]
+  ]
+ ],
+ "Seasons of the Feywild": [
+  [
+   1,
+   2,
+   "optimal",
+   [],
+   [
+    "Amber Pendant"
+   ]
+  ],
+  [
+   2,
+   2,
+   "optimal",
+   [
+    2
+   ],
+   [
+    "Amber Pendant",
+    "Belt of the Ram"
+   ]
+  ],
+  [
+   2,
+   3,
+   "optimal",
+   [],
+   [
+    "Amber Pendant",
+    "Belt of the Ram"
+   ]
+  ],
+  [
+   3,
+   3,
+   "optimal",
+   [
+    3
+   ],
+   [
+    "Amber Pendant",
+    "Belt of the Ram",
+    "Bulwark of Snow"
+   ]
+  ],
+  [
+   3,
+   4,
+   "optimal",
+   [],
+   [
+    "Amber Pendant",
+    "Belt of the Ram",
+    "Bulwark of Snow"
+   ]
+  ],
+  [
+   4,
+   4,
+   "optimal",
+   [
+    4
+   ],
+   [
+    "Amber Pendant",
+    "Belt of the Ram",
+    "Bulwark of Snow",
+    "Cloak of Autumn"
+   ]
+  ],
+  [
+   4,
+   5,
+   "optimal",
+   [],
+   [
+    "Amber Pendant",
+    "Belt of the Ram",
+    "Bulwark of Snow",
+    "Cloak of Autumn"
+   ]
+  ],
+  [
+   5,
+   5,
+   "optimal",
+   [
+    5
+   ],
+   [
+    "Amber Pendant",
+    "Belt of the Ram",
+    "Bulwark of Snow",
+    "Cloak of Autumn",
+    "Cold Iron Bracers"
+   ]
+  ],
+  [
+   5,
+   6,
+   "optimal",
+   [],
+   [
+    "Amber Pendant",
+    "Belt of the Ram",
+    "Bulwark of Snow",
+    "Cloak of Autumn",
+    "Cold Iron Bracers"
+   ]
+  ],
+  [
+   6,
+   6,
+   "optimal",
+   [
+    6
+   ],
+   [
+    "Amber Pendant",
+    "Belt of the Ram",
+    "Bulwark of Snow",
+    "Cloak of Autumn",
+    "Cold Iron Bracers",
+    "Crown of Butterflies"
+   ]
+  ],
+  [
+   6,
+   7,
+   "optimal",
+   [],
+   [
+    "Amber Pendant",
+    "Belt of the Ram",
+    "Bulwark of Snow",
+    "Cloak of Autumn",
+    "Cold Iron Bracers",
+    "Crown of Butterflies"
+   ]
+  ],
+  [
+   7,
+   7,
+   "optimal",
+   [
+    7
+   ],
+   [
+    "Amber Pendant",
+    "Belt of the Ram",
+    "Bulwark of Snow",
+    "Cloak of Autumn",
+    "Cold Iron Bracers",
+    "Crown of Butterflies",
+    "Deadringers"
+   ]
+  ]
+ ],
+ "The Devil's Handiwork": [
+  [
+   4,
+   5,
+   "optimal",
+   [],
+   [
+    "Barbette's Bracers",
+    "Dice",
+    "Eagle's Eye",
+    "Ivy Helix"
+   ]
+  ],
+  [
+   5,
+   5,
+   "optimal",
+   [
+    5
+   ],
+   [
+    "Barbette's Bracers",
+    "Dice",
+    "Eagle's Eye",
+    "Ivy Helix",
+    "Lion's Mane"
+   ]
+  ]
+ ],
+ "The Labyrinthian Inferno": [
+  [
+   1,
+   2,
+   "optimal",
+   [],
+   [
+    "The Inferno's Demands"
+   ]
+  ],
+  [
+   2,
+   2,
+   "optimal",
+   [
+    2
+   ],
+   [
+    "The Inferno's Demands",
+    "The Inferno's Desire"
+   ]
+  ]
+ ],
+ "The Legendary Dread Isle's Curse": [
+  [
+   4,
+   5,
+   "optimal",
+   [],
+   [
+    "Alaric's Grim Gauntlets",
+    "Attuned Bone Bastard Sword",
+    "Dinosaur Bone Belt",
+    "Dinosaur Bone Boots"
+   ]
+  ],
+  [
+   5,
+   5,
+   "optimal",
+   [
+    5
+   ],
+   [
+    "Alaric's Grim Gauntlets",
+    "Attuned Bone Bastard Sword",
+    "Dinosaur Bone Belt",
+    "Dinosaur Bone Boots",
+    "Dinosaur Bone Bracers"
+   ]
+  ]
+ ],
+ "Wrath of Sora Kell": [
+  [
+   2,
+   3,
+   "optimal",
+   [],
+   [
+    "Katra's Razor Wit",
+    "Maenya's Fists"
+   ]
+  ],
+  [
+   3,
+   3,
+   "optimal",
+   [
+    3
+   ],
+   [
+    "Katra's Razor Wit",
+    "Maenya's Fists",
+    "Teraza's Perfect Sight"
+   ]
+  ]
+ ]
+}
