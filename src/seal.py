@@ -23,15 +23,12 @@ Claude-in-Chrome (plain fetch returns empty for ddowiki).
 from __future__ import annotations
 
 from src.affix_parser import BONUS_TYPES
-from src import crafting_catalog
 
 # The seal-enchantment types (the wiki's "Sealed in X" Unique_enchantment names).
 # "Amber" is intentionally absent: it is Ravenloft "The Vampire Hunters" quest
 # content, not a stat-choice seal in this family.
 SEAL_TYPES = {"Undeath", "Fire", "Gloom", "Mist"}
 
-# Native "Sealed in X" menu-pool key per seal type in gearplanner_crafting.json.
-_NATIVE_SEAL_KEY = {t: f"Sealed in {t}" for t in SEAL_TYPES}
 # Seal types with a hand-verified, solver-eligible pool. All four are verified.
 #
 # Fire's six options are all `{{Unique enchantment}}` procs — five reduce an enemy
@@ -136,63 +133,37 @@ def parse_seal(seed):
     return {"records": records, "quarantined": quarantined, "coverage": coverage}
 
 
-def build_seal(catalog: dict = None) -> dict:
-    """Native path (U4b-ii): source the seal option pool from
-    ``gearplanner_crafting.json`` (the ``Sealed in X`` menu pools) via
-    ``crafting_catalog`` instead of the legacy hand-harvested ``seal.json`` seed.
-    The strict wiki_url / BONUS_TYPES parser gate is REMOVED, not swapped (review
-    F1): native affixes flow through verbatim via ``legacy_affix`` (type preserved
-    — natively the ability-Insight options are typed ``Insight``, correcting the
-    legacy seed's ``Insightful`` mistype). Only the VERIFIED seal types
-    (Undeath today) are emitted; Fire/Gloom/Mist stay pending. Returns the same
-    ``{records, quarantined, coverage}`` shape ``parse_seal`` does."""
-    catalog = crafting_catalog.load_catalog() if catalog is None else catalog
-    records = []
-    # SOURCE option count, reported so the fan-out gate can judge option -> record
-    # cardinality: this builder is FLAT (one record per affix), so it is only safe
-    # while every source option carries exactly one affix, and this count is what
-    # proves it (src/container_registry.py).
-    source_options = 0
-    for seal_type in sorted(VERIFIED_SEAL_TYPES):
-        key = _NATIVE_SEAL_KEY[seal_type]
-        for opt in crafting_catalog.menu_options(key, catalog):
-            source_options += 1
-            name = (opt.get("name") or "").strip()
-            for aff in crafting_catalog.iter_affixes(opt):
-                rec = crafting_catalog.legacy_affix(aff)  # {stat, bonus_type, value, unit}
-                rec.update({
-                    "seal_type": seal_type,
-                    "domain": _SEAL_DOMAIN.get(seal_type, ""),
-                    "name": name,
-                    "wiki_url": "",
-                })
-                records.append(rec)
-    by_seal = {}
-    for r in records:
-        by_seal[r["seal_type"]] = by_seal.get(r["seal_type"], 0) + 1
-    pending = sorted(t for t in SEAL_TYPES if t not in VERIFIED_SEAL_TYPES)
+def build_seal() -> dict:
+    """Build the Wiki-confirmed menus in the order used by existing saved builds."""
+    ability_options = [
+        (ability, bonus_type, value)
+        for ability in ("Charisma", "Constitution", "Dexterity", "Intelligence", "Strength", "Wisdom")
+        for bonus_type, value in (("Enhancement", 15), ("Insight", 7), ("Quality", 3))
+    ]
+    proc_options = [
+        ("Legendary " + proc, "Bool", 1)
+        for proc in ("Affirmation", "Ash", "Dust", "Ooze", "Salt", "Vacuum")
+    ]
+    menus = {"Fire": proc_options, "Gloom": ability_options,
+             "Mist": proc_options, "Undeath": ability_options}
+    records = [
+        {"stat": stat, "bonus_type": bonus_type, "value": value, "unit": "flat",
+         "seal_type": seal_type, "domain": _SEAL_DOMAIN[seal_type], "name": "", "wiki_url": ""}
+        for seal_type, options in menus.items()
+        for stat, bonus_type, value in options
+    ]
+    source_options = sum(map(len, menus.values()))
     coverage = {
-        "source_options": source_options,
-        "seal_types_sourced": sorted(by_seal),
-        "seal_types_pending": pending,
-        "options_eligible": len(records),
-        "options_quarantined": 0,
-        "quarantined": [],
-        "by_seal": by_seal,
-        "source": "gearplanner_crafting.json: " + ", ".join(
-            _NATIVE_SEAL_KEY[t] for t in sorted(VERIFIED_SEAL_TYPES)),
-        "item_hosts": "resolved from a Sealed-in-X marker on gear-planner items "
-                      "(crafting[] for Undeath/Mist/Gloom, affixes[] Bool for Fire)",
-        "note": "single-pick choice-slot sourced natively from the gear-planner "
-                "crafting catalog. All four seal types are verified live: Undeath "
-                "(Ritual Table, clothing/jewelry stat options), Fire (Ritual Table, "
-                "weapon unique-enchantment procs), Gloom (Augmentation Altar, "
-                "equipment stat options), Mist (Augmentation Altar, weapon "
-                "unique-enchantment procs). Ability-Insight options are typed "
-                "'Insight' (native), wiki-stated in the tooltip layer. Fire's and "
-                "Mist's options carry no wearer magnitude and ship as presence — see "
-                "docs/wiki-evidence/sealed-in-fire.md and "
-                "docs/wiki-evidence/sealed-in-gloom-mist.md.",
+        "source_options": source_options, "seal_types_sourced": list(menus),
+        "seal_types_pending": [], "options_eligible": len(records),
+        "options_quarantined": 0, "quarantined": [],
+        "by_seal": {name: len(options) for name, options in menus.items()},
+        "source": "DDO Wiki Ritual Table and Augmentation Altar",
+        "station_sources": {"Ritual Table": "https://ddowiki.com/?oldid=640738",
+                            "Augmentation Altar": "https://ddowiki.com/?oldid=683831"},
+        "item_hosts": "Resolved from upstream item seal markers.",
+        "note": "Each slot accepts one effect. A new selection replaces the previous one. "
+                "Fire and Mist procs carry presence only.",
     }
     return {"records": records, "quarantined": [], "coverage": coverage,
             "source_options": source_options}

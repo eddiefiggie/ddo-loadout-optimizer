@@ -751,8 +751,8 @@ def build() -> dict:
     # docs/wiki-evidence/ml36-augment-tier.md.
     # Seal types with a non-empty verified pool gate which "Sealed in X" hosts the
     # reader recovers from the raw dump (Undeath sourced; Mist/Gloom pending).
-    _verified_seal_types = {r["seal_type"]
-                            for r in seal_mod.build_seal(crafting)["records"]}
+    sl = seal_mod.build_seal()
+    _verified_seal_types = set(sl["coverage"]["seal_types_sourced"])
     # #371 — the same pool-backed gate for the per-item Nearly Complete pools
     # ("Nearly Finished" / "Almost There"): only a host the pool actually covers
     # becomes a host, so a declared label upstream never sourced grows no slot the
@@ -1902,11 +1902,6 @@ def build() -> dict:
     for _opt in vik["records"]:
         if _opt.get("affixes"):
             _opt["affixes"] = spell_focus_mod.expand_affixes(_opt["affixes"])
-
-    # Seal-slot crafting ("Sealed in X"): expose the single-pick choice-slot pool
-    # keyed by seal_type. Items carrying `seal_slots` unseal one option from the
-    # matching pool. Undeath sourced (Ritual Table); Fire/Gloom/Mist pending.
-    sl = seal_mod.build_seal(crafting)
 
     # Legendary Green Steel (#194, unified by #687): ONE multi-tier choice-slot
     # pool for both blank classes, keyed by (item_class, tier). Hosts carry

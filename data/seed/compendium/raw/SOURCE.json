@@ -16,7 +16,8 @@
     "gearplanner_affix_synonyms.json"
   ],
   "item_count": 8222,
-  "crafting_count": 87,
+  "crafting_count": 83,
+  "_local_retirements": "The original 87 crafting keys at this pin include four Sealed in X menus. Those four keys were retired in build 11292026.28; Wiki station revisions 640738 and 683831 now supply the menus.",
   "set_count": 282,
   "affix_synonym_entry_count": 69,
   "overhaul_closeout": {

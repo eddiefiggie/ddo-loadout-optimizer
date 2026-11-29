@@ -15,25 +15,24 @@ def _raises(exc, fn, *args, **kwargs):
     raise AssertionError(f"expected {exc.__name__} to be raised")
 
 
-def test_catalog_loads_the_84_pools():
+def test_remaining_upstream_pool_inventory():
     cat = CC.load_catalog()
     assert isinstance(cat, dict)
     # 397c673 — 84 not 83: upstream added the `Active` pool.
     # c36b45e (#871) — 87: upstream added the three `Upgradeable` keys.
-    assert len(cat) == 87, "the native crafting catalog carries 87 pool keys"
+    assert len(cat) == 83
+    assert not any(key.startswith("Sealed in ") for key in cat)
 
 
 def test_menu_pool_shape_parses():
     cat = CC.load_catalog()
-    assert CC.is_menu("Sealed in Undeath", cat) is True
-    opts = CC.menu_options("Sealed in Undeath", cat)
-    assert len(opts) == 18, "Sealed in Undeath is an 18-option '*' menu pool"
-    # native affix payload read verbatim ({name,type,value}) — the Insight type is
-    # present natively (the legacy pipeline mistyped it Insightful; not our concern here)
+    key = "Nearly Complete: Ability Score"
+    assert CC.is_menu(key, cat)
+    opts = CC.menu_options(key, cat)
+    assert len(opts) == 12
     triples = {(a["name"], a["type"], str(a["value"]))
                for o in opts for a in CC.iter_affixes(o)}
-    assert ("Charisma", "Insight", "7") in triples
-    assert ("Strength", "Enhancement", "15") in triples
+    assert ("Charisma", "Enhancement", "6") in triples
 
 
 def test_per_item_pool_shape_parses():

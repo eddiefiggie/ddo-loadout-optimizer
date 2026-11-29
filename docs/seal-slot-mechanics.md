@@ -1,8 +1,8 @@
 # Seal-Slot Crafting Mechanics — wiki-confirmed
 
-**Date:** 2026-07-26 · **Authority:** the DDO Wiki (sourced via Claude-in-Chrome; plain `fetch` returns empty for ddowiki.com). Raw evidence: `data/seed/compendium/raw/seal_mechanics.json`.
+**Date:** 2026-07-26 · **Authority:** the DDO Wiki (sourced via Claude-in-Chrome; plain `fetch` returns empty for ddowiki.com). Historical evidence (retained in Git before commit 1200d2b): `data/seed/compendium/raw/seal_mechanics.json`.
 
-This is the source-of-truth for how the optimizer models the "Sealed in X" enchantments. It backs the wiki-sourced pool in `data/seed/seal.json` under the project's strict-provenance contract.
+This is the source-of-truth for how the optimizer models the "Sealed in X" enchantments. It originally backed the Wiki-sourced pool in `data/seed/seal.json` under the project's strict-provenance contract.
 
 ## The mechanic
 
@@ -39,9 +39,13 @@ Which items carry a seal comes from the **gear-planner dataset** (ddowiki-derive
 
 The 9 Sealed-in-Undeath hosts are **Threats Old and New** raid jewelry/clothing (the Undying Age "Reflections" gear); they carry `quests: ["Threats Old and New"]`, which the planner import's `QUEST_MAP` did not cover, so they were skipped and appear in no wiki batch. The `undyingage` QUEST_MAP key closes that gap. See `data/seed/compendium/raw/seal_mechanics.json` for the host cross-check (no delta observed vs the gear-planner).
 
-## Known follow-up for the deferred Fire pool
+## Current production source (build 11292026.28)
 
-Seven of the Fire hosts (Finality, Flamefang, Folly, Kindling, Nova, Omen, Spur) are **seal-only weapons** — their gear-planner record carries the Fire seal but zero base affixes. The verification gate quarantines a zero-affix item, so `eligible()` prunes these before the seal solver runs. Today this is harmless (the Fire pool is empty, so they could not craft anything anyway), and the coverage count reports them as **pending**, not active — so nothing is overstated. But when the Fire pool is harvested, these hosts must be re-admitted the way Dinosaur Bone blanks are (materialized after the verify pass, or by treating a seal slot as a solver-eligible affix), or their Fire seal can never activate. Undeath is unaffected — every Undeath host carries base affixes and verifies.
+On November 29, 2026 the coordinator inspected both station menus and all four enchantment pages in internal Chrome. The [Ritual Table](https://ddowiki.com/?oldid=640738) is available after Threats Old and New. Fire and Undeath cost 20 Barrier Fragments per selection. At the [Augmentation Altar](https://ddowiki.com/?oldid=683831) in Den of Vipers, Gloom and Mist cost 20 Hydra Scales. Choosing a replacement leaves the seal available for later changes.
+
+The directly expanded tooltips confirm Enhancement +15, Insight +7 and Quality +3 for each ability on both ability menus. Each proc menu grants one conditional effect. The six effects are [Affirmation](https://ddowiki.com/?oldid=673232), [Ash](https://ddowiki.com/?oldid=673233), [Dust](https://ddowiki.com/?oldid=673234), [Ooze](https://ddowiki.com/?oldid=718250), [Salt](https://ddowiki.com/?oldid=673243) and [Vacuum](https://ddowiki.com/?oldid=718251). Vacuum applies to attacks by the weapon itself. Holding it offhand does not apply Vacuum to thrown attacks. The optimizer represents proc presence without adding persistent numerical stats.
+
+The four menus now come from these station receipts. Option order and saved exclusion keys are preserved. Host markers remain a separate upstream item dependency. Current host counts are [Undeath: 9](https://ddowiki.com/?oldid=601291), [Fire: 64](https://ddowiki.com/?oldid=601290), [Gloom: 4](https://ddowiki.com/?oldid=626548) and [Mist: 18](https://ddowiki.com/?oldid=626547). Fire includes both ML33 offhands, [Brimstone](https://ddowiki.com/?oldid=691096) and [Palisade](https://ddowiki.com/?oldid=633870).
 
 ## Not applicable (recorded, not deferred)
 

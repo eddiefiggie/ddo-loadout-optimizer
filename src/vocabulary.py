@@ -134,7 +134,8 @@ def generate_registries(items=None, crafting=None, sets=None):
                 names.add(a["name"])
             if isinstance(a.get("type"), str):
                 types.add(a["type"])
-    crafting_slots = sorted(crafting.keys()) if isinstance(crafting, dict) else []
+    from src.seal import VERIFIED_SEAL_TYPES
+    crafting_slots = sorted(set(crafting) | {f"Sealed in {t}" for t in VERIFIED_SEAL_TYPES})
     # Augment names live in the "<Color> Augment Slot" crafting pools.
     augments = set()
     if isinstance(crafting, dict):
