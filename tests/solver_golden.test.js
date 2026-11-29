@@ -10,6 +10,9 @@
 //   node tests/parity/capture_golden.js
 //
 // Ratifications:
+//   #1052 — the ML34 Riposte fixture switches from Legendary Siren's Ward
+//   (15% Artifact AC) to heroic Siren's Ward (+3 flat Artifact AC). The
+//   flat Armor Class total falls from 171 to 159.
 //   #1000 — the Skull's own +16 Enhancement craft raises first-ranked
 //   Dexterity or Intelligence from 37 to 38 in exactly two ML36 fixtures.
 //   Dodge stays 36. Lower-ranked Physical Sheltering moves 138 -> 136:

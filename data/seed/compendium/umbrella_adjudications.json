@@ -25,6 +25,13 @@
       "observed_on": "Item:Epic Ring of Baphomet",
       "harvested": "2026-08-13"
     },
+    "Armor Class (%)": {
+      "disposition": "atomic",
+      "evidence": "The verified set grants one percentage modifier to Armor Class. Solar Gem of Armor Layers shares that percentage target. Flat Armor Class has a separate unit.",
+      "source_invocation": "Named item sets, revision 730838; Lost Purpose station table",
+      "observed_on": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+      "harvested": "2026-11-29"
+    },
     "Armor Mastery": {
       "disposition": "atomic",
       "evidence": "Armor Mastery +2: Passive: +2 Enhancement bonus to the Max Dex Bonus of your equipped light, medium, or heavy armor. This benefit does not apply to the Max Dex Bonus of a Tower Shield.",

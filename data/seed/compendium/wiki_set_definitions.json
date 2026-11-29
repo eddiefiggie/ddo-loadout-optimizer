@@ -1032,5 +1032,48 @@
       "3 Pieces": "+25 Artifact bonus to Universal Spell Power; +6 Artifact bonus to Universal Spell Lore; +3 Artifact bonus to Imbue Dice",
       "4 Pieces": "+15 Artifact bonus to Melee Power; +15 Artifact bonus to Ranged Power; +15 Legendary bonus to Spell Critical Damage"
     }
+  },
+  "Armaments of the Archons": {
+    "source": "DDO Wiki: Lost Purpose, verified November 29, 2026",
+    "wiki_url": "https://ddowiki.com/page/Lost_Purpose",
+    "piece_bonuses": {
+      "3 Pieces": "+10 Artifact bonus to Sheltering; +5% Artifact bonus to Armor Class; +5 Legendary bonus to Conditioning"
+    }
+  },
+  "Legendary Armaments of the Archons": {
+    "source": "DDO Wiki: Lost Purpose, verified November 29, 2026",
+    "wiki_url": "https://ddowiki.com/page/Lost_Purpose",
+    "piece_bonuses": {
+      "3 Pieces": "+30 Artifact bonus to Sheltering; +15% Artifact bonus to Armor Class; +10 Legendary bonus to Conditioning"
+    }
+  },
+  "Legacy of Levikk": {
+    "source": "DDO Wiki: Named item sets, verified November 29, 2026",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+15% Artifact bonus to Armor Class; +30 Artifact bonus to Physical Sheltering; +75 Artifact bonus to Incite"
+    }
+  },
+  "Eminence of Winter": {
+    "source": "DDO Wiki: Named item sets, verified November 29, 2026",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+30 Artifact bonus to Physical Sheltering",
+      "3 Pieces": "+30 Artifact bonus to Healing Amplification; +30 Artifact bonus to Repair Amplification; +30 Artifact bonus to Negative Amplification",
+      "4 Pieces": "+10 Legendary bonus to Conditioning",
+      "5 Pieces": "+100 Artifact bonus to Incite; +100 Artifact bonus to Mystic Incite; +100 Artifact bonus to Distant Incite",
+      "6 Pieces": "+3 Artifact bonus to Constitution",
+      "7 Pieces": "+15% Artifact bonus to Armor Class"
+    }
+  },
+  "DM's Vision": {
+    "source": "DDO Wiki: Named item sets and Mantle of the Worldshaper, verified November 29, 2026",
+    "wiki_url": "https://ddowiki.com/page/Item:Mantle_of_the_Worldshaper",
+    "piece_bonuses": {
+      "2 Pieces": "True Seeing"
+    },
+    "required_items": [
+      "Mantle of the Worldshaper"
+    ]
   }
 }

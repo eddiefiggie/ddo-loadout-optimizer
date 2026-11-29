@@ -14,7 +14,7 @@ const { solveLexicographic } = require("../web/solver");
   await test("Verified station choices activate only on selected distinct hosts", async () => {
     const defs = Object.entries(dataset.membership_set_defs).filter(([, d]) =>
       /\/(Lost_Purpose|Slave_Lords_Crafting)$/.test(d.wiki_url));
-    assert.equal(defs.length, 22);
+    assert.equal(defs.length, 24);
     for (const [name, def] of defs) {
       const hosts = dataset.items.filter(v => v.set_membership_slot?.pool.includes(name));
       assert.equal(hosts.length, def.wiki_url.endsWith("Lost_Purpose") ? (name.startsWith("Legendary") ? 24 : 20) : 15);

@@ -650,8 +650,10 @@ def test_the_real_seed_resolves_the_real_vocabulary():
     # retired into `_meta.retired` with the reading kept. 35 - 2 = 33.
     # #928: seven fully representable Combined Spell Lores now expand from
     # their retained tooltips; three partial-category compounds stay unchanged.
-    assert report["candidates"] == 26
-    assert report["atomic"] == 26
+    # #1052 adds the atomic percentage AC target alongside flat Armor Class.
+    assert "Armor Class (%)" in rankable
+    assert report["candidates"] == 27
+    assert report["atomic"] == 27
     # The detector's first sweep found three live umbrellas; they must stay
     # MODELED (expanded away), never re-enter the rankable vocabulary silently.
     for name in ("Resistance", "Elemental Resonance", "Combat Mastery",
