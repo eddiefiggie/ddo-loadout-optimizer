@@ -258,46 +258,6 @@
       "reason": "#619 regression guard. Upstream itself folded 'Power Store' into 'Magical Efficiency' up to commit 767a7f7 and DROPPED the fold at 397c673, moving 8 item records and 1 crafting option onto a standalone 'Power Store' name. Bucket keys are stat||type, so leaving the two apart puts one game mechanic in two buckets that SUM — the #632/#376 failure. Restoring the fold as our canon also keeps the eight #619 value corrections on target.",
       "channel": "all channels. Item roster (8 records: the five Cormyrian Green Dragon bodies, both Green Dragonscale Bracers, Staff of the Petitioner) and the crafting catalog (Facet of Condensed Power, Green Augment Slot).",
       "not_a_canon_defense": "Deliberately NOT canon_defense: upstream still emits our canonical 'Magical Efficiency' (99 item / 6 crafting records), so the canon is not at risk and the KTD3 guard would rightly call a declared defence inert. This entry exists to MERGE upstream's re-split name back into the one bucket the mechanic belongs in."
-    },
-    {
-      "source_name": "Inherent Acid Resistance -",
-      "canonical_name": "Acid Resistance",
-      "merge_into_existing": true,
-      "wiki_url": "https://ddowiki.com/page/Item:The_Pea_Shooter",
-      "verified": "2026-09-22",
-      "evidence": "The engraved name states its own stat: 'Inherent Acid Resistance - 5: This item provides a +5 Insight bonus to your Acid Resistance'. It is the SAME stat as 'Acid Resistance', not a sibling of it — the wiki sentence names that stat outright. Read on the rendered item pages carrying the heroic version (The Pea Shooter / Hand of the Tombs / Chill of Winter / Arcing Sky) on 2026-09-22.",
-      "reason": "New at the 397c673 refresh: upstream's T2/T3 (Equipment) crafting pools now carry the engraved label with the magnitude stripped off the end, leaving a trailing ' -' in the name (Insight 25 at T2, Competence 17 at T3). Bucket keys are stat||type, so an item carrying a native 'Acid Resistance' AND this crafted option under a different name puts one stat in two buckets that SUM where the game takes the max — the #632 defect. Folding also keeps these options visible to a player who ranked the plain stat.",
-      "channel": "crafting catalog only (T2/T3 Equipment pools); absent from the item roster."
-    },
-    {
-      "source_name": "Inherent Cold Resistance -",
-      "canonical_name": "Cold Resistance",
-      "merge_into_existing": true,
-      "wiki_url": "https://ddowiki.com/page/Item:The_Pea_Shooter",
-      "verified": "2026-09-22",
-      "evidence": "The engraved name states its own stat: 'Inherent Cold Resistance - 5: This item provides a +5 Insight bonus to your Cold Resistance'. It is the SAME stat as 'Cold Resistance', not a sibling of it — the wiki sentence names that stat outright. Read on the rendered item pages carrying the heroic version (The Pea Shooter / Hand of the Tombs / Chill of Winter / Arcing Sky) on 2026-09-22.",
-      "reason": "New at the 397c673 refresh: upstream's T2/T3 (Equipment) crafting pools now carry the engraved label with the magnitude stripped off the end, leaving a trailing ' -' in the name (Insight 25 at T2, Competence 17 at T3). Bucket keys are stat||type, so an item carrying a native 'Cold Resistance' AND this crafted option under a different name puts one stat in two buckets that SUM where the game takes the max — the #632 defect. Folding also keeps these options visible to a player who ranked the plain stat.",
-      "channel": "crafting catalog only (T2/T3 Equipment pools); absent from the item roster."
-    },
-    {
-      "source_name": "Inherent Electric Resistance -",
-      "canonical_name": "Electric Resistance",
-      "merge_into_existing": true,
-      "wiki_url": "https://ddowiki.com/page/Item:The_Pea_Shooter",
-      "verified": "2026-09-22",
-      "evidence": "The engraved name states its own stat: 'Inherent Electric Resistance - 5: This item provides a +5 Insight bonus to your Electric Resistance'. It is the SAME stat as 'Electric Resistance', not a sibling of it — the wiki sentence names that stat outright. Read on the rendered item pages carrying the heroic version (The Pea Shooter / Hand of the Tombs / Chill of Winter / Arcing Sky) on 2026-09-22.",
-      "reason": "New at the 397c673 refresh: upstream's T2/T3 (Equipment) crafting pools now carry the engraved label with the magnitude stripped off the end, leaving a trailing ' -' in the name (Insight 25 at T2, Competence 17 at T3). Bucket keys are stat||type, so an item carrying a native 'Electric Resistance' AND this crafted option under a different name puts one stat in two buckets that SUM where the game takes the max — the #632 defect. Folding also keeps these options visible to a player who ranked the plain stat.",
-      "channel": "crafting catalog only (T2/T3 Equipment pools); absent from the item roster."
-    },
-    {
-      "source_name": "Inherent Fire Resistance -",
-      "canonical_name": "Fire Resistance",
-      "merge_into_existing": true,
-      "wiki_url": "https://ddowiki.com/page/Item:The_Pea_Shooter",
-      "verified": "2026-09-22",
-      "evidence": "The engraved name states its own stat: 'Inherent Fire Resistance - 5: This item provides a +5 Insight bonus to your Fire Resistance'. It is the SAME stat as 'Fire Resistance', not a sibling of it — the wiki sentence names that stat outright. Read on the rendered item pages carrying the heroic version (The Pea Shooter / Hand of the Tombs / Chill of Winter / Arcing Sky) on 2026-09-22.",
-      "reason": "New at the 397c673 refresh: upstream's T2/T3 (Equipment) crafting pools now carry the engraved label with the magnitude stripped off the end, leaving a trailing ' -' in the name (Insight 25 at T2, Competence 17 at T3). Bucket keys are stat||type, so an item carrying a native 'Fire Resistance' AND this crafted option under a different name puts one stat in two buckets that SUM where the game takes the max — the #632 defect. Folding also keeps these options visible to a player who ranked the plain stat.",
-      "channel": "crafting catalog only (T2/T3 Equipment pools); absent from the item roster."
     }
   ],
   "_pending": "#374/U2 — an entry may carry pending_upstream + pending_reason when it is declared one unit AHEAD of the refreshed gear-planner snapshot that arms it. Pending entries are exempt from assert_all_reached (they reach nothing by construction) and excluded from the KTD3 declared-live set. The exemption is self-retiring: assert_canon_defense fails the build the moment the raw data arms an entry whose marker is still set.",

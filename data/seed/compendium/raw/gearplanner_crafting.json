@@ -43845,18 +43845,6 @@
             {
                 "affixes": [
                     {
-                        "name": "Fortitude Save",
-                        "type": "Insight",
-                        "value": "7"
-                    }
-                ],
-                "quests": [
-                    "Legendary Altar of Subjugation"
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Healing Intensity",
                         "type": "Insight",
                         "value": "10"
@@ -43898,69 +43886,9 @@
             {
                 "affixes": [
                     {
-                        "name": "Inherent Acid Resistance -",
-                        "type": "Insight",
-                        "value": "25"
-                    }
-                ],
-                "quests": [
-                    "Legendary Altar of Subjugation"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Inherent Cold Resistance -",
-                        "type": "Insight",
-                        "value": "25"
-                    }
-                ],
-                "quests": [
-                    "Legendary Altar of Subjugation"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Inherent Electric Resistance -",
-                        "type": "Insight",
-                        "value": "25"
-                    }
-                ],
-                "quests": [
-                    "Legendary Altar of Subjugation"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Inherent Fire Resistance -",
-                        "type": "Insight",
-                        "value": "25"
-                    }
-                ],
-                "quests": [
-                    "Legendary Altar of Subjugation"
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Lightning Intensity",
                         "type": "Insight",
                         "value": "10"
-                    }
-                ],
-                "quests": [
-                    "Legendary Altar of Subjugation"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Reflex Save",
-                        "type": "Insight",
-                        "value": "7"
                     }
                 ],
                 "quests": [
@@ -43990,18 +43918,6 @@
                         "name": "Void Intensity",
                         "type": "Insight",
                         "value": "10"
-                    }
-                ],
-                "quests": [
-                    "Legendary Altar of Subjugation"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Will Save",
-                        "type": "Insight",
-                        "value": "7"
                     }
                 ],
                 "quests": [
@@ -44168,18 +44084,6 @@
             {
                 "affixes": [
                     {
-                        "name": "Fortitude Save",
-                        "type": "Quality",
-                        "value": "2"
-                    }
-                ],
-                "quests": [
-                    "Legendary Altar of Devastation"
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Healing Intensity",
                         "type": "Quality",
                         "value": "5"
@@ -44204,69 +44108,9 @@
             {
                 "affixes": [
                     {
-                        "name": "Inherent Acid Resistance -",
-                        "type": "Competence",
-                        "value": "17"
-                    }
-                ],
-                "quests": [
-                    "Legendary Altar of Devastation"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Inherent Cold Resistance -",
-                        "type": "Competence",
-                        "value": "17"
-                    }
-                ],
-                "quests": [
-                    "Legendary Altar of Devastation"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Inherent Electric Resistance -",
-                        "type": "Competence",
-                        "value": "17"
-                    }
-                ],
-                "quests": [
-                    "Legendary Altar of Devastation"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Inherent Fire Resistance -",
-                        "type": "Competence",
-                        "value": "17"
-                    }
-                ],
-                "quests": [
-                    "Legendary Altar of Devastation"
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Lightning Intensity",
                         "type": "Quality",
                         "value": "5"
-                    }
-                ],
-                "quests": [
-                    "Legendary Altar of Devastation"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Reflex Save",
-                        "type": "Quality",
-                        "value": "2"
                     }
                 ],
                 "quests": [
@@ -44296,18 +44140,6 @@
                         "name": "Void Intensity",
                         "type": "Quality",
                         "value": "5"
-                    }
-                ],
-                "quests": [
-                    "Legendary Altar of Devastation"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Will Save",
-                        "type": "Quality",
-                        "value": "2"
                     }
                 ],
                 "quests": [

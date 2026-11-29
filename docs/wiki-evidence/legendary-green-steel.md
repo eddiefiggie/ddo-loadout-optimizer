@@ -143,3 +143,23 @@ altar and effect. They do not contain an ingredient shopping list or an
 individual insert ML. The retained receipts do not establish exact ingredient
 quantities for these 18 recipes. The remaining equipment menus supply 21
 choices per altar, 63 in total. The 75 Wiki weapon choices are separate.
+
+## Tier-two and tier-three Opposition transfers (.38)
+
+The six equipment Ethereal Opposition focus rows collapse into three saves:
+Air and Fire give Reflex, Earth and Negative give Fortitude, and Water and
+Positive give Will. Tier two grants +7 Insight and tier three +2 Quality.
+Material Opposition gives resistance to electricity (Air), acid (Earth),
+fire (Fire), or cold (Water). Tier two grants +25 Insight and tier three
++17 Competence. These are points. The two altars are Subjugation and
+Devastation. The source module retains the existing picker order.
+[Tier two, revision 698095](https://ddowiki.com/?oldid=698095) ·
+[Tier three, revision 697644](https://ddowiki.com/?oldid=697644)
+
+Fourteen options transfer. The retained summary gives first-tier magnitudes
+but does not explicitly name the save or resistance bonus types. All 18
+intensity options also stay planner-backed pending exact percentage-unit,
+bonus-type and channel corroboration against the current flat-unit records
+(including the Negative focus's Void channel). The 18 bundled skills and six
+special Opposition options are outside this transfer. Equipment still has
+49 planner choices across the three keys.

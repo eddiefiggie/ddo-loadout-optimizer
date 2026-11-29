@@ -157,16 +157,12 @@ test("#374: the correction roster is the declaration, and every entry is armed",
   //   the magnitude stripped off the end, leaving a trailing " -"; the wiki sentence
   //   names the stat outright ("...provides a +5 Insight bonus to your Acid
   //   Resistance"). Crafting-channel only, which is why they reach no item.
-  assert.strictEqual(CORRECTIONS.length, 29, "Endurance now sources Spell Save directly");
-  assert.strictEqual(CORRECTIONS.filter((c) => c.merge_into_existing).length, 15,
-    "fifteen entries are merges, and a merge must cite the wiki page that says the " +
+  assert.strictEqual(CORRECTIONS.length, 25, "Endurance now sources Spell Save directly");
+  assert.strictEqual(CORRECTIONS.filter((c) => c.merge_into_existing).length, 11,
+    "eleven entries are merges, and a merge must cite the wiki page that says the " +
     "two names are one stat");
   // The five 397c673 merges, by name, so adding a sixth cannot ride the count.
-  for (const [src, canon] of [["Power Store", "Magical Efficiency"],
-                              ["Inherent Acid Resistance -", "Acid Resistance"],
-                              ["Inherent Cold Resistance -", "Cold Resistance"],
-                              ["Inherent Electric Resistance -", "Electric Resistance"],
-                              ["Inherent Fire Resistance -", "Fire Resistance"]]) {
+  for (const [src, canon] of [["Power Store", "Magical Efficiency"]]) {
     const e = CORRECTIONS.find((c) => c.source_name === src);
     assert.ok(e, `${src} is declared`);
     assert.strictEqual(e.canonical_name, canon);

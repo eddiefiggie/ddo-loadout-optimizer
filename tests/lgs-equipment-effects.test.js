@@ -29,6 +29,17 @@ test("LGS equipment guards and periodic healing retain recipe identity through s
   const guards = ["Lightning Guard", "Acid Guard", "Fire Guard", "Ice Guard", "Evil Guard", "Good Guard"];
   for (const tier of [1, 2, 3]) {
     const onlyTier = { ...belt, legendary_green_steel_tiers: belt.legendary_green_steel_tiers.filter(t => t.tier === tier) };
+    if (tier >= 2) {
+      for (const stat of ["Fortitude Save", "Reflex Save", "Will Save", "Acid Resistance",
+                          "Cold Resistance", "Electric Resistance", "Fire Resistance"]) {
+        const save = stat.endsWith(" Save");
+        const expected = tier === 2 ? (save ? 7 : 25) : (save ? 2 : 17);
+        const result = await solve([onlyTier], [stat]);
+        assert.equal(result.effective[stat], expected);
+        assert.equal(result.lgsPlaced[0].affixes[0].bonus_type,
+          tier === 2 ? "Insight" : (save ? "Quality" : "Competence"));
+      }
+    }
     for (const stat of [...guards, "Positive Autoheal"]) {
       const healing = stat === "Positive Autoheal";
       const value = healing ? [16, 8, 4][tier-1] : 1;
