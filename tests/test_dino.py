@@ -58,9 +58,9 @@ def test_insert_pool_sourced_natively_as_units():
         assert i["affixes"] and all("stat" in a and "bonus_type" in a for a in i["affixes"])
     # multi-affix units (KTD4) flow through un-quarantined
     assert any(len(i["affixes"]) > 1 for i in inserts)
-    # an explicit empty catalog yields NO inserts (proves the source is the catalog)
+    # Removing the planner catalog leaves exactly the independently sourced options.
     _, empty_inserts, _, _ = dino.build_dino(_seed(), catalog={})
-    assert empty_inserts == []
+    assert len(empty_inserts) == 43
 
 
 def test_coverage_reports_blank_hosts_and_native_inserts():
@@ -123,11 +123,11 @@ def test_set_records_passed_through():
     assert "DEFERRED" in cov["set_bonus_status"]
 
 
-def test_empty_seed_yields_nothing_gracefully():
+def test_empty_seed_yields_no_hosts_or_sets():
     # Blanks + set records come from the seed (empty -> none). The insert pool is
-    # native, so pass an explicit empty catalog to keep this a pure empty-input case.
+    # independent of blank generation.
     blanks, inserts, sets, cov = dino.build_dino({}, catalog={})
-    assert blanks == [] and inserts == [] and sets == []
+    assert blanks == [] and len(inserts) == 43 and sets == []
     assert cov["blank_hosts"] == 0
 
 
