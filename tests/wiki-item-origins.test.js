@@ -38,14 +38,15 @@ test("Gianthold acquisition identity and Paladin qualification survive solve and
     for (const v of copies) assert(!ownedHasCatalogName(owned, v.source_item));
     const common = await solve([unknown], [stat]);
     assert(!(common.breakdown[stat] || []).length);
-    assert.deepStrictEqual(unknown.augment_slots, []);
+    const sharedSlots = unknown.ml === 23 ? ["Yellow"] : [];
+    assert.deepStrictEqual(unknown.augment_slots, sharedSlots);
     const r = await solve(copies, [stat]);
     assert.strictEqual(Number(r.breakdown[stat][0].value), amount);
     const selected = r.chosen[0].variant;
     assert.strictEqual(selected.acquisition_origin, route);
     if (stat === "Magnetism") {
-      assert.deepStrictEqual(selected.augment_slots, []);
-      assert.deepStrictEqual(copies[1].augment_slots, [unknown.ml === 12 ? "Colorless" : "Yellow"]);
+      assert.deepStrictEqual(selected.augment_slots, sharedSlots);
+      assert.deepStrictEqual(copies[1].augment_slots, [...sharedSlots, "Colorless"]);
       assert(!copies[1].affixes.some(a => a.name === stat));
     }
     const rec = serializeCharacter("Origin", {}, {result:r}, "test");

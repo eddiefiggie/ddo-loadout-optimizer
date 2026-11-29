@@ -7,7 +7,7 @@ from src import colors
 def expand(variants):
     origins = {"Arkat's Cord (level 12)": (None, 20),
                "Jeweled Cloak (level 12)": ("Colorless", 66),
-               "Jeweled Cloak (level 23)": ("Yellow", 108)}
+               "Jeweled Cloak (level 23)": ("Colorless", 108)}
     copies = []
     for item in variants:
         name = item["variant_id"]
@@ -16,7 +16,7 @@ def expand(variants):
         socket, amount = origins[name]
         # Keep the pre-existing ID for pins and old saves with unknown origin.
         item["affixes"] = [a for a in item["affixes"] if "(only from" not in a["stat"]]
-        item["augment_slots"] = []
+        item["augment_slots"] = ["Yellow"] if name == "Jeweled Cloak (level 23)" else []
         colors.annotate_variant(item)
         for route in ("End chest", "Chain end reward"):
             copy = deepcopy(item)
@@ -29,7 +29,7 @@ def expand(variants):
             else:
                 copy["acquisition_source"] = copy["location_quest"] + " — end chest"
             if socket and route == "Chain end reward":
-                copy["augment_slots"] = [socket]
+                copy["augment_slots"].append(socket)
             if socket and route == "End chest":
                 copy["affixes"].append({"stat": "Magnetism", "bonus_type": "Equipment", "value": amount, "unit": "flat"})
             if not socket and route == "Chain end reward":
