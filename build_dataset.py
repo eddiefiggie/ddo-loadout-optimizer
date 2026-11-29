@@ -854,6 +854,11 @@ def build() -> dict:
     _supplement = wiki_supplement_mod.expand(_raw_items, wiki_supplement_mod.load())
     if _supplement["problems"]:
         raise SystemExit("wiki supplement failed (#874):\n  " + "\n  ".join(_supplement["problems"]))
+    with open(os.path.join(HERE, "data/seed/compendium/wiki_crystal_cove_legacy.json"), encoding="utf-8") as source:
+        cove_tiers = json.load(source)
+    cove_sources = {row["name"]: {"quests": row["quests"]} for row in cove_tiers}
+    if set(cove_sources).intersection(row["name"] for row in _raw_items):
+        raise ValueError("Duplicate Crystal Cove legacy tier in raw roster")
     _upgraded = upgraded_items_mod.expand(
         _raw_items, upgraded_items_mod.load_pools(), upgraded_items_mod.load_shard())
     if _upgraded["problems"]:
@@ -864,7 +869,7 @@ def build() -> dict:
         verified_seal_types=_verified_seal_types,
         exclude_names=_host_pipeline_names,
         nc_per_item_hosts=_nc_per_item_hosts,
-        extra_raw=_upgraded["records"] + _supplement["records"],
+        extra_raw=_upgraded["records"] + _supplement["records"] + cove_tiers,
         # #906 — minimum level, slot, type and quests from our own wiki harvest
         # (own item harvest, #911), laid over the vendored records.
         harvest_meta=(harvest_meta_mod.load(), harvest_meta_mod.load_rulings()),
@@ -1846,7 +1851,7 @@ def build() -> dict:
     for definition in augment_set_defs.values():
         definition["acquisition_routes"] = ["raid"]
     acquisition_filters.apply(
-        variants, harvest_meta_mod.load()["records"], _pack_mapping,
+        variants, {**harvest_meta_mod.load()["records"], **cove_sources}, _pack_mapping,
         vocabulary_mod._load(membership_mod.AUGMENT_SETS_PATH)["sets"],
         planner_mod.load_ml_corrections(),
     )
@@ -2703,15 +2708,20 @@ def build() -> dict:
     # predictive test into a standing build assertion.
     _ring_excl_corrob = ring_exclusivity_mod.load_corroboration(
         DUPLICABLE_RINGS_CORROBORATION_PATH)
+    from urllib.parse import unquote
+    ring_identities = dict(_twins["identity"])
+    for row in cove_tiers:
+        if row["slot"] == "Ring":
+            ring_identities[row["name"]] = unquote(row["url"].removeprefix("/page/Item:")).replace("_", " ")
     _ring_excl_check = ring_exclusivity_mod.check(
         _ring_excl_shard, out["items"], corroboration=_ring_excl_corrob,
-        identity=_twins["identity"])
+        identity=ring_identities)
     if _ring_excl_check["problems"]:
         raise SystemExit(
             "ring-exclusivity shard failed (#566) — the harvest no longer describes "
             "the catalog:\n  " + "\n  ".join(_ring_excl_check["problems"]))
     _ring_excl_cov = ring_exclusivity_mod.apply(
-        out["items"], _ring_excl_shard, identity=_twins["identity"])
+        out["items"], _ring_excl_shard, identity=ring_identities)
     out["metadata"]["duplicable_ring_coverage"] = {**_ring_excl_cov, **_ring_excl_check}
 
     # #902 — the same rule for one-handed weapons: two copies, one per hand, unless
