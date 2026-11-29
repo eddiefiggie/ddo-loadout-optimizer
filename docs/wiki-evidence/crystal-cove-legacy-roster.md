@@ -23,3 +23,17 @@ Expanded item tooltips establish +4/+6 and +5/+8 Enhancement to qualifying sneak
 Each tier has a separate selectable catalog name. A tier-unspecified name does not identify the upgraded item. Modern versions retain their original names, stats and sockets.
 
 Both glove pages list Spike-Studded and Glass Jaw Strike at tier 1. All three tiers retain both named effects as presence only.
+
+## Heroic category audit
+
+The [ML1–19 category receipt](heroic-ml-category-ids.tsv) records 3,602 distinct page IDs in 57 terminal namespace-500 responses, grouped by minimum level and item (i), weapon (w), or armor (a). The .26 build matched 3,556, including Incandescent Bead through its verified redirect. The twelve heroic Cove pages below supply 36 wearable tiers. The separate no-minimum-level categories are outside this receipt.
+
+| Family | ML4 | ML8 | ML12 | ML16 |
+|---|---|---|---|---|
+| Brawling Gloves | [14139](https://ddowiki.com/?oldid=628757) | [14142](https://ddowiki.com/?oldid=628758) | [14001](https://ddowiki.com/?oldid=628755) | [14046](https://ddowiki.com/?oldid=628756) |
+| Ring of the Buccaneer | [14292](https://ddowiki.com/?oldid=715989) | [13995](https://ddowiki.com/?oldid=715990) | [14035](https://ddowiki.com/?oldid=715991) | [13966](https://ddowiki.com/?oldid=715992) |
+| Treasure Hunter's Spyglass | [14300](https://ddowiki.com/?oldid=635612) | [14301](https://ddowiki.com/?oldid=635613) | [13990](https://ddowiki.com/?oldid=635610) | [14036](https://ddowiki.com/?oldid=635611) |
+
+All tiers use the Dusty Old Treasure event vendor. No heroic tier lists an augment slot. The gloves' tier-2 qualifying sneak attack accuracy/damage pairs are +1/+2, +2/+3, +3/+5 and +4/+6 Enhancement respectively. The first three spyglass levels carry five charges of Detect Secret Doors, represented by the catalog's named clicky presence. ML16 grants True Seeing instead. Optional Mythic boosts are outside the guaranteed bonuses. All four ring page identities are present in the independent ring-exclusivity harvest.
+
+Ten further leads were directly reviewed in Chrome. Four item histories document discontinued drops: [Torn Chitin Bracers](https://ddowiki.com/?oldid=635563), [Rusted Crown](https://ddowiki.com/?oldid=634411), [Linen Handwraps](https://ddowiki.com/?oldid=633259) and [Experienced Evil](https://ddowiki.com/?oldid=630689). [Beignin’s Breath](https://ddowiki.com/?oldid=676191) was replaced by Benign Breath. Three are pet collars: [Fangs of the Wild Hunt](https://ddowiki.com/?oldid=630731), [Thrall of the Fire Temple](https://ddowiki.com/?oldid=700634) and [Hound of the Night](https://ddowiki.com/?oldid=631471). [Tesyus](https://ddowiki.com/?oldid=635272) and [Radiant Arc](https://ddowiki.com/?oldid=671251) drop on leaving the adventure. The remaining 24 page titles are labeled historic and await individual acquisition verification.

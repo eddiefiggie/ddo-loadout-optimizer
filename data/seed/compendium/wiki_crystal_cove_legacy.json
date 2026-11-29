@@ -674,5 +674,1143 @@
         "value": "20"
       }
     ]
+  },
+  {
+    "name": "Brawling Gloves (legacy) (level 4) (tier 1)",
+    "ml": 4,
+    "slot": "Gloves",
+    "type": "Hand items",
+    "url": "/page/Item:Brawling_Gloves_(legacy)_(level_4)",
+    "quests": [
+      "Treasure of Crystal Cove"
+    ],
+    "crafting": [],
+    "affixes": [
+      {
+        "name": "Strength",
+        "type": "Enhancement",
+        "value": "2"
+      },
+      {
+        "name": "Spike-Studded",
+        "type": "Bool",
+        "value": "1"
+      }
+    ]
+  },
+  {
+    "name": "Brawling Gloves (legacy) (level 4) (tier 2)",
+    "ml": 4,
+    "slot": "Gloves",
+    "type": "Hand items",
+    "url": "/page/Item:Brawling_Gloves_(legacy)_(level_4)",
+    "quests": [
+      "Treasure of Crystal Cove"
+    ],
+    "crafting": [],
+    "affixes": [
+      {
+        "name": "Strength",
+        "type": "Enhancement",
+        "value": "2"
+      },
+      {
+        "name": "Spike-Studded",
+        "type": "Bool",
+        "value": "1"
+      },
+      {
+        "name": "Deception",
+        "type": "Enhancement",
+        "value": "1"
+      }
+    ]
+  },
+  {
+    "name": "Brawling Gloves (legacy) (level 4) (tier 3)",
+    "ml": 4,
+    "slot": "Gloves",
+    "type": "Hand items",
+    "url": "/page/Item:Brawling_Gloves_(legacy)_(level_4)",
+    "quests": [
+      "Treasure of Crystal Cove"
+    ],
+    "crafting": [],
+    "affixes": [
+      {
+        "name": "Strength",
+        "type": "Enhancement",
+        "value": "3"
+      },
+      {
+        "name": "Spike-Studded",
+        "type": "Bool",
+        "value": "1"
+      },
+      {
+        "name": "Deception",
+        "type": "Enhancement",
+        "value": "1"
+      }
+    ]
+  },
+  {
+    "name": "Brawling Gloves (legacy) (level 8) (tier 1)",
+    "ml": 8,
+    "slot": "Gloves",
+    "type": "Hand items",
+    "url": "/page/Item:Brawling_Gloves_(legacy)_(level_8)",
+    "quests": [
+      "Treasure of Crystal Cove"
+    ],
+    "crafting": [],
+    "affixes": [
+      {
+        "name": "Strength",
+        "type": "Enhancement",
+        "value": "3"
+      },
+      {
+        "name": "Spike-Studded",
+        "type": "Bool",
+        "value": "1"
+      }
+    ]
+  },
+  {
+    "name": "Brawling Gloves (legacy) (level 8) (tier 2)",
+    "ml": 8,
+    "slot": "Gloves",
+    "type": "Hand items",
+    "url": "/page/Item:Brawling_Gloves_(legacy)_(level_8)",
+    "quests": [
+      "Treasure of Crystal Cove"
+    ],
+    "crafting": [],
+    "affixes": [
+      {
+        "name": "Strength",
+        "type": "Enhancement",
+        "value": "3"
+      },
+      {
+        "name": "Spike-Studded",
+        "type": "Bool",
+        "value": "1"
+      },
+      {
+        "name": "Deception",
+        "type": "Enhancement",
+        "value": "2"
+      }
+    ]
+  },
+  {
+    "name": "Brawling Gloves (legacy) (level 8) (tier 3)",
+    "ml": 8,
+    "slot": "Gloves",
+    "type": "Hand items",
+    "url": "/page/Item:Brawling_Gloves_(legacy)_(level_8)",
+    "quests": [
+      "Treasure of Crystal Cove"
+    ],
+    "crafting": [],
+    "affixes": [
+      {
+        "name": "Strength",
+        "type": "Enhancement",
+        "value": "4"
+      },
+      {
+        "name": "Spike-Studded",
+        "type": "Bool",
+        "value": "1"
+      },
+      {
+        "name": "Deception",
+        "type": "Enhancement",
+        "value": "2"
+      }
+    ]
+  },
+  {
+    "name": "Brawling Gloves (legacy) (level 12) (tier 1)",
+    "ml": 12,
+    "slot": "Gloves",
+    "type": "Hand items",
+    "url": "/page/Item:Brawling_Gloves_(legacy)_(level_12)",
+    "quests": [
+      "Treasure of Crystal Cove"
+    ],
+    "crafting": [],
+    "affixes": [
+      {
+        "name": "Strength",
+        "type": "Enhancement",
+        "value": "4"
+      },
+      {
+        "name": "Spike-Studded",
+        "type": "Bool",
+        "value": "1"
+      },
+      {
+        "name": "Glass Jaw Strike",
+        "type": "Bool",
+        "value": "1"
+      }
+    ]
+  },
+  {
+    "name": "Brawling Gloves (legacy) (level 12) (tier 2)",
+    "ml": 12,
+    "slot": "Gloves",
+    "type": "Hand items",
+    "url": "/page/Item:Brawling_Gloves_(legacy)_(level_12)",
+    "quests": [
+      "Treasure of Crystal Cove"
+    ],
+    "crafting": [],
+    "affixes": [
+      {
+        "name": "Strength",
+        "type": "Enhancement",
+        "value": "4"
+      },
+      {
+        "name": "Spike-Studded",
+        "type": "Bool",
+        "value": "1"
+      },
+      {
+        "name": "Glass Jaw Strike",
+        "type": "Bool",
+        "value": "1"
+      },
+      {
+        "name": "Deception",
+        "type": "Enhancement",
+        "value": "3"
+      }
+    ]
+  },
+  {
+    "name": "Brawling Gloves (legacy) (level 12) (tier 3)",
+    "ml": 12,
+    "slot": "Gloves",
+    "type": "Hand items",
+    "url": "/page/Item:Brawling_Gloves_(legacy)_(level_12)",
+    "quests": [
+      "Treasure of Crystal Cove"
+    ],
+    "crafting": [],
+    "affixes": [
+      {
+        "name": "Strength",
+        "type": "Enhancement",
+        "value": "5"
+      },
+      {
+        "name": "Spike-Studded",
+        "type": "Bool",
+        "value": "1"
+      },
+      {
+        "name": "Glass Jaw Strike",
+        "type": "Bool",
+        "value": "1"
+      },
+      {
+        "name": "Deception",
+        "type": "Enhancement",
+        "value": "3"
+      }
+    ]
+  },
+  {
+    "name": "Brawling Gloves (legacy) (level 16) (tier 1)",
+    "ml": 16,
+    "slot": "Gloves",
+    "type": "Hand items",
+    "url": "/page/Item:Brawling_Gloves_(legacy)_(level_16)",
+    "quests": [
+      "Treasure of Crystal Cove"
+    ],
+    "crafting": [],
+    "affixes": [
+      {
+        "name": "Strength",
+        "type": "Enhancement",
+        "value": "5"
+      },
+      {
+        "name": "Spike-Studded",
+        "type": "Bool",
+        "value": "1"
+      },
+      {
+        "name": "Glass Jaw Strike",
+        "type": "Bool",
+        "value": "1"
+      }
+    ]
+  },
+  {
+    "name": "Brawling Gloves (legacy) (level 16) (tier 2)",
+    "ml": 16,
+    "slot": "Gloves",
+    "type": "Hand items",
+    "url": "/page/Item:Brawling_Gloves_(legacy)_(level_16)",
+    "quests": [
+      "Treasure of Crystal Cove"
+    ],
+    "crafting": [],
+    "affixes": [
+      {
+        "name": "Strength",
+        "type": "Enhancement",
+        "value": "5"
+      },
+      {
+        "name": "Spike-Studded",
+        "type": "Bool",
+        "value": "1"
+      },
+      {
+        "name": "Glass Jaw Strike",
+        "type": "Bool",
+        "value": "1"
+      },
+      {
+        "name": "Deception",
+        "type": "Enhancement",
+        "value": "4"
+      }
+    ]
+  },
+  {
+    "name": "Brawling Gloves (legacy) (level 16) (tier 3)",
+    "ml": 16,
+    "slot": "Gloves",
+    "type": "Hand items",
+    "url": "/page/Item:Brawling_Gloves_(legacy)_(level_16)",
+    "quests": [
+      "Treasure of Crystal Cove"
+    ],
+    "crafting": [],
+    "affixes": [
+      {
+        "name": "Strength",
+        "type": "Enhancement",
+        "value": "6"
+      },
+      {
+        "name": "Spike-Studded",
+        "type": "Bool",
+        "value": "1"
+      },
+      {
+        "name": "Glass Jaw Strike",
+        "type": "Bool",
+        "value": "1"
+      },
+      {
+        "name": "Deception",
+        "type": "Enhancement",
+        "value": "4"
+      }
+    ]
+  },
+  {
+    "name": "Ring of the Buccaneer (legacy) (level 4) (tier 1)",
+    "ml": 4,
+    "slot": "Ring",
+    "type": "Finger items",
+    "url": "/page/Item:Ring_of_the_Buccaneer_(legacy)_(level_4)",
+    "quests": [
+      "Treasure of Crystal Cove"
+    ],
+    "crafting": [],
+    "affixes": [
+      {
+        "name": "Dexterity",
+        "type": "Enhancement",
+        "value": "2"
+      },
+      {
+        "name": "Swim",
+        "type": "Competence",
+        "value": "5"
+      }
+    ]
+  },
+  {
+    "name": "Ring of the Buccaneer (legacy) (level 4) (tier 2)",
+    "ml": 4,
+    "slot": "Ring",
+    "type": "Finger items",
+    "url": "/page/Item:Ring_of_the_Buccaneer_(legacy)_(level_4)",
+    "quests": [
+      "Treasure of Crystal Cove"
+    ],
+    "crafting": [],
+    "affixes": [
+      {
+        "name": "Dexterity",
+        "type": "Enhancement",
+        "value": "2"
+      },
+      {
+        "name": "Swim",
+        "type": "Competence",
+        "value": "5"
+      },
+      {
+        "name": "Armor Class",
+        "type": "Deflection",
+        "value": "1"
+      }
+    ]
+  },
+  {
+    "name": "Ring of the Buccaneer (legacy) (level 4) (tier 3)",
+    "ml": 4,
+    "slot": "Ring",
+    "type": "Finger items",
+    "url": "/page/Item:Ring_of_the_Buccaneer_(legacy)_(level_4)",
+    "quests": [
+      "Treasure of Crystal Cove"
+    ],
+    "crafting": [],
+    "affixes": [
+      {
+        "name": "Dexterity",
+        "type": "Enhancement",
+        "value": "3"
+      },
+      {
+        "name": "Swim",
+        "type": "Competence",
+        "value": "5"
+      },
+      {
+        "name": "Armor Class",
+        "type": "Deflection",
+        "value": "1"
+      }
+    ]
+  },
+  {
+    "name": "Ring of the Buccaneer (legacy) (level 8) (tier 1)",
+    "ml": 8,
+    "slot": "Ring",
+    "type": "Finger items",
+    "url": "/page/Item:Ring_of_the_Buccaneer_(legacy)_(level_8)",
+    "quests": [
+      "Treasure of Crystal Cove"
+    ],
+    "crafting": [],
+    "affixes": [
+      {
+        "name": "Dexterity",
+        "type": "Enhancement",
+        "value": "3"
+      },
+      {
+        "name": "Swim",
+        "type": "Competence",
+        "value": "7"
+      },
+      {
+        "name": "Underwater Action",
+        "type": "Bool",
+        "value": "1"
+      }
+    ]
+  },
+  {
+    "name": "Ring of the Buccaneer (legacy) (level 8) (tier 2)",
+    "ml": 8,
+    "slot": "Ring",
+    "type": "Finger items",
+    "url": "/page/Item:Ring_of_the_Buccaneer_(legacy)_(level_8)",
+    "quests": [
+      "Treasure of Crystal Cove"
+    ],
+    "crafting": [],
+    "affixes": [
+      {
+        "name": "Dexterity",
+        "type": "Enhancement",
+        "value": "3"
+      },
+      {
+        "name": "Swim",
+        "type": "Competence",
+        "value": "7"
+      },
+      {
+        "name": "Underwater Action",
+        "type": "Bool",
+        "value": "1"
+      },
+      {
+        "name": "Armor Class",
+        "type": "Deflection",
+        "value": "2"
+      }
+    ]
+  },
+  {
+    "name": "Ring of the Buccaneer (legacy) (level 8) (tier 3)",
+    "ml": 8,
+    "slot": "Ring",
+    "type": "Finger items",
+    "url": "/page/Item:Ring_of_the_Buccaneer_(legacy)_(level_8)",
+    "quests": [
+      "Treasure of Crystal Cove"
+    ],
+    "crafting": [],
+    "affixes": [
+      {
+        "name": "Dexterity",
+        "type": "Enhancement",
+        "value": "4"
+      },
+      {
+        "name": "Swim",
+        "type": "Competence",
+        "value": "7"
+      },
+      {
+        "name": "Underwater Action",
+        "type": "Bool",
+        "value": "1"
+      },
+      {
+        "name": "Armor Class",
+        "type": "Deflection",
+        "value": "2"
+      }
+    ]
+  },
+  {
+    "name": "Ring of the Buccaneer (legacy) (level 12) (tier 1)",
+    "ml": 12,
+    "slot": "Ring",
+    "type": "Finger items",
+    "url": "/page/Item:Ring_of_the_Buccaneer_(legacy)_(level_12)",
+    "quests": [
+      "Treasure of Crystal Cove"
+    ],
+    "crafting": [],
+    "affixes": [
+      {
+        "name": "Dexterity",
+        "type": "Enhancement",
+        "value": "4"
+      },
+      {
+        "name": "Swim",
+        "type": "Competence",
+        "value": "11"
+      },
+      {
+        "name": "Underwater Action",
+        "type": "Bool",
+        "value": "1"
+      },
+      {
+        "name": "Good Luck",
+        "type": "Luck",
+        "value": "1"
+      }
+    ]
+  },
+  {
+    "name": "Ring of the Buccaneer (legacy) (level 12) (tier 2)",
+    "ml": 12,
+    "slot": "Ring",
+    "type": "Finger items",
+    "url": "/page/Item:Ring_of_the_Buccaneer_(legacy)_(level_12)",
+    "quests": [
+      "Treasure of Crystal Cove"
+    ],
+    "crafting": [],
+    "affixes": [
+      {
+        "name": "Dexterity",
+        "type": "Enhancement",
+        "value": "4"
+      },
+      {
+        "name": "Swim",
+        "type": "Competence",
+        "value": "11"
+      },
+      {
+        "name": "Underwater Action",
+        "type": "Bool",
+        "value": "1"
+      },
+      {
+        "name": "Good Luck",
+        "type": "Luck",
+        "value": "1"
+      },
+      {
+        "name": "Armor Class",
+        "type": "Deflection",
+        "value": "3"
+      }
+    ]
+  },
+  {
+    "name": "Ring of the Buccaneer (legacy) (level 12) (tier 3)",
+    "ml": 12,
+    "slot": "Ring",
+    "type": "Finger items",
+    "url": "/page/Item:Ring_of_the_Buccaneer_(legacy)_(level_12)",
+    "quests": [
+      "Treasure of Crystal Cove"
+    ],
+    "crafting": [],
+    "affixes": [
+      {
+        "name": "Dexterity",
+        "type": "Enhancement",
+        "value": "5"
+      },
+      {
+        "name": "Swim",
+        "type": "Competence",
+        "value": "11"
+      },
+      {
+        "name": "Underwater Action",
+        "type": "Bool",
+        "value": "1"
+      },
+      {
+        "name": "Good Luck",
+        "type": "Luck",
+        "value": "1"
+      },
+      {
+        "name": "Armor Class",
+        "type": "Deflection",
+        "value": "3"
+      }
+    ]
+  },
+  {
+    "name": "Ring of the Buccaneer (legacy) (level 16) (tier 1)",
+    "ml": 16,
+    "slot": "Ring",
+    "type": "Finger items",
+    "url": "/page/Item:Ring_of_the_Buccaneer_(legacy)_(level_16)",
+    "quests": [
+      "Treasure of Crystal Cove"
+    ],
+    "crafting": [],
+    "affixes": [
+      {
+        "name": "Dexterity",
+        "type": "Enhancement",
+        "value": "5"
+      },
+      {
+        "name": "Swim",
+        "type": "Competence",
+        "value": "13"
+      },
+      {
+        "name": "Underwater Action",
+        "type": "Bool",
+        "value": "1"
+      },
+      {
+        "name": "Good Luck",
+        "type": "Luck",
+        "value": "1"
+      }
+    ]
+  },
+  {
+    "name": "Ring of the Buccaneer (legacy) (level 16) (tier 2)",
+    "ml": 16,
+    "slot": "Ring",
+    "type": "Finger items",
+    "url": "/page/Item:Ring_of_the_Buccaneer_(legacy)_(level_16)",
+    "quests": [
+      "Treasure of Crystal Cove"
+    ],
+    "crafting": [],
+    "affixes": [
+      {
+        "name": "Dexterity",
+        "type": "Enhancement",
+        "value": "5"
+      },
+      {
+        "name": "Swim",
+        "type": "Competence",
+        "value": "13"
+      },
+      {
+        "name": "Underwater Action",
+        "type": "Bool",
+        "value": "1"
+      },
+      {
+        "name": "Good Luck",
+        "type": "Luck",
+        "value": "1"
+      },
+      {
+        "name": "Armor Class",
+        "type": "Deflection",
+        "value": "4"
+      }
+    ]
+  },
+  {
+    "name": "Ring of the Buccaneer (legacy) (level 16) (tier 3)",
+    "ml": 16,
+    "slot": "Ring",
+    "type": "Finger items",
+    "url": "/page/Item:Ring_of_the_Buccaneer_(legacy)_(level_16)",
+    "quests": [
+      "Treasure of Crystal Cove"
+    ],
+    "crafting": [],
+    "affixes": [
+      {
+        "name": "Dexterity",
+        "type": "Enhancement",
+        "value": "6"
+      },
+      {
+        "name": "Swim",
+        "type": "Competence",
+        "value": "13"
+      },
+      {
+        "name": "Underwater Action",
+        "type": "Bool",
+        "value": "1"
+      },
+      {
+        "name": "Good Luck",
+        "type": "Luck",
+        "value": "1"
+      },
+      {
+        "name": "Armor Class",
+        "type": "Deflection",
+        "value": "4"
+      }
+    ]
+  },
+  {
+    "name": "Treasure Hunter's Spyglass (legacy) (level 4) (tier 1)",
+    "ml": 4,
+    "slot": "Trinket",
+    "type": "Trinket items",
+    "url": "/page/Item:Treasure_Hunter%27s_Spyglass_(legacy)_(level_4)",
+    "quests": [
+      "Treasure of Crystal Cove"
+    ],
+    "crafting": [],
+    "affixes": [
+      {
+        "name": "Spot",
+        "type": "Competence",
+        "value": "5"
+      },
+      {
+        "name": "Search",
+        "type": "Competence",
+        "value": "5"
+      },
+      {
+        "name": "Detect Secret Doors clicky",
+        "type": "Bool",
+        "value": "1"
+      }
+    ]
+  },
+  {
+    "name": "Treasure Hunter's Spyglass (legacy) (level 4) (tier 2)",
+    "ml": 4,
+    "slot": "Trinket",
+    "type": "Trinket items",
+    "url": "/page/Item:Treasure_Hunter%27s_Spyglass_(legacy)_(level_4)",
+    "quests": [
+      "Treasure of Crystal Cove"
+    ],
+    "crafting": [],
+    "affixes": [
+      {
+        "name": "Spot",
+        "type": "Competence",
+        "value": "7"
+      },
+      {
+        "name": "Search",
+        "type": "Competence",
+        "value": "7"
+      },
+      {
+        "name": "Detect Secret Doors clicky",
+        "type": "Bool",
+        "value": "1"
+      }
+    ]
+  },
+  {
+    "name": "Treasure Hunter's Spyglass (legacy) (level 4) (tier 3)",
+    "ml": 4,
+    "slot": "Trinket",
+    "type": "Trinket items",
+    "url": "/page/Item:Treasure_Hunter%27s_Spyglass_(legacy)_(level_4)",
+    "quests": [
+      "Treasure of Crystal Cove"
+    ],
+    "crafting": [],
+    "affixes": [
+      {
+        "name": "Spot",
+        "type": "Competence",
+        "value": "7"
+      },
+      {
+        "name": "Search",
+        "type": "Competence",
+        "value": "7"
+      },
+      {
+        "name": "Detect Secret Doors clicky",
+        "type": "Bool",
+        "value": "1"
+      },
+      {
+        "name": "Intelligence",
+        "type": "Enhancement",
+        "value": "3"
+      }
+    ]
+  },
+  {
+    "name": "Treasure Hunter's Spyglass (legacy) (level 8) (tier 1)",
+    "ml": 8,
+    "slot": "Trinket",
+    "type": "Trinket items",
+    "url": "/page/Item:Treasure_Hunter%27s_Spyglass_(legacy)_(level_8)",
+    "quests": [
+      "Treasure of Crystal Cove"
+    ],
+    "crafting": [],
+    "affixes": [
+      {
+        "name": "Spot",
+        "type": "Competence",
+        "value": "7"
+      },
+      {
+        "name": "Search",
+        "type": "Competence",
+        "value": "7"
+      },
+      {
+        "name": "Detect Secret Doors clicky",
+        "type": "Bool",
+        "value": "1"
+      },
+      {
+        "name": "Use Magic Device",
+        "type": "Competence",
+        "value": "1"
+      }
+    ]
+  },
+  {
+    "name": "Treasure Hunter's Spyglass (legacy) (level 8) (tier 2)",
+    "ml": 8,
+    "slot": "Trinket",
+    "type": "Trinket items",
+    "url": "/page/Item:Treasure_Hunter%27s_Spyglass_(legacy)_(level_8)",
+    "quests": [
+      "Treasure of Crystal Cove"
+    ],
+    "crafting": [],
+    "affixes": [
+      {
+        "name": "Spot",
+        "type": "Competence",
+        "value": "11"
+      },
+      {
+        "name": "Search",
+        "type": "Competence",
+        "value": "11"
+      },
+      {
+        "name": "Detect Secret Doors clicky",
+        "type": "Bool",
+        "value": "1"
+      },
+      {
+        "name": "Use Magic Device",
+        "type": "Competence",
+        "value": "1"
+      }
+    ]
+  },
+  {
+    "name": "Treasure Hunter's Spyglass (legacy) (level 8) (tier 3)",
+    "ml": 8,
+    "slot": "Trinket",
+    "type": "Trinket items",
+    "url": "/page/Item:Treasure_Hunter%27s_Spyglass_(legacy)_(level_8)",
+    "quests": [
+      "Treasure of Crystal Cove"
+    ],
+    "crafting": [],
+    "affixes": [
+      {
+        "name": "Spot",
+        "type": "Competence",
+        "value": "11"
+      },
+      {
+        "name": "Search",
+        "type": "Competence",
+        "value": "11"
+      },
+      {
+        "name": "Detect Secret Doors clicky",
+        "type": "Bool",
+        "value": "1"
+      },
+      {
+        "name": "Use Magic Device",
+        "type": "Competence",
+        "value": "1"
+      },
+      {
+        "name": "Intelligence",
+        "type": "Enhancement",
+        "value": "4"
+      }
+    ]
+  },
+  {
+    "name": "Treasure Hunter's Spyglass (legacy) (level 12) (tier 1)",
+    "ml": 12,
+    "slot": "Trinket",
+    "type": "Trinket items",
+    "url": "/page/Item:Treasure_Hunter%27s_Spyglass_(legacy)_(level_12)",
+    "quests": [
+      "Treasure of Crystal Cove"
+    ],
+    "crafting": [],
+    "affixes": [
+      {
+        "name": "Spot",
+        "type": "Competence",
+        "value": "11"
+      },
+      {
+        "name": "Search",
+        "type": "Competence",
+        "value": "11"
+      },
+      {
+        "name": "Detect Secret Doors clicky",
+        "type": "Bool",
+        "value": "1"
+      },
+      {
+        "name": "Use Magic Device",
+        "type": "Competence",
+        "value": "1"
+      }
+    ]
+  },
+  {
+    "name": "Treasure Hunter's Spyglass (legacy) (level 12) (tier 2)",
+    "ml": 12,
+    "slot": "Trinket",
+    "type": "Trinket items",
+    "url": "/page/Item:Treasure_Hunter%27s_Spyglass_(legacy)_(level_12)",
+    "quests": [
+      "Treasure of Crystal Cove"
+    ],
+    "crafting": [],
+    "affixes": [
+      {
+        "name": "Spot",
+        "type": "Competence",
+        "value": "13"
+      },
+      {
+        "name": "Search",
+        "type": "Competence",
+        "value": "13"
+      },
+      {
+        "name": "Detect Secret Doors clicky",
+        "type": "Bool",
+        "value": "1"
+      },
+      {
+        "name": "Use Magic Device",
+        "type": "Competence",
+        "value": "1"
+      }
+    ]
+  },
+  {
+    "name": "Treasure Hunter's Spyglass (legacy) (level 12) (tier 3)",
+    "ml": 12,
+    "slot": "Trinket",
+    "type": "Trinket items",
+    "url": "/page/Item:Treasure_Hunter%27s_Spyglass_(legacy)_(level_12)",
+    "quests": [
+      "Treasure of Crystal Cove"
+    ],
+    "crafting": [],
+    "affixes": [
+      {
+        "name": "Spot",
+        "type": "Competence",
+        "value": "13"
+      },
+      {
+        "name": "Search",
+        "type": "Competence",
+        "value": "13"
+      },
+      {
+        "name": "Detect Secret Doors clicky",
+        "type": "Bool",
+        "value": "1"
+      },
+      {
+        "name": "Use Magic Device",
+        "type": "Competence",
+        "value": "1"
+      },
+      {
+        "name": "Intelligence",
+        "type": "Enhancement",
+        "value": "5"
+      }
+    ]
+  },
+  {
+    "name": "Treasure Hunter's Spyglass (legacy) (level 16) (tier 1)",
+    "ml": 16,
+    "slot": "Trinket",
+    "type": "Trinket items",
+    "url": "/page/Item:Treasure_Hunter%27s_Spyglass_(legacy)_(level_16)",
+    "quests": [
+      "Treasure of Crystal Cove"
+    ],
+    "crafting": [],
+    "affixes": [
+      {
+        "name": "Spot",
+        "type": "Competence",
+        "value": "13"
+      },
+      {
+        "name": "Search",
+        "type": "Competence",
+        "value": "13"
+      },
+      {
+        "name": "True Seeing",
+        "type": "Bool",
+        "value": "1"
+      },
+      {
+        "name": "Use Magic Device",
+        "type": "Competence",
+        "value": "3"
+      }
+    ]
+  },
+  {
+    "name": "Treasure Hunter's Spyglass (legacy) (level 16) (tier 2)",
+    "ml": 16,
+    "slot": "Trinket",
+    "type": "Trinket items",
+    "url": "/page/Item:Treasure_Hunter%27s_Spyglass_(legacy)_(level_16)",
+    "quests": [
+      "Treasure of Crystal Cove"
+    ],
+    "crafting": [],
+    "affixes": [
+      {
+        "name": "Spot",
+        "type": "Competence",
+        "value": "15"
+      },
+      {
+        "name": "Search",
+        "type": "Competence",
+        "value": "15"
+      },
+      {
+        "name": "True Seeing",
+        "type": "Bool",
+        "value": "1"
+      },
+      {
+        "name": "Use Magic Device",
+        "type": "Competence",
+        "value": "3"
+      }
+    ]
+  },
+  {
+    "name": "Treasure Hunter's Spyglass (legacy) (level 16) (tier 3)",
+    "ml": 16,
+    "slot": "Trinket",
+    "type": "Trinket items",
+    "url": "/page/Item:Treasure_Hunter%27s_Spyglass_(legacy)_(level_16)",
+    "quests": [
+      "Treasure of Crystal Cove"
+    ],
+    "crafting": [],
+    "affixes": [
+      {
+        "name": "Spot",
+        "type": "Competence",
+        "value": "15"
+      },
+      {
+        "name": "Search",
+        "type": "Competence",
+        "value": "15"
+      },
+      {
+        "name": "True Seeing",
+        "type": "Bool",
+        "value": "1"
+      },
+      {
+        "name": "Use Magic Device",
+        "type": "Competence",
+        "value": "3"
+      },
+      {
+        "name": "Intelligence",
+        "type": "Exceptional",
+        "value": "1"
+      }
+    ]
   }
 ]

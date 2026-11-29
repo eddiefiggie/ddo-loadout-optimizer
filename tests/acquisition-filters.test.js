@@ -82,7 +82,7 @@ test("actual solver, persistence and shared result retain an explicit acquisitio
 test("reviewed event reward and augment census survives normalization", () => {
   const query = { ...q, excludeEventGear: true };
   for (const [source, count] of Object.entries({
-    "The Night Revels": 139, "Timeline Fragment Exchange": 108, "Treasure of Crystal Cove": 252,
+    "The Night Revels": 139, "Timeline Fragment Exchange": 108, "Treasure of Crystal Cove": 288,
     "Anniversary Party": 115, "Mimic Hunt": 21, "Snowpeaks Festival": 4, Festivult: 1,
   })) {
     const rewards = d.items.filter(v => v.location_quest === source);
