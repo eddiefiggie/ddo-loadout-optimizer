@@ -34,7 +34,7 @@ import json
 import os
 import re
 
-from src.seal import SEAL_BY_HOST, crafting_labels
+from src.seal import SEAL_BY_HOST
 from src import slavers as slavers_mod
 from src.nearly_complete import ABILITY_MENUS
 from src import essence_pool
@@ -281,7 +281,7 @@ def _record(it, verified_seal_types, nc_per_item_hosts=None):
         "url": it.get("url"),
         "quests": list(quests),
         "affixes": _native_affixes(it.get("affixes")),
-        "crafting": crafting_labels(it),
+        "crafting": slavers_mod.crafting_labels(it),
         "sets": list(it.get("sets") or []),
         "artifact": bool(it.get("artifact")),
         # --- derived-from-native fields the rest of the pipeline reads ---------
@@ -327,7 +327,7 @@ def _record(it, verified_seal_types, nc_per_item_hosts=None):
         rec["legendary_green_steel_tiers"] = lgs
     # #766 — Slaver's crafting: the four typed slots and the Set Bonus tier, both
     # read structurally from `crafting[]` (the label carries the tier).
-    slv = _slavers_slots(it.get("crafting"))
+    slv = _slavers_slots(rec["crafting"])
     if slv:
         rec["slavers_slots"] = slv
     slv_set = _slavers_set_bonus(it.get("crafting"))

@@ -709,8 +709,11 @@ test("U1: every bundle group renders a container, and its count matches its cont
     const html = bundleContainerHTML(g.group, g.label, keys);
     assert.ok(html.includes(`data-group="${g.group}"`), `${g.group}: the container is tagged`);
     assert.ok(html.includes(g.label), `${g.group}: its heading is rendered`);
-    assert.ok(new RegExp(`data-count="${g.group}">${keys.length}<`).test(html),
-      `${g.group}: the count shows ${keys.length}`);
+    const alias = { schools: "Spell Focus Mastery", spellpower: "Potency" }[g.group];
+    const shortcuts = [...html.matchAll(/data-priority-alias="([^"]+)"/g)].map((m) => m[1]);
+    assert.deepStrictEqual(shortcuts, alias ? [alias] : []);
+    const count = keys.length + shortcuts.length;
+    assert.ok(html.includes(`data-count="${g.group}">${count}<`), `${g.group}: count includes each choice`);
     const chips = (html.match(/data-bundle="/g) || []).length;
     assert.strictEqual(chips, keys.length, `${g.group}: one chip per bundle`);
   }

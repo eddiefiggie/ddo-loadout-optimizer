@@ -255,7 +255,7 @@ def assert_crafting_vocab() -> int:
     with open(GEARPLANNER_ITEMS_PATH, encoding="utf-8") as fh:
         items = json.load(fh)
     for item in items:
-        item["crafting"] = seal_mod.crafting_labels(item)
+        item["crafting"] = slavers_mod.crafting_labels(item)
     crafting = crafting_catalog_mod.load_catalog()
     slot_reg = vocabulary_mod._load(vocabulary_mod.CRAFTING_SLOT_REGISTRY_PATH)
     aug_reg = vocabulary_mod._load(vocabulary_mod.AUGMENT_REGISTRY_PATH)

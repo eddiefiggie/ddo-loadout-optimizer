@@ -1,36 +1,10 @@
-"""#766 — Slaver's crafting: ONE container for the four typed slots, sourced natively.
+"""Slave Lords four-slot crafting pools and host labels.
 
-The six Slaver's hosts — ``Chains``, ``Five Rings``, ``Shackles`` at heroic (ML 8)
-and legendary (ML 28) — each declare four typed crafting slots in their own
-``crafting[]`` (``Slaver's Prefix Slot`` … ``Legendary Slaver's Bonus Slot``) and a
-``Slaver's Set Bonus`` slot. Fifteen more items per tier carry only the Set Bonus
-slot. All of it sat on ``crafting_coverage.UNSERVED_ALLOWLIST`` under the note
-"No pool", which was true of the *pipeline* and false of the source: the
-gear-planner crafting catalog carries every one of the eight option pools with
-native bonus types (Prefix 10, Suffix 25, Extra 27, Bonus 30 per tier), and the
-two set-bonus pools naming three Slave Lord's sets each.
-
-SHAPE. Mirrors Legendary Green Steel (``src/legendary_green_steel.py``): ATOMIC,
-one record per craftable option carrying its own ``affixes`` list, keyed by
-``(slot, tier)``. A host carries ``slavers_slots`` — ``[{slot, tier}]``, one per
-declared label — and the solver takes at most one option per declared slot from
-the pool keyed by the same pair (``Σ <= 1`` per slot, gated on the host).
-
-THE TIER IS IN THE LABEL, NOT THE HOST'S ML. Viktranium derives its tier from the
-host's ML with a 30 boundary (``lamordiaTier``). ``Legendary Chains`` is ML 28,
-so that rule would file a legendary host under the heroic pool and hand it
-``Charisma +5`` where the wiki says ``+13``. The label says ``Legendary``; the
-label is the source, and ``parse_label`` is the one place it is read.
-
-THE SET BONUS SLOT is chosen membership — the Vecna Lost Purpose primitive — and
-lives in ``src/membership.py`` (``attach_slavers_set_bonus_slots``); this module
-only names the pools it reads.
-
-No wiki_url gate and no type remap: the options are the catalog's own, typed,
-exactly as the Legendary Green Steel pool is taken. The Suffix pools carry
-``Resistance`` — the all-saves umbrella — so ``build_dataset`` runs the
-``spell_focus`` pass INSIDE each option (declared on the registry entry), never
-across the record list.
+Wiki station revision 715666 supplies Prefix options. The six verified blanks
+supply their own Prefix identity. Suffix, Extra and Bonus still read the raw
+catalog and host markers. Membership is handled separately in src/membership.py.
+Each option stays atomic, keyed by tier and slot. The build expands umbrella
+affixes within the option, preserving its exclusion key and displayed name.
 """
 from __future__ import annotations
 
@@ -58,6 +32,37 @@ def pool_key(slot: str, tier: str) -> str:
 
 POOL_KEYS = {(slot, tier): pool_key(slot, tier) for tier in TIERS for slot in SLOTS}
 SET_BONUS_KEYS = {"heroic": "Slaver's Set Bonus", "legendary": "Legendary Slaver's Set Bonus"}
+
+
+# Slave Lords Crafting (715666). The stable picker order predates Wiki ownership.
+PREFIX_VALUES = {
+    "Charisma": (5, 13), "Constitution": (5, 13), "Dexterity": (5, 13),
+    "False Life": (18, 50), "Fortification": (70, 142), "Intelligence": (5, 13),
+    "Sheltering": (12, 33), "Strength": (5, 13), "Wisdom": (5, 13),
+    "Wizardry": (96, 269),
+}
+PREFIX_HOSTS = {prefix + name: tier for prefix, tier in (("", "heroic"), ("Legendary ", "legendary"))
+                for name in ("Chains", "Five Rings", "Shackles")}
+
+
+def prefix_options(tier):
+    index = TIERS.index(tier)
+    return [{"affixes": [{"name": stat, "type": "Enhancement", "value": values[index]}]}
+            for stat, values in PREFIX_VALUES.items()]
+
+
+def crafting_labels(item):
+    """Resolve Wiki-owned markers before vocabulary validation and host extraction."""
+    from src.seal import crafting_labels as seal_labels
+    labels = [label for label in seal_labels(item)
+              if label not in (POOL_KEYS["Prefix", "heroic"], POOL_KEYS["Prefix", "legendary"])]
+    tier = PREFIX_HOSTS.get(item.get("name"))
+    if tier:
+        # Keep the established display order, immediately before the set choice.
+        anchor = SET_BONUS_KEYS[tier]
+        index = labels.index(anchor) if anchor in labels else len(labels)
+        labels.insert(index, POOL_KEYS["Prefix", tier])
+    return labels
 
 
 def parse_label(label) -> tuple | None:
@@ -97,7 +102,7 @@ def _option_name(affixes: list) -> str:
 
 
 def build_slavers(catalog: dict = None) -> dict:
-    """Source the pool from `gearplanner_crafting.json`.
+    """Combine Wiki Prefix options and the remaining native catalog menus.
 
     Returns `{records, quarantined, coverage, source_options}`. `coverage` carries
     the source/eligible counts per pool and per tier so the registry gate can
@@ -109,7 +114,7 @@ def build_slavers(catalog: dict = None) -> dict:
         by_tier[tier] = {"source_options": 0, "options_eligible": 0}
         for slot in SLOTS:
             key = POOL_KEYS[(slot, tier)]
-            opts = crafting_catalog.menu_options(key, catalog)
+            opts = prefix_options(tier) if slot == "Prefix" else crafting_catalog.menu_options(key, catalog)
             eligible = 0
             for opt in opts:
                 affixes = [crafting_catalog.legacy_affix(aff)
@@ -129,14 +134,14 @@ def build_slavers(catalog: dict = None) -> dict:
             by_pool[key] = {"source_options": len(opts), "options_eligible": eligible}
             by_tier[tier]["source_options"] += len(opts)
             by_tier[tier]["options_eligible"] += eligible
-    source_options = crafting_catalog.count_menu_options(POOL_KEYS.values(), catalog)
+    source_options = sum(pool["source_options"] for pool in by_pool.values())
     coverage = {
         "source_options": source_options,
         "options_eligible": len(records),
         "options_split": 0,
         "by_pool": by_pool,
         "by_tier": by_tier,
-        "source": "gearplanner_crafting.json: " + ", ".join(POOL_KEYS.values()),
+        "source": "Prefix: https://ddowiki.com/?oldid=715666; Suffix/Extra/Bonus: gearplanner_crafting.json",
     }
     return {"records": records, "quarantined": [], "coverage": coverage,
             "source_options": source_options}
