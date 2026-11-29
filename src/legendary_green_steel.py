@@ -8,8 +8,8 @@ each slot takes at most one option from the pool keyed by the same pair. The
 shape is Viktranium's per-slot select-one (``src/viktranium.py``), applied per
 altar.
 
-The pool is sourced natively from the gear-planner crafting catalog's six
-``T<n> (Equipment|Weapon)`` menus (``crafting_catalog.legendary_green_steel_records``).
+Weapon choices come from the Wiki altar tables. Equipment choices still use the planner
+``T<n> (Equipment)`` menus (``crafting_catalog.legendary_green_steel_records``).
 No wiki_url gate, no type remap, no quarantine: every option in those menus
 records a Legendary Altar as its station, which ``container_registry`` asserts
 (#653) — that guard, not this module's name, is what keeps a relabelled pool out.
@@ -23,14 +23,14 @@ keys; #687 folded them into one family once #194 made both reachable.
 """
 from __future__ import annotations
 
-from src import crafting_catalog
+from src import crafting_catalog, lgs_weapon
 
 CLASSES = crafting_catalog.LEGENDARY_GREEN_STEEL_CLASSES
 TIERS = (1, 2, 3)
 
 
 def build_legendary_green_steel(catalog=None):
-    """Source the pool from ``gearplanner_crafting.json`` via ``crafting_catalog``.
+    """Build both ordinary altar pools and record their sources.
 
     Returns ``{records, quarantined, coverage, source_options}``. ``coverage``
     carries the totals the registry gate and the build's host loop read, plus a
@@ -48,12 +48,14 @@ def build_legendary_green_steel(catalog=None):
         for r in recs:
             by_tier[r["tier"]] = by_tier.get(r["tier"], 0) + 1
         by_class[item_class] = {
-            "source_options": crafting_catalog.count_menu_options(keys, catalog),
+            "source_options": (sum(len(lgs_weapon.options(t)) for t in TIERS) if item_class == "weapon"
+                               else crafting_catalog.count_menu_options(keys, catalog)),
             "options_eligible": len(recs),
             "by_tier": by_tier,
             "tiers_sourced": sorted(by_tier),
             "tiers_pending": sorted(t for t in TIERS if by_tier.get(t, 0) == 0),
-            "source": "gearplanner_crafting.json: " + ", ".join(keys),
+            "source": (", ".join(f"https://ddowiki.com/?oldid={rev}" for rev in lgs_weapon.REVISIONS.values())
+                       if item_class == "weapon" else "gearplanner_crafting.json: " + ", ".join(keys)),
         }
     source_options = sum(c["source_options"] for c in by_class.values())
     coverage = {
@@ -64,9 +66,7 @@ def build_legendary_green_steel(catalog=None):
         "quarantined": [],
         "pending": len(records) == 0,
         "by_class": by_class,
-        "source": "gearplanner_crafting.json: "
-                  + ", ".join(crafting_catalog.LEGENDARY_GREEN_STEEL_KEYS[(c, t)]
-                              for c in CLASSES for t in TIERS),
+        "source": "; ".join(c["source"] for c in by_class.values()),
         "note": "ONE multi-tier choice-slot pool for both Legendary Green Steel blank "
                 "classes (#687): options keyed by (item_class, tier) over the native "
                 "T1/T2/T3 Equipment and Weapon menus — the Altars of Invasion / "
