@@ -304,6 +304,7 @@ function affixEntries(v) {
     // "renders as a presence tick" meaning for any caller that wants it.
     return { text: `${name} +${a.value}${unit}${type}`, presenceName: null, markName: name };
   });
+  if (v.effect_note) entries.push({ text: v.effect_note, presenceName: null, markName: null });
   (v.scaling || []).forEach((s) => entries.push({
     text: `${s.stat} (scales to +${s.val_hi}${s.unit === "pct" ? "%" : ""})`, presenceName: null, markName: null }));
   // A Dinosaur Bone blank's value is its typed Dino slots, not affixes — surface

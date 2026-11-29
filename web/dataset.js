@@ -1267,6 +1267,7 @@ function buildPickerVocabulary(dataset) {
   // Migrate player input only. A raw item or flat HP affix keeps its own name.
   const aliases = {
     "Maximum Hit Points": "Conditioning",
+    "Improved Deception +17 (Bug: Provides +5 to bluff, not": "Bluff",
     "Absorb Enchantment Spells clicky": "Absorb Enchantment Spells",
     ...(ds._affixAliases || meta.affix_aliases || {}),
   };

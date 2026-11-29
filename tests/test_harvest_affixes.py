@@ -111,8 +111,8 @@ def test_the_build_stamps_the_switch():
     # 12 items (13 variants) freed, 23 affixes confirmed.
     # The #907 close-out read Eidolon's `29<u></u>` and declined Exceptional Resistance
     # (Reflex): 2 freed, 6 confirmed. The 18 still whole are accepted (evidence doc).
-    assert ha["replaced"] == 126 and ha["added"] == 32 and ha["kept_whole"] == 20
-    assert ha["complete_records"] == 5
+    assert ha["replaced"] == 126 and ha["added"] == 32 and ha["kept_whole"] == 19
+    assert ha["complete_records"] == 6
     assert ha["unchanged"] == 24225
     assert ha["weapon_kind_on_non_weapon"] == 7
 
@@ -144,3 +144,13 @@ def test_battered_shield_affixes_survive_planner_removal():
             ("Acid Guard", "Bool", 1), ("Acid Absorption", "Enhancement", "15"),
             ("Absorb Enchantment Spells", "Bool", 1),
         ]
+
+
+def test_epic_golden_guile_complete_affixes_survive_planner_removal():
+    raw = {"name": "Epic Golden Guile", "slot": "Necklace", "affixes": []}
+    result, stats = HA.apply([raw], HA.load())
+    assert stats["complete_records"] == 1
+    assert [(a["name"], a["type"], a["value"]) for a in result[0]["affixes"]] == [
+        ("Ghostly", "Bool", 1), ("Bluff", "Competence", "17"), ("Diplomacy", "Competence", "17"),
+        ("Alluring Skills Bonus", "Exceptional", "8"), ("Bluff", "Enhancement", "5"),
+    ]
