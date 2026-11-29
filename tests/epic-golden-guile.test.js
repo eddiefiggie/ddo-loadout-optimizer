@@ -23,6 +23,6 @@ test("#1043 Epic Golden Guile separates Bluff credit from its sneak-attack proc"
   }
   assert.deepStrictEqual(migratePriorities([obsolete, "Bluff"], vocab).priorities, ["Bluff"]);
   assert.ok(!vocab.known.has(obsolete));
-  assert.ok(item.affixes.some(a => a.name === "Bluff" && a.type === "Enhancement" && a.value === 5 && a.via === "Improved Deception"));
+  assert.ok(item.affixes.some(a => a.name === "Bluff" && a.type === "Enhancement" && a.value === 5 && a.via === "Epic Golden Guile’s Improved Deception"));
   assert.ok(affixText(item).some(line => line.includes("10%") && line.includes("vulnerable to sneak attacks")));
 });

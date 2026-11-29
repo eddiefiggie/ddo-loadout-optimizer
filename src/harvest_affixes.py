@@ -141,7 +141,7 @@ def apply(raw_items, shard: dict, switched=SWITCHED):
             if h.get("revid") != 630146 or h.get("unread") != ["<qualified>"]:
                 raise ValueError("Recheck Epic Golden Guile: qualified enchantment harvest changed")
             affixes = [{"name": n, "type": t, "value": fmt(n, v, t)} for n, t, v in h["affixes"]]
-            affixes.append({"name": "Bluff", "type": "Enhancement", "value": "5", "via": "Improved Deception"})
+            affixes.append({"name": "Bluff", "type": "Enhancement", "value": "5", "via": "Epic Golden Guile’s Improved Deception"})
             out.append(dict(it, affixes=affixes))
             stats["complete_records"] = stats.get("complete_records", 0) + 1
             continue
