@@ -75,7 +75,7 @@ def build_legendary_green_steel(catalog=None):
             by_tier[r["tier"]] = by_tier.get(r["tier"], 0) + 1
         by_class[item_class] = {
             "source_options": (sum(len(lgs_weapon.options(t)) for t in TIERS) if item_class == "weapon"
-                               else sum(len(lgs_equipment.GUARDS) + len(lgs_equipment.opposition_records(t)) for t in TIERS)
+                               else sum(len(lgs_equipment.GUARDS) + len(lgs_equipment.verified_equipment_rows(t)) for t in TIERS)
                                + crafting_catalog.count_menu_options(keys, catalog)),
             "options_eligible": len(recs),
             "by_tier": by_tier,

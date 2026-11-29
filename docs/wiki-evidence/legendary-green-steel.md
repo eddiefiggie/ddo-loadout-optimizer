@@ -156,10 +156,17 @@ Devastation. The source module retains the existing picker order.
 [Tier two, revision 698095](https://ddowiki.com/?oldid=698095) ·
 [Tier three, revision 697644](https://ddowiki.com/?oldid=697644)
 
-Fourteen options transfer. The retained summary gives first-tier magnitudes
+Fourteen single-stat Opposition options transfer. The retained summary gives first-tier magnitudes
 but does not explicitly name the save or resistance bonus types. All 18
 intensity options also stay planner-backed pending exact percentage-unit,
 bonus-type and channel corroboration against the current flat-unit records
-(including the Negative focus's Void channel). The 18 bundled skills and six
-special Opposition options are outside this transfer. Equipment still has
-49 planner choices across the three keys.
+(including the Negative focus's Void channel). The same three tier tables independently support 18 Escalation choices. Material
+pairs False Life (28/28/14 Profane/Insight/Quality) with Dexterity, Constitution,
+or Strength skills. Ethereal pairs Wizardry (151/151/75, same types) with Charisma,
+Wisdom or Intelligence skills. Skill bonuses are 22/11/6 Competence/Insight/Quality,
+with UMD 6/3/1. The existing skill expansion retains Spellcraft for Intelligence.
+The first two Negative Material Opposition recipes give blindness immunity with
++4 Insight against disease and fear immunity with +4 Insight against poison.
+Tier-three Negative resistance and the three periodic-healing recipes remain
+planner-backed. In total 34 choices transfer, leaving 29 across three raw menus.
+[Tier one, revision 698273](https://ddowiki.com/?oldid=698273)

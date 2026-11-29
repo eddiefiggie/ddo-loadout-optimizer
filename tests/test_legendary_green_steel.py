@@ -110,7 +110,7 @@ def test_material_dominion_guards_are_sourced_independently_of_equipment_menus()
     catalog = CC.load_catalog()
     for tier in (1, 2, 3):
         menu = catalog[f"T{tier} (Equipment)"]["*"]
-        assert len(menu) == (21 if tier == 1 else 14)
+        assert len(menu) == {1: 14, 2: 7, 3: 8}[tier]
         assert not any(r["affixes"][0]["name"].endswith(" Guard") for r in menu)
         menu.clear()
     records = lgs.build_legendary_green_steel(catalog)["records"]
@@ -134,10 +134,23 @@ def test_wiki_opposition_choices_survive_removing_residual_raw_options():
         (3, "Quality", 2, "Competence", 17, "Devastation"),
     ):
         choices = {r["name"]: r for r in records if r["tier"] == tier and r["item_class"] == "accessory"}
-        assert len(choices) == 13
+        assert len(choices) == (16 if tier == 2 else 15)
         for stat in ("Fortitude Save", "Reflex Save", "Will Save", "Acid Resistance",
                      "Cold Resistance", "Electric Resistance", "Fire Resistance"):
             bonus, points = (save_type, save) if stat.endswith(" Save") else (resist_type, resist)
             assert choices[stat]["source_stations"] == ["Legendary Altar of " + altar]
             assert choices[stat]["affixes"] == [
                 {"stat": stat, "bonus_type": bonus, "value": points, "unit": "flat"}]
+
+
+def test_bundled_skill_recipes_survive_removing_every_raw_equipment_option():
+    catalog = CC.load_catalog()
+    for tier in (1, 2, 3):
+        catalog[f"T{tier} (Equipment)"]["*"].clear()
+    records = lgs.build_legendary_green_steel(catalog)["records"]
+    for tier in (1, 2, 3):
+        choices = [r for r in records if r["tier"] == tier and r["item_class"] == "accessory"]
+        for stat in ("False Life", "Wizardry"):
+            group = [r for r in choices if r["name"] == stat]
+            assert len(group) == 3
+            assert len({tuple(a["stat"] for a in r["affixes"]) for r in group}) == 3

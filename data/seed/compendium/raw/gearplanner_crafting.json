@@ -43488,23 +43488,6 @@
             {
                 "affixes": [
                     {
-                        "name": "Blindness Immunity",
-                        "type": "Bool",
-                        "value": 1
-                    },
-                    {
-                        "name": "Proof Against Disease",
-                        "type": "Insight",
-                        "value": "4"
-                    }
-                ],
-                "quests": [
-                    "Legendary Altar of Invasion"
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Cold Resistance",
                         "type": "Enhancement",
                         "value": "50"
@@ -43520,57 +43503,6 @@
                         "name": "Electric Resistance",
                         "type": "Enhancement",
                         "value": "50"
-                    }
-                ],
-                "quests": [
-                    "Legendary Altar of Invasion"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "False Life",
-                        "type": "Profane",
-                        "value": "28"
-                    },
-                    {
-                        "name": "Nimble Skills Bonus",
-                        "type": "Competence",
-                        "value": "22"
-                    }
-                ],
-                "quests": [
-                    "Legendary Altar of Invasion"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "False Life",
-                        "type": "Profane",
-                        "value": "28"
-                    },
-                    {
-                        "name": "Concentration",
-                        "type": "Competence",
-                        "value": "22"
-                    }
-                ],
-                "quests": [
-                    "Legendary Altar of Invasion"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "False Life",
-                        "type": "Profane",
-                        "value": "28"
-                    },
-                    {
-                        "name": "Mighty Skills Bonus",
-                        "type": "Competence",
-                        "value": "22"
                     }
                 ],
                 "quests": [
@@ -43701,67 +43633,6 @@
                 "quests": [
                     "Legendary Altar of Invasion"
                 ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Wizardry",
-                        "type": "Profane",
-                        "value": "151"
-                    },
-                    {
-                        "name": "Alluring Skills Bonus",
-                        "type": "Competence",
-                        "value": "22"
-                    },
-                    {
-                        "name": "Use Magic Device",
-                        "type": "Competence",
-                        "value": "6"
-                    }
-                ],
-                "quests": [
-                    "Legendary Altar of Invasion"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Wizardry",
-                        "type": "Profane",
-                        "value": "151"
-                    },
-                    {
-                        "name": "Prudent Skills Bonus",
-                        "type": "Competence",
-                        "value": "22"
-                    }
-                ],
-                "quests": [
-                    "Legendary Altar of Invasion"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Wizardry",
-                        "type": "Profane",
-                        "value": "151"
-                    },
-                    {
-                        "name": "Astute Skills Bonus",
-                        "type": "Competence",
-                        "value": "22"
-                    },
-                    {
-                        "name": "Spellcraft",
-                        "type": "Competence",
-                        "value": "22"
-                    }
-                ],
-                "quests": [
-                    "Legendary Altar of Invasion"
-                ]
             }
         ]
     },
@@ -43773,57 +43644,6 @@
                         "name": "Acid Intensity",
                         "type": "Insight",
                         "value": "10"
-                    }
-                ],
-                "quests": [
-                    "Legendary Altar of Subjugation"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "False Life",
-                        "type": "Insight",
-                        "value": "28"
-                    },
-                    {
-                        "name": "Nimble Skills Bonus",
-                        "type": "Insight",
-                        "value": "11"
-                    }
-                ],
-                "quests": [
-                    "Legendary Altar of Subjugation"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "False Life",
-                        "type": "Insight",
-                        "value": "28"
-                    },
-                    {
-                        "name": "Concentration",
-                        "type": "Insight",
-                        "value": "11"
-                    }
-                ],
-                "quests": [
-                    "Legendary Altar of Subjugation"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "False Life",
-                        "type": "Insight",
-                        "value": "28"
-                    },
-                    {
-                        "name": "Mighty Skills Bonus",
-                        "type": "Insight",
-                        "value": "11"
                     }
                 ],
                 "quests": [
@@ -43860,23 +43680,6 @@
                         "name": "Ice Intensity",
                         "type": "Insight",
                         "value": "10"
-                    }
-                ],
-                "quests": [
-                    "Legendary Altar of Subjugation"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Immunity to Fear",
-                        "type": "Bool",
-                        "value": 1
-                    },
-                    {
-                        "name": "Proof Against Poison",
-                        "type": "Insight",
-                        "value": "4"
                     }
                 ],
                 "quests": [
@@ -43923,67 +43726,6 @@
                 "quests": [
                     "Legendary Altar of Subjugation"
                 ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Wizardry",
-                        "type": "Insight",
-                        "value": "151"
-                    },
-                    {
-                        "name": "Alluring Skills Bonus",
-                        "type": "Insight",
-                        "value": "11"
-                    },
-                    {
-                        "name": "Use Magic Device",
-                        "type": "Insight",
-                        "value": "3"
-                    }
-                ],
-                "quests": [
-                    "Legendary Altar of Subjugation"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Wizardry",
-                        "type": "Insight",
-                        "value": "151"
-                    },
-                    {
-                        "name": "Prudent Skills Bonus",
-                        "type": "Insight",
-                        "value": "11"
-                    }
-                ],
-                "quests": [
-                    "Legendary Altar of Subjugation"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Wizardry",
-                        "type": "Insight",
-                        "value": "151"
-                    },
-                    {
-                        "name": "Astute Skills Bonus",
-                        "type": "Insight",
-                        "value": "11"
-                    },
-                    {
-                        "name": "Spellcraft",
-                        "type": "Insight",
-                        "value": "11"
-                    }
-                ],
-                "quests": [
-                    "Legendary Altar of Subjugation"
-                ]
             }
         ]
     },
@@ -44012,57 +43754,6 @@
                         "name": "Negative Resistance",
                         "type": "Enhancement",
                         "value": "25"
-                    }
-                ],
-                "quests": [
-                    "Legendary Altar of Devastation"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "False Life",
-                        "type": "Quality",
-                        "value": "14"
-                    },
-                    {
-                        "name": "Nimble Skills Bonus",
-                        "type": "Quality",
-                        "value": "6"
-                    }
-                ],
-                "quests": [
-                    "Legendary Altar of Devastation"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "False Life",
-                        "type": "Quality",
-                        "value": "14"
-                    },
-                    {
-                        "name": "Concentration",
-                        "type": "Quality",
-                        "value": "6"
-                    }
-                ],
-                "quests": [
-                    "Legendary Altar of Devastation"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "False Life",
-                        "type": "Quality",
-                        "value": "14"
-                    },
-                    {
-                        "name": "Mighty Skills Bonus",
-                        "type": "Quality",
-                        "value": "6"
                     }
                 ],
                 "quests": [
@@ -44140,67 +43831,6 @@
                         "name": "Void Intensity",
                         "type": "Quality",
                         "value": "5"
-                    }
-                ],
-                "quests": [
-                    "Legendary Altar of Devastation"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Wizardry",
-                        "type": "Quality",
-                        "value": "75"
-                    },
-                    {
-                        "name": "Alluring Skills Bonus",
-                        "type": "Quality",
-                        "value": "6"
-                    },
-                    {
-                        "name": "Use Magic Device",
-                        "type": "Quality",
-                        "value": "1"
-                    }
-                ],
-                "quests": [
-                    "Legendary Altar of Devastation"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Wizardry",
-                        "type": "Quality",
-                        "value": "75"
-                    },
-                    {
-                        "name": "Prudent Skills Bonus",
-                        "type": "Quality",
-                        "value": "6"
-                    }
-                ],
-                "quests": [
-                    "Legendary Altar of Devastation"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Wizardry",
-                        "type": "Quality",
-                        "value": "75"
-                    },
-                    {
-                        "name": "Astute Skills Bonus",
-                        "type": "Quality",
-                        "value": "6"
-                    },
-                    {
-                        "name": "Spellcraft",
-                        "type": "Quality",
-                        "value": "6"
                     }
                 ],
                 "quests": [
