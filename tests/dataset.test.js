@@ -839,7 +839,7 @@ test("picker: no dropdown suggestion is unsourced (dead-entry guard)", () => {
       Object.values(o).forEach(walk);
     }
   };
-  for (const k of ["dino_inserts", "viktranium", "seal", "legendary_green_steel",
+  for (const k of ["dino_inserts", "viktranium", "seal", "legendary_green_steel", "slavers",
                    "nearly_complete", "membership_set_defs", "augment_set_defs"]) {
     walk(realData[k]);
   }
@@ -2635,7 +2635,7 @@ function _scorableNames(ds, raw) {
     (v.roll_groups || []).forEach((g) => (g.options || []).forEach(add));
   }
   for (const key of ["dino_inserts", "seal", "viktranium", "nearly_complete",
-                     "essence_crafting", "legendary_green_steel"]) {
+                     "essence_crafting", "legendary_green_steel", "slavers"]) {
     for (const r of (raw[key] || [])) { add(r); (r.affixes || []).forEach(add); }
   }
   for (const defs of [raw.membership_set_defs, raw.augment_set_defs, raw.set_defs]) {
