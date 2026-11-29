@@ -75,13 +75,14 @@ def build_legendary_green_steel(catalog=None):
             by_tier[r["tier"]] = by_tier.get(r["tier"], 0) + 1
         by_class[item_class] = {
             "source_options": (sum(len(lgs_weapon.options(t)) for t in TIERS) if item_class == "weapon"
-                               else len(TIERS) * len(lgs_equipment.GUARDS) + crafting_catalog.count_menu_options(keys, catalog)),
+                               else sum(len(lgs_equipment.GUARDS) + len(lgs_equipment.verified_equipment_rows(t)) for t in TIERS)
+                               + crafting_catalog.count_menu_options(keys, catalog)),
             "options_eligible": len(recs),
             "by_tier": by_tier,
             "tiers_sourced": sorted(by_tier),
             "tiers_pending": sorted(t for t in TIERS if by_tier.get(t, 0) == 0),
             "source": (", ".join(f"https://ddowiki.com/?oldid={rev}" for rev in lgs_weapon.REVISIONS.values())
-                       if item_class == "weapon" else "Wiki Material Dominion Guard augments and gearplanner_crafting.json: " + ", ".join(keys)),
+                       if item_class == "weapon" else "Wiki Material Dominion Guards and T2/T3 Opposition saves/resistances (revisions 698095, 697644), plus gearplanner_crafting.json: " + ", ".join(keys)),
         }
     source_options = sum(c["source_options"] for c in by_class.values())
     coverage = {

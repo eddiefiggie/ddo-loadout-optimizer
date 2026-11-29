@@ -34,3 +34,69 @@ def guard_records(tier):
         "effect_detail": f"{name}: chance to deal {dice}d6 {damage} damage when hit",
         "wiki_url": f"https://ddowiki.com/?oldid={revisions[index]}",
     } for name, (damage, revisions) in GUARDS.items()]
+
+
+# Positions within the equipment menu before the six Guard rows are inserted.
+# The source table groups recipes by focus; the application retains its picker order.
+_OPPOSITION_ORDER = {
+    2: (5, 9, 10, 11, 12, 14, 17),
+    3: (6, 9, 10, 11, 12, 14, 17),
+}
+
+
+def opposition_records(tier):
+    """T2/T3 Ethereal saves and the four single-element Material resistances."""
+    if tier not in _OPPOSITION_ORDER:
+        return []
+    save_type, save_value, resist_type, resist_value = {
+        2: ("Insight", 7, "Insight", 25),
+        3: ("Quality", 2, "Competence", 17),
+    }[tier]
+    records = []
+    for name in ("Fortitude Save", "Acid Resistance", "Cold Resistance", "Electric Resistance",
+                 "Fire Resistance", "Reflex Save", "Will Save"):
+        bonus, value = (save_type, save_value) if name.endswith(" Save") else (resist_type, resist_value)
+        records.append({
+            "name": name, "item_class": "accessory", "tier": tier,
+            "tier_key": f"T{tier} (Equipment)", "ml": None,
+            "affixes": [{"stat": name, "bonus_type": bonus, "value": value, "unit": "flat"}],
+            "source_stations": ["Legendary Altar of " + ALTARS[tier]],
+        })
+    return list(zip(_OPPOSITION_ORDER[tier], records))
+
+
+def bundled_records(tier):
+    """Material/Ethereal Escalation and the verified Negative Opposition pairs."""
+    i = tier - 1
+    base_type = ("Profane", "Insight", "Quality")[i]
+    skill_type = ("Competence", "Insight", "Quality")[i]
+    skill = (22, 11, 6)[i]
+
+    def affix(stat, bonus, value):
+        return {"stat": stat, "bonus_type": bonus, "value": value, "unit": "flat"}
+
+    def row(position, affixes):
+        return position, {"name": affixes[0]["stat"], "item_class": "accessory",
+                          "tier": tier, "tier_key": f"T{tier} (Equipment)", "ml": None,
+                          "affixes": affixes, "source_stations": ["Legendary Altar of " + ALTARS[tier]]}
+
+    records = []
+    for offset, skill_name in enumerate(("Nimble Skills Bonus", "Concentration", "Mighty Skills Bonus")):
+        records.append(row((5, 1, 2)[i] + offset, [
+            affix("False Life", base_type, (28, 28, 14)[i]), affix(skill_name, skill_type, skill)]))
+    for offset, skill_name in enumerate(("Alluring Skills Bonus", "Prudent Skills Bonus", "Astute Skills Bonus")):
+        affixes = [affix("Wizardry", base_type, (151, 151, 75)[i]), affix(skill_name, skill_type, skill)]
+        if skill_name == "Alluring Skills Bonus":
+            affixes.append(affix("Use Magic Device", skill_type, (6, 3, 1)[i]))
+        if skill_name == "Astute Skills Bonus":
+            affixes.append(affix("Spellcraft", skill_type, skill))
+        records.append(row(18 + offset, affixes))
+    if tier == 1:
+        records.append(row(2, [affix("Blindness Immunity", "Bool", 1), affix("Proof Against Disease", "Insight", 4)]))
+    if tier == 2:
+        records.append(row(8, [affix("Immunity to Fear", "Bool", 1), affix("Proof Against Poison", "Insight", 4)]))
+    return records
+
+
+def verified_equipment_rows(tier):
+    return sorted(opposition_records(tier) + bundled_records(tier), key=lambda entry: entry[0])

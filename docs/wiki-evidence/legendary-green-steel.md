@@ -143,3 +143,30 @@ altar and effect. They do not contain an ingredient shopping list or an
 individual insert ML. The retained receipts do not establish exact ingredient
 quantities for these 18 recipes. The remaining equipment menus supply 21
 choices per altar, 63 in total. The 75 Wiki weapon choices are separate.
+
+## Tier-two and tier-three Opposition transfers (.38)
+
+The six equipment Ethereal Opposition focus rows collapse into three saves:
+Air and Fire give Reflex, Earth and Negative give Fortitude, and Water and
+Positive give Will. Tier two grants +7 Insight and tier three +2 Quality.
+Material Opposition gives resistance to electricity (Air), acid (Earth),
+fire (Fire), or cold (Water). Tier two grants +25 Insight and tier three
++17 Competence. These are points. The two altars are Subjugation and
+Devastation. The source module retains the existing picker order.
+[Tier two, revision 698095](https://ddowiki.com/?oldid=698095) ·
+[Tier three, revision 697644](https://ddowiki.com/?oldid=697644)
+
+Fourteen single-stat Opposition options transfer. The retained summary gives first-tier magnitudes
+but does not explicitly name the save or resistance bonus types. All 18
+intensity options also stay planner-backed pending exact percentage-unit,
+bonus-type and channel corroboration against the current flat-unit records
+(including the Negative focus's Void channel). The same three tier tables independently support 18 Escalation choices. Material
+pairs False Life (28/28/14 Profane/Insight/Quality) with Dexterity, Constitution,
+or Strength skills. Ethereal pairs Wizardry (151/151/75, same types) with Charisma,
+Wisdom or Intelligence skills. Skill bonuses are 22/11/6 Competence/Insight/Quality,
+with UMD 6/3/1. The existing skill expansion retains Spellcraft for Intelligence.
+The first two Negative Material Opposition recipes give blindness immunity with
++4 Insight against disease and fear immunity with +4 Insight against poison.
+Tier-three Negative resistance and the three periodic-healing recipes remain
+planner-backed. In total 34 choices transfer, leaving 29 across three raw menus.
+[Tier one, revision 698273](https://ddowiki.com/?oldid=698273)

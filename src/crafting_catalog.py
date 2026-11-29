@@ -261,6 +261,12 @@ def legendary_green_steel_records(catalog: dict = None) -> list:
             if item_class == "accessory":
                 if any(r["name"] in lgs_equipment.GUARDS for r in tier_records):
                     raise CraftingCatalogError(f"Duplicate Wiki-owned Guard in {tier_key}")
+                verified = lgs_equipment.verified_equipment_rows(tier)
+                owned_names = {row["name"] for _, row in verified}
+                if any(r["name"].removeprefix("Inherent ").removesuffix(" -") in owned_names for r in tier_records):
+                    raise CraftingCatalogError(f"Duplicate Wiki-owned equipment effect in {tier_key}")
+                for position, row in verified:
+                    tier_records.insert(position, row)
                 guards = sorted(lgs_equipment.guard_records(tier), key=lambda r: r["name"])
                 for position, guard in zip(lgs_equipment.PICKER_POSITIONS[tier], guards):
                     tier_records.insert(position, guard)
