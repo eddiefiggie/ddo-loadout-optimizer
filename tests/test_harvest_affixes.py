@@ -64,8 +64,8 @@ def test_a_switched_record_the_harvest_never_saw_is_refused():
 
 
 def test_a_weapon_kind_on_a_non_weapon_keeps_the_item_whole():
-    gp = _rec("Shield of Tireless Aid", [("Enhancement Bonus (Armor)", "Enhancement", "+5")], slot="Offhand")
-    out, st = _apply([gp], {"Shield of Tireless Aid": {"affixes": [["Enhancement Bonus (Weapon)", "Enhancement", 5]]}})
+    gp = _rec("Unreviewed Shield", [("Enhancement Bonus (Armor)", "Enhancement", "+5")], slot="Offhand")
+    out, st = _apply([gp], {"Unreviewed Shield": {"affixes": [["Enhancement Bonus (Weapon)", "Enhancement", 5]]}})
     assert out[0] is gp and st["weapon_kind_on_non_weapon"] == 1
 
 
@@ -203,5 +203,82 @@ def test_charged_robes_have_complete_wiki_lists_without_planner_affixes():
     shard = HA.load()
     for name, affixes in expected.items():
         result, stats = HA.apply([{"name": name, "slot": "Armor", "affixes": []}], shard)
+        assert [(a["name"], a["type"], a["value"]) for a in result[0]["affixes"]] == affixes
+        assert stats["complete_records"] == 1
+
+
+def test_reviewed_offhands_have_complete_wiki_lists_without_planner_affixes():
+    expected = {
+        "Bijio": [
+            ('Armor Class', 'Shield', '11'),
+            ('Universal Spell Power', 'Implement', '15'),
+            ('Enhancement Bonus (Armor)', 'Enhancement', '+5'),
+            ('Proof Against Poison', 'Enhancement', '6'),
+            ('Proof Against Disease', 'Enhancement', '6'),
+            ('Fire Absorption', 'Enhancement', '20'),
+            ('Efficient Metamagic - Empower Healing', 'Enhancement', '1'),
+            ('Positive Spell Power', 'Equipment', '72'),
+        ],
+        "Crystalline Ward": [
+            ('Armor Class', 'Shield', '12'),
+            ('Universal Spell Power', 'Implement', '15'),
+            ('Enhancement Bonus (Armor)', 'Enhancement', '+5'),
+            ('Arcane Casting Dexterity', 'Untyped', '5'),
+            ('Potency', 'Equipment', '60'),
+            ('Magical Sheltering', 'Insight', '9'),
+            ('Magical Sheltering', 'Quality', '4'),
+        ],
+        "Dalorent's Seal": [
+            ('Armor Class', 'Shield', '8'),
+            ('Universal Spell Power', 'Implement', '12'),
+            ('Enhancement Bonus (Armor)', 'Enhancement', '+4'),
+            ('Sacred', 'Bool', 1),
+            ('Positive Spell Power', 'Equipment', '60'),
+            ('Radiance', 'Equipment', '60'),
+            ('Lesser Turning', 'Bool', 1),
+        ],
+        "Dethek Runestone": [
+            ('Armor Class', 'Shield', '23'),
+            ('Universal Spell Power', 'Implement', '39'),
+            ('Enhancement Bonus (Armor)', 'Enhancement', '+13'),
+            ('Permanent Efficacy', 'Bool', 1),
+            ('Positive Spell Power', 'Insight', '71'),
+            ('Armor Class', 'Natural', '13'),
+            ('Stone Paws', 'Bool', 1),
+            ('Runic Revitalization', 'Bool', 1),
+        ],
+        "Legendary Crystalline Ward": [
+            ('Armor Class', 'Shield', '27'),
+            ('Universal Spell Power', 'Implement', '29'),
+            ('Enhancement Bonus (Armor)', 'Enhancement', '+15'),
+            ('Arcane Casting Dexterity', 'Untyped', '10'),
+            ('Potency', 'Equipment', '98'),
+            ('Magical Sheltering', 'Insight', '16'),
+            ('Magical Sheltering', 'Quality', '8'),
+        ],
+        "Shield of Tireless Aid": [
+            ('Armor Class', 'Shield', '10'),
+            ('Universal Spell Power', 'Implement', '15'),
+            ('Enhancement Bonus (Armor)', 'Enhancement', '+5'),
+            ('Positive Spell Power', 'Equipment', '66'),
+            ('Healing Amplification', 'Exceptional', '20'),
+            ('Healers Bounty', 'Bool', 1),
+        ],
+        "Sphere of Waves": [
+            ('Universal Spell Power', 'Implement', '28'),
+            ('Enhancement Bonus', 'Enhancement', '+15'),
+            ('Paragon Cerulean Wave', 'Bool', 1),
+            ('Frozen Storm Lore', 'Equipment', '21'),
+            ('Power of the Frozen Storm', 'Equipment', '145'),
+            ('Cold Resistance', 'Enhancement', '51'),
+        ],
+        "Thunder-Forged Orb": [
+            ('Enhancement Bonus', 'Enhancement', '+9'),
+            ('Thunder-Forged', 'Bool', 1),
+        ],
+    }
+    shard = HA.load()
+    for name, affixes in expected.items():
+        result, stats = HA.apply([{"name": name, "slot": "Offhand", "affixes": []}], shard)
         assert [(a["name"], a["type"], a["value"]) for a in result[0]["affixes"]] == affixes
         assert stats["complete_records"] == 1
