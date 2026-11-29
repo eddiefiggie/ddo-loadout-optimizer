@@ -39,7 +39,7 @@ class CraftingCatalogError(KeyError):
 
 
 def load_catalog(path: str = CRAFTING_PATH) -> dict:
-    """Load the native crafting catalog (the 83-key dict).
+    """Load the native crafting catalog (the remaining upstream pools).
 
     Corrections to the catalog merge HERE rather than at a call site, because there
     are two: the main build and the referential-integrity check that validates every

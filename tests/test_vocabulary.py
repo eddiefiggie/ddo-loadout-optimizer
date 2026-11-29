@@ -22,8 +22,7 @@ def test_registries_generate_nonempty_and_deterministic():
     assert r1 == r2, "registry generation must be deterministic"
     assert len(r1["affix_names"]) > 1000, "expected the full affix-name vocabulary"
     assert len(r1["bonus_types"]) > 30, "expected the bonus-type vocabulary"
-    # 397c673 — 84 not 83: upstream added the `Active` pool.
-    assert len(r1["crafting_slots"]) == 87, "expected the 87 crafting-slot keys"  # c36b45e: +3 Upgradeable
+    assert len(r1["crafting_slots"]) == 76, "72 raw keys plus four Wiki seal labels"
     # sorted (deterministic) order
     assert r1["affix_names"] == sorted(r1["affix_names"])
 

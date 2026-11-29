@@ -20,7 +20,6 @@ import sys
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 
 from src import crafting_set_names as CSN  # noqa: E402
-from src import crafting_catalog  # noqa: E402
 from src import slavers  # noqa: E402
 
 ITEMS = os.path.join(os.path.dirname(__file__), "..", "web", "data", "items.json")
@@ -95,24 +94,14 @@ def test_guard_fires_on_a_missing_pool_and_on_a_malformed_entry():
 
 # --- the shipped shard, against the real catalog -------------------------------------
 
-def test_the_shipped_corrections_are_live_and_reach_the_real_pools():
-    corrections = CSN.load()
-    assert corrections, "refuse to pass over zero corrections"
-    cat = crafting_catalog.load_catalog()
-    for corr in corrections:
-        names = [o.get("set") for o in cat[corr["pool"]]["*"]]
-        assert corr["canonical_set"] in names, corr
-        assert corr["source_set"] not in names, corr
-        # Evidence is not optional and the guard above proves it; assert it is
-        # actually present on what ships, not merely required in the abstract.
-        assert corr["wiki_url"] and corr["verified"] and corr["evidence"], corr
+def test_retired_pool_corrections_are_empty():
+    assert CSN.load() == []
 
 
 def test_both_tiers_name_the_catalogs_spelling_after_the_correction():
-    cat = crafting_catalog.load_catalog()
-    assert slavers.set_names_for_tier("heroic", cat) == [
+    assert slavers.set_names_for_tier("heroic") == [
         "Slave Lord's Might", "Slave Lord's Sorcery", "Slave's Endurance"]
-    assert slavers.set_names_for_tier("legendary", cat) == [
+    assert slavers.set_names_for_tier("legendary") == [
         "Legendary Slave Lord's Might", "Legendary Slave Lord's Sorcery",
         "Legendary Slave's Endurance"]
 

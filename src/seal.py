@@ -51,6 +51,128 @@ _SEAL_DOMAIN = {"Undeath": "clothing/jewelry", "Fire": "weapons",
                 "Gloom": "equipment/accessories", "Mist": "weapons"}
 
 
+# Exact rendered host rosters, DDO Wiki revisions 601290, 601291, 626548, 626547.
+_HOSTS = {
+    "Fire": [
+        "Aeon, the Blazing Reign",
+        "Bastard Sword of the Undying Age",
+        "Battle Axe of the Undying Age",
+        "Blessed Longsword of the Undying Age",
+        "Booming Longsword of the Undying Age",
+        "Brimstone, the Heart of the Dracolich",
+        "Burning Longsword of the Undying Age",
+        "Caustic Longsword of the Undying Age",
+        "Club of the Undying Age",
+        "Dagger of the Undying Age",
+        "Dart of the Undying Age",
+        "Deathly Longsword of the Undying Age",
+        "Dwarven Waraxe of the Undying Age",
+        "Falchion of the Undying Age",
+        "Finality, the Fall of the Sun",
+        "Flamefang, the Blazing Bite",
+        "Folly, the Thorn of Cormanthyr",
+        "Freezing Longsword of the Undying Age",
+        "Gleaming Longsword of the Undying Age",
+        "Great Crossbow of the Undying Age",
+        "Greataxe of the Undying Age",
+        "Greatclub of the Undying Age",
+        "Greatsword of the Undying Age",
+        "Hand Axe of the Undying Age",
+        "Handwraps of the Undying Age",
+        "Heavy Crossbow of the Undying Age",
+        "Heavy Mace of the Undying Age",
+        "Heavy Pick of the Undying Age",
+        "Kama of the Undying Age",
+        "Khopesh of the Undying Age",
+        "Kindling, the Twin Flames of the City",
+        "Kinetic Longsword of the Undying Age",
+        "Kukri of the Undying Age",
+        "Light Crossbow of the Undying Age",
+        "Light Hammer of the Undying Age",
+        "Light Mace of the Undying Age",
+        "Light Pick of the Undying Age",
+        "Longbow of the Undying Age",
+        "Longsword of the Undying Age",
+        "Maul of the Undying Age",
+        "Maw, the Dracolich's Bite",
+        "Mending Longsword of the Undying Age",
+        "Morningstar of the Undying Age",
+        "Nova, the Wild Star",
+        "Omen, Herald of the Fall",
+        "Palisade, the Ward of Karliath",
+        "Quarterstaff of the Undying Age",
+        "Rapier of the Undying Age",
+        "Reflection of the Artblade",
+        "Reflection of the Crownblade",
+        "Reflection of the Warblade",
+        "Repeating Heavy Crossbow of the Undying Age",
+        "Repeating Light Crossbow of the Undying Age",
+        "Scimitar of the Undying Age",
+        "Shocking Longsword of the Undying Age",
+        "Shortbow of the Undying Age",
+        "Shortsword of the Undying Age",
+        "Shuriken of the Undying Age",
+        "Sickle of the Undying Age",
+        "Spur, the Claw of Death",
+        "Throwing Axe of the Undying Age",
+        "Throwing Dagger of the Undying Age",
+        "Throwing Hammer of the Undying Age",
+        "Warhammer of the Undying Age"
+    ],
+    "Undeath": [
+        "Bauble of Draconic Resistance",
+        "Bracers of the Battlerager",
+        "Breath of Vitality",
+        "Death's Deferral",
+        "Dracolich's Eye",
+        "Footfalls of the Dracolich",
+        "Ophael's Cincture",
+        "Red Wizard's Sight",
+        "Thayan Pactmage's Bangle"
+    ],
+    "Gloom": [
+        "Rocard, Champion's Cuffs",
+        "Syne, the Way of the Melody",
+        "The Hydra's Heart",
+        "Trifalny, Gauntlet of Grace"
+    ],
+    "Mist": [
+        "Acera, the Dissolution of All",
+        "Acrida, the Caustic Arbalest",
+        "Amplin, the Channeling Bolt",
+        "Arctica, the Mystic Cold",
+        "Audion, the Shattering Way",
+        "Caustica, the Volley of Pain",
+        "Clank, the Echo of Despair",
+        "Clatter, the Blunted Edge",
+        "Collision, the Unstoppable Arcana",
+        "Conduct, the Bolt of Rage",
+        "Erosion, the Crumbling Arcana",
+        "Iceshard, the Bitter Bite",
+        "Kinesis, the Hidden Force",
+        "Lash, the Arbalest of Arcs",
+        "Soniar, the Echo of Pain",
+        "Statica, the Concentrated Charge",
+        "Waste, the Weak's End",
+        "Wither, the Venomous Voice"
+    ]
+}
+SEAL_BY_HOST = {host: family for family, hosts in _HOSTS.items() for host in hosts}
+
+
+_SEAL_LABELS = {f"Sealed in {family}" for family in SEAL_TYPES}
+
+
+def crafting_labels(item):
+    """Replace upstream seal declarations with the Wiki host's display label."""
+    labels = [c for c in item.get("crafting") or []
+              if not isinstance(c, str) or c not in _SEAL_LABELS]
+    family = SEAL_BY_HOST.get(item.get("name"))
+    if family:
+        labels.insert(0, f"Sealed in {family}")
+    return labels
+
+
 def normalize_seal_type(name):
     """Fold a "Sealed in X" name (or a bare "X") to its canonical seal type.
     Returns None if unrecognized."""
@@ -161,7 +283,7 @@ def build_seal() -> dict:
         "source": "DDO Wiki Ritual Table and Augmentation Altar",
         "station_sources": {"Ritual Table": "https://ddowiki.com/?oldid=640738",
                             "Augmentation Altar": "https://ddowiki.com/?oldid=683831"},
-        "item_hosts": "Resolved from upstream item seal markers.",
+        "item_hosts": "Exact titles from DDO Wiki seal enchantment host lists.",
         "note": "Each slot accepts one effect. A new selection replaces the previous one. "
                 "Fire and Mist procs carry presence only.",
     }

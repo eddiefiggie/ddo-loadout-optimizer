@@ -78,13 +78,10 @@ def parse_set_bonus_label(label) -> str | None:
     return "legendary" if m.group(1) else "heroic"
 
 
-def set_names_for_tier(tier: str, catalog: dict = None) -> list:
-    """The set names the tier's `Slaver's Set Bonus` pool offers, in native order.
-    NOT filtered to sets the catalog defines — that resolution, and the
-    disclosure of the names it drops, is `membership.attach_slavers_set_bonus_slots`."""
-    catalog = crafting_catalog.load_catalog() if catalog is None else catalog
-    return [o.get("set") for o in crafting_catalog.menu_options(SET_BONUS_KEYS[tier], catalog)
-            if o.get("set")]
+def set_names_for_tier(tier: str) -> list:
+    """Station choices (Wiki 715666), using the named-set identities (730838)."""
+    prefix = {"heroic": "", "legendary": "Legendary "}[tier]
+    return [prefix + name for name in ("Slave Lord's Might", "Slave Lord's Sorcery", "Slave's Endurance")]
 
 
 def _option_name(affixes: list) -> str:
