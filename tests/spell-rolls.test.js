@@ -25,3 +25,25 @@ atest("all 90 verified spell roll options pivot on their host without granting a
   }
   assert.strictEqual(checked, 90);
 });
+
+atest("each Prismatic Cloak grants its verified Wizardry alone when ranked first", async () => {
+  const { dataset, highs } = await solveEnv();
+  const hosts = dataset.items.filter(i => i.variant_id.startsWith("Prismatic Cloak, "));
+  assert.strictEqual(hosts.length, 30);
+  for (const host of hosts) {
+    const [group] = host.roll_groups;
+    assert.strictEqual(group.options.length, 13);
+    assert.deepStrictEqual(group.options.map(o => o.stat), ["Accuracy", "Armor Class", "Bluff",
+      "Concentration", "Diplomacy", "Haggle", "Heal", "Intimidate", "Listen", "Search",
+      "Spellcraft", "Spot", "Wizardry"]);
+    const isolated = {...host, affixes: [], scaling: [], set_bonus: [], parsed_set_bonuses: []};
+    const result = await solveLexicographic({
+      targets: ["Wizardry", "Accuracy"], mlCap: 36,
+      worn: [{slot: host.slot, cardinality: 1, variants: [isolated]}],
+    }, highs);
+    assert.strictEqual(result.status, "optimal");
+    assert.strictEqual(result.effective.Wizardry, /level 1/.test(host.variant_id) ? 150 : 250);
+    assert.strictEqual(result.effective.Accuracy || 0, 0);
+    assert.deepStrictEqual(result.rollPlaced.map(r => r.stat), ["Wizardry"]);
+  }
+});
