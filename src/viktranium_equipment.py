@@ -3,7 +3,7 @@ from collections import defaultdict
 
 from src.viktranium_recipes import CHANNELS, RECIPE, insert_source
 
-STAFF_MENUS = ("Dolorous (Weapon) (quarterstaff)", "Melancholic (Weapon) (quarterstaff)")
+HELD_STAFF_MENU = "Melancholic (Weapon) (quarterstaff)"
 
 
 def recipe_menus():
@@ -44,7 +44,9 @@ def recipe_menus():
     pair(mel, "Melancholic Arcana", [("Potency", "Equipment", 41, 111)])
     pair(mel, "Melancholic Shadows", [("Magical Efficiency", "Enhancement", "5%", "10%")])
     pair(mel, "Melancholic Dimlight", [("Spell Penetration", "Equipment", 5, 9)])
-    pair(dol, "Dolorous Focus", [("Spell Focus Mastery", "Equipment", 2, 5)])
+    put(dol, "Dolorous Focus (heroic)", 0, [("Spell Focus Mastery", "Equipment", 2)])
+    put(dol, "Dolorous Focus (legendary)", 1, [("Spell Focus Mastery", "Equipment", 8)],
+        source=insert_source(737162))
     for element, channel in (("Acid", "Corrosion"), ("Cold", "Glaciation"), ("Electric", "Magnetism"),
                              ("Fire", "Combustion"), ("Force", "Impulse"), ("Light", "Radiance"),
                              ("Negative", "Nullification"), ("Positive", "Devotion"),
@@ -63,10 +65,10 @@ def recipe_menus():
                 source=insert_source(737122) if name == "Acid" else RECIPE)
     for key, effect, tier, revision in ((mel, "Arcana", 0, 737644), (mel, "Arcana", 1, 737645),
                                         (mel, "Dimlight", 0, 737662), (mel, "Dimlight", 1, 737663),
-                                        (dol, "Focus", 0, 737161)):
+                                        (dol, "Focus", 0, 737161), (dol, "Focus", 1, 737162)):
         name = f"{key.split()[0]} {effect} ({('heroic', 'legendary')[tier]})"
         base = menus[key][name]
-        extra = ("Universal Spell Lore", "Exceptional", "2%") if key == dol else (
+        extra = ("Universal Spell Lore", "Exceptional", ("2%", "5%")[tier]) if key == dol else (
             "Spell Focus Mastery", "Exceptional", (1, 2)[tier])
         grants = [extra, ("Universal Spell Power", "Implement", (4, 15)[tier])]
         put(key + " (quarterstaff)", name, tier, grants + [
@@ -82,6 +84,10 @@ def recipe_menus():
                                      ("Profane DCs", "Spell Focus Mastery", "Profane", 1, 2),
                                      ("Sacred DCs", "Spell Focus Mastery", "Sacred", 1, 2)):
         pair(acc, "Woeful " + name, [(stat, bonus, h, l)])
+    for tier, label, revision in ((0, "heroic", 738489), (1, "legendary", 738490)):
+        put(acc, f"Woeful Enhanced Ghostly ({label})", tier, [
+            ("Enhanced Ghostly", "Bool", 1), ("Hide", "Enhancement", 5),
+            ("Move Silently", "Enhancement", 5)], source=insert_source(revision))
     pair(acc, "Woeful Relentless Fury", [presence("Relentless Fury")])
     for element, channel in CHANNELS.items():
         put(acc, f"Woeful: {element} Spell Crit Chance", 1,
@@ -110,7 +116,7 @@ def with_wiki_menus(catalog):
     menus = recipe_menus()
     for key, owned in menus.items():
         combined = {o["name"]: o for o in catalog.get(key, {}).get("*", [])}
-        if key in STAFF_MENUS:
+        if key == HELD_STAFF_MENU:
             # Only the Implement magnitude still comes from the historical option.
             # Its presence and all other grants are explicit in the recipe table.
             base = menus[key.removesuffix(" (quarterstaff)")]
@@ -120,10 +126,7 @@ def with_wiki_menus(catalog):
                 option = combined[name]
                 tier = int(option["ml"] >= 30)
                 implement, = [a for a in option["affixes"] if a["type"] == "Implement"]
-                if key.startswith("Dolorous"):
-                    extra = dict(name="Universal Spell Lore", type="Exceptional", value=("2%", "5%")[tier])
-                else:
-                    extra = dict(name="Spell Focus Mastery", type="Exceptional", value=(1, 2)[tier])
+                extra = dict(name="Spell Focus Mastery", type="Exceptional", value=(1, 2)[tier])
                 combined[name] = dict(option, affixes=[extra, implement, *base[name]["affixes"]])
         combined.update(owned)
         # Historic relocation appended these two entries after the ordinary menu.

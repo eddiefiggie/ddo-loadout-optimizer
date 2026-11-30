@@ -121,19 +121,14 @@ def test_per_item_hosts_reports_the_hosts_each_pool_really_covers():
     assert set(built) == hosts["Nearly Finished"] | hosts["Almost There"]
 
 
-def test_a_host_whose_options_carry_no_affix_is_not_covered():
-    """An empty option list would mark a slot and then offer nothing to put in
-    it — the inert slot the marker exists to prevent, re-created by the gate
-    itself. Coverage means options WITH affixes."""
-    catalog = {"Nearly Finished": {"Hollow Crown": [{"affixes": []}, {}],
-                                   "Real Crown": [{"affixes": [
-                                       {"name": "Wisdom", "type": "Quality", "value": 3}]}]},
-               "Almost There": {}}
-
-    hosts = nearly_complete.per_item_hosts(catalog)
-
-    assert hosts["Nearly Finished"] == {"Real Crown"}
-    assert hosts["Almost There"] == set()
+def test_verified_per_item_options_have_host_revision_and_distinct_slots():
+    menus = nearly_complete.build_nearly_complete()["per_item"]
+    assert len(menus) == 43 and sum(map(len, menus.values())) == 147
+    assert len({row["wiki_url"] for options in menus.values() for row in options}) == 43
+    for host, revision in (("Collective Sight", 722357), ("Legendary Collective Sight", 722358)):
+        assert len(menus[host]) == 12
+        assert {r["wiki_url"] for r in menus[host]} == {f"https://ddowiki.com/index.php?oldid={revision}"}
+        assert [r["pool"] for r in menus[host]] == ["Nearly Finished"] * 6 + ["Almost There"] * 6
 
 
 def test_the_insight_cap_across_both_per_item_pools_is_six():
@@ -155,11 +150,11 @@ def test_the_insight_cap_across_both_per_item_pools_is_six():
     assert caps == {"Enhancement": 14, "Insight": 6, "Quality": 3}, caps
     assert per_item["Legendary Alchemist's Crown"] == [
         {"stat": "Wisdom", "bonus_type": "Enhancement", "value": 13, "unit": "flat",
-         "pool": "Nearly Finished"},
+         "pool": "Nearly Finished", "wiki_url": "https://ddowiki.com/index.php?oldid=631765"},
         {"stat": "Wisdom", "bonus_type": "Insight", "value": 6, "unit": "flat",
-         "pool": "Nearly Finished"},
+         "pool": "Nearly Finished", "wiki_url": "https://ddowiki.com/index.php?oldid=631765"},
         {"stat": "Wisdom", "bonus_type": "Quality", "value": 3, "unit": "flat",
-         "pool": "Nearly Finished"},
+         "pool": "Nearly Finished", "wiki_url": "https://ddowiki.com/index.php?oldid=631765"},
     ]
 
 
@@ -264,7 +259,7 @@ def test_823_the_host_guard_refuses_to_inspect_zero_hosts():
 
 def test_wiki_options_have_two_verified_tiers_and_survive_deleting_raw_menus():
     from collections import Counter
-    result = nearly_complete.build_nearly_complete({})["records"]
+    result = nearly_complete.build_nearly_complete()["records"]
     generic = [r for r in result if r["category"] in nearly_complete.CATEGORIES]
     assert len(generic) == 68 and len(result) == 80
     for category in nearly_complete.CATEGORIES:

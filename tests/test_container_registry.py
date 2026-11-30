@@ -438,7 +438,7 @@ def _shipped_source_options():
     build did.
     """
     catalog = crafting_catalog.load_catalog()
-    nc = nearly_complete.build_nearly_complete(catalog)
+    nc = nearly_complete.build_nearly_complete()
     _, dino_inserts_source, _ = dino._native_insert_records(catalog)
     return {
         "viktranium": viktranium.build_viktranium(catalog)["source_options"],

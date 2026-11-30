@@ -140,7 +140,7 @@ def generate_registries(items=None, crafting=None, sets=None):
     from src.viktranium_equipment import recipe_menus
     nc_labels = {f"Nearly Complete: {category}" for category in CATEGORIES}
     crafting_slots = sorted(set(crafting) | set(recipe_menus()) | nc_labels | {f"Sealed in {t}" for t in VERIFIED_SEAL_TYPES}
-                            | {"Dolorous (Accessory)", "Melancholic (Accessory)", "Miserable (Weapon)", LEGENDARY_GREEN_STEEL_KEYS["accessory", 1]})
+                            | {"Nearly Finished", "Almost There", "Dolorous (Accessory)", "Melancholic (Accessory)", "Miserable (Weapon)", LEGENDARY_GREEN_STEEL_KEYS["accessory", 1]})
     # Augment names live in the "<Color> Augment Slot" crafting pools.
     augments = set()
     if isinstance(crafting, dict):
@@ -175,7 +175,8 @@ def generate_crafting_slot_registry(crafting=None, items=None):
     crafting = _load(CRAFTING_PATH) if crafting is None else crafting
     if not isinstance(crafting, dict):
         raise ValueError("crafting catalog must be a dict of pools")
-    slots = set(crafting.keys())
+    from src.viktranium_equipment import recipe_menus
+    slots = set(crafting) | set(recipe_menus())
     if items is None:
         items = _load(ITEMS_PATH)
     item_list = items.get("items", items) if isinstance(items, dict) else items
