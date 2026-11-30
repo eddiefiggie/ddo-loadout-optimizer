@@ -29991,62 +29991,6 @@
             {
                 "affixes": [
                     {
-                        "name": "Acid Lore",
-                        "type": "Equipment",
-                        "value": "23"
-                    }
-                ],
-                "ml": 34,
-                "name": "Woeful: Acid Spell Crit Chance",
-                "quests": [
-                    "Wicked Viktranium Experiment Crafting"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Cold Lore",
-                        "type": "Equipment",
-                        "value": "23"
-                    }
-                ],
-                "ml": 34,
-                "name": "Woeful: Cold Spell Crit Chance",
-                "quests": [
-                    "Wicked Viktranium Experiment Crafting"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Lightning Lore",
-                        "type": "Equipment",
-                        "value": "23"
-                    }
-                ],
-                "ml": 34,
-                "name": "Woeful: Electric Spell Crit Chance",
-                "quests": [
-                    "Wicked Viktranium Experiment Crafting"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Fire Lore",
-                        "type": "Equipment",
-                        "value": "23"
-                    }
-                ],
-                "ml": 34,
-                "name": "Woeful: Fire Spell Crit Chance",
-                "quests": [
-                    "Wicked Viktranium Experiment Crafting"
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Kinetic Lore",
                         "type": "Equipment",
                         "value": "23"
@@ -30068,76 +30012,6 @@
                 ],
                 "ml": 34,
                 "name": "Woeful: Greater Marksmanship",
-                "quests": [
-                    "Wicked Viktranium Experiment Crafting"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Radiance Lore",
-                        "type": "Equipment",
-                        "value": "23"
-                    }
-                ],
-                "ml": 34,
-                "name": "Woeful: Light Spell Crit Chance",
-                "quests": [
-                    "Wicked Viktranium Experiment Crafting"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Negative Lore",
-                        "type": "Equipment",
-                        "value": "23"
-                    }
-                ],
-                "ml": 34,
-                "name": "Woeful: Negative Spell Crit Chance",
-                "quests": [
-                    "Wicked Viktranium Experiment Crafting"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Healing Lore",
-                        "type": "Equipment",
-                        "value": "23"
-                    }
-                ],
-                "ml": 34,
-                "name": "Woeful: Positive Spell Crit Chance",
-                "quests": [
-                    "Wicked Viktranium Experiment Crafting"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Repair Lore",
-                        "type": "Equipment",
-                        "value": "23"
-                    }
-                ],
-                "ml": 34,
-                "name": "Woeful: Repair Spell Crit Chance",
-                "quests": [
-                    "Wicked Viktranium Experiment Crafting"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Sonic Lore",
-                        "type": "Equipment",
-                        "value": "23"
-                    }
-                ],
-                "ml": 34,
-                "name": "Woeful: Sonic Spell Crit Chance",
                 "quests": [
                     "Wicked Viktranium Experiment Crafting"
                 ]

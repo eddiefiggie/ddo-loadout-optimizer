@@ -386,7 +386,7 @@ def test_armor_and_weapon_wiki_menu_coverage_and_staff_dependency():
     assert {"Melancholic (Weapon)", "Melancholic (Armor)", "Dolorous (Armor)"}.isdisjoint(catalog)
     records = viktranium.build_viktranium(catalog)["records"]
     owned = [r for r in records if r["wiki_url"]]
-    assert len(owned) == 264
+    assert len(owned) == 273
     assert all(r["wiki_url"] for r in records if r["category"] == "Armor")
     staff = [r for r in records if r.get("quarterstaff") is True]
     assert len(staff) == 8
@@ -399,3 +399,21 @@ def test_armor_and_weapon_wiki_menu_coverage_and_staff_dependency():
         assert "Missing historical Implement" in str(exc)
     else:
         raise AssertionError("missing quarterstaff Implement input must fail the build")
+
+
+def test_wicked_woeful_accessory_lore():
+    catalog = crafting_catalog.load_catalog()
+    raw = crafting_catalog.menu_options("Woeful (Accessory)", catalog)
+    assert [r["name"] for r in raw if r["name"].endswith(" Spell Crit Chance")] == [
+        "Woeful: Force Spell Crit Chance"]
+    records = {r["name"]: r for r in viktranium.build_viktranium(catalog)["records"]}
+    for element, lore in (("Acid", "Acid"), ("Cold", "Ice"), ("Electric", "Lightning"),
+                          ("Fire", "Fire"), ("Light", "Radiance"), ("Negative", "Void"),
+                          ("Positive", "Healing"), ("Repair", "Repair"), ("Sonic", "Sonic")):
+        row = records[f"Woeful: {element} Spell Crit Chance"]
+        assert row["category"] == "Accessory" and row["tier"] == "legendary"
+        assert row["acquisition_routes"] == ["raid"]
+        assert row["wiki_url"].endswith("oldid=720728")
+        assert row["affixes"] == [dict(stat=lore + " Lore", bonus_type="Equipment",
+                                      value=23, unit="pct")]
+    assert not records["Woeful: Force Spell Crit Chance"]["wiki_url"]

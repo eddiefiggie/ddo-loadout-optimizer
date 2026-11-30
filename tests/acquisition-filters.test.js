@@ -145,3 +145,21 @@ test("raid exclusion removes Wicked Woeful weapon recipes from a legal ordinary 
     assert.strictEqual(result.vikPlaced.some(r => r.name === "Woeful Shadow"), !excludeRaidGear);
   }
 });
+
+test("Wicked accessory lore selects one raid recipe and stacks by bonus type", async () => {
+  const { highs } = await require("./parity/capture_golden").solveEnv();
+  const host = item("Legendary Downcast Robe");
+  const option = d.viktranium.find(o => o.name === "Woeful: Negative Spell Crit Chance");
+  assert.strictEqual(option.block_key, "craft:viktranium:Woeful|Accessory:" + option.name);
+  for (const [excludeRaidGear, expected] of [[false, 30], [true, 27]]) {
+    const control = {...host, affixes: [...host.affixes, ...[["Equipment", 20], ["Insight", 2]]
+      .map(([bonus_type, value]) => ({stat: "Void Lore", name: "Void Lore", type: bonus_type, bonus_type, value, unit: "pct"}))]};
+    const query = {...q, targets: ["Void Lore"], excludeRaidGear,
+      slotConstraints: {[host.slot]: {type: "pin", variant_id: host.variant_id}}};
+    const model = M.buildModel([control], query, [], [], [option]);
+    const result = await S.solveLexicographic(model, highs);
+    assert.strictEqual(result.status, "optimal");
+    assert.strictEqual(result.effective["Void Lore"], expected);
+    assert.strictEqual(result.vikPlaced.length, excludeRaidGear ? 0 : 1);
+  }
+});

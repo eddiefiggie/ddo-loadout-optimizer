@@ -1,7 +1,7 @@
 """Recipe-table revision 720728. Emit native menu shapes for the existing atomic builder."""
 from collections import defaultdict
 
-from src.viktranium_recipes import RECIPE
+from src.viktranium_recipes import CHANNELS, RECIPE
 
 STAFF_MENUS = ("Dolorous (Weapon) (quarterstaff)", "Melancholic (Weapon) (quarterstaff)")
 
@@ -71,6 +71,10 @@ def recipe_menus():
                                      ("Sacred DCs", "Spell Focus Mastery", "Sacred", 1, 2)):
         pair(acc, "Woeful " + name, [(stat, bonus, h, l)])
     pair(acc, "Woeful Relentless Fury", [presence("Relentless Fury")])
+    for element, channel in CHANNELS.items():
+        if element != "Force":  # The recipe does not establish full Kinetic Lore coverage.
+            put(acc, f"Woeful: {element} Spell Crit Chance", 1,
+                [(channel + " Lore", "Equipment", "23%")], wicked=True)
     put(acc, "Woeful: Quality Seeker", 1, [("Seeker", "Quality", 3)], wicked=True)
     put(acc, "Woeful: Quality Spell Focus Mastery", 1, [("Spell Focus Mastery", "Quality", 2)], wicked=True)
     put(weapon, "Woeful: Exceptional Spell Focus Mastery", 1, [("Spell Focus Mastery", "Exceptional", 2)], wicked=True)
