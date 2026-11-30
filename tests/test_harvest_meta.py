@@ -100,5 +100,5 @@ def test_reviewed_empty_quests_preserve_lineage_and_detect_new_direct_routes():
     assert data["metadata"]["planner_coverage"]["harvest_meta"]["quests"] == {
         "wiki": 8047, "fallback": 174, "changed": 11, "ruled_gp": 0,
     }
-    flagged = {v["source_item"] for v in data["items"] if v["source_item"] in reviewed and v["no_drop_source"]}
+    flagged = {v["source_item"] for v in data["items"] if v["source_item"] in reviewed and v.get("no_drop_source")}
     assert flagged == no_drop
