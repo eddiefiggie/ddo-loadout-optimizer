@@ -1,7 +1,59 @@
 """Wiki-owned Dinosaur Bone menus for accessory, armor and weapon hosts."""
 
 SOURCE = "https://ddowiki.com/?oldid=704041"
-KEYS = {"Scale (Accessory)", "Claw (Accessory)", "Scale (Armor)", "Fang (Armor)", "Claw (Weapon)", "Fang (Accessory)"}
+WEAPON_MENUS = {"Scale (Weapon)", "Scale (Weapon) (quarterstaff)",
+                "Fang (Weapon)", "Fang (Weapon) (quarterstaff)", "Horn (Weapon)"}
+
+
+def _weapon_scales(staff=False):
+    def caster(name, revision, implement, grant):
+        staff_grants = [("Spell Focus Mastery", "Exceptional", 2),
+                       ("Universal Spell Power", "Implement", implement)] if staff else []
+        return _sourced(name, revision, *staff_grants, grant)
+
+    return [
+        caster("Brightscale", 736839, 15, ("Spell Penetration", "Equipment", 9)),
+        _presence("Flamescale", 737255, "Adamantine", "Fiery"),
+        _presence("Icescale", 737533, "Cold Iron", "Chilling"),
+        caster("Iridiscent Scale", 737546, 15, ("Potency", "Equipment", 102)),
+        _presence("Meltscale", 737703, "Byeshk", "Crystal", "Acidic"),
+        caster("Shadowscale", 738162, 31, ("Magical Efficiency", "Enhancement", "10%")),
+        _presence("Sparkscale", 738317, "Silver", "Jolting"),
+    ]
+
+
+def _presence(name, revision, *effects):
+    return _sourced(name, revision, *((effect, "Bool", 1) for effect in effects))
+
+
+def _weapon_fangs(staff=False):
+    staff_grants = [("Universal Spell Lore", "Exceptional", "5%"),
+                   ("Universal Spell Power", "Implement", 15)] if staff else []
+    return [
+        _presence("Brightfang", 736837, "Legendary Steam"),
+        _presence("Flamefang", 737253, "Good Aligned", "Alchemical Fire Attunement"),
+        _presence("Icefang", 737531, "Chaotic Aligned", "Alchemical Water Attunement"),
+        _sourced("Iridiscent Fang", 737545, *staff_grants, ("Spell Focus Mastery", "Equipment", 7)),
+        _presence("Meltfang", 737701, "Evil Aligned", "Alchemical Earth Attunement"),
+        _presence("Shadowfang", 738160, "Your attacks and offensive spells have a chance to apply a Curse that deals significant Untyped damage over time."),
+        _presence("Sparkfang", 738315, "Lawful Aligned", "Alchemical Air Attunement"),
+    ]
+
+
+def _weapon_horns():
+    return [
+        _presence("Aspect of Tar", 736833, "Legendary Ooze"),
+        _presence("Black Sands' Desire", 736835, "Legendary Salt"),
+        _presence("Brighthorn", 736838, "Legendary Affirmation"),
+        _presence("Flamehorn", 737254, "Legendary Ash"),
+        _presence("Icehorn", 737532, "Legendary Ice"),
+        _presence("Melthorn", 737702, "Legendary Dust"),
+        _presence("Shadowhorn", 738161, "Your attacks and offensive spells have a chance to reduce enemy Physical and Magical Resistance Rating."),
+        _presence("Sparkhorn", 738316, "Legendary Vacuum"),
+    ]
+
+
+KEYS = WEAPON_MENUS | {"Scale (Accessory)", "Claw (Accessory)", "Scale (Armor)", "Fang (Armor)", "Claw (Weapon)", "Fang (Accessory)"}
 
 # Display name and scoring channel for the ten independent spell damage families.
 INTENSITIES = {
@@ -115,6 +167,11 @@ def _horns():
 def menus():
     return {
         "Claw (Weapon)": _weapon_claws(),
+        "Scale (Weapon)": _weapon_scales(),
+        "Scale (Weapon) (quarterstaff)": _weapon_scales(staff=True),
+        "Fang (Weapon)": _weapon_fangs(),
+        "Fang (Weapon) (quarterstaff)": _weapon_fangs(staff=True),
+        "Horn (Weapon)": _weapon_horns(),
         "Fang (Accessory)": _fangs(),
         "Horn (Accessory)": _horns(),
         "Scale (Accessory)": _accessory("Scale"),
