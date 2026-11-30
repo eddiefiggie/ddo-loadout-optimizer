@@ -22,7 +22,7 @@ def test_registries_generate_nonempty_and_deterministic():
     assert r1 == r2, "registry generation must be deterministic"
     assert len(r1["affix_names"]) > 1000, "expected the full affix-name vocabulary"
     assert len(r1["bonus_types"]) > 30, "expected the bonus-type vocabulary"
-    assert len(r1["crafting_slots"]) == 62, "50 raw keys plus twelve Wiki-owned slot labels"
+    assert len(r1["crafting_slots"]) == 62, "49 raw keys plus thirteen Wiki-owned slot labels"
     assert "T1 (Equipment)" in r1["crafting_slots"]
     assert "Melancholic (Accessory)" in r1["crafting_slots"]
     # sorted (deterministic) order

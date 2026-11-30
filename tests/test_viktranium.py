@@ -115,7 +115,7 @@ def test_record_count_matches_native_option_count():
     assert qs_differing >= 8, ("the quarterstaff merge is only meaningful while "
                                f"differing quarterstaff options exist; found {qs_differing}")
     recs = viktranium.build_viktranium(catalog)["records"]
-    assert len(recs) == options + qs_differing + 88
+    assert len(recs) == options + qs_differing + 181
     assert sum(len(r["affixes"]) for r in recs) > options, "multi-affix options survive"
     # The variant markers pair up: each differing quarterstaff option yields one
     # `True` record and marks its base twin `False`; unmarked records serve any host.
@@ -342,11 +342,10 @@ def test_native_lamordia_flows_onto_variant():
 def test_accessory_recipes_are_independent_of_retired_raw_options():
     catalog = crafting_catalog.load_catalog()
     assert "Melancholic (Accessory)" not in catalog
-    assert [o["name"] for o in crafting_catalog.menu_options("Dolorous (Accessory)", catalog)] == [
-        "Dolorous Deception (heroic)", "Dolorous Deception (legendary)"]
+    assert "Dolorous (Accessory)" not in catalog
     records = viktranium.build_viktranium(catalog)["records"]
-    owned = [r for r in records if r["wiki_url"]]
-    assert len(owned) == 88
+    owned = [r for r in records if r["wiki_url"] and r["slot_type"] in ("Dolorous", "Melancholic")]
+    assert len(owned) == 90
     assert sum(a["unit"] == "pct" for r in owned for a in r["affixes"]) == 44
     poisoned = dict(catalog, **{"Melancholic (Accessory)": {"*": [{"name": "unsupported"}]}})
     assert viktranium.build_viktranium(poisoned)["records"] == records
@@ -358,3 +357,24 @@ def test_accessory_recipes_are_independent_of_retired_raw_options():
             for element, stat in [("Light", "Radiance"), ("Force", "Kinetic"), ("Negative", "Void")]:
                 assert by_name[f"{family} {element} Spell Crit Damage ({tier})"]["affixes"] == [
                     {"stat": stat + " Intensity", "bonus_type": bonus, "value": value, "unit": "pct"}]
+
+
+def test_miserable_held_options_and_percentage_channels():
+    catalog = crafting_catalog.load_catalog()
+    assert {row["name"] for row in crafting_catalog.menu_options("Miserable (Accessory)", catalog)} == {
+        "Miserable Assassinate (legendary)", "Miserable: Legendary Armor Piercing", "Miserable: Rebellion"}
+    assert [row["name"] for row in crafting_catalog.menu_options("Miserable (Weapon)", catalog)] == [
+        "Miserable: Force Spell Crit Chance"]
+    records = [r for r in viktranium.build_viktranium(catalog)["records"] if r["slot_type"] == "Miserable"]
+    assert len(records) == 95
+    assert sum(bool(r["wiki_url"]) for r in records) == 91
+    by_name = {r["name"]: r["affixes"] for r in records}
+    for element, power, intensity, lore in (("Negative", "Nullification", "Void Intensity", "Void Lore"),
+                                           ("Light", "Radiance", "Radiance Intensity", "Radiance Lore")):
+        for tier, value, pct in (("heroic", 70, 2), ("legendary", 159, 6)):
+            assert by_name[f"Miserable Arcana: {element} ({tier})"] == [
+                dict(stat=power, value=value, bonus_type="Equipment", unit="flat")]
+            assert by_name[f"Miserable {element} Spell Crit Damage ({tier})"] == [
+                dict(stat=intensity, value=pct, bonus_type="Quality", unit="pct")]
+        assert by_name[f"Miserable: {element} Spell Crit Chance"] == [
+            dict(stat=lore, value=23, bonus_type="Equipment", unit="pct")]

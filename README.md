@@ -4,7 +4,7 @@
 
 🎮 **Play it now:** https://eddiefiggie.github.io/ddo-loadout-optimizer/ · **Code:** https://github.com/eddiefiggie/ddo-loadout-optimizer
 
-**Current build:** 11292026.42 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
+**Current build:** 11292026.43 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
 
 
 ---
@@ -56,7 +56,7 @@ You can also point it at **only the gear you actually own** by importing a Trove
 | **On/off affixes** (Ghost Touch, True Seeing, Freedom of Movement, immunities) | ✅ tracked as present, not as a number |
 | **Utility tier** (on by default, ranked last) | ✅ after your ranked stats are locked, empty slots fill with gear carrying distinct utility effects (worn toggles like Ghostly, True Seeing and Freedom of Movement — not weapon procs, which stay rankable on their own) — drag the tier up if those matter more than a marginal stat |
 | **Minor Artifacts** (build around one, optimizer picks the best) | ✅ opt-in |
-| **Legendary Green Steel** (ML 26 blanks, three Legendary Altars) | ✅ 116 recipes (81 accessory + 35 weapon) on 48 blanks (8 accessories + 40 weapons). One effect is chosen per altar tier, independently. The bonus a *matched* tier combination unlocks (the Dominion / Opposition / Ethereal / Material aspects) is not modelled and the result says so — the exhaustive combinatorial space is a standing non-goal. Heroic Green Steel (ML 11–12) has no recipe data and stays browse-only |
+| **Legendary Green Steel** (ML 26 blanks, three Legendary Altars) | ✅ 156 choices (81 accessory + 75 weapon), with 153 independently sourced and three held on the historical source. There are 144 tier slots on 48 blanks (8 accessories + 40 weapons). One effect is chosen per altar tier, independently. The bonus a *matched* tier combination unlocks (the Dominion / Opposition / Ethereal / Material aspects) is not modelled and the result says so — the exhaustive combinatorial space is a standing non-goal. Heroic Green Steel (ML 11–12) has no recipe data and stays browse-only |
 | Thunder-Forged | **Not modelled, by decision** (#767, 2026-09-17) — a non-goal, not a gap. The 42 `Thunder-Forged Alloy` weapons are in the dataset and solvable as Orange augment hosts; only the tier recipes are unmodelled, and no source carries them. The pool that once shipped under this name is Legendary Green Steel's weapon half — the menu keys are generic and the mapping was an inference (#653). Since #687 both blank classes live in ONE `legendary_green_steel` container; real Thunder-Forged (Magma Forge) has no menu in the catalog. |
 | **Essence Crafting** (Gem of Many Facets, and the Rune Arm / Ring / Melee blanks) | ✅ partial — all twelve menus are solved, choosing from 435 of the 639 shards they offer in game, read from the same [yourddo](https://github.com/veteran-software/yourddo) catalog the item bench uses (#843). A shard is offered once its placement and every enchantment's bonus type and level curve are sourced and every name is one the tool ranks; on/off effects (`Holy`, `Undead Bane`) are offered on/off, and a shard granting several effects at once (`Sheltering`, `Combat Mastery`) is taken whole and credits each (#844). Withheld and named in the result: names the catalog cannot match, and any compound shard with one such part. |
 | **Slaver's crafting** (Chains / Five Rings / Shackles, heroic and legendary) | ✅ the four typed slots (Prefix / Suffix / Extra / Bonus) from the catalog's own pools, one effect each, and the Set Bonus slot as a chosen Slave Lord's set. One pool name the catalog defines no set for is disclosed per build rather than mapped (#766) |
@@ -95,7 +95,7 @@ A short guided wizard walks you through it:
 2. **Character** — three labelled groups. **Required** holds your build name, ML cap, race and armor type; **Restrictions** holds everything optional (ML floor, alignment, oath, **Include an Artifact**, and how much crafting the solver may assume); **Weapon setup** folds away, and says whether it holds anything. Press Continue with a required field blank and the step holds, scrolls to it, and names every field still needed.
 3. **Gear pool** — everything in the game, or only what you own via a Trove import.
 4. **Priorities** — add the stats you want, in order, and drag to reorder. First is most important.
-5. **Solve.** In well under a second you get six tabs:
+5. **Solve.** Solve time depends on the gear pool and crafting options. When the solve finishes, you get six tabs:
 
 | Tab | What it shows |
 |---|---|
