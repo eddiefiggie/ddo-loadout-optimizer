@@ -129,8 +129,9 @@ test("the 161 unstamped boolean-composite components are ineligible", () => {
   // two of them the U81.4 Legendary Spectre Deflectors) x its two components.
   // #879 — 849 not 847: +2, one new `Ghostly` carrier (Wretched Twilight
   // [Upgraded], the raid cloak's upgraded twin) x its two components. Nothing else.
-  assert.strictEqual(derived.length, 849,
-    "normalizeDataset generates 849 composite components carrying no provenance stamp");
+  // #1107 adds 25 marked Morale components on the ML6 Sapphire.
+  assert.strictEqual(derived.length, 874,
+    "normalizeDataset generates 874 composite components carrying no provenance stamp");
   assert.ok(derived.every((a) => !O.isEligible(a)),
     "and the predicate refuses every one of them, so it cannot be a `via` presence test");
 });
@@ -433,7 +434,8 @@ test("the classified affix population matches the reviewed dataset census", () =
   // Six origin-specific copies add 25 affixes; seven unqualified entries are removed.
   // The 18 legacy Cove tiers add 224 normalized affixes, including 56 overridable item affixes.
   // #1103 restores the separately engraved Melee Alacrity on the two lower Swiftness tiers.
-  assert.strictEqual(total, 46417, "post-normalize pool size");
+  // #1107 adds 25 generated Heroism components and one engraved Smite Evil charge.
+  assert.strictEqual(total, 46443, "post-normalize pool size");
   // 20,578 not 20,774: the earlier figure was derived with a `via`-only test,
   // which counts the unstamped composite components (161 then, 565 now) as engraved. Applying all
   // five classes through the real predicate is what produces this number.
@@ -551,7 +553,7 @@ test("the classified affix population matches the reviewed dataset census", () =
   // all 144 components carry via and are ineligible under existing rule 5.
   // These are generated components, so none becomes individually overridable.
   // 19 Wiki-matched retained names now share provenance with their component grants.
-  assert.strictEqual(eligible, 20696, "engraved, eligible affixes");
+  assert.strictEqual(eligible, 20697, "engraved, eligible affixes");
   // item 13,611 not 13,548 since #313: +63, and the independent cross-check on the
   // line above. The overlay covers 33 WORN Cannith variants and no weapon or augment,
   // so the whole eligible delta must land in `item` and the other two must not move at
@@ -635,7 +637,7 @@ test("the classified affix population matches the reviewed dataset census", () =
   // of the Crownblade are worn, so the whole +2 above must land in `item`, and it does.
   // #928 — item -41, weapon -30, augment unchanged: the 71 old compound
   // affixes counted by carrier category through the actual isEligible predicate.
-  assert.deepStrictEqual(byCat, { item: 13579, weapon: 6210, augment: 907 });
+  assert.deepStrictEqual(byCat, { item: 13579, weapon: 6210, augment: 908 });
 });
 
 test("chained overrides do not clobber the catalog type", () => {
@@ -726,7 +728,7 @@ test("the generator marks composite components, so provenance is read not inferr
   // 397c673 — 841 not 837: +4 from the raid items; see the sibling assertion.
   // c36b45e (#871) — 847: +6 `Ghostly` components; see the sibling assertion.
   // #879 — 849: +2, Wretched Twilight [Upgraded]'s `Ghostly`; see the sibling assertion.
-  assert.strictEqual(marked, 849, "every generated composite component carries the mark");
+  assert.strictEqual(marked, 874, "every generated composite component carries the mark");
   const one = pool.items.flatMap((v) => v.affixes || []).find((a) => a._compositeOf);
   assert.ok(!Object.keys(one).includes("_compositeOf"), "and the mark is non-enumerable");
 });

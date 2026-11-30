@@ -110,3 +110,21 @@ atest("standard stones keep typed maxima and the two distinct Swiftness attack s
     }
   }
 });
+
+atest("pinned named procs retain presence without granting permanent HP or spell power", async () => {
+  const {dataset, highs} = await solveEnv();
+  for (const [id, stat] of [["Crystallized Unicorn Tear", "False Life"],
+                            ["Golem's Heart", "Magnetism"], ["Meteoric Star Ruby", "Combustion"],
+                            ["Ruby Eye of Force", "Impulse"], ["Crystallized Drop of Tea", "Universal Spell Power"]]) {
+    const stone = dataset.items.find(r => r.variant_id === id);
+    const base = dataset.items.find(r => r.category !== "augment" && r.augment_slots_norm?.colors.includes(stone.slot));
+    const priority = stone.affixes[0].name;
+    const result = await solveLexicographic(buildModel([stone, {...base, affixes: []}], {
+      mlCap: 36, targets: [priority, stat], pinnedAugments: [id],
+    }), highs);
+    assert.strictEqual(result.status, "optimal", id);
+    assert.ok(result.augmentsPlaced.some(r => r.variant_id === id), id);
+    assert.strictEqual(result.perTarget[priority], id === "Crystallized Drop of Tea" ? 4 : 1, id);
+    assert.strictEqual(result.perTarget[stat], 0, id);
+  }
+});

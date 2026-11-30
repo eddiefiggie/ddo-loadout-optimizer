@@ -291,6 +291,13 @@ var COMPOSITE_COMPONENTS = {
   ],
 };
 
+// Only the passive ML6 Sapphire has this individually verified lesser effect.
+var HEROISM_SAPPHIRE_COMPONENTS = Object.assign({}, COMPOSITE_COMPONENTS, {
+  Heroism: COMPOSITE_COMPONENTS["Greater Heroism"].map(function (component) {
+    return Object.assign({}, component, { value: 2 });
+  }),
+});
+
 // #140 — the bonus types COMPOSITE_COMPONENTS mints, declared as a flat literal so
 // `tests/test_bonus_type_coverage.py` can read them WITHOUT a JS runtime (that suite
 // is stdlib-only). It exists because these types never reach the built items.json:
@@ -420,7 +427,9 @@ function normalizeItem(it) {
     // its numbers — once components can be satisfied from unrelated gear, a
     // presence-only target is the only thing that still forces the carrier in.
     // Do NOT "fix" this into consistency with Sheltering.
-    if (affixes.some(function (a) { return a && COMPOSITE_COMPONENTS[a.name]; })) {
+    var composites = it.variant_id === "Sapphire of Heroism" && it.category === "augment"
+      ? HEROISM_SAPPHIRE_COMPONENTS : COMPOSITE_COMPONENTS;
+    if (affixes.some(function (a) { return a && composites[a.name]; })) {
       // Never shadow a component the item states explicitly (its own value wins), and
       // when two composites contribute the same stat keep the HIGHEST — the solver
       // maxes per bucket anyway, so this only avoids a redundant browse line.
@@ -459,7 +468,7 @@ function normalizeItem(it) {
       var stated = new Set(affixes.map(function (a) { return a && bucketKey(a.name, a.type); }));
       var derived = new Map();
       for (const a of affixes) {
-        var comps = a && COMPOSITE_COMPONENTS[a.name];
+        var comps = a && composites[a.name];
         if (!comps) continue;
         for (const c of comps) {
           var ck = bucketKey(c.name, c.type);

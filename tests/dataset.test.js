@@ -2780,3 +2780,13 @@ test("#888: the real dataset soft-caps Doublestrike and Doubleshot and hard-caps
   assert.deepStrictEqual(m.softCaps, { Doublestrike: { at: 200, rate: 0.5 } }, "narrowed to the ranked stat");
   assert.ok(!("Doublestrike" in (m.intrinsicCaps || {})));
 });
+
+test("the ML6 Heroism sapphire generates the same 25 Morale components at +2 without fear immunity", () => {
+  const it = { variant_id: "Sapphire of Heroism", category: "augment",
+    affixes: [{name: "Heroism", type: "Bool", value: 1}] };
+  normalizeItem(it);
+  const grants = it.affixes.filter(a => a.type === "Morale");
+  assert.strictEqual(grants.length, 25);
+  assert.ok(grants.every(a => a.value === 2 && a._compositeOf));
+  assert.ok(!it.affixes.some(a => a.name === "Immunity to Fear"));
+});

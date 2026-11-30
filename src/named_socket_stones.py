@@ -1,6 +1,5 @@
 """Individual named augment receipts. Boolean labels are existing priority identities."""
 from src.mixed_augments import presence
-from src.spell_focus import ALL_SKILLS, SAVES
 
 
 def choices():
@@ -59,8 +58,7 @@ def choices():
     ):
         yield row(color, name, ml, rev, *(presence(flag) for flag in flags))
 
-    yield row("Blue", "Sapphire of Heroism", 6, 738027, presence("Heroism"),
-              *((stat, "Morale", "2") for stat in ["Accuracy", *SAVES, *ALL_SKILLS]))
+    yield row("Blue", "Sapphire of Heroism", 6, 738027, presence("Heroism"))
     yield row("Blue", "Sapphire of Snowpeaks Speed", 8, 738091, ("Speed", "Enhancement", "30"))
     yield row("Yellow", "Topaz of Lesser Dragonmarks", 4, 738409, ("Lesser Dragonmark Charges", "Enhancement", "1"))
     yield row("Yellow", "Topaz of Minor Rage", 4, 738417, ("Rage Charges", "Enhancement", "1"))

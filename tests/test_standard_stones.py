@@ -38,7 +38,6 @@ def test_named_socket_effects_and_quarantined_benefits():
     import json
     from pathlib import Path
     from src import named_socket_stones
-    from src.spell_focus import SAVES, ALL_SKILLS
     choices = list(named_socket_stones.choices())
     assert Counter(c for c, _ in choices) == {"Red": 30, "Blue": 7, "Yellow": 12}
     assert len({r["wiki_url"] for _, r in choices}) == 49
@@ -49,9 +48,6 @@ def test_named_socket_effects_and_quarantined_benefits():
         assert live["wiki_url"] == stone["wiki_url"] and live["slot"] == color
         if all(a["type"] == "Bool" for a in stone["affixes"]):
             assert all(a["type"] == "Bool" and str(a["value"]) == "1" for a in live["affixes"])
-    hero = by_id["Sapphire of Heroism"]["affixes"]
-    assert {a["name"] for a in hero if a["type"] == "Morale" and a["value"] == "2"} == {"Accuracy", *SAVES, *ALL_SKILLS}
-    assert len(hero) == 26
     assert {a["name"] for a in by_id["Crystallized Drop of Tea"]["affixes"]} == {"Efficient Metamagic - Empower"}
     assert {a["name"] for a in by_id["Draconic Soul Gem"]["affixes"]} == {
         element + " Resistance" for element in ("Fire", "Cold", "Acid", "Electric")}
