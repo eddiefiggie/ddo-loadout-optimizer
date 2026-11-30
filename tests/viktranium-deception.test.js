@@ -27,3 +27,20 @@ test("Dolorous Deception grants paired qualifying hit and damage with independen
     assert.deepStrictEqual(targets.map(t => stacked.effective[t]), [hit, Math.max(damage, 7) + 2, 0, 0]);
   }
 });
+
+test("Dolorous Focus grants five legendary DCs on both hosts and staff-only lore", async () => {
+  const { dataset, highs } = await solveEnv();
+  const targets = ["Evocation Focus", "Universal Spell Lore", "Universal Spell Power"];
+  const options = dataset.viktranium.filter(o => o.name === "Dolorous Focus (legendary)");
+  assert.strictEqual(options.length, 2);
+  for (const [name, expected] of [
+    ["Legendary Arcane Contraption", [5, 0, 34]],
+    ["Legendary Calamitous Quarterstaff", [5, 5, 15]],
+  ]) {
+    const host = dataset.items.find(i => i.variant_id === name);
+    const worn = [{ slot: host.slot, cardinality: 1, variants: [host] }];
+    const r = await solveLexicographic({ mlCap: 36, targets, worn, viktranium: options }, highs);
+    assert.deepStrictEqual(targets.map(t => r.effective[t]), expected);
+    assert.strictEqual(r.vikPlaced.length, 1);
+  }
+});

@@ -131,3 +131,17 @@ test("legacy Cove ownership needs a matching level and upgrade tier", () => {
   assert.equal(Import.ownedHasCatalogName(new Set([page + " (tier 1)"]), name), false);
   assert.equal(Import.ownedHasCatalogName(new Set([name]), name), true);
 });
+
+test("raid exclusion removes Wicked Woeful weapon recipes from a legal ordinary host", async () => {
+  const { highs } = await require("./parity/capture_golden").solveEnv();
+  const host = item("Legendary Calamitous Dart");
+  for (const excludeRaidGear of [false, true]) {
+    const query = { ...q, targets: ["Doublestrike"], excludeRaidGear,
+      slotConstraints: { [host.slot]: { type: "pin", variant_id: host.variant_id } } };
+    const model = M.buildModel([host], query, [], [], d.viktranium);
+    const result = await S.solveLexicographic(model, highs);
+    assert.strictEqual(result.status, "optimal");
+    assert.strictEqual(result.effective.Doublestrike, excludeRaidGear ? 0 : 3);
+    assert.strictEqual(result.vikPlaced.some(r => r.name === "Woeful Shadow"), !excludeRaidGear);
+  }
+});

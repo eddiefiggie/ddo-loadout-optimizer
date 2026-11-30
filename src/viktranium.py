@@ -33,6 +33,7 @@ from __future__ import annotations
 import re
 
 from src.affix_parser import BONUS_TYPES, parse_line
+from src.viktranium_equipment import with_wiki_menus
 from src.viktranium_recipes import accessory_recipes, miserable_recipes
 from src import crafting_catalog
 
@@ -327,6 +328,10 @@ def build_viktranium(catalog: dict = None) -> dict:
     options for the same slot. 23 of the 289 native options are genuinely
     multi-affix."""
     catalog = crafting_catalog.load_catalog() if catalog is None else catalog
+    return _build_menus(with_wiki_menus(catalog))
+
+
+def _build_menus(catalog):
     records = []
     # SOURCE option count, reported so the fan-out gate can hold this container to
     # one record per option. ATOMIC shape alone does not prove that — two halves of
@@ -342,12 +347,12 @@ def build_viktranium(catalog: dict = None) -> dict:
             "slot_type": slot_type, "category": category,
             "name": (opt.get("name") or "").strip(),
             "tier": _vik_tier_from_ml(opt.get("ml")),
-            "affixes": affixes, "wiki_url": "",
+            "affixes": affixes, "wiki_url": opt.get("wiki_url", ""),
         }
 
-        # Wiki Wicked Woeful accessory recipes consume raid-only Legendary Bleak
+        # Wiki Wicked Woeful recipes consume raid-only Legendary Bleak
         # Mementos. The ordinary legendary menu shares the slot but not the recipe.
-        if (category == "Accessory" and slot_type == "Woeful" and record["tier"] == "legendary"
+        if (slot_type == "Woeful" and record["tier"] == "legendary"
                 and opt.get("quests") == ["Wicked Viktranium Experiment Crafting"]):
             record["acquisition_routes"] = ["raid"]
         return record
@@ -435,7 +440,7 @@ def build_viktranium(catalog: dict = None) -> dict:
         "options_quarantined": 0,
         "quarantined": [],
         "by_pool": by_pool,
-        "source": "Wiki accessory and weapon recipes; remaining gearplanner_crafting.json: <SlotType> (<Category>) menus "
+        "source": "Wiki accessory, armor and weapon recipes; remaining gearplanner_crafting.json: <SlotType> (<Category>) menus "
                   "+ (quarterstaff) sibling pools (#282)",
         "item_hosts": "resolved from {{Lamordia Slot|...}} on enriched items "
                       "and human-readable Lamordia strings on base-seed items",

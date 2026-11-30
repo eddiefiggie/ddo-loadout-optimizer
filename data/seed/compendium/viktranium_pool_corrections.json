@@ -9,24 +9,6 @@
  },
  "relocations": [
   {
-   "option": "Woeful: Quality Spell Focus Mastery",
-   "from": "Woeful (Weapon)",
-   "to": "Woeful (Accessory)",
-   "ml": 34,
-   "affixes": [
-    {
-     "name": "Spell Focus Mastery",
-     "type": "Quality",
-     "value": "2"
-    }
-   ],
-   "wiki_table": "Woeful (Accessories) — Wicked",
-   "wiki_effect": "+2 Quality Bonus to spell DCs.",
-   "wiki_url": "https://ddowiki.com/page/Viktranium_Experiment_crafting",
-   "verified": "2026-08-17",
-   "issue": 365
-  },
-  {
    "option": "Woeful: Strength of Purpose",
    "from": "Woeful (Weapon)",
    "to": "Woeful (Accessory)",
