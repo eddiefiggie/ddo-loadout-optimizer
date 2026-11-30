@@ -430,19 +430,21 @@ def test_the_built_dataset_flags_the_seeded_items_and_counts_coverage():
     # re-edited 2026-10-13 and now states no quest at all (turn-in collector
     # "Event"), so nothing is restored; it enters triage as unverified, which
     # shows the player nothing.
-    assert cov["triage_universe"] == 239
+    # Sir Squilliam IV now has a predecessor instead of the generic Epic Crafting
+    # quest label. The empty-direct-quest triage census therefore includes it.
+    assert cov["triage_universe"] == 240
     assert cov["confirmed_no_source"] == 28
     assert cov["wiki_has_source"] == 180
     # 224-item universe, 216 dispositioned in the shard: the remainder is the
     # single invalid-title item recorded tracker-only, plus the seven new
     # `Flame Blade` tiers awaiting triage. Named, so a NINTH cannot appear silently.
-    assert cov["unverified"] == cov["triage_universe"] - 208 == 31  # c36b45e: + Sun Flask
+    assert cov["unverified"] == cov["triage_universe"] - 208 == 32
     undispositioned = sorted({v["source_item"] for v in universe}
                              - set(no_drop_source.load(SHARD)))
     # Named in full, so a THIRTY-FIRST cannot appear silently. Everything here is
     # awaiting triage, not flagged: an unverified item shows nothing player-facing.
     assert undispositioned == sorted(
-        ["Epic Diabolist's Ring", "Epic Infested Chainmail",
+        ["Sir Squilliam IV, Esq.", "Epic Diabolist's Ring", "Epic Infested Chainmail",
          "Sun Flask"]   # c36b45e (#871): its wiki page no longer states a quest
         + [f"{fam} (level {n})"
            for fam in ("Flame Blade", "Mindcleaver", "Shadowblade", "Thorn Blade")
