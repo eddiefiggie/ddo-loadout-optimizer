@@ -42,6 +42,11 @@ def load(path: str = SHARD_PATH) -> dict:
         if record.get("quests") != []:
             continue
         verdict = verdicts.get(name, {}).get("verdict")
+        blade_rev = shard.get("reviewed_empty_blade_locations", {}).get(name)
+        if blade_rev and blade_rev == record.get("revid") and not verdict and name not in lineage:
+            continue
+        if lineage.get(name, {}).get("location_revid") and not verdict:
+            continue
         expected = "wiki_has_source" if name in lineage else "confirmed_no_source"
         if verdict != expected:
             raise ValueError(f"{name}: explicit empty direct quest requires reviewed acquisition evidence")
@@ -76,7 +81,9 @@ def apply(raw_items, shard: dict, rulings: dict | None = None):
             continue
         stats["records"] += 1
         if h.get("quests") == [] and it.get("quests"):
-            stats["problems"].append(f"{name}: upstream now records a quest; review the empty direct quest")
+            # The old generic crafting label is superseded by the exact III → IV link.
+            if name != "Sir Squilliam IV, Esq." or it["quests"] != ["Epic Crafting"]:
+                stats["problems"].append(f"{name}: upstream now records a quest; review the empty direct quest")
         fixed = dict(it)
         for f in FIELDS:
             if rulings.get((name, f)) == "gp":

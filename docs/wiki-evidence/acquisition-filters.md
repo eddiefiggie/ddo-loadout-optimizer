@@ -45,3 +45,26 @@ ML5 rewards. The retained Wraps titles resolve to the event items at
 [ML32](https://ddowiki.com/?oldid=722810) and [ML36](https://ddowiki.com/?oldid=722740).
 Only event labels are transcribed here. The table's ML28/36 Spectral Longbow
 columns do not establish reliable ingredient quantities.
+
+### Residual acquisition and minimum levels (.17)
+
+The eight remaining minimum-level fields use the catalog's existing ML1
+convention for the [no-minimum-level category members](no-minimum-level-census.tsv).
+The [Bottled Fear item](https://ddowiki.com/?oldid=720460) confirms Joe
+Candymaker and ML5. Its event source is now in the item metadata.
+
+The 28 individual blade pages listed by exact name and revision in
+`reviewed_empty_blade_locations` have empty Location fields. Flame Blade and
+Thorn Blade describe spell creation. Mindcleaver and Shadowblade describe
+manifestations that dissipate on unequip. This receipt owns only the empty
+direct-quest field and supplies no no-drop ruling or class restriction.
+
+Three Location fields directly identify an Epic crafting predecessor:
+[Diabolist's Ring](https://ddowiki.com/?oldid=708307),
+[Infested Chainmail](https://ddowiki.com/?oldid=731015) and
+[Sir Squilliam IV, Esq.](https://ddowiki.com/?oldid=659345). The Squilliam
+predecessor is III. The source revisions in the lineage shard apply to
+Location only. All three resolve against existing catalog identities.
+[Sun Flask](https://ddowiki.com/?oldid=727162) has event, store and Daily Dice
+routes. Its quest field remains pending since a single event label would
+misrepresent its acquisition.

@@ -522,7 +522,7 @@ test("reviewed direct-quest blanks retain the exact one-step source in farming a
     const source = step
       ? (step.kind === "legendary-crafted" ? "Legendary" : "Epic") + "-crafted from " + step.from
       : "The Lords of Dust";
-    if (step) assert.deepStrictEqual(variant.location_lineage, step);
+    if (step) assert.deepStrictEqual(variant.location_lineage, { kind: step.kind, from: step.from });
     const record = { name, inputs: { ml: 36, priorities: [] }, query: { targets: [] },
       snapshot: { status: "optimal", effective: {}, setsActive: [], chosen: [{ slot: variant.slot, variant }] } };
     const plan = F.farmingPlan(record);
@@ -535,5 +535,5 @@ test("reviewed direct-quest blanks retain the exact one-step source in farming a
     }
     checked.add(name);
   }
-  assert.equal(checked.size, 178);
+  assert.equal(checked.size, 181);
 });

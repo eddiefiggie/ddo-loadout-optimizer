@@ -3368,7 +3368,8 @@
    "quests": [
     "The Chronoscope"
    ],
-   "revid": 677537
+   "revid": 677537,
+   "ml": 1
   },
   "Battered Marketplace Shield (round)": {
    "slot": "Offhand",
@@ -3376,7 +3377,8 @@
    "quests": [
     "The Chronoscope"
    ],
-   "revid": 677538
+   "revid": 677538,
+   "ml": 1
   },
   "Battered Phiarlan Shield (angular)": {
    "ml": 4,
@@ -3501,7 +3503,8 @@
    "quests": [
     "The Grotto"
    ],
-   "revid": 628498
+   "revid": 628498,
+   "ml": 1
   },
   "Battleworn Shield of Cyre": {
    "ml": 1,
@@ -5037,7 +5040,10 @@
    "ml": 5,
    "slot": "Weapon",
    "type": "Darts",
-   "revid": 720460
+   "revid": 720460,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Bottled Rainstorm": {
    "ml": 29,
@@ -5144,7 +5150,8 @@
    "quests": [
     "DDO Store"
    ],
-   "revid": 628711
+   "revid": 628711,
+   "ml": 1
   },
   "Bracelet of Madness": {
    "ml": 20,
@@ -12823,7 +12830,8 @@
    "quests": [
     "The Vault of Night"
    ],
-   "revid": 629536
+   "revid": 629536,
+   "ml": 1
   },
   "Disc of Acid Warding": {
    "ml": 4,
@@ -17131,7 +17139,8 @@
    "ml": 20,
    "slot": "Ring",
    "type": "Finger items",
-   "revid": 708307
+   "revid": 708307,
+   "quests": []
   },
   "Epic Diabolist's Robe": {
    "ml": 20,
@@ -18374,7 +18383,8 @@
    "ml": 20,
    "slot": "Armor",
    "type": "Light armor",
-   "revid": 708305
+   "revid": 708305,
+   "quests": []
   },
   "Epic Infested Scalemail": {
    "ml": 20,
@@ -22467,7 +22477,8 @@
    "quests": [
     "The Collaborator"
    ],
-   "revid": 672750
+   "revid": 672750,
+   "ml": 1
   },
   "Fire Rune Arm": {
    "ml": 5,
@@ -22774,43 +22785,50 @@
    "ml": 1,
    "slot": "Weapon",
    "type": "Scimitars",
-   "revid": 707101
+   "revid": 707101,
+   "quests": []
   },
   "Flame Blade (level 10)": {
    "ml": 10,
    "slot": "Weapon",
    "type": "Scimitars",
-   "revid": 707103
+   "revid": 707103,
+   "quests": []
   },
   "Flame Blade (level 15)": {
    "ml": 15,
    "slot": "Weapon",
    "type": "Scimitars",
-   "revid": 707104
+   "revid": 707104,
+   "quests": []
   },
   "Flame Blade (level 20)": {
    "ml": 20,
    "slot": "Weapon",
    "type": "Scimitars",
-   "revid": 707105
+   "revid": 707105,
+   "quests": []
   },
   "Flame Blade (level 25)": {
    "ml": 25,
    "slot": "Weapon",
    "type": "Scimitars",
-   "revid": 707106
+   "revid": 707106,
+   "quests": []
   },
   "Flame Blade (level 30)": {
    "ml": 30,
    "slot": "Weapon",
    "type": "Scimitars",
-   "revid": 707107
+   "revid": 707107,
+   "quests": []
   },
   "Flame Blade (level 5)": {
    "ml": 5,
    "slot": "Weapon",
    "type": "Scimitars",
-   "revid": 707102
+   "revid": 707102,
+   "quests": []
   },
   "Flame Insignia": {
    "ml": 27,
@@ -50524,43 +50542,50 @@
    "ml": 1,
    "slot": "Weapon",
    "type": "Dwarven War Axes",
-   "revid": 707108
+   "revid": 707108,
+   "quests": []
   },
   "Mindcleaver (level 10)": {
    "ml": 10,
    "slot": "Weapon",
    "type": "Dwarven War Axes",
-   "revid": 707110
+   "revid": 707110,
+   "quests": []
   },
   "Mindcleaver (level 15)": {
    "ml": 15,
    "slot": "Weapon",
    "type": "Dwarven War Axes",
-   "revid": 707111
+   "revid": 707111,
+   "quests": []
   },
   "Mindcleaver (level 20)": {
    "ml": 20,
    "slot": "Weapon",
    "type": "Dwarven War Axes",
-   "revid": 707112
+   "revid": 707112,
+   "quests": []
   },
   "Mindcleaver (level 25)": {
    "ml": 25,
    "slot": "Weapon",
    "type": "Dwarven War Axes",
-   "revid": 707113
+   "revid": 707113,
+   "quests": []
   },
   "Mindcleaver (level 30)": {
    "ml": 30,
    "slot": "Weapon",
    "type": "Dwarven War Axes",
-   "revid": 707114
+   "revid": 707114,
+   "quests": []
   },
   "Mindcleaver (level 5)": {
    "ml": 5,
    "slot": "Weapon",
    "type": "Dwarven War Axes",
-   "revid": 707109
+   "revid": 707109,
+   "quests": []
   },
   "Mindcleaver's Armor": {
    "ml": 15,
@@ -56121,7 +56146,8 @@
    "quests": [
     "Harbinger of Madness"
    ],
-   "revid": 634101
+   "revid": 634101,
+   "ml": 1
   },
   "Quorforged Docent of Battle": {
    "ml": 18,
@@ -60307,43 +60333,50 @@
    "ml": 1,
    "slot": "Weapon",
    "type": "Short Swords",
-   "revid": 707115
+   "revid": 707115,
+   "quests": []
   },
   "Shadowblade (level 10)": {
    "ml": 10,
    "slot": "Weapon",
    "type": "Short Swords",
-   "revid": 707117
+   "revid": 707117,
+   "quests": []
   },
   "Shadowblade (level 15)": {
    "ml": 15,
    "slot": "Weapon",
    "type": "Short Swords",
-   "revid": 707118
+   "revid": 707118,
+   "quests": []
   },
   "Shadowblade (level 20)": {
    "ml": 20,
    "slot": "Weapon",
    "type": "Short Swords",
-   "revid": 707119
+   "revid": 707119,
+   "quests": []
   },
   "Shadowblade (level 25)": {
    "ml": 25,
    "slot": "Weapon",
    "type": "Short Swords",
-   "revid": 707120
+   "revid": 707120,
+   "quests": []
   },
   "Shadowblade (level 30)": {
    "ml": 30,
    "slot": "Weapon",
    "type": "Short Swords",
-   "revid": 707121
+   "revid": 707121,
+   "quests": []
   },
   "Shadowblade (level 5)": {
    "ml": 5,
    "slot": "Weapon",
    "type": "Short Swords",
-   "revid": 707116
+   "revid": 707116,
+   "quests": []
   },
   "Shadowhail Cloak": {
    "ml": 10,
@@ -62275,7 +62308,8 @@
    "ml": 20,
    "slot": "Offhand",
    "type": "Rune Arms",
-   "revid": 659345
+   "revid": 659345,
+   "quests": []
   },
   "Sir Squilliam V, Esq.": {
    "ml": 30,
@@ -64299,7 +64333,8 @@
    "quests": [
     "The Grotto"
    ],
-   "revid": 653025
+   "revid": 653025,
+   "ml": 1
   },
   "Starter Leather Armor": {
    "ml": 1,
@@ -68703,43 +68738,50 @@
    "ml": 1,
    "slot": "Weapon",
    "type": "Scimitars",
-   "revid": 707094
+   "revid": 707094,
+   "quests": []
   },
   "Thorn Blade (level 10)": {
    "ml": 10,
    "slot": "Weapon",
    "type": "Scimitars",
-   "revid": 707096
+   "revid": 707096,
+   "quests": []
   },
   "Thorn Blade (level 15)": {
    "ml": 15,
    "slot": "Weapon",
    "type": "Scimitars",
-   "revid": 707097
+   "revid": 707097,
+   "quests": []
   },
   "Thorn Blade (level 20)": {
    "ml": 20,
    "slot": "Weapon",
    "type": "Scimitars",
-   "revid": 707098
+   "revid": 707098,
+   "quests": []
   },
   "Thorn Blade (level 25)": {
    "ml": 25,
    "slot": "Weapon",
    "type": "Scimitars",
-   "revid": 707099
+   "revid": 707099,
+   "quests": []
   },
   "Thorn Blade (level 30)": {
    "ml": 30,
    "slot": "Weapon",
    "type": "Scimitars",
-   "revid": 707100
+   "revid": 707100,
+   "quests": []
   },
   "Thorn Blade (level 5)": {
    "ml": 5,
    "slot": "Weapon",
    "type": "Scimitars",
-   "revid": 707095
+   "revid": 707095,
+   "quests": []
   },
   "Thorn Boots": {
    "ml": 5,
@@ -72206,5 +72248,35 @@
    ],
    "revid": 635884
   }
+ },
+ "reviewed_empty_blade_locations": {
+  "Thorn Blade (level 1)": 707094,
+  "Thorn Blade (level 5)": 707095,
+  "Thorn Blade (level 10)": 707096,
+  "Thorn Blade (level 15)": 707097,
+  "Thorn Blade (level 20)": 707098,
+  "Thorn Blade (level 25)": 707099,
+  "Thorn Blade (level 30)": 707100,
+  "Flame Blade (level 1)": 707101,
+  "Flame Blade (level 5)": 707102,
+  "Flame Blade (level 10)": 707103,
+  "Flame Blade (level 15)": 707104,
+  "Flame Blade (level 20)": 707105,
+  "Flame Blade (level 25)": 707106,
+  "Flame Blade (level 30)": 707107,
+  "Mindcleaver (level 1)": 707108,
+  "Mindcleaver (level 5)": 707109,
+  "Mindcleaver (level 10)": 707110,
+  "Mindcleaver (level 15)": 707111,
+  "Mindcleaver (level 20)": 707112,
+  "Mindcleaver (level 25)": 707113,
+  "Mindcleaver (level 30)": 707114,
+  "Shadowblade (level 1)": 707115,
+  "Shadowblade (level 5)": 707116,
+  "Shadowblade (level 10)": 707117,
+  "Shadowblade (level 15)": 707118,
+  "Shadowblade (level 20)": 707119,
+  "Shadowblade (level 25)": 707120,
+  "Shadowblade (level 30)": 707121
  }
 }
