@@ -37,7 +37,6 @@
     "Penalty": "legitimate",
     "Primal Natural": "equivalence-mapped",
     "Profane": "legitimate",
-    "Profane Natural": "equivalence-mapped",
     "Quality": "legitimate",
     "Resistance": "legitimate",
     "Sacred": "legitimate",
@@ -46,6 +45,7 @@
     "Vitality": "legitimate"
   },
   "_retired": {
+    "Profane Natural": "The two Lunar Natural Armor gems now publish their verified Profane type directly. Historical inputs still resolve through type_stacking_equivalence.json.",
     "Sneak Attack": "Retired 2026-08-30 by #608, and it was never `legitimate` — it was the STAT being bonused, minted as a type because upstream falls back to the affix NAME when Template:Sneak Attack Bonus is called without its second (bonus type) parameter. All 20 records were retyped to Enhancement from their own rendered tooltips, so the dataset no longer produces it and the bidirectional gate in test_bonus_type_coverage.py requires the disposition to go with them. Kept here rather than deleted so the next reader can see it was ruled on, not overlooked."
   }
 }

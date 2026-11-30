@@ -28,3 +28,36 @@ atest("verified stones retain their units and stack by type in a pinned socket",
     }
   }
 });
+
+atest("Sun and Moon gems respect source units, matching sockets and same-type maxima", async () => {
+  const { dataset, highs } = await solveEnv();
+  for (const [name, color, stat, type, value, unit] of [
+    ["Solar Gem of Critical Confirmation (Heroic)", "Sun", "Seeker", "Artifact", 2, "flat"],
+    ["Solar Gem of Critical Confirmation (Legendary)", "Sun", "Seeker", "Artifact", 4, "flat"],
+    ["Lunar Gem of Magical Protection (Epic)", "Moon", "Magical Sheltering", "Profane", 20, "flat"],
+    ["Lunar Gem of Spell Difficulty (Epic)", "Moon", "Evocation Focus", "Profane", 2, "flat"],
+    ["Lunar Gem of Spellpower (Epic)", "Moon", "Combustion", "Profane", 20, "flat"],
+    ["Lunar Gem of Weapon Damage (Heroic)", "Moon", "Deadly", "Profane", 2, "flat"],
+    ["Lunar Gem of Natural Armor (Heroic)", "Moon", "Armor Class", "Profane", 5, "flat"],
+    ["Solar Gem of Threat Increase (Heroic)", "Sun", "Incite", "Artifact", 50, "pct"],
+    ["Solar Gem of Threat Decrease (Legendary)", "Sun", "Mystic Diversion", "Artifact", 20, "pct"],
+    ["Solar Gem of Heal and Listen (Legendary)", "Sun", "Concentration", "Artifact", 6, "flat"],
+  ]) {
+    const stone = dataset.items.find(row => row.variant_id === name);
+    const affix = stone.affixes.find(a => a.name === stat);
+    assert.deepStrictEqual([affix.type, affix.value, affix.unit], [type, value, unit]);
+    const allowed = color === "Sun" ? ["Armor", "Helmet", "Cloak", "Goggles", "Trinket"]
+      : ["Gloves", "Bracers", "Belt", "Necklace", "Boots"];
+    const hosts = dataset.items.filter(row => row.augment_slots_norm?.colors.includes(color));
+    assert.ok(hosts.length && hosts.every(row => allowed.includes(row.slot)));
+    for (const overlap of [0, value + 1]) {
+      const host = {...hosts[0], affixes: [{ name: stat, type, value: overlap, unit, eligible: true }]};
+      const result = await solveLexicographic(buildModel([host, stone], {
+        mlCap: 36, targets: [stat], pinnedAugments: [name],
+      }), highs);
+      assert.strictEqual(result.status, "optimal");
+      assert.ok(result.augmentsPlaced.some(row => row.variant_id === name));
+      assert.strictEqual(result.perTarget[stat], Math.max(value, overlap));
+    }
+  }
+});

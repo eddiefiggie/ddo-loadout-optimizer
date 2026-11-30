@@ -185,7 +185,19 @@
   var _LEGACY_TF = /^thunder_forged\|\|([123])\|\|/;
   var _LEGACY_GS = /^green_steel\|\|T([123]) \(Equipment\)\|\|/;
   function migrateOverride(o) {
-    if (!o || typeof o !== "object" || typeof o.pool_key !== "string") return o;
+    if (!o || typeof o !== "object") return o;
+    if (typeof o.pool_key !== "string") {
+      if (o.name === "Armor Class" && o.from === "Profane Natural" &&
+          ((o.variant_id === "Lunar Gem of Natural Armor (Heroic)" && String(o.value) === "5") ||
+           (o.variant_id === "Lunar Gem of Natural Armor (Legendary)" && String(o.value) === "10"))) {
+        return Object.assign({}, o, { from: "Profane" });
+      }
+      if (o.variant_id === "Lunar Gem of Weapon Damage (Heroic)" && o.name === "Deadly" &&
+          o.from === "Profane" && String(o.value) === "1") {
+        return Object.assign({}, o, { value: "2" });
+      }
+      return o;
+    }
     var k = o.pool_key;
     var m = _LEGACY_TF.exec(k);
     if (m) return Object.assign({}, o, { pool_key: "legendary_green_steel||weapon||" + m[1] + "||" + k.slice(m[0].length) });

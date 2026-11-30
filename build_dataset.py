@@ -2066,7 +2066,10 @@ def build() -> dict:
             if not _st:
                 continue
             _catalog_stats.add(_st)
-            _catalog_units.setdefault(_st, set()).add(_a.get("unit") or "flat")
+            # Sun/Moon sockets have their own gem system. Their display units
+            # do not establish the units of unrelated Essence bench recipes.
+            if _v.get("slot") not in {"Sun", "Moon"}:
+                _catalog_units.setdefault(_st, set()).add(_a.get("unit") or "flat")
     # #837 audit — every bonus type the catalog actually buckets by, so a crafted
     # affix can never be minted into a bucket nothing native can join.
     _catalog_types = {(_a.get("bonus_type") or "").strip()
