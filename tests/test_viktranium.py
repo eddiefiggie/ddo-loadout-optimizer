@@ -116,7 +116,7 @@ def test_record_count_matches_native_option_count():
     assert qs_differing >= 8, ("the quarterstaff merge is only meaningful while "
                                f"differing quarterstaff options exist; found {qs_differing}")
     recs = viktranium._build_menus(catalog)["records"]
-    assert len(recs) == options + qs_differing + 181
+    assert len(recs) == options + qs_differing + 183
     assert sum(len(r["affixes"]) for r in recs) > options, "multi-affix options survive"
     # The variant markers pair up: each differing quarterstaff option yields one
     # `True` record and marks its base twin `False`; unmarked records serve any host.
@@ -363,12 +363,11 @@ def test_accessory_recipes_are_independent_of_retired_raw_options():
 def test_miserable_held_options_and_percentage_channels():
     catalog = crafting_catalog.load_catalog()
     assert {row["name"] for row in crafting_catalog.menu_options("Miserable (Accessory)", catalog)} == {
-        "Miserable Assassinate (legendary)", "Miserable: Legendary Armor Piercing", "Miserable: Rebellion"}
-    assert [row["name"] for row in crafting_catalog.menu_options("Miserable (Weapon)", catalog)] == [
-        "Miserable: Force Spell Crit Chance"]
+        "Miserable Assassinate (legendary)", "Miserable: Rebellion"}
+    assert "Miserable (Weapon)" not in catalog
     records = [r for r in viktranium.build_viktranium(catalog)["records"] if r["slot_type"] == "Miserable"]
     assert len(records) == 95
-    assert sum(bool(r["wiki_url"]) for r in records) == 91
+    assert sum(bool(r["wiki_url"]) for r in records) == 93
     by_name = {r["name"]: r["affixes"] for r in records}
     for element, power, intensity, lore in (("Negative", "Nullification", "Void Intensity", "Void Lore"),
                                            ("Light", "Radiance", "Radiance Intensity", "Radiance Lore")):
@@ -386,11 +385,12 @@ def test_armor_and_weapon_wiki_menu_coverage_and_staff_dependency():
     assert {"Melancholic (Weapon)", "Melancholic (Armor)", "Dolorous (Armor)"}.isdisjoint(catalog)
     records = viktranium.build_viktranium(catalog)["records"]
     owned = [r for r in records if r["wiki_url"]]
-    assert len(owned) == 273
+    assert len(owned) == 288
     assert all(r["wiki_url"] for r in records if r["category"] == "Armor")
     staff = [r for r in records if r.get("quarterstaff") is True]
     assert len(staff) == 8
-    assert all(not r["wiki_url"] for r in staff)
+    assert {r["name"] for r in staff if not r["wiki_url"]} == {
+        "Dolorous Focus (legendary)", "Melancholic Shadows (heroic)", "Melancholic Shadows (legendary)"}
     missing = dict(catalog)
     del missing["Melancholic (Weapon) (quarterstaff)"]
     try:
@@ -404,11 +404,10 @@ def test_armor_and_weapon_wiki_menu_coverage_and_staff_dependency():
 def test_wicked_woeful_accessory_lore():
     catalog = crafting_catalog.load_catalog()
     raw = crafting_catalog.menu_options("Woeful (Accessory)", catalog)
-    assert [r["name"] for r in raw if r["name"].endswith(" Spell Crit Chance")] == [
-        "Woeful: Force Spell Crit Chance"]
+    assert [r["name"] for r in raw if r["name"].endswith(" Spell Crit Chance")] == []
     records = {r["name"]: r for r in viktranium.build_viktranium(catalog)["records"]}
     for element, lore in (("Acid", "Acid"), ("Cold", "Ice"), ("Electric", "Lightning"),
-                          ("Fire", "Fire"), ("Light", "Radiance"), ("Negative", "Void"),
+                          ("Fire", "Fire"), ("Force", "Kinetic"), ("Light", "Radiance"), ("Negative", "Void"),
                           ("Positive", "Healing"), ("Repair", "Repair"), ("Sonic", "Sonic")):
         row = records[f"Woeful: {element} Spell Crit Chance"]
         assert row["category"] == "Accessory" and row["tier"] == "legendary"
@@ -416,4 +415,3 @@ def test_wicked_woeful_accessory_lore():
         assert row["wiki_url"].endswith("oldid=720728")
         assert row["affixes"] == [dict(stat=lore + " Lore", bonus_type="Equipment",
                                       value=23, unit="pct")]
-    assert not records["Woeful: Force Spell Crit Chance"]["wiki_url"]

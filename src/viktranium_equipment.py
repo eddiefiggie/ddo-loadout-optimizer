@@ -57,8 +57,18 @@ def recipe_menus():
         for key in (dol, dol + " (quarterstaff)"):
             put(key, f"Dolorous {name} (legendary)", 1,
                 [(alignment + " Aligned", "Bool", 1), ("Alchemical " + attune + " Attunement", "Bool", 1)])
-            if name != "Acid":  # Legacy Corroding ranks a magnitude; retain that entry pending review.
-                put(key, f"Dolorous {name} (heroic)", 0, [(alignment + " Aligned", "Bool", 1), (proc, "Bool", 1)])
+            # Corroding ranks its on-crit dice count only when explicitly targeted.
+            heroic_proc = (proc, "Untyped", 6) if name == "Acid" else (proc, "Bool", 1)
+            put(key, f"Dolorous {name} (heroic)", 0, [(alignment + " Aligned", "Bool", 1), heroic_proc])
+    for key, effect, tier in ((mel, "Arcana", 0), (mel, "Arcana", 1), (mel, "Dimlight", 0),
+                              (mel, "Dimlight", 1), (dol, "Focus", 0)):
+        name = f"{key.split()[0]} {effect} ({('heroic', 'legendary')[tier]})"
+        base = menus[key][name]
+        extra = ("Universal Spell Lore", "Exceptional", "2%") if key == dol else (
+            "Spell Focus Mastery", "Exceptional", (1, 2)[tier])
+        grants = [extra, ("Universal Spell Power", "Implement", (4, 15)[tier])]
+        put(key + " (quarterstaff)", name, tier, grants + [
+            (a["name"], a["type"], a["value"]) for a in base["affixes"]])
     for key in (dol, dol + " (quarterstaff)"):
         put(key, "Dolorous Dimlight", 1, [("Legendary Steam", "Bool", 1)])
         curse = "Your attacks and offensive spells have a chance to apply a Curse that deals significant Untyped damage over time."
@@ -72,11 +82,15 @@ def recipe_menus():
         pair(acc, "Woeful " + name, [(stat, bonus, h, l)])
     pair(acc, "Woeful Relentless Fury", [presence("Relentless Fury")])
     for element, channel in CHANNELS.items():
-        if element != "Force":  # The recipe does not establish full Kinetic Lore coverage.
-            put(acc, f"Woeful: {element} Spell Crit Chance", 1,
+        put(acc, f"Woeful: {element} Spell Crit Chance", 1,
                 [(channel + " Lore", "Equipment", "23%")], wicked=True)
     put(acc, "Woeful: Quality Seeker", 1, [("Seeker", "Quality", 3)], wicked=True)
     put(acc, "Woeful: Quality Spell Focus Mastery", 1, [("Spell Focus Mastery", "Quality", 2)], wicked=True)
+    for name, proc in (("Acid", "Legendary Dust"), ("Chill", "Legendary Ice"),
+                       ("Dimlight", "Legendary Affirmation"), ("Flames", "Legendary Ash"),
+                       ("Sparks", "Legendary Vacuum"), ("Shadows",
+                        "Your attacks and offensive spells have a chance to reduce enemy Physical and Magical Resistance Rating.")):
+        put(weapon, "Woeful " + name, 1, [(proc, "Bool", 1)])
     put(weapon, "Woeful: Exceptional Spell Focus Mastery", 1, [("Spell Focus Mastery", "Exceptional", 2)], wicked=True)
     put(weapon, "Woeful Shadow", 1, [("Doublestrike", "Profane", "3%"), ("Doubleshot", "Profane", "3%"),
         ("Melee Alacrity", "Enhancement", "15%"), ("Ranged Alacrity", "Enhancement", "20%")], wicked=True)

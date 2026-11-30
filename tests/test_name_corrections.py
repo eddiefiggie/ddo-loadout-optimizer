@@ -565,10 +565,10 @@ def test_374_the_crafting_channel_renames_every_flipped_name():
     """
     crafting = _flip(crafting_catalog.load_catalog())
     before = [n for n in _names(crafting) if n in set(FLIPPED.values())]
-    assert len(before) == 170, len(before)
+    assert len(before) == 168, len(before)
     cov = name_corrections.apply(crafting, _shard())
     assert [n for n in _names(crafting) if n in set(FLIPPED.values())] == []
-    assert cov["affixes_renamed"] == 182  # Also includes twelve other corrections from the shard.
+    assert cov["affixes_renamed"] == 180  # Also includes twelve other corrections from the shard.
 
 
 def test_374_the_augment_pool_inherits_the_crafting_rename():

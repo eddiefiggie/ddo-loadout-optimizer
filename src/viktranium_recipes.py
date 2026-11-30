@@ -81,6 +81,7 @@ def miserable_recipes(category):
         pair("Spell Penetration", "Spell Penetration", "Equipment", 3, 10)
         for element, channel in CHANNELS.items():
             pair(element + " Spell Crit Damage", channel + " Intensity", "Quality", 2, 6, "pct")
+        add("Miserable: Legendary Armor Piercing", "Armor-Piercing", "Legendary", 5, "legendary", "pct")
         add("Miserable: Force Absorption", "Force Absorption", "Enhancement", 17, "legendary", "pct")
     elif category == "Weapon":
         for name, stat in (("Flames", "Strength"), ("Chill", "Wisdom"), ("Sparks", "Charisma"),
@@ -99,7 +100,6 @@ def miserable_recipes(category):
                                  ("Metalline", "Metalline", "legendary"), ("Planar", "Aligned", "legendary")):
             add("Miserable " + name, stat, "Bool", 1, tier)
         for element, channel in CHANNELS.items():
-            if element != "Force":  # Force alone does not establish all Kinetic Lore damage types.
-                add("Miserable: " + element + " Spell Crit Chance", channel + " Lore",
+            add("Miserable: " + element + " Spell Crit Chance", channel + " Lore",
                     "Equipment", 23, "legendary", "pct")
     return records

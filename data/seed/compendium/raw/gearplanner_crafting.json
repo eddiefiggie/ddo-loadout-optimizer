@@ -6568,80 +6568,8 @@
             }
         ]
     },
-    "Dolorous (Weapon)": {
-        "*": [
-            {
-                "affixes": [
-                    {
-                        "name": "Evil Aligned",
-                        "type": "Bool",
-                        "value": 1
-                    },
-                    {
-                        "name": "Corroding",
-                        "type": "Untyped",
-                        "value": "6"
-                    }
-                ],
-                "ml": 8,
-                "name": "Dolorous Acid (heroic)",
-                "quests": [
-                    "Heroic Viktranium Experiment Crafting"
-                ]
-            }
-        ]
-    },
     "Dolorous (Weapon) (quarterstaff)": {
         "*": [
-            {
-                "affixes": [
-                    {
-                        "name": "Evil Aligned",
-                        "type": "Bool",
-                        "value": 1
-                    },
-                    {
-                        "name": "Corroding",
-                        "type": "Untyped",
-                        "value": "6"
-                    }
-                ],
-                "ml": 8,
-                "name": "Dolorous Acid (heroic)",
-                "quests": [
-                    "Heroic Viktranium Experiment Crafting"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Universal Spell Lore",
-                        "type": "Exceptional",
-                        "uniquePropertyRequired": {
-                            "requireQuarterstaff": true
-                        },
-                        "value": "2"
-                    },
-                    {
-                        "name": "Universal Spell Power",
-                        "type": "Implement",
-                        "uniquePropertyRequired": {
-                            "requireQuarterstaff": true
-                        },
-                        "value": "4"
-                    },
-                    {
-                        "name": "Spell Focus Mastery",
-                        "type": "Equipment",
-                        "value": "2"
-                    }
-                ],
-                "ml": 8,
-                "name": "Dolorous Focus (heroic)",
-                "quests": [
-                    "Heroic Viktranium Experiment Crafting"
-                ]
-            },
             {
                 "affixes": [
                     {
@@ -8503,126 +8431,6 @@
                         "value": "4"
                     },
                     {
-                        "name": "Potency",
-                        "type": "Equipment",
-                        "value": "41"
-                    }
-                ],
-                "ml": 8,
-                "name": "Melancholic Arcana (heroic)",
-                "quests": [
-                    "Heroic Viktranium Experiment Crafting"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Spell Focus Mastery",
-                        "type": "Exceptional",
-                        "uniquePropertyRequired": {
-                            "requireQuarterstaff": true
-                        },
-                        "value": "2"
-                    },
-                    {
-                        "name": "Universal Spell Power",
-                        "type": "Implement",
-                        "uniquePropertyRequired": {
-                            "requireQuarterstaff": true
-                        },
-                        "value": "15"
-                    },
-                    {
-                        "name": "Potency",
-                        "type": "Equipment",
-                        "value": "111"
-                    }
-                ],
-                "ml": 34,
-                "name": "Melancholic Arcana (legendary)",
-                "quests": [
-                    "Legendary Viktranium Experiment Crafting"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Spell Focus Mastery",
-                        "type": "Exceptional",
-                        "uniquePropertyRequired": {
-                            "requireQuarterstaff": true
-                        },
-                        "value": "1"
-                    },
-                    {
-                        "name": "Universal Spell Power",
-                        "type": "Implement",
-                        "uniquePropertyRequired": {
-                            "requireQuarterstaff": true
-                        },
-                        "value": "4"
-                    },
-                    {
-                        "name": "Spell Penetration",
-                        "type": "Equipment",
-                        "value": "5"
-                    }
-                ],
-                "ml": 8,
-                "name": "Melancholic Dimlight (heroic)",
-                "quests": [
-                    "Heroic Viktranium Experiment Crafting"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Spell Focus Mastery",
-                        "type": "Exceptional",
-                        "uniquePropertyRequired": {
-                            "requireQuarterstaff": true
-                        },
-                        "value": "2"
-                    },
-                    {
-                        "name": "Universal Spell Power",
-                        "type": "Implement",
-                        "uniquePropertyRequired": {
-                            "requireQuarterstaff": true
-                        },
-                        "value": "15"
-                    },
-                    {
-                        "name": "Spell Penetration",
-                        "type": "Equipment",
-                        "value": "9"
-                    }
-                ],
-                "ml": 34,
-                "name": "Melancholic Dimlight (legendary)",
-                "quests": [
-                    "Legendary Viktranium Experiment Crafting"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Spell Focus Mastery",
-                        "type": "Exceptional",
-                        "uniquePropertyRequired": {
-                            "requireQuarterstaff": true
-                        },
-                        "value": "1"
-                    },
-                    {
-                        "name": "Universal Spell Power",
-                        "type": "Implement",
-                        "uniquePropertyRequired": {
-                            "requireQuarterstaff": true
-                        },
-                        "value": "4"
-                    },
-                    {
                         "name": "Magical Efficiency",
                         "type": "Enhancement",
                         "value": "5"
@@ -8685,20 +8493,6 @@
             {
                 "affixes": [
                     {
-                        "name": "Armor-Piercing",
-                        "type": "Legendary",
-                        "value": "5"
-                    }
-                ],
-                "ml": 34,
-                "name": "Miserable: Legendary Armor Piercing",
-                "quests": [
-                    "Wicked Viktranium Experiment Crafting"
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Rebellion",
                         "type": "Bool",
                         "value": 1
@@ -8706,24 +8500,6 @@
                 ],
                 "ml": 34,
                 "name": "Miserable: Rebellion",
-                "quests": [
-                    "Wicked Viktranium Experiment Crafting"
-                ]
-            }
-        ]
-    },
-    "Miserable (Weapon)": {
-        "*": [
-            {
-                "affixes": [
-                    {
-                        "name": "Kinetic Lore",
-                        "type": "Equipment",
-                        "value": "23"
-                    }
-                ],
-                "ml": 34,
-                "name": "Miserable: Force Spell Crit Chance",
                 "quests": [
                     "Wicked Viktranium Experiment Crafting"
                 ]
@@ -29991,20 +29767,6 @@
             {
                 "affixes": [
                     {
-                        "name": "Kinetic Lore",
-                        "type": "Equipment",
-                        "value": "23"
-                    }
-                ],
-                "ml": 34,
-                "name": "Woeful: Force Spell Crit Chance",
-                "quests": [
-                    "Wicked Viktranium Experiment Crafting"
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Greater Marksmanship",
                         "type": "Bool",
                         "value": 1
@@ -30020,90 +29782,6 @@
     },
     "Woeful (Weapon)": {
         "*": [
-            {
-                "affixes": [
-                    {
-                        "name": "Legendary Dust",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 34,
-                "name": "Woeful Acid",
-                "quests": [
-                    "Legendary Viktranium Experiment Crafting"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Legendary Ice",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 34,
-                "name": "Woeful Chill",
-                "quests": [
-                    "Legendary Viktranium Experiment Crafting"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Legendary Affirmation",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 34,
-                "name": "Woeful Dimlight",
-                "quests": [
-                    "Legendary Viktranium Experiment Crafting"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Legendary Ash",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 34,
-                "name": "Woeful Flames",
-                "quests": [
-                    "Legendary Viktranium Experiment Crafting"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Your attacks and offensive spells have a chance to reduce enemy Physical and Magical Resistance Rating.",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 34,
-                "name": "Woeful Shadows",
-                "quests": [
-                    "Legendary Viktranium Experiment Crafting"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Legendary Vacuum",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 34,
-                "name": "Woeful Sparks",
-                "quests": [
-                    "Legendary Viktranium Experiment Crafting"
-                ]
-            },
             {
                 "affixes": [
                     {
