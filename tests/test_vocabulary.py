@@ -23,6 +23,7 @@ def test_registries_generate_nonempty_and_deterministic():
     assert len(r1["affix_names"]) > 1000, "expected the full affix-name vocabulary"
     assert len(r1["bonus_types"]) > 30, "expected the bonus-type vocabulary"
     assert len(r1["crafting_slots"]) == 62, "owned menus retain their registry labels"
+    assert {"Upgradeable Item", "One of the following Spell Power bonuses"} <= set(r1["crafting_slots"])
     assert "T1 (Equipment)" in r1["crafting_slots"]
     assert "Melancholic (Accessory)" in r1["crafting_slots"]
     assert "Miserable (Weapon)" in r1["crafting_slots"]
