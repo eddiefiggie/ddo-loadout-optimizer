@@ -1,7 +1,8 @@
-"""Dinosaur Bone ordinary accessory and armor inserts, Wiki revision 704041."""
+"""Wiki-owned Dinosaur Bone menus for accessory, armor and weapon hosts."""
 
+WEAPON_CLAW_SOURCE = "https://ddowiki.com/page/Dinosaur_Bone_crafting"
 SOURCE = "https://ddowiki.com/?oldid=704041"
-KEYS = {"Scale (Accessory)", "Claw (Accessory)", "Scale (Armor)", "Fang (Armor)"}
+KEYS = {"Scale (Accessory)", "Claw (Accessory)", "Scale (Armor)", "Fang (Armor)", "Claw (Weapon)"}
 
 # Display name and scoring channel for the ten independent spell damage families.
 INTENSITIES = {
@@ -45,8 +46,27 @@ def _accessory(slot):
             for label, stat, bonus, value in sorted(rows)]
 
 
+def _weapon_claws():
+    # Retained Chrome recipe table: Force/Physical, Light/Alignment and
+    # Negative/Poison each map to one of the existing spell-power channels.
+    abilities = {"Brightclaw": "Intelligence", "Flameclaw": "Strength",
+                 "Iceclaw": "Wisdom", "Meltclaw": "Constitution",
+                 "Shadowclaw": "Dexterity", "Sparkclaw": "Charisma"}
+    powers = {"Acid": "Corrosion", "Cold": "Glaciation", "Electric": "Magnetism",
+              "Fire": "Combustion", "Force": "Impulse", "Light": "Radiance",
+              "Negative": "Nullification", "Positive": "Devotion",
+              "Repair": "Reconstruction", "Sonic": "Resonance"}
+    options = [_option(name, (stat, "Exceptional", 2)) for name, stat in abilities.items()]
+    options.extend(_option("Iridiscent Claw: " + element, (stat, "Equipment", 149))
+                   for element, stat in powers.items())
+    for option in options:
+        option["wiki_url"] = WEAPON_CLAW_SOURCE
+    return sorted(options, key=lambda row: row["name"])
+
+
 def menus():
     return {
+        "Claw (Weapon)": _weapon_claws(),
         "Scale (Accessory)": _accessory("Scale"),
         "Claw (Accessory)": _accessory("Claw"),
         "Scale (Armor)": [

@@ -88,7 +88,7 @@ def _native_insert_records(catalog):
             "category": category,
             "dino_type": dino_type,
             "affixes": affixes,
-            "wiki_url": "",
+            "wiki_url": opt.get("wiki_url", ""),
         }
         if opt.get("name"):
             unit["name"] = opt["name"]

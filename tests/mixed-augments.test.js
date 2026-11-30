@@ -25,3 +25,24 @@ atest("Wiki Green augments respect the host's same-type skill and Rage bonuses",
     }
   }
 });
+
+atest("each Wiki Weapon Claw serves its original pinned weapon and same-type maximum", async () => {
+  const { dataset, highs } = await solveEnv();
+  const weapon = dataset.items.find(row => row.variant_id === "Dinosaur Bone Longsword");
+  const claws = dataset.dino_inserts.filter(row => row.category === "Weapon" && row.dino_type === "Claw");
+  assert.strictEqual(claws.length, 16);
+  for (const claw of claws) {
+    const { stat, bonus_type: type, value, unit } = claw.affixes[0];
+    for (const other of [0, value + 1]) {
+      const host = { ...weapon, affixes: [{ name: stat, type, value: other, unit, eligible: true }] };
+      const model = buildModel([host], {
+        mlCap: 36, craftingRung: "everything", targets: [stat],
+        slotConstraints: { [host.slot]: { type: "pin", variant_id: host.variant_id } },
+      }, [claw]);
+      const result = await solveLexicographic(model, highs);
+      assert.strictEqual(result.status, "optimal");
+      assert.strictEqual(result.perTarget[stat], Math.max(value, other), claw.name);
+      if (!other) assert.ok(result.dinoPlaced.some(row => row.name === claw.name && row.dino_type === "Claw"));
+    }
+  }
+});

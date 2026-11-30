@@ -927,18 +927,6 @@
       "note": "#639 — keyed on `Wizardry`; affix_name_corrections has already merged `Power Drain` into it."
     }
   ],
-  "Facet of Condensed Power": [
-    {
-      "name": "Magical Efficiency",
-      "from": "Bool",
-      "to": "Enhancement",
-      "value": "10%",
-      "tooltip": "Slotted Effect: Power Store: -10% Enhancement bonus to Spell Points cost reduction.",
-      "wiki_url": "https://ddowiki.com/?oldid=737233",
-      "verified": "2026-11-29",
-      "note": "397c673 regression repair. Upstream carried this augment as ('Magical Efficiency', 'Enhancement', 1) at 767a7f7 and degraded it to ('Power Store', 'Bool', 1) at 397c673 — both the name and the type. Our canon rename ('Power Store' -> 'Magical Efficiency', affix_name_corrections) restores the name and runs on the crafting catalog before this shard reaches the augment pool; this entry restores the type, returning the record to exactly what upstream itself shipped before the refresh. A Bool here is an unread template magnitude, not a real on/off, which is what tests/test_magical_efficiency.py guards. SEPARATE, PRE-EXISTING: the wiki states the magnitude as 10 ('-10% Enhancement bonus'), while upstream has said 1 both before and after the refresh. This shard corrects the TYPE only by design. #861 (2026-10-15) gave the crafting channel a value-correction path: item_value_corrections.json now raises the magnitude to 10 on the augment pool BEFORE this entry runs, so `value` here pins the corrected 10%."
-    }
-  ],
   "_retired_2026_10_19_own_item_harvest": {
     "why": "#907 — switched families now take their enchantments from our own wiki harvest, whose template mappers read the same bonus type from the template code; each entry fired its own stale guard and is kept here with its original evidence.",
     "entries": {
