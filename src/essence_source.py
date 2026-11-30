@@ -408,6 +408,7 @@ def assert_wiki_overrides_are_live(recipes, wiki_groups) -> dict:
 # These released socket recipes have their own verified percentage units.
 # Their display encoding is independent of Essence bench recipe units.
 _STANDARD_SOCKET_UNIT_SOURCES = {
+    "Sapphire of Snowpeaks Speed",
     "Arrowbound Topaz", "Legendary Arrowbound Topaz", "Swordcrossed Topaz", "Legendary Swordcrossed Topaz",
     "The Art of Sabotage, Vol. 1", "The Art of Sabotage, Vol. 3",
     "Sapphire of Light Fortification", "Sapphire of Moderate Fortification", "Sapphire of Heavy Fortification",

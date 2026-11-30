@@ -22,7 +22,7 @@ mirrors the pipeline's percent/flat split for callers that need the legacy
 """
 from __future__ import annotations
 
-from src import lgs_weapon, lgs_equipment, mixed_augments, ml36_stones, solar_lunar, colorless_stones, standard_stones, individual_stones
+from src import named_socket_stones, lgs_weapon, lgs_equipment, mixed_augments, ml36_stones, solar_lunar, colorless_stones, standard_stones, individual_stones
 
 import json
 import os
@@ -70,6 +70,7 @@ def load_catalog(path: str = CRAFTING_PATH) -> dict:
     colorless_stones.apply(data)
     standard_stones.apply(data)
     standard_stones.apply(data, individual_stones.choices())
+    standard_stones.apply(data, named_socket_stones.choices())
     return data
 
 

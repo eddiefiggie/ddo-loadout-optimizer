@@ -187,6 +187,11 @@
   function migrateOverride(o) {
     if (!o || typeof o !== "object") return o;
     if (typeof o.pool_key !== "string") {
+      if (o.from === "Untyped" && String(o.value) === "1" &&
+          ((o.variant_id === "Topaz of Minor Rage" && o.name === "Rage Charges") ||
+           (o.variant_id === "Topaz of Lesser Dragonmarks" && o.name === "Lesser Dragonmark Charges"))) {
+        return Object.assign({}, o, { from: "Enhancement" });
+      }
       if (o.name === "Arcane Casting Dexterity" && o.from === "Untyped" &&
           ["5", "10", "15"].includes(String(o.value)) &&
           o.variant_id === "Sapphire of Spell Agility +" + o.value + "%") {

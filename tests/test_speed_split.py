@@ -380,7 +380,7 @@ def test_snowpeaks_named_speed_is_classified_as_striding():
     speed_split.apply_to_augments([rec], _aug_shard())
 
     affixes = _by_name(rec)
-    assert affixes["Movement Speed"]["value"] == "30"
+    assert affixes["Movement Speed"]["value"] == "30%"
     assert "Melee Alacrity" not in affixes
     assert "Ranged Alacrity" not in affixes
 

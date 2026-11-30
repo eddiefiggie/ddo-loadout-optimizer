@@ -1474,3 +1474,13 @@ test("saved Spell Agility overrides find the same engraving under its verified t
     assert.deepStrictEqual(O.migrateOverride(old), {...old, from: "Enhancement"});
   }
 });
+
+test("legacy charge overrides follow only the corrected named topazes", () => {
+  for (const [variant_id, name] of [["Topaz of Minor Rage", "Rage Charges"],
+                                    ["Topaz of Lesser Dragonmarks", "Lesser Dragonmark Charges"]]) {
+    const old = { variant_id, name, value: 1, from: "Untyped", to: "Quality" };
+    assert.deepStrictEqual(O.migrateOverride(old), {...old, from: "Enhancement"});
+    const unrelated = {...old, variant_id: "Other"};
+    assert.deepStrictEqual(O.migrateOverride(unrelated), unrelated);
+  }
+});

@@ -7,6 +7,12 @@ const { solveLexicographic } = require("../web/solver");
 atest("verified stones retain their units and stack by type in a pinned socket", async () => {
   const { dataset, highs } = await solveEnv();
   for (const [name, stat, type, value, unit, color] of [
+    ["Sapphire of Snowpeaks Speed", "Movement Speed", "Enhancement", 30, "pct", "Blue"],
+    ["Sapphire of Heroism", "Bluff", "Morale", 2, "flat", "Blue"],
+    ["Sapphire of Greater Heroism", "Accuracy", "Morale", 4, "flat", "Blue"],
+    ["Topaz of Minor Rage", "Rage Charges", "Enhancement", 1, "flat", "Yellow"],
+    ["Topaz of Minor Smiting", "Smite Evil charges", "Enhancement", 1, "flat", "Yellow"],
+    ["Topaz of Lesser Dragonmarks", "Lesser Dragonmark Charges", "Enhancement", 1, "flat", "Yellow"],
     ["Arrowbound Topaz", "Doubleshot", "Enhancement", 4, "pct", "Yellow"],
     ["Legendary Arrowbound Topaz", "Doubleshot", "Enhancement", 8, "pct", "Yellow"],
     ["Swordcrossed Topaz", "Doublestrike", "Enhancement", 6, "pct", "Yellow"],

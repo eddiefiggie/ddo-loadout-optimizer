@@ -76,3 +76,43 @@ menus contain 43 Red, 22 Blue and 72 Yellow rows.
 [Arrowbound](https://ddowiki.com/?oldid=735083) ·
 [Swordcrossed](https://ddowiki.com/?oldid=738319) ·
 [Sabotage](https://ddowiki.com/?oldid=738322)
+
+## Named effects and event stones in 11302026.8
+
+Internal Chrome individual receipts are attached to all 49 reconstructed choices
+(30 Red, 7 Blue, 12 Yellow). There are 13 Red, 15 Blue and 60 Yellow planner
+rows left. Native socket colors and minimum levels, the acquisition registry
+and Soulforge ingredients remain the authorities for placement and farming.
+[Socket rules](https://ddowiki.com/?oldid=717357)
+
+- Temple of Elemental Evil elemental blasts require a critical hit. Heroic
+  multipliers x2/x3/x4 give 1/2/3d10 and a confirmed natural 20 gives 4d6.
+  Legendary gives 4/6/8d10 and 6d6 respectively. Heroic Maiming gives
+  1/2/3d6 untyped critical damage. Named presence preserves the solver's
+  treatment of conditional damage. Legendary Maiming remains held because
+  its item page reports a possible in-game failure.
+- The six Ruby Eyes and Meteoric Star Ruby trigger with a 2% on-hit chance and
+  scale with weapon ML. Righteousness affects non-good enemies. It gives no
+  Good alignment to the weapon. Heralded damage, temporary HP, vampirism,
+  healing and debuffs retain their existing conditional effect priorities.
+  Golem's Heart has a shared 30-second cooldown. Unicorn Tear's 150 temporary
+  HP last up to ten minutes with a ten-second internal cooldown. Tea's
+  conditional +8 Psionic stacks cap at 24 for 20 seconds; only its four-point
+  Empower discount enters permanent totals.
+- Draconic Soul Gem grants 30 Enhancement resistance to Acid, Cold, Electric
+  and Fire. The named Soulforge effects keep their base-item, Empty Soul Vessel
+  and 50 Threads acquisition. Event rubies keep the catalog's alternative
+  acquisition routes.
+- Five pinned .7 discrepancies are recorded in #1107. Lesser Dragonmarks and
+  Minor Rage incorrectly added to a larger Enhancement source. Minor Smiting
+  gave zero on the Smite Evil charges priority. Its existing Extra Smite
+  presence priority remains usable. Heroism gave zero Bluff; its augment
+  grants +2 Morale to attack, saves and skill checks. The Greater augment
+  already granted +4 through its existing composite. Neither grants fear
+  immunity. Snowpeaks Speed's 30 movement displayed as flat rather than percent.
+- Eleven Modern Implement choices remain held: eight Temple rubies, Lamannia,
+  Blackstone Liturgy and Psionic Intrusion. Their Universal Spell Power depends
+  on the host ML. Crushing Wave Guard retains its existing record pending
+  resolution of the possible host minimum-level restriction. Common defense
+  type holds, Armor Agility's host restriction and the Silvertongue type holds
+  carry forward.
