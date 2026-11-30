@@ -1008,7 +1008,7 @@ def test_374_local_affix_names_are_minted_by_a_rename_or_a_local_fold():
         "Combustion", "Corrosion", "Devotion", "Glaciation", "Impulse",
         "Magnetism", "Nullification", "Resonance", "Ice Lore", "Void Lore",
         "Damage to helpless enemies", "Legendary Conditioning", "Enhanced Ki",
-        "Unconsciousness Range"}, minted
+        "Unconsciousness Range", "Maximum Spell Points (%)"}, minted
     # the folded names are exactly PROTECTED_CANON (11 after the refresh added
     # `Legendary Conditioning -> False Life (%)` upstream); the rest are rename-only
     assert set(V.PROTECTED_CANON) < set(minted)
