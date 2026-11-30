@@ -824,10 +824,11 @@ test("#88 U6: every eligible pool row is addressable, and keys are unique across
   // component skills, which R7 excludes exactly as it excludes the receipts above).
   // #1000 and #1013 add six ability rows per host, each with its own override key.
   // #1072 makes four previously numeric LGS guards per tier presence-only.
-  assert.strictEqual(rows, 900, "the eligible pool-row population");
+  // #1085 adds one independently addressable sneak damage grant per Dolorous Deception tier.
+  assert.strictEqual(rows, 902, "the eligible pool-row population");
   // 397c673 — 877 not 844: +33, matching the +33 eligible rows above exactly, so
   // every one of the new Green Steel rows is addressable under its own key.
-  assert.strictEqual(seen.size, 877, "distinct keys");
+  assert.strictEqual(seen.size, 879, "distinct keys");
 });
 
 test("#88 U6: three same-stat seal entries at different bonus types get three distinct keys", () => {
