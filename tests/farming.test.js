@@ -509,3 +509,31 @@ test("#773: an item the player described is not on the farming checklist", () =>
   assert.deepStrictEqual(entries.map((e) => e.item), ["Real Ring"],
     "only the catalog item is something to farm");
 });
+
+test("reviewed direct-quest blanks retain the exact one-step source in farming and exports", () => {
+  const E = require("../web/exporters");
+  const lineage = require("../data/seed/compendium/crafting_lineage.json").entries;
+  const items = require("../web/data/items.json").items;
+  const checked = new Set();
+  for (const variant of items) {
+    const name = variant.source_item;
+    const step = lineage[name];
+    if (!step && name !== "Golden Guile") continue;
+    const source = step
+      ? (step.kind === "legendary-crafted" ? "Legendary" : "Epic") + "-crafted from " + step.from
+      : "The Lords of Dust";
+    if (step) assert.deepStrictEqual(variant.location_lineage, step);
+    const record = { name, inputs: { ml: 36, priorities: [] }, query: { targets: [] },
+      snapshot: { status: "optimal", effective: {}, setsActive: [], chosen: [{ slot: variant.slot, variant }] } };
+    const plan = F.farmingPlan(record);
+    assert.ok(plan.sources.some(s => s.name === source), name);
+    assert.ok(F.farmingMarkdown(plan).includes(source), name);
+    for (const format of ["toMarkdown", "toCsv", "toBBCode", "toPrintHtml", "toGearset", "toPortableJSON"]) {
+      const value = E[format](record);
+      const text = typeof value === "string" ? value : JSON.stringify(value);
+      assert.ok(text.replace(/&#39;|&apos;/g, "'").includes(source), name + " " + format);
+    }
+    checked.add(name);
+  }
+  assert.equal(checked.size, 178);
+});

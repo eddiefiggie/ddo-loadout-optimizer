@@ -78,3 +78,27 @@ def test_the_build_stamps_where_each_field_came_from():
     assert hm["slot"]["ruled_gp"] == 0 and hm["slot"]["changed"] == 6 and hm["type"]["changed"] == 8
     assert hm["worn_slots"]["wiki"] == 12, "both gear-planner records of each of the six dual-slot items"
     assert hm["quests"]["changed"] == 11
+
+
+def test_reviewed_empty_quests_preserve_lineage_and_detect_new_direct_routes():
+    from src import crafting_lineage
+
+    shard = HM.load()
+    reviewed = {name for name, row in shard["records"].items() if row.get("quests") == []}
+    no_drop = {
+        "+1 Starter Heavy Steel Shield", "+1 Starter Heavy Wooden Shield",
+        "Cataclysmic Buckler", "Cataclysmic Large Shield", "Cataclysmic Small Shield",
+        "Cataclysmic Tower Shield", "Coronach (historic)",
+    }
+    assert reviewed == set(crafting_lineage.load()) | no_drop
+    assert len(reviewed) == 184
+    _, stats = HM.apply([{"name": "Epic Golden Guile", "quests": ["New chest"]}],
+                        {"records": {"Epic Golden Guile": {"quests": []}}})
+    assert any("New" in p or "upstream now records a quest" in p for p in stats["problems"])
+    with open(DATASET, encoding="utf-8") as fh:
+        data = json.load(fh)
+    assert data["metadata"]["planner_coverage"]["harvest_meta"]["quests"] == {
+        "wiki": 8047, "fallback": 174, "changed": 11, "ruled_gp": 0,
+    }
+    flagged = {v["source_item"] for v in data["items"] if v["source_item"] in reviewed and v["no_drop_source"]}
+    assert flagged == no_drop

@@ -33,6 +33,18 @@ def load(path: str = SHARD_PATH) -> dict:
         shard = json.load(fh)
     if not shard.get("records"):
         raise SystemExit("wiki_item_meta.json carries no records — refusing to overlay nothing")
+    # An explicit empty list records the absence of a documented direct quest.
+    # Crafting predecessors and no-known-drop disclosures have separate evidence.
+    from src import crafting_lineage, no_drop_source
+    lineage = crafting_lineage.load()
+    verdicts = no_drop_source.load(os.path.join(os.path.dirname(SHARD_PATH), "no_drop_source.json"))
+    for name, record in shard["records"].items():
+        if record.get("quests") != []:
+            continue
+        verdict = verdicts.get(name, {}).get("verdict")
+        expected = "wiki_has_source" if name in lineage else "confirmed_no_source"
+        if verdict != expected:
+            raise ValueError(f"{name}: explicit empty direct quest requires reviewed acquisition evidence")
     return shard
 
 
@@ -63,13 +75,15 @@ def apply(raw_items, shard: dict, rulings: dict | None = None):
             out.append(it)
             continue
         stats["records"] += 1
+        if h.get("quests") == [] and it.get("quests"):
+            stats["problems"].append(f"{name}: upstream now records a quest; review the empty direct quest")
         fixed = dict(it)
         for f in FIELDS:
             if rulings.get((name, f)) == "gp":
                 stats[f]["ruled_gp"] += 1
             elif f in h:
                 stats[f]["wiki"] += 1
-                if h[f] != it.get(f):
+                if h[f] != it.get(f) and not (f == "quests" and h[f] == [] and not it.get(f)):
                     stats[f]["changed"] += 1
                 fixed[f] = list(h[f]) if isinstance(h[f], list) else h[f]
             else:
