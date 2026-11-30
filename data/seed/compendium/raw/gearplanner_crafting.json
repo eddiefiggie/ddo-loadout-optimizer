@@ -1631,15 +1631,6 @@
             {
                 "affixes": [
                     {
-                        "name": "Doublestrike",
-                        "type": "Enhancement",
-                        "value": "6"
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Draining",
                         "value": "6"
                     }
@@ -1648,61 +1639,7 @@
             {
                 "affixes": [
                     {
-                        "name": "Feeding",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Ghostbane",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Heartseeker",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Humanoid Bane",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Improved Disruption",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Improved Smiting",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Natural Bane",
                         "type": "Bool",
                         "value": 1
                     }
@@ -1765,15 +1702,6 @@
             {
                 "affixes": [
                     {
-                        "name": "Doublestrike",
-                        "type": "Enhancement",
-                        "value": "6"
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Draining",
                         "value": "6"
                     }
@@ -1782,61 +1710,7 @@
             {
                 "affixes": [
                     {
-                        "name": "Feeding",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Ghostbane",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Heartseeker",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Humanoid Bane",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Improved Disruption",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Improved Smiting",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Natural Bane",
                         "type": "Bool",
                         "value": 1
                     }
@@ -1899,15 +1773,6 @@
             {
                 "affixes": [
                     {
-                        "name": "Doublestrike",
-                        "type": "Enhancement",
-                        "value": "6"
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Draining",
                         "value": "6"
                     }
@@ -1916,61 +1781,7 @@
             {
                 "affixes": [
                     {
-                        "name": "Feeding",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Ghostbane",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Heartseeker",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Humanoid Bane",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Improved Disruption",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Improved Smiting",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Natural Bane",
                         "type": "Bool",
                         "value": 1
                     }
@@ -2769,72 +2580,7 @@
             {
                 "affixes": [
                     {
-                        "name": "Axiomatic",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Bleed",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Force",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Impact",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Shock",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
-            }
-        ],
-        "Sacrificial Dagger": [
-            {
-                "affixes": [
-                    {
-                        "name": "Constitution Poison, Virulent",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Dexterity Poison, Virulent",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Strength Poison, Virulent",
                         "type": "Bool",
                         "value": 1
                     }
@@ -2877,15 +2623,6 @@
                         "name": "Bashing",
                         "type": "Bool",
                         "value": 1
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "False Life",
-                        "type": "Vitality",
-                        "value": "20"
                     }
                 ]
             },
@@ -2953,15 +2690,6 @@
             {
                 "affixes": [
                     {
-                        "name": "False Life",
-                        "type": "Vitality",
-                        "value": "20"
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Hammerblock",
                         "type": "Untyped",
                         "value": "4"
@@ -3017,15 +2745,6 @@
                         "name": "Bashing",
                         "type": "Bool",
                         "value": 1
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "False Life",
-                        "type": "Vitality",
-                        "value": "20"
                     }
                 ]
             },
@@ -3102,15 +2821,6 @@
             {
                 "affixes": [
                     {
-                        "name": "False Life",
-                        "type": "Vitality",
-                        "value": "35"
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Hammerblock",
                         "type": "Untyped",
                         "value": "7"
@@ -3175,15 +2885,6 @@
                         "name": "Combat Mastery",
                         "type": "Insight",
                         "value": "4"
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "False Life",
-                        "type": "Vitality",
-                        "value": "35"
                     }
                 ]
             },
@@ -3260,15 +2961,6 @@
             {
                 "affixes": [
                     {
-                        "name": "False Life",
-                        "type": "Vitality",
-                        "value": "35"
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Hammerblock",
                         "type": "Untyped",
                         "value": "7"
@@ -3326,119 +3018,7 @@
                 "set": "Eminence of Winter"
             }
         ],
-        "Star of Day": [
-            {
-                "affixes": [
-                    {
-                        "name": "Disruption",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Flaming Burst",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Greater Good",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Holy Burst",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
-            }
-        ],
-        "Stone Heart": [
-            {
-                "affixes": [
-                    {
-                        "name": "Charisma",
-                        "type": "Enhancement",
-                        "value": "8"
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Constitution",
-                        "type": "Enhancement",
-                        "value": "8"
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Dexterity",
-                        "type": "Enhancement",
-                        "value": "8"
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Intelligence",
-                        "type": "Enhancement",
-                        "value": "8"
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Strength",
-                        "type": "Enhancement",
-                        "value": "8"
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Wisdom",
-                        "type": "Enhancement",
-                        "value": "8"
-                    }
-                ]
-            }
-        ],
         "The Changestone": [
-            {
-                "affixes": [
-                    {
-                        "name": "Accuracy",
-                        "type": "Insight",
-                        "value": "10"
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Deadly",
-                        "type": "Insight",
-                        "value": "5"
-                    }
-                ]
-            },
             {
                 "affixes": [
                     {
@@ -3789,88 +3369,7 @@
             {
                 "affixes": [
                     {
-                        "name": "Acid Absorption",
-                        "type": "Enhancement",
-                        "value": "20"
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Armor Class",
-                        "type": "Armor",
-                        "value": "8"
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Armor Class",
-                        "type": "Natural",
-                        "value": "4"
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Banishing",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Cold Absorption",
-                        "type": "Enhancement",
-                        "value": "20"
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Cursespewing",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Deception",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Destruction",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Electric Absorption",
-                        "type": "Enhancement",
-                        "value": "20"
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Elf Bane",
                         "type": "Bool",
                         "value": 1
                     }
@@ -3888,15 +3387,6 @@
             {
                 "affixes": [
                     {
-                        "name": "Feather Falling",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Finesse",
                         "type": "Bool",
                         "value": 1
@@ -3906,25 +3396,7 @@
             {
                 "affixes": [
                     {
-                        "name": "Fire Absorption",
-                        "type": "Enhancement",
-                        "value": "20"
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Ghostly",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Gnoll Bane",
                         "type": "Bool",
                         "value": 1
                     }
@@ -3942,45 +3414,9 @@
             {
                 "affixes": [
                     {
-                        "name": "Greater Goblinoid Bane",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Greater Good",
                         "type": "Bool",
                         "value": 1
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Greater Lawful Outsider Bane",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Greater Monstrous Humanoid Bane",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Healing Amplification",
-                        "type": "Competence",
-                        "value": "60"
                     }
                 ]
             },
@@ -3996,81 +3432,9 @@
             {
                 "affixes": [
                     {
-                        "name": "Lesser Dwarf Bane",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Lesser Evil Outsider Bane",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Lesser Goblinoid Bane",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Lesser Reptilian Bane",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Melee Alacrity",
-                        "type": "Enhancement",
-                        "value": "10"
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Metalline",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Paralyzing",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Parrying",
                         "type": "Insight",
                         "value": "1"
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Plant Slaying",
-                        "type": "Bool",
-                        "value": 1
                     }
                 ]
             },
@@ -4095,52 +3459,7 @@
             {
                 "affixes": [
                     {
-                        "name": "Shattermantle",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Smiting",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Telekinetic",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "True Law",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Underwater Action",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Vicious",
                         "type": "Bool",
                         "value": 1
                     }
