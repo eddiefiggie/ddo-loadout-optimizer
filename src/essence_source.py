@@ -405,6 +405,23 @@ def assert_wiki_overrides_are_live(recipes, wiki_groups) -> dict:
 # pins the population with the app's real vocabulary on the built dataset.
 
 
+# These released socket recipes have their own verified percentage units.
+# Their display encoding is independent of Essence bench recipe units.
+_STANDARD_SOCKET_UNIT_SOURCES = {
+    "Sapphire of Light Fortification", "Sapphire of Moderate Fortification", "Sapphire of Heavy Fortification",
+    *(f"Topaz of Striding {v}%" for v in (10, 20, 30)),
+    *(f"Topaz of Swiftness {v}%" for v in (5, 10, 15)),
+    *(f"Sapphire of Spell Agility +{v}%" for v in (5, 10, 15)),
+}
+
+
+def supplies_bench_unit(variant):
+    if variant.get("slot") in {"Sun", "Moon"}:
+        return False
+    return not (variant.get("category") == "augment" and
+                variant.get("variant_id") in _STANDARD_SOCKET_UNIT_SOURCES)
+
+
 def units_for_stat(catalog_units, stat):
     units = (catalog_units or {}).get(stat) or set()
     # The Dodge bonus page explicitly gives Essence Dodge and Insightful Dodge

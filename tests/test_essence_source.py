@@ -41,7 +41,7 @@ def _built():
             stats.add(n)
             if t and t not in ("Bool", "boolean"):
                 types.add(t)
-                if it.get("slot") not in {"Sun", "Moon"}:
+                if essence_source.supplies_bench_unit(it):
                     units.setdefault(n, set()).add(
                         "pct" if str(v).strip().endswith("%") else "flat")
     pl = d["essence_placements"]
