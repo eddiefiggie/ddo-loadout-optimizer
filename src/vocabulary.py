@@ -126,6 +126,7 @@ def generate_registries(items=None, crafting=None, sets=None):
     ``crafting_slots``, ``augments``. Deterministic (sorted) so a re-import diff is
     reviewable.
     """
+    use_shipped_menus = crafting is None
     items, crafting, sets = _sources(items, crafting, sets)
     names, types = set(), set()
     for src in (items, crafting, sets):
@@ -134,6 +135,14 @@ def generate_registries(items=None, crafting=None, sets=None):
                 names.add(a["name"])
             if isinstance(a.get("type"), str):
                 types.add(a["type"])
+    # Keep the raw affix drift registry separate from served menu identities.
+    if use_shipped_menus:
+        from src import dino_wiki_menus, mixed_augments
+        mixed_augments.apply(crafting)
+        wiki_dino = dino_wiki_menus.menus()
+        for label in ("Claw (Weapon)", "Fang (Accessory)"):
+            crafting[label] = {"*": wiki_dino[label]}
+        crafting["Fang (Accessory) (artifact)"] = crafting["Fang (Accessory)"]
     from src.seal import VERIFIED_SEAL_TYPES
     from src.crafting_catalog import LEGENDARY_GREEN_STEEL_KEYS
     from src.nearly_complete import CATEGORIES

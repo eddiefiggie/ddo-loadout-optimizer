@@ -60,7 +60,7 @@ def test_insert_pool_sourced_natively_as_units():
     assert any(len(i["affixes"]) > 1 for i in inserts)
     # Removing the planner catalog leaves exactly the independently sourced options.
     _, empty_inserts, _, _ = dino.build_dino(_seed(), catalog={})
-    assert len(empty_inserts) == 43
+    assert len(empty_inserts) == 84
 
 
 def test_coverage_reports_blank_hosts_and_native_inserts():
@@ -127,7 +127,7 @@ def test_empty_seed_yields_no_hosts_or_sets():
     # Blanks + set records come from the seed (empty -> none). The insert pool is
     # independent of blank generation.
     blanks, inserts, sets, cov = dino.build_dino({}, catalog={})
-    assert blanks == [] and len(inserts) == 43 and sets == []
+    assert blanks == [] and len(inserts) == 84 and sets == []
     assert cov["blank_hosts"] == 0
 
 
@@ -935,10 +935,10 @@ def test_wiki_insert_menus_survive_raw_deletion_and_preserve_multi_grants():
     catalog = crafting_catalog.load_catalog()
     assert dino_wiki_menus.KEYS.isdisjoint(catalog)
     records, _, _ = dino._native_insert_records({})
-    assert len(records) == 43
-    assert len({(r["category"], r["name"]) for r in records}) == 43
+    assert len(records) == 84
+    assert len({(r["category"], r["name"]) for r in records}) == 84
     counts = {key: len(rows) for key, rows in dino_wiki_menus.menus().items()}
-    assert counts == {"Scale (Accessory)": 17, "Claw (Accessory)": 17, "Scale (Armor)": 6, "Fang (Armor)": 3}
+    assert counts == {"Scale (Accessory)": 17, "Claw (Accessory)": 17, "Scale (Armor)": 6, "Fang (Armor)": 3, "Claw (Weapon)": 16, "Fang (Accessory)": 17, "Horn (Accessory)": 8}
     silver = next(r for r in records if r["name"] == "Silverscale")
     assert [(a["bonus_type"], a["value"]) for a in silver["affixes"]] == [
         ("Competence", 56), ("Enhancement", 56), ("Profane", 56)]

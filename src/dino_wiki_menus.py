@@ -1,7 +1,7 @@
-"""Dinosaur Bone ordinary accessory and armor inserts, Wiki revision 704041."""
+"""Wiki-owned Dinosaur Bone menus for accessory, armor and weapon hosts."""
 
 SOURCE = "https://ddowiki.com/?oldid=704041"
-KEYS = {"Scale (Accessory)", "Claw (Accessory)", "Scale (Armor)", "Fang (Armor)"}
+KEYS = {"Scale (Accessory)", "Claw (Accessory)", "Scale (Armor)", "Fang (Armor)", "Claw (Weapon)", "Fang (Accessory)"}
 
 # Display name and scoring channel for the ten independent spell damage families.
 INTENSITIES = {
@@ -45,8 +45,78 @@ def _accessory(slot):
             for label, stat, bonus, value in sorted(rows)]
 
 
+def _weapon_claws():
+    # Retained Chrome recipe table: Force/Physical, Light/Alignment and
+    # Negative/Poison each map to one of the existing spell-power channels.
+    abilities = {"Brightclaw": "Intelligence", "Flameclaw": "Strength",
+                 "Iceclaw": "Wisdom", "Meltclaw": "Constitution",
+                 "Shadowclaw": "Dexterity", "Sparkclaw": "Charisma"}
+    powers = {"Acid": "Corrosion", "Cold": "Glaciation", "Electric": "Magnetism",
+              "Fire": "Combustion", "Force": "Impulse", "Light": "Radiance",
+              "Negative": "Nullification", "Positive": "Devotion",
+              "Repair": "Reconstruction", "Sonic": "Resonance"}
+    options = [_option(name, (stat, "Exceptional", 2)) for name, stat in abilities.items()]
+    options.extend(_option("Iridiscent Claw: " + element, (stat, "Equipment", 149))
+                   for element, stat in powers.items())
+    revisions = {"Brightclaw": 736836, "Flameclaw": 737252, "Iceclaw": 737530,
+                 "Meltclaw": 737700, "Shadowclaw": 738159, "Sparkclaw": 738314}
+    for index, element in enumerate(powers):
+        revisions["Iridiscent Claw: " + element] = 737535 + index
+    for option in options:
+        option["wiki_url"] = f"https://ddowiki.com/?oldid={revisions[option['name']]}"
+    return sorted(options, key=lambda row: row["name"])
+
+
+def _sourced(name, revision, *grants, artifact_values=None):
+    option = _option(name, *grants)
+    option["wiki_url"] = f"https://ddowiki.com/?oldid={revision}"
+    if artifact_values:
+        option["artifact_values"] = artifact_values
+    return option
+
+
+def _fangs():
+    rows = [
+        ("Accuracy", "Accuracy", "Competence", 21, 23, 737234),
+        ("Damage", "Deadly", "Competence", 11, 12, 737237),
+        ("Healing Amplification", "Healing Amplification", "Competence", 56, 61, 737242),
+        ("Negative Amplification", "Negative Amplification", "Profane", 56, 61, 737244),
+        ("Repair Amplification", "Repair Amplification", "Enhancement", 56, 61, 737247),
+        ("Seeker", "Seeker", "Enhancement", 14, 15, 737249),
+    ]
+    options = [_sourced("Fang: " + name, rev, (stat, kind, ordinary),
+                        artifact_values={stat: artifact})
+               for name, stat, kind, ordinary, artifact, rev in rows]
+    options.append(_sourced("Fang: Deception", 737238, ("Deception", "Enhancement", 11),
+                            ("Sneak Attack Damage", "Enhancement", 17),
+                            artifact_values={"Deception": 12, "Sneak Attack Damage": 18}))
+    revisions = (737235, 737236, 737239, 737240, 737241, 737243, 737245, 737246, 737248, 737250)
+    for (element, channel), rev in zip(INTENSITIES.items(), revisions):
+        options.append(_sourced(f"Fang: {element} Spell Crit Damage", rev,
+                                (channel + " Intensity", "Insight", "10%")))
+    return sorted(options, key=lambda row: row["name"])
+
+
+def _horns():
+    return [
+        _sourced("Dimensional Horn", 737118, ("Dodge bypass", "Enhancement", "5%")),
+        _sourced("Horn: Armor Piercing", 737521, ("Armor-Piercing", "Enhancement", "22%"),
+                 artifact_values={"Armor-Piercing": 24}),
+        _sourced("Horn: Enhanced Ghostly", 737522, ("Enhanced Ghostly", "Bool", 1),
+                 ("Hide", "Enhancement", 5), ("Move Silently", "Enhancement", 5)),
+        _sourced("Horn: Profane DCs", 737523, ("Spell Focus Mastery", "Profane", 2)),
+        _sourced("Horn: Relentless Fury", 737524, ("Relentless Fury", "Bool", 1)),
+        _sourced("Horn: Resistance", 737525, ("Resistance", "Resistance", 11)),
+        _sourced("Horn: Sacred DCs", 737526, ("Spell Focus Mastery", "Sacred", 2)),
+        _sourced("Horn: Wizardry", 737527, ("Wizardry", "Enhancement", 286)),
+    ]
+
+
 def menus():
     return {
+        "Claw (Weapon)": _weapon_claws(),
+        "Fang (Accessory)": _fangs(),
+        "Horn (Accessory)": _horns(),
         "Scale (Accessory)": _accessory("Scale"),
         "Claw (Accessory)": _accessory("Claw"),
         "Scale (Armor)": [

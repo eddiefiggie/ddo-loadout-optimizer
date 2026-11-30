@@ -88,7 +88,7 @@ def _native_insert_records(catalog):
             "category": category,
             "dino_type": dino_type,
             "affixes": affixes,
-            "wiki_url": "",
+            "wiki_url": opt.get("wiki_url", ""),
         }
         if opt.get("name"):
             unit["name"] = opt["name"]
@@ -113,6 +113,11 @@ def _native_insert_records(catalog):
                     qs_options += 1
                     qs_by_name[(opt.get("name") or "").strip()] = opt
             options = wiki_menus[key] if key in wiki_menus else crafting_catalog.menu_options(key, catalog)
+            if key == "Horn (Accessory)" and key in catalog:
+                # Amber's unconscious-range bonus type remains unresolved.
+                held = [row for row in crafting_catalog.menu_options(key, catalog)
+                        if row.get("name") == "Fossilized Amber"]
+                options = sorted([*options, *held], key=lambda row: row["name"])
             for opt in options:
                 source_options += 1
                 affixes = [crafting_catalog.legacy_affix(a)
@@ -120,7 +125,9 @@ def _native_insert_records(catalog):
                 if not affixes:
                     continue
                 unit = _unit(dino_type, category, opt, affixes)
-                if category == "Accessory" and key in wiki_menus and len(affixes) == 1:
+                if opt.get("artifact_values"):
+                    unit["artifact_values"] = opt["artifact_values"]
+                if key in {"Claw (Accessory)", "Scale (Accessory)"} and len(affixes) == 1:
                     artifact_value = dino_wiki_menus.ARTIFACT_VALUES.get(affixes[0]["stat"])
                     if artifact_value is not None:
                         unit["artifact_value"] = artifact_value

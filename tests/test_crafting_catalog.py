@@ -18,9 +18,9 @@ def _raises(exc, fn, *args, **kwargs):
 def test_remaining_upstream_pool_inventory():
     cat = CC.load_catalog()
     assert isinstance(cat, dict)
-    assert len(cat) == 41
+    assert len(cat) == 38
     assert {k for k in cat if k.endswith("(Accessory) (artifact)")} == {
-        "Fang (Accessory) (artifact)", "Horn (Accessory) (artifact)",
+        "Horn (Accessory) (artifact)",
     }
     assert not any(k.startswith("Random set ") or "Lost Purpose" in k or "Set Bonus" in k
                    for k in cat)
@@ -110,10 +110,11 @@ def test_native_mixed_color_augment_membership_and_ownership():
     for color, total, held in [
         ("Purple", 5, {"The Blackstone Liturgy"}),
         ("Orange", 8, {"Facet of Psionic Intrusion"}),
-        ("Green", 16, {"Essence of Pomura's Memento", "Facet of Condensed Power"}),
+        ("Green", 16, set()),
     ]:
         key = color + " Augment Slot"
-        assert {opt["name"] for opt in raw[key]["*"]} == held
+        assert (key in raw) == bool(held)
+        assert {opt["name"] for opt in raw.get(key, {}).get("*", [])} == held
         rows = catalog[key]["*"]
         assert len(rows) == len({opt["name"] for opt in rows}) == total
         for name, rev, ml, quest, *_ in mixed_augments.POOLS[color]:
@@ -171,3 +172,24 @@ def test_ml36_dodge_preserves_six_essence_choices_and_percentage_curves():
         ("Trinket", "Suffix", "Dodge Bonus"), ("Ring", "Prefix", "Evasive"),
         ("Ring", "Prefix", "Keen-Eyed"), ("Ring", "Prefix", "Lucky"),
     }
+
+
+def test_essence_lore_recipes_keep_their_placements_after_pomura_unit_correction():
+    import json
+    path = os.path.join(os.path.dirname(__file__), "..", "web", "data", "items.json")
+    with open(path) as fh:
+        built = json.load(fh)
+    lore = {"Acid Lore", "Fire Lore", "Repair Lore", "Sonic Lore"}
+    expected = {(family, menu, stat) for family, menu in
+                [("Trinket", "Prefix"), ("Rune Arm", "Prefix"), ("Ring", "Prefix"), ("Melee", "Suffix")]
+                for stat in lore}
+    expected.add(("Melee", "Prefix", "Resonant"))
+    seen = set()
+    for row in built["essence_crafting"]:
+        key = row["family"], row["menu"], row["effect"]
+        if key in expected:
+            parts = [a for a in row["affixes"] if a["stat"] in lore]
+            assert len(parts) == 1 and parts[0]["unit"] == "pct"
+            assert len(parts[0]["values_by_ml"]) == 36
+            seen.add(key)
+    assert seen == expected

@@ -410,7 +410,10 @@ def units_for_stat(catalog_units, stat):
     # The Dodge bonus page explicitly gives Essence Dodge and Insightful Dodge
     # in percent (docs/wiki-evidence/essence-crafting.md). Preserve their ML
     # curves when catalog carriers encode percentage points both ways.
-    if stat == "Dodge" and units == {"flat", "pct"}:
+    # Spell Lore's Essence section explicitly specifies percentages for any
+    # single type and for all types (essence_bonus_type.json, "Spell Lore").
+    # This resolves only the unit; the existing recipe supplies its own type.
+    if (stat == "Dodge" or stat in spell_focus.LORE_TARGETS) and units == {"flat", "pct"}:
         return {"pct"}
     return units
 

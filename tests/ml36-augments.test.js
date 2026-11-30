@@ -9,6 +9,7 @@ atest("verified stones retain their units and stack by type in a pinned socket",
   for (const [name, stat, type, value, unit, color] of [
     ["Sapphire of Dodge +16%", "Dodge", "Enhancement", 16, "pct", "Blue"],
     ["Facet of Condensed Power", "Magical Efficiency", "Enhancement", 10, "pct", "Green"],
+    ["Essence of Pomura's Memento", "Acid Lore", "Insight", 5, "pct", "Green"],
     ["Diamond of Balance +22", "Balance", "Competence", 22, "flat", "Colorless"],
     ["Topaz of Damage +12", "Deadly", "Competence", 12, "flat", "Yellow"],
     ["Ruby of Nullification 166", "Nullification", "Equipment", 166, "flat", "Red"],

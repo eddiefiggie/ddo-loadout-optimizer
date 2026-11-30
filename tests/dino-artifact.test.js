@@ -53,3 +53,29 @@ test("#1069: artifact and ordinary Dino capacities, scores and saved placements"
   assert.deepStrictEqual(targets.map(t => best.effective[t]), [15, 38]);
   assert(best.dinoPlaced.every(i => i.hostId === belt.variant_id));
 });
+
+test("Wiki Fang and Horn values follow the physical ordinary or artifact host", async () => {
+  const { dataset, highs } = await solveEnv();
+  const cases = [
+    ["Fang: Deception", ["Deception", "Sneak Attack Damage"], [11, 17], [12, 18]],
+    ["Fang: Accuracy", ["Accuracy"], [21], [23]],
+    ["Horn: Armor Piercing", ["Armor-Piercing"], [22], [24]],
+    ["Horn: Enhanced Ghostly", ["Enhanced Ghostly", "Hide", "Move Silently"], [1, 5, 5], [1, 5, 5]],
+  ];
+  for (const [name, targets, ordinary, artifact] of cases) {
+    const insert = dataset.dino_inserts.find(row => row.name === name);
+    for (const [id, values] of [["Dinosaur Bone Cloak", ordinary], ["Dinosaur Bone Belt", artifact]]) {
+      const base = dataset.items.find(i => i.variant_id === id);
+      for (const overlap of [false, true]) {
+        const host = { ...base, affixes: overlap ? insert.affixes.map((a, i) => ({
+          name: a.stat, type: a.bonus_type, value: values[i] + 1, eligible: true, unit: a.unit,
+        })) : [] };
+        const model = buildModel([host], { mlCap: 31, craftingRung: "everything", targets,
+          slotConstraints: { [host.slot]: { type: "pin", variant_id: id } } }, [insert]);
+        const result = await solveLexicographic(model, highs);
+        assert.strictEqual(result.status, "optimal");
+        assert.deepStrictEqual(targets.map(t => result.effective[t]), values.map(v => v + Number(overlap)));
+      }
+    }
+  }
+});

@@ -908,7 +908,7 @@ function buildProgram(model) {
   const dinoQsOnly = new Map();    // -> placement vars needing a quarterstaff host
   const dinoBaseOnly = new Map();  // -> placement vars needing a NON-quarterstaff host
   const hostBoundKeys = new Set((model.dinoInserts || [])
-    .filter(ins => Number.isFinite(ins.artifact_value)).map(dinoSlotKey));
+    .filter(ins => Number.isFinite(ins.artifact_value) || ins.artifact_values).map(dinoSlotKey));
   const dinoHostSlots = new Map();
   let qc = 0;
   for (const ins of model.dinoInserts || []) {
@@ -927,8 +927,9 @@ function buildProgram(model) {
     for (const host of hosts) {
       const q = "q" + qc++;
       extraVars.push(q);
-      const grants = host && host.variant.artifact && Number.isFinite(ins.artifact_value)
-        ? affixes.map(a => ({ ...a, value: ins.artifact_value })) : affixes;
+      const grants = host?.variant.artifact
+        ? affixes.map(a => ({ ...a, value: ins.artifact_values?.[a.stat] ?? ins.artifact_value ?? a.value }))
+        : affixes;
       dinoMeta.set(q, {
         dino_type: ins.dino_type, category: ins.category || "Accessory",
         name: ins.name, affixes: grants, wiki_url: ins.wiki_url,

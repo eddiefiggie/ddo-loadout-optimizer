@@ -827,10 +827,11 @@ test("#88 U6: every eligible pool row is addressable, and keys are unique across
   // #1072 makes four previously numeric LGS guards per tier presence-only.
   // #1085 adds one independently addressable sneak damage grant per Dolorous Deception tier.
   // #1091 adds two addressable Enhancement skills to each Ghostly insert tier.
-  assert.strictEqual(rows, 906, "the eligible pool-row population");
+  // #1096 adds the Fang sneak damage and both Horn stealth skills.
+  assert.strictEqual(rows, 909, "the eligible pool-row population");
   // 397c673 — 877 not 844: +33, matching the +33 eligible rows above exactly, so
   // every one of the new Green Steel rows is addressable under its own key.
-  assert.strictEqual(seen.size, 883, "distinct keys");
+  assert.strictEqual(seen.size, 886, "distinct keys");
 });
 
 test("#88 U6: three same-stat seal entries at different bonus types get three distinct keys", () => {

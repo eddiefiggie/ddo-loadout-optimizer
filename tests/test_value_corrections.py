@@ -218,10 +218,7 @@ LIVE_639 = {
 #: #879 — the `[Upgraded]` twin of a #619 carrier. A correction is keyed on the
 #: record name; the upgrade leaves Power Store alone, so the evidence is #619's.
 LIVE_879 = {"Staff of the Petitioner [Upgraded]"}
-#: #861 — the first AUGMENT-channel correction: the #619 Power Store pattern on
-#: a Green augment (the template body states -10%; upstream reads 1).
-LIVE_861 = {"Facet of Condensed Power"}
-LIVE = LIVE_619 | LIVE_632 | LIVE_615 | LIVE_639 | LIVE_879 | LIVE_861
+LIVE = LIVE_619 | LIVE_632 | LIVE_615 | LIVE_639 | LIVE_879
 
 
 def test_the_only_live_corrections_are_declared_and_the_retirement_is_on_the_record():
@@ -271,8 +268,8 @@ def test_the_shipped_shard_carries_its_wiki_evidence():
     # cursed-item carriers, one entry per curse per item).
     # #639 — 62: +8, the Mind Drain (4) and Power Drain (4) carriers.
     # #879 — 63: +1, the `[Upgraded]` Staff of the Petitioner.
-    # #861 — 64: +1, Facet of Condensed Power on the augment channel.
-    assert seen == 64, seen
+    # Facet of Condensed Power now comes directly from its Wiki item record.
+    assert seen == 63, seen
 
 
 def test_a_retired_correction_is_one_upstream_actually_adopted():
@@ -414,5 +411,4 @@ def test_the_built_augment_carries_the_wiki_magnitude():
     got = [(a["name"], a["type"], a["value"]) for v in data["items"]
            if v["source_item"] == "Facet of Condensed Power" for a in v["affixes"]]
     assert got == [("Magical Efficiency", "Enhancement", "10%")], got
-    assert data["metadata"]["value_corrections_coverage_augments"]["hit_names"] == [
-        "Facet of Condensed Power"], "the augment channel reaches exactly the one entry it exists for"
+    assert data["metadata"]["value_corrections_coverage_augments"]["hit_names"] == []
