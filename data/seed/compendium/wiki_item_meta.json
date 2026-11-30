@@ -94,13 +94,15 @@
    "ml": 2,
    "slot": "Offhand",
    "type": "Large shields",
-   "revid": 627669
+   "revid": 627669,
+   "quests": []
   },
   "+1 Starter Heavy Wooden Shield": {
    "ml": 2,
    "slot": "Offhand",
    "type": "Large shields",
-   "revid": 627670
+   "revid": 627670,
+   "quests": []
   },
   "+1 Starter Kama": {
    "ml": 2,
@@ -7092,25 +7094,29 @@
    "ml": 8,
    "slot": "Offhand",
    "type": "Bucklers",
-   "revid": 683721
+   "revid": 683721,
+   "quests": []
   },
   "Cataclysmic Large Shield": {
    "ml": 8,
    "slot": "Offhand",
    "type": "Large shields",
-   "revid": 683722
+   "revid": 683722,
+   "quests": []
   },
   "Cataclysmic Small Shield": {
    "ml": 8,
    "slot": "Offhand",
    "type": "Small shields",
-   "revid": 683723
+   "revid": 683723,
+   "quests": []
   },
   "Cataclysmic Tower Shield": {
    "ml": 8,
    "slot": "Offhand",
    "type": "Tower shields",
-   "revid": 683724
+   "revid": 683724,
+   "quests": []
   },
   "Caustic Forum Post (level 10)": {
    "ml": 10,
@@ -9655,7 +9661,8 @@
    "ml": 7,
    "slot": "Offhand",
    "type": "Rune Arms",
-   "revid": 682836
+   "revid": 682836,
+   "quests": []
   },
   "Coronation": {
    "ml": 14,
@@ -15888,7 +15895,8 @@
    "ml": 20,
    "slot": "Necklace",
    "type": "Neck items",
-   "revid": 629817
+   "revid": 629817,
+   "quests": []
   },
   "Epic Amethyst Loupe": {
    "ml": 20,
@@ -15975,7 +15983,8 @@
    "ml": 20,
    "slot": "Necklace",
    "type": "Neck items",
-   "revid": 629827
+   "revid": 629827,
+   "quests": []
   },
   "Epic Barbette's Bracer": {
    "ml": 28,
@@ -16044,7 +16053,8 @@
    "ml": 20,
    "slot": "Belt",
    "type": "Waist items",
-   "revid": 629835
+   "revid": 629835,
+   "quests": []
   },
   "Epic Belt of the Red Abishai": {
    "ml": 20,
@@ -16095,7 +16105,8 @@
    "ml": 20,
    "slot": "Armor",
    "type": "Docents",
-   "revid": 629841
+   "revid": 629841,
+   "quests": []
   },
   "Epic Blasting Chime": {
    "ml": 20,
@@ -16173,7 +16184,8 @@
    "ml": 20,
    "slot": "Boots",
    "type": "Feet items",
-   "revid": 629850
+   "revid": 629850,
+   "quests": []
   },
   "Epic Boots of Faith": {
    "ml": 23,
@@ -16224,7 +16236,8 @@
    "ml": 20,
    "slot": "Bracers",
    "type": "Wrist items",
-   "revid": 629856
+   "revid": 629856,
+   "quests": []
   },
   "Epic Bracers of Wind": {
    "ml": 20,
@@ -16248,7 +16261,8 @@
    "ml": 20,
    "slot": "Bracers",
    "type": "Wrist items",
-   "revid": 629864
+   "revid": 629864,
+   "quests": []
   },
   "Epic Bracers of the Hunter": {
    "ml": 20,
@@ -16263,7 +16277,8 @@
    "ml": 20,
    "slot": "Gloves",
    "type": "Hand items",
-   "revid": 629870
+   "revid": 629870,
+   "quests": []
   },
   "Epic Brawling Gloves (level 20)": {
    "ml": 20,
@@ -16296,7 +16311,8 @@
    "ml": 20,
    "slot": "Trinket",
    "type": "Trinket items",
-   "revid": 629876
+   "revid": 629876,
+   "quests": []
   },
   "Epic Brigand's Cutlass (legacy) (level 20)": {
    "ml": 20,
@@ -16572,7 +16588,8 @@
    "ml": 20,
    "slot": "Helm",
    "type": "Head items",
-   "revid": 629923
+   "revid": 629923,
+   "quests": []
   },
   "Epic Chaosblade": {
    "ml": 20,
@@ -16587,13 +16604,15 @@
    "ml": 20,
    "slot": "Gloves",
    "type": "Hand items",
-   "revid": 629925
+   "revid": 629925,
+   "quests": []
   },
   "Epic Chimera's Crown": {
    "ml": 20,
    "slot": "Helm",
    "type": "Head items",
-   "revid": 629926
+   "revid": 629926,
+   "quests": []
   },
   "Epic Chimera's Fang": {
    "ml": 20,
@@ -16680,7 +16699,8 @@
    "ml": 20,
    "slot": "Cloak",
    "type": "Back items",
-   "revid": 629934
+   "revid": 629934,
+   "quests": []
   },
   "Epic Coalesced Coinage": {
    "ml": 21,
@@ -16731,7 +16751,8 @@
    "ml": 20,
    "slot": "Offhand",
    "type": "Large shields",
-   "revid": 629940
+   "revid": 629940,
+   "quests": []
   },
   "Epic Corroded Iron Lenses": {
    "ml": 20,
@@ -16755,7 +16776,8 @@
    "ml": 20,
    "slot": "Necklace",
    "type": "Neck items",
-   "revid": 629943
+   "revid": 629943,
+   "quests": []
   },
   "Epic Crisis Claw": {
    "ml": 27,
@@ -16959,7 +16981,8 @@
    "ml": 20,
    "slot": "Helm",
    "type": "Head items",
-   "revid": 699104
+   "revid": 699104,
+   "quests": []
   },
   "Epic Death's Rampart": {
    "ml": 27,
@@ -16992,7 +17015,8 @@
    "ml": 20,
    "slot": "Armor",
    "type": "Light armor",
-   "revid": 693963
+   "revid": 693963,
+   "quests": []
   },
   "Epic Demonic Slab": {
    "ml": 28,
@@ -17034,7 +17058,8 @@
    "ml": 20,
    "slot": "Armor",
    "type": "Docents",
-   "revid": 689650
+   "revid": 689650,
+   "quests": []
   },
   "Epic Diabolist's Ring": {
    "ml": 20,
@@ -17046,7 +17071,8 @@
    "ml": 20,
    "slot": "Armor",
    "type": "Cloth armor",
-   "revid": 689632
+   "revid": 689632,
+   "quests": []
   },
   "Epic Dice": {
    "ml": 28,
@@ -17070,7 +17096,8 @@
    "ml": 20,
    "slot": "Armor",
    "type": "Docents",
-   "revid": 629992
+   "revid": 629992,
+   "quests": []
   },
   "Epic Docent of Insight": {
    "ml": 28,
@@ -17130,7 +17157,8 @@
    "ml": 20,
    "slot": "Trinket",
    "type": "Trinket items",
-   "revid": 630002
+   "revid": 630002,
+   "quests": []
   },
   "Epic Driftwood Bracers": {
    "ml": 20,
@@ -17199,13 +17227,15 @@
    "ml": 20,
    "slot": "Trinket",
    "type": "Trinket items",
-   "revid": 630010
+   "revid": 630010,
+   "quests": []
   },
   "Epic Dustless Boots": {
    "ml": 20,
    "slot": "Boots",
    "type": "Feet items",
-   "revid": 630011
+   "revid": 630011,
+   "quests": []
   },
   "Epic Dynamistic Quiver": {
    "ml": 28,
@@ -17355,7 +17385,8 @@
    "ml": 20,
    "slot": "Cloak",
    "type": "Back items",
-   "revid": 630046
+   "revid": 630046,
+   "quests": []
   },
   "Epic Eternal Rest": {
    "ml": 23,
@@ -17793,7 +17824,8 @@
    "ml": 20,
    "slot": "Boots",
    "type": "Feet items",
-   "revid": 630118
+   "revid": 630118,
+   "quests": []
   },
   "Epic Flamekeep Docent": {
    "ml": 23,
@@ -17862,7 +17894,8 @@
    "ml": 20,
    "slot": "Armor",
    "type": "Heavy armor",
-   "revid": 708422
+   "revid": 708422,
+   "quests": []
   },
   "Epic Frozen Tunic": {
    "ml": 20,
@@ -17877,7 +17910,8 @@
    "ml": 20,
    "slot": "Armor",
    "type": "Heavy armor",
-   "revid": 708421
+   "revid": 708421,
+   "quests": []
   },
   "Epic Fury of the Flame": {
    "ml": 20,
@@ -17937,7 +17971,8 @@
    "ml": 20,
    "slot": "Gloves",
    "type": "Hand items",
-   "revid": 630139
+   "revid": 630139,
+   "quests": []
   },
   "Epic Gloves of the Tinkerer": {
    "ml": 20,
@@ -17988,13 +18023,15 @@
    "ml": 20,
    "slot": "Boots",
    "type": "Feet items",
-   "revid": 630145
+   "revid": 630145,
+   "quests": []
   },
   "Epic Golden Guile": {
    "ml": 20,
    "slot": "Necklace",
    "type": "Neck items",
-   "revid": 630146
+   "revid": 630146,
+   "quests": []
   },
   "Epic Greatclub of the Scrag": {
    "ml": 20,
@@ -18018,7 +18055,8 @@
    "ml": 20,
    "slot": "Necklace",
    "type": "Neck items",
-   "revid": 644749
+   "revid": 644749,
+   "quests": []
   },
   "Epic Guidance": {
    "ml": 23,
@@ -18096,7 +18134,8 @@
    "ml": 20,
    "slot": "Helm",
    "type": "Head items",
-   "revid": 630158
+   "revid": 630158,
+   "quests": []
   },
   "Epic Helm of the Red Dragon": {
    "ml": 20,
@@ -18129,7 +18168,8 @@
    "ml": 20,
    "slot": "Necklace",
    "type": "Neck items",
-   "revid": 630172
+   "revid": 630172,
+   "quests": []
   },
   "Epic Hull-Melter's Mace (level 20)": {
    "ml": 20,
@@ -18189,7 +18229,8 @@
    "ml": 20,
    "slot": "Necklace",
    "type": "Neck items",
-   "revid": 630180
+   "revid": 630180,
+   "quests": []
   },
   "Epic Icon of Mielikki": {
    "ml": 27,
@@ -18264,7 +18305,8 @@
    "ml": 20,
    "slot": "Armor",
    "type": "Medium armor",
-   "revid": 664358
+   "revid": 664358,
+   "quests": []
   },
   "Epic Iron Manacles": {
    "ml": 25,
@@ -18279,7 +18321,8 @@
    "ml": 20,
    "slot": "Armor",
    "type": "Cloth armor",
-   "revid": 686723
+   "revid": 686723,
+   "quests": []
   },
   "Epic Ivy Helix": {
    "ml": 28,
@@ -18312,13 +18355,15 @@
    "ml": 20,
    "slot": "Boots",
    "type": "Feet items",
-   "revid": 630197
+   "revid": 630197,
+   "quests": []
   },
   "Epic Kundarak Delving Goggles": {
    "ml": 20,
    "slot": "Goggles",
    "type": "Eye items",
-   "revid": 630198
+   "revid": 630198,
+   "quests": []
   },
   "Epic Kundarak Delving Suit": {
    "ml": 20,
@@ -18333,7 +18378,8 @@
    "ml": 20,
    "slot": "Bracers",
    "type": "Wrist items",
-   "revid": 630200
+   "revid": 630200,
+   "quests": []
   },
   "Epic Kundarak Warding Shield": {
    "ml": 20,
@@ -18411,7 +18457,8 @@
    "ml": 20,
    "slot": "Belt",
    "type": "Waist items",
-   "revid": 630209
+   "revid": 630209,
+   "quests": []
   },
   "Epic Litany of the Dead": {
    "ml": 26,
@@ -18471,7 +18518,8 @@
    "ml": 20,
    "slot": "Armor",
    "type": "Light armor",
-   "revid": 708302
+   "revid": 708302,
+   "quests": []
   },
   "Epic Marshreed Cloak": {
    "ml": 20,
@@ -18486,13 +18534,15 @@
    "ml": 20,
    "slot": "Helm",
    "type": "Head items",
-   "revid": 630220
+   "revid": 630220,
+   "quests": []
   },
   "Epic Mask of Tragedy": {
    "ml": 20,
    "slot": "Helm",
    "type": "Head items",
-   "revid": 630221
+   "revid": 630221,
+   "quests": []
   },
   "Epic Mask of the Asylum": {
    "ml": 23,
@@ -18705,7 +18755,8 @@
    "ml": 20,
    "slot": "Armor",
    "type": "Light armor",
-   "revid": 630254
+   "revid": 630254,
+   "quests": []
   },
   "Epic Mushroom Cap": {
    "ml": 26,
@@ -18864,7 +18915,8 @@
    "ml": 20,
    "slot": "Cloak",
    "type": "Back items",
-   "revid": 630272
+   "revid": 630272,
+   "quests": []
   },
   "Epic Phiarlan Spy Dagger": {
    "ml": 20,
@@ -18915,7 +18967,8 @@
    "ml": 20,
    "slot": "Trinket",
    "type": "Trinket items",
-   "revid": 630278
+   "revid": 630278,
+   "quests": []
   },
   "Epic Privateer's Leathers": {
    "ml": 20,
@@ -18957,7 +19010,8 @@
    "ml": 20,
    "slot": "Armor",
    "type": "Light armor",
-   "revid": 708466
+   "revid": 708466,
+   "quests": []
   },
   "Epic Ratkiller (legacy) (level 20)": {
    "ml": 20,
@@ -19107,13 +19161,15 @@
    "ml": 20,
    "slot": "Ring",
    "type": "Finger items",
-   "revid": 630322
+   "revid": 630322,
+   "quests": []
   },
   "Epic Ring of Elemental Essence": {
    "ml": 20,
    "slot": "Ring",
    "type": "Finger items",
-   "revid": 630323
+   "revid": 630323,
+   "quests": []
   },
   "Epic Ring of Master Artifice": {
    "ml": 20,
@@ -19128,7 +19184,8 @@
    "ml": 20,
    "slot": "Ring",
    "type": "Finger items",
-   "revid": 630325
+   "revid": 630325,
+   "quests": []
   },
   "Epic Ring of Unknown Origins": {
    "ml": 27,
@@ -19260,7 +19317,8 @@
    "ml": 20,
    "slot": "Armor",
    "type": "Cloth armor",
-   "revid": 630342
+   "revid": 630342,
+   "quests": []
   },
   "Epic Robe of Duality": {
    "ml": 23,
@@ -19275,7 +19333,8 @@
    "ml": 20,
    "slot": "Armor",
    "type": "Cloth armor",
-   "revid": 689634
+   "revid": 689634,
+   "quests": []
   },
   "Epic Robe of Insight": {
    "ml": 28,
@@ -19326,7 +19385,8 @@
    "ml": 20,
    "slot": "Gloves",
    "type": "Hand items",
-   "revid": 630349
+   "revid": 630349,
+   "quests": []
   },
   "Epic Sacred Band": {
    "ml": 20,
@@ -19395,7 +19455,8 @@
    "ml": 20,
    "slot": "Offhand",
    "type": "Large shields",
-   "revid": 630367
+   "revid": 630367,
+   "quests": []
   },
   "Epic Sanctuary": {
    "ml": 23,
@@ -19410,7 +19471,8 @@
    "ml": 20,
    "slot": "Goggles",
    "type": "Eye items",
-   "revid": 630369
+   "revid": 630369,
+   "quests": []
   },
   "Epic Sapphire Sting": {
    "ml": 26,
@@ -19542,7 +19604,8 @@
    "ml": 20,
    "slot": "Bracers",
    "type": "Wrist items",
-   "revid": 630384
+   "revid": 630384,
+   "quests": []
   },
   "Epic Scraps of Enlightenment": {
    "ml": 28,
@@ -19557,7 +19620,8 @@
    "ml": 20,
    "slot": "Ring",
    "type": "Finger items",
-   "revid": 630391
+   "revid": 630391,
+   "quests": []
   },
   "Epic Seraphim": {
    "ml": 27,
@@ -19617,7 +19681,8 @@
    "ml": 20,
    "slot": "Trinket",
    "type": "Trinket items",
-   "revid": 630403
+   "revid": 630403,
+   "quests": []
   },
   "Epic Shatterbow": {
    "ml": 20,
@@ -19650,19 +19715,22 @@
    "ml": 20,
    "slot": "Offhand",
    "type": "Large shields",
-   "revid": 630412
+   "revid": 630412,
+   "quests": []
   },
   "Epic Shimmering Pendant": {
    "ml": 20,
    "slot": "Necklace",
    "type": "Neck items",
-   "revid": 630413
+   "revid": 630413,
+   "quests": []
   },
   "Epic Shining Crest of St. Markus": {
    "ml": 20,
    "slot": "Helm",
    "type": "Head items",
-   "revid": 630414
+   "revid": 630414,
+   "quests": []
   },
   "Epic Ship Kickers": {
    "ml": 28,
@@ -19749,7 +19817,8 @@
    "ml": 20,
    "slot": "Armor",
    "type": "Light armor",
-   "revid": 683620
+   "revid": 683620,
+   "quests": []
   },
   "Epic Silver Flame Bracers": {
    "ml": 23,
@@ -19764,7 +19833,8 @@
    "ml": 20,
    "slot": "Necklace",
    "type": "Neck items",
-   "revid": 630426
+   "revid": 630426,
+   "quests": []
   },
   "Epic Silver Pocketwatch": {
    "ml": 20,
@@ -19824,7 +19894,8 @@
    "ml": 20,
    "slot": "Offhand",
    "type": "Tower shields",
-   "revid": 630433
+   "revid": 630433,
+   "quests": []
   },
   "Epic Skullduggery Cap": {
    "ml": 20,
@@ -19848,7 +19919,8 @@
    "ml": 20,
    "slot": "Offhand",
    "type": "Small shields",
-   "revid": 630436
+   "revid": 630436,
+   "quests": []
   },
   "Epic Smuggler's Cap": {
    "ml": 20,
@@ -19872,7 +19944,8 @@
    "ml": 20,
    "slot": "Belt",
    "type": "Waist items",
-   "revid": 630450
+   "revid": 630450,
+   "quests": []
   },
   "Epic Souleater": {
    "ml": 20,
@@ -19914,13 +19987,15 @@
    "ml": 20,
    "slot": "Goggles",
    "type": "Eye items",
-   "revid": 691214
+   "revid": 691214,
+   "quests": []
   },
   "Epic Spectral Gloves": {
    "ml": 20,
    "slot": "Gloves",
    "type": "Hand items",
-   "revid": 630466
+   "revid": 630466,
+   "quests": []
   },
   "Epic Spectre Deflector (level 20)": {
    "ml": 20,
@@ -19944,7 +20019,8 @@
    "ml": 20,
    "slot": "Helm",
    "type": "Head items",
-   "revid": 630470
+   "revid": 630470,
+   "quests": []
   },
   "Epic Spinal Tap": {
    "ml": 26,
@@ -20013,7 +20089,8 @@
    "ml": 20,
    "slot": "Armor",
    "type": "Medium armor",
-   "revid": 630478
+   "revid": 630478,
+   "quests": []
   },
   "Epic Stone Exoskeleton": {
    "ml": 26,
@@ -20037,7 +20114,8 @@
    "ml": 20,
    "slot": "Armor",
    "type": "Heavy armor",
-   "revid": 708424
+   "revid": 708424,
+   "quests": []
   },
   "Epic Storm": {
    "ml": 20,
@@ -20475,13 +20553,15 @@
    "ml": 20,
    "slot": "Armor",
    "type": "Medium armor",
-   "revid": 708417
+   "revid": 708417,
+   "quests": []
   },
   "Epic Templar's Bulwark": {
    "ml": 20,
    "slot": "Offhand",
    "type": "Tower shields",
-   "revid": 630537
+   "revid": 630537,
+   "quests": []
   },
   "Epic Templar's Chain": {
    "ml": 23,
@@ -20496,7 +20576,8 @@
    "ml": 20,
    "slot": "Armor",
    "type": "Docents",
-   "revid": 630539
+   "revid": 630539,
+   "quests": []
   },
   "Epic Templar's Justice": {
    "ml": 20,
@@ -20601,13 +20682,15 @@
    "ml": 20,
    "slot": "Necklace",
    "type": "Neck items",
-   "revid": 694042
+   "revid": 694042,
+   "quests": []
   },
   "Epic Tourney Armor": {
    "ml": 20,
    "slot": "Armor",
    "type": "Light armor",
-   "revid": 630562
+   "revid": 630562,
+   "quests": []
   },
   "Epic Trapsmith's Toolbelt": {
    "ml": 25,
@@ -20676,13 +20759,15 @@
    "ml": 20,
    "slot": "Armor",
    "type": "Light armor",
-   "revid": 708580
+   "revid": 708580,
+   "quests": []
   },
   "Epic Vambraces of Inner Light": {
    "ml": 20,
    "slot": "Armor",
    "type": "Heavy armor",
-   "revid": 708425
+   "revid": 708425,
+   "quests": []
   },
   "Epic Vim and Vigor": {
    "ml": 26,
@@ -20715,25 +20800,29 @@
    "ml": 20,
    "slot": "Armor",
    "type": "Light armor",
-   "revid": 708581
+   "revid": 708581,
+   "quests": []
   },
   "Epic Vulkoorim Pendant": {
    "ml": 20,
    "slot": "Necklace",
    "type": "Neck items",
-   "revid": 630578
+   "revid": 630578,
+   "quests": []
   },
   "Epic Ward of Undeath": {
    "ml": 20,
    "slot": "Offhand",
    "type": "Large shields",
-   "revid": 630589
+   "revid": 630589,
+   "quests": []
   },
   "Epic Weathered Targe": {
    "ml": 20,
    "slot": "Offhand",
    "type": "Small shields",
-   "revid": 630590
+   "revid": 630590,
+   "quests": []
   },
   "Epic Whirling Words": {
    "ml": 27,
@@ -20757,13 +20846,15 @@
    "ml": 20,
    "slot": "Offhand",
    "type": "Bucklers",
-   "revid": 630593
+   "revid": 630593,
+   "quests": []
   },
   "Epic Wolf Whistle": {
    "ml": 20,
    "slot": "Necklace",
    "type": "Neck items",
-   "revid": 630596
+   "revid": 630596,
+   "quests": []
   },
   "Epic Wooden Prayer Beads": {
    "ml": 23,
@@ -31194,7 +31285,8 @@
    "ml": 30,
    "slot": "Necklace",
    "type": "Neck items",
-   "revid": 631788
+   "revid": 631788,
+   "quests": []
   },
   "Legendary Azure Rotella": {
    "ml": 32,
@@ -31560,7 +31652,8 @@
    "ml": 30,
    "slot": "Belt",
    "type": "Waist items",
-   "revid": 631818
+   "revid": 631818,
+   "quests": []
   },
   "Legendary Belt of the Ram": {
    "ml": 29,
@@ -31593,7 +31686,8 @@
    "ml": 30,
    "slot": "Helm",
    "type": "Head items",
-   "revid": 631822
+   "revid": 631822,
+   "quests": []
   },
   "Legendary Birchlore Gauntlets": {
    "ml": 31,
@@ -31707,7 +31801,8 @@
    "ml": 30,
    "slot": "Armor",
    "type": "Docents",
-   "revid": 631834
+   "revid": 631834,
+   "quests": []
   },
   "Legendary Bladesworn Bandolier": {
    "ml": 32,
@@ -31785,7 +31880,8 @@
    "ml": 30,
    "slot": "Trinket",
    "type": "Trinket items",
-   "revid": 700091
+   "revid": 700091,
+   "quests": []
   },
   "Legendary Bloody Cleaver": {
    "ml": 31,
@@ -31962,7 +32058,8 @@
    "ml": 30,
    "slot": "Boots",
    "type": "Feet items",
-   "revid": 631861
+   "revid": 631861,
+   "quests": []
   },
   "Legendary Boots of the Rose": {
    "ml": 31,
@@ -32058,7 +32155,8 @@
    "ml": 30,
    "slot": "Bracers",
    "type": "Wrist items",
-   "revid": 631871
+   "revid": 631871,
+   "quests": []
   },
   "Legendary Bracers of Method and Magic": {
    "ml": 33,
@@ -32082,13 +32180,15 @@
    "ml": 30,
    "slot": "Bracers",
    "type": "Wrist items",
-   "revid": 631874
+   "revid": 631874,
+   "quests": []
   },
   "Legendary Bracers of the Demon's Consort": {
    "ml": 30,
    "slot": "Bracers",
    "type": "Wrist items",
-   "revid": 631875
+   "revid": 631875,
+   "quests": []
   },
   "Legendary Bracers of the Fallen Hero": {
    "ml": 29,
@@ -32121,7 +32221,8 @@
    "ml": 30,
    "slot": "Bracers",
    "type": "Wrist items",
-   "revid": 631879
+   "revid": 631879,
+   "quests": []
   },
   "Legendary Bracers of the Spider Queen": {
    "ml": 35,
@@ -32163,7 +32264,8 @@
    "ml": 30,
    "slot": "Gloves",
    "type": "Hand items",
-   "revid": 631883
+   "revid": 631883,
+   "quests": []
   },
   "Legendary Brawling Gloves (level 32)": {
    "ml": 32,
@@ -32187,7 +32289,8 @@
    "ml": 30,
    "slot": "Trinket",
    "type": "Trinket items",
-   "revid": 631885
+   "revid": 631885,
+   "quests": []
   },
   "Legendary Brazenband": {
    "ml": 29,
@@ -32832,7 +32935,8 @@
    "ml": 30,
    "slot": "Cloak",
    "type": "Back items",
-   "revid": 631910
+   "revid": 631910,
+   "quests": []
   },
   "Legendary Capelet of Cuisine": {
    "ml": 32,
@@ -33387,7 +33491,8 @@
    "ml": 30,
    "slot": "Helm",
    "type": "Head items",
-   "revid": 631924
+   "revid": 631924,
+   "quests": []
   },
   "Legendary Chains": {
    "ml": 28,
@@ -33487,7 +33592,8 @@
    "ml": 30,
    "slot": "Helm",
    "type": "Head items",
-   "revid": 631934
+   "revid": 631934,
+   "quests": []
   },
   "Legendary Chimera's Fang": {
    "ml": 30,
@@ -33703,7 +33809,8 @@
    "ml": 30,
    "slot": "Cloak",
    "type": "Back items",
-   "revid": 631956
+   "revid": 631956,
+   "quests": []
   },
   "Legendary Cloak of the Warblade": {
    "ml": 33,
@@ -33718,7 +33825,8 @@
    "ml": 30,
    "slot": "Cloak",
    "type": "Back items",
-   "revid": 631959
+   "revid": 631959,
+   "quests": []
   },
   "Legendary Clockwork Boots": {
    "ml": 29,
@@ -33958,7 +34066,8 @@
    "ml": 30,
    "slot": "Offhand",
    "type": "Large shields",
-   "revid": 631983
+   "revid": 631983,
+   "quests": []
   },
   "Legendary Corroded Iron Figurine": {
    "ml": 29,
@@ -34108,7 +34217,8 @@
    "ml": 30,
    "slot": "Necklace",
    "type": "Neck items",
-   "revid": 631998
+   "revid": 631998,
+   "quests": []
   },
   "Legendary Crippling Cleaver": {
    "ml": 31,
@@ -34447,7 +34557,8 @@
    "ml": 30,
    "slot": "Helm",
    "type": "Head items",
-   "revid": 632031
+   "revid": 632031,
+   "quests": []
   },
   "Legendary Darstil's Gloves": {
    "ml": 33,
@@ -35146,7 +35257,8 @@
    "ml": 30,
    "slot": "Armor",
    "type": "Light armor",
-   "revid": 693931
+   "revid": 693931,
+   "quests": []
   },
   "Legendary Demon's Arc": {
    "ml": 35,
@@ -35188,7 +35300,8 @@
    "ml": 30,
    "slot": "Armor",
    "type": "Medium armor",
-   "revid": 632106
+   "revid": 632106,
+   "quests": []
   },
   "Legendary Destructive Hooked Blade": {
    "ml": 31,
@@ -35275,7 +35388,8 @@
    "ml": 30,
    "slot": "Armor",
    "type": "Docents",
-   "revid": 632116
+   "revid": 632116,
+   "quests": []
   },
   "Legendary Docent of Moonlight": {
    "ml": 33,
@@ -35572,7 +35686,8 @@
    "ml": 30,
    "slot": "Trinket",
    "type": "Trinket items",
-   "revid": 632130
+   "revid": 632130,
+   "quests": []
   },
   "Legendary Dread Stalker's Cloak": {
    "ml": 31,
@@ -36235,7 +36350,8 @@
    "ml": 30,
    "slot": "Trinket",
    "type": "Trinket items",
-   "revid": 632141
+   "revid": 632141,
+   "quests": []
   },
   "Legendary Dusk Lenses": {
    "ml": 29,
@@ -36259,7 +36375,8 @@
    "ml": 30,
    "slot": "Boots",
    "type": "Feet items",
-   "revid": 632144
+   "revid": 632144,
+   "quests": []
   },
   "Legendary Dwarven Brawler's Wraps": {
    "ml": 28,
@@ -36382,13 +36499,15 @@
    "ml": 30,
    "slot": "Helm",
    "type": "Head items",
-   "revid": 689549
+   "revid": 689549,
+   "quests": []
   },
   "Legendary Elder's Focus": {
    "ml": 30,
    "slot": "Necklace",
    "type": "Neck items",
-   "revid": 689836
+   "revid": 689836,
+   "quests": []
   },
   "Legendary Electric Eyes": {
    "ml": 34,
@@ -37222,7 +37341,8 @@
    "ml": 30,
    "slot": "Boots",
    "type": "Feet items",
-   "revid": 632247
+   "revid": 632247,
+   "quests": []
   },
   "Legendary First Course Finder": {
    "ml": 32,
@@ -37889,7 +38009,8 @@
    "ml": 30,
    "slot": "Armor",
    "type": "Heavy armor",
-   "revid": 632309
+   "revid": 632309,
+   "quests": []
   },
   "Legendary Frozen Sword Fish": {
    "ml": 32,
@@ -37904,7 +38025,8 @@
    "ml": 30,
    "slot": "Armor",
    "type": "Heavy armor",
-   "revid": 632311
+   "revid": 632311,
+   "quests": []
   },
   "Legendary Fury of the Flame": {
    "ml": 30,
@@ -38180,13 +38302,15 @@
    "ml": 30,
    "slot": "Gloves",
    "type": "Hand items",
-   "revid": 632339
+   "revid": 632339,
+   "quests": []
   },
   "Legendary Gloves of the Falcon": {
    "ml": 30,
    "slot": "Gloves",
    "type": "Hand items",
-   "revid": 632340
+   "revid": 632340,
+   "quests": []
   },
   "Legendary Gloves of the Glacier": {
    "ml": 29,
@@ -38264,7 +38388,8 @@
    "ml": 30,
    "slot": "Goggles",
    "type": "Eye items",
-   "revid": 632348
+   "revid": 632348,
+   "quests": []
   },
   "Legendary Goggles of the Archer": {
    "ml": 33,
@@ -38315,13 +38440,15 @@
    "ml": 30,
    "slot": "Boots",
    "type": "Feet items",
-   "revid": 632353
+   "revid": 632353,
+   "quests": []
   },
   "Legendary Golden Guile": {
    "ml": 30,
    "slot": "Necklace",
    "type": "Neck items",
-   "revid": 632354
+   "revid": 632354,
+   "quests": []
   },
   "Legendary Golden Souvenir Coin": {
    "ml": 34,
@@ -39236,7 +39363,8 @@
    "ml": 30,
    "slot": "Necklace",
    "type": "Neck items",
-   "revid": 632422
+   "revid": 632422,
+   "quests": []
   },
   "Legendary Grip of the Marilith": {
    "ml": 35,
@@ -39638,13 +39766,15 @@
    "ml": 30,
    "slot": "Helm",
    "type": "Head items",
-   "revid": 632460
+   "revid": 632460,
+   "quests": []
   },
   "Legendary Helm of the Red Dragon": {
    "ml": 30,
    "slot": "Helm",
    "type": "Head items",
-   "revid": 632461
+   "revid": 632461,
+   "quests": []
   },
   "Legendary Helm of the Sun's Wrath": {
    "ml": 33,
@@ -39731,7 +39861,8 @@
    "ml": 30,
    "slot": "Necklace",
    "type": "Neck items",
-   "revid": 632469
+   "revid": 632469,
+   "quests": []
   },
   "Legendary Hull-Melter's Mace (level 32)": {
    "ml": 32,
@@ -39791,7 +39922,8 @@
    "ml": 30,
    "slot": "Necklace",
    "type": "Neck items",
-   "revid": 637910
+   "revid": 637910,
+   "quests": []
   },
   "Legendary Hypnotic Pendant": {
    "ml": 28,
@@ -40013,7 +40145,8 @@
    "ml": 30,
    "slot": "Armor",
    "type": "Cloth armor",
-   "revid": 632498
+   "revid": 632498,
+   "quests": []
   },
   "Legendary Jadescale Armor": {
    "ml": 34,
@@ -40073,7 +40206,8 @@
    "ml": 30,
    "slot": "Bracers",
    "type": "Wrist items",
-   "revid": 632500
+   "revid": 632500,
+   "quests": []
   },
   "Legendary Kama of the Fallen Age": {
    "ml": 33,
@@ -40286,13 +40420,15 @@
    "ml": 30,
    "slot": "Boots",
    "type": "Feet items",
-   "revid": 632520
+   "revid": 632520,
+   "quests": []
   },
   "Legendary Kundarak Delving Goggles": {
    "ml": 30,
    "slot": "Goggles",
    "type": "Eye items",
-   "revid": 632521
+   "revid": 632521,
+   "quests": []
   },
   "Legendary Kundarak Delving Suit": {
    "ml": 30,
@@ -40307,13 +40443,15 @@
    "ml": 30,
    "slot": "Bracers",
    "type": "Wrist items",
-   "revid": 632523
+   "revid": 632523,
+   "quests": []
   },
   "Legendary Kundarak Warding Shield": {
    "ml": 30,
    "slot": "Offhand",
    "type": "Large shields",
-   "revid": 632524
+   "revid": 632524,
+   "quests": []
   },
   "Legendary Lamannian Hunting Dagger": {
    "ml": 31,
@@ -40778,7 +40916,8 @@
    "ml": 30,
    "slot": "Belt",
    "type": "Waist items",
-   "revid": 632553
+   "revid": 632553,
+   "quests": []
   },
   "Legendary Lionheart Ring": {
    "ml": 29,
@@ -41225,7 +41364,8 @@
    "ml": 30,
    "slot": "Armor",
    "type": "Light armor",
-   "revid": 632596
+   "revid": 632596,
+   "quests": []
   },
   "Legendary Marilithskin Boots": {
    "ml": 35,
@@ -41258,13 +41398,15 @@
    "ml": 30,
    "slot": "Helm",
    "type": "Head items",
-   "revid": 632598
+   "revid": 632598,
+   "quests": []
   },
   "Legendary Mask of Tragedy": {
    "ml": 30,
    "slot": "Helm",
    "type": "Head items",
-   "revid": 632599
+   "revid": 632599,
+   "quests": []
   },
   "Legendary Mask of the Vulkoorim": {
    "ml": 29,
@@ -41621,7 +41763,8 @@
    "ml": 30,
    "slot": "Armor",
    "type": "Light armor",
-   "revid": 632631
+   "revid": 632631,
+   "quests": []
   },
   "Legendary Mutilator of Minds": {
    "ml": 28,
@@ -41681,7 +41824,8 @@
    "ml": 30,
    "slot": "Necklace",
    "type": "Neck items",
-   "revid": 632637
+   "revid": 632637,
+   "quests": []
   },
   "Legendary Necromancer's Bracers": {
    "ml": 29,
@@ -42380,7 +42524,8 @@
    "ml": 30,
    "slot": "Cloak",
    "type": "Back items",
-   "revid": 632696
+   "revid": 632696,
+   "quests": []
   },
   "Legendary Phiarlan Spy Dagger": {
    "ml": 30,
@@ -42494,7 +42639,8 @@
    "ml": 30,
    "slot": "Trinket",
    "type": "Trinket items",
-   "revid": 632707
+   "revid": 632707,
+   "quests": []
   },
   "Legendary Powder-Packed Barrel": {
    "ml": 31,
@@ -42707,13 +42853,15 @@
    "ml": 30,
    "slot": "Goggles",
    "type": "Eye items",
-   "revid": 632727
+   "revid": 632727,
+   "quests": []
   },
   "Legendary Raven's Talons": {
    "ml": 30,
    "slot": "Gloves",
    "type": "Hand items",
-   "revid": 632728
+   "revid": 632728,
+   "quests": []
   },
   "Legendary Red Dragonhide Armor": {
    "ml": 30,
@@ -42872,7 +43020,8 @@
    "ml": 30,
    "slot": "Ring",
    "type": "Finger items",
-   "revid": 632744
+   "revid": 632744,
+   "quests": []
   },
   "Legendary Ring of Changes": {
    "ml": 29,
@@ -42995,7 +43144,8 @@
    "ml": 30,
    "slot": "Ring",
    "type": "Finger items",
-   "revid": 704131
+   "revid": 704131,
+   "quests": []
   },
   "Legendary Ring of Spring's Storms": {
    "ml": 29,
@@ -43046,7 +43196,8 @@
    "ml": 30,
    "slot": "Ring",
    "type": "Finger items",
-   "revid": 632764
+   "revid": 632764,
+   "quests": []
   },
   "Legendary Ring of Winter's Chill": {
    "ml": 29,
@@ -43124,7 +43275,8 @@
    "ml": 30,
    "slot": "Ring",
    "type": "Finger items",
-   "revid": 632773
+   "revid": 632773,
+   "quests": []
   },
   "Legendary Ring of the Red Abishai": {
    "ml": 30,
@@ -43139,7 +43291,8 @@
    "ml": 30,
    "slot": "Ring",
    "type": "Finger items",
-   "revid": 632775
+   "revid": 632775,
+   "quests": []
   },
   "Legendary Ring of the Transformed Voice": {
    "ml": 32,
@@ -43190,7 +43343,8 @@
    "ml": 30,
    "slot": "Armor",
    "type": "Cloth armor",
-   "revid": 689263
+   "revid": 689263,
+   "quests": []
   },
   "Legendary Robe of Moonlight": {
    "ml": 33,
@@ -43361,7 +43515,8 @@
    "ml": 30,
    "slot": "Gloves",
    "type": "Hand items",
-   "revid": 632799
+   "revid": 632799,
+   "quests": []
   },
   "Legendary Ruined Glory": {
    "ml": 31,
@@ -43448,13 +43603,15 @@
    "ml": 30,
    "slot": "Ring",
    "type": "Finger items",
-   "revid": 632808
+   "revid": 632808,
+   "quests": []
   },
   "Legendary Sacred Helm": {
    "ml": 30,
    "slot": "Helm",
    "type": "Head items",
-   "revid": 632809
+   "revid": 632809,
+   "quests": []
   },
   "Legendary Sailcloth Cloak": {
    "ml": 30,
@@ -43514,7 +43671,8 @@
    "ml": 30,
    "slot": "Goggles",
    "type": "Eye items",
-   "revid": 632816
+   "revid": 632816,
+   "quests": []
   },
   "Legendary Sanguine Sash of Estelar": {
    "ml": 34,
@@ -43727,7 +43885,8 @@
    "ml": 30,
    "slot": "Ring",
    "type": "Finger items",
-   "revid": 632832
+   "revid": 632832,
+   "quests": []
   },
   "Legendary Seaweed-woven Belt": {
    "ml": 31,
@@ -43836,13 +43995,15 @@
    "ml": 30,
    "slot": "Ring",
    "type": "Finger items",
-   "revid": 690544
+   "revid": 690544,
+   "quests": []
   },
   "Legendary Shaman's Beads": {
    "ml": 30,
    "slot": "Necklace",
    "type": "Neck items",
-   "revid": 689840
+   "revid": 689840,
+   "quests": []
   },
   "Legendary Shaped Duergarcraft Cowl": {
    "ml": 35,
@@ -43884,7 +44045,8 @@
    "ml": 30,
    "slot": "Trinket",
    "type": "Trinket items",
-   "revid": 632846
+   "revid": 632846,
+   "quests": []
   },
   "Legendary Shard of the Mad Gem": {
    "ml": 35,
@@ -43926,7 +44088,8 @@
    "ml": 30,
    "slot": "Offhand",
    "type": "Large shields",
-   "revid": 632849
+   "revid": 632849,
+   "quests": []
   },
   "Legendary Shimmer": {
    "ml": 28,
@@ -43941,13 +44104,15 @@
    "ml": 30,
    "slot": "Necklace",
    "type": "Neck items",
-   "revid": 632851
+   "revid": 632851,
+   "quests": []
   },
   "Legendary Shining Crest of St. Markus": {
    "ml": 30,
    "slot": "Helm",
    "type": "Head items",
-   "revid": 632852
+   "revid": 632852,
+   "quests": []
   },
   "Legendary Shining Reliquary Bastard Sword": {
    "ml": 32,
@@ -44691,7 +44856,8 @@
    "ml": 30,
    "slot": "Armor",
    "type": "Light armor",
-   "revid": 632929
+   "revid": 632929,
+   "quests": []
   },
   "Legendary Silver Blade of the Flame": {
    "ml": 29,
@@ -44706,7 +44872,8 @@
    "ml": 30,
    "slot": "Necklace",
    "type": "Neck items",
-   "revid": 632931
+   "revid": 632931,
+   "quests": []
   },
   "Legendary Silver Pocketwatch": {
    "ml": 30,
@@ -44766,13 +44933,15 @@
    "ml": 30,
    "slot": "Belt",
    "type": "Waist items",
-   "revid": 632938
+   "revid": 632938,
+   "quests": []
   },
   "Legendary Siren's Charm": {
    "ml": 30,
    "slot": "Necklace",
    "type": "Neck items",
-   "revid": 632939
+   "revid": 632939,
+   "quests": []
   },
   "Legendary Sirocco": {
    "ml": 30,
@@ -45057,13 +45226,15 @@
    "ml": 30,
    "slot": "Goggles",
    "type": "Eye items",
-   "revid": 689555
+   "revid": 689555,
+   "quests": []
   },
   "Legendary Spectral Gloves": {
    "ml": 30,
    "slot": "Gloves",
    "type": "Hand items",
-   "revid": 632967
+   "revid": 632967,
+   "quests": []
   },
   "Legendary Spectre Boots": {
    "ml": 29,
@@ -45108,7 +45279,8 @@
    "ml": 30,
    "slot": "Helm",
    "type": "Head items",
-   "revid": 632970
+   "revid": 632970,
+   "quests": []
   },
   "Legendary Spinneret": {
    "ml": 28,
@@ -45240,7 +45412,8 @@
    "ml": 30,
    "slot": "Armor",
    "type": "Medium armor",
-   "revid": 632982
+   "revid": 632982,
+   "quests": []
   },
   "Legendary Stitched Duergarcraft Cloak": {
    "ml": 35,
@@ -46029,7 +46202,8 @@
    "ml": 30,
    "slot": "Offhand",
    "type": "Tower shields",
-   "revid": 633061
+   "revid": 633061,
+   "quests": []
   },
   "Legendary Templar's Docent": {
    "ml": 30,
@@ -46431,7 +46605,8 @@
    "ml": 30,
    "slot": "Necklace",
    "type": "Neck items",
-   "revid": 694043
+   "revid": 694043,
+   "quests": []
   },
   "Legendary Torc of the Lords of the Abyss": {
    "ml": 35,
@@ -46446,7 +46621,8 @@
    "ml": 30,
    "slot": "Armor",
    "type": "Light armor",
-   "revid": 633096
+   "revid": 633096,
+   "quests": []
   },
   "Legendary Toven's Hammer": {
    "ml": 29,
@@ -46587,7 +46763,8 @@
    "ml": 30,
    "slot": "Necklace",
    "type": "Neck items",
-   "revid": 689843
+   "revid": 689843,
+   "quests": []
   },
   "Legendary Twisted Willow": {
    "ml": 29,
@@ -46863,7 +47040,8 @@
    "ml": 30,
    "slot": "Armor",
    "type": "Heavy armor",
-   "revid": 633139
+   "revid": 633139,
+   "quests": []
   },
   "Legendary Vampiric Cleaver": {
    "ml": 31,
@@ -47031,19 +47209,22 @@
    "ml": 30,
    "slot": "Armor",
    "type": "Cloth armor",
-   "revid": 633155
+   "revid": 633155,
+   "quests": []
   },
   "Legendary Vulkoorim Fighting Leathers": {
    "ml": 30,
    "slot": "Armor",
    "type": "Light armor",
-   "revid": 633156
+   "revid": 633156,
+   "quests": []
   },
   "Legendary Vulkoorim Pendant": {
    "ml": 30,
    "slot": "Necklace",
    "type": "Neck items",
-   "revid": 633157
+   "revid": 633157,
+   "quests": []
   },
   "Legendary Waistwrap of Wild Wisdom": {
    "ml": 33,
@@ -47094,7 +47275,8 @@
    "ml": 30,
    "slot": "Offhand",
    "type": "Large shields",
-   "revid": 633168
+   "revid": 633168,
+   "quests": []
   },
   "Legendary Ward-Inscribed Pendant": {
    "ml": 29,
@@ -47199,7 +47381,8 @@
    "ml": 30,
    "slot": "Offhand",
    "type": "Small shields",
-   "revid": 633177
+   "revid": 633177,
+   "quests": []
   },
   "Legendary Webs of the Drow Penitent": {
    "ml": 35,
@@ -47349,7 +47532,8 @@
    "ml": 30,
    "slot": "Necklace",
    "type": "Neck items",
-   "revid": 633192
+   "revid": 633192,
+   "quests": []
   },
   "Legendary Wondrous Magegloves": {
    "ml": 31,
