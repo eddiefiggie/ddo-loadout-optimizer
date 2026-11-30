@@ -8323,25 +8323,37 @@
    "ml": 12,
    "slot": "Cloak",
    "type": "Back items",
-   "revid": 722705
+   "revid": 722705,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Cloak of Night (level 16)": {
    "ml": 16,
    "slot": "Cloak",
    "type": "Back items",
-   "revid": 722706
+   "revid": 722706,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Cloak of Night (level 4)": {
    "ml": 4,
    "slot": "Cloak",
    "type": "Back items",
-   "revid": 722184
+   "revid": 722184,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Cloak of Night (level 8)": {
    "ml": 8,
    "slot": "Cloak",
    "type": "Back items",
-   "revid": 722704
+   "revid": 722704,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Cloak of Protection": {
    "ml": 7,
@@ -10460,55 +10472,82 @@
    "ml": 12,
    "slot": "Weapon",
    "type": "Great Clubs",
-   "revid": 722717
+   "revid": 722717,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Crystallized Eternity (level 16)": {
    "ml": 16,
    "slot": "Weapon",
    "type": "Great Clubs",
-   "revid": 722718
+   "revid": 722718,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Crystallized Eternity (level 20)": {
    "ml": 20,
    "slot": "Weapon",
    "type": "Great Clubs",
-   "revid": 722719
+   "revid": 722719,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Crystallized Eternity (level 24)": {
    "ml": 24,
    "slot": "Weapon",
    "type": "Great Clubs",
-   "revid": 722720
+   "revid": 722720,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Crystallized Eternity (level 28)": {
    "ml": 28,
    "slot": "Weapon",
    "type": "Great Clubs",
-   "revid": 722721
+   "revid": 722721,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Crystallized Eternity (level 32)": {
    "ml": 32,
    "slot": "Weapon",
    "type": "Great Clubs",
-   "revid": 722722
+   "revid": 722722,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Crystallized Eternity (level 36)": {
    "ml": 36,
    "slot": "Weapon",
    "type": "Great Clubs",
-   "revid": 722723
+   "revid": 722723,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Crystallized Eternity (level 4)": {
    "ml": 4,
    "slot": "Weapon",
    "type": "Great Clubs",
-   "revid": 722715
+   "revid": 722715,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Crystallized Eternity (level 8)": {
    "ml": 8,
    "slot": "Weapon",
    "type": "Great Clubs",
-   "revid": 722716
+   "revid": 722716,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Crystallized Widow's Eye": {
    "ml": 9,
@@ -11189,7 +11228,10 @@
    "ml": 1,
    "slot": "Helm",
    "type": "Head items",
-   "revid": 720805
+   "revid": 720805,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Death's Touch": {
    "ml": 18,
@@ -11897,7 +11939,10 @@
    "ml": 1,
    "slot": "Armor",
    "type": "Docents",
-   "revid": 720822
+   "revid": 720822,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Delver's Helm": {
    "ml": 15,
@@ -12964,25 +13009,37 @@
    "ml": 12,
    "slot": "Armor",
    "type": "Docents",
-   "revid": 722710
+   "revid": 722710,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Docent of Shadow (level 16)": {
    "ml": 16,
    "slot": "Armor",
    "type": "Docents",
-   "revid": 722711
+   "revid": 722711,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Docent of Shadow (level 4)": {
    "ml": 4,
    "slot": "Armor",
    "type": "Docents",
-   "revid": 722708
+   "revid": 722708,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Docent of Shadow (level 8)": {
    "ml": 8,
    "slot": "Armor",
    "type": "Docents",
-   "revid": 722709
+   "revid": 722709,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Docent of Sunlight": {
    "ml": 13,
@@ -16663,19 +16720,28 @@
    "ml": 20,
    "slot": "Cloak",
    "type": "Back items",
-   "revid": 722703
+   "revid": 722703,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Epic Cloak of Night (level 24)": {
    "ml": 24,
    "slot": "Cloak",
    "type": "Back items",
-   "revid": 722702
+   "revid": 722702,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Epic Cloak of Night (level 28)": {
    "ml": 28,
    "slot": "Cloak",
    "type": "Back items",
-   "revid": 722701
+   "revid": 722701,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Epic Cloak of the Asylum": {
    "ml": 23,
@@ -17112,19 +17178,28 @@
    "ml": 20,
    "slot": "Armor",
    "type": "Docents",
-   "revid": 722712
+   "revid": 722712,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Epic Docent of Shadow (level 24)": {
    "ml": 24,
    "slot": "Armor",
    "type": "Docents",
-   "revid": 722713
+   "revid": 722713,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Epic Docent of Shadow (level 28)": {
    "ml": 28,
    "slot": "Armor",
    "type": "Docents",
-   "revid": 722202
+   "revid": 722202,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Epic Docent of the Tomb": {
    "ml": 25,
@@ -19349,19 +19424,28 @@
    "ml": 20,
    "slot": "Armor",
    "type": "Cloth armor",
-   "revid": 722756
+   "revid": 722756,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Epic Robe of Shadow (level 24)": {
    "ml": 24,
    "slot": "Armor",
    "type": "Cloth armor",
-   "revid": 722757
+   "revid": 722757,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Epic Robe of Shadow (level 28)": {
    "ml": 28,
    "slot": "Armor",
    "type": "Cloth armor",
-   "revid": 722758
+   "revid": 722758,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Epic Rock Boots": {
    "ml": 20,
@@ -20001,19 +20085,28 @@
    "ml": 20,
    "slot": "Offhand",
    "type": "Bucklers",
-   "revid": 722696
+   "revid": 722696,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Epic Spectre Deflector (level 24)": {
    "ml": 24,
    "slot": "Offhand",
    "type": "Bucklers",
-   "revid": 722697
+   "revid": 722697,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Epic Spectre Deflector (level 28)": {
    "ml": 28,
    "slot": "Offhand",
    "type": "Bucklers",
-   "revid": 722698
+   "revid": 722698,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Epic Spiked Turban": {
    "ml": 20,
@@ -20869,19 +20962,28 @@
    "ml": 20,
    "slot": "Weapon",
    "type": "Handwraps",
-   "revid": 722806
+   "revid": 722806,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Epic Wraps of Endless Light (level 24)": {
    "ml": 24,
    "slot": "Weapon",
    "type": "Handwraps",
-   "revid": 722813
+   "revid": 722813,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Epic Wraps of Endless Light (level 28)": {
    "ml": 28,
    "slot": "Weapon",
    "type": "Handwraps",
-   "revid": 722811
+   "revid": 722811,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Epic Wrath of Siberys": {
    "ml": 25,
@@ -27529,7 +27631,10 @@
    "ml": 1,
    "slot": "Helm",
    "type": "Head items",
-   "revid": 720820
+   "revid": 720820,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Head of Good Fortune": {
    "ml": 13,
@@ -28291,7 +28396,10 @@
    "ml": 1,
    "slot": "Helm",
    "type": "Head items",
-   "revid": 720821
+   "revid": 720821,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Hooked Blade": {
    "ml": 12,
@@ -33698,13 +33806,19 @@
    "ml": 32,
    "slot": "Cloak",
    "type": "Back items",
-   "revid": 722700
+   "revid": 722700,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Legendary Cloak of Night (level 36)": {
    "ml": 36,
    "slot": "Cloak",
    "type": "Back items",
-   "revid": 722707
+   "revid": 722707,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Legendary Cloak of Spring": {
    "ml": 29,
@@ -35404,13 +35518,19 @@
    "ml": 32,
    "slot": "Armor",
    "type": "Docents",
-   "revid": 722714
+   "revid": 722714,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Legendary Docent of Shadow (level 36)": {
    "ml": 36,
    "slot": "Armor",
    "type": "Docents",
-   "revid": 722204
+   "revid": 722204,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Legendary Docent of Sunlight": {
    "ml": 33,
@@ -43359,13 +43479,19 @@
    "ml": 32,
    "slot": "Armor",
    "type": "Cloth armor",
-   "revid": 722759
+   "revid": 722759,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Legendary Robe of Shadow (level 36)": {
    "ml": 36,
    "slot": "Armor",
    "type": "Cloth armor",
-   "revid": 722760
+   "revid": 722760,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Legendary Robe of Sunlight": {
    "ml": 33,
@@ -45249,13 +45375,19 @@
    "ml": 32,
    "slot": "Offhand",
    "type": "Bucklers",
-   "revid": 722690
+   "revid": 722690,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Legendary Spectre Deflector (level 36)": {
    "ml": 36,
    "slot": "Offhand",
    "type": "Bucklers",
-   "revid": 722691
+   "revid": 722691,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Legendary Spectre Striker": {
    "ml": 29,
@@ -48385,7 +48517,10 @@
    "ml": 1,
    "slot": "Weapon",
    "type": "Quarterstaffs",
-   "revid": 720737
+   "revid": 720737,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Long-Lost Charm": {
    "ml": 18,
@@ -54787,55 +54922,82 @@
    "ml": 12,
    "slot": "Weapon",
    "type": "Light Picks",
-   "revid": 722789
+   "revid": 722789,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Pick of Endless Light (level 16)": {
    "ml": 16,
    "slot": "Weapon",
    "type": "Light Picks",
-   "revid": 722790
+   "revid": 722790,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Pick of Endless Light (level 20)": {
    "ml": 20,
    "slot": "Weapon",
    "type": "Light Picks",
-   "revid": 722791
+   "revid": 722791,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Pick of Endless Light (level 24)": {
    "ml": 24,
    "slot": "Weapon",
    "type": "Light Picks",
-   "revid": 722792
+   "revid": 722792,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Pick of Endless Light (level 28)": {
    "ml": 28,
    "slot": "Weapon",
    "type": "Light Picks",
-   "revid": 722747
+   "revid": 722747,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Pick of Endless Light (level 32)": {
    "ml": 32,
    "slot": "Weapon",
    "type": "Light Picks",
-   "revid": 722786
+   "revid": 722786,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Pick of Endless Light (level 36)": {
    "ml": 36,
    "slot": "Weapon",
    "type": "Light Picks",
-   "revid": 722749
+   "revid": 722749,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Pick of Endless Light (level 4)": {
    "ml": 4,
    "slot": "Weapon",
    "type": "Light Picks",
-   "revid": 722787
+   "revid": 722787,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Pick of Endless Light (level 8)": {
    "ml": 8,
    "slot": "Weapon",
    "type": "Light Picks",
-   "revid": 722788
+   "revid": 722788,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Piece of Shattered Horn": {
    "ml": 5,
@@ -55732,7 +55894,10 @@
    "ml": 5,
    "slot": "Weapon",
    "type": "Darts",
-   "revid": 720752
+   "revid": 720752,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Purging the Pantheon": {
    "ml": 13,
@@ -56925,7 +57090,10 @@
    "ml": 1,
    "slot": "Armor",
    "type": "Cloth armor",
-   "revid": 720800
+   "revid": 720800,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Reward": {
    "ml": 15,
@@ -58002,25 +58170,37 @@
    "ml": 12,
    "slot": "Armor",
    "type": "Cloth armor",
-   "revid": 722207
+   "revid": 722207,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Robe of Shadow (level 16)": {
    "ml": 16,
    "slot": "Armor",
    "type": "Cloth armor",
-   "revid": 722754
+   "revid": 722754,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Robe of Shadow (level 4)": {
    "ml": 4,
    "slot": "Armor",
    "type": "Cloth armor",
-   "revid": 722205
+   "revid": 722205,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Robe of Shadow (level 8)": {
    "ml": 8,
    "slot": "Armor",
    "type": "Cloth armor",
-   "revid": 722206
+   "revid": 722206,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Robe of Sunlight": {
    "ml": 13,
@@ -61420,7 +61600,10 @@
    "ml": 1,
    "slot": "Weapon",
    "type": "Clubs",
-   "revid": 720798
+   "revid": 720798,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Shortbow of the Fallen Age": {
    "ml": 13,
@@ -61813,7 +61996,10 @@
    "ml": 1,
    "slot": "Helm",
    "type": "Head items",
-   "revid": 720799
+   "revid": 720799,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Silent Steps": {
    "ml": 15,
@@ -62374,7 +62560,10 @@
    "ml": 5,
    "slot": "Weapon",
    "type": "Darts",
-   "revid": 720702
+   "revid": 720702,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Skull of the Sea": {
    "ml": 3,
@@ -63064,55 +63253,82 @@
    "ml": 12,
    "slot": "Weapon",
    "type": "Daggers",
-   "revid": 722946
+   "revid": 722946,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Spectral Dagger (level 16)": {
    "ml": 16,
    "slot": "Weapon",
    "type": "Daggers",
-   "revid": 722947
+   "revid": 722947,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Spectral Dagger (level 20)": {
    "ml": 20,
    "slot": "Weapon",
    "type": "Daggers",
-   "revid": 722948
+   "revid": 722948,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Spectral Dagger (level 24)": {
    "ml": 24,
    "slot": "Weapon",
    "type": "Daggers",
-   "revid": 722949
+   "revid": 722949,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Spectral Dagger (level 28)": {
    "ml": 28,
    "slot": "Weapon",
    "type": "Daggers",
-   "revid": 722950
+   "revid": 722950,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Spectral Dagger (level 32)": {
    "ml": 32,
    "slot": "Weapon",
    "type": "Daggers",
-   "revid": 722951
+   "revid": 722951,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Spectral Dagger (level 36)": {
    "ml": 36,
    "slot": "Weapon",
    "type": "Daggers",
-   "revid": 722952
+   "revid": 722952,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Spectral Dagger (level 4)": {
    "ml": 4,
    "slot": "Weapon",
    "type": "Daggers",
-   "revid": 722944
+   "revid": 722944,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Spectral Dagger (level 8)": {
    "ml": 8,
    "slot": "Weapon",
    "type": "Daggers",
-   "revid": 722945
+   "revid": 722945,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Spectral Gloves": {
    "ml": 11,
@@ -63127,235 +63343,352 @@
    "ml": 12,
    "slot": "Weapon",
    "type": "Great Axes",
-   "revid": 722907
+   "revid": 722907,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Spectral Great Axe (level 16)": {
    "ml": 16,
    "slot": "Weapon",
    "type": "Great Axes",
-   "revid": 722908
+   "revid": 722908,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Spectral Great Axe (level 20)": {
    "ml": 20,
    "slot": "Weapon",
    "type": "Great Axes",
-   "revid": 722909
+   "revid": 722909,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Spectral Great Axe (level 24)": {
    "ml": 24,
    "slot": "Weapon",
    "type": "Great Axes",
-   "revid": 722910
+   "revid": 722910,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Spectral Great Axe (level 28)": {
    "ml": 28,
    "slot": "Weapon",
    "type": "Great Axes",
-   "revid": 722911
+   "revid": 722911,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Spectral Great Axe (level 4)": {
    "ml": 4,
    "slot": "Weapon",
    "type": "Great Axes",
-   "revid": 722905
+   "revid": 722905,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Spectral Great Axe (level 8)": {
    "ml": 8,
    "slot": "Weapon",
    "type": "Great Axes",
-   "revid": 722906
+   "revid": 722906,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Spectral Great Crossbow (level 12)": {
    "ml": 12,
    "slot": "Weapon",
    "type": "Great Crossbows",
-   "revid": 722896
+   "revid": 722896,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Spectral Great Crossbow (level 16)": {
    "ml": 16,
    "slot": "Weapon",
    "type": "Great Crossbows",
-   "revid": 722895
+   "revid": 722895,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Spectral Great Crossbow (level 20)": {
    "ml": 20,
    "slot": "Weapon",
    "type": "Great Crossbows",
-   "revid": 722894
+   "revid": 722894,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Spectral Great Crossbow (level 24)": {
    "ml": 24,
    "slot": "Weapon",
    "type": "Great Crossbows",
-   "revid": 722893
+   "revid": 722893,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Spectral Great Crossbow (level 28)": {
    "ml": 28,
    "slot": "Weapon",
    "type": "Great Crossbows",
-   "revid": 722731
+   "revid": 722731,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Spectral Great Crossbow (level 4)": {
    "ml": 4,
    "slot": "Weapon",
    "type": "Great Crossbows",
-   "revid": 722898
+   "revid": 722898,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Spectral Great Crossbow (level 8)": {
    "ml": 8,
    "slot": "Weapon",
    "type": "Great Crossbows",
-   "revid": 722897
+   "revid": 722897,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Spectral Longbow (level 12)": {
    "ml": 12,
    "slot": "Weapon",
    "type": "Long Bows",
-   "revid": 722935
+   "revid": 722935,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Spectral Longbow (level 16)": {
    "ml": 16,
    "slot": "Weapon",
    "type": "Long Bows",
-   "revid": 722936
+   "revid": 722936,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Spectral Longbow (level 20)": {
    "ml": 20,
    "slot": "Weapon",
    "type": "Long Bows",
-   "revid": 722937
+   "revid": 722937,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Spectral Longbow (level 24)": {
    "ml": 24,
    "slot": "Weapon",
    "type": "Long Bows",
-   "revid": 722939
+   "revid": 722939,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Spectral Longbow (level 28)": {
    "ml": 28,
    "slot": "Weapon",
    "type": "Long Bows",
-   "revid": 722938
+   "revid": 722938,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Spectral Longbow (level 32)": {
    "ml": 32,
    "slot": "Weapon",
    "type": "Long Bows",
-   "revid": 722973
+   "revid": 722973,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Spectral Longbow (level 36)": {
    "ml": 36,
    "slot": "Weapon",
    "type": "Long Bows",
-   "revid": 722943
+   "revid": 722943,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Spectral Longbow (level 4)": {
    "ml": 4,
    "slot": "Weapon",
    "type": "Long Bows",
-   "revid": 722933
+   "revid": 722933,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Spectral Longbow (level 8)": {
    "ml": 8,
    "slot": "Weapon",
    "type": "Long Bows",
-   "revid": 722934
+   "revid": 722934,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Spectral Throwing Dagger (level 12)": {
    "ml": 12,
    "slot": "Weapon",
    "type": "Throwing Daggers",
-   "revid": 722928
+   "revid": 722928,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Spectral Throwing Dagger (level 16)": {
    "ml": 16,
    "slot": "Weapon",
    "type": "Throwing Daggers",
-   "revid": 722929
+   "revid": 722929,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Spectral Throwing Dagger (level 20)": {
    "ml": 20,
    "slot": "Weapon",
    "type": "Throwing Daggers",
-   "revid": 722930
+   "revid": 722930,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Spectral Throwing Dagger (level 24)": {
    "ml": 24,
    "slot": "Weapon",
    "type": "Throwing Daggers",
-   "revid": 722931
+   "revid": 722931,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Spectral Throwing Dagger (level 28)": {
    "ml": 28,
    "slot": "Weapon",
    "type": "Throwing Daggers",
-   "revid": 722932
+   "revid": 722932,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Spectral Throwing Dagger (level 32)": {
    "ml": 32,
    "slot": "Weapon",
    "type": "Throwing Daggers",
-   "revid": 722940
+   "revid": 722940,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Spectral Throwing Dagger (level 36)": {
    "ml": 36,
    "slot": "Weapon",
    "type": "Throwing Daggers",
-   "revid": 722941
+   "revid": 722941,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Spectral Throwing Dagger (level 4)": {
    "ml": 4,
    "slot": "Weapon",
    "type": "Throwing Daggers",
-   "revid": 722926
+   "revid": 722926,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Spectral Throwing Dagger (level 8)": {
    "ml": 8,
    "slot": "Weapon",
    "type": "Throwing Daggers",
-   "revid": 722927
+   "revid": 722927,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Spectral Warhammer (level 12)": {
    "ml": 12,
    "slot": "Weapon",
    "type": "War Hammers",
-   "revid": 722886
+   "revid": 722886,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Spectral Warhammer (level 16)": {
    "ml": 16,
    "slot": "Weapon",
    "type": "War Hammers",
-   "revid": 722887
+   "revid": 722887,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Spectral Warhammer (level 20)": {
    "ml": 20,
    "slot": "Weapon",
    "type": "War Hammers",
-   "revid": 722888
+   "revid": 722888,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Spectral Warhammer (level 24)": {
    "ml": 24,
    "slot": "Weapon",
    "type": "War Hammers",
-   "revid": 722889
+   "revid": 722889,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Spectral Warhammer (level 28)": {
    "ml": 28,
    "slot": "Weapon",
    "type": "War Hammers",
-   "revid": 722890
+   "revid": 722890,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Spectral Warhammer (level 4)": {
    "ml": 4,
    "slot": "Weapon",
    "type": "War Hammers",
-   "revid": 722884
+   "revid": 722884,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Spectral Warhammer (level 8)": {
    "ml": 8,
    "slot": "Weapon",
    "type": "War Hammers",
-   "revid": 722885
+   "revid": 722885,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Spectre Boots": {
    "ml": 17,
@@ -63370,25 +63703,37 @@
    "ml": 12,
    "slot": "Offhand",
    "type": "Bucklers",
-   "revid": 722694
+   "revid": 722694,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Spectre Deflector (level 16)": {
    "ml": 16,
    "slot": "Offhand",
    "type": "Bucklers",
-   "revid": 722695
+   "revid": 722695,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Spectre Deflector (level 4)": {
    "ml": 4,
    "slot": "Offhand",
    "type": "Bucklers",
-   "revid": 722692
+   "revid": 722692,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Spectre Deflector (level 8)": {
    "ml": 8,
    "slot": "Offhand",
    "type": "Bucklers",
-   "revid": 722693
+   "revid": 722693,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Spectre Striker": {
    "ml": 3,
@@ -63862,55 +64207,82 @@
    "ml": 12,
    "slot": "Weapon",
    "type": "Morningstars",
-   "revid": 722877
+   "revid": 722877,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Star of Endless Night (level 16)": {
    "ml": 16,
    "slot": "Weapon",
    "type": "Morningstars",
-   "revid": 722878
+   "revid": 722878,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Star of Endless Night (level 20)": {
    "ml": 20,
    "slot": "Weapon",
    "type": "Morningstars",
-   "revid": 722879
+   "revid": 722879,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Star of Endless Night (level 24)": {
    "ml": 24,
    "slot": "Weapon",
    "type": "Morningstars",
-   "revid": 722880
+   "revid": 722880,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Star of Endless Night (level 28)": {
    "ml": 28,
    "slot": "Weapon",
    "type": "Morningstars",
-   "revid": 722881
+   "revid": 722881,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Star of Endless Night (level 32)": {
    "ml": 32,
    "slot": "Weapon",
    "type": "Morningstars",
-   "revid": 722883
+   "revid": 722883,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Star of Endless Night (level 36)": {
    "ml": 36,
    "slot": "Weapon",
    "type": "Morningstars",
-   "revid": 722882
+   "revid": 722882,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Star of Endless Night (level 4)": {
    "ml": 4,
    "slot": "Weapon",
    "type": "Morningstars",
-   "revid": 722876
+   "revid": 722876,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Star of Endless Night (level 8)": {
    "ml": 8,
    "slot": "Weapon",
    "type": "Morningstars",
-   "revid": 722875
+   "revid": 722875,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Star of Irian": {
    "ml": 8,
@@ -66234,7 +66606,10 @@
    "ml": 7,
    "slot": "Offhand",
    "type": "Rune Arms",
-   "revid": 720636
+   "revid": 720636,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "The Autumn Equinox": {
    "ml": 33,
@@ -66852,7 +67227,10 @@
    "ml": 21,
    "slot": "Offhand",
    "type": "Rune Arms",
-   "revid": 720635
+   "revid": 720635,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "The Epic Band Immaterial": {
    "ml": 28,
@@ -71598,37 +71976,55 @@
    "ml": 12,
    "slot": "Weapon",
    "type": "Handwraps",
-   "revid": 722804
+   "revid": 722804,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Wraps of Endless Light (level 16)": {
    "ml": 16,
    "slot": "Weapon",
    "type": "Handwraps",
-   "revid": 722805
+   "revid": 722805,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Wraps of Endless Light (level 32)": {
    "ml": 32,
    "slot": "Weapon",
    "type": "Handwraps",
-   "revid": 722810
+   "revid": 722810,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Wraps of Endless Light (level 36)": {
    "ml": 36,
    "slot": "Weapon",
    "type": "Handwraps",
-   "revid": 722740
+   "revid": 722740,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Wraps of Endless Light (level 4)": {
    "ml": 4,
    "slot": "Weapon",
    "type": "Handwraps",
-   "revid": 722802
+   "revid": 722802,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Wraps of Endless Light (level 8)": {
    "ml": 8,
    "slot": "Weapon",
    "type": "Handwraps",
-   "revid": 722803
+   "revid": 722803,
+   "quests": [
+    "The Night Revels"
+   ]
   },
   "Wrath of Siberys": {
    "ml": 6,
