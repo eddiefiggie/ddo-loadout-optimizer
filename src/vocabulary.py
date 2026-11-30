@@ -175,7 +175,8 @@ def generate_crafting_slot_registry(crafting=None, items=None):
     crafting = _load(CRAFTING_PATH) if crafting is None else crafting
     if not isinstance(crafting, dict):
         raise ValueError("crafting catalog must be a dict of pools")
-    slots = set(crafting.keys())
+    from src.viktranium_equipment import recipe_menus
+    slots = set(crafting) | set(recipe_menus())
     if items is None:
         items = _load(ITEMS_PATH)
     item_list = items.get("items", items) if isinstance(items, dict) else items
