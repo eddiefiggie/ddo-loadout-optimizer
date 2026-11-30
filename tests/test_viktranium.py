@@ -412,6 +412,24 @@ def test_wicked_woeful_accessory_lore():
         row = records[f"Woeful: {element} Spell Crit Chance"]
         assert row["category"] == "Accessory" and row["tier"] == "legendary"
         assert row["acquisition_routes"] == ["raid"]
-        assert row["wiki_url"].endswith("oldid=720728")
+        assert row["wiki_url"] == ("https://ddowiki.com/index.php?oldid=738515" if element == "Force" else
+                                   "https://ddowiki.com/index.php?title=Viktranium_Experiment_crafting&oldid=720728")
         assert row["affixes"] == [dict(stat=lore + " Lore", bonus_type="Equipment",
                                       value=23, unit="pct")]
+
+
+def test_individual_insert_revision_provenance():
+    records = viktranium.build_viktranium(crafting_catalog.load_catalog())["records"]
+    observed = {(r["name"], r.get("quarterstaff")): r["wiki_url"] for r in records
+                if r["wiki_url"].startswith("https://ddowiki.com/index.php?oldid=")}
+    revisions = {
+        ("Melancholic Arcana (heroic)", True): 737644, ("Melancholic Arcana (legendary)", True): 737645,
+        ("Melancholic Dimlight (heroic)", True): 737662, ("Melancholic Dimlight (legendary)", True): 737663,
+        ("Dolorous Focus (heroic)", True): 737161, ("Dolorous Acid (heroic)", None): 737122,
+        ("Woeful Flames", None): 738491, ("Woeful Chill", None): 738485, ("Woeful Sparks", None): 738506,
+        ("Woeful Acid", None): 738481, ("Woeful Dimlight", None): 738486, ("Woeful Shadows", None): 738505,
+        ("Miserable: Force Spell Crit Chance", None): 737791, ("Woeful: Force Spell Crit Chance", None): 738515,
+        ("Miserable: Legendary Armor Piercing", None): 737792,
+    }
+    for identity, revision in revisions.items():
+        assert observed[identity] == f"https://ddowiki.com/index.php?oldid={revision}"
