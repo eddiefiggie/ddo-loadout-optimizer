@@ -580,8 +580,9 @@ def test_build_metadata_discloses_the_gate_coverage():
     # roll_groups is the declared-unreachable one; its zero must not read as coverage.
     # #765 — non-zero now: the roll pool is sourced from the catalog's per-item
     # pools, where it was empty while its only feed was the retired free-text parser.
-    assert cov["records"]["roll_groups"] == 1226
-    assert cov["records"]["roll_groups_per_item"] == 1226, (
+    # Nine formerly untyped Eldritch rolls are now selectable named effects.
+    assert cov["records"]["roll_groups"] == 1235
+    assert cov["records"]["roll_groups_per_item"] == 1235, (
         "the builder's census and what landed on items must agree — they are the "
         "same options audited twice, and a disagreement IS the broken attach step")
     assert cov["compared"] == sum(cov["records"].values())

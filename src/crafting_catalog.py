@@ -62,9 +62,10 @@ def load_catalog(path: str = CRAFTING_PATH) -> dict:
     if not isinstance(data, dict):
         raise CraftingCatalogError(
             f"crafting catalog at {path!r} is {type(data).__name__}, expected a dict of pools")
-    from src import upgraded_items, crafting_set_names, spell_rolls, shadowfell_gianthold_rolls
+    from src import upgraded_items, crafting_set_names, spell_rolls, shadowfell_gianthold_rolls, shadowfell_weapon_rolls
     spell_rolls.apply(data)
     shadowfell_gianthold_rolls.apply(data)
+    shadowfell_weapon_rolls.apply(data)
     data[upgraded_items.POOL_KEY] = upgraded_items.fixed_pools(upgraded_items.load_shard())
     crafting_set_names.apply(data, crafting_set_names.load())
     ml36_stones.apply(data)
