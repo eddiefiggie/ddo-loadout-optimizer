@@ -64,6 +64,8 @@ def load_catalog(path: str = CRAFTING_PATH) -> dict:
             f"crafting catalog at {path!r} is {type(data).__name__}, expected a dict of pools")
     from src import upgraded_items, crafting_set_names, spell_rolls, shadowfell_gianthold_rolls, shadowfell_weapon_rolls
     spell_rolls.apply(data)
+    from src import ability_defense_tactics_rolls
+    ability_defense_tactics_rolls.apply(data)
     shadowfell_gianthold_rolls.apply(data)
     shadowfell_weapon_rolls.apply(data)
     data[upgraded_items.POOL_KEY] = upgraded_items.fixed_pools(upgraded_items.load_shard())
