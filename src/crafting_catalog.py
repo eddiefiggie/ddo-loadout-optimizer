@@ -22,7 +22,7 @@ mirrors the pipeline's percent/flat split for callers that need the legacy
 """
 from __future__ import annotations
 
-from src import lgs_weapon, lgs_equipment, mixed_augments
+from src import lgs_weapon, lgs_equipment, mixed_augments, ml36_stones
 
 import json
 import os
@@ -64,6 +64,7 @@ def load_catalog(path: str = CRAFTING_PATH) -> dict:
             f"crafting catalog at {path!r} is {type(data).__name__}, expected a dict of pools")
     from src import crafting_set_names
     crafting_set_names.apply(data, crafting_set_names.load())
+    ml36_stones.apply(data)
     mixed_augments.apply(data)
     return data
 
@@ -333,7 +334,7 @@ def augment_pool_records(catalog: dict = None) -> list:
                 "ml": opt.get("ml"),
                 "quests": list(opt.get("quests") or []),
                 "wiki_url": opt.get("wiki_url", _AUGMENT_WIKI_URL),
-                "_source": "wiki-mixed-augment" if opt.get("wiki_url") else "gear-planner-crafting",
+                "_source": "wiki-augment" if opt.get("wiki_url") else "gear-planner-crafting",
             })
     return records
 

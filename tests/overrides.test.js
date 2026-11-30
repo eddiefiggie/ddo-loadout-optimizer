@@ -86,9 +86,10 @@ test("absent type is ineligible but the explicit Untyped token is eligible", () 
 
 test("the 161 unstamped boolean-composite components are ineligible", () => {
   const rawItems = JSON.parse(fs.readFileSync(DATA, "utf-8")).items;
-  const key = (vid, a) => `${vid}|${a.name || a.stat}|${a.type}|${a.value}`;
+  const key = (vid, a) => `${vid}|${a.name || a.stat}|${a.type}|${a.value}|${a.unit}`;
   const before = new Map();
   for (const v of rawItems) for (const a of v.affixes || []) {
+    DN.normalizeAffix(a); // Compare native percent strings in their normalized representation.
     const k = key(v.variant_id, a); before.set(k, (before.get(k) || 0) + 1);
   }
   const derived = [];

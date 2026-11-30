@@ -748,7 +748,7 @@ def build_placement_catalog(catalog_stats=None, catalog_units=None,
                 curve = curves.get(entry["row"]) if entry else None
                 unit, unit_ok = "flat", True
                 if catalog_units is not None:
-                    units = catalog_units.get(stat) or set()
+                    units = essence_source.units_for_stat(catalog_units, stat)
                     # A stat the catalog spells BOTH ways is left unsourced rather
                     # than resolved by majority vote, exactly as the pool does: a
                     # percentage and a flat number in one bucket compare directly.

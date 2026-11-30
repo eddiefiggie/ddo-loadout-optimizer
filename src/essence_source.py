@@ -405,6 +405,16 @@ def assert_wiki_overrides_are_live(recipes, wiki_groups) -> dict:
 # pins the population with the app's real vocabulary on the built dataset.
 
 
+def units_for_stat(catalog_units, stat):
+    units = (catalog_units or {}).get(stat) or set()
+    # The Dodge bonus page explicitly gives Essence Dodge and Insightful Dodge
+    # in percent (docs/wiki-evidence/essence-crafting.md). Preserve their ML
+    # curves when catalog carriers encode percentage points both ways.
+    if stat == "Dodge" and units == {"flat", "pct"}:
+        return {"pct"}
+    return units
+
+
 def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
                   catalog_types=None, wiki_groups=None) -> dict:
     """The placement catalog, keyed `[group][menu] -> [options]`.
@@ -461,7 +471,7 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
             # kept: a stat the catalog spells BOTH ways is left unvalued rather
             # than resolved by vote, because a percentage and a flat number in
             # one bucket compare directly.
-            _cu = (catalog_units or {}).get(mapping.get(raw_stat, raw_stat))
+            _cu = units_for_stat(catalog_units, mapping.get(raw_stat, raw_stat))
             if _cu:
                 if len(_cu) == 1:
                     unit = next(iter(_cu))

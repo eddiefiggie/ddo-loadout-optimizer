@@ -120,3 +120,54 @@ def test_native_mixed_color_augment_membership_and_ownership():
             opt = next(o for o in rows if o["name"] == name)
             assert (opt["wiki_url"], opt["ml"], opt["quests"]) == (
                 "https://ddowiki.com/?oldid=" + str(rev), ml, [quest])
+
+
+def test_ml36_menu_matches_complete_wiki_inventory_with_six_typed_fields_held():
+    import json
+    from src import ml36_stones
+    root = os.path.join(os.path.dirname(__file__), "..")
+    with open(os.path.join(root, "docs/wiki-evidence/ml36-augment-tier-harvest.json")) as fh:
+        harvest = json.load(fh)["harvested"]
+    with open(CC.CRAFTING_PATH) as fh:
+        raw = json.load(fh)
+    cat = CC.load_catalog()
+    owned = {name: rev for _, name, rev, *_ in ml36_stones.rows()}
+    held = {"Sapphire of Protection +12"} | {
+        f"Topaz of {element} Resistance 50" for element in ("Acid", "Cold", "Electric", "Fire", "Sonic")}
+    assert len(owned) == len(set(owned.values())) == 57
+    assert set(owned) == set(harvest) - held
+    locations = set()
+    for color in ("Colorless", "Red", "Blue", "Yellow"):
+        key = color + " Augment Slot"
+        menu = cat[key]["*"]
+        assert [o["name"] for o in menu] == sorted(o["name"] for o in menu)
+        actual = [o for o in menu if o.get("ml") == 36 and o["name"] in harvest]
+        assert len(actual) == sum(x["color"] == color for x in harvest.values())
+        assert {o["name"] for o in raw[key]["*"]}.isdisjoint(owned)
+        for opt in actual:
+            name = opt["name"]
+            assert harvest[name]["color"] == color
+            if name in owned:
+                assert opt["wiki_url"] == f"https://ddowiki.com/?oldid={owned[name]}"
+            if opt.get("quests"):
+                assert opt["quests"] == ["Randall Lyric (Gravenhollow)"]
+                locations.add(name)
+    assert locations == ml36_stones.RANDALL | {"Topaz of Fire Resistance 50", "Topaz of Sonic Resistance 50"}
+
+
+def test_ml36_dodge_preserves_six_essence_choices_and_percentage_curves():
+    import json
+    path = os.path.join(os.path.dirname(__file__), "..", "web", "data", "items.json")
+    with open(path) as fh:
+        built = json.load(fh)
+    found = set()
+    for row in built["essence_crafting"]:
+        for affix in row["affixes"]:
+            if affix["stat"] == "Dodge":
+                assert affix["unit"] == "pct" and len(affix["values_by_ml"]) == 36
+                found.add((row["family"], row["menu"], row["effect"]))
+    assert found == {
+        ("Trinket", "Prefix", "Captain's"), ("Trinket", "Prefix", "Dodge Bonus"),
+        ("Trinket", "Suffix", "Dodge Bonus"), ("Ring", "Prefix", "Evasive"),
+        ("Ring", "Prefix", "Keen-Eyed"), ("Ring", "Prefix", "Lucky"),
+    }
