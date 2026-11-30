@@ -7,6 +7,12 @@ const { solveLexicographic } = require("../web/solver");
 atest("verified stones retain their units and stack by type in a pinned socket", async () => {
   const { dataset, highs } = await solveEnv();
   for (const [name, stat, type, value, unit, color] of [
+    ["Sapphire of Snowpeaks Speed", "Movement Speed", "Enhancement", 30, "pct", "Blue"],
+    ["Sapphire of Heroism", "Bluff", "Morale", 2, "flat", "Blue"],
+    ["Sapphire of Greater Heroism", "Accuracy", "Morale", 4, "flat", "Blue"],
+    ["Topaz of Minor Rage", "Rage Charges", "Enhancement", 1, "flat", "Yellow"],
+    ["Topaz of Minor Smiting", "Smite Evil charges", "Enhancement", 1, "flat", "Yellow"],
+    ["Topaz of Lesser Dragonmarks", "Lesser Dragonmark Charges", "Enhancement", 1, "flat", "Yellow"],
     ["Arrowbound Topaz", "Doubleshot", "Enhancement", 4, "pct", "Yellow"],
     ["Legendary Arrowbound Topaz", "Doubleshot", "Enhancement", 8, "pct", "Yellow"],
     ["Swordcrossed Topaz", "Doublestrike", "Enhancement", 6, "pct", "Yellow"],
@@ -102,5 +108,23 @@ atest("standard stones keep typed maxima and the two distinct Swiftness attack s
       assert.ok(result.augmentsPlaced.some(row => row.variant_id === name));
       for (const stat of targets) assert.strictEqual(result.perTarget[stat], Math.max(bonus, grants[stat]), name);
     }
+  }
+});
+
+atest("pinned named procs retain presence without granting permanent HP or spell power", async () => {
+  const {dataset, highs} = await solveEnv();
+  for (const [id, stat] of [["Crystallized Unicorn Tear", "False Life"],
+                            ["Golem's Heart", "Magnetism"], ["Meteoric Star Ruby", "Combustion"],
+                            ["Ruby Eye of Force", "Impulse"], ["Crystallized Drop of Tea", "Universal Spell Power"]]) {
+    const stone = dataset.items.find(r => r.variant_id === id);
+    const base = dataset.items.find(r => r.category !== "augment" && r.augment_slots_norm?.colors.includes(stone.slot));
+    const priority = stone.affixes[0].name;
+    const result = await solveLexicographic(buildModel([stone, {...base, affixes: []}], {
+      mlCap: 36, targets: [priority, stat], pinnedAugments: [id],
+    }), highs);
+    assert.strictEqual(result.status, "optimal", id);
+    assert.ok(result.augmentsPlaced.some(r => r.variant_id === id), id);
+    assert.strictEqual(result.perTarget[priority], id === "Crystallized Drop of Tea" ? 4 : 1, id);
+    assert.strictEqual(result.perTarget[stat], 0, id);
   }
 });

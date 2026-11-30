@@ -1704,8 +1704,8 @@ test("#169: the disclosure banner escapes its message", () => {
     const out = cleanCreditMap({ k: { stat: "Spell DC", bonus_type: "Morale", value: 1 } });
     assert.strictEqual(Object.keys(out).length, 1, "still declarable");
     const carried = realData.items.filter((i) => (i.affixes || []).some((a) => a.type === "Morale"));
-    assert.strictEqual(carried.length, 16,
-      "Greater Heroism's 16 carriers — a Morale credit now competes with gear rather than only adding");
+    assert.strictEqual(carried.length, 17, "16 Greater Heroism carriers and the passive ML6 Heroism sapphire");
+    assert.ok(carried.some(i => i.variant_id === "Sapphire of Heroism"));
   });
 
   test("U2/AE4: a bonus type NO gear carries is still declarable", () => {

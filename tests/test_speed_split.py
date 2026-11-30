@@ -380,7 +380,7 @@ def test_snowpeaks_named_speed_is_classified_as_striding():
     speed_split.apply_to_augments([rec], _aug_shard())
 
     affixes = _by_name(rec)
-    assert affixes["Movement Speed"]["value"] == "30"
+    assert affixes["Movement Speed"]["value"] == "30%"
     assert "Melee Alacrity" not in affixes
     assert "Ranged Alacrity" not in affixes
 
@@ -414,30 +414,14 @@ def test_apply_to_augments_is_idempotent():
 
 
 def test_every_folded_augment_in_the_catalog_is_covered_by_the_shard():
-    """The shard must cover every augment upstream folds, or the classifier
-    silently leaves one behind — the state this whole fix exists to end."""
-    import json
-    with open(os.path.join(ROOT, "data", "seed", "compendium", "raw",
-                           "gearplanner_crafting.json")) as fh:
-        raw = json.load(fh)
-
-    folded = set()
-
-    def walk(node):
-        if isinstance(node, dict):
-            if "name" in node and isinstance(node.get("affixes"), list):
-                if any(a.get("name") == "Speed" for a in node["affixes"]):
-                    folded.add(node["name"])
-            for value in node.values():
-                walk(value)
-        elif isinstance(node, list):
-            for value in node:
-                walk(value)
-
-    walk(raw.get("crafting_catalog", {}).get("augment_pool_records", raw))
-    covered = set(_aug_shard()["harvested"])
-    assert folded, "found no folded augments — the walk is matching nothing"
-    assert folded <= covered, f"augments upstream folds but the shard misses: {folded - covered}"
+    from src.crafting_catalog import load_catalog
+    shard = _aug_shard()
+    aliases = {"Speed", *shard.get("folded_aliases", [])}
+    folded = {row["name"] for key, menu in load_catalog().items() if key.endswith(" Augment Slot")
+              for row in menu["*"] if any(a.get("name") in aliases for a in row.get("affixes", []))}
+    covered = set(shard["harvested"])
+    assert "Sapphire of Snowpeaks Speed" in folded
+    assert folded <= covered, f"folded augments missing from the shard: {folded - covered}"
 
 
 def test_speed_is_declared_expanded_away_to_the_three_concrete_stats():

@@ -568,62 +568,6 @@
             {
                 "affixes": [
                     {
-                        "name": "5% chance to gain 150 temporary hit points when you are hit.",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 28,
-                "name": "Crystallized Unicorn Tear",
-                "quests": [
-                    "One Dame Thing After Another"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Soundproof",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 30,
-                "name": "Essence of The Masque",
-                "quests": [
-                    "Soulforge"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Healers Bounty",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 30,
-                "name": "Essence of the Champion of the Twins",
-                "quests": [
-                    "Soulforge"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "2% chance on your being hit to heal you for 20 to 120 Hit Points and deal 50 to 300 Electric damage to your surrounding enemies",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 28,
-                "name": "Golem's Heart",
-                "quests": [
-                    "A Study in Sable"
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Linguistics",
                         "type": "Untyped",
                         "value": "15"
@@ -675,34 +619,6 @@
                 "name": "Sapphire of Crushing Wave Guard",
                 "quests": [
                     "Old Tomb, New Tenants"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Greater Heroism",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 28,
-                "name": "Sapphire of Greater Heroism",
-                "quests": [
-                    "Immortality Lessons"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Heroism",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 6,
-                "name": "Sapphire of Heroism",
-                "quests": [
-                    "Immortality Lessons"
                 ]
             },
             {
@@ -840,20 +756,6 @@
                 "name": "Sapphire of Protection +9",
                 "quests": [
                     "Agate Twistiron"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Speed",
-                        "type": "Enhancement",
-                        "value": "30"
-                    }
-                ],
-                "ml": 8,
-                "name": "Sapphire of Snowpeaks Speed",
-                "quests": [
-                    "Flurry (NPC)"
                 ]
             },
             {
@@ -13773,48 +13675,6 @@
             {
                 "affixes": [
                     {
-                        "name": "Greater Acid Blast",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 30,
-                "name": "Legendary Ruby of Acid Blast",
-                "quests": [
-                    "ToEE: Depths of the Temple"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Greater Flaming Blast",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 30,
-                "name": "Legendary Ruby of Flaming Blast",
-                "quests": [
-                    "ToEE: Depths of the Temple"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Greater Icy Blast",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 30,
-                "name": "Legendary Ruby of Icy Blast",
-                "quests": [
-                    "ToEE: Depths of the Temple"
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Acid Spell Power",
                         "type": "Equipment",
                         "value": "146"
@@ -13905,207 +13765,6 @@
             {
                 "affixes": [
                     {
-                        "name": "Greater Shocking Blast",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 30,
-                "name": "Legendary Ruby of Shocking Blast",
-                "quests": [
-                    "ToEE: Depths of the Temple"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "2% Chance On Hit to cause a falling star to strike your target, dealing 3 to 18 Fire Damage and 1 to 6 Bludgeoning Damage per Minimum Level of the weapon to all nearby enemies, with a chance to also knock them prone",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 1,
-                "name": "Meteoric Star Ruby",
-                "quests": [
-                    "The Haunted Halls of Eveningstar"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "2% Chance On Hit to cause a blast of acid to corrode your target, dealing 3 to 18 damage per Minimum Level of the weapon to all nearby enemies",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 1,
-                "name": "Ruby Eye of Erosion",
-                "quests": [
-                    "DDO Store"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "2% Chance On Hit to cause a burst of magical force to strike your target, dealing 3 to 12 damage per Minimum Level of the weapon to all nearby enemies",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 1,
-                "name": "Ruby Eye of Force",
-                "quests": [
-                    "DDO Store"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "2% Chance On Hit to cause a blast of holy energy to smite your target, dealing 3 to 12 good damage per Minimum Level of the weapon to all nearby enemies",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 1,
-                "name": "Ruby Eye of Righteousness",
-                "quests": [
-                    "DDO Store"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "2% Chance On Hit to cause a burst of glacial frost to chill your target, dealing 7 to 14 damage per Minimum Level of the weapon to all nearby enemies",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 1,
-                "name": "Ruby Eye of the Glacier",
-                "quests": [
-                    "Anniversary Card Collection"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "2% Chance On Hit to cause a blast of flame to scorch your target, dealing 4 to 16 damage per Minimum Level of the weapon to all nearby enemies",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 1,
-                "name": "Ruby Eye of the Inferno",
-                "quests": [
-                    "Anniversary Card Collection"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "2% Chance On Hit to cause a bolt of lightning to strike your target, dealing 1 to 20 electricity damage per Minimum Level of the weapon to all nearby enemies",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 1,
-                "name": "Ruby Eye of the Tempest",
-                "quests": [
-                    "DDO Store"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Acid Blast",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 8,
-                "name": "Ruby of Acid Blast",
-                "quests": [
-                    "ToEE: Depths of the Temple"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "upgrade a weapon with a dark, insidious power deep within. Occasionally, this power lashes out violently at enemies and attempts to disintegrate them",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 28,
-                "name": "Ruby of Disintegration",
-                "quests": [
-                    "Wake Me Up Inside"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Additional 2d8 Bane Damage to Fey creatures on hit",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 6,
-                "name": "Ruby of Fey Bane",
-                "quests": [
-                    "Wake Me Up Inside"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Flaming Blast",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 8,
-                "name": "Ruby of Flaming Blast",
-                "quests": [
-                    "ToEE: Depths of the Temple"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Ghost Touch",
-                        "type": "Bool",
-                        "value": 1
-                    },
-                    {
-                        "name": "1 to 6 Bane damage on hit vs Undead",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 1,
-                "name": "Ruby of Ghostbane",
-                "quests": [
-                    "Joe Candymaker"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Icy Blast",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 8,
-                "name": "Ruby of Icy Blast",
-                "quests": [
-                    "ToEE: Depths of the Temple"
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Acid Spell Power",
                         "type": "Equipment",
                         "value": "70"
@@ -14182,76 +13841,6 @@
             {
                 "affixes": [
                     {
-                        "name": "Maiming",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 8,
-                "name": "Ruby of Maiming",
-                "quests": [
-                    "ToEE: Depths of the Temple"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Shocking Blast",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 8,
-                "name": "Ruby of Shocking Blast",
-                "quests": [
-                    "ToEE: Depths of the Temple"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Adamantine",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 1,
-                "name": "Ruby of the Adamantine Blessing",
-                "quests": [
-                    "Euphonia's Barter Box"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Crushing Wave",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 20,
-                "name": "Ruby of the Crushing Wave",
-                "quests": [
-                    "Ghost of a Chance (epic)"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Inflicts a Negative Level on vorpal hits",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 1,
-                "name": "Ruby of the Endless Night",
-                "quests": [
-                    "Joe Candymaker"
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Byeshk",
                         "type": "Bool",
                         "value": 1
@@ -14266,20 +13855,6 @@
             {
                 "affixes": [
                     {
-                        "name": "Cold Iron",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 1,
-                "name": "Ruby of the Iron Hand",
-                "quests": [
-                    "Flurry (NPC)"
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Crystal",
                         "type": "Bool",
                         "value": 1
@@ -14289,96 +13864,6 @@
                 "name": "Ruby of the Quori",
                 "quests": [
                     "Lahar"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "1 to 8 Cold Damage",
-                        "type": "Bool",
-                        "value": 1
-                    },
-                    {
-                        "name": "Freezing Ice",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 4,
-                "name": "Ruby of the Snowpeaks",
-                "quests": [
-                    "Flurry (NPC)"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Tidal Burst",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 1,
-                "name": "Ruby of the Surging Tide",
-                "quests": [
-                    "Euphonia's Barter Box"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Silver",
-                        "type": "Bool",
-                        "value": 1
-                    },
-                    {
-                        "name": "1 to 4 Light Damage",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 1,
-                "name": "Ruby of the Vampire Slayer",
-                "quests": [
-                    "Joe Candymaker"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Lawful Aligned",
-                        "type": "Bool",
-                        "value": 1
-                    },
-                    {
-                        "name": "On each hit, deals 10d6 extra Law damage to all non-Lawful enemies.",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 30,
-                "name": "The Eye of Daanvi",
-                "quests": [
-                    "Order in the Court!"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Ghost Touch",
-                        "type": "Bool",
-                        "value": 1
-                    },
-                    {
-                        "name": "Unholy",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 30,
-                "name": "The Eye of Dolurrh",
-                "quests": [
-                    "The Hand and the Eyes"
                 ]
             },
             {
@@ -14403,49 +13888,6 @@
                 "name": "The Eye of Lamannia",
                 "quests": [
                     "Growing Pains"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Evil Aligned",
-                        "type": "Bool",
-                        "value": 1
-                    },
-                    {
-                        "name": "Vampirism",
-                        "type": "Bool",
-                        "value": 1
-                    },
-                    {
-                        "name": "When you slay an enemy, you gain 15 Temporary HP. If you are Undead, this healing becomes Negative.",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 30,
-                "name": "The Eye of Mabar",
-                "quests": [
-                    "Army of Eternal Night"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Immunity to Fear",
-                        "type": "Bool",
-                        "value": 1
-                    },
-                    {
-                        "name": "On a Critical Hit, this weapon applies the Shaken debuff.",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 30,
-                "name": "The Eye of Shavarath",
-                "quests": [
-                    "Three Paths to Battle"
                 ]
             }
         ]
@@ -15383,95 +14825,6 @@
             {
                 "affixes": [
                     {
-                        "name": "Efficient Metamagic - Empower",
-                        "type": "Enhancement",
-                        "value": "4"
-                    },
-                    {
-                        "name": "Universal Spell Power",
-                        "type": "Psionic",
-                        "value": "24"
-                    }
-                ],
-                "ml": 28,
-                "name": "Crystallized Drop of Tea",
-                "quests": [
-                    "Through the Tulgey Wood"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Elemental Resistance",
-                        "type": "Enhancement",
-                        "value": "30"
-                    }
-                ],
-                "ml": 25,
-                "name": "Draconic Soul Gem",
-                "quests": [
-                    "The Fall of Truth"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Occultation",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 30,
-                "name": "Essence of Dark Diversion",
-                "quests": [
-                    "Soulforge"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Invisibility Guard",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 30,
-                "name": "Essence of the Cloak of Strahd",
-                "quests": [
-                    "Soulforge"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Alchemical Conservation",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 30,
-                "name": "Essence of the Cracked Core",
-                "quests": [
-                    "Soulforge"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Nullmagic Guard",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 30,
-                "name": "Essence of the Nullscale Armor",
-                "quests": [
-                    "Soulforge"
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Acid Resistance",
                         "type": "Enhancement",
                         "value": "10"
@@ -15605,34 +14958,6 @@
                 ],
                 "ml": 36,
                 "name": "Topaz of Acid Resistance 50"
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Anthem",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 20,
-                "name": "Topaz of Anthem",
-                "quests": [
-                    "Precious Cargo"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Feat: Augment Summoning",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 28,
-                "name": "Topaz of Augmented Summoning",
-                "quests": [
-                    "The Feywild"
-                ]
             },
             {
                 "affixes": [
@@ -16051,48 +15376,6 @@
             {
                 "affixes": [
                     {
-                        "name": "Lesser Dragonmark Charges",
-                        "type": "Untyped",
-                        "value": "1"
-                    }
-                ],
-                "ml": 4,
-                "name": "Topaz of Lesser Dragonmarks",
-                "quests": [
-                    "The Final Enemy"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Rage Charges",
-                        "type": "Untyped",
-                        "value": "1"
-                    }
-                ],
-                "ml": 4,
-                "name": "Topaz of Minor Rage",
-                "quests": [
-                    "Swim at Your Own Risk"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Extra Smite",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 4,
-                "name": "Topaz of Minor Smiting",
-                "quests": [
-                    "Danger at Dunwater"
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Proof Against Disease",
                         "type": "Enhancement",
                         "value": "3"
@@ -16228,20 +15511,6 @@
                 "name": "Topaz of Proof Against Poison +8",
                 "quests": [
                     "Broag Umber"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Feat: Quick Draw",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 6,
-                "name": "Topaz of Quick Movements",
-                "quests": [
-                    "The Feywild"
                 ]
             },
             {
