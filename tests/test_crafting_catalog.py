@@ -99,3 +99,24 @@ def test_legendary_green_steel_records_resolve_natively():
     for legacy in ("green_steel_records", "thunder_forged_records", "GREEN_STEEL_KEYS", "THUNDER_FORGED_KEYS"):
         assert not hasattr(CC, legacy), f"{legacy} must be gone — one family, one builder"
 
+
+
+def test_native_mixed_color_augment_membership_and_ownership():
+    import json
+    from src import mixed_augments
+    with open(CC.CRAFTING_PATH, encoding="utf-8") as fh:
+        raw = json.load(fh)
+    catalog = CC.load_catalog()
+    for color, total, held in [
+        ("Purple", 5, {"The Blackstone Liturgy"}),
+        ("Orange", 8, {"Facet of Psionic Intrusion"}),
+        ("Green", 16, {"Essence of Pomura's Memento", "Facet of Condensed Power"}),
+    ]:
+        key = color + " Augment Slot"
+        assert {opt["name"] for opt in raw[key]["*"]} == held
+        rows = catalog[key]["*"]
+        assert len(rows) == len({opt["name"] for opt in rows}) == total
+        for name, rev, ml, quest, *_ in mixed_augments.POOLS[color]:
+            opt = next(o for o in rows if o["name"] == name)
+            assert (opt["wiki_url"], opt["ml"], opt["quests"]) == (
+                "https://ddowiki.com/?oldid=" + str(rev), ml, [quest])

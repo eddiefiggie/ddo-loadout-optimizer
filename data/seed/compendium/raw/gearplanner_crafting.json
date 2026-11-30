@@ -7224,90 +7224,6 @@
             {
                 "affixes": [
                     {
-                        "name": "Command",
-                        "type": "Insight",
-                        "value": "4"
-                    }
-                ],
-                "ml": 8,
-                "name": "Brightbane Emerald",
-                "quests": [
-                    "The Isle of Dread"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Demonic Shield",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 8,
-                "name": "Demonheart Emerald",
-                "quests": [
-                    "The Isle of Dread"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Imbue Dice",
-                        "type": "Enhancement",
-                        "value": "1"
-                    }
-                ],
-                "ml": 28,
-                "name": "Emerald of Arcane Empowerment",
-                "quests": [
-                    "Hunt or Be Hunted"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Greater Boon of Undeath",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 28,
-                "name": "Emerald of Bitter Wounds",
-                "quests": [
-                    "The Dryad and the Demigod"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Rage Charges",
-                        "type": "Untyped",
-                        "value": "3"
-                    }
-                ],
-                "ml": 28,
-                "name": "Emerald of Greater Rage",
-                "quests": [
-                    "Swim at Your Own Risk"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Smite Evil charges",
-                        "type": "Enhancement",
-                        "value": "3"
-                    }
-                ],
-                "ml": 28,
-                "name": "Emerald of Greater Smiting",
-                "quests": [
-                    "Danger at Dunwater"
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Spell Lore",
                         "type": "Insight",
                         "value": "5"
@@ -7315,34 +7231,6 @@
                 ],
                 "ml": 30,
                 "name": "Essence of Pomura's Memento",
-                "quests": [
-                    "Soulforge"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Petrification Immunity",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 30,
-                "name": "Essence of Ultimatum",
-                "quests": [
-                    "Soulforge"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Runic Revitalization",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 30,
-                "name": "Essence of the Dethek Runestone",
                 "quests": [
                     "Soulforge"
                 ]
@@ -7359,90 +7247,6 @@
                 "name": "Facet of Condensed Power",
                 "quests": [
                     "Illithid Invasion"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Command",
-                        "type": "Insight",
-                        "value": "7"
-                    }
-                ],
-                "ml": 30,
-                "name": "Legendary Brightbane Emerald",
-                "quests": [
-                    "The Isle of Dread"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Improved Demonic Shield",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 30,
-                "name": "Legendary Demonheart Emerald",
-                "quests": [
-                    "The Isle of Dread"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Ghostly",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 30,
-                "name": "Legendary Wraithborn Emerald",
-                "quests": [
-                    "The Isle of Dread"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "ward against the Knockdowns and Slows of an Air Elemental",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 28,
-                "name": "Storm's Bulwark",
-                "quests": [
-                    "The Knight Who Cried Windmill"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Melody: Bulwark",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 32,
-                "name": "Weaverwisp Melody",
-                "quests": [
-                    "Fire Over Morgrave"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Ethereal",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 8,
-                "name": "Wraithborn Emerald",
-                "quests": [
-                    "The Isle of Dread"
                 ]
             }
         ]
@@ -21408,81 +21212,6 @@
             {
                 "affixes": [
                     {
-                        "name": "Combat Mastery",
-                        "type": "Enhancement",
-                        "value": "11"
-                    },
-                    {
-                        "name": "Immunity to Fear",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 32,
-                "name": "A Treatise on Battle",
-                "quests": [
-                    "Fire Over Morgrave"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Greater Dragonmark Charges",
-                        "type": "Enhancement",
-                        "value": "1"
-                    }
-                ],
-                "ml": 28,
-                "name": "Citrene of Greater Dragonmarks",
-                "quests": [
-                    "The Final Enemy"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Improved Shattermantle",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 28,
-                "name": "Dismagicka",
-                "quests": [
-                    "The Dryad and the Demigod"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Improved Destruction",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 30,
-                "name": "Essence of Constellation, Broken and Reforged",
-                "quests": [
-                    "Soulforge"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Touch of the Mournlands",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 30,
-                "name": "Essence of the Spear of the Mournlands",
-                "quests": [
-                    "Soulforge"
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "item becomes a Spellcasting Implement",
                         "type": "Bool",
                         "value": 1
@@ -21503,100 +21232,11 @@
                 "quests": [
                     "Illithid Invasion"
                 ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Efficient Metamagic - Maximize",
-                        "type": "Enhancement",
-                        "value": "6"
-                    },
-                    {
-                        "name": "Universal Spell Power",
-                        "type": "Psionic",
-                        "value": "24"
-                    }
-                ],
-                "ml": 28,
-                "name": "Meridian Fragment",
-                "quests": [
-                    "Fire on Thunder Peak"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "deal 4 to 24 Bane damage to Outsiders on hit. On Vorpal Hit: If an outsider struck by this weapon has fewer than 1000 Hit Points, it is instantly slain. If the outsider has above 1000 hit points, it takes 100 damage.",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 28,
-                "name": "Scourge of the Outsiders",
-                "quests": [
-                    "The Thornwright"
-                ]
             }
         ]
     },
     "Purple Augment Slot": {
         "*": [
-            {
-                "affixes": [
-                    {
-                        "name": "Improved Quelling Strikes",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 30,
-                "name": "Essence of the Cobalt Guard",
-                "quests": [
-                    "Soulforge"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Greater Reinforced Fists",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 32,
-                "name": "Facet of Coalesced Impacts",
-                "quests": [
-                    "Illithid Invasion"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Sovereign Nightmares",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 28,
-                "name": "Feareater",
-                "quests": [
-                    "The Dryad and the Demigod"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Legendary Slay Living",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 28,
-                "name": "Lifetaker",
-                "quests": [
-                    "Witch Hunt"
-                ]
-            },
             {
                 "affixes": [
                     {
