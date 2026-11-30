@@ -153,6 +153,9 @@ def generate_registries(items=None, crafting=None, sets=None):
     nc_labels = {f"Nearly Complete: {category}" for category in CATEGORIES}
     crafting_slots = sorted(set(crafting) | set(recipe_menus()) | nc_labels | {f"Sealed in {t}" for t in VERIFIED_SEAL_TYPES}
                             | {"Nearly Finished", "Almost There", "Dolorous (Accessory)", "Melancholic (Accessory)", "Miserable (Weapon)", LEGENDARY_GREEN_STEEL_KEYS["accessory", 1]})
+    if use_shipped_menus:
+        from src import spell_rolls, upgraded_items
+        crafting_slots = sorted(set(crafting_slots) | {spell_rolls.SPELL_POWER, upgraded_items.POOL_KEY})
     # Augment names live in the "<Color> Augment Slot" crafting pools.
     augments = set()
     if isinstance(crafting, dict):

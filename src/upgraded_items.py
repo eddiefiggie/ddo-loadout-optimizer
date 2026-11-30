@@ -18,14 +18,9 @@ to the player, so `identity` maps both onto the base name for the blocklist, in
 the map `crafted_twins.derive` builds for the `[Crafted]` twin (#547): blocking
 either name blocks the item instead of handing the player its twin.
 
-WHY A SHARD AND NOT THE POOL ALONE. The pool says what the item ends up with but
-not which base affix each entry overwrites (`Telekinetic` -> `Greater
-Telekinetic` is a rename, not an addition), and a pool is upstream data that can
-drift. `data/seed/compendium/upgradeable_items.json` transcribes each wiki block
-in upstream's vocabulary, and `expand` refuses the build unless every pool affix
-is either an `upgrade` entry there or an explicitly `quarantined` one, every
-upstream host is transcribed, and every transcribed host still exists. A pool
-value that moves, or a host upstream adds, fails loudly rather than shipping.
+The Wiki transcription identifies both the resulting affix and the base affix
+it replaces. Item-roster markers still identify candidate hosts. The fixed
+inputs themselves are reconstructed exclusively from the transcription.
 """
 from __future__ import annotations
 
@@ -35,7 +30,6 @@ import os
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SHARD_PATH = os.path.join(ROOT, "data", "seed", "compendium", "upgradeable_items.json")
-CRAFTING_PATH = os.path.join(ROOT, "data", "seed", "compendium", "raw", "gearplanner_crafting.json")
 
 POOL_KEY = "Upgradeable Item"
 SUFFIX = " [Upgraded]"
@@ -46,9 +40,19 @@ def load_shard(path=SHARD_PATH):
         return json.load(fh)
 
 
-def load_pools(path=CRAFTING_PATH):
-    with open(path, encoding="utf-8") as fh:
-        return json.load(fh).get(POOL_KEY) or {}
+def fixed_pools(shard):
+    """Encode the Wiki's ordered upgrades as native one-option records."""
+    pools = {}
+    for name, entry in shard["items"].items():
+        if entry.get("no_stat_upgrade"):
+            continue
+        affixes = []
+        for upgrade in entry["upgrade"]:
+            stat, kind, value = upgrade["to"]
+            affixes.append({"name": stat, "type": kind,
+                            "value": int(value) if kind == "Bool" else value})
+        pools[name] = [{"affixes": affixes}]
+    return pools
 
 
 def _key(name, type_, value=None):

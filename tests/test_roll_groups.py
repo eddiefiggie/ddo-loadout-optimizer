@@ -173,3 +173,26 @@ def test_every_emitted_option_carries_exactly_one_stat():
         for o in opts:
             assert o.get("stat") and o.get("bonus_type"), f"{host}: {o}"
             assert o.get("value") is not None, f"{host}: {o}"
+
+
+def test_verified_spell_rolls_keep_drop_identity_after_raw_menu_removal():
+    with open(crafting_catalog.CRAFTING_PATH, encoding="utf-8") as fh:
+        raw = json.load(fh)
+    ward_label = "One of the following Spell Power bonuses"
+    assert ward_label not in raw
+    rolls = {item["variant_id"]: item.get("roll_groups", []) for item in _dataset()["items"]}
+    power = ["Acid Spell Power", "Cold Spell Power", "Electric Spell Power", "Fire Spell Power", "Force Spell Power"]
+    focus = ["Conjuration Focus", "Enchantment Focus", "Evocation Focus", "Necromancy Focus", "Transmutation Focus"]
+    for family, label, stats, tiers in (
+        ("Shadowmail", "One of the following", power, [(16, 78), (17, 84), (18, 90), (23, 108), (24, 114), (25, 120)]),
+        ("Wizard's Ward", ward_label, power, [(16, 78), (17, 84), (18, 90), (23, 108), (24, 114), (25, 120)]),
+        ("Nether Orb", "One of the following", focus, [(17, 2), (18, 3), (19, 3), (26, 4), (27, 5), (28, 5)]),
+    ):
+        for ml, value in tiers:
+            host = f"{family} (level {ml})"
+            assert host not in raw.get(label, {})
+            group, = rolls[host]
+            assert group["source"] == "roll" and group["raw"] == label
+            assert group["options"] == [
+                {"stat": stat, "bonus_type": "Equipment", "value": value, "unit": "flat", "raw": label}
+                for stat in stats]
