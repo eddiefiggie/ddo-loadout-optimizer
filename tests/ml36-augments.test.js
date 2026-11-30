@@ -32,6 +32,11 @@ atest("verified stones retain their units and stack by type in a pinned socket",
 atest("Sun and Moon gems respect source units, matching sockets and same-type maxima", async () => {
   const { dataset, highs } = await solveEnv();
   for (const [name, color, stat, type, value, unit] of [
+    ["Solar Gem of Critical Confirmation (Heroic)", "Sun", "Seeker", "Artifact", 2, "flat"],
+    ["Solar Gem of Critical Confirmation (Legendary)", "Sun", "Seeker", "Artifact", 4, "flat"],
+    ["Lunar Gem of Magical Protection (Epic)", "Moon", "Magical Sheltering", "Profane", 20, "flat"],
+    ["Lunar Gem of Spell Difficulty (Epic)", "Moon", "Evocation Focus", "Profane", 2, "flat"],
+    ["Lunar Gem of Spellpower (Epic)", "Moon", "Combustion", "Profane", 20, "flat"],
     ["Lunar Gem of Weapon Damage (Heroic)", "Moon", "Deadly", "Profane", 2, "flat"],
     ["Lunar Gem of Natural Armor (Heroic)", "Moon", "Armor Class", "Profane", 5, "flat"],
     ["Solar Gem of Threat Increase (Heroic)", "Sun", "Incite", "Artifact", 50, "pct"],

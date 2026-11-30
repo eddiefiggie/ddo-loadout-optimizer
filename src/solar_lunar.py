@@ -37,6 +37,8 @@ def choices(family):
             name = f"{family} Gem of {label} ({tier})"
             pair = REVISIONS.get((family, label))
             revision = pair[index // 2] if pair else HUB
+            if name == "Lunar Gem of Magical Protection (Epic)":
+                revision = 737601
             value = str(values[index]) + ("%" if percent else "")
             rows.append({"name": name, "ml": ml, "wiki_url": f"https://ddowiki.com/?oldid={revision}",
                          "affixes": [{"name": stat, "type": kind, "value": value} for stat in stats]})
@@ -60,21 +62,21 @@ def choices(family):
     for label in ("Melee Power", "Ranged Power"):
         add(label, [label], (5, 10, 15))
     add("Swift Charging", ["Rune Arm Charge Rate"], (5, 10, 15), percent=True)
-    # Epic Lunar magnitudes await a direct value receipt.
-    add("Spellpower", ["Potency"], (15, 20 if solar else None, 25))
+    add("Spellpower", ["Potency"], (15, 20, 25))
     if not solar:
         for label, stat, values in (
             ("Accuracy", "Accuracy", (1, None, 4)), ("Weapon Damage", "Deadly", (2, None, 4)),
             ("Natural Armor", "Armor Class", (5, None, 10)),
             ("Physical Protection", "Physical Sheltering", (10, None, 30)),
-            ("Magical Protection", "Magical Sheltering", (10, None, 30)),
-            ("Spell Difficulty", "Spell Focus Mastery", (1, None, 3)),
+            ("Magical Protection", "Magical Sheltering", (10, 20, 30)),
+            ("Spell Difficulty", "Spell Focus Mastery", (1, 2, 3)),
         ):
             add(label, [stat], values)
         return rows
 
     for label, stat, values in (
         ("Attack", "Accuracy", (2, 3, 4)), ("Damage", "Deadly", (2, 3, 4)),
+        ("Critical Confirmation", "Seeker", (2, None, 4)),
         ("Arcana", "Wizardry", (50, 100, 150)), ("Assassination", "Assassinate", (1, 2, 3)),
         ("Imbuement", "Imbue Dice", (1, 2, 3)), ("Sneak Attack Dice", "Sneak Attack Dice", (1, 2, 3)),
         ("Sneak Attack Damage", "Sneak Attack Damage", (1, 2, 3)), ("Tactical DCs", "Combat Mastery", (1, 2, 3)),

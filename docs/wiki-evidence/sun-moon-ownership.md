@@ -20,9 +20,9 @@ belt, necklace or boots. Actual slot-bearing hosts are preserved.
 
 ### .4 transfer
 
-216 menu entries are reconstructed as 142 Solar and 74 Lunar choices.
-All 225 released identities keep their slots and order. The nine held entries
-stay in the raw menus:
+221 menu entries are reconstructed as 144 Solar and all 77 Lunar choices.
+All 225 released identities keep their slots and order. The four held Solar entries
+stay in the raw Sun menu:
 
 - Both Solar Dodge Cap pages specify a Legendary percentage while the hub
   describes a flat Artifact grant. [Heroic](https://ddowiki.com/?oldid=738206)
@@ -30,12 +30,15 @@ stay in the raw menus:
 - Both Solar Repair and Use Magic Device pages conflict between their
   description and enchantment type. [Heroic](https://ddowiki.com/?oldid=738271)
   and [legendary](https://ddowiki.com/?oldid=738272).
-- Both Solar Critical Confirmation records use the Seeker channel. The
-  source receipt establishes confirmation, but this channel also represents
-  critical damage. Preserve them pending an explicit scope ruling.
-- The live ML20 Lunar Magical Protection, Spell Difficulty and Spellpower links
-  establish membership. Their individual values were absent from the supplied
-  observations. Preserve those three pending direct confirmation.
+
+The hub confirms that the released Solar Critical Confirmation gems grant both
+critical confirmation and critical damage (+2/+4 Artifact Seeker). Its ML20
+entry is unreleased. The three released Epic Lunar gems grant +20 Profane
+MRR, +2 Profane to all school DCs and +20 Profane to each spell power.
+Pinned solves matched the existing grants before and after the source transfer,
+including overlap with stronger same-type gear.
+[Hub](https://ddowiki.com/?oldid=731143) and
+[Epic Magical Protection](https://ddowiki.com/?oldid=737601).
 
 A .3 pinned heroic Lunar Weapon Damage solve gave +1 Profane Deadly; the
 verified hub value gives +2. The pinned heroic Solar Threat Increase granted

@@ -6367,52 +6367,6 @@
             }
         ]
     },
-    "Moon Augment Slot": {
-        "*": [
-            {
-                "affixes": [
-                    {
-                        "name": "Magical Sheltering",
-                        "type": "Profane",
-                        "value": "20"
-                    }
-                ],
-                "ml": 20,
-                "name": "Lunar Gem of Magical Protection (Epic)",
-                "quests": [
-                    "Toil and Trouble"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Spell Focus Mastery",
-                        "type": "Profane",
-                        "value": "2"
-                    }
-                ],
-                "ml": 20,
-                "name": "Lunar Gem of Spell Difficulty (Epic)",
-                "quests": [
-                    "Toil and Trouble"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Potency",
-                        "type": "Profane",
-                        "value": "20"
-                    }
-                ],
-                "ml": 20,
-                "name": "Lunar Gem of Spellpower (Epic)",
-                "quests": [
-                    "Toil and Trouble"
-                ]
-            }
-        ]
-    },
     "One of the following": {
         "Drow Dagger of the Weapon Master": [
             {
@@ -21878,34 +21832,6 @@
     },
     "Sun Augment Slot": {
         "*": [
-            {
-                "affixes": [
-                    {
-                        "name": "Seeker",
-                        "type": "Artifact",
-                        "value": "2"
-                    }
-                ],
-                "ml": 1,
-                "name": "Solar Gem of Critical Confirmation (Heroic)",
-                "quests": [
-                    "The Body Snatchers"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Seeker",
-                        "type": "Artifact",
-                        "value": "4"
-                    }
-                ],
-                "ml": 30,
-                "name": "Solar Gem of Critical Confirmation (Legendary)",
-                "quests": [
-                    "The Body Snatchers"
-                ]
-            },
             {
                 "affixes": [
                     {
