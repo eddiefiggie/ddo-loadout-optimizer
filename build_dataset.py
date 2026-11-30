@@ -849,8 +849,7 @@ def build() -> dict:
     # choice-slot marker (augment/seal/lamordia/nearly-complete/lost-purpose)
     # NATIVELY from crafting[], so no cross-source graft is needed.
     # #879 — the `[Upgraded]` twins of the Stormreaver / Black Abbot raid items,
-    # built from upstream's one-option pools and refused unless each pool still
-    # matches the wiki transcription in data/seed/compendium/upgradeable_items.json.
+    # built from the retained per-item Wiki upgrade blocks and the marked base items.
     # #874 — interim wiki-harvested items (gear-planner's updater is down, #223),
     # built in upstream's own shape from an existing sibling. Fails the build the
     # moment upstream carries one of them, so it can never shadow the real parse.
@@ -862,8 +861,11 @@ def build() -> dict:
     cove_sources = {row["name"]: {"quests": row["quests"]} for row in cove_tiers}
     if set(cove_sources).intersection(row["name"] for row in _raw_items):
         raise ValueError("Duplicate Crystal Cove legacy tier in raw roster")
+    # The crafting catalog above has already undergone name normalization.
+    # Twin replacements match the transcription's original engraving names.
+    _upgrade_shard = upgraded_items_mod.load_shard()
     _upgraded = upgraded_items_mod.expand(
-        _raw_items, upgraded_items_mod.load_pools(), upgraded_items_mod.load_shard())
+        _raw_items, upgraded_items_mod.fixed_pools(_upgrade_shard), _upgrade_shard)
     if _upgraded["problems"]:
         raise SystemExit(
             "upgraded-item twins failed (#879) — upstream and the wiki transcription "

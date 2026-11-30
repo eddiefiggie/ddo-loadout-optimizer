@@ -1,10 +1,8 @@
 """#879 — the `[Upgraded]` twin: how the record is built, and every way the build
 refuses to build it.
 
-The upgraded record is credited from upstream's pool, so the guards here matter
-more than the happy path: a pool that drifts from the wiki transcription, a new
-upstream host nobody read, or a transcription that no longer reaches its base
-must each fail the build rather than ship a record nobody checked.
+The retained Wiki transcription supplies the fixed inputs. The expander
+checks host membership, input shape and base-affix replacements.
 """
 import json
 import os
@@ -13,7 +11,7 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
-from src import planner_items  # noqa: E402
+from src import crafting_catalog, planner_items  # noqa: E402
 from src import upgraded_items  # noqa: E402
 
 DATASET = os.path.join(ROOT, "web", "data", "items.json")
@@ -149,10 +147,19 @@ def test_a_no_stat_ruling_fails_once_upstream_carries_a_pool():
 
 # ---- the real shard against the real upstream dump ----------------------------------
 
-def test_the_shipped_shard_matches_upstream_with_no_problems():
+def test_wiki_upgrade_inputs_expand_all_marked_hosts_without_the_raw_menu():
     with open(planner_items.RAW_PATH, encoding="utf-8") as fh:
         raw = json.load(fh)
-    out = upgraded_items.expand(raw, upgraded_items.load_pools(), upgraded_items.load_shard())
+    with open(crafting_catalog.CRAFTING_PATH, encoding="utf-8") as fh:
+        assert upgraded_items.POOL_KEY not in json.load(fh)
+    shard = upgraded_items.load_shard()
+    pools = crafting_catalog.load_catalog()[upgraded_items.POOL_KEY]
+    assert len(pools) == 24
+    affixes = [a for options in pools.values() for a in options[0]["affixes"]]
+    assert len(affixes) == 40
+    assert sum(a["type"] == "Bool" for a in affixes) == 10
+    assert all(type(a["value"]) is (int if a["type"] == "Bool" else str) for a in affixes)
+    out = upgraded_items.expand(raw, pools, shard)
     assert out["problems"] == [], out["problems"]
     assert out["coverage"] == {"hosts": 25, "upgraded_records": 24, "no_stat_upgrade": 1,
                                "quarantined_affixes": 0}
