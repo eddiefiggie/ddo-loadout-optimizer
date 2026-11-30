@@ -10,6 +10,11 @@ CHANNELS = {
 ABILITIES = ("Charisma", "Constitution", "Dexterity", "Intelligence", "Strength", "Wisdom")
 
 
+def insert_source(revision):
+    """MediaWiki revision IDs identify the exact insert without a title alias."""
+    return f"https://ddowiki.com/index.php?oldid={revision}"
+
+
 def accessory_recipes(family):
     """Return the supported recipes, preserving the established alphabetical option IDs."""
     if family == "Melancholic":
@@ -62,10 +67,10 @@ def miserable_recipes(category):
     """Supported ordinary and Wicked choices from the Ludendorf and Wax Museum tables."""
     records = []
 
-    def add(name, stat, bonus, value, tier, unit="flat"):
+    def add(name, stat, bonus, value, tier, unit="flat", source=RECIPE):
         records.append(dict(slot_type="Miserable", category=category, name=name, tier=tier,
                             affixes=[dict(stat=stat, bonus_type=bonus, value=value, unit=unit)],
-                            wiki_url=RECIPE))
+                            wiki_url=source))
 
     def pair(name, stat, bonus, heroic, legendary, unit="flat"):
         for tier, value in (("heroic", heroic), ("legendary", legendary)):
@@ -81,6 +86,7 @@ def miserable_recipes(category):
         pair("Spell Penetration", "Spell Penetration", "Equipment", 3, 10)
         for element, channel in CHANNELS.items():
             pair(element + " Spell Crit Damage", channel + " Intensity", "Quality", 2, 6, "pct")
+        add("Miserable: Legendary Armor Piercing", "Armor-Piercing", "Legendary", 5, "legendary", "pct", insert_source(737792))
         add("Miserable: Force Absorption", "Force Absorption", "Enhancement", 17, "legendary", "pct")
     elif category == "Weapon":
         for name, stat in (("Flames", "Strength"), ("Chill", "Wisdom"), ("Sparks", "Charisma"),
@@ -99,7 +105,6 @@ def miserable_recipes(category):
                                  ("Metalline", "Metalline", "legendary"), ("Planar", "Aligned", "legendary")):
             add("Miserable " + name, stat, "Bool", 1, tier)
         for element, channel in CHANNELS.items():
-            if element != "Force":  # Force alone does not establish all Kinetic Lore damage types.
-                add("Miserable: " + element + " Spell Crit Chance", channel + " Lore",
-                    "Equipment", 23, "legendary", "pct")
+            add("Miserable: " + element + " Spell Crit Chance", channel + " Lore",
+                "Equipment", 23, "legendary", "pct", insert_source(737791) if element == "Force" else RECIPE)
     return records

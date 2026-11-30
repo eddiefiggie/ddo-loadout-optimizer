@@ -44,3 +44,14 @@ test("Dolorous Focus grants five legendary DCs on both hosts and staff-only lore
     assert.strictEqual(r.vikPlaced.length, 1);
   }
 });
+
+test("heroic Dolorous Acid retains its on-critical effect rank only", async () => {
+  const { dataset, highs } = await solveEnv();
+  const host = dataset.items.find(i => i.variant_id === "Calamitous Quarterstaff");
+  const option = dataset.viktranium.find(o => o.name === "Dolorous Acid (heroic)");
+  const targets = ["Corroding", "Deadly"];
+  const result = await solveLexicographic({mlCap: 8, targets, viktranium: [option],
+    worn: [{slot: host.slot, cardinality: 1, variants: [host]}]}, highs);
+  assert.strictEqual(result.status, "optimal");
+  assert.deepStrictEqual(targets.map(t => result.effective[t]), [6, 0]);
+});

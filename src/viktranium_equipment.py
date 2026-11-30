@@ -1,7 +1,7 @@
 """Recipe-table revision 720728. Emit native menu shapes for the existing atomic builder."""
 from collections import defaultdict
 
-from src.viktranium_recipes import RECIPE
+from src.viktranium_recipes import CHANNELS, RECIPE, insert_source
 
 STAFF_MENUS = ("Dolorous (Weapon) (quarterstaff)", "Melancholic (Weapon) (quarterstaff)")
 
@@ -9,8 +9,8 @@ STAFF_MENUS = ("Dolorous (Weapon) (quarterstaff)", "Melancholic (Weapon) (quarte
 def recipe_menus():
     menus = defaultdict(dict)
 
-    def put(key, name, tier, grants, wicked=False):
-        menus[key][name] = dict(name=name, ml=(8, 34)[tier], wiki_url=RECIPE,
+    def put(key, name, tier, grants, wicked=False, source=RECIPE):
+        menus[key][name] = dict(name=name, ml=(8, 34)[tier], wiki_url=source,
                                 quests=["Wicked Viktranium Experiment Crafting"] if wicked else [],
                                 affixes=[dict(name=stat, type=bonus, value=value)
                                          for stat, bonus, value in grants])
@@ -57,8 +57,20 @@ def recipe_menus():
         for key in (dol, dol + " (quarterstaff)"):
             put(key, f"Dolorous {name} (legendary)", 1,
                 [(alignment + " Aligned", "Bool", 1), ("Alchemical " + attune + " Attunement", "Bool", 1)])
-            if name != "Acid":  # Legacy Corroding ranks a magnitude; retain that entry pending review.
-                put(key, f"Dolorous {name} (heroic)", 0, [(alignment + " Aligned", "Bool", 1), (proc, "Bool", 1)])
+            # Corroding ranks its on-crit dice count only when explicitly targeted.
+            heroic_proc = (proc, "Untyped", 6) if name == "Acid" else (proc, "Bool", 1)
+            put(key, f"Dolorous {name} (heroic)", 0, [(alignment + " Aligned", "Bool", 1), heroic_proc],
+                source=insert_source(737122) if name == "Acid" else RECIPE)
+    for key, effect, tier, revision in ((mel, "Arcana", 0, 737644), (mel, "Arcana", 1, 737645),
+                                        (mel, "Dimlight", 0, 737662), (mel, "Dimlight", 1, 737663),
+                                        (dol, "Focus", 0, 737161)):
+        name = f"{key.split()[0]} {effect} ({('heroic', 'legendary')[tier]})"
+        base = menus[key][name]
+        extra = ("Universal Spell Lore", "Exceptional", "2%") if key == dol else (
+            "Spell Focus Mastery", "Exceptional", (1, 2)[tier])
+        grants = [extra, ("Universal Spell Power", "Implement", (4, 15)[tier])]
+        put(key + " (quarterstaff)", name, tier, grants + [
+            (a["name"], a["type"], a["value"]) for a in base["affixes"]], source=insert_source(revision))
     for key in (dol, dol + " (quarterstaff)"):
         put(key, "Dolorous Dimlight", 1, [("Legendary Steam", "Bool", 1)])
         curse = "Your attacks and offensive spells have a chance to apply a Curse that deals significant Untyped damage over time."
@@ -71,8 +83,17 @@ def recipe_menus():
                                      ("Sacred DCs", "Spell Focus Mastery", "Sacred", 1, 2)):
         pair(acc, "Woeful " + name, [(stat, bonus, h, l)])
     pair(acc, "Woeful Relentless Fury", [presence("Relentless Fury")])
+    for element, channel in CHANNELS.items():
+        put(acc, f"Woeful: {element} Spell Crit Chance", 1,
+                [(channel + " Lore", "Equipment", "23%")], wicked=True,
+                source=insert_source(738515) if element == "Force" else RECIPE)
     put(acc, "Woeful: Quality Seeker", 1, [("Seeker", "Quality", 3)], wicked=True)
     put(acc, "Woeful: Quality Spell Focus Mastery", 1, [("Spell Focus Mastery", "Quality", 2)], wicked=True)
+    for name, proc, revision in (("Acid", "Legendary Dust", 738481), ("Chill", "Legendary Ice", 738485),
+                       ("Dimlight", "Legendary Affirmation", 738486), ("Flames", "Legendary Ash", 738491),
+                       ("Sparks", "Legendary Vacuum", 738506), ("Shadows",
+                        "Your attacks and offensive spells have a chance to reduce enemy Physical and Magical Resistance Rating.", 738505)):
+        put(weapon, "Woeful " + name, 1, [(proc, "Bool", 1)], source=insert_source(revision))
     put(weapon, "Woeful: Exceptional Spell Focus Mastery", 1, [("Spell Focus Mastery", "Exceptional", 2)], wicked=True)
     put(weapon, "Woeful Shadow", 1, [("Doublestrike", "Profane", "3%"), ("Doubleshot", "Profane", "3%"),
         ("Melee Alacrity", "Enhancement", "15%"), ("Ranged Alacrity", "Enhancement", "20%")], wicked=True)

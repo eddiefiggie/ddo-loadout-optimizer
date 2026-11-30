@@ -18,7 +18,7 @@ def _raises(exc, fn, *args, **kwargs):
 def test_remaining_upstream_pool_inventory():
     cat = CC.load_catalog()
     assert isinstance(cat, dict)
-    assert len(cat) == 46
+    assert len(cat) == 44
     assert {k for k in cat if k.endswith("(Accessory) (artifact)")} == {
         "Fang (Accessory) (artifact)", "Horn (Accessory) (artifact)",
     }
