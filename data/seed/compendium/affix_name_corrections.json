@@ -221,6 +221,8 @@
     },
     {
       "source_name": "Mind Drain",
+      "canon_defense": true,
+      "canon_defense_note": "The Solar Arcane Endurance transfer moved the last raw Maximum Spell Points (%) choice to Wiki ownership. Retain the existing canonical target for Mind Drain.",
       "canonical_name": "Maximum Spell Points (%)",
       "merge_into_existing": true,
       "wiki_url": "https://ddowiki.com/page/Mind_Drain",

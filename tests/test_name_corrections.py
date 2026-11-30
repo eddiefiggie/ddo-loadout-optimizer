@@ -448,7 +448,7 @@ def test_374_the_shard_declares_thirteen_and_marks_the_canon_defence():
     # which is why they were written as merges) and carries it nowhere at 397c673
     # while still emitting all three variants. The merge flag is kept and is
     # currently inert — it re-applies the moment upstream reintroduces the canonical.
-    BOTH_MERGE_AND_DEFENCE = {"Weighty Asset", "Holding On", "Undying"}
+    BOTH_MERGE_AND_DEFENCE = {"Weighty Asset", "Holding On", "Undying", "Mind Drain"}
     for m in merges:
         assert m.get("evidence"), f"{m['source_name']}: a merge must cite its wiki evidence"
         if m["source_name"] in BOTH_MERGE_AND_DEFENCE:
@@ -476,7 +476,7 @@ def test_374_the_shard_declares_thirteen_and_marks_the_canon_defence():
     # still emitting all three variants, so the `Weighty Asset` / `Holding On` /
     # `Undying` renames stopped being tidy-ups and became load-bearing canon
     # defences. `armed_canon_variants()` arms all sixteen.
-    assert len(defence) == 16, [e["source_name"] for e in defence]
+    assert len(defence) == 17, [e["source_name"] for e in defence]
     # And no pending markers survive: the refresh armed every entry, and the
     # exemption is self-retiring — `assert_canon_defense` is red while one outlives
     # its data (pinned by test_374_assert_canon_defense_fires_when_a_landed_entry…).
@@ -709,7 +709,7 @@ def test_374_assert_canon_defense_passes_on_the_refreshed_tree():
     armed = vocabulary.armed_canon_variants()
     # 397c673 — 16: the three `Unconsciousness Range` renames armed when upstream
     # stopped emitting our canonical. See the sibling shard test for the evidence.
-    assert len(armed) == 16, armed
+    assert len(armed) == 17, armed
     name_corrections.assert_canon_defense(_shard(), armed)
     # the equality is real, checked from the declared side too
     declared = {c["source_name"] for c in _shard()
