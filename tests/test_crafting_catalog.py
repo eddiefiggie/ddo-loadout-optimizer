@@ -18,7 +18,7 @@ def _raises(exc, fn, *args, **kwargs):
 def test_remaining_upstream_pool_inventory():
     cat = CC.load_catalog()
     assert isinstance(cat, dict)
-    assert len(cat) == 44
+    assert len(cat) == 42
     assert {k for k in cat if k.endswith("(Accessory) (artifact)")} == {
         "Fang (Accessory) (artifact)", "Horn (Accessory) (artifact)",
     }
@@ -39,7 +39,7 @@ def test_menu_pool_shape_parses():
 
 
 def test_per_item_pool_shape_parses():
-    cat = CC.load_catalog()
+    cat = {"Nearly Finished": {"Black Satin Waist": [{"affixes": []}], "Other host": []}}
     assert CC.is_menu("Nearly Finished", cat) is False
     hosts = CC.peritem_options("Nearly Finished", cat)
     assert isinstance(hosts, dict) and len(hosts) > 1
@@ -55,8 +55,7 @@ def test_nc_category_pool_vs_per_item_not_conflated():
     # are distinct mechanics and must dispatch differently (review F5).
     cat = CC.load_catalog()
     assert not any(k.startswith("Nearly Complete: ") for k in cat)
-    assert CC.is_menu("Nearly Finished", cat) is False
-    assert CC.is_menu("Almost There", cat) is False
+    assert {"Nearly Finished", "Almost There"}.isdisjoint(cat)
     # calling the wrong accessor on either shape errors loudly, not silently empty
     _raises(CC.CraftingCatalogError, CC.peritem_options, "Slaver's Suffix Slot", cat)
     _raises(CC.CraftingCatalogError, CC.menu_options, "Nearly Finished", cat)

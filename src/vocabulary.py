@@ -140,7 +140,7 @@ def generate_registries(items=None, crafting=None, sets=None):
     from src.viktranium_equipment import recipe_menus
     nc_labels = {f"Nearly Complete: {category}" for category in CATEGORIES}
     crafting_slots = sorted(set(crafting) | set(recipe_menus()) | nc_labels | {f"Sealed in {t}" for t in VERIFIED_SEAL_TYPES}
-                            | {"Dolorous (Accessory)", "Melancholic (Accessory)", "Miserable (Weapon)", LEGENDARY_GREEN_STEEL_KEYS["accessory", 1]})
+                            | {"Nearly Finished", "Almost There", "Dolorous (Accessory)", "Melancholic (Accessory)", "Miserable (Weapon)", LEGENDARY_GREEN_STEEL_KEYS["accessory", 1]})
     # Augment names live in the "<Color> Augment Slot" crafting pools.
     augments = set()
     if isinstance(crafting, dict):

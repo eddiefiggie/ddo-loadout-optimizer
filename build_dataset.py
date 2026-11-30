@@ -760,7 +760,7 @@ def build() -> dict:
     # becomes a host, so a declared label upstream never sourced grows no slot the
     # solver cannot fill. The uncovered declarers are disclosed BY NAME by
     # src/crafting_coverage.py rather than hidden behind a slot-level allowlist.
-    _nc_per_item_hosts = nc_mod.per_item_hosts(crafting)
+    _nc_per_item_hosts = nc_mod.per_item_hosts()
     # Dinosaur Bone hosts are synthetic bodies generated post-verify (dino_blanks
     # below); they never pass through the name dedup, so a same-name gear-planner
     # record would double-list with an identical variant_id (KTD8 trap). Build the
@@ -1861,7 +1861,7 @@ def build() -> dict:
     # U81 Nearly Complete: expose the parametric choice-slot effect pool. Items
     # carrying a `nearly_complete: <category>` field draw one option from it (host
     # items pending wiki; the pool + machinery ship now).
-    nc = nc_mod.build_nearly_complete(crafting)
+    nc = nc_mod.build_nearly_complete()
     # #211 — the category NC pool is ATOMIC (one record per option): the
     # expansion goes one level IN, inside the option's own affix list, exactly
     # as the Viktranium channel below. The Skill-category menus offer the

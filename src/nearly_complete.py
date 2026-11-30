@@ -26,7 +26,7 @@ import json
 from pathlib import Path
 
 from src.affix_parser import BONUS_TYPES
-from src import crafting_catalog
+from src.nearly_finished import host_menus
 
 # The six Nearly Complete categories (the wiki's names on the Nearly_Complete page).
 CATEGORIES = {
@@ -164,30 +164,11 @@ def assert_tier_boundary_is_real(items) -> dict:
     }
 
 
-def per_item_hosts(catalog: dict = None) -> dict:
-    """`{pool label: {host name, ...}}` — the hosts each per-item pool actually
-    serves (#371).
-
-    This is the per-item analogue of the seal family's `verified_seal_types` gate:
-    `src/planner_items.py` marks a `Nearly Finished` / `Almost There` host only
-    when THIS pool has options for it, so an item upstream never sourced never
-    grows a slot the solver cannot fill. A host whose option list carries no
-    affix is not covered — an empty option list would mark a slot and then offer
-    nothing, which is the inert slot the marker exists to prevent.
-
-    Read from the same `crafting_catalog` per-item pools `build_nearly_complete`
-    reads, so the gate cannot drift away from the pool it gates on.
-    """
-    catalog = crafting_catalog.load_catalog() if catalog is None else catalog
-    out = {}
-    for key in _NC_PER_ITEM_KEYS:
-        hosts = set()
-        if key in catalog:
-            for host, opts in crafting_catalog.peritem_options(key, catalog).items():
-                if any(list(crafting_catalog.iter_affixes(o)) for o in opts or []):
-                    hosts.add(host)
-        out[key] = hosts
-    return out
+def per_item_hosts():
+    """Expose only verified host/pool combinations to the item slot builder."""
+    menus = host_menus()
+    return {key: {host for host, options in menus.items() if any(r["pool"] == key for r in options)}
+            for key in _NC_PER_ITEM_KEYS}
 
 
 def parse_categories(cats):
@@ -245,9 +226,8 @@ def parse_nearly_complete(seed):
     return {"records": records, "quarantined": quarantined, "coverage": coverage}
 
 
-def build_nearly_complete(catalog: dict = None) -> dict:
-    """Build Wiki category options and the separate planner per-item recipes."""
-    catalog = crafting_catalog.load_catalog() if catalog is None else catalog
+def build_nearly_complete() -> dict:
+    """Build Wiki category options and the separate verified per-item recipes."""
     with (Path(__file__).resolve().parents[1] / "data/seed/nearly_complete.json").open() as src:
         recipes = json.load(src)
     options, quarantined = parse_categories(recipes["categories"])
@@ -269,22 +249,8 @@ def build_nearly_complete(catalog: dict = None) -> dict:
     source_options = sum(2 * len(c["options"]) for c in recipes["categories"]) + 6 * len(ABILITY_MENUS)
 
     # -- per-item path (kept SEPARATE from the category path) ----------------
-    per_item = {}
-    per_item_source_options = 0
-    for key in _NC_PER_ITEM_KEYS:
-        if key not in catalog:
-            continue
-        for host, opts in crafting_catalog.peritem_options(key, catalog).items():
-            bucket = per_item.setdefault(host, [])
-            for opt in opts or []:
-                per_item_source_options += 1
-                name = (opt.get("name") or "").strip()
-                for aff in crafting_catalog.iter_affixes(opt):
-                    rec = crafting_catalog.legacy_affix(aff)
-                    rec["pool"] = key
-                    if name:
-                        rec["name"] = name
-                    bucket.append(rec)
+    per_item = host_menus()
+    per_item_source_options = sum(map(len, per_item.values()))
 
     by_category = {}
     for r in records:
@@ -298,7 +264,7 @@ def build_nearly_complete(catalog: dict = None) -> dict:
         "quarantined": [],
         "by_category": by_category,
         "source": "Nearly Complete Wiki revision 705751 "
-                  "(category path), Skull item Wiki revision 714102 and The Volley's Aria item Wiki, and gearplanner_crafting.json Nearly Finished / Almost There (per-item path)",
+                  "(category path), Skull item Wiki revision 714102 and The Volley's Aria item Wiki, and individual host Wiki revisions for Nearly Finished / Almost There (recipe table 689902)",
         # Category-path host disclosure is still pending the U81 named-item pages;
         # the per-item path DOES carry real hosts (counted separately, not conflated).
         "item_hosts": "Category assignments from the retained item roster; Skull and Volley use item-specific menus.",
