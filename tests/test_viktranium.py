@@ -41,7 +41,7 @@ def test_single_affix_option_becomes_one_record_with_a_one_entry_affix_list():
     catalog = _menu([{"name": "Melancholic Charisma (legendary)", "ml": 34,
                       "affixes": [{"name": "Charisma", "type": "Enhancement",
                                    "value": "15"}]}])
-    recs = [r for r in viktranium.build_viktranium(catalog)["records"] if not r["wiki_url"]]
+    recs = [r for r in viktranium._build_menus(catalog)["records"] if not r["wiki_url"]]
     assert len(recs) == 1
     assert recs[0]["affixes"] == [{"stat": "Charisma", "bonus_type": "Enhancement",
                                    "value": 15, "unit": "flat"}]
@@ -55,7 +55,7 @@ def test_multi_affix_option_is_one_record_not_one_record_per_affix():
         {"name": "Positive Healing Amplification", "type": "Competence", "value": "61"},
         {"name": "Repair Amplification", "type": "Enhancement", "value": "61"},
     ]}])
-    recs = [r for r in viktranium.build_viktranium(catalog)["records"] if not r["wiki_url"]]
+    recs = [r for r in viktranium._build_menus(catalog)["records"] if not r["wiki_url"]]
     assert len(recs) == 1, "one native option must yield exactly one record"
     assert [a["stat"] for a in recs[0]["affixes"]] == [
         "Positive Healing Amplification", "Repair Amplification"]
@@ -67,7 +67,7 @@ def test_record_retains_slot_type_category_tier_and_name():
                       "affixes": [{"name": "Spell Focus Mastery", "type": "Profane",
                                    "value": "1"}]}],
                     key="Woeful (Weapon)")
-    rec, = [r for r in viktranium.build_viktranium(catalog)["records"] if not r["wiki_url"]]
+    rec, = [r for r in viktranium._build_menus(catalog)["records"] if not r["wiki_url"]]
     assert rec["slot_type"] == "Woeful"
     assert rec["category"] == "Weapon"
     assert rec["tier"] == "heroic"
@@ -86,6 +86,7 @@ def test_record_count_matches_native_option_count():
     # base options + differing quarterstaff options — never a split, never a
     # silent extra.
     catalog = crafting_catalog.load_catalog()
+    catalog = viktranium.with_wiki_menus(catalog)
     options = multi = qs_differing = 0
     for slot_type in sorted(viktranium.SLOT_TYPES):
         for category in sorted(viktranium.CATEGORIES):
@@ -114,7 +115,7 @@ def test_record_count_matches_native_option_count():
                          f"pool holds multi-affix options; found {multi}")
     assert qs_differing >= 8, ("the quarterstaff merge is only meaningful while "
                                f"differing quarterstaff options exist; found {qs_differing}")
-    recs = viktranium.build_viktranium(catalog)["records"]
+    recs = viktranium._build_menus(catalog)["records"]
     assert len(recs) == options + qs_differing + 181
     assert sum(len(r["affixes"]) for r in recs) > options, "multi-affix options survive"
     # The variant markers pair up: each differing quarterstaff option yields one
@@ -147,7 +148,7 @@ def test_quarterstaff_sibling_pool_merges_by_name_with_variant_markers():
             opt("Qstaff Only", [("Universal Spell Lore", "Exceptional", "5")]),
         ]},
     }
-    recs = viktranium.build_viktranium(catalog)["records"]
+    recs = viktranium._build_menus(catalog)["records"]
     by = {}
     for r in recs:
         by.setdefault(r["name"], []).append(r)
@@ -163,7 +164,7 @@ def test_quarterstaff_sibling_pool_merges_by_name_with_variant_markers():
     assert by["Qstaff Only"][0]["quarterstaff"] is True, \
         "a quarterstaff-only entry is offered only to one"
 
-    cov = viktranium.build_viktranium(catalog)["coverage"]
+    cov = viktranium._build_menus(catalog)["coverage"]
     assert cov["quarterstaff_pools_sourced"] == ["Dolorous (Weapon) (quarterstaff)"]
     assert cov["quarterstaff_options"] == 3
     assert cov["quarterstaff_options_identical"] == 1
@@ -178,7 +179,7 @@ def test_quarterstaff_merge_only_applies_to_weapon_pools():
         "Miserable (Accessory) (quarterstaff)": {"*": [
             {"name": "Y", "ml": 34, "affixes": [{"name": "Seeker", "type": "Insight", "value": "6"}]}]},
     }
-    recs = viktranium.build_viktranium(catalog)["records"]
+    recs = viktranium._build_menus(catalog)["records"]
     assert [r["name"] for r in recs if not r["wiki_url"]] == ["X"], \
         "a non-Weapon (quarterstaff) key contributes nothing"
 
@@ -344,7 +345,7 @@ def test_accessory_recipes_are_independent_of_retired_raw_options():
     assert "Melancholic (Accessory)" not in catalog
     assert "Dolorous (Accessory)" not in catalog
     records = viktranium.build_viktranium(catalog)["records"]
-    owned = [r for r in records if r["wiki_url"] and r["slot_type"] in ("Dolorous", "Melancholic")]
+    owned = [r for r in records if r["wiki_url"] and r["category"] == "Accessory" and r["slot_type"] in ("Dolorous", "Melancholic")]
     assert len(owned) == 90
     assert sum(a["unit"] == "pct" for r in owned for a in r["affixes"]) == 44
     poisoned = dict(catalog, **{"Melancholic (Accessory)": {"*": [{"name": "unsupported"}]}})
@@ -378,3 +379,23 @@ def test_miserable_held_options_and_percentage_channels():
                 dict(stat=intensity, value=pct, bonus_type="Quality", unit="pct")]
         assert by_name[f"Miserable: {element} Spell Crit Chance"] == [
             dict(stat=lore, value=23, bonus_type="Equipment", unit="pct")]
+
+
+def test_armor_and_weapon_wiki_menu_coverage_and_staff_dependency():
+    catalog = crafting_catalog.load_catalog()
+    assert {"Melancholic (Weapon)", "Melancholic (Armor)", "Dolorous (Armor)"}.isdisjoint(catalog)
+    records = viktranium.build_viktranium(catalog)["records"]
+    owned = [r for r in records if r["wiki_url"]]
+    assert len(owned) == 264
+    assert all(r["wiki_url"] for r in records if r["category"] == "Armor")
+    staff = [r for r in records if r.get("quarterstaff") is True]
+    assert len(staff) == 8
+    assert all(not r["wiki_url"] for r in staff)
+    missing = dict(catalog)
+    del missing["Melancholic (Weapon) (quarterstaff)"]
+    try:
+        viktranium.with_wiki_menus(missing)
+    except ValueError as exc:
+        assert "Missing historical Implement" in str(exc)
+    else:
+        raise AssertionError("missing quarterstaff Implement input must fail the build")

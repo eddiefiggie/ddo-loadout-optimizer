@@ -559,14 +559,16 @@ def test_374_the_items_channel_renames_every_flipped_name():
 
 
 def test_374_the_crafting_channel_renames_every_flipped_name():
-    """KTD2 — the 244 protected-name occurrences in gearplanner_crafting.json are
-    unreachable from the item-roster call; only the catalog load point covers them."""
+    """Retained raw recipes still need the crafting-channel name correction.
+
+    Wiki-owned Viktranium rows now supply their canonical names directly.
+    """
     crafting = _flip(crafting_catalog.load_catalog())
     before = [n for n in _names(crafting) if n in set(FLIPPED.values())]
-    assert len(before) >= 200, len(before)
+    assert len(before) == 170, len(before)
     cov = name_corrections.apply(crafting, _shard())
     assert [n for n in _names(crafting) if n in set(FLIPPED.values())] == []
-    assert cov["affixes_renamed"] >= 200
+    assert cov["affixes_renamed"] == 182  # Also includes twelve other corrections from the shard.
 
 
 def test_374_the_augment_pool_inherits_the_crafting_rename():
