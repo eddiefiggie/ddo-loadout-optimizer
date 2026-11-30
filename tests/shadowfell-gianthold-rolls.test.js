@@ -3,7 +3,7 @@ const { atest } = require("./_harness");
 const { solveEnv } = require("./parity/capture_golden");
 const { solveLexicographic } = require("../web/solver");
 
-atest("Gianthold one-of choices retain host eligibility, units and exclusivity", async () => {
+atest("Shadowfell and Gianthold one-of choices retain host eligibility, units and exclusivity", async () => {
   const { dataset, highs } = await solveEnv();
   let hosts = 0;
   for (const host of dataset.items.filter(i => i.roll_groups?.length &&

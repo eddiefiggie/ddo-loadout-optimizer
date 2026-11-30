@@ -1,4 +1,4 @@
-# Gianthold drop rolls, November 30, 2026
+# Shadowfell and Gianthold drop rolls, November 30, 2026
 
 Direct internal Chrome inspection covered all 24 item pages and their expanded one-of tooltips. Each page revision below corresponds to the level in the same position.
 

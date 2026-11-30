@@ -1,4 +1,4 @@
-"""Individually verified Gianthold one-of menus. See docs/wiki-evidence/gianthold-rolls.md."""
+"""Individually verified Shadowfell and Gianthold one-of menus. See docs/wiki-evidence/shadowfell-and-gianthold-rolls.md."""
 
 KIT = "One of the following bonuses"
 MANACLES = "One of the following"
