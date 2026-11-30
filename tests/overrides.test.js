@@ -309,7 +309,7 @@ test("the X Natural family is still overridable, just not offered as a replaceme
   for (const v of pool.items) for (const a of v.affixes || []) {
     if (/ Natural$/.test(String(a.type || "")) && O.isEligible(a)) xn.push(a);
   }
-  assert.strictEqual(xn.length, 50, "50 eligible X Natural affixes today");
+  assert.strictEqual(xn.length, 48, "the two Lunar gems now state Profane directly");
   assert.ok(xn.every((a) => O.isEligible(a)), "each may be overridden");
 });
 
@@ -1452,4 +1452,15 @@ test("#743: every seal and essence row still resolves to a real stat name", () =
     assert.ok(s && String(s).trim(), `row resolved to an empty stat: ${JSON.stringify(row).slice(0, 120)}`);
     assert.ok(!/^Essence Crafting:/.test(s), `resolved to a display label, not a stat: ${s}`);
   }
+});
+
+test("saved Lunar gem overrides follow verified source labels and heroic damage", () => {
+  for (const [tier, value] of [["Heroic", "5"], ["Legendary", "10"]]) {
+    const old = {variant_id: "Lunar Gem of Natural Armor (" + tier + ")", name: "Armor Class",
+      from: "Profane Natural", value, to: "Equipment"};
+    assert.deepStrictEqual(O.migrateOverride(old), {...old, from: "Profane"});
+  }
+  const old = {variant_id: "Lunar Gem of Weapon Damage (Heroic)", name: "Deadly",
+    from: "Profane", value: "1", to: "Quality"};
+  assert.deepStrictEqual(O.migrateOverride(old), {...old, value: "2"});
 });

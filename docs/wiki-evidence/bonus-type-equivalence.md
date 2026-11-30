@@ -15,8 +15,7 @@ instructing that each be verified against the wiki. That verification is this pa
 
 ## 1. The "X Natural" family — all three verified
 
-Four dataset types carry `Armor Class` and nothing else: `Natural` (148 affixes),
-`Primal Natural` (46), `Insight Natural` (2), `Profane Natural` (2).
+The original sweep recorded three surviving spellings on Armor Class: Natural, Primal Natural and Insight Natural. The retired fourth spelling is documented below.
 
 The question was whether "X Natural Armor" is **(a)** an X-type bonus to AC — stacking with
 plain natural armor, colliding with other X-type AC bonuses — or **(b)** a natural-armor
@@ -34,15 +33,10 @@ The same page then names each typed variant:
 |---|---|---|---|
 | `Insight Natural` | `Natural armor bonus` lists Knight's Loyalty PDK set as "+3 insight bonus to natural armor". `Item:Lion's Mane` carries `{{NaturalArmor 2 prefix Insightful}}`. | `Insight` | **Yes** — 165 `Insight` affixes on Armor Class share the bucket |
 | `Primal Natural` | `Natural armor bonus` has a `Primal bonus` heading sourced to Rough Hide items. `Primal bonus`: "This bonus stacks with all other bonuses." | `Primal` | No — no plain `Primal` type exists in the dataset, so the collapse is inert |
-| `Profane Natural` | `Natural armor bonus` lists "+2 profane bonus to natural armor" (Abishai Destroyer). `Profane bonus`: "Multiple profane bonuses ... do not stack. Only the highest profane bonus applies", and names Lunar Gems as a source — these two affixes are Lunar Gem of Natural Armor (Heroic/Legendary). | `Profane` | Latent — zero other `Profane` affixes on Armor Class today |
 
 **`Insight Natural` was the load-bearing one.** It was already mapped, and correctly: without
 it, Lion's Mane's natural armor would sum with any of 165 Insight AC bonuses instead of
 taking the max. It was shipping unverified against real exposure.
-
-**`Profane Natural` was the gap** — two of three family members mapped, the third missed. It
-is added here. It changes no current solve (nothing else supplies a Profane AC bonus), and
-the golden suite confirms zero drift. It prevents a wrong sum the moment such an item ships.
 
 **Do not collapse any of these to `Natural`.** That is the reading the first quoted sentence
 rules out, and it would wrongly suppress a bonus that genuinely stacks.
@@ -208,6 +202,8 @@ disposition. A dated completeness claim cannot notice its own staleness; this
 one now does.
 
 ## Retired types
+
+`Profane Natural` was the upstream spelling on both Lunar Natural Armor gems. Their individual tooltips specify Profane. The two gems now carry Profane directly, and historical inputs retain the equivalence mapping. [Heroic](https://ddowiki.com/?oldid=737606) and [legendary](https://ddowiki.com/?oldid=737607).
 
 A type that leaves the dataset does not leave this document silently. Its ruling is kept
 here, below this heading, so the reasoning survives while the prose above stays a
