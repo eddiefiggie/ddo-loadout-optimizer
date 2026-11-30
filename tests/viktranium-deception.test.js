@@ -28,20 +28,30 @@ test("Dolorous Deception grants paired qualifying hit and damage with independen
   }
 });
 
-test("Dolorous Focus grants five legendary DCs on both hosts and staff-only lore", async () => {
+test("Dolorous Focus grants eight legendary DCs to all seven schools on both hosts and staff-only lore", async () => {
   const { dataset, highs } = await solveEnv();
-  const targets = ["Evocation Focus", "Universal Spell Lore", "Universal Spell Power"];
+  const schools = ["Abjuration", "Conjuration", "Enchantment", "Evocation", "Illusion",
+    "Necromancy", "Transmutation"].map(s => s + " Focus");
+  const targets = [...schools, "Universal Spell Lore", "Universal Spell Power"];
   const options = dataset.viktranium.filter(o => o.name === "Dolorous Focus (legendary)");
   assert.strictEqual(options.length, 2);
   for (const [name, expected] of [
-    ["Legendary Arcane Contraption", [5, 0, 34]],
-    ["Legendary Calamitous Quarterstaff", [5, 5, 15]],
+    ["Legendary Arcane Contraption", [0, 34]],
+    ["Legendary Calamitous Quarterstaff", [5, 15]],
   ]) {
     const host = dataset.items.find(i => i.variant_id === name);
     const worn = [{ slot: host.slot, cardinality: 1, variants: [host] }];
     const r = await solveLexicographic({ mlCap: 36, targets, worn, viktranium: options }, highs);
-    assert.deepStrictEqual(targets.map(t => r.effective[t]), expected);
+    assert.deepStrictEqual(targets.map(t => r.effective[t]), [...schools.map(() => 8), ...expected]);
     assert.strictEqual(r.vikPlaced.length, 1);
+    const control = {variant_id: "DC overlap", slot: "Feet", affixes: [
+      {name: schools[0], type: "Equipment", value: 9, unit: "flat"},
+      {name: schools[1], type: "Equipment", value: 7, unit: "flat"},
+      {name: schools[1], type: "Insight", value: 2, unit: "flat"},
+    ], scaling: [], set_bonus: [], augment_slots: []};
+    const stacked = await solveLexicographic({mlCap: 36, targets, viktranium: options,
+      worn: [...worn, {slot: "Feet", cardinality: 1, variants: [control]}]}, highs);
+    assert.deepStrictEqual(schools.map(s => stacked.effective[s]), [9, 10, 8, 8, 8, 8, 8]);
   }
 });
 

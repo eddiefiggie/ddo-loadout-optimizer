@@ -6454,40 +6454,6 @@
             }
         ]
     },
-    "Dolorous (Weapon) (quarterstaff)": {
-        "*": [
-            {
-                "affixes": [
-                    {
-                        "name": "Universal Spell Lore",
-                        "type": "Exceptional",
-                        "uniquePropertyRequired": {
-                            "requireQuarterstaff": true
-                        },
-                        "value": "5"
-                    },
-                    {
-                        "name": "Universal Spell Power",
-                        "type": "Implement",
-                        "uniquePropertyRequired": {
-                            "requireQuarterstaff": true
-                        },
-                        "value": "15"
-                    },
-                    {
-                        "name": "Spell Focus Mastery",
-                        "type": "Equipment",
-                        "value": "8"
-                    }
-                ],
-                "ml": 34,
-                "name": "Dolorous Focus (legendary)",
-                "quests": [
-                    "Legendary Viktranium Experiment Crafting"
-                ]
-            }
-        ]
-    },
     "Fang (Accessory)": {
         "*": [
             {

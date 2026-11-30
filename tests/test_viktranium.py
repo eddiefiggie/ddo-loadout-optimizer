@@ -385,12 +385,12 @@ def test_armor_and_weapon_wiki_menu_coverage_and_staff_dependency():
     assert {"Melancholic (Weapon)", "Melancholic (Armor)", "Dolorous (Armor)"}.isdisjoint(catalog)
     records = viktranium.build_viktranium(catalog)["records"]
     owned = [r for r in records if r["wiki_url"]]
-    assert len(owned) == 290
+    assert len(owned) == 291
     assert all(r["wiki_url"] for r in records if r["category"] == "Armor")
     staff = [r for r in records if r.get("quarterstaff") is True]
     assert len(staff) == 8
     assert {r["name"] for r in staff if not r["wiki_url"]} == {
-        "Dolorous Focus (legendary)", "Melancholic Shadows (heroic)", "Melancholic Shadows (legendary)"}
+        "Melancholic Shadows (heroic)", "Melancholic Shadows (legendary)"}
     missing = dict(catalog)
     del missing["Melancholic (Weapon) (quarterstaff)"]
     try:
@@ -427,6 +427,7 @@ def test_individual_insert_revision_provenance():
         ("Woeful Enhanced Ghostly (legendary)", None): 738490,
         ("Melancholic Arcana (heroic)", True): 737644, ("Melancholic Arcana (legendary)", True): 737645,
         ("Melancholic Dimlight (heroic)", True): 737662, ("Melancholic Dimlight (legendary)", True): 737663,
+        ("Dolorous Focus (legendary)", False): 737162, ("Dolorous Focus (legendary)", True): 737162,
         ("Dolorous Focus (heroic)", True): 737161, ("Dolorous Acid (heroic)", None): 737122,
         ("Woeful Flames", None): 738491, ("Woeful Chill", None): 738485, ("Woeful Sparks", None): 738506,
         ("Woeful Acid", None): 738481, ("Woeful Dimlight", None): 738486, ("Woeful Shadows", None): 738505,
