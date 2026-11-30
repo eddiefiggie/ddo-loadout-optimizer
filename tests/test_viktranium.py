@@ -13,7 +13,7 @@ from src.variants import expand_item  # noqa: E402
 WIKI = "https://ddowiki.com/page/Viktranium_Experiment_crafting"
 
 
-def _menu(options, key="Melancholic (Accessory)"):
+def _menu(options, key="Miserable (Accessory)"):
     """A one-pool synthetic native catalog."""
     return {key: {"*": options}}
 
@@ -41,7 +41,7 @@ def test_single_affix_option_becomes_one_record_with_a_one_entry_affix_list():
     catalog = _menu([{"name": "Melancholic Charisma (legendary)", "ml": 34,
                       "affixes": [{"name": "Charisma", "type": "Enhancement",
                                    "value": "15"}]}])
-    recs = viktranium.build_viktranium(catalog)["records"]
+    recs = [r for r in viktranium.build_viktranium(catalog)["records"] if not r["wiki_url"]]
     assert len(recs) == 1
     assert recs[0]["affixes"] == [{"stat": "Charisma", "bonus_type": "Enhancement",
                                    "value": 15, "unit": "flat"}]
@@ -55,7 +55,7 @@ def test_multi_affix_option_is_one_record_not_one_record_per_affix():
         {"name": "Positive Healing Amplification", "type": "Competence", "value": "61"},
         {"name": "Repair Amplification", "type": "Enhancement", "value": "61"},
     ]}])
-    recs = viktranium.build_viktranium(catalog)["records"]
+    recs = [r for r in viktranium.build_viktranium(catalog)["records"] if not r["wiki_url"]]
     assert len(recs) == 1, "one native option must yield exactly one record"
     assert [a["stat"] for a in recs[0]["affixes"]] == [
         "Positive Healing Amplification", "Repair Amplification"]
@@ -67,7 +67,7 @@ def test_record_retains_slot_type_category_tier_and_name():
                       "affixes": [{"name": "Spell Focus Mastery", "type": "Profane",
                                    "value": "1"}]}],
                     key="Woeful (Weapon)")
-    rec = viktranium.build_viktranium(catalog)["records"][0]
+    rec, = [r for r in viktranium.build_viktranium(catalog)["records"] if not r["wiki_url"]]
     assert rec["slot_type"] == "Woeful"
     assert rec["category"] == "Weapon"
     assert rec["tier"] == "heroic"
@@ -115,7 +115,7 @@ def test_record_count_matches_native_option_count():
     assert qs_differing >= 8, ("the quarterstaff merge is only meaningful while "
                                f"differing quarterstaff options exist; found {qs_differing}")
     recs = viktranium.build_viktranium(catalog)["records"]
-    assert len(recs) == options + qs_differing
+    assert len(recs) == options + qs_differing + 88
     assert sum(len(r["affixes"]) for r in recs) > options, "multi-affix options survive"
     # The variant markers pair up: each differing quarterstaff option yields one
     # `True` record and marks its base twin `False`; unmarked records serve any host.
@@ -173,13 +173,13 @@ def test_quarterstaff_merge_only_applies_to_weapon_pools():
     """A `(quarterstaff)` key next to a non-Weapon pool is ignored (no such pool
     exists in the wild; the merge is a Weapon-category rule, not a name rule)."""
     catalog = {
-        "Dolorous (Accessory)": {"*": [
+        "Miserable (Accessory)": {"*": [
             {"name": "X", "ml": 34, "affixes": [{"name": "Accuracy", "type": "Competence", "value": "23"}]}]},
-        "Dolorous (Accessory) (quarterstaff)": {"*": [
+        "Miserable (Accessory) (quarterstaff)": {"*": [
             {"name": "Y", "ml": 34, "affixes": [{"name": "Seeker", "type": "Insight", "value": "6"}]}]},
     }
     recs = viktranium.build_viktranium(catalog)["records"]
-    assert [r["name"] for r in recs] == ["X"], \
+    assert [r["name"] for r in recs if not r["wiki_url"]] == ["X"], \
         "a non-Weapon (quarterstaff) key contributes nothing"
 
 
@@ -337,3 +337,24 @@ def test_native_lamordia_flows_onto_variant():
            "minimum_level": 34}
     v = expand_dataset([rec])[0]
     assert v["lamordia_slots"] == [{"type": "Melancholic", "category": "Accessory"}]
+
+
+def test_accessory_recipes_are_independent_of_retired_raw_options():
+    catalog = crafting_catalog.load_catalog()
+    assert "Melancholic (Accessory)" not in catalog
+    assert [o["name"] for o in crafting_catalog.menu_options("Dolorous (Accessory)", catalog)] == [
+        "Dolorous Deception (heroic)", "Dolorous Deception (legendary)"]
+    records = viktranium.build_viktranium(catalog)["records"]
+    owned = [r for r in records if r["wiki_url"]]
+    assert len(owned) == 88
+    assert sum(a["unit"] == "pct" for r in owned for a in r["affixes"]) == 44
+    poisoned = dict(catalog, **{"Melancholic (Accessory)": {"*": [{"name": "unsupported"}]}})
+    assert viktranium.build_viktranium(poisoned)["records"] == records
+    by_name = {r["name"]: r for r in owned}
+    assert by_name["Dolorous Quality Damage (legendary)"]["affixes"][0]["value"] == 4
+    assert "737186" in by_name["Dolorous Quality Damage (legendary)"]["wiki_url"]
+    for family, bonus, values in [("Melancholic", "Enhancement", (10, 23)), ("Dolorous", "Insight", (5, 12))]:
+        for tier, value in zip(("heroic", "legendary"), values):
+            for element, stat in [("Light", "Radiance"), ("Force", "Kinetic"), ("Negative", "Void")]:
+                assert by_name[f"{family} {element} Spell Crit Damage ({tier})"]["affixes"] == [
+                    {"stat": stat + " Intensity", "bonus_type": bonus, "value": value, "unit": "pct"}]
