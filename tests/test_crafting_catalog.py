@@ -18,9 +18,9 @@ def _raises(exc, fn, *args, **kwargs):
 def test_remaining_upstream_pool_inventory():
     cat = CC.load_catalog()
     assert isinstance(cat, dict)
-    assert len(cat) == 40
+    assert len(cat) == 38
     assert {k for k in cat if k.endswith("(Accessory) (artifact)")} == {
-        "Fang (Accessory) (artifact)", "Horn (Accessory) (artifact)",
+        "Horn (Accessory) (artifact)",
     }
     assert not any(k.startswith("Random set ") or "Lost Purpose" in k or "Set Bonus" in k
                    for k in cat)

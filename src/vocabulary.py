@@ -139,7 +139,10 @@ def generate_registries(items=None, crafting=None, sets=None):
     if use_shipped_menus:
         from src import dino_wiki_menus, mixed_augments
         mixed_augments.apply(crafting)
-        crafting["Claw (Weapon)"] = {"*": dino_wiki_menus.menus()["Claw (Weapon)"]}
+        wiki_dino = dino_wiki_menus.menus()
+        for label in ("Claw (Weapon)", "Fang (Accessory)"):
+            crafting[label] = {"*": wiki_dino[label]}
+        crafting["Fang (Accessory) (artifact)"] = crafting["Fang (Accessory)"]
     from src.seal import VERIFIED_SEAL_TYPES
     from src.crafting_catalog import LEGENDARY_GREEN_STEEL_KEYS
     from src.nearly_complete import CATEGORIES
