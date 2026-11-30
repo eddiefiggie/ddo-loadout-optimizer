@@ -79,3 +79,33 @@ test("Wiki Fang and Horn values follow the physical ordinary or artifact host", 
     }
   }
 });
+
+test("Dinosaur Bone weapon recipes use the worn weapon's caster grants", async () => {
+  const { dataset, highs } = await solveEnv();
+  for (const id of ["Dinosaur Bone Longsword", "Dinosaur Bone Quarterstaff"]) {
+    const staff = id === "Dinosaur Bone Quarterstaff";
+    const host = dataset.items.find(row => row.variant_id === id);
+    for (const [name, stat, amount, implement, focus] of [
+      ["Shadowscale", "Magical Efficiency", 10, 31, 2],
+      ["Brightscale", "Spell Penetration", 9, 15, 2],
+      ["Iridiscent Scale", "Combustion", 102, 15, 2],
+      ["Iridiscent Fang", "Universal Spell Lore", 5, 15, 7],
+    ]) {
+      const targets = [stat, "Universal Spell Power", "Evocation Focus"];
+      const inserts = dataset.dino_inserts.filter(row => row.name === name);
+      const model = buildModel([host], { mlCap: 31, craftingRung: "everything", targets,
+        slotConstraints: { [host.slot]: { type: "pin", variant_id: id } } }, inserts);
+      const result = await solveLexicographic(model, highs);
+      assert.strictEqual(result.status, "optimal");
+      const placed = result.dinoPlaced.find(row => row.name === name);
+      assert.ok(placed, name);
+      const grant = stat => placed.affixes.find(a => a.stat === stat);
+      assert.strictEqual(grant("Universal Spell Power")?.value || 0, staff ? implement : 0);
+      assert.strictEqual(grant("Evocation Focus")?.value || 0, staff || name === "Iridiscent Fang" ? focus : 0);
+      assert.strictEqual(grant(stat)?.value || 0, !staff && name === "Iridiscent Fang" ? 0 : amount);
+      if (grant(stat) && ["Magical Efficiency", "Universal Spell Lore"].includes(stat)) {
+        assert.strictEqual(grant(stat).unit, "pct");
+      }
+    }
+  }
+});

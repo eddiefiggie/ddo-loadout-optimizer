@@ -104,11 +104,12 @@ def _native_insert_records(catalog):
                 continue  # not every (type, category) pool exists (e.g. Claw Armor)
             # #283 — the quarterstaff sibling pool, when gear-planner ships one.
             # Indexed by option name for the merge below.
-            has_qs = bool(qs_key) and qs_key in catalog
+            has_qs = bool(qs_key) and (qs_key in wiki_menus or qs_key in catalog)
             qs_by_name = {}
             if has_qs:
                 qs_pools_sourced.append(qs_key)
-                for opt in crafting_catalog.menu_options(qs_key, catalog):
+                siblings = wiki_menus[qs_key] if qs_key in wiki_menus else crafting_catalog.menu_options(qs_key, catalog)
+                for opt in siblings:
                     source_options += 1
                     qs_options += 1
                     qs_by_name[(opt.get("name") or "").strip()] = opt
@@ -363,7 +364,7 @@ def native_quarterstaff_hosts(planner_items=None, catalog=None):
                 "list contradicts (#283).")
         slots = []
         for raw, (dino_type, category, is_qs) in parsed:
-            if is_qs and str(raw).strip() not in cat:
+            if is_qs and str(raw).strip() not in cat and str(raw).strip() not in dino_wiki_menus.KEYS:
                 raise SystemExit(
                     f"dino quarterstaff hosts: {name!r} draws from "
                     f"{str(raw).strip()!r}, which the crafting catalog does not "

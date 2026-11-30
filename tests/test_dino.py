@@ -60,7 +60,7 @@ def test_insert_pool_sourced_natively_as_units():
     assert any(len(i["affixes"]) > 1 for i in inserts)
     # Removing the planner catalog leaves exactly the independently sourced options.
     _, empty_inserts, _, _ = dino.build_dino(_seed(), catalog={})
-    assert len(empty_inserts) == 84
+    assert len(empty_inserts) == 110
 
 
 def test_coverage_reports_blank_hosts_and_native_inserts():
@@ -127,7 +127,7 @@ def test_empty_seed_yields_no_hosts_or_sets():
     # Blanks + set records come from the seed (empty -> none). The insert pool is
     # independent of blank generation.
     blanks, inserts, sets, cov = dino.build_dino({}, catalog={})
-    assert blanks == [] and len(inserts) == 84 and sets == []
+    assert blanks == [] and len(inserts) == 110 and sets == []
     assert cov["blank_hosts"] == 0
 
 
@@ -396,7 +396,7 @@ def test_a_named_quarterstaff_pool_missing_from_the_catalog_fails_the_build():
     # #283's own comment recorded the soft-read failure mode: a dropped upstream
     # key stops the pool being sourced and NOTHING fails. Prove the hard read.
     host = [{"name": "Dinosaur Bone Quarterstaff", "type": "Quarterstaffs",
-             "crafting": {"Fang (Weapon) (quarterstaff)": {}}}]
+             "crafting": {"Horn (Weapon) (quarterstaff)": {}}}]
     try:
         dino.native_quarterstaff_hosts(host, catalog={})
     except SystemExit as e:
@@ -721,11 +721,11 @@ def test_a_named_base_pool_missing_from_the_catalog_fails_the_build():
     # upstream key leaves the host carrying a slot key nothing can fill, and
     # NOTHING fails. Prove the hard read.
     try:
-        dino.native_dino_hosts(_native_host_fixture(),
+        dino.native_dino_hosts([{"name": "Unknown Host", "crafting": ["Horn (Accessory)"]}],
                                catalog={"Scale (Weapon)": {}})
     except SystemExit as e:
         assert "the crafting catalog does not define" in str(e)
-        assert "Attuned Bone Longsword" in str(e)
+        assert "Unknown Host" in str(e)
     else:
         raise AssertionError("expected SystemExit for an undefined base pool")
 
@@ -935,10 +935,29 @@ def test_wiki_insert_menus_survive_raw_deletion_and_preserve_multi_grants():
     catalog = crafting_catalog.load_catalog()
     assert dino_wiki_menus.KEYS.isdisjoint(catalog)
     records, _, _ = dino._native_insert_records({})
-    assert len(records) == 84
-    assert len({(r["category"], r["name"]) for r in records}) == 84
+    assert len(records) == 110
+    assert len({(r["category"], r["name"], r.get("quarterstaff")) for r in records}) == 110
     counts = {key: len(rows) for key, rows in dino_wiki_menus.menus().items()}
-    assert counts == {"Scale (Accessory)": 17, "Claw (Accessory)": 17, "Scale (Armor)": 6, "Fang (Armor)": 3, "Claw (Weapon)": 16, "Fang (Accessory)": 17, "Horn (Accessory)": 8}
+    assert counts == {"Scale (Accessory)": 17, "Claw (Accessory)": 17, "Scale (Armor)": 6, "Fang (Armor)": 3, "Claw (Weapon)": 16, "Fang (Accessory)": 17, "Horn (Accessory)": 8, "Scale (Weapon)": 7, "Scale (Weapon) (quarterstaff)": 7,
+                      "Fang (Weapon)": 7, "Fang (Weapon) (quarterstaff)": 7, "Horn (Weapon)": 8}
     silver = next(r for r in records if r["name"] == "Silverscale")
     assert [(a["bonus_type"], a["value"]) for a in silver["affixes"]] == [
         ("Competence", 56), ("Enhancement", 56), ("Profane", 56)]
+
+
+def test_individual_weapon_receipts_keep_conditional_effects_presence_only():
+    records, _, _ = dino._native_insert_records({})
+    expected = {
+        "Aspect of Tar": 736833, "Black Sands' Desire": 736835, "Brighthorn": 736838,
+        "Flamehorn": 737254, "Icehorn": 737532, "Melthorn": 737702, "Shadowhorn": 738161,
+        "Sparkhorn": 738316, "Brightfang": 736837, "Flamefang": 737253, "Icefang": 737531,
+        "Meltfang": 737701, "Shadowfang": 738160, "Sparkfang": 738315, "Flamescale": 737255,
+        "Icescale": 737533, "Meltscale": 737703, "Sparkscale": 738317,
+    }
+    conditional = {r["name"]: r for r in records if r["name"] in expected}
+    assert conditional.keys() == expected.keys()
+    for name, row in conditional.items():
+        assert row["wiki_url"] == f"https://ddowiki.com/?oldid={expected[name]}"
+        assert all(a["bonus_type"] == "Bool" and a["value"] == 1 for a in row["affixes"])
+    assert "Legendary Ooze" not in [a["stat"] for a in conditional["Shadowhorn"]["affixes"]]
+    assert {a["stat"] for a in conditional["Meltscale"]["affixes"]} == {"Byeshk", "Crystal", "Acidic"}
