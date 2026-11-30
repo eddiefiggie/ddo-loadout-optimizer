@@ -77,7 +77,7 @@ def test_the_build_stamps_where_each_field_came_from():
     # `worn_slots`, so no slot or type is ruled for gear-planner any more.
     assert hm["slot"]["ruled_gp"] == 0 and hm["slot"]["changed"] == 6 and hm["type"]["changed"] == 8
     assert hm["worn_slots"]["wiki"] == 12, "both gear-planner records of each of the six dual-slot items"
-    assert hm["quests"]["changed"] == 11
+    assert hm["quests"]["changed"] == 18
 
 
 def test_reviewed_empty_quests_preserve_lineage_and_detect_new_direct_routes():
@@ -98,7 +98,31 @@ def test_reviewed_empty_quests_preserve_lineage_and_detect_new_direct_routes():
     with open(DATASET, encoding="utf-8") as fh:
         data = json.load(fh)
     assert data["metadata"]["planner_coverage"]["harvest_meta"]["quests"] == {
-        "wiki": 8047, "fallback": 174, "changed": 11, "ruled_gp": 0,
+        "wiki": 8188, "fallback": 33, "changed": 18, "ruled_gp": 0,
     }
     flagged = {v["source_item"] for v in data["items"] if v["source_item"] in reviewed and v.get("no_drop_source")}
     assert flagged == no_drop
+
+
+def test_night_revels_labels_survive_removal_of_planner_quest_fields():
+    from collections import Counter
+    from src.acquisition_filters import NIGHT_REVELS_ITEMS
+
+    shard = HM.load()
+    names = (NIGHT_REVELS_ITEMS & shard["records"].keys()) - {"Bottled Fear"}
+    assert len(names) == 132
+    assert set(planner_items.load_ml_corrections()) == {"Bottled Fear"}
+    with open(planner_items.RAW_PATH, encoding="utf-8") as fh:
+        rows = [row for row in json.load(fh) if row["name"] in names]
+    counts = Counter(row["name"] for row in rows)
+    assert len(rows) == 141
+    assert {n for n, count in counts.items() if count == 2} == {
+        f"Spectral Longbow (level {ml})" for ml in range(4, 37, 4)
+    }
+    for row in rows:
+        row.pop("quests", None)
+    subset = {"records": {n: shard["records"][n] for n in names}}
+    owned, stats = HM.apply(rows, subset)
+    assert not stats["problems"]
+    assert stats["quests"]["wiki"] == 141
+    assert all(row["quests"] == ["The Night Revels"] for row in owned)

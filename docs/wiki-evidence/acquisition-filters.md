@@ -25,3 +25,23 @@ The independent 657-variant catalog audit recorded acquisition labels for compar
 * Eon, the Poisoned Reign (one-off Year of the Dragon), Rod of Teleport (Anniversary Card Collection) and Snowball (former Risia Ice Games) each have a historical source label. Their current routes remain unresolved here. These three and the 22 generic entries above stay eligible under this filter.
 
 All 24 generated fixed upgrade states require their base item. Resolving the explicit `upgraded_from.item` reference adds 24 raid-restricted states to the 794 independently classified records (818 catalog records total). The build contains no active crafted-twin pairs or duplicate source-item IDs. Separate items with a crafting predecessor retain their own acquisition rulings.
+
+### Night Revels item-source coverage (.16)
+
+Joe Candymaker's [reward table, revision 727404](https://ddowiki.com/?oldid=727404),
+verified in Chrome, establishes the event label for 132 retained item names
+(141 planner rows, including nine pairs of Spectral Longbows). The seven
+ML4–28 Cloaks now take their label from the same metadata as the other tiers.
+Bottled Fear keeps its separate item-page correction. The ML32/36 Spectral
+Great Axes, Great Crossbows and Warhammers remain six separate supplement
+records. Together these paths still yield 139 event-labeled catalog entries.
+
+The 14 tiered families start at ML4, with upgrades every four levels through
+36. The two Astral Projectors are separately listed direct rewards. The
+[Pumpkin Head](https://ddowiki.com/?oldid=726247) and
+[Skull Head](https://ddowiki.com/?oldid=720702) item pages confirm both
+ML5 rewards. The retained Wraps titles resolve to the event items at
+[ML20](https://ddowiki.com/?oldid=722806), [ML28](https://ddowiki.com/?oldid=722811),
+[ML32](https://ddowiki.com/?oldid=722810) and [ML36](https://ddowiki.com/?oldid=722740).
+Only event labels are transcribed here. The table's ML28/36 Spectral Longbow
+columns do not establish reliable ingredient quantities.
