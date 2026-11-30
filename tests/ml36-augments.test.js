@@ -61,3 +61,34 @@ atest("Sun and Moon gems respect source units, matching sockets and same-type ma
     }
   }
 });
+
+atest("standard stones keep typed maxima and the two distinct Swiftness attack scopes", async () => {
+  const { dataset, highs } = await solveEnv();
+  for (const [name, color, grants] of [
+    ["Topaz of Striding 10%", "Yellow", {"Movement Speed": 10}],
+    ["Topaz of Swiftness 5%", "Yellow", {"Movement Speed": 30, "Melee Alacrity": 5, "Ranged Alacrity": 0}],
+    ["Topaz of Swiftness 10%", "Yellow", {"Movement Speed": 30, "Melee Alacrity": 10, "Ranged Alacrity": 0}],
+    ["Topaz of Swiftness 15%", "Yellow", {"Movement Speed": 30, "Melee Alacrity": 15, "Ranged Alacrity": 15}],
+    ["Sapphire of Dodge +1%", "Blue", {Dodge: 1}],
+    ["Sapphire of Light Fortification", "Blue", {Fortification: 25}],
+    ...[5, 10, 15].map(value => ["Sapphire of Spell Agility +" + value + "%", "Blue", {"Arcane Casting Dexterity": value}]),
+  ]) {
+    const gem = dataset.items.find(row => row.variant_id === name);
+    const base = dataset.items.find(row => row.augment_slots_norm?.colors.includes(color));
+    const targets = Object.keys(grants);
+    for (const [stat, amount] of Object.entries(grants)) {
+      const affix = gem.affixes.find(a => a.name === stat);
+      if (amount === 0) assert.ok(!affix, name);
+      else assert.deepStrictEqual([affix.type, affix.unit, affix.value], ["Enhancement", "pct", amount], name);
+    }
+    for (const bonus of [0, 40]) {
+      const host = {...base, affixes: bonus ? targets.map(stat => ({
+        name: stat, type: "Enhancement", unit: "pct", value: bonus, eligible: true,
+      })) : []};
+      const result = await solveLexicographic(buildModel([host, gem], {mlCap: 36, targets, pinnedAugments: [name]}), highs);
+      assert.strictEqual(result.status, "optimal");
+      assert.ok(result.augmentsPlaced.some(row => row.variant_id === name));
+      for (const stat of targets) assert.strictEqual(result.perTarget[stat], Math.max(bonus, grants[stat]), name);
+    }
+  }
+});

@@ -354,9 +354,9 @@ def test_swiftness_15_gains_both_alacrities():
     speed_split.apply_to_augments([rec], _aug_shard())
 
     affixes = _by_name(rec)
-    assert affixes["Movement Speed"]["value"] == "30"
-    assert affixes["Melee Alacrity"]["value"] == "15"
-    assert affixes["Ranged Alacrity"]["value"] == "15"
+    assert affixes["Movement Speed"]["value"] == "30%"
+    assert affixes["Melee Alacrity"]["value"] == "15%"
+    assert affixes["Ranged Alacrity"]["value"] == "15%"
 
 
 def test_swiftness_5_gains_no_phantom_ranged_alacrity():
@@ -367,7 +367,7 @@ def test_swiftness_5_gains_no_phantom_ranged_alacrity():
     speed_split.apply_to_augments([rec], _aug_shard())
 
     affixes = _by_name(rec)
-    assert affixes["Movement Speed"]["value"] == "30"
+    assert affixes["Movement Speed"]["value"] == "30%"
     assert affixes["Melee Alacrity"]["value"] == "5", "upstream value wins"
     assert "Ranged Alacrity" not in affixes, "Striding grants no ranged alacrity"
     assert len([a for a in rec["affixes"] if a["name"] == "Melee Alacrity"]) == 1
@@ -390,8 +390,8 @@ def test_striding_augment_tiers_keep_their_own_magnitudes():
             _aug("Topaz of Striding 20%", _speed(20))]
     speed_split.apply_to_augments(recs, _aug_shard())
 
-    assert _by_name(recs[0])["Movement Speed"]["value"] == "10"
-    assert _by_name(recs[1])["Movement Speed"]["value"] == "20"
+    assert _by_name(recs[0])["Movement Speed"]["value"] == "10%"
+    assert _by_name(recs[1])["Movement Speed"]["value"] == "20%"
     assert all("Melee Alacrity" not in _by_name(r) for r in recs)
 
 
@@ -767,10 +767,10 @@ def test_the_three_swiftness_augments_carry_real_stats():
     # plus a separate `Melee Alacrity N%`; the 15% renders `{{Speed|30}}`, whose
     # tooltip states "+30% ... movement speed, 15% bonus to attack speed".
     for name, want in [
-        ("Topaz of Swiftness 5%", {("Movement Speed", "30")}),
-        ("Topaz of Swiftness 10%", {("Movement Speed", "30")}),
-        ("Topaz of Swiftness 15%", {("Movement Speed", "30"),
-                                    ("Melee Alacrity", "15"), ("Ranged Alacrity", "15")}),
+        ("Topaz of Swiftness 5%", {("Movement Speed", "30%"), ("Melee Alacrity", "5%")}),
+        ("Topaz of Swiftness 10%", {("Movement Speed", "30%"), ("Melee Alacrity", "10%")}),
+        ("Topaz of Swiftness 15%", {("Movement Speed", "30%"),
+                                    ("Melee Alacrity", "15%"), ("Ranged Alacrity", "15%")}),
     ]:
         got = {(a["name"], str(a["value"])) for a in by[name]["affixes"]}
         assert got == want, f"{name}: got {sorted(got)}, want {sorted(want)}"

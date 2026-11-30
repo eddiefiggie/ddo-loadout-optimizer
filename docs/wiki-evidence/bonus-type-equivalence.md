@@ -110,7 +110,7 @@ boundary; this adds no item type or global parser alias.
 - **The `None` vs `Untyped` split is a source convention, not an inconsistency.** Fourteen
   stats carry both — `Acidic`, `Flaming`, `Frost`, `Shock`, `Vampirism`, the Bane effects,
   `Efficient Metamagic - Maximize/Empower/Quicken`, `Linguistics`,
-  `Arcane Casting Dexterity`, `Rage Charges`. Checked across every affix: **items carry the
+  `Arcane Casting Dexterity`, `Rage Charges`. The .6 Spell Agility correction supersedes this historical classification for the three Sapphires (see [standard stones](standard-color-stones.md)). Checked across every affix: **items carry the
   effect with no type, augments carry it as `Untyped`, with zero violations.** They land in
   different buckets and therefore sum, which is correct — a Ruby of Acid's dice and a
   weapon's own Acidic enchantment both apply, as do Efficient Metamagic and Rage Charges

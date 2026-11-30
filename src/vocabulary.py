@@ -137,10 +137,11 @@ def generate_registries(items=None, crafting=None, sets=None):
                 types.add(a["type"])
     # Keep the raw affix drift registry separate from served menu identities.
     if use_shipped_menus:
-        from src import dino_wiki_menus, mixed_augments, solar_lunar, colorless_stones
+        from src import dino_wiki_menus, mixed_augments, solar_lunar, colorless_stones, standard_stones
         mixed_augments.apply(crafting)
         solar_lunar.apply(crafting)
         colorless_stones.apply(crafting)
+        standard_stones.apply(crafting)
         wiki_dino = dino_wiki_menus.menus()
         for label in dino_wiki_menus.WEAPON_MENUS | {"Claw (Weapon)", "Fang (Accessory)"}:
             crafting[label] = {"*": wiki_dino[label]}
