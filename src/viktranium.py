@@ -33,6 +33,7 @@ from __future__ import annotations
 import re
 
 from src.affix_parser import BONUS_TYPES, parse_line
+from src.viktranium_accessories import accessory_recipes
 from src import crafting_catalog
 
 # The four Viktranium slot types (the wiki's recipe-table names).
@@ -354,6 +355,18 @@ def build_viktranium(catalog: dict = None) -> dict:
     for slot_type in sorted(SLOT_TYPES):
         for category in sorted(CATEGORIES):
             key = f"{slot_type} ({category})"
+            if category == "Accessory" and slot_type in ("Dolorous", "Melancholic"):
+                owned = accessory_recipes(slot_type)
+                if slot_type == "Dolorous":
+                    # Preserve the two native Deception records until the paired
+                    # sneak damage grant is represented alongside the attack bonus.
+                    for opt in crafting_catalog.menu_options(key, catalog) if key in catalog else ():
+                        if opt.get("name") in ("Dolorous Deception (heroic)", "Dolorous Deception (legendary)"):
+                            grants = [crafting_catalog.legacy_affix(a) for a in crafting_catalog.iter_affixes(opt)]
+                            owned.append(_record(slot_type, category, opt, grants))
+                records.extend(sorted(owned, key=lambda row: row["name"]))
+                source_options += len(owned)
+                continue
             if key not in catalog:
                 continue  # not every (type, category) combination has a pool
             # The quarterstaff sibling pool, when one exists (Weapon only). Its
@@ -418,7 +431,7 @@ def build_viktranium(catalog: dict = None) -> dict:
         "options_quarantined": 0,
         "quarantined": [],
         "by_pool": by_pool,
-        "source": "gearplanner_crafting.json: <SlotType> (<Category>) menus "
+        "source": "Wiki accessory recipes (88 options); remaining gearplanner_crafting.json: <SlotType> (<Category>) menus "
                   "+ (quarterstaff) sibling pools (#282)",
         "item_hosts": "resolved from {{Lamordia Slot|...}} on enriched items "
                       "and human-readable Lamordia strings on base-seed items",
