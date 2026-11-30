@@ -72,12 +72,12 @@ def test_the_build_stamps_where_each_field_came_from():
         raise AssertionError("web/data/items.json is missing — build it first")
     with open(DATASET, encoding="utf-8") as fh:
         hm = json.load(fh)["metadata"]["planner_coverage"]["harvest_meta"]
-    assert hm["ml"]["wiki"] > 8000 and hm["ml"]["fallback"] == 8
+    assert hm["ml"]["wiki"] > 8000 and hm["ml"]["fallback"] == 0
     # #915 — the dual-slot items take the wiki's infobox slot; the other one is
     # `worn_slots`, so no slot or type is ruled for gear-planner any more.
     assert hm["slot"]["ruled_gp"] == 0 and hm["slot"]["changed"] == 6 and hm["type"]["changed"] == 8
     assert hm["worn_slots"]["wiki"] == 12, "both gear-planner records of each of the six dual-slot items"
-    assert hm["quests"]["changed"] == 18
+    assert hm["quests"]["changed"] == 20
 
 
 def test_reviewed_empty_quests_preserve_lineage_and_detect_new_direct_routes():
@@ -90,15 +90,15 @@ def test_reviewed_empty_quests_preserve_lineage_and_detect_new_direct_routes():
         "Cataclysmic Buckler", "Cataclysmic Large Shield", "Cataclysmic Small Shield",
         "Cataclysmic Tower Shield", "Coronach (historic)",
     }
-    assert reviewed == set(crafting_lineage.load()) | no_drop
-    assert len(reviewed) == 184
+    assert reviewed == set(crafting_lineage.load()) | no_drop | set(shard["reviewed_empty_blade_locations"])
+    assert len(reviewed) == 215
     _, stats = HM.apply([{"name": "Epic Golden Guile", "quests": ["New chest"]}],
                         {"records": {"Epic Golden Guile": {"quests": []}}})
     assert any("New" in p or "upstream now records a quest" in p for p in stats["problems"])
     with open(DATASET, encoding="utf-8") as fh:
         data = json.load(fh)
     assert data["metadata"]["planner_coverage"]["harvest_meta"]["quests"] == {
-        "wiki": 8188, "fallback": 33, "changed": 18, "ruled_gp": 0,
+        "wiki": 8220, "fallback": 1, "changed": 20, "ruled_gp": 0,
     }
     flagged = {v["source_item"] for v in data["items"] if v["source_item"] in reviewed and v.get("no_drop_source")}
     assert flagged == no_drop
@@ -111,7 +111,7 @@ def test_night_revels_labels_survive_removal_of_planner_quest_fields():
     shard = HM.load()
     names = (NIGHT_REVELS_ITEMS & shard["records"].keys()) - {"Bottled Fear"}
     assert len(names) == 132
-    assert set(planner_items.load_ml_corrections()) == {"Bottled Fear"}
+    assert not planner_items.load_ml_corrections()
     with open(planner_items.RAW_PATH, encoding="utf-8") as fh:
         rows = [row for row in json.load(fh) if row["name"] in names]
     counts = Counter(row["name"] for row in rows)
@@ -126,3 +126,22 @@ def test_night_revels_labels_survive_removal_of_planner_quest_fields():
     assert not stats["problems"]
     assert stats["quests"]["wiki"] == 141
     assert all(row["quests"] == ["The Night Revels"] for row in owned)
+
+
+def test_manifestations_keep_empty_farming_and_squilliam_rejects_new_drops():
+    shard = HM.load()
+    pages = shard["reviewed_empty_blade_locations"]
+    assert len(pages) == 28
+    with open(DATASET, encoding="utf-8") as f:
+        items = {row["variant_id"]: row for row in json.load(f)["items"]}
+    for name, rev in pages.items():
+        assert shard["records"][name]["revid"] == rev
+        assert not items[name]["location_quest"]
+        assert not items[name].get("no_drop_source")
+        assert not items[name].get("acquisition_routes")
+    name = "Sir Squilliam IV, Esq."
+    subset = {"records": {name: shard["records"][name]}}
+    for quests, stale in [(["Epic Crafting"], False), (["Epic Crafting", "New Chest"], True)]:
+        _, stats = HM.apply([{"name": name, "quests": quests}], subset)
+        assert bool(stats["problems"]) == stale
+    assert not items["Sun Flask"].get("acquisition_routes")

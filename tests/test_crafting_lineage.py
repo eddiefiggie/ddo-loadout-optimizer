@@ -38,7 +38,10 @@ def test_the_naming_pattern_holds_for_every_entry():
     a genuine exception ever appears, this test is where the decision gets made."""
     m = CL.load()
     for name, e in m.items():
-        if e["kind"] == "epic-crafted":
+        if name == "Sir Squilliam IV, Esq.":
+            _eq(e["from"], "Sir Squilliam III, Esq.")
+            _eq(e["kind"], "epic-crafted")
+        elif e["kind"] == "epic-crafted":
             _true(name.startswith("Epic "), f"{name}: epic-crafted but not an Epic item")
             _eq(e["from"], name[len("Epic "):], f"{name}: predecessor is not its base")
         else:

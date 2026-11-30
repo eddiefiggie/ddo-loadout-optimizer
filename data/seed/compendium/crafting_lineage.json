@@ -8,7 +8,8 @@
     "params": "`epic = <base item>` means the page IS the epic-crafted version of that base. `legendary = <epic predecessor>` means it is the Legendary Crafting upgrade of that one.",
     "flag_value_guard": "The values no/none/yes are template FLAGS, not lineage. #262's triage recorded that `Legendary Great Forge Helm` and `Legendary High Priestess' Focus` carry `epic = no` and were initially misread as sourced; the harvest that produced this shard applies the same guard, and none of the 177 entries came from a flag value.",
     "one_step_only": "Each entry records ONE step, verbatim as the wiki states it. A Legendary item points at its Epic predecessor, which has its own entry pointing at the base. The chain is followed by composing entries, never by resolving it here — collapsing three wiki statements into one would publish a claim no single page makes.",
-    "not_a_derivation": "Every value is harvested. The naming pattern is perfectly regular across all 177 (Epic X -> X, Legendary X -> Epic X), and `tests/test_crafting_lineage.py` asserts that — NOT to derive from, but so a future entry that breaks the pattern is caught rather than trusted."
+    "not_a_derivation": "Every value is harvested. The naming pattern is perfectly regular across all 177 (Epic X -> X, Legendary X -> Epic X), and `tests/test_crafting_lineage.py` asserts that — NOT to derive from, but so a future entry that breaks the pattern is caught rather than trusted.",
+    "location_revid": "Later individual Location receipts explicitly name the predecessor. Sir Squilliam IV upgrades III instead of following the Epic prefix pattern."
   },
   "entries": {
     "Epic Adherent's Pendant": {
@@ -718,6 +719,21 @@
     "Legendary Wolf Whistle": {
       "kind": "legendary-crafted",
       "from": "Epic Wolf Whistle"
+    },
+    "Epic Diabolist's Ring": {
+      "from": "Diabolist's Ring",
+      "kind": "epic-crafted",
+      "location_revid": 708307
+    },
+    "Epic Infested Chainmail": {
+      "from": "Infested Chainmail",
+      "kind": "epic-crafted",
+      "location_revid": 731015
+    },
+    "Sir Squilliam IV, Esq.": {
+      "from": "Sir Squilliam III, Esq.",
+      "kind": "epic-crafted",
+      "location_revid": 659345
     }
   }
 }
