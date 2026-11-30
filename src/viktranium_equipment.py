@@ -82,6 +82,10 @@ def recipe_menus():
                                      ("Profane DCs", "Spell Focus Mastery", "Profane", 1, 2),
                                      ("Sacred DCs", "Spell Focus Mastery", "Sacred", 1, 2)):
         pair(acc, "Woeful " + name, [(stat, bonus, h, l)])
+    for tier, label, revision in ((0, "heroic", 738489), (1, "legendary", 738490)):
+        put(acc, f"Woeful Enhanced Ghostly ({label})", tier, [
+            ("Enhanced Ghostly", "Bool", 1), ("Hide", "Enhancement", 5),
+            ("Move Silently", "Enhancement", 5)], source=insert_source(revision))
     pair(acc, "Woeful Relentless Fury", [presence("Relentless Fury")])
     for element, channel in CHANNELS.items():
         put(acc, f"Woeful: {element} Spell Crit Chance", 1,

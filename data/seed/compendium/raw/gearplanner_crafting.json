@@ -29739,34 +29739,6 @@
             {
                 "affixes": [
                     {
-                        "name": "Enhanced Ghostly",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 8,
-                "name": "Woeful Enhanced Ghostly (heroic)",
-                "quests": [
-                    "Heroic Viktranium Experiment Crafting"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Enhanced Ghostly",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 34,
-                "name": "Woeful Enhanced Ghostly (legendary)",
-                "quests": [
-                    "Legendary Viktranium Experiment Crafting"
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Greater Marksmanship",
                         "type": "Bool",
                         "value": 1

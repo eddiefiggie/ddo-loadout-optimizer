@@ -55,3 +55,30 @@ test("heroic Dolorous Acid retains its on-critical effect rank only", async () =
   assert.strictEqual(result.status, "optimal");
   assert.deepStrictEqual(targets.map(t => result.effective[t]), [6, 0]);
 });
+
+test("Woeful Enhanced Ghostly grants the same two skills as worn Ghostly", async () => {
+  const { dataset, highs } = await solveEnv();
+  const cloak = dataset.items.find(i => i.variant_id === "Cloak of Invisibility");
+  for (const [name, tier] of [["Downcast Robe", "heroic"], ["Legendary Downcast Robe", "legendary"]]) {
+    const robe = dataset.items.find(i => i.variant_id === name);
+    const recipe = dataset.viktranium.find(o => o.name === "Woeful Enhanced Ghostly (" + tier + ")");
+    const targets = ["Hide", "Move Silently", "Enhanced Ghostly"];
+    const worn = [robe, cloak].map(item => ({slot: item.slot, cardinality: 1, variants: [item]}));
+    const overlap = {...cloak, affixes: [
+      {name: "Hide", type: "Enhancement", value: 7, unit: "flat"},
+      {name: "Move Silently", type: "Insight", value: 2, unit: "flat"},
+    ]};
+    const overlapSlot = {slot: cloak.slot, cardinality: 1, variants: [overlap]};
+    for (const [items, options, expected] of [
+      [[worn[0], overlapSlot], [recipe], [7, 7, 1]], [[worn[0]], [recipe], [5, 5, 1]], [[worn[1]], [], [5, 5, 0]], [worn, [recipe], [5, 5, 1]],
+    ]) {
+      const result = await solveLexicographic({mlCap: Math.max(robe.ml, cloak.ml), targets,
+        worn: items, viktranium: options}, highs);
+      assert.strictEqual(result.status, "optimal");
+      assert.deepStrictEqual(targets.map(t => result.effective[t]), expected);
+    }
+    assert.deepStrictEqual(recipe.affixes.map(a => [a.stat, a.bonus_type, a.value]), [
+      ["Enhanced Ghostly", "Bool", 1], ["Hide", "Enhancement", 5], ["Move Silently", "Enhancement", 5],
+    ]);
+  }
+});

@@ -385,7 +385,7 @@ def test_armor_and_weapon_wiki_menu_coverage_and_staff_dependency():
     assert {"Melancholic (Weapon)", "Melancholic (Armor)", "Dolorous (Armor)"}.isdisjoint(catalog)
     records = viktranium.build_viktranium(catalog)["records"]
     owned = [r for r in records if r["wiki_url"]]
-    assert len(owned) == 288
+    assert len(owned) == 290
     assert all(r["wiki_url"] for r in records if r["category"] == "Armor")
     staff = [r for r in records if r.get("quarterstaff") is True]
     assert len(staff) == 8
@@ -423,6 +423,8 @@ def test_individual_insert_revision_provenance():
     observed = {(r["name"], r.get("quarterstaff")): r["wiki_url"] for r in records
                 if r["wiki_url"].startswith("https://ddowiki.com/index.php?oldid=")}
     revisions = {
+        ("Woeful Enhanced Ghostly (heroic)", None): 738489,
+        ("Woeful Enhanced Ghostly (legendary)", None): 738490,
         ("Melancholic Arcana (heroic)", True): 737644, ("Melancholic Arcana (legendary)", True): 737645,
         ("Melancholic Dimlight (heroic)", True): 737662, ("Melancholic Dimlight (legendary)", True): 737663,
         ("Dolorous Focus (heroic)", True): 737161, ("Dolorous Acid (heroic)", None): 737122,
