@@ -187,6 +187,11 @@
   function migrateOverride(o) {
     if (!o || typeof o !== "object") return o;
     if (typeof o.pool_key !== "string") {
+      if (o.name === "Arcane Casting Dexterity" && o.from === "Untyped" &&
+          ["5", "10", "15"].includes(String(o.value)) &&
+          o.variant_id === "Sapphire of Spell Agility +" + o.value + "%") {
+        return Object.assign({}, o, { from: "Enhancement" });
+      }
       if (o.name === "Armor Class" && o.from === "Profane Natural" &&
           ((o.variant_id === "Lunar Gem of Natural Armor (Heroic)" && String(o.value) === "5") ||
            (o.variant_id === "Lunar Gem of Natural Armor (Legendary)" && String(o.value) === "10"))) {

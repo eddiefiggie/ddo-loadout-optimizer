@@ -118,7 +118,14 @@ def apply_to_augments(records, shard: dict) -> dict:
     asserts every shard entry was actually rewritten, which is what would have caught
     it — `renamed: 4` of `inspected: 7` with `uncovered: 0` read as complete.
     """
-    return _rewrite_all(records, shard, lambda rec: rec.get("name"))
+    coverage = _rewrite_all(records, shard, lambda rec: rec.get("name"))
+    for rec in records:
+        entry = shard.get("harvested", {}).get(rec.get("name"), {})
+        if entry.get("unit") == "pct":
+            for affix in rec.get("affixes", []):
+                if affix.get(_es.PROVENANCE_KEY) in ("Speed", "Swiftness"):
+                    affix["value"] = str(affix["value"]).removesuffix("%") + "%"
+    return coverage
 
 
 def check_augment_coverage(records, shard: dict, coverage: dict) -> None:

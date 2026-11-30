@@ -32,7 +32,8 @@
       "provenance": "stated",
       "raw": "{{Striding|10}}",
       "harvested": "2026-08-08",
-      "cell": "Striding +10%"
+      "cell": "Striding +10%",
+      "unit": "pct"
     },
     "Topaz of Striding 20%": {
       "value": {
@@ -41,7 +42,8 @@
       "provenance": "stated",
       "raw": "{{Striding|20}}",
       "harvested": "2026-08-08",
-      "cell": "Striding +20%"
+      "cell": "Striding +20%",
+      "unit": "pct"
     },
     "Topaz of Striding 30%": {
       "value": {
@@ -50,7 +52,8 @@
       "provenance": "stated",
       "raw": "{{Striding|30}}",
       "harvested": "2026-08-08",
-      "cell": "Striding +30%"
+      "cell": "Striding +30%",
+      "unit": "pct"
     },
     "Sapphire of Snowpeaks Speed": {
       "value": {
@@ -68,9 +71,10 @@
       },
       "provenance": "stated",
       "raw": "{{Striding|30}}",
-      "note": "Melee Alacrity 5 arrives separately from upstream and is never shadowed. Striding grants no ranged component.",
+      "note": "The individual insert separately grants melee alacrity. Striding grants no ranged component.",
       "harvested": "2026-08-08",
-      "cell": "Striding +30% Melee Alacrity 5%"
+      "cell": "Striding +30% Melee Alacrity 5%",
+      "unit": "pct"
     },
     "Topaz of Swiftness 10%": {
       "value": {
@@ -78,9 +82,10 @@
       },
       "provenance": "stated",
       "raw": "{{Striding|30}}",
-      "note": "Melee Alacrity 10 arrives separately from upstream and is never shadowed. Striding grants no ranged component.",
+      "note": "The individual insert separately grants melee alacrity. Striding grants no ranged component.",
       "harvested": "2026-08-08",
-      "cell": "Striding +30% Melee Alacrity 10%"
+      "cell": "Striding +30% Melee Alacrity 10%",
+      "unit": "pct"
     },
     "Topaz of Swiftness 15%": {
       "value": {
@@ -92,7 +97,8 @@
       "raw": "{{Speed|30}}",
       "note": "The only augment using the Speed template. 30 is a recorded switch row (30 -> 15), so the attack-speed magnitude is stated, not defaulted. Unqualified 'attack speed' means both melee and ranged.",
       "harvested": "2026-08-08",
-      "cell": "Speed +30%"
+      "cell": "Speed +30%",
+      "unit": "pct"
     }
   }
 }

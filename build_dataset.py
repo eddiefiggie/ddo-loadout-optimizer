@@ -2068,6 +2068,14 @@ def build() -> dict:
             _catalog_stats.add(_st)
             # Sun/Moon sockets have their own gem system. Their display units
             # do not establish the units of unrelated Essence bench recipes.
+            # A standard socket augment's percentage is specific to the insert.
+            # Use the other catalog carriers for the existing Essence bench encoding.
+            if _v.get("category") == "augment" and _v.get("variant_id", "").startswith((
+                "Sapphire of Light Fortification", "Sapphire of Moderate Fortification",
+                "Sapphire of Heavy Fortification", "Topaz of Striding ", "Topaz of Swiftness ",
+                "Sapphire of Spell Agility +",
+            )):
+                continue
             if _v.get("slot") not in {"Sun", "Moon"}:
                 _catalog_units.setdefault(_st, set()).add(_a.get("unit") or "flat")
     # #837 audit — every bonus type the catalog actually buckets by, so a crafted
