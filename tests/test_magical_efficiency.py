@@ -46,7 +46,7 @@ WIKI_VARIANTS = {"5", "10"}
 def _records():
     with open(DATASET, encoding="utf-8") as fh:
         d = json.load(fh)
-    return [(it.get("source_item"), a.get("type"), str(a.get("value")))
+    return [(it.get("source_item"), a.get("type"), str(a.get("value")).removesuffix("%"))
             for it in d.get("items", [])
             for a in (it.get("affixes") or [])
             if a.get("name") == AFFIX]

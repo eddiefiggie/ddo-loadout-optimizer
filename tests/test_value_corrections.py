@@ -413,6 +413,6 @@ def test_the_built_augment_carries_the_wiki_magnitude():
         data = json.load(fh)
     got = [(a["name"], a["type"], a["value"]) for v in data["items"]
            if v["source_item"] == "Facet of Condensed Power" for a in v["affixes"]]
-    assert got == [("Magical Efficiency", "Enhancement", "10")], got
+    assert got == [("Magical Efficiency", "Enhancement", "10%")], got
     assert data["metadata"]["value_corrections_coverage_augments"]["hit_names"] == [
         "Facet of Condensed Power"], "the augment channel reaches exactly the one entry it exists for"

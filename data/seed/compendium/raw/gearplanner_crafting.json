@@ -794,17 +794,6 @@
                     {
                         "name": "Accuracy",
                         "type": "Competence",
-                        "value": "24"
-                    }
-                ],
-                "ml": 36,
-                "name": "Sapphire of Accuracy +24"
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Accuracy",
-                        "type": "Competence",
                         "value": "5"
                     }
                 ],
@@ -987,17 +976,6 @@
                     {
                         "name": "Sheltering",
                         "type": "Enhancement",
-                        "value": "40"
-                    }
-                ],
-                "ml": 36,
-                "name": "Sapphire of Defense +40"
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Sheltering",
-                        "type": "Enhancement",
                         "value": "8"
                     }
                 ],
@@ -1062,17 +1040,6 @@
                 "quests": [
                     "Randall Lyric (Morgrave University - Upper Commons)"
                 ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Dodge",
-                        "type": "Enhancement",
-                        "value": "16"
-                    }
-                ],
-                "ml": 36,
-                "name": "Sapphire of Dodge +16%"
             },
             {
                 "affixes": [
@@ -1268,20 +1235,6 @@
                 "name": "Sapphire of False Life +54",
                 "quests": [
                     "Randall Lyric (Village of Tanaroa)"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "False Life",
-                        "type": "Enhancement",
-                        "value": "60"
-                    }
-                ],
-                "ml": 36,
-                "name": "Sapphire of False Life +60",
-                "quests": [
-                    "Randall Lyric (Gravenhollow)"
                 ]
             },
             {
@@ -1483,17 +1436,6 @@
             {
                 "affixes": [
                     {
-                        "name": "Healing Amplification",
-                        "type": "Competence",
-                        "value": "63"
-                    }
-                ],
-                "ml": 36,
-                "name": "Sapphire of Healing Amplification +63"
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Fortification",
                         "type": "Enhancement",
                         "value": "100"
@@ -1601,20 +1543,6 @@
                 "name": "Sapphire of Natural Armor +14",
                 "quests": [
                     "Randall Lyric (Village of Tanaroa)"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Armor Class",
-                        "type": "Natural",
-                        "value": "15"
-                    }
-                ],
-                "ml": 36,
-                "name": "Sapphire of Natural Armor +15",
-                "quests": [
-                    "Randall Lyric (Gravenhollow)"
                 ]
             },
             {
@@ -1811,20 +1739,6 @@
                 "name": "Sapphire of Negative Amplification +57",
                 "quests": [
                     "Randall Lyric (Village of Tanaroa)"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Negative Amplification",
-                        "type": "Profane",
-                        "value": "63"
-                    }
-                ],
-                "ml": 36,
-                "name": "Sapphire of Negative Amplification +63",
-                "quests": [
-                    "Randall Lyric (Gravenhollow)"
                 ]
             },
             {
@@ -2093,17 +2007,6 @@
             {
                 "affixes": [
                     {
-                        "name": "Repair Amplification",
-                        "type": "Enhancement",
-                        "value": "63"
-                    }
-                ],
-                "ml": 36,
-                "name": "Sapphire of Repair Amplification +63"
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Resistance",
                         "type": "Resistance",
                         "value": "1"
@@ -2142,17 +2045,6 @@
                 "quests": [
                     "Randall Lyric (Morgrave University - Upper Commons)"
                 ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Resistance",
-                        "type": "Resistance",
-                        "value": "12"
-                    }
-                ],
-                "ml": 36,
-                "name": "Sapphire of Resistance +12"
             },
             {
                 "affixes": [
@@ -2307,17 +2199,6 @@
                 "quests": [
                     "Randall Lyric (Outskirts of Myth Drannor)"
                 ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Shatter",
-                        "type": "Enhancement",
-                        "value": "18"
-                    }
-                ],
-                "ml": 36,
-                "name": "Sapphire of Shatter +18"
             },
             {
                 "affixes": [
@@ -2506,17 +2387,6 @@
                     {
                         "name": "Stunning",
                         "type": "Enhancement",
-                        "value": "18"
-                    }
-                ],
-                "ml": 36,
-                "name": "Sapphire of Stunning +18"
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Stunning",
-                        "type": "Enhancement",
                         "value": "2"
                     }
                 ],
@@ -2637,17 +2507,6 @@
                 "quests": [
                     "Randall Lyric (Morgrave University - Upper Commons)"
                 ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Vertigo",
-                        "type": "Enhancement",
-                        "value": "18"
-                    }
-                ],
-                "ml": 36,
-                "name": "Sapphire of Vertigo +18"
             },
             {
                 "affixes": [
@@ -3159,17 +3018,6 @@
                     {
                         "name": "Balance",
                         "type": "Competence",
-                        "value": "22"
-                    }
-                ],
-                "ml": 36,
-                "name": "Diamond of Balance +22"
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Balance",
-                        "type": "Competence",
                         "value": "5"
                     }
                 ],
@@ -3258,17 +3106,6 @@
                     {
                         "name": "Bluff",
                         "type": "Competence",
-                        "value": "22"
-                    }
-                ],
-                "ml": 36,
-                "name": "Diamond of Bluff +22"
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Bluff",
-                        "type": "Competence",
                         "value": "5"
                     }
                 ],
@@ -3327,17 +3164,6 @@
                 ],
                 "ml": 32,
                 "name": "Diamond of Charisma +14"
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Charisma",
-                        "type": "Enhancement",
-                        "value": "15"
-                    }
-                ],
-                "ml": 36,
-                "name": "Diamond of Charisma +15"
             },
             {
                 "affixes": [
@@ -3491,17 +3317,6 @@
                     {
                         "name": "Concentration",
                         "type": "Competence",
-                        "value": "22"
-                    }
-                ],
-                "ml": 36,
-                "name": "Diamond of Concentration +22"
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Concentration",
-                        "type": "Competence",
                         "value": "5"
                     }
                 ],
@@ -3560,17 +3375,6 @@
                 ],
                 "ml": 32,
                 "name": "Diamond of Constitution +14"
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Constitution",
-                        "type": "Enhancement",
-                        "value": "15"
-                    }
-                ],
-                "ml": 36,
-                "name": "Diamond of Constitution +15"
             },
             {
                 "affixes": [
@@ -3694,17 +3498,6 @@
                 ],
                 "ml": 32,
                 "name": "Diamond of Dexterity +14"
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Dexterity",
-                        "type": "Enhancement",
-                        "value": "15"
-                    }
-                ],
-                "ml": 36,
-                "name": "Diamond of Dexterity +15"
             },
             {
                 "affixes": [
@@ -3858,17 +3651,6 @@
                     {
                         "name": "Diplomacy",
                         "type": "Competence",
-                        "value": "22"
-                    }
-                ],
-                "ml": 36,
-                "name": "Diamond of Diplomacy +22"
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Diplomacy",
-                        "type": "Competence",
                         "value": "5"
                     }
                 ],
@@ -3966,17 +3748,6 @@
                 ],
                 "ml": 32,
                 "name": "Diamond of Disable Device +20"
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Disable Device",
-                        "type": "Competence",
-                        "value": "22"
-                    }
-                ],
-                "ml": 36,
-                "name": "Diamond of Disable Device +22"
             },
             {
                 "affixes": [
@@ -4239,17 +4010,6 @@
                     {
                         "name": "Haggle",
                         "type": "Competence",
-                        "value": "22"
-                    }
-                ],
-                "ml": 36,
-                "name": "Diamond of Haggle +22"
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Haggle",
-                        "type": "Competence",
                         "value": "5"
                     }
                 ],
@@ -4338,17 +4098,6 @@
                     {
                         "name": "Heal",
                         "type": "Competence",
-                        "value": "22"
-                    }
-                ],
-                "ml": 36,
-                "name": "Diamond of Heal +22"
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Heal",
-                        "type": "Competence",
                         "value": "5"
                     }
                 ],
@@ -4431,17 +4180,6 @@
                 ],
                 "ml": 32,
                 "name": "Diamond of Hide +20"
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Hide",
-                        "type": "Competence",
-                        "value": "22"
-                    }
-                ],
-                "ml": 36,
-                "name": "Diamond of Hide +22"
             },
             {
                 "affixes": [
@@ -4596,17 +4334,6 @@
                     {
                         "name": "Intelligence",
                         "type": "Enhancement",
-                        "value": "15"
-                    }
-                ],
-                "ml": 36,
-                "name": "Diamond of Intelligence +15"
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Intelligence",
-                        "type": "Enhancement",
                         "value": "3"
                     }
                 ],
@@ -4754,17 +4481,6 @@
                     {
                         "name": "Intimidate",
                         "type": "Competence",
-                        "value": "22"
-                    }
-                ],
-                "ml": 36,
-                "name": "Diamond of Intimidate +22"
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Intimidate",
-                        "type": "Competence",
                         "value": "5"
                     }
                 ],
@@ -4847,17 +4563,6 @@
                 ],
                 "ml": 32,
                 "name": "Diamond of Jump +20"
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Jump",
-                        "type": "Competence",
-                        "value": "22"
-                    }
-                ],
-                "ml": 36,
-                "name": "Diamond of Jump +22"
             },
             {
                 "affixes": [
@@ -4952,17 +4657,6 @@
                     {
                         "name": "Listen",
                         "type": "Competence",
-                        "value": "22"
-                    }
-                ],
-                "ml": 36,
-                "name": "Diamond of Listen +22"
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Listen",
-                        "type": "Competence",
                         "value": "5"
                     }
                 ],
@@ -5045,17 +4739,6 @@
                 ],
                 "ml": 32,
                 "name": "Diamond of Move Silently +20"
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Move Silently",
-                        "type": "Competence",
-                        "value": "22"
-                    }
-                ],
-                "ml": 36,
-                "name": "Diamond of Move Silently +22"
             },
             {
                 "affixes": [
@@ -5150,17 +4833,6 @@
                     {
                         "name": "Open Lock",
                         "type": "Competence",
-                        "value": "22"
-                    }
-                ],
-                "ml": 36,
-                "name": "Diamond of Open Lock +22"
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Open Lock",
-                        "type": "Competence",
                         "value": "5"
                     }
                 ],
@@ -5249,17 +4921,6 @@
                     {
                         "name": "Perform",
                         "type": "Competence",
-                        "value": "22"
-                    }
-                ],
-                "ml": 36,
-                "name": "Diamond of Perform +22"
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Perform",
-                        "type": "Competence",
                         "value": "5"
                     }
                 ],
@@ -5342,17 +5003,6 @@
                 ],
                 "ml": 32,
                 "name": "Diamond of Repair +20"
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Repair",
-                        "type": "Competence",
-                        "value": "22"
-                    }
-                ],
-                "ml": 36,
-                "name": "Diamond of Repair +22"
             },
             {
                 "affixes": [
@@ -5462,17 +5112,6 @@
                     {
                         "name": "Search",
                         "type": "Competence",
-                        "value": "22"
-                    }
-                ],
-                "ml": 36,
-                "name": "Diamond of Search +22"
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Search",
-                        "type": "Competence",
                         "value": "5"
                     }
                 ],
@@ -5576,17 +5215,6 @@
                     {
                         "name": "Spellcraft",
                         "type": "Competence",
-                        "value": "22"
-                    }
-                ],
-                "ml": 36,
-                "name": "Diamond of Spellcraft +22"
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Spellcraft",
-                        "type": "Competence",
                         "value": "5"
                     }
                 ],
@@ -5675,17 +5303,6 @@
                     {
                         "name": "Spot",
                         "type": "Competence",
-                        "value": "22"
-                    }
-                ],
-                "ml": 36,
-                "name": "Diamond of Spot +22"
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Spot",
-                        "type": "Competence",
                         "value": "5"
                     }
                 ],
@@ -5744,17 +5361,6 @@
                 ],
                 "ml": 32,
                 "name": "Diamond of Strength +14"
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Strength",
-                        "type": "Enhancement",
-                        "value": "15"
-                    }
-                ],
-                "ml": 36,
-                "name": "Diamond of Strength +15"
             },
             {
                 "affixes": [
@@ -5908,17 +5514,6 @@
                     {
                         "name": "Swim",
                         "type": "Competence",
-                        "value": "22"
-                    }
-                ],
-                "ml": 36,
-                "name": "Diamond of Swim +22"
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Swim",
-                        "type": "Competence",
                         "value": "5"
                     }
                 ],
@@ -6007,17 +5602,6 @@
                     {
                         "name": "Tumble",
                         "type": "Competence",
-                        "value": "22"
-                    }
-                ],
-                "ml": 36,
-                "name": "Diamond of Tumble +22"
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Tumble",
-                        "type": "Competence",
                         "value": "5"
                     }
                 ],
@@ -6090,17 +5674,6 @@
                 ],
                 "ml": 32,
                 "name": "Diamond of Wisdom +14"
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Wisdom",
-                        "type": "Enhancement",
-                        "value": "15"
-                    }
-                ],
-                "ml": 36,
-                "name": "Diamond of Wisdom +15"
             },
             {
                 "affixes": [
@@ -22040,20 +21613,6 @@
                         "value": 1
                     }
                 ],
-                "ml": 36,
-                "name": "Ruby of Acid (10d6)",
-                "quests": [
-                    "Randall Lyric (Gravenhollow)"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Acidic",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
                 "ml": 1,
                 "name": "Ruby of Acid (1d6)",
                 "quests": [
@@ -22289,17 +21848,6 @@
                     {
                         "name": "Fire Spell Power",
                         "type": "Equipment",
-                        "value": "166"
-                    }
-                ],
-                "ml": 36,
-                "name": "Ruby of Combustion 166"
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Fire Spell Power",
-                        "type": "Equipment",
                         "value": "38"
                     }
                 ],
@@ -22419,20 +21967,6 @@
                 "name": "Ruby of Corrosion 153",
                 "quests": [
                     "Randall Lyric (Village of Tanaroa)"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Acid Spell Power",
-                        "type": "Equipment",
-                        "value": "166"
-                    }
-                ],
-                "ml": 36,
-                "name": "Ruby of Corrosion 166",
-                "quests": [
-                    "Randall Lyric (Gravenhollow)"
                 ]
             },
             {
@@ -22566,17 +22100,6 @@
                     {
                         "name": "Positive Spell Power",
                         "type": "Equipment",
-                        "value": "166"
-                    }
-                ],
-                "ml": 36,
-                "name": "Ruby of Devotion 166"
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Positive Spell Power",
-                        "type": "Equipment",
                         "value": "38"
                     }
                 ],
@@ -22683,17 +22206,6 @@
                 "quests": [
                     "Wake Me Up Inside"
                 ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Flaming",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 36,
-                "name": "Ruby of Flame (10d6)"
             },
             {
                 "affixes": [
@@ -22834,17 +22346,6 @@
                 "quests": [
                     "ToEE: Depths of the Temple"
                 ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Frost",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 36,
-                "name": "Ruby of Frost (10d6)"
             },
             {
                 "affixes": [
@@ -23046,17 +22547,6 @@
                 "quests": [
                     "Randall Lyric (Ludendorf City Hall)"
                 ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Cold Spell Power",
-                        "type": "Equipment",
-                        "value": "166"
-                    }
-                ],
-                "ml": 36,
-                "name": "Ruby of Glaciation 166"
             },
             {
                 "affixes": [
@@ -23293,17 +22783,6 @@
                     {
                         "name": "Force Spell Power",
                         "type": "Equipment",
-                        "value": "166"
-                    }
-                ],
-                "ml": 36,
-                "name": "Ruby of Impulse 166"
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Force Spell Power",
-                        "type": "Equipment",
                         "value": "38"
                     }
                 ],
@@ -23444,17 +22923,6 @@
                     {
                         "name": "Electric Spell Power",
                         "type": "Equipment",
-                        "value": "166"
-                    }
-                ],
-                "ml": 36,
-                "name": "Ruby of Magnetism 166"
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Electric Spell Power",
-                        "type": "Equipment",
                         "value": "38"
                     }
                 ],
@@ -23589,17 +23057,6 @@
                 "quests": [
                     "Randall Lyric (Morgrave University - Upper Commons)"
                 ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Negative Spell Power",
-                        "type": "Equipment",
-                        "value": "166"
-                    }
-                ],
-                "ml": 36,
-                "name": "Ruby of Nullification 166"
             },
             {
                 "affixes": [
@@ -23760,20 +23217,6 @@
                     {
                         "name": "Radiance",
                         "type": "Equipment",
-                        "value": "166"
-                    }
-                ],
-                "ml": 36,
-                "name": "Ruby of Radiance 166",
-                "quests": [
-                    "Randall Lyric (Gravenhollow)"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Radiance",
-                        "type": "Equipment",
                         "value": "38"
                     }
                 ],
@@ -23894,17 +23337,6 @@
                 "quests": [
                     "Randall Lyric (Outskirts of Myth Drannor)"
                 ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Reconstruction",
-                        "type": "Equipment",
-                        "value": "166"
-                    }
-                ],
-                "ml": 36,
-                "name": "Ruby of Reconstruction 166"
             },
             {
                 "affixes": [
@@ -24037,17 +23469,6 @@
                     {
                         "name": "Sonic Spell Power",
                         "type": "Equipment",
-                        "value": "166"
-                    }
-                ],
-                "ml": 36,
-                "name": "Ruby of Resonance 166"
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Sonic Spell Power",
-                        "type": "Equipment",
                         "value": "38"
                     }
                 ],
@@ -24112,17 +23533,6 @@
                 "quests": [
                     "DDO Store"
                 ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Electrifying",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 36,
-                "name": "Ruby of Shock (10d6)"
             },
             {
                 "affixes": [
@@ -28637,17 +28047,6 @@
                     {
                         "name": "Deadly",
                         "type": "Competence",
-                        "value": "12"
-                    }
-                ],
-                "ml": 36,
-                "name": "Topaz of Damage +12"
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Deadly",
-                        "type": "Competence",
                         "value": "3"
                     }
                 ],
@@ -29275,17 +28674,6 @@
                     {
                         "name": "Melee Power",
                         "type": "Enhancement",
-                        "value": "14"
-                    }
-                ],
-                "ml": 36,
-                "name": "Topaz of Melee Power +14"
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Melee Power",
-                        "type": "Enhancement",
                         "value": "2"
                     }
                 ],
@@ -29580,20 +28968,6 @@
                     {
                         "name": "Ranged Power",
                         "type": "Enhancement",
-                        "value": "14"
-                    }
-                ],
-                "ml": 36,
-                "name": "Topaz of Ranged Power +14",
-                "quests": [
-                    "Randall Lyric (Gravenhollow)"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Ranged Power",
-                        "type": "Enhancement",
                         "value": "2"
                     }
                 ],
@@ -29798,17 +29172,6 @@
                 "quests": [
                     "DDO Store"
                 ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Spell Penetration",
-                        "type": "Equipment",
-                        "value": "10"
-                    }
-                ],
-                "ml": 36,
-                "name": "Topaz of Spell Penetration +10"
             },
             {
                 "affixes": [
@@ -30125,17 +29488,6 @@
                 "quests": [
                     "Randall Lyric (Ludendorf City Hall)"
                 ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Wizardry",
-                        "type": "Enhancement",
-                        "value": "327"
-                    }
-                ],
-                "ml": 36,
-                "name": "Topaz of Wizardry +327"
             },
             {
                 "affixes": [

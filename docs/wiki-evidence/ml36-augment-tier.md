@@ -111,3 +111,43 @@ exact values, and upstream additionally supplies the acquisition quest we never 
 > released Epic gems; the other 86 are red links (unreleased) on `Lunar_and_Solar_Gems`.
 > `augment_tier_gap.json` and its 82 entries, `Solar Gem of Arcana (Epic)` included, are
 > retired. See [unreleased-epic-lunar-solar-gems.md](unreleased-epic-lunar-solar-gems.md).
+
+## Independent ML36 source transfer, November 29, 2026 (Pacific)
+
+Direct internal Chrome enumerated all 63 members of the terminal
+[ML36 category, revision 703932](https://ddowiki.com/?oldid=703932) and
+checked each current item infobox. All 63 are Common, Unbound, ML36. The
+individual revisions for the 57 transferred choices are in
+[src/ml36_stones.py](../../src/ml36_stones.py). The earlier harvested file
+remains historical comparison evidence. Four raw color menus remain in use
+for other tiers and the six held records.
+
+| Native color | Enumerated | Transferred | Held |
+|---|---:|---:|---|
+| Colorless | 26 | 26 | — |
+| Red | 14 | 14 | — |
+| Blue | 13 | 12 | [Protection](https://ddowiki.com/?oldid=738053) says Protection AC, with no explicit Deflection type |
+| Yellow | 10 | 5 | [Acid](https://ddowiki.com/?oldid=738347), [Cold](https://ddowiki.com/?oldid=738360), [Electric](https://ddowiki.com/?oldid=738383), [Fire](https://ddowiki.com/?oldid=738399), [Sonic](https://ddowiki.com/?oldid=738448) confirm 50 resistance but omit the stacking type |
+
+Nine infoboxes give Randall Lyric in Gravenhollow, for 48 Astral Shards or
+6,000 Mysterious Remnants. Seven are transferred; the held Fire and Sonic
+Topazes are the other two. The other 54 locations are blank. The four damage
+Rubies identify the on-hit enchantment and 10d6 dice. Their existing single
+presence credit is preserved. Impulse's item text specifies Force. The model
+continues to use its existing Force Spell Power alias; no additional damage
+channel is independently attributed from that tooltip.
+
+The .47 browser normalized [Sapphire of Dodge](https://ddowiki.com/?oldid=737996)
+and [Facet of Condensed Power](https://ddowiki.com/?oldid=737233) to flat 16
+and flat 10. Their verified grants are +16% Enhancement Dodge and a 10%
+Enhancement spell-point cost reduction. The build now emits those percentages.
+The earlier [#861](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/861)
+magnitude and type correction remains guarded.
+
+Changing Dodge's unit alone caused the Essence builder to withhold six automatic
+placements and lose sourced curve coverage in the manual bench. The retained
+[Dodge bonus ruling](essence-crafting.md#sweeping-the-bonus-type-pages-for-the-rest-2026-09-19-817)
+explicitly states percentages for Enhancement and Insight Essence Dodge.
+That receipt resolves this one mixed encoding for both builders. All 435
+automatic recipe identities and every placement, value curve, type, ML and
+eligibility flag are preserved. Pomura's separate lore-unit question remains open.
