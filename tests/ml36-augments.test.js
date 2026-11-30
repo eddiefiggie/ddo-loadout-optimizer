@@ -7,6 +7,18 @@ const { solveLexicographic } = require("../web/solver");
 atest("verified stones retain their units and stack by type in a pinned socket", async () => {
   const { dataset, highs } = await solveEnv();
   for (const [name, stat, type, value, unit, color] of [
+    ["Arrowbound Topaz", "Doubleshot", "Enhancement", 4, "pct", "Yellow"],
+    ["Legendary Arrowbound Topaz", "Doubleshot", "Enhancement", 8, "pct", "Yellow"],
+    ["Swordcrossed Topaz", "Doublestrike", "Enhancement", 6, "pct", "Yellow"],
+    ["Legendary Swordcrossed Topaz", "Doublestrike", "Enhancement", 15, "pct", "Yellow"],
+    ["The Art of Sabotage, Vol. 1", "Armor-Piercing", "Enhancement", 14, "pct", "Yellow"],
+    ["The Art of Sabotage, Vol. 3", "Armor-Piercing", "Enhancement", 22, "pct", "Yellow"],
+    ["Moment to Moment", "Action Boost Charges", "Enhancement", 1, "flat", "Yellow"],
+    ["Legendary Moment to Legendary Moment", "Action Boost Charges", "Enhancement", 3, "flat", "Yellow"],
+    ["Undying Sapphire", "Unconsciousness Range", "Enhancement", 65, "flat", "Blue"],
+    ["Legendary Undying Sapphire", "Unconsciousness Range", "Enhancement", 225, "flat", "Blue"],
+    ["Sapphire of Riposte", "Reflex Save", "Insight", 2, "flat", "Blue"],
+    ["Legendary Sapphire of Riposte", "Armor Class", "Insight", 6, "flat", "Blue"],
     ["Sapphire of Dodge +16%", "Dodge", "Enhancement", 16, "pct", "Blue"],
     ["Facet of Condensed Power", "Magical Efficiency", "Enhancement", 10, "pct", "Green"],
     ["Essence of Pomura's Memento", "Acid Lore", "Insight", 5, "pct", "Green"],

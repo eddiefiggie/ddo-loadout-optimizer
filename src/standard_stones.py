@@ -81,9 +81,9 @@ def choices():
         yield color, stone
 
 
-def apply(catalog):
+def apply(catalog, records=None):
     groups = {}
-    for color, stone in choices():
+    for color, stone in choices() if records is None else records:
         groups.setdefault(color, {})[stone["name"]] = stone
     for color, owned in groups.items():
         menu = catalog.setdefault(color + " Augment Slot", {"*": []})

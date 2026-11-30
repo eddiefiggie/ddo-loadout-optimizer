@@ -624,48 +624,6 @@
             {
                 "affixes": [
                     {
-                        "name": "Efficient Metamagic - Quicken",
-                        "type": "Enhancement",
-                        "value": "1"
-                    }
-                ],
-                "ml": 18,
-                "name": "How To Cast Fast",
-                "quests": [
-                    "Vecna Unleashed"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Efficient Metamagic - Quicken",
-                        "type": "Enhancement",
-                        "value": "3"
-                    }
-                ],
-                "ml": 32,
-                "name": "How To Cast Faster",
-                "quests": [
-                    "Vecna Unleashed"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Riposte",
-                        "type": "Insight",
-                        "value": "6"
-                    }
-                ],
-                "ml": 30,
-                "name": "Legendary Sapphire of Riposte",
-                "quests": [
-                    "ToEE: Depths of the Temple"
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Linguistics",
                         "type": "Untyped",
                         "value": "15"
@@ -673,20 +631,6 @@
                 ],
                 "ml": 30,
                 "name": "Legendary Silvertongue Sapphire",
-                "quests": [
-                    "The Isle of Dread"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Undying",
-                        "type": "Enhancement",
-                        "value": "225"
-                    }
-                ],
-                "ml": 30,
-                "name": "Legendary Undying Sapphire",
                 "quests": [
                     "The Isle of Dread"
                 ]
@@ -731,34 +675,6 @@
                 "name": "Sapphire of Crushing Wave Guard",
                 "quests": [
                     "Old Tomb, New Tenants"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Good Luck",
-                        "type": "Luck",
-                        "value": "1"
-                    }
-                ],
-                "ml": 4,
-                "name": "Sapphire of Good Luck +1 (named)",
-                "quests": [
-                    "The Haunting of Saltmarsh"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Good Luck",
-                        "type": "Luck",
-                        "value": "3"
-                    }
-                ],
-                "ml": 28,
-                "name": "Sapphire of Good Luck +3",
-                "quests": [
-                    "The Haunting of Saltmarsh"
                 ]
             },
             {
@@ -929,20 +845,6 @@
             {
                 "affixes": [
                     {
-                        "name": "Riposte",
-                        "type": "Insight",
-                        "value": "2"
-                    }
-                ],
-                "ml": 8,
-                "name": "Sapphire of Riposte",
-                "quests": [
-                    "ToEE: Depths of the Temple"
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Speed",
                         "type": "Enhancement",
                         "value": "30"
@@ -964,104 +866,6 @@
                 ],
                 "ml": 8,
                 "name": "Silvertongue Sapphire",
-                "quests": [
-                    "The Isle of Dread"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Fortitude Save",
-                        "type": "Resistance",
-                        "value": "8"
-                    }
-                ],
-                "ml": 18,
-                "name": "The Book of Defense: Fortitude",
-                "quests": [
-                    "Vecna Unleashed"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Reflex Save",
-                        "type": "Resistance",
-                        "value": "8"
-                    }
-                ],
-                "ml": 18,
-                "name": "The Book of Defense: Reflexes",
-                "quests": [
-                    "Vecna Unleashed"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Will Save",
-                        "type": "Resistance",
-                        "value": "8"
-                    }
-                ],
-                "ml": 18,
-                "name": "The Book of Defense: Willpower",
-                "quests": [
-                    "Vecna Unleashed"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Fortitude Save",
-                        "type": "Resistance",
-                        "value": "12"
-                    }
-                ],
-                "ml": 32,
-                "name": "The Legendary Book of Defense: Fortitude",
-                "quests": [
-                    "Vecna Unleashed"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Reflex Save",
-                        "type": "Resistance",
-                        "value": "12"
-                    }
-                ],
-                "ml": 32,
-                "name": "The Legendary Book of Defense: Reflexes",
-                "quests": [
-                    "Vecna Unleashed"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Will Save",
-                        "type": "Resistance",
-                        "value": "12"
-                    }
-                ],
-                "ml": 32,
-                "name": "The Legendary Book of Defense: Willpower",
-                "quests": [
-                    "Vecna Unleashed"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Undying",
-                        "type": "Enhancement",
-                        "value": "65"
-                    }
-                ],
-                "ml": 8,
-                "name": "Undying Sapphire",
                 "quests": [
                     "The Isle of Dread"
                 ]
@@ -13945,62 +13749,6 @@
             {
                 "affixes": [
                     {
-                        "name": "Dragon Bane",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 18,
-                "name": "A History of Draconic Interference",
-                "quests": [
-                    "Vecna Unleashed"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Dragon Bane",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 32,
-                "name": "A Legendary History of Draconic Interference",
-                "quests": [
-                    "Vecna Unleashed"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Magical Beast Bane",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 18,
-                "name": "Bestiary of the Planes",
-                "quests": [
-                    "Vecna Unleashed"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Potency",
-                        "type": "Equipment",
-                        "value": "41"
-                    }
-                ],
-                "ml": 8,
-                "name": "Coalescent Ruby",
-                "quests": [
-                    "The Isle of Dread"
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Adamantine",
                         "type": "Bool",
                         "value": 1
@@ -14020,72 +13768,6 @@
                 "name": "Deconstructor",
                 "quests": [
                     "Brothers of the Forge"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Undead Bane",
-                        "type": "Bool",
-                        "value": 1
-                    },
-                    {
-                        "name": "Ghost Touch",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 18,
-                "name": "Encyclopedia of the Dead, Vol. 1",
-                "quests": [
-                    "Vecna Unleashed"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Undead Bane",
-                        "type": "Bool",
-                        "value": 1
-                    },
-                    {
-                        "name": "Ghost Touch",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 32,
-                "name": "Encyclopedia of the Dead, Vol. 3",
-                "quests": [
-                    "Vecna Unleashed"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Magical Beast Bane",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 32,
-                "name": "Legendary Bestiary of the Planes",
-                "quests": [
-                    "Vecna Unleashed"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Potency",
-                        "type": "Equipment",
-                        "value": "100"
-                    }
-                ],
-                "ml": 30,
-                "name": "Legendary Coalescent Ruby",
-                "quests": [
-                    "The Isle of Dread"
                 ]
             },
             {
@@ -14349,48 +14031,6 @@
             {
                 "affixes": [
                     {
-                        "name": "Adamantine",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 8,
-                "name": "Ruby of Adamantine Arms",
-                "quests": [
-                    "DDO Store"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Bludgeoning Type Bypass",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 1,
-                "name": "Ruby of Bludgeoning Blows",
-                "quests": [
-                    "Lahar"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Chaotic Aligned",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 4,
-                "name": "Ruby of Chaos",
-                "quests": [
-                    "DDO Store"
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "upgrade a weapon with a dark, insidious power deep within. Occasionally, this power lashes out violently at enemies and attempts to disintegrate them",
                         "type": "Bool",
                         "value": 1
@@ -14400,20 +14040,6 @@
                 "name": "Ruby of Disintegration",
                 "quests": [
                     "Wake Me Up Inside"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Evil Aligned",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 4,
-                "name": "Ruby of Evil",
-                "quests": [
-                    "DDO Store"
                 ]
             },
             {
@@ -14461,20 +14087,6 @@
                 "name": "Ruby of Ghostbane",
                 "quests": [
                     "Joe Candymaker"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Good Aligned",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 4,
-                "name": "Ruby of Good",
-                "quests": [
-                    "DDO Store"
                 ]
             },
             {
@@ -14570,20 +14182,6 @@
             {
                 "affixes": [
                     {
-                        "name": "Cold Iron",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 8,
-                "name": "Ruby of Iron Blows",
-                "quests": [
-                    "DDO Store"
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Maiming",
                         "type": "Bool",
                         "value": 1
@@ -14598,34 +14196,6 @@
             {
                 "affixes": [
                     {
-                        "name": "Lawful Aligned",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 4,
-                "name": "Ruby of Order",
-                "quests": [
-                    "DDO Store"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Piercing Type Bypass",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 1,
-                "name": "Ruby of Piercing Precision",
-                "quests": [
-                    "Lahar"
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Shocking Blast",
                         "type": "Bool",
                         "value": 1
@@ -14635,34 +14205,6 @@
                 "name": "Ruby of Shocking Blast",
                 "quests": [
                     "ToEE: Depths of the Temple"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Silver",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 8,
-                "name": "Ruby of Silvered Strikes",
-                "quests": [
-                    "DDO Store"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Slashing Type Bypass",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 1,
-                "name": "Ruby of Slashing Strikes",
-                "quests": [
-                    "Lahar"
                 ]
             },
             {
@@ -14904,34 +14446,6 @@
                 "name": "The Eye of Shavarath",
                 "quests": [
                     "Three Paths to Battle"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Construct Bane",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 18,
-                "name": "The Finite Limits of Construction",
-                "quests": [
-                    "Vecna Unleashed"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Construct Bane",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 32,
-                "name": "The Infinite Limits of Construction",
-                "quests": [
-                    "Vecna Unleashed"
                 ]
             }
         ]
@@ -15869,20 +15383,6 @@
             {
                 "affixes": [
                     {
-                        "name": "Doubleshot",
-                        "type": "Enhancement",
-                        "value": "4"
-                    }
-                ],
-                "ml": 8,
-                "name": "Arrowbound Topaz",
-                "quests": [
-                    "The Isle of Dread"
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Efficient Metamagic - Empower",
                         "type": "Enhancement",
                         "value": "4"
@@ -15967,188 +15467,6 @@
                 "name": "Essence of the Nullscale Armor",
                 "quests": [
                     "Soulforge"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Wild Empathy Charges",
-                        "type": "Enhancement",
-                        "value": "1"
-                    }
-                ],
-                "ml": 18,
-                "name": "Guide to Animal Handling",
-                "quests": [
-                    "Vecna Unleashed"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Doubleshot",
-                        "type": "Enhancement",
-                        "value": "8"
-                    }
-                ],
-                "ml": 30,
-                "name": "Legendary Arrowbound Topaz",
-                "quests": [
-                    "The Isle of Dread"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Wild Empathy Charges",
-                        "type": "Enhancement",
-                        "value": "3"
-                    }
-                ],
-                "ml": 32,
-                "name": "Legendary Guide to Animal Handling",
-                "quests": [
-                    "Vecna Unleashed"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Action Boost Charges",
-                        "type": "Untyped",
-                        "value": "3"
-                    }
-                ],
-                "ml": 32,
-                "name": "Legendary Moment to Legendary Moment",
-                "quests": [
-                    "Vecna Unleashed"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Doublestrike",
-                        "type": "Enhancement",
-                        "value": "15"
-                    }
-                ],
-                "ml": 30,
-                "name": "Legendary Swordcrossed Topaz",
-                "quests": [
-                    "The Isle of Dread"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Action Boost Charges",
-                        "type": "Untyped",
-                        "value": "1"
-                    }
-                ],
-                "ml": 18,
-                "name": "Moment to Moment",
-                "quests": [
-                    "Vecna Unleashed"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Doublestrike",
-                        "type": "Enhancement",
-                        "value": "6"
-                    }
-                ],
-                "ml": 8,
-                "name": "Swordcrossed Topaz",
-                "quests": [
-                    "The Isle of Dread"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Assassinate",
-                        "type": "Enhancement",
-                        "value": "10"
-                    }
-                ],
-                "ml": 18,
-                "name": "The Art of Persuasion, Vol. 1",
-                "quests": [
-                    "Vecna Unleashed"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Assassinate",
-                        "type": "Enhancement",
-                        "value": "16"
-                    }
-                ],
-                "ml": 32,
-                "name": "The Art of Persuasion, Vol. 3",
-                "quests": [
-                    "Vecna Unleashed"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Armor-Piercing",
-                        "type": "Enhancement",
-                        "value": "14"
-                    }
-                ],
-                "ml": 18,
-                "name": "The Art of Sabotage, Vol. 1",
-                "quests": [
-                    "Vecna Unleashed"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Armor-Piercing",
-                        "type": "Enhancement",
-                        "value": "22"
-                    }
-                ],
-                "ml": 32,
-                "name": "The Art of Sabotage, Vol. 3",
-                "quests": [
-                    "Vecna Unleashed"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Abjuration Focus",
-                        "type": "Equipment",
-                        "value": "5"
-                    }
-                ],
-                "ml": 16,
-                "name": "Topaz of Abjuration",
-                "quests": [
-                    "DDO Store"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Abjuration Focus",
-                        "type": "Equipment",
-                        "value": "8"
-                    }
-                ],
-                "ml": 30,
-                "name": "Topaz of Abjuration Power",
-                "quests": [
-                    "The Isle of Dread"
                 ]
             },
             {
@@ -16456,34 +15774,6 @@
             {
                 "affixes": [
                     {
-                        "name": "Conjuration Focus",
-                        "type": "Equipment",
-                        "value": "5"
-                    }
-                ],
-                "ml": 16,
-                "name": "Topaz of Conjuration",
-                "quests": [
-                    "DDO Store"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Conjuration Focus",
-                        "type": "Equipment",
-                        "value": "8"
-                    }
-                ],
-                "ml": 30,
-                "name": "Topaz of Conjured Power",
-                "quests": [
-                    "The Isle of Dread"
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Electric Resistance",
                         "type": "Enhancement",
                         "value": "10"
@@ -16617,62 +15907,6 @@
                 ],
                 "ml": 36,
                 "name": "Topaz of Electric Resistance 50"
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Enchantment Focus",
-                        "type": "Equipment",
-                        "value": "8"
-                    }
-                ],
-                "ml": 30,
-                "name": "Topaz of Enchanted Power",
-                "quests": [
-                    "The Isle of Dread"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Enchantment Focus",
-                        "type": "Equipment",
-                        "value": "5"
-                    }
-                ],
-                "ml": 16,
-                "name": "Topaz of Enchantment",
-                "quests": [
-                    "DDO Store"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Evocation Focus",
-                        "type": "Equipment",
-                        "value": "5"
-                    }
-                ],
-                "ml": 16,
-                "name": "Topaz of Evocation",
-                "quests": [
-                    "DDO Store"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Evocation Focus",
-                        "type": "Equipment",
-                        "value": "8"
-                    }
-                ],
-                "ml": 30,
-                "name": "Topaz of Evocation Power",
-                "quests": [
-                    "The Isle of Dread"
-                ]
             },
             {
                 "affixes": [
@@ -16817,132 +16051,6 @@
             {
                 "affixes": [
                     {
-                        "name": "Abjuration Focus",
-                        "type": "Equipment",
-                        "value": "6"
-                    }
-                ],
-                "ml": 24,
-                "name": "Topaz of Greater Abjuration",
-                "quests": [
-                    "Agate Twistiron"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Conjuration Focus",
-                        "type": "Equipment",
-                        "value": "6"
-                    }
-                ],
-                "ml": 24,
-                "name": "Topaz of Greater Conjuration",
-                "quests": [
-                    "Agate Twistiron"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Enchantment Focus",
-                        "type": "Equipment",
-                        "value": "6"
-                    }
-                ],
-                "ml": 24,
-                "name": "Topaz of Greater Enchantment",
-                "quests": [
-                    "Agate Twistiron"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Evocation Focus",
-                        "type": "Equipment",
-                        "value": "6"
-                    }
-                ],
-                "ml": 24,
-                "name": "Topaz of Greater Evocation",
-                "quests": [
-                    "Agate Twistiron"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Illusion Focus",
-                        "type": "Equipment",
-                        "value": "6"
-                    }
-                ],
-                "ml": 24,
-                "name": "Topaz of Greater Illusion",
-                "quests": [
-                    "Agate Twistiron"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Necromancy Focus",
-                        "type": "Equipment",
-                        "value": "6"
-                    }
-                ],
-                "ml": 24,
-                "name": "Topaz of Greater Necromancy",
-                "quests": [
-                    "Agate Twistiron"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Transmutation Focus",
-                        "type": "Equipment",
-                        "value": "6"
-                    }
-                ],
-                "ml": 24,
-                "name": "Topaz of Greater Transmutation",
-                "quests": [
-                    "Agate Twistiron"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Illusion Focus",
-                        "type": "Equipment",
-                        "value": "5"
-                    }
-                ],
-                "ml": 16,
-                "name": "Topaz of Illusion",
-                "quests": [
-                    "DDO Store"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Illusion Focus",
-                        "type": "Equipment",
-                        "value": "8"
-                    }
-                ],
-                "ml": 30,
-                "name": "Topaz of Illusory Power",
-                "quests": [
-                    "The Isle of Dread"
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Lesser Dragonmark Charges",
                         "type": "Untyped",
                         "value": "1"
@@ -16980,34 +16088,6 @@
                 "name": "Topaz of Minor Smiting",
                 "quests": [
                     "Danger at Dunwater"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Necromancy Focus",
-                        "type": "Equipment",
-                        "value": "5"
-                    }
-                ],
-                "ml": 16,
-                "name": "Topaz of Necromancy",
-                "quests": [
-                    "DDO Store"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Necromancy Focus",
-                        "type": "Equipment",
-                        "value": "8"
-                    }
-                ],
-                "ml": 30,
-                "name": "Topaz of Necromantic Power",
-                "quests": [
-                    "The Isle of Dread"
                 ]
             },
             {
@@ -17302,34 +16382,6 @@
                 "name": "Topaz of Sonic Resistance 50",
                 "quests": [
                     "Randall Lyric (Gravenhollow)"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Transmutation Focus",
-                        "type": "Equipment",
-                        "value": "5"
-                    }
-                ],
-                "ml": 16,
-                "name": "Topaz of Transmutation",
-                "quests": [
-                    "DDO Store"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Transmutation Focus",
-                        "type": "Equipment",
-                        "value": "8"
-                    }
-                ],
-                "ml": 30,
-                "name": "Topaz of Transmuted Power",
-                "quests": [
-                    "The Isle of Dread"
                 ]
             }
         ]
