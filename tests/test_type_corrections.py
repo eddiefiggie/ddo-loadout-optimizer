@@ -143,18 +143,7 @@ def test_the_shipped_shard_carries_its_wiki_evidence():
             assert str(e["value"]) in e["tooltip"], (
                 f"{record}: the binding value {e['value']!r} does not appear in "
                 f"the recorded tooltip")
-    assert entries_seen >= 2, "the shipped shard lost its Moment to Moment entries"
-
-
-def test_the_moment_corrections_are_the_ones_we_verified():
-    loaded = type_corrections.load(SHARD)
-    legendary = loaded["Legendary Moment to Legendary Moment"][0]
-    assert (legendary["name"], legendary["from"], legendary["to"],
-            legendary["value"]) == ("Action Boost Charges", "Untyped",
-                                    "Enhancement", "3")
-    heroic = loaded["Moment to Moment"][0]
-    assert (heroic["from"], heroic["to"], heroic["value"]) == (
-        "Untyped", "Enhancement", "1")
+    assert entries_seen, "expected active corrections"
 
 
 # --- #374/U4: retirement, and what a retirement must prove -------------------
@@ -258,20 +247,10 @@ def test_374_a_retired_correction_is_one_upstream_actually_adopted():
     assert checked, "no retired entry was compared — the check must not pass vacuously"
 
 
-def test_374_the_moment_corrections_are_still_live_because_upstream_kept_the_bug():
-    """Both #259 entries are load-bearing after the refresh, stated as the fact
-    that makes them so: the augment pool still types the charges `Untyped`.
-
-    Asserts PRESENCE, not exclusivity. This used to pin the shard's whole key set,
-    which was accurate while the #259 pair were the only survivors of the #374
-    retirement — but #379 added six `Elemental Resistance` corrections, and an
-    exclusivity assertion would have failed for a reason that has nothing to do
-    with what this test is about."""
+def test_moment_charges_are_typed_by_the_individual_source():
+    from src import individual_stones
     loaded = type_corrections.load(SHARD)
-    assert {"Moment to Moment", "Legendary Moment to Legendary Moment"} <= set(loaded), \
-        sorted(loaded)
-    raw = _raw_affixes()
-    for value in ("1", "3"):
-        assert [a for a in raw if a.get("name") == "Action Boost Charges"
-                and str(a.get("type")) == "Untyped" and str(a.get("value")) == value], \
-            f"expected an Untyped Action Boost Charges +{value} still in raw"
+    stones = {row["name"]: row for _, row in individual_stones.choices()}
+    for name, value in (("Moment to Moment", "1"), ("Legendary Moment to Legendary Moment", "3")):
+        assert name not in loaded
+        assert stones[name]["affixes"] == [{"name": "Action Boost Charges", "type": "Enhancement", "value": value}]
