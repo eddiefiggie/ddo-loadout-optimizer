@@ -17,6 +17,7 @@ the names of mapped templates whose calls were unreadable.
 """
 from __future__ import annotations
 
+import csv
 import json
 import os
 
@@ -124,12 +125,28 @@ def _merge(gp, ours, stats):
     return result + [{"name": n, "type": t, "value": v} for n, t, v in pending], ours
 
 
+def _charge_tiers():
+    path = os.path.join(os.path.dirname(SHARD_PATH), "rune_arm_charge_tiers.csv")
+    with open(path, encoding="utf-8", newline="") as stream:
+        return {(r["path"], int(r["minimum_level"])): (int(r["legacy_affix_index"]), r["maximum_charge_tier"])
+                for r in csv.DictReader(stream) if r["legacy_affix_index"]}
+
+
 def apply(raw_items, shard: dict, switched=SWITCHED):
     recs = shard.get("records") or {}
     stats = {"families": list(switched), "records": 0, "kept_whole": 0, "replaced": 0, "added": 0,
              "unchanged": 0, "problems": []}
     out = []
+    tiers = _charge_tiers()
     for it in raw_items:
+        charge = tiers.get((it.get("url"), it.get("ml")))
+        if charge:
+            index, tier = charge
+            affixes = list(it.get("affixes") or [])
+            if index > len(affixes) or any(a["name"] == "Maximum Charge Tier" for a in affixes):
+                raise ValueError(f"Recheck maximum charge tier placement for {it['name']}")
+            affixes.insert(index, {"name": "Maximum Charge Tier", "type": "Untyped", "value": tier})
+            it = dict(it, affixes=affixes)
         if it.get("slot") not in switched:
             out.append(it)
             continue
