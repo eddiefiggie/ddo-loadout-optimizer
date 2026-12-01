@@ -155,7 +155,8 @@ def generate_registries(items=None, crafting=None, sets=None):
                             | {"Nearly Finished", "Almost There", "Dolorous (Accessory)", "Melancholic (Accessory)", "Miserable (Weapon)", LEGENDARY_GREEN_STEEL_KEYS["accessory", 1]})
     if use_shipped_menus:
         from src import spell_rolls, upgraded_items, shadowfell_gianthold_rolls
-        crafting_slots = sorted(set(crafting_slots) | {spell_rolls.SPELL_POWER, upgraded_items.POOL_KEY, shadowfell_gianthold_rolls.ABILITY})
+        crafting_slots = sorted(set(crafting_slots) | {spell_rolls.SPELL_POWER, upgraded_items.POOL_KEY,
+            shadowfell_gianthold_rolls.ABILITY, shadowfell_gianthold_rolls.KIT})
     # Augment names live in the "<Color> Augment Slot" crafting pools.
     augments = set()
     if isinstance(crafting, dict):

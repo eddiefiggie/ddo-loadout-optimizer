@@ -1,4 +1,568 @@
 {
+    "Active": {
+        "*": [
+            {
+                "affixes": [
+                    {
+                        "name": "Animal Growth - 1 Charges",
+                        "type": "Bool",
+                        "value": 1
+                    }
+                ],
+                "ml": 26,
+                "name": "Green Steel Augment: Animal Growth",
+                "quests": [
+                    "Altar of Fecundity"
+                ]
+            },
+            {
+                "affixes": [
+                    {
+                        "name": "Animate Ally - 2 Charges",
+                        "type": "Bool",
+                        "value": 1
+                    }
+                ],
+                "ml": 26,
+                "name": "Green Steel Augment: Animate Ally",
+                "quests": [
+                    "Altar of Fecundity"
+                ]
+            },
+            {
+                "affixes": [
+                    {
+                        "name": "Blood Feast - 1 Charges",
+                        "type": "Bool",
+                        "value": 1
+                    }
+                ],
+                "ml": 26,
+                "name": "Green Steel Augment: Blood Feast",
+                "quests": [
+                    "Altar of Fecundity"
+                ]
+            },
+            {
+                "affixes": [
+                    {
+                        "name": "Call Kindred Being - 1 Charges (Armor only)",
+                        "type": "Bool",
+                        "value": 1
+                    }
+                ],
+                "ml": 26,
+                "name": "Green Steel Augment: Call Kindred Being (Armor)",
+                "quests": [
+                    "Altar of Fecundity"
+                ]
+            },
+            {
+                "affixes": [
+                    {
+                        "name": "Call Kindred Being - 1 Charges (Dream Reaver only)",
+                        "type": "Bool",
+                        "value": 1
+                    }
+                ],
+                "ml": 26,
+                "name": "Green Steel Augment: Call Kindred Being (Dream Reaver)",
+                "quests": [
+                    "Altar of Fecundity"
+                ]
+            },
+            {
+                "affixes": [
+                    {
+                        "name": "Call Kindred Being - 1 Charges (Gargoyle only)",
+                        "type": "Bool",
+                        "value": 1
+                    }
+                ],
+                "ml": 26,
+                "name": "Green Steel Augment: Call Kindred Being (Gargoyle)",
+                "quests": [
+                    "Altar of Fecundity"
+                ]
+            },
+            {
+                "affixes": [
+                    {
+                        "name": "Call Kindred Being - 1 Charges (Golem only)",
+                        "type": "Bool",
+                        "value": 1
+                    }
+                ],
+                "ml": 26,
+                "name": "Green Steel Augment: Call Kindred Being (Golem)",
+                "quests": [
+                    "Altar of Fecundity"
+                ]
+            },
+            {
+                "affixes": [
+                    {
+                        "name": "Call Kindred Being - 1 Charges (Lich only)",
+                        "type": "Bool",
+                        "value": 1
+                    }
+                ],
+                "ml": 26,
+                "name": "Green Steel Augment: Call Kindred Being (Lich)",
+                "quests": [
+                    "Altar of Fecundity"
+                ]
+            },
+            {
+                "affixes": [
+                    {
+                        "name": "Call Kindred Being - 1 Charges (Meteor Swarm only)",
+                        "type": "Bool",
+                        "value": 1
+                    }
+                ],
+                "ml": 26,
+                "name": "Green Steel Augment: Call Kindred Being (Meteor Swarm)",
+                "quests": [
+                    "Altar of Fecundity"
+                ]
+            },
+            {
+                "affixes": [
+                    {
+                        "name": "Call Kindred Being - 1 Charges (Succubus only)",
+                        "type": "Bool",
+                        "value": 1
+                    }
+                ],
+                "ml": 26,
+                "name": "Green Steel Augment: Call Kindred Being (Succubus)",
+                "quests": [
+                    "Altar of Fecundity"
+                ]
+            },
+            {
+                "affixes": [
+                    {
+                        "name": "Chaotic Weapons - 1 Charges",
+                        "type": "Bool",
+                        "value": 1
+                    }
+                ],
+                "ml": 26,
+                "name": "Green Steel Augment: Chaotic Weapons",
+                "quests": [
+                    "Altar of Fecundity"
+                ]
+            },
+            {
+                "affixes": [
+                    {
+                        "name": "Cometfall - 2 Charges",
+                        "type": "Bool",
+                        "value": 1
+                    }
+                ],
+                "ml": 26,
+                "name": "Green Steel Augment: Cometfall",
+                "quests": [
+                    "Altar of Fecundity"
+                ]
+            },
+            {
+                "affixes": [
+                    {
+                        "name": "Conjure Bolts - 2 Charges",
+                        "type": "Bool",
+                        "value": 1
+                    }
+                ],
+                "ml": 26,
+                "name": "Green Steel Augment: Conjure Bolts",
+                "quests": [
+                    "Altar of Fecundity"
+                ]
+            },
+            {
+                "affixes": [
+                    {
+                        "name": "Dark Discorporation - 1 Charges",
+                        "type": "Bool",
+                        "value": 1
+                    }
+                ],
+                "ml": 26,
+                "name": "Green Steel Augment: Dark Discorporation",
+                "quests": [
+                    "Altar of Fecundity"
+                ]
+            },
+            {
+                "affixes": [
+                    {
+                        "name": "Displacement - 2 Charges",
+                        "type": "Bool",
+                        "value": 1
+                    }
+                ],
+                "ml": 26,
+                "name": "Green Steel Augment: Displacement",
+                "quests": [
+                    "Altar of Fecundity"
+                ]
+            },
+            {
+                "affixes": [
+                    {
+                        "name": "Evil Weapons - 1 Charges",
+                        "type": "Bool",
+                        "value": 1
+                    }
+                ],
+                "ml": 26,
+                "name": "Green Steel Augment: Evil Weapons",
+                "quests": [
+                    "Altar of Fecundity"
+                ]
+            },
+            {
+                "affixes": [
+                    {
+                        "name": "Flame Arrow - 1 Charges (Arrows only)",
+                        "type": "Bool",
+                        "value": 1
+                    }
+                ],
+                "ml": 26,
+                "name": "Green Steel Augment: Flame Arrow (Arrows)",
+                "quests": [
+                    "Altar of Fecundity"
+                ]
+            },
+            {
+                "affixes": [
+                    {
+                        "name": "Food for Thought - 1 Charges",
+                        "type": "Bool",
+                        "value": 1
+                    }
+                ],
+                "ml": 26,
+                "name": "Green Steel Augment: Food for Thought",
+                "quests": [
+                    "Altar of Fecundity"
+                ]
+            },
+            {
+                "affixes": [
+                    {
+                        "name": "Good Weapons - 1 Charges",
+                        "type": "Bool",
+                        "value": 1
+                    }
+                ],
+                "ml": 26,
+                "name": "Green Steel Augment: Good Weapons",
+                "quests": [
+                    "Altar of Fecundity"
+                ]
+            },
+            {
+                "affixes": [
+                    {
+                        "name": "Greater Vigor, Mass - 3 Charges",
+                        "type": "Bool",
+                        "value": 1
+                    }
+                ],
+                "ml": 26,
+                "name": "Green Steel Augment: Greater Vigor, Mass",
+                "quests": [
+                    "Altar of Fecundity"
+                ]
+            },
+            {
+                "affixes": [
+                    {
+                        "name": "Haste - 3 Charges",
+                        "type": "Bool",
+                        "value": 1
+                    }
+                ],
+                "ml": 26,
+                "name": "Green Steel Augment: Haste",
+                "quests": [
+                    "Altar of Fecundity"
+                ]
+            },
+            {
+                "affixes": [
+                    {
+                        "name": "Lawful Weapons - 1 Charges",
+                        "type": "Bool",
+                        "value": 1
+                    }
+                ],
+                "ml": 26,
+                "name": "Green Steel Augment: Lawful Weapons",
+                "quests": [
+                    "Altar of Fecundity"
+                ]
+            },
+            {
+                "affixes": [
+                    {
+                        "name": "Nightshield - 1 Charges",
+                        "type": "Bool",
+                        "value": 1
+                    }
+                ],
+                "ml": 26,
+                "name": "Green Steel Augment: Nightshield",
+                "quests": [
+                    "Altar of Fecundity"
+                ]
+            },
+            {
+                "affixes": [
+                    {
+                        "name": "Panacea - 3 Charges",
+                        "type": "Bool",
+                        "value": 1
+                    }
+                ],
+                "ml": 26,
+                "name": "Green Steel Augment: Panacea",
+                "quests": [
+                    "Altar of Fecundity"
+                ]
+            },
+            {
+                "affixes": [
+                    {
+                        "name": "Polar Ray - 3 Charges",
+                        "type": "Bool",
+                        "value": 1
+                    }
+                ],
+                "ml": 26,
+                "name": "Green Steel Augment: Polar Ray",
+                "quests": [
+                    "Altar of Fecundity"
+                ]
+            },
+            {
+                "affixes": [
+                    {
+                        "name": "Protection from Elements, Mass - 2 Charges",
+                        "type": "Bool",
+                        "value": 1
+                    }
+                ],
+                "ml": 26,
+                "name": "Green Steel Augment: Protection from Elements, Mass",
+                "quests": [
+                    "Altar of Fecundity"
+                ]
+            },
+            {
+                "affixes": [
+                    {
+                        "name": "Quench - 3 Charges",
+                        "type": "Bool",
+                        "value": 1
+                    }
+                ],
+                "ml": 26,
+                "name": "Green Steel Augment: Quench",
+                "quests": [
+                    "Altar of Fecundity"
+                ]
+            },
+            {
+                "affixes": [
+                    {
+                        "name": "Radiant Forcefield - 1 Charges",
+                        "type": "Bool",
+                        "value": 1
+                    }
+                ],
+                "ml": 26,
+                "name": "Green Steel Augment: Radiant Forcefield",
+                "quests": [
+                    "Altar of Fecundity"
+                ]
+            },
+            {
+                "affixes": [
+                    {
+                        "name": "Reincarnate - 1 Charges",
+                        "type": "Bool",
+                        "value": 1
+                    }
+                ],
+                "ml": 26,
+                "name": "Green Steel Augment: Reincarnate",
+                "quests": [
+                    "Altar of Fecundity"
+                ]
+            },
+            {
+                "affixes": [
+                    {
+                        "name": "Restoration - 2 Charges",
+                        "type": "Bool",
+                        "value": 1
+                    }
+                ],
+                "ml": 26,
+                "name": "Green Steel Augment: Restoration",
+                "quests": [
+                    "Altar of Fecundity"
+                ]
+            },
+            {
+                "affixes": [
+                    {
+                        "name": "Sigil of Battering Spellcraft - 3 Charges (Rank 2)",
+                        "type": "Bool",
+                        "value": 1
+                    }
+                ],
+                "ml": 26,
+                "name": "Green Steel Augment: Sigil of Battering Spellcraft",
+                "quests": [
+                    "Altar of Fecundity"
+                ]
+            },
+            {
+                "affixes": [
+                    {
+                        "name": "Sigil of Energy Negation - 3 Charges (Rank 3)",
+                        "type": "Bool",
+                        "value": 1
+                    }
+                ],
+                "ml": 26,
+                "name": "Green Steel Augment: Sigil of Energy Negation",
+                "quests": [
+                    "Altar of Fecundity"
+                ]
+            },
+            {
+                "affixes": [
+                    {
+                        "name": "Sigil of Lifeshielding - 3 Charges (Rank 2)",
+                        "type": "Bool",
+                        "value": 1
+                    }
+                ],
+                "ml": 26,
+                "name": "Green Steel Augment: Sigil of Lifeshielding",
+                "quests": [
+                    "Altar of Fecundity"
+                ]
+            },
+            {
+                "affixes": [
+                    {
+                        "name": "Sigil of Warding - 3 Charges (Rank 3)",
+                        "type": "Bool",
+                        "value": 1
+                    }
+                ],
+                "ml": 26,
+                "name": "Green Steel Augment: Sigil of Warding",
+                "quests": [
+                    "Altar of Fecundity"
+                ]
+            },
+            {
+                "affixes": [
+                    {
+                        "name": "Stormrage - 1 Charges",
+                        "type": "Bool",
+                        "value": 1
+                    }
+                ],
+                "ml": 26,
+                "name": "Green Steel Augment: Stormrage",
+                "quests": [
+                    "Altar of Fecundity"
+                ]
+            },
+            {
+                "affixes": [
+                    {
+                        "name": "Summon a cosmetic-only frog \u2014 1 Charge (Recharged/Day:1)",
+                        "type": "Bool",
+                        "value": 1
+                    }
+                ],
+                "ml": 26,
+                "name": "Green Steel Augment: Summon Frog",
+                "quests": [
+                    "Altar of Fecundity"
+                ]
+            },
+            {
+                "affixes": [
+                    {
+                        "name": "Tenacious Pack - 1 Charges",
+                        "type": "Bool",
+                        "value": 1
+                    }
+                ],
+                "ml": 26,
+                "name": "Green Steel Augment: Tenacious Pack",
+                "quests": [
+                    "Altar of Fecundity"
+                ]
+            },
+            {
+                "affixes": [
+                    {
+                        "name": "You Cannot Evade Me - 1 Charges",
+                        "type": "Bool",
+                        "value": 1
+                    }
+                ],
+                "ml": 26,
+                "name": "Green Steel Augment: You Cannot Evade Me",
+                "quests": [
+                    "Altar of Fecundity"
+                ]
+            },
+            {
+                "affixes": [
+                    {
+                        "name": "Your Flesh is Weak - 1 Charges",
+                        "type": "Bool",
+                        "value": 1
+                    }
+                ],
+                "ml": 26,
+                "name": "Green Steel Augment: Your Flesh is Weak",
+                "quests": [
+                    "Altar of Fecundity"
+                ]
+            },
+            {
+                "affixes": [
+                    {
+                        "name": "Your Will is Mine - 1 Charges",
+                        "type": "Bool",
+                        "value": 1
+                    }
+                ],
+                "ml": 26,
+                "name": "Green Steel Augment: Your Will is Mine",
+                "quests": [
+                    "Altar of Fecundity"
+                ]
+            }
+        ]
+    },
     "Blue Augment Slot": {
         "*": [
             {
