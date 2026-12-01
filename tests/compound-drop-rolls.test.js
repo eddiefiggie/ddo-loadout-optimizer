@@ -10,7 +10,7 @@ const { equippedEntries, prescriptions } = require("../web/farming");
 
 atest("each verified physical roll grants all three stats with a single placement", async () => {
   const { dataset, highs } = await solveEnv();
-  const hosts = dataset.items.filter(h => h.roll_groups?.some(g => g.options.some(o => o.affixes)));
+  const hosts = dataset.items.filter(h => h.roll_groups?.some(g => g.options.some(o => ["Speed", "Resistance"].includes(o.roll_name))));
   assert.equal(hosts.length, 36);
   for (const h of hosts) {
     const speed = h.variant_id.startsWith("Skullduggery Kit");

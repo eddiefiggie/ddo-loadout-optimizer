@@ -48,5 +48,11 @@ def apply(catalog):
         for ml in levels:
             title = f"{host} (level {ml})"
             options = pool.get(title, []) + verified_options(host, ml)
-            pool[title] = sorted(options, key=lambda row: row["affixes"][0]["name"])
+            if host == "Magistrate's Scepter":
+                epic = ml >= 20
+                options.append({"roll_name": "Riposte", "effect_detail": f"{8 if epic else 5}d4 retaliation when missed",
+                                "affixes": [{"name": stat, "type": "Insight",
+                                             "value": str(4 if epic else 3 if stat == "Armor Class" else 2)}
+                                            for stat in ("Armor Class", "Fortitude Save", "Reflex Save", "Will Save")]})
+            pool[title] = sorted(options, key=lambda row: row.get("roll_name") or row["affixes"][0]["name"])
         catalog[label] = dict(sorted(pool.items()))

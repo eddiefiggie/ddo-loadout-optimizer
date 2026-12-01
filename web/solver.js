@@ -1107,7 +1107,9 @@ function buildProgram(model) {
         extraVars.push(n);
         const placement = opt.affixes ? {name: opt.roll_name, affixes: grants} :
           {stat: opt.stat, bonus_type: opt.bonus_type, value: opt.value, unit: opt.unit || "flat"};
-        rollMeta.set(n, {item: xv.variant.variant_id, ...placement});
+        rollMeta.set(n, {item: xv.variant.variant_id, ...placement,
+          ...(xv.variant.roll_groups.length > 1 ? {origin: "drop", group: group.raw} : {}),
+          ...(opt.effect_detail ? {effect_detail: opt.effect_detail} : {})});
         slotVars.push(n);
         extraConstraints.push(`${n} - ${xv.name} <= 0`);
         for (const grant of relevant) {
