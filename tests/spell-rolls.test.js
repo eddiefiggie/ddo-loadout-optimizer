@@ -33,7 +33,7 @@ atest("each Prismatic Cloak grants its verified Wizardry alone when ranked first
   for (const host of hosts) {
     const [group] = host.roll_groups;
     assert.strictEqual(group.options.length, 14);
-    assert.deepStrictEqual(group.options.map(o => o.stat || o.name), ["Accuracy", "Armor Class", "Bluff",
+    assert.deepStrictEqual(group.options.map(o => o.stat || o.roll_name), ["Accuracy", "Armor Class", "Bluff",
       "Concentration", "Diplomacy", "Haggle", "Heal", "Intimidate", "Listen", "Resistance", "Search",
       "Spellcraft", "Spot", "Wizardry"]);
     const isolated = {...host, affixes: [], scaling: [], set_bonus: [], parsed_set_bonuses: []};

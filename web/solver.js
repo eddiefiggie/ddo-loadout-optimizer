@@ -1105,7 +1105,7 @@ function buildProgram(model) {
         if (!relevant.length) continue;
         const n = "rg" + rgc++;
         extraVars.push(n);
-        const placement = opt.affixes ? {name: opt.name, affixes: grants} :
+        const placement = opt.affixes ? {name: opt.roll_name, affixes: grants} :
           {stat: opt.stat, bonus_type: opt.bonus_type, value: opt.value, unit: opt.unit || "flat"};
         rollMeta.set(n, {item: xv.variant.variant_id, ...placement});
         slotVars.push(n);
