@@ -1,5 +1,7 @@
 """Verified projections of individual random drop effects, see named-item-rolls.md."""
 
+from src.ability_defense_tactics_rolls import combat_mastery
+from src.shadowfell_weapon_rolls import riposte
 from src.shadowfell_gianthold_rolls import option
 
 GENERAL = "One of the following"
@@ -31,7 +33,12 @@ def menus():
 
     for ml in (17, 18, 19, 26, 27, 28):
         # Canonical HP priority uses the False Life stat with the separate Vitality bucket.
-        yield GENERAL, f"Shield of Morning (level {ml})", [option("False Life", "Vitality", 20 if ml < 20 else 35)]
+        epic = ml >= 20
+        shield = [option("False Life", "Vitality", 35 if epic else 20),
+                  riposte(4 if epic else 2, 3 if epic else 2, 7 if epic else 4)]
+        if epic:
+            shield.append(combat_mastery(4))
+        yield GENERAL, f"Shield of Morning (level {ml})", shield
 
     yield GENERAL, "Stone Heart", [option(stat, "Enhancement", 8) for stat in
                                   ("Charisma", "Constitution", "Dexterity", "Intelligence", "Strength", "Wisdom")]
@@ -52,5 +59,5 @@ def apply(catalog):
     for label, host, options in menus():
         pool = catalog[label]
         pool[host] = sorted(pool.get(host, []) + options,
-                            key=lambda row: (row["affixes"][0]["name"], row["affixes"][0].get("type", "")))
+                            key=lambda row: (row.get("roll_name") or row["affixes"][0]["name"], row["affixes"][0].get("type", "")))
     catalog[GENERAL] = dict(sorted(catalog[GENERAL].items()))

@@ -1,5 +1,6 @@
 """Single-stat drop rolls checked against the individual item tooltips, November 30."""
 
+from src.spell_focus import TACTICS as TACTICAL_STATS
 from src.shadowfell_gianthold_rolls import ABILITY, option
 
 GENERAL = "One of the following"
@@ -20,6 +21,11 @@ ABILITIES = {
 WEAPON_NAMES = ("Drow Dagger", "Drow Greataxe", "Drow Khopesh", "Drow Light Mace",
                 "Drow Longsword", "Drow Maul", "Drow Quarterstaff", "Drow Rapier",
                 "Drow Scimitar", "Drow Shortsword", "Drow Warhammer", "Duergar Waraxe")
+
+
+def combat_mastery(value):
+    return {"roll_name": "Combat Mastery", "affixes": [
+        {"name": stat, "type": "Insight", "value": str(value)} for stat in TACTICAL_STATS]}
 
 
 def apply(catalog):
@@ -45,4 +51,6 @@ def apply(catalog):
     for name in [*hosts, "Seal of House Dun'Robar", "Hide of the Goristro"]:
         pool = catalog[TACTICS] if name == "Hide of the Goristro" else general
         options = pool[name] + [option(stat, "Enhancement", 10) for stat in ("Shatter", "Stunning", "Vertigo")]
-        pool[name] = sorted(options, key=lambda row: row["affixes"][0]["name"])
+        if name != "Hide of the Goristro":
+            options.append(combat_mastery(5))
+        pool[name] = sorted(options, key=lambda row: row.get("roll_name") or row["affixes"][0]["name"])

@@ -38,6 +38,13 @@ def verified_options(host, ml):
     return [{"affixes": [affix]} for affix in affixes]
 
 
+def riposte(ac, saves, dice):
+    return {"roll_name": "Riposte", "effect_detail": f"{dice}d4 retaliation when missed",
+            "affixes": [{"name": stat, "type": "Insight", "value": str(value)}
+                        for stat, value in (("Armor Class", ac), ("Fortitude Save", saves),
+                                            ("Reflex Save", saves), ("Will Save", saves))]}
+
+
 def apply(catalog):
     for host, label, levels in (
         ("Master's Riposte", EFFECTS, (17, 18, 19, 26, 27, 28)),
@@ -50,9 +57,6 @@ def apply(catalog):
             options = pool.get(title, []) + verified_options(host, ml)
             if host == "Magistrate's Scepter":
                 epic = ml >= 20
-                options.append({"roll_name": "Riposte", "effect_detail": f"{8 if epic else 5}d4 retaliation when missed",
-                                "affixes": [{"name": stat, "type": "Insight",
-                                             "value": str(4 if epic else 3 if stat == "Armor Class" else 2)}
-                                            for stat in ("Armor Class", "Fortitude Save", "Reflex Save", "Will Save")]})
+                options.append(riposte(4 if epic else 3, 4 if epic else 2, 8 if epic else 5))
             pool[title] = sorted(options, key=lambda row: row.get("roll_name") or row["affixes"][0]["name"])
         catalog[label] = dict(sorted(pool.items()))
