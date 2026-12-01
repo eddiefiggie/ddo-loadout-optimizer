@@ -1852,15 +1852,6 @@
             {
                 "affixes": [
                     {
-                        "name": "Riposte",
-                        "type": "Insight",
-                        "value": "5"
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Stumbling",
                         "value": "5"
                     }
@@ -1908,15 +1899,6 @@
                         "name": "Ghostbane",
                         "type": "Bool",
                         "value": 1
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Riposte",
-                        "type": "Insight",
-                        "value": "5"
                     }
                 ]
             },
@@ -1976,15 +1958,6 @@
             {
                 "affixes": [
                     {
-                        "name": "Riposte",
-                        "type": "Insight",
-                        "value": "5"
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Stumbling",
                         "value": "5"
                     }
@@ -2032,15 +2005,6 @@
                         "name": "Ghostbane",
                         "type": "Bool",
                         "value": 1
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Riposte",
-                        "type": "Insight",
-                        "value": "8"
                     }
                 ]
             },
@@ -2100,15 +2064,6 @@
             {
                 "affixes": [
                     {
-                        "name": "Riposte",
-                        "type": "Insight",
-                        "value": "8"
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Stumbling",
                         "value": "8"
                     }
@@ -2162,15 +2117,6 @@
             {
                 "affixes": [
                     {
-                        "name": "Riposte",
-                        "type": "Insight",
-                        "value": "8"
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Stumbling",
                         "value": "8"
                     }
@@ -2195,15 +2141,6 @@
                         "value": 1
                     }
                 ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Nothing",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
             }
         ],
         "Prison Break (level 26)": [
@@ -2215,15 +2152,6 @@
                         "value": 1
                     }
                 ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Nothing",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
             }
         ],
         "Prison Break (level 27)": [
@@ -2231,15 +2159,6 @@
                 "affixes": [
                     {
                         "name": "Improved Vorpal",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Nothing",
                         "type": "Bool",
                         "value": 1
                     }
@@ -2832,15 +2751,6 @@
                         "value": 1
                     }
                 ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Nothing",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
             }
         ],
         "Master's Riposte (level 27)": [
@@ -2852,15 +2762,6 @@
                         "value": 1
                     }
                 ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Nothing",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
             }
         ],
         "Master's Riposte (level 28)": [
@@ -2868,15 +2769,6 @@
                 "affixes": [
                     {
                         "name": "Greater Vorpal",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Nothing",
                         "type": "Bool",
                         "value": 1
                     }

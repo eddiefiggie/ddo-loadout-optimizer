@@ -14,11 +14,11 @@ atest("named rolls stay exclusive on all 15 hosts; percentages and Vitality reta
     ["Rahl's Might", "Bleed", "Bool", 1, "flat"],
     ["Star of Day", "Disruption", "Bool", 1, "flat"],
     ["Sacrificial Dagger", "Dexterity Poison, Virulent", "Bool", 1, "flat"],
-    ["The Changestone", "Accuracy", "Insight", 10, "flat"],
+    ["The Changestone", "Deadly", "Insight", 5, "flat"],
   ];
   for (const [name, stat, type, value, unit] of probes) {
     const h = dataset.items.find(i => i.variant_id === name);
-    const other = h.roll_groups[0].options.find(o => o.stat !== stat).stat;
+    const other = name === "The Changestone" ? "Speed" : h.roll_groups[0].options.find(o => o.stat !== stat).stat;
     const isolated = {...h, affixes: [], scaling: [], set_bonus: [], parsed_set_bonuses: []};
     const r = await solveLexicographic({targets: [stat, other], mlCap: 36,
       worn: [{slot: h.slot, cardinality: 1, variants: [isolated]}]}, highs);

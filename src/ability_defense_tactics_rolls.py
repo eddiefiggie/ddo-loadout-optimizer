@@ -10,6 +10,7 @@ ABILITIES = {
     "Planar Focus of Erudition": ("Charisma", "Intelligence", "Wisdom"),
     "Planar Focus of Prowess": ("Constitution", "Dexterity", "Strength"),
     "Planar Focus of Subterfuge": ("Dexterity", "Intelligence", "Wisdom"),
+    "Seal of House Dun'Robar": ("Constitution", "Strength"),
     "Seal of House Szind": ("Charisma", "Intelligence"),
     "Seal of House Avithoul": ("Dexterity", "Wisdom"),
     "Spider-spun Caparison": ("Dexterity", "Wisdom"),

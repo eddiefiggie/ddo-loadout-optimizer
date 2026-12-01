@@ -63,11 +63,14 @@
       // report a described item as "pinned, not owned".
       if (v.player_authored === true) continue;
       const roll = (snapshot.jokerPlaced || []).find(j => j.host === id && j.origin === "drop");
-      const compound = (snapshot.rollPlaced || []).find(r => r.item === id && r.affixes && r.name);
+      const outcomes = (snapshot.rollPlaced || []).filter(r => r.item === id && (r.origin === "drop" || r.affixes && r.name));
+      const details = outcomes.map(r => _Proj.craftLabel(r, "roll"));
+      if (roll) details.unshift(`required drop roll: ${roll.set}`);
+      const displayId = roll ? (v.source_item || id) + (id.endsWith("::twin") ? " (second copy)" : "") : id;
       const prev = out.get(id);
       if (prev) { prev.copies += 1; prev.slots.push(c.slot); continue; }
       out.set(id, {
-        item: roll ? `${v.source_item || id}${id.endsWith("::twin") ? " (second copy)" : ""} — required drop roll: ${roll.set}` : compound ? `${id} — ${_Proj.craftLabel(compound, "roll")}` : id,
+        item: [displayId, ...details].join(" — "),
         slots: [c.slot],
         copies: 1,
         ml: v.minimum_level ?? v.ml ?? null,

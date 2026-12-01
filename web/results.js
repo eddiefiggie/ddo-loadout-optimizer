@@ -1220,7 +1220,7 @@ function craftSection(v, idx, maps, contribIdx, ranked) {
       title: parts.title,
     });
   });
-  const onlyDropRolls = rows.every(r => r.family === "roll" && r.o.affixes);
+  const onlyDropRolls = rows.every(r => r.family === "roll" && (r.o.affixes || r.o.origin === "drop"));
   const caption = onlyDropRolls ? "Required drop roll" : one ? `Craft · ${one}` : "Craft";
   return `<div class="pd-sec pd-sec-craft"><span class="pd-slabel">${esc(caption)}</span>`
     + `<ul class="pd-lines pd-craftlist">${lines.join("")}</ul></div>`;

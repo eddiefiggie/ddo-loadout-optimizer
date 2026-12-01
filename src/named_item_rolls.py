@@ -39,6 +39,12 @@ def menus():
     yield GENERAL, "Star of Day", presences(("Disruption", "Flaming Burst", "Greater Good", "Holy Burst"))
     yield GENERAL, "Sacrificial Dagger", presences(tuple(f"{stat} Poison, Virulent" for stat in
                                                          ("Constitution", "Dexterity", "Strength")))
+    yield "One of the following ability bonuses", "The Changestone", [
+        option(stat, "Enhancement", 13) for stat in
+        ("Charisma", "Constitution", "Dexterity", "Intelligence", "Strength", "Wisdom")]
+    yield "One of the following bonuses", "The Changestone", [
+        option("Doublestrike", "Enhancement", "15%"), option("Doubleshot", "Enhancement", "8%"),
+        option("Accuracy", "Competence", 21)]
     yield GENERAL, "The Changestone", [option("Accuracy", "Insight", 10), option("Deadly", "Insight", 5)]
 
 
