@@ -609,7 +609,7 @@ def _blank_variant(layout):
     if worn_slot is None:
         return None
     name = _blank_name(worn_slot)
-    return {
+    blank = {
         "name": name,
         "item": name,
         "variant_id": name,   # results.js renders v.variant_id
@@ -635,6 +635,11 @@ def _blank_variant(layout):
         "wiki_url": layout["wiki_url"],
         "source": "dino_crafting_blank",
     }
+    # #1137: the two item-specific Location fields agree. The standard
+    # acquisition classifier checks this quest against the item metadata.
+    if name in ("Dinosaur Bone Cloak", "Dinosaur Bone Helmet"):
+        blank["location_quest"] = "Skeletons in the Closet"
+    return blank
 
 
 def _stamp_set_membership(blanks, sets_catalog=None, planner_items=None):
