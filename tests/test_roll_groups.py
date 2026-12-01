@@ -170,7 +170,7 @@ def test_every_emitted_option_carries_exactly_one_stat():
     one-stat-per-option."""
     data = _dataset()
     for host, opts in (data.get("roll_groups_per_item") or {}).items():
-        for o in opts:
+        for o in (grant for opt in opts for grant in opt.get("affixes", [opt])):
             assert o.get("stat") and o.get("bonus_type"), f"{host}: {o}"
             assert o.get("value") is not None, f"{host}: {o}"
 

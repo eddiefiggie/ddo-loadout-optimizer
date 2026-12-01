@@ -1100,18 +1100,21 @@ function buildProgram(model) {
     for (const group of xv.variant.roll_groups || []) {
       const slotVars = [];
       for (const opt of group.options || []) {
-        if (!(targetSet.has(opt.stat) && opt.value > 0)) continue;
+        const grants = opt.affixes || [opt];
+        const relevant = grants.filter(a => targetSet.has(a.stat) && a.value > 0);
+        if (!relevant.length) continue;
         const n = "rg" + rgc++;
         extraVars.push(n);
-        rollMeta.set(n, {
-          item: xv.variant.variant_id, stat: opt.stat,
-          bonus_type: opt.bonus_type, value: opt.value, unit: opt.unit || "flat",
-        });
+        const placement = opt.affixes ? {name: opt.name, affixes: grants} :
+          {stat: opt.stat, bonus_type: opt.bonus_type, value: opt.value, unit: opt.unit || "flat"};
+        rollMeta.set(n, {item: xv.variant.variant_id, ...placement});
         slotVars.push(n);
-        extraConstraints.push(`${n} - ${xv.name} <= 0`); // only when the host item is equipped
-        const k = `${opt.stat}||${_equivType(opt.bonus_type)}`;
-        if (!zByBucket.has(k)) zByBucket.set(k, []);
-        zByBucket.get(k).push(zOf([n], opt.value, opt, xv.variant.variant_id));
+        extraConstraints.push(`${n} - ${xv.name} <= 0`);
+        for (const grant of relevant) {
+          const k = `${grant.stat}||${_equivType(grant.bonus_type)}`;
+          if (!zByBucket.has(k)) zByBucket.set(k, []);
+          zByBucket.get(k).push(zOf([n], grant.value, grant, xv.variant.variant_id));
+        }
       }
       if (slotVars.length) extraConstraints.push(`${slotVars.join(" + ")} <= 1`); // single choice per group
     }

@@ -20,9 +20,10 @@ def apply(catalog):
                option("Dodge", "Enhancement", f"{rating}%"),
                option("False Life", "Enhancement", hp), option("Seeker", "Enhancement", rating)]
         kit.extend(option(stat, "Competence", skill) for stat in SKILLS)
-        # Only the six unresolved legacy Speed records remain in this pool.
-        kit.extend(catalog[KIT][name])
-        catalog[KIT][name] = sorted(kit, key=lambda row: row["affixes"][0]["name"])
+        kit.append({"roll_name": "Speed", "affixes": [
+            {"name": stat, "type": "Enhancement", "value": f"{value}%"}
+            for stat, value in (("Movement Speed", 30), ("Melee Alacrity", rating), ("Ranged Alacrity", rating))]})
+        catalog.setdefault(KIT, {})[name] = sorted(kit, key=lambda row: row.get("roll_name") or row["affixes"][0]["name"])
 
         resistance, ac, ability, fort = (30, 8, 6, 105) if heroic else (45, 11, 9, 120)
         manacles = [option(f"{element} Resistance", "Enhancement", resistance)

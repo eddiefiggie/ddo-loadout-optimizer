@@ -390,12 +390,12 @@ def test_registry_declares_every_single_pick_container_with_a_verdict():
         # #765 — REACHABLE now. The field's only source used to be the free-text
         # affix parser the gear-planner overhaul retired, so the pool was empty and
         # its verification vacuous; it is sourced from the catalog's per-item pools.
-        "roll_groups":              (cr.FLAT,   (),               cr.VERIFIED_SAFE, True),
+        "roll_groups":              (cr.ROLL_OPTION,   (),               cr.VERIFIED_SAFE, True),
         # #765 — the per-host census the builder produces. Audited ALONGSIDE the
         # derived container above, not instead of it: this judges what the builder
         # made, that judges what landed on items, and the two disagreeing is how a
         # broken attach step shows itself.
-        "roll_groups_per_item":     (cr.FLAT,   (),               cr.VERIFIED_SAFE, True),
+        "roll_groups_per_item":     (cr.ROLL_OPTION,   (),               cr.VERIFIED_SAFE, True),
     }
     actual = {name: (shape, exps, verdict, reachable)
               for name, shape, exps, verdict, reachable in cr.describe()}
@@ -581,8 +581,8 @@ def test_build_metadata_discloses_the_gate_coverage():
     # #765 — non-zero now: the roll pool is sourced from the catalog's per-item
     # pools, where it was empty while its only feed was the retired free-text parser.
     # Nine formerly untyped Eldritch rolls are now selectable named effects.
-    assert cov["records"]["roll_groups"] == 1235
-    assert cov["records"]["roll_groups_per_item"] == 1235, (
+    assert cov["records"]["roll_groups"] == 1265
+    assert cov["records"]["roll_groups_per_item"] == 1265, (
         "the builder's census and what landed on items must agree — they are the "
         "same options audited twice, and a disagreement IS the broken attach step")
     assert cov["compared"] == sum(cov["records"].values())

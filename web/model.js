@@ -1600,6 +1600,8 @@ function dominates(A, B, targetSet, mlCap, ncPerItemLiveHosts = null, essencePoo
   // Roll-group choice-slot: a roll option's value lives in roll_groups, NOT in
   // variantBuckets, so a choice-slot item looks value-less to the bucket check.
   // Keep B whenever it offers a target-relevant option A cannot also offer.
+  // Multiple independent groups cannot be compared as a union of alternatives.
+  if ((B.roll_groups || []).length > 1) return false;
   const rb = rollOptionKeys(B, targetSet);
   if (rb.size) {
     const ra = rollOptionKeys(A, targetSet);
@@ -1731,7 +1733,13 @@ function rollOptionKeys(v, targetSet) {
   const s = new Set();
   for (const g of v.roll_groups || [])
     for (const o of g.options || [])
-      if (targetSet.has(o.stat) && o.value > 0) s.add(`${o.stat}||${equivType(o.bonus_type)}||${o.value}`);
+      {
+        const grants = o.affixes || [o];
+        if (grants.some(a => targetSet.has(a.stat) && a.value > 0)) {
+          s.add(JSON.stringify(grants.map(a => [a.stat, equivType(a.bonus_type), a.value, a.unit || "flat"])
+            .sort((a, b) => a[0].localeCompare(b[0]))));
+        }
+      }
   return s;
 }
 

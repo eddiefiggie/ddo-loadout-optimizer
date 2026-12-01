@@ -134,6 +134,12 @@ def build(catalog: dict = None) -> dict:
             readable = []
             for opt in opts or []:
                 affs = list(crafting_catalog.iter_affixes(opt))
+                if opt.get("roll_name"):
+                    grants = [_option(aff) for aff in affs]
+                    if len(grants) < 2 or not all(grants):
+                        raise RollGroupError(f"Invalid verified roll on {host}")
+                    readable.append({"name": opt["roll_name"], "affixes": grants, "raw": label})
+                    continue
                 if len(affs) > 1:
                     # NEVER SPLIT. One roll grants every affix in its option, so
                     # emitting them as separate options would let the solver take
