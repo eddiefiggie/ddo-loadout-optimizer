@@ -82,7 +82,8 @@ from src.spell_focus import PROVENANCE_KEY
 
 FLAT = "flat"        # one record per affix; stat/bonus_type on the record itself
 ATOMIC = "atomic"    # one record per craftable option, carrying an `affixes` list
-SHAPES = (FLAT, ATOMIC)
+ROLL_OPTION = "roll-option"  # atomic named bundle or legacy flat singleton
+SHAPES = (FLAT, ATOMIC, ROLL_OPTION)
 
 # --- expansion passes ---------------------------------------------------------
 # Every affix-expansion family in the repo. Naming a pass that is not here is a
@@ -154,17 +155,9 @@ REGISTRY = {
         "hand-typed call-site list could not see it, and neither could the pinned "
         "container count, which counted registry entries rather than real pools."),
     "roll_groups_per_item": _c(
-        FLAT, (), VERIFIED_SAFE, True,
-        "#765 — the per-host census of randomly-rolled options, keyed by host name: "
-        "one record per option, each carrying its own (stat, bonus_type, value) and "
-        "the `raw` label it rolled from. 137 hosts, 1,226 options -> 1,226 records, "
-        "every option single-affix BY CONSTRUCTION — `src/roll_groups.py` refuses a "
-        "multi-affix option rather than splitting it, so FLAT's exact-cardinality "
-        "contract is enforced at the source instead of being hoped for. "
-        "DELIBERATELY AUDITED TWICE, with the derived `roll_groups` container: this "
-        "one judges what the builder produced, that one judges what actually landed "
-        "on items. They are the same options, so the two disagreeing is how a broken "
-        "attach step announces itself rather than shipping quietly."),
+        ROLL_OPTION, (), VERIFIED_SAFE, True,
+        "Each physical drop outcome is one record. Legacy singleton options carry a stat; "
+        "verified compound outcomes carry their complete affixes list."),
     "seal": _c(
         FLAT, (), VERIFIED_SAFE, True,
         "Flat one-record-per-affix (seal_type-keyed), no expansion pass, 48 source "
@@ -245,26 +238,9 @@ REGISTRY = {
         "carry `essence_slots`.",
         host_marker="essence_slots"),
     "roll_groups": _c(
-        FLAT, (), VERIFIED_SAFE, True,
-        "Item-level 'rolls one of' groups. Flat per option and no expansion pass "
-        "reaches it: both expand_variants passes walk `affixes` and "
-        "`parsed_set_bonuses` only. The group's own option list IS the record list, "
-        "so its source-option count is derived rather than reported by a builder, and "
-        "the cardinality assertion is structural. "
-        "#765 — REACHABLE since the groups were sourced from the catalog's per-item "
-        "pools; it was declared unreachable while the field's only source was the "
-        "free-text affix parser the gear-planner overhaul retired, which left the "
-        "pool empty and its verification vacuous. This gate is what demanded the "
-        "re-audit, and the audit FOUND THE DEFECT IT EXISTS FOR: 11 source options "
-        "carry two or three affixes each, and the first builder split them into "
-        "separately-selectable options. That would have let a solve take `Negative "
-        "Energy Absorption +12` off a Shield of Morning roll without the `Deathblock` "
-        "the same roll grants, and counted one roll as several competing choices — "
-        "the Viktranium fan-out exactly. `src/roll_groups.py` now REFUSES a "
-        "multi-affix option rather than splitting it, and reports the count as "
-        "`options_refused_compound`, so FLAT's one-record-per-affix contract holds "
-        "because every emitted option carries exactly one affix.",
-        derived=True),
+        ROLL_OPTION, (), VERIFIED_SAFE, True,
+        "Each physical drop outcome is one record. Legacy singleton options carry a stat; "
+        "verified compound outcomes carry their complete affixes list.", derived=True),
 }
 
 # Every top-level dataset key that is NOT a single-pick choice-slot pool, with the
@@ -546,7 +522,7 @@ def check(dataset: dict, source_options: dict) -> dict:
                     f"splits. If the builder was corrected, drop `splits_options`, "
                     f"restore the {VERIFIED_SAFE!r} verdict, and let the cardinality "
                     f"rule hold it there.")
-        elif c["shape"] == FLAT and len(records) != n_source:
+        elif c["shape"] in (FLAT, ROLL_OPTION) and len(records) != n_source:
             problems.append(
                 f"{name}: FLAT container turned {n_source} source option(s) into "
                 f"{len(records)} record(s). A flat pool stores one record per affix, "
@@ -670,6 +646,10 @@ def check(dataset: dict, source_options: dict) -> dict:
         for i, rec in enumerate(records):
             compared += 1
             has_affixes = isinstance(rec, dict) and "affixes" in rec
+            if c["shape"] == ROLL_OPTION:
+                grants = rec.get("affixes", [rec])
+                if not grants or not all(isinstance(a, dict) and a.get("stat") and a.get("bonus_type") for a in grants):
+                    problems.append(f"{name}[{i}]: unreadable drop-roll grants")
             if c["shape"] == ATOMIC and not has_affixes:
                 problems.append(
                     f"{name}[{i}]: declared ATOMIC but record carries no `affixes` "

@@ -164,13 +164,10 @@ def test_the_built_dataset_carries_the_groups_and_the_census_and_they_agree():
     assert hosts == len(per_item), f"{hosts} hosts on items vs {len(per_item)} in the census"
 
 
-def test_every_emitted_option_carries_exactly_one_stat():
-    """FLAT's contract, enforced at the source rather than hoped for: the container
-    gate requires one record per affix, and the solver's roll loop is
-    one-stat-per-option."""
+def test_every_emitted_roll_grant_is_typed_and_valued():
     data = _dataset()
     for host, opts in (data.get("roll_groups_per_item") or {}).items():
-        for o in opts:
+        for o in (grant for opt in opts for grant in opt.get("affixes", [opt])):
             assert o.get("stat") and o.get("bonus_type"), f"{host}: {o}"
             assert o.get("value") is not None, f"{host}: {o}"
 

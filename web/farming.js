@@ -63,10 +63,11 @@
       // report a described item as "pinned, not owned".
       if (v.player_authored === true) continue;
       const roll = (snapshot.jokerPlaced || []).find(j => j.host === id && j.origin === "drop");
+      const compound = (snapshot.rollPlaced || []).find(r => r.item === id && r.affixes && r.name);
       const prev = out.get(id);
       if (prev) { prev.copies += 1; prev.slots.push(c.slot); continue; }
       out.set(id, {
-        item: roll ? `${v.source_item || id}${id.endsWith("::twin") ? " (second copy)" : ""} — required drop roll: ${roll.set}` : id,
+        item: roll ? `${v.source_item || id}${id.endsWith("::twin") ? " (second copy)" : ""} — required drop roll: ${roll.set}` : compound ? `${id} — ${_Proj.craftLabel(compound, "roll")}` : id,
         slots: [c.slot],
         copies: 1,
         ml: v.minimum_level ?? v.ml ?? null,
@@ -107,6 +108,7 @@
         augments.push({ host: row.item, name: a.name || a.item || a.variant_id || "?", color: a.color || null });
       }
       for (const c of row.crafting || []) {
+        if (c.origin === "drop") continue; // already specified on the item to acquire
         crafts.push({ host: row.item, label: c.label || String(c.family || ""), family: c.family || null });
       }
     }

@@ -2520,8 +2520,8 @@
       // column. A per-item pool needs no note; it already captions the section.
       case "ncEmpty": return { where: "", what: "left empty", note: o.pool ? null : (o.category || null),
         system: sys(family), title: craftLabel(o, family) };
-      case "roll": return { where: "Choice", what: craftValue(o), system: sys(family),
-        title: "choice slot, best option selected" };
+      case "roll": return { where: o.affixes ? "Drop roll" : "Choice", what: o.affixes ? o.name + ": " + craftAffixes(o) : craftValue(o), system: sys(family),
+        title: o.affixes ? "Required random outcome on this drop" : "choice slot, best option selected" };
       // #484 — the slot CATEGORY rides as a note rather than joining the where
       // column, which is 6.7em and already truncates "Melancholic". It is not
       // decoration: the option pool for a Lamordia slot is keyed by (type,
@@ -2663,7 +2663,7 @@
       // not stack. Cueless in exports for the `vikEmpty` reason.
       case "ncEmpty": return `${o.pool || `Nearly Completed (${o.category})`}: `
         + "left empty — no option adds to your ranked stats";
-      case "roll": return `Choice: ${craftValue(o)}`;
+      case "roll": return o.affixes ? `Drop roll: ${o.name}, ${craftAffixes(o)}` : `Choice: ${craftValue(o)}`;
       case "vik": return `Slot ${vikSlotName(o)} Viktranium augment: ${craftAffixes(o)}`;
       // #370 — a declared slot the solve left empty. Says why, so the player can
       // tell "no option helps your priorities" apart from "this tool has no data
@@ -2938,7 +2938,7 @@
         ? { family: "nc", label: craftLabel(r.placement, "nc") }
         : { family: "ncEmpty", label: craftLabel(r, "ncEmpty"), category: r.category, pool: r.pool });
     }
-    for (const r of maps.rollByItem.get(v.variant_id) || []) out.push({ family: "roll", label: craftLabel(r, "roll") });
+    for (const r of maps.rollByItem.get(v.variant_id) || []) out.push({ family: "roll", label: craftLabel(r, "roll"), ...(r.affixes ? {origin: "drop"} : {}) });
     // #370 — the declared-but-empty Lamordia slots ride the same resolved view,
     // so every export states the item's real slot count (R6: never app-visible
     // but share-invisible).

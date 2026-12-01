@@ -21,8 +21,6 @@ def apply(catalog):
             hosts[f"{family} (level {ml})"] = [
                 {"affixes": [{"name": stat, "type": "Equipment", "value": str(value)}]} for stat in stats
             ]
-    # A Resistance roll grants all saves together. Keep its original record
-    # quarantined by roll_groups until the drop-roll solver supports bundles.
     skills = ("Bluff", "Concentration", "Diplomacy", "Haggle", "Heal", "Intimidate",
               "Listen", "Search", "Spellcraft", "Spot")
     for color in ("Blue", "Green", "Grey", "Red", "Violet"):
@@ -34,8 +32,9 @@ def apply(catalog):
             grants.append(("Wizardry", "Enhancement", sp))
             options = [{"affixes": [{"name": stat, "type": kind, "value": str(value)}]}
                        for stat, kind, value in grants]
-            options[9:9] = [row for row in catalog[GENERAL].get(host, [])
-                            if row["affixes"][0]["name"] == "Resistance"]
+            options.insert(9, {"roll_name": "Resistance", "affixes": [
+                {"name": stat, "type": "Resistance", "value": str(rating)}
+                for stat in ("Fortitude Save", "Reflex Save", "Will Save")]})
             catalog[GENERAL][host] = options
     # Retain the native catalog host traversal order, including unrelated rolls.
     catalog[GENERAL] = dict(sorted(catalog[GENERAL].items()))
