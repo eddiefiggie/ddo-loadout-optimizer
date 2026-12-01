@@ -3220,15 +3220,15 @@ async function withCrossAdd(map, fn) {
     return slots.map((s) => bySlot[s]).filter(Boolean);
   };
 
-  await test("#334: the Dinosaur Bone Rune Arm blank is a real Dread Isle's Curse piece (its 5th piece completes the set)", async () => {
+  await test("#334: the native Dinosaur Bone Runearm is a real Dread Isle's Curse piece (its 5th piece completes the set)", async () => {
     // The reported false trade: the set lived only on native carriers while the
     // insert slots lived only on set-less blanks. Real dataset end-to-end: the
     // Rune Arm blank + 4 native carriers reach the def's 5-piece threshold and
     // the set's stat credits; without the blank the same 4 natives do not.
     const data = dreadData();
-    // The load normalizer worn-slots a runearm as Off Hand; find the blank by category.
-    const blank = dreadBlank(data, (v) => v.category === "runearm");
-    assert.ok(blank, "the Rune Arm blank is in the dataset");
+    // #1135 keeps the native typed carrier as the sole selectable rune arm.
+    const blank = data.items.find(v => v.variant_id === "Dinosaur Bone Runearm");
+    assert.ok(blank, "the native Runearm is in the dataset");
     assert.ok((blank.set_bonus || []).some((s) => s.set === DREAD_SET), "the blank carries the set intrinsically");
     const natives = dreadNatives(data, ["Bracers", "Boots", "Gloves", "Belt"]);
     assert.strictEqual(natives.length, 4, "4 native carriers in distinct worn slots");

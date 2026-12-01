@@ -163,3 +163,43 @@ test("Wicked accessory lore selects one raid recipe and stacks by bonus type", a
     assert.strictEqual(result.vikPlaced.length, excludeRaidGear ? 0 : 1);
   }
 });
+
+test("#1135 legacy rune arm ownership and saved pins resolve to the single native raid item", async () => {
+  const I = require("../web/import");
+  const F = require("../web/farming");
+  const legacy = "Dinosaur Bone Rune Arm", name = "Dinosaur Bone Runearm";
+  const host = item(name);
+  assert(!d.items.some(v => v.variant_id === legacy));
+  assert.deepStrictEqual(host.acquisition_routes, ["raid"]);
+  assert.deepStrictEqual(host.dino_slots_norm, ["Fang||Armor", "Fang||Weapon", "Scale||Armor", "Scale||Weapon"]);
+  assert.deepStrictEqual(host.augment_slots, ["Green", "Yellow"]);
+  assert(host.affixes.some(a => a.name === "Maximum Charge Tier" && Number(a.value) === 5));
+  const owned = I.parseTroveCsv("Name,Quantity\n" + legacy + ",1\n" + name + ",1");
+  assert.equal(owned.quantities.get(name), 2);
+  assert.deepStrictEqual(I.filterItemsToOwned(d.items, owned.ownedNames), [host]);
+  const inputs = {ownedNames: [legacy], blocklist: [legacy], slotConstraints: {
+    "Off Hand": {type: "pin", variant_id: legacy}
+  }};
+  const snapshot = {chosen: [{slot: "Off Hand", variant: {variant_id: legacy}}]};
+  const saved = Store.migrateRecord({inputs, query: inputs, snapshot});
+  assert.strictEqual(saved.snapshot, snapshot);
+  for (const settings of [saved.inputs, saved.query]) {
+    assert.deepStrictEqual(settings.ownedNames, [name]);
+    assert.deepStrictEqual(settings.blocklist, [name]);
+    assert.equal(settings.slotConstraints["Off Hand"].variant_id, name);
+  }
+  const {highs} = await require("./parity/capture_golden").solveEnv();
+  for (const pool of [[host, item("Legendary Burrowing Claws")], I.filterItemsToOwned(d.items, owned.ownedNames)]) {
+    for (const excludeRaidGear of [false, true]) {
+      const query = {...q, targets: ["Maximum Charge Tier"], style: "crossbow", excludeRaidGear,
+        slotConstraints: saved.inputs.slotConstraints};
+      const result = await S.solveLexicographic(M.buildModel(pool, query, d.dino_inserts, []), highs);
+      const equipped = F.equippedEntries(result).find(entry => entry.item === name);
+      assert.equal(!!equipped, !excludeRaidGear);
+      if (equipped) {
+        assert.equal(equipped.source, "Skeletons in the Closet");
+        assert(X.toMarkdown({name: "Rune arm", inputs: {}, query, snapshot: result}).includes(name));
+      } else assert.match(M.pinConflict(host, query), /raid/);
+    }
+  }
+});

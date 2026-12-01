@@ -40,6 +40,10 @@ function splitCsvLine(line) {
   return out;
 }
 
+function canonicalItemId(id) {
+  return id === "Dinosaur Bone Rune Arm" ? "Dinosaur Bone Runearm" : id;
+}
+
 /** Parse a Trove CSV. Returns only optimizer-relevant data:
  *  { ownedNames:Set<string>, quantities:Map<string,number>, rowCount, columns }.
  *  SubscriptionHash / Character are never surfaced. Throws on a file that has
@@ -61,7 +65,7 @@ function parseTroveCsv(text) {
 
   for (let r = 1; r < lines.length; r++) {
     const fields = splitCsvLine(lines[r]);
-    const name = (fields[nameIdx] || "").trim();
+    const name = canonicalItemId((fields[nameIdx] || "").trim());
     if (!name) continue;
     rowCount++;
     ownedNames.add(name);
@@ -215,10 +219,10 @@ function filterItemsToOwned(items, ownedNames) {
 }
 
 if (typeof module !== "undefined" && module.exports) {
-  module.exports = { splitCsvLine, parseTroveCsv, ownedMatch, filterItemsToOwned, itemName,
+  module.exports = { canonicalItemId, splitCsvLine, parseTroveCsv, ownedMatch, filterItemsToOwned, itemName,
     ownedHasCatalogName, singularCandidates, baseItemName, USED_COLUMNS };
 }
 if (typeof window !== "undefined") {
-  window.TroveImport = { splitCsvLine, parseTroveCsv, ownedMatch, filterItemsToOwned, itemName,
+  window.TroveImport = { canonicalItemId, splitCsvLine, parseTroveCsv, ownedMatch, filterItemsToOwned, itemName,
     ownedHasCatalogName, singularCandidates, baseItemName };
 }
