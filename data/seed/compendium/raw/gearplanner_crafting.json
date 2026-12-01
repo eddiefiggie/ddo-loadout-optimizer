@@ -494,7 +494,7 @@
             {
                 "affixes": [
                     {
-                        "name": "Summon a cosmetic-only frog \u2014 1 Charge (Recharged/Day:1)",
+                        "name": "Summon a cosmetic-only frog — 1 Charge (Recharged/Day:1)",
                         "type": "Bool",
                         "value": 1
                     }
@@ -1540,15 +1540,6 @@
             {
                 "affixes": [
                     {
-                        "name": "Riposte",
-                        "type": "Insight",
-                        "value": "6"
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Stumbling",
                         "value": "6"
                     }
@@ -1611,15 +1602,6 @@
             {
                 "affixes": [
                     {
-                        "name": "Riposte",
-                        "type": "Insight",
-                        "value": "6"
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Stumbling",
                         "value": "6"
                     }
@@ -1676,15 +1658,6 @@
                         "name": "Ghostbane",
                         "type": "Bool",
                         "value": 1
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Riposte",
-                        "type": "Insight",
-                        "value": "6"
                     }
                 ]
             },
@@ -2110,20 +2083,6 @@
             {
                 "affixes": [
                     {
-                        "name": "Negative Energy Absorption",
-                        "type": "Enhancement",
-                        "value": "12"
-                    },
-                    {
-                        "name": "Deathblock",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Spearblock",
                         "type": "Untyped",
                         "value": "4"
@@ -2156,20 +2115,6 @@
                         "name": "Hammerblock",
                         "type": "Untyped",
                         "value": "4"
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Negative Energy Absorption",
-                        "type": "Enhancement",
-                        "value": "12"
-                    },
-                    {
-                        "name": "Deathblock",
-                        "type": "Bool",
-                        "value": 1
                     }
                 ]
             },
@@ -2214,20 +2159,6 @@
             {
                 "affixes": [
                     {
-                        "name": "Negative Energy Absorption",
-                        "type": "Enhancement",
-                        "value": "12"
-                    },
-                    {
-                        "name": "Deathblock",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Spearblock",
                         "type": "Untyped",
                         "value": "4"
@@ -2260,20 +2191,6 @@
                         "name": "Hammerblock",
                         "type": "Untyped",
                         "value": "7"
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Negative Energy Absorption",
-                        "type": "Enhancement",
-                        "value": "21"
-                    },
-                    {
-                        "name": "Deathblock",
-                        "type": "Bool",
-                        "value": 1
                     }
                 ]
             },
@@ -2318,20 +2235,6 @@
             {
                 "affixes": [
                     {
-                        "name": "Negative Energy Absorption",
-                        "type": "Enhancement",
-                        "value": "21"
-                    },
-                    {
-                        "name": "Deathblock",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Spearblock",
                         "type": "Untyped",
                         "value": "7"
@@ -2364,20 +2267,6 @@
                         "name": "Hammerblock",
                         "type": "Untyped",
                         "value": "7"
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Negative Energy Absorption",
-                        "type": "Enhancement",
-                        "value": "21"
-                    },
-                    {
-                        "name": "Deathblock",
-                        "type": "Bool",
-                        "value": 1
                     }
                 ]
             },
@@ -2701,15 +2590,6 @@
             {
                 "affixes": [
                     {
-                        "name": "Good Luck",
-                        "type": "Luck",
-                        "value": "2"
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Greater Good",
                         "type": "Bool",
                         "value": 1
@@ -2728,27 +2608,9 @@
             {
                 "affixes": [
                     {
-                        "name": "Parrying",
-                        "type": "Insight",
-                        "value": "1"
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Pure Good",
                         "type": "Bool",
                         "value": 1
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Resistance",
-                        "type": "Resistance",
-                        "value": "5"
                     }
                 ]
             },
