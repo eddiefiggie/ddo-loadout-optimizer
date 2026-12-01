@@ -149,9 +149,38 @@
   }
 
   function migrateRecord(rec) {
-    if (!rec || typeof rec !== "object" || !rec.result) return rec;
-    const migrated = migrateResult(rec.result);
-    return migrated === rec.result ? rec : Object.assign({}, rec, { result: migrated });
+    if (!rec || typeof rec !== "object") return rec;
+    const imports = typeof window !== "undefined" && window.TroveImport ||
+      (typeof require === "function" && require("./import.js"));
+    const out = { ...rec };
+    // Only live selection references migrate. Historical snapshots keep the
+    // actual item and placements recorded when that build was solved.
+    for (const key of ["inputs", "query"]) {
+      const original = rec[key];
+      if (!original || !imports) continue;
+      const fields = { ...original };
+      const canonical = imports.canonicalItemId;
+      for (const field of ["ownedNames", "blocklist"]) {
+        if (Array.isArray(fields[field]) && fields[field].some(id => canonical(id) !== id)) {
+          fields[field] = [...new Set(fields[field].map(canonical))];
+        }
+      }
+      if (fields.slotConstraints) {
+        fields.slotConstraints = { ...fields.slotConstraints };
+        for (const [slot, pin] of Object.entries(fields.slotConstraints)) {
+          if (!pin || pin.type !== "pin") continue;
+          const updated = { ...pin };
+          if (pin.variant_id) updated.variant_id = canonical(pin.variant_id);
+          if (Array.isArray(pin.variant_ids)) updated.variant_ids = pin.variant_ids.map(canonical);
+          fields.slotConstraints[slot] = updated;
+        }
+      }
+      if (Array.isArray(fields.overrides)) fields.overrides = fields.overrides.map(o =>
+        o && o.variant_id ? { ...o, variant_id: canonical(o.variant_id) } : o);
+      out[key] = fields;
+    }
+    if (rec.result) out.result = migrateResult(rec.result);
+    return out;
   }
 
   function stripResult(result) {

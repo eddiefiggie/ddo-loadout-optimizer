@@ -753,6 +753,10 @@ def build_dino(seed, catalog=None, sets_catalog=None, planner_items=None):
                 "reason": "no solver slot (shield/orb Off Hand not modeled)",
             }
             continue
+        # #1135: this single layout already has a typed native host with its
+        # own affixes, four insert slots and the verified raid acquisition.
+        if b["source_item"] == "Dinosaur Bone Rune Arm":
+            continue
         prev = by_slot.get(b["slot"])
         # Prefer the richer layout (more typed Dino slots); a set-bonus slot wins ties.
         if (prev is None

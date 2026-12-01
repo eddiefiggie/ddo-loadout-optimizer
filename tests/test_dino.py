@@ -252,13 +252,13 @@ def _built():
 
 
 def test_built_blanks_are_dread_isle_pieces_shaped_like_natives():
-    # #334 end-to-end: all eleven blanks carry the three set fields, shaped
+    # #334 end-to-end: all ten blanks carry the three set fields, shaped
     # byte-identically to a native carrier's (pins the umbrella/spell-focus tier
     # recipe against pipeline drift), and the def name matches the exported
     # membership_set_defs byte-exactly (a typo means silent no-membership).
     dataset = _built()
     blanks = [v for v in dataset["items"] if v.get("source") == "dino_crafting_blank"]
-    assert len(blanks) == 11, f"expected the 11 blanks, got {len(blanks)}"
+    assert len(blanks) == 10, f"expected the 10 blanks, got {len(blanks)}"
     assert blanks[0]["sets"][0] in dataset["membership_set_defs"], \
         "stamped name matches membership_set_defs byte-exactly"
     native = next(v for v in dataset["items"]
@@ -267,8 +267,8 @@ def test_built_blanks_are_dread_isle_pieces_shaped_like_natives():
     native_tiers = [t for t in native["parsed_set_bonuses"] if t["set"] == _DREAD]
     assert native_tiers, "the native carrier parses Dread Isle tiers"
     carriers = [b for b in blanks if dino.carries_intrinsic_set(b)]
-    assert len(carriers) == 7, \
-        f"6 Minor Artifact accessories + the Rune Arm carry it, got {len(carriers)}"
+    assert len(carriers) == 6, \
+        f"6 Minor Artifact accessories carry it, got {len(carriers)}"
     for b in carriers:
         assert b["sets"] == [_DREAD]
         assert [s["set"] for s in b["set_bonus"]] == [_DREAD]
@@ -300,7 +300,7 @@ def test_built_blanks_went_through_the_pipeline_verify_gate():
     # have survived the gate at all — which is exactly why they bypassed it.
     dataset = _built()
     blanks = [v for v in dataset["items"] if v.get("source") == "dino_crafting_blank"]
-    assert len(blanks) == 11, f"expected the 11 blanks, got {len(blanks)}"
+    assert len(blanks) == 10, f"expected the 10 blanks, got {len(blanks)}"
     for b in blanks:
         assert b["verification"] == "verified", \
             f"blank {b['slot']} left the solve at the verify gate"
@@ -442,7 +442,7 @@ def test_built_quarterstaff_hosts_carry_capacity_and_keep_their_affixes():
     # The untyped blank is untouched and still there: it is how a NON-quarterstaff
     # Dino weapon is modelled, and it must keep passing every main-hand lock.
     blanks = [v for v in dataset["items"] if v.get("source") == "dino_crafting_blank"]
-    assert len(blanks) == 11, f"the 11 blanks are unchanged, got {len(blanks)}"
+    assert len(blanks) == 10, f"the 10 blanks are unchanged, got {len(blanks)}"
     weapon_blank = next(b for b in blanks if b["slot"] == "Main Hand")
     assert weapon_blank["variant_id"] == "Dinosaur Bone Weapon"
     assert weapon_blank.get("type") is None, "the untyped blank stays untyped"
@@ -526,7 +526,7 @@ def test_blank_membership_is_derived_from_the_natives_it_shadows():
     # gear-planner declares for the collapsed natives is what the blank claims.
     derived = dino.native_set_membership()
     blanks, _, _, cov = dino.build_dino(_native_seed())
-    assert len(blanks) == 11, f"expected the 11 blanks, got {len(blanks)}"
+    assert len(blanks) == 10, f"expected the 10 blanks, got {len(blanks)}"
     for b in blanks:
         assert b["slot"] in derived, \
             f"the {b['slot']} blank must be shadowed by a native record"
@@ -537,8 +537,8 @@ def test_blank_membership_is_derived_from_the_natives_it_shadows():
     assert cov["blank_set_shadow_counts"]["Armor"] >= 4
     assert cov["blank_set_shadow_counts"]["Main Hand"] >= 20
     carriers = [b for b in blanks if b.get("sets")]
-    assert len(carriers) == 7, \
-        f"6 Minor Artifact accessories + the Rune Arm, got {len(carriers)}"
+    assert len(carriers) == 6, \
+        f"6 Minor Artifact accessories, got {len(carriers)}"
     assert all(b["sets"] == [_DREAD] for b in carriers)
 
 
@@ -639,7 +639,7 @@ def test_built_coverage_discloses_the_derivation():
     cov = _built()["metadata"]["dino_coverage"]
     assert cov["blank_intrinsic_sets"]["Belt"] == [_DREAD]
     assert cov["blank_intrinsic_sets"]["Armor"] == []
-    assert sum(1 for v in cov["blank_intrinsic_sets"].values() if v) == 7
+    assert sum(1 for v in cov["blank_intrinsic_sets"].values() if v) == 6
     assert set(cov["blank_intrinsic_sets"]) == set(cov["blank_set_shadow_counts"])
     assert all(n >= 1 for n in cov["blank_set_shadow_counts"].values())
 
@@ -842,15 +842,15 @@ def test_built_native_hosts_carry_capacity_and_keep_everything_else():
 
 
 def test_built_capacity_population_is_the_whole_catalog_answer():
-    # The population is asserted, not recorded in prose: 11 blanks + 2
+    # The population is asserted, not recorded in prose: 10 blanks + 2
     # quarterstaff hosts (#283) + 122 natives (#545) and nothing else.
     dataset = _built()
     cov = dataset["metadata"]["dino_coverage"]
     carriers = [v for v in dataset["items"] if v.get("dino_slots_norm")]
-    assert len(carriers) == 135
-    assert cov["capacity_carriers_total"] == 135
+    assert len(carriers) == 134
+    assert cov["capacity_carriers_total"] == 134
     blanks = [v for v in carriers if v.get("source") == "dino_crafting_blank"]
-    assert len(blanks) == 11 == cov["blank_hosts"]
+    assert len(blanks) == 10 == cov["blank_hosts"]
     assert cov["quarterstaff_hosts_stamped"] == 2
     assert cov["native_hosts_stamped"] == 122
     assert len(blanks) + cov["quarterstaff_hosts_stamped"] + cov["native_hosts_stamped"] \

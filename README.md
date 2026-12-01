@@ -4,7 +4,9 @@
 
 🎮 **Play it now:** https://eddiefiggie.github.io/ddo-loadout-optimizer/ · **Code:** https://github.com/eddiefiggie/ddo-loadout-optimizer
 
-**Current build:** 12012026.1 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
+Release 12012026.2 fixes the raid exclusion for Dinosaur Bone Runearm. Thanks to [Jeronimo, forum post #426](https://forums.ddo.com/index.php?threads/ddo-loadout-optimizer-your-best-in-slot-gear-proven-by-math.29709/post-465260), for the reproduction.
+
+**Current build:** 12012026.2 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
 
 
 ---
@@ -19,7 +21,7 @@ Most gear advice is somebody's opinion, frozen at the update it was written for.
 
 Give it your **ML cap**, optionally your race, armor type, and weapon setup, and a **ranked list of the stats you want**. It returns one loadout and shows its work.
 
-Not a tier list. Not "what a good player usually wears." It considers **9,233 gear variants** built from 8,147 wiki-sourced records, spanning **ML 1 through 36**, and solves for the mathematically best answer under DDO's real stacking rules. When it tells you a set beats three individual items, it's because it checked.
+Not a tier list. Not "what a good player usually wears." It considers **9,232 gear variants** built from 8,147 wiki-sourced records, spanning **ML 1 through 36**, and solves for the mathematically best answer under DDO's real stacking rules. When it tells you a set beats three individual items, it's because it checked.
 
 Two things make it more useful than a static list:
 
@@ -40,7 +42,7 @@ You can also point it at **only the gear you actually own** by importing a Trove
 
 | System | Status |
 |---|---|
-| Named gear, all slots and tiers, ML 1–36 | ✅ 9,233 variants |
+| Named gear, all slots and tiers, ML 1–36 | ✅ 9,232 variants |
 | Bonus-type stacking (Enhancement vs Insightful vs Quality, etc.) | ✅ highest of each type counts, different types add |
 | Set bonuses, intrinsic and piece-threshold | ✅ |
 | Augments, including multi-fit colors and Lunar/Solar gems | ✅ 1,063 augments (incl. the ML36 tier) |

@@ -68,3 +68,9 @@ Location only. All three resolve against existing catalog identities.
 [Sun Flask](https://ddowiki.com/?oldid=727162) has event, store and Daily Dice
 routes. Its quest field remains pending since a single event label would
 misrepresent its acquisition.
+
+### Dinosaur Bone Runearm — December 1, 2026 (#1135)
+
+Jeronimo reported a second spelling in the wizard’s pin picker. Direct inspection of the [item](https://ddowiki.com/page/Item:Dinosaur_Bone_Runearm) lists the Mountain Keeper and end chests in [Skeletons in the Closet](https://ddowiki.com/page/Skeletons_in_the_Closet), an endgame raid. The native ML31 item already carries the raid route, charge tier, imbue, spell, two augment sockets and four typed insert slots. The space-separated crafting layout had produced a second item with no location. The pool now uses the native identity. Existing selections and inventory imports accept the former spelling. [Jeronimo’s forum post #426](https://forums.ddo.com/index.php?threads/ddo-loadout-optimizer-your-best-in-slot-gear-proven-by-math.29709/post-465260)
+
+The ten other synthetic blanks comprise six accessories, Helmet, Cloak, Armor and Weapon. The accessory and named armor-slot identities already suppress exact-name native records; generic Armor and Weapon represent multiple bodies. The retained item metadata lists The Isle of Dread for the six accessories. For Cloak (651328) and Helmet (629497) it lists Skeletons in the Closet. The metadata parser reads the quest parameter alone. Their complete location and alternative acquisition routes still need individual verification before changing filter eligibility.

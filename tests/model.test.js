@@ -1567,7 +1567,7 @@ test("U2: the isDocent-by-type fix excludes a name-less docent from a non-Forged
 
 test("U2: the real dataset has no orphaned Rune Arm slot after normalization", () => {
   assert.strictEqual(data.items.filter((v) => v.slot === "Rune Arm").length, 0, "no item left in the retired Rune Arm slot");
-  const dino = data.items.find((v) => /Dinosaur Bone Rune Arm/.test(v.variant_id || v.source_item || v.name || ""));
+  const dino = data.items.find((v) => /Dinosaur Bone Runearm/.test(v.variant_id || v.source_item || v.name || ""));
   assert.ok(dino, "the legacy rune-arm host exists");
   assert.strictEqual(dino.slot, "Off Hand", "it is normalized into the Off Hand slot (still equippable)");
 });
@@ -2624,7 +2624,7 @@ test("#545 the shipped catalog carries the stamped natives into the weapon pool"
   // `category === "weapon"`, so both land in one dominance pool. Reading the
   // slot mismatch as "they never compare" is the trap.
   const carriers = data.items.filter((x) => (x.dino_slots_norm || []).length);
-  assert.strictEqual(carriers.length, 135, "11 blanks + 2 #283 hosts + 122 natives");
+  assert.strictEqual(carriers.length, 134, "10 blanks + 2 #283 hosts + 122 natives");
   const weaponCarriers = carriers.filter((x) => x.category === "weapon");
   assert.strictEqual(weaponCarriers.length, 93,
     "90 stamped native weapons + the 2 #283 quarterstaff hosts + the untyped blank");
