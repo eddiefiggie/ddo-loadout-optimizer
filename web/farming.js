@@ -108,6 +108,7 @@
         augments.push({ host: row.item, name: a.name || a.item || a.variant_id || "?", color: a.color || null });
       }
       for (const c of row.crafting || []) {
+        if (c.origin === "drop") continue; // already specified on the item to acquire
         crafts.push({ host: row.item, label: c.label || String(c.family || ""), family: c.family || null });
       }
     }

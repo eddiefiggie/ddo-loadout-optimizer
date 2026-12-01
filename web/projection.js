@@ -2938,7 +2938,7 @@
         ? { family: "nc", label: craftLabel(r.placement, "nc") }
         : { family: "ncEmpty", label: craftLabel(r, "ncEmpty"), category: r.category, pool: r.pool });
     }
-    for (const r of maps.rollByItem.get(v.variant_id) || []) out.push({ family: "roll", label: craftLabel(r, "roll") });
+    for (const r of maps.rollByItem.get(v.variant_id) || []) out.push({ family: "roll", label: craftLabel(r, "roll"), ...(r.affixes ? {origin: "drop"} : {}) });
     // #370 — the declared-but-empty Lamordia slots ride the same resolved view,
     // so every export states the item's real slot count (R6: never app-visible
     // but share-invisible).

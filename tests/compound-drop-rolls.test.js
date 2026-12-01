@@ -4,7 +4,9 @@ const { solveEnv } = require("./parity/capture_golden");
 const { solveLexicographic } = require("../web/solver");
 const { dominates, buildModel } = require("../web/model");
 const { craftLabel } = require("../web/projection");
-const { equippedEntries } = require("../web/farming");
+const { stripResult } = require("../web/persist");
+const { toMarkdown } = require("../web/exporters");
+const { equippedEntries, prescriptions } = require("../web/farming");
 
 atest("each verified physical roll grants all three stats with a single placement", async () => {
   const { dataset, highs } = await solveEnv();
@@ -27,11 +29,15 @@ atest("each verified physical roll grants all three stats with a single placemen
       assert.equal(r.status, "optimal");
       assert.deepStrictEqual(r.rollPlaced, [{item: h.variant_id, name, affixes: grants}]);
       for (const stat of targets) assert.equal(r.effective[stat] || 0, values[stats.indexOf(stat)] || 0);
-      const saved = JSON.parse(JSON.stringify(r));
+      const saved = JSON.parse(JSON.stringify(stripResult(r)));
       const line = craftLabel(saved.rollPlaced[0], "roll");
       assert(line.includes("Drop roll"));
       for (const stat of stats) assert(line.includes(stat));
       assert(equippedEntries(saved)[0].item.includes(line));
+      const record = {name: "Roll check", inputs: {}, snapshot: saved};
+      const markdown = toMarkdown(record);
+      for (const stat of stats) assert(markdown.includes(stat));
+      assert(!prescriptions(record).crafts.some(c => c.family === "roll"));
     }
   }
 });

@@ -1601,9 +1601,9 @@ function dominates(A, B, targetSet, mlCap, ncPerItemLiveHosts = null, essencePoo
   // variantBuckets, so a choice-slot item looks value-less to the bucket check.
   // Keep B whenever it offers a target-relevant option A cannot also offer.
   // Multiple independent groups cannot be compared as a union of alternatives.
-  if ((B.roll_groups || []).length > 1) return false;
   const rb = rollOptionKeys(B, targetSet);
   if (rb.size) {
+    if (B.roll_groups.length > 1) return false;
     const ra = rollOptionKeys(A, targetSet);
     for (const k of rb) if (!ra.has(k)) return false;
   }
@@ -1727,20 +1727,18 @@ function dominates(A, B, targetSet, mlCap, ncPerItemLiveHosts = null, essencePoo
   return true;
 }
 
-/** Target-relevant options an item offers via its roll groups (choose-one
- *  slots). Keyed stat||type||value so an equal option counts as covered. */
+/** Compare entire physical outcomes, including the grants outside the priorities. */
 function rollOptionKeys(v, targetSet) {
-  const s = new Set();
-  for (const g of v.roll_groups || [])
-    for (const o of g.options || [])
-      {
-        const grants = o.affixes || [o];
-        if (grants.some(a => targetSet.has(a.stat) && a.value > 0)) {
-          s.add(JSON.stringify(grants.map(a => [a.stat, equivType(a.bonus_type), a.value, a.unit || "flat"])
-            .sort((a, b) => a[0].localeCompare(b[0]))));
-        }
-      }
-  return s;
+  const keys = new Set();
+  for (const group of v.roll_groups || []) {
+    for (const option of group.options || []) {
+      const grants = option.affixes || [option];
+      if (!grants.some(a => targetSet.has(a.stat) && a.value > 0)) continue;
+      const signature = grants.map(a => [a.stat, equivType(a.bonus_type), a.value, a.unit || "flat"]);
+      keys.add(JSON.stringify(signature.sort((a, b) => a[0].localeCompare(b[0]))));
+    }
+  }
+  return keys;
 }
 
 function countColors(colors) {
