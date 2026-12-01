@@ -99,7 +99,7 @@ test("reviewed event reward and augment census survives normalization", () => {
 
 test("raid census includes Von, Dryad and Legendary Vision rewards", () => {
   const raidOnly = { ...q, excludeRaidGear: true };
-  assert.equal(d.items.filter(v => v.acquisition_routes?.includes("raid")).length, 818);
+  assert.equal(d.items.filter(v => v.acquisition_routes?.includes("raid")).length, 820);
   for (const name of ["Dirge's Bulwark", "Azure Necklace of Prophecy", "Blightstaff", "Aerania, the Boltbow"]) {
     assert.match(M.pinConflict(item(name), raidOnly), /raid/, name);
   }
@@ -200,6 +200,33 @@ test("#1135 legacy rune arm ownership and saved pins resolve to the single nativ
         assert.equal(equipped.source, "Skeletons in the Closet");
         assert(X.toMarkdown({name: "Rune arm", inputs: {}, query, snapshot: result}).includes(name));
       } else assert.match(M.pinConflict(host, query), /raid/);
+    }
+  }
+});
+
+test("#1137 filtered cloak and helmet pins respect the reviewed raid source", async () => {
+  const {highs} = await require("./parity/capture_golden").solveEnv();
+  const farming = require("../web/farming");
+  const hosts = ["Dinosaur Bone Cloak", "Dinosaur Bone Helmet"].map(item);
+  const control = item("Dinosaur Bone Belt");
+  assert.equal(M.acquisitionConflict(control, {...q, excludeRaidGear: true}), null);
+  const pins = {};
+  for (const host of hosts) {
+    pins[host.slot] = {type: "pin", variant_id: host.variant_id};
+    assert.deepStrictEqual(host.acquisition_routes, ["raid"]);
+    assert.equal(host.location_quest, "Skeletons in the Closet");
+    assert.equal(host.set_membership_slot.pool.length, 6);
+    assert(host.dino_slots_norm.length > 0);
+    assert.match(M.pinConflict(host, {...q, excludeRaidGear: true}), /raid/);
+  }
+  for (const excludeRaidGear of [false, true]) {
+    const query = {...q, targets: ["Intelligence"], excludeEventGear: true, excludeRaidGear, slotConstraints: pins};
+    const result = await S.solveLexicographic(M.buildModel([...hosts, control], query, d.dino_inserts, []), highs);
+    const entries = farming.equippedEntries(result);
+    for (const host of hosts) {
+      const row = entries.find(x => x.item === host.variant_id);
+      assert.equal(!!row, !excludeRaidGear, host.variant_id);
+      if (row) assert.equal(row.source, host.location_quest);
     }
   }
 });
