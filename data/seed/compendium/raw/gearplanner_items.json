@@ -980,11 +980,6 @@
     {
         "affixes": [
             {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "3"
-            },
-            {
                 "name": "Rune Arm Imbue: Acid",
                 "type": "Untyped",
                 "value": "2"
@@ -4551,11 +4546,6 @@
     {
         "affixes": [
             {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
-            {
                 "name": "Rune Arm Imbue: Fire",
                 "type": "Untyped",
                 "value": "4"
@@ -5338,11 +5328,6 @@
     {
         "affixes": [
             {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
-            {
                 "name": "Rune Arm Imbue: Force",
                 "type": "Untyped",
                 "value": "4"
@@ -5461,11 +5446,6 @@
     {
         "affixes": [
             {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "4"
-            },
-            {
                 "name": "Rune Arm Imbue: Electrical",
                 "type": "Untyped",
                 "value": "3"
@@ -5493,11 +5473,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
             {
                 "name": "Rune Arm Imbue: Electrical",
                 "type": "Untyped",
@@ -5535,11 +5510,6 @@
     {
         "affixes": [
             {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
-            {
                 "name": "Rune Arm Imbue: Electrical",
                 "type": "Untyped",
                 "value": "5"
@@ -5575,11 +5545,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
             {
                 "name": "Rune Arm Imbue: Electrical",
                 "type": "Untyped",
@@ -6000,11 +5965,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "4"
-            },
             {
                 "name": "Rune Arm Imbue: Force",
                 "type": "Untyped",
@@ -16441,11 +16401,6 @@
     {
         "affixes": [
             {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "4"
-            },
-            {
                 "name": "Rune Arm Imbue: Fire",
                 "type": "Untyped",
                 "value": "3"
@@ -21302,11 +21257,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
             {
                 "name": "Rune Arm Imbue: Fire",
                 "type": "Untyped",
@@ -26496,11 +26446,6 @@
     {
         "affixes": [
             {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
                 "name": "Rune Arm Imbue: Light",
                 "type": "Untyped",
                 "value": "1"
@@ -30459,11 +30404,6 @@
     {
         "affixes": [
             {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "4"
-            },
-            {
                 "name": "Rune Arm Imbue: Cold",
                 "type": "Untyped",
                 "value": "3"
@@ -30496,11 +30436,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
             {
                 "name": "Rune Arm Imbue: Cold",
                 "type": "Untyped",
@@ -30538,11 +30473,6 @@
     {
         "affixes": [
             {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
-            {
                 "name": "Rune Arm Imbue: Cold",
                 "type": "Untyped",
                 "value": "5"
@@ -30578,11 +30508,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
             {
                 "name": "Rune Arm Imbue: Cold",
                 "type": "Untyped",
@@ -30686,11 +30611,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "3"
-            },
             {
                 "name": "Rune Arm Imbue: Electrical",
                 "type": "Untyped",
@@ -30916,11 +30836,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
             {
                 "name": "Rune Arm Imbue: Cold",
                 "type": "Untyped",
@@ -37757,11 +37672,6 @@
     {
         "affixes": [
             {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "3"
-            },
-            {
                 "name": "Rune Arm Imbue: Light",
                 "type": "Untyped",
                 "value": "2"
@@ -38365,11 +38275,6 @@
     {
         "affixes": [
             {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "4"
-            },
-            {
                 "name": "Rune Arm Imbue: Acid",
                 "type": "Untyped",
                 "value": "3"
@@ -38407,11 +38312,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "4"
-            },
             {
                 "name": "Rune Arm Imbue: Acid",
                 "type": "Untyped",
@@ -38451,11 +38351,6 @@
     {
         "affixes": [
             {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "4"
-            },
-            {
                 "name": "Rune Arm Imbue: Acid",
                 "type": "Untyped",
                 "value": "4"
@@ -38493,11 +38388,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
             {
                 "name": "Rune Arm Imbue: Acid",
                 "type": "Untyped",
@@ -38542,11 +38432,6 @@
     {
         "affixes": [
             {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
-            {
                 "name": "Rune Arm Imbue: Acid",
                 "type": "Untyped",
                 "value": "5"
@@ -38589,11 +38474,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
             {
                 "name": "Rune Arm Imbue: Acid",
                 "type": "Untyped",
@@ -50128,11 +50008,6 @@
     {
         "affixes": [
             {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
-            {
                 "name": "Rune Arm Imbue: Evil Shot",
                 "type": "Untyped",
                 "value": "6"
@@ -55152,11 +55027,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
             {
                 "name": "Rune Arm Imbue: Tidal Shot",
                 "type": "Untyped",
@@ -60188,11 +60058,6 @@
     {
         "affixes": [
             {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
                 "name": "Rune Arm Imbue: Sonic",
                 "type": "Untyped",
                 "value": "1"
@@ -63365,11 +63230,6 @@
     {
         "affixes": [
             {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
-            {
                 "name": "Rune Arm Imbue: Acid",
                 "type": "Untyped",
                 "value": "2"
@@ -63803,11 +63663,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
             {
                 "name": "Rune Arm Imbue: Force",
                 "type": "Untyped",
@@ -66220,11 +66075,6 @@
     {
         "affixes": [
             {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
-            {
                 "name": "Rune Arm Imbue: Light",
                 "type": "Untyped",
                 "value": "4"
@@ -67575,11 +67425,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
             {
                 "name": "Rune Arm Imbue: Light",
                 "type": "Untyped",
@@ -79031,11 +78876,6 @@
     {
         "affixes": [
             {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
-            {
                 "name": "Rune Arm Imbue: Light",
                 "type": "Untyped",
                 "value": "4"
@@ -87786,11 +87626,6 @@
     {
         "affixes": [
             {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
-            {
                 "name": "Rune Arm Imbue: Bludgeon",
                 "type": "Untyped",
                 "value": "6"
@@ -93879,11 +93714,6 @@
     {
         "affixes": [
             {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "3"
-            },
-            {
                 "name": "Rune Arm Imbue: Fire",
                 "type": "Untyped",
                 "value": "2"
@@ -95609,11 +95439,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
             {
                 "name": "Rune Arm Imbue: Fire",
                 "type": "Untyped",
@@ -98759,11 +98584,6 @@
     {
         "affixes": [
             {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
                 "name": "Rune Arm Imbue: Electrical",
                 "type": "Untyped",
                 "value": "1"
@@ -99324,11 +99144,6 @@
     {
         "affixes": [
             {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "3"
-            },
-            {
                 "name": "Rune Arm Imbue: Force",
                 "type": "Untyped",
                 "value": "2"
@@ -99593,11 +99408,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
             {
                 "name": "Rune Arm Imbue: Fire",
                 "type": "Untyped",
@@ -101008,11 +100818,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "3"
-            },
             {
                 "name": "Rune Arm Imbue: Cold",
                 "type": "Untyped",
@@ -104450,11 +104255,6 @@
     {
         "affixes": [
             {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
-            {
                 "name": "Rune Arm Imbue: Bludgeon V, Fire",
                 "type": "Untyped",
                 "value": "5"
@@ -104500,11 +104300,6 @@
     {
         "affixes": [
             {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
-            {
                 "name": "Rune Arm Imbue: Fire V, Bludgeon",
                 "type": "Untyped",
                 "value": "5"
@@ -104536,11 +104331,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
             {
                 "name": "Rune Arm Imbue: Fire V, Bludgeon",
                 "type": "Untyped",
@@ -104578,11 +104368,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
             {
                 "name": "Rune Arm Imbue: Fire V, Bludgeon",
                 "type": "Untyped",
@@ -105330,11 +105115,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
             {
                 "name": "Rune Arm Imbue: Acid",
                 "type": "Untyped",
@@ -109744,11 +109524,6 @@
     {
         "affixes": [
             {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "4"
-            },
-            {
                 "name": "Rune Arm Imbue: Acid",
                 "type": "Untyped",
                 "value": "3"
@@ -109862,11 +109637,6 @@
     {
         "affixes": [
             {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "4"
-            },
-            {
                 "name": "Rune Arm Imbue: Fire",
                 "type": "Untyped",
                 "value": "3"
@@ -109893,11 +109663,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "4"
-            },
             {
                 "name": "Rune Arm Imbue: Force",
                 "type": "Untyped",
@@ -109926,11 +109691,6 @@
     {
         "affixes": [
             {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "4"
-            },
-            {
                 "name": "Rune Arm Imbue: Cold",
                 "type": "Untyped",
                 "value": "3"
@@ -109957,11 +109717,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "4"
-            },
             {
                 "name": "Rune Arm Imbue: Electrical",
                 "type": "Untyped",
@@ -110021,11 +109776,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "4"
-            },
             {
                 "name": "Rune Arm Imbue: Light",
                 "type": "Untyped",
@@ -113488,11 +113238,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "3"
-            },
             {
                 "name": "Rune Arm Imbue: Fire",
                 "type": "Untyped",
@@ -117858,11 +117603,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "3"
-            },
             {
                 "name": "Rune Arm Imbue: Cold",
                 "type": "Untyped",
@@ -123121,11 +122861,6 @@
     {
         "affixes": [
             {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
                 "name": "Rune Arm Imbue: Fire",
                 "type": "Untyped",
                 "value": "1"
@@ -123865,11 +123600,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
             {
                 "name": "Rune Arm Imbue: Knife Shot",
                 "type": "Untyped",
@@ -131335,11 +131065,6 @@
     {
         "affixes": [
             {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
-            {
                 "name": "Rune Arm Imbue: Fire",
                 "type": "Untyped",
                 "value": "6"
@@ -133561,11 +133286,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
             {
                 "name": "Rune Arm Imbue: Fire",
                 "type": "Untyped",
@@ -152423,11 +152143,6 @@
     {
         "affixes": [
             {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
-            {
                 "name": "Rune Arm Imbue: Sonic",
                 "type": "Untyped",
                 "value": "6"
@@ -153115,11 +152830,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
             {
                 "name": "Rune Arm Imbue: Acid",
                 "type": "Untyped",
@@ -158806,11 +158516,6 @@
     {
         "affixes": [
             {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
-            {
                 "name": "Rune Arm Imbue: Fire",
                 "type": "Untyped",
                 "value": "6"
@@ -159526,11 +159231,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
             {
                 "name": "Rune Arm Imbue: Cold",
                 "type": "Untyped",
@@ -173415,11 +173115,6 @@
     {
         "affixes": [
             {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
-            {
                 "name": "Rune Arm Imbue: Force",
                 "type": "Untyped",
                 "value": "6"
@@ -177285,11 +176980,6 @@
     {
         "affixes": [
             {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
-            {
                 "name": "Rune Arm Imbue: Evil Shot",
                 "type": "Untyped",
                 "value": "6"
@@ -177877,11 +177567,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
             {
                 "name": "Rune Arm Imbue: Fire",
                 "type": "Untyped",
@@ -181193,11 +180878,6 @@
     {
         "affixes": [
             {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
-            {
                 "name": "Rune Arm Imbue: Sonic",
                 "type": "Untyped",
                 "value": "6"
@@ -181247,11 +180927,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
             {
                 "name": "Rune Arm Imbue: Cold",
                 "type": "Untyped",
@@ -181303,11 +180978,6 @@
     {
         "affixes": [
             {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
-            {
                 "name": "Rune Arm Imbue: Fire",
                 "type": "Untyped",
                 "value": "6"
@@ -181357,11 +181027,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
             {
                 "name": "Rune Arm Imbue: Electrical",
                 "type": "Untyped",
@@ -181413,11 +181078,6 @@
     {
         "affixes": [
             {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
-            {
                 "name": "Rune Arm Imbue: Acid",
                 "type": "Untyped",
                 "value": "6"
@@ -181468,11 +181128,6 @@
     {
         "affixes": [
             {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
-            {
                 "name": "Rune Arm Imbue: Force",
                 "type": "Untyped",
                 "value": "6"
@@ -181522,11 +181177,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
             {
                 "name": "Rune Arm Imbue: Light",
                 "type": "Untyped",
@@ -181647,11 +181297,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
             {
                 "name": "Rune Arm Imbue: Cold",
                 "type": "Untyped",
@@ -185475,11 +185120,6 @@
     {
         "affixes": [
             {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
-            {
                 "name": "Rune Arm Imbue: Force",
                 "type": "Untyped",
                 "value": "6"
@@ -185527,11 +185167,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
             {
                 "name": "Rune Arm Imbue: Acid",
                 "type": "Untyped",
@@ -195966,11 +195601,6 @@
     {
         "affixes": [
             {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
-            {
                 "name": "Rune Arm Imbue: Fire",
                 "type": "Untyped",
                 "value": "6"
@@ -200359,11 +199989,6 @@
     {
         "affixes": [
             {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
-            {
                 "name": "Rune Arm Imbue: Electrical",
                 "type": "Untyped",
                 "value": "6"
@@ -200732,11 +200357,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
             {
                 "name": "Rune Arm Imbue: Fire",
                 "type": "Untyped",
@@ -201273,11 +200893,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
             {
                 "name": "Rune Arm Imbue: Electrical",
                 "type": "Untyped",
@@ -207388,11 +207003,6 @@
     {
         "affixes": [
             {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "3"
-            },
-            {
                 "name": "Rune Arm Imbue: Electrical",
                 "type": "Untyped",
                 "value": "2"
@@ -209123,11 +208733,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
             {
                 "name": "Rune Arm Imbue: Force",
                 "type": "Untyped",
@@ -211425,11 +211030,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
             {
                 "name": "Rune Arm Imbue: Knife Shot",
                 "type": "Untyped",
@@ -223606,11 +223206,6 @@
     {
         "affixes": [
             {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
                 "name": "Rune Arm Imbue: Evil Shot",
                 "type": "Untyped",
                 "value": "1"
@@ -228416,11 +228011,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "3"
-            },
             {
                 "name": "Rune Arm Imbue: Fire",
                 "type": "Untyped",
@@ -237489,11 +237079,6 @@
     {
         "affixes": [
             {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
-            {
                 "name": "Rune Arm Imbue: Sonic",
                 "type": "Untyped",
                 "value": "4"
@@ -237542,11 +237127,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
             {
                 "name": "Rune Arm Imbue: Cold",
                 "type": "Untyped",
@@ -237597,11 +237177,6 @@
     {
         "affixes": [
             {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
-            {
                 "name": "Rune Arm Imbue: Fire",
                 "type": "Untyped",
                 "value": "4"
@@ -237650,11 +237225,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
             {
                 "name": "Rune Arm Imbue: Electrical",
                 "type": "Untyped",
@@ -237705,11 +237275,6 @@
     {
         "affixes": [
             {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
-            {
                 "name": "Rune Arm Imbue: Acid",
                 "type": "Untyped",
                 "value": "4"
@@ -237759,11 +237324,6 @@
     {
         "affixes": [
             {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
-            {
                 "name": "Rune Arm Imbue: Force",
                 "type": "Untyped",
                 "value": "4"
@@ -237812,11 +237372,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
             {
                 "name": "Rune Arm Imbue: Light",
                 "type": "Untyped",
@@ -238236,11 +237791,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
             {
                 "name": "Rune Arm Imbue: Cold",
                 "type": "Untyped",
@@ -239212,11 +238762,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "3"
-            },
             {
                 "name": "Rune Arm Imbue: Light",
                 "type": "Untyped",
@@ -240417,11 +239962,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "3"
-            },
             {
                 "name": "Rune Arm Imbue: Force",
                 "type": "Untyped",
@@ -241763,11 +241303,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
             {
                 "name": "Rune Arm Imbue: Light",
                 "type": "Untyped",
@@ -248674,11 +248209,6 @@
     {
         "affixes": [
             {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "4"
-            },
-            {
                 "name": "Rune Arm Imbue: Force",
                 "type": "Untyped",
                 "value": "4"
@@ -248725,11 +248255,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "4"
-            },
             {
                 "name": "Rune Arm Imbue: Acid",
                 "type": "Untyped",
@@ -263045,11 +262570,6 @@
     {
         "affixes": [
             {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
                 "name": "Rune Arm Imbue: Tidal Shot",
                 "type": "Untyped",
                 "value": "2"
@@ -263099,11 +262619,6 @@
     {
         "affixes": [
             {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
-            {
                 "name": "Rune Arm Imbue: Tidal Shot",
                 "type": "Untyped",
                 "value": "6"
@@ -263152,11 +262667,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
             {
                 "name": "Rune Arm Imbue: Tidal Shot",
                 "type": "Untyped",
@@ -269943,11 +269453,6 @@
     {
         "affixes": [
             {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
-            {
                 "name": "Rune Arm Imbue: Electrical",
                 "type": "Untyped",
                 "value": "6"
@@ -273302,11 +272807,6 @@
     {
         "affixes": [
             {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "3"
-            },
-            {
                 "name": "Rune Arm Imbue: Fire",
                 "type": "Untyped",
                 "value": "2"
@@ -274042,11 +273542,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "4"
-            },
             {
                 "name": "Rune Arm Imbue: Fire",
                 "type": "Untyped",
@@ -279887,11 +279382,6 @@
     {
         "affixes": [
             {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
-            {
                 "name": "Rune Arm Imbue: Electrical",
                 "type": "Untyped",
                 "value": "4"
@@ -279936,11 +279426,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
             {
                 "name": "Rune Arm Imbue: Electrical",
                 "type": "Untyped",
@@ -281736,11 +281221,6 @@
     {
         "affixes": [
             {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
-            {
                 "name": "Rune Arm Imbue: Fire",
                 "type": "Untyped",
                 "value": "6"
@@ -281790,11 +281270,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "3"
-            },
             {
                 "name": "Rune Arm Imbue: Cold",
                 "type": "Untyped",
@@ -282149,11 +281624,6 @@
     {
         "affixes": [
             {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "3"
-            },
-            {
                 "name": "Rune Arm Imbue: Electrical",
                 "type": "Untyped",
                 "value": "2"
@@ -282226,11 +281696,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
             {
                 "name": "Rune Arm Imbue: Fire",
                 "type": "Untyped",
@@ -282476,11 +281941,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
             {
                 "name": "Rune Arm Imbue: Bludgeon IV, Fire",
                 "type": "Untyped",
@@ -284391,11 +283851,6 @@
     {
         "affixes": [
             {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
-            {
                 "name": "Rune Arm Imbue: Electrical",
                 "type": "Untyped",
                 "value": "6"
@@ -284440,11 +283895,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
             {
                 "name": "Rune Arm Imbue: Electrical",
                 "type": "Untyped",
@@ -284632,11 +284082,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
             {
                 "name": "Rune Arm Imbue: Bludgeon V, Fire",
                 "type": "Untyped",
@@ -286825,11 +286270,6 @@
     {
         "affixes": [
             {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "3"
-            },
-            {
                 "name": "Rune Arm Imbue: Acid",
                 "type": "Untyped",
                 "value": "2"
@@ -288230,11 +287670,6 @@
     {
         "affixes": [
             {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "4"
-            },
-            {
                 "name": "Rune Arm Imbue: Acid",
                 "type": "Untyped",
                 "value": "3"
@@ -288273,11 +287708,6 @@
     {
         "affixes": [
             {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
-            {
                 "name": "Rune Arm Imbue: Acid",
                 "type": "Untyped",
                 "value": "4"
@@ -288314,11 +287744,6 @@
     {
         "affixes": [
             {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
-            {
                 "name": "Rune Arm Imbue: Acid",
                 "type": "Untyped",
                 "value": "5"
@@ -288354,11 +287779,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
             {
                 "name": "Rune Arm Imbue: Acid",
                 "type": "Untyped",
@@ -288507,11 +287927,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
             {
                 "name": "Rune Arm Imbue: Acid",
                 "type": "Untyped",
@@ -289664,11 +289079,6 @@
     {
         "affixes": [
             {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
                 "name": "Rune Arm Imbue: Force",
                 "type": "Untyped",
                 "value": "1"
@@ -289695,11 +289105,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
             {
                 "name": "Rune Arm Imbue: Force",
                 "type": "Untyped",
@@ -292381,11 +291786,6 @@
     {
         "affixes": [
             {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
-            {
                 "name": "Rune Arm Imbue: Light",
                 "type": "Untyped",
                 "value": "4"
@@ -292464,11 +291864,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "4"
-            },
             {
                 "name": "Rune Arm Imbue: Force",
                 "type": "Untyped",
@@ -293343,11 +292738,6 @@
     {
         "affixes": [
             {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
-            {
                 "name": "Rune Arm Imbue: Electrical",
                 "type": "Untyped",
                 "value": "4"
@@ -293385,11 +292775,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
             {
                 "name": "Rune Arm Imbue: Force",
                 "type": "Untyped",
@@ -294501,11 +293886,6 @@
     {
         "affixes": [
             {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "3"
-            },
-            {
                 "name": "Rune Arm Imbue: Fire",
                 "type": "Untyped",
                 "value": "2"
@@ -295477,11 +294857,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "3"
-            },
             {
                 "name": "Rune Arm Imbue: Electrical",
                 "type": "Untyped",
@@ -300393,11 +299768,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Maximum Charge Tier",
-                "type": "Untyped",
-                "value": "5"
-            },
             {
                 "name": "Rune Arm Imbue: Bludgeon",
                 "type": "Untyped",

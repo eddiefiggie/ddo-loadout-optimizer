@@ -282,3 +282,24 @@ def test_reviewed_offhands_have_complete_wiki_lists_without_planner_affixes():
         result, stats = HA.apply([{"name": name, "slot": "Offhand", "affixes": []}], shard)
         assert [(a["name"], a["type"], a["value"]) for a in result[0]["affixes"]] == affixes
         assert stats["complete_records"] == 1
+
+
+def test_rune_arm_table_reconstructs_all_owned_fields_and_keeps_three_holds():
+    from collections import Counter
+    tiers = HA._charge_tiers()
+    assert Counter(tier for _, tier in tiers.values()) == {"2": 11, "3": 18, "4": 18, "5": 79}
+    with open(planner_items.RAW_PATH, encoding="utf-8") as stream:
+        raw = json.load(stream)
+    def charge(item):
+        return [a for a in item['affixes'] if a['name'] == 'Maximum Charge Tier']
+    assert {i['url'] for i in raw if charge(i)} == {
+        '/page/Item:Coronach_(historic)', '/page/Item:The_Astral_Projector', '/page/Item:The_Epic_Astral_Projector'}
+    result, _ = HA.apply(raw, HA.load())
+    seen = set()
+    for item in result:
+        key = (item.get('url'), item.get('ml'))
+        if key in tiers:
+            _, value = tiers[key]
+            assert charge(item) == [{'name': 'Maximum Charge Tier', 'type': 'Untyped', 'value': value}]
+            seen.add(key)
+    assert seen == set(tiers)
