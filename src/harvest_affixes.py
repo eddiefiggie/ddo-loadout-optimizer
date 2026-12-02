@@ -193,6 +193,24 @@ def _fixed_weapon_effects(filenames=("fixed_weapon_effects.csv", "vile_grip.csv"
     return placements
 
 
+def _defensive_effects():
+    placements = {}
+    path = os.path.join(os.path.dirname(SHARD_PATH), "defensive_effects.csv")
+    with open(path, encoding="utf-8", newline="") as stream:
+        for row in csv.DictReader(stream):
+            if not int(row["copies"]):
+                continue
+            key = (row["item_path"], int(row["ml"]), row["category"], row["catalog_name"], row["slot"])
+            if row["effect"] == "Deathblock" and row["printed"] == row["ml"]:
+                grant = {"name": "Deathblock", "type": "Bool", "value": 1}
+            elif row["effect"] == "Good Luck" and row["printed"] in {"1", "2", "3", "4", "5"}:
+                grant = {"name": "Good Luck", "type": "Luck", "value": row["printed"]}
+            else:
+                raise ValueError(f"Unresolved defensive effect on {key}")
+            placements.setdefault(key, []).append((int(row["position"]), grant))
+    return placements
+
+
 def _fixed_destruction():
     path = os.path.join(os.path.dirname(SHARD_PATH), "fixed_destruction.csv")
     with open(path, encoding="utf-8", newline="") as stream:
@@ -205,6 +223,7 @@ def apply(raw_items, shard: dict, switched=SWITCHED):
     stats = {"families": list(switched), "records": 0, "kept_whole": 0, "replaced": 0, "added": 0,
              "unchanged": 0, "problems": []}
     out = []
+    defensive = _defensive_effects()
     tiers = _charge_tiers()
     capacities = _artifact_capacities()
     bash_placements = _shield_bashing()
@@ -215,10 +234,19 @@ def apply(raw_items, shard: dict, switched=SWITCHED):
     ranked_families = _fixed_weapon_effects(("ranked_weapon_families.csv",))
     proc_rosters = _fixed_weapon_effects(("weapon_proc_rosters.csv",))
     weapon_effects = _fixed_weapon_effects()
-    weapon_layers = (ranked_families, proc_rosters, weapon_effects)
+    blank_properties = _fixed_weapon_effects(("weapon_blank_properties.csv",))
+    weapon_layers = (blank_properties, ranked_families, proc_rosters, weapon_effects)
     for it in raw_items:
         identity = (it.get("url"), it.get("ml"))
         item_key = (*identity, it.get("type"), it.get("name"))
+        placements = defensive.get((*item_key, it.get("slot")))
+        if placements:
+            affixes = list(it.get("affixes") or [])
+            for pos, grant in sorted(placements, key=lambda pair: pair[0]):
+                if not 0 <= pos <= len(affixes) or any(a["name"] == grant["name"] for a in affixes):
+                    raise ValueError(f"Recheck {grant['name']} placement on {it['name']}")
+                affixes.insert(pos, grant.copy())
+            it = dict(it, affixes=affixes)
         if it.get("slot") == "Offhand" and item_key in bash_placements:
             affixes = list(it.get("affixes") or [])
             if any(a["name"] == "Shield Bashing" for a in affixes):
