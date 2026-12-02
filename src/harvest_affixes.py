@@ -203,7 +203,10 @@ def _fixed_item_effects(filename):
             key = (row["item_path"], int(row["ml"]), row["category"], row["catalog_name"], row["slot"])
             if row["effect"] in {"Deathblock", "Immunity to Fear", "Metalline"} and row["printed"] == row["ml"]:
                 grant = {"name": row["effect"], "type": "Bool", "value": 1}
+            elif row["effect"] in {"Improved Vorpal", "Greater Vorpal", "Superior Vorpal", "Sovereign Vorpal"}:
+                grant = {"name": row["effect"], "type": "Bool", "value": 1}
             elif (row["effect"], row.get("bonus_type")) in {
+                    ("Assassinate", "Insight"),
                     ("Stunning", "Enhancement"), ("Armor-Piercing", "Enhancement"),
                     ("Armor-Piercing", "Insight"), ("Assassinate", "Enhancement"), ("Assassinate", "Quality")}:
                 grant = {"name": row["effect"], "type": row["bonus_type"], "value": row["printed"]}
@@ -231,7 +234,8 @@ def apply(raw_items, shard: dict, switched=SWITCHED):
     stats = {"families": list(switched), "records": 0, "kept_whole": 0, "replaced": 0, "added": 0,
              "unchanged": 0, "problems": []}
     out = []
-    fixed_item_layers = (_fixed_item_effects("fixed_enhancement_combat.csv"),
+    fixed_item_layers = (_fixed_item_effects("fixed_vorpal_insight.csv"),
+                         _fixed_item_effects("fixed_enhancement_combat.csv"),
                          _fixed_item_effects("fixed_combat_ranks.csv"),
                          _fixed_item_effects("fixed_doubleshot.csv"),
                          _fixed_item_effects("ranked_bleeding.csv"),

@@ -15693,11 +15693,6 @@
     {
         "affixes": [
             {
-                "name": "Assassinate",
-                "type": "Insight",
-                "value": "2"
-            },
-            {
                 "name": "Deception",
                 "type": "Insight",
                 "value": "1"
@@ -20671,11 +20666,6 @@
             },
             {
                 "name": "Anarchic",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Vorpal",
                 "type": "Bool",
                 "value": 1
             },
@@ -32984,11 +32974,6 @@
                 "name": "Improved Slowburst",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Improved Vorpal",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -45090,11 +45075,6 @@
                 "value": "5"
             },
             {
-                "name": "Assassinate",
-                "type": "Insight",
-                "value": "7"
-            },
-            {
                 "name": "Deception",
                 "type": "Enhancement",
                 "value": "11"
@@ -45208,11 +45188,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+7"
-            },
-            {
-                "name": "Greater Vorpal",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Doublestrike",
@@ -45477,11 +45452,6 @@
                 "name": "Deception",
                 "type": "Insight",
                 "value": "2"
-            },
-            {
-                "name": "Improved Vorpal",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Slice 'n Dice Set",
@@ -52160,11 +52130,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Improved Vorpal",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Elf Bane",
@@ -61128,11 +61093,6 @@
                 "value": 1
             },
             {
-                "name": "Improved Vorpal",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Incite",
                 "type": "Enhancement",
                 "value": "91"
@@ -61168,11 +61128,6 @@
                 "value": 1
             },
             {
-                "name": "Greater Vorpal",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Incite",
                 "type": "Enhancement",
                 "value": "104"
@@ -61204,11 +61159,6 @@
             },
             {
                 "name": "Anarchic",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Greater Vorpal",
                 "type": "Bool",
                 "value": 1
             },
@@ -62239,11 +62189,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+6"
-            },
-            {
-                "name": "Improved Vorpal",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Anarchic Blast",
@@ -68323,11 +68268,6 @@
                 "value": 1
             },
             {
-                "name": "Improved Vorpal",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Greater Incineration",
                 "type": "Bool",
                 "value": 1
@@ -72055,11 +71995,6 @@
                 "name": "Armor Class",
                 "type": "Deflection",
                 "value": "8"
-            },
-            {
-                "name": "Assassinate",
-                "type": "Insight",
-                "value": "5"
             }
         ],
         "crafting": [
@@ -81343,11 +81278,6 @@
             },
             {
                 "name": "Keen",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Vorpal",
                 "type": "Bool",
                 "value": 1
             },
@@ -113933,11 +113863,6 @@
     {
         "affixes": [
             {
-                "name": "Assassinate",
-                "type": "Insight",
-                "value": "1"
-            },
-            {
                 "name": "Improved Deception",
                 "type": "Enhancement",
                 "value": "7"
@@ -119034,11 +118959,6 @@
                 "value": "+15"
             },
             {
-                "name": "Superior Vorpal",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Reverberating",
                 "type": "Bool",
                 "value": 1
@@ -122203,11 +122123,6 @@
     {
         "affixes": [
             {
-                "name": "Assassinate",
-                "type": "Insight",
-                "value": "8"
-            },
-            {
                 "name": "Deception",
                 "type": "Insight",
                 "value": "6"
@@ -124352,11 +124267,6 @@
                 "value": 1
             },
             {
-                "name": "Greater Vorpal",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Incite",
                 "type": "Enhancement",
                 "value": "130"
@@ -124388,11 +124298,6 @@
             },
             {
                 "name": "Anarchic",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Greater Vorpal",
                 "type": "Bool",
                 "value": 1
             },
@@ -125150,11 +125055,6 @@
             },
             {
                 "name": "Flaming",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Sovereign Vorpal",
                 "type": "Bool",
                 "value": 1
             },
@@ -138911,11 +138811,6 @@
             },
             {
                 "name": "Toxic",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Sovereign Vorpal",
                 "type": "Bool",
                 "value": 1
             },
@@ -157110,11 +157005,6 @@
     {
         "affixes": [
             {
-                "name": "Assassinate",
-                "type": "Insight",
-                "value": "7"
-            },
-            {
                 "name": "Improved Deception",
                 "type": "Enhancement",
                 "value": "21"
@@ -159356,11 +159246,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+13"
-            },
-            {
-                "name": "Sovereign Vorpal",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Jolting",
@@ -164343,11 +164228,6 @@
                 "name": "Armor Class",
                 "type": "Deflection",
                 "value": "11"
-            },
-            {
-                "name": "Assassinate",
-                "type": "Insight",
-                "value": "7"
             }
         ],
         "crafting": [
@@ -167432,11 +167312,6 @@
                 "name": "Armor-Piercing",
                 "type": "Legendary",
                 "value": "6"
-            },
-            {
-                "name": "Assassinate",
-                "type": "Insight",
-                "value": "8"
             }
         ],
         "crafting": [
@@ -181578,11 +181453,6 @@
                 "value": "3"
             },
             {
-                "name": "Assassinate",
-                "type": "Insight",
-                "value": "6"
-            },
-            {
                 "name": "Use Magic Device",
                 "type": "Competence",
                 "value": "5"
@@ -191837,11 +191707,6 @@
                 "value": "+5"
             },
             {
-                "name": "Improved Vorpal",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Jolting",
                 "type": "Bool",
                 "value": 1
@@ -199915,11 +199780,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Assassinate",
-                "type": "Insight",
-                "value": "7"
-            },
             {
                 "name": "Improved Deception",
                 "type": "Enhancement",
@@ -218622,11 +218482,6 @@
                 "name": "Armor-Piercing",
                 "type": "Legendary",
                 "value": "2"
-            },
-            {
-                "name": "Assassinate",
-                "type": "Insight",
-                "value": "3"
             }
         ],
         "crafting": [
@@ -221568,11 +221423,6 @@
             {
                 "name": "Improved Bashing",
                 "value": "10"
-            },
-            {
-                "name": "Sovereign Vorpal",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Block Elements",
@@ -228083,11 +227933,6 @@
                 "name": "Deception",
                 "type": "Insight",
                 "value": "5"
-            },
-            {
-                "name": "Assassinate",
-                "type": "Insight",
-                "value": "7"
             }
         ],
         "crafting": [
@@ -248142,11 +247987,6 @@
                 "name": "Thrill of the Hunt",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Sovereign Vorpal",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -248364,11 +248204,6 @@
                 "value": 1
             },
             {
-                "name": "Improved Vorpal",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Crushing",
                 "type": "Bool",
                 "value": 1
@@ -248397,11 +248232,6 @@
             },
             {
                 "name": "Evil Outsider Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Vorpal",
                 "type": "Bool",
                 "value": 1
             },
@@ -248438,11 +248268,6 @@
                 "value": 1
             },
             {
-                "name": "Greater Vorpal",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Crushing",
                 "type": "Bool",
                 "value": 1
@@ -248471,11 +248296,6 @@
             },
             {
                 "name": "Evil Outsider Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Superior Vorpal",
                 "type": "Bool",
                 "value": 1
             },
@@ -248512,11 +248332,6 @@
                 "value": 1
             },
             {
-                "name": "Superior Vorpal",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Crushing",
                 "type": "Bool",
                 "value": 1
@@ -248545,11 +248360,6 @@
             },
             {
                 "name": "Evil Outsider Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Superior Vorpal",
                 "type": "Bool",
                 "value": 1
             },
@@ -248718,11 +248528,6 @@
                 "value": 1
             },
             {
-                "name": "Improved Vorpal",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Crushing",
                 "type": "Bool",
                 "value": 1
@@ -248751,11 +248556,6 @@
             },
             {
                 "name": "Evil Outsider Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Vorpal",
                 "type": "Bool",
                 "value": 1
             },
@@ -248792,11 +248592,6 @@
                 "value": 1
             },
             {
-                "name": "Greater Vorpal",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Crushing",
                 "type": "Bool",
                 "value": 1
@@ -248825,11 +248620,6 @@
             },
             {
                 "name": "Evil Outsider Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Superior Vorpal",
                 "type": "Bool",
                 "value": 1
             },
@@ -248962,11 +248752,6 @@
                 "value": 1
             },
             {
-                "name": "Improved Vorpal",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Crushing",
                 "type": "Bool",
                 "value": 1
@@ -248995,11 +248780,6 @@
             },
             {
                 "name": "Evil Outsider Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Vorpal",
                 "type": "Bool",
                 "value": 1
             },
@@ -249036,11 +248816,6 @@
                 "value": 1
             },
             {
-                "name": "Greater Vorpal",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Crushing",
                 "type": "Bool",
                 "value": 1
@@ -249069,11 +248844,6 @@
             },
             {
                 "name": "Evil Outsider Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Superior Vorpal",
                 "type": "Bool",
                 "value": 1
             },
@@ -249238,11 +249008,6 @@
                 "value": 1
             },
             {
-                "name": "Improved Vorpal",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Crushing",
                 "type": "Bool",
                 "value": 1
@@ -249275,11 +249040,6 @@
                 "value": 1
             },
             {
-                "name": "Improved Vorpal",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Crushing",
                 "type": "Bool",
                 "value": 1
@@ -249312,11 +249072,6 @@
                 "value": 1
             },
             {
-                "name": "Improved Vorpal",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Crushing",
                 "type": "Bool",
                 "value": 1
@@ -249349,11 +249104,6 @@
                 "value": 1
             },
             {
-                "name": "Improved Vorpal",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Crushing",
                 "type": "Bool",
                 "value": 1
@@ -249386,11 +249136,6 @@
                 "value": 1
             },
             {
-                "name": "Greater Vorpal",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Crushing",
                 "type": "Bool",
                 "value": 1
@@ -249423,11 +249168,6 @@
                 "value": 1
             },
             {
-                "name": "Greater Vorpal",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Crushing",
                 "type": "Bool",
                 "value": 1
@@ -249460,11 +249200,6 @@
                 "value": 1
             },
             {
-                "name": "Superior Vorpal",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Crushing",
                 "type": "Bool",
                 "value": 1
@@ -249497,11 +249232,6 @@
                 "value": 1
             },
             {
-                "name": "Superior Vorpal",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Crushing",
                 "type": "Bool",
                 "value": 1
@@ -249534,11 +249264,6 @@
                 "value": 1
             },
             {
-                "name": "Superior Vorpal",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Crushing",
                 "type": "Bool",
                 "value": 1
@@ -249571,11 +249296,6 @@
                 "value": 1
             },
             {
-                "name": "Superior Vorpal",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Crushing",
                 "type": "Bool",
                 "value": 1
@@ -249604,11 +249324,6 @@
             },
             {
                 "name": "Evil Outsider Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Superior Vorpal",
                 "type": "Bool",
                 "value": 1
             },
@@ -249641,11 +249356,6 @@
             },
             {
                 "name": "Evil Outsider Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Superior Vorpal",
                 "type": "Bool",
                 "value": 1
             },
@@ -249852,11 +249562,6 @@
                 "value": 1
             },
             {
-                "name": "Improved Vorpal",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Crushing",
                 "type": "Bool",
                 "value": 1
@@ -249890,11 +249595,6 @@
             },
             {
                 "name": "Evil Outsider Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Vorpal",
                 "type": "Bool",
                 "value": 1
             },
@@ -249936,11 +249636,6 @@
                 "value": 1
             },
             {
-                "name": "Greater Vorpal",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Crushing",
                 "type": "Bool",
                 "value": 1
@@ -249974,11 +249669,6 @@
             },
             {
                 "name": "Evil Outsider Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Superior Vorpal",
                 "type": "Bool",
                 "value": 1
             },
@@ -250020,11 +249710,6 @@
                 "value": 1
             },
             {
-                "name": "Superior Vorpal",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Crushing",
                 "type": "Bool",
                 "value": 1
@@ -250058,11 +249743,6 @@
             },
             {
                 "name": "Evil Outsider Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Superior Vorpal",
                 "type": "Bool",
                 "value": 1
             },
@@ -250205,11 +249885,6 @@
                 "value": 1
             },
             {
-                "name": "Improved Vorpal",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Crushing",
                 "type": "Bool",
                 "value": 1
@@ -250238,11 +249913,6 @@
             },
             {
                 "name": "Evil Outsider Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Vorpal",
                 "type": "Bool",
                 "value": 1
             },
@@ -250279,11 +249949,6 @@
                 "value": 1
             },
             {
-                "name": "Greater Vorpal",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Crushing",
                 "type": "Bool",
                 "value": 1
@@ -250312,11 +249977,6 @@
             },
             {
                 "name": "Evil Outsider Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Superior Vorpal",
                 "type": "Bool",
                 "value": 1
             },
@@ -255026,11 +254686,6 @@
                 "name": "Seeker",
                 "type": "Quality",
                 "value": "1"
-            },
-            {
-                "name": "Assassinate",
-                "type": "Insight",
-                "value": "3"
             },
             {
                 "name": "Use Magic Device",
@@ -261089,11 +260744,6 @@
                 "value": "+5"
             },
             {
-                "name": "Improved Vorpal",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Improved Banishing",
                 "type": "Bool",
                 "value": 1
@@ -263757,11 +263407,6 @@
                 "value": 1
             },
             {
-                "name": "Improved Vorpal",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -265147,11 +264792,6 @@
             },
             {
                 "name": "Impact",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Sovereign Vorpal",
                 "type": "Bool",
                 "value": 1
             }

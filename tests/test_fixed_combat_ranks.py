@@ -46,3 +46,30 @@ def test_ranked_enhancement_category_receipts():
             assert (int(r["position"]), grant) in placements[key]
             counts[r["effect"]] += len(hosts)
     assert counts == {"Stunning": 64, "Armor-Piercing": 64}
+
+
+def test_vorpal_ranks_and_insightful_assassinate():
+    seed = Path(harvest.SHARD_PATH).parent
+    raw = json.loads((seed / "raw/gearplanner_items.json").read_text())
+    meta = json.loads((seed / "wiki_item_meta.json").read_text())["records"]
+    placements = harvest._fixed_item_effects("fixed_vorpal_insight.csv")
+    counts = Counter()
+    with (seed / "fixed_vorpal_insight.csv").open(newline="") as stream:
+        for r in csv.DictReader(stream):
+            key = r["item_path"], int(r["ml"]), r["category"], r["catalog_name"], r["slot"]
+            assert not any(s in key[0] for s in ("Fell_Shiv", "Prison_Break", "Master%27s_Riposte"))
+            hosts = [i for i in raw if (i["url"], i["ml"], i["type"], i["name"], i["slot"]) == key]
+            assert len(hosts) == int(r["copies"]) > 0
+            assert meta[r["catalog_name"]]["revid"] == int(r["item_revision"])
+            if r["effect"] == "Assassinate":
+                assert r["revision"] == "508440" and r["bonus_type"] == "Insight"
+                value = r["printed"]
+            else:
+                assert r["revision"] == "670026" and r["bonus_type"] == "Bool" and r["printed"] == "1"
+                value = 1
+            grant = dict(name=r["effect"], type=r["bonus_type"], value=value)
+            assert all(grant not in i["affixes"] for i in hosts)
+            assert (int(r["position"]), grant) in placements[key]
+            counts[r["effect"]] += len(hosts)
+    assert counts == {"Improved Vorpal": 25, "Greater Vorpal": 12, "Superior Vorpal": 16,
+                      "Sovereign Vorpal": 6, "Assassinate": 13}
