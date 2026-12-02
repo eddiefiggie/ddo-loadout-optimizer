@@ -4,7 +4,7 @@
 
 🎮 **Play it now:** https://eddiefiggie.github.io/ddo-loadout-optimizer/ · **Code:** https://github.com/eddiefiggie/ddo-loadout-optimizer
 
-Release 12022026.2 sources 272 fixed item effects from Wiki Immunity to Fear, Metalline, Bleeding and Doubleshot records.
+Release 12022026.2 sources 272 fixed item effects from the Wiki listings for Immunity to Fear, Metalline, Bleeding and Doubleshot.
 
 Release 12012026.16 sources 355 named weapon enchantments from Wiki equipment lists.
 
