@@ -37,6 +37,7 @@ nobody entered), and `unsourced` records a page that simply does not say.
 from __future__ import annotations
 
 import argparse
+import csv
 import datetime
 import json
 import os
@@ -149,8 +150,12 @@ def roster(field: str, slot: str = "") -> set:
         return {_title(i["url"]) for i in items if i.get("url")}
     affix = NAME_KEYED_AFFIX.get(field)
     if affix is not None:
-        return {i["name"] for i in items
-                if any(a.get("name") == affix for a in i.get("affixes") or [])}
+        names = {i["name"] for i in items
+                 if any(a.get("name") == affix for a in i.get("affixes") or [])}
+        if field == "heightened_awareness":
+            with open(os.path.join(SHARD_DIR, "fixed_ranked_equipment.csv"), encoding="utf-8", newline="") as fh:
+                names.update(row["catalog_name"] for row in csv.DictReader(fh) if row["effect"] == affix)
+        return names
     raise SystemExit(f"unknown field {field!r}; expected one of {sorted(FIELDS)}")
 
 
