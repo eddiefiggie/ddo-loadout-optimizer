@@ -1,0 +1,48 @@
+effect,revision,item_path,printed,bonus_type,ml,slot,category,catalog_name,item_revision,position,copies
+Solar Guard,564099,/page/Item:Shield_of_Morning_(level_17),Solar Guard III,Bool,17,Offhand,Small shields,Shield of Morning (level 17),649744,2,1
+Solar Guard,564099,/page/Item:Shield_of_Morning_(level_18),Solar Guard III,Bool,18,Offhand,Small shields,Shield of Morning (level 18),649742,2,1
+Solar Guard,564099,/page/Item:Glorious_Dawn_(level_14),Solar Guard III,Bool,14,Ring,Finger items,Glorious Dawn (level 14),649350,2,1
+Solar Guard,564102,/page/Item:Shield_of_Morning_(level_19),Solar Guard IV,Bool,19,Offhand,Small shields,Shield of Morning (level 19),649753,2,1
+Solar Guard,564102,/page/Item:Glorious_Dawn_(level_15),Solar Guard IV,Bool,15,Ring,Finger items,Glorious Dawn (level 15),649336,2,1
+Solar Guard,564103,/page/Item:Glorious_Dawn_(level_16),Solar Guard V,Bool,16,Ring,Finger items,Glorious Dawn (level 16),649358,2,1
+Solar Guard,564104,/page/Item:Shield_of_Morning_(level_26),Solar Guard VI,Bool,26,Offhand,Small shields,Shield of Morning (level 26),649754,2,1
+Solar Guard,564104,/page/Item:Shield_of_Morning_(level_27),Solar Guard VI,Bool,27,Offhand,Small shields,Shield of Morning (level 27),649756,2,1
+Solar Guard,564104,/page/Item:Glorious_Dawn_(level_25),Solar Guard VI,Bool,25,Ring,Finger items,Glorious Dawn (level 25),649360,2,1
+Solar Guard,564105,/page/Item:Shield_of_Morning_(level_28),Solar Guard VII,Bool,28,Offhand,Small shields,Shield of Morning (level 28),649757,2,1
+Solar Guard,564105,/page/Item:Glorious_Dawn_(level_26),Solar Guard VII,Bool,26,Ring,Finger items,Glorious Dawn (level 26),649341,2,1
+Solar Guard,564100,/page/Item:Glorious_Dawn_(level_27),Solar Guard VIII,Bool,27,Ring,Finger items,Glorious Dawn (level 27),649342,2,1
+Utter Disintegration Guard,508781,/page/Item:Legendary_Vulkoorim_Dervish_Robe,Utter Disintegration Guard,Bool,30,Armor,Cloth armor,Legendary Vulkoorim Dervish Robe,633155,5,1
+Utter Disintegration Guard,508781,/page/Item:Legendary_Bracers_of_the_Demon%27s_Consort,Utter Disintegration Guard,Bool,30,Bracers,Wrist items,Legendary Bracers of the Demon's Consort,631875,1,1
+Utter Disintegration Guard,508781,/page/Item:Perfected_Bracers_of_the_Demon%27s_Consort,Utter Disintegration Guard,Bool,30,Bracers,Wrist items,Perfected Bracers of the Demon's Consort,633915,1,1
+Utter Disintegration Guard,508781,/page/Item:Legendary_Boots_of_Corrosion,Utter Disintegration Guard,Bool,30,Boots,Feet items,Legendary Boots of Corrosion,720072,2,1
+Utter Disintegration Guard,508781,/page/Item:Kelas%27_Volatile_Mixture,Utter Disintegration Guard,Bool,31,Offhand,Orbs,Kelas' Volatile Mixture,681162,1,1
+Utter Disintegration Guard,508781,/page/Item:Beltstrap_of_Forbidden_Tomes,Utter Disintegration Guard,Bool,32,Belt,Waist items,Beltstrap of Forbidden Tomes,628553,2,1
+Utter Disintegration Guard,508781,/page/Item:Blade-Barbed_Bandolier,Utter Disintegration Guard,Bool,32,Belt,Waist items,Blade-Barbed Bandolier,628593,3,1
+Utter Disintegration Guard,508781,/page/Item:Buckle_of_Assimilation,Utter Disintegration Guard,Bool,32,Belt,Waist items,Buckle of Assimilation,628820,3,1
+Utter Disintegration Guard,508781,/page/Item:Desolation_Spectacles,Utter Disintegration Guard,Bool,32,Goggles,Eye items,Desolation Spectacles,629448,3,1
+Utter Disintegration Guard,508781,/page/Item:Eyes_of_Defilement,Utter Disintegration Guard,Bool,32,Goggles,Eye items,Eyes of Defilement,630697,3,1
+Utter Disintegration Guard,508781,/page/Item:Misery_Monocle,Utter Disintegration Guard,Bool,32,Goggles,Eye items,Misery Monocle,633503,3,1
+Nightmare Guard,697825,/page/Item:Night_Hag%27s_Heartstone,Nightmare Guard,Bool,12,Trinket,Trinket items,Night Hag's Heartstone,633716,1,1
+Nightmare Guard,697825,/page/Item:Lucid_Dreams,Nightmare Guard,Bool,19,Offhand,Rune Arms,Lucid Dreams,682848,0,1
+Nightmare Guard,697825,/page/Item:The_Invisible_Cloak_of_Strahd,Nightmare Guard,Bool,28,Cloak,Back items,The Invisible Cloak of Strahd,681144,0,1
+Nightmare Guard,697825,/page/Item:Walking_Ancestor%27s_Shroud,Nightmare Guard,Bool,7,Cloak,Back items,Walking Ancestor's Shroud,691065,0,1
+Nightmare Guard,697825,/page/Item:Legendary_Cloak_of_Night_(level_32),Nightmare Guard,Bool,32,Cloak,Back items,Legendary Cloak of Night (level 32),722700,1,1
+Nightmare Guard,697825,/page/Item:Legendary_Cloak_of_Night_(level_36),Nightmare Guard,Bool,36,Cloak,Back items,Legendary Cloak of Night (level 36),722707,1,1
+Sticky Goo Guard,697833,/page/Item:Cloak_of_the_Mimic_(level_4),Sticky Goo Guard,Bool,4,Cloak,Back items,Cloak of the Mimic (level 4),648994,0,1
+Sticky Goo Guard,697833,/page/Item:Cloak_of_the_Mimic_(level_8),Sticky Goo Guard,Bool,8,Cloak,Back items,Cloak of the Mimic (level 8),648981,0,1
+Sticky Goo Guard,697833,/page/Item:Cloak_of_the_Mimic_(level_12),Sticky Goo Guard,Bool,12,Cloak,Back items,Cloak of the Mimic (level 12),648988,0,1
+Sticky Goo Guard,697833,/page/Item:Cloak_of_the_Mimic_(level_16),Sticky Goo Guard,Bool,16,Cloak,Back items,Cloak of the Mimic (level 16),648978,0,1
+Sticky Goo Guard,697833,/page/Item:Cloak_of_the_Mimic_(level_20),Sticky Goo Guard,Bool,20,Cloak,Back items,Cloak of the Mimic (level 20),648996,0,1
+Sticky Goo Guard,697833,/page/Item:Cloak_of_the_Mimic_(level_24),Sticky Goo Guard,Bool,24,Cloak,Back items,Cloak of the Mimic (level 24),648977,0,1
+Sticky Goo Guard,697833,/page/Item:Cloak_of_the_Mimic_(level_28),Sticky Goo Guard,Bool,28,Cloak,Back items,Cloak of the Mimic (level 28),648982,0,1
+Sticky Goo Guard,697833,/page/Item:Legendary_Jellysight,Sticky Goo Guard,Bool,35,Goggles,Eye items,Legendary Jellysight,707452,3,1
+Sticky Goo Guard,697833,/page/Item:Juiblex%27s_Reign,Sticky Goo Guard,Bool,35,Belt,Waist items,Juiblex's Reign,707658,3,1
+Sticky Goo Guard,697833,/page/Item:Jellysight,Sticky Goo Guard,Bool,11,Goggles,Eye items,Jellysight,707455,3,1
+Radiance Guard,697831,/page/Item:Epic_Sacred_Helm,Radiance Guard,Bool,20,Helm,Head items,Epic Sacred Helm,630352,4,1
+Radiance Guard,697831,/page/Item:Epic_Full_Plate_of_the_Ringleader,Radiance Guard,Bool,20,Armor,Heavy armor,Epic Full Plate of the Ringleader,708421,4,1
+Radiance Guard,697831,/page/Item:Epic_Templar%27s_Bastion,Radiance Guard,Bool,20,Armor,Medium armor,Epic Templar's Bastion,708417,4,1
+Radiance Guard,697831,/page/Item:Epic_Templar%27s_Docent,Radiance Guard,Bool,20,Armor,Docents,Epic Templar's Docent,630539,4,1
+Radiance Guard,697831,/page/Item:Epic_Vambraces_of_Inner_Light,Radiance Guard,Bool,20,Armor,Heavy armor,Epic Vambraces of Inner Light,708425,5,1
+Radiance Guard,697831,/page/Item:Legendary_Sacred_Helm,Radiance Guard,Bool,30,Helm,Head items,Legendary Sacred Helm,632809,3,1
+Radiance Guard,697831,/page/Item:Legendary_Vambraces_of_Inner_Light,Radiance Guard,Bool,30,Armor,Heavy armor,Legendary Vambraces of Inner Light,633139,5,1
+Radiance Guard,697831,/page/Item:Legendary_Templar%27s_Docent,Radiance Guard,Bool,30,Armor,Docents,Legendary Templar's Docent,633062,4,1

@@ -4143,11 +4143,6 @@
                 "name": "Giant Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Wounding",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -9245,11 +9240,6 @@
                 "value": "22"
             },
             {
-                "name": "Legendary Demonic Shield",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Combat Mastery",
                 "type": "Quality",
                 "value": "2"
@@ -13055,11 +13045,6 @@
                 "value": "5"
             },
             {
-                "name": "Invisibility Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Ghostly",
                 "type": "Bool",
                 "value": 1
@@ -13632,11 +13617,6 @@
                 "value": 1
             },
             {
-                "name": "Utter Disintegration Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Taint of Evil",
                 "type": "Bool",
                 "value": 1
@@ -13916,16 +13896,6 @@
                 "value": "+5"
             },
             {
-                "name": "Haste Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Relentless Fury",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acid Resistance",
                 "type": "Enhancement",
                 "value": "30"
@@ -13946,16 +13916,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Haste Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Relentless Fury",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Acid Resistance",
@@ -13980,16 +13940,6 @@
                 "value": "+5"
             },
             {
-                "name": "Haste Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Relentless Fury",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acid Resistance",
                 "type": "Enhancement",
                 "value": "30"
@@ -14012,16 +13962,6 @@
                 "value": "+5"
             },
             {
-                "name": "Haste Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Relentless Fury",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acid Resistance",
                 "type": "Enhancement",
                 "value": "30"
@@ -14038,16 +13978,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Haste Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Relentless Fury",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Acid Resistance",
                 "type": "Enhancement",
@@ -14074,11 +14004,6 @@
                 "name": "Armor-Piercing",
                 "type": "Enhancement",
                 "value": "6"
-            },
-            {
-                "name": "Relentless Fury",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Acid Resistance",
@@ -14493,11 +14418,6 @@
                 "value": 1
             },
             {
-                "name": "Wounding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fusible",
                 "type": "Bool",
                 "value": 1
@@ -14601,11 +14521,6 @@
                 "value": 1
             },
             {
-                "name": "Wounding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Slay Living",
                 "type": "Bool",
                 "value": 1
@@ -14637,11 +14552,6 @@
                 "name": "Physical Sheltering",
                 "type": "Quality",
                 "value": "9"
-            },
-            {
-                "name": "Utter Disintegration Guard",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Taint of Evil",
@@ -21783,11 +21693,6 @@
             },
             {
                 "name": "Cannith Combat Infusion",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Utter Disintegration Guard",
                 "type": "Bool",
                 "value": 1
             },
@@ -31255,11 +31160,6 @@
     {
         "affixes": [
             {
-                "name": "Relentless Fury",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Healing Amplification",
                 "type": "Exceptional",
                 "value": "14"
@@ -31294,11 +31194,6 @@
     {
         "affixes": [
             {
-                "name": "Sticky Goo Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fortification",
                 "type": "Enhancement",
                 "value": "84"
@@ -31328,11 +31223,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Sticky Goo Guard",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Fortification",
                 "type": "Enhancement",
@@ -31364,11 +31254,6 @@
     {
         "affixes": [
             {
-                "name": "Sticky Goo Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fortification",
                 "type": "Enhancement",
                 "value": "111"
@@ -31398,11 +31283,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Sticky Goo Guard",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Fortification",
                 "type": "Enhancement",
@@ -31434,11 +31314,6 @@
     {
         "affixes": [
             {
-                "name": "Sticky Goo Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fortification",
                 "type": "Enhancement",
                 "value": "139"
@@ -31469,11 +31344,6 @@
     {
         "affixes": [
             {
-                "name": "Sticky Goo Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fortification",
                 "type": "Enhancement",
                 "value": "55"
@@ -31498,11 +31368,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Sticky Goo Guard",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Fortification",
                 "type": "Enhancement",
@@ -31649,11 +31514,6 @@
             },
             {
                 "name": "Blurry",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Invisibility Guard",
                 "type": "Bool",
                 "value": 1
             },
@@ -36684,11 +36544,6 @@
                 "value": "6"
             },
             {
-                "name": "Haste Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Mithral",
                 "type": "Bool",
                 "value": 1
@@ -36816,11 +36671,6 @@
                 "value": 1
             },
             {
-                "name": "Wounding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Crippling",
                 "type": "Bool",
                 "value": 1
@@ -36852,11 +36702,6 @@
             },
             {
                 "name": "Demon Fever",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Wounding",
                 "type": "Bool",
                 "value": 1
             },
@@ -44361,11 +44206,6 @@
                 "value": "5"
             },
             {
-                "name": "Utter Disintegration Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Taint of Evil",
                 "type": "Bool",
                 "value": 1
@@ -49095,11 +48935,6 @@
     {
         "affixes": [
             {
-                "name": "Relentless Fury",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Deception",
                 "type": "Insight",
                 "value": "6"
@@ -51402,11 +51237,6 @@
                 "name": "Move Silently",
                 "type": "Competence",
                 "value": "15"
-            },
-            {
-                "name": "Invisibility Guard",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Deception",
@@ -58648,11 +58478,6 @@
                 "name": "Giant Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Wounding",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -62154,11 +61979,6 @@
                 "value": 1
             },
             {
-                "name": "Invisibility Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Lightning Lore",
                 "type": "Equipment",
                 "value": "16"
@@ -65277,11 +65097,6 @@
                 "value": 1
             },
             {
-                "name": "Haste Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fortification",
                 "type": "Insight",
                 "value": "50"
@@ -67613,11 +67428,6 @@
                 "name": "Charisma",
                 "type": "Enhancement",
                 "value": "9"
-            },
-            {
-                "name": "Radiance Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -68027,11 +67837,6 @@
             },
             {
                 "name": "Entropic",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Wounding",
                 "type": "Bool",
                 "value": 1
             }
@@ -70191,11 +69996,6 @@
                 "name": "Seeker",
                 "type": "Insight",
                 "value": "4"
-            },
-            {
-                "name": "Relentless Fury",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -74211,11 +74011,6 @@
                 "name": "Turn Undead",
                 "type": "Enhancement",
                 "value": "9"
-            },
-            {
-                "name": "Radiance Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -74726,11 +74521,6 @@
             },
             {
                 "name": "Persuasion",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Haste Guard",
                 "type": "Bool",
                 "value": 1
             },
@@ -77007,11 +76797,6 @@
                 "value": "24"
             },
             {
-                "name": "Haste Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Reflex Save",
                 "type": "Resistance",
                 "value": "9"
@@ -77741,11 +77526,6 @@
             },
             {
                 "name": "Large Scorpion Poison",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Wounding",
                 "type": "Bool",
                 "value": 1
             },
@@ -79538,11 +79318,6 @@
                 "value": "24"
             },
             {
-                "name": "Radiance Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Mithral",
                 "type": "Bool",
                 "value": 1
@@ -79661,11 +79436,6 @@
                 "name": "Magical Sheltering",
                 "type": "Enhancement",
                 "value": "24"
-            },
-            {
-                "name": "Radiance Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -80175,11 +79945,6 @@
                 "value": 1
             },
             {
-                "name": "Invisibility Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fortification",
                 "type": "Enhancement",
                 "value": "150"
@@ -80614,11 +80379,6 @@
                 "name": "Radiance",
                 "type": "Equipment",
                 "value": "111"
-            },
-            {
-                "name": "Radiance Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -82802,11 +82562,6 @@
                 "value": "1"
             },
             {
-                "name": "Relentless Fury",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Seeker",
                 "type": "Enhancement",
                 "value": "5"
@@ -83123,11 +82878,6 @@
                 "name": "Spell Lore",
                 "type": "Insight",
                 "value": "5"
-            },
-            {
-                "name": "Utter Disintegration Guard",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Taint of Evil",
@@ -83800,11 +83550,6 @@
                 "name": "Deadly",
                 "type": "Competence",
                 "value": "6"
-            },
-            {
-                "name": "Relentless Fury",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -89704,16 +89449,6 @@
                 "value": "+7"
             },
             {
-                "name": "Haste Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Relentless Fury",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acid Resistance",
                 "type": "Enhancement",
                 "value": "40"
@@ -89745,16 +89480,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+7"
-            },
-            {
-                "name": "Haste Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Relentless Fury",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Acid Resistance",
@@ -89790,16 +89515,6 @@
                 "value": "+7"
             },
             {
-                "name": "Haste Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Relentless Fury",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acid Resistance",
                 "type": "Enhancement",
                 "value": "40"
@@ -89833,16 +89548,6 @@
                 "value": "+7"
             },
             {
-                "name": "Haste Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Relentless Fury",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acid Resistance",
                 "type": "Enhancement",
                 "value": "40"
@@ -89870,16 +89575,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Haste Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Relentless Fury",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Acid Resistance",
                 "type": "Enhancement",
@@ -94585,17 +94280,7 @@
                 "value": "+4"
             },
             {
-                "name": "Haste Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Vengeful",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Relentless Fury",
                 "type": "Bool",
                 "value": 1
             },
@@ -94622,17 +94307,7 @@
                 "value": "5"
             },
             {
-                "name": "Haste Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Vengeful",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Relentless Fury",
                 "type": "Bool",
                 "value": 1
             }
@@ -94654,17 +94329,7 @@
                 "value": "+4"
             },
             {
-                "name": "Haste Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Vengeful",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Relentless Fury",
                 "type": "Bool",
                 "value": 1
             }
@@ -94686,17 +94351,7 @@
                 "value": "+4"
             },
             {
-                "name": "Haste Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Vengeful",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Relentless Fury",
                 "type": "Bool",
                 "value": 1
             },
@@ -94718,17 +94373,7 @@
     {
         "affixes": [
             {
-                "name": "Haste Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Vengeful",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Relentless Fury",
                 "type": "Bool",
                 "value": 1
             }
@@ -96467,11 +96112,6 @@
                 "name": "Deathblock",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Solar Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -96496,11 +96136,6 @@
             },
             {
                 "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Solar Guard",
                 "type": "Bool",
                 "value": 1
             }
@@ -96529,11 +96164,6 @@
                 "name": "Deathblock",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Solar Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -96558,11 +96188,6 @@
             },
             {
                 "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Solar Guard",
                 "type": "Bool",
                 "value": 1
             }
@@ -96591,11 +96216,6 @@
                 "name": "Deathblock",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Solar Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -96620,11 +96240,6 @@
             },
             {
                 "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Solar Guard",
                 "type": "Bool",
                 "value": 1
             }
@@ -98075,11 +97690,6 @@
                 "value": 1
             },
             {
-                "name": "Relentless Fury",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Lifesealed",
                 "type": "Enhancement",
                 "value": "22"
@@ -98207,11 +97817,6 @@
             },
             {
                 "name": "Entropic",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Wounding",
                 "type": "Bool",
                 "value": 1
             }
@@ -111709,11 +111314,6 @@
                 "name": "Eversight",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Sticky Goo Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -112333,11 +111933,6 @@
                 "value": "15"
             },
             {
-                "name": "Sticky Goo Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Raging Inferno",
                 "type": "Bool",
                 "value": 1
@@ -112884,11 +112479,6 @@
                 "name": "Orb Bonus",
                 "type": "Orb",
                 "value": "+15"
-            },
-            {
-                "name": "Utter Disintegration Guard",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Legendary Nightmare Guard",
@@ -116324,11 +115914,6 @@
                 "value": "11"
             },
             {
-                "name": "Legendary Demonic Shield",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fortitude Save",
                 "type": "Insight",
                 "value": "7"
@@ -117615,11 +117200,6 @@
             },
             {
                 "name": "Giant Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Wounding",
                 "type": "Bool",
                 "value": 1
             }
@@ -119008,11 +118588,6 @@
                 "value": "54"
             },
             {
-                "name": "Legendary Demonic Shield",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Combat Mastery",
                 "type": "Quality",
                 "value": "3"
@@ -119836,11 +119411,6 @@
                 "value": "14"
             },
             {
-                "name": "Invisibility Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Ghostly",
                 "type": "Bool",
                 "value": 1
@@ -120253,11 +119823,6 @@
                 "value": 1
             },
             {
-                "name": "Relentless Fury",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acid Resistance",
                 "type": "Enhancement",
                 "value": "50"
@@ -120464,11 +120029,6 @@
             },
             {
                 "name": "Legendary Demon Fever",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Wounding",
                 "type": "Bool",
                 "value": 1
             },
@@ -121609,11 +121169,6 @@
                 "value": "151"
             },
             {
-                "name": "Utter Disintegration Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acid Resistance",
                 "type": "Enhancement",
                 "value": "54"
@@ -122443,16 +121998,6 @@
         "affixes": [
             {
                 "name": "Legendary Demonic Curse",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Legendary Demonic Shield",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Utter Disintegration Guard",
                 "type": "Bool",
                 "value": 1
             },
@@ -127910,17 +127455,7 @@
     {
         "affixes": [
             {
-                "name": "Invisibility Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Ghostly",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Nightmare Guard",
                 "type": "Bool",
                 "value": 1
             },
@@ -127947,17 +127482,7 @@
     {
         "affixes": [
             {
-                "name": "Invisibility Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Ghostly",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Nightmare Guard",
                 "type": "Bool",
                 "value": 1
             },
@@ -128471,11 +127996,6 @@
             },
             {
                 "name": "Blurry",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Invisibility Guard",
                 "type": "Bool",
                 "value": 1
             },
@@ -130525,11 +130045,6 @@
                 "value": 1
             },
             {
-                "name": "Wounding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Crippling",
                 "type": "Bool",
                 "value": 1
@@ -130562,11 +130077,6 @@
             },
             {
                 "name": "Legendary Demon Fever",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Wounding",
                 "type": "Bool",
                 "value": 1
             },
@@ -131708,11 +131218,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Relentless Fury",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Bloodrage",
@@ -135578,11 +135083,6 @@
                 "name": "Wizardry",
                 "type": "Insight",
                 "value": "145"
-            },
-            {
-                "name": "Legendary Demonic Shield",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -136256,11 +135756,6 @@
                 "name": "Deadly",
                 "type": "Competence",
                 "value": "12"
-            },
-            {
-                "name": "Legendary Demonic Shield",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Armor-Piercing",
@@ -141129,11 +140624,6 @@
                 "value": "5"
             },
             {
-                "name": "Relentless Fury",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Seeker",
                 "type": "Enhancement",
                 "value": "13"
@@ -141768,11 +141258,6 @@
                 "name": "Deadly",
                 "type": "Competence",
                 "value": "10"
-            },
-            {
-                "name": "Relentless Fury",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -148299,11 +147784,6 @@
                 "value": 1
             },
             {
-                "name": "Relentless Fury",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Lifesealed",
                 "type": "Enhancement",
                 "value": "37"
@@ -148408,11 +147888,6 @@
             },
             {
                 "name": "Entropic",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Wounding",
                 "type": "Bool",
                 "value": 1
             },
@@ -152570,11 +152045,6 @@
                 "value": "12"
             },
             {
-                "name": "Legendary Demonic Shield",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Armor-Piercing",
                 "type": "Legendary",
                 "value": "5"
@@ -154971,11 +154441,6 @@
                 "value": "36"
             },
             {
-                "name": "Legendary Demonic Shield",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "DR",
                 "type": "Good",
                 "value": "30"
@@ -155022,11 +154487,6 @@
                 "value": "36"
             },
             {
-                "name": "Legendary Demonic Shield",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "DR",
                 "type": "Good",
                 "value": "30"
@@ -155071,11 +154531,6 @@
                 "name": "Sheltering",
                 "type": "Enhancement",
                 "value": "36"
-            },
-            {
-                "name": "Legendary Demonic Shield",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "DR",
@@ -155339,11 +154794,6 @@
             },
             {
                 "name": "Eversight",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Sticky Goo Guard",
                 "type": "Bool",
                 "value": 1
             }
@@ -157875,11 +157325,6 @@
                 "value": "12"
             },
             {
-                "name": "Legendary Demonic Shield",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Armor-Piercing",
                 "type": "Legendary",
                 "value": "5"
@@ -158690,11 +158135,6 @@
                 "name": "Seeker",
                 "type": "Insight",
                 "value": "6"
-            },
-            {
-                "name": "Relentless Fury",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -160130,11 +159570,6 @@
                 "value": 1
             },
             {
-                "name": "Wounding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Maiming",
                 "type": "Bool",
                 "value": 1
@@ -160167,11 +159602,6 @@
             },
             {
                 "name": "Legendary Demon Fever",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Wounding",
                 "type": "Bool",
                 "value": 1
             },
@@ -161538,11 +160968,6 @@
                 "name": "Deadly",
                 "type": "Competence",
                 "value": "12"
-            },
-            {
-                "name": "Legendary Demonic Shield",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Armor-Piercing",
@@ -163149,11 +162574,6 @@
                 "name": "Twining Hemlock",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Wounding",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -163912,11 +163332,6 @@
                 "name": "Deadly",
                 "type": "Competence",
                 "value": "12"
-            },
-            {
-                "name": "Legendary Demonic Shield",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Armor-Piercing",
@@ -167198,11 +166613,6 @@
                 "value": 1
             },
             {
-                "name": "Relentless Fury",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Seeker",
                 "type": "Enhancement",
                 "value": "13"
@@ -169897,11 +169307,6 @@
                 "value": "12"
             },
             {
-                "name": "Legendary Demonic Shield",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Armor-Piercing",
                 "type": "Legendary",
                 "value": "5"
@@ -170751,11 +170156,6 @@
                 "value": "13"
             },
             {
-                "name": "Radiance Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Negative Energy Absorption clicky",
                 "type": "Bool",
                 "value": 1
@@ -171343,11 +170743,6 @@
                 "name": "Electric Resistance",
                 "type": "Enhancement",
                 "value": "59"
-            },
-            {
-                "name": "Legendary Demonic Shield",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Armor Class",
@@ -177585,11 +176980,6 @@
                 "value": "34"
             },
             {
-                "name": "Haste Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Reflex Save",
                 "type": "Resistance",
                 "value": "12"
@@ -179018,11 +178408,6 @@
             },
             {
                 "name": "Legendary Virulent Poison",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Wounding",
                 "type": "Bool",
                 "value": 1
             },
@@ -182418,11 +181803,6 @@
                 "name": "Magical Sheltering",
                 "type": "Enhancement",
                 "value": "34"
-            },
-            {
-                "name": "Radiance Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -186248,11 +185628,6 @@
                 "name": "Radiance",
                 "type": "Equipment",
                 "value": "146"
-            },
-            {
-                "name": "Radiance Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -186315,11 +185690,6 @@
                 "name": "Legendary Demon Fever",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Wounding",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -186349,11 +185719,6 @@
             },
             {
                 "name": "Legendary Demon Fever",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Wounding",
                 "type": "Bool",
                 "value": 1
             }
@@ -186487,11 +185852,6 @@
                 "value": 1
             },
             {
-                "name": "Wounding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Vengeful",
                 "type": "Bool",
                 "value": 1
@@ -186524,11 +185884,6 @@
             },
             {
                 "name": "Legendary Demon Fever",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Wounding",
                 "type": "Bool",
                 "value": 1
             },
@@ -186924,11 +186279,6 @@
                 "name": "Efficient Metamagic - Intensify",
                 "type": "Enhancement",
                 "value": "2"
-            },
-            {
-                "name": "Utter Disintegration Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -187601,11 +186951,6 @@
                 "value": 1
             },
             {
-                "name": "Wounding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Anarchic",
                 "type": "Bool",
                 "value": 1
@@ -187637,11 +186982,6 @@
             },
             {
                 "name": "Echoes of Angdrelve",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Wounding",
                 "type": "Bool",
                 "value": 1
             },
@@ -192471,13 +191811,7 @@
         "url": "/page/Item:Love_at_First_Sight"
     },
     {
-        "affixes": [
-            {
-                "name": "Nightmare Guard",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "Essence Crafting: Rune Arm - Extra",
             "Essence Crafting: Rune Arm - Prefix",
@@ -195922,11 +195256,6 @@
                 "name": "Demon Fever",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Wounding",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -195955,11 +195284,6 @@
             },
             {
                 "name": "Demon Fever",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Wounding",
                 "type": "Bool",
                 "value": 1
             }
@@ -200596,11 +199920,6 @@
                 "name": "Spell Lore",
                 "type": "Insight",
                 "value": "5"
-            },
-            {
-                "name": "Utter Disintegration Guard",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Taint of Evil",
@@ -207243,11 +206562,6 @@
                 "name": "Deep Slumber clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Nightmare Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 12,
@@ -209205,11 +208519,6 @@
             },
             {
                 "name": "Nightshade Venom",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Wounding",
                 "type": "Bool",
                 "value": 1
             }
@@ -214104,16 +213413,6 @@
         "affixes": [
             {
                 "name": "Legendary Demonic Curse",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Legendary Demonic Shield",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Utter Disintegration Guard",
                 "type": "Bool",
                 "value": 1
             },
@@ -220964,11 +220263,6 @@
     {
         "affixes": [
             {
-                "name": "Relentless Fury",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Seeker",
                 "type": "Enhancement",
                 "value": "4"
@@ -221827,11 +221121,6 @@
             },
             {
                 "name": "Echoes of Angdrelve",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Wounding",
                 "type": "Bool",
                 "value": 1
             },
@@ -223249,16 +222538,6 @@
                 "value": "+6"
             },
             {
-                "name": "Haste Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Relentless Fury",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Adamantine",
                 "type": "Bool",
                 "value": 1
@@ -223279,16 +222558,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+6"
-            },
-            {
-                "name": "Haste Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Relentless Fury",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 23,
@@ -223306,16 +222575,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+6"
-            },
-            {
-                "name": "Haste Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Relentless Fury",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 23,
@@ -223335,16 +222594,6 @@
                 "value": "+6"
             },
             {
-                "name": "Haste Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Relentless Fury",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Adamantine",
                 "type": "Bool",
                 "value": 1
@@ -223360,18 +222609,7 @@
         "url": "/page/Item:Restored_Giantcraft_Plate_Armor"
     },
     {
-        "affixes": [
-            {
-                "name": "Haste Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Relentless Fury",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 23,
         "name": "Restored Giantcraft Robe",
         "quests": [
@@ -231326,11 +230564,6 @@
                 "value": "23"
             },
             {
-                "name": "Legendary Demonic Shield",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Armor Class",
                 "type": "Natural",
                 "value": "6"
@@ -236549,11 +235782,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+3"
-            },
-            {
-                "name": "Solar Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -236582,11 +235810,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+4"
-            },
-            {
-                "name": "Solar Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -236615,11 +235838,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Solar Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -236648,11 +235866,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+6"
-            },
-            {
-                "name": "Solar Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -236681,11 +235894,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+7"
-            },
-            {
-                "name": "Solar Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -236714,11 +235922,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+8"
-            },
-            {
-                "name": "Solar Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -244955,11 +244158,6 @@
                 "name": "Physical Sheltering",
                 "type": "Enhancement",
                 "value": "7"
-            },
-            {
-                "name": "Haste Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -245489,11 +244687,6 @@
             },
             {
                 "name": "Echoes of Angdrelve",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Wounding",
                 "type": "Bool",
                 "value": 1
             },
@@ -248699,11 +247892,6 @@
                 "name": "Puncturing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Wounding",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -250752,11 +249940,6 @@
                 "value": 1
             },
             {
-                "name": "Wounding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Critical Wounding",
                 "type": "Bool",
                 "value": 1
@@ -252507,11 +251690,6 @@
             },
             {
                 "name": "Constricting Nightmare",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Wounding",
                 "type": "Bool",
                 "value": 1
             }
@@ -261342,11 +260520,6 @@
                 "name": "Combat Mastery",
                 "type": "Profane",
                 "value": "3"
-            },
-            {
-                "name": "Relentless Fury",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "artifact": true,
@@ -262178,16 +261351,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Invisibility Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Nightmare Guard",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Deception",
                 "type": "Enhancement",
@@ -265340,11 +264503,6 @@
                 "name": "Enchantment Focus",
                 "type": "Quality",
                 "value": "3"
-            },
-            {
-                "name": "Legendary Demonic Shield",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -265365,11 +264523,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Relentless Fury",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Armor-Piercing",
                 "type": "Enhancement",
@@ -269364,11 +268517,6 @@
                 "value": 1
             },
             {
-                "name": "Wounding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Poison",
                 "type": "Bool",
                 "value": 1
@@ -269857,11 +269005,6 @@
         "affixes": [
             {
                 "name": "Feather Fall clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Invisibility Guard",
                 "type": "Bool",
                 "value": 1
             },
@@ -273889,11 +273032,6 @@
                 "value": 1
             },
             {
-                "name": "Wounding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Vampirism",
                 "type": "Bool",
                 "value": 1
@@ -273925,11 +273063,6 @@
             },
             {
                 "name": "Demon Fever",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Wounding",
                 "type": "Bool",
                 "value": 1
             },
@@ -274223,11 +273356,6 @@
                 "value": 1
             },
             {
-                "name": "Wounding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Vengeful",
                 "type": "Bool",
                 "value": 1
@@ -274259,11 +273387,6 @@
             },
             {
                 "name": "Demon Fever",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Wounding",
                 "type": "Bool",
                 "value": 1
             },
@@ -275606,11 +274729,6 @@
     {
         "affixes": [
             {
-                "name": "Nightmare Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Charisma",
                 "type": "Enhancement",
                 "value": "5"
@@ -276644,11 +275762,6 @@
                 "value": 1
             },
             {
-                "name": "Wounding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Anarchic",
                 "type": "Bool",
                 "value": 1
@@ -276680,11 +275793,6 @@
             },
             {
                 "name": "Echoes of Angdrelve",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Wounding",
                 "type": "Bool",
                 "value": 1
             },
@@ -278128,11 +277236,6 @@
                 "name": "Dexterity",
                 "type": "Insight",
                 "value": "6"
-            },
-            {
-                "name": "Relentless Fury",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Tendon Slice",
