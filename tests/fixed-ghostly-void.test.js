@@ -1,0 +1,49 @@
+"use strict";
+const assert = require("assert");
+const { atest, fail } = require("./_harness");
+const { solveEnv } = require("./parity/capture_golden");
+const { solveLexicographic } = require("../web/solver");
+const { buildModel } = require("../web/model");
+const { resolveBundle } = require("../web/wizard");
+
+(async () => {
+  const { dataset, highs, vocab } = await solveEnv();
+  async function pinned(items, targets, declaredCredits = {}) {
+    const slotConstraints = Object.fromEntries(items.map(item =>
+      [item.slot, { type: "pin", variant_id: item.variant_id }]));
+    const result = await solveLexicographic(buildModel(items, {
+      mlCap: 36, targets, declaredCredits, slotConstraints
+    }), highs);
+    assert.strictEqual(result.status, "optimal");
+    return result.perTarget;
+  }
+  await atest("Both Ghostly tiers retain one pair of Enhancement stealth grants", async () => {
+    const enhanced = dataset.items.filter(i => i.affixes.some(a => a.name === "Enhanced Ghostly"));
+    assert.strictEqual(enhanced.length, 18);
+    const ordinary = dataset.items.find(i => i.affixes.some(a => a.name === "Ghostly"));
+    for (const item of [...enhanced, ordinary]) {
+      const tier = item === ordinary ? "Ghostly" : "Enhanced Ghostly";
+      const values = await pinned([item], ["Ghostly", "Enhanced Ghostly"]);
+      assert.strictEqual(values[tier], 1);
+      assert.strictEqual(values[tier === "Ghostly" ? "Enhanced Ghostly" : "Ghostly"], 0);
+      for (const stat of ["Hide", "Move Silently"]) {
+        assert.deepStrictEqual(item.affixes.filter(a => a.name === stat && a.type === "Enhancement").map(a => a.value), [5]);
+      }
+    }
+  });
+  await atest("Insightful Void Lore credits both wizard targets once and uses the strongest Insight", async () => {
+    const targets = ["Void Lore", "Poison Lore"];
+    assert.ok(resolveBundle("Negative", vocab).includes(targets[0]));
+    assert.ok(resolveBundle("Poison", vocab).includes(targets[1]));
+    const items = ["Drow Priestess' Mantle", "Legendary Drow Priestess' Mantle", "Orcus' Reign"]
+      .map(name => dataset.items.find(i => i.variant_id === name));
+    for (const [idx, item] of items.entries()) {
+      const value = [8, 14, 15][idx];
+      assert.deepStrictEqual(await pinned([item], targets), { "Void Lore": value, "Poison Lore": value });
+    }
+    assert.deepStrictEqual(await pinned([items[1], items[2]], targets), { "Void Lore": 15, "Poison Lore": 15 });
+    assert.deepStrictEqual(await pinned([items[2]], targets, {
+      "Poison Lore||Insight": { stat: "Poison Lore", bonus_type: "Insight", value: 18 }
+    }), { "Void Lore": 15, "Poison Lore": 18 });
+  });
+})().catch(error => fail("Verified fixed enchantments", error));

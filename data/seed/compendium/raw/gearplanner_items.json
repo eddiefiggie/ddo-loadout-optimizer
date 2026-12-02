@@ -49930,11 +49930,6 @@
                 "name": "Electric Spell Power",
                 "type": "Equipment",
                 "value": "153"
-            },
-            {
-                "name": "Ghostly",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -49967,11 +49962,6 @@
                 "name": "Electric Spell Power",
                 "type": "Equipment",
                 "value": "166"
-            },
-            {
-                "name": "Ghostly",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -50953,11 +50943,6 @@
                 "name": "Undying",
                 "type": "Enhancement",
                 "value": "80"
-            },
-            {
-                "name": "Negative Lore",
-                "type": "Insight",
-                "value": "8"
             }
         ],
         "crafting": [
@@ -126531,11 +126516,6 @@
     {
         "affixes": [
             {
-                "name": "Ghostly",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Dodge",
                 "type": "Enhancement",
                 "value": "14"
@@ -126557,11 +126537,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Ghostly",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Dodge",
                 "type": "Enhancement",
@@ -135881,11 +135856,6 @@
                 "name": "Undying",
                 "type": "Enhancement",
                 "value": "300"
-            },
-            {
-                "name": "Negative Lore",
-                "type": "Insight",
-                "value": "14"
             }
         ],
         "crafting": [
@@ -139514,11 +139484,6 @@
         "affixes": [
             {
                 "name": "Invisibility clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Ghostly",
                 "type": "Bool",
                 "value": 1
             },
@@ -146869,11 +146834,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Ghostly",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Bluff",
                 "type": "Competence",
@@ -155034,11 +154994,6 @@
                 "value": "+15"
             },
             {
-                "name": "Ghostly",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fortification",
                 "type": "Enhancement",
                 "value": "159"
@@ -155097,11 +155052,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Ghostly",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Fortification",
@@ -155194,11 +155144,6 @@
                 "value": "+15"
             },
             {
-                "name": "Ghostly",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fortification",
                 "type": "Enhancement",
                 "value": "159"
@@ -155257,11 +155202,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Ghostly",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Fortification",
@@ -155409,11 +155349,6 @@
                 "value": "+15"
             },
             {
-                "name": "Ghostly",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fortification",
                 "type": "Enhancement",
                 "value": "159"
@@ -155502,11 +155437,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Ghostly",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Fortification",
@@ -160325,11 +160255,6 @@
                 "value": "20"
             },
             {
-                "name": "Ghostly",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Deception",
                 "type": "Enhancement",
                 "value": "11"
@@ -164112,11 +164037,6 @@
                 "name": "Improved Deception",
                 "type": "Enhancement",
                 "value": "20"
-            },
-            {
-                "name": "Ghostly",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Critical Weakening",
@@ -180756,11 +180676,6 @@
                 "name": "Deception",
                 "type": "Enhancement",
                 "value": "11"
-            },
-            {
-                "name": "Ghostly",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Diversion",
@@ -208872,11 +208787,6 @@
     {
         "affixes": [
             {
-                "name": "Negative Lore",
-                "type": "Insight",
-                "value": "15"
-            },
-            {
                 "name": "False Life",
                 "type": "Quality",
                 "value": "15"
@@ -212278,11 +212188,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Ghostly",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Dexterity",
                 "type": "Enhancement",
@@ -262376,11 +262281,6 @@
                 "name": "Armor-Piercing",
                 "type": "Insight",
                 "value": "11"
-            },
-            {
-                "name": "Ghostly",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "artifact": true,
@@ -262594,11 +262494,6 @@
                 "name": "Dexterity",
                 "type": "Enhancement",
                 "value": "14"
-            },
-            {
-                "name": "Ghostly",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Dodge",
