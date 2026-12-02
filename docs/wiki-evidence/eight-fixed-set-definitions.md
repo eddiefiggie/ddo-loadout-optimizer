@@ -16,3 +16,5 @@ The coordinating reviewer observed the [named set table](https://ddowiki.com/ind
 Both Alchemist items and the grant table specify Fire, Poison and Acid. On build 12022026.6, equipping both gave +30 Artifact Nullification and +6 Artifact Void Lore while both Poison targets remained zero. The corrected definition directs those two grants to Poison Spell Power and Poison Lore. The crown's own 148 Nullification remains eligible.
 
 The Epic Handiwork category listed eight item links even though its dynamic table returned no results. Its Barbette item path is singular. Handiwork members also retain their other memberships. Epic Double Helix remains separately disputed, and Legendary Renegade Champion and the Korthos sets retain their prior definitions.
+
+Recapturing all 24 native solver fixtures changed only endgame-caster-ml32's Nullification total and effective score, from 352 to 347. Its chosen gear and all other fixtures matched the previous snapshot.

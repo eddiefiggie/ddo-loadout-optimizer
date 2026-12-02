@@ -1,7 +1,7 @@
 {
  "schema_note": "U8 forward golden guard — ratified post-overhaul accepted solves (perTarget, effective, chosen slot+variant). Regenerate with: node tests/parity/capture_golden.js",
- "generated": "2026-11-29",
- "dataset": "web/data/items.json (9233 items)",
+ "generated": "2026-12-02",
+ "dataset": "web/data/items.json (9232 items)",
  "fixture_count": 24,
  "solves": {
   "heroic-str-melee": {
@@ -365,7 +365,7 @@
     "Glaciation": 334,
     "Impulse": 238,
     "Magnetism": 334,
-    "Nullification": 352,
+    "Nullification": 347,
     "Radiance": 350,
     "Reconstruction": 238,
     "Resonance": 238,
@@ -380,7 +380,7 @@
     "Glaciation": 334,
     "Impulse": 238,
     "Magnetism": 334,
-    "Nullification": 352,
+    "Nullification": 347,
     "Radiance": 350,
     "Reconstruction": 238,
     "Resonance": 238,
