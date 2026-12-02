@@ -233,11 +233,23 @@ def _fixed_item_effects(filename):
                                        "Utter Disintegration Guard", "Relentless Fury", "Haste Guard", "Legendary Demonic Shield",
                                        "Invisibility Guard"} and row["printed"] == row["effect"]):
                 grant = {"name": row["effect"], "type": "Bool", "value": 1}
-            elif row["effect"] in {"Feat: Mobility", "Reinforced Fists"} and row["printed"] == "1" and row["bonus_type"] == "Bool":
+            elif row["effect"] in {"Feat: Mobility", "Reinforced Fists", "Demonic Shield", "Improved Demonic Shield",
+                                   "Psychic Ward", "Stone Prison", "Legendary Stone Prison", "Boon of Undeath",
+                                   "Wind Through The Trees", "Enhanced Ghostly"} and row["printed"] == "1" and row["bonus_type"] == "Bool":
                 grant = {"name": row["effect"], "type": "Bool", "value": 1}
             elif row["effect"] in {"Improved Vorpal", "Greater Vorpal", "Superior Vorpal", "Sovereign Vorpal"}:
                 grant = {"name": row["effect"], "type": "Bool", "value": 1}
             elif (row["effect"], row.get("bonus_type")) in {
+                    ("Acid Lore", "Equipment"),
+                    ("Cold Lore", "Equipment"),
+                    ("Fire Lore", "Equipment"),
+                    ("Healing Lore", "Equipment"),
+                    ("Kinetic Lore", "Equipment"),
+                    ("Lightning Lore", "Equipment"),
+                    ("Radiance Lore", "Equipment"),
+                    ("Radiance Lore", "Insight"),
+                    ("Spell Lore", "Insight"),
+                    ("Universal Spell Lore", "Exceptional"),
                     ("Melee Alacrity", "Enhancement"), ("Ranged Alacrity", "Enhancement"),
                     ("Magical Efficiency", "Enhancement"), ("Heightened Awareness", "Insight"),
                     ("Lifesealed", "Enhancement"), ("Hallowed", "Enhancement"), ("Assassinate", "Insight"), ("Underwater Action", "Competence"),
@@ -246,6 +258,15 @@ def _fixed_item_effects(filename):
                     ("Stunning", "Enhancement"), ("Armor-Piercing", "Enhancement"),
                     ("Armor-Piercing", "Insight"), ("Assassinate", "Enhancement"), ("Assassinate", "Quality")}:
                 grant = {"name": row["effect"], "type": row["bonus_type"], "value": row["printed"]}
+            elif row["effect"] == "Insightful Void Lore" and row["bonus_type"] == "Insight":
+                # Keep the normal Negative Lore -> Void Lore alias. Poison is
+                # independently rankable in the wizard and shares this grant.
+                for offset, name in enumerate(("Negative Lore", "Poison Lore")):
+                    grant = {"name": name, "type": "Insight", "value": row["printed"]}
+                    if name == "Poison Lore":
+                        grant["via"] = "Void Lore"
+                    placements.setdefault(key, []).append((int(row["position"]) + offset, grant))
+                continue
             elif row["effect"] == "Doubleshot" and row["bonus_type"] in {"Enhancement", "Insight", "Quality", "Profane"}:
                 grant = {"name": "Doubleshot", "type": row["bonus_type"], "value": row["printed"]}
             elif row["effect"] == "Bleeding" and row["printed"] in {"2", "3", "4", "5", "6", "7"}:
@@ -270,7 +291,9 @@ def apply(raw_items, shard: dict, switched=SWITCHED):
     stats = {"families": list(switched), "records": 0, "kept_whole": 0, "replaced": 0, "added": 0,
              "unchanged": 0, "problems": []}
     out = []
-    fixed_item_layers = (_fixed_item_effects("fixed_ranked_equipment.csv"),
+    fixed_item_layers = (_fixed_item_effects("fixed_ghostly_void.csv"),
+                         _fixed_item_effects("fixed_wards_lore.csv"),
+                         _fixed_item_effects("fixed_ranked_equipment.csv"),
                          _fixed_item_effects("fixed_reactive_guards.csv"),
                          _fixed_item_effects("fixed_guard_procs.csv"),
                          _fixed_rune_arm_grants(),

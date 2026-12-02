@@ -1,0 +1,173 @@
+effect,revision,item_path,printed,bonus_type,ml,slot,category,catalog_name,item_revision,position,copies
+Acid Lore,633819,/page/Item:Orb_of_Acid,17,Equipment,21,Offhand,Orbs,Orb of Acid,633819,2,1
+Acid Lore,689368,/page/Item:Legendary_Hands_of_Waste,23,Equipment,33,Gloves,Hand items,Legendary Hands of Waste,689368,2,1
+Acid Lore,691100,"/page/Item:Caustica,_the_Volley_of_Pain",24,Equipment,33,Weapon,Great Crossbows,"Caustica, the Volley of Pain",691100,2,1
+Acid Lore,691103,"/page/Item:Erosion,_the_Crumbling_Arcana",24,Equipment,33,Weapon,Great Swords,"Erosion, the Crumbling Arcana",691103,3,1
+Acid Lore,691110,/page/Item:Hands_of_Waste,8,Equipment,4,Gloves,Hand items,Hands of Waste,691110,2,1
+Acid Lore,701975,/page/Item:Muck%27s_Ascension,13,Equipment,11,Weapon,Clubs,Muck's Ascension,701975,5,1
+Acid Lore,703584,/page/Item:Zuggtmoy%27s_Reign,25,Equipment,35,Necklace,Neck items,Zuggtmoy's Reign,703584,0,1
+Acid Lore,707452,/page/Item:Legendary_Jellysight,24,Equipment,35,Goggles,Eye items,Legendary Jellysight,707452,1,1
+Acid Lore,707455,/page/Item:Jellysight,12,Equipment,11,Goggles,Eye items,Jellysight,707455,1,1
+Boon of Undeath,352727,/page/Item:Black_Velvet_Capelet,1,Bool,15,Cloak,Back items,Black Velvet Capelet,628579,3,1
+Boon of Undeath,352727,/page/Item:Epic_Docent_of_Shadow_(level_20),1,Bool,20,Armor,Docents,Epic Docent of Shadow (level 20),722712,5,1
+Boon of Undeath,352727,/page/Item:Epic_Docent_of_Shadow_(level_24),1,Bool,24,Armor,Docents,Epic Docent of Shadow (level 24),722713,5,1
+Boon of Undeath,352727,/page/Item:Epic_Docent_of_Shadow_(level_28),1,Bool,28,Armor,Docents,Epic Docent of Shadow (level 28),722202,5,1
+Boon of Undeath,352727,/page/Item:Epic_Robe_of_Shadow_(level_20),1,Bool,20,Armor,Cloth armor,Epic Robe of Shadow (level 20),722756,5,1
+Boon of Undeath,352727,/page/Item:Epic_Robe_of_Shadow_(level_24),1,Bool,24,Armor,Cloth armor,Epic Robe of Shadow (level 24),722757,5,1
+Boon of Undeath,352727,/page/Item:Epic_Robe_of_Shadow_(level_28),1,Bool,28,Armor,Cloth armor,Epic Robe of Shadow (level 28),722758,5,1
+Boon of Undeath,352727,/page/Item:Epic_Ship-Mage%27s_Attire,1,Bool,20,Armor,Cloth armor,Epic Ship-Mage's Attire,686709,4,1
+Boon of Undeath,352727,/page/Item:Festering_Mummy_Wrappings,1,Bool,15,Belt,Waist items,Festering Mummy Wrappings,630811,1,1
+Boon of Undeath,352727,/page/Item:Legendary_Docent_of_Shadow_(level_32),1,Bool,32,Armor,Docents,Legendary Docent of Shadow (level 32),722714,5,1
+Boon of Undeath,352727,/page/Item:Legendary_Docent_of_Shadow_(level_36),1,Bool,36,Armor,Docents,Legendary Docent of Shadow (level 36),722204,5,1
+Boon of Undeath,352727,/page/Item:Legendary_Robe_of_Shadow_(level_32),1,Bool,32,Armor,Cloth armor,Legendary Robe of Shadow (level 32),722759,5,1
+Boon of Undeath,352727,/page/Item:Legendary_Robe_of_Shadow_(level_36),1,Bool,36,Armor,Cloth armor,Legendary Robe of Shadow (level 36),722760,5,1
+Boon of Undeath,352727,/page/Item:Shroud_of_the_Abbot,1,Bool,14,Armor,Cloth armor,Shroud of the Abbot,708661,1,1
+Cold Lore,630703,/page/Item:Eyes_of_the_Crushing_Wave,10,Equipment,8,Goggles,Eye items,Eyes of the Crushing Wave,630703,0,1
+Cold Lore,632765,/page/Item:Legendary_Ring_of_Winter%27s_Chill,21,Equipment,29,Ring,Finger items,Legendary Ring of Winter's Chill,632765,0,1
+Cold Lore,633822,/page/Item:Orb_of_Frost,17,Equipment,21,Offhand,Orbs,Orb of Frost,633822,2,1
+Cold Lore,634275,/page/Item:Ring_of_Winter%27s_Chill,9,Equipment,5,Ring,Finger items,Ring of Winter's Chill,634275,0,1
+Cold Lore,689405,/page/Item:Legendary_Frozen_Fish_Stick,23,Equipment,33,Weapon,Clubs,Legendary Frozen Fish Stick,689405,3,1
+Cold Lore,689943,"/page/Item:Arctica,_the_Mystic_Cold",24,Equipment,33,Weapon,Great Axes,"Arctica, the Mystic Cold",689943,3,1
+Cold Lore,691108,/page/Item:Frozen_Fish_Stick,8,Equipment,3,Weapon,Clubs,Frozen Fish Stick,691108,3,1
+Cold Lore,707446,/page/Item:Cavernous_Chill,12,Equipment,11,Belt,Waist items,Cavernous Chill,707446,1,1
+Cold Lore,707457,/page/Item:Legendary_Cavernous_Chill,24,Equipment,35,Belt,Waist items,Legendary Cavernous Chill,707457,1,1
+Cold Lore,718910,/page/Item:Ornamented_Dagger_(level_8),10,Equipment,8,Weapon,Daggers,Ornamented Dagger (level 8),718910,3,1
+Cold Lore,718919,/page/Item:Ornamented_Dagger_(level_16),14,Equipment,16,Weapon,Daggers,Ornamented Dagger (level 16),718919,3,1
+Demonic Shield,352754,/page/Item:Bracers_of_the_Demon%27s_Consort,1,Bool,11,Bracers,Wrist items,Bracers of the Demon's Consort,628732,1,1
+Demonic Shield,352754,/page/Item:Cavalry_Plate_(legacy)_(level_16),1,Bool,16,Armor,Medium armor,Cavalry Plate (legacy) (level 16),708410,2,1
+Demonic Shield,352754,/page/Item:Diabolist%27s_Ring,1,Bool,4,Ring,Finger items,Diabolist's Ring,691075,4,1
+Demonic Shield,352754,/page/Item:Docent_of_the_Warblade,1,Bool,13,Armor,Docents,Docent of the Warblade,685122,3,1
+Demonic Shield,352754,/page/Item:Epic_Bracers_of_the_Demon%27s_Consort,1,Bool,20,Bracers,Wrist items,Epic Bracers of the Demon's Consort,629864,1,1
+Demonic Shield,352754,/page/Item:Epic_Cavalry_Plate_(legacy)_(level_20),1,Bool,20,Armor,Medium armor,Epic Cavalry Plate (legacy) (level 20),708416,2,1
+Demonic Shield,352754,/page/Item:Epic_Infested_Armor,1,Bool,20,Armor,Heavy armor,Epic Infested Armor,630187,4,1
+Demonic Shield,352754,/page/Item:Epic_Infested_Chainmail,1,Bool,20,Armor,Light armor,Epic Infested Chainmail,708305,4,1
+Demonic Shield,352754,/page/Item:Epic_Infested_Scalemail,1,Bool,20,Armor,Medium armor,Epic Infested Scalemail,664358,4,1
+Demonic Shield,352754,/page/Item:Heavy_Armor_of_the_Warblade,1,Bool,13,Armor,Heavy armor,Heavy Armor of the Warblade,685225,3,1
+Demonic Shield,352754,/page/Item:Light_Armor_of_the_Warblade,1,Bool,13,Armor,Light armor,Light Armor of the Warblade,685448,3,1
+Demonic Shield,352754,/page/Item:Medium_Armor_of_the_Warblade,1,Bool,13,Armor,Medium armor,Medium Armor of the Warblade,685465,3,1
+Demonic Shield,352754,/page/Item:Outfit_of_the_Warblade,1,Bool,13,Armor,Cloth armor,Outfit of the Warblade,685487,3,1
+Demonic Shield,352754,/page/Item:Robe_of_the_Warblade,1,Bool,13,Armor,Cloth armor,Robe of the Warblade,685526,3,1
+Fire Lore,633821,/page/Item:Orb_of_Flame,17,Equipment,21,Offhand,Orbs,Orb of Flame,633821,2,1
+Fire Lore,689404,/page/Item:Legendary_Fried_Fish_Stick,23,Equipment,33,Weapon,Clubs,Legendary Fried Fish Stick,689404,3,1
+Fire Lore,691107,/page/Item:Fried_Fish_Stick,8,Equipment,3,Weapon,Clubs,Fried Fish Stick,691107,3,1
+Fire Lore,707443,/page/Item:Legendary_Flamewhip_Belt,24,Equipment,35,Belt,Waist items,Legendary Flamewhip Belt,707443,1,1
+Fire Lore,707444,/page/Item:Flamewhip_Belt,12,Equipment,11,Belt,Waist items,Flamewhip Belt,707444,1,1
+Fire Lore,718910,/page/Item:Ornamented_Dagger_(level_8),10,Equipment,8,Weapon,Daggers,Ornamented Dagger (level 8),718910,2,1
+Fire Lore,718919,/page/Item:Ornamented_Dagger_(level_16),14,Equipment,16,Weapon,Daggers,Ornamented Dagger (level 16),718919,2,1
+Fire Lore,738683,/page/Item:Ruby_Encrusted_Gauntlets,11,Equipment,9,Gloves,Hand items,Ruby Encrusted Gauntlets,634396,1,1
+Hallowed,408649,/page/Item:Alaric%27s_Grim_Gauntlets,14,Enhancement,31,Gloves,Hand items,Alaric's Grim Gauntlets,628179,3,1
+Hallowed,408649,/page/Item:Band_of_the_Holy_Way,7,Enhancement,13,Ring,Finger items,Band of the Holy Way,628424,3,1
+Hallowed,408649,/page/Item:Celestial_Beacon,5,Enhancement,9,Weapon,Clubs,Celestial Beacon,642633,4,1
+Hallowed,408649,/page/Item:Chainmail_Coif,6,Enhancement,11,Helm,Head items,Chainmail Coif,628931,1,1
+Hallowed,408649,/page/Item:Dawn%27s_Herald-Charm,2,Enhancement,10,Necklace,Neck items,Dawn's Herald-Charm,629324,3,1
+Hallowed,408649,/page/Item:Epic_Pillar_of_Light,11,Enhancement,23,Weapon,Quarterstaffs,Epic Pillar of Light,630275,5,1
+Hallowed,408649,/page/Item:Epic_Seraphim,2,Enhancement,27,Helm,Head items,Epic Seraphim,694000,1,1
+Hallowed,408649,/page/Item:Glory%27s_Guard,1,Enhancement,1,Offhand,Large shields,Glory's Guard,631131,1,1
+Hallowed,408649,/page/Item:Hallowed_Gauntlets,10,Enhancement,21,Gloves,Hand items,Hallowed Gauntlets,631348,0,1
+Hallowed,408649,/page/Item:Legendary_Band_of_the_Holy_Way,14,Enhancement,33,Ring,Finger items,Legendary Band of the Holy Way,631799,3,1
+Hallowed,408649,/page/Item:Legendary_Celestial_Beacon,13,Enhancement,29,Weapon,Clubs,Legendary Celestial Beacon,642632,4,1
+Hallowed,408649,/page/Item:Legendary_Chainmail_Coif,13,Enhancement,30,Helm,Head items,Legendary Chainmail Coif,631924,1,1
+Hallowed,408649,/page/Item:Legendary_Dawn%27s_Herald-Charm,2,Enhancement,29,Necklace,Neck items,Legendary Dawn's Herald-Charm,632037,3,1
+Hallowed,408649,/page/Item:Legendary_Lolth%27s_Protection,16,Enhancement,35,Helm,Head items,Legendary Lolth's Protection,712879,1,1
+Hallowed,408649,/page/Item:Legendary_Sacred_Helm,13,Enhancement,30,Helm,Head items,Legendary Sacred Helm,632809,0,1
+Hallowed,408649,/page/Item:Lolth%27s_Protection,7,Enhancement,11,Helm,Head items,Lolth's Protection,699699,1,1
+Hallowed,408649,/page/Item:Seraphim,2,Enhancement,11,Helm,Head items,Seraphim,693998,1,1
+Hallowed,408649,/page/Item:Tattered_Scrolls_of_the_Broken_One,13,Enhancement,29,Bracers,Wrist items,Tattered Scrolls of the Broken One,681153,0,1
+Hallowed,408649,/page/Item:Titania%27s_Glory,13,Enhancement,29,Helm,Head items,Titania's Glory,635553,2,1
+Healing Lore,628161,/page/Item:Adherent%27s_Pendant,12,Equipment,11,Necklace,Neck items,Adherent's Pendant,628161,1,1
+Healing Lore,629236,/page/Item:Crown_of_Fireflies,9,Equipment,5,Helm,Head items,Crown of Fireflies,629236,0,1
+Healing Lore,629379,/page/Item:Defender%27s_Masque,10,Equipment,7,Helm,Head items,Defender's Masque,629379,1,1
+Healing Lore,630170,/page/Item:Epic_Holistic_Stave,18,Equipment,23,Weapon,Clubs,Epic Holistic Stave,630170,2,1
+Improved Demonic Shield,479912,/page/Item:Abyssal_Compass,1,Bool,11,Trinket,Trinket items,Abyssal Compass,699718,2,1
+Improved Demonic Shield,479912,/page/Item:Demon%27s_Door,1,Bool,11,Offhand,Large shields,Demon's Door,699502,1,1
+Improved Demonic Shield,479912,/page/Item:Epic_Cavalry_Plate_(level_20),1,Bool,20,Armor,Heavy armor,Epic Cavalry Plate (level 20),717894,1,1
+Improved Demonic Shield,479912,/page/Item:Epic_Cavalry_Plate_(level_24),1,Bool,24,Armor,Heavy armor,Epic Cavalry Plate (level 24),717893,1,1
+Improved Demonic Shield,479912,/page/Item:Epic_Cavalry_Plate_(level_28),1,Bool,28,Armor,Heavy armor,Epic Cavalry Plate (level 28),717892,1,1
+Improved Demonic Shield,479912,/page/Item:Epic_Diabolist%27s_Ring,1,Bool,20,Ring,Finger items,Epic Diabolist's Ring,708307,4,1
+Improved Demonic Shield,479912,/page/Item:Epic_Ring_of_Baphomet,1,Bool,20,Ring,Finger items,Epic Ring of Baphomet,630322,4,1
+Improved Demonic Shield,479912,/page/Item:Epic_Shield_of_Tireless_Aid,1,Bool,28,Offhand,Large shields,Epic Shield of Tireless Aid,653026,5,1
+Improved Demonic Shield,479912,/page/Item:Legendary_Cavalry_Plate_(level_32),1,Bool,32,Armor,Heavy armor,Legendary Cavalry Plate (level 32),718278,1,1
+Improved Demonic Shield,479912,/page/Item:Legendary_Cavalry_Plate_(level_36),1,Bool,36,Armor,Heavy armor,Legendary Cavalry Plate (level 36),715363,1,1
+Improved Demonic Shield,479912,/page/Item:Legendary_Demon%27s_Door,1,Bool,35,Offhand,Large shields,Legendary Demon's Door,700226,1,1
+Improved Demonic Shield,479912,/page/Item:Legendary_Ring_of_Baphomet,1,Bool,30,Ring,Finger items,Legendary Ring of Baphomet,632744,4,1
+Improved Demonic Shield,479912,/page/Item:Page_Regalia:_Blasphemer%27s_Manuscript,1,Bool,32,Cloak,Back items,Page Regalia: Blasphemer's Manuscript,633859,0,1
+Improved Demonic Shield,479912,/page/Item:Ring_of_Baphomet,1,Bool,11,Ring,Finger items,Ring of Baphomet,712586,4,1
+Improved Demonic Shield,479912,"/page/Item:Snare,_the_Chained_Band",1,Bool,32,Necklace,Neck items,"Snare, the Chained Band",634895,2,1
+Kinetic Lore,632765,/page/Item:Legendary_Ring_of_Winter%27s_Chill,21,Equipment,29,Ring,Finger items,Legendary Ring of Winter's Chill,632765,2,1
+Kinetic Lore,634275,/page/Item:Ring_of_Winter%27s_Chill,9,Equipment,5,Ring,Finger items,Ring of Winter's Chill,634275,2,1
+Legendary Stone Prison,479242,/page/Item:Legendary_Crippling_Stonedust_Wraps,1,Bool,31,Weapon,Handwraps,Legendary Crippling Stonedust Wraps,672374,2,1
+Legendary Stone Prison,479242,/page/Item:Legendary_Maiming_Stonedust_Wraps,1,Bool,31,Weapon,Handwraps,Legendary Maiming Stonedust Wraps,672383,2,1
+Legendary Stone Prison,479242,/page/Item:Legendary_Petrifying_Hooked_Blade,1,Bool,31,Weapon,Khopeshes,Legendary Petrifying Hooked Blade,632691,4,1
+Legendary Stone Prison,479242,/page/Item:Legendary_Petrifying_Shadow_Staff,1,Bool,31,Weapon,Quarterstaffs,Legendary Petrifying Shadow Staff,632692,3,1
+Legendary Stone Prison,479242,/page/Item:Legendary_Petrifying_War_Axe,1,Bool,31,Weapon,Great Axes,Legendary Petrifying War Axe,632693,4,1
+Legendary Stone Prison,479242,/page/Item:Legendary_Petrifying_War_Bow,1,Bool,31,Weapon,Long Bows,Legendary Petrifying War Bow,632694,4,2
+Legendary Stone Prison,479242,/page/Item:Legendary_Stonedust_Handwraps,1,Bool,31,Weapon,Handwraps,Legendary Stonedust Handwraps,672388,2,1
+Legendary Stone Prison,479242,/page/Item:Legendary_Vampiric_Stonedust_Wraps,1,Bool,31,Weapon,Handwraps,Legendary Vampiric Stonedust Wraps,672392,2,1
+Legendary Stone Prison,479242,/page/Item:Legendary_Vengeful_Stonedust_Wraps,1,Bool,31,Weapon,Handwraps,Legendary Vengeful Stonedust Wraps,672393,2,1
+Lightning Lore,718910,/page/Item:Ornamented_Dagger_(level_8),10,Equipment,8,Weapon,Daggers,Ornamented Dagger (level 8),718910,4,1
+Lightning Lore,718919,/page/Item:Ornamented_Dagger_(level_16),14,Equipment,16,Weapon,Daggers,Ornamented Dagger (level 16),718919,4,1
+Psychic Ward,391221,/page/Item:Echo_of_Blackrazor,1,Bool,9,Weapon,Great Swords,Echo of Blackrazor,687199,4,1
+Psychic Ward,391221,/page/Item:Legendary_Echo_of_Blackrazor,1,Bool,29,Weapon,Great Swords,Legendary Echo of Blackrazor,687200,4,1
+Psychic Ward,391221,/page/Item:Perfected_Golden_Guile,1,Bool,30,Necklace,Neck items,Perfected Golden Guile,633921,5,1
+Psychic Ward,391221,/page/Item:Reflection_of_Blackrazor,1,Bool,28,Weapon,Great Swords,Reflection of Blackrazor,687201,4,1
+Psychic Ward,391221,/page/Item:Soulrazor,1,Bool,28,Weapon,Long Swords,Soulrazor,634908,4,1
+Psychic Ward,391221,/page/Item:The_Commander_of_Bling_(level_12),1,Bool,12,Helm,Head items,The Commander of Bling (level 12),685542,0,1
+Psychic Ward,391221,/page/Item:The_Commander_of_Bling_(level_16),1,Bool,16,Helm,Head items,The Commander of Bling (level 16),685543,0,1
+Psychic Ward,391221,/page/Item:The_Commander_of_Bling_(level_20),1,Bool,20,Helm,Head items,The Commander of Bling (level 20),685544,0,1
+Psychic Ward,391221,/page/Item:The_Commander_of_Bling_(level_24),1,Bool,24,Helm,Head items,The Commander of Bling (level 24),685545,0,1
+Psychic Ward,391221,/page/Item:The_Commander_of_Bling_(level_28),1,Bool,28,Helm,Head items,The Commander of Bling (level 28),685546,0,1
+Psychic Ward,391221,/page/Item:The_Commander_of_Bling_(level_32),1,Bool,32,Helm,Head items,The Commander of Bling (level 32),685547,0,1
+Psychic Ward,391221,/page/Item:The_Commander_of_Bling_(level_36),1,Bool,36,Helm,Head items,The Commander of Bling (level 36),685548,0,1
+Psychic Ward,391221,/page/Item:The_Commander_of_Bling_(level_4),1,Bool,4,Helm,Head items,The Commander of Bling (level 4),685549,0,1
+Psychic Ward,391221,/page/Item:The_Commander_of_Bling_(level_8),1,Bool,8,Helm,Head items,The Commander of Bling (level 8),685550,0,1
+Psychic Ward,391221,/page/Item:Trinket_of_Freewill,1,Bool,28,Trinket,Trinket items,Trinket of Freewill,635622,0,1
+Radiance Lore,660734,/page/Item:Coalesced_Coinage,7,Insight,6,Offhand,Orbs,Coalesced Coinage,629079,5,1
+Radiance Lore,660734,/page/Item:Epic_Coalesced_Coinage,11,Insight,21,Offhand,Orbs,Epic Coalesced Coinage,678016,5,1
+Radiance Lore,660734,/page/Item:Legendary_Resplendant_Fury,13,Insight,29,Offhand,Orbs,Legendary Resplendant Fury,632743,3,1
+Radiance Lore,660734,/page/Item:Resplendant_Fury,9,Insight,15,Offhand,Orbs,Resplendant Fury,634196,3,1
+Radiance Lore,738683,/page/Item:Ruby_Encrusted_Gauntlets,11,Equipment,9,Gloves,Hand items,Ruby Encrusted Gauntlets,634396,2,1
+Spell Lore,395131,/page/Item:Demogorgon%27s_Reign,5,Insight,35,Trinket,Trinket items,Demogorgon's Reign,703543,1,1
+Stone Prison,353070,/page/Item:Crippling_Stonedust_Wraps,1,Bool,12,Weapon,Handwraps,Crippling Stonedust Wraps,672634,2,1
+Stone Prison,353070,/page/Item:Ironwood_Khopesh_(level_16),1,Bool,16,Weapon,Khopeshes,Ironwood Khopesh (level 16),650006,1,1
+Stone Prison,353070,/page/Item:Ironwood_Khopesh_(level_17),1,Bool,17,Weapon,Khopeshes,Ironwood Khopesh (level 17),649648,1,1
+Stone Prison,353070,/page/Item:Ironwood_Khopesh_(level_18),1,Bool,18,Weapon,Khopeshes,Ironwood Khopesh (level 18),649649,1,1
+Stone Prison,353070,/page/Item:Maiming_Stonedust_Wraps,1,Bool,12,Weapon,Handwraps,Maiming Stonedust Wraps,672633,2,1
+Stone Prison,353070,/page/Item:Petrifying_Hooked_Blade,1,Bool,12,Weapon,Khopeshes,Petrifying Hooked Blade,633941,3,1
+Stone Prison,353070,/page/Item:Petrifying_Shadow_Staff,1,Bool,12,Weapon,Quarterstaffs,Petrifying Shadow Staff,633942,4,1
+Stone Prison,353070,/page/Item:Petrifying_War_Axe,1,Bool,12,Weapon,Great Axes,Petrifying War Axe,633943,4,1
+Stone Prison,353070,/page/Item:Petrifying_War_Bow,1,Bool,12,Weapon,Long Bows,Petrifying War Bow,633944,4,2
+Stone Prison,353070,/page/Item:Stonedust_Handwraps,1,Bool,10,Weapon,Handwraps,Stonedust Handwraps,672411,2,1
+Stone Prison,353070,/page/Item:Vampiric_Stonedust_Wraps,1,Bool,12,Weapon,Handwraps,Vampiric Stonedust Wraps,672403,2,1
+Stone Prison,353070,/page/Item:Vengeful_Stonedust_Wraps,1,Bool,12,Weapon,Handwraps,Vengeful Stonedust Wraps,672632,2,1
+Universal Spell Lore,422736,/page/Item:Barovian_Nobles%27_Regalia,3,Exceptional,10,Armor,Cloth armor,Barovian Nobles' Regalia,708642,1,1
+Universal Spell Lore,422736,/page/Item:Darkmoss,3,Exceptional,5,Armor,Docents,Darkmoss,644831,1,1
+Universal Spell Lore,422736,/page/Item:Enigma_Core,3,Exceptional,15,Armor,Docents,Enigma Core,644810,3,1
+Universal Spell Lore,422736,/page/Item:Experiment_Garb,3,Exceptional,17,Armor,Cloth armor,Experiment Garb,630690,4,1
+Universal Spell Lore,422736,/page/Item:Feyweave_Robe,3,Exceptional,17,Armor,Cloth armor,Feyweave Robe,708528,4,1
+Universal Spell Lore,422736,/page/Item:Glass_Heart,3,Exceptional,17,Armor,Docents,Glass Heart,631108,3,1
+Universal Spell Lore,422736,/page/Item:Memory_of_Fine_Regalia,3,Exceptional,10,Armor,Docents,Memory of Fine Regalia,633485,0,1
+Universal Spell Lore,422736,/page/Item:Robes_of_the_Dreadkeeper,3,Exceptional,17,Armor,Cloth armor,Robes of the Dreadkeeper,708667,4,1
+Universal Spell Lore,422736,/page/Item:Sinsoul,3,Exceptional,17,Armor,Docents,Sinsoul,644827,3,1
+Universal Spell Lore,495960,/page/Item:Clouded_Dreams,5,Exceptional,28,Ring,Finger items,Clouded Dreams,690597,0,1
+Universal Spell Lore,495960,/page/Item:Legendary_Barovian_Nobles%27_Regalia,5,Exceptional,29,Armor,Cloth armor,Legendary Barovian Nobles' Regalia,631800,1,1
+Universal Spell Lore,495960,/page/Item:Legendary_Darkmoss,5,Exceptional,29,Armor,Docents,Legendary Darkmoss,644832,1,1
+Universal Spell Lore,495960,/page/Item:Legendary_Enigma_Core,5,Exceptional,29,Armor,Docents,Legendary Enigma Core,644809,3,1
+Universal Spell Lore,495960,/page/Item:Legendary_Experiment_Garb,5,Exceptional,29,Armor,Cloth armor,Legendary Experiment Garb,632175,4,1
+Universal Spell Lore,495960,/page/Item:Legendary_Feyweave_Robe,5,Exceptional,29,Armor,Cloth armor,Legendary Feyweave Robe,647801,4,1
+Universal Spell Lore,495960,/page/Item:Legendary_Glass_Heart,5,Exceptional,29,Armor,Docents,Legendary Glass Heart,632331,3,1
+Universal Spell Lore,495960,/page/Item:Legendary_Memory_of_Fine_Regalia,5,Exceptional,29,Armor,Docents,Legendary Memory of Fine Regalia,632613,0,1
+Universal Spell Lore,495960,/page/Item:Legendary_Robes_of_the_Dreadkeeper,5,Exceptional,29,Armor,Cloth armor,Legendary Robes of the Dreadkeeper,632791,4,1
+Universal Spell Lore,495960,/page/Item:Legendary_Sinsoul,5,Exceptional,29,Armor,Docents,Legendary Sinsoul,644828,3,1
+Wind Through The Trees,703536,/page/Item:Cloak_of_Autumn,1,Bool,5,Cloak,Back items,Cloak of Autumn,629008,2,1
+Wind Through The Trees,703536,/page/Item:Cloak_of_the_Forest%27s_Arrow,1,Bool,13,Cloak,Back items,Cloak of the Forest's Arrow,685089,1,1
+Wind Through The Trees,703536,/page/Item:Cloak_of_the_Forest%27s_Blade,1,Bool,13,Cloak,Back items,Cloak of the Forest's Blade,685090,3,1
+Wind Through The Trees,703536,/page/Item:Drow_Captain%27s_Mask,1,Bool,11,Helm,Head items,Drow Captain's Mask,702010,2,1
+Wind Through The Trees,703536,/page/Item:Fleetfoot_Necklace,1,Bool,28,Necklace,Neck items,Fleetfoot Necklace,630953,1,1
+Wind Through The Trees,703536,/page/Item:Ghastly_Guards,1,Bool,8,Bracers,Wrist items,Ghastly Guards,713411,0,1
+Wind Through The Trees,703536,/page/Item:Legendary_Cloak_of_Autumn,1,Bool,29,Cloak,Back items,Legendary Cloak of Autumn,631941,2,1
+Wind Through The Trees,703536,/page/Item:Legendary_Cloak_of_the_Forest%27s_Arrow,1,Bool,33,Cloak,Back items,Legendary Cloak of the Forest's Arrow,685293,1,1
+Wind Through The Trees,703536,/page/Item:Legendary_Cloak_of_the_Forest%27s_Blade,1,Bool,33,Cloak,Back items,Legendary Cloak of the Forest's Blade,685294,3,1
+Wind Through The Trees,703536,/page/Item:Legendary_Drow_Captain%27s_Mask,1,Bool,35,Helm,Head items,Legendary Drow Captain's Mask,710276,2,1
+Wind Through The Trees,703536,/page/Item:Legendary_Ghastly_Guards,1,Bool,34,Bracers,Wrist items,Legendary Ghastly Guards,685328,0,1
+Wind Through The Trees,703536,/page/Item:Legendary_Sailcloth_Cloak,1,Bool,30,Cloak,Back items,Legendary Sailcloth Cloak,632810,4,1
+Wind Through The Trees,703536,/page/Item:Legendary_Wind_Howler_Bracers,1,Bool,31,Bracers,Wrist items,Legendary Wind Howler Bracers,633187,2,1
