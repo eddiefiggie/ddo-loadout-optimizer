@@ -11619,11 +11619,6 @@
                 "value": 1
             },
             {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Resistance",
                 "type": "Resistance",
                 "value": "2"
@@ -11647,11 +11642,6 @@
             },
             {
                 "name": "Life Shield",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Immunity to Fear",
                 "type": "Bool",
                 "value": 1
             },
@@ -12331,11 +12321,6 @@
             },
             {
                 "name": "Impactful",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Metalline",
                 "type": "Bool",
                 "value": 1
             },
@@ -13789,11 +13774,6 @@
                 "value": "3"
             },
             {
-                "name": "Doubleshot",
-                "type": "Insight",
-                "value": "5"
-            },
-            {
                 "name": "Cannith Combat Infusion",
                 "type": "Bool",
                 "value": 1
@@ -15159,16 +15139,6 @@
                 "name": "Deadly",
                 "type": "Quality",
                 "value": "1"
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "3"
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Insight",
-                "value": "2"
             }
         ],
         "crafting": [
@@ -16058,11 +16028,6 @@
                 "value": "+4"
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Humanoid Bane",
                 "type": "Bool",
                 "value": 1
@@ -16332,11 +16297,6 @@
             },
             {
                 "name": "Bludgeoning",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Metalline",
                 "type": "Bool",
                 "value": 1
             },
@@ -17023,11 +16983,6 @@
                 "name": "Dexterity",
                 "type": "Enhancement",
                 "value": "9"
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Insight",
-                "value": "3"
             },
             {
                 "name": "Dodge",
@@ -17719,11 +17674,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+3"
-            },
-            {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Tendon Slice",
@@ -20296,11 +20246,6 @@
                 "name": "Fire Spell Power",
                 "type": "Equipment",
                 "value": "94"
-            },
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -21325,11 +21270,6 @@
                 "value": "+4"
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Impact",
                 "type": "Bool",
                 "value": 1
@@ -21363,11 +21303,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Impact",
@@ -21405,11 +21340,6 @@
                 "value": "+2"
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Impact",
                 "type": "Bool",
                 "value": 1
@@ -21443,11 +21373,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+3"
-            },
-            {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Impact",
@@ -25232,11 +25157,6 @@
                 "value": "104"
             },
             {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Dexterity",
                 "type": "Quality",
                 "value": "2"
@@ -27937,11 +27857,6 @@
                 "value": "7"
             },
             {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Universal Spell Lore",
                 "type": "Exceptional",
                 "value": "3"
@@ -28257,11 +28172,6 @@
                 "value": 1
             },
             {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "4"
-            },
-            {
                 "name": "Keen",
                 "type": "Bool",
                 "value": 1
@@ -28297,11 +28207,6 @@
                 "value": 1
             },
             {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "4"
-            },
-            {
                 "name": "Keen",
                 "type": "Bool",
                 "value": 1
@@ -28337,11 +28242,6 @@
                 "value": 1
             },
             {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "5"
-            },
-            {
                 "name": "Keen",
                 "type": "Bool",
                 "value": 1
@@ -28377,11 +28277,6 @@
                 "value": 1
             },
             {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "5"
-            },
-            {
                 "name": "Keen",
                 "type": "Bool",
                 "value": 1
@@ -28417,11 +28312,6 @@
                 "value": 1
             },
             {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "6"
-            },
-            {
                 "name": "Keen",
                 "type": "Bool",
                 "value": 1
@@ -28457,11 +28347,6 @@
                 "value": 1
             },
             {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "6"
-            },
-            {
                 "name": "Keen",
                 "type": "Bool",
                 "value": 1
@@ -28497,11 +28382,6 @@
                 "value": 1
             },
             {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "7"
-            },
-            {
                 "name": "Keen",
                 "type": "Bool",
                 "value": 1
@@ -28537,11 +28417,6 @@
                 "value": 1
             },
             {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "7"
-            },
-            {
                 "name": "Keen",
                 "type": "Bool",
                 "value": 1
@@ -28577,11 +28452,6 @@
                 "value": 1
             },
             {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "8"
-            },
-            {
                 "name": "Keen",
                 "type": "Bool",
                 "value": 1
@@ -28617,11 +28487,6 @@
                 "value": 1
             },
             {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "8"
-            },
-            {
                 "name": "Keen",
                 "type": "Bool",
                 "value": 1
@@ -28657,11 +28522,6 @@
                 "value": 1
             },
             {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "3"
-            },
-            {
                 "name": "Keen",
                 "type": "Bool",
                 "value": 1
@@ -28695,11 +28555,6 @@
                 "name": "Critical Befouling",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "3"
             },
             {
                 "name": "Keen",
@@ -30576,11 +30431,6 @@
                 "value": "5"
             },
             {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Proof Against Poison",
                 "type": "Enhancement",
                 "value": "6"
@@ -30880,11 +30730,6 @@
                 "value": "15"
             },
             {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "4"
-            },
-            {
                 "name": "Constitution",
                 "type": "Enhancement",
                 "value": "6"
@@ -30916,11 +30761,6 @@
                 "value": "17"
             },
             {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "5"
-            },
-            {
                 "name": "Constitution",
                 "type": "Enhancement",
                 "value": "8"
@@ -30950,11 +30790,6 @@
                 "name": "Light Absorption",
                 "type": "Enhancement",
                 "value": "18"
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "6"
             },
             {
                 "name": "Constitution",
@@ -30989,11 +30824,6 @@
                 "value": "20"
             },
             {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "7"
-            },
-            {
                 "name": "Constitution",
                 "type": "Enhancement",
                 "value": "11"
@@ -31024,11 +30854,6 @@
                 "name": "Light Absorption",
                 "type": "Enhancement",
                 "value": "21"
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "8"
             },
             {
                 "name": "Constitution",
@@ -31063,11 +30888,6 @@
                 "value": "23"
             },
             {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "9"
-            },
-            {
                 "name": "Constitution",
                 "type": "Enhancement",
                 "value": "14"
@@ -31098,11 +30918,6 @@
                 "name": "Light Absorption",
                 "type": "Enhancement",
                 "value": "24"
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "10"
             },
             {
                 "name": "Constitution",
@@ -31137,11 +30952,6 @@
                 "value": "12"
             },
             {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "2"
-            },
-            {
                 "name": "Constitution",
                 "type": "Enhancement",
                 "value": "3"
@@ -31171,11 +30981,6 @@
                 "name": "Light Absorption",
                 "type": "Enhancement",
                 "value": "14"
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "3"
             },
             {
                 "name": "Constitution",
@@ -31280,11 +31085,6 @@
                 "name": "Healing Amplification",
                 "type": "Competence",
                 "value": "32"
-            },
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -31349,11 +31149,6 @@
                 "name": "False Life",
                 "type": "Vitality",
                 "value": "21"
-            },
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -31380,11 +31175,6 @@
                 "name": "False Life",
                 "type": "Vitality",
                 "value": "27"
-            },
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -31411,11 +31201,6 @@
                 "name": "False Life",
                 "type": "Vitality",
                 "value": "32"
-            },
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -31443,11 +31228,6 @@
                 "name": "False Life",
                 "type": "Vitality",
                 "value": "37"
-            },
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -31475,11 +31255,6 @@
                 "name": "False Life",
                 "type": "Vitality",
                 "value": "43"
-            },
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -31507,11 +31282,6 @@
                 "name": "False Life",
                 "type": "Vitality",
                 "value": "48"
-            },
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -31539,11 +31309,6 @@
                 "name": "False Life",
                 "type": "Vitality",
                 "value": "53"
-            },
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -31571,11 +31336,6 @@
                 "name": "False Life",
                 "type": "Vitality",
                 "value": "11"
-            },
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -31602,11 +31362,6 @@
                 "name": "False Life",
                 "type": "Vitality",
                 "value": "16"
-            },
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -31824,16 +31579,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Doubleshot",
-                "type": "Quality",
-                "value": "1"
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Insight",
-                "value": "2"
-            },
             {
                 "name": "Tendon Slice",
                 "type": "Untyped",
@@ -33331,11 +33076,6 @@
                 "value": 1
             },
             {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "8"
-            },
-            {
                 "name": "Keen",
                 "type": "Bool",
                 "value": 1
@@ -33473,11 +33213,6 @@
                 "name": "Marksmanship",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Insight",
-                "value": "2"
             }
         ],
         "crafting": [
@@ -37561,11 +37296,6 @@
                 "value": "+5"
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Humanoid Bane",
                 "type": "Bool",
                 "value": 1
@@ -38566,11 +38296,6 @@
                 "value": 1
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Disintegration",
                 "type": "Bool",
                 "value": 1
@@ -38638,11 +38363,6 @@
             },
             {
                 "name": "Bludgeoning",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Metalline",
                 "type": "Bool",
                 "value": 1
             },
@@ -39708,11 +39428,6 @@
                 "value": "+3"
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Weakening",
                 "type": "Bool",
                 "value": 1
@@ -40002,11 +39717,6 @@
                 "value": "+4"
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Doublestrike",
                 "type": "Enhancement",
                 "value": "7"
@@ -40040,11 +39750,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Doublestrike",
@@ -40082,11 +39787,6 @@
                 "value": "+2"
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Doublestrike",
                 "type": "Enhancement",
                 "value": "4"
@@ -40120,11 +39820,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+3"
-            },
-            {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Doublestrike",
@@ -40168,11 +39863,6 @@
             },
             {
                 "name": "Bludgeoning",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Metalline",
                 "type": "Bool",
                 "value": 1
             },
@@ -40357,11 +40047,6 @@
             },
             {
                 "name": "Corrosive Salt",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Bleeding",
                 "type": "Bool",
                 "value": 1
             },
@@ -42674,11 +42359,6 @@
     {
         "affixes": [
             {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Wisdom",
                 "type": "Insight",
                 "value": "2"
@@ -44937,11 +44617,6 @@
                 "value": 1
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Overfocus",
                 "type": "Bool",
                 "value": 1
@@ -44983,11 +44658,6 @@
                 "value": 1
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Overfocus",
                 "type": "Bool",
                 "value": 1
@@ -45025,11 +44695,6 @@
             },
             {
                 "name": "Improved Demonic Shield",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Bleeding",
                 "type": "Bool",
                 "value": 1
             },
@@ -45754,11 +45419,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+3"
-            },
-            {
-                "name": "Metalline",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Pure Good",
@@ -50079,11 +49739,6 @@
                 "name": "Relentless Fury",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Profane",
-                "value": "3"
             },
             {
                 "name": "Deception",
@@ -55739,11 +55394,6 @@
     {
         "affixes": [
             {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "5"
-            },
-            {
                 "name": "Ranged Power",
                 "type": "Enhancement",
                 "value": "2"
@@ -59041,11 +58691,6 @@
                 "value": 1
             },
             {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Resistance",
                 "type": "Resistance",
                 "value": "2"
@@ -59069,11 +58714,6 @@
             },
             {
                 "name": "Life Shield",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Immunity to Fear",
                 "type": "Bool",
                 "value": 1
             },
@@ -59780,11 +59420,6 @@
                 "value": 1
             },
             {
-                "name": "Metalline",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Righteous",
                 "type": "Bool",
                 "value": 1
@@ -59916,11 +59551,6 @@
                 "name": "Sheltering",
                 "type": "Enhancement",
                 "value": "30"
-            },
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Magical Sheltering",
@@ -60809,11 +60439,6 @@
             },
             {
                 "name": "Bludgeoning",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Metalline",
                 "type": "Bool",
                 "value": 1
             },
@@ -61868,11 +61493,6 @@
                 "value": "+6"
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Impact",
                 "type": "Bool",
                 "value": 1
@@ -61908,11 +61528,6 @@
                 "value": "+7"
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Impact",
                 "type": "Bool",
                 "value": 1
@@ -61946,11 +61561,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+12"
-            },
-            {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Impact",
@@ -64212,11 +63822,6 @@
                 "value": 1
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Disintegration",
                 "type": "Bool",
                 "value": 1
@@ -64248,11 +63853,6 @@
             },
             {
                 "name": "Bludgeoning",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Metalline",
                 "type": "Bool",
                 "value": 1
             },
@@ -64320,11 +63920,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+6"
-            },
-            {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Weakening",
@@ -64456,11 +64051,6 @@
                 "value": "+6"
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Doublestrike",
                 "type": "Enhancement",
                 "value": "11"
@@ -64496,11 +64086,6 @@
                 "value": "+7"
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Doublestrike",
                 "type": "Enhancement",
                 "value": "12"
@@ -64534,11 +64119,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+12"
-            },
-            {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Doublestrike",
@@ -64582,11 +64162,6 @@
             },
             {
                 "name": "Bludgeoning",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Metalline",
                 "type": "Bool",
                 "value": 1
             },
@@ -66007,11 +65582,6 @@
     {
         "affixes": [
             {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "8"
-            },
-            {
                 "name": "Ranged Power",
                 "type": "Enhancement",
                 "value": "4"
@@ -66503,11 +66073,6 @@
                 "name": "Will Save",
                 "type": "Insight",
                 "value": "2"
-            },
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Strength",
@@ -68321,11 +67886,6 @@
                 "value": 1
             },
             {
-                "name": "Metalline",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Gashing",
                 "type": "Bool",
                 "value": 1
@@ -69943,11 +69503,6 @@
                 "name": "Command",
                 "type": "Insight",
                 "value": "5"
-            },
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -71346,11 +70901,6 @@
                 "value": "15"
             },
             {
-                "name": "Metalline",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Improved Banishing",
                 "type": "Bool",
                 "value": 1
@@ -71389,11 +70939,6 @@
                 "name": "Proof Against Disease",
                 "type": "Enhancement",
                 "value": "6"
-            },
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Greater Disease Guard",
@@ -71461,11 +71006,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Roar",
                 "type": "Bool",
@@ -72124,11 +71664,6 @@
                 "value": "11"
             },
             {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Tendon Slice",
                 "type": "Untyped",
                 "value": "9"
@@ -72390,11 +71925,6 @@
             },
             {
                 "name": "Improved Quelling Strikes",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Bleeding",
                 "type": "Bool",
                 "value": 1
             },
@@ -72718,11 +72248,6 @@
                 "name": "Physical Sheltering",
                 "type": "Enhancement",
                 "value": "24"
-            },
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Fearsome",
@@ -73871,11 +73396,6 @@
                 "name": "Deception",
                 "type": "Insight",
                 "value": "4"
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "8"
             }
         ],
         "ml": 20,
@@ -74802,11 +74322,6 @@
                 "name": "Proof Against Poison",
                 "type": "Enhancement",
                 "value": "8"
-            },
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Blindness Immunity",
@@ -79062,11 +78577,6 @@
                 "value": "+6"
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Tidal",
                 "type": "Bool",
                 "value": 1
@@ -81593,11 +81103,6 @@
                 "value": 1
             },
             {
-                "name": "Doubleshot",
-                "type": "Insight",
-                "value": "3"
-            },
-            {
                 "name": "Distant Diversion",
                 "type": "Insight",
                 "value": "7"
@@ -81635,11 +81140,6 @@
                 "name": "Piercing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Insight",
-                "value": "3"
             },
             {
                 "name": "Distant Diversion",
@@ -82133,11 +81633,6 @@
             },
             {
                 "name": "Improved Vorpal",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Bleeding",
                 "type": "Bool",
                 "value": 1
             },
@@ -84376,11 +83871,6 @@
                 "value": 1
             },
             {
-                "name": "Metalline",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Gashing",
                 "type": "Bool",
                 "value": 1
@@ -85790,11 +85280,6 @@
                 "name": "Improved Deception",
                 "type": "Enhancement",
                 "value": "5"
-            },
-            {
-                "name": "Metalline",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Returning",
@@ -87623,11 +87108,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "False Life (%)",
@@ -92276,11 +91756,6 @@
                 "value": 1
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Keen",
                 "type": "Bool",
                 "value": 1
@@ -92722,11 +92197,6 @@
                 "name": "Flamescale",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Metalline",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -92820,11 +92290,6 @@
                 "value": 1
             },
             {
-                "name": "Metalline",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Aligned",
                 "type": "Bool",
                 "value": 1
@@ -92849,11 +92314,6 @@
             },
             {
                 "name": "Bleed",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Metalline",
                 "type": "Bool",
                 "value": 1
             },
@@ -92886,11 +92346,6 @@
                 "value": 1
             },
             {
-                "name": "Metalline",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Aligned",
                 "type": "Bool",
                 "value": 1
@@ -92915,11 +92370,6 @@
             },
             {
                 "name": "Hemorrhaging",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Metalline",
                 "type": "Bool",
                 "value": 1
             },
@@ -92952,11 +92402,6 @@
                 "value": 1
             },
             {
-                "name": "Metalline",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Aligned",
                 "type": "Bool",
                 "value": 1
@@ -92981,11 +92426,6 @@
             },
             {
                 "name": "Phlebotomizing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Metalline",
                 "type": "Bool",
                 "value": 1
             },
@@ -95806,11 +95246,6 @@
         "affixes": [
             {
                 "name": "Wind Through The Trees",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Immunity to Fear",
                 "type": "Bool",
                 "value": 1
             }
@@ -99959,11 +99394,6 @@
     {
         "affixes": [
             {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "4"
-            },
-            {
                 "name": "Sight Beyond Sight",
                 "type": "Bool",
                 "value": 1
@@ -101680,11 +101110,6 @@
                 "name": "Break Enchantment clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 12,
@@ -101708,11 +101133,6 @@
                 "name": "Hemorrhaging",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 12,
@@ -101734,11 +101154,6 @@
             },
             {
                 "name": "Hemorrhaging",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Immunity to Fear",
                 "type": "Bool",
                 "value": 1
             }
@@ -101767,11 +101182,6 @@
                 "name": "Hemorrhaging",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -101796,11 +101206,6 @@
             },
             {
                 "name": "Hemorrhaging",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Immunity to Fear",
                 "type": "Bool",
                 "value": 1
             }
@@ -101828,11 +101233,6 @@
                 "name": "Hemorrhaging",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -101857,11 +101257,6 @@
             },
             {
                 "name": "Phlebotomizing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Immunity to Fear",
                 "type": "Bool",
                 "value": 1
             }
@@ -105307,11 +104702,6 @@
                 "value": "9"
             },
             {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "8"
-            },
-            {
                 "name": "Diplomacy",
                 "type": "Insight",
                 "value": "9"
@@ -107995,11 +107385,6 @@
                 "name": "Spell Resistance",
                 "type": "Enhancement",
                 "value": "22"
-            },
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -108463,11 +107848,6 @@
                 "name": "Accuracy",
                 "type": "Competence",
                 "value": "21"
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Insight",
-                "value": "4"
             }
         ],
         "crafting": [
@@ -108572,11 +107952,6 @@
                 "name": "Command",
                 "type": "Insight",
                 "value": "4"
-            },
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 9,
@@ -109412,11 +108787,6 @@
         "affixes": [
             {
                 "name": "Shadow Walk clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Immunity to Fear",
                 "type": "Bool",
                 "value": 1
             },
@@ -116273,11 +115643,6 @@
                 "value": "+4"
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Gashing",
                 "type": "Bool",
                 "value": 1
@@ -116311,11 +115676,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Gashing",
@@ -116353,11 +115713,6 @@
                 "value": "+6"
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Gashing",
                 "type": "Bool",
                 "value": 1
@@ -116391,11 +115746,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+7"
-            },
-            {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Gashing",
@@ -116433,11 +115783,6 @@
                 "value": "+14"
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Gashing",
                 "type": "Bool",
                 "value": 1
@@ -116471,11 +115816,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+2"
-            },
-            {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Gashing",
@@ -116620,11 +115960,6 @@
             },
             {
                 "name": "Maiming",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Bleeding",
                 "type": "Bool",
                 "value": 1
             }
@@ -117551,11 +116886,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Doubleshot",
-                "type": "Quality",
-                "value": "1"
-            },
             {
                 "name": "Magical Sheltering",
                 "type": "Insight",
@@ -120012,11 +119342,6 @@
                 "value": 1
             },
             {
-                "name": "Metalline",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Righteous",
                 "type": "Bool",
                 "value": 1
@@ -121818,11 +121143,6 @@
                 "value": 1
             },
             {
-                "name": "Metalline",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Armor-Piercing",
                 "type": "Insight",
                 "value": "9"
@@ -123041,16 +122361,6 @@
                 "name": "Deadly",
                 "type": "Quality",
                 "value": "3"
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "9"
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Insight",
-                "value": "5"
             }
         ],
         "crafting": [
@@ -123389,11 +122699,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Humanoid Bane",
@@ -123848,11 +123153,6 @@
                 "value": "14"
             },
             {
-                "name": "Doubleshot",
-                "type": "Insight",
-                "value": "5"
-            },
-            {
                 "name": "Dodge",
                 "type": "Enhancement",
                 "value": "14"
@@ -124251,11 +123551,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Tendon Slice",
@@ -125469,11 +124764,6 @@
                 "name": "Fire Spell Power",
                 "type": "Equipment",
                 "value": "142"
-            },
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -125622,11 +124912,6 @@
                 "value": "+15"
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Impact",
                 "type": "Bool",
                 "value": 1
@@ -125660,11 +124945,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Impact",
@@ -127720,11 +127000,6 @@
                 "name": "Fortification",
                 "type": "Enhancement",
                 "value": "153"
-            },
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Dexterity",
@@ -129825,11 +129100,6 @@
                 "value": "11"
             },
             {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Universal Spell Lore",
                 "type": "Exceptional",
                 "value": "5"
@@ -130376,11 +129646,6 @@
                 "value": "15"
             },
             {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Proof Against Poison",
                 "type": "Enhancement",
                 "value": "12"
@@ -130617,11 +129882,6 @@
                 "name": "Healing Amplification",
                 "type": "Competence",
                 "value": "56"
-            },
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -130833,16 +130093,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Doubleshot",
-                "type": "Quality",
-                "value": "3"
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Insight",
-                "value": "5"
-            },
             {
                 "name": "Tendon Slice",
                 "type": "Untyped",
@@ -131267,11 +130517,6 @@
                 "name": "Greater Marksmanship",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Insight",
-                "value": "5"
             }
         ],
         "crafting": [
@@ -133013,11 +132258,6 @@
                 "value": "+15"
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Humanoid Bane",
                 "type": "Bool",
                 "value": 1
@@ -133692,11 +132932,6 @@
                 "value": 1
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Utter Disintegration",
                 "type": "Bool",
                 "value": 1
@@ -134079,11 +133314,6 @@
                 "value": "+15"
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Doublestrike",
                 "type": "Enhancement",
                 "value": "16"
@@ -134117,11 +133347,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Doublestrike",
@@ -134165,11 +133390,6 @@
             },
             {
                 "name": "Corrosive Salt",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Bleeding",
                 "type": "Bool",
                 "value": 1
             },
@@ -135276,11 +134496,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Wisdom",
                 "type": "Insight",
@@ -147958,11 +147173,6 @@
                 "value": 1
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Keen",
                 "type": "Bool",
                 "value": 1
@@ -149685,11 +148895,6 @@
                 "name": "Wind Through The Trees",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -150959,11 +150164,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "9"
-            },
             {
                 "name": "Sight Beyond Sight",
                 "type": "Bool",
@@ -156046,11 +155246,6 @@
                 "name": "Command",
                 "type": "Insight",
                 "value": "7"
-            },
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -156395,11 +155590,6 @@
         "affixes": [
             {
                 "name": "Shadow Walk clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Immunity to Fear",
                 "type": "Bool",
                 "value": 1
             },
@@ -156927,11 +156117,6 @@
                 "name": "Magical Sheltering",
                 "type": "Quality",
                 "value": "8"
-            },
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -158044,11 +157229,6 @@
                 "name": "Magical Sheltering",
                 "type": "Quality",
                 "value": "8"
-            },
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -159783,11 +158963,6 @@
     {
         "affixes": [
             {
-                "name": "Doubleshot",
-                "type": "Quality",
-                "value": "3"
-            },
-            {
                 "name": "Magical Sheltering",
                 "type": "Insight",
                 "value": "18"
@@ -161299,11 +160474,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Roar",
                 "type": "Bool",
@@ -162881,11 +162051,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Humanoid Bane",
@@ -165426,11 +164591,6 @@
                 "value": "34"
             },
             {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fearsome",
                 "type": "Bool",
                 "value": 1
@@ -165892,16 +165052,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "9"
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Insight",
-                "value": "5"
-            },
             {
                 "name": "Accuracy",
                 "type": "Competence",
@@ -166827,11 +165977,6 @@
     {
         "affixes": [
             {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "8"
-            },
-            {
                 "name": "Speed",
                 "type": "Enhancement",
                 "value": "30"
@@ -166907,11 +166052,6 @@
                 "name": "Doublestrike",
                 "type": "Enhancement",
                 "value": "16"
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "9"
             },
             {
                 "name": "Search",
@@ -169259,11 +168399,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Metalline",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Aligned",
@@ -171867,11 +171002,6 @@
         "affixes": [
             {
                 "name": "Dexterity",
-                "type": "Quality",
-                "value": "3"
-            },
-            {
-                "name": "Doubleshot",
                 "type": "Quality",
                 "value": "3"
             },
@@ -175535,11 +174665,6 @@
                 "name": "Dodge",
                 "type": "Insight",
                 "value": "6"
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "8"
             },
             {
                 "name": "Distant Diversion",
@@ -181315,11 +180440,6 @@
                 "value": 1
             },
             {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "8"
-            },
-            {
                 "name": "Doublestrike",
                 "type": "Enhancement",
                 "value": "15"
@@ -181446,11 +180566,6 @@
                 "name": "Improved Deception",
                 "type": "Enhancement",
                 "value": "5"
-            },
-            {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Piercing",
@@ -181596,11 +180711,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Tidal",
@@ -182698,11 +181808,6 @@
                 "name": "Armor-Piercing",
                 "type": "Enhancement",
                 "value": "20"
-            },
-            {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -183174,11 +182279,6 @@
                 "value": 1
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Legendary Inevitable Balance",
                 "type": "Bool",
                 "value": 1
@@ -183523,11 +182623,6 @@
                 "name": "Fire Spell Power",
                 "type": "Equipment",
                 "value": "142"
-            },
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Fire Resistance",
@@ -185309,21 +184404,6 @@
     {
         "affixes": [
             {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "9"
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Insight",
-                "value": "5"
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Quality",
-                "value": "3"
-            },
-            {
                 "name": "Greater Marksmanship",
                 "type": "Bool",
                 "value": 1
@@ -185353,11 +184433,6 @@
             },
             {
                 "name": "Poisonous",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Metalline",
                 "type": "Bool",
                 "value": 1
             },
@@ -186488,11 +185563,6 @@
                 "value": "25"
             },
             {
-                "name": "Metalline",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Proficiency: Greatclub",
                 "type": "Bool",
                 "value": 1
@@ -186562,11 +185632,6 @@
             },
             {
                 "name": "Aligned",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Metalline",
                 "type": "Bool",
                 "value": 1
             }
@@ -186646,11 +185711,6 @@
                 "value": 1
             },
             {
-                "name": "Doubleshot",
-                "type": "Insight",
-                "value": "4"
-            },
-            {
                 "name": "Distant Diversion",
                 "type": "Insight",
                 "value": "10"
@@ -186688,11 +185748,6 @@
                 "name": "Piercing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Insight",
-                "value": "4"
             },
             {
                 "name": "Distant Diversion",
@@ -188565,11 +187620,6 @@
                 "name": "Armor-Piercing",
                 "type": "Insight",
                 "value": "10"
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Insight",
-                "value": "5"
             }
         ],
         "crafting": [
@@ -188975,11 +188025,6 @@
                 "name": "Spell Resistance",
                 "type": "Enhancement",
                 "value": "41"
-            },
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -189387,11 +188432,6 @@
                 "value": 1
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fracturing",
                 "type": "Bool",
                 "value": 1
@@ -189590,11 +188630,6 @@
                 "value": "+15"
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Humanoid Bane",
                 "type": "Bool",
                 "value": 1
@@ -189763,11 +188798,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Humanoid Bane",
@@ -190037,11 +189067,6 @@
                 "value": "2"
             },
             {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "8"
-            },
-            {
                 "name": "Dodge",
                 "type": "Insight",
                 "value": "6"
@@ -190223,11 +189248,6 @@
             },
             {
                 "name": "Poisonous",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Metalline",
                 "type": "Bool",
                 "value": 1
             },
@@ -190518,11 +189538,6 @@
                 "name": "Reflex Save",
                 "type": "Resistance",
                 "value": "11"
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "8"
             }
         ],
         "crafting": [
@@ -191584,11 +190599,6 @@
                 "name": "Greater Marksmanship",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Insight",
-                "value": "5"
             },
             {
                 "name": "Wind Through The Trees",
@@ -194047,11 +193057,6 @@
                 "value": "8"
             },
             {
-                "name": "Metalline",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Flametouched Iron",
                 "type": "Bool",
                 "value": 1
@@ -194470,11 +193475,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Roar",
                 "type": "Bool",
@@ -198117,11 +197117,6 @@
                 "value": "50"
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Unbalancing",
                 "type": "Bool",
                 "value": 1
@@ -199342,11 +198337,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Humanoid Bane",
@@ -202610,11 +201600,6 @@
                 "name": "Strength",
                 "type": "Enhancement",
                 "value": "4"
-            },
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Tendon Slice",
@@ -208181,11 +207166,6 @@
                 "value": "20"
             },
             {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fearsome",
                 "type": "Bool",
                 "value": 1
@@ -210710,11 +209690,6 @@
                 "value": 1
             },
             {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "2"
-            },
-            {
                 "name": "Deadly",
                 "type": "Competence",
                 "value": "3"
@@ -210798,16 +209773,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "2"
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Insight",
-                "value": "1"
-            },
             {
                 "name": "Accuracy",
                 "type": "Competence",
@@ -215692,11 +214657,6 @@
     {
         "affixes": [
             {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "5"
-            },
-            {
                 "name": "Speed",
                 "type": "Enhancement",
                 "value": "25"
@@ -216099,11 +215059,6 @@
                 "name": "Doublestrike",
                 "type": "Enhancement",
                 "value": "10"
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "6"
             },
             {
                 "name": "Search",
@@ -221416,11 +220371,6 @@
                 "value": "+2"
             },
             {
-                "name": "Metalline",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Aligned",
                 "type": "Bool",
                 "value": 1
@@ -225404,11 +224354,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Will Save",
                 "type": "Penalty",
@@ -237717,11 +236662,6 @@
                 "name": "Vertigo",
                 "type": "Enhancement",
                 "value": "10"
-            },
-            {
-                "name": "Metalline",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -238865,11 +237805,6 @@
                 "name": "Dodge",
                 "type": "Insight",
                 "value": "2"
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "4"
             },
             {
                 "name": "Distant Diversion",
@@ -244644,11 +243579,6 @@
                 "value": 1
             },
             {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Healing Amplification",
                 "type": "Competence",
                 "value": "53"
@@ -250004,11 +248934,6 @@
                 "value": 1
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Sovereign Vorpal",
                 "type": "Bool",
                 "value": 1
@@ -252272,11 +251197,6 @@
                 "value": 1
             },
             {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "5"
-            },
-            {
                 "name": "Doublestrike",
                 "type": "Enhancement",
                 "value": "9"
@@ -253247,11 +252167,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+2"
-            },
-            {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Tidal",
@@ -255127,11 +254042,6 @@
                 "value": "+15"
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Ranged Alacrity",
                 "type": "Enhancement",
                 "value": "20"
@@ -256220,11 +255130,6 @@
                 "name": "Armor-Piercing",
                 "type": "Enhancement",
                 "value": "11"
-            },
-            {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -256967,11 +255872,6 @@
                 "name": "Wounding",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Metalline",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -257129,11 +256029,6 @@
             },
             {
                 "name": "Keen",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Bleeding",
                 "type": "Bool",
                 "value": 1
             },
@@ -257472,11 +256367,6 @@
                 "name": "Fire Spell Power",
                 "type": "Equipment",
                 "value": "77"
-            },
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Fire Resistance",
@@ -261217,21 +260107,6 @@
     {
         "affixes": [
             {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "4"
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Insight",
-                "value": "2"
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Quality",
-                "value": "1"
-            },
-            {
                 "name": "Marksmanship",
                 "type": "Bool",
                 "value": 1
@@ -261260,11 +260135,6 @@
             },
             {
                 "name": "Poisonous",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Metalline",
                 "type": "Bool",
                 "value": 1
             },
@@ -262920,11 +261790,6 @@
                 "name": "Doublestrike",
                 "type": "Insight",
                 "value": "8"
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Insight",
-                "value": "5"
             }
         ],
         "artifact": true,
@@ -264276,16 +263141,6 @@
                 "value": "+3"
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Metalline",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Spiked",
                 "type": "Bool",
                 "value": 1
@@ -264669,11 +263524,6 @@
                 "value": "+4"
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Impactful",
                 "type": "Bool",
                 "value": 1
@@ -264707,11 +263557,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Impactful",
@@ -264749,11 +263594,6 @@
                 "value": "+6"
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Impactful",
                 "type": "Bool",
                 "value": 1
@@ -264787,11 +263627,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+7"
-            },
-            {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Impactful",
@@ -264829,11 +263664,6 @@
                 "value": "+14"
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Impactful",
                 "type": "Bool",
                 "value": 1
@@ -264867,11 +263697,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+2"
-            },
-            {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Impactful",
@@ -266411,11 +265236,6 @@
                 "value": 1
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Maiming",
                 "type": "Bool",
                 "value": 1
@@ -266472,11 +265292,6 @@
             },
             {
                 "name": "Limb Chopper",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Bleeding",
                 "type": "Bool",
                 "value": 1
             },
@@ -267233,16 +266048,6 @@
                 "value": "+15"
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Metalline",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Spiked",
                 "type": "Bool",
                 "value": 1
@@ -267497,11 +266302,6 @@
                 "value": 1
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Maiming",
                 "type": "Bool",
                 "value": 1
@@ -267528,11 +266328,6 @@
             },
             {
                 "name": "The Dragging of the Depths",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Bleeding",
                 "type": "Bool",
                 "value": 1
             },
@@ -268098,11 +266893,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Metalline",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Shrieking",
@@ -270292,11 +269082,6 @@
                 "name": "Doublestrike",
                 "type": "Insight",
                 "value": "8"
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Insight",
-                "value": "5"
             }
         ],
         "artifact": true,
@@ -271158,11 +269943,6 @@
                 "value": "13"
             },
             {
-                "name": "Metalline",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Proficiency: Greatclub",
                 "type": "Bool",
                 "value": 1
@@ -271658,11 +270438,6 @@
                 "name": "Aligned",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Metalline",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -271978,11 +270753,6 @@
                 "value": 1
             },
             {
-                "name": "Doubleshot",
-                "type": "Insight",
-                "value": "2"
-            },
-            {
                 "name": "Distant Diversion",
                 "type": "Insight",
                 "value": "4"
@@ -272019,11 +270789,6 @@
                 "name": "Piercing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Insight",
-                "value": "2"
             },
             {
                 "name": "Distant Diversion",
@@ -274936,11 +273701,6 @@
                 "name": "Armor-Piercing",
                 "type": "Insight",
                 "value": "10"
-            },
-            {
-                "name": "Metalline",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -275951,11 +274711,6 @@
                 "value": 1
             },
             {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "5"
-            },
-            {
                 "name": "Keen",
                 "type": "Bool",
                 "value": 1
@@ -275977,11 +274732,6 @@
                 "name": "Poison",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "5"
             },
             {
                 "name": "Keen",
@@ -276007,11 +274757,6 @@
                 "value": 1
             },
             {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "6"
-            },
-            {
                 "name": "Keen",
                 "type": "Bool",
                 "value": 1
@@ -276033,11 +274778,6 @@
                 "name": "Poison",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "8"
             },
             {
                 "name": "Keen",
@@ -276063,11 +274803,6 @@
                 "value": 1
             },
             {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "8"
-            },
-            {
                 "name": "Keen",
                 "type": "Bool",
                 "value": 1
@@ -276089,11 +274824,6 @@
                 "name": "Poison",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "9"
             },
             {
                 "name": "Keen",
@@ -276614,16 +275344,6 @@
     {
         "affixes": [
             {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "9"
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Insight",
-                "value": "5"
-            },
-            {
                 "name": "Greater Marksmanship",
                 "type": "Bool",
                 "value": 1
@@ -276868,11 +275588,6 @@
                 "value": 1
             },
             {
-                "name": "Metalline",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Aligned",
                 "type": "Bool",
                 "value": 1
@@ -277089,11 +275804,6 @@
             },
             {
                 "name": "Shield Spikes",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Bleeding",
                 "type": "Bool",
                 "value": 1
             },
@@ -277362,11 +276072,6 @@
             },
             {
                 "name": "Holy",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Metalline",
                 "type": "Bool",
                 "value": 1
             },
@@ -277683,11 +276388,6 @@
                 "name": "Armor-Piercing",
                 "type": "Insight",
                 "value": "6"
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Insight",
-                "value": "3"
             }
         ],
         "crafting": [
@@ -278083,11 +276783,6 @@
                 "name": "Spell Resistance",
                 "type": "Enhancement",
                 "value": "25"
-            },
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -278480,11 +277175,6 @@
                 "value": 1
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fracturing",
                 "type": "Bool",
                 "value": 1
@@ -278594,11 +277284,6 @@
                 "value": "+3"
             },
             {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Flaming Burst",
                 "type": "Bool",
                 "value": 1
@@ -278628,11 +277313,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+3"
-            },
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Flaming Burst",
@@ -278886,11 +277566,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Humanoid Bane",
@@ -279176,11 +277851,6 @@
                 "value": "12"
             },
             {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "8"
-            },
-            {
                 "name": "Magical Sheltering",
                 "type": "Enhancement",
                 "value": "34"
@@ -279245,11 +277915,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Humanoid Bane",
@@ -279935,11 +278600,6 @@
                 "value": "7"
             },
             {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "3"
-            },
-            {
                 "name": "Dodge",
                 "type": "Insight",
                 "value": "1"
@@ -280454,11 +279114,6 @@
             },
             {
                 "name": "Poisonous",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Metalline",
                 "type": "Bool",
                 "value": 1
             },
@@ -281015,11 +279670,6 @@
                 "name": "Reflex Save",
                 "type": "Resistance",
                 "value": "7"
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "5"
             }
         ],
         "crafting": [
@@ -283185,11 +281835,6 @@
     {
         "affixes": [
             {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "8"
-            },
-            {
                 "name": "Deception",
                 "type": "Insight",
                 "value": "5"
@@ -283272,11 +281917,6 @@
                 "name": "Relentless Fury",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "8"
             },
             {
                 "name": "Tendon Slice",
