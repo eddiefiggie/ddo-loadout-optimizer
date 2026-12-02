@@ -203,10 +203,15 @@ def _fixed_item_effects(filename):
             key = (row["item_path"], int(row["ml"]), row["category"], row["catalog_name"], row["slot"])
             if row["effect"] in {"Deathblock", "Immunity to Fear", "Metalline"} and row["printed"] == row["ml"]:
                 grant = {"name": row["effect"], "type": "Bool", "value": 1}
+            elif (row["effect"] in {"True Seeing", "Blindness Immunity", "Underwater Action"}
+                  and row.get("bonus_type") == "Bool" and row["printed"] == "1"):
+                grant = {"name": row["effect"], "type": "Bool", "value": 1}
             elif row["effect"] in {"Improved Vorpal", "Greater Vorpal", "Superior Vorpal", "Sovereign Vorpal"}:
                 grant = {"name": row["effect"], "type": "Bool", "value": 1}
             elif (row["effect"], row.get("bonus_type")) in {
-                    ("Assassinate", "Insight"),
+                    ("Assassinate", "Insight"), ("Underwater Action", "Competence"),
+                    ("Proof Against Poison", "Enhancement"), ("Proof Against Disease", "Enhancement"),
+                    ("Shatter", "Enhancement"), ("Vertigo", "Enhancement"),
                     ("Stunning", "Enhancement"), ("Armor-Piercing", "Enhancement"),
                     ("Armor-Piercing", "Insight"), ("Assassinate", "Enhancement"), ("Assassinate", "Quality")}:
                 grant = {"name": row["effect"], "type": row["bonus_type"], "value": row["printed"]}
@@ -234,7 +239,8 @@ def apply(raw_items, shard: dict, switched=SWITCHED):
     stats = {"families": list(switched), "records": 0, "kept_whole": 0, "replaced": 0, "added": 0,
              "unchanged": 0, "problems": []}
     out = []
-    fixed_item_layers = (_fixed_item_effects("fixed_vorpal_insight.csv"),
+    fixed_item_layers = (_fixed_item_effects("fixed_sensory_defense.csv"),
+                         _fixed_item_effects("fixed_vorpal_insight.csv"),
                          _fixed_item_effects("fixed_enhancement_combat.csv"),
                          _fixed_item_effects("fixed_combat_ranks.csv"),
                          _fixed_item_effects("fixed_doubleshot.csv"),
@@ -263,7 +269,7 @@ def apply(raw_items, shard: dict, switched=SWITCHED):
             affixes = list(it.get("affixes") or [])
             for pos, grant in sorted(placements, key=lambda pair: pair[0]):
                 if not 0 <= pos <= len(affixes) or any(
-                        a["name"] == grant["name"] and (grant["name"] not in {"Doubleshot", "Armor-Piercing", "Assassinate", "Stunning"} or a["type"] == grant["type"])
+                        a["name"] == grant["name"] and (grant["name"] not in {"Doubleshot", "Armor-Piercing", "Assassinate", "Stunning", "Vertigo"} or a["type"] == grant["type"])
                         for a in affixes):
                     raise ValueError(f"Recheck {grant['name']} placement on {it['name']}")
                 affixes.insert(pos, grant.copy())

@@ -3646,11 +3646,6 @@
     {
         "affixes": [
             {
-                "name": "Blindness Immunity",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Search",
                 "type": "Competence",
                 "value": "6"
@@ -4552,11 +4547,6 @@
     {
         "affixes": [
             {
-                "name": "Underwater Action",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Swim",
                 "type": "Competence",
                 "value": "13"
@@ -4579,11 +4569,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Underwater Action",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Swim",
                 "type": "Competence",
@@ -4610,11 +4595,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Underwater Action",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Swim",
                 "type": "Competence",
@@ -4647,11 +4627,6 @@
     {
         "affixes": [
             {
-                "name": "Underwater Action",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Swim",
                 "type": "Competence",
                 "value": "17"
@@ -4683,11 +4658,6 @@
     {
         "affixes": [
             {
-                "name": "Underwater Action",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Swim",
                 "type": "Competence",
                 "value": "20"
@@ -4718,11 +4688,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Underwater Action",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Swim",
                 "type": "Competence",
@@ -8063,11 +8028,6 @@
         "affixes": [
             {
                 "name": "Constitution",
-                "type": "Enhancement",
-                "value": "6"
-            },
-            {
-                "name": "Proof Against Poison",
                 "type": "Enhancement",
                 "value": "6"
             }
@@ -15674,11 +15634,6 @@
                 "name": "Efficient Metamagic - Maximize",
                 "type": "Enhancement",
                 "value": "2"
-            },
-            {
-                "name": "Blindness Immunity",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 15,
@@ -15908,19 +15863,9 @@
                 "value": "5"
             },
             {
-                "name": "Proof Against Poison",
-                "type": "Enhancement",
-                "value": "6"
-            },
-            {
                 "name": "Will Save",
                 "type": "Penalty",
                 "value": "-2"
-            },
-            {
-                "name": "Proof Against Disease",
-                "type": "Enhancement",
-                "value": "6"
             }
         ],
         "ml": 7,
@@ -17522,11 +17467,6 @@
     {
         "affixes": [
             {
-                "name": "Underwater Action",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Balance",
                 "type": "Competence",
                 "value": "10"
@@ -17643,13 +17583,7 @@
         "url": "/page/Item:Bottle_o%27_Rum"
     },
     {
-        "affixes": [
-            {
-                "name": "Underwater Action",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 1,
         "name": "Bottle of Air",
         "quests": [
@@ -20042,11 +19976,6 @@
                 "value": 1
             },
             {
-                "name": "Shatter",
-                "type": "Enhancement",
-                "value": "10"
-            },
-            {
                 "name": "Doublestrike",
                 "type": "Enhancement",
                 "value": "6"
@@ -20879,11 +20808,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Proof Against Poison",
-                "type": "Enhancement",
-                "value": "6"
-            },
             {
                 "name": "Charisma",
                 "type": "Exceptional",
@@ -21926,11 +21850,6 @@
         "affixes": [
             {
                 "name": "Water Breathing clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Underwater Action",
                 "type": "Bool",
                 "value": 1
             },
@@ -29778,11 +29697,6 @@
                 "name": "Physical Sheltering",
                 "type": "Insight",
                 "value": "7"
-            },
-            {
-                "name": "Blindness Immunity",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 15,
@@ -29858,11 +29772,6 @@
                 "name": "Wisdom",
                 "type": "Exceptional",
                 "value": "1"
-            },
-            {
-                "name": "Blindness Immunity",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 15,
@@ -30314,11 +30223,6 @@
                 "name": "Elemental Resistance",
                 "type": "Competence",
                 "value": "5"
-            },
-            {
-                "name": "Proof Against Poison",
-                "type": "Enhancement",
-                "value": "6"
             },
             {
                 "name": "Wizardry",
@@ -30907,11 +30811,6 @@
                 "name": "Armor Class",
                 "type": "Natural",
                 "value": "7"
-            },
-            {
-                "name": "Proof Against Disease",
-                "type": "Enhancement",
-                "value": "6"
             }
         ],
         "crafting": [
@@ -31961,11 +31860,6 @@
                 "name": "Intelligence",
                 "type": "Enhancement",
                 "value": "2"
-            },
-            {
-                "name": "Shatter",
-                "type": "Enhancement",
-                "value": "3"
             }
         ],
         "crafting": [
@@ -34475,18 +34369,7 @@
         "url": "/page/Item:Cook%27s_Coat"
     },
     {
-        "affixes": [
-            {
-                "name": "Proof Against Poison",
-                "type": "Enhancement",
-                "value": "6"
-            },
-            {
-                "name": "Blindness Immunity",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 15,
         "name": "Copper Band",
         "quests": [
@@ -34967,11 +34850,6 @@
                 "value": "6"
             },
             {
-                "name": "Proof Against Poison",
-                "type": "Enhancement",
-                "value": "10"
-            },
-            {
                 "name": "Power Store",
                 "type": "Bool",
                 "value": 1
@@ -35012,11 +34890,6 @@
                 "name": "Resistance",
                 "type": "Resistance",
                 "value": "6"
-            },
-            {
-                "name": "Proof Against Poison",
-                "type": "Enhancement",
-                "value": "10"
             },
             {
                 "name": "Power Store",
@@ -35061,11 +34934,6 @@
                 "value": "6"
             },
             {
-                "name": "Proof Against Poison",
-                "type": "Enhancement",
-                "value": "10"
-            },
-            {
                 "name": "Power Store",
                 "type": "Bool",
                 "value": 1
@@ -35108,11 +34976,6 @@
                 "value": "6"
             },
             {
-                "name": "Proof Against Poison",
-                "type": "Enhancement",
-                "value": "10"
-            },
-            {
                 "name": "Power Store",
                 "type": "Bool",
                 "value": 1
@@ -35148,11 +35011,6 @@
                 "name": "Resistance",
                 "type": "Resistance",
                 "value": "6"
-            },
-            {
-                "name": "Proof Against Poison",
-                "type": "Enhancement",
-                "value": "10"
             },
             {
                 "name": "Power Store",
@@ -35473,11 +35331,6 @@
                 "name": "Spot",
                 "type": "Competence",
                 "value": "13"
-            },
-            {
-                "name": "Blindness Immunity",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 15,
@@ -38191,11 +38044,6 @@
                 "name": "Intelligence",
                 "type": "Quality",
                 "value": "1"
-            },
-            {
-                "name": "Shatter",
-                "type": "Enhancement",
-                "value": "6"
             },
             {
                 "name": "Physical Sheltering",
@@ -44396,11 +44244,6 @@
                 "value": "24"
             },
             {
-                "name": "Proof Against Poison",
-                "type": "Enhancement",
-                "value": "5"
-            },
-            {
                 "name": "Magical Sheltering",
                 "type": "Enhancement",
                 "value": "16"
@@ -47397,11 +47240,6 @@
                 "name": "Efficient Metamagic - Maximize",
                 "type": "Enhancement",
                 "value": "2"
-            },
-            {
-                "name": "Blindness Immunity",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 15,
@@ -49615,11 +49453,6 @@
                 "name": "Charisma",
                 "type": "Quality",
                 "value": "1"
-            },
-            {
-                "name": "Blindness Immunity",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Reflex Save",
@@ -51963,11 +51796,6 @@
                 "value": "7"
             },
             {
-                "name": "True Seeing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Healing Amplification",
                 "type": "Competence",
                 "value": "29"
@@ -52043,11 +51871,6 @@
                 "name": "Spot",
                 "type": "Penalty",
                 "value": "-5"
-            },
-            {
-                "name": "Blindness Immunity",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Manslayer",
@@ -54801,11 +54624,6 @@
     {
         "affixes": [
             {
-                "name": "Vertigo",
-                "type": "Enhancement",
-                "value": "4"
-            },
-            {
                 "name": "Ethereal",
                 "type": "Bool",
                 "value": 1
@@ -55418,11 +55236,6 @@
                 "value": 1
             },
             {
-                "name": "True Seeing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Constitution",
                 "type": "Enhancement",
                 "value": "13"
@@ -55528,11 +55341,6 @@
                 "name": "Power of the Frozen Storm",
                 "type": "Equipment",
                 "value": "73"
-            },
-            {
-                "name": "Underwater Action",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Swirling Icy Shield clicky",
@@ -57863,11 +57671,6 @@
                 "value": "20"
             },
             {
-                "name": "Proof Against Poison",
-                "type": "Enhancement",
-                "value": "6"
-            },
-            {
                 "name": "Fortification",
                 "type": "Enhancement",
                 "value": "100"
@@ -58858,11 +58661,6 @@
                 "name": "Constitution",
                 "type": "Enhancement",
                 "value": "4"
-            },
-            {
-                "name": "Proof Against Poison",
-                "type": "Enhancement",
-                "value": "3"
             }
         ],
         "crafting": [
@@ -59049,11 +58847,6 @@
         "affixes": [
             {
                 "name": "True Seeing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Blindness Immunity",
                 "type": "Bool",
                 "value": 1
             },
@@ -60000,11 +59793,6 @@
                 "value": "36"
             },
             {
-                "name": "Vertigo",
-                "type": "Enhancement",
-                "value": "11"
-            },
-            {
                 "name": "Fortification",
                 "type": "Insight",
                 "value": "10"
@@ -60397,16 +60185,6 @@
                 "value": "15"
             },
             {
-                "name": "Vertigo",
-                "type": "Enhancement",
-                "value": "12"
-            },
-            {
-                "name": "Shatter",
-                "type": "Enhancement",
-                "value": "12"
-            },
-            {
                 "name": "Greater Heroism",
                 "type": "Bool",
                 "value": 1
@@ -60450,11 +60228,6 @@
                 "name": "Balance",
                 "type": "Competence",
                 "value": "17"
-            },
-            {
-                "name": "Underwater Action",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -62305,11 +62078,6 @@
                 "name": "Shocking Blast",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Shatter",
-                "type": "Enhancement",
-                "value": "11"
             },
             {
                 "name": "Disintegration",
@@ -64164,11 +63932,6 @@
                 "value": "36"
             },
             {
-                "name": "Proof Against Poison",
-                "type": "Enhancement",
-                "value": "8"
-            },
-            {
                 "name": "Magical Sheltering",
                 "type": "Enhancement",
                 "value": "24"
@@ -64243,11 +64006,6 @@
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "36"
-            },
-            {
-                "name": "Vertigo",
-                "type": "Enhancement",
-                "value": "11"
             }
         ],
         "crafting": [
@@ -65780,11 +65538,6 @@
                 "value": "20"
             },
             {
-                "name": "Shatter",
-                "type": "Enhancement",
-                "value": "12"
-            },
-            {
                 "name": "Will Save",
                 "type": "Insight",
                 "value": "2"
@@ -65943,11 +65696,6 @@
             {
                 "name": "Resistance",
                 "type": "Resistance",
-                "value": "8"
-            },
-            {
-                "name": "Proof Against Poison",
-                "type": "Enhancement",
                 "value": "8"
             }
         ],
@@ -68086,11 +67834,6 @@
     {
         "affixes": [
             {
-                "name": "True Seeing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Concentration",
                 "type": "Competence",
                 "value": "17"
@@ -68344,11 +68087,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "True Seeing",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Diplomacy",
                 "type": "Competence",
@@ -68677,16 +68415,6 @@
                 "name": "Speed",
                 "type": "Enhancement",
                 "value": "30"
-            },
-            {
-                "name": "Proof Against Disease",
-                "type": "Enhancement",
-                "value": "8"
-            },
-            {
-                "name": "Proof Against Poison",
-                "type": "Enhancement",
-                "value": "8"
             },
             {
                 "name": "DR",
@@ -70276,11 +70004,6 @@
     {
         "affixes": [
             {
-                "name": "Blindness Immunity",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Disable Device",
                 "type": "Competence",
                 "value": "17"
@@ -70596,11 +70319,6 @@
                 "value": 1
             },
             {
-                "name": "Vertigo",
-                "type": "Enhancement",
-                "value": "15"
-            },
-            {
                 "name": "Improved Banishing",
                 "type": "Bool",
                 "value": 1
@@ -70634,11 +70352,6 @@
                 "name": "Strength",
                 "type": "Enhancement",
                 "value": "11"
-            },
-            {
-                "name": "Proof Against Disease",
-                "type": "Enhancement",
-                "value": "6"
             },
             {
                 "name": "Greater Disease Guard",
@@ -70792,11 +70505,6 @@
                 "name": "Strength",
                 "type": "Enhancement",
                 "value": "9"
-            },
-            {
-                "name": "Shatter",
-                "type": "Enhancement",
-                "value": "11"
             },
             {
                 "name": "Melee Alacrity",
@@ -71028,11 +70736,6 @@
                 "name": "Seeker",
                 "type": "Enhancement",
                 "value": "9"
-            },
-            {
-                "name": "Shatter",
-                "type": "Enhancement",
-                "value": "11"
             },
             {
                 "name": "Sheltering",
@@ -71332,11 +71035,6 @@
                 "name": "Sheltering",
                 "type": "Quality",
                 "value": "7"
-            },
-            {
-                "name": "True Seeing",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -71915,11 +71613,6 @@
                 "value": "+6"
             },
             {
-                "name": "Proof Against Disease",
-                "type": "Enhancement",
-                "value": "8"
-            },
-            {
                 "name": "False Life",
                 "type": "Profane",
                 "value": "32"
@@ -71950,11 +71643,6 @@
     {
         "affixes": [
             {
-                "name": "Proof Against Poison",
-                "type": "Enhancement",
-                "value": "10"
-            },
-            {
                 "name": "Negative Energy Absorption",
                 "type": "Enhancement",
                 "value": "24"
@@ -71981,11 +71669,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Proof Against Poison",
-                "type": "Enhancement",
-                "value": "8"
-            },
             {
                 "name": "False Life",
                 "type": "Enhancement",
@@ -72502,11 +72185,6 @@
                 "value": "27"
             },
             {
-                "name": "Shatter",
-                "type": "Enhancement",
-                "value": "11"
-            },
-            {
                 "name": "Accuracy",
                 "type": "Competence",
                 "value": "15"
@@ -72578,11 +72256,6 @@
                 "name": "Cold Absorption",
                 "type": "Enhancement",
                 "value": "27"
-            },
-            {
-                "name": "Vertigo",
-                "type": "Enhancement",
-                "value": "11"
             },
             {
                 "name": "Seeker",
@@ -72726,16 +72399,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Proof Against Poison",
-                "type": "Enhancement",
-                "value": "10"
-            },
-            {
-                "name": "Proof Against Disease",
-                "type": "Enhancement",
-                "value": "10"
-            },
             {
                 "name": "Resistance",
                 "type": "Quality",
@@ -73964,21 +73627,6 @@
     {
         "affixes": [
             {
-                "name": "Proof Against Disease",
-                "type": "Enhancement",
-                "value": "8"
-            },
-            {
-                "name": "Proof Against Poison",
-                "type": "Enhancement",
-                "value": "8"
-            },
-            {
-                "name": "Blindness Immunity",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Whirlwind Ward",
                 "type": "Bool",
                 "value": 1
@@ -74167,11 +73815,6 @@
                 "value": "9"
             },
             {
-                "name": "Underwater Action",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Armor Class",
                 "type": "Deflection",
                 "value": "8"
@@ -74197,11 +73840,6 @@
                 "value": "11"
             },
             {
-                "name": "Underwater Action",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Armor Class",
                 "type": "Deflection",
                 "value": "9"
@@ -74225,11 +73863,6 @@
                 "name": "Dexterity",
                 "type": "Enhancement",
                 "value": "12"
-            },
-            {
-                "name": "Underwater Action",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Armor Class",
@@ -75234,16 +74867,6 @@
     {
         "affixes": [
             {
-                "name": "True Seeing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Blindness Immunity",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Use Magic Device",
                 "type": "Competence",
                 "value": "3"
@@ -76136,11 +75759,6 @@
                 "name": "Poison Resistance",
                 "type": "Enhancement",
                 "value": "44"
-            },
-            {
-                "name": "Proof Against Poison",
-                "type": "Enhancement",
-                "value": "6"
             }
         ],
         "crafting": [
@@ -76178,11 +75796,6 @@
                 "name": "Poison Resistance",
                 "type": "Enhancement",
                 "value": "44"
-            },
-            {
-                "name": "Proof Against Poison",
-                "type": "Enhancement",
-                "value": "6"
             }
         ],
         "crafting": [
@@ -77293,11 +76906,6 @@
                 "name": "Diversion",
                 "type": "Enhancement",
                 "value": "15"
-            },
-            {
-                "name": "Vertigo",
-                "type": "Enhancement",
-                "value": "11"
             }
         ],
         "crafting": [
@@ -77372,11 +76980,6 @@
                 "name": "Armor Class",
                 "type": "Shield",
                 "value": "9"
-            },
-            {
-                "name": "Proof Against Disease",
-                "type": "Enhancement",
-                "value": "6"
             }
         ],
         "crafting": [
@@ -77779,11 +77382,6 @@
                 "name": "Seeker",
                 "type": "Enhancement",
                 "value": "9"
-            },
-            {
-                "name": "Underwater Action",
-                "type": "Competence",
-                "value": "17"
             },
             {
                 "name": "Swim like a Fish",
@@ -78361,11 +77959,6 @@
                 "value": "5"
             },
             {
-                "name": "True Seeing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Potency",
                 "type": "Equipment",
                 "value": "73"
@@ -78494,11 +78087,6 @@
                 "name": "Critical Wounding",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Proof Against Poison",
-                "type": "Enhancement",
-                "value": "8"
             }
         ],
         "crafting": [
@@ -78532,11 +78120,6 @@
                 "name": "Constitution",
                 "type": "Enhancement",
                 "value": "9"
-            },
-            {
-                "name": "Proof Against Poison",
-                "type": "Enhancement",
-                "value": "8"
             },
             {
                 "name": "Poison Resistance",
@@ -81097,11 +80680,6 @@
                 "name": "Prudent Skills Bonus",
                 "type": "Exceptional",
                 "value": "8"
-            },
-            {
-                "name": "True Seeing",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -81132,11 +80710,6 @@
                 "name": "Prudent Skills Bonus",
                 "type": "Exceptional",
                 "value": "9"
-            },
-            {
-                "name": "True Seeing",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -81167,11 +80740,6 @@
                 "name": "Prudent Skills Bonus",
                 "type": "Exceptional",
                 "value": "9"
-            },
-            {
-                "name": "True Seeing",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -81847,11 +81415,6 @@
                 "name": "Reflex Save",
                 "type": "Resistance",
                 "value": "9"
-            },
-            {
-                "name": "Proof Against Disease",
-                "type": "Enhancement",
-                "value": "8"
             }
         ],
         "crafting": [
@@ -83802,11 +83365,6 @@
                 "name": "Cold Absorption",
                 "type": "Enhancement",
                 "value": "37"
-            },
-            {
-                "name": "Underwater Action",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "artifact": true,
@@ -84578,11 +84136,6 @@
     {
         "affixes": [
             {
-                "name": "True Seeing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Armor-Piercing",
                 "type": "Enhancement",
                 "value": "12"
@@ -85265,11 +84818,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+4"
-            },
-            {
-                "name": "Vertigo",
-                "type": "Enhancement",
-                "value": "8"
             }
         ],
         "crafting": [
@@ -87448,11 +86996,6 @@
     {
         "affixes": [
             {
-                "name": "Proof Against Disease",
-                "type": "Enhancement",
-                "value": "4"
-            },
-            {
                 "name": "Strength",
                 "type": "Insight",
                 "value": "2"
@@ -87466,11 +87009,6 @@
                 "name": "Deadly",
                 "type": "Competence",
                 "value": "4"
-            },
-            {
-                "name": "Underwater Action",
-                "type": "Competence",
-                "value": "9"
             }
         ],
         "crafting": [
@@ -92172,11 +91710,6 @@
     {
         "affixes": [
             {
-                "name": "Proof Against Disease",
-                "type": "Enhancement",
-                "value": "6"
-            },
-            {
                 "name": "Acid Resistance",
                 "type": "Enhancement",
                 "value": "30"
@@ -92197,11 +91730,6 @@
                 "name": "Physical Sheltering",
                 "type": "Insight",
                 "value": "7"
-            },
-            {
-                "name": "Blindness Immunity",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 15,
@@ -92584,11 +92112,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "True Seeing",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Concentration",
                 "type": "Competence",
@@ -92982,11 +92505,6 @@
                 "name": "Will Save",
                 "type": "Resistance",
                 "value": "5"
-            },
-            {
-                "name": "Proof Against Poison",
-                "type": "Enhancement",
-                "value": "4"
             }
         ],
         "crafting": [
@@ -95720,11 +95238,6 @@
                 "name": "Search",
                 "type": "Competence",
                 "value": "17"
-            },
-            {
-                "name": "True Seeing",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -95745,11 +95258,6 @@
                 "name": "Search",
                 "type": "Competence",
                 "value": "20"
-            },
-            {
-                "name": "True Seeing",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -95771,11 +95279,6 @@
                 "name": "Search",
                 "type": "Competence",
                 "value": "20"
-            },
-            {
-                "name": "True Seeing",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -98038,11 +97541,6 @@
                 "name": "Heightened Awareness",
                 "type": "Insight",
                 "value": "2"
-            },
-            {
-                "name": "True Seeing",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -98982,13 +98480,7 @@
         "url": "/page/Item:Goggles_of_Time-Sensing"
     },
     {
-        "affixes": [
-            {
-                "name": "Blindness Immunity",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "Yellow Augment Slot"
         ],
@@ -99262,16 +98754,6 @@
                 "name": "Speed",
                 "type": "Enhancement",
                 "value": "21"
-            },
-            {
-                "name": "Proof Against Disease",
-                "type": "Enhancement",
-                "value": "5"
-            },
-            {
-                "name": "Proof Against Poison",
-                "type": "Enhancement",
-                "value": "5"
             },
             {
                 "name": "DR",
@@ -99664,11 +99146,6 @@
                 "value": "4"
             },
             {
-                "name": "Blindness Immunity",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Armor Class",
                 "type": "Natural",
                 "value": "6"
@@ -99705,11 +99182,6 @@
                 "value": "5"
             },
             {
-                "name": "Blindness Immunity",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Armor Class",
                 "type": "Natural",
                 "value": "8"
@@ -99744,11 +99216,6 @@
                 "name": "Command",
                 "type": "Competence",
                 "value": "5"
-            },
-            {
-                "name": "Blindness Immunity",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Armor Class",
@@ -99788,11 +99255,6 @@
                 "value": "6"
             },
             {
-                "name": "Blindness Immunity",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Armor Class",
                 "type": "Natural",
                 "value": "11"
@@ -99828,11 +99290,6 @@
                 "name": "Command",
                 "type": "Competence",
                 "value": "7"
-            },
-            {
-                "name": "Blindness Immunity",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Armor Class",
@@ -99872,11 +99329,6 @@
                 "value": "7"
             },
             {
-                "name": "Blindness Immunity",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Armor Class",
                 "type": "Natural",
                 "value": "14"
@@ -99912,11 +99364,6 @@
                 "name": "Command",
                 "type": "Competence",
                 "value": "8"
-            },
-            {
-                "name": "Blindness Immunity",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Armor Class",
@@ -99956,11 +99403,6 @@
                 "value": "3"
             },
             {
-                "name": "Blindness Immunity",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Armor Class",
                 "type": "Natural",
                 "value": "3"
@@ -99995,11 +99437,6 @@
                 "name": "Command",
                 "type": "Competence",
                 "value": "3"
-            },
-            {
-                "name": "Blindness Immunity",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Armor Class",
@@ -108904,11 +108341,6 @@
     {
         "affixes": [
             {
-                "name": "Proof Against Poison",
-                "type": "Enhancement",
-                "value": "6"
-            },
-            {
                 "name": "Physical Sheltering",
                 "type": "Insight",
                 "value": "7"
@@ -111467,11 +110899,6 @@
                 "name": "Construct Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Shatter",
-                "type": "Enhancement",
-                "value": "10"
             }
         ],
         "crafting": [
@@ -111619,11 +111046,6 @@
                 "name": "Spot",
                 "type": "Competence",
                 "value": "17"
-            },
-            {
-                "name": "True Seeing",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -111646,11 +111068,6 @@
                 "name": "Spot",
                 "type": "Competence",
                 "value": "20"
-            },
-            {
-                "name": "True Seeing",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -111673,11 +111090,6 @@
                 "name": "Spot",
                 "type": "Competence",
                 "value": "20"
-            },
-            {
-                "name": "True Seeing",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -112089,11 +111501,6 @@
                 "name": "Physical Sheltering",
                 "type": "Insight",
                 "value": "7"
-            },
-            {
-                "name": "Blindness Immunity",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 15,
@@ -115685,11 +115092,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Blindness Immunity",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Disable Device",
                 "type": "Competence",
@@ -121790,11 +121192,6 @@
                 "value": "51"
             },
             {
-                "name": "Vertigo",
-                "type": "Enhancement",
-                "value": "15"
-            },
-            {
                 "name": "Fortification",
                 "type": "Insight",
                 "value": "10"
@@ -122618,11 +122015,6 @@
                 "value": "20"
             },
             {
-                "name": "True Seeing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Protection from Evil",
                 "type": "Deflection",
                 "value": "6"
@@ -122984,11 +122376,6 @@
                 "name": "False Life",
                 "type": "Vitality",
                 "value": "45"
-            },
-            {
-                "name": "Underwater Action",
-                "type": "Competence",
-                "value": "20"
             }
         ],
         "crafting": [
@@ -128741,11 +128128,6 @@
                 "value": 1
             },
             {
-                "name": "Shatter",
-                "type": "Enhancement",
-                "value": "15"
-            },
-            {
                 "name": "Utter Disintegration",
                 "type": "Bool",
                 "value": 1
@@ -129091,11 +128473,6 @@
                 "value": "15"
             },
             {
-                "name": "Proof Against Poison",
-                "type": "Enhancement",
-                "value": "12"
-            },
-            {
                 "name": "Wizardry",
                 "type": "Enhancement",
                 "value": "302"
@@ -129284,11 +128661,6 @@
                 "name": "Armor Class",
                 "type": "Natural",
                 "value": "14"
-            },
-            {
-                "name": "Proof Against Disease",
-                "type": "Enhancement",
-                "value": "12"
             }
         ],
         "crafting": [
@@ -129728,11 +129100,6 @@
                 "name": "Intelligence",
                 "type": "Quality",
                 "value": "3"
-            },
-            {
-                "name": "Shatter",
-                "type": "Enhancement",
-                "value": "15"
             },
             {
                 "name": "Repair Lore",
@@ -132395,11 +131762,6 @@
                 "name": "Intelligence",
                 "type": "Quality",
                 "value": "3"
-            },
-            {
-                "name": "Shatter",
-                "type": "Enhancement",
-                "value": "15"
             },
             {
                 "name": "Physical Sheltering",
@@ -136280,11 +135642,6 @@
                 "value": "54"
             },
             {
-                "name": "Proof Against Poison",
-                "type": "Enhancement",
-                "value": "11"
-            },
-            {
                 "name": "Magical Sheltering",
                 "type": "Enhancement",
                 "value": "36"
@@ -136545,11 +135902,6 @@
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "51"
-            },
-            {
-                "name": "Vertigo",
-                "type": "Enhancement",
-                "value": "15"
             }
         ],
         "crafting": [
@@ -138188,11 +137540,6 @@
                 "value": "3"
             },
             {
-                "name": "Blindness Immunity",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Reflex Save",
                 "type": "Insight",
                 "value": "5"
@@ -138653,11 +138000,6 @@
                 "name": "Wisdom",
                 "type": "Enhancement",
                 "value": "13"
-            },
-            {
-                "name": "True Seeing",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Healing Amplification",
@@ -140970,11 +140312,6 @@
     {
         "affixes": [
             {
-                "name": "Vertigo",
-                "type": "Enhancement",
-                "value": "15"
-            },
-            {
                 "name": "Ghostly",
                 "type": "Bool",
                 "value": 1
@@ -141342,11 +140679,6 @@
             },
             {
                 "name": "Freedom of Movement",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Underwater Action",
                 "type": "Bool",
                 "value": 1
             },
@@ -142209,11 +141541,6 @@
                 "name": "Resistance",
                 "type": "Resistance",
                 "value": "11"
-            },
-            {
-                "name": "Proof Against Poison",
-                "type": "Enhancement",
-                "value": "11"
             }
         ],
         "crafting": [
@@ -143038,11 +142365,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "True Seeing",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Armor-Piercing",
                 "type": "Enhancement",
@@ -144739,11 +144061,6 @@
     {
         "affixes": [
             {
-                "name": "Proof Against Disease",
-                "type": "Enhancement",
-                "value": "11"
-            },
-            {
                 "name": "Strength",
                 "type": "Insight",
                 "value": "6"
@@ -144757,11 +144074,6 @@
                 "name": "Deadly",
                 "type": "Competence",
                 "value": "11"
-            },
-            {
-                "name": "Underwater Action",
-                "type": "Competence",
-                "value": "21"
             }
         ],
         "crafting": [
@@ -147272,11 +146584,6 @@
                 "name": "Will Save",
                 "type": "Resistance",
                 "value": "13"
-            },
-            {
-                "name": "Proof Against Poison",
-                "type": "Enhancement",
-                "value": "12"
             }
         ],
         "crafting": [
@@ -147746,11 +147053,6 @@
             },
             {
                 "name": "Legendary Brilliance Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Blindness Immunity",
                 "type": "Bool",
                 "value": 1
             }
@@ -149766,16 +149068,6 @@
                 "name": "Speed",
                 "type": "Enhancement",
                 "value": "30"
-            },
-            {
-                "name": "Proof Against Disease",
-                "type": "Enhancement",
-                "value": "11"
-            },
-            {
-                "name": "Proof Against Poison",
-                "type": "Enhancement",
-                "value": "11"
             },
             {
                 "name": "DR",
@@ -158708,11 +158000,6 @@
                 "value": "5"
             },
             {
-                "name": "Blindness Immunity",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Speed",
                 "type": "Enhancement",
                 "value": "30"
@@ -160019,11 +159306,6 @@
                 "name": "Strength",
                 "type": "Enhancement",
                 "value": "13"
-            },
-            {
-                "name": "Shatter",
-                "type": "Enhancement",
-                "value": "15"
             },
             {
                 "name": "Melee Alacrity",
@@ -162115,11 +161397,6 @@
                 "value": "14"
             },
             {
-                "name": "Shatter",
-                "type": "Enhancement",
-                "value": "16"
-            },
-            {
                 "name": "Sheltering",
                 "type": "Enhancement",
                 "value": "36"
@@ -163936,11 +163213,6 @@
                 "value": "+15"
             },
             {
-                "name": "Proof Against Disease",
-                "type": "Enhancement",
-                "value": "11"
-            },
-            {
                 "name": "False Life",
                 "type": "Profane",
                 "value": "45"
@@ -164214,11 +163486,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Proof Against Poison",
-                "type": "Enhancement",
-                "value": "11"
-            },
             {
                 "name": "False Life",
                 "type": "Enhancement",
@@ -165565,11 +164832,6 @@
                 "name": "Intelligence",
                 "type": "Quality",
                 "value": "3"
-            },
-            {
-                "name": "True Seeing",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -166084,11 +165346,6 @@
                 "value": "36"
             },
             {
-                "name": "Shatter",
-                "type": "Enhancement",
-                "value": "16"
-            },
-            {
                 "name": "Accuracy",
                 "type": "Competence",
                 "value": "22"
@@ -166263,11 +165520,6 @@
                 "name": "Cold Absorption",
                 "type": "Enhancement",
                 "value": "36"
-            },
-            {
-                "name": "Vertigo",
-                "type": "Enhancement",
-                "value": "16"
             },
             {
                 "name": "Seeker",
@@ -170531,11 +169783,6 @@
                 "value": "14"
             },
             {
-                "name": "Underwater Action",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Armor Class",
                 "type": "Deflection",
                 "value": "11"
@@ -170559,11 +169806,6 @@
                 "name": "Dexterity",
                 "type": "Enhancement",
                 "value": "15"
-            },
-            {
-                "name": "Underwater Action",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Armor Class",
@@ -171635,11 +170877,6 @@
     {
         "affixes": [
             {
-                "name": "Shatter",
-                "type": "Enhancement",
-                "value": "15"
-            },
-            {
                 "name": "Dexterity",
                 "type": "Insight",
                 "value": "6"
@@ -172179,11 +171416,6 @@
     {
         "affixes": [
             {
-                "name": "Proof Against Poison",
-                "type": "Enhancement",
-                "value": "11"
-            },
-            {
                 "name": "Intelligence",
                 "type": "Insight",
                 "value": "6"
@@ -172575,11 +171807,6 @@
         "affixes": [
             {
                 "name": "True Seeing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Blindness Immunity",
                 "type": "Bool",
                 "value": 1
             },
@@ -173786,11 +173013,6 @@
                 "name": "Wizardry",
                 "type": "Enhancement",
                 "value": "302"
-            },
-            {
-                "name": "Proof Against Disease",
-                "type": "Enhancement",
-                "value": "12"
             }
         ],
         "crafting": [
@@ -178114,11 +177336,6 @@
                 "name": "Diversion",
                 "type": "Enhancement",
                 "value": "21"
-            },
-            {
-                "name": "Vertigo",
-                "type": "Enhancement",
-                "value": "15"
             }
         ],
         "crafting": [
@@ -178356,11 +177573,6 @@
                 "name": "Armor Class",
                 "type": "Shield",
                 "value": "13"
-            },
-            {
-                "name": "Proof Against Disease",
-                "type": "Enhancement",
-                "value": "6"
             }
         ],
         "crafting": [
@@ -179173,11 +178385,6 @@
                 "value": "13"
             },
             {
-                "name": "Underwater Action",
-                "type": "Competence",
-                "value": "20"
-            },
-            {
                 "name": "Swim like a Fish",
                 "type": "Bool",
                 "value": 1
@@ -179216,11 +178423,6 @@
                 "name": "Spot",
                 "type": "Competence",
                 "value": "21"
-            },
-            {
-                "name": "Proof Against Poison",
-                "type": "Enhancement",
-                "value": "11"
             },
             {
                 "name": "Epic Nimbleness",
@@ -179641,11 +178843,6 @@
                 "name": "Cold Vulnerability",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Underwater Action",
-                "type": "Competence",
-                "value": "21"
             }
         ],
         "crafting": [
@@ -180589,11 +179786,6 @@
                 "name": "Critical Wounding",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Proof Against Poison",
-                "type": "Enhancement",
-                "value": "11"
             }
         ],
         "crafting": [
@@ -180628,11 +179820,6 @@
                 "name": "Constitution",
                 "type": "Enhancement",
                 "value": "13"
-            },
-            {
-                "name": "Proof Against Poison",
-                "type": "Enhancement",
-                "value": "11"
             },
             {
                 "name": "Poison Resistance",
@@ -181592,11 +180779,6 @@
                 "name": "Seeker",
                 "type": "Insight",
                 "value": "6"
-            },
-            {
-                "name": "Shatter",
-                "type": "Enhancement",
-                "value": "15"
             }
         ],
         "crafting": [
@@ -182136,11 +181318,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "True Seeing",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Constitution",
                 "type": "Insight",
@@ -184242,11 +183419,6 @@
     {
         "affixes": [
             {
-                "name": "True Seeing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Deception",
                 "type": "Enhancement",
                 "value": "11"
@@ -185606,11 +184778,6 @@
                 "name": "Intelligence",
                 "type": "Enhancement",
                 "value": "13"
-            },
-            {
-                "name": "Shatter",
-                "type": "Enhancement",
-                "value": "15"
             },
             {
                 "name": "Wizardry",
@@ -188435,11 +187602,6 @@
     {
         "affixes": [
             {
-                "name": "Vertigo",
-                "type": "Enhancement",
-                "value": "15"
-            },
-            {
                 "name": "False Life",
                 "type": "Vitality",
                 "value": "44"
@@ -188952,16 +188114,6 @@
                 "name": "Longstrider clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Proof Against Poison",
-                "type": "Enhancement",
-                "value": "11"
-            },
-            {
-                "name": "Proof Against Disease",
-                "type": "Enhancement",
-                "value": "11"
             },
             {
                 "name": "Fortitude Save",
@@ -190113,11 +189265,6 @@
                 "value": "12"
             },
             {
-                "name": "Proof Against Disease",
-                "type": "Enhancement",
-                "value": "11"
-            },
-            {
                 "name": "Summon Legendary Werewolf",
                 "type": "Bool",
                 "value": 1
@@ -190640,11 +189787,6 @@
                 "value": "3"
             },
             {
-                "name": "Blindness Immunity",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Speed",
                 "type": "Enhancement",
                 "value": "27"
@@ -190703,11 +189845,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "True Seeing",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Accuracy",
                 "type": "Competence",
@@ -192307,11 +191444,6 @@
                 "value": 1
             },
             {
-                "name": "Vertigo",
-                "type": "Enhancement",
-                "value": "8"
-            },
-            {
                 "name": "Flametouched Iron",
                 "type": "Bool",
                 "value": 1
@@ -192663,11 +191795,6 @@
                 "name": "Strength",
                 "type": "Enhancement",
                 "value": "5"
-            },
-            {
-                "name": "Proof Against Disease",
-                "type": "Enhancement",
-                "value": "6"
             },
             {
                 "name": "Curse of Clumsiness",
@@ -193189,11 +192316,6 @@
         "affixes": [
             {
                 "name": "Strength",
-                "type": "Enhancement",
-                "value": "3"
-            },
-            {
-                "name": "Shatter",
                 "type": "Enhancement",
                 "value": "3"
             }
@@ -199056,11 +198178,6 @@
             },
             {
                 "name": "Vertigo",
-                "type": "Enhancement",
-                "value": "15"
-            },
-            {
-                "name": "Vertigo",
                 "type": "Quality",
                 "value": "3"
             }
@@ -199147,11 +198264,6 @@
                 "name": "Seeker",
                 "type": "Enhancement",
                 "value": "6"
-            },
-            {
-                "name": "Shatter",
-                "type": "Enhancement",
-                "value": "7"
             },
             {
                 "name": "Sheltering",
@@ -200106,11 +199218,6 @@
                 "value": "6"
             },
             {
-                "name": "Proof Against Poison",
-                "type": "Enhancement",
-                "value": "6"
-            },
-            {
                 "name": "Fire Resistance",
                 "type": "Enhancement",
                 "value": "10"
@@ -200805,11 +199912,6 @@
                 "name": "Sheltering",
                 "type": "Quality",
                 "value": "3"
-            },
-            {
-                "name": "True Seeing",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -206366,11 +205468,6 @@
                 "value": "+5"
             },
             {
-                "name": "Proof Against Disease",
-                "type": "Enhancement",
-                "value": "5"
-            },
-            {
                 "name": "Negative Energy Absorption",
                 "type": "Enhancement",
                 "value": "20"
@@ -206415,11 +205512,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Proof Against Poison",
-                "type": "Enhancement",
-                "value": "6"
-            },
             {
                 "name": "Negative Energy Absorption",
                 "type": "Enhancement",
@@ -207645,11 +206737,6 @@
     {
         "affixes": [
             {
-                "name": "Proof Against Poison",
-                "type": "Enhancement",
-                "value": "6"
-            },
-            {
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "17"
@@ -208598,11 +207685,6 @@
                 "value": 1
             },
             {
-                "name": "Shatter",
-                "type": "Enhancement",
-                "value": "4"
-            },
-            {
                 "name": "Deadly",
                 "type": "Competence",
                 "value": "3"
@@ -208690,11 +207772,6 @@
                 "name": "Electrifying",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Shatter",
-                "type": "Enhancement",
-                "value": "4"
             },
             {
                 "name": "Deadly",
@@ -208862,11 +207939,6 @@
                 "value": 1
             },
             {
-                "name": "Vertigo",
-                "type": "Enhancement",
-                "value": "4"
-            },
-            {
                 "name": "Deadly",
                 "type": "Competence",
                 "value": "3"
@@ -209013,16 +208085,6 @@
                 "name": "Nightmare Guard",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Proof Against Disease",
-                "type": "Enhancement",
-                "value": "5"
-            },
-            {
-                "name": "Proof Against Poison",
-                "type": "Enhancement",
-                "value": "5"
             }
         ],
         "ml": 12,
@@ -211052,11 +210114,6 @@
                 "value": "13"
             },
             {
-                "name": "Blindness Immunity",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Nightsinger",
                 "type": "Bool",
                 "value": 1
@@ -211084,11 +210141,6 @@
                 "value": "15"
             },
             {
-                "name": "Blindness Immunity",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Nightsinger",
                 "type": "Bool",
                 "value": 1
@@ -211114,11 +210166,6 @@
                 "name": "Perform",
                 "type": "Competence",
                 "value": "15"
-            },
-            {
-                "name": "Blindness Immunity",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Nightsinger",
@@ -211942,11 +210989,6 @@
         "affixes": [
             {
                 "name": "Charisma",
-                "type": "Enhancement",
-                "value": "6"
-            },
-            {
-                "name": "Proof Against Poison",
                 "type": "Enhancement",
                 "value": "6"
             }
@@ -214622,11 +213664,6 @@
                 "name": "Intelligence",
                 "type": "Quality",
                 "value": "1"
-            },
-            {
-                "name": "True Seeing",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -214976,11 +214013,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Underwater Action",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Swim",
                 "type": "Competence",
@@ -215540,11 +214572,6 @@
                 "value": "16"
             },
             {
-                "name": "Shatter",
-                "type": "Enhancement",
-                "value": "4"
-            },
-            {
                 "name": "Accuracy",
                 "type": "Competence",
                 "value": "6"
@@ -215770,11 +214797,6 @@
                 "name": "Cold Absorption",
                 "type": "Enhancement",
                 "value": "16"
-            },
-            {
-                "name": "Vertigo",
-                "type": "Enhancement",
-                "value": "4"
             },
             {
                 "name": "Seeker",
@@ -217125,13 +216147,7 @@
         "url": "/page/Item:Periapt_of_Dexterity"
     },
     {
-        "affixes": [
-            {
-                "name": "Proof Against Disease",
-                "type": "Enhancement",
-                "value": "6"
-            }
-        ],
+        "affixes": [],
         "ml": 1,
         "name": "Periapt of Health",
         "quests": [
@@ -217179,13 +216195,7 @@
         "url": "/page/Item:Periapt_of_Intelligence"
     },
     {
-        "affixes": [
-            {
-                "name": "Proof Against Poison",
-                "type": "Enhancement",
-                "value": "6"
-            }
-        ],
+        "affixes": [],
         "ml": 5,
         "name": "Periapt of Proof Against Poison",
         "quests": [
@@ -218144,16 +217154,6 @@
     {
         "affixes": [
             {
-                "name": "Proof Against Poison",
-                "type": "Enhancement",
-                "value": "3"
-            },
-            {
-                "name": "Proof Against Disease",
-                "type": "Enhancement",
-                "value": "3"
-            },
-            {
                 "name": "Resistance",
                 "type": "Quality",
                 "value": "1"
@@ -218740,11 +217740,6 @@
                 "value": "+3"
             },
             {
-                "name": "Underwater Action",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Swim",
                 "type": "Competence",
                 "value": "13"
@@ -219286,11 +218281,6 @@
                 "name": "Charisma",
                 "type": "Insight",
                 "value": "3"
-            },
-            {
-                "name": "True Seeing",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -223258,11 +222248,6 @@
                 "name": "Sonic Lore",
                 "type": "Equipment",
                 "value": "4"
-            },
-            {
-                "name": "Proof Against Poison",
-                "type": "Enhancement",
-                "value": "6"
             }
         ],
         "ml": 9,
@@ -223928,11 +222913,6 @@
                 "value": 1
             },
             {
-                "name": "Underwater Action",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Swirling Icy Shield clicky",
                 "type": "Bool",
                 "value": 1
@@ -224284,11 +223264,6 @@
         "affixes": [
             {
                 "name": "Feather Falling",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Underwater Action",
                 "type": "Bool",
                 "value": 1
             },
@@ -227060,16 +226035,6 @@
     {
         "affixes": [
             {
-                "name": "Proof Against Disease",
-                "type": "Enhancement",
-                "value": "6"
-            },
-            {
-                "name": "Proof Against Poison",
-                "type": "Enhancement",
-                "value": "6"
-            },
-            {
                 "name": "Intelligence",
                 "type": "Enhancement",
                 "value": "5"
@@ -227349,11 +226314,6 @@
                 "value": "6"
             },
             {
-                "name": "Underwater Action",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Armor Class",
                 "type": "Deflection",
                 "value": "5"
@@ -227377,11 +226337,6 @@
                 "name": "Dexterity",
                 "type": "Enhancement",
                 "value": "8"
-            },
-            {
-                "name": "Underwater Action",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Armor Class",
@@ -227409,11 +226364,6 @@
                 "value": "3"
             },
             {
-                "name": "Underwater Action",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Armor Class",
                 "type": "Deflection",
                 "value": "3"
@@ -227437,11 +226387,6 @@
                 "name": "Dexterity",
                 "type": "Enhancement",
                 "value": "5"
-            },
-            {
-                "name": "Underwater Action",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Armor Class",
@@ -230325,11 +229270,6 @@
     {
         "affixes": [
             {
-                "name": "Shatter",
-                "type": "Enhancement",
-                "value": "4"
-            },
-            {
                 "name": "Dexterity",
                 "type": "Insight",
                 "value": "1"
@@ -231718,11 +230658,6 @@
     {
         "affixes": [
             {
-                "name": "Proof Against Poison",
-                "type": "Enhancement",
-                "value": "4"
-            },
-            {
                 "name": "Intelligence",
                 "type": "Insight",
                 "value": "2"
@@ -232721,16 +231656,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "True Seeing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Blindness Immunity",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Use Magic Device",
                 "type": "Competence",
@@ -234998,11 +233923,6 @@
                 "name": "Physical Sheltering",
                 "type": "Insight",
                 "value": "7"
-            },
-            {
-                "name": "Blindness Immunity",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 15,
@@ -235098,11 +234018,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Proof Against Disease",
-                "type": "Enhancement",
-                "value": "6"
-            },
             {
                 "name": "Blood Rage",
                 "type": "Bool",
@@ -235413,13 +234328,7 @@
         "url": "/page/Item:Seal_of_the_Earth"
     },
     {
-        "affixes": [
-            {
-                "name": "Proof Against Disease",
-                "type": "Enhancement",
-                "value": "6"
-            }
-        ],
+        "affixes": [],
         "ml": 15,
         "name": "Seal of the Purple Dragon",
         "quests": [
@@ -235648,11 +234557,6 @@
                 "name": "Poisonous",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Proof Against Poison",
-                "type": "Enhancement",
-                "value": "6"
             }
         ],
         "crafting": [
@@ -235680,11 +234584,6 @@
                 "name": "Poisonous",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Proof Against Poison",
-                "type": "Enhancement",
-                "value": "6"
             }
         ],
         "crafting": [
@@ -235742,11 +234641,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Vertigo",
-                "type": "Enhancement",
-                "value": "10"
             }
         ],
         "crafting": [
@@ -236251,11 +235145,6 @@
                 "name": "Wizardry",
                 "type": "Enhancement",
                 "value": "63"
-            },
-            {
-                "name": "Proof Against Disease",
-                "type": "Enhancement",
-                "value": "3"
             }
         ],
         "crafting": [
@@ -239159,11 +238048,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Vertigo",
-                "type": "Enhancement",
-                "value": "6"
             },
             {
                 "name": "Tendon Slice",
@@ -243131,11 +242015,6 @@
     {
         "affixes": [
             {
-                "name": "True Seeing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Lifesealed",
                 "type": "Enhancement",
                 "value": "34"
@@ -243450,13 +242329,7 @@
         "url": "/page/Item:Signet_Ring_of_the_Sky"
     },
     {
-        "affixes": [
-            {
-                "name": "Proof Against Disease",
-                "type": "Enhancement",
-                "value": "6"
-            }
-        ],
+        "affixes": [],
         "ml": 15,
         "name": "Signet of Amaunator",
         "quests": [
@@ -244497,11 +243370,6 @@
                 "name": "Intelligence",
                 "type": "Enhancement",
                 "value": "3"
-            },
-            {
-                "name": "Vertigo",
-                "type": "Enhancement",
-                "value": "3"
             }
         ],
         "crafting": [
@@ -244703,11 +243571,6 @@
                 "name": "Magical Sheltering",
                 "type": "Insight",
                 "value": "7"
-            },
-            {
-                "name": "Blindness Immunity",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 15,
@@ -244979,11 +243842,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Proof Against Disease",
-                "type": "Enhancement",
-                "value": "6"
-            },
             {
                 "name": "Armor Class",
                 "type": "Armor",
@@ -245573,13 +244431,7 @@
         "url": "/page/Item:Skirmisher%27s_Gloves_(level_26)"
     },
     {
-        "affixes": [
-            {
-                "name": "True Seeing",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "Green Augment Slot"
         ],
@@ -245595,11 +244447,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "True Seeing",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Armor Class",
                 "type": "Deflection",
@@ -247151,11 +245998,6 @@
                 "name": "Seeker",
                 "type": "Enhancement",
                 "value": "3"
-            },
-            {
-                "name": "Underwater Action",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -247190,11 +246032,6 @@
                 "name": "Spot",
                 "type": "Competence",
                 "value": "10"
-            },
-            {
-                "name": "Proof Against Poison",
-                "type": "Enhancement",
-                "value": "4"
             },
             {
                 "name": "Greater Nimbleness",
@@ -248072,11 +246909,6 @@
                 "name": "Cold Vulnerability",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Underwater Action",
-                "type": "Competence",
-                "value": "9"
             }
         ],
         "crafting": [
@@ -251443,11 +250275,6 @@
                 "name": "Spell Focus Mastery",
                 "type": "Equipment",
                 "value": "3"
-            },
-            {
-                "name": "True Seeing",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -252952,11 +251779,6 @@
                 "name": "Critical Wounding",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Proof Against Poison",
-                "type": "Enhancement",
-                "value": "5"
             }
         ],
         "crafting": [
@@ -252985,11 +251807,6 @@
                 "name": "Constitution",
                 "type": "Enhancement",
                 "value": "6"
-            },
-            {
-                "name": "Proof Against Poison",
-                "type": "Enhancement",
-                "value": "5"
             },
             {
                 "name": "Poison Resistance",
@@ -254911,11 +253728,6 @@
                 "name": "Seeker",
                 "type": "Insight",
                 "value": "3"
-            },
-            {
-                "name": "Shatter",
-                "type": "Enhancement",
-                "value": "9"
             }
         ],
         "crafting": [
@@ -257276,11 +256088,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "True Seeing",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Constitution",
                 "type": "Insight",
@@ -260272,11 +259079,6 @@
                 "name": "Deception",
                 "type": "Sneak Attack",
                 "value": "5"
-            },
-            {
-                "name": "True Seeing",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Search",
@@ -271919,11 +270721,6 @@
                 "value": 1
             },
             {
-                "name": "Underwater Action",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Attuned to Heroism",
                 "type": "Bool",
                 "value": 1
@@ -273927,11 +272724,6 @@
                 "name": "Prudent Skills Bonus",
                 "type": "Exceptional",
                 "value": "7"
-            },
-            {
-                "name": "True Seeing",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -273962,11 +272754,6 @@
                 "name": "Prudent Skills Bonus",
                 "type": "Exceptional",
                 "value": "8"
-            },
-            {
-                "name": "True Seeing",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -275066,11 +273853,6 @@
                 "name": "Intimidate",
                 "type": "Competence",
                 "value": "11"
-            },
-            {
-                "name": "Shatter",
-                "type": "Enhancement",
-                "value": "6"
             }
         ],
         "crafting": [
@@ -277580,11 +276362,6 @@
     {
         "affixes": [
             {
-                "name": "Vertigo",
-                "type": "Enhancement",
-                "value": "6"
-            },
-            {
                 "name": "False Life",
                 "type": "Vitality",
                 "value": "19"
@@ -278754,16 +277531,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Proof Against Poison",
-                "type": "Enhancement",
-                "value": "7"
-            },
-            {
-                "name": "Proof Against Disease",
-                "type": "Enhancement",
-                "value": "7"
-            },
             {
                 "name": "Fortitude Save",
                 "type": "Quality",
@@ -280169,11 +278936,6 @@
                 "name": "Web Immunity",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Proof Against Poison",
-                "type": "Enhancement",
-                "value": "6"
             }
         ],
         "crafting": [
@@ -281417,11 +280179,6 @@
                 "name": "Reflex Save",
                 "type": "Resistance",
                 "value": "6"
-            },
-            {
-                "name": "Proof Against Disease",
-                "type": "Enhancement",
-                "value": "5"
             }
         ],
         "crafting": [
