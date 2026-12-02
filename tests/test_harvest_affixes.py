@@ -303,3 +303,28 @@ def test_rune_arm_table_reconstructs_all_owned_fields_and_keeps_three_holds():
             assert charge(item) == [{'name': 'Maximum Charge Tier', 'type': 'Untyped', 'value': value}]
             seen.add(key)
     assert seen == set(tiers)
+
+
+def test_minor_artifact_capacity_matches_each_printed_item_and_level():
+    from collections import Counter
+    capacities = HA._artifact_capacities()
+    assert Counter(capacities.values()) == {"1": 1, "3": 37, "4": 34, "5": 29}
+    with open(planner_items.RAW_PATH, encoding="utf-8") as stream:
+        raw = json.load(stream)
+    name = "Max Filigree Slots"
+    assert [i["name"] for i in raw if any(a["name"] == name for a in i["affixes"])] == ["The Brass Admiral"]
+    result, _ = HA.apply(raw, HA.load())
+    matched = set()
+    for item in result:
+        key = (item.get("url"), item.get("ml"))
+        if key in capacities:
+            assert key not in matched
+            matched.add(key)
+            expected = {"name": name, "type": "Untyped", "value": capacities[key]}
+            assert item["affixes"][0] == expected
+            assert sum(a["name"] == name for a in item["affixes"]) == 1
+    assert matched == set(capacities)
+    voice = next(i for i in raw if i["name"] == "Epic Voice of the Master")
+    for changed in [dict(voice, ml=29), dict(voice, url="/page/Item:Voice_of_the_Master")]:
+        unmatched, _ = HA.apply([changed], HA.load())
+        assert not any(a["name"] == name for a in unmatched[0]["affixes"])
