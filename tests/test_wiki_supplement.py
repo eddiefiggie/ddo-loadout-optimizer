@@ -11,7 +11,7 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
-from src import planner_items  # noqa: E402
+from src import harvest_affixes, planner_items  # noqa: E402
 from src import wiki_supplement as W  # noqa: E402
 
 DATASET = os.path.join(ROOT, "web", "data", "items.json")
@@ -97,7 +97,9 @@ def test_899_an_unreviewed_triage_draft_cannot_ship():
 def test_the_shipped_shard_builds_cleanly_against_upstream():
     with open(planner_items.RAW_PATH, encoding="utf-8") as fh:
         raw = json.load(fh)
-    out = W.expand(raw, W.load())
+    # Use the same assembled catalog as the build for the vocabulary check.
+    bases, _ = harvest_affixes.apply(raw, harvest_affixes.load())
+    out = W.expand(bases, W.load())
     assert out["problems"] == [], out["problems"]
     assert out["coverage"] == {"entries": 6, "records": 6}
     names = sorted(r["name"] for r in out["records"])
