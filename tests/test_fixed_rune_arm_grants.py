@@ -25,3 +25,20 @@ def test_rune_arm_receipts_preserve_rank_order_and_separate_blast():
             assert imbue["type"] == "Untyped" and ip != bp
             assert blast == dict(name=row["blast"], type="Bool", value=1)
             assert all(g not in matched[0]["affixes"] for g in (imbue, blast))
+
+
+def test_historic_and_current_grants_and_held_projectors():
+    seed = Path(harvest_affixes.SHARD_PATH).parent
+    with (seed / "fixed_rune_arm_grants.csv").open(newline="") as stream:
+        rows = {row["item_path"]: row for row in csv.DictReader(stream)}
+    assert rows["/page/Item:Coronach_(historic)"]["blast"] == "Disrupt Undead"
+    assert rows["/page/Item:Coronach"]["blast"] == "Light Spirals"
+    assert rows["/page/Item:Glass_Cannon"]["imbue"] == "Bludgeon V, Fire V"
+    for tier in (1, 2, 3):
+        assert rows[f"/page/Item:Glass_Cannon_(legacy)_(tier_{tier})"]["imbue"] == "Fire V, Bludgeon V"
+    raw = json.loads((seed / "raw/gearplanner_items.json").read_text())
+    projectors = [item for item in raw if "Astral_Projector" in item["url"]]
+    assert len(projectors) == 2
+    for item in projectors:
+        assert item["url"] not in rows
+        assert any(a["name"].startswith("Rune Arm Imbue:") for a in item["affixes"])
