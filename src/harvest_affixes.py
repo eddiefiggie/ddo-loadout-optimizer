@@ -167,6 +167,18 @@ def _cloth_armor_grants():
     return grants
 
 
+def _fixed_weapon_effects():
+    path = os.path.join(os.path.dirname(SHARD_PATH), "fixed_weapon_effects.csv")
+    placements = {}
+    with open(path, encoding="utf-8", newline="") as stream:
+        for row in csv.DictReader(stream):
+            if int(row["copies"]) == 0:
+                continue
+            key = (row["item_path"], int(row["ml"]), row["category"].replace("_", " "), row["catalog_name"])
+            placements.setdefault(key, []).append((int(row["position"]), row["effect"]))
+    return placements
+
+
 def _fixed_destruction():
     path = os.path.join(os.path.dirname(SHARD_PATH), "fixed_destruction.csv")
     with open(path, encoding="utf-8", newline="") as stream:
@@ -185,9 +197,18 @@ def apply(raw_items, shard: dict, switched=SWITCHED):
     armor = _armor_bonuses()
     cloth = _cloth_armor_grants()
     fixed_destruction = _fixed_destruction()
+    weapon_effects = _fixed_weapon_effects()
     for it in raw_items:
         identity = (it.get("url"), it.get("ml"))
-        fixed = fixed_destruction.get((*identity, it.get("type"), it.get("name")))
+        weapon_key = (*identity, it.get("type"), it.get("name"))
+        if it.get("slot") == "Weapon" and weapon_key in weapon_effects:
+            affixes = list(it.get("affixes") or [])
+            for position, effect in sorted(weapon_effects[weapon_key]):
+                if position > len(affixes) or any(a["name"] == effect for a in affixes):
+                    raise ValueError(f"Recheck fixed {effect} placement for {it['name']}")
+                affixes.insert(position, {"name": effect, "type": "Bool", "value": 1})
+            it = dict(it, affixes=affixes)
+        fixed = fixed_destruction.get(weapon_key)
         if fixed and it.get("slot") == "Weapon":
             effect, position = fixed
             affixes = list(it.get("affixes") or [])
