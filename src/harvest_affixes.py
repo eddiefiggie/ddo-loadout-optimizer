@@ -178,9 +178,9 @@ def _cloth_armor_grants():
     return grants
 
 
-def _fixed_weapon_effects():
+def _fixed_weapon_effects(filenames=("fixed_weapon_effects.csv", "vile_grip.csv")):
     placements = {}
-    for filename in ("fixed_weapon_effects.csv", "vile_grip.csv"):
+    for filename in filenames:
         path = os.path.join(os.path.dirname(SHARD_PATH), filename)
         with open(path, encoding="utf-8", newline="") as stream:
             for row in csv.DictReader(stream):
@@ -210,6 +210,7 @@ def apply(raw_items, shard: dict, switched=SWITCHED):
     armor = _armor_bonuses()
     cloth = _cloth_armor_grants()
     fixed_destruction = _fixed_destruction()
+    proc_rosters = _fixed_weapon_effects(("weapon_proc_rosters.csv",))
     weapon_effects = _fixed_weapon_effects()
     for it in raw_items:
         identity = (it.get("url"), it.get("ml"))
@@ -223,12 +224,14 @@ def apply(raw_items, shard: dict, switched=SWITCHED):
                     raise ValueError(f"Recheck Shield Bashing placement for {it['name']}")
                 affixes.insert(position, {"name": "Shield Bashing", "type": bonus_type, "value": value})
             it = dict(it, affixes=affixes)
-        if it.get("slot") == "Weapon" and item_key in weapon_effects:
+        if it.get("slot") == "Weapon" and (item_key in proc_rosters or item_key in weapon_effects):
             affixes = list(it.get("affixes") or [])
-            for position, effect in sorted(weapon_effects[item_key]):
-                if position > len(affixes) or any(a["name"] == effect for a in affixes):
-                    raise ValueError(f"Recheck fixed {effect} placement for {it['name']}")
-                affixes.insert(position, {"name": effect, "type": "Bool", "value": 1})
+            # Each receipt records positions relative to its own pre-migration catalog.
+            for layer in (proc_rosters, weapon_effects):
+                for position, effect in sorted(layer.get(item_key, ())):
+                    if not 0 <= position <= len(affixes) or any(a["name"] == effect for a in affixes):
+                        raise ValueError(f"Recheck fixed {effect} placement for {it['name']}")
+                    affixes.insert(position, {"name": effect, "type": "Bool", "value": 1})
             it = dict(it, affixes=affixes)
         fixed = fixed_destruction.get(item_key)
         if fixed and it.get("slot") == "Weapon":
