@@ -6958,8 +6958,10 @@ ${(() => {
       // constraints the player never set.
       const _dnMig = _datasetNormalizer();
       state.expandedAwayMigrated = null;
+      let retiredEntireRanking = false;
       if (_dnMig && _dnMig.migratePriorities) {
         const tierCleanup = _dnMig.retireMetadataTargets(state);
+        retiredEntireRanking = tierCleanup.changes.priorities?.length === 0;
         Object.assign(state, tierCleanup.changes);
         // Split full-value credits before the orphan-removal loop below.
         Object.assign(state, migrateSavedBonusChoices(state, pickerVocabulary(dataset)));
@@ -7001,7 +7003,11 @@ ${(() => {
       // Utility sentinel appended at the bottom, the same zero-cost default a new
       // list is born with. A MARKED save restores verbatim: the player's removal
       // or dragged position is their decision and persists. Never duplicates.
-      state.priorities = healUtilityTier(state.priorities, !!i.utility_tier_aware);
+      // A retired marker-only ranking needs a new player choice, even on a
+      // pre-Utility save. Appending Utility here would silently replace it.
+      if (!retiredEntireRanking) {
+        state.priorities = healUtilityTier(state.priorities, !!i.utility_tier_aware);
+      }
       // #348 (U7, R12/R13) — the second generation. Runs AFTER the #91 heal so a
       // pre-tier save gets its row appended first and then lands already pinned.
       // KTD3 — `undefined` (a save with no container key) becomes `null`, which

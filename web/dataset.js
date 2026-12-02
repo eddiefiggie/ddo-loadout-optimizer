@@ -662,7 +662,10 @@ function retireMetadataTargets(settings) {
   }
   const notice = [...removals].map(([name, roles]) =>
     'Removed “' + name + '” from active settings (' + [...roles].join(", ") + ').').join(" ");
-  return {changes, notice: notice ? notice + " Your saved result is unchanged." : null};
+  const needsPriority = ["priorities", "affixes", "targets"].some(key =>
+    Array.isArray(changes[key]) && changes[key].length === 0);
+  const prompt = needsPriority ? " Choose a new priority before solving." : "";
+  return {changes, notice: notice ? notice + prompt + " Your saved result is unchanged." : null};
 }
 
 /** Walk a loaded dataset once, normalizing every item[] variant in place, and
