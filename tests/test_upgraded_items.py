@@ -11,7 +11,7 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
-from src import crafting_catalog, planner_items  # noqa: E402
+from src import crafting_catalog, harvest_affixes, planner_items  # noqa: E402
 from src import upgraded_items  # noqa: E402
 
 DATASET = os.path.join(ROOT, "web", "data", "items.json")
@@ -159,7 +159,9 @@ def test_wiki_upgrade_inputs_expand_all_marked_hosts_without_the_raw_menu():
     assert len(affixes) == 40
     assert sum(a["type"] == "Bool" for a in affixes) == 10
     assert all(type(a["value"]) is (int if a["type"] == "Bool" else str) for a in affixes)
-    out = upgraded_items.expand(raw, pools, shard)
+    # Treason's base Armor-Piercing grant now comes from the Wiki overlay.
+    bases, _ = harvest_affixes.apply(raw, harvest_affixes.load())
+    out = upgraded_items.expand(bases, pools, shard)
     assert out["problems"] == [], out["problems"]
     assert out["coverage"] == {"hosts": 25, "upgraded_records": 24, "no_stat_upgrade": 1,
                                "quarantined_affixes": 0}

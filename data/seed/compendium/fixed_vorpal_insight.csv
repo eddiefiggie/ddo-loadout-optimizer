@@ -1,0 +1,67 @@
+effect,revision,item_path,printed,bonus_type,ml,slot,category,catalog_name,item_revision,position,copies
+Improved Vorpal,670026,/page/Item:Brigand%27s_Cutlass_(level_16),1,Bool,16,Weapon,Scimitars,Brigand's Cutlass (level 16),716947,2,1
+Improved Vorpal,670026,/page/Item:Coffin_Nail,1,Bool,24,Weapon,Darts,Coffin Nail,668714,5,1
+Improved Vorpal,670026,/page/Item:Dice,1,Bool,14,Weapon,Daggers,Dice,677125,2,1
+Improved Vorpal,670026,/page/Item:Drowhunter,1,Bool,15,Weapon,Dwarven War Axes,Drowhunter,629662,1,1
+Improved Vorpal,670026,/page/Item:Epic_Brigand%27s_Cutlass_(level_20),1,Bool,20,Weapon,Scimitars,Epic Brigand's Cutlass (level 20),716948,2,1
+Improved Vorpal,670026,/page/Item:Epic_Chaosblade,1,Bool,20,Weapon,Khopeshes,Epic Chaosblade,640345,1,1
+Improved Vorpal,670026,/page/Item:Epic_Garos%27_Malice,1,Bool,20,Weapon,Short Swords,Epic Garos' Malice,672845,3,1
+Improved Vorpal,670026,/page/Item:Epic_Unkor%27s_Cleaver,1,Bool,20,Weapon,Battle Axes,Epic Unkor's Cleaver,645951,2,1
+Improved Vorpal,670026,/page/Item:Light_Boltslinger,1,Bool,15,Weapon,Repeating Light Crossbows,Light Boltslinger,666450,1,1
+Improved Vorpal,670026,/page/Item:The_Banhammer,1,Bool,15,Weapon,War Hammers,The Banhammer,669994,1,1
+Improved Vorpal,670026,/page/Item:The_Fatal_Flaw,1,Bool,14,Weapon,Repeating Heavy Crossbows,The Fatal Flaw,709969,2,1
+Improved Vorpal,670026,/page/Item:Spectral_Dagger_(level_16),1,Bool,16,Weapon,Daggers,Spectral Dagger (level 16),722947,3,1
+Improved Vorpal,670026,/page/Item:Spectral_Dagger_(level_20),1,Bool,20,Weapon,Daggers,Spectral Dagger (level 20),722948,3,1
+Improved Vorpal,670026,/page/Item:Spectral_Great_Axe_(level_16),1,Bool,16,Weapon,Great Axes,Spectral Great Axe (level 16),722908,3,1
+Improved Vorpal,670026,/page/Item:Spectral_Great_Axe_(level_20),1,Bool,20,Weapon,Great Axes,Spectral Great Axe (level 20),722909,3,1
+Improved Vorpal,670026,/page/Item:Spectral_Great_Crossbow_(level_16),1,Bool,16,Weapon,Great Crossbows,Spectral Great Crossbow (level 16),722895,3,1
+Improved Vorpal,670026,/page/Item:Spectral_Great_Crossbow_(level_20),1,Bool,20,Weapon,Great Crossbows,Spectral Great Crossbow (level 20),722894,3,1
+Improved Vorpal,670026,/page/Item:Spectral_Longbow_(level_16),1,Bool,16,Weapon,Long Bows,Spectral Longbow (level 16),722936,3,2
+Improved Vorpal,670026,/page/Item:Spectral_Longbow_(level_20),1,Bool,20,Weapon,Long Bows,Spectral Longbow (level 20),722937,3,2
+Improved Vorpal,670026,/page/Item:Spectral_Throwing_Dagger_(level_16),1,Bool,16,Weapon,Throwing Daggers,Spectral Throwing Dagger (level 16),722929,4,1
+Improved Vorpal,670026,/page/Item:Spectral_Throwing_Dagger_(level_20),1,Bool,20,Weapon,Throwing Daggers,Spectral Throwing Dagger (level 20),722930,4,1
+Improved Vorpal,670026,/page/Item:Spectral_Warhammer_(level_16),1,Bool,16,Weapon,War Hammers,Spectral Warhammer (level 16),722887,3,1
+Improved Vorpal,670026,/page/Item:Spectral_Warhammer_(level_20),1,Bool,20,Weapon,War Hammers,Spectral Warhammer (level 20),722888,3,1
+Greater Vorpal,670026,/page/Item:Devourer%27s_Reaping,1,Bool,24,Weapon,Sickles,Devourer's Reaping,672917,1,1
+Greater Vorpal,670026,/page/Item:Epic_Brigand%27s_Cutlass_(level_24),1,Bool,24,Weapon,Scimitars,Epic Brigand's Cutlass (level 24),716949,2,1
+Greater Vorpal,670026,/page/Item:Epic_Brigand%27s_Cutlass_(level_28),1,Bool,28,Weapon,Scimitars,Epic Brigand's Cutlass (level 28),716950,2,1
+Greater Vorpal,670026,/page/Item:Legendary_Brigand%27s_Cutlass_(level_32),1,Bool,32,Weapon,Scimitars,Legendary Brigand's Cutlass (level 32),718272,2,1
+Greater Vorpal,670026,/page/Item:Legendary_Brigand%27s_Cutlass_(level_36),1,Bool,36,Weapon,Scimitars,Legendary Brigand's Cutlass (level 36),716952,2,1
+Greater Vorpal,670026,/page/Item:Spectral_Dagger_(level_24),1,Bool,24,Weapon,Daggers,Spectral Dagger (level 24),722949,3,1
+Greater Vorpal,670026,/page/Item:Spectral_Great_Axe_(level_24),1,Bool,24,Weapon,Great Axes,Spectral Great Axe (level 24),722910,3,1
+Greater Vorpal,670026,/page/Item:Spectral_Great_Crossbow_(level_24),1,Bool,24,Weapon,Great Crossbows,Spectral Great Crossbow (level 24),722893,3,1
+Greater Vorpal,670026,/page/Item:Spectral_Longbow_(level_24),1,Bool,24,Weapon,Long Bows,Spectral Longbow (level 24),722939,3,2
+Greater Vorpal,670026,/page/Item:Spectral_Throwing_Dagger_(level_24),1,Bool,24,Weapon,Throwing Daggers,Spectral Throwing Dagger (level 24),722931,4,1
+Greater Vorpal,670026,/page/Item:Spectral_Warhammer_(level_24),1,Bool,24,Weapon,War Hammers,Spectral Warhammer (level 24),722889,3,1
+Superior Vorpal,670026,/page/Item:Legendary_Arc_Ricochet,1,Bool,29,Weapon,Shurikens,Legendary Arc Ricochet,668739,1,1
+Superior Vorpal,670026,/page/Item:Spectral_Dagger_(level_28),1,Bool,28,Weapon,Daggers,Spectral Dagger (level 28),722950,3,1
+Superior Vorpal,670026,/page/Item:Spectral_Dagger_(level_32),1,Bool,32,Weapon,Daggers,Spectral Dagger (level 32),722951,3,1
+Superior Vorpal,670026,/page/Item:Spectral_Dagger_(level_36),1,Bool,36,Weapon,Daggers,Spectral Dagger (level 36),722952,3,1
+Superior Vorpal,670026,/page/Item:Spectral_Great_Axe_(level_28),1,Bool,28,Weapon,Great Axes,Spectral Great Axe (level 28),722911,3,1
+Superior Vorpal,670026,/page/Item:Spectral_Great_Crossbow_(level_28),1,Bool,28,Weapon,Great Crossbows,Spectral Great Crossbow (level 28),722731,3,1
+Superior Vorpal,670026,/page/Item:Spectral_Longbow_(level_28),1,Bool,28,Weapon,Long Bows,Spectral Longbow (level 28),722938,3,2
+Superior Vorpal,670026,/page/Item:Spectral_Longbow_(level_32),1,Bool,32,Weapon,Long Bows,Spectral Longbow (level 32),722973,3,2
+Superior Vorpal,670026,/page/Item:Spectral_Longbow_(level_36),1,Bool,36,Weapon,Long Bows,Spectral Longbow (level 36),722943,3,2
+Superior Vorpal,670026,/page/Item:Spectral_Throwing_Dagger_(level_28),1,Bool,28,Weapon,Throwing Daggers,Spectral Throwing Dagger (level 28),722932,4,1
+Superior Vorpal,670026,/page/Item:Spectral_Throwing_Dagger_(level_32),1,Bool,32,Weapon,Throwing Daggers,Spectral Throwing Dagger (level 32),722940,4,1
+Superior Vorpal,670026,/page/Item:Spectral_Throwing_Dagger_(level_36),1,Bool,36,Weapon,Throwing Daggers,Spectral Throwing Dagger (level 36),722941,4,1
+Superior Vorpal,670026,/page/Item:Spectral_Warhammer_(level_28),1,Bool,28,Weapon,War Hammers,Spectral Warhammer (level 28),722890,3,1
+Sovereign Vorpal,670026,/page/Item:Legendary_Burning_Blade_of_Estelar,1,Bool,34,Weapon,Long Swords,Legendary Burning Blade of Estelar,683341,3,1
+Sovereign Vorpal,670026,/page/Item:Legendary_Drysvayla%27s_Razor,1,Bool,34,Weapon,Long Swords,Legendary Drysvayla's Razor,683735,3,1
+Sovereign Vorpal,670026,/page/Item:Legendary_Light_Boltslinger,1,Bool,28,Weapon,Repeating Light Crossbows,Legendary Light Boltslinger,666464,1,1
+Sovereign Vorpal,670026,/page/Item:Purple_Dragon_Shield,1,Bool,26,Offhand,Tower shields,Purple Dragon Shield,634074,4,1
+Sovereign Vorpal,670026,/page/Item:Spear_of_the_Hunter,1,Bool,29,Weapon,Quarterstaffs,Spear of the Hunter,634917,3,1
+Sovereign Vorpal,670026,/page/Item:The_Legendary_Best_Defense,1,Bool,29,Offhand,Large shields,The Legendary Best Defense,635370,3,1
+Assassinate,508440,/page/Item:Karissa%27s_Goggles,1,Insight,4,Goggles,Eye items,Karissa's Goggles,685240,0,1
+Assassinate,508440,/page/Item:Blood-Stained_Doctor%27s_Gloves,2,Insight,8,Gloves,Hand items,Blood-Stained Doctor's Gloves,685039,0,1
+Assassinate,508440,/page/Item:Subtle_Sound,3,Insight,15,Trinket,Trinket items,Subtle Sound,635103,2,1
+Assassinate,508440,/page/Item:Piwafwi_of_the_Drow_Assassin,3,Insight,11,Cloak,Back items,Piwafwi of the Drow Assassin,707739,2,1
+Assassinate,508440,/page/Item:Epic_Necklace_of_Venom,5,Insight,20,Necklace,Neck items,Epic Necklace of Venom,630256,3,1
+Assassinate,508440,/page/Item:Legendary_Subtle_Sound,6,Insight,29,Trinket,Trinket items,Legendary Subtle Sound,632999,2,1
+Assassinate,508440,/page/Item:Devilscale_Bracers,7,Insight,29,Bracers,Wrist items,Devilscale Bracers,629455,1,1
+Assassinate,508440,/page/Item:Ring_of_the_Silver_Tongue,7,Insight,28,Ring,Finger items,Ring of the Silver Tongue,634303,2,1
+Assassinate,508440,/page/Item:Legendary_Necklace_of_Venom,7,Insight,30,Necklace,Neck items,Legendary Necklace of Venom,632637,3,1
+Assassinate,508440,/page/Item:Masterwork_Gauntlet,7,Insight,32,Gloves,Hand items,Masterwork Gauntlet,633449,0,1
+Assassinate,508440,/page/Item:Legendary_Karissa%27s_Goggles,7,Insight,33,Goggles,Eye items,Legendary Karissa's Goggles,685377,0,1
+Assassinate,508440,/page/Item:Legendary_Blood-Stained_Doctor%27s_Gloves,8,Insight,34,Gloves,Hand items,Legendary Blood-Stained Doctor's Gloves,685273,0,1
+Assassinate,508440,/page/Item:Legendary_Piwafwi_of_the_Drow_Assassin,8,Insight,35,Cloak,Back items,Legendary Piwafwi of the Drow Assassin,707738,2,1

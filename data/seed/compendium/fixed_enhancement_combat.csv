@@ -1,0 +1,128 @@
+effect,revision,item_path,printed,bonus_type,ml,slot,category,catalog_name,item_revision,position,copies
+Stunning,448755,/page/Item:Corroded_Iron_Figurine,3,Enhancement,3,Trinket,Trinket items,Corroded Iron Figurine,691980,0,1
+Stunning,395894,/page/Item:Nicked_Heavy_Mace,4,Enhancement,2,Weapon,Heavy Maces,Nicked Heavy Mace,640778,2,1
+Stunning,395894,/page/Item:Severlin%27s_Leaden_Boots_(level_5),4,Enhancement,5,Boots,Feet items,Severlin's Leaden Boots (level 5),634567,0,1
+Stunning,395894,/page/Item:Chimera%27s_Fang,4,Enhancement,5,Weapon,Bastard Swords,Chimera's Fang,628973,2,1
+Stunning,395894,/page/Item:Ratkiller_(level_4),4,Enhancement,4,Weapon,Mauls,Ratkiller (level 4),716935,1,1
+Stunning,395894,/page/Item:Lionheart_Ring,4,Enhancement,5,Ring,Finger items,Lionheart Ring,633263,0,1
+Stunning,395894,/page/Item:Pendant_of_the_Blue_Abishai,4,Enhancement,5,Necklace,Neck items,Pendant of the Blue Abishai,633903,1,1
+Stunning,390250,/page/Item:Memories_of_the_Mighty,5,Enhancement,6,Helm,Head items,Memories of the Mighty,633483,2,1
+Stunning,395895,/page/Item:Stonedust_Handwraps,6,Enhancement,10,Weapon,Handwraps,Stonedust Handwraps,672411,2,1
+Stunning,395895,/page/Item:Van_Richten%27s_Cane,6,Enhancement,10,Offhand,Bucklers,Van Richten's Cane,635695,1,1
+Stunning,395895,/page/Item:Perfect_Pinnacle,6,Enhancement,10,Ring,Finger items,Perfect Pinnacle,633913,2,1
+Stunning,395895,/page/Item:Vistani_Fighter%27s_Sash,6,Enhancement,10,Belt,Waist items,Vistani Fighter's Sash,635731,0,1
+Stunning,395895,/page/Item:Bracers_of_the_Fallen_Hero,6,Enhancement,10,Bracers,Wrist items,Bracers of the Fallen Hero,628734,2,1
+Stunning,395895,/page/Item:Severlin%27s_Leaden_Boots_(level_10),6,Enhancement,10,Boots,Feet items,Severlin's Leaden Boots (level 10),634562,0,1
+Stunning,395895,/page/Item:Ratkiller_(level_8),6,Enhancement,8,Weapon,Mauls,Ratkiller (level 8),716936,1,1
+Stunning,406823,/page/Item:Ratkiller_(level_12),7,Enhancement,12,Weapon,Mauls,Ratkiller (level 12),716937,1,1
+Stunning,406823,/page/Item:Crippling_Stonedust_Wraps,7,Enhancement,12,Weapon,Handwraps,Crippling Stonedust Wraps,672634,2,1
+Stunning,406823,/page/Item:Maiming_Stonedust_Wraps,7,Enhancement,12,Weapon,Handwraps,Maiming Stonedust Wraps,672633,2,1
+Stunning,406823,/page/Item:Vengeful_Stonedust_Wraps,7,Enhancement,12,Weapon,Handwraps,Vengeful Stonedust Wraps,672632,2,1
+Stunning,406823,/page/Item:Vampiric_Stonedust_Wraps,7,Enhancement,12,Weapon,Handwraps,Vampiric Stonedust Wraps,672403,2,1
+Stunning,395896,/page/Item:Hammer_of_the_Leaden_Clouds_(historic),8,Enhancement,12,Weapon,War Hammers,Hammer of the Leaden Clouds (historic),631358,5,1
+Stunning,395896,/page/Item:Hammer_of_the_Leaden_Clouds_(level_12),8,Enhancement,12,Weapon,War Hammers,Hammer of the Leaden Clouds (level 12),649951,5,1
+Stunning,395896,/page/Item:Mighty_Stormreach_Guardian%27s_Helm,8,Enhancement,14,Helm,Head items,Mighty Stormreach Guardian's Helm,633494,2,1
+Stunning,395897,/page/Item:Severlin%27s_Leaden_Boots_(level_15),9,Enhancement,15,Boots,Feet items,Severlin's Leaden Boots (level 15),634563,0,1
+Stunning,395897,/page/Item:Ratkiller_(level_16),9,Enhancement,16,Weapon,Mauls,Ratkiller (level 16),716938,1,1
+Stunning,395897,/page/Item:Celestial_Ruby_Ring,9,Enhancement,15,Ring,Finger items,Celestial Ruby Ring,680638,0,1
+Stunning,395897,/page/Item:Sunken_Chains,9,Enhancement,17,Bracers,Wrist items,Sunken Chains,635110,2,1
+Stunning,395887,/page/Item:Tenderizer,10,Enhancement,14,Weapon,Morningstars,Tenderizer,635265,2,1
+Stunning,395887,/page/Item:Grave_Wrappings,10,Enhancement,20,Weapon,Handwraps,Grave Wrappings,672357,3,1
+Stunning,395887,"/page/Item:Mornh,_Hammer_of_the_Mountains",10,Enhancement,23,Weapon,War Hammers,"Mornh, Hammer of the Mountains",633539,3,1
+Stunning,395887,"/page/Item:Antipode,_Fist_of_the_Horizon",10,Enhancement,23,Weapon,Handwraps,"Antipode, Fist of the Horizon",672325,4,1
+Stunning,395887,/page/Item:Hammer_of_the_Leaden_Clouds_(level_25),10,Enhancement,25,Weapon,War Hammers,Hammer of the Leaden Clouds (level 25),649254,5,1
+Stunning,395887,/page/Item:Braisingstar,10,Enhancement,25,Weapon,Morningstars,Braisingstar,628745,2,1
+Stunning,395887,/page/Item:Hammer_of_the_Leaden_Clouds_(level_24),10,Enhancement,24,Weapon,War Hammers,Hammer of the Leaden Clouds (level 24),649258,5,1
+Stunning,395887,/page/Item:Hammer_of_the_Leaden_Clouds_(level_23),10,Enhancement,23,Weapon,War Hammers,Hammer of the Leaden Clouds (level 23),649259,5,1
+Stunning,395887,/page/Item:Hammer_of_the_Leaden_Clouds_(level_13),10,Enhancement,13,Weapon,War Hammers,Hammer of the Leaden Clouds (level 13),649948,5,1
+Stunning,395887,/page/Item:Hammer_of_the_Leaden_Clouds_(level_14),10,Enhancement,14,Weapon,War Hammers,Hammer of the Leaden Clouds (level 14),649959,5,1
+Stunning,395888,/page/Item:Severlin%27s_Leaden_Boots_(level_20),11,Enhancement,20,Boots,Feet items,Severlin's Leaden Boots (level 20),634564,0,1
+Stunning,395888,/page/Item:Epic_Ratkiller_(level_20),11,Enhancement,20,Weapon,Mauls,Epic Ratkiller (level 20),716939,1,1
+Stunning,395888,/page/Item:Epic_Pendant_of_the_Blue_Abishai,11,Enhancement,20,Necklace,Neck items,Epic Pendant of the Blue Abishai,658853,2,1
+Stunning,395889,/page/Item:Epic_Boots_of_the_Innocent,12,Enhancement,27,Boots,Feet items,Epic Boots of the Innocent,684796,3,1
+Stunning,395889,/page/Item:Epic_Memories_of_the_Mighty,12,Enhancement,23,Helm,Head items,Epic Memories of the Mighty,630235,2,1
+Stunning,395889,/page/Item:Epic_Ratkiller_(level_24),12,Enhancement,24,Weapon,Mauls,Epic Ratkiller (level 24),716940,1,1
+Stunning,395890,/page/Item:Severlin%27s_Leaden_Boots_(level_25),13,Enhancement,25,Boots,Feet items,Severlin's Leaden Boots (level 25),634565,0,1
+Stunning,524714,/page/Item:Epic_Ratkiller_(level_28),14,Enhancement,28,Weapon,Mauls,Epic Ratkiller (level 28),716941,1,1
+Stunning,395891,/page/Item:Severlin%27s_Leaden_Boots_(level_30),15,Enhancement,30,Boots,Feet items,Severlin's Leaden Boots (level 30),634566,0,1
+Stunning,395891,/page/Item:Legendary_Vistani_Fighter%27s_Sash,15,Enhancement,29,Belt,Waist items,Legendary Vistani Fighter's Sash,633153,0,1
+Stunning,395891,/page/Item:Piston_Boots,15,Enhancement,29,Boots,Feet items,Piston Boots,633975,3,1
+Stunning,395891,/page/Item:Legendary_Bracers_of_the_Fallen_Hero,15,Enhancement,29,Bracers,Wrist items,Legendary Bracers of the Fallen Hero,631876,2,1
+Stunning,395891,/page/Item:Legendary_Sunken_Chains,15,Enhancement,29,Bracers,Wrist items,Legendary Sunken Chains,633003,2,1
+Stunning,395891,/page/Item:Van_Richten%27s_Legendary_Cane,15,Enhancement,29,Offhand,Bucklers,Van Richten's Legendary Cane,635696,1,1
+Stunning,395891,/page/Item:Legendary_Perfect_Pinnacle,15,Enhancement,29,Ring,Finger items,Legendary Perfect Pinnacle,632684,2,1
+Stunning,395891,/page/Item:Legendary_Celestial_Ruby_Ring,15,Enhancement,29,Ring,Finger items,Legendary Celestial Ruby Ring,631920,0,1
+Stunning,395891,/page/Item:Legendary_Lionheart_Ring,15,Enhancement,29,Ring,Finger items,Legendary Lionheart Ring,632554,0,1
+Stunning,395891,/page/Item:Legendary_Corroded_Iron_Figurine,15,Enhancement,29,Trinket,Trinket items,Legendary Corroded Iron Figurine,691883,0,1
+Stunning,395891,/page/Item:Legendary_Mighty_Stormreach_Guardian%27s_Helm,15,Enhancement,29,Helm,Head items,Legendary Mighty Stormreach Guardian's Helm,632618,2,1
+Stunning,395891,/page/Item:Legendary_Stonedust_Handwraps,15,Enhancement,31,Weapon,Handwraps,Legendary Stonedust Handwraps,672388,2,1
+Stunning,395891,/page/Item:Legendary_Vampiric_Stonedust_Wraps,15,Enhancement,31,Weapon,Handwraps,Legendary Vampiric Stonedust Wraps,672392,2,1
+Stunning,395891,/page/Item:Legendary_Crippling_Stonedust_Wraps,15,Enhancement,31,Weapon,Handwraps,Legendary Crippling Stonedust Wraps,672374,2,1
+Stunning,395891,/page/Item:Legendary_Maiming_Stonedust_Wraps,15,Enhancement,31,Weapon,Handwraps,Legendary Maiming Stonedust Wraps,672383,2,1
+Stunning,395891,/page/Item:Legendary_Vengeful_Stonedust_Wraps,15,Enhancement,31,Weapon,Handwraps,Legendary Vengeful Stonedust Wraps,672393,2,1
+Stunning,524844,/page/Item:Legendary_Ratkiller_(level_32),16,Enhancement,32,Weapon,Mauls,Legendary Ratkiller (level 32),718271,1,1
+Stunning,524844,/page/Item:Legendary_Pendant_of_the_Blue_Abishai,16,Enhancement,30,Necklace,Neck items,Legendary Pendant of the Blue Abishai,632675,2,1
+Stunning,703976,/page/Item:Legendary_Ratkiller_(level_36),18,Enhancement,36,Weapon,Mauls,Legendary Ratkiller (level 36),719569,1,1
+Armor-Piercing,399199,/page/Item:Crystallized_Eternity_(level_4),5,Enhancement,4,Weapon,Great Clubs,Crystallized Eternity (level 4),722715,4,1
+Armor-Piercing,399200,/page/Item:Kookie_Kutter_(level_5),6,Enhancement,5,Weapon,Sickles,Kookie Kutter (level 5),672936,3,1
+Armor-Piercing,399201,/page/Item:Crystallized_Eternity_(level_8),8,Enhancement,8,Weapon,Great Clubs,Crystallized Eternity (level 8),722716,4,1
+Armor-Piercing,399202,/page/Item:Kookie_Kutter_(level_10),9,Enhancement,10,Weapon,Sickles,Kookie Kutter (level 10),672931,3,1
+Armor-Piercing,399202,/page/Item:Thornlord,9,Enhancement,10,Weapon,Long Bows,Thornlord,691026,1,2
+Armor-Piercing,399198,/page/Item:Crystallized_Eternity_(level_12),10,Enhancement,12,Weapon,Great Clubs,Crystallized Eternity (level 12),722717,4,1
+Armor-Piercing,399198,/page/Item:Assassin_Initiate%27s_Leathers_(level_13),10,Enhancement,13,Armor,Light armor,Assassin Initiate's Leathers (level 13),708564,2,1
+Armor-Piercing,399198,/page/Item:Hide_of_the_Fallen,10,Enhancement,13,Cloak,Back items,Hide of the Fallen,722356,2,1
+Armor-Piercing,399198,/page/Item:Assassin_Initiate%27s_Leathers_(level_14),10,Enhancement,14,Armor,Light armor,Assassin Initiate's Leathers (level 14),708568,2,1
+Armor-Piercing,399198,/page/Item:Black_Dragonhide_Armor,10,Enhancement,14,Armor,Light armor,Black Dragonhide Armor,708565,2,1
+Armor-Piercing,399198,/page/Item:Black_Dragonplate_Armor,10,Enhancement,14,Armor,Heavy armor,Black Dragonplate Armor,628566,2,1
+Armor-Piercing,399198,/page/Item:Black_Dragonscale_Armor,10,Enhancement,14,Armor,Medium armor,Black Dragonscale Armor,708250,2,1
+Armor-Piercing,399198,/page/Item:Black_Dragonscale_Docent,10,Enhancement,14,Armor,Docents,Black Dragonscale Docent,628568,2,1
+Armor-Piercing,399198,/page/Item:Black_Dragonscale_Robe,10,Enhancement,14,Armor,Cloth armor,Black Dragonscale Robe,708655,1,1
+Armor-Piercing,399198,/page/Item:Treason,10,Enhancement,14,Weapon,Short Swords,Treason,677097,4,1
+Armor-Piercing,399198,/page/Item:Assassin_Initiate%27s_Leathers_(level_15),10,Enhancement,15,Armor,Light armor,Assassin Initiate's Leathers (level 15),708569,2,1
+Armor-Piercing,399203,/page/Item:Stormreach_Guardian%27s_Crossbow,11,Enhancement,14,Weapon,Repeating Light Crossbows,Stormreach Guardian's Crossbow,666449,1,1
+Armor-Piercing,399203,/page/Item:Mask_of_the_Vulkoorim,11,Enhancement,14,Helm,Head items,Mask of the Vulkoorim,633440,2,1
+Armor-Piercing,399204,/page/Item:Kookie_Kutter_(level_15),12,Enhancement,15,Weapon,Sickles,Kookie Kutter (level 15),672932,3,1
+Armor-Piercing,399204,/page/Item:Knife_Toed_Boots,12,Enhancement,13,Boots,Feet items,Knife Toed Boots,631667,1,1
+Armor-Piercing,399204,/page/Item:Pendant_of_the_Warrior%27s_Focus,12,Enhancement,15,Necklace,Neck items,Pendant of the Warrior's Focus,633910,2,1
+Armor-Piercing,399204,/page/Item:Envenomed_Blade,12,Enhancement,16,Weapon,Short Swords,Envenomed Blade,629814,3,1
+Armor-Piercing,399204,/page/Item:Doublecross_Bow,12,Enhancement,16,Weapon,Repeating Light Crossbows,Doublecross Bow,666452,3,1
+Armor-Piercing,399204,/page/Item:Crystallized_Eternity_(level_16),12,Enhancement,16,Weapon,Great Clubs,Crystallized Eternity (level 16),722718,4,1
+Armor-Piercing,399205,/page/Item:Thunderstrike,13,Enhancement,15,Weapon,Rapiers,Thunderstrike,672707,1,1
+Armor-Piercing,399206,/page/Item:Rebellion,15,Enhancement,25,Weapon,Short Swords,Rebellion,677095,3,1
+Armor-Piercing,399206,/page/Item:Dice,15,Enhancement,14,Weapon,Daggers,Dice,677125,1,1
+Armor-Piercing,399206,/page/Item:The_Fatal_Flaw,15,Enhancement,14,Weapon,Repeating Heavy Crossbows,The Fatal Flaw,709969,1,1
+Armor-Piercing,399206,/page/Item:Kookie_Kutter_(level_20),15,Enhancement,20,Weapon,Sickles,Kookie Kutter (level 20),672933,3,1
+Armor-Piercing,399206,/page/Item:Flawless_Black_Dragonhide_Armor,15,Enhancement,25,Armor,Light armor,Flawless Black Dragonhide Armor,708600,2,1
+Armor-Piercing,399206,/page/Item:Flawless_Black_Dragonplate_Armor,15,Enhancement,25,Armor,Heavy armor,Flawless Black Dragonplate Armor,708438,2,1
+Armor-Piercing,399206,/page/Item:Flawless_Black_Dragonscale_Armor,15,Enhancement,25,Armor,Medium armor,Flawless Black Dragonscale Armor,708247,2,1
+Armor-Piercing,399206,/page/Item:Flawless_Black_Dragonscale_Docent,15,Enhancement,25,Armor,Docents,Flawless Black Dragonscale Docent,630941,2,1
+Armor-Piercing,399206,/page/Item:Flawless_Black_Dragonscale_Robe,15,Enhancement,25,Armor,Cloth armor,Flawless Black Dragonscale Robe,708679,1,1
+Armor-Piercing,399206,/page/Item:Restored_Giantcraft_Breastplate,15,Enhancement,23,Armor,Medium armor,Restored Giantcraft Breastplate,708255,2,1
+Armor-Piercing,399206,/page/Item:Restored_Giantcraft_Docent,15,Enhancement,23,Armor,Docents,Restored Giantcraft Docent,668403,2,1
+Armor-Piercing,399206,/page/Item:Restored_Giantcraft_Leather_Armor,15,Enhancement,23,Armor,Light armor,Restored Giantcraft Leather Armor,708593,2,1
+Armor-Piercing,399206,/page/Item:Restored_Giantcraft_Plate_Armor,15,Enhancement,23,Armor,Heavy armor,Restored Giantcraft Plate Armor,708444,2,1
+Armor-Piercing,399206,/page/Item:Restored_Giantcraft_Robe,15,Enhancement,23,Armor,Cloth armor,Restored Giantcraft Robe,708676,1,1
+Armor-Piercing,399206,/page/Item:Demonic_Slab,15,Enhancement,14,Offhand,Tower shields,Demonic Slab,629445,3,1
+Armor-Piercing,399206,/page/Item:Epic_Envenomed_Blade,15,Enhancement,20,Weapon,Short Swords,Epic Envenomed Blade,640352,3,1
+Armor-Piercing,399206,/page/Item:Epic_Doublecross_Bow,15,Enhancement,20,Weapon,Repeating Light Crossbows,Epic Doublecross Bow,666455,3,1
+Armor-Piercing,399206,/page/Item:Crystallized_Eternity_(level_20),15,Enhancement,20,Weapon,Great Clubs,Crystallized Eternity (level 20),722719,4,1
+Armor-Piercing,413656,/page/Item:Crystallized_Eternity_(level_24),17,Enhancement,24,Weapon,Great Clubs,Crystallized Eternity (level 24),722720,4,1
+Armor-Piercing,399207,/page/Item:Kookie_Kutter_(level_25),18,Enhancement,25,Weapon,Sickles,Kookie Kutter (level 25),672934,3,1
+Armor-Piercing,399208,/page/Item:The_Epic_Fatal_Flaw,20,Enhancement,28,Weapon,Repeating Heavy Crossbows,The Epic Fatal Flaw,666405,1,1
+Armor-Piercing,399208,/page/Item:Epic_Dice,20,Enhancement,28,Weapon,Daggers,Epic Dice,677116,2,1
+Armor-Piercing,399208,/page/Item:Epic_Hide_of_the_Fallen,20,Enhancement,28,Cloak,Back items,Epic Hide of the Fallen,722355,2,1
+Armor-Piercing,399208,/page/Item:Epic_Demonic_Slab,20,Enhancement,28,Offhand,Tower shields,Epic Demonic Slab,629983,3,1
+Armor-Piercing,399208,/page/Item:Legendary_Pendant_of_the_Warrior%27s_Focus,20,Enhancement,29,Necklace,Neck items,Legendary Pendant of the Warrior's Focus,632682,2,1
+Armor-Piercing,399208,/page/Item:Legendary_Black_Dragonscale_Tasset,20,Enhancement,29,Belt,Waist items,Legendary Black Dragonscale Tasset,631825,1,1
+Armor-Piercing,399208,/page/Item:Legendary_Knife_Toed_Boots,20,Enhancement,28,Boots,Feet items,Legendary Knife Toed Boots,632514,1,1
+Armor-Piercing,399208,/page/Item:Legendary_Mask_of_the_Vulkoorim,20,Enhancement,29,Helm,Head items,Legendary Mask of the Vulkoorim,632600,2,1
+Armor-Piercing,399208,/page/Item:Fellblade_(longsword),20,Enhancement,26,Weapon,Long Swords,Fellblade (longsword),630755,3,1
+Armor-Piercing,399208,/page/Item:Legendary_Stormreach_Guardian%27s_Crossbow,20,Enhancement,29,Weapon,Repeating Light Crossbows,Legendary Stormreach Guardian's Crossbow,666465,1,1
+Armor-Piercing,399208,/page/Item:Crystallized_Eternity_(level_28),20,Enhancement,28,Weapon,Great Clubs,Crystallized Eternity (level 28),722721,4,1
+Armor-Piercing,399209,/page/Item:Molten_Silver_Gauntlets,21,Enhancement,28,Gloves,Hand items,Molten Silver Gauntlets,633518,3,1
+Armor-Piercing,399209,/page/Item:Legendary_Thunderstrike,21,Enhancement,28,Weapon,Rapiers,Legendary Thunderstrike,672687,1,1
+Armor-Piercing,399209,/page/Item:Kookie_Kutter_(level_30),21,Enhancement,30,Weapon,Sickles,Kookie Kutter (level 30),672935,3,1
+Armor-Piercing,508328,"/page/Item:Brightlord,_the_Sigil_of_the_Flame",22,Enhancement,29,Bracers,Wrist items,"Brightlord, the Sigil of the Flame",628786,2,1
+Armor-Piercing,508328,"/page/Item:Charune,_Grand_Burden_of_Fury",22,Enhancement,29,Cloak,Back items,"Charune, Grand Burden of Fury",628953,2,1
+Armor-Piercing,508328,/page/Item:Crystallized_Eternity_(level_32),22,Enhancement,32,Weapon,Great Clubs,Crystallized Eternity (level 32),722722,4,1
+Armor-Piercing,591575,/page/Item:Crystallized_Eternity_(level_36),24,Enhancement,36,Weapon,Great Clubs,Crystallized Eternity (level 36),722723,4,1
