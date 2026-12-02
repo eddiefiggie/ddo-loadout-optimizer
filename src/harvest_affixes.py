@@ -234,7 +234,8 @@ def apply(raw_items, shard: dict, switched=SWITCHED):
     ranked_families = _fixed_weapon_effects(("ranked_weapon_families.csv",))
     proc_rosters = _fixed_weapon_effects(("weapon_proc_rosters.csv",))
     weapon_effects = _fixed_weapon_effects()
-    weapon_layers = (ranked_families, proc_rosters, weapon_effects)
+    blank_properties = _fixed_weapon_effects(("weapon_blank_properties.csv",))
+    weapon_layers = (blank_properties, ranked_families, proc_rosters, weapon_effects)
     for it in raw_items:
         identity = (it.get("url"), it.get("ml"))
         item_key = (*identity, it.get("type"), it.get("name"))

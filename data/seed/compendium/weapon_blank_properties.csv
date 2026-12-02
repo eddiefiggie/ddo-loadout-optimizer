@@ -1,0 +1,133 @@
+category,item_path,ml,effect,catalog_name,position,copies,item_revision,source_revision,printed_label
+Bastard_Swords,/page/Item:Alchemical_Bastard_Sword,12,Alchemical (Prototype),Alchemical Bastard Sword,1,1,628182,670917,Alchemical (Prototype)
+Bastard_Swords,/page/Item:Green_Steel_Bastard_Sword,12,Green Steel,Green Steel Bastard Sword,1,1,631255,670917,Green Steel
+Bastard_Swords,/page/Item:Thunder-Forged_Alloy_Bastard_Sword,22,Thunder-Forged,Thunder-Forged Alloy Bastard Sword,1,1,635491,670917,Thunder-Forged (Tier 0)
+Bastard_Swords,/page/Item:Legendary_Green_Steel_Bastard_Sword,26,Legendary Green Steel,Legendary Green Steel Bastard Sword,1,1,632371,670917,Legendary Green Steel
+Battle_Axes,/page/Item:Alchemical_Battle_Axe,12,Alchemical (Prototype),Alchemical Battle Axe,1,1,628183,671059,Alchemical (Prototype)
+Battle_Axes,/page/Item:Green_Steel_Battle_Axe,12,Green Steel,Green Steel Battle Axe,1,1,631256,671059,Green Steel
+Battle_Axes,/page/Item:Thunder-Forged_Alloy_Battle_Axe,22,Thunder-Forged,Thunder-Forged Alloy Battle Axe,1,1,635492,671059,Thunder-Forged (Tier 0)
+Battle_Axes,/page/Item:Legendary_Green_Steel_Battle_Axe,26,Legendary Green Steel,Legendary Green Steel Battle Axe,1,1,632372,671059,Legendary Green Steel
+Daggers,/page/Item:Alchemical_Dagger,12,Alchemical (Prototype),Alchemical Dagger,1,1,671146,671053,Alchemical (Prototype)
+Daggers,/page/Item:Green_Steel_Dagger,12,Green Steel,Green Steel Dagger,1,1,671144,671053,Green Steel
+Daggers,/page/Item:Thunder-Forged_Alloy_Dagger,22,Thunder-Forged,Thunder-Forged Alloy Dagger,1,1,671193,671053,Thunder-Forged (Tier 0)
+Daggers,/page/Item:Legendary_Green_Steel_Dagger,26,Legendary Green Steel,Legendary Green Steel Dagger,1,1,671204,671053,Legendary Green Steel
+Dwarven_War_Axes,/page/Item:Alchemical_Dwarven_Waraxe,12,Alchemical (Prototype),Alchemical Dwarven Waraxe,1,1,628186,671067,Alchemical (Prototype)
+Dwarven_War_Axes,/page/Item:Green_Steel_Dwarven_Waraxe,12,Green Steel,Green Steel Dwarven Waraxe,1,1,631260,671067,Green Steel
+Dwarven_War_Axes,/page/Item:Thunder-Forged_Alloy_Dwarven_Waraxe,22,Thunder-Forged,Thunder-Forged Alloy Dwarven Waraxe,1,1,635496,671067,Thunder-Forged (Tier 0)
+Dwarven_War_Axes,/page/Item:Legendary_Green_Steel_Dwarven_Waraxe,26,Legendary Green Steel,Legendary Green Steel Dwarven Waraxe,1,1,632377,671067,Legendary Green Steel
+Falchions,/page/Item:Alchemical_Falchion,12,Alchemical (Prototype),Alchemical Falchion,1,1,628187,671064,Alchemical (Prototype)
+Falchions,/page/Item:Green_Steel_Falchion,12,Green Steel,Green Steel Falchion,1,1,631261,671064,Green Steel
+Falchions,/page/Item:Thunder-Forged_Alloy_Falchion,22,Thunder-Forged,Thunder-Forged Alloy Falchion,1,1,635497,671064,Thunder-Forged (Tier 0)
+Falchions,/page/Item:Legendary_Green_Steel_Falchion,26,Legendary Green Steel,Legendary Green Steel Falchion,1,1,632378,671064,Legendary Green Steel
+Great_Axes,/page/Item:Alchemical_Greataxe,12,Alchemical (Prototype),Alchemical Greataxe,1,1,628189,670965,Alchemical (Prototype)
+Great_Axes,/page/Item:Green_Steel_Greataxe,12,Green Steel,Green Steel Greataxe,1,1,631264,670965,Green Steel
+Great_Axes,/page/Item:Thunder-Forged_Alloy_Greataxe,22,Thunder-Forged,Thunder-Forged Alloy Greataxe,1,1,635499,670965,Thunder-Forged (Tier 0)
+Great_Axes,/page/Item:Legendary_Green_Steel_Greataxe,26,Legendary Green Steel,Legendary Green Steel Greataxe,1,1,632381,670965,Legendary Green Steel
+Great_Swords,/page/Item:Alchemical_Greatsword,12,Alchemical (Prototype),Alchemical Greatsword,1,1,628191,671062,Alchemical (Prototype)
+Great_Swords,/page/Item:Green_Steel_Greatsword,12,Green Steel,Green Steel Greatsword,1,1,631266,671062,Green Steel
+Great_Swords,/page/Item:Thunder-Forged_Alloy_Greatsword,22,Thunder-Forged,Thunder-Forged Alloy Greatsword,1,1,635501,671062,Thunder-Forged (Tier 0)
+Great_Swords,/page/Item:Legendary_Green_Steel_Greatsword,26,Legendary Green Steel,Legendary Green Steel Greatsword,1,1,632383,671062,Legendary Green Steel
+Hand_Axes,/page/Item:Alchemical_Hand_Axe,12,Alchemical (Prototype),Alchemical Hand Axe,1,1,671285,671058,Alchemical (Prototype)
+Hand_Axes,/page/Item:Green_Steel_Hand_Axe,12,Green Steel,Green Steel Hand Axe,1,1,671286,671058,Green Steel
+Hand_Axes,/page/Item:Thunder-Forged_Alloy_Hand_Axe,22,Thunder-Forged,Thunder-Forged Alloy Hand Axe,1,1,671295,671058,Thunder-Forged (Tier 0)
+Hand_Axes,/page/Item:Legendary_Green_Steel_Hand_Axe,26,Legendary Green Steel,Legendary Green Steel Hand Axe,1,1,671296,671058,Legendary Green Steel
+Handwraps,/page/Item:Alchemical_Handwraps,12,Alchemical (Prototype),Alchemical Handwraps,1,1,672324,670930,Alchemical (Prototype)
+Handwraps,/page/Item:Green_Steel_Handwraps,12,Green Steel,Green Steel Handwraps,1,1,672358,670930,Green Steel
+Handwraps,/page/Item:Thunder-Forged_Handwraps,22,Thunder-Forged,Thunder-Forged Handwraps,1,1,672425,670930,Thunder-Forged (Tier 0)
+Handwraps,/page/Item:Legendary_Green_Steel_Handwraps,26,Legendary Green Steel,Legendary Green Steel Handwraps,1,1,672380,670930,Legendary Green Steel
+Heavy_Crossbows,/page/Item:Alchemical_Heavy_Crossbow,12,Alchemical (Prototype),Alchemical Heavy Crossbow,1,1,666276,671056,Alchemical (Prototype)
+Heavy_Crossbows,/page/Item:Green_Steel_Heavy_Crossbow,12,Green Steel,Green Steel Heavy Crossbow,1,1,666277,671056,Green Steel
+Heavy_Crossbows,/page/Item:Thunder-Forged_Alloy_Heavy_Crossbow,22,Thunder-Forged,Thunder-Forged Alloy Heavy Crossbow,1,1,666286,671056,Thunder-Forged (Tier 0)
+Heavy_Crossbows,/page/Item:Legendary_Green_Steel_Heavy_Crossbow,26,Legendary Green Steel,Legendary Green Steel Heavy Crossbow,1,1,666287,671056,Legendary Green Steel
+Heavy_Maces,/page/Item:Alchemical_Heavy_Mace,12,Alchemical (Prototype),Alchemical Heavy Mace,1,1,628195,671054,Alchemical (Prototype)
+Heavy_Maces,/page/Item:Green_Steel_Heavy_Mace,12,Green Steel,Green Steel Heavy Mace,1,1,631270,671054,Green Steel
+Heavy_Maces,/page/Item:Thunder-Forged_Alloy_Heavy_Mace,22,Thunder-Forged,Thunder-Forged Alloy Heavy Mace,1,1,635504,671054,Thunder-Forged (Tier 0)
+Heavy_Maces,/page/Item:Legendary_Green_Steel_Heavy_Mace,26,Legendary Green Steel,Legendary Green Steel Heavy Mace,1,1,632387,671054,Legendary Green Steel
+Heavy_Picks,/page/Item:Alchemical_Heavy_Pick,12,Alchemical (Prototype),Alchemical Heavy Pick,1,1,628196,670920,Alchemical (Prototype)
+Heavy_Picks,/page/Item:Green_Steel_Heavy_Pick,12,Green Steel,Green Steel Heavy Pick,1,1,631271,670920,Green Steel
+Heavy_Picks,/page/Item:Thunder-Forged_Alloy_Heavy_Pick,22,Thunder-Forged,Thunder-Forged Alloy Heavy Pick,1,1,635505,670920,Thunder-Forged (Tier 0)
+Heavy_Picks,/page/Item:Legendary_Green_Steel_Heavy_Pick,26,Legendary Green Steel,Legendary Green Steel Heavy Pick,1,1,632388,670920,Legendary Green Steel
+Kamas,/page/Item:Alchemical_Kama,12,Alchemical (Prototype),Alchemical Kama,1,1,672437,670928,Alchemical (Prototype)
+Kamas,/page/Item:Green_Steel_Kama,12,Green Steel,Green Steel Kama,1,1,672455,670928,Green Steel
+Kamas,/page/Item:Thunder-Forged_Alloy_Kama,22,Thunder-Forged,Thunder-Forged Alloy Kama,1,1,672491,670928,Thunder-Forged (Tier 0)
+Kamas,/page/Item:Legendary_Green_Steel_Kama,26,Legendary Green Steel,Legendary Green Steel Kama,1,1,672465,670928,Legendary Green Steel
+Khopeshes,/page/Item:Alchemical_Khopesh,12,Alchemical (Prototype),Alchemical Khopesh,1,1,628199,670929,Alchemical (Prototype)
+Khopeshes,/page/Item:Green_Steel_Khopesh,12,Green Steel,Green Steel Khopesh,1,1,631274,670929,Green Steel
+Khopeshes,/page/Item:Thunder-Forged_Alloy_Khopesh,22,Thunder-Forged,Thunder-Forged Alloy Khopesh,1,1,635507,670929,Thunder-Forged (Tier 0)
+Khopeshes,/page/Item:Legendary_Green_Steel_Khopesh,26,Legendary Green Steel,Legendary Green Steel Khopesh,1,1,632391,670929,Legendary Green Steel
+Kukris,/page/Item:Alchemical_Kukri,12,Alchemical (Prototype),Alchemical Kukri,1,1,672492,671060,Alchemical (Prototype)
+Kukris,/page/Item:Green_Steel_Kukri,12,Green Steel,Green Steel Kukri,1,1,672509,671060,Green Steel
+Kukris,/page/Item:Thunder-Forged_Alloy_Kukri,22,Thunder-Forged,Thunder-Forged Alloy Kukri,1,1,672537,671060,Thunder-Forged (Tier 0)
+Kukris,/page/Item:Legendary_Green_Steel_Kukri,26,Legendary Green Steel,Legendary Green Steel Kukri,1,1,672520,671060,Legendary Green Steel
+Light_Crossbows,/page/Item:Alchemical_Light_Crossbow,12,Alchemical (Prototype),Alchemical Light Crossbow,1,1,666320,671057,Alchemical (Prototype)
+Light_Crossbows,/page/Item:Green_Steel_Light_Crossbow,12,Green Steel,Green Steel Light Crossbow,1,1,666321,671057,Green Steel
+Light_Crossbows,/page/Item:Thunder-Forged_Alloy_Light_Crossbow,22,Thunder-Forged,Thunder-Forged Alloy Light Crossbow,1,1,666334,671057,Thunder-Forged (Tier 0)
+Light_Crossbows,/page/Item:Legendary_Green_Steel_Light_Crossbow,26,Legendary Green Steel,Legendary Green Steel Light Crossbow,1,1,666337,671057,Legendary Green Steel
+Light_Hammers,/page/Item:Alchemical_Light_Hammer,12,Alchemical (Prototype),Alchemical Light Hammer,1,1,672538,670922,Alchemical (Prototype)
+Light_Hammers,/page/Item:Green_Steel_Light_Hammer,12,Green Steel,Green Steel Light Hammer,1,1,672557,670922,Green Steel
+Light_Hammers,/page/Item:Thunder-Forged_Alloy_Light_Hammer,22,Thunder-Forged,Thunder-Forged Alloy Light Hammer,1,1,672583,670922,Thunder-Forged (Tier 0)
+Light_Hammers,/page/Item:Legendary_Green_Steel_Light_Hammer,26,Legendary Green Steel,Legendary Green Steel Light Hammer,1,1,672565,670922,Legendary Green Steel
+Light_Maces,/page/Item:Alchemical_Light_Mace,12,Alchemical (Prototype),Alchemical Light Mace,1,1,628203,670591,Alchemical (Prototype)
+Light_Maces,/page/Item:Green_Steel_Light_Mace,12,Green Steel,Green Steel Light Mace,1,1,631278,670591,Green Steel
+Light_Maces,/page/Item:Thunder-Forged_Alloy_Light_Mace,22,Thunder-Forged,Thunder-Forged Alloy Light Mace,1,1,635511,670591,Thunder-Forged (Tier 0)
+Light_Maces,/page/Item:Legendary_Green_Steel_Light_Mace,26,Legendary Green Steel,Legendary Green Steel Light Mace,1,1,632395,670591,Legendary Green Steel
+Light_Picks,/page/Item:Alchemical_Light_Pick,12,Alchemical (Prototype),Alchemical Light Pick,1,1,672586,670921,Alchemical (Prototype)
+Light_Picks,/page/Item:Green_Steel_Light_Pick,12,Green Steel,Green Steel Light Pick,1,1,672597,670921,Green Steel
+Light_Picks,/page/Item:Thunder-Forged_Alloy_Light_Pick,22,Thunder-Forged,Thunder-Forged Alloy Light Pick,1,1,672613,670921,Thunder-Forged (Tier 0)
+Light_Picks,/page/Item:Legendary_Green_Steel_Light_Pick,26,Legendary Green Steel,Legendary Green Steel Light Pick,1,1,672603,670921,Legendary Green Steel
+Long_Swords,/page/Item:Alchemical_Longsword,12,Alchemical (Prototype),Alchemical Longsword,1,1,628207,671061,Alchemical (Prototype)
+Long_Swords,/page/Item:Green_Steel_Longsword,12,Green Steel,Green Steel Longsword,1,1,631281,671061,Green Steel
+Long_Swords,/page/Item:Thunder-Forged_Alloy_Longsword,22,Thunder-Forged,Thunder-Forged Alloy Longsword,1,1,635514,671061,Thunder-Forged (Tier 0)
+Long_Swords,/page/Item:Legendary_Green_Steel_Longsword,26,Legendary Green Steel,Legendary Green Steel Longsword,1,1,632398,671061,Legendary Green Steel
+Mauls,/page/Item:Alchemical_Maul,12,Alchemical (Prototype),Alchemical Maul,1,1,687205,670924,Alchemical (Prototype)
+Mauls,/page/Item:Green_Steel_Maul,12,Green Steel,Green Steel Maul,1,1,631282,670924,Green Steel
+Mauls,/page/Item:Thunder-Forged_Alloy_Maul,22,Thunder-Forged,Thunder-Forged Alloy Maul,1,1,635515,670924,Thunder-Forged (Tier 0)
+Mauls,/page/Item:Legendary_Green_Steel_Maul,26,Legendary Green Steel,Legendary Green Steel Maul,1,1,632399,670924,Legendary Green Steel
+Morningstars,/page/Item:Alchemical_Morningstar,12,Alchemical (Prototype),Alchemical Morningstar,1,1,628209,671055,Alchemical (Prototype)
+Morningstars,/page/Item:Green_Steel_Morningstar,12,Green Steel,Green Steel Morningstar,1,1,631283,671055,Green Steel
+Morningstars,/page/Item:Thunder-Forged_Alloy_Morningstar,22,Thunder-Forged,Thunder-Forged Alloy Morningstar,1,1,635516,671055,Thunder-Forged (Tier 0)
+Morningstars,/page/Item:Legendary_Green_Steel_Morningstar,26,Legendary Green Steel,Legendary Green Steel Morningstar,1,1,632400,671055,Legendary Green Steel
+Quarterstaffs,/page/Item:Alchemical_Quarterstaff,12,Alchemical (Prototype),Alchemical Quarterstaff,1,1,628210,671052,Alchemical (Prototype)
+Quarterstaffs,/page/Item:Green_Steel_Quarterstaff,12,Green Steel,Green Steel Quarterstaff,1,1,631285,671052,Green Steel
+Quarterstaffs,/page/Item:Thunder-Forged_Alloy_Quarterstaff,22,Thunder-Forged,Thunder-Forged Alloy Quarterstaff,1,1,635517,671052,Thunder-Forged (Tier 0)
+Quarterstaffs,/page/Item:Legendary_Green_Steel_Quarterstaff,26,Legendary Green Steel,Legendary Green Steel Quarterstaff,1,1,632402,671052,Legendary Green Steel
+Rapiers,/page/Item:Alchemical_Rapier,12,Alchemical (Prototype),Alchemical Rapier,1,1,672636,670919,Alchemical (Prototype)
+Rapiers,/page/Item:Green_Steel_Rapier,12,Green Steel,Green Steel Rapier,1,1,672673,670919,Green Steel
+Rapiers,/page/Item:Thunder-Forged_Alloy_Rapier,22,Thunder-Forged,Thunder-Forged Alloy Rapier,1,1,672706,670919,Thunder-Forged (Tier 0)
+Rapiers,/page/Item:Legendary_Green_Steel_Rapier,26,Legendary Green Steel,Legendary Green Steel Rapier,1,1,672682,670919,Legendary Green Steel
+Scimitars,/page/Item:Alchemical_Scimitar,12,Alchemical (Prototype),Alchemical Scimitar,1,1,672714,671063,Alchemical (Prototype)
+Scimitars,/page/Item:Green_Steel_Scimitar,12,Green Steel,Green Steel Scimitar,1,1,672758,671063,Green Steel
+Scimitars,/page/Item:Thunder-Forged_Alloy_Scimitar,22,Thunder-Forged,Thunder-Forged Alloy Scimitar,1,1,672810,671063,Thunder-Forged (Tier 0)
+Scimitars,/page/Item:Legendary_Green_Steel_Scimitar,26,Legendary Green Steel,Legendary Green Steel Scimitar,1,1,672771,671063,Legendary Green Steel
+Short_Swords,/page/Item:Alchemical_Shortsword,12,Alchemical (Prototype),Alchemical Shortsword,1,1,672813,706056,Alchemical (Prototype)
+Short_Swords,/page/Item:Green_Steel_Shortsword,12,Green Steel,Green Steel Shortsword,1,1,672854,706056,Green Steel
+Short_Swords,/page/Item:Thunder-Forged_Alloy_Shortsword,22,Thunder-Forged,Thunder-Forged Alloy Shortsword,1,1,672901,706056,Thunder-Forged (Tier 0)
+Short_Swords,/page/Item:Legendary_Green_Steel_Shortsword,26,Legendary Green Steel,Legendary Green Steel Shortsword,1,1,672865,706056,Legendary Green Steel
+Shurikens,/page/Item:Alchemical_Shuriken,12,Alchemical (Prototype),Alchemical Shuriken,1,1,668719,671070,Alchemical (Prototype)
+Shurikens,/page/Item:Green_Steel_Shuriken,12,Green Steel,Green Steel Shuriken,1,1,668718,671070,Green Steel
+Shurikens,/page/Item:Thunder-Forged_Alloy_Shuriken,22,Thunder-Forged,Thunder-Forged Alloy Shuriken,2,1,668732,671070,Thunder-Forged (Tier 0)
+Shurikens,/page/Item:Legendary_Green_Steel_Shuriken,26,Legendary Green Steel,Legendary Green Steel Shuriken,1,1,668735,671070,Legendary Green Steel
+Sickles,/page/Item:Alchemical_Sickle,12,Alchemical (Prototype),Alchemical Sickle,1,1,672909,670592,Alchemical (Prototype)
+Sickles,/page/Item:Green_Steel_Sickle,12,Green Steel,Green Steel Sickle,1,1,672927,670592,Green Steel
+Sickles,/page/Item:Thunder-Forged_Alloy_Sickle,22,Thunder-Forged,Thunder-Forged Alloy Sickle,1,1,672974,670592,Thunder-Forged (Tier 0)
+Sickles,/page/Item:Legendary_Green_Steel_Sickle,26,Legendary Green Steel,Legendary Green Steel Sickle,1,1,672944,670592,Legendary Green Steel
+Throwing_Axes,/page/Item:Alchemical_Throwing_Axe,12,Alchemical (Prototype),Alchemical Throwing Axe,1,1,667584,670935,Alchemical (Prototype)
+Throwing_Axes,/page/Item:Green_Steel_Throwing_Axe,12,Green Steel,Green Steel Throwing Axe,1,1,667583,670935,Green Steel
+Throwing_Axes,/page/Item:Thunder-Forged_Alloy_Throwing_Axe,22,Thunder-Forged,Thunder-Forged Alloy Throwing Axe,2,1,667592,670935,Thunder-Forged (Tier 0)
+Throwing_Axes,/page/Item:Legendary_Green_Steel_Throwing_Axe,26,Legendary Green Steel,Legendary Green Steel Throwing Axe,1,1,667593,670935,Legendary Green Steel
+Throwing_Daggers,/page/Item:Alchemical_Throwing_Dagger,12,Alchemical (Prototype),Alchemical Throwing Dagger,1,1,667657,670936,Alchemical (Prototype)
+Throwing_Daggers,/page/Item:Green_Steel_Throwing_Dagger,12,Green Steel,Green Steel Throwing Dagger,1,1,667658,670936,Green Steel
+Throwing_Daggers,/page/Item:Thunder-Forged_Alloy_Throwing_Dagger,22,Thunder-Forged,Thunder-Forged Alloy Throwing Dagger,2,1,667673,670936,Thunder-Forged (Tier 0)
+Throwing_Daggers,/page/Item:Legendary_Green_Steel_Throwing_Dagger,26,Legendary Green Steel,Legendary Green Steel Throwing Dagger,1,1,667676,670936,Legendary Green Steel
+Throwing_Hammers,/page/Item:Alchemical_Throwing_Hammer,12,Alchemical (Prototype),Alchemical Throwing Hammer,1,1,667617,671068,Alchemical (Prototype)
+Throwing_Hammers,/page/Item:Green_Steel_Throwing_Hammer,12,Green Steel,Green Steel Throwing Hammer,1,1,667616,671068,Green Steel
+Throwing_Hammers,/page/Item:Thunder-Forged_Alloy_Throwing_Hammer,22,Thunder-Forged,Thunder-Forged Alloy Throwing Hammer,2,1,667625,671068,Thunder-Forged (Tier 0)
+Throwing_Hammers,/page/Item:Legendary_Green_Steel_Throwing_Hammer,26,Legendary Green Steel,Legendary Green Steel Throwing Hammer,1,1,667626,671068,Legendary Green Steel
+Darts,/page/Item:Alchemical_Dart,12,Alchemical (Prototype),Alchemical Dart,1,1,668194,671069,Alchemical (Prototype)
+Darts,/page/Item:Thunder-Forged_Alloy_Dart,22,Thunder-Forged,Thunder-Forged Alloy Dart,2,1,668198,671069,Thunder-Forged (Tier 0)
+Darts,/page/Item:Legendary_Green_Steel_Dart,26,Legendary Green Steel,Legendary Green Steel Dart,1,1,668209,671069,Legendary Green Steel
+Clubs,/page/Item:Alchemical_Sceptre,12,Alchemical (Prototype),Alchemical Sceptre,1,1,628214,671051,Alchemical (Prototype)
+Clubs,/page/Item:Green_Steel_Sceptre,12,Green Steel,Green Steel Sceptre,1,1,631289,671051,Green Steel
+Clubs,/page/Item:Thunder-Forged_Alloy_Scepter,22,Thunder-Forged,Thunder-Forged Alloy Scepter,1,1,635521,671051,Thunder-Forged (Tier 0)
+Clubs,/page/Item:Thunder-Forged_Alloy_Club,22,Thunder-Forged,Thunder-Forged Alloy Club,1,1,635493,671051,Thunder-Forged (Tier 0)
+Clubs,/page/Item:Legendary_Green_Steel_Sceptre,26,Legendary Green Steel,Legendary Green Steel Sceptre,1,1,632406,671051,Legendary Green Steel
