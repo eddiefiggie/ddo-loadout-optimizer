@@ -1161,5 +1161,29 @@
     "piece_bonuses": {
       "3 Pieces": "+30 Artifact bonus to Combustion; +30 Artifact bonus to Impulse; +30 Artifact bonus to Radiance; +30 Artifact bonus to Devotion; +6 Artifact bonus to Fire Lore; +6 Artifact bonus to Kinetic Lore; +6 Artifact bonus to Radiance Lore; +6 Artifact bonus to Healing Lore; +3 Artifact bonus to Wisdom; +3 Artifact bonus to Charisma; +3 Artifact bonus to Spell Focus Mastery"
     }
+  },
+  "Might of the Abishai": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "3 Pieces": "+3 Profane bonus to Armor Class; +1 Profane bonus to Well Rounded; +1 Profane bonus to Spell Focus Mastery",
+      "5 Pieces": "+5 Profane bonus to Armor Class; +2 Profane bonus to Well Rounded; +2 Profane bonus to Spell Focus Mastery"
+    }
+  },
+  "Epic Might of the Abishai": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "3 Pieces": "+10 Profane bonus to Sheltering; +5 Profane bonus to Armor Class; +2 Profane bonus to Well Rounded; +2 Profane bonus to Spell Focus Mastery",
+      "5 Pieces": "+15 Profane bonus to Sheltering; +8 Profane bonus to Armor Class; +2 Profane bonus to Well Rounded; +2 Profane bonus to Spell Focus Mastery"
+    }
+  },
+  "Legendary Might of the Abishai": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "3 Pieces": "+20 Profane bonus to Sheltering; +10 Profane bonus to Armor Class; +2 Profane bonus to Well Rounded; +2 Profane bonus to Spell Focus Mastery; +10 Profane bonus to Healing Amplification; +10 Profane bonus to Negative Amplification; +10 Profane bonus to Repair Amplification",
+      "5 Pieces": "+30 Profane bonus to Sheltering; +10 Profane bonus to Armor Class; +3 Profane bonus to Well Rounded; +3 Profane bonus to Spell Focus Mastery; +30 Profane bonus to Healing Amplification; +30 Profane bonus to Negative Amplification; +30 Profane bonus to Repair Amplification"
+    }
   }
 }

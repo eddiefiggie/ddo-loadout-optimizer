@@ -107,3 +107,9 @@ and source-boundary tests must fail there by assertion.
 
 No solver rules, item affixes, disputed Sneak Attack/DC/Heal Amp values, percentage
 bonuses, or other Wiki conflicts are changed by this ruling.
+
+## Might of the Abishai source ownership
+
+On December 2, 2026 UTC, the coordinator directly inspected the Chronoscope row of [Named item sets, revision 730838](https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838). At three and five pieces, respectively, the heroic flat Profane AC is 3/5, epic 5/8 and legendary 10/10. All abilities and all spell DCs receive 1/2 heroic, 2/2 epic and 2/3 legendary. Epic Sheltering is 10/15 and legendary Sheltering is 20/30. Legendary positive, negative and repair amplification are each 10/30. The table limits DC grants to spells. Each grant is Profane.
+
+The complete heroic, epic and legendary category rosters (revisions 388770, 500096 and 500351) contain 20, 20 and 21 fixed members. Each category also lists its tier's Gem of Many Facets, whose membership depends on its rolled set. The legendary fixed roster includes Perfected Charged Gauntlets. The membership regression checks exact item paths separately for each tier. These receipts establish the three threshold definitions while preserving the existing wildcard and ring selection rules.
