@@ -47,7 +47,9 @@ def _independent_scan(variants):
                     out.setdefault(a[_KEY], set()).add(a.get("stat"))
     # A group carrying its own target is already rankable; metadata lists
     # substitutions only. Its provenance remains on the actual item affixes.
-    return {name: stats for name, stats in out.items() if name not in stats}
+    native = {a["stat"] for v in variants for a in v.get("affixes", [])
+              if a.get(_KEY) is None and a.get("stat")}
+    return {name: stats for name, stats in out.items() if name not in stats and name not in native}
 
 
 def test_metadata_emits_provenance_labels():
