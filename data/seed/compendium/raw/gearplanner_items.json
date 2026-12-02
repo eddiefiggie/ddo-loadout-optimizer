@@ -6578,11 +6578,6 @@
                 "name": "Greater Dispelling",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Assassinate",
-                "type": "Enhancement",
-                "value": "2"
             }
         ],
         "crafting": [
@@ -19210,11 +19205,6 @@
                 "value": "6"
             },
             {
-                "name": "Assassinate",
-                "type": "Enhancement",
-                "value": "6"
-            },
-            {
                 "name": "Deception",
                 "type": "Quality",
                 "value": "1"
@@ -19454,16 +19444,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Assassinate",
-                "type": "Enhancement",
-                "value": "8"
-            },
-            {
-                "name": "Assassinate",
-                "type": "Quality",
-                "value": "1"
-            },
             {
                 "name": "Improved Deception",
                 "type": "Enhancement",
@@ -29813,11 +29793,6 @@
     {
         "affixes": [
             {
-                "name": "Assassinate",
-                "type": "Enhancement",
-                "value": "7"
-            },
-            {
                 "name": "Accuracy",
                 "type": "Competence",
                 "value": "10"
@@ -29944,11 +29919,6 @@
                 "name": "Improved Deception",
                 "type": "Enhancement",
                 "value": "10"
-            },
-            {
-                "name": "Assassinate",
-                "type": "Quality",
-                "value": "1"
             }
         ],
         "crafting": [
@@ -40700,11 +40670,6 @@
                 "value": 1
             },
             {
-                "name": "Assassinate",
-                "type": "Enhancement",
-                "value": "15"
-            },
-            {
                 "name": "Hide",
                 "type": "Competence",
                 "value": "20"
@@ -45258,11 +45223,6 @@
                 "name": "Improved Deception",
                 "type": "Enhancement",
                 "value": "5"
-            },
-            {
-                "name": "Assassinate",
-                "type": "Enhancement",
-                "value": "15"
             },
             {
                 "name": "Assassinate",
@@ -51694,11 +51654,6 @@
     {
         "affixes": [
             {
-                "name": "Assassinate",
-                "type": "Enhancement",
-                "value": "7"
-            },
-            {
                 "name": "Improved Deception",
                 "type": "Enhancement",
                 "value": "13"
@@ -55084,11 +55039,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Assassinate",
-                "type": "Enhancement",
-                "value": "7"
-            },
             {
                 "name": "Deception",
                 "type": "Insight",
@@ -59627,11 +59577,6 @@
                 "name": "Greater Dispelling",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Assassinate",
-                "type": "Enhancement",
-                "value": "6"
             }
         ],
         "crafting": [
@@ -65546,11 +65491,6 @@
     {
         "affixes": [
             {
-                "name": "Assassinate",
-                "type": "Enhancement",
-                "value": "11"
-            },
-            {
                 "name": "Deception",
                 "type": "Insight",
                 "value": "3"
@@ -71388,11 +71328,6 @@
                 "name": "Hide",
                 "type": "Competence",
                 "value": "17"
-            },
-            {
-                "name": "Assassinate",
-                "type": "Enhancement",
-                "value": "11"
             }
         ],
         "crafting": [
@@ -71794,11 +71729,6 @@
                 "value": 1
             },
             {
-                "name": "Assassinate",
-                "type": "Enhancement",
-                "value": "11"
-            },
-            {
                 "name": "Finesse",
                 "value": "9"
             },
@@ -72197,11 +72127,6 @@
             {
                 "name": "Reflex Save",
                 "type": "Insight",
-                "value": "2"
-            },
-            {
-                "name": "Assassinate",
-                "type": "Enhancement",
                 "value": "2"
             }
         ],
@@ -72757,11 +72682,6 @@
                 "name": "Acid Absorption",
                 "type": "Enhancement",
                 "value": "27"
-            },
-            {
-                "name": "Assassinate",
-                "type": "Enhancement",
-                "value": "11"
             },
             {
                 "name": "Deception",
@@ -95002,11 +94922,6 @@
                 "value": "14"
             },
             {
-                "name": "Armor-Piercing",
-                "type": "Insight",
-                "value": "9"
-            },
-            {
                 "name": "Incite",
                 "type": "Enhancement",
                 "value": "119"
@@ -106621,11 +106536,6 @@
                 "value": "+5"
             },
             {
-                "name": "Armor-Piercing",
-                "type": "Insight",
-                "value": "6"
-            },
-            {
                 "name": "Electrifying",
                 "type": "Bool",
                 "value": 1
@@ -114304,11 +114214,6 @@
         "affixes": [
             {
                 "name": "Assassinate",
-                "type": "Enhancement",
-                "value": "4"
-            },
-            {
-                "name": "Assassinate",
                 "type": "Insight",
                 "value": "1"
             },
@@ -115264,11 +115169,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Assassinate",
-                "type": "Enhancement",
-                "value": "6"
-            },
             {
                 "name": "Bluff",
                 "type": "Competence",
@@ -124265,11 +124165,6 @@
                 "value": "13"
             },
             {
-                "name": "Assassinate",
-                "type": "Enhancement",
-                "value": "15"
-            },
-            {
                 "name": "Deception",
                 "type": "Quality",
                 "value": "2"
@@ -124400,16 +124295,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Assassinate",
-                "type": "Enhancement",
-                "value": "16"
-            },
-            {
-                "name": "Assassinate",
-                "type": "Quality",
-                "value": "3"
-            },
             {
                 "name": "Improved Deception",
                 "type": "Enhancement",
@@ -129399,11 +129284,6 @@
     {
         "affixes": [
             {
-                "name": "Assassinate",
-                "type": "Enhancement",
-                "value": "15"
-            },
-            {
                 "name": "Accuracy",
                 "type": "Competence",
                 "value": "20"
@@ -129472,11 +129352,6 @@
                 "name": "Improved Deception",
                 "type": "Enhancement",
                 "value": "22"
-            },
-            {
-                "name": "Assassinate",
-                "type": "Quality",
-                "value": "4"
             }
         ],
         "crafting": [
@@ -139018,11 +138893,6 @@
     {
         "affixes": [
             {
-                "name": "Assassinate",
-                "type": "Enhancement",
-                "value": "17"
-            },
-            {
                 "name": "Improved Deception",
                 "type": "Enhancement",
                 "value": "22"
@@ -141583,11 +141453,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Assassinate",
-                "type": "Enhancement",
-                "value": "16"
-            },
             {
                 "name": "Deception",
                 "type": "Insight",
@@ -154518,11 +154383,6 @@
                 "value": "+13"
             },
             {
-                "name": "Armor-Piercing",
-                "type": "Insight",
-                "value": "10"
-            },
-            {
                 "name": "Electrifying",
                 "type": "Bool",
                 "value": 1
@@ -157591,11 +157451,6 @@
         "affixes": [
             {
                 "name": "Assassinate",
-                "type": "Enhancement",
-                "value": "16"
-            },
-            {
-                "name": "Assassinate",
                 "type": "Insight",
                 "value": "7"
             },
@@ -158129,11 +157984,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Assassinate",
-                "type": "Enhancement",
-                "value": "15"
-            },
             {
                 "name": "Bluff",
                 "type": "Competence",
@@ -162857,11 +162707,6 @@
                 "name": "Hide",
                 "type": "Competence",
                 "value": "20"
-            },
-            {
-                "name": "Assassinate",
-                "type": "Enhancement",
-                "value": "15"
             }
         ],
         "crafting": [
@@ -163848,11 +163693,6 @@
                 "name": "Legendary Paralysis",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Assassinate",
-                "type": "Enhancement",
-                "value": "15"
             },
             {
                 "name": "Finesse",
@@ -166625,11 +166465,6 @@
                 "value": "36"
             },
             {
-                "name": "Assassinate",
-                "type": "Enhancement",
-                "value": "16"
-            },
-            {
                 "name": "Deception",
                 "type": "Enhancement",
                 "value": "11"
@@ -167982,11 +167817,6 @@
                 "name": "Assassinate",
                 "type": "Insight",
                 "value": "8"
-            },
-            {
-                "name": "Assassinate",
-                "type": "Quality",
-                "value": "4"
             }
         ],
         "crafting": [
@@ -169858,11 +169688,6 @@
                 "value": "5"
             },
             {
-                "name": "Assassinate",
-                "type": "Quality",
-                "value": "3"
-            },
-            {
                 "name": "Lesser Displacement",
                 "type": "Bool",
                 "value": 1
@@ -170768,11 +170593,6 @@
                 "name": "Melee Alacrity",
                 "type": "Enhancement",
                 "value": "15"
-            },
-            {
-                "name": "Armor-Piercing",
-                "type": "Insight",
-                "value": "9"
             }
         ],
         "crafting": [
@@ -186954,11 +186774,6 @@
                 "name": "Dodge",
                 "type": "Enhancement",
                 "value": "14"
-            },
-            {
-                "name": "Assassinate",
-                "type": "Enhancement",
-                "value": "16"
             }
         ],
         "crafting": [
@@ -200544,11 +200359,6 @@
                 "name": "Assassinate",
                 "type": "Insight",
                 "value": "7"
-            },
-            {
-                "name": "Assassinate",
-                "type": "Quality",
-                "value": "3"
             },
             {
                 "name": "Improved Deception",
@@ -216238,11 +216048,6 @@
                 "value": "16"
             },
             {
-                "name": "Assassinate",
-                "type": "Enhancement",
-                "value": "4"
-            },
-            {
                 "name": "Deception",
                 "type": "Enhancement",
                 "value": "2"
@@ -219307,11 +219112,6 @@
                 "name": "Assassinate",
                 "type": "Insight",
                 "value": "3"
-            },
-            {
-                "name": "Assassinate",
-                "type": "Quality",
-                "value": "1"
             }
         ],
         "crafting": [
@@ -224497,11 +224297,6 @@
                 "value": "1"
             },
             {
-                "name": "Assassinate",
-                "type": "Enhancement",
-                "value": "5"
-            },
-            {
                 "name": "Blurry",
                 "type": "Bool",
                 "value": 1
@@ -227438,11 +227233,6 @@
                 "name": "Melee Alacrity",
                 "type": "Enhancement",
                 "value": "10"
-            },
-            {
-                "name": "Armor-Piercing",
-                "type": "Insight",
-                "value": "3"
             }
         ],
         "crafting": [
@@ -228770,11 +228560,6 @@
                 "name": "Open Lock",
                 "type": "Competence",
                 "value": "13"
-            },
-            {
-                "name": "Assassinate",
-                "type": "Enhancement",
-                "value": "2"
             }
         ],
         "ml": 15,
@@ -228833,11 +228618,6 @@
                 "name": "Deception",
                 "type": "Insight",
                 "value": "5"
-            },
-            {
-                "name": "Assassinate",
-                "type": "Enhancement",
-                "value": "15"
             },
             {
                 "name": "Assassinate",
@@ -233754,11 +233534,6 @@
                 "name": "Deception",
                 "type": "Enhancement",
                 "value": "11"
-            },
-            {
-                "name": "Assassinate",
-                "type": "Enhancement",
-                "value": "16"
             }
         ],
         "artifact": true,
@@ -264486,11 +264261,6 @@
     {
         "affixes": [
             {
-                "name": "Assassinate",
-                "type": "Quality",
-                "value": "3"
-            },
-            {
                 "name": "Armor-Piercing",
                 "type": "Insight",
                 "value": "10"
@@ -268604,11 +268374,6 @@
                 "name": "Intelligence",
                 "type": "Quality",
                 "value": "3"
-            },
-            {
-                "name": "Assassinate",
-                "type": "Enhancement",
-                "value": "17"
             },
             {
                 "name": "Armor-Piercing",
@@ -273696,11 +273461,6 @@
                 "name": "Fetters of Unreality",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Armor-Piercing",
-                "type": "Insight",
-                "value": "10"
             }
         ],
         "crafting": [
@@ -274684,11 +274444,6 @@
                 "name": "Dodge",
                 "type": "Enhancement",
                 "value": "7"
-            },
-            {
-                "name": "Assassinate",
-                "type": "Enhancement",
-                "value": "8"
             }
         ],
         "crafting": [
@@ -281160,11 +280915,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Assassinate",
-                "type": "Enhancement",
-                "value": "11"
-            },
             {
                 "name": "Deception",
                 "type": "Insight",

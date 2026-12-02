@@ -1,0 +1,51 @@
+effect,revision,item_path,printed,bonus_type,ml,slot,category,catalog_name,item_revision,position,copies
+Armor-Piercing,723380,/page/Item:Ring_of_Power,3,Insight,8,Ring,Finger items,Ring of Power,634252,3,1
+Armor-Piercing,723380,/page/Item:Heavy_Boltslinger,6,Insight,15,Weapon,Repeating Heavy Crossbows,Heavy Boltslinger,666387,1,1
+Armor-Piercing,723380,/page/Item:Gauntlets_of_the_Aggressor,9,Insight,27,Gloves,Hand items,Gauntlets of the Aggressor,631040,1,1
+Armor-Piercing,723380,/page/Item:Legendary_Ring_of_Power,9,Insight,28,Ring,Finger items,Legendary Ring of Power,632756,3,1
+Armor-Piercing,723380,/page/Item:Legendary_Heavy_Boltslinger,10,Insight,28,Weapon,Repeating Heavy Crossbows,Legendary Heavy Boltslinger,666406,1,1
+Armor-Piercing,723380,"/page/Item:Torn,_That_Which_Renders_Despair",10,Insight,28,Weapon,Great Axes,"Torn, That Which Renders Despair",635564,2,1
+Assassinate,612642,/page/Item:Assassin%27s_Kiss,2,Enhancement,7,Weapon,Daggers,Assassin's Kiss,700648,4,1
+Assassinate,612642,/page/Item:Epic_Muffled_Veneer,2,Enhancement,27,Helm,Head items,Epic Muffled Veneer,684812,4,1
+Assassinate,612642,/page/Item:Ring_of_the_Runaway,2,Enhancement,15,Ring,Finger items,Ring of the Runaway,634301,1,1
+Assassinate,612642,/page/Item:Karissa%27s_Goggles,4,Enhancement,4,Goggles,Eye items,Karissa's Goggles,685240,0,1
+Assassinate,612642,/page/Item:Pendant_of_the_Black_Abishai,4,Enhancement,5,Necklace,Neck items,Pendant of the Black Abishai,633902,1,1
+Assassinate,612642,/page/Item:Red_Raptor_Feather,5,Enhancement,7,Trinket,Trinket items,Red Raptor Feather,634163,2,1
+Assassinate,612642,/page/Item:Bracers_of_the_Hidden_Blade,6,Enhancement,10,Bracers,Wrist items,Bracers of the Hidden Blade,628737,1,1
+Assassinate,612642,/page/Item:Epic_Assassin%27s_Kiss,6,Enhancement,26,Weapon,Daggers,Epic Assassin's Kiss,700649,4,1
+Assassinate,612642,/page/Item:Knifepalm,6,Enhancement,10,Gloves,Hand items,Knifepalm,631668,0,1
+Assassinate,612642,/page/Item:Clarissa%27s_Lace_Gloves,7,Enhancement,12,Gloves,Hand items,Clarissa's Lace Gloves,628999,0,1
+Assassinate,612642,/page/Item:Drider%27s_Vision,7,Enhancement,11,Goggles,Eye items,Drider's Vision,707435,0,1
+Assassinate,612642,/page/Item:Dustless_Boots,7,Enhancement,11,Boots,Feet items,Dustless Boots,629684,0,1
+Assassinate,612642,/page/Item:Bracers_of_the_Unseen_Assassin,8,Enhancement,13,Bracers,Wrist items,Bracers of the Unseen Assassin,685048,0,1
+Assassinate,612642,/page/Item:Trapmaker%27s_Mark,8,Enhancement,13,Ring,Finger items,Trapmaker's Mark,638555,3,1
+Assassinate,612642,/page/Item:Epic_Dustless_Boots,11,Enhancement,20,Boots,Feet items,Epic Dustless Boots,630011,0,1
+Assassinate,612642,/page/Item:Epic_Marshreed_Cloak,11,Enhancement,20,Cloak,Back items,Epic Marshreed Cloak,630218,4,1
+Assassinate,612642,/page/Item:Epic_Midnight_Greetings,11,Enhancement,20,Weapon,Kukris,Epic Midnight Greetings,672501,4,1
+Assassinate,612642,/page/Item:Epic_Pendant_of_the_Black_Abishai,11,Enhancement,20,Necklace,Neck items,Epic Pendant of the Black Abishai,658852,2,1
+Assassinate,612642,/page/Item:Whispering_Ring,11,Enhancement,21,Ring,Finger items,Whispering Ring,635803,0,1
+Assassinate,612642,/page/Item:Dark_Diversion,15,Enhancement,26,Necklace,Neck items,Dark Diversion,681138,1,1
+Assassinate,612642,/page/Item:Devilscale_Bracers,15,Enhancement,29,Bracers,Wrist items,Devilscale Bracers,629455,1,1
+Assassinate,612642,/page/Item:Legendary_Bracers_of_the_Hidden_Blade,15,Enhancement,28,Bracers,Wrist items,Legendary Bracers of the Hidden Blade,631878,1,1
+Assassinate,612642,/page/Item:Legendary_Clarissa%27s_Lace_Gloves,15,Enhancement,29,Gloves,Hand items,Legendary Clarissa's Lace Gloves,631939,0,1
+Assassinate,612642,/page/Item:Legendary_Knifepalm,15,Enhancement,29,Gloves,Hand items,Legendary Knifepalm,632515,0,1
+Assassinate,612642,/page/Item:Legendary_Marshreed_Cloak,15,Enhancement,30,Cloak,Back items,Legendary Marshreed Cloak,632597,4,1
+Assassinate,612642,/page/Item:Legendary_Midnight_Greetings,15,Enhancement,30,Weapon,Kukris,Legendary Midnight Greetings,672523,4,1
+Assassinate,612642,/page/Item:Ring_of_the_Silver_Tongue,15,Enhancement,28,Ring,Finger items,Ring of the Silver Tongue,634303,2,1
+Assassinate,612642,/page/Item:Legendary_Bracers_of_the_Unseen_Assassin,16,Enhancement,33,Bracers,Wrist items,Legendary Bracers of the Unseen Assassin,685280,0,1
+Assassinate,612642,/page/Item:Legendary_Dustless_Boots,16,Enhancement,30,Boots,Feet items,Legendary Dustless Boots,632144,0,1
+Assassinate,612642,/page/Item:Legendary_Karissa%27s_Goggles,16,Enhancement,33,Goggles,Eye items,Legendary Karissa's Goggles,685377,0,1
+Assassinate,612642,/page/Item:Legendary_Pendant_of_the_Black_Abishai,16,Enhancement,30,Necklace,Neck items,Legendary Pendant of the Black Abishai,632674,2,1
+Assassinate,612642,/page/Item:Legendary_Trapmaker%27s_Mark,16,Enhancement,33,Ring,Finger items,Legendary Trapmaker's Mark,638545,3,1
+Assassinate,612642,/page/Item:Sapphire_Spyglass,16,Enhancement,29,Trinket,Trinket items,Sapphire Spyglass,634461,3,1
+Assassinate,612642,/page/Item:Legendary_Drider%27s_Vision,17,Enhancement,35,Goggles,Eye items,Legendary Drider's Vision,707439,0,1
+Assassinate,612642,/page/Item:The_Shadow_Flight,17,Enhancement,32,Boots,Feet items,The Shadow Flight,636054,1,1
+Assassinate,612642,/page/Item:Bracers_of_the_Unseen_Assassin,1,Quality,13,Bracers,Wrist items,Bracers of the Unseen Assassin,685048,1,1
+Assassinate,612642,/page/Item:Claws_of_the_Coldlight_Walker,1,Quality,8,Gloves,Hand items,Claws of the Coldlight Walker,685064,1,1
+Assassinate,612642,/page/Item:Piwafwi_of_the_Drow_Assassin,1,Quality,11,Cloak,Back items,Piwafwi of the Drow Assassin,707739,3,1
+Assassinate,612642,/page/Item:Legendary_Bracers_of_the_Unseen_Assassin,3,Quality,33,Bracers,Wrist items,Legendary Bracers of the Unseen Assassin,685280,1,1
+Assassinate,612642,/page/Item:Legendary_Red_Raptor_Feather,3,Quality,31,Trinket,Trinket items,Legendary Red Raptor Feather,632735,1,1
+Assassinate,612642,/page/Item:Masterwork_Gauntlet,3,Quality,32,Gloves,Hand items,Masterwork Gauntlet,633449,1,1
+Assassinate,612642,/page/Item:The_Family%27s_Blessing,3,Quality,29,Necklace,Neck items,The Family's Blessing,681158,0,1
+Assassinate,612642,/page/Item:Legendary_Claws_of_the_Coldlight_Walker,4,Quality,34,Gloves,Hand items,Legendary Claws of the Coldlight Walker,685286,1,1
+Assassinate,612642,/page/Item:Legendary_Piwafwi_of_the_Drow_Assassin,4,Quality,35,Cloak,Back items,Legendary Piwafwi of the Drow Assassin,707738,3,1
