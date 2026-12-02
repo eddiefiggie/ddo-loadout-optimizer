@@ -203,6 +203,8 @@ def _fixed_item_effects(filename):
             key = (row["item_path"], int(row["ml"]), row["category"], row["catalog_name"], row["slot"])
             if row["effect"] in {"Deathblock", "Immunity to Fear", "Metalline"} and row["printed"] == row["ml"]:
                 grant = {"name": row["effect"], "type": "Bool", "value": 1}
+            elif row["effect"] == "Doubleshot" and row["bonus_type"] in {"Enhancement", "Insight", "Quality", "Profane"}:
+                grant = {"name": "Doubleshot", "type": row["bonus_type"], "value": row["printed"]}
             elif row["effect"] == "Bleeding" and row["printed"] in {"2", "3", "4", "5", "6", "7"}:
                 grant = {"name": "Bleeding", "type": "Bool", "value": 1}
             elif row["effect"] == "Good Luck" and row["printed"] in {"1", "2", "3", "4", "5"}:
@@ -225,7 +227,8 @@ def apply(raw_items, shard: dict, switched=SWITCHED):
     stats = {"families": list(switched), "records": 0, "kept_whole": 0, "replaced": 0, "added": 0,
              "unchanged": 0, "problems": []}
     out = []
-    fixed_item_layers = (_fixed_item_effects("ranked_bleeding.csv"),
+    fixed_item_layers = (_fixed_item_effects("fixed_doubleshot.csv"),
+                         _fixed_item_effects("ranked_bleeding.csv"),
                          _fixed_item_effects("fear_metalline.csv"),
                          _fixed_item_effects("defensive_effects.csv"))
     tiers = _charge_tiers()
@@ -249,7 +252,9 @@ def apply(raw_items, shard: dict, switched=SWITCHED):
                 continue
             affixes = list(it.get("affixes") or [])
             for pos, grant in sorted(placements, key=lambda pair: pair[0]):
-                if not 0 <= pos <= len(affixes) or any(a["name"] == grant["name"] for a in affixes):
+                if not 0 <= pos <= len(affixes) or any(
+                        a["name"] == grant["name"] and (grant["name"] != "Doubleshot" or a["type"] == grant["type"])
+                        for a in affixes):
                     raise ValueError(f"Recheck {grant['name']} placement on {it['name']}")
                 affixes.insert(pos, grant.copy())
             it = dict(it, affixes=affixes)

@@ -13774,11 +13774,6 @@
                 "value": "3"
             },
             {
-                "name": "Doubleshot",
-                "type": "Insight",
-                "value": "5"
-            },
-            {
                 "name": "Cannith Combat Infusion",
                 "type": "Bool",
                 "value": 1
@@ -15144,16 +15139,6 @@
                 "name": "Deadly",
                 "type": "Quality",
                 "value": "1"
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "3"
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Insight",
-                "value": "2"
             }
         ],
         "crafting": [
@@ -16998,11 +16983,6 @@
                 "name": "Dexterity",
                 "type": "Enhancement",
                 "value": "9"
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Insight",
-                "value": "3"
             },
             {
                 "name": "Dodge",
@@ -28192,11 +28172,6 @@
                 "value": 1
             },
             {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "4"
-            },
-            {
                 "name": "Keen",
                 "type": "Bool",
                 "value": 1
@@ -28232,11 +28207,6 @@
                 "value": 1
             },
             {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "4"
-            },
-            {
                 "name": "Keen",
                 "type": "Bool",
                 "value": 1
@@ -28272,11 +28242,6 @@
                 "value": 1
             },
             {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "5"
-            },
-            {
                 "name": "Keen",
                 "type": "Bool",
                 "value": 1
@@ -28312,11 +28277,6 @@
                 "value": 1
             },
             {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "5"
-            },
-            {
                 "name": "Keen",
                 "type": "Bool",
                 "value": 1
@@ -28352,11 +28312,6 @@
                 "value": 1
             },
             {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "6"
-            },
-            {
                 "name": "Keen",
                 "type": "Bool",
                 "value": 1
@@ -28392,11 +28347,6 @@
                 "value": 1
             },
             {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "6"
-            },
-            {
                 "name": "Keen",
                 "type": "Bool",
                 "value": 1
@@ -28432,11 +28382,6 @@
                 "value": 1
             },
             {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "7"
-            },
-            {
                 "name": "Keen",
                 "type": "Bool",
                 "value": 1
@@ -28472,11 +28417,6 @@
                 "value": 1
             },
             {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "7"
-            },
-            {
                 "name": "Keen",
                 "type": "Bool",
                 "value": 1
@@ -28512,11 +28452,6 @@
                 "value": 1
             },
             {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "8"
-            },
-            {
                 "name": "Keen",
                 "type": "Bool",
                 "value": 1
@@ -28552,11 +28487,6 @@
                 "value": 1
             },
             {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "8"
-            },
-            {
                 "name": "Keen",
                 "type": "Bool",
                 "value": 1
@@ -28592,11 +28522,6 @@
                 "value": 1
             },
             {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "3"
-            },
-            {
                 "name": "Keen",
                 "type": "Bool",
                 "value": 1
@@ -28630,11 +28555,6 @@
                 "name": "Critical Befouling",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "3"
             },
             {
                 "name": "Keen",
@@ -30810,11 +30730,6 @@
                 "value": "15"
             },
             {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "4"
-            },
-            {
                 "name": "Constitution",
                 "type": "Enhancement",
                 "value": "6"
@@ -30846,11 +30761,6 @@
                 "value": "17"
             },
             {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "5"
-            },
-            {
                 "name": "Constitution",
                 "type": "Enhancement",
                 "value": "8"
@@ -30880,11 +30790,6 @@
                 "name": "Light Absorption",
                 "type": "Enhancement",
                 "value": "18"
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "6"
             },
             {
                 "name": "Constitution",
@@ -30919,11 +30824,6 @@
                 "value": "20"
             },
             {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "7"
-            },
-            {
                 "name": "Constitution",
                 "type": "Enhancement",
                 "value": "11"
@@ -30954,11 +30854,6 @@
                 "name": "Light Absorption",
                 "type": "Enhancement",
                 "value": "21"
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "8"
             },
             {
                 "name": "Constitution",
@@ -30993,11 +30888,6 @@
                 "value": "23"
             },
             {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "9"
-            },
-            {
                 "name": "Constitution",
                 "type": "Enhancement",
                 "value": "14"
@@ -31028,11 +30918,6 @@
                 "name": "Light Absorption",
                 "type": "Enhancement",
                 "value": "24"
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "10"
             },
             {
                 "name": "Constitution",
@@ -31067,11 +30952,6 @@
                 "value": "12"
             },
             {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "2"
-            },
-            {
                 "name": "Constitution",
                 "type": "Enhancement",
                 "value": "3"
@@ -31101,11 +30981,6 @@
                 "name": "Light Absorption",
                 "type": "Enhancement",
                 "value": "14"
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "3"
             },
             {
                 "name": "Constitution",
@@ -31704,16 +31579,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Doubleshot",
-                "type": "Quality",
-                "value": "1"
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Insight",
-                "value": "2"
-            },
             {
                 "name": "Tendon Slice",
                 "type": "Untyped",
@@ -33211,11 +33076,6 @@
                 "value": 1
             },
             {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "8"
-            },
-            {
                 "name": "Keen",
                 "type": "Bool",
                 "value": 1
@@ -33353,11 +33213,6 @@
                 "name": "Marksmanship",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Insight",
-                "value": "2"
             }
         ],
         "crafting": [
@@ -49886,11 +49741,6 @@
                 "value": 1
             },
             {
-                "name": "Doubleshot",
-                "type": "Profane",
-                "value": "3"
-            },
-            {
                 "name": "Deception",
                 "type": "Insight",
                 "value": "6"
@@ -55543,11 +55393,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "5"
-            },
             {
                 "name": "Ranged Power",
                 "type": "Enhancement",
@@ -65737,11 +65582,6 @@
     {
         "affixes": [
             {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "8"
-            },
-            {
                 "name": "Ranged Power",
                 "type": "Enhancement",
                 "value": "4"
@@ -73556,11 +73396,6 @@
                 "name": "Deception",
                 "type": "Insight",
                 "value": "4"
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "8"
             }
         ],
         "ml": 20,
@@ -81268,11 +81103,6 @@
                 "value": 1
             },
             {
-                "name": "Doubleshot",
-                "type": "Insight",
-                "value": "3"
-            },
-            {
                 "name": "Distant Diversion",
                 "type": "Insight",
                 "value": "7"
@@ -81310,11 +81140,6 @@
                 "name": "Piercing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Insight",
-                "value": "3"
             },
             {
                 "name": "Distant Diversion",
@@ -99569,11 +99394,6 @@
     {
         "affixes": [
             {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "4"
-            },
-            {
                 "name": "Sight Beyond Sight",
                 "type": "Bool",
                 "value": 1
@@ -104882,11 +104702,6 @@
                 "value": "9"
             },
             {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "8"
-            },
-            {
                 "name": "Diplomacy",
                 "type": "Insight",
                 "value": "9"
@@ -108033,11 +107848,6 @@
                 "name": "Accuracy",
                 "type": "Competence",
                 "value": "21"
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Insight",
-                "value": "4"
             }
         ],
         "crafting": [
@@ -117077,11 +116887,6 @@
     {
         "affixes": [
             {
-                "name": "Doubleshot",
-                "type": "Quality",
-                "value": "1"
-            },
-            {
                 "name": "Magical Sheltering",
                 "type": "Insight",
                 "value": "5"
@@ -122556,16 +122361,6 @@
                 "name": "Deadly",
                 "type": "Quality",
                 "value": "3"
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "9"
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Insight",
-                "value": "5"
             }
         ],
         "crafting": [
@@ -123356,11 +123151,6 @@
                 "name": "Dexterity",
                 "type": "Enhancement",
                 "value": "14"
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Insight",
-                "value": "5"
             },
             {
                 "name": "Dodge",
@@ -130304,16 +130094,6 @@
     {
         "affixes": [
             {
-                "name": "Doubleshot",
-                "type": "Quality",
-                "value": "3"
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Insight",
-                "value": "5"
-            },
-            {
                 "name": "Tendon Slice",
                 "type": "Untyped",
                 "value": "12"
@@ -130737,11 +130517,6 @@
                 "name": "Greater Marksmanship",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Insight",
-                "value": "5"
             }
         ],
         "crafting": [
@@ -150390,11 +150165,6 @@
     {
         "affixes": [
             {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "9"
-            },
-            {
                 "name": "Sight Beyond Sight",
                 "type": "Bool",
                 "value": 1
@@ -159193,11 +158963,6 @@
     {
         "affixes": [
             {
-                "name": "Doubleshot",
-                "type": "Quality",
-                "value": "3"
-            },
-            {
                 "name": "Magical Sheltering",
                 "type": "Insight",
                 "value": "18"
@@ -165288,16 +165053,6 @@
     {
         "affixes": [
             {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "9"
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Insight",
-                "value": "5"
-            },
-            {
                 "name": "Accuracy",
                 "type": "Competence",
                 "value": "23"
@@ -166222,11 +165977,6 @@
     {
         "affixes": [
             {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "8"
-            },
-            {
                 "name": "Speed",
                 "type": "Enhancement",
                 "value": "30"
@@ -166302,11 +166052,6 @@
                 "name": "Doublestrike",
                 "type": "Enhancement",
                 "value": "16"
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "9"
             },
             {
                 "name": "Search",
@@ -171261,11 +171006,6 @@
                 "value": "3"
             },
             {
-                "name": "Doubleshot",
-                "type": "Quality",
-                "value": "3"
-            },
-            {
                 "name": "Greater Marksmanship",
                 "type": "Bool",
                 "value": 1
@@ -174925,11 +174665,6 @@
                 "name": "Dodge",
                 "type": "Insight",
                 "value": "6"
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "8"
             },
             {
                 "name": "Distant Diversion",
@@ -180705,11 +180440,6 @@
                 "value": 1
             },
             {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "8"
-            },
-            {
                 "name": "Doublestrike",
                 "type": "Enhancement",
                 "value": "15"
@@ -184674,21 +184404,6 @@
     {
         "affixes": [
             {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "9"
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Insight",
-                "value": "5"
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Quality",
-                "value": "3"
-            },
-            {
                 "name": "Greater Marksmanship",
                 "type": "Bool",
                 "value": 1
@@ -185996,11 +185711,6 @@
                 "value": 1
             },
             {
-                "name": "Doubleshot",
-                "type": "Insight",
-                "value": "4"
-            },
-            {
                 "name": "Distant Diversion",
                 "type": "Insight",
                 "value": "10"
@@ -186038,11 +185748,6 @@
                 "name": "Piercing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Insight",
-                "value": "4"
             },
             {
                 "name": "Distant Diversion",
@@ -187915,11 +187620,6 @@
                 "name": "Armor-Piercing",
                 "type": "Insight",
                 "value": "10"
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Insight",
-                "value": "5"
             }
         ],
         "crafting": [
@@ -189367,11 +189067,6 @@
                 "value": "2"
             },
             {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "8"
-            },
-            {
                 "name": "Dodge",
                 "type": "Insight",
                 "value": "6"
@@ -189843,11 +189538,6 @@
                 "name": "Reflex Save",
                 "type": "Resistance",
                 "value": "11"
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "8"
             }
         ],
         "crafting": [
@@ -190909,11 +190599,6 @@
                 "name": "Greater Marksmanship",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Insight",
-                "value": "5"
             },
             {
                 "name": "Wind Through The Trees",
@@ -210005,11 +209690,6 @@
                 "value": 1
             },
             {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "2"
-            },
-            {
                 "name": "Deadly",
                 "type": "Competence",
                 "value": "3"
@@ -210093,16 +209773,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "2"
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Insight",
-                "value": "1"
-            },
             {
                 "name": "Accuracy",
                 "type": "Competence",
@@ -214987,11 +214657,6 @@
     {
         "affixes": [
             {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "5"
-            },
-            {
                 "name": "Speed",
                 "type": "Enhancement",
                 "value": "25"
@@ -215394,11 +215059,6 @@
                 "name": "Doublestrike",
                 "type": "Enhancement",
                 "value": "10"
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "6"
             },
             {
                 "name": "Search",
@@ -238147,11 +237807,6 @@
                 "value": "2"
             },
             {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "4"
-            },
-            {
                 "name": "Distant Diversion",
                 "type": "Enhancement",
                 "value": "9"
@@ -251542,11 +251197,6 @@
                 "value": 1
             },
             {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "5"
-            },
-            {
                 "name": "Doublestrike",
                 "type": "Enhancement",
                 "value": "9"
@@ -260457,21 +260107,6 @@
     {
         "affixes": [
             {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "4"
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Insight",
-                "value": "2"
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Quality",
-                "value": "1"
-            },
-            {
                 "name": "Marksmanship",
                 "type": "Bool",
                 "value": 1
@@ -262155,11 +261790,6 @@
                 "name": "Doublestrike",
                 "type": "Insight",
                 "value": "8"
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Insight",
-                "value": "5"
             }
         ],
         "artifact": true,
@@ -269452,11 +269082,6 @@
                 "name": "Doublestrike",
                 "type": "Insight",
                 "value": "8"
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Insight",
-                "value": "5"
             }
         ],
         "artifact": true,
@@ -271128,11 +270753,6 @@
                 "value": 1
             },
             {
-                "name": "Doubleshot",
-                "type": "Insight",
-                "value": "2"
-            },
-            {
                 "name": "Distant Diversion",
                 "type": "Insight",
                 "value": "4"
@@ -271169,11 +270789,6 @@
                 "name": "Piercing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Insight",
-                "value": "2"
             },
             {
                 "name": "Distant Diversion",
@@ -275096,11 +274711,6 @@
                 "value": 1
             },
             {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "5"
-            },
-            {
                 "name": "Keen",
                 "type": "Bool",
                 "value": 1
@@ -275122,11 +274732,6 @@
                 "name": "Poison",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "5"
             },
             {
                 "name": "Keen",
@@ -275152,11 +274757,6 @@
                 "value": 1
             },
             {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "6"
-            },
-            {
                 "name": "Keen",
                 "type": "Bool",
                 "value": 1
@@ -275178,11 +274778,6 @@
                 "name": "Poison",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "8"
             },
             {
                 "name": "Keen",
@@ -275208,11 +274803,6 @@
                 "value": 1
             },
             {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "8"
-            },
-            {
                 "name": "Keen",
                 "type": "Bool",
                 "value": 1
@@ -275234,11 +274824,6 @@
                 "name": "Poison",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "9"
             },
             {
                 "name": "Keen",
@@ -275758,16 +275343,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "9"
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Insight",
-                "value": "5"
-            },
             {
                 "name": "Greater Marksmanship",
                 "type": "Bool",
@@ -276813,11 +276388,6 @@
                 "name": "Armor-Piercing",
                 "type": "Insight",
                 "value": "6"
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Insight",
-                "value": "3"
             }
         ],
         "crafting": [
@@ -278281,11 +277851,6 @@
                 "value": "12"
             },
             {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "8"
-            },
-            {
                 "name": "Magical Sheltering",
                 "type": "Enhancement",
                 "value": "34"
@@ -279033,11 +278598,6 @@
                 "name": "Improved Deception",
                 "type": "Enhancement",
                 "value": "7"
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "3"
             },
             {
                 "name": "Dodge",
@@ -280110,11 +279670,6 @@
                 "name": "Reflex Save",
                 "type": "Resistance",
                 "value": "7"
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "5"
             }
         ],
         "crafting": [
@@ -282280,11 +281835,6 @@
     {
         "affixes": [
             {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "8"
-            },
-            {
                 "name": "Deception",
                 "type": "Insight",
                 "value": "5"
@@ -282367,11 +281917,6 @@
                 "name": "Relentless Fury",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Doubleshot",
-                "type": "Enhancement",
-                "value": "8"
             },
             {
                 "name": "Tendon Slice",

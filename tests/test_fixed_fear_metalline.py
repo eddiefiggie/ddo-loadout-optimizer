@@ -52,3 +52,26 @@ def test_ranked_bleeding_excludes_parent_paths_and_preserves_boolean_grants():
         assert all(all(a["name"] != "Bleeding" for a in i["affixes"]) for i in hosts)
         counts[int(r["printed"])] += len(hosts)
     assert counts == {2: 13, 3: 16, 4: 15, 5: 7, 6: 25, 7: 2}
+
+
+def test_doubleshot_typed_placements_and_copy_counts():
+    seed = Path(harvest.SHARD_PATH).parent
+    raw = json.loads((seed / "raw/gearplanner_items.json").read_text())
+    meta = json.loads((seed / "wiki_item_meta.json").read_text())["records"]
+    groups = defaultdict(list)
+    for i in raw:
+        groups[i["url"], i["ml"], i["type"], i["name"], i["slot"]].append(i)
+    layers = harvest._fixed_item_effects("fixed_doubleshot.csv")
+    counts = Counter()
+    with (seed / "fixed_doubleshot.csv").open(newline="") as stream:
+        for r in csv.DictReader(stream):
+            name, ml, typ = r["catalog_name"], int(r["ml"]), r["bonus_type"]
+            key = r["item_path"], ml, r["category"], name, r["slot"]
+            items = groups[key]
+            assert len(items) == int(r["copies"]) > 0
+            assert meta[name]["revid"] == int(r["item_revision"])
+            assert r["category_ml"] == ("-" if typ == "Insight" else str(ml))
+            assert all(not any(a["name"] == "Doubleshot" and a["type"] == typ for a in i["affixes"]) for i in items)
+            assert (int(r["position"]), {"name": "Doubleshot", "type": typ, "value": r["printed"]}) in layers[key]
+            counts[typ] += len(items)
+    assert counts == {"Enhancement": 57, "Insight": 26, "Quality": 7, "Profane": 1}
