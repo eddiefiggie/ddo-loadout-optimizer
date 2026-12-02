@@ -21,7 +21,14 @@ def fixture(entries=ENTRIES, page=''):
     pages = {D.PAGE: {'title': D.PAGE, 'revid': 720202, 'wikitext': page},
              D.TEMPLATE: {'title': D.TEMPLATE, 'revid': 723530, 'wikitext': template}}
     catalog = _comparison_catalog()
-    return pages, {name: catalog[name] for name in NAMES}
+    # Historical planner-side input for the comparison parser; the heroic
+    # production definition is now owned by the Wiki catalog.
+    heroic = [{'threshold': 3, 'affixes': [
+        {'name': CRITICAL, 'type': 'Artifact', 'value': '1'},
+        {'name': 'Rune Arm DCs', 'type': 'Artifact', 'value': '2'},
+        {'name': 'Repair Amplification', 'type': 'Artifact', 'value': '10'},
+    ]}]
+    return pages, {NAMES[0]: heroic, NAMES[1]: catalog[NAMES[1]]}
 
 
 def test_both_retained_paragraphs_compare_exactly_at_three_pieces():
