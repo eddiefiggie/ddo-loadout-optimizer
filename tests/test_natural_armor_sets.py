@@ -103,7 +103,7 @@ def test_percentage_and_conditional_natural_armor_remain_quarantined():
 def mutations():
     for kind in ['empty', 'missing set', 'missing line', 'duplicate', 'value', 'threshold',
                  'type', 'stat', 'percent', 'upstream repair', 'extra set', 'extra AC', 'extra composite']:
-        raw = SC.load_raw()
+        raw = catalog_rows()
         tier = raw['Might of the Abishai'][0]
         a = next(a for a in tier['affixes'] if a['name'] == 'Armor Class')
         if kind == 'empty': raw.clear()
@@ -123,14 +123,16 @@ def mutations():
 
 
 def test_catalog_load_guard_rejects_every_source_mutation_including_zero_and_restores():
-    # Public file-loading entry point used by shared consumers, not only a helper.
+    # Historical planner mutations cannot override the Wiki-owned definitions.
     with tempfile.TemporaryDirectory() as td:
         p = Path(td) / 'sets.json'
         for kind, raw in mutations():
             p.write_text(json.dumps(raw))
-            rejects(lambda: SC.load_catalog(str(p)))
-        p.write_text(json.dumps(SC.load_raw()))
-        assert ac_rows(SC.load_catalog(str(p))['Might of the Abishai']) == expected('Might of the Abishai')
+            if kind in ('extra set', 'extra composite'):
+                rejects(lambda: SC.load_catalog(str(p)))
+            else:
+                for name in NAMES:
+                    assert ac_rows(SC.load_catalog(str(p))[name]) == expected(name)
 
 
 def test_comparison_cli_requires_complete_review_in_both_modes():
@@ -199,3 +201,20 @@ def test_unrelated_sets_and_crafting_consumers_preserve_their_catalog_definition
     assert set(NAMES).isdisjoint(membership.build_membership_set_defs(cat))
     data = json.loads((ROOT / 'web/data/items.json').read_text())
     assert set(NAMES).isdisjoint(t['set'] for t in data['dino_sets'])
+
+
+def test_abishai_fixed_members_match_complete_wiki_tier_categories():
+    data = json.loads((ROOT / 'web/data/items.json').read_text())
+    ordinary = {f'{slot}_of_the_{color}_Abishai'
+                for slot in ('Belt', 'Pendant', 'Ring')
+                for color in ('Black', 'Blue', 'Green', 'Red', 'White')}
+    ordinary.update(('Boots_of_Corrosion', 'Charged_Gauntlets', 'Envenomed_Cloak',
+                     'Helm_of_Frost', 'Scorched_Bracers'))
+    for prefix, name in zip(('', 'Epic_', 'Legendary_'), NAMES[:3]):
+        expected_paths = {prefix + path for path in ordinary}
+        if prefix == 'Legendary_':
+            expected_paths.add('Perfected_Charged_Gauntlets')
+        paths = [i['wiki_url'].split('/page/Item:')[1] for i in data['items']
+                 if any(s['set'] == name for s in i.get('set_bonus', []))]
+        assert sorted(paths) == sorted(expected_paths)
+        assert name not in SC.load_raw()
