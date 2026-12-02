@@ -1105,5 +1105,61 @@
     "piece_bonuses": {
       "2 Pieces": "+10 Competence bonus to Ranged Alacrity"
     }
+  },
+  "Arcsteel Battlemage": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "3 Pieces": "+25 Artifact bonus to Magnetism; +25 Artifact bonus to Combustion; +25 Artifact bonus to Impulse; +25 Artifact bonus to Reconstruction; +5 Artifact bonus to Lightning Lore; +5 Artifact bonus to Fire Lore; +5 Artifact bonus to Kinetic Lore; +5 Artifact bonus to Repair Lore; +1 Artifact bonus to Intelligence; +1 Artifact bonus to Spell Focus Mastery"
+    }
+  },
+  "Legendary Arcsteel Battlemage": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "3 Pieces": "+30 Artifact bonus to Magnetism; +30 Artifact bonus to Combustion; +30 Artifact bonus to Impulse; +30 Artifact bonus to Reconstruction; +6 Artifact bonus to Lightning Lore; +6 Artifact bonus to Fire Lore; +6 Artifact bonus to Kinetic Lore; +6 Artifact bonus to Repair Lore; +3 Artifact bonus to Intelligence; +3 Artifact bonus to Spell Focus Mastery"
+    }
+  },
+  "Dreadkeeper": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "3 Pieces": "+25 Artifact bonus to Nullification; +25 Artifact bonus to Impulse; +5 Artifact bonus to Void Lore; +5 Artifact bonus to Kinetic Lore; +2 Artifact bonus to Intelligence; +10 Artifact bonus to Physical Sheltering; +1 Artifact bonus to Spell Focus Mastery; +25 Artifact bonus to Poison Spell Power; +5% Artifact bonus to Poison Lore"
+    }
+  },
+  "Legendary Dreadkeeper": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "3 Pieces": "+30 Artifact bonus to Nullification; +30 Artifact bonus to Impulse; +6 Artifact bonus to Void Lore; +6 Artifact bonus to Kinetic Lore; +3 Artifact bonus to Intelligence; +20 Artifact bonus to Physical Sheltering; +3 Artifact bonus to Spell Focus Mastery; +30 Artifact bonus to Poison Spell Power; +6% Artifact bonus to Poison Lore"
+    }
+  },
+  "Feywild Dreamer": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "3 Pieces": "+25 Artifact bonus to Resonance; +25 Artifact bonus to Impulse; +25 Artifact bonus to Radiance; +25 Artifact bonus to Corrosion; +5 Artifact bonus to Sonic Lore; +5 Artifact bonus to Kinetic Lore; +5 Artifact bonus to Radiance Lore; +5 Artifact bonus to Acid Lore; +2 Artifact bonus to Charisma; +1 Artifact bonus to Spell Focus Mastery"
+    }
+  },
+  "Legendary Feywild Dreamer": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "3 Pieces": "+30 Artifact bonus to Resonance; +30 Artifact bonus to Impulse; +30 Artifact bonus to Radiance; +30 Artifact bonus to Corrosion; +6 Artifact bonus to Sonic Lore; +6 Artifact bonus to Kinetic Lore; +6 Artifact bonus to Radiance Lore; +6 Artifact bonus to Acid Lore; +3 Artifact bonus to Charisma; +3 Artifact bonus to Spell Focus Mastery"
+    }
+  },
+  "Flamecleansed Fury": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "3 Pieces": "+25 Artifact bonus to Combustion; +25 Artifact bonus to Impulse; +25 Artifact bonus to Radiance; +25 Artifact bonus to Devotion; +5 Artifact bonus to Fire Lore; +5 Artifact bonus to Kinetic Lore; +5 Artifact bonus to Radiance Lore; +5 Artifact bonus to Healing Lore; +2 Artifact bonus to Wisdom; +2 Artifact bonus to Charisma; +1 Artifact bonus to Spell Focus Mastery"
+    }
+  },
+  "Legendary Flamecleansed Fury": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "3 Pieces": "+30 Artifact bonus to Combustion; +30 Artifact bonus to Impulse; +30 Artifact bonus to Radiance; +30 Artifact bonus to Devotion; +6 Artifact bonus to Fire Lore; +6 Artifact bonus to Kinetic Lore; +6 Artifact bonus to Radiance Lore; +6 Artifact bonus to Healing Lore; +3 Artifact bonus to Wisdom; +3 Artifact bonus to Charisma; +3 Artifact bonus to Spell Focus Mastery"
+    }
   }
 }

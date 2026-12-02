@@ -45,7 +45,7 @@ RETAINED = ['Blighted Lore', 'Frozen Thunderstorm Lore', 'Moonlit Haunt Lore', '
 OTHER_LORES = {
     'acid lore', 'fire lore', 'ice lore', 'cold lore', 'lightning lore',
     'healing lore', 'kinetic lore', 'radiance lore', 'repair lore', 'sonic lore',
-    'void lore', 'negative lore', 'spell lore', 'universal spell lore',
+    'void lore', 'negative lore', 'poison lore', 'spell lore', 'universal spell lore',
     'arcane lore', 'laceration lore',
 }
 

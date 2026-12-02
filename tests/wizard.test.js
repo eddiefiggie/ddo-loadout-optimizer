@@ -413,17 +413,16 @@ test("U5 pickerVocabulary (wizard) delegates to the shared builder", () => {
 
 // ---- composable preset bundles (gear-planner style) ------------------------
 
-/** #507 — how many records carry each name as an AFFIX. `vocab.known` cannot
- *  answer this: it is built from `metadata.affix_registry`, which carries
- *  provenance labels for enchantments that expand away, so a name with zero
- *  carriers is "known". Counting the real population is the only way to tell a
- *  live target from a dead one. */
+/** #507 — count gear records that supply each target directly or through a
+ * parsed set threshold. The picker registry also contains expanded-away names. */
 function affixCarrierCounts(data) {
   const counts = Object.create(null);
   for (const rec of data.items || []) {
-    for (const a of rec.affixes || []) {
-      if (a && a.name) counts[a.name] = (counts[a.name] || 0) + 1;
+    const names = new Set((rec.affixes || []).map(a => a.name));
+    for (const tier of rec.parsed_set_bonuses || []) {
+      for (const affix of tier.affixes || []) names.add(affix.stat);
     }
+    for (const name of names) if (name) counts[name] = (counts[name] || 0) + 1;
   }
   return counts;
 }
