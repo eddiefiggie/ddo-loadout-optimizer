@@ -2101,6 +2101,8 @@ function originExclusionView(exclusions) {
 }
 
 function buildModel(variants, query, dinoInserts = [], nearlyComplete = [], viktranium = [], seal = [], membershipSetDefs = {}, legendaryGreenSteel = [], augmentSetDefs = {}, utilityCountingSet = null, nearlyCompletePerItem = {}, essenceCrafting = [], slavers = []) {
+  const tierCleanup = (typeof window !== "undefined" && window.DatasetNormalizer || require("./dataset.js")).retireMetadataTargets(query);
+  if (tierCleanup.notice) query = { ...query, ...tierCleanup.changes };
   // Both seal stations require raid access; a few Viktranium recipes also
   // require raid-only materials even at the accessible wilderness station.
   if (query.excludeRaidGear === true) {

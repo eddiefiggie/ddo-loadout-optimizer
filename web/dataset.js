@@ -623,6 +623,51 @@ function installCrossAdd(map) {
   }
 }
 
+const UPGRADE_TIER_MARKER = "Upgradeable - Tier";
+const RETIRED_METADATA = new Map([
+  ["upgradeable - tier", UPGRADE_TIER_MARKER],
+  ["votau", "VotAU"],
+]);
+
+function metadataLabel(name) {
+  return typeof name === "string" && RETIRED_METADATA.get(name.trim().toLowerCase());
+}
+
+// Only active settings pass through here. Saved snapshots keep their original solve.
+function retireMetadataTargets(settings) {
+  const changes = {};
+  const removals = new Map();
+  function keep(name, role) {
+    const label = metadataLabel(name);
+    if (!label) return true;
+    if (!removals.has(label)) removals.set(label, new Set());
+    removals.get(label).add(role);
+    return false;
+  }
+  for (const key of ["priorities", "targets", "affixes"]) {
+    const list = settings[key];
+    if (!Array.isArray(list)) continue;
+    const kept = list.filter(name => keep(name, "priority"));
+    if (kept.length !== list.length) changes[key] = kept;
+  }
+  for (const [key, role] of [["targetFloors", "minimum"], ["floors", "minimum"],
+    ["targetCaps", "maximum"], ["caps", "maximum"], ["userCaps", "maximum"],
+    ["declaredCredits", "credit"], ["credits", "credit"]]) {
+    const map = settings[key];
+    if (!map) continue;
+    const entries = Object.entries(map);
+    const kept = entries.filter(([name, row]) => keep(role === "credit" ? row && row.stat : name, role));
+    if (kept.length === entries.length) continue;
+    changes[key] = Array.isArray(map) ? kept.map(([, row]) => row) : Object.fromEntries(kept);
+  }
+  const notice = [...removals].map(([name, roles]) =>
+    'Removed “' + name + '” from active settings (' + [...roles].join(", ") + ').').join(" ");
+  const needsPriority = ["priorities", "affixes", "targets"].some(key =>
+    Array.isArray(changes[key]) && changes[key].length === 0);
+  const prompt = needsPriority ? " Choose a new priority before solving." : "";
+  return {changes, notice: notice ? notice + prompt + " Your saved result is unchanged." : null};
+}
+
 /** Walk a loaded dataset once, normalizing every item[] variant in place, and
  *  return the same dataset object (for convenient chaining). Also installs the
  *  stacking-equivalence map from `metadata.stacking_equivalence` so the solver's
@@ -687,6 +732,13 @@ function normalizeDataset(dataset) {
     const twin = twinIdentity[it.source_item] || twinIdentity[it.variant_id];
     if (twin) it.block_identity = twin;
     normalizeItem(it);
+    // Only live catalog items take this path. Historical embedded variants use
+    // normalizeItem directly, retaining exactly what the old result reported.
+    const headings = (it.affixes || []).filter(a => a.name === UPGRADE_TIER_MARKER);
+    if (headings.length) {
+      it.upgrade_tiers = headings.map(a => a.value);
+      it.affixes = it.affixes.filter(a => a.name !== UPGRADE_TIER_MARKER);
+    }
   }
   // #253 — the set-definition channels carry the same legacy-shaped tier affixes
   // as parsed_set_bonuses (the membership self-seed and the set-augment family in
@@ -1580,6 +1632,9 @@ function buildPickerVocabulary(dataset) {
   }
   const labelMap = {};
   for (const key of labelKeys) labelMap[key] = provenanceLabels[key].to.slice();
+  for (const names of [suggest, known, magnitude, presence, untypedOnly]) {
+    for (const name of RETIRED_METADATA.values()) names.delete(name);
+  }
   return { suggestions: [...suggest].sort(), known, canonical, presence, magnitude, untypedOnly,
            utilityCounting, utilityNotCounted,
            // #348 (U3) — the container's default contents AND order, derived from
@@ -1654,6 +1709,7 @@ function retiredLabelFor(vocab, name) {
  *  started spelling one enchantment the way this build already scored it, so the
  *  priority keeps working and only its name changed. Say that. */
 function retiredLabelMessage(vocab, name) {
+  if (metadataLabel(name)) return metadataLabel(name) + " is item metadata and cannot be ranked.";
   const to = retiredLabelFor(vocab, name);
   return to ? `"${name}" is now recorded as ${to.join(", ")} — same enchantment, ` +
     `new name, so rank ${to.length > 1 ? "those" : "that"} instead.` : null;
@@ -1694,6 +1750,10 @@ function migratePriorities(priorities, vocab) {
   const known = (vocab && vocab.known instanceof Set) ? vocab.known : null;
   const canonicalFn = (vocab && typeof vocab.canonical === "function") ? vocab.canonical : null;
   for (const p of (Array.isArray(priorities) ? priorities : [])) {
+    if (metadataLabel(p)) {
+      retired.push({ from: p, to: [] });
+      continue;
+    }
     let to = expandedAwayFor(vocab, p);
     // #381 — a RETIRED label: upstream adopted one of the build's folds, so the
     // engraved name stopped arriving and left the vocabulary while the points
@@ -1777,6 +1837,11 @@ function migrationMessage(substitutions, droppedBounds, droppedCredits, opts) {
  *  was consumed — the game data simply renamed one enchantment onto the base stat
  *  this build was already scoring it as. */
 function _retiredSentence(retired) {
+  if (retired.some(s => metadataLabel(s.from))) {
+    const other = retired.filter(s => !metadataLabel(s.from));
+    return retired.filter(s => metadataLabel(s.from)).map(s => metadataLabel(s.from) + " is item metadata and has been removed from your ranking.").join(" ") +
+      (other.length ? " " + _retiredSentence(other) : "");
+  }
   const parts = retired.map((s) => `"${s.from}" -> ${s.to.join(", ")}`);
   const many = parts.length > 1;
   return `This character ranked ${many ? "names" : "a name"} the game data no longer ` +
@@ -1897,11 +1962,11 @@ function migrateCredits(credits, vocab) {
 // Browser: expose a global so app.js can normalize the fetched dataset without a
 // module system. Node: CommonJS export for the tests + parity harness.
 if (typeof window !== "undefined") {
-  window.DatasetNormalizer = { COMPOSITE_COMPONENTS, COMPOSITE_COMPONENT_TYPES, companionHintFor, COMPANION_STATS, familyHintFor, AFFIX_FAMILIES, familyCarrierCounts, normalizeDataset, normalizeItem, normalizeAffix, isNoiseAffix, parseAffixValue, buildPickerVocabulary, presenceWordCapCasualties, migrateLoadout, expandedAwayFor, expandedAwayMessage, migratePriorities, migrationMessage, migrateCredits, compoundSpellTargets, isProvenanceLabel, retiredLabelFor, retiredLabelMessage, PROVENANCE_LABEL_FALLBACK, EXPANDED_AWAY_FALLBACK };
+  window.DatasetNormalizer = { COMPOSITE_COMPONENTS, COMPOSITE_COMPONENT_TYPES, companionHintFor, COMPANION_STATS, familyHintFor, AFFIX_FAMILIES, familyCarrierCounts, normalizeDataset, retireMetadataTargets, normalizeItem, normalizeAffix, isNoiseAffix, parseAffixValue, buildPickerVocabulary, presenceWordCapCasualties, migrateLoadout, expandedAwayFor, expandedAwayMessage, migratePriorities, migrationMessage, migrateCredits, compoundSpellTargets, isProvenanceLabel, retiredLabelFor, retiredLabelMessage, PROVENANCE_LABEL_FALLBACK, EXPANDED_AWAY_FALLBACK };
 }
 if (typeof module !== "undefined" && module.exports) {
   module.exports = { UTILITY_CONTAINER_OPT_IN, UTILITY_CONTAINER_DEFAULT_ORDER, defaultUtilityOrder,
     COMPANION_STATS, companionHintFor,
     AFFIX_FAMILIES, familyHintFor, familyCarrierCounts,
-    COMPOSITE_COMPONENTS, COMPOSITE_COMPONENT_TYPES, normalizeDataset, normalizeItem, normalizeAffix, isNoiseAffix, parseAffixValue, buildPickerVocabulary, presenceWordCapCasualties, migrateLoadout, expandedAwayFor, expandedAwayMessage, migratePriorities, migrationMessage, migrateCredits, compoundSpellTargets, isProvenanceLabel, retiredLabelFor, retiredLabelMessage, PROVENANCE_LABEL_FALLBACK, EXPANDED_AWAY_FALLBACK, UTILITY_TIER1_PRESENCE };
+    COMPOSITE_COMPONENTS, COMPOSITE_COMPONENT_TYPES, normalizeDataset, retireMetadataTargets, normalizeItem, normalizeAffix, isNoiseAffix, parseAffixValue, buildPickerVocabulary, presenceWordCapCasualties, migrateLoadout, expandedAwayFor, expandedAwayMessage, migratePriorities, migrationMessage, migrateCredits, compoundSpellTargets, isProvenanceLabel, retiredLabelFor, retiredLabelMessage, PROVENANCE_LABEL_FALLBACK, EXPANDED_AWAY_FALLBACK, UTILITY_TIER1_PRESENCE };
 }

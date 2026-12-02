@@ -115,6 +115,12 @@
     return "Requires 15 or more bonus effective Bard levels. Totals exclude the conditional +30 Exceptional Sonic Spell Power and +15% Exceptional Sonic Lore.";
   }
 
+  function displayedItemAffixes(v) {
+    const affixes = v.affixes || [];
+    if (!v.upgrade_tiers) return affixes;
+    return [...affixes, ...v.upgrade_tiers.map(n => ({effect_detail: "Upgradeable - Tier " + n}))];
+  }
+
   function affixLabel(a, opts) {
     if (!a) return "";
     if (a.effect_detail && !a.stat && !a.name) return a.effect_detail;
@@ -3033,7 +3039,7 @@
         // reads, so no export can print the expanded shape while the app prints
         // the collapsed one. `results.js` calls the same primitive on its own
         // live-result render paths (it has no `rec` to project).
-        affixes: collapseExpansions(v.affixes || []),
+        affixes: collapseExpansions(displayedItemAffixes(v)),
         // #866 — where the item comes from, the same model the Loadout card reads.
         source: itemSource(v),
         ...(dropRoll ? { dropRoll } : {}),
@@ -3889,7 +3895,7 @@
     // model.js; re-exported so exporters can recognize the sentinel row)
     utilityLine, utilityPriceLine, utilityUnsecuredLines, UTILITY_SENTINEL: UTILITY_NAME,
     // pure primitives (results.js binds these; single definition, no drift)
-    carrierPresenceNote, affixLabel, isPresence, isPresenceType, utilityExcludedLine, utilityExcludedFor, outbidNoticeLines, collapseExpansions, affixStatCoverage, affixCoverageKey, affixOwnName, craftStepLabel, craftAffixRecords, itemMl, wornMl, craftedMlIndex, displayItemName, contributingAffixes, assignAugments, canonicalSetAugments, choiceMembers, slotPick, slotWords, upgradeNoteText, itemSource, dinoInsertKey, assignDinoInserts,
+    carrierPresenceNote, displayedItemAffixes, affixLabel, isPresence, isPresenceType, utilityExcludedLine, utilityExcludedFor, outbidNoticeLines, collapseExpansions, affixStatCoverage, affixCoverageKey, affixOwnName, craftStepLabel, craftAffixRecords, itemMl, wornMl, craftedMlIndex, displayItemName, contributingAffixes, assignAugments, canonicalSetAugments, choiceMembers, slotPick, slotWords, upgradeNoteText, itemSource, dinoInsertKey, assignDinoInserts,
     attributionByTarget, whyThis, itemContributions, saturatedStats, saturationLineFor,
     // #449 (U2) — the achieved/ceiling fraction: numbers, state and wording from
     // one place, plus the once-per-document full statement.

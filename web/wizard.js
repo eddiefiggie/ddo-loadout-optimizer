@@ -2961,11 +2961,12 @@ function bundleStaleNames(bundle, vocab) {
  *  stand for, and what could not be repaired is returned as `stale` for the
  *  caller to disclose. A bound keyed to a name the migration replaced is dropped
  *  and reported in `droppedBounds`, never re-keyed by guess. */
-function applySavedBundle(bundle, ranked, vocab) {
+function applySavedBundle(bundle, ranked, vocab, declaredCredits) {
   const b = bundle || {};
   const cur = Array.isArray(ranked) ? ranked : [];
   const keepTier = cur.includes(_utilitySentinel);
-  const judged = bundleStaleNames(b, vocab);
+  const tierCleanup = _datasetNormalizer().retireMetadataTargets({...b, declaredCredits});
+  const judged = bundleStaleNames({...b, ...tierCleanup.changes}, vocab);
   const stats = judged.priorities;
   const keep = new Set(stats);
   const floors = {}, caps = {}, droppedBounds = [];
@@ -2975,6 +2976,8 @@ function applySavedBundle(bundle, ranked, vocab) {
     priorities: keepTier ? [...stats, _utilitySentinel] : stats,
     targetFloors: floors,
     targetCaps: caps,
+    tierNotice: tierCleanup.notice,
+    declaredCredits: tierCleanup.changes.declaredCredits || declaredCredits,
     stale: judged.stale,
     substitutions: judged.substitutions,
     retired: judged.retired,
@@ -6955,7 +6958,11 @@ ${(() => {
       // constraints the player never set.
       const _dnMig = _datasetNormalizer();
       state.expandedAwayMigrated = null;
+      let retiredEntireRanking = false;
       if (_dnMig && _dnMig.migratePriorities) {
+        const tierCleanup = _dnMig.retireMetadataTargets(state);
+        retiredEntireRanking = tierCleanup.changes.priorities?.length === 0;
+        Object.assign(state, tierCleanup.changes);
         // Split full-value credits before the orphan-removal loop below.
         Object.assign(state, migrateSavedBonusChoices(state, pickerVocabulary(dataset)));
         const migrated = _dnMig.migratePriorities(state.priorities, pickerVocabulary(dataset));
@@ -6986,6 +6993,8 @@ ${(() => {
           state.expandedAwayMigrated = _dnMig.migrationMessage(
             migrated.substitutions, droppedBounds, droppedCredits, { retired: _retiredSubs });
         }
+        if (tierCleanup.notice) state.expandedAwayMigrated =
+          [tierCleanup.notice, state.expandedAwayMigrated].filter(Boolean).join(" ");
       }
       // #91 (U4/KTD8) — pre-feature save healing, beside the priority migration
       // above for the same reason: both repair a restored list at the load
@@ -6994,7 +7003,11 @@ ${(() => {
       // Utility sentinel appended at the bottom, the same zero-cost default a new
       // list is born with. A MARKED save restores verbatim: the player's removal
       // or dragged position is their decision and persists. Never duplicates.
-      state.priorities = healUtilityTier(state.priorities, !!i.utility_tier_aware);
+      // A retired marker-only ranking needs a new player choice, even on a
+      // pre-Utility save. Appending Utility here would silently replace it.
+      if (!retiredEntireRanking) {
+        state.priorities = healUtilityTier(state.priorities, !!i.utility_tier_aware);
+      }
       // #348 (U7, R12/R13) — the second generation. Runs AFTER the #91 heal so a
       // pre-tier save gets its row appended first and then lands already pinned.
       // KTD3 — `undefined` (a save with no container key) becomes `null`, which
@@ -8291,7 +8304,7 @@ ${(() => {
               // which of its names are dead while the player still has a choice.
               const judged = bundleStaleNames(rec, vocab);
               if (ranked.length && !window.confirm(applyBundleConfirmText(rec.name, ranked.length, judged.stale))) return;
-              const next = applySavedBundle(rec, state.priorities, vocab);
+              const next = applySavedBundle(rec, state.priorities, vocab, state.declaredCredits);
               markDirty();
               state.priorities = next.priorities;
               // #745 — a whole-list replace CLEARS links. Pruning by name would let
@@ -8300,6 +8313,7 @@ ${(() => {
               state.priorityLinks = [];
               state.targetFloors = next.targetFloors;
               state.targetCaps = next.targetCaps;
+              state.declaredCredits = next.declaredCredits;
               renderRanked();
               // #529 — after the apply, the status line carries what changed: the
               // migration sentence saved characters get (`migrationMessage`), then
@@ -8310,7 +8324,7 @@ ${(() => {
                 ? DN.migrationMessage(next.substitutions, next.droppedBounds, [], { retired: next.retired })
                 : null;
               const staleNote = staleBundleText(next.stale);
-              bundleMsg([`Applied \u201C${rec.name}\u201D.`, migrated, staleNote].filter(Boolean).join(" "));
+              bundleMsg([`Applied \u201C${rec.name}\u201D.`, migrated, next.tierNotice, staleNote].filter(Boolean).join(" "));
             };
           });
 
