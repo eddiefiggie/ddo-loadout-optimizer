@@ -30,3 +30,25 @@ def test_fixed_fear_metalline_receipts():
             assert all(all(a["name"] != effect for a in i["affixes"]) for i in group)
             counts[effect] += copies
     assert counts == {"Immunity to Fear": 62, "Metalline": 41}
+
+
+def test_ranked_bleeding_excludes_parent_paths_and_preserves_boolean_grants():
+    seed = Path(harvest.SHARD_PATH).parent
+    raw = json.loads((seed / "raw/gearplanner_items.json").read_text())
+    metadata = json.loads((seed / "wiki_item_meta.json").read_text())["records"]
+    placements = harvest._fixed_item_effects("ranked_bleeding.csv")
+    with (seed / "ranked_bleeding.csv").open(newline="") as stream:
+        rows = list(csv.DictReader(stream))
+    assert len({r["item_path"] for r in rows}) == 77
+    counts = Counter()
+    for r in rows:
+        path, name, ml = r["item_path"], r["catalog_name"], int(r["ml"])
+        assert path not in {"/page/Item:Kookie_Kutter", "/page/Item:The_Diplomancer"}
+        key = (path, ml, r["category"], name, r["slot"])
+        hosts = [i for i in raw if (i["url"], i["ml"], i["type"], i["name"], i["slot"]) == key]
+        assert len(hosts) == int(r["copies"]) and r["revision"] == "723746"
+        assert metadata[name]["revid"] == int(r["item_revision"])
+        assert placements[key] == [(int(r["position"]), {"name": "Bleeding", "type": "Bool", "value": 1})]
+        assert all(all(a["name"] != "Bleeding" for a in i["affixes"]) for i in hosts)
+        counts[int(r["printed"])] += len(hosts)
+    assert counts == {2: 13, 3: 16, 4: 15, 5: 7, 6: 25, 7: 2}

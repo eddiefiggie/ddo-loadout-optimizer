@@ -16043,11 +16043,6 @@
                 "value": "+4"
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Humanoid Bane",
                 "type": "Bool",
                 "value": 1
@@ -17699,11 +17694,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+3"
-            },
-            {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Tendon Slice",
@@ -21300,11 +21290,6 @@
                 "value": "+4"
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Impact",
                 "type": "Bool",
                 "value": 1
@@ -21338,11 +21323,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Impact",
@@ -21380,11 +21360,6 @@
                 "value": "+2"
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Impact",
                 "type": "Bool",
                 "value": 1
@@ -21418,11 +21393,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+3"
-            },
-            {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Impact",
@@ -37471,11 +37441,6 @@
                 "value": "+5"
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Humanoid Bane",
                 "type": "Bool",
                 "value": 1
@@ -38472,11 +38437,6 @@
             },
             {
                 "name": "Evil Blast",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Bleeding",
                 "type": "Bool",
                 "value": 1
             },
@@ -39613,11 +39573,6 @@
                 "value": "+3"
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Weakening",
                 "type": "Bool",
                 "value": 1
@@ -39907,11 +39862,6 @@
                 "value": "+4"
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Doublestrike",
                 "type": "Enhancement",
                 "value": "7"
@@ -39945,11 +39895,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Doublestrike",
@@ -39987,11 +39932,6 @@
                 "value": "+2"
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Doublestrike",
                 "type": "Enhancement",
                 "value": "4"
@@ -40025,11 +39965,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+3"
-            },
-            {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Doublestrike",
@@ -40257,11 +40192,6 @@
             },
             {
                 "name": "Corrosive Salt",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Bleeding",
                 "type": "Bool",
                 "value": 1
             },
@@ -44832,11 +44762,6 @@
                 "value": 1
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Overfocus",
                 "type": "Bool",
                 "value": 1
@@ -44878,11 +44803,6 @@
                 "value": 1
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Overfocus",
                 "type": "Bool",
                 "value": 1
@@ -44920,11 +44840,6 @@
             },
             {
                 "name": "Improved Demonic Shield",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Bleeding",
                 "type": "Bool",
                 "value": 1
             },
@@ -61733,11 +61648,6 @@
                 "value": "+6"
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Impact",
                 "type": "Bool",
                 "value": 1
@@ -61773,11 +61683,6 @@
                 "value": "+7"
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Impact",
                 "type": "Bool",
                 "value": 1
@@ -61811,11 +61716,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+12"
-            },
-            {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Impact",
@@ -64077,11 +63977,6 @@
                 "value": 1
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Disintegration",
                 "type": "Bool",
                 "value": 1
@@ -64180,11 +64075,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+6"
-            },
-            {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Weakening",
@@ -64316,11 +64206,6 @@
                 "value": "+6"
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Doublestrike",
                 "type": "Enhancement",
                 "value": "11"
@@ -64356,11 +64241,6 @@
                 "value": "+7"
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Doublestrike",
                 "type": "Enhancement",
                 "value": "12"
@@ -64394,11 +64274,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+12"
-            },
-            {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Doublestrike",
@@ -72214,11 +72089,6 @@
                 "value": 1
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Unholy Blight clicky",
                 "type": "Bool",
                 "value": 1
@@ -78872,11 +78742,6 @@
                 "value": "+6"
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Tidal",
                 "type": "Bool",
                 "value": 1
@@ -81943,11 +81808,6 @@
             },
             {
                 "name": "Improved Vorpal",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Bleeding",
                 "type": "Bool",
                 "value": 1
             },
@@ -87425,11 +87285,6 @@
                 "value": "+5"
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "False Life (%)",
                 "type": "Legendary",
                 "value": "20"
@@ -92072,11 +91927,6 @@
             },
             {
                 "name": "Chilling",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Bleeding",
                 "type": "Bool",
                 "value": 1
             },
@@ -115983,11 +115833,6 @@
                 "value": "+4"
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Gashing",
                 "type": "Bool",
                 "value": 1
@@ -116021,11 +115866,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Gashing",
@@ -116063,11 +115903,6 @@
                 "value": "+6"
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Gashing",
                 "type": "Bool",
                 "value": 1
@@ -116101,11 +115936,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+7"
-            },
-            {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Gashing",
@@ -116143,11 +115973,6 @@
                 "value": "+14"
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Gashing",
                 "type": "Bool",
                 "value": 1
@@ -116181,11 +116006,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+2"
-            },
-            {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Gashing",
@@ -116330,11 +116150,6 @@
             },
             {
                 "name": "Maiming",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Bleeding",
                 "type": "Bool",
                 "value": 1
             }
@@ -123091,11 +122906,6 @@
                 "value": "+15"
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Humanoid Bane",
                 "type": "Bool",
                 "value": 1
@@ -123951,11 +123761,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Tendon Slice",
@@ -125317,11 +125122,6 @@
                 "value": "+15"
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Impact",
                 "type": "Bool",
                 "value": 1
@@ -125355,11 +125155,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Impact",
@@ -132688,11 +132483,6 @@
                 "value": "+15"
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Humanoid Bane",
                 "type": "Bool",
                 "value": 1
@@ -133367,11 +133157,6 @@
                 "value": 1
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Utter Disintegration",
                 "type": "Bool",
                 "value": 1
@@ -133754,11 +133539,6 @@
                 "value": "+15"
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Doublestrike",
                 "type": "Enhancement",
                 "value": "16"
@@ -133792,11 +133572,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Doublestrike",
@@ -133840,11 +133615,6 @@
             },
             {
                 "name": "Corrosive Salt",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Bleeding",
                 "type": "Bool",
                 "value": 1
             },
@@ -147624,11 +147394,6 @@
             },
             {
                 "name": "Chilling",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Bleeding",
                 "type": "Bool",
                 "value": 1
             },
@@ -162521,11 +162286,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Humanoid Bane",
@@ -181078,11 +180838,6 @@
                 "value": "5"
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Piercing",
                 "type": "Bool",
                 "value": 1
@@ -181226,11 +180981,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Tidal",
@@ -182328,11 +182078,6 @@
                 "name": "Armor-Piercing",
                 "type": "Enhancement",
                 "value": "20"
-            },
-            {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -182800,11 +182545,6 @@
             },
             {
                 "name": "Keen",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Bleeding",
                 "type": "Bool",
                 "value": 1
             },
@@ -188992,11 +188732,6 @@
                 "value": 1
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fracturing",
                 "type": "Bool",
                 "value": 1
@@ -189195,11 +188930,6 @@
                 "value": "+15"
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Humanoid Bane",
                 "type": "Bool",
                 "value": 1
@@ -189368,11 +189098,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Humanoid Bane",
@@ -197707,11 +197432,6 @@
                 "value": "50"
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Unbalancing",
                 "type": "Bool",
                 "value": 1
@@ -198932,11 +198652,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Humanoid Bane",
@@ -249564,11 +249279,6 @@
                 "value": 1
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Sovereign Vorpal",
                 "type": "Bool",
                 "value": 1
@@ -252809,11 +252519,6 @@
                 "value": "+2"
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Tidal",
                 "type": "Bool",
                 "value": 1
@@ -254687,11 +254392,6 @@
                 "value": "+15"
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Ranged Alacrity",
                 "type": "Enhancement",
                 "value": "20"
@@ -255780,11 +255480,6 @@
                 "name": "Armor-Piercing",
                 "type": "Enhancement",
                 "value": "11"
-            },
-            {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -256684,11 +256379,6 @@
             },
             {
                 "name": "Keen",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Bleeding",
                 "type": "Bool",
                 "value": 1
             },
@@ -263821,11 +263511,6 @@
                 "value": "+3"
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Spiked",
                 "type": "Bool",
                 "value": 1
@@ -264209,11 +263894,6 @@
                 "value": "+4"
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Impactful",
                 "type": "Bool",
                 "value": 1
@@ -264247,11 +263927,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Impactful",
@@ -264289,11 +263964,6 @@
                 "value": "+6"
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Impactful",
                 "type": "Bool",
                 "value": 1
@@ -264327,11 +263997,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+7"
-            },
-            {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Impactful",
@@ -264369,11 +264034,6 @@
                 "value": "+14"
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Impactful",
                 "type": "Bool",
                 "value": 1
@@ -264407,11 +264067,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+2"
-            },
-            {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Impactful",
@@ -265951,11 +265606,6 @@
                 "value": 1
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Maiming",
                 "type": "Bool",
                 "value": 1
@@ -266012,11 +265662,6 @@
             },
             {
                 "name": "Limb Chopper",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Bleeding",
                 "type": "Bool",
                 "value": 1
             },
@@ -266773,11 +266418,6 @@
                 "value": "+15"
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Spiked",
                 "type": "Bool",
                 "value": 1
@@ -267032,11 +266672,6 @@
                 "value": 1
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Maiming",
                 "type": "Bool",
                 "value": 1
@@ -267063,11 +266698,6 @@
             },
             {
                 "name": "The Dragging of the Depths",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Bleeding",
                 "type": "Bool",
                 "value": 1
             },
@@ -276603,11 +276233,6 @@
                 "value": 1
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Speed",
                 "type": "Enhancement",
                 "value": "30"
@@ -277980,11 +277605,6 @@
                 "value": 1
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fracturing",
                 "type": "Bool",
                 "value": 1
@@ -278378,11 +277998,6 @@
                 "value": "+5"
             },
             {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Humanoid Bane",
                 "type": "Bool",
                 "value": 1
@@ -278735,11 +278350,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Humanoid Bane",

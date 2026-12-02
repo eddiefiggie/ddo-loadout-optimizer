@@ -203,6 +203,8 @@ def _fixed_item_effects(filename):
             key = (row["item_path"], int(row["ml"]), row["category"], row["catalog_name"], row["slot"])
             if row["effect"] in {"Deathblock", "Immunity to Fear", "Metalline"} and row["printed"] == row["ml"]:
                 grant = {"name": row["effect"], "type": "Bool", "value": 1}
+            elif row["effect"] == "Bleeding" and row["printed"] in {"2", "3", "4", "5", "6", "7"}:
+                grant = {"name": "Bleeding", "type": "Bool", "value": 1}
             elif row["effect"] == "Good Luck" and row["printed"] in {"1", "2", "3", "4", "5"}:
                 grant = {"name": "Good Luck", "type": "Luck", "value": row["printed"]}
             else:
@@ -223,7 +225,8 @@ def apply(raw_items, shard: dict, switched=SWITCHED):
     stats = {"families": list(switched), "records": 0, "kept_whole": 0, "replaced": 0, "added": 0,
              "unchanged": 0, "problems": []}
     out = []
-    fixed_item_layers = (_fixed_item_effects("fear_metalline.csv"),
+    fixed_item_layers = (_fixed_item_effects("ranked_bleeding.csv"),
+                         _fixed_item_effects("fear_metalline.csv"),
                          _fixed_item_effects("defensive_effects.csv"))
     tiers = _charge_tiers()
     capacities = _artifact_capacities()
