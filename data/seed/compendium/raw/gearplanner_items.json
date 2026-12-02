@@ -11498,11 +11498,6 @@
                 "value": 1
             },
             {
-                "name": "Slime",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acidic",
                 "type": "Bool",
                 "value": 1
@@ -11534,11 +11529,6 @@
             },
             {
                 "name": "Dripping with Magma",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "3rd Degree Burns",
                 "type": "Bool",
                 "value": 1
             }
@@ -12098,11 +12088,6 @@
                 "value": 1
             },
             {
-                "name": "Slime",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acidic",
                 "type": "Bool",
                 "value": 1
@@ -12134,11 +12119,6 @@
             },
             {
                 "name": "Dripping with Magma",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "3rd Degree Burns",
                 "type": "Bool",
                 "value": 1
             }
@@ -28298,11 +28278,6 @@
                 "value": 1
             },
             {
-                "name": "3rd Degree Burns",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Cursed Maelstrom",
                 "type": "Bool",
                 "value": 1
@@ -33171,11 +33146,6 @@
                 "value": 1
             },
             {
-                "name": "Slime",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acidic",
                 "type": "Bool",
                 "value": 1
@@ -33207,11 +33177,6 @@
             },
             {
                 "name": "Dripping with Magma",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "3rd Degree Burns",
                 "type": "Bool",
                 "value": 1
             }
@@ -41074,11 +41039,6 @@
                 "value": 1
             },
             {
-                "name": "Slime",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acidic",
                 "type": "Bool",
                 "value": 1
@@ -41110,11 +41070,6 @@
             },
             {
                 "name": "Dripping with Magma",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "3rd Degree Burns",
                 "type": "Bool",
                 "value": 1
             }
@@ -42002,11 +41957,6 @@
                 "value": 1
             },
             {
-                "name": "Slime",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acidic",
                 "type": "Bool",
                 "value": 1
@@ -42038,11 +41988,6 @@
             },
             {
                 "name": "Dripping with Magma",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "3rd Degree Burns",
                 "type": "Bool",
                 "value": 1
             },
@@ -53501,11 +53446,6 @@
                 "name": "Impact",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -53960,11 +53900,6 @@
                 "name": "Gashing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Banishing",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -53994,11 +53929,6 @@
             },
             {
                 "name": "Gashing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Banishing",
                 "type": "Bool",
                 "value": 1
             }
@@ -54177,11 +54107,6 @@
                 "name": "Slashing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Banishing",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -54246,11 +54171,6 @@
                 "name": "Stabbing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Banishing",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -54280,11 +54200,6 @@
             },
             {
                 "name": "Stabbing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Banishing",
                 "type": "Bool",
                 "value": 1
             },
@@ -54361,11 +54276,6 @@
                 "name": "Gashing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Banishing",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -54395,11 +54305,6 @@
             },
             {
                 "name": "Gashing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Banishing",
                 "type": "Bool",
                 "value": 1
             }
@@ -54433,11 +54338,6 @@
                 "name": "Stabbing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Banishing",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -54467,11 +54367,6 @@
             },
             {
                 "name": "Gashing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Banishing",
                 "type": "Bool",
                 "value": 1
             }
@@ -54505,11 +54400,6 @@
                 "name": "Smashing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Banishing",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -54539,11 +54429,6 @@
             },
             {
                 "name": "Gashing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Banishing",
                 "type": "Bool",
                 "value": 1
             }
@@ -54577,11 +54462,6 @@
                 "name": "Gashing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Banishing",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -54611,11 +54491,6 @@
             },
             {
                 "name": "Smashing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Banishing",
                 "type": "Bool",
                 "value": 1
             }
@@ -54649,11 +54524,6 @@
                 "name": "Stabbing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Banishing",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -54685,11 +54555,6 @@
                 "name": "Smashing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Banishing",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -54719,11 +54584,6 @@
             },
             {
                 "name": "Stabbing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Banishing",
                 "type": "Bool",
                 "value": 1
             }
@@ -54788,11 +54648,6 @@
             },
             {
                 "name": "Gashing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Banishing",
                 "type": "Bool",
                 "value": 1
             }
@@ -54862,11 +54717,6 @@
                 "name": "Gashing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Banishing",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -54934,11 +54784,6 @@
                 "name": "Stabbing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Banishing",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -54968,11 +54813,6 @@
             },
             {
                 "name": "Smashing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Banishing",
                 "type": "Bool",
                 "value": 1
             }
@@ -55006,11 +54846,6 @@
                 "name": "Smashing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Banishing",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -55040,11 +54875,6 @@
             },
             {
                 "name": "Stabbing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Banishing",
                 "type": "Bool",
                 "value": 1
             }
@@ -55078,11 +54908,6 @@
                 "name": "Stabbing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Banishing",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -55112,11 +54937,6 @@
             },
             {
                 "name": "Stabbing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Banishing",
                 "type": "Bool",
                 "value": 1
             }
@@ -55150,11 +54970,6 @@
                 "name": "Gashing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Banishing",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -55186,11 +55001,6 @@
                 "name": "Smashing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Banishing",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -55220,11 +55030,6 @@
             },
             {
                 "name": "Slashing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Banishing",
                 "type": "Bool",
                 "value": 1
             }
@@ -55334,11 +55139,6 @@
                 "name": "Smashing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Banishing",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -55368,11 +55168,6 @@
             },
             {
                 "name": "Stabbing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Banishing",
                 "type": "Bool",
                 "value": 1
             }
@@ -55406,11 +55201,6 @@
                 "name": "Stabbing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Banishing",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -55440,11 +55230,6 @@
             },
             {
                 "name": "Stabbing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Banishing",
                 "type": "Bool",
                 "value": 1
             }
@@ -55562,11 +55347,6 @@
                 "name": "Gashing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Banishing",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -55598,11 +55378,6 @@
                 "name": "Stabbing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Banishing",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -55632,11 +55407,6 @@
             },
             {
                 "name": "Stabbing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Banishing",
                 "type": "Bool",
                 "value": 1
             }
@@ -55705,11 +55475,6 @@
                 "value": 1
             },
             {
-                "name": "Banishing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Returning",
                 "type": "Bool",
                 "value": 1
@@ -55742,11 +55507,6 @@
             },
             {
                 "name": "Gashing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Banishing",
                 "type": "Bool",
                 "value": 1
             }
@@ -55818,11 +55578,6 @@
                 "value": 1
             },
             {
-                "name": "Banishing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Returning",
                 "type": "Bool",
                 "value": 1
@@ -55859,11 +55614,6 @@
                 "value": 1
             },
             {
-                "name": "Banishing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Returning",
                 "type": "Bool",
                 "value": 1
@@ -55896,11 +55646,6 @@
             },
             {
                 "name": "Smashing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Banishing",
                 "type": "Bool",
                 "value": 1
             },
@@ -55983,11 +55728,6 @@
             },
             {
                 "name": "Smashing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Banishing",
                 "type": "Bool",
                 "value": 1
             }
@@ -56547,11 +56287,6 @@
                 "value": 1
             },
             {
-                "name": "Slime",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acidic",
                 "type": "Bool",
                 "value": 1
@@ -56583,11 +56318,6 @@
             },
             {
                 "name": "Dripping with Magma",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "3rd Degree Burns",
                 "type": "Bool",
                 "value": 1
             }
@@ -63731,11 +63461,6 @@
                 "value": 1
             },
             {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Chaos Absorption",
                 "type": "Enhancement",
                 "value": "18"
@@ -64980,11 +64705,6 @@
             },
             {
                 "name": "Lifedrinker",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Vampirism",
                 "type": "Bool",
                 "value": 1
             }
@@ -79612,11 +79332,6 @@
                 "value": 1
             },
             {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Negativity",
                 "type": "Bool",
                 "value": 1
@@ -86326,11 +86041,6 @@
                 "value": 1
             },
             {
-                "name": "Slime",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acidic",
                 "type": "Bool",
                 "value": 1
@@ -86362,11 +86072,6 @@
             },
             {
                 "name": "Dripping with Magma",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "3rd Degree Burns",
                 "type": "Bool",
                 "value": 1
             }
@@ -87258,11 +86963,6 @@
                 "name": "Feybane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -87287,11 +86987,6 @@
             },
             {
                 "name": "Feybane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Maiming",
                 "type": "Bool",
                 "value": 1
             }
@@ -87320,11 +87015,6 @@
                 "name": "Feybane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -87351,11 +87041,6 @@
                 "name": "Feybane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -87380,11 +87065,6 @@
             },
             {
                 "name": "Feybane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Maiming",
                 "type": "Bool",
                 "value": 1
             },
@@ -87418,11 +87098,6 @@
                 "name": "Feybane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -87447,11 +87122,6 @@
             },
             {
                 "name": "Feybane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Maiming",
                 "type": "Bool",
                 "value": 1
             }
@@ -87480,11 +87150,6 @@
                 "name": "Feybane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -87509,11 +87174,6 @@
             },
             {
                 "name": "Feybane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Maiming",
                 "type": "Bool",
                 "value": 1
             }
@@ -87542,11 +87202,6 @@
                 "name": "Feybane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -87571,11 +87226,6 @@
             },
             {
                 "name": "Feybane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Maiming",
                 "type": "Bool",
                 "value": 1
             }
@@ -87604,11 +87254,6 @@
                 "name": "Feybane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -87633,11 +87278,6 @@
             },
             {
                 "name": "Feybane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Maiming",
                 "type": "Bool",
                 "value": 1
             }
@@ -87666,11 +87306,6 @@
                 "name": "Feybane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -87695,11 +87330,6 @@
             },
             {
                 "name": "Feybane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Maiming",
                 "type": "Bool",
                 "value": 1
             }
@@ -87728,11 +87358,6 @@
                 "name": "Feybane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -87757,11 +87382,6 @@
             },
             {
                 "name": "Feybane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Maiming",
                 "type": "Bool",
                 "value": 1
             }
@@ -87790,11 +87410,6 @@
                 "name": "Feybane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -87819,11 +87434,6 @@
             },
             {
                 "name": "Feybane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Maiming",
                 "type": "Bool",
                 "value": 1
             }
@@ -87852,11 +87462,6 @@
                 "name": "Feybane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -87881,11 +87486,6 @@
             },
             {
                 "name": "Feybane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Maiming",
                 "type": "Bool",
                 "value": 1
             }
@@ -87914,11 +87514,6 @@
                 "name": "Feybane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -87943,11 +87538,6 @@
             },
             {
                 "name": "Feybane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Maiming",
                 "type": "Bool",
                 "value": 1
             }
@@ -87976,11 +87566,6 @@
                 "name": "Feybane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -88007,11 +87592,6 @@
                 "name": "Feybane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -88036,11 +87616,6 @@
             },
             {
                 "name": "Feybane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Maiming",
                 "type": "Bool",
                 "value": 1
             }
@@ -88069,11 +87644,6 @@
                 "name": "Feybane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -88098,11 +87668,6 @@
             },
             {
                 "name": "Feybane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Maiming",
                 "type": "Bool",
                 "value": 1
             }
@@ -88131,11 +87696,6 @@
                 "name": "Feybane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -88160,11 +87720,6 @@
             },
             {
                 "name": "Feybane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Maiming",
                 "type": "Bool",
                 "value": 1
             }
@@ -88193,11 +87748,6 @@
                 "name": "Feybane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -88222,11 +87772,6 @@
             },
             {
                 "name": "Feybane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Maiming",
                 "type": "Bool",
                 "value": 1
             },
@@ -88258,11 +87803,6 @@
             },
             {
                 "name": "Feybane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Maiming",
                 "type": "Bool",
                 "value": 1
             }
@@ -88335,11 +87875,6 @@
                 "name": "Feybane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -88364,11 +87899,6 @@
             },
             {
                 "name": "Feybane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Maiming",
                 "type": "Bool",
                 "value": 1
             }
@@ -88397,11 +87927,6 @@
                 "name": "Feybane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -88428,11 +87953,6 @@
                 "name": "Feybane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -88457,11 +87977,6 @@
             },
             {
                 "name": "Feybane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Maiming",
                 "type": "Bool",
                 "value": 1
             },
@@ -88493,11 +88008,6 @@
             },
             {
                 "name": "Feybane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Maiming",
                 "type": "Bool",
                 "value": 1
             },
@@ -88538,11 +88048,6 @@
                 "value": 1
             },
             {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Crystal",
                 "type": "Bool",
                 "value": 1
@@ -88575,11 +88080,6 @@
             },
             {
                 "name": "Feybane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Maiming",
                 "type": "Bool",
                 "value": 1
             }
@@ -94120,11 +93620,6 @@
             },
             {
                 "name": "Metalline",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "3rd Degree Burns",
                 "type": "Bool",
                 "value": 1
             }
@@ -103435,11 +102930,6 @@
                 "value": 1
             },
             {
-                "name": "Slime",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acidic",
                 "type": "Bool",
                 "value": 1
@@ -103471,11 +102961,6 @@
             },
             {
                 "name": "Dripping with Magma",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "3rd Degree Burns",
                 "type": "Bool",
                 "value": 1
             }
@@ -103939,11 +103424,6 @@
                 "value": 1
             },
             {
-                "name": "Slime",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acidic",
                 "type": "Bool",
                 "value": 1
@@ -103975,11 +103455,6 @@
             },
             {
                 "name": "Dripping with Magma",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "3rd Degree Burns",
                 "type": "Bool",
                 "value": 1
             }
@@ -104139,11 +103614,6 @@
                 "value": 1
             },
             {
-                "name": "Slime",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acidic",
                 "type": "Bool",
                 "value": 1
@@ -104207,11 +103677,6 @@
             },
             {
                 "name": "Dripping with Magma",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "3rd Degree Burns",
                 "type": "Bool",
                 "value": 1
             }
@@ -104650,11 +104115,6 @@
                 "value": 1
             },
             {
-                "name": "Slime",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acidic",
                 "type": "Bool",
                 "value": 1
@@ -104686,11 +104146,6 @@
             },
             {
                 "name": "Dripping with Magma",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "3rd Degree Burns",
                 "type": "Bool",
                 "value": 1
             }
@@ -107022,11 +106477,6 @@
                 "name": "Aberration Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -107816,11 +107266,6 @@
                 "value": 1
             },
             {
-                "name": "Slime",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acidic",
                 "type": "Bool",
                 "value": 1
@@ -107852,11 +107297,6 @@
             },
             {
                 "name": "Dripping with Magma",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "3rd Degree Burns",
                 "type": "Bool",
                 "value": 1
             }
@@ -108160,11 +107600,6 @@
                 "value": 1
             },
             {
-                "name": "Slime",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acidic",
                 "type": "Bool",
                 "value": 1
@@ -108196,11 +107631,6 @@
             },
             {
                 "name": "Dripping with Magma",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "3rd Degree Burns",
                 "type": "Bool",
                 "value": 1
             }
@@ -109049,11 +108479,6 @@
                 "value": 1
             },
             {
-                "name": "Slime",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acidic",
                 "type": "Bool",
                 "value": 1
@@ -109085,11 +108510,6 @@
             },
             {
                 "name": "Dripping with Magma",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "3rd Degree Burns",
                 "type": "Bool",
                 "value": 1
             }
@@ -109199,11 +108619,6 @@
                 "value": 1
             },
             {
-                "name": "Slime",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acidic",
                 "type": "Bool",
                 "value": 1
@@ -109235,11 +108650,6 @@
             },
             {
                 "name": "Dripping with Magma",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "3rd Degree Burns",
                 "type": "Bool",
                 "value": 1
             }
@@ -109349,11 +108759,6 @@
                 "value": 1
             },
             {
-                "name": "Slime",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acidic",
                 "type": "Bool",
                 "value": 1
@@ -109385,11 +108790,6 @@
             },
             {
                 "name": "Dripping with Magma",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "3rd Degree Burns",
                 "type": "Bool",
                 "value": 1
             }
@@ -116474,11 +115874,6 @@
                 "value": 1
             },
             {
-                "name": "Slime",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acidic",
                 "type": "Bool",
                 "value": 1
@@ -116510,11 +115905,6 @@
             },
             {
                 "name": "Dripping with Magma",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "3rd Degree Burns",
                 "type": "Bool",
                 "value": 1
             }
@@ -117113,11 +116503,6 @@
                 "value": 1
             },
             {
-                "name": "Slime",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acidic",
                 "type": "Bool",
                 "value": 1
@@ -117149,11 +116534,6 @@
             },
             {
                 "name": "Dripping with Magma",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "3rd Degree Burns",
                 "type": "Bool",
                 "value": 1
             }
@@ -118543,11 +117923,6 @@
                 "value": 1
             },
             {
-                "name": "Slime",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acidic",
                 "type": "Bool",
                 "value": 1
@@ -118579,11 +117954,6 @@
             },
             {
                 "name": "Dripping with Magma",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "3rd Degree Burns",
                 "type": "Bool",
                 "value": 1
             }
@@ -120417,11 +119787,6 @@
             },
             {
                 "name": "Disintegrate",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Vampirism",
                 "type": "Bool",
                 "value": 1
             }
@@ -123400,11 +122765,6 @@
                 "value": 1
             },
             {
-                "name": "Legendary Slime",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acidic",
                 "type": "Bool",
                 "value": 1
@@ -123517,11 +122877,6 @@
             },
             {
                 "name": "Lingering Acidic Burn",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Legendary Slime",
                 "type": "Bool",
                 "value": 1
             },
@@ -125286,11 +124641,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Life Stealing",
@@ -131582,11 +130932,6 @@
                 "value": 1
             },
             {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Chaos Absorption",
                 "type": "Enhancement",
                 "value": "23"
@@ -133006,11 +132351,6 @@
             },
             {
                 "name": "Lingering Acidic Burn",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Legendary Slime",
                 "type": "Bool",
                 "value": 1
             },
@@ -135177,11 +134517,6 @@
                 "name": "Lifedrinker",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -136244,11 +135579,6 @@
                 "value": 1
             },
             {
-                "name": "Legendary Slime",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acidic",
                 "type": "Bool",
                 "value": 1
@@ -136291,11 +135621,6 @@
             },
             {
                 "name": "Disintegrate",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Vampirism",
                 "type": "Bool",
                 "value": 1
             },
@@ -136579,11 +135904,6 @@
             },
             {
                 "name": "Lingering Acidic Burn",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Legendary Slime",
                 "type": "Bool",
                 "value": 1
             },
@@ -139906,11 +139226,6 @@
                 "value": "+15"
             },
             {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Life Stealing",
                 "type": "Bool",
                 "value": 1
@@ -142291,11 +141606,6 @@
                 "name": "Gashing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Banishing",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -142326,11 +141636,6 @@
             },
             {
                 "name": "Gashing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Banishing",
                 "type": "Bool",
                 "value": 1
             }
@@ -142514,11 +141819,6 @@
                 "name": "Smashing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Banishing",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -142585,11 +141885,6 @@
                 "name": "Stabbing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Banishing",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -142620,11 +141915,6 @@
             },
             {
                 "name": "Stabbing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Banishing",
                 "type": "Bool",
                 "value": 1
             },
@@ -142703,11 +141993,6 @@
                 "name": "Gashing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Banishing",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -142738,11 +142023,6 @@
             },
             {
                 "name": "Gashing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Banishing",
                 "type": "Bool",
                 "value": 1
             }
@@ -142777,11 +142057,6 @@
                 "name": "Stabbing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Banishing",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -142812,11 +142087,6 @@
             },
             {
                 "name": "Gashing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Banishing",
                 "type": "Bool",
                 "value": 1
             }
@@ -142851,11 +142121,6 @@
                 "name": "Smashing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Banishing",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -142886,11 +142151,6 @@
             },
             {
                 "name": "Gashing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Banishing",
                 "type": "Bool",
                 "value": 1
             },
@@ -142930,11 +142190,6 @@
                 "name": "Gashing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Banishing",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -142965,11 +142220,6 @@
             },
             {
                 "name": "Smashing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Banishing",
                 "type": "Bool",
                 "value": 1
             }
@@ -143004,11 +142254,6 @@
                 "name": "Stabbing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Banishing",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -143041,11 +142286,6 @@
                 "name": "Smashing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Banishing",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -143076,11 +142316,6 @@
             },
             {
                 "name": "Stabbing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Banishing",
                 "type": "Bool",
                 "value": 1
             }
@@ -143149,11 +142384,6 @@
                 "name": "Gashing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Banishing",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -143186,11 +142416,6 @@
                 "name": "Gashing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Banishing",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -143221,11 +142446,6 @@
             },
             {
                 "name": "Gashing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Banishing",
                 "type": "Bool",
                 "value": 1
             }
@@ -143297,11 +142517,6 @@
                 "name": "Stabbing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Banishing",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -143332,11 +142547,6 @@
             },
             {
                 "name": "Smashing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Banishing",
                 "type": "Bool",
                 "value": 1
             }
@@ -143371,11 +142581,6 @@
                 "name": "Smashing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Banishing",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -143406,11 +142611,6 @@
             },
             {
                 "name": "Stabbing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Banishing",
                 "type": "Bool",
                 "value": 1
             }
@@ -143445,11 +142645,6 @@
                 "name": "Stabbing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Banishing",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -143480,11 +142675,6 @@
             },
             {
                 "name": "Stabbing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Banishing",
                 "type": "Bool",
                 "value": 1
             }
@@ -143519,11 +142709,6 @@
                 "name": "Gashing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Banishing",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -143556,11 +142741,6 @@
                 "name": "Smashing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Banishing",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -143591,11 +142771,6 @@
             },
             {
                 "name": "Smashing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Banishing",
                 "type": "Bool",
                 "value": 1
             }
@@ -143710,11 +142885,6 @@
                 "value": 1
             },
             {
-                "name": "Banishing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
@@ -143750,11 +142920,6 @@
                 "name": "Stabbing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Banishing",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -143787,11 +142952,6 @@
                 "name": "Stabbing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Banishing",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -143822,11 +142982,6 @@
             },
             {
                 "name": "Stabbing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Banishing",
                 "type": "Bool",
                 "value": 1
             }
@@ -143947,11 +143102,6 @@
                 "name": "Gashing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Banishing",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -143984,11 +143134,6 @@
                 "name": "Stabbing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Banishing",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -144019,11 +143164,6 @@
             },
             {
                 "name": "Stabbing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Banishing",
                 "type": "Bool",
                 "value": 1
             },
@@ -144099,11 +143239,6 @@
                 "value": 1
             },
             {
-                "name": "Banishing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Returning",
                 "type": "Bool",
                 "value": 1
@@ -144137,11 +143272,6 @@
             },
             {
                 "name": "Gashing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Banishing",
                 "type": "Bool",
                 "value": 1
             }
@@ -144215,11 +143345,6 @@
                 "value": 1
             },
             {
-                "name": "Banishing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Returning",
                 "type": "Bool",
                 "value": 1
@@ -144257,11 +143382,6 @@
                 "value": 1
             },
             {
-                "name": "Banishing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Returning",
                 "type": "Bool",
                 "value": 1
@@ -144295,11 +143415,6 @@
             },
             {
                 "name": "Smashing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Banishing",
                 "type": "Bool",
                 "value": 1
             },
@@ -144384,11 +143499,6 @@
             },
             {
                 "name": "Smashing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Banishing",
                 "type": "Bool",
                 "value": 1
             }
@@ -144691,11 +143801,6 @@
             },
             {
                 "name": "Lingering Acidic Burn",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Legendary Slime",
                 "type": "Bool",
                 "value": 1
             },
@@ -146508,11 +145613,6 @@
                 "value": 1
             },
             {
-                "name": "Legendary Slime",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acidic",
                 "type": "Bool",
                 "value": 1
@@ -146833,11 +145933,6 @@
                 "name": "Feybane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -146862,11 +145957,6 @@
             },
             {
                 "name": "Feybane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Maiming",
                 "type": "Bool",
                 "value": 1
             }
@@ -146895,11 +145985,6 @@
                 "name": "Feybane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -146924,11 +146009,6 @@
             },
             {
                 "name": "Feybane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Maiming",
                 "type": "Bool",
                 "value": 1
             }
@@ -146957,11 +146037,6 @@
                 "name": "Feybane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -146986,11 +146061,6 @@
             },
             {
                 "name": "Feybane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Maiming",
                 "type": "Bool",
                 "value": 1
             }
@@ -147019,11 +146089,6 @@
                 "name": "Feybane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -147048,11 +146113,6 @@
             },
             {
                 "name": "Feybane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Maiming",
                 "type": "Bool",
                 "value": 1
             }
@@ -147081,11 +146141,6 @@
                 "name": "Feybane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -147110,11 +146165,6 @@
             },
             {
                 "name": "Feybane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Maiming",
                 "type": "Bool",
                 "value": 1
             }
@@ -147143,11 +146193,6 @@
                 "name": "Feybane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -147172,11 +146217,6 @@
             },
             {
                 "name": "Feybane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Maiming",
                 "type": "Bool",
                 "value": 1
             }
@@ -147205,11 +146245,6 @@
                 "name": "Feybane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -147234,11 +146269,6 @@
             },
             {
                 "name": "Feybane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Maiming",
                 "type": "Bool",
                 "value": 1
             }
@@ -147267,11 +146297,6 @@
                 "name": "Feybane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -147296,11 +146321,6 @@
             },
             {
                 "name": "Feybane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Maiming",
                 "type": "Bool",
                 "value": 1
             }
@@ -147329,11 +146349,6 @@
                 "name": "Feybane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -147358,11 +146373,6 @@
             },
             {
                 "name": "Feybane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Maiming",
                 "type": "Bool",
                 "value": 1
             }
@@ -147391,11 +146401,6 @@
                 "name": "Feybane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -147420,11 +146425,6 @@
             },
             {
                 "name": "Feybane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Maiming",
                 "type": "Bool",
                 "value": 1
             }
@@ -147453,11 +146453,6 @@
                 "name": "Feybane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -147482,11 +146477,6 @@
             },
             {
                 "name": "Feybane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Maiming",
                 "type": "Bool",
                 "value": 1
             }
@@ -147515,11 +146505,6 @@
                 "name": "Feybane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -147546,11 +146531,6 @@
                 "name": "Feybane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -147577,11 +146557,6 @@
                 "name": "Feybane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -147606,11 +146581,6 @@
             },
             {
                 "name": "Feybane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Maiming",
                 "type": "Bool",
                 "value": 1
             }
@@ -147639,11 +146609,6 @@
                 "name": "Feybane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -147668,11 +146633,6 @@
             },
             {
                 "name": "Feybane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Maiming",
                 "type": "Bool",
                 "value": 1
             }
@@ -147708,11 +146668,6 @@
                 "value": 1
             },
             {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Crystal",
                 "type": "Bool",
                 "value": 1
@@ -147742,11 +146697,6 @@
                 "name": "Feybane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -147773,11 +146723,6 @@
                 "name": "Feybane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -147802,11 +146747,6 @@
             },
             {
                 "name": "Feybane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Maiming",
                 "type": "Bool",
                 "value": 1
             },
@@ -147838,11 +146778,6 @@
             },
             {
                 "name": "Feybane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Maiming",
                 "type": "Bool",
                 "value": 1
             }
@@ -147915,11 +146850,6 @@
                 "name": "Feybane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -147946,11 +146876,6 @@
                 "name": "Feybane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -147975,11 +146900,6 @@
             },
             {
                 "name": "Feybane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Maiming",
                 "type": "Bool",
                 "value": 1
             },
@@ -148013,11 +146933,6 @@
                 "name": "Feybane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -148042,11 +146957,6 @@
             },
             {
                 "name": "Feybane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Maiming",
                 "type": "Bool",
                 "value": 1
             },
@@ -148080,11 +146990,6 @@
                 "name": "Feybane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -148114,11 +147019,6 @@
             },
             {
                 "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Maiming",
                 "type": "Bool",
                 "value": 1
             },
@@ -148155,11 +147055,6 @@
             },
             {
                 "name": "Feybane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Maiming",
                 "type": "Bool",
                 "value": 1
             }
@@ -154677,11 +153572,6 @@
                 "value": 1
             },
             {
-                "name": "Legendary Slime",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acidic",
                 "type": "Bool",
                 "value": 1
@@ -155161,11 +154051,6 @@
                 "value": 1
             },
             {
-                "name": "Legendary Slime",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acidic",
                 "type": "Bool",
                 "value": 1
@@ -155278,11 +154163,6 @@
             },
             {
                 "name": "Lingering Acidic Burn",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Legendary Slime",
                 "type": "Bool",
                 "value": 1
             },
@@ -155440,11 +154320,6 @@
             },
             {
                 "name": "Lingering Acidic Burn",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Legendary Slime",
                 "type": "Bool",
                 "value": 1
             },
@@ -157424,11 +156299,6 @@
                 "value": 1
             },
             {
-                "name": "Legendary Slime",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acidic",
                 "type": "Bool",
                 "value": 1
@@ -157619,11 +156489,6 @@
             },
             {
                 "name": "Lingering Acidic Burn",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Legendary Slime",
                 "type": "Bool",
                 "value": 1
             },
@@ -158273,11 +157138,6 @@
                 "value": 1
             },
             {
-                "name": "Legendary Slime",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acidic",
                 "type": "Bool",
                 "value": 1
@@ -158394,11 +157254,6 @@
                 "value": 1
             },
             {
-                "name": "Legendary Slime",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acidic",
                 "type": "Bool",
                 "value": 1
@@ -158511,11 +157366,6 @@
             },
             {
                 "name": "Lingering Acidic Burn",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Legendary Slime",
                 "type": "Bool",
                 "value": 1
             },
@@ -160321,11 +159171,6 @@
                 "value": "+15"
             },
             {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Life Stealing",
                 "type": "Bool",
                 "value": 1
@@ -161230,11 +160075,6 @@
                 "value": 1
             },
             {
-                "name": "Legendary Slime",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acidic",
                 "type": "Bool",
                 "value": 1
@@ -161541,11 +160381,6 @@
             },
             {
                 "name": "Lingering Acidic Burn",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Legendary Slime",
                 "type": "Bool",
                 "value": 1
             },
@@ -162042,11 +160877,6 @@
             },
             {
                 "name": "Lingering Acidic Burn",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Legendary Slime",
                 "type": "Bool",
                 "value": 1
             },
@@ -163698,11 +162528,6 @@
                 "value": 1
             },
             {
-                "name": "Legendary Slime",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acidic",
                 "type": "Bool",
                 "value": 1
@@ -163815,11 +162640,6 @@
             },
             {
                 "name": "Lingering Acidic Burn",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Legendary Slime",
                 "type": "Bool",
                 "value": 1
             },
@@ -163940,11 +162760,6 @@
                 "value": 1
             },
             {
-                "name": "Legendary Slime",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acidic",
                 "type": "Bool",
                 "value": 1
@@ -164057,11 +162872,6 @@
             },
             {
                 "name": "Lingering Acidic Burn",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Legendary Slime",
                 "type": "Bool",
                 "value": 1
             },
@@ -164675,11 +163485,6 @@
                 "value": 1
             },
             {
-                "name": "Legendary Slime",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acidic",
                 "type": "Bool",
                 "value": 1
@@ -164712,11 +163517,6 @@
             },
             {
                 "name": "Lingering Acidic Burn",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Legendary Slime",
                 "type": "Bool",
                 "value": 1
             },
@@ -164838,11 +163638,6 @@
             },
             {
                 "name": "Lingering Acidic Burn",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Legendary Slime",
                 "type": "Bool",
                 "value": 1
             },
@@ -167023,11 +165818,6 @@
                 "value": 1
             },
             {
-                "name": "Legendary Slime",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acidic",
                 "type": "Bool",
                 "value": 1
@@ -168303,11 +167093,6 @@
                 "value": 1
             },
             {
-                "name": "Legendary Slime",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acidic",
                 "type": "Bool",
                 "value": 1
@@ -168964,11 +167749,6 @@
             },
             {
                 "name": "Keen",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Vampirism",
                 "type": "Bool",
                 "value": 1
             }
@@ -171598,11 +170378,6 @@
                 "value": "+15"
             },
             {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Life Stealing",
                 "type": "Bool",
                 "value": 1
@@ -173085,11 +171860,6 @@
                 "value": 1
             },
             {
-                "name": "Legendary Slime",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acidic",
                 "type": "Bool",
                 "value": 1
@@ -173247,11 +172017,6 @@
             },
             {
                 "name": "Lingering Acidic Burn",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Legendary Slime",
                 "type": "Bool",
                 "value": 1
             },
@@ -173992,11 +172757,6 @@
                 "value": 1
             },
             {
-                "name": "Legendary Slime",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acidic",
                 "type": "Bool",
                 "value": 1
@@ -174114,11 +172874,6 @@
             },
             {
                 "name": "Lingering Acidic Burn",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Legendary Slime",
                 "type": "Bool",
                 "value": 1
             },
@@ -178120,11 +176875,6 @@
                 "value": 1
             },
             {
-                "name": "Legendary Slime",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acidic",
                 "type": "Bool",
                 "value": 1
@@ -179004,11 +177754,6 @@
             },
             {
                 "name": "Disintegrate",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Vampirism",
                 "type": "Bool",
                 "value": 1
             }
@@ -181834,11 +180579,6 @@
                 "value": 1
             },
             {
-                "name": "Legendary Slime",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acidic",
                 "type": "Bool",
                 "value": 1
@@ -181951,11 +180691,6 @@
             },
             {
                 "name": "Lingering Acidic Burn",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Legendary Slime",
                 "type": "Bool",
                 "value": 1
             },
@@ -182082,11 +180817,6 @@
             },
             {
                 "name": "Lingering Acidic Burn",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Legendary Slime",
                 "type": "Bool",
                 "value": 1
             },
@@ -182253,11 +180983,6 @@
             },
             {
                 "name": "Lingering Acidic Burn",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Legendary Slime",
                 "type": "Bool",
                 "value": 1
             },
@@ -184217,11 +182942,6 @@
                 "value": 1
             },
             {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Negativity",
                 "type": "Bool",
                 "value": 1
@@ -184629,11 +183349,6 @@
             },
             {
                 "name": "Nightshade Venom",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Vampirism",
                 "type": "Bool",
                 "value": 1
             }
@@ -185099,11 +183814,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Life Stealing",
@@ -190005,11 +188715,6 @@
                 "value": 1
             },
             {
-                "name": "Legendary Slime",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acidic",
                 "type": "Bool",
                 "value": 1
@@ -190141,11 +188846,6 @@
                 "value": 1
             },
             {
-                "name": "Legendary Slime",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acidic",
                 "type": "Bool",
                 "value": 1
@@ -190273,11 +188973,6 @@
             },
             {
                 "name": "Lingering Acidic Burn",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Legendary Slime",
                 "type": "Bool",
                 "value": 1
             },
@@ -192768,11 +191463,6 @@
                 "name": "Feeding",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -192807,11 +191497,6 @@
             },
             {
                 "name": "Wounding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Vampirism",
                 "type": "Bool",
                 "value": 1
             }
@@ -192850,11 +191535,6 @@
                 "name": "Wounding",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -192884,11 +191564,6 @@
             },
             {
                 "name": "Reverberating",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Vampirism",
                 "type": "Bool",
                 "value": 1
             }
@@ -192925,11 +191600,6 @@
             },
             {
                 "name": "Legendary Stone Prison",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Vampirism",
                 "type": "Bool",
                 "value": 1
             }
@@ -194032,11 +192702,6 @@
             },
             {
                 "name": "Lingering Acidic Burn",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Legendary Slime",
                 "type": "Bool",
                 "value": 1
             },
@@ -196760,11 +195425,6 @@
                 "value": 1
             },
             {
-                "name": "Slime",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acidic",
                 "type": "Bool",
                 "value": 1
@@ -196796,11 +195456,6 @@
             },
             {
                 "name": "Dripping with Magma",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "3rd Degree Burns",
                 "type": "Bool",
                 "value": 1
             }
@@ -196910,11 +195565,6 @@
                 "value": 1
             },
             {
-                "name": "Slime",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acidic",
                 "type": "Bool",
                 "value": 1
@@ -196946,11 +195596,6 @@
             },
             {
                 "name": "Dripping with Magma",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "3rd Degree Burns",
                 "type": "Bool",
                 "value": 1
             }
@@ -197060,11 +195705,6 @@
                 "value": 1
             },
             {
-                "name": "Slime",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acidic",
                 "type": "Bool",
                 "value": 1
@@ -197096,11 +195736,6 @@
             },
             {
                 "name": "Dripping with Magma",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "3rd Degree Burns",
                 "type": "Bool",
                 "value": 1
             }
@@ -197210,11 +195845,6 @@
                 "value": 1
             },
             {
-                "name": "Slime",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acidic",
                 "type": "Bool",
                 "value": 1
@@ -197246,11 +195876,6 @@
             },
             {
                 "name": "Dripping with Magma",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "3rd Degree Burns",
                 "type": "Bool",
                 "value": 1
             }
@@ -197288,11 +195913,6 @@
             },
             {
                 "name": "Metalline",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Banishing",
                 "type": "Bool",
                 "value": 1
             },
@@ -198646,11 +197266,6 @@
                 "value": 1
             },
             {
-                "name": "Slime",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acidic",
                 "type": "Bool",
                 "value": 1
@@ -198686,11 +197301,6 @@
                 "value": 1
             },
             {
-                "name": "Slime",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acidic",
                 "type": "Bool",
                 "value": 1
@@ -198724,11 +197334,6 @@
                 "name": "Dripping with Magma",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "3rd Degree Burns",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -198754,11 +197359,6 @@
             },
             {
                 "name": "Dripping with Magma",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "3rd Degree Burns",
                 "type": "Bool",
                 "value": 1
             }
@@ -198868,11 +197468,6 @@
                 "value": 1
             },
             {
-                "name": "Slime",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acidic",
                 "type": "Bool",
                 "value": 1
@@ -198904,11 +197499,6 @@
             },
             {
                 "name": "Dripping with Magma",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "3rd Degree Burns",
                 "type": "Bool",
                 "value": 1
             },
@@ -205336,11 +203926,6 @@
                 "value": 1
             },
             {
-                "name": "Slime",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acidic",
                 "type": "Bool",
                 "value": 1
@@ -205372,11 +203957,6 @@
             },
             {
                 "name": "Dripping with Magma",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "3rd Degree Burns",
                 "type": "Bool",
                 "value": 1
             }
@@ -210516,11 +209096,6 @@
                 "value": 1
             },
             {
-                "name": "Slime",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acidic",
                 "type": "Bool",
                 "value": 1
@@ -210552,11 +209127,6 @@
             },
             {
                 "name": "Dripping with Magma",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "3rd Degree Burns",
                 "type": "Bool",
                 "value": 1
             }
@@ -214908,11 +213478,6 @@
                 "value": 1
             },
             {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Chilling",
                 "type": "Bool",
                 "value": 1
@@ -214945,11 +213510,6 @@
             },
             {
                 "name": "Human Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Vampirism",
                 "type": "Bool",
                 "value": 1
             },
@@ -214990,11 +213550,6 @@
                 "value": 1
             },
             {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Chilling",
                 "type": "Bool",
                 "value": 1
@@ -215027,11 +213582,6 @@
             },
             {
                 "name": "Human Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Vampirism",
                 "type": "Bool",
                 "value": 1
             },
@@ -215077,11 +213627,6 @@
                 "value": 1
             },
             {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Chilling",
                 "type": "Bool",
                 "value": 1
@@ -215114,11 +213659,6 @@
             },
             {
                 "name": "Human Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Vampirism",
                 "type": "Bool",
                 "value": 1
             },
@@ -215159,11 +213699,6 @@
                 "value": 1
             },
             {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Chilling",
                 "type": "Bool",
                 "value": 1
@@ -215196,11 +213731,6 @@
             },
             {
                 "name": "Human Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Vampirism",
                 "type": "Bool",
                 "value": 1
             },
@@ -215241,11 +213771,6 @@
                 "value": 1
             },
             {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Chilling",
                 "type": "Bool",
                 "value": 1
@@ -215278,11 +213803,6 @@
             },
             {
                 "name": "Human Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Vampirism",
                 "type": "Bool",
                 "value": 1
             },
@@ -215323,11 +213843,6 @@
                 "value": 1
             },
             {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Chilling",
                 "type": "Bool",
                 "value": 1
@@ -215360,11 +213875,6 @@
             },
             {
                 "name": "Human Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Vampirism",
                 "type": "Bool",
                 "value": 1
             },
@@ -215405,11 +213915,6 @@
                 "value": 1
             },
             {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Chilling",
                 "type": "Bool",
                 "value": 1
@@ -215442,11 +213947,6 @@
             },
             {
                 "name": "Human Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Vampirism",
                 "type": "Bool",
                 "value": 1
             },
@@ -215487,11 +213987,6 @@
                 "value": 1
             },
             {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Chilling",
                 "type": "Bool",
                 "value": 1
@@ -215524,11 +214019,6 @@
             },
             {
                 "name": "Human Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Vampirism",
                 "type": "Bool",
                 "value": 1
             },
@@ -215569,11 +214059,6 @@
                 "value": 1
             },
             {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Chilling",
                 "type": "Bool",
                 "value": 1
@@ -215606,11 +214091,6 @@
             },
             {
                 "name": "Human Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Vampirism",
                 "type": "Bool",
                 "value": 1
             },
@@ -215651,11 +214131,6 @@
                 "value": 1
             },
             {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Chilling",
                 "type": "Bool",
                 "value": 1
@@ -215688,11 +214163,6 @@
             },
             {
                 "name": "Human Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Vampirism",
                 "type": "Bool",
                 "value": 1
             },
@@ -215733,11 +214203,6 @@
                 "value": 1
             },
             {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Chilling",
                 "type": "Bool",
                 "value": 1
@@ -215770,11 +214235,6 @@
             },
             {
                 "name": "Human Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Vampirism",
                 "type": "Bool",
                 "value": 1
             },
@@ -215815,11 +214275,6 @@
                 "value": 1
             },
             {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Chilling",
                 "type": "Bool",
                 "value": 1
@@ -215856,11 +214311,6 @@
                 "value": 1
             },
             {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Chilling",
                 "type": "Bool",
                 "value": 1
@@ -215893,11 +214343,6 @@
             },
             {
                 "name": "Human Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Vampirism",
                 "type": "Bool",
                 "value": 1
             },
@@ -215938,11 +214383,6 @@
                 "value": 1
             },
             {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Chilling",
                 "type": "Bool",
                 "value": 1
@@ -215975,11 +214415,6 @@
             },
             {
                 "name": "Human Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Vampirism",
                 "type": "Bool",
                 "value": 1
             },
@@ -216020,11 +214455,6 @@
                 "value": 1
             },
             {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Chilling",
                 "type": "Bool",
                 "value": 1
@@ -216057,11 +214487,6 @@
             },
             {
                 "name": "Human Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Vampirism",
                 "type": "Bool",
                 "value": 1
             },
@@ -216102,11 +214527,6 @@
                 "value": 1
             },
             {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Chilling",
                 "type": "Bool",
                 "value": 1
@@ -216139,11 +214559,6 @@
             },
             {
                 "name": "Human Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Vampirism",
                 "type": "Bool",
                 "value": 1
             },
@@ -216225,11 +214640,6 @@
                 "value": 1
             },
             {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Chilling",
                 "type": "Bool",
                 "value": 1
@@ -216262,11 +214672,6 @@
             },
             {
                 "name": "Human Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Vampirism",
                 "type": "Bool",
                 "value": 1
             },
@@ -216307,11 +214712,6 @@
                 "value": 1
             },
             {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Chilling",
                 "type": "Bool",
                 "value": 1
@@ -216344,11 +214744,6 @@
             },
             {
                 "name": "Human Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Vampirism",
                 "type": "Bool",
                 "value": 1
             },
@@ -216394,11 +214789,6 @@
                 "value": 1
             },
             {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Chilling",
                 "type": "Bool",
                 "value": 1
@@ -216431,11 +214821,6 @@
             },
             {
                 "name": "Human Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Vampirism",
                 "type": "Bool",
                 "value": 1
             },
@@ -216481,11 +214866,6 @@
                 "value": 1
             },
             {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Chilling",
                 "type": "Bool",
                 "value": 1
@@ -216527,11 +214907,6 @@
                 "value": 1
             },
             {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Chilling",
                 "type": "Bool",
                 "value": 1
@@ -216569,11 +214944,6 @@
             },
             {
                 "name": "Human Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Vampirism",
                 "type": "Bool",
                 "value": 1
             },
@@ -227422,11 +225792,6 @@
                 "value": 1
             },
             {
-                "name": "Slime",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acidic",
                 "type": "Bool",
                 "value": 1
@@ -227458,11 +225823,6 @@
             },
             {
                 "name": "Dripping with Magma",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "3rd Degree Burns",
                 "type": "Bool",
                 "value": 1
             },
@@ -228656,11 +227016,6 @@
                 "value": 1
             },
             {
-                "name": "Slime",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acidic",
                 "type": "Bool",
                 "value": 1
@@ -228692,11 +227047,6 @@
             },
             {
                 "name": "Dripping with Magma",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "3rd Degree Burns",
                 "type": "Bool",
                 "value": 1
             }
@@ -229682,11 +228032,6 @@
                 "value": 1
             },
             {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Psychic Ward",
                 "type": "Bool",
                 "value": 1
@@ -230288,11 +228633,6 @@
                 "value": 1
             },
             {
-                "name": "Slime",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acidic",
                 "type": "Bool",
                 "value": 1
@@ -230324,11 +228664,6 @@
             },
             {
                 "name": "Dripping with Magma",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "3rd Degree Burns",
                 "type": "Bool",
                 "value": 1
             }
@@ -230443,11 +228778,6 @@
                 "value": 1
             },
             {
-                "name": "Slime",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acidic",
                 "type": "Bool",
                 "value": 1
@@ -230479,11 +228809,6 @@
             },
             {
                 "name": "Dripping with Magma",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "3rd Degree Burns",
                 "type": "Bool",
                 "value": 1
             },
@@ -240592,11 +238917,6 @@
                 "value": 1
             },
             {
-                "name": "Slime",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acidic",
                 "type": "Bool",
                 "value": 1
@@ -240628,11 +238948,6 @@
             },
             {
                 "name": "Dripping with Magma",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "3rd Degree Burns",
                 "type": "Bool",
                 "value": 1
             }
@@ -248447,11 +246762,6 @@
                 "value": 1
             },
             {
-                "name": "Slime",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acidic",
                 "type": "Bool",
                 "value": 1
@@ -248483,11 +246793,6 @@
             },
             {
                 "name": "Dripping with Magma",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "3rd Degree Burns",
                 "type": "Bool",
                 "value": 1
             }
@@ -248597,11 +246902,6 @@
                 "value": 1
             },
             {
-                "name": "Slime",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acidic",
                 "type": "Bool",
                 "value": 1
@@ -248633,11 +246933,6 @@
             },
             {
                 "name": "Dripping with Magma",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "3rd Degree Burns",
                 "type": "Bool",
                 "value": 1
             }
@@ -248900,11 +247195,6 @@
                 "value": 1
             },
             {
-                "name": "Slime",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acidic",
                 "type": "Bool",
                 "value": 1
@@ -248941,11 +247231,6 @@
             },
             {
                 "name": "Dripping with Magma",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "3rd Degree Burns",
                 "type": "Bool",
                 "value": 1
             },
@@ -249120,11 +247405,6 @@
                 "value": 1
             },
             {
-                "name": "Slime",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acidic",
                 "type": "Bool",
                 "value": 1
@@ -249156,11 +247436,6 @@
             },
             {
                 "name": "Dripping with Magma",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "3rd Degree Burns",
                 "type": "Bool",
                 "value": 1
             }
@@ -253841,11 +252116,6 @@
             },
             {
                 "name": "Entropic",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Vampirism",
                 "type": "Bool",
                 "value": 1
             },
@@ -267989,11 +266259,6 @@
                 "value": 1
             },
             {
-                "name": "3rd Degree Burns",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Legendary Electric Storm",
                 "type": "Bool",
                 "value": 1
@@ -276448,11 +274713,6 @@
                 "value": 1
             },
             {
-                "name": "Slime",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acidic",
                 "type": "Bool",
                 "value": 1
@@ -276484,11 +274744,6 @@
             },
             {
                 "name": "Dripping with Magma",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "3rd Degree Burns",
                 "type": "Bool",
                 "value": 1
             },
@@ -276613,11 +274868,6 @@
                 "value": 1
             },
             {
-                "name": "Slime",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acidic",
                 "type": "Bool",
                 "value": 1
@@ -276649,11 +274899,6 @@
             },
             {
                 "name": "Dripping with Magma",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "3rd Degree Burns",
                 "type": "Bool",
                 "value": 1
             },
@@ -276783,11 +275028,6 @@
                 "value": 1
             },
             {
-                "name": "Slime",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acidic",
                 "type": "Bool",
                 "value": 1
@@ -276824,11 +275064,6 @@
             },
             {
                 "name": "Dripping with Magma",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "3rd Degree Burns",
                 "type": "Bool",
                 "value": 1
             },
@@ -285901,11 +284136,6 @@
                 "value": 1
             },
             {
-                "name": "Slime",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acidic",
                 "type": "Bool",
                 "value": 1
@@ -285937,11 +284167,6 @@
             },
             {
                 "name": "Dripping with Magma",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "3rd Degree Burns",
                 "type": "Bool",
                 "value": 1
             }

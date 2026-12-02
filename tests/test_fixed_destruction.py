@@ -59,7 +59,8 @@ def test_fixed_effect_requires_exact_weapon_identity_and_keeps_its_position():
     result, _ = harvest_affixes.apply([bow, *controls], {}, switched=())
     assert result[0]["affixes"][2] == {"name": "Destruction", "type": "Bool", "value": 1}
     assert result[0]["affixes"][4] == {"name": "Crystal", "type": "Bool", "value": 1}
-    assert result[0]["affixes"][:2] + result[0]["affixes"][3:4] == bow["affixes"]
+    assert result[0]["affixes"][3] == {"name": "Maiming", "type": "Bool", "value": 1}
+    assert result[0]["affixes"][:2] == bow["affixes"]
     assert result[1:] == controls
     assert not any("Dream_Edge" in r["item_path"] or "Magistrate%27s_Scepter" in r["item_path"]
                    for r in rows("fixed_destruction.csv"))
