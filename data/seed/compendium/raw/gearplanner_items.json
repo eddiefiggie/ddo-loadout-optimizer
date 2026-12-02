@@ -13617,11 +13617,6 @@
                 "value": 1
             },
             {
-                "name": "Utter Disintegration Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Taint of Evil",
                 "type": "Bool",
                 "value": 1
@@ -14557,11 +14552,6 @@
                 "name": "Physical Sheltering",
                 "type": "Quality",
                 "value": "9"
-            },
-            {
-                "name": "Utter Disintegration Guard",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Taint of Evil",
@@ -21703,11 +21693,6 @@
             },
             {
                 "name": "Cannith Combat Infusion",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Utter Disintegration Guard",
                 "type": "Bool",
                 "value": 1
             },
@@ -31209,11 +31194,6 @@
     {
         "affixes": [
             {
-                "name": "Sticky Goo Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fortification",
                 "type": "Enhancement",
                 "value": "84"
@@ -31243,11 +31223,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Sticky Goo Guard",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Fortification",
                 "type": "Enhancement",
@@ -31279,11 +31254,6 @@
     {
         "affixes": [
             {
-                "name": "Sticky Goo Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fortification",
                 "type": "Enhancement",
                 "value": "111"
@@ -31313,11 +31283,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Sticky Goo Guard",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Fortification",
                 "type": "Enhancement",
@@ -31349,11 +31314,6 @@
     {
         "affixes": [
             {
-                "name": "Sticky Goo Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fortification",
                 "type": "Enhancement",
                 "value": "139"
@@ -31384,11 +31344,6 @@
     {
         "affixes": [
             {
-                "name": "Sticky Goo Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fortification",
                 "type": "Enhancement",
                 "value": "55"
@@ -31413,11 +31368,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Sticky Goo Guard",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Fortification",
                 "type": "Enhancement",
@@ -44254,11 +44204,6 @@
                 "name": "Spell Lore",
                 "type": "Insight",
                 "value": "5"
-            },
-            {
-                "name": "Utter Disintegration Guard",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Taint of Evil",
@@ -67483,11 +67428,6 @@
                 "name": "Charisma",
                 "type": "Enhancement",
                 "value": "9"
-            },
-            {
-                "name": "Radiance Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -74071,11 +74011,6 @@
                 "name": "Turn Undead",
                 "type": "Enhancement",
                 "value": "9"
-            },
-            {
-                "name": "Radiance Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -79383,11 +79318,6 @@
                 "value": "24"
             },
             {
-                "name": "Radiance Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Mithral",
                 "type": "Bool",
                 "value": 1
@@ -79506,11 +79436,6 @@
                 "name": "Magical Sheltering",
                 "type": "Enhancement",
                 "value": "24"
-            },
-            {
-                "name": "Radiance Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -80454,11 +80379,6 @@
                 "name": "Radiance",
                 "type": "Equipment",
                 "value": "111"
-            },
-            {
-                "name": "Radiance Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -82958,11 +82878,6 @@
                 "name": "Spell Lore",
                 "type": "Insight",
                 "value": "5"
-            },
-            {
-                "name": "Utter Disintegration Guard",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Taint of Evil",
@@ -96197,11 +96112,6 @@
                 "name": "Deathblock",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Solar Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -96226,11 +96136,6 @@
             },
             {
                 "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Solar Guard",
                 "type": "Bool",
                 "value": 1
             }
@@ -96259,11 +96164,6 @@
                 "name": "Deathblock",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Solar Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -96288,11 +96188,6 @@
             },
             {
                 "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Solar Guard",
                 "type": "Bool",
                 "value": 1
             }
@@ -96321,11 +96216,6 @@
                 "name": "Deathblock",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Solar Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -96350,11 +96240,6 @@
             },
             {
                 "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Solar Guard",
                 "type": "Bool",
                 "value": 1
             }
@@ -111429,11 +111314,6 @@
                 "name": "Eversight",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Sticky Goo Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -112053,11 +111933,6 @@
                 "value": "15"
             },
             {
-                "name": "Sticky Goo Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Raging Inferno",
                 "type": "Bool",
                 "value": 1
@@ -112604,11 +112479,6 @@
                 "name": "Orb Bonus",
                 "type": "Orb",
                 "value": "+15"
-            },
-            {
-                "name": "Utter Disintegration Guard",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Legendary Nightmare Guard",
@@ -121299,11 +121169,6 @@
                 "value": "151"
             },
             {
-                "name": "Utter Disintegration Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acid Resistance",
                 "type": "Enhancement",
                 "value": "54"
@@ -122133,11 +121998,6 @@
         "affixes": [
             {
                 "name": "Legendary Demonic Curse",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Utter Disintegration Guard",
                 "type": "Bool",
                 "value": 1
             },
@@ -127600,11 +127460,6 @@
                 "value": 1
             },
             {
-                "name": "Nightmare Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Dodge",
                 "type": "Enhancement",
                 "value": "14"
@@ -127628,11 +127483,6 @@
         "affixes": [
             {
                 "name": "Ghostly",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Nightmare Guard",
                 "type": "Bool",
                 "value": 1
             },
@@ -154946,11 +154796,6 @@
                 "name": "Eversight",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Sticky Goo Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -170311,11 +170156,6 @@
                 "value": "13"
             },
             {
-                "name": "Radiance Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Negative Energy Absorption clicky",
                 "type": "Bool",
                 "value": 1
@@ -181963,11 +181803,6 @@
                 "name": "Magical Sheltering",
                 "type": "Enhancement",
                 "value": "34"
-            },
-            {
-                "name": "Radiance Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -185793,11 +185628,6 @@
                 "name": "Radiance",
                 "type": "Equipment",
                 "value": "146"
-            },
-            {
-                "name": "Radiance Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -186449,11 +186279,6 @@
                 "name": "Efficient Metamagic - Intensify",
                 "type": "Enhancement",
                 "value": "2"
-            },
-            {
-                "name": "Utter Disintegration Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -191986,13 +191811,7 @@
         "url": "/page/Item:Love_at_First_Sight"
     },
     {
-        "affixes": [
-            {
-                "name": "Nightmare Guard",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "Essence Crafting: Rune Arm - Extra",
             "Essence Crafting: Rune Arm - Prefix",
@@ -200103,11 +199922,6 @@
                 "value": "5"
             },
             {
-                "name": "Utter Disintegration Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Taint of Evil",
                 "type": "Bool",
                 "value": 1
@@ -206746,11 +206560,6 @@
         "affixes": [
             {
                 "name": "Deep Slumber clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Nightmare Guard",
                 "type": "Bool",
                 "value": 1
             }
@@ -213604,11 +213413,6 @@
         "affixes": [
             {
                 "name": "Legendary Demonic Curse",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Utter Disintegration Guard",
                 "type": "Bool",
                 "value": 1
             },
@@ -235978,11 +235782,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+3"
-            },
-            {
-                "name": "Solar Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -236011,11 +235810,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+4"
-            },
-            {
-                "name": "Solar Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -236044,11 +235838,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Solar Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -236077,11 +235866,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+6"
-            },
-            {
-                "name": "Solar Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -236110,11 +235894,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+7"
-            },
-            {
-                "name": "Solar Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -236143,11 +235922,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+8"
-            },
-            {
-                "name": "Solar Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -261578,11 +261352,6 @@
     {
         "affixes": [
             {
-                "name": "Nightmare Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Deception",
                 "type": "Enhancement",
                 "value": "11"
@@ -274959,11 +274728,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Nightmare Guard",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Charisma",
                 "type": "Enhancement",
