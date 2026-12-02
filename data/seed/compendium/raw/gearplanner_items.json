@@ -4288,11 +4288,6 @@
                 "value": "7"
             },
             {
-                "name": "Good Luck",
-                "type": "Luck",
-                "value": "2"
-            },
-            {
                 "name": "Upgrades",
                 "type": "Bool",
                 "value": 1
@@ -9057,11 +9052,6 @@
                 "name": "Dodge",
                 "type": "Enhancement",
                 "value": "8"
-            },
-            {
-                "name": "Good Luck",
-                "type": "Luck",
-                "value": "2"
             },
             {
                 "name": "Attuned to Heroism",
@@ -16091,11 +16081,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -16734,11 +16719,6 @@
                 "name": "Resistance",
                 "type": "Resistance",
                 "value": "4"
-            },
-            {
-                "name": "Good Luck",
-                "type": "Luck",
-                "value": "1"
             }
         ],
         "crafting": [
@@ -17513,11 +17493,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Good Luck",
-                "type": "Luck",
-                "value": "2"
-            },
             {
                 "name": "Nimble Skills Bonus",
                 "type": "Exceptional",
@@ -20093,11 +20068,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Fortification",
                 "type": "Insight",
@@ -25637,11 +25607,6 @@
                 "name": "Spot",
                 "type": "Competence",
                 "value": "9"
-            },
-            {
-                "name": "Good Luck",
-                "type": "Luck",
-                "value": "1"
             }
         ],
         "crafting": [
@@ -32143,11 +32108,6 @@
                 "value": 1
             },
             {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fortification",
                 "type": "Enhancement",
                 "value": "84"
@@ -32179,11 +32139,6 @@
         "affixes": [
             {
                 "name": "Sticky Goo Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Deathblock",
                 "type": "Bool",
                 "value": 1
             },
@@ -32223,11 +32178,6 @@
                 "value": 1
             },
             {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fortification",
                 "type": "Enhancement",
                 "value": "111"
@@ -32259,11 +32209,6 @@
         "affixes": [
             {
                 "name": "Sticky Goo Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Deathblock",
                 "type": "Bool",
                 "value": 1
             },
@@ -32303,11 +32248,6 @@
                 "value": 1
             },
             {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fortification",
                 "type": "Enhancement",
                 "value": "139"
@@ -32343,11 +32283,6 @@
                 "value": 1
             },
             {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fortification",
                 "type": "Enhancement",
                 "value": "55"
@@ -32374,11 +32309,6 @@
         "affixes": [
             {
                 "name": "Sticky Goo Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Deathblock",
                 "type": "Bool",
                 "value": 1
             },
@@ -33026,11 +32956,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Ghostly",
@@ -37122,11 +37047,6 @@
     {
         "affixes": [
             {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Disable Device",
                 "type": "Competence",
                 "value": "13"
@@ -37553,11 +37473,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Wisdom",
                 "type": "Enhancement",
@@ -38947,11 +38862,6 @@
                 "value": "12"
             },
             {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Spell Resistance",
                 "type": "Quality",
                 "value": "4"
@@ -39902,11 +39812,6 @@
                 "name": "Magical Sheltering",
                 "type": "Quality",
                 "value": "3"
-            },
-            {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -42103,11 +42008,6 @@
                 "value": "+5"
             },
             {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Negative Energy Spike",
                 "type": "Bool",
                 "value": 1
@@ -42184,11 +42084,6 @@
     {
         "affixes": [
             {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Negative Energy Absorption clicky",
                 "type": "Bool",
                 "value": 1
@@ -42207,11 +42102,6 @@
     {
         "affixes": [
             {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Negative Energy Absorption clicky",
                 "type": "Bool",
                 "value": 1
@@ -42229,11 +42119,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Negative Energy Absorption clicky",
                 "type": "Bool",
@@ -42256,11 +42141,6 @@
     {
         "affixes": [
             {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Resistance",
                 "type": "Resistance",
                 "value": "7"
@@ -42282,11 +42162,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Resistance",
                 "type": "Resistance",
@@ -42312,11 +42187,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Resistance",
                 "type": "Resistance",
@@ -42593,11 +42463,6 @@
     {
         "affixes": [
             {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Positive Spell Power",
                 "type": "Exceptional",
                 "value": "10"
@@ -42727,11 +42592,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Fortification",
                 "type": "Insight",
@@ -42944,11 +42804,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Wisdom",
                 "type": "Enhancement",
@@ -53559,11 +53414,6 @@
     {
         "affixes": [
             {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fortification",
                 "type": "Insight",
                 "value": "40"
@@ -58341,11 +58191,6 @@
                 "value": "11"
             },
             {
-                "name": "Good Luck",
-                "type": "Luck",
-                "value": "1"
-            },
-            {
                 "name": "Seeker",
                 "type": "Enhancement",
                 "value": "4"
@@ -62796,11 +62641,6 @@
                 "value": "18"
             },
             {
-                "name": "Good Luck",
-                "type": "Luck",
-                "value": "2"
-            },
-            {
                 "name": "Diversion",
                 "type": "Enhancement",
                 "value": "17"
@@ -66732,11 +66572,6 @@
                 "name": "Intimidate",
                 "type": "Competence",
                 "value": "20"
-            },
-            {
-                "name": "Good Luck",
-                "type": "Luck",
-                "value": "3"
             },
             {
                 "name": "Seeker",
@@ -72327,11 +72162,6 @@
                 "name": "Use Magic Device",
                 "type": "Competence",
                 "value": "4"
-            },
-            {
-                "name": "Good Luck",
-                "type": "Luck",
-                "value": "3"
             }
         ],
         "crafting": [
@@ -73093,11 +72923,6 @@
                 "name": "Deathblock",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Good Luck",
-                "type": "Luck",
-                "value": "3"
             },
             {
                 "name": "False Life",
@@ -73876,11 +73701,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Proof Against Poison",
                 "type": "Enhancement",
@@ -75347,11 +75167,6 @@
                 "value": "9"
             },
             {
-                "name": "Good Luck",
-                "type": "Luck",
-                "value": "3"
-            },
-            {
                 "name": "Underwater Action",
                 "type": "Bool",
                 "value": 1
@@ -75382,11 +75197,6 @@
                 "value": "11"
             },
             {
-                "name": "Good Luck",
-                "type": "Luck",
-                "value": "3"
-            },
-            {
                 "name": "Underwater Action",
                 "type": "Bool",
                 "value": 1
@@ -75415,11 +75225,6 @@
                 "name": "Dexterity",
                 "type": "Enhancement",
                 "value": "12"
-            },
-            {
-                "name": "Good Luck",
-                "type": "Luck",
-                "value": "4"
             },
             {
                 "name": "Underwater Action",
@@ -77881,11 +77686,6 @@
     {
         "affixes": [
             {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Silver Flame Lore",
                 "type": "Equipment",
                 "value": "16"
@@ -78340,11 +78140,6 @@
                 "name": "Bluff",
                 "type": "Competence",
                 "value": "19"
-            },
-            {
-                "name": "Good Luck",
-                "type": "Luck",
-                "value": "3"
             },
             {
                 "name": "Speed",
@@ -79516,11 +79311,6 @@
                 "name": "Efficient Metamagic - Extend",
                 "type": "Enhancement",
                 "value": "2"
-            },
-            {
-                "name": "Good Luck",
-                "type": "Luck",
-                "value": "3"
             },
             {
                 "name": "Staff of Arcane Power: Spell Selection clicky",
@@ -82679,11 +82469,6 @@
                 "value": 1
             },
             {
-                "name": "Good Luck",
-                "type": "Luck",
-                "value": "3"
-            },
-            {
                 "name": "Speed",
                 "type": "Enhancement",
                 "value": "30"
@@ -85109,11 +84894,6 @@
                 "name": "Absorb Doomsphere Spells clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 13,
@@ -85866,11 +85646,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Dexterity",
                 "type": "Enhancement",
@@ -97344,11 +97119,6 @@
     {
         "affixes": [
             {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fortification",
                 "type": "Insight",
                 "value": "40"
@@ -101469,11 +101239,6 @@
                 "name": "Armor Class",
                 "type": "Natural",
                 "value": "5"
-            },
-            {
-                "name": "Good Luck",
-                "type": "Luck",
-                "value": "2"
             }
         ],
         "crafting": [
@@ -101533,11 +101298,6 @@
                 "name": "Armor Class",
                 "type": "Natural",
                 "value": "5"
-            },
-            {
-                "name": "Good Luck",
-                "type": "Luck",
-                "value": "2"
             }
         ],
         "crafting": [
@@ -101626,11 +101386,6 @@
                 "name": "Armor Class",
                 "type": "Natural",
                 "value": "5"
-            },
-            {
-                "name": "Good Luck",
-                "type": "Luck",
-                "value": "2"
             }
         ],
         "crafting": [
@@ -101690,11 +101445,6 @@
                 "name": "Armor Class",
                 "type": "Natural",
                 "value": "5"
-            },
-            {
-                "name": "Good Luck",
-                "type": "Luck",
-                "value": "2"
             }
         ],
         "crafting": [
@@ -101870,11 +101620,6 @@
                 "name": "Armor Class",
                 "type": "Natural",
                 "value": "5"
-            },
-            {
-                "name": "Good Luck",
-                "type": "Luck",
-                "value": "2"
             }
         ],
         "crafting": [
@@ -101963,11 +101708,6 @@
                 "name": "Armor Class",
                 "type": "Natural",
                 "value": "5"
-            },
-            {
-                "name": "Good Luck",
-                "type": "Luck",
-                "value": "2"
             }
         ],
         "crafting": [
@@ -107271,11 +107011,6 @@
     {
         "affixes": [
             {
-                "name": "Good Luck",
-                "type": "Luck",
-                "value": "2"
-            },
-            {
                 "name": "Fortification",
                 "type": "Enhancement",
                 "value": "75"
@@ -110862,11 +110597,6 @@
                 "value": 1
             },
             {
-                "name": "Good Luck",
-                "type": "Luck",
-                "value": "5"
-            },
-            {
                 "name": "Sonic Spell Power",
                 "type": "Insight",
                 "value": "77"
@@ -113392,11 +113122,6 @@
                 "name": "Magical Sheltering",
                 "type": "Enhancement",
                 "value": "12"
-            },
-            {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Spell Resistance",
@@ -124235,11 +123960,6 @@
                 "name": "Resistance",
                 "type": "Resistance",
                 "value": "11"
-            },
-            {
-                "name": "Good Luck",
-                "type": "Luck",
-                "value": "3"
             }
         ],
         "crafting": [
@@ -124631,11 +124351,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Good Luck",
-                "type": "Luck",
-                "value": "5"
-            },
             {
                 "name": "Nimble Skills Bonus",
                 "type": "Exceptional",
@@ -128456,11 +128171,6 @@
                 "name": "Spot",
                 "type": "Competence",
                 "value": "21"
-            },
-            {
-                "name": "Good Luck",
-                "type": "Luck",
-                "value": "4"
             }
         ],
         "crafting": [
@@ -131034,11 +130744,6 @@
                 "value": 1
             },
             {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Nightmare Guard",
                 "type": "Bool",
                 "value": 1
@@ -131072,11 +130777,6 @@
             },
             {
                 "name": "Ghostly",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Deathblock",
                 "type": "Bool",
                 "value": 1
             },
@@ -134391,11 +134091,6 @@
                 "value": "35"
             },
             {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Spell Resistance",
                 "type": "Quality",
                 "value": "10"
@@ -134597,11 +134292,6 @@
                 "name": "Magical Sheltering",
                 "type": "Quality",
                 "value": "8"
-            },
-            {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -135689,11 +135379,6 @@
     {
         "affixes": [
             {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Healing Lore",
                 "type": "Equipment",
                 "value": "21"
@@ -135881,11 +135566,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Wisdom",
                 "type": "Enhancement",
@@ -152049,11 +151729,6 @@
                 "name": "Armor Class",
                 "type": "Natural",
                 "value": "15"
-            },
-            {
-                "name": "Good Luck",
-                "type": "Luck",
-                "value": "5"
             }
         ],
         "crafting": [
@@ -152115,11 +151790,6 @@
                 "name": "Armor Class",
                 "type": "Natural",
                 "value": "15"
-            },
-            {
-                "name": "Good Luck",
-                "type": "Luck",
-                "value": "5"
             }
         ],
         "crafting": [
@@ -152211,11 +151881,6 @@
                 "name": "Armor Class",
                 "type": "Natural",
                 "value": "15"
-            },
-            {
-                "name": "Good Luck",
-                "type": "Luck",
-                "value": "5"
             }
         ],
         "crafting": [
@@ -152277,11 +151942,6 @@
                 "name": "Armor Class",
                 "type": "Natural",
                 "value": "15"
-            },
-            {
-                "name": "Good Luck",
-                "type": "Luck",
-                "value": "5"
             }
         ],
         "crafting": [
@@ -152463,11 +152123,6 @@
                 "name": "Armor Class",
                 "type": "Natural",
                 "value": "15"
-            },
-            {
-                "name": "Good Luck",
-                "type": "Luck",
-                "value": "5"
             }
         ],
         "crafting": [
@@ -152559,11 +152214,6 @@
                 "name": "Armor Class",
                 "type": "Natural",
                 "value": "15"
-            },
-            {
-                "name": "Good Luck",
-                "type": "Luck",
-                "value": "5"
             }
         ],
         "crafting": [
@@ -158688,11 +158338,6 @@
                 "value": "35"
             },
             {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Spell Resistance",
                 "type": "Quality",
                 "value": "10"
@@ -162409,11 +162054,6 @@
                 "value": "9"
             },
             {
-                "name": "Good Luck",
-                "type": "Luck",
-                "value": "5"
-            },
-            {
                 "name": "Legendary Disease Guard",
                 "type": "Bool",
                 "value": 1
@@ -166066,11 +165706,6 @@
                 "name": "Nimble Skills Bonus",
                 "type": "Exceptional",
                 "value": "10"
-            },
-            {
-                "name": "Good Luck",
-                "type": "Luck",
-                "value": "5"
             },
             {
                 "name": "Move Silently",
@@ -172951,11 +172586,6 @@
                 "value": "14"
             },
             {
-                "name": "Good Luck",
-                "type": "Luck",
-                "value": "4"
-            },
-            {
                 "name": "Underwater Action",
                 "type": "Bool",
                 "value": 1
@@ -172986,11 +172616,6 @@
                 "value": "15"
             },
             {
-                "name": "Good Luck",
-                "type": "Luck",
-                "value": "4"
-            },
-            {
                 "name": "Underwater Action",
                 "type": "Bool",
                 "value": 1
@@ -173017,11 +172642,6 @@
         "affixes": [
             {
                 "name": "Solid Fog clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Deathblock",
                 "type": "Bool",
                 "value": 1
             },
@@ -177035,11 +176655,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Silver Flame Lore",
                 "type": "Equipment",
@@ -182601,11 +182216,6 @@
                 "name": "Efficient Metamagic - Extend",
                 "type": "Enhancement",
                 "value": "2"
-            },
-            {
-                "name": "Good Luck",
-                "type": "Luck",
-                "value": "3"
             }
         ],
         "crafting": [
@@ -186984,11 +186594,6 @@
             {
                 "name": "Improved Cold Augmentation",
                 "value": "9"
-            },
-            {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -192764,11 +192369,6 @@
                 "value": "35"
             },
             {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Spell Resistance",
                 "type": "Quality",
                 "value": "10"
@@ -196100,11 +195700,6 @@
                 "value": "6"
             },
             {
-                "name": "Good Luck",
-                "type": "Luck",
-                "value": "2"
-            },
-            {
                 "name": "Improved Disease Guard",
                 "type": "Bool",
                 "value": 1
@@ -196839,11 +196434,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+2"
-            },
-            {
-                "name": "Good Luck",
-                "type": "Luck",
-                "value": "1"
             }
         ],
         "crafting": [
@@ -201298,11 +200888,6 @@
                 "value": "+15"
             },
             {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Ghostly",
                 "type": "Bool",
                 "value": 1
@@ -201787,11 +201372,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "False Life",
                 "type": "Profane",
@@ -203350,11 +202930,6 @@
     {
         "affixes": [
             {
-                "name": "Good Luck",
-                "type": "Luck",
-                "value": "4"
-            },
-            {
                 "name": "Healing Amplification",
                 "type": "Competence",
                 "value": "75"
@@ -203400,11 +202975,6 @@
                 "name": "Use Magic Device",
                 "type": "Competence",
                 "value": "1"
-            },
-            {
-                "name": "Good Luck",
-                "type": "Luck",
-                "value": "2"
             }
         ],
         "crafting": [
@@ -203684,11 +203254,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Ghostly",
                 "type": "Bool",
@@ -206036,11 +205601,6 @@
                 "name": "Nimble Skills Bonus",
                 "type": "Exceptional",
                 "value": "8"
-            },
-            {
-                "name": "Good Luck",
-                "type": "Luck",
-                "value": "2"
             },
             {
                 "name": "Move Silently",
@@ -209171,11 +208731,6 @@
                 "value": 1
             },
             {
-                "name": "Good Luck",
-                "type": "Luck",
-                "value": "1"
-            },
-            {
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "10"
@@ -209558,11 +209113,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Intelligence",
                 "type": "Exceptional",
@@ -210325,11 +209875,6 @@
             },
             {
                 "name": "Ghostly",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Deathblock",
                 "type": "Bool",
                 "value": 1
             },
@@ -215476,11 +215021,6 @@
                 "name": "Wizardry",
                 "type": "Enhancement",
                 "value": "63"
-            },
-            {
-                "name": "Good Luck",
-                "type": "Luck",
-                "value": "1"
             }
         ],
         "crafting": [
@@ -217560,11 +217100,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Ghostly",
@@ -220959,11 +220494,6 @@
     {
         "affixes": [
             {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Proof Against Poison",
                 "type": "Enhancement",
                 "value": "3"
@@ -221710,11 +221240,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Ghostly",
@@ -225199,13 +224724,7 @@
         "url": "/page/Item:Quori-Infused_Core"
     },
     {
-        "affixes": [
-            {
-                "name": "Good Luck",
-                "type": "Luck",
-                "value": "1"
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "Green Augment Slot"
         ],
@@ -230270,11 +229789,6 @@
                 "value": "6"
             },
             {
-                "name": "Good Luck",
-                "type": "Luck",
-                "value": "2"
-            },
-            {
                 "name": "Underwater Action",
                 "type": "Bool",
                 "value": 1
@@ -230303,11 +229817,6 @@
                 "name": "Dexterity",
                 "type": "Enhancement",
                 "value": "8"
-            },
-            {
-                "name": "Good Luck",
-                "type": "Luck",
-                "value": "2"
             },
             {
                 "name": "Underwater Action",
@@ -230340,11 +229849,6 @@
                 "value": "3"
             },
             {
-                "name": "Good Luck",
-                "type": "Luck",
-                "value": "1"
-            },
-            {
                 "name": "Underwater Action",
                 "type": "Bool",
                 "value": 1
@@ -230373,11 +229877,6 @@
                 "name": "Dexterity",
                 "type": "Enhancement",
                 "value": "5"
-            },
-            {
-                "name": "Good Luck",
-                "type": "Luck",
-                "value": "1"
             },
             {
                 "name": "Underwater Action",
@@ -230571,11 +230070,6 @@
         "affixes": [
             {
                 "name": "Solid Fog clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Deathblock",
                 "type": "Bool",
                 "value": 1
             },
@@ -232692,11 +232186,6 @@
                 "value": 1
             },
             {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Spell Focus Mastery",
                 "type": "Insight",
                 "value": "3"
@@ -234755,11 +234244,6 @@
         "affixes": [
             {
                 "name": "Negative Energy Absorption clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Deathblock",
                 "type": "Bool",
                 "value": 1
             },
@@ -238391,11 +237875,6 @@
     {
         "affixes": [
             {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Proof Against Disease",
                 "type": "Enhancement",
                 "value": "6"
@@ -239577,11 +239056,6 @@
                 "value": "+11"
             },
             {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fortification",
                 "type": "Enhancement",
                 "value": "130"
@@ -239627,11 +239101,6 @@
                 "value": "+11"
             },
             {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fortification",
                 "type": "Enhancement",
                 "value": "130"
@@ -239675,11 +239144,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+11"
-            },
-            {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Fortification",
@@ -240410,11 +239874,6 @@
                 "value": "+11"
             },
             {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fortification",
                 "type": "Enhancement",
                 "value": "130"
@@ -240460,11 +239919,6 @@
                 "value": "+11"
             },
             {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fortification",
                 "type": "Enhancement",
                 "value": "130"
@@ -240508,11 +239962,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+11"
-            },
-            {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Fortification",
@@ -242234,11 +241683,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Silver Flame Lore",
                 "type": "Equipment",
@@ -246513,11 +245957,6 @@
     {
         "affixes": [
             {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Proof Against Disease",
                 "type": "Enhancement",
                 "value": "6"
@@ -247095,11 +246534,6 @@
                 "name": "Negative Energy Absorption clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 9,
@@ -247116,11 +246550,6 @@
         "affixes": [
             {
                 "name": "Negative Energy Absorption clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Deathblock",
                 "type": "Bool",
                 "value": 1
             },
@@ -254627,11 +254056,6 @@
                 "value": "9"
             },
             {
-                "name": "Good Luck",
-                "type": "Luck",
-                "value": "2"
-            },
-            {
                 "name": "Staff of Arcane Power: Spell Selection clicky",
                 "type": "Bool",
                 "value": 1
@@ -256812,13 +256236,7 @@
         "url": "/page/Item:Stone_Wall"
     },
     {
-        "affixes": [
-            {
-                "name": "Good Luck",
-                "type": "Luck",
-                "value": "1"
-            }
-        ],
+        "affixes": [],
         "ml": 7,
         "name": "Stone of Good Luck",
         "quests": [
@@ -263553,13 +262971,7 @@
         "url": "/page/Item:Thamor%27s_Ring"
     },
     {
-        "affixes": [
-            {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "Blue Augment Slot",
             "Colorless Augment Slot"
@@ -265048,11 +264460,6 @@
                 "name": "Cold Lore",
                 "type": "Equipment",
                 "value": "8"
-            },
-            {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -265073,11 +264480,6 @@
                 "name": "Psychic Ward",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Good Luck",
-                "type": "Luck",
-                "value": "2"
             },
             {
                 "name": "Reflex Save",
@@ -265111,11 +264513,6 @@
                 "value": 1
             },
             {
-                "name": "Good Luck",
-                "type": "Luck",
-                "value": "2"
-            },
-            {
                 "name": "Reflex Save",
                 "type": "Resistance",
                 "value": "7"
@@ -265145,11 +264542,6 @@
                 "name": "Psychic Ward",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Good Luck",
-                "type": "Luck",
-                "value": "3"
             },
             {
                 "name": "Reflex Save",
@@ -265184,11 +264576,6 @@
                 "value": 1
             },
             {
-                "name": "Good Luck",
-                "type": "Luck",
-                "value": "3"
-            },
-            {
                 "name": "Reflex Save",
                 "type": "Resistance",
                 "value": "10"
@@ -265219,11 +264606,6 @@
                 "name": "Psychic Ward",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Good Luck",
-                "type": "Luck",
-                "value": "4"
             },
             {
                 "name": "Reflex Save",
@@ -265258,11 +264640,6 @@
                 "value": 1
             },
             {
-                "name": "Good Luck",
-                "type": "Luck",
-                "value": "4"
-            },
-            {
                 "name": "Reflex Save",
                 "type": "Resistance",
                 "value": "12"
@@ -265293,11 +264670,6 @@
                 "name": "Psychic Ward",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Good Luck",
-                "type": "Luck",
-                "value": "5"
             },
             {
                 "name": "Reflex Save",
@@ -265332,11 +264704,6 @@
                 "value": 1
             },
             {
-                "name": "Good Luck",
-                "type": "Luck",
-                "value": "1"
-            },
-            {
                 "name": "Reflex Save",
                 "type": "Resistance",
                 "value": "4"
@@ -265366,11 +264733,6 @@
                 "name": "Psychic Ward",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Good Luck",
-                "type": "Luck",
-                "value": "1"
             },
             {
                 "name": "Reflex Save",
@@ -271964,11 +271326,6 @@
                 "value": "5"
             },
             {
-                "name": "Good Luck",
-                "type": "Luck",
-                "value": "5"
-            },
-            {
                 "name": "Spell Absorption clicky",
                 "type": "Bool",
                 "value": 1
@@ -277117,11 +276474,6 @@
     {
         "affixes": [
             {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fortification",
                 "type": "Insight",
                 "value": "40"
@@ -280995,11 +280347,6 @@
                 "value": "+15"
             },
             {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Ghostly",
                 "type": "Bool",
                 "value": 1
@@ -281594,11 +280941,6 @@
                 "name": "Heroic Inspiration",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Good Luck",
-                "type": "Luck",
-                "value": "1"
             }
         ],
         "ml": 5,
@@ -285411,11 +284753,6 @@
                 "name": "Magical Sheltering",
                 "type": "Enhancement",
                 "value": "12"
-            },
-            {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Spell Resistance",

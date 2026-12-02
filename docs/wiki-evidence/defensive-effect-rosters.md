@@ -1,0 +1,5 @@
+# Fixed Deathblock and Good Luck
+
+The coordinator inspected the rendered [Deathblock table](https://ddowiki.com/index.php?title=Deathblock&oldid=695513) and [Good Luck rank headings](https://ddowiki.com/index.php?title=Good_Luck&oldid=592302) in internal Chrome. The CSV records the literal item paths. For Deathblock, printed is the minimum level from the top-level, unranked fixed-effect table. For Good Luck, printed is the listed Luck magnitude to saves and skill checks. Multiple headings for one path are separated by slashes. The item revision identifies the retained minimum-level, slot and category receipt.
+
+The placement fields restore 69 fixed Deathblock occurrences and 63 Good Luck occurrences at their original raw positions. Zero copies denotes a source association without a transfer. Five Cloak of Night records have a different raw minimum level. Incandescent Bead and Incandescent Band are distinct paths. The historic locket and Tira's Splendor also lack matching fallback rows. Dream Edge's selectable outcome, augment inserts, ambiguous ranks and unmatched legacy records remain outside the transfer.
