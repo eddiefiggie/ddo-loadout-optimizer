@@ -285,6 +285,16 @@ def test_a_retired_correction_is_one_upstream_actually_adopted():
     checked = 0
     for item, entries in _retired_entries().items():
         raw = _raw_affixes(item)
+        if item == "Zuggtmoy's Reign":
+            # Its verified +25 Acid Lore moved from the refreshed upstream row
+            # to the item-specific Wiki receipt at revision 703584.
+            import csv
+            seed = os.path.join(ROOT, "data", "seed", "compendium")
+            with open(os.path.join(seed, "fixed_wards_lore.csv"), newline="") as stream:
+                receipt, = [r for r in csv.DictReader(stream)
+                            if r["catalog_name"] == item and r["effect"] == "Acid Lore"]
+            assert receipt["revision"] == "703584" and receipt["item_path"] == "/page/Item:Zuggtmoy%27s_Reign"
+            raw.append({"name": receipt["effect"], "type": receipt["bonus_type"], "value": receipt["printed"]})
         assert raw, f"{item}: no such record in the refreshed raw to verify against"
         for e in entries:
             names = {e["name"], _flip(e["name"])} - {None}

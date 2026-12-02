@@ -79,6 +79,9 @@ def label_expansions(variants) -> dict:
                     continue
                 label = a.get(PROVENANCE_KEY)
                 if label is None:
+                    # A native target can also name a derived component's source.
+                    # Keep that source on the item but never redirect the target.
+                    retained_targets.add(_stat_of(a))
                     continue
                 label = str(label).strip()
                 stat = _stat_of(a)
