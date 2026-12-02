@@ -20,5 +20,5 @@ def test_ranked_wounding_and_fixed_guards():
             assert (int(row["position"]), grant) in placements[key]
             assert grant not in hosts[0]["affixes"]
             counts[row["printed"]] += 1
-    assert counts == {"Wounding": 3, "Wounding 2": 17, "Wounding 3": 18, "Relentless Fury": 38,
+    assert counts == {"Wounding": 3, "Wounding 1": 1, "Wounding 2": 17, "Wounding 3": 18, "Relentless Fury": 38,
                       "Haste Guard": 26, "Legendary Demonic Shield": 18, "Invisibility Guard": 11}

@@ -97934,11 +97934,6 @@
                 "name": "Entropic",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Wounding",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [

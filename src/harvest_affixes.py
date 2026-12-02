@@ -225,7 +225,7 @@ def _fixed_item_effects(filename):
             elif (row["effect"] in {"True Seeing", "Blindness Immunity", "Underwater Action"}
                   and row.get("bonus_type") == "Bool" and row["printed"] == "1"):
                 grant = {"name": row["effect"], "type": "Bool", "value": 1}
-            elif (row["effect"] == "Wounding" and row["printed"] in {"Wounding", "Wounding 2", "Wounding 3"}
+            elif (row["effect"] == "Wounding" and row["printed"] in {"Wounding", "Wounding 1", "Wounding 2", "Wounding 3"}
                   or row["effect"] in {"Relentless Fury", "Haste Guard", "Legendary Demonic Shield",
                                        "Invisibility Guard"} and row["printed"] == row["effect"]):
                 grant = {"name": row["effect"], "type": "Bool", "value": 1}
