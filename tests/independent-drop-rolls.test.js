@@ -113,3 +113,40 @@ atest("confirmed physical outcomes coexist only within their printed menus", asy
     assert.equal(r.effective.Stunning || 0, 0);
   }
 });
+
+atest("unpinned physical rolls survive a competitor offering the same components separately", async () => {
+  const {buildModel} = require("../web/model");
+  const {dataset, highs} = await solveEnv();
+  const cases = [
+    ["Star of Day", ["Fiery Detonation","Disruption"], 2],
+    ["The Changestone", ["Strength","Doublestrike","Seeker","Movement Speed"], 4],
+    ...[25,26,27].map(ml => ["Fell Shiv (level " + ml + ")", ["Stunning","Weakening","Enfeebling","Doublestrike"], 1]),
+  ];
+  for (const [id, targets, count] of cases) {
+    const host = dataset.items.find(h => h.variant_id === id);
+    // Same type, level and sockets. Extra fixed AC makes the decoy look better
+    // to an item-only filter; its single menu cannot deliver the combinations.
+    const decoy = {...host, variant_id:"Single-menu control", source_item:"Single-menu control",
+      affixes:[...host.affixes,{name:"Armor Class",type:"Insight",value:9,unit:"flat",eligible:true}],
+      roll_groups:[{source:"roll",raw:"Single menu",options:host.roll_groups.flatMap(
+        g=>g.options.flatMap(o=>o.affixes || [o]))}]};
+    const model = buildModel([decoy,host],{mlCap:36,style:"one-hand",weaponTypes:[host.type],
+      targets:[...targets,"Armor Class"]});
+    const r = await solveLexicographic(model, highs);
+    assert.equal(r.status,"optimal",id);
+    assert(r.chosen.some(c=>c.variant.variant_id===id),id);
+    assert(!r.chosen.some(c=>c.variant.variant_id===decoy.variant_id),id);
+    const snapshot = JSON.parse(JSON.stringify(stripResult(r)));
+    assert.equal(snapshot.rollPlaced.length,count,id);
+    const md = toMarkdown({inputs:{},snapshot});
+    for (const o of snapshot.rollPlaced) assert(md.includes((o.name || o.stat).split(" (")[0]),id);
+    if (id.startsWith("Fell Shiv")) {
+      assert.equal(r.effective.Stunning,10);
+      assert.equal(r.effective.Weakening,1);
+      assert.equal(r.effective.Enfeebling,1);
+      assert.equal(r.effective.Doublestrike || 0,0);
+    } else {
+      for (const target of targets) assert(r.effective[target] > 0,target);
+    }
+  }
+});
