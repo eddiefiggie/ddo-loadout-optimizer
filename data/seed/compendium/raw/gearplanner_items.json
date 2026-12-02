@@ -2416,11 +2416,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Alchemical (Prototype)",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 12,
@@ -2457,11 +2452,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Alchemical (Prototype)",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 12,
@@ -2588,11 +2578,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Alchemical (Prototype)",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 12,
@@ -2737,11 +2722,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Alchemical (Prototype)",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 12,
@@ -2760,11 +2740,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Alchemical (Prototype)",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 12,
@@ -2783,11 +2758,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Alchemical (Prototype)",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 12,
@@ -2896,11 +2866,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Alchemical (Prototype)",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 12,
@@ -2919,11 +2884,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Alchemical (Prototype)",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 12,
@@ -2978,11 +2938,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Alchemical (Prototype)",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 12,
@@ -3156,11 +3111,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Alchemical (Prototype)",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 12,
@@ -3179,11 +3129,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Alchemical (Prototype)",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 12,
@@ -3512,11 +3457,6 @@
                 "name": "Charisma",
                 "type": "Exceptional",
                 "value": "1"
-            },
-            {
-                "name": "Incredible Potential",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 18,
@@ -4245,11 +4185,6 @@
                 "name": "Charisma",
                 "type": "Exceptional",
                 "value": "1"
-            },
-            {
-                "name": "Incredible Potential",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 18,
@@ -9031,11 +8966,6 @@
                 "name": "Charisma",
                 "type": "Exceptional",
                 "value": "1"
-            },
-            {
-                "name": "Incredible Potential",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 18,
@@ -12265,11 +12195,6 @@
                 "value": 1
             },
             {
-                "name": "Trace of Madness",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Metal Fatigue",
                 "type": "Bool",
                 "value": 1
@@ -12299,11 +12224,6 @@
             },
             {
                 "name": "Telekinesis Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Trace of Madness",
                 "type": "Bool",
                 "value": 1
             },
@@ -14314,11 +14234,6 @@
                 "name": "Demon Fever",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Fusible",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 10,
@@ -15640,11 +15555,6 @@
             },
             {
                 "name": "Bodyfeeder",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Fusible",
                 "type": "Bool",
                 "value": 1
             }
@@ -23686,11 +23596,6 @@
                 "name": "Dexterity",
                 "type": "Exceptional",
                 "value": "1"
-            },
-            {
-                "name": "Incredible Potential",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 18,
@@ -28546,11 +28451,6 @@
                 "name": "Constitution",
                 "type": "Exceptional",
                 "value": "1"
-            },
-            {
-                "name": "Incredible Potential",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 18,
@@ -33145,11 +33045,6 @@
                 "name": "Use Magic Device",
                 "type": "Competence",
                 "value": "2"
-            },
-            {
-                "name": "Trace of Madness",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -33370,11 +33265,6 @@
                 "name": "Dexterity",
                 "type": "Exceptional",
                 "value": "1"
-            },
-            {
-                "name": "Incredible Potential",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 18,
@@ -39667,11 +39557,6 @@
                 "name": "Spot",
                 "type": "Competence",
                 "value": "3"
-            },
-            {
-                "name": "Suppressed Power",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 2,
@@ -40781,11 +40666,6 @@
                 "name": "Taint of Evil",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Suppressed Power",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 18,
@@ -41236,11 +41116,6 @@
                 "name": "Dexterity",
                 "type": "Enhancement",
                 "value": "2"
-            },
-            {
-                "name": "Suppressed Power",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 2,
@@ -48681,11 +48556,6 @@
                 "name": "Constitution",
                 "type": "Exceptional",
                 "value": "1"
-            },
-            {
-                "name": "Incredible Potential",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 18,
@@ -49148,11 +49018,6 @@
                 "name": "Wisdom",
                 "type": "Exceptional",
                 "value": "1"
-            },
-            {
-                "name": "Incredible Potential",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 18,
@@ -49174,11 +49039,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Dragontouched",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Doublestrike",
@@ -49222,11 +49082,6 @@
                 "value": "+5"
             },
             {
-                "name": "Dragontouched",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Doublestrike",
                 "type": "Enhancement",
                 "value": "9"
@@ -49266,11 +49121,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+6"
-            },
-            {
-                "name": "Dragontouched",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Doublestrike",
@@ -49315,11 +49165,6 @@
                 "value": "+7"
             },
             {
-                "name": "Dragontouched",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Doublestrike",
                 "type": "Enhancement",
                 "value": "12"
@@ -49360,11 +49205,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+14"
-            },
-            {
-                "name": "Dragontouched",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Doublestrike",
@@ -49409,11 +49249,6 @@
                 "value": "+15"
             },
             {
-                "name": "Dragontouched",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Doublestrike",
                 "type": "Enhancement",
                 "value": "16"
@@ -49454,11 +49289,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Dragontouched",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Doublestrike",
@@ -49503,11 +49333,6 @@
                 "value": "+2"
             },
             {
-                "name": "Dragontouched",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Doublestrike",
                 "type": "Enhancement",
                 "value": "4"
@@ -49549,11 +49374,6 @@
                 "value": "+4"
             },
             {
-                "name": "Dragontouched",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Doublestrike",
                 "type": "Enhancement",
                 "value": "6"
@@ -49593,11 +49413,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Dragontouched",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 16,
@@ -49620,11 +49435,6 @@
                 "name": "Fortification",
                 "type": "Insight",
                 "value": "10"
-            },
-            {
-                "name": "Dragontouched",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 16,
@@ -49642,11 +49452,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Dragontouched",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 16,
@@ -49664,11 +49469,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Dragontouched",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 16,
@@ -49681,13 +49481,7 @@
         "url": "/page/Item:Dragontouched_Plate_Armor"
     },
     {
-        "affixes": [
-            {
-                "name": "Dragontouched",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 16,
         "name": "Dragontouched Shroud",
         "quests": [
@@ -49698,13 +49492,7 @@
         "url": "/page/Item:Dragontouched_Shroud"
     },
     {
-        "affixes": [
-            {
-                "name": "Dragontouched",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 16,
         "name": "Dragontouched Vestments",
         "quests": [
@@ -50251,11 +50039,6 @@
                 "name": "Bodyfeeder",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Suppressed Power",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -50533,11 +50316,6 @@
                 "name": "Enchantment Focus",
                 "type": "Equipment",
                 "value": "2"
-            },
-            {
-                "name": "Suppressed Power",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -51023,11 +50801,6 @@
                 "name": "Will Save",
                 "type": "Resistance",
                 "value": "7"
-            },
-            {
-                "name": "Trace of Madness",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -53918,11 +53691,6 @@
                 "name": "Armor Class",
                 "type": "Deflection",
                 "value": "1"
-            },
-            {
-                "name": "Suppressed Power",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 2,
@@ -56378,11 +56146,6 @@
                 "name": "Resistance",
                 "type": "Resistance",
                 "value": "5"
-            },
-            {
-                "name": "Suppressed Power",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 18,
@@ -57227,11 +56990,6 @@
                 "name": "Strength",
                 "type": "Exceptional",
                 "value": "1"
-            },
-            {
-                "name": "Incredible Potential",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 18,
@@ -89452,11 +89210,6 @@
                 "value": 1
             },
             {
-                "name": "Trace of Madness",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Power Drain",
                 "type": "Bool",
                 "value": 1
@@ -89491,11 +89244,6 @@
             },
             {
                 "name": "Disintegration Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Trace of Madness",
                 "type": "Bool",
                 "value": 1
             },
@@ -92039,11 +91787,6 @@
                 "name": "Evocation Focus",
                 "type": "Equipment",
                 "value": "4"
-            },
-            {
-                "name": "Fusible",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -92089,11 +91832,6 @@
                 "name": "Conjuration Focus",
                 "type": "Equipment",
                 "value": "4"
-            },
-            {
-                "name": "Fusible",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -92139,11 +91877,6 @@
                 "name": "Evocation Focus",
                 "type": "Equipment",
                 "value": "4"
-            },
-            {
-                "name": "Fusible",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -92189,11 +91922,6 @@
                 "name": "Evocation Focus",
                 "type": "Equipment",
                 "value": "4"
-            },
-            {
-                "name": "Fusible",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -92239,11 +91967,6 @@
                 "name": "Evocation Focus",
                 "type": "Equipment",
                 "value": "4"
-            },
-            {
-                "name": "Fusible",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -94082,11 +93805,6 @@
                 "name": "Dexterity",
                 "type": "Exceptional",
                 "value": "1"
-            },
-            {
-                "name": "Incredible Potential",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 18,
@@ -95872,11 +95590,6 @@
                 "name": "Strength",
                 "type": "Enhancement",
                 "value": "6"
-            },
-            {
-                "name": "Suppressed Power",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 18,
@@ -96469,11 +96182,6 @@
                 "name": "Constitution",
                 "type": "Exceptional",
                 "value": "1"
-            },
-            {
-                "name": "Incredible Potential",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 18,
@@ -96510,11 +96218,6 @@
                 "name": "Monstrous Humanoid Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Malleable",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 12,
@@ -96546,11 +96249,6 @@
             },
             {
                 "name": "Monstrous Humanoid Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Malleable",
                 "type": "Bool",
                 "value": 1
             }
@@ -100238,11 +99936,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Green Steel",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 12,
@@ -100277,11 +99970,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Green Steel",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 12,
@@ -100537,11 +100225,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Green Steel",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 12,
@@ -100559,11 +100242,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Green Steel",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 12,
@@ -100683,11 +100361,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Green Steel",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 12,
@@ -100705,11 +100378,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Green Steel",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 12,
@@ -100761,11 +100429,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Green Steel",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 12,
@@ -100905,11 +100568,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Green Steel",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 12,
@@ -102959,11 +102617,6 @@
                 "name": "Healing Amplification",
                 "type": "Equipment",
                 "value": "15"
-            },
-            {
-                "name": "Trace of Madness",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -106050,11 +105703,6 @@
                 "name": "Human Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Malleable",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 12,
@@ -106581,11 +106229,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Trace of Madness",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Elasticity",
@@ -108232,11 +107875,6 @@
                 "name": "Wisdom",
                 "type": "Enhancement",
                 "value": "2"
-            },
-            {
-                "name": "Suppressed Power",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 2,
@@ -108987,11 +108625,6 @@
                 "value": "9"
             },
             {
-                "name": "Trace of Madness",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Power Drain",
                 "type": "Bool",
                 "value": 1
@@ -109017,11 +108650,6 @@
             {
                 "name": "Lesser Evocation Augmentation",
                 "value": "9"
-            },
-            {
-                "name": "Trace of Madness",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Power Drain",
@@ -111939,11 +111567,6 @@
                 "name": "Wisdom",
                 "type": "Exceptional",
                 "value": "1"
-            },
-            {
-                "name": "Incredible Potential",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 18,
@@ -112993,11 +112616,6 @@
                 "name": "Confounding Enchantment",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Incredible Potential",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 18,
@@ -113480,11 +113098,6 @@
                 "name": "Strength",
                 "type": "Exceptional",
                 "value": "1"
-            },
-            {
-                "name": "Incredible Potential",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 18,
@@ -113511,11 +113124,6 @@
                 "name": "Strength",
                 "type": "Exceptional",
                 "value": "1"
-            },
-            {
-                "name": "Incredible Potential",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 18,
@@ -115503,11 +115111,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Legendary Alchemical Crafting (Prototype)",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -115528,11 +115131,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Legendary Alchemical Crafting (Prototype)",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -115553,11 +115151,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Legendary Alchemical Crafting (Prototype)",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -115578,11 +115171,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Legendary Alchemical Crafting (Prototype)",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -115603,11 +115191,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Legendary Alchemical Crafting (Prototype)",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -115628,11 +115211,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Legendary Alchemical Crafting (Prototype)",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -115653,11 +115231,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Legendary Alchemical Crafting (Prototype)",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -115678,11 +115251,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Legendary Alchemical Crafting (Prototype)",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -115703,11 +115271,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Legendary Alchemical Crafting (Prototype)",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -115728,11 +115291,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Legendary Alchemical Crafting (Prototype)",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -115753,11 +115311,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Legendary Alchemical Crafting (Prototype)",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -115778,11 +115331,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Legendary Alchemical Crafting (Prototype)",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -115803,11 +115351,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Legendary Alchemical Crafting (Prototype)",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -115828,11 +115371,6 @@
                 "name": "Orb Bonus",
                 "type": "Orb",
                 "value": "+15"
-            },
-            {
-                "name": "Legendary Alchemical Crafting (Prototype)",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -115853,11 +115391,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Legendary Alchemical Crafting (Prototype)",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -115878,11 +115411,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Legendary Alchemical Crafting (Prototype)",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -115903,11 +115431,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Legendary Alchemical Crafting (Prototype)",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -115928,11 +115451,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Legendary Alchemical Crafting (Prototype)",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -115953,11 +115471,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Legendary Alchemical Crafting (Prototype)",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -115978,11 +115491,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Legendary Alchemical Crafting (Prototype)",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -116003,11 +115511,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Legendary Alchemical Crafting (Prototype)",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -119137,11 +118640,6 @@
                 "name": "Legendary Demon Fever",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Fusible",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 31,
@@ -119689,11 +119187,6 @@
             },
             {
                 "name": "Feeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Fusible",
                 "type": "Bool",
                 "value": 1
             }
@@ -127836,11 +127329,6 @@
                 "name": "Use Magic Device",
                 "type": "Competence",
                 "value": "5"
-            },
-            {
-                "name": "Trace of Madness",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -135890,11 +135378,6 @@
                 "name": "Will Save",
                 "type": "Resistance",
                 "value": "11"
-            },
-            {
-                "name": "Trace of Madness",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -144917,11 +144400,6 @@
                 "name": "Evocation Focus",
                 "type": "Equipment",
                 "value": "7"
-            },
-            {
-                "name": "Fusible",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -144967,11 +144445,6 @@
                 "name": "Conjuration Focus",
                 "type": "Equipment",
                 "value": "7"
-            },
-            {
-                "name": "Fusible",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -145017,11 +144490,6 @@
                 "name": "Evocation Focus",
                 "type": "Equipment",
                 "value": "7"
-            },
-            {
-                "name": "Fusible",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -145067,11 +144535,6 @@
                 "name": "Evocation Focus",
                 "type": "Equipment",
                 "value": "7"
-            },
-            {
-                "name": "Fusible",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -145117,11 +144580,6 @@
                 "name": "Evocation Focus",
                 "type": "Equipment",
                 "value": "7"
-            },
-            {
-                "name": "Fusible",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -146506,11 +145964,6 @@
                 "name": "Monstrous Humanoid Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Malleable",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -146546,11 +145999,6 @@
             },
             {
                 "name": "Monstrous Humanoid Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Malleable",
                 "type": "Bool",
                 "value": 1
             }
@@ -148797,11 +148245,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+14"
-            },
-            {
-                "name": "Legendary Green Steel",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -148846,11 +148289,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+14"
-            },
-            {
-                "name": "Legendary Green Steel",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -149181,11 +148619,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+14"
-            },
-            {
-                "name": "Legendary Green Steel",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -149208,11 +148641,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+14"
-            },
-            {
-                "name": "Legendary Green Steel",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -149367,11 +148795,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+14"
-            },
-            {
-                "name": "Legendary Green Steel",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -149394,11 +148817,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+14"
-            },
-            {
-                "name": "Legendary Green Steel",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -149465,11 +148883,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+14"
-            },
-            {
-                "name": "Legendary Green Steel",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -149644,11 +149057,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+14"
-            },
-            {
-                "name": "Legendary Green Steel",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -150294,11 +149702,6 @@
                 "name": "Healing Amplification",
                 "type": "Equipment",
                 "value": "27"
-            },
-            {
-                "name": "Trace of Madness",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -151996,11 +151399,6 @@
                 "name": "Human Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Malleable",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -152276,11 +151674,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Trace of Madness",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Elasticity",
@@ -156766,11 +156159,6 @@
                 "value": "+15"
             },
             {
-                "name": "Trace of Madness",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Sonic Spell Power",
                 "type": "Equipment",
                 "value": "142"
@@ -158542,11 +157930,6 @@
                 "name": "Physical Sheltering",
                 "type": "Enhancement",
                 "value": "33"
-            },
-            {
-                "name": "Malleable",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -158592,11 +157975,6 @@
                 "name": "Necromancy Focus",
                 "type": "Equipment",
                 "value": "7"
-            },
-            {
-                "name": "Malleable",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -158642,11 +158020,6 @@
                 "name": "Wizardry",
                 "type": "Insight",
                 "value": "134"
-            },
-            {
-                "name": "Malleable",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -158692,11 +158065,6 @@
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "50"
-            },
-            {
-                "name": "Malleable",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -158742,11 +158110,6 @@
                 "name": "Magical Sheltering",
                 "type": "Enhancement",
                 "value": "33"
-            },
-            {
-                "name": "Malleable",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -159232,11 +158595,6 @@
                 "name": "Reflex Save",
                 "type": "Resistance",
                 "value": "11"
-            },
-            {
-                "name": "Trace of Madness",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -160129,11 +159487,6 @@
                 "name": "Seeker",
                 "type": "Enhancement",
                 "value": "13"
-            },
-            {
-                "name": "Trace of Madness",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -161662,11 +161015,6 @@
             },
             {
                 "name": "Gashing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Malleable",
                 "type": "Bool",
                 "value": 1
             }
@@ -164171,11 +163519,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Trace of Madness",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Piercing",
@@ -168286,11 +167629,6 @@
             },
             {
                 "name": "Reverberating",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Fusible",
                 "type": "Bool",
                 "value": 1
             }
@@ -176870,11 +176208,6 @@
                 "name": "Entropic",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Malleable",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -177355,11 +176688,6 @@
             },
             {
                 "name": "Path of the Guarding Stone",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Fusible",
                 "type": "Bool",
                 "value": 1
             }
@@ -182037,11 +181365,6 @@
                 "name": "Astute Skills Bonus",
                 "type": "Exceptional",
                 "value": "10"
-            },
-            {
-                "name": "Trace of Madness",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -183207,11 +182530,6 @@
                 "name": "Fortification",
                 "type": "Enhancement",
                 "value": "142"
-            },
-            {
-                "name": "Trace of Madness",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -188626,11 +187944,6 @@
                 "name": "Mithral",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Suppressed Power",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 18,
@@ -188829,11 +188142,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Trace of Madness",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Sonic Spell Power",
@@ -190234,11 +189542,6 @@
                 "name": "Charisma",
                 "type": "Exceptional",
                 "value": "1"
-            },
-            {
-                "name": "Incredible Potential",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 18,
@@ -194303,11 +193606,6 @@
                 "name": "Physical Sheltering",
                 "type": "Enhancement",
                 "value": "16"
-            },
-            {
-                "name": "Malleable",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -194353,11 +193651,6 @@
                 "name": "Necromancy Focus",
                 "type": "Equipment",
                 "value": "4"
-            },
-            {
-                "name": "Malleable",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -194403,11 +193696,6 @@
                 "name": "Wizardry",
                 "type": "Insight",
                 "value": "64"
-            },
-            {
-                "name": "Malleable",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -194453,11 +193741,6 @@
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "24"
-            },
-            {
-                "name": "Malleable",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -194503,11 +193786,6 @@
                 "name": "Magical Sheltering",
                 "type": "Enhancement",
                 "value": "16"
-            },
-            {
-                "name": "Malleable",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -195672,11 +194950,6 @@
                 "name": "Reflex Save",
                 "type": "Resistance",
                 "value": "7"
-            },
-            {
-                "name": "Trace of Madness",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -197460,11 +196733,6 @@
                 "name": "Seeker",
                 "type": "Enhancement",
                 "value": "7"
-            },
-            {
-                "name": "Trace of Madness",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -199326,11 +198594,6 @@
                 "name": "Dexterity",
                 "type": "Exceptional",
                 "value": "1"
-            },
-            {
-                "name": "Incredible Potential",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 18,
@@ -199414,11 +198677,6 @@
                 "name": "Strength",
                 "type": "Exceptional",
                 "value": "1"
-            },
-            {
-                "name": "Incredible Potential",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 18,
@@ -207898,11 +207156,6 @@
                 "name": "Dexterity",
                 "type": "Exceptional",
                 "value": "1"
-            },
-            {
-                "name": "Incredible Potential",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 18,
@@ -208207,11 +207460,6 @@
             },
             {
                 "name": "Gashing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Malleable",
                 "type": "Bool",
                 "value": 1
             }
@@ -208905,11 +208153,6 @@
                 "name": "Constitution",
                 "type": "Exceptional",
                 "value": "1"
-            },
-            {
-                "name": "Incredible Potential",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 18,
@@ -210251,11 +209494,6 @@
                 "name": "Strength",
                 "type": "Enhancement",
                 "value": "2"
-            },
-            {
-                "name": "Suppressed Power",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 2,
@@ -210316,11 +209554,6 @@
         "affixes": [
             {
                 "name": "Spell Absorption , No Recharges clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Suppressed Power",
                 "type": "Bool",
                 "value": 1
             }
@@ -210594,11 +209827,6 @@
             },
             {
                 "name": "Diehard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Trace of Madness",
                 "type": "Bool",
                 "value": 1
             },
@@ -214157,11 +213385,6 @@
                 "name": "Constitution",
                 "type": "Enhancement",
                 "value": "2"
-            },
-            {
-                "name": "Suppressed Power",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 2,
@@ -214201,11 +213424,6 @@
                 "name": "Charisma",
                 "type": "Enhancement",
                 "value": "2"
-            },
-            {
-                "name": "Suppressed Power",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 2,
@@ -214476,11 +213694,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Trace of Madness",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Piercing",
@@ -217605,11 +216818,6 @@
                 "name": "Will Save",
                 "type": "Penalty",
                 "value": "-2"
-            },
-            {
-                "name": "Suppressed Power",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 18,
@@ -218059,11 +217267,6 @@
                 "name": "Charisma",
                 "type": "Exceptional",
                 "value": "1"
-            },
-            {
-                "name": "Incredible Potential",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 18,
@@ -218193,11 +217396,6 @@
                 "name": "Intelligence",
                 "type": "Exceptional",
                 "value": "1"
-            },
-            {
-                "name": "Incredible Potential",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 18,
@@ -218264,11 +217462,6 @@
             {
                 "name": "Increases all threat generated by",
                 "value": "15"
-            },
-            {
-                "name": "Suppressed Power",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -221505,11 +220698,6 @@
                 "name": "Intelligence",
                 "type": "Exceptional",
                 "value": "1"
-            },
-            {
-                "name": "Incredible Potential",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 18,
@@ -223313,11 +222501,6 @@
                 "name": "Strength",
                 "type": "Exceptional",
                 "value": "1"
-            },
-            {
-                "name": "Incredible Potential",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 18,
@@ -225865,11 +225048,6 @@
                 "name": "Reverberating",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Fusible",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 10,
@@ -228251,11 +227429,6 @@
                 "name": "Intelligence",
                 "type": "Exceptional",
                 "value": "1"
-            },
-            {
-                "name": "Incredible Potential",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 18,
@@ -229183,11 +228356,6 @@
                 "name": "Intelligence",
                 "type": "Enhancement",
                 "value": "2"
-            },
-            {
-                "name": "Suppressed Power",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 2,
@@ -236651,11 +235819,6 @@
                 "name": "Dexterity",
                 "type": "Exceptional",
                 "value": "1"
-            },
-            {
-                "name": "Incredible Potential",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 18,
@@ -242274,11 +241437,6 @@
                 "name": "Dexterity",
                 "type": "Exceptional",
                 "value": "1"
-            },
-            {
-                "name": "Incredible Potential",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 18,
@@ -246947,11 +246105,6 @@
                 "name": "Entropic",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Malleable",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 12,
@@ -248763,11 +247916,6 @@
             },
             {
                 "name": "Path of the Guarding Stone",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Fusible",
                 "type": "Bool",
                 "value": 1
             }
@@ -254482,11 +253630,6 @@
                 "name": "Wisdom",
                 "type": "Exceptional",
                 "value": "1"
-            },
-            {
-                "name": "Incredible Potential",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 18,
@@ -255016,11 +254159,6 @@
                 "name": "Phantasmal Killer clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Suppressed Power",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 18,
@@ -255239,11 +254377,6 @@
                 "name": "Constitution",
                 "type": "Exceptional",
                 "value": "1"
-            },
-            {
-                "name": "Incredible Potential",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 18,
@@ -265395,11 +264528,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+9"
-            },
-            {
-                "name": "Thunder-Forged",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -265440,11 +264568,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+9"
-            },
-            {
-                "name": "Thunder-Forged",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -265705,11 +264828,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+9"
-            },
-            {
-                "name": "Thunder-Forged",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -265730,11 +264848,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+9"
-            },
-            {
-                "name": "Thunder-Forged",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -265855,11 +264968,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+9"
-            },
-            {
-                "name": "Thunder-Forged",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -265880,11 +264988,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+9"
-            },
-            {
-                "name": "Thunder-Forged",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -265945,11 +265048,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+9"
-            },
-            {
-                "name": "Thunder-Forged",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -266110,11 +265208,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+9"
-            },
-            {
-                "name": "Thunder-Forged",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -266519,11 +265612,6 @@
                 "name": "Astute Skills Bonus",
                 "type": "Exceptional",
                 "value": "7"
-            },
-            {
-                "name": "Trace of Madness",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -267768,13 +266856,7 @@
         "url": "/page/Item:Toven%27s_Hammer"
     },
     {
-        "affixes": [
-            {
-                "name": "Legendary Alchemical Crafting (Prototype)",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "Green Augment Slot"
         ],
@@ -269649,11 +268731,6 @@
                 "name": "Fortification",
                 "type": "Enhancement",
                 "value": "90"
-            },
-            {
-                "name": "Trace of Madness",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -271646,11 +270723,6 @@
                 "name": "Constitution",
                 "type": "Exceptional",
                 "value": "1"
-            },
-            {
-                "name": "Incredible Potential",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 18,
@@ -271831,11 +270903,6 @@
                 "name": "Power",
                 "type": "Enhancement",
                 "value": "3"
-            },
-            {
-                "name": "Suppressed Power",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 2,
@@ -273205,11 +272272,6 @@
                 "name": "Strength",
                 "type": "Exceptional",
                 "value": "1"
-            },
-            {
-                "name": "Incredible Potential",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 18,
@@ -274173,11 +273235,6 @@
                 "name": "Intelligence",
                 "type": "Exceptional",
                 "value": "1"
-            },
-            {
-                "name": "Incredible Potential",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 18,

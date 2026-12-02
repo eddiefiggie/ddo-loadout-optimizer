@@ -4,6 +4,8 @@
 
 🎮 **Play it now:** https://eddiefiggie.github.io/ddo-loadout-optimizer/ · **Code:** https://github.com/eddiefiggie/ddo-loadout-optimizer
 
+Release 12022026.11 sources 188 existing upgrade properties on 182 item paths from DDO Wiki.
+
 Release 12022026.10 corrects random drop choices on Star of Day, The Changestone and Fell Shiv. Shield of Morning blocks and worn Tendon Slice rolls now disclose their conditional effects. Siren’s Ward grants shield AC with an equipped shield, and Vulkoor’s Cunning shows its on-vorpal poison.
 
 Release 12012026.16 sources 355 named weapon enchantments from Wiki equipment lists.
