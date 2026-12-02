@@ -73,3 +73,22 @@ def test_vorpal_ranks_and_insightful_assassinate():
             counts[r["effect"]] += len(hosts)
     assert counts == {"Improved Vorpal": 25, "Greater Vorpal": 12, "Superior Vorpal": 16,
                       "Sovereign Vorpal": 6, "Assassinate": 13}
+
+
+def test_fixed_sensory_defense_receipts():
+    seed = Path(harvest.SHARD_PATH).parent
+    placements = harvest._fixed_item_effects("fixed_sensory_defense.csv")
+    counts = Counter()
+    with (seed / "fixed_sensory_defense.csv").open(newline="") as stream:
+        for row in csv.DictReader(stream):
+            key = row["item_path"], int(row["ml"]), row["category"], row["catalog_name"], row["slot"]
+            effect, typ = row["effect"], row["bonus_type"]
+            value = 1 if typ == "Bool" else row["printed"]
+            assert (int(row["position"]), dict(name=effect, type=typ, value=value)) in placements[key]
+            counts[effect, typ] += int(row["copies"])
+    assert counts == {
+        ("True Seeing", "Bool"): 38, ("Blindness Immunity", "Bool"): 37,
+        ("Underwater Action", "Bool"): 28, ("Underwater Action", "Competence"): 7,
+        ("Proof Against Poison", "Enhancement"): 55, ("Proof Against Disease", "Enhancement"): 33,
+        ("Shatter", "Enhancement"): 27, ("Vertigo", "Enhancement"): 22,
+    }
