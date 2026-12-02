@@ -856,11 +856,6 @@
                 "value": "5"
             },
             {
-                "name": "Improved Demonic Shield",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fortitude Save",
                 "type": "Insight",
                 "value": "3"
@@ -1472,11 +1467,6 @@
             {
                 "name": "Required Class: Paladin (UMD",
                 "value": "0"
-            },
-            {
-                "name": "Healing Lore",
-                "type": "Equipment",
-                "value": "12"
             },
             {
                 "name": "Positive Spell Power",
@@ -2218,11 +2208,6 @@
                 "name": "Power of the Dark Restoration",
                 "type": "Equipment",
                 "value": "155"
-            },
-            {
-                "name": "Hallowed",
-                "type": "Enhancement",
-                "value": "14"
             },
             {
                 "name": "Turn Undead",
@@ -5187,11 +5172,6 @@
                 "name": "Bitter Frostbite",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Cold Lore",
-                "type": "Equipment",
-                "value": "24"
             },
             {
                 "name": "Spell Focus Mastery",
@@ -9087,11 +9067,6 @@
                 "name": "Lesser Turning",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Hallowed",
-                "type": "Enhancement",
-                "value": "7"
             }
         ],
         "crafting": [
@@ -9495,11 +9470,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Universal Spell Lore",
-                "type": "Exceptional",
-                "value": "3"
             },
             {
                 "name": "Universal Spell Power",
@@ -14188,11 +14158,6 @@
                 "name": "Intelligence",
                 "type": "Enhancement",
                 "value": "8"
-            },
-            {
-                "name": "Boon of Undeath",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -18635,11 +18600,6 @@
         "affixes": [
             {
                 "name": "Demonic Curse",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Demonic Shield",
                 "type": "Bool",
                 "value": 1
             },
@@ -25499,11 +25459,6 @@
                 "value": 1
             },
             {
-                "name": "Acid Lore",
-                "type": "Equipment",
-                "value": "24"
-            },
-            {
                 "name": "Spell Focus Mastery",
                 "type": "Quality",
                 "value": "2"
@@ -25581,11 +25536,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+4"
-            },
-            {
-                "name": "Demonic Shield",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "False Life",
@@ -25859,11 +25809,6 @@
                 "value": "12"
             },
             {
-                "name": "Cold Lore",
-                "type": "Equipment",
-                "value": "12"
-            },
-            {
                 "name": "Wizardry",
                 "type": "Enhancement",
                 "value": "121"
@@ -25980,11 +25925,6 @@
                 "name": "Radiance Lore",
                 "type": "Equipment",
                 "value": "11"
-            },
-            {
-                "name": "Hallowed",
-                "type": "Enhancement",
-                "value": "5"
             }
         ],
         "crafting": [
@@ -26791,11 +26731,6 @@
                 "name": "Potency",
                 "type": "Equipment",
                 "value": "49"
-            },
-            {
-                "name": "Hallowed",
-                "type": "Enhancement",
-                "value": "6"
             },
             {
                 "name": "Turn Undead",
@@ -29597,11 +29532,6 @@
                 "value": "1"
             },
             {
-                "name": "Wind Through The Trees",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Blurry",
                 "type": "Bool",
                 "value": 1
@@ -30967,11 +30897,6 @@
                 "name": "Tendon Slice",
                 "type": "Untyped",
                 "value": "6"
-            },
-            {
-                "name": "Wind Through The Trees",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -31004,11 +30929,6 @@
                 "name": "Tendon Slice",
                 "type": "Untyped",
                 "value": "6"
-            },
-            {
-                "name": "Wind Through The Trees",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -31511,11 +31431,6 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Lore",
-                "type": "Exceptional",
-                "value": "5"
-            },
-            {
                 "name": "Potency",
                 "type": "Exceptional",
                 "value": "15"
@@ -31840,11 +31755,6 @@
                 "name": "Radiance",
                 "type": "Insight",
                 "value": "31"
-            },
-            {
-                "name": "Radiance Lore",
-                "type": "Insight",
-                "value": "7"
             }
         ],
         "crafting": [
@@ -36629,11 +36539,6 @@
                 "value": 1
             },
             {
-                "name": "Stone Prison",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Crippling",
                 "type": "Bool",
                 "value": 1
@@ -37209,11 +37114,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Healing Lore",
-                "type": "Equipment",
-                "value": "9"
-            },
             {
                 "name": "Positive Spell Power",
                 "type": "Equipment",
@@ -39959,11 +39859,6 @@
                 "value": "+2"
             },
             {
-                "name": "Universal Spell Lore",
-                "type": "Exceptional",
-                "value": "3"
-            },
-            {
                 "name": "Universal Spell Power",
                 "type": "Exceptional",
                 "value": "8"
@@ -40365,11 +40260,6 @@
                 "name": "Sacred",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Hallowed",
-                "type": "Enhancement",
-                "value": "2"
             }
         ],
         "crafting": [
@@ -41470,11 +41360,6 @@
                 "name": "Wisdom",
                 "type": "Insight",
                 "value": "2"
-            },
-            {
-                "name": "Healing Lore",
-                "type": "Equipment",
-                "value": "10"
             },
             {
                 "name": "Positive Spell Power",
@@ -43504,11 +43389,6 @@
                 "value": "87"
             },
             {
-                "name": "Spell Lore",
-                "type": "Insight",
-                "value": "5"
-            },
-            {
                 "name": "Curse Absorption clicky",
                 "type": "Bool",
                 "value": 1
@@ -43785,11 +43665,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Improved Demonic Shield",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Shield Spikes",
@@ -44625,11 +44500,6 @@
                 "name": "Wizardry",
                 "type": "Insight",
                 "value": "31"
-            },
-            {
-                "name": "Demonic Shield",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -47927,11 +47797,6 @@
                 "value": "6"
             },
             {
-                "name": "Demonic Shield",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Armor-Piercing",
                 "type": "Legendary",
                 "value": "2"
@@ -50829,11 +50694,6 @@
                 "name": "Smoke Screen",
                 "type": "Enhancement",
                 "value": "22"
-            },
-            {
-                "name": "Wind Through The Trees",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Dodge",
@@ -54495,11 +54355,6 @@
                 "name": "Entropic",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Psychic Ward",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -57755,11 +57610,6 @@
                 "value": "19"
             },
             {
-                "name": "Universal Spell Lore",
-                "type": "Exceptional",
-                "value": "3"
-            },
-            {
                 "name": "Universal Spell Power",
                 "type": "Exceptional",
                 "value": "8"
@@ -59808,11 +59658,6 @@
                 "value": 1
             },
             {
-                "name": "Demonic Shield",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Demonic Retribution",
                 "type": "Bool",
                 "value": 1
@@ -60920,11 +60765,6 @@
                 "value": "+6"
             },
             {
-                "name": "Demonic Shield",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "30"
@@ -61009,11 +60849,6 @@
                 "value": "+6"
             },
             {
-                "name": "Improved Demonic Shield",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "36"
@@ -61049,11 +60884,6 @@
                 "value": "+7"
             },
             {
-                "name": "Improved Demonic Shield",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "42"
@@ -61087,11 +60917,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+12"
-            },
-            {
-                "name": "Improved Demonic Shield",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "False Life",
@@ -61781,11 +61606,6 @@
                 "name": "Radiance",
                 "type": "Insight",
                 "value": "57"
-            },
-            {
-                "name": "Radiance Lore",
-                "type": "Insight",
-                "value": "11"
             }
         ],
         "crafting": [
@@ -63416,11 +63236,6 @@
                 "name": "Wizardry",
                 "type": "Insight",
                 "value": "97"
-            },
-            {
-                "name": "Improved Demonic Shield",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -63665,11 +63480,6 @@
                 "name": "Necromancy Focus",
                 "type": "Equipment",
                 "value": "2"
-            },
-            {
-                "name": "Boon of Undeath",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 20,
@@ -63707,11 +63517,6 @@
                 "name": "Necromancy Focus",
                 "type": "Equipment",
                 "value": "3"
-            },
-            {
-                "name": "Boon of Undeath",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 24,
@@ -63749,11 +63554,6 @@
                 "name": "Necromancy Focus",
                 "type": "Equipment",
                 "value": "7"
-            },
-            {
-                "name": "Boon of Undeath",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 28,
@@ -68222,11 +68022,6 @@
                 "value": "+6"
             },
             {
-                "name": "Healing Lore",
-                "type": "Equipment",
-                "value": "18"
-            },
-            {
                 "name": "Positive Spell Power",
                 "type": "Equipment",
                 "value": "122"
@@ -68831,11 +68626,6 @@
                 "value": "24"
             },
             {
-                "name": "Demonic Shield",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "DR",
                 "type": "Good",
                 "value": "15"
@@ -68882,11 +68672,6 @@
                 "value": "24"
             },
             {
-                "name": "Demonic Shield",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "DR",
                 "type": "Good",
                 "value": "15"
@@ -68928,11 +68713,6 @@
                 "name": "Sheltering",
                 "type": "Enhancement",
                 "value": "24"
-            },
-            {
-                "name": "Demonic Shield",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "DR",
@@ -71616,11 +71396,6 @@
                 "value": 1
             },
             {
-                "name": "Hallowed",
-                "type": "Enhancement",
-                "value": "11"
-            },
-            {
                 "name": "Turn Undead",
                 "type": "Enhancement",
                 "value": "11"
@@ -72675,11 +72450,6 @@
                 "value": "18"
             },
             {
-                "name": "Improved Demonic Shield",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Curse of Foolishness",
                 "type": "Bool",
                 "value": 1
@@ -73438,11 +73208,6 @@
                 "name": "Necromancy Focus",
                 "type": "Equipment",
                 "value": "2"
-            },
-            {
-                "name": "Boon of Undeath",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 20,
@@ -73480,11 +73245,6 @@
                 "name": "Necromancy Focus",
                 "type": "Equipment",
                 "value": "3"
-            },
-            {
-                "name": "Boon of Undeath",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 24,
@@ -73522,11 +73282,6 @@
                 "name": "Necromancy Focus",
                 "type": "Equipment",
                 "value": "7"
-            },
-            {
-                "name": "Boon of Undeath",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 28,
@@ -74812,11 +74567,6 @@
                 "value": 1
             },
             {
-                "name": "Hallowed",
-                "type": "Enhancement",
-                "value": "2"
-            },
-            {
                 "name": "Faith",
                 "type": "Bool",
                 "value": 1
@@ -75281,11 +75031,6 @@
                 "name": "Healers Bounty",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Improved Demonic Shield",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -75628,11 +75373,6 @@
                 "name": "Wizardry",
                 "type": "Enhancement",
                 "value": "195"
-            },
-            {
-                "name": "Boon of Undeath",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "False Life",
@@ -80797,11 +80537,6 @@
                 "value": 1
             },
             {
-                "name": "Acid Lore",
-                "type": "Equipment",
-                "value": "24"
-            },
-            {
                 "name": "Spell Focus Mastery",
                 "type": "Quality",
                 "value": "2"
@@ -82309,11 +82044,6 @@
                 "name": "Universal Spell Power",
                 "type": "Exceptional",
                 "value": "8"
-            },
-            {
-                "name": "Universal Spell Lore",
-                "type": "Exceptional",
-                "value": "3"
             }
         ],
         "crafting": [
@@ -82625,11 +82355,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Cold Lore",
-                "type": "Equipment",
-                "value": "10"
-            },
             {
                 "name": "Spellcraft",
                 "type": "Insight",
@@ -85117,11 +84842,6 @@
                 "value": "33"
             },
             {
-                "name": "Boon of Undeath",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Light Resistance",
                 "type": "Enhancement",
                 "value": "32"
@@ -85262,11 +84982,6 @@
                 "name": "Universal Spell Power",
                 "type": "Exceptional",
                 "value": "8"
-            },
-            {
-                "name": "Universal Spell Lore",
-                "type": "Exceptional",
-                "value": "3"
             }
         ],
         "crafting": [
@@ -88775,11 +88490,6 @@
                 "value": "12"
             },
             {
-                "name": "Fire Lore",
-                "type": "Equipment",
-                "value": "12"
-            },
-            {
                 "name": "Wizardry",
                 "type": "Quality",
                 "value": "30"
@@ -89703,11 +89413,6 @@
         "affixes": [
             {
                 "name": "Superior Reinforced Fists",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Wind Through The Trees",
                 "type": "Bool",
                 "value": 1
             },
@@ -91348,11 +91053,6 @@
                 "value": "53"
             },
             {
-                "name": "Fire Lore",
-                "type": "Equipment",
-                "value": "8"
-            },
-            {
                 "name": "Force Spell Power",
                 "type": "Quality",
                 "value": "12"
@@ -91954,11 +91654,6 @@
                 "name": "Cold Spell Power",
                 "type": "Equipment",
                 "value": "53"
-            },
-            {
-                "name": "Cold Lore",
-                "type": "Equipment",
-                "value": "8"
             },
             {
                 "name": "Force Spell Power",
@@ -93276,13 +92971,7 @@
         "url": "/page/Item:Gettis"
     },
     {
-        "affixes": [
-            {
-                "name": "Wind Through The Trees",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "Dolorous (Accessory)",
             "Melancholic (Accessory)",
@@ -95226,11 +94915,6 @@
                 "value": "21"
             },
             {
-                "name": "Universal Spell Lore",
-                "type": "Exceptional",
-                "value": "3"
-            },
-            {
                 "name": "Universal Spell Power",
                 "type": "Exceptional",
                 "value": "8"
@@ -95899,11 +95583,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+1"
-            },
-            {
-                "name": "Hallowed",
-                "type": "Enhancement",
-                "value": "1"
             },
             {
                 "name": "Turn Undead",
@@ -102647,11 +102326,6 @@
     {
         "affixes": [
             {
-                "name": "Hallowed",
-                "type": "Enhancement",
-                "value": "10"
-            },
-            {
                 "name": "Turn Undead",
                 "type": "Enhancement",
                 "value": "10"
@@ -103330,11 +103004,6 @@
                 "name": "Acid Spell Power",
                 "type": "Insight",
                 "value": "28"
-            },
-            {
-                "name": "Acid Lore",
-                "type": "Equipment",
-                "value": "8"
             },
             {
                 "name": "Spell Focus Mastery",
@@ -104194,11 +103863,6 @@
                 "name": "Deadly",
                 "type": "Competence",
                 "value": "6"
-            },
-            {
-                "name": "Demonic Shield",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Armor-Piercing",
@@ -110330,11 +109994,6 @@
                 "value": "+4"
             },
             {
-                "name": "Stone Prison",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Force Burst",
                 "type": "Bool",
                 "value": 1
@@ -110358,11 +110017,6 @@
                 "value": "+5"
             },
             {
-                "name": "Stone Prison",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Force Burst",
                 "type": "Bool",
                 "value": 1
@@ -110384,11 +110038,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Stone Prison",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Impellent",
@@ -110860,11 +110509,6 @@
             {
                 "name": "Acid Intensity",
                 "type": "Enhancement",
-                "value": "12"
-            },
-            {
-                "name": "Acid Lore",
-                "type": "Equipment",
                 "value": "12"
             },
             {
@@ -118008,11 +117652,6 @@
                 "name": "Greater Turning",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Hallowed",
-                "type": "Enhancement",
-                "value": "14"
             }
         ],
         "crafting": [
@@ -118192,11 +117831,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Universal Spell Lore",
-                "type": "Exceptional",
-                "value": "5"
             },
             {
                 "name": "Universal Spell Power",
@@ -125757,11 +125391,6 @@
                 "value": "+15"
             },
             {
-                "name": "Improved Demonic Shield",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "54"
@@ -125797,11 +125426,6 @@
                 "value": "+15"
             },
             {
-                "name": "Improved Demonic Shield",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "60"
@@ -125834,11 +125458,6 @@
             {
                 "name": "Ice Intensity",
                 "type": "Enhancement",
-                "value": "24"
-            },
-            {
-                "name": "Cold Lore",
-                "type": "Equipment",
                 "value": "24"
             },
             {
@@ -125916,11 +125535,6 @@
                 "name": "Radiance Lore",
                 "type": "Equipment",
                 "value": "21"
-            },
-            {
-                "name": "Hallowed",
-                "type": "Enhancement",
-                "value": "13"
             }
         ],
         "crafting": [
@@ -126099,11 +125713,6 @@
                 "name": "Potency",
                 "type": "Equipment",
                 "value": "100"
-            },
-            {
-                "name": "Hallowed",
-                "type": "Enhancement",
-                "value": "13"
             },
             {
                 "name": "Turn Undead",
@@ -126839,11 +126448,6 @@
                 "value": "6"
             },
             {
-                "name": "Wind Through The Trees",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Lesser Displacement",
                 "type": "Bool",
                 "value": 1
@@ -127320,11 +126924,6 @@
                 "name": "Tendon Slice",
                 "type": "Untyped",
                 "value": "12"
-            },
-            {
-                "name": "Wind Through The Trees",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -127358,11 +126957,6 @@
                 "name": "Tendon Slice",
                 "type": "Untyped",
                 "value": "12"
-            },
-            {
-                "name": "Wind Through The Trees",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -129615,11 +129209,6 @@
                 "value": 1
             },
             {
-                "name": "Legendary Stone Prison",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Crippling",
                 "type": "Bool",
                 "value": 1
@@ -130832,11 +130421,6 @@
                 "value": "+15"
             },
             {
-                "name": "Universal Spell Lore",
-                "type": "Exceptional",
-                "value": "5"
-            },
-            {
                 "name": "Universal Spell Power",
                 "type": "Exceptional",
                 "value": "15"
@@ -131166,11 +130750,6 @@
                 "name": "Sacred",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Hallowed",
-                "type": "Enhancement",
-                "value": "2"
             }
         ],
         "crafting": [
@@ -134138,11 +133717,6 @@
                 "value": "+16"
             },
             {
-                "name": "Improved Demonic Shield",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Revel in Blood (Piercing)",
                 "type": "Bool",
                 "value": 1
@@ -134797,11 +134371,6 @@
                 "name": "Necromancy Focus",
                 "type": "Equipment",
                 "value": "10"
-            },
-            {
-                "name": "Boon of Undeath",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 32,
@@ -134839,11 +134408,6 @@
                 "name": "Necromancy Focus",
                 "type": "Equipment",
                 "value": "14"
-            },
-            {
-                "name": "Boon of Undeath",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 36,
@@ -136228,11 +135792,6 @@
                 "name": "Smoke Screen",
                 "type": "Enhancement",
                 "value": "40"
-            },
-            {
-                "name": "Wind Through The Trees",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Feat: Elusive Target",
@@ -138971,11 +138530,6 @@
                 "name": "Entropic",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Psychic Ward",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -139741,11 +139295,6 @@
                 "value": "33"
             },
             {
-                "name": "Universal Spell Lore",
-                "type": "Exceptional",
-                "value": "5"
-            },
-            {
                 "name": "Universal Spell Power",
                 "type": "Exceptional",
                 "value": "15"
@@ -140143,11 +139692,6 @@
                 "name": "Universal Spell Power",
                 "type": "Exceptional",
                 "value": "15"
-            },
-            {
-                "name": "Universal Spell Lore",
-                "type": "Exceptional",
-                "value": "5"
             }
         ],
         "crafting": [
@@ -142169,11 +141713,6 @@
                 "name": "Universal Spell Power",
                 "type": "Exceptional",
                 "value": "15"
-            },
-            {
-                "name": "Universal Spell Lore",
-                "type": "Exceptional",
-                "value": "5"
             }
         ],
         "crafting": [
@@ -144178,11 +143717,6 @@
                 "value": "24"
             },
             {
-                "name": "Fire Lore",
-                "type": "Equipment",
-                "value": "24"
-            },
-            {
                 "name": "Wizardry",
                 "type": "Quality",
                 "value": "79"
@@ -144801,11 +144335,6 @@
                 "value": "156"
             },
             {
-                "name": "Fire Lore",
-                "type": "Equipment",
-                "value": "23"
-            },
-            {
                 "name": "Force Spell Power",
                 "type": "Quality",
                 "value": "38"
@@ -145203,11 +144732,6 @@
                 "name": "Cold Spell Power",
                 "type": "Equipment",
                 "value": "156"
-            },
-            {
-                "name": "Cold Lore",
-                "type": "Equipment",
-                "value": "23"
             },
             {
                 "name": "Force Spell Power",
@@ -145903,13 +145427,7 @@
         "url": "/page/Item:Legendary_Gem_of_Many_Facets"
     },
     {
-        "affixes": [
-            {
-                "name": "Wind Through The Trees",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "Dolorous (Accessory)",
             "Melancholic (Accessory)",
@@ -146397,11 +145915,6 @@
                 "name": "Physical Sheltering",
                 "type": "Enhancement",
                 "value": "33"
-            },
-            {
-                "name": "Universal Spell Lore",
-                "type": "Exceptional",
-                "value": "5"
             },
             {
                 "name": "Universal Spell Power",
@@ -150853,11 +150366,6 @@
                 "value": "78"
             },
             {
-                "name": "Acid Lore",
-                "type": "Equipment",
-                "value": "23"
-            },
-            {
                 "name": "Spell Focus Mastery",
                 "type": "Insight",
                 "value": "4"
@@ -154187,11 +153695,6 @@
             {
                 "name": "Acid Intensity",
                 "type": "Enhancement",
-                "value": "24"
-            },
-            {
-                "name": "Acid Lore",
-                "type": "Equipment",
                 "value": "24"
             },
             {
@@ -157559,11 +157062,6 @@
                 "value": "16"
             },
             {
-                "name": "Hallowed",
-                "type": "Enhancement",
-                "value": "16"
-            },
-            {
                 "name": "Faith",
                 "type": "Bool",
                 "value": 1
@@ -159065,11 +158563,6 @@
                 "value": 1
             },
             {
-                "name": "Legendary Stone Prison",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Maiming",
                 "type": "Bool",
                 "value": 1
@@ -160422,11 +159915,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Universal Spell Lore",
-                "type": "Exceptional",
-                "value": "5"
-            },
             {
                 "name": "Universal Spell Power",
                 "type": "Exceptional",
@@ -164378,11 +163866,6 @@
                 "name": "Human Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Legendary Stone Prison",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -164412,11 +163895,6 @@
             },
             {
                 "name": "Entropic",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Legendary Stone Prison",
                 "type": "Bool",
                 "value": 1
             }
@@ -164455,11 +163933,6 @@
                 "name": "Gashing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Legendary Stone Prison",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -164496,11 +163969,6 @@
                 "name": "Monstrous Humanoid Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Legendary Stone Prison",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -164535,11 +164003,6 @@
             },
             {
                 "name": "Monstrous Humanoid Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Legendary Stone Prison",
                 "type": "Bool",
                 "value": 1
             }
@@ -166860,11 +166323,6 @@
                 "value": "71"
             },
             {
-                "name": "Radiance Lore",
-                "type": "Insight",
-                "value": "13"
-            },
-            {
                 "name": "Coalesced Flame",
                 "type": "Bool",
                 "value": 1
@@ -166905,11 +166363,6 @@
                 "name": "Alignment Absorption",
                 "type": "Enhancement",
                 "value": "22"
-            },
-            {
-                "name": "Improved Demonic Shield",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Curse of Foolishness",
@@ -167646,19 +167099,9 @@
     {
         "affixes": [
             {
-                "name": "Cold Lore",
-                "type": "Equipment",
-                "value": "21"
-            },
-            {
                 "name": "Cold Spell Power",
                 "type": "Equipment",
                 "value": "142"
-            },
-            {
-                "name": "Kinetic Lore",
-                "type": "Equipment",
-                "value": "21"
             },
             {
                 "name": "Force Spell Power",
@@ -168356,11 +167799,6 @@
                 "name": "Necromancy Focus",
                 "type": "Equipment",
                 "value": "10"
-            },
-            {
-                "name": "Boon of Undeath",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 32,
@@ -168398,11 +167836,6 @@
                 "name": "Necromancy Focus",
                 "type": "Equipment",
                 "value": "14"
-            },
-            {
-                "name": "Boon of Undeath",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 36,
@@ -168782,11 +168215,6 @@
                 "name": "Universal Spell Power",
                 "type": "Exceptional",
                 "value": "15"
-            },
-            {
-                "name": "Universal Spell Lore",
-                "type": "Exceptional",
-                "value": "5"
             }
         ],
         "crafting": [
@@ -169488,11 +168916,6 @@
     {
         "affixes": [
             {
-                "name": "Hallowed",
-                "type": "Enhancement",
-                "value": "13"
-            },
-            {
                 "name": "Turn Undead",
                 "type": "Enhancement",
                 "value": "13"
@@ -169537,11 +168960,6 @@
                 "name": "Deadly",
                 "type": "Competence",
                 "value": "11"
-            },
-            {
-                "name": "Wind Through The Trees",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -175508,11 +174926,6 @@
                 "value": "33"
             },
             {
-                "name": "Universal Spell Lore",
-                "type": "Exceptional",
-                "value": "5"
-            },
-            {
                 "name": "Universal Spell Power",
                 "type": "Exceptional",
                 "value": "15"
@@ -178022,11 +177435,6 @@
             },
             {
                 "name": "Path of the Guarding Stone",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Legendary Stone Prison",
                 "type": "Bool",
                 "value": 1
             },
@@ -185070,11 +184478,6 @@
                 "name": "Path of the Guarding Stone",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Legendary Stone Prison",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -185243,11 +184646,6 @@
             },
             {
                 "name": "Path of the Guarding Stone",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Legendary Stone Prison",
                 "type": "Bool",
                 "value": 1
             },
@@ -186845,11 +186243,6 @@
             },
             {
                 "name": "Greater Marksmanship",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Wind Through The Trees",
                 "type": "Bool",
                 "value": 1
             },
@@ -188595,11 +187988,6 @@
                 "value": "6"
             },
             {
-                "name": "Demonic Shield",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Armor-Piercing",
                 "type": "Legendary",
                 "value": "2"
@@ -190272,11 +189660,6 @@
         "affixes": [
             {
                 "name": "Turn Undead",
-                "type": "Enhancement",
-                "value": "7"
-            },
-            {
-                "name": "Hallowed",
                 "type": "Enhancement",
                 "value": "7"
             },
@@ -194613,11 +193996,6 @@
                 "name": "Path of the Guarding Stone",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Stone Prison",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -197365,11 +196743,6 @@
                 "value": "6"
             },
             {
-                "name": "Demonic Shield",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Armor-Piercing",
                 "type": "Legendary",
                 "value": "2"
@@ -197752,11 +197125,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Universal Spell Lore",
-                "type": "Exceptional",
-                "value": "3"
-            },
             {
                 "name": "Universal Spell Power",
                 "type": "Exceptional",
@@ -203002,11 +202370,6 @@
                 "name": "Acid Spell Power",
                 "type": "Insight",
                 "value": "43"
-            },
-            {
-                "name": "Acid Lore",
-                "type": "Equipment",
-                "value": "13"
             }
         ],
         "crafting": [
@@ -209264,11 +208627,6 @@
                 "value": "+6"
             },
             {
-                "name": "Acid Lore",
-                "type": "Equipment",
-                "value": "17"
-            },
-            {
                 "name": "Acid Spell Power",
                 "type": "Equipment",
                 "value": "115"
@@ -209354,11 +208712,6 @@
                 "value": "+6"
             },
             {
-                "name": "Fire Lore",
-                "type": "Equipment",
-                "value": "17"
-            },
-            {
                 "name": "Fire Spell Power",
                 "type": "Equipment",
                 "value": "115"
@@ -209397,11 +208750,6 @@
                 "name": "Orb Bonus",
                 "type": "Orb",
                 "value": "+6"
-            },
-            {
-                "name": "Cold Lore",
-                "type": "Equipment",
-                "value": "17"
             },
             {
                 "name": "Cold Spell Power",
@@ -209896,21 +209244,6 @@
                 "name": "Concentration",
                 "type": "Competence",
                 "value": "16"
-            },
-            {
-                "name": "Fire Lore",
-                "type": "Equipment",
-                "value": "14"
-            },
-            {
-                "name": "Cold Lore",
-                "type": "Equipment",
-                "value": "14"
-            },
-            {
-                "name": "Lightning Lore",
-                "type": "Equipment",
-                "value": "14"
             }
         ],
         "crafting": [
@@ -209980,21 +209313,6 @@
             {
                 "name": "Concentration",
                 "type": "Competence",
-                "value": "10"
-            },
-            {
-                "name": "Fire Lore",
-                "type": "Equipment",
-                "value": "10"
-            },
-            {
-                "name": "Cold Lore",
-                "type": "Equipment",
-                "value": "10"
-            },
-            {
-                "name": "Lightning Lore",
-                "type": "Equipment",
                 "value": "10"
             }
         ],
@@ -210528,11 +209846,6 @@
                 "value": "6"
             },
             {
-                "name": "Demonic Shield",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Armor-Piercing",
                 "type": "Legendary",
                 "value": "2"
@@ -210804,11 +210117,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Improved Demonic Shield",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Incite",
                 "type": "Enhancement",
@@ -212994,11 +212302,6 @@
                 "name": "Alluring Skills Bonus",
                 "type": "Exceptional",
                 "value": "10"
-            },
-            {
-                "name": "Psychic Ward",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "artifact": true,
@@ -214058,11 +213361,6 @@
                 "name": "Human Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Stone Prison",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -214096,11 +213394,6 @@
             },
             {
                 "name": "Entropic",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Stone Prison",
                 "type": "Bool",
                 "value": 1
             }
@@ -214138,11 +213431,6 @@
                 "name": "Gashing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Stone Prison",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -214178,11 +213466,6 @@
                 "name": "Monstrous Humanoid Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Stone Prison",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -214216,11 +213499,6 @@
             },
             {
                 "name": "Monstrous Humanoid Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Stone Prison",
                 "type": "Bool",
                 "value": 1
             }
@@ -220290,11 +219568,6 @@
                 "name": "Entropic",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Psychic Ward",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -221251,11 +220524,6 @@
                 "value": "47"
             },
             {
-                "name": "Radiance Lore",
-                "type": "Insight",
-                "value": "9"
-            },
-            {
                 "name": "Coalesced Flame",
                 "type": "Bool",
                 "value": 1
@@ -222129,11 +221397,6 @@
                 "name": "Alignment Absorption",
                 "type": "Enhancement",
                 "value": "15"
-            },
-            {
-                "name": "Improved Demonic Shield",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Curse of Foolishness",
@@ -223544,19 +222807,9 @@
     {
         "affixes": [
             {
-                "name": "Cold Lore",
-                "type": "Equipment",
-                "value": "9"
-            },
-            {
                 "name": "Cold Spell Power",
                 "type": "Equipment",
                 "value": "59"
-            },
-            {
-                "name": "Kinetic Lore",
-                "type": "Equipment",
-                "value": "9"
             },
             {
                 "name": "Force Spell Power",
@@ -226272,11 +225525,6 @@
                 "value": "6"
             },
             {
-                "name": "Demonic Shield",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Armor-Piercing",
                 "type": "Legendary",
                 "value": "2"
@@ -226446,11 +225694,6 @@
                 "name": "Universal Spell Power",
                 "type": "Exceptional",
                 "value": "8"
-            },
-            {
-                "name": "Universal Spell Lore",
-                "type": "Exceptional",
-                "value": "3"
             }
         ],
         "crafting": [
@@ -227422,16 +226665,6 @@
                 "name": "Flame Strike clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Fire Lore",
-                "type": "Equipment",
-                "value": "11"
-            },
-            {
-                "name": "Radiance Lore",
-                "type": "Equipment",
-                "value": "11"
             },
             {
                 "name": "Fire Spell Power",
@@ -231875,11 +231108,6 @@
                 "name": "Sacred",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Hallowed",
-                "type": "Enhancement",
-                "value": "2"
             },
             {
                 "name": "Abjuration Focus",
@@ -238889,11 +238117,6 @@
                 "value": "4"
             },
             {
-                "name": "Boon of Undeath",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Negative Lore",
                 "type": "Equipment",
                 "value": "5"
@@ -240975,11 +240198,6 @@
                 "name": "Physical Sheltering",
                 "type": "Enhancement",
                 "value": "21"
-            },
-            {
-                "name": "Universal Spell Lore",
-                "type": "Exceptional",
-                "value": "3"
             },
             {
                 "name": "Universal Spell Power",
@@ -243344,11 +242562,6 @@
                 "value": "23"
             },
             {
-                "name": "Improved Demonic Shield",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Spell Resistance",
                 "type": "Enhancement",
                 "value": "43"
@@ -243847,11 +243060,6 @@
             },
             {
                 "name": "Entropic",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Psychic Ward",
                 "type": "Bool",
                 "value": 1
             }
@@ -249654,11 +248862,6 @@
                 "value": 1
             },
             {
-                "name": "Stone Prison",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fusible",
                 "type": "Bool",
                 "value": 1
@@ -255278,11 +254481,6 @@
     {
         "affixes": [
             {
-                "name": "Hallowed",
-                "type": "Enhancement",
-                "value": "13"
-            },
-            {
                 "name": "Turn Undead",
                 "type": "Enhancement",
                 "value": "13"
@@ -257613,11 +256811,6 @@
     {
         "affixes": [
             {
-                "name": "Psychic Ward",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Reflex Save",
                 "type": "Resistance",
                 "value": "6"
@@ -257644,11 +256837,6 @@
     {
         "affixes": [
             {
-                "name": "Psychic Ward",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Reflex Save",
                 "type": "Resistance",
                 "value": "7"
@@ -257674,11 +256862,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Psychic Ward",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Reflex Save",
                 "type": "Resistance",
@@ -257707,11 +256890,6 @@
     {
         "affixes": [
             {
-                "name": "Psychic Ward",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Reflex Save",
                 "type": "Resistance",
                 "value": "10"
@@ -257738,11 +256916,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Psychic Ward",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Reflex Save",
                 "type": "Resistance",
@@ -257771,11 +256944,6 @@
     {
         "affixes": [
             {
-                "name": "Psychic Ward",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Reflex Save",
                 "type": "Resistance",
                 "value": "12"
@@ -257802,11 +256970,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Psychic Ward",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Reflex Save",
                 "type": "Resistance",
@@ -257835,11 +256998,6 @@
     {
         "affixes": [
             {
-                "name": "Psychic Ward",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Reflex Save",
                 "type": "Resistance",
                 "value": "4"
@@ -257865,11 +257023,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Psychic Ward",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Reflex Save",
                 "type": "Resistance",
@@ -267889,11 +267042,6 @@
                 "value": "2"
             },
             {
-                "name": "Hallowed",
-                "type": "Enhancement",
-                "value": "13"
-            },
-            {
                 "name": "Eternal Holy Burst",
                 "type": "Bool",
                 "value": 1
@@ -269799,11 +268947,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Psychic Ward",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Magical Sheltering",
                 "type": "Enhancement",
@@ -272103,11 +271246,6 @@
                 "value": 1
             },
             {
-                "name": "Stone Prison",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Vampirism",
                 "type": "Bool",
                 "value": 1
@@ -272461,11 +271599,6 @@
             },
             {
                 "name": "Path of the Guarding Stone",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Stone Prison",
                 "type": "Bool",
                 "value": 1
             },
@@ -277978,11 +277111,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Acid Lore",
-                "type": "Equipment",
-                "value": "25"
-            },
             {
                 "name": "Transmutation Focus",
                 "type": "Insight",
