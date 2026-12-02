@@ -146,6 +146,17 @@ def _shield_bonuses():
                 for row in csv.DictReader(stream) if row["migration"] == "match"}
 
 
+def _shield_bashing():
+    path = os.path.join(os.path.dirname(SHARD_PATH), "shield_bashing.csv")
+    placements = {}
+    with open(path, encoding="utf-8", newline="") as stream:
+        for row in csv.DictReader(stream):
+            key = (row["item_path"], int(row["ml"]), row["category"], row["catalog_name"])
+            value = row["printed_label"].split(" +")[1].removesuffix("%")
+            placements.setdefault(key, []).append((int(row["position"]), row["tooltip_type"], value))
+    return placements
+
+
 def _armor_bonuses():
     path = os.path.join(os.path.dirname(SHARD_PATH), "armor_ac.csv")
     with open(path, encoding="utf-8", newline="") as stream:
@@ -193,6 +204,7 @@ def apply(raw_items, shard: dict, switched=SWITCHED):
     out = []
     tiers = _charge_tiers()
     capacities = _artifact_capacities()
+    bash_placements = _shield_bashing()
     shields = _shield_bonuses()
     armor = _armor_bonuses()
     cloth = _cloth_armor_grants()
@@ -200,15 +212,24 @@ def apply(raw_items, shard: dict, switched=SWITCHED):
     weapon_effects = _fixed_weapon_effects()
     for it in raw_items:
         identity = (it.get("url"), it.get("ml"))
-        weapon_key = (*identity, it.get("type"), it.get("name"))
-        if it.get("slot") == "Weapon" and weapon_key in weapon_effects:
+        item_key = (*identity, it.get("type"), it.get("name"))
+        if it.get("slot") == "Offhand" and item_key in bash_placements:
             affixes = list(it.get("affixes") or [])
-            for position, effect in sorted(weapon_effects[weapon_key]):
+            if any(a["name"] == "Shield Bashing" for a in affixes):
+                raise ValueError(f"Duplicate Shield Bashing on {it['name']}")
+            for position, bonus_type, value in sorted(bash_placements[item_key]):
+                if not 0 <= position <= len(affixes):
+                    raise ValueError(f"Recheck Shield Bashing placement for {it['name']}")
+                affixes.insert(position, {"name": "Shield Bashing", "type": bonus_type, "value": value})
+            it = dict(it, affixes=affixes)
+        if it.get("slot") == "Weapon" and item_key in weapon_effects:
+            affixes = list(it.get("affixes") or [])
+            for position, effect in sorted(weapon_effects[item_key]):
                 if position > len(affixes) or any(a["name"] == effect for a in affixes):
                     raise ValueError(f"Recheck fixed {effect} placement for {it['name']}")
                 affixes.insert(position, {"name": effect, "type": "Bool", "value": 1})
             it = dict(it, affixes=affixes)
-        fixed = fixed_destruction.get(weapon_key)
+        fixed = fixed_destruction.get(item_key)
         if fixed and it.get("slot") == "Weapon":
             effect, position = fixed
             affixes = list(it.get("affixes") or [])
