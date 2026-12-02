@@ -225,13 +225,17 @@ def _fixed_item_effects(filename):
             elif (row["effect"] in {"True Seeing", "Blindness Immunity", "Underwater Action"}
                   and row.get("bonus_type") == "Bool" and row["printed"] == "1"):
                 grant = {"name": row["effect"], "type": "Bool", "value": 1}
-            elif (row["effect"] == "Wounding" and row["printed"] in {"Wounding", "Wounding 1", "Wounding 2", "Wounding 3"}
+            elif (row["effect"] == "Thunder-Forged" and row["printed"] == "Thunder-Forged (Tier 0)"
+                  or row["effect"] == "Wounding" and row["printed"] in {"Wounding", "Wounding 1", "Wounding 2", "Wounding 3"}
                   or row["effect"] == "Solar Guard" and row["printed"] in {
                       "Solar Guard III", "Solar Guard IV", "Solar Guard V", "Solar Guard VI",
                       "Solar Guard VII", "Solar Guard VIII"}
                   or row["effect"] in {"Nightmare Guard", "Sticky Goo Guard", "Radiance Guard",
                                        "Utter Disintegration Guard", "Relentless Fury", "Haste Guard", "Legendary Demonic Shield",
-                                       "Invisibility Guard"} and row["printed"] == row["effect"]):
+                                       "Invisibility Guard", "Incredible Potential", "Trace of Madness",
+                                       "Alchemical (Prototype)", "Green Steel", "Legendary Green Steel", "Malleable",
+                                       "Fusible", "Legendary Alchemical Crafting (Prototype)",
+                                       "Suppressed Power", "Dragontouched"} and row["printed"] == row["effect"]):
                 grant = {"name": row["effect"], "type": "Bool", "value": 1}
             elif row["effect"] in {"Feat: Mobility", "Reinforced Fists", "Demonic Shield", "Improved Demonic Shield",
                                    "Psychic Ward", "Stone Prison", "Legendary Stone Prison", "Boon of Undeath",
@@ -291,7 +295,8 @@ def apply(raw_items, shard: dict, switched=SWITCHED):
     stats = {"families": list(switched), "records": 0, "kept_whole": 0, "replaced": 0, "added": 0,
              "unchanged": 0, "problems": []}
     out = []
-    fixed_item_layers = (_fixed_item_effects("fixed_ghostly_void.csv"),
+    fixed_item_layers = (_fixed_item_effects("fixed_upgrade_properties.csv"),
+                         _fixed_item_effects("fixed_ghostly_void.csv"),
                          _fixed_item_effects("fixed_wards_lore.csv"),
                          _fixed_item_effects("fixed_ranked_equipment.csv"),
                          _fixed_item_effects("fixed_reactive_guards.csv"),
