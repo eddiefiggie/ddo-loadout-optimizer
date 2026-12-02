@@ -1,0 +1,259 @@
+category,item_path,ml,effect,catalog_name,position,copies,item_revision,source_revision,printed_rank_or_percent,bonus_type,value
+Bastard_Swords,/page/Item:Flamesalt_Bastard_Sword,5,Weakening,Flamesalt Bastard Sword,3,1,679880,647462,1,Bool,1
+Battle_Axes,/page/Item:Flamesalt_Battle_Axe,5,Weakening,Flamesalt Battle Axe,3,1,630890,647462,1,Bool,1
+Clubs,/page/Item:Flamesalt_Club,5,Weakening,Flamesalt Club,3,1,630891,647462,1,Bool,1
+Daggers,/page/Item:Flamesalt_Dagger,5,Weakening,Flamesalt Dagger,3,1,671114,647462,1,Bool,1
+Darts,/page/Item:Flamesalt_Dart,5,Weakening,Flamesalt Dart,3,1,668189,647462,1,Bool,1
+Dwarven_War_Axes,/page/Item:Flamesalt_Dwarven_Waraxe,5,Weakening,Flamesalt Dwarven Waraxe,3,1,630894,647462,1,Bool,1
+Falchions,/page/Item:Flamesalt_Falchion,5,Weakening,Flamesalt Falchion,3,1,630895,647462,1,Bool,1
+Great_Crossbows,/page/Item:Flamesalt_Great_Crossbow,5,Weakening,Flamesalt Great Crossbow,3,1,666205,647462,1,Bool,1
+Great_Axes,/page/Item:Flamesalt_Greataxe,5,Weakening,Flamesalt Greataxe,3,1,630897,647462,1,Bool,1
+Great_Clubs,/page/Item:Flamesalt_Greatclub,5,Weakening,Flamesalt Greatclub,3,1,630898,647462,1,Bool,1
+Great_Swords,/page/Item:Flamesalt_Greatsword,5,Weakening,Flamesalt Greatsword,3,1,630899,647462,1,Bool,1
+Hand_Axes,/page/Item:Flamesalt_Hand_Axe,5,Weakening,Flamesalt Hand Axe,3,1,671278,647462,1,Bool,1
+Handwraps,/page/Item:Flamesalt_Handwraps,5,Weakening,Flamesalt Handwraps,3,1,672356,647462,1,Bool,1
+Heavy_Crossbows,/page/Item:Flamesalt_Heavy_Crossbow,5,Weakening,Flamesalt Heavy Crossbow,3,1,666270,647462,1,Bool,1
+Heavy_Maces,/page/Item:Flamesalt_Heavy_Mace,5,Weakening,Flamesalt Heavy Mace,3,1,630903,647462,1,Bool,1
+Heavy_Picks,/page/Item:Flamesalt_Heavy_Pick,5,Weakening,Flamesalt Heavy Pick,3,1,630904,647462,1,Bool,1
+Kamas,/page/Item:Flamesalt_Kama,5,Weakening,Flamesalt Kama,3,1,672448,647462,1,Bool,1
+Khopeshes,/page/Item:Flamesalt_Khopesh,5,Weakening,Flamesalt Khopesh,3,1,630906,647462,1,Bool,1
+Kukris,/page/Item:Flamesalt_Kukri,5,Weakening,Flamesalt Kukri,3,1,672506,647462,1,Bool,1
+Light_Crossbows,/page/Item:Flamesalt_Light_Crossbow,5,Weakening,Flamesalt Light Crossbow,3,1,666314,647462,1,Bool,1
+Light_Hammers,/page/Item:Flamesalt_Light_Hammer,5,Weakening,Flamesalt Light Hammer,3,1,672556,647462,1,Bool,1
+Light_Maces,/page/Item:Flamesalt_Light_Mace,5,Weakening,Flamesalt Light Mace,3,1,630910,647462,1,Bool,1
+Light_Picks,/page/Item:Flamesalt_Light_Pick,5,Weakening,Flamesalt Light Pick,3,1,672596,647462,1,Bool,1
+Long_Bows,/page/Item:Flamesalt_Longbow,5,Weakening,Flamesalt Longbow,3,2,690088,647462,1,Bool,1
+Long_Swords,/page/Item:Flamesalt_Longsword,5,Weakening,Flamesalt Longsword,3,1,630913,647462,1,Bool,1
+Mauls,/page/Item:Flamesalt_Maul,5,Weakening,Flamesalt Maul,3,1,630914,647462,1,Bool,1
+Morningstars,/page/Item:Flamesalt_Morningstar,5,Weakening,Flamesalt Morningstar,3,1,630915,647462,1,Bool,1
+Quarterstaffs,/page/Item:Flamesalt_Quarterstaff,5,Weakening,Flamesalt Quarterstaff,3,1,630916,647462,1,Bool,1
+Rapiers,/page/Item:Flamesalt_Rapier,5,Weakening,Flamesalt Rapier,3,1,679662,647462,1,Bool,1
+Repeating_Heavy_Crossbows,/page/Item:Flamesalt_Repeating_Heavy_Crossbow,5,Weakening,Flamesalt Repeating Heavy Crossbow,3,1,666374,647462,1,Bool,1
+Repeating_Light_Crossbows,/page/Item:Flamesalt_Repeating_Light_Crossbow,5,Weakening,Flamesalt Repeating Light Crossbow,3,1,666440,647462,1,Bool,1
+Scimitars,/page/Item:Flamesalt_Scimitar,5,Weakening,Flamesalt Scimitar,3,1,679732,647462,1,Bool,1
+Short_Bows,/page/Item:Flamesalt_Shortbow,5,Weakening,Flamesalt Shortbow,3,1,690091,647462,1,Bool,1
+Short_Swords,/page/Item:Flamesalt_Shortsword,5,Weakening,Flamesalt Shortsword,3,1,672852,647462,1,Bool,1
+Shurikens,/page/Item:Flamesalt_Shuriken,5,Weakening,Flamesalt Shuriken,3,1,668758,647462,1,Bool,1
+Sickles,/page/Item:Flamesalt_Sickle,5,Weakening,Flamesalt Sickle,3,1,672924,647462,1,Bool,1
+Throwing_Axes,/page/Item:Flamesalt_Throwing_Axe,5,Weakening,Flamesalt Throwing Axe,3,1,667578,647462,1,Bool,1
+Throwing_Daggers,/page/Item:Flamesalt_Throwing_Dagger,5,Weakening,Flamesalt Throwing Dagger,3,1,667650,647462,1,Bool,1
+Throwing_Hammers,/page/Item:Flamesalt_Throwing_Hammer,5,Weakening,Flamesalt Throwing Hammer,3,1,667612,647462,1,Bool,1
+War_Hammers,/page/Item:Flamesalt_Warhammer,5,Weakening,Flamesalt Warhammer,3,1,630928,647462,1,Bool,1
+Bastard_Swords,/page/Item:Legendary_Flamesalt_Bastard_Sword,29,Weakening,Legendary Flamesalt Bastard Sword,3,1,679881,647462,3,Bool,1
+Battle_Axes,/page/Item:Legendary_Flamesalt_Battle_Axe,29,Weakening,Legendary Flamesalt Battle Axe,3,1,632254,647462,3,Bool,1
+Clubs,/page/Item:Legendary_Flamesalt_Club,29,Weakening,Legendary Flamesalt Club,3,1,632255,647462,3,Bool,1
+Daggers,/page/Item:Legendary_Flamesalt_Dagger,29,Weakening,Legendary Flamesalt Dagger,3,1,671224,647462,3,Bool,1
+Darts,/page/Item:Legendary_Flamesalt_Dart,29,Weakening,Legendary Flamesalt Dart,3,1,668218,647462,3,Bool,1
+Dwarven_War_Axes,/page/Item:Legendary_Flamesalt_Dwarven_Waraxe,29,Weakening,Legendary Flamesalt Dwarven Waraxe,3,1,632258,647462,3,Bool,1
+Falchions,/page/Item:Legendary_Flamesalt_Falchion,29,Weakening,Legendary Flamesalt Falchion,3,1,632259,647462,3,Bool,1
+Great_Crossbows,/page/Item:Legendary_Flamesalt_Great_Crossbow,29,Weakening,Legendary Flamesalt Great Crossbow,3,1,666250,647462,3,Bool,1
+Great_Axes,/page/Item:Legendary_Flamesalt_Greataxe,29,Weakening,Legendary Flamesalt Greataxe,3,1,632261,647462,3,Bool,1
+Great_Clubs,/page/Item:Legendary_Flamesalt_Greatclub,29,Weakening,Legendary Flamesalt Greatclub,3,1,632262,647462,3,Bool,1
+Great_Swords,/page/Item:Legendary_Flamesalt_Greatsword,29,Weakening,Legendary Flamesalt Greatsword,3,1,632263,647462,3,Bool,1
+Hand_Axes,/page/Item:Legendary_Flamesalt_Hand_Axe,29,Weakening,Legendary Flamesalt Hand Axe,3,1,671307,647462,3,Bool,1
+Handwraps,/page/Item:Legendary_Flamesalt_Handwraps,29,Weakening,Legendary Flamesalt Handwraps,3,1,672379,647462,3,Bool,1
+Heavy_Crossbows,/page/Item:Legendary_Flamesalt_Heavy_Crossbow,29,Weakening,Legendary Flamesalt Heavy Crossbow,3,1,666293,647462,3,Bool,1
+Heavy_Maces,/page/Item:Legendary_Flamesalt_Heavy_Mace,29,Weakening,Legendary Flamesalt Heavy Mace,3,1,632267,647462,3,Bool,1
+Heavy_Picks,/page/Item:Legendary_Flamesalt_Heavy_Pick,29,Weakening,Legendary Flamesalt Heavy Pick,3,1,632268,647462,3,Bool,1
+Kamas,/page/Item:Legendary_Flamesalt_Kama,29,Weakening,Legendary Flamesalt Kama,3,1,672464,647462,3,Bool,1
+Khopeshes,/page/Item:Legendary_Flamesalt_Khopesh,29,Weakening,Legendary Flamesalt Khopesh,3,1,632270,647462,3,Bool,1
+Kukris,/page/Item:Legendary_Flamesalt_Kukri,29,Weakening,Legendary Flamesalt Kukri,3,1,672518,647462,3,Bool,1
+Light_Crossbows,/page/Item:Legendary_Flamesalt_Light_Crossbow,29,Weakening,Legendary Flamesalt Light Crossbow,3,1,666344,647462,3,Bool,1
+Light_Hammers,/page/Item:Legendary_Flamesalt_Light_Hammer,29,Weakening,Legendary Flamesalt Light Hammer,3,1,672564,647462,3,Bool,1
+Light_Maces,/page/Item:Legendary_Flamesalt_Light_Mace,29,Weakening,Legendary Flamesalt Light Mace,3,1,632274,647462,3,Bool,1
+Light_Picks,/page/Item:Legendary_Flamesalt_Light_Pick,29,Weakening,Legendary Flamesalt Light Pick,3,1,672602,647462,3,Bool,1
+Long_Bows,/page/Item:Legendary_Flamesalt_Longbow,29,Weakening,Legendary Flamesalt Longbow,3,2,690089,647462,3,Bool,1
+Long_Swords,/page/Item:Legendary_Flamesalt_Longsword,29,Weakening,Legendary Flamesalt Longsword,3,1,632277,647462,3,Bool,1
+Mauls,/page/Item:Legendary_Flamesalt_Maul,29,Weakening,Legendary Flamesalt Maul,3,1,632278,647462,3,Bool,1
+Morningstars,/page/Item:Legendary_Flamesalt_Morningstar,29,Weakening,Legendary Flamesalt Morningstar,3,1,632279,647462,3,Bool,1
+Quarterstaffs,/page/Item:Legendary_Flamesalt_Quarterstaff,29,Weakening,Legendary Flamesalt Quarterstaff,3,1,632280,647462,3,Bool,1
+Rapiers,/page/Item:Legendary_Flamesalt_Rapier,29,Weakening,Legendary Flamesalt Rapier,3,1,679663,647462,3,Bool,1
+Repeating_Heavy_Crossbows,/page/Item:Legendary_Flamesalt_Repeating_Heavy_Crossbow,29,Weakening,Legendary Flamesalt Repeating Heavy Crossbow,3,1,666412,647462,3,Bool,1
+Repeating_Light_Crossbows,/page/Item:Legendary_Flamesalt_Repeating_Light_Crossbow,29,Weakening,Legendary Flamesalt Repeating Light Crossbow,3,1,666470,647462,3,Bool,1
+Scimitars,/page/Item:Legendary_Flamesalt_Scimitar,29,Weakening,Legendary Flamesalt Scimitar,3,1,679731,647462,3,Bool,1
+Short_Bows,/page/Item:Legendary_Flamesalt_Shortbow,29,Weakening,Legendary Flamesalt Shortbow,3,1,690090,647462,3,Bool,1
+Short_Swords,/page/Item:Legendary_Flamesalt_Shortsword,29,Weakening,Legendary Flamesalt Shortsword,3,1,672863,647462,3,Bool,1
+Shurikens,/page/Item:Legendary_Flamesalt_Shuriken,29,Weakening,Legendary Flamesalt Shuriken,3,1,668759,647462,3,Bool,1
+Sickles,/page/Item:Legendary_Flamesalt_Sickle,29,Weakening,Legendary Flamesalt Sickle,3,1,672942,647462,3,Bool,1
+Throwing_Axes,/page/Item:Legendary_Flamesalt_Throwing_Axe,29,Weakening,Legendary Flamesalt Throwing Axe,3,1,667599,647462,3,Bool,1
+Throwing_Daggers,/page/Item:Legendary_Flamesalt_Throwing_Dagger,29,Weakening,Legendary Flamesalt Throwing Dagger,3,1,667686,647462,3,Bool,1
+Throwing_Hammers,/page/Item:Legendary_Flamesalt_Throwing_Hammer,29,Weakening,Legendary Flamesalt Throwing Hammer,3,1,667633,647462,3,Bool,1
+War_Hammers,/page/Item:Legendary_Flamesalt_Warhammer,29,Weakening,Legendary Flamesalt Warhammer,3,1,632292,647462,3,Bool,1
+Bastard_Swords,/page/Item:Calamitous_Bastard_Sword,8,Vampirism,Calamitous Bastard Sword,1,1,657436,701873,1,Bool,1
+Battle_Axes,/page/Item:Calamitous_Battle_Axe,8,Vampirism,Calamitous Battle Axe,1,1,657437,701873,1,Bool,1
+Clubs,/page/Item:Calamitous_Club,8,Vampirism,Calamitous Club,1,1,657438,701873,1,Bool,1
+Daggers,/page/Item:Calamitous_Dagger,8,Vampirism,Calamitous Dagger,1,1,671135,701873,1,Bool,1
+Darts,/page/Item:Calamitous_Dart,8,Vampirism,Calamitous Dart,1,1,668191,701873,1,Bool,1
+Dwarven_War_Axes,/page/Item:Calamitous_Dwarven_Waraxe,8,Vampirism,Calamitous Dwarven Waraxe,1,1,657441,701873,1,Bool,1
+Falchions,/page/Item:Calamitous_Falchion,8,Vampirism,Calamitous Falchion,1,1,657442,701873,1,Bool,1
+Great_Crossbows,/page/Item:Calamitous_Great_Crossbow,8,Vampirism,Calamitous Great Crossbow,1,1,666209,701873,1,Bool,1
+Great_Axes,/page/Item:Calamitous_Greataxe,8,Vampirism,Calamitous Greataxe,1,1,706172,701873,1,Bool,1
+Great_Clubs,/page/Item:Calamitous_Greatclub,8,Vampirism,Calamitous Greatclub,1,1,657445,701873,1,Bool,1
+Great_Swords,/page/Item:Calamitous_Greatsword,8,Vampirism,Calamitous Greatsword,1,1,657446,701873,1,Bool,1
+Hand_Axes,/page/Item:Calamitous_Hand_Axe,8,Vampirism,Calamitous Hand Axe,1,1,671280,701873,1,Bool,1
+Handwraps,/page/Item:Calamitous_Handwraps,8,Vampirism,Calamitous Handwraps,1,1,672329,701873,1,Bool,1
+Heavy_Crossbows,/page/Item:Calamitous_Heavy_Crossbow,8,Vampirism,Calamitous Heavy Crossbow,1,1,666306,701873,1,Bool,1
+Heavy_Maces,/page/Item:Calamitous_Heavy_Mace,8,Vampirism,Calamitous Heavy Mace,1,1,657450,701873,1,Bool,1
+Heavy_Picks,/page/Item:Calamitous_Heavy_Pick,8,Vampirism,Calamitous Heavy Pick,1,1,657451,701873,1,Bool,1
+Kamas,/page/Item:Calamitous_Kama,8,Vampirism,Calamitous Kama,1,1,672446,701873,1,Bool,1
+Khopeshes,/page/Item:Calamitous_Khopesh,8,Vampirism,Calamitous Khopesh,1,1,657453,701873,1,Bool,1
+Kukris,/page/Item:Calamitous_Kukri,8,Vampirism,Calamitous Kukri,1,1,672496,701873,1,Bool,1
+Light_Crossbows,/page/Item:Calamitous_Light_Crossbow,8,Vampirism,Calamitous Light Crossbow,1,1,666355,701873,1,Bool,1
+Light_Hammers,/page/Item:Calamitous_Light_Hammer,8,Vampirism,Calamitous Light Hammer,1,1,672543,701873,1,Bool,1
+Light_Maces,/page/Item:Calamitous_Light_Mace,8,Vampirism,Calamitous Light Mace,1,1,657457,701873,1,Bool,1
+Light_Picks,/page/Item:Calamitous_Light_Pick,8,Vampirism,Calamitous Light Pick,1,1,672589,701873,1,Bool,1
+Long_Bows,/page/Item:Calamitous_Longbow,8,Vampirism,Calamitous Longbow,1,2,666358,701873,1,Bool,1
+Long_Swords,/page/Item:Calamitous_Longsword,8,Vampirism,Calamitous Longsword,1,1,657460,701873,1,Bool,1
+Mauls,/page/Item:Calamitous_Maul,8,Vampirism,Calamitous Maul,1,1,657461,701873,1,Bool,1
+Morningstars,/page/Item:Calamitous_Morningstar,8,Vampirism,Calamitous Morningstar,1,1,657462,701873,1,Bool,1
+Quarterstaffs,/page/Item:Calamitous_Quarterstaff,8,Vampirism,Calamitous Quarterstaff,1,1,657463,701873,1,Bool,1
+Rapiers,/page/Item:Calamitous_Rapier,8,Vampirism,Calamitous Rapier,1,1,672641,701873,1,Bool,1
+Repeating_Heavy_Crossbows,/page/Item:Calamitous_Repeating_Heavy_Crossbow,8,Vampirism,Calamitous Repeating Heavy Crossbow,1,1,666430,701873,1,Bool,1
+Repeating_Light_Crossbows,/page/Item:Calamitous_Repeating_Light_Crossbow,8,Vampirism,Calamitous Repeating Light Crossbow,1,1,666481,701873,1,Bool,1
+Scimitars,/page/Item:Calamitous_Scimitar,8,Vampirism,Calamitous Scimitar,1,1,672725,701873,1,Bool,1
+Short_Bows,/page/Item:Calamitous_Shortbow,8,Vampirism,Calamitous Shortbow,1,1,666364,701873,1,Bool,1
+Short_Swords,/page/Item:Calamitous_Shortsword,8,Vampirism,Calamitous Shortsword,1,1,672905,701873,1,Bool,1
+Shurikens,/page/Item:Calamitous_Shuriken,8,Vampirism,Calamitous Shuriken,1,1,668715,701873,1,Bool,1
+Sickles,/page/Item:Calamitous_Sickle,8,Vampirism,Calamitous Sickle,1,1,672913,701873,1,Bool,1
+Throwing_Axes,/page/Item:Calamitous_Throwing_Axe,8,Vampirism,Calamitous Throwing Axe,1,1,667580,701873,1,Bool,1
+Throwing_Daggers,/page/Item:Calamitous_Throwing_Dagger,8,Vampirism,Calamitous Throwing Dagger,1,1,667653,701873,1,Bool,1
+Throwing_Hammers,/page/Item:Calamitous_Throwing_Hammer,8,Vampirism,Calamitous Throwing Hammer,1,1,667613,701873,1,Bool,1
+War_Hammers,/page/Item:Calamitous_Warhammer,8,Vampirism,Calamitous Warhammer,1,1,657476,701873,1,Bool,1
+Bastard_Swords,/page/Item:Macabre_Bastard_Sword,10,Vampirism,Macabre Bastard Sword,3,1,713502,648098,1,Bool,1
+Battle_Axes,/page/Item:Macabre_Battle_Axe,10,Vampirism,Macabre Battle Axe,3,1,633314,648098,1,Bool,1
+Daggers,/page/Item:Macabre_Dagger,10,Vampirism,Macabre Dagger,3,1,671142,648098,1,Bool,1
+Darts,/page/Item:Macabre_Dart,10,Vampirism,Macabre Dart,3,1,668193,648098,1,Bool,1
+Dwarven_War_Axes,/page/Item:Macabre_Dwarven_Waraxe,10,Vampirism,Macabre Dwarven Waraxe,3,1,633317,648098,1,Bool,1
+Falchions,/page/Item:Macabre_Falchion,10,Vampirism,Macabre Falchion,3,1,633318,648098,1,Bool,1
+Great_Crossbows,/page/Item:Macabre_Great_Crossbow,10,Vampirism,Macabre Great Crossbow,3,1,666212,648098,1,Bool,1
+Great_Axes,/page/Item:Macabre_Greataxe,10,Vampirism,Macabre Greataxe,3,1,633320,648098,1,Bool,1
+Great_Clubs,/page/Item:Macabre_Greatclub,10,Vampirism,Macabre Greatclub,3,1,718862,648098,1,Bool,1
+Great_Swords,/page/Item:Macabre_Greatsword,10,Vampirism,Macabre Greatsword,3,1,687212,648098,1,Bool,1
+Hand_Axes,/page/Item:Macabre_Hand_Axe,10,Vampirism,Macabre Hand Axe,3,1,671284,648098,1,Bool,1
+Handwraps,/page/Item:Macabre_Handwraps,10,Vampirism,Macabre Handwraps,3,1,672395,648098,1,Bool,1
+Heavy_Crossbows,/page/Item:Macabre_Heavy_Crossbow,10,Vampirism,Macabre Heavy Crossbow,3,1,666274,648098,1,Bool,1
+Heavy_Maces,/page/Item:Macabre_Heavy_Mace,10,Vampirism,Macabre Heavy Mace,3,1,713499,648098,1,Bool,1
+Heavy_Picks,/page/Item:Macabre_Heavy_Pick,10,Vampirism,Macabre Heavy Pick,3,1,633327,648098,1,Bool,1
+Kamas,/page/Item:Macabre_Kama,10,Vampirism,Macabre Kama,3,1,713127,648098,1,Bool,1
+Khopeshes,/page/Item:Macabre_Khopesh,10,Vampirism,Macabre Khopesh,3,1,633329,648098,1,Bool,1
+Kukris,/page/Item:Macabre_Kukri,10,Vampirism,Macabre Kukri,3,1,672526,648098,1,Bool,1
+Light_Crossbows,/page/Item:Macabre_Light_Crossbow,10,Vampirism,Macabre Light Crossbow,3,1,666319,648098,1,Bool,1
+Light_Hammers,/page/Item:Macabre_Light_Hammer,10,Vampirism,Macabre Light Hammer,3,1,672573,648098,1,Bool,1
+Light_Maces,/page/Item:Macabre_Light_Mace,10,Vampirism,Macabre Light Mace,3,1,633333,648098,1,Bool,1
+Light_Picks,/page/Item:Macabre_Light_Pick,10,Vampirism,Macabre Light Pick,3,1,672614,648098,1,Bool,1
+Long_Bows,/page/Item:Macabre_Longbow,10,Vampirism,Macabre Longbow,3,2,633335,648098,1,Bool,1
+Long_Swords,/page/Item:Macabre_Longsword,10,Vampirism,Macabre Longsword,3,1,633336,648098,1,Bool,1
+Mauls,/page/Item:Macabre_Maul,10,Vampirism,Macabre Maul,3,1,633337,648098,1,Bool,1
+Morningstars,/page/Item:Macabre_Morningstar,10,Vampirism,Macabre Morningstar,3,1,641208,648098,1,Bool,1
+Quarterstaffs,/page/Item:Macabre_Quarterstaff,10,Vampirism,Macabre Quarterstaff,3,1,633339,648098,1,Bool,1
+Rapiers,/page/Item:Macabre_Rapier,10,Vampirism,Macabre Rapier,3,1,672688,648098,1,Bool,1
+Repeating_Heavy_Crossbows,/page/Item:Macabre_Repeating_Heavy_Crossbow,10,Vampirism,Macabre Repeating Heavy Crossbow,3,1,666378,648098,1,Bool,1
+Repeating_Light_Crossbows,/page/Item:Macabre_Repeating_Light_Crossbow,10,Vampirism,Macabre Repeating Light Crossbow,3,1,666444,648098,1,Bool,1
+Scimitars,/page/Item:Macabre_Scimitar,10,Vampirism,Macabre Scimitar,3,1,672780,648098,1,Bool,1
+Short_Bows,/page/Item:Macabre_Shortbow,10,Vampirism,Macabre Shortbow,3,1,718698,648098,1,Bool,1
+Short_Swords,/page/Item:Macabre_Shortsword,10,Vampirism,Macabre Shortsword,3,1,672876,648098,1,Bool,1
+Shurikens,/page/Item:Macabre_Shuriken,10,Vampirism,Macabre Shuriken,3,1,668716,648098,1,Bool,1
+Sickles,/page/Item:Macabre_Sickle,10,Vampirism,Macabre Sickle,3,1,672953,648098,1,Bool,1
+Throwing_Axes,/page/Item:Macabre_Throwing_Axe,10,Vampirism,Macabre Throwing Axe,3,1,667582,648098,1,Bool,1
+Throwing_Daggers,/page/Item:Macabre_Throwing_Dagger,10,Vampirism,Macabre Throwing Dagger,3,1,667656,648098,1,Bool,1
+Throwing_Hammers,/page/Item:Macabre_Throwing_Hammer,10,Vampirism,Macabre Throwing Hammer,3,1,667615,648098,1,Bool,1
+War_Hammers,/page/Item:Macabre_Warhammer,10,Vampirism,Macabre Warhammer,3,1,706209,648098,1,Bool,1
+Quarterstaffs,/page/Item:Combustible_Devoted_Quarterstaff,12,Magical Efficiency,Combustible Devoted Quarterstaff,10,1,689877,594783,5%,Enhancement,5
+Quarterstaffs,/page/Item:Combustible_Nullified_Quarterstaff,12,Magical Efficiency,Combustible Nullified Quarterstaff,10,1,689878,594783,5%,Enhancement,5
+Quarterstaffs,/page/Item:Combustible_Radiant_Quarterstaff,12,Magical Efficiency,Combustible Radiant Quarterstaff,10,1,689879,594783,5%,Enhancement,5
+Quarterstaffs,/page/Item:Combustible_Reconstructed_Quarterstaff,12,Magical Efficiency,Combustible Reconstructed Quarterstaff,10,1,689880,594783,5%,Enhancement,5
+Quarterstaffs,/page/Item:Combustible_Resonating_Quarterstaff,12,Magical Efficiency,Combustible Resonating Quarterstaff,10,1,689881,594783,5%,Enhancement,5
+Quarterstaffs,/page/Item:Corrosive_Devoted_Quarterstaff,12,Magical Efficiency,Corrosive Devoted Quarterstaff,10,1,689882,594783,5%,Enhancement,5
+Quarterstaffs,/page/Item:Corrosive_Nullified_Quarterstaff,12,Magical Efficiency,Corrosive Nullified Quarterstaff,10,1,689883,594783,5%,Enhancement,5
+Quarterstaffs,/page/Item:Corrosive_Radiant_Quarterstaff,12,Magical Efficiency,Corrosive Radiant Quarterstaff,10,1,690210,594783,5%,Enhancement,5
+Quarterstaffs,/page/Item:Corrosive_Reconstructed_Quarterstaff,12,Magical Efficiency,Corrosive Reconstructed Quarterstaff,10,1,689885,594783,5%,Enhancement,5
+Quarterstaffs,/page/Item:Corrosive_Resonating_Quarterstaff,12,Magical Efficiency,Corrosive Resonating Quarterstaff,10,1,689886,594783,5%,Enhancement,5
+Quarterstaffs,/page/Item:Glaciated_Devoted_Quarterstaff,12,Magical Efficiency,Glaciated Devoted Quarterstaff,10,1,689892,594783,5%,Enhancement,5
+Quarterstaffs,/page/Item:Glaciated_Nullified_Quarterstaff,12,Magical Efficiency,Glaciated Nullified Quarterstaff,10,1,689893,594783,5%,Enhancement,5
+Quarterstaffs,/page/Item:Glaciated_Radiant_Quarterstaff,12,Magical Efficiency,Glaciated Radiant Quarterstaff,10,1,689894,594783,5%,Enhancement,5
+Quarterstaffs,/page/Item:Glaciated_Reconstructed_Quarterstaff,12,Magical Efficiency,Glaciated Reconstructed Quarterstaff,10,1,689895,594783,5%,Enhancement,5
+Quarterstaffs,/page/Item:Glaciated_Resonating_Quarterstaff,12,Magical Efficiency,Glaciated Resonating Quarterstaff,10,1,689896,594783,5%,Enhancement,5
+Quarterstaffs,/page/Item:Impulsive_Devoted_Quarterstaff,12,Magical Efficiency,Impulsive Devoted Quarterstaff,10,1,689897,594783,5%,Enhancement,5
+Quarterstaffs,/page/Item:Impulsive_Nullified_Quarterstaff,12,Magical Efficiency,Impulsive Nullified Quarterstaff,10,1,689898,594783,5%,Enhancement,5
+Quarterstaffs,/page/Item:Impulsive_Radiant_Quarterstaff,12,Magical Efficiency,Impulsive Radiant Quarterstaff,10,1,689899,594783,5%,Enhancement,5
+Quarterstaffs,/page/Item:Impulsive_Reconstructed_Quarterstaff,12,Magical Efficiency,Impulsive Reconstructed Quarterstaff,10,1,689900,594783,5%,Enhancement,5
+Quarterstaffs,/page/Item:Impulsive_Resonating_Quarterstaff,12,Magical Efficiency,Impulsive Resonating Quarterstaff,10,1,689901,594783,5%,Enhancement,5
+Quarterstaffs,/page/Item:Magnetic_Devoted_Quarterstaff,12,Magical Efficiency,Magnetic Devoted Quarterstaff,10,1,689932,594783,5%,Enhancement,5
+Quarterstaffs,/page/Item:Magnetic_Nullified_Quarterstaff,12,Magical Efficiency,Magnetic Nullified Quarterstaff,10,1,690672,594783,5%,Enhancement,5
+Quarterstaffs,/page/Item:Magnetic_Radiant_Quarterstaff,12,Magical Efficiency,Magnetic Radiant Quarterstaff,10,1,689933,594783,5%,Enhancement,5
+Quarterstaffs,/page/Item:Magnetic_Reconstructed_Quarterstaff,12,Magical Efficiency,Magnetic Reconstructed Quarterstaff,10,1,689935,594783,5%,Enhancement,5
+Quarterstaffs,/page/Item:Magnetic_Resonating_Quarterstaff,12,Magical Efficiency,Magnetic Resonating Quarterstaff,10,1,689936,594783,5%,Enhancement,5
+Quarterstaffs,/page/Item:Legendary_Combustible_Devoted_Quarterstaff,29,Magical Efficiency,Legendary Combustible Devoted Quarterstaff,10,1,689904,594783,10%,Enhancement,10
+Quarterstaffs,/page/Item:Legendary_Combustible_Nullified_Quarterstaff,29,Magical Efficiency,Legendary Combustible Nullified Quarterstaff,10,1,690214,594783,10%,Enhancement,10
+Quarterstaffs,/page/Item:Legendary_Combustible_Radiant_Quarterstaff,29,Magical Efficiency,Legendary Combustible Radiant Quarterstaff,10,1,689906,594783,10%,Enhancement,10
+Quarterstaffs,/page/Item:Legendary_Combustible_Reconstructed_Quarterstaff,29,Magical Efficiency,Legendary Combustible Reconstructed Quarterstaff,10,1,689907,594783,10%,Enhancement,10
+Quarterstaffs,/page/Item:Legendary_Combustible_Resonating_Quarterstaff,29,Magical Efficiency,Legendary Combustible Resonating Quarterstaff,10,1,689908,594783,10%,Enhancement,10
+Quarterstaffs,/page/Item:Legendary_Corrosive_Devoted_Quarterstaff,29,Magical Efficiency,Legendary Corrosive Devoted Quarterstaff,10,1,689909,594783,10%,Enhancement,10
+Quarterstaffs,/page/Item:Legendary_Corrosive_Nullified_Quarterstaff,29,Magical Efficiency,Legendary Corrosive Nullified Quarterstaff,10,1,689910,594783,10%,Enhancement,10
+Quarterstaffs,/page/Item:Legendary_Corrosive_Radiant_Quarterstaff,29,Magical Efficiency,Legendary Corrosive Radiant Quarterstaff,10,1,689911,594783,10%,Enhancement,10
+Quarterstaffs,/page/Item:Legendary_Corrosive_Reconstructed_Quarterstaff,29,Magical Efficiency,Legendary Corrosive Reconstructed Quarterstaff,10,1,689912,594783,10%,Enhancement,10
+Quarterstaffs,/page/Item:Legendary_Corrosive_Resonating_Quarterstaff,29,Magical Efficiency,Legendary Corrosive Resonating Quarterstaff,10,1,689913,594783,10%,Enhancement,10
+Quarterstaffs,/page/Item:Legendary_Glaciated_Devoted_Quarterstaff,29,Magical Efficiency,Legendary Glaciated Devoted Quarterstaff,10,1,689914,594783,10%,Enhancement,10
+Quarterstaffs,/page/Item:Legendary_Glaciated_Nullified_Quarterstaff,29,Magical Efficiency,Legendary Glaciated Nullified Quarterstaff,10,1,689915,594783,10%,Enhancement,10
+Quarterstaffs,/page/Item:Legendary_Glaciated_Radiant_Quarterstaff,29,Magical Efficiency,Legendary Glaciated Radiant Quarterstaff,10,1,689916,594783,10%,Enhancement,10
+Quarterstaffs,/page/Item:Legendary_Glaciated_Reconstructed_Quarterstaff,29,Magical Efficiency,Legendary Glaciated Reconstructed Quarterstaff,10,1,689917,594783,10%,Enhancement,10
+Quarterstaffs,/page/Item:Legendary_Glaciated_Resonating_Quarterstaff,29,Magical Efficiency,Legendary Glaciated Resonating Quarterstaff,10,1,689918,594783,10%,Enhancement,10
+Quarterstaffs,/page/Item:Legendary_Impulsive_Devoted_Quarterstaff,29,Magical Efficiency,Legendary Impulsive Devoted Quarterstaff,10,1,689919,594783,10%,Enhancement,10
+Quarterstaffs,/page/Item:Legendary_Impulsive_Nullified_Quarterstaff,29,Magical Efficiency,Legendary Impulsive Nullified Quarterstaff,10,1,689920,594783,10%,Enhancement,10
+Quarterstaffs,/page/Item:Legendary_Impulsive_Radiant_Quarterstaff,29,Magical Efficiency,Legendary Impulsive Radiant Quarterstaff,10,1,689921,594783,10%,Enhancement,10
+Quarterstaffs,/page/Item:Legendary_Impulsive_Reconstructed_Quarterstaff,29,Magical Efficiency,Legendary Impulsive Reconstructed Quarterstaff,10,1,689922,594783,10%,Enhancement,10
+Quarterstaffs,/page/Item:Legendary_Impulsive_Resonating_Quarterstaff,29,Magical Efficiency,Legendary Impulsive Resonating Quarterstaff,10,1,689923,594783,10%,Enhancement,10
+Quarterstaffs,/page/Item:Legendary_Magnetic_Devoted_Quarterstaff,29,Magical Efficiency,Legendary Magnetic Devoted Quarterstaff,10,1,689924,594783,10%,Enhancement,10
+Quarterstaffs,/page/Item:Legendary_Magnetic_Nullified_Quarterstaff,29,Magical Efficiency,Legendary Magnetic Nullified Quarterstaff,10,1,689925,594783,10%,Enhancement,10
+Quarterstaffs,/page/Item:Legendary_Magnetic_Radiant_Quarterstaff,29,Magical Efficiency,Legendary Magnetic Radiant Quarterstaff,10,1,689926,594783,10%,Enhancement,10
+Quarterstaffs,/page/Item:Legendary_Magnetic_Reconstructed_Quarterstaff,29,Magical Efficiency,Legendary Magnetic Reconstructed Quarterstaff,10,1,689927,594783,10%,Enhancement,10
+Quarterstaffs,/page/Item:Legendary_Magnetic_Resonating_Quarterstaff,29,Magical Efficiency,Legendary Magnetic Resonating Quarterstaff,10,1,689928,594783,10%,Enhancement,10
+Khopeshes,/page/Item:Bloody_Hooked_Blade,12,Maiming,Bloody Hooked Blade,2,1,628629,398682,3,Bool,1
+Dwarven_War_Axes,/page/Item:Claws_of_Phinorae,10,Maiming,Claws of Phinorae,3,1,683319,398682,3,Bool,1
+Heavy_Picks,/page/Item:Crisis_Claw,13,Maiming,Crisis Claw,2,1,678681,398682,3,Bool,1
+Khopeshes,/page/Item:Destructive_Hooked_Blade,12,Maiming,Destructive Hooked Blade,2,1,629449,398682,3,Bool,1
+Hand_Axes,/page/Item:Forgotten_Axe,10,Maiming,Forgotten Axe,3,1,713296,398682,3,Bool,1
+Khopeshes,/page/Item:Hooked_Blade,12,Maiming,Hooked Blade,2,1,631467,398682,3,Bool,1
+Khopeshes,/page/Item:Infectious_Hooked_Blade,12,Maiming,Infectious Hooked Blade,2,1,631546,398682,3,Bool,1
+Falchions,/page/Item:Maiming_Cleaver,12,Maiming,Maiming Cleaver,4,1,633389,398682,3,Bool,1
+Great_Swords,/page/Item:Maiming_Fury_Blade,12,Maiming,Maiming Fury Blade,4,1,633390,398682,3,Bool,1
+Short_Swords,/page/Item:Maiming_Fury_Shortsword,12,Maiming,Maiming Fury Shortsword,4,1,672987,398682,3,Bool,1
+Heavy_Picks,/page/Item:Maiming_Rocksplitter,12,Maiming,Maiming Rocksplitter,3,1,633392,398682,3,Bool,1
+Handwraps,/page/Item:Maiming_Stonedust_Wraps,12,Maiming,Maiming Stonedust Wraps,4,1,672633,398682,3,Bool,1
+Khopeshes,/page/Item:Petrifying_Hooked_Blade,12,Maiming,Petrifying Hooked Blade,2,1,633941,398682,3,Bool,1
+Light_Picks,/page/Item:Planar_Spike,14,Maiming,Planar Spike,5,1,672625,398682,3,Bool,1
+Bastard_Swords,/page/Item:Perfected_Bastard_Sword_of_the_Weapon_Master,11,Maiming,Perfected Bastard Sword of the Weapon Master,2,1,699643,398682,3,Bool,1
+Daggers,/page/Item:Perfected_Dagger_of_the_Weapon_Master,11,Maiming,Perfected Dagger of the Weapon Master,2,1,699644,398682,3,Bool,1
+Dwarven_War_Axes,/page/Item:Perfected_Dwarven_Waraxe_of_the_Weapon_Master,11,Maiming,Perfected Dwarven Waraxe of the Weapon Master,2,1,699646,398682,3,Bool,1
+Great_Axes,/page/Item:Perfected_Greataxe_of_the_Weapon_Master,11,Maiming,Perfected Greataxe of the Weapon Master,2,1,699647,398682,3,Bool,1
+Khopeshes,/page/Item:Perfected_Khopesh_of_the_Weapon_Master,11,Maiming,Perfected Khopesh of the Weapon Master,2,1,699649,398682,3,Bool,1
+Light_Maces,/page/Item:Perfected_Light_Mace_of_the_Weapon_Master,11,Maiming,Perfected Light Mace of the Weapon Master,2,1,699650,398682,3,Bool,1
+Long_Swords,/page/Item:Perfected_Longsword_of_the_Weapon_Master,11,Maiming,Perfected Longsword of the Weapon Master,2,1,699651,398682,3,Bool,1
+Mauls,/page/Item:Perfected_Maul_of_the_Weapon_Master,11,Maiming,Perfected Maul of the Weapon Master,2,1,699653,398682,3,Bool,1
+Quarterstaffs,/page/Item:Perfected_Quarterstaff_of_the_Weapon_Master,11,Maiming,Perfected Quarterstaff of the Weapon Master,2,1,699655,398682,3,Bool,1
+Rapiers,/page/Item:Perfected_Rapier_of_the_Weapon_Master,11,Maiming,Perfected Rapier of the Weapon Master,2,1,717024,398682,3,Bool,1
+Scimitars,/page/Item:Perfected_Scimitar_of_the_Weapon_Master,11,Maiming,Perfected Scimitar of the Weapon Master,2,1,699657,398682,3,Bool,1
+Short_Swords,/page/Item:Perfected_Shortsword_of_the_Weapon_Master,11,Maiming,Perfected Shortsword of the Weapon Master,2,1,699658,398682,3,Bool,1
+War_Hammers,/page/Item:Perfected_Warhammer_of_the_Weapon_Master,11,Maiming,Perfected Warhammer of the Weapon Master,2,1,699659,398682,3,Bool,1
+Handwraps,/page/Item:Bladed_Handwraps,16,Maiming,Bladed Handwraps,2,1,672328,413612,4,Bool,1
+Dwarven_War_Axes,/page/Item:Drowhunter,15,Maiming,Drowhunter,4,1,629662,413612,4,Bool,1
+Great_Axes,/page/Item:Epic_Hellstroke_Great_Axe,20,Maiming,Epic Hellstroke Great Axe,5,1,640360,413612,4,Bool,1
+Scimitars,/page/Item:Epic_Kron%27zek%27s_Cruelty,20,Maiming,Epic Kron'zek's Cruelty,3,1,672743,413612,4,Bool,1
+Darts,/page/Item:Twisted_Missile,17,Maiming,Twisted Missile,2,1,668206,413612,4,Bool,1
+Morningstars,/page/Item:Epic_Morningstar_of_the_Heretic,23,Maiming,Epic Morningstar of the Heretic,2,1,630242,448651,5,Bool,1
+Dwarven_War_Axes,/page/Item:Legendary_Claws_of_Phinorae,34,Maiming,Legendary Claws of Phinorae,3,1,683321,609852,7,Bool,1
+Daggers,/page/Item:Legendary_Poniard_of_Pain,33,Maiming,Legendary Poniard of Pain,3,1,678678,609852,7,Bool,1
+,/page/Item:Miserable_Maiming_(legendary),,Maiming,,,0,,609852,7,Bool,1
+Bastard_Swords,/page/Item:Legendary_Perfected_Bastard_Sword_of_the_Weapon_Master,35,Maiming,Legendary Perfected Bastard Sword of the Weapon Master,2,1,709941,609852,7,Bool,1
+Daggers,/page/Item:Legendary_Perfected_Dagger_of_the_Weapon_Master,35,Maiming,Legendary Perfected Dagger of the Weapon Master,2,1,709942,609852,7,Bool,1
+Dwarven_War_Axes,/page/Item:Legendary_Perfected_Dwarven_Waraxe_of_the_Weapon_Master,35,Maiming,Legendary Perfected Dwarven Waraxe of the Weapon Master,2,1,709952,609852,7,Bool,1
+Great_Axes,/page/Item:Legendary_Perfected_Greataxe_of_the_Weapon_Master,35,Maiming,Legendary Perfected Greataxe of the Weapon Master,2,1,709943,609852,7,Bool,1
+Khopeshes,/page/Item:Legendary_Perfected_Khopesh_of_the_Weapon_Master,35,Maiming,Legendary Perfected Khopesh of the Weapon Master,2,1,709940,609852,7,Bool,1
+Light_Maces,/page/Item:Legendary_Perfected_Light_Mace_of_the_Weapon_Master,35,Maiming,Legendary Perfected Light Mace of the Weapon Master,2,1,709944,609852,7,Bool,1
+Long_Swords,/page/Item:Legendary_Perfected_Longsword_of_the_Weapon_Master,35,Maiming,Legendary Perfected Longsword of the Weapon Master,2,1,709945,609852,7,Bool,1
+Mauls,/page/Item:Legendary_Perfected_Maul_of_the_Weapon_Master,35,Maiming,Legendary Perfected Maul of the Weapon Master,2,1,710067,609852,7,Bool,1
+Quarterstaffs,/page/Item:Legendary_Perfected_Quarterstaff_of_the_Weapon_Master,35,Maiming,Legendary Perfected Quarterstaff of the Weapon Master,2,1,709946,609852,7,Bool,1
+Rapiers,/page/Item:Legendary_Perfected_Rapier_of_the_Weapon_Master,35,Maiming,Legendary Perfected Rapier of the Weapon Master,2,1,709947,609852,7,Bool,1
+Scimitars,/page/Item:Legendary_Perfected_Scimitar_of_the_Weapon_Master,35,Maiming,Legendary Perfected Scimitar of the Weapon Master,2,1,709949,609852,7,Bool,1
+Short_Swords,/page/Item:Legendary_Perfected_Shortsword_of_the_Weapon_Master,35,Maiming,Legendary Perfected Shortsword of the Weapon Master,2,1,709950,609852,7,Bool,1
+War_Hammers,/page/Item:Legendary_Perfected_Warhammer_of_the_Weapon_Master,35,Maiming,Legendary Perfected Warhammer of the Weapon Master,2,1,710068,609852,7,Bool,1

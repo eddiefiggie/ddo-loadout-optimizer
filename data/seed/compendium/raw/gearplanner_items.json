@@ -15047,11 +15047,6 @@
                 "value": 1
             },
             {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Armor-Piercing",
                 "type": "Enhancement",
                 "value": "12"
@@ -16281,11 +16276,6 @@
             },
             {
                 "name": "Limb Chopper",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Maiming",
                 "type": "Bool",
                 "value": 1
             },
@@ -23371,11 +23361,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+4"
-            },
-            {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -23400,11 +23385,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+4"
-            },
-            {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -23429,11 +23409,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+4"
-            },
-            {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -23458,11 +23433,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+4"
-            },
-            {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -23487,11 +23457,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+4"
-            },
-            {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Returning",
@@ -23521,11 +23486,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+4"
-            },
-            {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -23550,11 +23510,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+4"
-            },
-            {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -23579,11 +23534,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+4"
-            },
-            {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -23608,11 +23558,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+4"
-            },
-            {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -23637,11 +23582,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+4"
-            },
-            {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -23666,11 +23606,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+4"
-            },
-            {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -23695,11 +23630,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+4"
-            },
-            {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -23724,11 +23654,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+4"
-            },
-            {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -23753,11 +23678,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+4"
-            },
-            {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -23782,11 +23702,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+4"
-            },
-            {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -23811,11 +23726,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+4"
-            },
-            {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -23840,11 +23750,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+4"
-            },
-            {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -23869,11 +23774,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+4"
-            },
-            {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -23898,11 +23798,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+4"
-            },
-            {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -23927,11 +23822,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+4"
-            },
-            {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -23956,11 +23846,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+4"
-            },
-            {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -23985,11 +23870,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+4"
-            },
-            {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -24014,11 +23894,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+4"
-            },
-            {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -24043,11 +23918,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+4"
-            },
-            {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -24072,11 +23942,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+4"
-            },
-            {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -24101,11 +23966,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+4"
-            },
-            {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -24130,11 +23990,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+4"
-            },
-            {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -24159,11 +24014,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+4"
-            },
-            {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -24188,11 +24038,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+4"
-            },
-            {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -24217,11 +24062,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+4"
-            },
-            {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -24246,11 +24086,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+4"
-            },
-            {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -24275,11 +24110,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+4"
-            },
-            {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -24333,11 +24163,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+4"
-            },
-            {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -24362,11 +24187,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+4"
-            },
-            {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -24391,11 +24211,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+4"
-            },
-            {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -24420,11 +24235,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+4"
-            },
-            {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Returning",
@@ -24454,11 +24264,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+4"
-            },
-            {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -24483,11 +24288,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+4"
-            },
-            {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Returning",
@@ -24519,11 +24319,6 @@
                 "value": "+4"
             },
             {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Returning",
                 "type": "Bool",
                 "value": 1
@@ -24553,11 +24348,6 @@
                 "value": "+4"
             },
             {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Returning",
                 "type": "Bool",
                 "value": 1
@@ -24585,11 +24375,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+4"
-            },
-            {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -30481,11 +30266,6 @@
                 "value": "7"
             },
             {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Dragon's Edge",
                 "type": "Enhancement",
                 "value": "3"
@@ -34247,11 +34027,6 @@
                 "name": "Physical Sheltering",
                 "type": "Enhancement",
                 "value": "16"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "5"
             }
         ],
         "crafting": [
@@ -34318,11 +34093,6 @@
                 "name": "Necromancy Focus",
                 "type": "Equipment",
                 "value": "4"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "5"
             }
         ],
         "crafting": [
@@ -34389,11 +34159,6 @@
                 "name": "Wizardry",
                 "type": "Insight",
                 "value": "64"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "5"
             }
         ],
         "crafting": [
@@ -34460,11 +34225,6 @@
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "24"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "5"
             }
         ],
         "crafting": [
@@ -34531,11 +34291,6 @@
                 "name": "Magical Sheltering",
                 "type": "Enhancement",
                 "value": "16"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "5"
             }
         ],
         "crafting": [
@@ -36648,11 +36403,6 @@
                 "name": "Physical Sheltering",
                 "type": "Enhancement",
                 "value": "16"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "5"
             }
         ],
         "crafting": [
@@ -36719,11 +36469,6 @@
                 "name": "Necromancy Focus",
                 "type": "Equipment",
                 "value": "4"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "5"
             }
         ],
         "crafting": [
@@ -36790,11 +36535,6 @@
                 "name": "Wizardry",
                 "type": "Insight",
                 "value": "64"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "5"
             }
         ],
         "crafting": [
@@ -36861,11 +36601,6 @@
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "24"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "5"
             }
         ],
         "crafting": [
@@ -36932,11 +36667,6 @@
                 "name": "Magical Sheltering",
                 "type": "Enhancement",
                 "value": "16"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "5"
             }
         ],
         "crafting": [
@@ -38277,11 +38007,6 @@
             },
             {
                 "name": "Entropic",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Maiming",
                 "type": "Bool",
                 "value": 1
             },
@@ -45917,11 +45642,6 @@
                 "value": 1
             },
             {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Human Bane",
                 "type": "Bool",
                 "value": 1
@@ -53298,11 +53018,6 @@
             },
             {
                 "name": "Axiomatic",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Maiming",
                 "type": "Bool",
                 "value": 1
             }
@@ -70478,11 +70193,6 @@
                 "name": "Keen",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -71581,11 +71291,6 @@
             },
             {
                 "name": "Lightning Strike",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Maiming",
                 "type": "Bool",
                 "value": 1
             },
@@ -73020,11 +72725,6 @@
             },
             {
                 "name": "Improved Quelling Strikes",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Maiming",
                 "type": "Bool",
                 "value": 1
             },
@@ -90453,11 +90153,6 @@
                 "name": "Monstrous Humanoid Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Weakening",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -90486,11 +90181,6 @@
             },
             {
                 "name": "Monstrous Humanoid Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Weakening",
                 "type": "Bool",
                 "value": 1
             }
@@ -90523,11 +90213,6 @@
                 "name": "Monstrous Humanoid Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Weakening",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -90558,11 +90243,6 @@
                 "name": "Monstrous Humanoid Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Weakening",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -90591,11 +90271,6 @@
             },
             {
                 "name": "Monstrous Humanoid Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Weakening",
                 "type": "Bool",
                 "value": 1
             },
@@ -90633,11 +90308,6 @@
                 "name": "Monstrous Humanoid Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Weakening",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -90666,11 +90336,6 @@
             },
             {
                 "name": "Monstrous Humanoid Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Weakening",
                 "type": "Bool",
                 "value": 1
             }
@@ -90703,11 +90368,6 @@
                 "name": "Monstrous Humanoid Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Weakening",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -90736,11 +90396,6 @@
             },
             {
                 "name": "Monstrous Humanoid Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Weakening",
                 "type": "Bool",
                 "value": 1
             }
@@ -90773,11 +90428,6 @@
                 "name": "Monstrous Humanoid Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Weakening",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -90806,11 +90456,6 @@
             },
             {
                 "name": "Monstrous Humanoid Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Weakening",
                 "type": "Bool",
                 "value": 1
             }
@@ -90843,11 +90488,6 @@
                 "name": "Monstrous Humanoid Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Weakening",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -90876,11 +90516,6 @@
             },
             {
                 "name": "Monstrous Humanoid Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Weakening",
                 "type": "Bool",
                 "value": 1
             }
@@ -90913,11 +90548,6 @@
                 "name": "Monstrous Humanoid Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Weakening",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -90946,11 +90576,6 @@
             },
             {
                 "name": "Monstrous Humanoid Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Weakening",
                 "type": "Bool",
                 "value": 1
             }
@@ -90983,11 +90608,6 @@
                 "name": "Monstrous Humanoid Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Weakening",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -91016,11 +90636,6 @@
             },
             {
                 "name": "Monstrous Humanoid Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Weakening",
                 "type": "Bool",
                 "value": 1
             }
@@ -91053,11 +90668,6 @@
                 "name": "Monstrous Humanoid Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Weakening",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -91086,11 +90696,6 @@
             },
             {
                 "name": "Monstrous Humanoid Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Weakening",
                 "type": "Bool",
                 "value": 1
             }
@@ -91123,11 +90728,6 @@
                 "name": "Monstrous Humanoid Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Weakening",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -91156,11 +90756,6 @@
             },
             {
                 "name": "Monstrous Humanoid Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Weakening",
                 "type": "Bool",
                 "value": 1
             }
@@ -91193,11 +90788,6 @@
                 "name": "Monstrous Humanoid Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Weakening",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -91226,11 +90816,6 @@
             },
             {
                 "name": "Monstrous Humanoid Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Weakening",
                 "type": "Bool",
                 "value": 1
             }
@@ -91263,11 +90848,6 @@
                 "name": "Monstrous Humanoid Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Weakening",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -91298,11 +90878,6 @@
                 "name": "Monstrous Humanoid Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Weakening",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -91331,11 +90906,6 @@
             },
             {
                 "name": "Monstrous Humanoid Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Weakening",
                 "type": "Bool",
                 "value": 1
             }
@@ -91368,11 +90938,6 @@
                 "name": "Monstrous Humanoid Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Weakening",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -91401,11 +90966,6 @@
             },
             {
                 "name": "Monstrous Humanoid Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Weakening",
                 "type": "Bool",
                 "value": 1
             }
@@ -91438,11 +90998,6 @@
                 "name": "Monstrous Humanoid Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Weakening",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -91471,11 +91026,6 @@
             },
             {
                 "name": "Monstrous Humanoid Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Weakening",
                 "type": "Bool",
                 "value": 1
             }
@@ -91508,11 +91058,6 @@
                 "name": "Monstrous Humanoid Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Weakening",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -91541,11 +91086,6 @@
             },
             {
                 "name": "Monstrous Humanoid Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Weakening",
                 "type": "Bool",
                 "value": 1
             },
@@ -91583,11 +91123,6 @@
                 "name": "Monstrous Humanoid Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Weakening",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -91616,11 +91151,6 @@
             },
             {
                 "name": "Monstrous Humanoid Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Weakening",
                 "type": "Bool",
                 "value": 1
             }
@@ -91653,11 +91183,6 @@
                 "name": "Monstrous Humanoid Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Weakening",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -91686,11 +91211,6 @@
             },
             {
                 "name": "Monstrous Humanoid Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Weakening",
                 "type": "Bool",
                 "value": 1
             },
@@ -91728,11 +91248,6 @@
                 "name": "Monstrous Humanoid Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Weakening",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -91761,11 +91276,6 @@
             },
             {
                 "name": "Monstrous Humanoid Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Weakening",
                 "type": "Bool",
                 "value": 1
             },
@@ -91805,11 +91315,6 @@
                 "value": 1
             },
             {
-                "name": "Weakening",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Returning",
                 "type": "Bool",
                 "value": 1
@@ -91841,11 +91346,6 @@
             },
             {
                 "name": "Monstrous Humanoid Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Weakening",
                 "type": "Bool",
                 "value": 1
             },
@@ -91886,11 +91386,6 @@
             },
             {
                 "name": "Monstrous Humanoid Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Weakening",
                 "type": "Bool",
                 "value": 1
             }
@@ -94089,11 +93584,6 @@
             },
             {
                 "name": "Screeching",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Maiming",
                 "type": "Bool",
                 "value": 1
             }
@@ -98317,11 +97807,6 @@
                 "name": "Physical Sheltering",
                 "type": "Enhancement",
                 "value": "16"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "5"
             }
         ],
         "crafting": [
@@ -98388,11 +97873,6 @@
                 "name": "Necromancy Focus",
                 "type": "Equipment",
                 "value": "4"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "5"
             }
         ],
         "crafting": [
@@ -98459,11 +97939,6 @@
                 "name": "Wizardry",
                 "type": "Insight",
                 "value": "64"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "5"
             }
         ],
         "crafting": [
@@ -98530,11 +98005,6 @@
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "24"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "5"
             }
         ],
         "crafting": [
@@ -98601,11 +98071,6 @@
                 "name": "Magical Sheltering",
                 "type": "Enhancement",
                 "value": "16"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "5"
             }
         ],
         "crafting": [
@@ -110513,11 +109978,6 @@
                 "value": 1
             },
             {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Human Bane",
                 "type": "Bool",
                 "value": 1
@@ -112432,11 +111892,6 @@
                 "name": "Physical Sheltering",
                 "type": "Enhancement",
                 "value": "16"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "5"
             }
         ],
         "crafting": [
@@ -112503,11 +111958,6 @@
                 "name": "Necromancy Focus",
                 "type": "Equipment",
                 "value": "4"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "5"
             }
         ],
         "crafting": [
@@ -112574,11 +112024,6 @@
                 "name": "Wizardry",
                 "type": "Insight",
                 "value": "64"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "5"
             }
         ],
         "crafting": [
@@ -112645,11 +112090,6 @@
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "24"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "5"
             }
         ],
         "crafting": [
@@ -112716,11 +112156,6 @@
                 "name": "Magical Sheltering",
                 "type": "Enhancement",
                 "value": "16"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "5"
             }
         ],
         "crafting": [
@@ -113097,11 +112532,6 @@
             },
             {
                 "name": "Limb Chopper",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Maiming",
                 "type": "Bool",
                 "value": 1
             },
@@ -131363,11 +130793,6 @@
                 "value": "16"
             },
             {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Dragon's Edge",
                 "type": "Enhancement",
                 "value": "7"
@@ -132619,11 +132044,6 @@
                 "name": "Physical Sheltering",
                 "type": "Enhancement",
                 "value": "33"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "10"
             }
         ],
         "crafting": [
@@ -132690,11 +132110,6 @@
                 "name": "Necromancy Focus",
                 "type": "Equipment",
                 "value": "7"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "10"
             }
         ],
         "crafting": [
@@ -132761,11 +132176,6 @@
                 "name": "Wizardry",
                 "type": "Insight",
                 "value": "134"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "10"
             }
         ],
         "crafting": [
@@ -132832,11 +132242,6 @@
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "50"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "10"
             }
         ],
         "crafting": [
@@ -132903,11 +132308,6 @@
                 "name": "Magical Sheltering",
                 "type": "Enhancement",
                 "value": "33"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "10"
             }
         ],
         "crafting": [
@@ -133558,11 +132958,6 @@
                 "name": "Physical Sheltering",
                 "type": "Enhancement",
                 "value": "33"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "10"
             }
         ],
         "crafting": [
@@ -133629,11 +133024,6 @@
                 "name": "Necromancy Focus",
                 "type": "Equipment",
                 "value": "7"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "10"
             }
         ],
         "crafting": [
@@ -133700,11 +133090,6 @@
                 "name": "Wizardry",
                 "type": "Insight",
                 "value": "134"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "10"
             }
         ],
         "crafting": [
@@ -133771,11 +133156,6 @@
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "50"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "10"
             }
         ],
         "crafting": [
@@ -133842,11 +133222,6 @@
                 "name": "Magical Sheltering",
                 "type": "Enhancement",
                 "value": "33"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "10"
             }
         ],
         "crafting": [
@@ -147873,11 +147248,6 @@
                 "name": "Monstrous Humanoid Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Weakening",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -147906,11 +147276,6 @@
             },
             {
                 "name": "Monstrous Humanoid Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Weakening",
                 "type": "Bool",
                 "value": 1
             }
@@ -147943,11 +147308,6 @@
                 "name": "Monstrous Humanoid Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Weakening",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -147978,11 +147338,6 @@
                 "name": "Monstrous Humanoid Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Weakening",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -148011,11 +147366,6 @@
             },
             {
                 "name": "Monstrous Humanoid Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Weakening",
                 "type": "Bool",
                 "value": 1
             },
@@ -148053,11 +147403,6 @@
                 "name": "Monstrous Humanoid Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Weakening",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -148086,11 +147431,6 @@
             },
             {
                 "name": "Monstrous Humanoid Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Weakening",
                 "type": "Bool",
                 "value": 1
             }
@@ -148123,11 +147463,6 @@
                 "name": "Monstrous Humanoid Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Weakening",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -148156,11 +147491,6 @@
             },
             {
                 "name": "Monstrous Humanoid Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Weakening",
                 "type": "Bool",
                 "value": 1
             }
@@ -148193,11 +147523,6 @@
                 "name": "Monstrous Humanoid Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Weakening",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -148226,11 +147551,6 @@
             },
             {
                 "name": "Monstrous Humanoid Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Weakening",
                 "type": "Bool",
                 "value": 1
             }
@@ -148263,11 +147583,6 @@
                 "name": "Monstrous Humanoid Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Weakening",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -148296,11 +147611,6 @@
             },
             {
                 "name": "Monstrous Humanoid Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Weakening",
                 "type": "Bool",
                 "value": 1
             }
@@ -148333,11 +147643,6 @@
                 "name": "Monstrous Humanoid Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Weakening",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -148366,11 +147671,6 @@
             },
             {
                 "name": "Monstrous Humanoid Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Weakening",
                 "type": "Bool",
                 "value": 1
             }
@@ -148403,11 +147703,6 @@
                 "name": "Monstrous Humanoid Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Weakening",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -148436,11 +147731,6 @@
             },
             {
                 "name": "Monstrous Humanoid Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Weakening",
                 "type": "Bool",
                 "value": 1
             }
@@ -148473,11 +147763,6 @@
                 "name": "Monstrous Humanoid Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Weakening",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -148506,11 +147791,6 @@
             },
             {
                 "name": "Monstrous Humanoid Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Weakening",
                 "type": "Bool",
                 "value": 1
             }
@@ -148543,11 +147823,6 @@
                 "name": "Monstrous Humanoid Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Weakening",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -148576,11 +147851,6 @@
             },
             {
                 "name": "Monstrous Humanoid Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Weakening",
                 "type": "Bool",
                 "value": 1
             }
@@ -148613,11 +147883,6 @@
                 "name": "Monstrous Humanoid Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Weakening",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -148646,11 +147911,6 @@
             },
             {
                 "name": "Monstrous Humanoid Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Weakening",
                 "type": "Bool",
                 "value": 1
             }
@@ -148683,11 +147943,6 @@
                 "name": "Monstrous Humanoid Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Weakening",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -148718,11 +147973,6 @@
                 "name": "Monstrous Humanoid Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Weakening",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -148751,11 +148001,6 @@
             },
             {
                 "name": "Monstrous Humanoid Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Weakening",
                 "type": "Bool",
                 "value": 1
             },
@@ -148793,11 +148038,6 @@
                 "name": "Monstrous Humanoid Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Weakening",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -148828,11 +148068,6 @@
                 "name": "Monstrous Humanoid Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Weakening",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -148861,11 +148096,6 @@
             },
             {
                 "name": "Monstrous Humanoid Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Weakening",
                 "type": "Bool",
                 "value": 1
             },
@@ -148903,11 +148133,6 @@
                 "name": "Monstrous Humanoid Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Weakening",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -148938,11 +148163,6 @@
                 "name": "Monstrous Humanoid Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Weakening",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -148971,11 +148191,6 @@
             },
             {
                 "name": "Monstrous Humanoid Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Weakening",
                 "type": "Bool",
                 "value": 1
             },
@@ -149013,11 +148228,6 @@
                 "name": "Monstrous Humanoid Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Weakening",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -149046,11 +148256,6 @@
             },
             {
                 "name": "Monstrous Humanoid Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Weakening",
                 "type": "Bool",
                 "value": 1
             }
@@ -149083,11 +148288,6 @@
                 "name": "Monstrous Humanoid Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Weakening",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -149116,11 +148316,6 @@
             },
             {
                 "name": "Monstrous Humanoid Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Weakening",
                 "type": "Bool",
                 "value": 1
             },
@@ -149158,11 +148353,6 @@
                 "name": "Monstrous Humanoid Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Weakening",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -149191,11 +148381,6 @@
             },
             {
                 "name": "Monstrous Humanoid Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Weakening",
                 "type": "Bool",
                 "value": 1
             },
@@ -149235,11 +148420,6 @@
                 "value": 1
             },
             {
-                "name": "Weakening",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Returning",
                 "type": "Bool",
                 "value": 1
@@ -149271,11 +148451,6 @@
             },
             {
                 "name": "Monstrous Humanoid Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Weakening",
                 "type": "Bool",
                 "value": 1
             },
@@ -149316,11 +148491,6 @@
             },
             {
                 "name": "Monstrous Humanoid Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Weakening",
                 "type": "Bool",
                 "value": 1
             }
@@ -151359,11 +150529,6 @@
                 "name": "Physical Sheltering",
                 "type": "Enhancement",
                 "value": "33"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "10"
             }
         ],
         "crafting": [
@@ -151430,11 +150595,6 @@
                 "name": "Necromancy Focus",
                 "type": "Equipment",
                 "value": "7"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "10"
             }
         ],
         "crafting": [
@@ -151501,11 +150661,6 @@
                 "name": "Wizardry",
                 "type": "Insight",
                 "value": "134"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "10"
             }
         ],
         "crafting": [
@@ -151572,11 +150727,6 @@
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "50"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "10"
             }
         ],
         "crafting": [
@@ -151643,11 +150793,6 @@
                 "name": "Magical Sheltering",
                 "type": "Enhancement",
                 "value": "33"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "10"
             }
         ],
         "crafting": [
@@ -158818,11 +157963,6 @@
                 "name": "Physical Sheltering",
                 "type": "Enhancement",
                 "value": "33"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "10"
             }
         ],
         "crafting": [
@@ -158889,11 +158029,6 @@
                 "name": "Necromancy Focus",
                 "type": "Equipment",
                 "value": "7"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "10"
             }
         ],
         "crafting": [
@@ -158960,11 +158095,6 @@
                 "name": "Wizardry",
                 "type": "Insight",
                 "value": "134"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "10"
             }
         ],
         "crafting": [
@@ -159031,11 +158161,6 @@
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "50"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "10"
             }
         ],
         "crafting": [
@@ -159102,11 +158227,6 @@
                 "name": "Magical Sheltering",
                 "type": "Enhancement",
                 "value": "33"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "10"
             }
         ],
         "crafting": [
@@ -164326,11 +163446,6 @@
                 "name": "Physical Sheltering",
                 "type": "Enhancement",
                 "value": "33"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "10"
             }
         ],
         "crafting": [
@@ -164397,11 +163512,6 @@
                 "name": "Necromancy Focus",
                 "type": "Equipment",
                 "value": "7"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "10"
             }
         ],
         "crafting": [
@@ -164468,11 +163578,6 @@
                 "name": "Wizardry",
                 "type": "Insight",
                 "value": "134"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "10"
             }
         ],
         "crafting": [
@@ -164539,11 +163644,6 @@
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "50"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "10"
             }
         ],
         "crafting": [
@@ -164610,11 +163710,6 @@
                 "name": "Magical Sheltering",
                 "type": "Enhancement",
                 "value": "33"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "10"
             }
         ],
         "crafting": [
@@ -169623,11 +168718,6 @@
                 "value": 1
             },
             {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fetters of Unreality",
                 "type": "Bool",
                 "value": 1
@@ -169656,11 +168746,6 @@
             },
             {
                 "name": "Rippling Energy",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Maiming",
                 "type": "Bool",
                 "value": 1
             },
@@ -169697,11 +168782,6 @@
                 "value": 1
             },
             {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fetters of Unreality",
                 "type": "Bool",
                 "value": 1
@@ -169730,11 +168810,6 @@
             },
             {
                 "name": "Rippling Energy",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Maiming",
                 "type": "Bool",
                 "value": 1
             },
@@ -169771,11 +168846,6 @@
                 "value": 1
             },
             {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fetters of Unreality",
                 "type": "Bool",
                 "value": 1
@@ -169804,11 +168874,6 @@
             },
             {
                 "name": "Rippling Energy",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Maiming",
                 "type": "Bool",
                 "value": 1
             },
@@ -169845,11 +168910,6 @@
                 "value": 1
             },
             {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fetters of Unreality",
                 "type": "Bool",
                 "value": 1
@@ -169882,11 +168942,6 @@
                 "value": 1
             },
             {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fetters of Unreality",
                 "type": "Bool",
                 "value": 1
@@ -169915,11 +168970,6 @@
             },
             {
                 "name": "Rippling Energy",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Maiming",
                 "type": "Bool",
                 "value": 1
             },
@@ -169961,11 +169011,6 @@
                 "value": 1
             },
             {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fetters of Unreality",
                 "type": "Bool",
                 "value": 1
@@ -169998,11 +169043,6 @@
                 "value": 1
             },
             {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fetters of Unreality",
                 "type": "Bool",
                 "value": 1
@@ -170031,11 +169071,6 @@
             },
             {
                 "name": "Rippling Energy",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Maiming",
                 "type": "Bool",
                 "value": 1
             },
@@ -170073,11 +169108,6 @@
             },
             {
                 "name": "Rippling Energy",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Maiming",
                 "type": "Bool",
                 "value": 1
             },
@@ -171092,11 +170122,6 @@
             },
             {
                 "name": "Aligned",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Maiming",
                 "type": "Bool",
                 "value": 1
             },
@@ -198314,11 +197339,6 @@
                 "value": 1
             },
             {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Chilling",
                 "type": "Bool",
                 "value": 1
@@ -198351,11 +197371,6 @@
             },
             {
                 "name": "Human Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Vampirism",
                 "type": "Bool",
                 "value": 1
             },
@@ -198396,11 +197411,6 @@
                 "value": 1
             },
             {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Chilling",
                 "type": "Bool",
                 "value": 1
@@ -198433,11 +197443,6 @@
             },
             {
                 "name": "Human Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Vampirism",
                 "type": "Bool",
                 "value": 1
             },
@@ -198483,11 +197488,6 @@
                 "value": 1
             },
             {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Chilling",
                 "type": "Bool",
                 "value": 1
@@ -198520,11 +197520,6 @@
             },
             {
                 "name": "Human Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Vampirism",
                 "type": "Bool",
                 "value": 1
             },
@@ -198565,11 +197560,6 @@
                 "value": 1
             },
             {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Chilling",
                 "type": "Bool",
                 "value": 1
@@ -198602,11 +197592,6 @@
             },
             {
                 "name": "Human Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Vampirism",
                 "type": "Bool",
                 "value": 1
             },
@@ -198647,11 +197632,6 @@
                 "value": 1
             },
             {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Chilling",
                 "type": "Bool",
                 "value": 1
@@ -198684,11 +197664,6 @@
             },
             {
                 "name": "Human Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Vampirism",
                 "type": "Bool",
                 "value": 1
             },
@@ -198729,11 +197704,6 @@
                 "value": 1
             },
             {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Chilling",
                 "type": "Bool",
                 "value": 1
@@ -198766,11 +197736,6 @@
             },
             {
                 "name": "Human Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Vampirism",
                 "type": "Bool",
                 "value": 1
             },
@@ -198811,11 +197776,6 @@
                 "value": 1
             },
             {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Chilling",
                 "type": "Bool",
                 "value": 1
@@ -198848,11 +197808,6 @@
             },
             {
                 "name": "Human Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Vampirism",
                 "type": "Bool",
                 "value": 1
             },
@@ -198893,11 +197848,6 @@
                 "value": 1
             },
             {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Chilling",
                 "type": "Bool",
                 "value": 1
@@ -198930,11 +197880,6 @@
             },
             {
                 "name": "Human Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Vampirism",
                 "type": "Bool",
                 "value": 1
             },
@@ -198975,11 +197920,6 @@
                 "value": 1
             },
             {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Chilling",
                 "type": "Bool",
                 "value": 1
@@ -199012,11 +197952,6 @@
             },
             {
                 "name": "Human Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Vampirism",
                 "type": "Bool",
                 "value": 1
             },
@@ -199057,11 +197992,6 @@
                 "value": 1
             },
             {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Chilling",
                 "type": "Bool",
                 "value": 1
@@ -199094,11 +198024,6 @@
             },
             {
                 "name": "Human Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Vampirism",
                 "type": "Bool",
                 "value": 1
             },
@@ -199139,11 +198064,6 @@
                 "value": 1
             },
             {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Chilling",
                 "type": "Bool",
                 "value": 1
@@ -199176,11 +198096,6 @@
             },
             {
                 "name": "Human Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Vampirism",
                 "type": "Bool",
                 "value": 1
             },
@@ -199221,11 +198136,6 @@
                 "value": 1
             },
             {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Chilling",
                 "type": "Bool",
                 "value": 1
@@ -199262,11 +198172,6 @@
                 "value": 1
             },
             {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Chilling",
                 "type": "Bool",
                 "value": 1
@@ -199299,11 +198204,6 @@
             },
             {
                 "name": "Human Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Vampirism",
                 "type": "Bool",
                 "value": 1
             },
@@ -199344,11 +198244,6 @@
                 "value": 1
             },
             {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Chilling",
                 "type": "Bool",
                 "value": 1
@@ -199381,11 +198276,6 @@
             },
             {
                 "name": "Human Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Vampirism",
                 "type": "Bool",
                 "value": 1
             },
@@ -199426,11 +198316,6 @@
                 "value": 1
             },
             {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Chilling",
                 "type": "Bool",
                 "value": 1
@@ -199463,11 +198348,6 @@
             },
             {
                 "name": "Human Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Vampirism",
                 "type": "Bool",
                 "value": 1
             },
@@ -199508,11 +198388,6 @@
                 "value": 1
             },
             {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Chilling",
                 "type": "Bool",
                 "value": 1
@@ -199545,11 +198420,6 @@
             },
             {
                 "name": "Human Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Vampirism",
                 "type": "Bool",
                 "value": 1
             },
@@ -199631,11 +198501,6 @@
                 "value": 1
             },
             {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Chilling",
                 "type": "Bool",
                 "value": 1
@@ -199668,11 +198533,6 @@
             },
             {
                 "name": "Human Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Vampirism",
                 "type": "Bool",
                 "value": 1
             },
@@ -199713,11 +198573,6 @@
                 "value": 1
             },
             {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Chilling",
                 "type": "Bool",
                 "value": 1
@@ -199750,11 +198605,6 @@
             },
             {
                 "name": "Human Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Vampirism",
                 "type": "Bool",
                 "value": 1
             },
@@ -199800,11 +198650,6 @@
                 "value": 1
             },
             {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Chilling",
                 "type": "Bool",
                 "value": 1
@@ -199837,11 +198682,6 @@
             },
             {
                 "name": "Human Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Vampirism",
                 "type": "Bool",
                 "value": 1
             },
@@ -199887,11 +198727,6 @@
                 "value": 1
             },
             {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Chilling",
                 "type": "Bool",
                 "value": 1
@@ -199933,11 +198768,6 @@
                 "value": 1
             },
             {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Chilling",
                 "type": "Bool",
                 "value": 1
@@ -199975,11 +198805,6 @@
             },
             {
                 "name": "Human Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Vampirism",
                 "type": "Bool",
                 "value": 1
             },
@@ -201055,11 +199880,6 @@
                 "name": "Physical Sheltering",
                 "type": "Enhancement",
                 "value": "16"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "5"
             }
         ],
         "crafting": [
@@ -201126,11 +199946,6 @@
                 "name": "Necromancy Focus",
                 "type": "Equipment",
                 "value": "4"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "5"
             }
         ],
         "crafting": [
@@ -201197,11 +200012,6 @@
                 "name": "Wizardry",
                 "type": "Insight",
                 "value": "64"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "5"
             }
         ],
         "crafting": [
@@ -201268,11 +200078,6 @@
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "24"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "5"
             }
         ],
         "crafting": [
@@ -201339,11 +200144,6 @@
                 "name": "Magical Sheltering",
                 "type": "Enhancement",
                 "value": "16"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "5"
             }
         ],
         "crafting": [
@@ -201457,11 +200257,6 @@
                 "name": "Bodyfeeder",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -201495,11 +200290,6 @@
             },
             {
                 "name": "Wounding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Maiming",
                 "type": "Bool",
                 "value": 1
             }
@@ -201537,11 +200327,6 @@
                 "name": "Wounding",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -201570,11 +200355,6 @@
             },
             {
                 "name": "Reverberating",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Maiming",
                 "type": "Bool",
                 "value": 1
             }
@@ -201610,11 +200390,6 @@
             },
             {
                 "name": "Stone Prison",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Maiming",
                 "type": "Bool",
                 "value": 1
             }
@@ -219906,11 +218681,6 @@
                 "value": 1
             },
             {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Guardbreaking",
                 "type": "Bool",
                 "value": 1
@@ -220136,11 +218906,6 @@
                 "value": 1
             },
             {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Guardbreaking",
                 "type": "Bool",
                 "value": 1
@@ -220281,11 +219046,6 @@
                 "value": 1
             },
             {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Guardbreaking",
                 "type": "Bool",
                 "value": 1
@@ -220409,11 +219169,6 @@
             },
             {
                 "name": "Force Blast",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Maiming",
                 "type": "Bool",
                 "value": 1
             },
@@ -220553,11 +219308,6 @@
                 "value": 1
             },
             {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Guardbreaking",
                 "type": "Bool",
                 "value": 1
@@ -220585,11 +219335,6 @@
             },
             {
                 "name": "Force Blast",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Maiming",
                 "type": "Bool",
                 "value": 1
             },
@@ -220625,11 +219370,6 @@
                 "value": 1
             },
             {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Guardbreaking",
                 "type": "Bool",
                 "value": 1
@@ -220657,11 +219397,6 @@
             },
             {
                 "name": "Force Blast",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Maiming",
                 "type": "Bool",
                 "value": 1
             },
@@ -220697,11 +219432,6 @@
                 "value": 1
             },
             {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Guardbreaking",
                 "type": "Bool",
                 "value": 1
@@ -220729,11 +219459,6 @@
             },
             {
                 "name": "Force Blast",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Maiming",
                 "type": "Bool",
                 "value": 1
             },
@@ -220868,11 +219593,6 @@
                 "value": 1
             },
             {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Guardbreaking",
                 "type": "Bool",
                 "value": 1
@@ -220900,11 +219620,6 @@
             },
             {
                 "name": "Force Blast",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Maiming",
                 "type": "Bool",
                 "value": 1
             },
@@ -221091,11 +219806,6 @@
             },
             {
                 "name": "Force Blast",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Maiming",
                 "type": "Bool",
                 "value": 1
             },
@@ -221497,11 +220207,6 @@
             },
             {
                 "name": "Limb Chopper",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Maiming",
                 "type": "Bool",
                 "value": 1
             },
@@ -222802,11 +221507,6 @@
             },
             {
                 "name": "Screeching",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Maiming",
                 "type": "Bool",
                 "value": 1
             }
@@ -279732,11 +278432,6 @@
             },
             {
                 "name": "The Dragging of the Depths",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Maiming",
                 "type": "Bool",
                 "value": 1
             },
