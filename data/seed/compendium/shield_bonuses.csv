@@ -1,0 +1,318 @@
+item_path,shield_type,minimum_level,shield_bonus,migration
+/page/Item:A_Garbage_Can_Lid%3F,Small shields,15,9,match
+/page/Item:Aegis_of_the_First_Watch,Small shields,1,5,match
+/page/Item:Alchemical_Light_Shield,Small shields,12,10,match
+/page/Item:An_Inexplicably_Legendary_Garbage_Can_Lid%3F,Small shields,29,21,match
+/page/Item:Azure_Targe,Small shields,18,9,match
+/page/Item:Battleworn_Shield,Small shields,1,2,match
+/page/Item:Cataclysmic_Small_Shield,Small shields,8,14,match
+/page/Item:Celestial_Oak,Small shields,27,19,match
+/page/Item:Chitin_Shield,Small shields,1,3,match
+/page/Item:Defiled_Azure_Targe,Small shields,18,9,match
+/page/Item:Dinosaur_Bone_Small_Shield,Small shields,31,19,match
+/page/Item:Duergarcraft_Small_Shield,Small shields,11,13,match
+/page/Item:Emerald_Twilight,Small shields,27,13,match
+/page/Item:Epic_Shield_of_the_Demonic_Soldier,Small shields,28,17,match
+/page/Item:Epic_Smash_%27n_Grabber,Small shields,20,10,match
+/page/Item:Epic_Weathered_Targe,Small shields,20,11,match
+/page/Item:Frostforged_Small_Shield,Small shields,8,13,match
+/page/Item:Horseshoe_Crab_Shield_(level_26),Small shields,26,16,match
+/page/Item:Horseshoe_Crab_Shield_(level_7),Small shields,7,8,match
+/page/Item:Legendary_Alchemical_Small_Shield,Small shields,29,19,match
+/page/Item:Legendary_Azure_Targe,Small shields,32,19,match
+/page/Item:Legendary_Cataclysmic_Small_Shield,Small shields,34,35,match
+/page/Item:Legendary_Defiled_Azure_Targe,Small shields,32,19,match
+/page/Item:Legendary_Duergarcraft_Small_Shield,Small shields,35,35,match
+/page/Item:Legendary_Frostforged_Small_Shield,Small shields,34,34,match
+/page/Item:Legendary_Small_Shield_of_the_Fallen_Age,Small shields,33,34,match
+/page/Item:Legendary_Small_Shield_of_the_Golden_Age,Small shields,33,35,match
+/page/Item:Legendary_Small_Shield_of_the_Oozing_Hunger,Small shields,35,35,match
+/page/Item:Legendary_Smash_%27n_Grabber,Small shields,30,19,match
+/page/Item:Legendary_Warsword_Shield,Small shields,29,20,match
+/page/Item:Legendary_Weathered_Targe,Small shields,30,20,match
+/page/Item:Legendary_Wreckage_of_the_Drowned_Rat,Small shields,31,19,match
+/page/Item:Shield_of_Morning_(level_17),Small shields,17,8,match
+/page/Item:Shield_of_Morning_(level_18),Small shields,18,9,match
+/page/Item:Shield_of_Morning_(level_19),Small shields,19,10,match
+/page/Item:Shield_of_Morning_(level_26),Small shields,26,11,match
+/page/Item:Shield_of_Morning_(level_27),Small shields,27,12,match
+/page/Item:Shield_of_Morning_(level_28),Small shields,28,13,match
+/page/Item:Shield_of_the_Demonic_Soldier,Small shields,13,7,match
+/page/Item:Silver_Lining,Small shields,27,13,match
+/page/Item:Small_Shield_of_the_Fallen_Age,Small shields,13,13,match
+/page/Item:Small_Shield_of_the_Golden_Age,Small shields,13,14,match
+/page/Item:Small_Shield_of_the_Oozing_Hunger,Small shields,11,14,match
+/page/Item:Smash_%27n_Grabber,Small shields,3,6,match
+/page/Item:Twisted_Metal,Small shields,21,10,match
+/page/Item:Warsword_Shield,Small shields,10,10,match
+/page/Item:Weathered_Targe,Small shields,10,8,match
+/page/Item:Wreckage_of_the_Drowned_Rat,Small shields,7,7,match
+/page/Item:Azure_Buckler,Bucklers,18,10,match
+/page/Item:Barnacled_Buckler,Bucklers,24,9,match
+/page/Item:Buckler_of_the_Celestial_Soldier,Bucklers,27,19,match
+/page/Item:Buckler_of_the_Demonic_Soldier,Bucklers,13,7,match
+/page/Item:Buckler_of_the_Fallen_Age,Bucklers,13,13,match
+/page/Item:Buckler_of_the_Golden_Age,Bucklers,13,14,match
+/page/Item:Buckler_of_the_Oozing_Hunger,Bucklers,11,13,match
+/page/Item:Cataclysmic_Buckler,Bucklers,8,14,match
+/page/Item:Crabshell_Buckler,Bucklers,9,6,match
+/page/Item:Defiled_Azure_Buckler,Bucklers,18,10,match
+/page/Item:Dinosaur_Bone_Buckler,Bucklers,31,20,match
+/page/Item:Duergarcraft_Buckler,Bucklers,11,13,match
+/page/Item:Epic_Buckler_of_the_Demonic_Soldier,Bucklers,28,17,match
+/page/Item:Epic_Spectre_Deflector_(level_20),Bucklers,1,0,hold
+/page/Item:Epic_Spectre_Deflector_(level_24),Bucklers,1,0,hold
+/page/Item:Epic_Spectre_Deflector_(level_28),Bucklers,1,0,hold
+/page/Item:Epic_Swashbuckler_(legacy)_(level_20),Bucklers,20,7,match
+/page/Item:Epic_Swashbuckler_(legacy)_(level_24),Bucklers,24,8,match
+/page/Item:Epic_Swashbuckler_(level_20),Bucklers,20,8,match
+/page/Item:Epic_Swashbuckler_(level_24),Bucklers,24,9,match
+/page/Item:Epic_Swashbuckler_(level_28),Bucklers,28,14,match
+/page/Item:Epic_Wind-Swept_Buckler,Bucklers,20,11,match
+/page/Item:Fortified_Fiddle,Bucklers,15,6,match
+/page/Item:Frostforged_Buckler,Bucklers,8,13,match
+/page/Item:Hector%27s_Bracer,Bucklers,21,11,match
+/page/Item:Hexbreaker,Bucklers,5,5,match
+/page/Item:Kobold_Admiral%27s_Tiller,Bucklers,24,9,match
+/page/Item:Legendary_Alchemical_Buckler,Bucklers,29,20,match
+/page/Item:Legendary_Azure_Buckler,Bucklers,32,20,match
+/page/Item:Legendary_Buckler_of_the_Fallen_Age,Bucklers,33,34,match
+/page/Item:Legendary_Buckler_of_the_Golden_Age,Bucklers,33,35,match
+/page/Item:Legendary_Buckler_of_the_Oozing_Hunger,Bucklers,35,35,match
+/page/Item:Legendary_Cataclysmic_Buckler,Bucklers,34,35,match
+/page/Item:Legendary_Crabshell_Buckler,Bucklers,29,20,match
+/page/Item:Legendary_Defiled_Azure_Buckler,Bucklers,32,20,match
+/page/Item:Legendary_Duergarcraft_Buckler,Bucklers,35,35,match
+/page/Item:Legendary_Frostforged_Buckler,Bucklers,34,34,match
+/page/Item:Legendary_Hexbreaker,Bucklers,29,20,match
+/page/Item:Legendary_Moonguard,Bucklers,29,20,match
+/page/Item:Legendary_Spectre_Deflector_(level_32),Bucklers,1,0,hold
+/page/Item:Legendary_Spectre_Deflector_(level_36),Bucklers,1,0,hold
+/page/Item:Legendary_Swashbuckler_(level_32),Bucklers,32,17,match
+/page/Item:Legendary_Swashbuckler_(level_36),Bucklers,36,17,match
+/page/Item:Legendary_Wind-Swept_Buckler,Bucklers,30,20,match
+/page/Item:Legendary_Wreckage_of_the_Tabernack,Bucklers,31,20,match
+/page/Item:Moonguard,Bucklers,15,8,match
+/page/Item:Shield_of_the_Hunter,Bucklers,29,22,match
+/page/Item:Spectre_Deflector_(level_12),Bucklers,1,0,hold
+/page/Item:Spectre_Deflector_(level_16),Bucklers,1,0,hold
+/page/Item:Spectre_Deflector_(level_4),Bucklers,1,0,hold
+/page/Item:Spectre_Deflector_(level_8),Bucklers,1,0,hold
+/page/Item:Swashbuckler_(legacy)_(level_12),Bucklers,12,4,match
+/page/Item:Swashbuckler_(legacy)_(level_16),Bucklers,16,6,match
+/page/Item:Swashbuckler_(legacy)_(level_4),Bucklers,4,2,match
+/page/Item:Swashbuckler_(legacy)_(level_8),Bucklers,8,3,match
+/page/Item:Swashbuckler_(level_12),Bucklers,12,5,match
+/page/Item:Swashbuckler_(level_16),Bucklers,16,7,match
+/page/Item:Swashbuckler_(level_4),Bucklers,4,3,match
+/page/Item:Swashbuckler_(level_8),Bucklers,8,4,match
+/page/Item:The_Falling_Darkness,Bucklers,27,10,match
+/page/Item:The_Rising_Light,Bucklers,27,10,match
+/page/Item:Van_Richten%27s_Cane,Bucklers,10,7,match
+/page/Item:Van_Richten%27s_Legendary_Cane,Bucklers,29,20,match
+/page/Item:Wind-Swept_Buckler,Bucklers,3,7,match
+/page/Item:Wreckage_of_the_Tabernack,Bucklers,7,8,match
+/page/Item:Adherence,Tower shields,14,14,match
+/page/Item:Aegis_of_Aosu%27riel,Tower shields,12,14,match
+/page/Item:Alchemical_Tower_Shield,Tower shields,12,15,match
+/page/Item:Azure_Tower,Tower shields,18,15,match
+/page/Item:Bastion_(level_16),Tower shields,16,14,match
+/page/Item:Bastion_(level_17),Tower shields,17,15,match
+/page/Item:Bastion_(level_18),Tower shields,18,15,match
+/page/Item:Bastion_(level_23),Tower shields,23,18,match
+/page/Item:Bastion_(level_24),Tower shields,24,19,match
+/page/Item:Bastion_(level_25),Tower shields,25,19,match
+/page/Item:Bulwark_of_Snow,Tower shields,5,12,match
+/page/Item:Cataclysmic_Tower_Shield,Tower shields,8,18,match
+/page/Item:Defiled_Azure_Tower,Tower shields,18,15,match
+/page/Item:Demonic_Slab,Tower shields,14,16,match
+/page/Item:Dinosaur_Bone_Tower_Shield,Tower shields,31,25,match
+/page/Item:Duergarcraft_Tower_Shield,Tower shields,11,17,match
+/page/Item:Epic_Demonic_Slab,Tower shields,28,24,match
+/page/Item:Epic_Skull_of_the_Sea,Tower shields,20,16,match
+/page/Item:Epic_Stone_Wall,Tower shields,26,21,match
+/page/Item:Epic_Templar%27s_Bulwark,Tower shields,20,16,match
+/page/Item:Fiendish_Requisition,Tower shields,11,17,match
+/page/Item:Frostforged_Tower_Shield,Tower shields,8,17,match
+/page/Item:Guardian_Mantle,Tower shields,6,7,match
+/page/Item:Kundarak_Trooper%27s_Shield,Tower shields,8,9,match
+/page/Item:Legendary_Aegis_of_Aosu%27riel,Tower shields,29,30,match
+/page/Item:Legendary_Alchemical_Tower_Shield,Tower shields,29,20,match
+/page/Item:Legendary_Azure_Tower,Tower shields,32,25,match
+/page/Item:Legendary_Bulwark_of_Snow,Tower shields,29,30,match
+/page/Item:Legendary_Cataclysmic_Tower_Shield,Tower shields,34,41,match
+/page/Item:Legendary_Defiled_Azure_Tower,Tower shields,32,25,match
+/page/Item:Legendary_Duergarcraft_Tower_Shield,Tower shields,35,41,match
+/page/Item:Legendary_Fiendish_Requisition,Tower shields,35,41,match
+/page/Item:Legendary_Frostforged_Tower_Shield,Tower shields,34,40,match
+/page/Item:Legendary_Mirrorplate_Tower,Tower shields,29,27,match
+/page/Item:Legendary_Rising_Sun,Tower shields,29,30,match
+/page/Item:Legendary_Skull_of_the_Sea,Tower shields,30,25,match
+/page/Item:Legendary_Templar%27s_Bulwark,Tower shields,30,25,match
+/page/Item:Legendary_Tower_Shield_of_the_Fallen_Age,Tower shields,33,40,match
+/page/Item:Legendary_Tower_Shield_of_the_Golden_Age,Tower shields,33,41,match
+/page/Item:Legendary_Tower_Shield_of_the_Oozing_Hunger,Tower shields,35,42,match
+/page/Item:Legendary_Wheel_of_the_St._Marie,Tower shields,31,25,match
+/page/Item:Levik%27s_Defender,Tower shields,14,13,match
+/page/Item:Madstone_Aegis,Tower shields,24,20,match
+/page/Item:Madstone_Shield,Tower shields,14,13,match
+/page/Item:Mirrorplate_Tower,Tower shields,10,17,match
+/page/Item:Purple_Dragon_Shield,Tower shields,26,20,match
+/page/Item:Rising_Sun,Tower shields,15,15,match
+/page/Item:Shield_of_the_Azure_Valkyrie,Tower shields,1,15,outside
+/page/Item:Skull_of_the_Sea,Tower shields,3,12,match
+/page/Item:Skyvault_Shield_(level_12),Tower shields,12,11,match
+/page/Item:Skyvault_Shield_(level_13),Tower shields,13,12,match
+/page/Item:Skyvault_Shield_(level_14),Tower shields,14,12,match
+/page/Item:Skyvault_Shield_(level_23),Tower shields,23,17,match
+/page/Item:Skyvault_Shield_(level_24),Tower shields,24,18,match
+/page/Item:Skyvault_Shield_(level_25),Tower shields,25,18,match
+/page/Item:Stone_Wall,Tower shields,18,16,match
+/page/Item:Sworn_Aegis,Tower shields,21,21,match
+/page/Item:Templar%27s_Bulwark,Tower shields,16,12,match
+/page/Item:Terminus,Tower shields,27,26,match
+/page/Item:The_Darkwood_Skull,Tower shields,4,12,match
+/page/Item:The_Heart%27s_Walls,Tower shields,34,41,match
+/page/Item:The_Lunar_Eclipse,Tower shields,29,30,match
+/page/Item:The_Mother_Board_(level_10),Tower shields,10,9,match
+/page/Item:The_Mother_Board_(level_15),Tower shields,15,12,match
+/page/Item:The_Mother_Board_(level_20),Tower shields,20,16,match
+/page/Item:The_Mother_Board_(level_25),Tower shields,25,18,match
+/page/Item:The_Mother_Board_(level_30),Tower shields,30,26,match
+/page/Item:The_Mother_Board_(level_5),Tower shields,5,4,match
+/page/Item:Tower_Shield_of_the_Fallen_Age,Tower shields,13,17,match
+/page/Item:Tower_Shield_of_the_Golden_Age,Tower shields,13,18,match
+/page/Item:Tower_Shield_of_the_Oozing_Hunger,Tower shields,11,17,match
+/page/Item:Ultimatum,Tower shields,26,25,match
+/page/Item:Wheel_of_the_St._Marie,Tower shields,7,13,match
+/page/Item:%2B1_Starter_Heavy_Steel_Shield,Large shields,2,0,outside
+/page/Item:%2B1_Starter_Heavy_Wooden_Shield,Large shields,2,0,outside
+/page/Item:Aegis_of_Flame,Large shields,16,10,match
+/page/Item:Aegis_of_the_Deep,Large shields,15,9,match
+/page/Item:Alchemical_Heavy_Shield,Large shields,12,12,match
+/page/Item:Alveo,Large shields,8,5,match
+/page/Item:Arrondi,Large shields,14,11,match
+/page/Item:Artemist%27s_Aegis_(level_10),Large shields,10,9,match
+/page/Item:Artemist%27s_Aegis_(level_15),Large shields,15,12,match
+/page/Item:Artemist%27s_Aegis_(level_20),Large shields,20,16,match
+/page/Item:Artemist%27s_Aegis_(level_25),Large shields,25,18,match
+/page/Item:Artemist%27s_Aegis_(level_30),Large shields,30,26,match
+/page/Item:Artemist%27s_Aegis_(level_5),Large shields,5,4,match
+/page/Item:Azure_Rotella,Large shields,18,12,match
+/page/Item:Battered_Guardian_Shield_(angular),Large shields,10,6,match
+/page/Item:Battered_Guardian_Shield_(round),Large shields,10,6,match
+/page/Item:Battered_Marketplace_Shield_(angular),Large shields,1,6,match
+/page/Item:Battered_Marketplace_Shield_(round),Large shields,1,6,match
+/page/Item:Battered_Phiarlan_Shield_(angular),Large shields,4,6,individual overlay
+/page/Item:Battered_Phiarlan_Shield_(round),Large shields,4,6,individual overlay
+/page/Item:Battleworn_Shield_of_Cyre,Large shields,1,3,match
+/page/Item:Bijio,Large shields,14,11,existing
+/page/Item:Blockade,Large shields,15,9,match
+/page/Item:Blood%27s_Bellows,Large shields,16,10,match
+/page/Item:Breaker_of_Bodies,Large shields,8,9,match
+/page/Item:Bulwark_of_the_Storm%27s_Fist_(historic),Large shields,12,8,match
+/page/Item:Bulwark_of_the_Storm%27s_Fist_(level_12),Large shields,12,9,match
+/page/Item:Bulwark_of_the_Storm%27s_Fist_(level_13),Large shields,13,10,match
+/page/Item:Bulwark_of_the_Storm%27s_Fist_(level_14),Large shields,14,10,match
+/page/Item:Bulwark_of_the_Storm%27s_Fist_(level_23),Large shields,23,15,match
+/page/Item:Bulwark_of_the_Storm%27s_Fist_(level_24),Large shields,24,16,match
+/page/Item:Bulwark_of_the_Storm%27s_Fist_(level_25),Large shields,25,16,match
+/page/Item:Carved_Bone_Shield,Large shields,12,10,match
+/page/Item:Cataclysmic_Large_Shield,Large shields,8,18,match
+/page/Item:Champion_of_the_Twins,Large shields,29,20,match
+"/page/Item:Colossus,_the_Breaking_Wall",Large shields,32,22,match
+/page/Item:Coronation_Shield,Large shields,10,9,match
+/page/Item:Crystalline_Ward,Large shields,15,12,existing
+/page/Item:Dalorent%27s_Seal,Large shields,10,8,existing
+/page/Item:Death%27s_Door,Large shields,14,11,match
+/page/Item:Defiled_Azure_Rotella,Large shields,18,12,match
+/page/Item:Demon%27s_Door,Large shields,11,15,match
+/page/Item:Dethek_Runestone,Large shields,26,23,existing
+/page/Item:Devil%27s_Defense,Large shields,27,23,match
+/page/Item:Dhakaani_Shield,Large shields,2,5,match
+/page/Item:Dinosaur_Bone_Large_Shield,Large shields,31,22,match
+/page/Item:Dirge%27s_Bulwark,Large shields,1,5,match
+/page/Item:Duergarcraft_Large_Shield,Large shields,11,15,match
+/page/Item:Enhanced_Guardian_of_Stormreach_Shield_(angular),Large shields,10,6,match
+/page/Item:Enhanced_Guardian_of_Stormreach_Shield_(round),Large shields,10,6,match
+/page/Item:Enhanced_Phiarlan_Veil_Shield_(angular),Large shields,4,6,individual overlay
+/page/Item:Enhanced_Phiarlan_Veil_Shield_(round),Large shields,4,6,individual overlay
+/page/Item:Enhanced_Stormreach_Marketplace_Shield_(angular),Large shields,1,6,match
+/page/Item:Enhanced_Stormreach_Marketplace_Shield_(round),Large shields,1,6,match
+/page/Item:Epic_Coronation_Shield,Large shields,20,13,match
+/page/Item:Epic_Kundarak_Warding_Shield,Large shields,20,13,match
+/page/Item:Epic_Saltiron_Targe,Large shields,20,13,match
+/page/Item:Epic_Sanctuary,Large shields,23,9,match
+/page/Item:Epic_Shield_of_Tireless_Aid,Large shields,28,21,match
+/page/Item:Epic_Shield_of_the_Scorpion,Large shields,20,13,match
+/page/Item:Epic_Ward_of_Undeath,Large shields,20,13,match
+/page/Item:Epic_Wrath_of_Siberys,Large shields,25,12,match
+/page/Item:Fanion,Large shields,14,11,match
+/page/Item:Ferrocrystal_Shield,Large shields,5,9,match
+/page/Item:Focal_Point,Large shields,21,13,match
+/page/Item:Frostforged_Large_Shield,Large shields,8,15,match
+/page/Item:Giant%27s_Platter,Large shields,14,9,match
+/page/Item:Glory%27s_Guard,Large shields,1,8,match
+/page/Item:Guardian_of_Stormreach_Shield_(angular),Large shields,1,6,match
+/page/Item:Guardian_of_Stormreach_Shield_(round),Large shields,1,6,match
+/page/Item:Interogator%27s_Shield,Large shields,2,5,match
+/page/Item:Kundarak_Warding_Shield,Large shields,10,10,match
+/page/Item:Large_Shield_of_the_Fallen_Age,Large shields,13,15,match
+/page/Item:Large_Shield_of_the_Golden_Age,Large shields,13,18,match
+/page/Item:Large_Shield_of_the_Oozing_Hunger,Large shields,11,15,match
+/page/Item:Legendary_Alchemical_Large_Shield,Large shields,29,20,match
+/page/Item:Legendary_Azure_Rotella,Large shields,32,22,match
+/page/Item:Legendary_Breaker_of_Bodies,Large shields,28,20,match
+/page/Item:Legendary_Cataclysmic_Large_Shield,Large shields,34,38,match
+/page/Item:Legendary_Coronation_Shield,Large shields,30,22,match
+/page/Item:Legendary_Crystalline_Ward,Large shields,29,27,existing
+/page/Item:Legendary_Defiled_Azure_Rotella,Large shields,32,22,match
+/page/Item:Legendary_Demon%27s_Door,Large shields,35,38,match
+/page/Item:Legendary_Duergarcraft_Large_Shield,Large shields,35,38,match
+/page/Item:Legendary_Ferrocrystal_Shield,Large shields,29,27,match
+/page/Item:Legendary_Frostforged_Large_Shield,Large shields,34,37,match
+/page/Item:Legendary_Giant%27s_Platter,Large shields,29,23,match
+/page/Item:Legendary_Kundarak_Warding_Shield,Large shields,30,22,match
+/page/Item:Legendary_Large_Shield_of_the_Fallen_Age,Large shields,33,37,match
+/page/Item:Legendary_Large_Shield_of_the_Golden_Age,Large shields,33,38,match
+/page/Item:Legendary_Large_Shield_of_the_Oozing_Hunger,Large shields,35,38,match
+/page/Item:Legendary_Saltiron_Targe,Large shields,30,22,match
+/page/Item:Legendary_Shield_of_Reflecting,Large shields,31,22,match
+/page/Item:Legendary_Shield_of_the_Scorpion,Large shields,30,22,match
+/page/Item:Legendary_Ward_of_Undeath,Large shields,30,22,match
+/page/Item:Legendary_Wreckage_of_the_Beachcomber,Large shields,31,22,match
+/page/Item:Light_and_Darkness,Large shields,18,12,match
+/page/Item:Lorikk%27s_Champion,Large shields,14,10,match
+/page/Item:Nightforge_Aegis,Large shields,8,9,match
+/page/Item:Ooze_Guard,Large shields,2,4,match
+"/page/Item:Palisade,_the_Ward_of_Karliath",Large shields,33,38,match
+/page/Item:Phiarlan_Veil_Shield_(angular),Large shields,1,6,match
+/page/Item:Phiarlan_Veil_Shield_(round),Large shields,1,6,match
+/page/Item:Saltiron_Targe,Large shields,3,9,match
+/page/Item:Sanctuary,Large shields,2,5,match
+/page/Item:Shield_of_Reflecting,Large shields,10,9,match
+/page/Item:Shield_of_Tireless_Aid,Large shields,13,10,existing
+/page/Item:Shield_of_the_Scorpion,Large shields,10,9,match
+/page/Item:Shining_Wall,Large shields,15,9,match
+/page/Item:Skyvault_Shield_(historic),Large shields,12,9,match
+/page/Item:Sorrel,Large shields,14,11,match
+/page/Item:Starter_Heavy_Wooden_Shield,Large shields,1,2,match
+/page/Item:Stormreach_Marketplace_Shield_(angular),Large shields,1,6,match
+/page/Item:Stormreach_Marketplace_Shield_(round),Large shields,1,6,match
+/page/Item:Talon,Large shields,14,11,match
+/page/Item:The_Best_Defense,Large shields,10,9,match
+/page/Item:The_Legendary_Best_Defense,Large shields,29,23,match
+/page/Item:The_Vengeance_Manifest,Large shields,34,38,match
+/page/Item:Turbine_Shield,Large shields,1,2,match
+/page/Item:Vengeful_Calamity,Large shields,29,20,match
+/page/Item:Vengeful_Protector,Large shields,18,10,match
+/page/Item:Wall_of_Wood_(level_15),Large shields,15,10,match
+/page/Item:Wall_of_Wood_(level_16),Large shields,16,11,match
+/page/Item:Wall_of_Wood_(level_17),Large shields,17,11,match
+/page/Item:Wall_of_Wood_(level_22),Large shields,22,14,match
+/page/Item:Wall_of_Wood_(level_23),Large shields,23,14,match
+/page/Item:Wall_of_Wood_(level_24),Large shields,24,15,match
+/page/Item:Ward_of_Undeath,Large shields,10,9,match
+/page/Item:Wharfrat%27s_Plank,Large shields,8,8,match
+/page/Item:Wrath_of_Siberys,Large shields,6,7,match
+/page/Item:Wreckage_of_the_Beachcomber,Large shields,7,10,match
