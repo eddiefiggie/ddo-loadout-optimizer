@@ -1,0 +1,210 @@
+effect,revision,item_path,printed,bonus_type,ml,slot,category,catalog_name,item_revision,position,copies
+Feat: Mobility,600577,/page/Item:Bracers_of_Deftness,1,Bool,11,Bracers,Wrist items,Bracers of Deftness,628716,0,1
+Feat: Mobility,600577,/page/Item:Duelist%27s_Leathers_(legacy)_(level_12),1,Bool,12,Armor,Light armor,Duelist's Leathers (legacy) (level 12),708561,2,1
+Feat: Mobility,600577,/page/Item:Duelist%27s_Leathers_(legacy)_(level_16),1,Bool,16,Armor,Light armor,Duelist's Leathers (legacy) (level 16),708573,2,1
+Feat: Mobility,600577,/page/Item:Duelist%27s_Leathers_(legacy)_(level_4),1,Bool,4,Armor,Light armor,Duelist's Leathers (legacy) (level 4),708542,2,1
+Feat: Mobility,600577,/page/Item:Duelist%27s_Leathers_(legacy)_(level_8),1,Bool,8,Armor,Light armor,Duelist's Leathers (legacy) (level 8),708551,2,1
+Feat: Mobility,600577,/page/Item:Duelist%27s_Leathers_(level_12),1,Bool,12,Armor,Light armor,Duelist's Leathers (level 12),717386,1,1
+Feat: Mobility,600577,/page/Item:Duelist%27s_Leathers_(level_16),1,Bool,16,Armor,Light armor,Duelist's Leathers (level 16),717385,1,1
+Feat: Mobility,600577,/page/Item:Duelist%27s_Leathers_(level_4),1,Bool,4,Armor,Light armor,Duelist's Leathers (level 4),717388,1,1
+Feat: Mobility,600577,/page/Item:Duelist%27s_Leathers_(level_8),1,Bool,8,Armor,Light armor,Duelist's Leathers (level 8),717387,1,1
+Feat: Mobility,600577,/page/Item:Elocator%27s_Habiliment,1,Bool,18,Armor,Medium armor,Elocator's Habiliment,708498,5,1
+Feat: Mobility,600577,/page/Item:Epic_Bracers_of_Deftness,1,Bool,20,Bracers,Wrist items,Epic Bracers of Deftness,629856,0,1
+Feat: Mobility,600577,/page/Item:Epic_Duelist%27s_Leathers_(legacy)_(level_20),1,Bool,20,Armor,Light armor,Epic Duelist's Leathers (legacy) (level 20),708579,2,1
+Feat: Mobility,600577,/page/Item:Epic_Duelist%27s_Leathers_(legacy)_(level_24),1,Bool,24,Armor,Light armor,Epic Duelist's Leathers (legacy) (level 24),708597,2,1
+Feat: Mobility,600577,/page/Item:Epic_Duelist%27s_Leathers_(level_20),1,Bool,20,Armor,Light armor,Epic Duelist's Leathers (level 20),717384,1,1
+Feat: Mobility,600577,/page/Item:Epic_Duelist%27s_Leathers_(level_24),1,Bool,24,Armor,Light armor,Epic Duelist's Leathers (level 24),717383,1,1
+Feat: Mobility,600577,/page/Item:Epic_Duelist%27s_Leathers_(level_28),1,Bool,28,Armor,Light armor,Epic Duelist's Leathers (level 28),717382,1,1
+Feat: Mobility,600577,/page/Item:Legendary_Bracers_of_Deftness,1,Bool,30,Bracers,Wrist items,Legendary Bracers of Deftness,631871,0,1
+Feat: Mobility,600577,/page/Item:Legendary_Duelist%27s_Leathers_(level_32),1,Bool,32,Armor,Light armor,Legendary Duelist's Leathers (level 32),718279,1,1
+Feat: Mobility,600577,/page/Item:Legendary_Duelist%27s_Leathers_(level_36),1,Bool,36,Armor,Light armor,Legendary Duelist's Leathers (level 36),717380,1,1
+Feat: Mobility,600577,/page/Item:Legendary_Symphonic_Lenses,1,Bool,29,Goggles,Eye items,Legendary Symphonic Lenses,633016,3,1
+Feat: Mobility,600577,/page/Item:Orcish_Privateer%27s_Plate,1,Bool,4,Armor,Medium armor,Orcish Privateer's Plate,708358,2,1
+Feat: Mobility,600577,"/page/Item:Palisade,_the_Ward_of_Karliath",1,Bool,33,Offhand,Large shields,"Palisade, the Ward of Karliath",633870,2,1
+Feat: Mobility,600577,/page/Item:Surefooted_Boots_(level_23),1,Bool,23,Boots,Feet items,Surefooted Boots (level 23),649429,2,1
+Feat: Mobility,600577,/page/Item:Surefooted_Boots_(level_24),1,Bool,24,Boots,Feet items,Surefooted Boots (level 24),649432,2,1
+Feat: Mobility,600577,/page/Item:Surefooted_Boots_(level_25),1,Bool,25,Boots,Feet items,Surefooted Boots (level 25),649430,2,1
+Feat: Mobility,600577,/page/Item:Symphonic_Lenses,1,Bool,10,Goggles,Eye items,Symphonic Lenses,635199,3,1
+Hallowed,509128,/page/Item:Epic_Chainmail_Coif,9,Enhancement,20,Helm,Head items,Epic Chainmail Coif,629923,1,1
+Hallowed,509128,/page/Item:Epic_Sacred_Helm,9,Enhancement,20,Helm,Head items,Epic Sacred Helm,630352,2,1
+Heightened Awareness,527598,/page/Item:Cloak_of_Flames_(level_3),1,Insight,3,Cloak,Back items,Cloak of Flames (level 3),629016,2,1
+Heightened Awareness,527598,/page/Item:Lorinthor%27s_Belt,1,Insight,18,Belt,Waist items,Lorinthor's Belt,633291,1,1
+Heightened Awareness,527599,/page/Item:Gloves_of_the_Falcon,2,Insight,11,Gloves,Hand items,Gloves of the Falcon,631146,2,1
+Heightened Awareness,527599,/page/Item:Kardin%27s_Eye_(level_12),2,Insight,12,Trinket,Trinket items,Kardin's Eye (level 12),649320,1,1
+Heightened Awareness,527599,/page/Item:Wolf_Whistle,2,Insight,11,Necklace,Neck items,Wolf Whistle,635850,1,1
+Heightened Awareness,527600,/page/Item:Kardin%27s_Eye_(level_13),3,Insight,13,Trinket,Trinket items,Kardin's Eye (level 13),649314,1,1
+Heightened Awareness,527600,/page/Item:Rakshasa_Hide,3,Insight,16,Armor,Light armor,Rakshasa Hide,708467,2,1
+Heightened Awareness,527600,/page/Item:Whisperchain_(level_16),3,Insight,16,Armor,Light armor,Whisperchain (level 16),708310,5,1
+Heightened Awareness,527600,/page/Item:Whisperchain_(level_17),3,Insight,17,Armor,Light armor,Whisperchain (level 17),708309,5,1
+Heightened Awareness,527601,/page/Item:Epic_Gloves_of_the_Falcon,4,Insight,20,Gloves,Hand items,Epic Gloves of the Falcon,630139,2,1
+Heightened Awareness,527601,/page/Item:Epic_Rakshasa_Hide,4,Insight,20,Armor,Light armor,Epic Rakshasa Hide,708466,2,1
+Heightened Awareness,527601,/page/Item:Epic_Wolf_Whistle,4,Insight,20,Necklace,Neck items,Epic Wolf Whistle,630596,1,1
+Heightened Awareness,527601,/page/Item:Kardin%27s_Eye_(level_14),4,Insight,14,Trinket,Trinket items,Kardin's Eye (level 14),649318,1,1
+Heightened Awareness,527601,/page/Item:Omniscience,4,Insight,20,Ring,Finger items,Omniscience,633814,0,1
+Heightened Awareness,527601,/page/Item:Watcher%27s_Blade,4,Insight,16,Weapon,Long Swords,Watcher's Blade,663193,1,1
+Heightened Awareness,527601,/page/Item:Whisperchain_(level_18),4,Insight,18,Armor,Light armor,Whisperchain (level 18),708308,5,1
+Heightened Awareness,527601,/page/Item:Whisperchain_(level_23),4,Insight,23,Armor,Light armor,Whisperchain (level 23),708300,5,1
+Heightened Awareness,527601,/page/Item:Whisperchain_(level_24),4,Insight,24,Armor,Light armor,Whisperchain (level 24),708298,5,1
+Heightened Awareness,527602,/page/Item:Kardin%27s_Eye_(level_23),5,Insight,23,Trinket,Trinket items,Kardin's Eye (level 23),649344,1,1
+Heightened Awareness,527602,/page/Item:Whisperchain_(level_25),5,Insight,25,Armor,Light armor,Whisperchain (level 25),708297,5,1
+Heightened Awareness,527603,/page/Item:Crown_of_Bone,6,Insight,29,Helm,Head items,Crown of Bone,629232,3,1
+Heightened Awareness,527603,/page/Item:Kardin%27s_Eye_(level_24),6,Insight,24,Trinket,Trinket items,Kardin's Eye (level 24),649343,1,1
+Heightened Awareness,527603,/page/Item:Kardin%27s_Eye_(level_25),6,Insight,25,Trinket,Trinket items,Kardin's Eye (level 25),649564,1,1
+Heightened Awareness,527603,/page/Item:Legendary_Gloves_of_the_Falcon,6,Insight,30,Gloves,Hand items,Legendary Gloves of the Falcon,632340,2,1
+Heightened Awareness,527603,/page/Item:Legendary_Rakshasa_Hide,6,Insight,30,Armor,Light armor,Legendary Rakshasa Hide,632722,2,1
+Heightened Awareness,527603,/page/Item:Legendary_Wolf_Whistle,6,Insight,30,Necklace,Neck items,Legendary Wolf Whistle,633192,1,1
+Lifesealed,719031,/page/Item:Spectre_Deflector_(level_4),15,Enhancement,4,Offhand,Bucklers,Spectre Deflector (level 4),722692,4,1
+Lifesealed,719032,/page/Item:Cloak_of_Winter,16,Enhancement,5,Cloak,Back items,Cloak of Winter,657709,3,1
+Lifesealed,719033,/page/Item:Memories_of_Immortality,17,Enhancement,6,Helm,Head items,Memories of Immortality,633479,1,1
+Lifesealed,719034,/page/Item:Doctor_Gustav%27s_Rubber_Boots,18,Enhancement,8,Boots,Feet items,Doctor Gustav's Rubber Boots,685124,3,1
+Lifesealed,719034,/page/Item:Spectre_Deflector_(level_8),18,Enhancement,8,Offhand,Bucklers,Spectre Deflector (level 8),722693,4,1
+Lifesealed,719034,/page/Item:The_Astral_Projector,18,Enhancement,7,Offhand,Rune Arms,The Astral Projector,720636,4,1
+Lifesealed,719035,/page/Item:Spectre_Deflector_(level_12),21,Enhancement,12,Offhand,Bucklers,Spectre Deflector (level 12),722694,5,1
+Lifesealed,719036,/page/Item:Demon%27s_Door,22,Enhancement,11,Offhand,Large shields,Demon's Door,699502,1,1
+Lifesealed,719036,/page/Item:Goggles_of_the_Berserker,22,Enhancement,13,Goggles,Eye items,Goggles of the Berserker,685187,1,1
+Lifesealed,719036,/page/Item:Hooves_of_Orcus,22,Enhancement,11,Boots,Feet items,Hooves of Orcus,699691,2,1
+Lifesealed,719036,/page/Item:Lolth%27s_Protection,22,Enhancement,11,Helm,Head items,Lolth's Protection,699699,4,1
+Lifesealed,719037,/page/Item:Bronze_Dragonscale_Belt,24,Enhancement,15,Belt,Waist items,Bronze Dragonscale Belt,628802,3,1
+Lifesealed,719037,/page/Item:Spectre_Deflector_(level_16),24,Enhancement,16,Offhand,Bucklers,Spectre Deflector (level 16),722695,5,1
+Lifesealed,719038,/page/Item:University_Defender%27s_Cloak,26,Enhancement,18,Cloak,Back items,University Defender's Cloak,635663,3,1
+Lifesealed,719039,/page/Item:Epic_Sacred_Helm,27,Enhancement,20,Helm,Head items,Epic Sacred Helm,630352,1,1
+Lifesealed,719039,/page/Item:Epic_Spectre_Deflector_(level_20),27,Enhancement,20,Offhand,Bucklers,Epic Spectre Deflector (level 20),722696,5,1
+Lifesealed,719040,/page/Item:Boots_of_Tranquility,28,Enhancement,21,Boots,Feet items,Boots of Tranquility,628675,0,1
+Lifesealed,719040,/page/Item:Necklace_of_Tranquility,28,Enhancement,21,Necklace,Neck items,Necklace of Tranquility,633675,0,1
+Lifesealed,719040,/page/Item:The_Dreadward,28,Enhancement,21,Belt,Waist items,The Dreadward,635327,0,1
+Lifesealed,719040,/page/Item:The_Epic_Astral_Projector,28,Enhancement,21,Offhand,Rune Arms,The Epic Astral Projector,720635,4,1
+Lifesealed,719041,/page/Item:Epic_Memories_of_Immortality,30,Enhancement,23,Helm,Head items,Epic Memories of Immortality,630224,1,1
+Lifesealed,719041,/page/Item:Epic_Spectre_Deflector_(level_24),30,Enhancement,24,Offhand,Bucklers,Epic Spectre Deflector (level 24),722697,5,1
+Lifesealed,719042,/page/Item:Epic_Spectre_Deflector_(level_28),33,Enhancement,28,Offhand,Bucklers,Epic Spectre Deflector (level 28),722698,5,1
+Lifesealed,719043,/page/Item:Legendary_Bronze_Dragonscale_Belt,34,Enhancement,29,Belt,Waist items,Legendary Bronze Dragonscale Belt,631894,3,1
+Lifesealed,719043,/page/Item:Legendary_Cloak_of_Winter,34,Enhancement,29,Cloak,Back items,Legendary Cloak of Winter,631949,3,1
+Lifesealed,719043,/page/Item:Sightless,34,Enhancement,26,Helm,Head items,Sightless,634745,0,1
+Lifesealed,719044,/page/Item:Legendary_Sacred_Helm,35,Enhancement,30,Helm,Head items,Legendary Sacred Helm,632809,0,1
+Lifesealed,719045,/page/Item:Legendary_Illithid_Hunter%27s_Signet,36,Enhancement,32,Ring,Finger items,Legendary Illithid Hunter's Signet,632479,2,1
+Lifesealed,719045,/page/Item:Legendary_Spectre_Deflector_(level_32),36,Enhancement,32,Offhand,Bucklers,Legendary Spectre Deflector (level 32),722690,5,1
+Lifesealed,719045,/page/Item:Legendary_University_Defender%27s_Cloak,36,Enhancement,32,Cloak,Back items,Legendary University Defender's Cloak,633123,3,1
+Lifesealed,719046,/page/Item:Legendary_Goggles_of_the_Berserker,37,Enhancement,33,Goggles,Eye items,Legendary Goggles of the Berserker,685337,1,1
+Lifesealed,719047,/page/Item:Legendary_Doctor_Gustav%27s_Rubber_Boots,38,Enhancement,34,Boots,Feet items,Legendary Doctor Gustav's Rubber Boots,685308,3,1
+Lifesealed,719048,/page/Item:Legendary_Demon%27s_Door,40,Enhancement,35,Offhand,Large shields,Legendary Demon's Door,700226,1,1
+Lifesealed,719048,/page/Item:Legendary_Hooves_of_Orcus,40,Enhancement,35,Boots,Feet items,Legendary Hooves of Orcus,699693,2,1
+Lifesealed,719048,/page/Item:Legendary_Lolth%27s_Protection,40,Enhancement,35,Helm,Head items,Legendary Lolth's Protection,712879,4,1
+Lifesealed,719741,/page/Item:Legendary_Spectre_Deflector_(level_36),39,Enhancement,36,Offhand,Bucklers,Legendary Spectre Deflector (level 36),722691,5,1
+Magical Efficiency,527620,/page/Item:Aetherband,5,Enhancement,15,Bracers,Wrist items,Aetherband,628174,2,1
+Magical Efficiency,527620,/page/Item:Celestial_Beacon,5,Enhancement,9,Weapon,Clubs,Celestial Beacon,642633,5,1
+Magical Efficiency,527620,/page/Item:Delicate_Thimbletips,5,Enhancement,17,Gloves,Hand items,Delicate Thimbletips,689435,0,1
+Magical Efficiency,527620,/page/Item:Dragon%27s_Eye,5,Enhancement,9,Trinket,Trinket items,Dragon's Eye,629602,1,1
+Magical Efficiency,527620,/page/Item:Glasses_of_the_Studious_Mage,5,Enhancement,13,Goggles,Eye items,Glasses of the Studious Mage,685181,2,1
+Magical Efficiency,527620,/page/Item:Great_Forge_Shroud,5,Enhancement,11,Cloak,Back items,Great Forge Shroud,707332,2,1
+Magical Efficiency,527620,/page/Item:Halcyonia,5,Enhancement,13,Helm,Head items,Halcyonia,631346,2,1
+Magical Efficiency,527620,/page/Item:Hat_of_the_Night_Hag,5,Enhancement,1,Helm,Head items,Hat of the Night Hag,720820,0,1
+Magical Efficiency,527620,/page/Item:Pansophic_Circlet,5,Enhancement,13,Helm,Head items,Pansophic Circlet,693838,3,1
+Magical Efficiency,527620,/page/Item:Pendant_of_the_Azure_Sea,5,Enhancement,15,Necklace,Neck items,Pendant of the Azure Sea,633900,3,1
+Magical Efficiency,527620,/page/Item:Pendant_of_the_Azure_Sky,5,Enhancement,15,Necklace,Neck items,Pendant of the Azure Sky,633901,3,1
+Magical Efficiency,527620,/page/Item:Signet_of_Shavarath,5,Enhancement,16,Ring,Finger items,Signet of Shavarath,634760,3,1
+Magical Efficiency,527620,/page/Item:Socket_Band,5,Enhancement,8,Ring,Finger items,Socket Band,658188,0,1
+Magical Efficiency,527620,/page/Item:Stitched_Great_Forge_Shroud,5,Enhancement,11,Cloak,Back items,Stitched Great Forge Shroud,707423,2,1
+Magical Efficiency,527620,/page/Item:Transmutation_Talisman,5,Enhancement,4,Trinket,Trinket items,Transmutation Talisman,691074,2,1
+Magical Efficiency,527620,/page/Item:Wristbound_Register,5,Enhancement,18,Bracers,Wrist items,Wristbound Register,635870,3,1
+Magical Efficiency,674412,/page/Item:Bluescale_Guides,10,Enhancement,27,Gloves,Hand items,Bluescale Guides,628648,1,1
+Magical Efficiency,674412,/page/Item:Bracers_of_the_Eagle,10,Enhancement,21,Bracers,Wrist items,Bracers of the Eagle,628733,3,1
+Magical Efficiency,674412,/page/Item:Bracers_of_the_Fox,10,Enhancement,21,Bracers,Wrist items,Bracers of the Fox,628735,3,1
+Magical Efficiency,674412,/page/Item:Bracers_of_the_Owl,10,Enhancement,21,Bracers,Wrist items,Bracers of the Owl,628740,3,1
+Magical Efficiency,674412,/page/Item:Cannoneer%27s_Goggles,10,Enhancement,24,Goggles,Eye items,Cannoneer's Goggles,628875,2,1
+Magical Efficiency,674412,/page/Item:Cloak_of_the_Mountain,10,Enhancement,28,Cloak,Back items,Cloak of the Mountain,689051,3,1
+Magical Efficiency,674412,/page/Item:Cursekeeper,10,Enhancement,14,Trinket,Trinket items,Cursekeeper,629275,3,1
+Magical Efficiency,674412,/page/Item:Epic_Dragon%27s_Eye,10,Enhancement,20,Trinket,Trinket items,Epic Dragon's Eye,630002,2,1
+Magical Efficiency,674412,/page/Item:Epic_Fanged_Gloves,10,Enhancement,27,Gloves,Hand items,Epic Fanged Gloves,684801,3,1
+Magical Efficiency,674412,/page/Item:Epic_Halcyonia,10,Enhancement,28,Helm,Head items,Epic Halcyonia,630151,1,1
+Magical Efficiency,674412,/page/Item:Faedark_Faerielights,10,Enhancement,29,Helm,Head items,Faedark Faerielights,686467,3,1
+Magical Efficiency,674412,/page/Item:Hands_of_the_Dawn_Healer,10,Enhancement,28,Trinket,Trinket items,Hands of the Dawn Healer,631366,2,1
+Magical Efficiency,674412,/page/Item:Legendary_Aetherband,10,Enhancement,29,Bracers,Wrist items,Legendary Aetherband,631742,2,1
+Magical Efficiency,674412,/page/Item:Legendary_Celestial_Beacon,10,Enhancement,29,Weapon,Clubs,Legendary Celestial Beacon,642632,5,1
+Magical Efficiency,674412,/page/Item:Legendary_Cursekeeper,10,Enhancement,29,Trinket,Trinket items,Legendary Cursekeeper,632024,3,1
+Magical Efficiency,674412,/page/Item:Legendary_Delicate_Thimbletips,10,Enhancement,29,Gloves,Hand items,Legendary Delicate Thimbletips,689654,0,1
+Magical Efficiency,674412,/page/Item:Legendary_Dragon%27s_Eye,10,Enhancement,30,Trinket,Trinket items,Legendary Dragon's Eye,632130,2,1
+Magical Efficiency,674412,/page/Item:Legendary_Glasses_of_the_Studious_Mage,10,Enhancement,33,Goggles,Eye items,Legendary Glasses of the Studious Mage,710245,2,1
+Magical Efficiency,674412,/page/Item:Legendary_Great_Forge_Shroud,10,Enhancement,35,Cloak,Back items,Legendary Great Forge Shroud,707330,2,1
+Magical Efficiency,674412,/page/Item:Legendary_Night_Hag%27s_Heartstone,10,Enhancement,31,Trinket,Trinket items,Legendary Night Hag's Heartstone,691068,2,1
+Magical Efficiency,674412,/page/Item:Legendary_Pansophic_Circlet,10,Enhancement,28,Helm,Head items,Legendary Pansophic Circlet,693841,3,1
+Magical Efficiency,674412,/page/Item:Legendary_Pendant_of_the_Azure_Sea,10,Enhancement,29,Necklace,Neck items,Legendary Pendant of the Azure Sea,632672,3,1
+Magical Efficiency,674412,/page/Item:Legendary_Pendant_of_the_Azure_Sky,10,Enhancement,29,Necklace,Neck items,Legendary Pendant of the Azure Sky,632673,3,1
+Magical Efficiency,674412,/page/Item:Legendary_Ring_of_Thelis,10,Enhancement,29,Ring,Finger items,Legendary Ring of Thelis,632761,3,1
+Magical Efficiency,674412,/page/Item:Legendary_Signet_of_Shavarath,10,Enhancement,31,Ring,Finger items,Legendary Signet of Shavarath,632927,3,1
+Magical Efficiency,674412,/page/Item:Legendary_Socket_Band,10,Enhancement,34,Ring,Finger items,Legendary Socket Band,658190,0,1
+Magical Efficiency,674412,/page/Item:Legendary_Stitched_Great_Forge_Shroud,10,Enhancement,35,Cloak,Back items,Legendary Stitched Great Forge Shroud,707416,2,1
+Magical Efficiency,674412,/page/Item:Legendary_Transmutation_Talisman,10,Enhancement,32,Trinket,Trinket items,Legendary Transmutation Talisman,690572,2,1
+Magical Efficiency,674412,/page/Item:Legendary_University_Researcher%27s_Cloak,10,Enhancement,32,Cloak,Back items,Legendary University Researcher's Cloak,633127,0,1
+Magical Efficiency,674412,/page/Item:Legendary_Wristbound_Register,10,Enhancement,32,Bracers,Wrist items,Legendary Wristbound Register,633198,3,1
+Magical Efficiency,674412,/page/Item:Perfected_Dragon%27s_Eye,10,Enhancement,30,Trinket,Trinket items,Perfected Dragon's Eye,633919,4,1
+Magical Efficiency,674412,/page/Item:Strap_of_Autumn_Leaves,10,Enhancement,29,Belt,Waist items,Strap of Autumn Leaves,636040,3,1
+Magical Efficiency,674412,/page/Item:University_Researcher%27s_Cloak,10,Enhancement,18,Cloak,Back items,University Researcher's Cloak,635667,0,1
+Melee Alacrity,395295,/page/Item:Creation_Forge_Gauntlets,10,Enhancement,15,Gloves,Hand items,Creation Forge Gauntlets,629201,0,1
+Melee Alacrity,395295,/page/Item:Docent_of_Quickening,10,Enhancement,12,Armor,Docents,Docent of Quickening,629556,2,1
+Melee Alacrity,395295,/page/Item:Fabricator%27s_Gauntlets,10,Enhancement,18,Gloves,Hand items,Fabricator's Gauntlets,630711,2,1
+Melee Alacrity,395295,/page/Item:Faded_Tracker%27s_Gloves,10,Enhancement,15,Gloves,Hand items,Faded Tracker's Gloves,630716,0,1
+Melee Alacrity,395295,/page/Item:Goggles_of_Delving,10,Enhancement,15,Goggles,Eye items,Goggles of Delving,691305,0,1
+Melee Alacrity,395295,/page/Item:Hide_of_the_Goristro,10,Enhancement,22,Armor,Light armor,Hide of the Goristro,708590,3,1
+Melee Alacrity,395295,/page/Item:Jorgundal%27s_Collar_(level_12),10,Enhancement,12,Necklace,Neck items,Jorgundal's Collar (level 12),649317,0,1
+Melee Alacrity,395295,/page/Item:Leathers_of_the_Woodsman,10,Enhancement,20,Armor,Light armor,Leathers of the Woodsman,708582,2,1
+Melee Alacrity,395295,/page/Item:Mithral_Full_Plate_of_Speed_(Striding_version),10,Enhancement,4,Armor,Medium armor,Mithral Full Plate of Speed (Striding version),708359,2,1
+Melee Alacrity,395295,/page/Item:Quicksilver_Cassock,10,Enhancement,8,Armor,Cloth armor,Quicksilver Cassock,708639,1,1
+Melee Alacrity,395295,/page/Item:Razorclaw%27s_Lenses,10,Enhancement,15,Goggles,Eye items,Razorclaw's Lenses,634139,0,1
+Melee Alacrity,395295,/page/Item:Ring_of_Power,10,Enhancement,8,Ring,Finger items,Ring of Power,634252,2,1
+Melee Alacrity,395295,/page/Item:Scuffed_Long-Gloves,10,Enhancement,15,Gloves,Hand items,Scuffed Long-Gloves,634535,0,1
+Melee Alacrity,395295,/page/Item:Talon,10,Enhancement,14,Offhand,Large shields,Talon,635246,3,1
+Melee Alacrity,395295,/page/Item:Tchurvul%27s_Kukri,10,Enhancement,8,Weapon,Kukris,Tchurvul's Kukri,672534,2,1
+Melee Alacrity,395296,/page/Item:Jorgundal%27s_Collar_(level_13),11,Enhancement,13,Necklace,Neck items,Jorgundal's Collar (level 13),649327,0,1
+Melee Alacrity,395297,/page/Item:Jorgundal%27s_Collar_(level_14),12,Enhancement,14,Necklace,Neck items,Jorgundal's Collar (level 14),649329,0,1
+Melee Alacrity,395298,/page/Item:Jorgundal%27s_Collar_(level_23),13,Enhancement,23,Necklace,Neck items,Jorgundal's Collar (level 23),649319,0,1
+Melee Alacrity,395299,/page/Item:Jorgundal%27s_Collar_(level_24),14,Enhancement,24,Necklace,Neck items,Jorgundal's Collar (level 24),649335,0,1
+Melee Alacrity,395300,/page/Item:Epic_Lizardfolk_Tooth_Necklace,15,Enhancement,20,Necklace,Neck items,Epic Lizardfolk Tooth Necklace,630211,1,1
+Melee Alacrity,395300,/page/Item:Epic_Switchblade_Boots,15,Enhancement,25,Boots,Feet items,Epic Switchblade Boots,630488,3,1
+Melee Alacrity,395300,/page/Item:Furyform_Gauntlets,15,Enhancement,21,Gloves,Hand items,Furyform Gauntlets,631020,1,1
+Melee Alacrity,395300,/page/Item:Jorgundal%27s_Collar_(level_25),15,Enhancement,25,Necklace,Neck items,Jorgundal's Collar (level 25),649331,0,1
+Melee Alacrity,395300,/page/Item:Legendary_Lizardfolk_Tooth_Necklace,15,Enhancement,30,Necklace,Neck items,Legendary Lizardfolk Tooth Necklace,632557,1,1
+Melee Alacrity,395300,/page/Item:Legendary_Ol%27_Reliable,15,Enhancement,31,Weapon,War Hammers,Legendary Ol' Reliable,706205,3,1
+Melee Alacrity,395300,/page/Item:Legendary_Precision_Lenses,15,Enhancement,29,Goggles,Eye items,Legendary Precision Lenses,632709,2,1
+Melee Alacrity,395300,/page/Item:Legendary_Ring_of_Power,15,Enhancement,28,Ring,Finger items,Legendary Ring of Power,632756,2,1
+Melee Alacrity,395300,/page/Item:Legendary_Tinkerer%27s_Goggles,15,Enhancement,29,Goggles,Eye items,Legendary Tinkerer's Goggles,633094,0,1
+Melee Alacrity,395300,/page/Item:Pendant_of_Combat,15,Enhancement,21,Necklace,Neck items,Pendant of Combat,633892,3,1
+Melee Alacrity,395300,/page/Item:The_Cornerstone_Champion,15,Enhancement,29,Belt,Waist items,The Cornerstone Champion,635312,1,1
+Melee Alacrity,395301,/page/Item:Precision_Lenses,6,Enhancement,9,Goggles,Eye items,Precision Lenses,634008,2,1
+Melee Alacrity,509074,/page/Item:Antique_Greataxe,5,Enhancement,4,Weapon,Great Axes,Antique Greataxe,628272,3,1
+Melee Alacrity,509074,/page/Item:Ol%27_Reliable,5,Enhancement,7,Weapon,War Hammers,Ol' Reliable,677711,3,1
+Ranged Alacrity,395603,/page/Item:Docent_of_Quickening,10,Enhancement,12,Armor,Docents,Docent of Quickening,629556,3,1
+Ranged Alacrity,395603,/page/Item:Quiver_of_Alacrity,10,Enhancement,1,Quiver,Quiver items,Quiver of Alacrity,634094,0,1
+Ranged Alacrity,395603,/page/Item:Sapphire_Sting,10,Enhancement,7,Weapon,Long Bows,Sapphire Sting,700645,2,2
+Ranged Alacrity,395604,"/page/Item:Aeon,_the_Blazing_Reign",20,Enhancement,33,Weapon,Long Bows,"Aeon, the Blazing Reign",628172,1,2
+Ranged Alacrity,395604,"/page/Item:Aerania,_the_Boltbow",20,Enhancement,29,Weapon,Long Bows,"Aerania, the Boltbow",628173,4,2
+Ranged Alacrity,395604,/page/Item:Chaosbow,20,Enhancement,28,Weapon,Long Bows,Chaosbow,628939,4,2
+Ranged Alacrity,395604,"/page/Item:Eon,_the_Poisoned_Reign",20,Enhancement,31,Weapon,Long Bows,"Eon, the Poisoned Reign",629816,3,2
+Ranged Alacrity,395604,/page/Item:Epic_Sapphire_Sting,20,Enhancement,26,Weapon,Long Bows,Epic Sapphire Sting,700646,3,2
+Ranged Alacrity,395604,"/page/Item:Needle,_Quill-slinger",20,Enhancement,23,Weapon,Repeating Light Crossbows,"Needle, Quill-slinger",668706,1,1
+Ranged Alacrity,395604,"/page/Item:Pinion,_Cloud-piercer",20,Enhancement,23,Weapon,Long Bows,"Pinion, Cloud-piercer",633966,1,2
+Ranged Alacrity,395604,"/page/Item:Stickerclick,_the_Bitter_Hail_of_Bolts",20,Enhancement,29,Weapon,Repeating Heavy Crossbows,"Stickerclick, the Bitter Hail of Bolts",691392,1,1
+Ranged Alacrity,395604,/page/Item:The_Anarchist%27s_Crossbow,20,Enhancement,32,Weapon,Repeating Heavy Crossbows,The Anarchist's Crossbow,666418,4,1
+Ranged Alacrity,395604,/page/Item:The_Anarchist%27s_Crossbow_(Abridged),20,Enhancement,32,Weapon,Heavy Crossbows,The Anarchist's Crossbow (Abridged),666298,4,1
+Reinforced Fists,352993,"/page/Item:Antipode,_Fist_of_the_Horizon",1,Bool,23,Weapon,Handwraps,"Antipode, Fist of the Horizon",672325,3,1
+Reinforced Fists,352993,/page/Item:Arkat%27s_Cord_(level_13),1,Bool,13,Belt,Waist items,Arkat's Cord (level 13),648820,0,1
+Reinforced Fists,352993,/page/Item:Arkat%27s_Cord_(level_14),1,Bool,14,Belt,Waist items,Arkat's Cord (level 14),648822,0,1
+Reinforced Fists,352993,/page/Item:Arkat%27s_Cord_(level_23),1,Bool,23,Belt,Waist items,Arkat's Cord (level 23),648824,0,1
+Reinforced Fists,352993,/page/Item:Arkat%27s_Cord_(level_24),1,Bool,24,Belt,Waist items,Arkat's Cord (level 24),648826,0,1
+Reinforced Fists,352993,/page/Item:Arkat%27s_Cord_(level_25),1,Bool,25,Belt,Waist items,Arkat's Cord (level 25),648828,0,1
+Reinforced Fists,352993,/page/Item:Balorskin_Gauntlets,1,Bool,11,Gloves,Hand items,Balorskin Gauntlets,707234,0,1
+Reinforced Fists,352993,/page/Item:Dwarven_Brawler%27s_Wraps,1,Bool,15,Weapon,Handwraps,Dwarven Brawler's Wraps,672342,1,1
+Reinforced Fists,352993,/page/Item:Garments_of_Equilibrium,1,Bool,12,Armor,Cloth armor,Garments of Equilibrium,708514,2,1
+Reinforced Fists,352993,/page/Item:Glasses_of_the_Meditative_Mind,1,Bool,13,Goggles,Eye items,Glasses of the Meditative Mind,685179,0,1
+Reinforced Fists,352993,/page/Item:Icewalkers,1,Bool,8,Boots,Feet items,Icewalkers,685235,1,1
+Reinforced Fists,352993,/page/Item:Moonrise_Bracers,1,Bool,15,Bracers,Wrist items,Moonrise Bracers,633525,2,1
+Reinforced Fists,352993,/page/Item:Perfect_Pinnacle,1,Bool,10,Ring,Finger items,Perfect Pinnacle,633913,0,1
+Reinforced Fists,352993,/page/Item:Prisoner%27s_Manacles_(level_14),1,Bool,14,Bracers,Wrist items,Prisoner's Manacles (level 14),649599,0,1
+Reinforced Fists,352993,/page/Item:Prisoner%27s_Manacles_(level_15),1,Bool,15,Bracers,Wrist items,Prisoner's Manacles (level 15),649600,0,1
+Reinforced Fists,352993,/page/Item:Prisoner%27s_Manacles_(level_16),1,Bool,16,Bracers,Wrist items,Prisoner's Manacles (level 16),649606,0,1
+Reinforced Fists,352993,/page/Item:Prisoner%27s_Manacles_(level_25),1,Bool,25,Bracers,Wrist items,Prisoner's Manacles (level 25),649605,0,1
+Reinforced Fists,352993,/page/Item:Prisoner%27s_Manacles_(level_26),1,Bool,26,Bracers,Wrist items,Prisoner's Manacles (level 26),649601,0,1
+Reinforced Fists,352993,/page/Item:Prisoner%27s_Manacles_(level_27),1,Bool,27,Bracers,Wrist items,Prisoner's Manacles (level 27),649607,0,1
+Reinforced Fists,352993,/page/Item:Razorclaw%27s_Armguards,1,Bool,15,Bracers,Wrist items,Razorclaw's Armguards,634138,1,1
+Reinforced Fists,352993,/page/Item:Scraps_of_Enlightenment,1,Bool,13,Weapon,Handwraps,Scraps of Enlightenment,672406,4,1
+Reinforced Fists,352993,/page/Item:Spider-spun_Caparison,1,Bool,22,Armor,Cloth armor,Spider-spun Caparison,708531,2,1
+Reinforced Fists,352993,/page/Item:Vestments_of_the_Sun_Soul,1,Bool,20,Armor,Cloth armor,Vestments of the Sun Soul,708529,2,1
+Reinforced Fists,352993,/page/Item:Webs_of_the_Drow_Penitent,1,Bool,11,Armor,Cloth armor,Webs of the Drow Penitent,708330,1,1

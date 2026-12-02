@@ -340,6 +340,11 @@ def test_every_folded_instance_resolves_to_a_shard_entry():
         harvested = _shard(field)["harvested"]
         carrying = {i["name"] for i in items
                     if any(a.get("name") == affix for a in i.get("affixes") or [])}
+        if field == "heightened_awareness":
+            import csv
+            path = os.path.join(ROOT, "data", "seed", "compendium", "fixed_ranked_equipment.csv")
+            with open(path, encoding="utf-8", newline="") as fh:
+                carrying.update(row["catalog_name"] for row in csv.DictReader(fh) if row["effect"] == affix)
         assert carrying, f"{affix}: roster is empty — the check would inspect nothing"
         assert not (carrying - set(harvested)), \
             f"{affix}: uncovered items {sorted(carrying - set(harvested))[:5]}"

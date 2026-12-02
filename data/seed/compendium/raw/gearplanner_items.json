@@ -1889,11 +1889,6 @@
                 "value": "+15"
             },
             {
-                "name": "Ranged Alacrity",
-                "type": "Enhancement",
-                "value": "20"
-            },
-            {
                 "name": "Elasticity",
                 "type": "Bool",
                 "value": 1
@@ -1925,11 +1920,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Ranged Alacrity",
-                "type": "Enhancement",
-                "value": "20"
             },
             {
                 "name": "Elasticity",
@@ -1978,11 +1968,6 @@
                 "name": "Elasticity",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Ranged Alacrity",
-                "type": "Enhancement",
-                "value": "20"
             }
         ],
         "crafting": [
@@ -2020,11 +2005,6 @@
                 "name": "Elasticity",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Ranged Alacrity",
-                "type": "Enhancement",
-                "value": "20"
             }
         ],
         "crafting": [
@@ -2052,11 +2032,6 @@
                 "name": "Spell Penetration",
                 "type": "Insight",
                 "value": "3"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "5"
             },
             {
                 "name": "Armor Class",
@@ -4366,11 +4341,6 @@
                 "value": "6"
             },
             {
-                "name": "Reinforced Fists",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Attuned to Heroism",
                 "type": "Bool",
                 "value": 1
@@ -4402,11 +4372,6 @@
                 "name": "Evil Outsider Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Melee Alacrity",
-                "type": "Enhancement",
-                "value": "5"
             }
         ],
         "crafting": [
@@ -5338,13 +5303,7 @@
         "url": "/page/Item:Arkat%27s_Cord_(level_12)"
     },
     {
-        "affixes": [
-            {
-                "name": "Reinforced Fists",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 13,
         "name": "Arkat's Cord (level 13)",
         "pack": "Ruins of Gianthold",
@@ -5356,13 +5315,7 @@
         "url": "/page/Item:Arkat%27s_Cord_(level_13)"
     },
     {
-        "affixes": [
-            {
-                "name": "Reinforced Fists",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 14,
         "name": "Arkat's Cord (level 14)",
         "pack": "Ruins of Gianthold",
@@ -5375,11 +5328,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Reinforced Fists",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "False Life",
                 "type": "Vitality",
@@ -5403,11 +5351,6 @@
     {
         "affixes": [
             {
-                "name": "Reinforced Fists",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "False Life",
                 "type": "Vitality",
                 "value": "20"
@@ -5429,11 +5372,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Reinforced Fists",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "False Life",
                 "type": "Vitality",
@@ -8799,11 +8737,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Reinforced Fists",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Deception",
                 "type": "Insight",
@@ -16274,11 +16207,6 @@
                 "value": "2"
             },
             {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "10"
-            },
-            {
                 "name": "Mystic Diversion",
                 "type": "Quality",
                 "value": "4"
@@ -17102,11 +17030,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Lifesealed",
-                "type": "Enhancement",
-                "value": "28"
-            },
             {
                 "name": "Constitution",
                 "type": "Enhancement",
@@ -18220,11 +18143,6 @@
     {
         "affixes": [
             {
-                "name": "Feat: Mobility",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Armor Class",
                 "type": "Armor",
                 "value": "6"
@@ -18775,11 +18693,6 @@
                 "name": "Wizardry",
                 "type": "Insight",
                 "value": "101"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "10"
             }
         ],
         "crafting": [
@@ -18844,11 +18757,6 @@
                 "name": "Wizardry",
                 "type": "Insight",
                 "value": "101"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "10"
             }
         ],
         "crafting": [
@@ -19019,11 +18927,6 @@
                 "name": "Wizardry",
                 "type": "Insight",
                 "value": "101"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "10"
             }
         ],
         "crafting": [
@@ -21080,11 +20983,6 @@
                 "name": "False Life",
                 "type": "Insight",
                 "value": "14"
-            },
-            {
-                "name": "Lifesealed",
-                "type": "Enhancement",
-                "value": "24"
             }
         ],
         "crafting": [
@@ -24702,11 +24600,6 @@
                 "name": "Force Spell Power",
                 "type": "Equipment",
                 "value": "114"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "10"
             }
         ],
         "crafting": [
@@ -26092,11 +25985,6 @@
                 "name": "Hallowed",
                 "type": "Enhancement",
                 "value": "5"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "5"
             }
         ],
         "crafting": [
@@ -27263,11 +27151,6 @@
                 "name": "Elasticity",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Ranged Alacrity",
-                "type": "Enhancement",
-                "value": "20"
             }
         ],
         "crafting": [
@@ -27305,11 +27188,6 @@
                 "name": "Elasticity",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Ranged Alacrity",
-                "type": "Enhancement",
-                "value": "20"
             }
         ],
         "crafting": [
@@ -29864,11 +29742,6 @@
                 "name": "Fire Lore",
                 "type": "Equipment",
                 "value": "8"
-            },
-            {
-                "name": "Heightened Awareness",
-                "type": "Insight",
-                "value": "1"
             }
         ],
         "ml": 3,
@@ -30631,11 +30504,6 @@
                 "name": "Ice Barrier",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Lifesealed",
-                "type": "Enhancement",
-                "value": "16"
             }
         ],
         "crafting": [
@@ -31407,11 +31275,6 @@
                 "name": "Spell Penetration",
                 "type": "Equipment",
                 "value": "9"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "10"
             }
         ],
         "crafting": [
@@ -36335,11 +36198,6 @@
     {
         "affixes": [
             {
-                "name": "Melee Alacrity",
-                "type": "Enhancement",
-                "value": "10"
-            },
-            {
                 "name": "Accuracy",
                 "type": "Competence",
                 "value": "2"
@@ -37256,11 +37114,6 @@
                 "name": "Will Save",
                 "type": "Resistance",
                 "value": "12"
-            },
-            {
-                "name": "Heightened Awareness",
-                "type": "Insight",
-                "value": "6"
             }
         ],
         "artifact": true,
@@ -38784,11 +38637,6 @@
                 "name": "False Life",
                 "type": "Vitality",
                 "value": "24"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "10"
             }
         ],
         "crafting": [
@@ -43529,11 +43377,6 @@
     {
         "affixes": [
             {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "5"
-            },
-            {
                 "name": "Spell Penetration",
                 "type": "Insight",
                 "value": "3"
@@ -43942,11 +43785,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Lifesealed",
-                "type": "Enhancement",
-                "value": "22"
             },
             {
                 "name": "Improved Demonic Shield",
@@ -47260,16 +47098,6 @@
                 "name": "Speed",
                 "type": "Enhancement",
                 "value": "25"
-            },
-            {
-                "name": "Melee Alacrity",
-                "type": "Enhancement",
-                "value": "10"
-            },
-            {
-                "name": "Ranged Alacrity",
-                "type": "Enhancement",
-                "value": "10"
             }
         ],
         "crafting": [
@@ -48216,11 +48044,6 @@
                 "name": "Armor Class",
                 "type": "Natural",
                 "value": "5"
-            },
-            {
-                "name": "Lifesealed",
-                "type": "Enhancement",
-                "value": "18"
             }
         ],
         "crafting": [
@@ -49118,11 +48941,6 @@
                 "name": "Wizardry",
                 "type": "Enhancement",
                 "value": "104"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "5"
             },
             {
                 "name": "Universal Spell Power",
@@ -51745,11 +51563,6 @@
                 "value": "+3"
             },
             {
-                "name": "Feat: Mobility",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Balance",
                 "type": "Competence",
                 "value": "11"
@@ -51790,11 +51603,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+4"
-            },
-            {
-                "name": "Feat: Mobility",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Balance",
@@ -51839,11 +51647,6 @@
                 "value": "+1"
             },
             {
-                "name": "Feat: Mobility",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Balance",
                 "type": "Competence",
                 "value": "5"
@@ -51871,11 +51674,6 @@
                 "value": "+2"
             },
             {
-                "name": "Feat: Mobility",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Balance",
                 "type": "Competence",
                 "value": "7"
@@ -51901,11 +51699,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+4"
-            },
-            {
-                "name": "Feat: Mobility",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Balance",
@@ -51943,11 +51736,6 @@
                 "value": "+5"
             },
             {
-                "name": "Feat: Mobility",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Balance",
                 "type": "Competence",
                 "value": "16"
@@ -51983,11 +51771,6 @@
                 "value": "+2"
             },
             {
-                "name": "Feat: Mobility",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Balance",
                 "type": "Competence",
                 "value": "6"
@@ -52021,11 +51804,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+3"
-            },
-            {
-                "name": "Feat: Mobility",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Balance",
@@ -54334,11 +54112,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Reinforced Fists",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Evil Outsider Bane",
@@ -56762,11 +56535,6 @@
                 "value": "10"
             },
             {
-                "name": "Feat: Mobility",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Resistance",
                 "type": "Resistance",
                 "value": "5"
@@ -58275,11 +58043,6 @@
                 "value": 1
             },
             {
-                "name": "Ranged Alacrity",
-                "type": "Enhancement",
-                "value": "20"
-            },
-            {
                 "name": "Poisonous",
                 "type": "Bool",
                 "value": 1
@@ -58314,11 +58077,6 @@
                 "name": "Keen",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Ranged Alacrity",
-                "type": "Enhancement",
-                "value": "20"
             },
             {
                 "name": "Poisonous",
@@ -59958,11 +59716,6 @@
     {
         "affixes": [
             {
-                "name": "Feat: Mobility",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Armor Class",
                 "type": "Armor",
                 "value": "9"
@@ -61437,11 +61190,6 @@
                 "name": "Potency",
                 "type": "Equipment",
                 "value": "73"
-            },
-            {
-                "name": "Hallowed",
-                "type": "Enhancement",
-                "value": "9"
             },
             {
                 "name": "Turn Undead",
@@ -64150,11 +63898,6 @@
                 "value": "195"
             },
             {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "10"
-            },
-            {
                 "name": "Universal Spell Power",
                 "type": "Exceptional",
                 "value": "15"
@@ -64275,11 +64018,6 @@
                 "value": "+6"
             },
             {
-                "name": "Feat: Mobility",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Balance",
                 "type": "Competence",
                 "value": "15"
@@ -64322,11 +64060,6 @@
                 "value": "+6"
             },
             {
-                "name": "Feat: Mobility",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Balance",
                 "type": "Competence",
                 "value": "15"
@@ -64364,11 +64097,6 @@
                 "value": "+6"
             },
             {
-                "name": "Feat: Mobility",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Balance",
                 "type": "Competence",
                 "value": "17"
@@ -64404,11 +64132,6 @@
                 "value": "+7"
             },
             {
-                "name": "Feat: Mobility",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Balance",
                 "type": "Competence",
                 "value": "18"
@@ -64442,11 +64165,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+12"
-            },
-            {
-                "name": "Feat: Mobility",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Balance",
@@ -66958,11 +66676,6 @@
                 "name": "Intelligence",
                 "type": "Enhancement",
                 "value": "11"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "10"
             }
         ],
         "augmentUpgrades": {
@@ -67678,11 +67391,6 @@
                 "value": "17"
             },
             {
-                "name": "Heightened Awareness",
-                "type": "Insight",
-                "value": "4"
-            },
-            {
                 "name": "True Seeing",
                 "type": "Bool",
                 "value": 1
@@ -68114,11 +67822,6 @@
                 "name": "Positive Spell Power",
                 "type": "Equipment",
                 "value": "150"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "10"
             },
             {
                 "name": "Healing Lore",
@@ -69988,11 +69691,6 @@
                 "value": "9"
             },
             {
-                "name": "Melee Alacrity",
-                "type": "Enhancement",
-                "value": "15"
-            },
-            {
                 "name": "Seeker",
                 "type": "Insight",
                 "value": "4"
@@ -70431,11 +70129,6 @@
                 "name": "Constitution",
                 "type": "Enhancement",
                 "value": "11"
-            },
-            {
-                "name": "Lifesealed",
-                "type": "Enhancement",
-                "value": "30"
             },
             {
                 "name": "False Life",
@@ -72225,11 +71918,6 @@
                 "value": 1
             },
             {
-                "name": "Heightened Awareness",
-                "type": "Insight",
-                "value": "4"
-            },
-            {
                 "name": "Superior Nimbleness",
                 "type": "Bool",
                 "value": 1
@@ -73998,16 +73686,6 @@
                 "value": 1
             },
             {
-                "name": "Lifesealed",
-                "type": "Enhancement",
-                "value": "27"
-            },
-            {
-                "name": "Hallowed",
-                "type": "Enhancement",
-                "value": "9"
-            },
-            {
                 "name": "Turn Undead",
                 "type": "Enhancement",
                 "value": "9"
@@ -74372,11 +74050,6 @@
                 "name": "Greater Maiming",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Ranged Alacrity",
-                "type": "Enhancement",
-                "value": "20"
             }
         ],
         "crafting": [
@@ -74407,11 +74080,6 @@
                 "name": "Greater Maiming",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Ranged Alacrity",
-                "type": "Enhancement",
-                "value": "20"
             }
         ],
         "crafting": [
@@ -77083,11 +76751,6 @@
                 "name": "Ghostly",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Lifesealed",
-                "type": "Enhancement",
-                "value": "27"
             }
         ],
         "crafting": [
@@ -77128,11 +76791,6 @@
                 "name": "Ghostly",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Lifesealed",
-                "type": "Enhancement",
-                "value": "30"
             }
         ],
         "crafting": [
@@ -77173,11 +76831,6 @@
                 "name": "Ghostly",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Lifesealed",
-                "type": "Enhancement",
-                "value": "33"
             }
         ],
         "crafting": [
@@ -77969,11 +77622,6 @@
                 "name": "Deception",
                 "type": "Enhancement",
                 "value": "9"
-            },
-            {
-                "name": "Melee Alacrity",
-                "type": "Enhancement",
-                "value": "15"
             }
         ],
         "crafting": [
@@ -80818,11 +80466,6 @@
                 "value": 1
             },
             {
-                "name": "Heightened Awareness",
-                "type": "Insight",
-                "value": "4"
-            },
-            {
                 "name": "Listen",
                 "type": "Competence",
                 "value": "17"
@@ -83176,11 +82819,6 @@
                 "name": "Resistance",
                 "type": "Resistance",
                 "value": "5"
-            },
-            {
-                "name": "Melee Alacrity",
-                "type": "Enhancement",
-                "value": "10"
             }
         ],
         "crafting": [
@@ -83307,11 +82945,6 @@
     {
         "affixes": [
             {
-                "name": "Melee Alacrity",
-                "type": "Enhancement",
-                "value": "10"
-            },
-            {
                 "name": "Physical Sheltering",
                 "type": "Quality",
                 "value": "3"
@@ -83341,11 +82974,6 @@
                 "name": "Wizardry",
                 "type": "Quality",
                 "value": "67"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "10"
             }
         ],
         "crafting": [
@@ -92678,11 +92306,6 @@
                 "value": "3"
             },
             {
-                "name": "Melee Alacrity",
-                "type": "Enhancement",
-                "value": "15"
-            },
-            {
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "38"
@@ -93036,11 +92659,6 @@
                 "name": "Concentration",
                 "type": "Competence",
                 "value": "14"
-            },
-            {
-                "name": "Reinforced Fists",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Resistance",
@@ -95636,11 +95254,6 @@
     {
         "affixes": [
             {
-                "name": "Reinforced Fists",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Improved Deception",
                 "type": "Enhancement",
                 "value": "15"
@@ -95717,11 +95330,6 @@
                 "name": "Potency",
                 "type": "Insight",
                 "value": "27"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "5"
             },
             {
                 "name": "Mystic Diversion",
@@ -96693,11 +96301,6 @@
                 "name": "Spot",
                 "type": "Competence",
                 "value": "13"
-            },
-            {
-                "name": "Heightened Awareness",
-                "type": "Insight",
-                "value": "2"
             }
         ],
         "crafting": [
@@ -97431,11 +97034,6 @@
     {
         "affixes": [
             {
-                "name": "Melee Alacrity",
-                "type": "Enhancement",
-                "value": "10"
-            },
-            {
                 "name": "Physical Sheltering",
                 "type": "Quality",
                 "value": "3"
@@ -97688,11 +97286,6 @@
                 "name": "Blood Rage",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Lifesealed",
-                "type": "Enhancement",
-                "value": "22"
             },
             {
                 "name": "Ghostly",
@@ -99935,11 +99528,6 @@
                 "name": "Spell Focus Mastery",
                 "type": "Insight",
                 "value": "1"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "5"
             }
         ],
         "crafting": [
@@ -102995,11 +102583,6 @@
                 "value": "66"
             },
             {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "5"
-            },
-            {
                 "name": "Healing Lore",
                 "type": "Equipment",
                 "value": "4"
@@ -103786,11 +103369,6 @@
                 "value": "21"
             },
             {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "10"
-            },
-            {
                 "name": "Heal",
                 "type": "Competence",
                 "value": "20"
@@ -104135,13 +103713,7 @@
         "url": "/page/Item:Hat_of_the_Head_Chef"
     },
     {
-        "affixes": [
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "5"
-            }
-        ],
+        "affixes": [],
         "ml": 1,
         "name": "Hat of the Night Hag",
         "quests": [
@@ -106533,11 +106105,6 @@
                 "value": "3"
             },
             {
-                "name": "Melee Alacrity",
-                "type": "Enhancement",
-                "value": "10"
-            },
-            {
                 "name": "Upgrade",
                 "type": "Bool",
                 "value": 1
@@ -106862,11 +106429,6 @@
                 "name": "Spell Save",
                 "type": "Resistance",
                 "value": "5"
-            },
-            {
-                "name": "Lifesealed",
-                "type": "Enhancement",
-                "value": "22"
             },
             {
                 "name": "Magical Sheltering",
@@ -107845,11 +107407,6 @@
                 "name": "Ki",
                 "type": "Untyped",
                 "value": "1"
-            },
-            {
-                "name": "Reinforced Fists",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -111766,11 +111323,6 @@
     {
         "affixes": [
             {
-                "name": "Melee Alacrity",
-                "type": "Enhancement",
-                "value": "10"
-            },
-            {
                 "name": "Speed",
                 "type": "Enhancement",
                 "value": "25"
@@ -111788,11 +111340,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Melee Alacrity",
-                "type": "Enhancement",
-                "value": "11"
-            },
             {
                 "name": "Speed",
                 "type": "Enhancement",
@@ -111815,11 +111362,6 @@
     {
         "affixes": [
             {
-                "name": "Melee Alacrity",
-                "type": "Enhancement",
-                "value": "12"
-            },
-            {
                 "name": "Speed",
                 "type": "Enhancement",
                 "value": "30"
@@ -111841,11 +111383,6 @@
     {
         "affixes": [
             {
-                "name": "Melee Alacrity",
-                "type": "Enhancement",
-                "value": "13"
-            },
-            {
                 "name": "Speed",
                 "type": "Enhancement",
                 "value": "30"
@@ -111865,11 +111402,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Melee Alacrity",
-                "type": "Enhancement",
-                "value": "14"
-            },
             {
                 "name": "Speed",
                 "type": "Enhancement",
@@ -111891,11 +111423,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Melee Alacrity",
-                "type": "Enhancement",
-                "value": "15"
-            },
             {
                 "name": "Speed",
                 "type": "Enhancement",
@@ -112179,11 +111706,6 @@
                 "name": "Resistance",
                 "type": "Resistance",
                 "value": "5"
-            },
-            {
-                "name": "Heightened Awareness",
-                "type": "Insight",
-                "value": "2"
             }
         ],
         "ml": 12,
@@ -112202,11 +111724,6 @@
                 "name": "Resistance",
                 "type": "Resistance",
                 "value": "5"
-            },
-            {
-                "name": "Heightened Awareness",
-                "type": "Insight",
-                "value": "3"
             }
         ],
         "ml": 13,
@@ -112225,11 +111742,6 @@
                 "name": "Resistance",
                 "type": "Resistance",
                 "value": "5"
-            },
-            {
-                "name": "Heightened Awareness",
-                "type": "Insight",
-                "value": "4"
             }
         ],
         "ml": 14,
@@ -112248,11 +111760,6 @@
                 "name": "Resistance",
                 "type": "Resistance",
                 "value": "7"
-            },
-            {
-                "name": "Heightened Awareness",
-                "type": "Insight",
-                "value": "5"
             }
         ],
         "crafting": [
@@ -112273,11 +111780,6 @@
                 "name": "Resistance",
                 "type": "Resistance",
                 "value": "7"
-            },
-            {
-                "name": "Heightened Awareness",
-                "type": "Insight",
-                "value": "6"
             }
         ],
         "crafting": [
@@ -112298,11 +111800,6 @@
                 "name": "Resistance",
                 "type": "Resistance",
                 "value": "8"
-            },
-            {
-                "name": "Heightened Awareness",
-                "type": "Insight",
-                "value": "6"
             }
         ],
         "crafting": [
@@ -115517,11 +115014,6 @@
                 "value": "7"
             },
             {
-                "name": "Melee Alacrity",
-                "type": "Enhancement",
-                "value": "10"
-            },
-            {
                 "name": "Hide",
                 "type": "Competence",
                 "value": "15"
@@ -116288,11 +115780,6 @@
                 "name": "Spell Penetration",
                 "type": "Insight",
                 "value": "4"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "10"
             },
             {
                 "name": "Armor Class",
@@ -121853,11 +121340,6 @@
     {
         "affixes": [
             {
-                "name": "Feat: Mobility",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Armor Class",
                 "type": "Armor",
                 "value": "13"
@@ -122801,11 +122283,6 @@
                 "name": "False Life",
                 "type": "Insight",
                 "value": "24"
-            },
-            {
-                "name": "Lifesealed",
-                "type": "Enhancement",
-                "value": "34"
             }
         ],
         "crafting": [
@@ -126444,11 +125921,6 @@
                 "name": "Hallowed",
                 "type": "Enhancement",
                 "value": "13"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "10"
             }
         ],
         "crafting": [
@@ -127669,11 +127141,6 @@
                 "name": "Legendary Ice Barrier",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Lifesealed",
-                "type": "Enhancement",
-                "value": "34"
             }
         ],
         "crafting": [
@@ -131005,11 +130472,6 @@
                 "name": "False Life",
                 "type": "Vitality",
                 "value": "44"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "10"
             }
         ],
         "crafting": [
@@ -134380,11 +133842,6 @@
     {
         "affixes": [
             {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "10"
-            },
-            {
                 "name": "Spell Penetration",
                 "type": "Insight",
                 "value": "4"
@@ -134679,11 +134136,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+16"
-            },
-            {
-                "name": "Lifesealed",
-                "type": "Enhancement",
-                "value": "40"
             },
             {
                 "name": "Improved Demonic Shield",
@@ -135840,11 +135292,6 @@
                 "name": "Armor Class",
                 "type": "Natural",
                 "value": "15"
-            },
-            {
-                "name": "Lifesealed",
-                "type": "Enhancement",
-                "value": "38"
             }
         ],
         "crafting": [
@@ -136478,11 +135925,6 @@
                 "name": "Wizardry",
                 "type": "Enhancement",
                 "value": "291"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "10"
             },
             {
                 "name": "Universal Spell Power",
@@ -137139,11 +136581,6 @@
                 "value": "+15"
             },
             {
-                "name": "Feat: Mobility",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Balance",
                 "type": "Competence",
                 "value": "21"
@@ -137177,11 +136614,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Feat: Mobility",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Balance",
@@ -147080,11 +146512,6 @@
                 "value": "54"
             },
             {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "10"
-            },
-            {
                 "name": "Mystic Diversion",
                 "type": "Enhancement",
                 "value": "23"
@@ -147332,11 +146759,6 @@
                 "name": "Spot",
                 "type": "Competence",
                 "value": "20"
-            },
-            {
-                "name": "Heightened Awareness",
-                "type": "Insight",
-                "value": "6"
             },
             {
                 "name": "True Seeing",
@@ -147782,11 +147204,6 @@
                 "name": "Bloodrage",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Lifesealed",
-                "type": "Enhancement",
-                "value": "37"
             },
             {
                 "name": "Ghostly",
@@ -149166,11 +148583,6 @@
                 "name": "Spell Focus Mastery",
                 "type": "Insight",
                 "value": "4"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "10"
             }
         ],
         "crafting": [
@@ -153150,11 +152562,6 @@
                 "value": "13"
             },
             {
-                "name": "Lifesealed",
-                "type": "Enhancement",
-                "value": "40"
-            },
-            {
                 "name": "Magical Sheltering",
                 "type": "Enhancement",
                 "value": "41"
@@ -153694,11 +153101,6 @@
                 "name": "Force Absorption",
                 "type": "Enhancement",
                 "value": "16"
-            },
-            {
-                "name": "Lifesealed",
-                "type": "Enhancement",
-                "value": "36"
             },
             {
                 "name": "Will Save",
@@ -158127,11 +157529,6 @@
                 "value": "13"
             },
             {
-                "name": "Melee Alacrity",
-                "type": "Enhancement",
-                "value": "15"
-            },
-            {
                 "name": "Seeker",
                 "type": "Insight",
                 "value": "6"
@@ -158175,11 +157572,6 @@
                 "name": "Armor Class",
                 "type": "Primal Natural",
                 "value": "16"
-            },
-            {
-                "name": "Lifesealed",
-                "type": "Enhancement",
-                "value": "40"
             },
             {
                 "name": "Undying",
@@ -162491,11 +161883,6 @@
                 "value": "9"
             },
             {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "10"
-            },
-            {
                 "name": "Efficient Metamagic - Embolden",
                 "type": "Enhancement",
                 "value": "2"
@@ -162941,11 +162328,6 @@
                 "name": "Aligned",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Melee Alacrity",
-                "type": "Enhancement",
-                "value": "15"
             },
             {
                 "name": "Human Bane",
@@ -163556,11 +162938,6 @@
                 "name": "Potency",
                 "type": "Quality",
                 "value": "15"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "10"
             }
         ],
         "crafting": [
@@ -163926,11 +163303,6 @@
                 "name": "Cold Lore",
                 "type": "Equipment",
                 "value": "21"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "10"
             }
         ],
         "crafting": [
@@ -163965,11 +163337,6 @@
                 "name": "Fire Lore",
                 "type": "Equipment",
                 "value": "21"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "10"
             }
         ],
         "crafting": [
@@ -165869,11 +165236,6 @@
                 "value": "6"
             },
             {
-                "name": "Melee Alacrity",
-                "type": "Enhancement",
-                "value": "15"
-            },
-            {
                 "name": "Action Boost Charges",
                 "type": "Enhancement",
                 "value": "3"
@@ -166455,11 +165817,6 @@
                 "name": "Roar",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Heightened Awareness",
-                "type": "Insight",
-                "value": "6"
             },
             {
                 "name": "Superior Nimbleness",
@@ -167999,11 +167356,6 @@
                 "name": "Command",
                 "type": "Competence",
                 "value": "2"
-            },
-            {
-                "name": "Melee Alacrity",
-                "type": "Enhancement",
-                "value": "15"
             }
         ],
         "crafting": [
@@ -168170,11 +167522,6 @@
                 "name": "Efficient Metamagic - Empower",
                 "type": "Enhancement",
                 "value": "2"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "10"
             }
         ],
         "crafting": [
@@ -170140,11 +169487,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Lifesealed",
-                "type": "Enhancement",
-                "value": "35"
-            },
             {
                 "name": "Hallowed",
                 "type": "Enhancement",
@@ -175754,11 +175096,6 @@
                 "name": "Wizardry",
                 "type": "Enhancement",
                 "value": "286"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "10"
             }
         ],
         "crafting": [
@@ -177124,11 +176461,6 @@
     {
         "affixes": [
             {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "10"
-            },
-            {
                 "name": "Mystic Diversion",
                 "type": "Enhancement",
                 "value": "23"
@@ -177627,11 +176959,6 @@
                 "name": "Ghostly",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Lifesealed",
-                "type": "Enhancement",
-                "value": "36"
             }
         ],
         "crafting": [
@@ -177672,11 +176999,6 @@
                 "name": "Ghostly",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Lifesealed",
-                "type": "Enhancement",
-                "value": "39"
             }
         ],
         "crafting": [
@@ -178592,11 +177914,6 @@
                 "name": "Spell Focus Mastery",
                 "type": "Insight",
                 "value": "4"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "10"
             }
         ],
         "crafting": [
@@ -179977,11 +179294,6 @@
             },
             {
                 "name": "Anthem",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Feat: Mobility",
                 "type": "Bool",
                 "value": 1
             }
@@ -183564,11 +182876,6 @@
     {
         "affixes": [
             {
-                "name": "Melee Alacrity",
-                "type": "Enhancement",
-                "value": "15"
-            },
-            {
                 "name": "Deception",
                 "type": "Insight",
                 "value": "5"
@@ -183964,11 +183271,6 @@
                 "name": "Spell Penetration",
                 "type": "Equipment",
                 "value": "9"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "10"
             },
             {
                 "name": "Wizardry",
@@ -184975,11 +184277,6 @@
                 "name": "Resistance",
                 "type": "Quality",
                 "value": "2"
-            },
-            {
-                "name": "Lifesealed",
-                "type": "Enhancement",
-                "value": "36"
             }
         ],
         "crafting": [
@@ -185108,11 +184405,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "10"
-            },
             {
                 "name": "Potency",
                 "type": "Insight",
@@ -187794,11 +187086,6 @@
                 "value": 1
             },
             {
-                "name": "Heightened Awareness",
-                "type": "Insight",
-                "value": "6"
-            },
-            {
                 "name": "Listen",
                 "type": "Competence",
                 "value": "20"
@@ -188078,11 +187365,6 @@
                 "name": "Reflex Save",
                 "type": "Quality",
                 "value": "3"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "10"
             }
         ],
         "crafting": [
@@ -191009,11 +190291,6 @@
                 "value": "7"
             },
             {
-                "name": "Lifesealed",
-                "type": "Enhancement",
-                "value": "22"
-            },
-            {
                 "name": "Undying",
                 "type": "Enhancement",
                 "value": "85"
@@ -191633,11 +190910,6 @@
                 "name": "Constitution",
                 "type": "Enhancement",
                 "value": "6"
-            },
-            {
-                "name": "Heightened Awareness",
-                "type": "Insight",
-                "value": "1"
             }
         ],
         "ml": 18,
@@ -198331,11 +197603,6 @@
                 "value": "4"
             },
             {
-                "name": "Lifesealed",
-                "type": "Enhancement",
-                "value": "17"
-            },
-            {
                 "name": "False Life",
                 "type": "Vitality",
                 "value": "13"
@@ -200231,11 +199498,6 @@
                 "value": 1
             },
             {
-                "name": "Melee Alacrity",
-                "type": "Enhancement",
-                "value": "10"
-            },
-            {
                 "name": "Speed",
                 "type": "Enhancement",
                 "value": "15"
@@ -200683,11 +199945,6 @@
                 "name": "Ki",
                 "type": "Untyped",
                 "value": "1"
-            },
-            {
-                "name": "Reinforced Fists",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Concentration",
@@ -205194,11 +204451,6 @@
     {
         "affixes": [
             {
-                "name": "Lifesealed",
-                "type": "Enhancement",
-                "value": "28"
-            },
-            {
                 "name": "Constitution",
                 "type": "Enhancement",
                 "value": "10"
@@ -205643,11 +204895,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+7"
-            },
-            {
-                "name": "Ranged Alacrity",
-                "type": "Enhancement",
-                "value": "20"
             },
             {
                 "name": "Hemorrhaging",
@@ -209782,11 +209029,6 @@
                 "value": 1
             },
             {
-                "name": "Melee Alacrity",
-                "type": "Enhancement",
-                "value": "5"
-            },
-            {
                 "name": "Human Bane",
                 "type": "Bool",
                 "value": 1
@@ -209887,11 +209129,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Heightened Awareness",
-                "type": "Insight",
-                "value": "4"
-            },
             {
                 "name": "Resistance +2 (Reflex)",
                 "type": "Bool",
@@ -210263,11 +209500,6 @@
             },
             {
                 "name": "Mithral",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Feat: Mobility",
                 "type": "Bool",
                 "value": 1
             },
@@ -212029,11 +211261,6 @@
                 "value": "15"
             },
             {
-                "name": "Feat: Mobility",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Curse Absorption clicky",
                 "type": "Bool",
                 "value": 1
@@ -212091,11 +211318,6 @@
                 "name": "Potency",
                 "type": "Quality",
                 "value": "8"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "5"
             }
         ],
         "crafting": [
@@ -212580,11 +211802,6 @@
                 "name": "Deadly",
                 "type": "Competence",
                 "value": "8"
-            },
-            {
-                "name": "Melee Alacrity",
-                "type": "Enhancement",
-                "value": "15"
             }
         ],
         "crafting": [
@@ -212867,11 +212084,6 @@
                 "name": "Cold Lore",
                 "type": "Equipment",
                 "value": "14"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "5"
             }
         ],
         "crafting": [
@@ -212906,11 +212118,6 @@
                 "name": "Fire Lore",
                 "type": "Equipment",
                 "value": "14"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "5"
             }
         ],
         "crafting": [
@@ -213306,11 +212513,6 @@
     {
         "affixes": [
             {
-                "name": "Reinforced Fists",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Deadly",
                 "type": "Competence",
                 "value": "5"
@@ -213657,11 +212859,6 @@
                 "name": "Charisma",
                 "type": "Quality",
                 "value": "3"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "10"
             },
             {
                 "name": "Universal Spell Power",
@@ -215713,11 +214910,6 @@
                 "value": "+7"
             },
             {
-                "name": "Ranged Alacrity",
-                "type": "Enhancement",
-                "value": "20"
-            },
-            {
                 "name": "Shrieking",
                 "type": "Bool",
                 "value": 1
@@ -215749,11 +214941,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+7"
-            },
-            {
-                "name": "Ranged Alacrity",
-                "type": "Enhancement",
-                "value": "20"
             },
             {
                 "name": "Shrieking",
@@ -217146,11 +216333,6 @@
                 "value": "2"
             },
             {
-                "name": "Melee Alacrity",
-                "type": "Enhancement",
-                "value": "6"
-            },
-            {
                 "name": "Action Boost Charges",
                 "type": "Enhancement",
                 "value": "1"
@@ -217988,11 +217170,6 @@
     {
         "affixes": [
             {
-                "name": "Reinforced Fists",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Incite",
                 "type": "Enhancement",
                 "value": "20"
@@ -218014,11 +217191,6 @@
     {
         "affixes": [
             {
-                "name": "Reinforced Fists",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Incite",
                 "type": "Enhancement",
                 "value": "20"
@@ -218039,11 +217211,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Reinforced Fists",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Incite",
                 "type": "Enhancement",
@@ -218067,11 +217234,6 @@
     {
         "affixes": [
             {
-                "name": "Reinforced Fists",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Incite",
                 "type": "Enhancement",
                 "value": "30"
@@ -218094,11 +217256,6 @@
     {
         "affixes": [
             {
-                "name": "Reinforced Fists",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Incite",
                 "type": "Enhancement",
                 "value": "30"
@@ -218120,11 +217277,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Reinforced Fists",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Incite",
                 "type": "Enhancement",
@@ -219064,11 +218216,6 @@
                 "name": "Speed",
                 "type": "Enhancement",
                 "value": "25"
-            },
-            {
-                "name": "Melee Alacrity",
-                "type": "Enhancement",
-                "value": "10"
             }
         ],
         "crafting": [
@@ -219109,13 +218256,7 @@
         "url": "/page/Item:Quilted_Cape"
     },
     {
-        "affixes": [
-            {
-                "name": "Ranged Alacrity",
-                "type": "Enhancement",
-                "value": "10"
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "Upgradeable Item"
         ],
@@ -220074,11 +219215,6 @@
                 "value": "3"
             },
             {
-                "name": "Heightened Awareness",
-                "type": "Insight",
-                "value": "3"
-            },
-            {
                 "name": "Greater Nimbleness",
                 "type": "Bool",
                 "value": 1
@@ -220721,11 +219857,6 @@
                 "name": "Constitution",
                 "type": "Enhancement",
                 "value": "6"
-            },
-            {
-                "name": "Reinforced Fists",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 15,
@@ -220739,11 +219870,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Melee Alacrity",
-                "type": "Enhancement",
-                "value": "10"
-            },
             {
                 "name": "Physical Sheltering",
                 "type": "Quality",
@@ -223797,11 +222923,6 @@
                 "name": "Command",
                 "type": "Competence",
                 "value": "2"
-            },
-            {
-                "name": "Melee Alacrity",
-                "type": "Enhancement",
-                "value": "10"
             }
         ],
         "crafting": [
@@ -230060,11 +229181,6 @@
                 "name": "Lesser Human Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Ranged Alacrity",
-                "type": "Enhancement",
-                "value": "10"
             }
         ],
         "crafting": [
@@ -230090,11 +229206,6 @@
                 "name": "Lesser Human Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Ranged Alacrity",
-                "type": "Enhancement",
-                "value": "10"
             }
         ],
         "crafting": [
@@ -232336,11 +231447,6 @@
                 "name": "Impact",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Reinforced Fists",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -232392,11 +231498,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Melee Alacrity",
-                "type": "Enhancement",
-                "value": "10"
-            },
             {
                 "name": "Physical Sheltering",
                 "type": "Quality",
@@ -240239,11 +239340,6 @@
     {
         "affixes": [
             {
-                "name": "Lifesealed",
-                "type": "Enhancement",
-                "value": "34"
-            },
-            {
                 "name": "Ranged Power",
                 "type": "Enhancement",
                 "value": "6"
@@ -240746,11 +239842,6 @@
                 "name": "Wizardry",
                 "type": "Enhancement",
                 "value": "162"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "5"
             }
         ],
         "crafting": [
@@ -244371,11 +243462,6 @@
     {
         "affixes": [
             {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "5"
-            },
-            {
                 "name": "Mystic Diversion",
                 "type": "Enhancement",
                 "value": "8"
@@ -247134,11 +246220,6 @@
                 "name": "Ghostly",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Lifesealed",
-                "type": "Enhancement",
-                "value": "21"
             }
         ],
         "crafting": [
@@ -247179,11 +246260,6 @@
                 "name": "Ghostly",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Lifesealed",
-                "type": "Enhancement",
-                "value": "24"
             }
         ],
         "crafting": [
@@ -247219,11 +246295,6 @@
                 "name": "Ghostbane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Lifesealed",
-                "type": "Enhancement",
-                "value": "15"
             }
         ],
         "crafting": [
@@ -247259,11 +246330,6 @@
                 "name": "Ghostbane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Lifesealed",
-                "type": "Enhancement",
-                "value": "18"
             }
         ],
         "crafting": [
@@ -247570,11 +246636,6 @@
                 "name": "Ki",
                 "type": "Untyped",
                 "value": "1"
-            },
-            {
-                "name": "Reinforced Fists",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Concentration",
@@ -249906,11 +248967,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Ranged Alacrity",
-                "type": "Enhancement",
-                "value": "20"
             }
         ],
         "crafting": [
@@ -250114,11 +249170,6 @@
                 "name": "Spell Focus Mastery",
                 "type": "Insight",
                 "value": "1"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "5"
             }
         ],
         "crafting": [
@@ -251378,11 +250429,6 @@
                 "name": "Armor Class",
                 "type": "Natural",
                 "value": "14"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "10"
             }
         ],
         "artifact": true,
@@ -252307,11 +251353,6 @@
                 "name": "Speed",
                 "type": "Enhancement",
                 "value": "30"
-            },
-            {
-                "name": "Feat: Mobility",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -252338,11 +251379,6 @@
                 "name": "Speed",
                 "type": "Enhancement",
                 "value": "30"
-            },
-            {
-                "name": "Feat: Mobility",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -252369,11 +251405,6 @@
                 "name": "Speed",
                 "type": "Enhancement",
                 "value": "30"
-            },
-            {
-                "name": "Feat: Mobility",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -254268,11 +253299,6 @@
                 "name": "Anthem",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Feat: Mobility",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -256032,11 +255058,6 @@
                 "name": "Spikes",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Melee Alacrity",
-                "type": "Enhancement",
-                "value": "10"
             }
         ],
         "crafting": [
@@ -256305,11 +255326,6 @@
                 "name": "Curse of Repulsiveness",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Melee Alacrity",
-                "type": "Enhancement",
-                "value": "10"
             },
             {
                 "name": "Tchurvul's Touch",
@@ -257316,11 +256332,6 @@
                 "value": 1
             },
             {
-                "name": "Ranged Alacrity",
-                "type": "Enhancement",
-                "value": "20"
-            },
-            {
                 "name": "Planar Searing",
                 "type": "Bool",
                 "value": 1
@@ -257364,11 +256375,6 @@
                 "name": "Cursed Maelstrom",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Ranged Alacrity",
-                "type": "Enhancement",
-                "value": "20"
             },
             {
                 "name": "Planar Searing",
@@ -257505,11 +256511,6 @@
                 "name": "Radiance",
                 "type": "Equipment",
                 "value": "66"
-            },
-            {
-                "name": "Lifesealed",
-                "type": "Enhancement",
-                "value": "18"
             },
             {
                 "name": "Ghostly",
@@ -258935,11 +257936,6 @@
                 "value": 1
             },
             {
-                "name": "Melee Alacrity",
-                "type": "Enhancement",
-                "value": "15"
-            },
-            {
                 "name": "Deception",
                 "type": "Enhancement",
                 "value": "11"
@@ -259551,11 +258547,6 @@
     {
         "affixes": [
             {
-                "name": "Lifesealed",
-                "type": "Enhancement",
-                "value": "28"
-            },
-            {
                 "name": "Curse Resistance",
                 "type": "Enhancement",
                 "value": "8"
@@ -259922,11 +258913,6 @@
                 "name": "Radiance",
                 "type": "Equipment",
                 "value": "115"
-            },
-            {
-                "name": "Lifesealed",
-                "type": "Enhancement",
-                "value": "28"
             },
             {
                 "name": "Ghostly",
@@ -270093,11 +269079,6 @@
                 "value": "2"
             },
             {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "5"
-            },
-            {
                 "name": "Wizardry",
                 "type": "Enhancement",
                 "value": "63"
@@ -272128,11 +271109,6 @@
                 "name": "Resistance",
                 "type": "Quality",
                 "value": "1"
-            },
-            {
-                "name": "Lifesealed",
-                "type": "Enhancement",
-                "value": "26"
             }
         ],
         "crafting": [
@@ -272257,11 +271233,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "10"
-            },
             {
                 "name": "Potency",
                 "type": "Insight",
@@ -273774,11 +272745,6 @@
                 "name": "Ki",
                 "type": "Untyped",
                 "value": "1"
-            },
-            {
-                "name": "Reinforced Fists",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Way of the Sun Soul",
@@ -275719,11 +274685,6 @@
                 "value": "+5"
             },
             {
-                "name": "Heightened Awareness",
-                "type": "Insight",
-                "value": "4"
-            },
-            {
                 "name": "Improved Cursespewing",
                 "type": "Bool",
                 "value": 1
@@ -275968,11 +274929,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Reinforced Fists",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Ki",
@@ -276235,11 +275191,6 @@
                 "name": "Deception",
                 "type": "Insight",
                 "value": "1"
-            },
-            {
-                "name": "Heightened Awareness",
-                "type": "Insight",
-                "value": "3"
             }
         ],
         "ml": 16,
@@ -276278,11 +275229,6 @@
                 "name": "Deception",
                 "type": "Insight",
                 "value": "1"
-            },
-            {
-                "name": "Heightened Awareness",
-                "type": "Insight",
-                "value": "3"
             }
         ],
         "ml": 17,
@@ -276321,11 +275267,6 @@
                 "name": "Deception",
                 "type": "Insight",
                 "value": "2"
-            },
-            {
-                "name": "Heightened Awareness",
-                "type": "Insight",
-                "value": "4"
             }
         ],
         "ml": 18,
@@ -276364,11 +275305,6 @@
                 "name": "Deception",
                 "type": "Insight",
                 "value": "3"
-            },
-            {
-                "name": "Heightened Awareness",
-                "type": "Insight",
-                "value": "4"
             }
         ],
         "ml": 23,
@@ -276407,11 +275343,6 @@
                 "name": "Deception",
                 "type": "Insight",
                 "value": "4"
-            },
-            {
-                "name": "Heightened Awareness",
-                "type": "Insight",
-                "value": "4"
             }
         ],
         "ml": 24,
@@ -276448,11 +275379,6 @@
             },
             {
                 "name": "Deception",
-                "type": "Insight",
-                "value": "5"
-            },
-            {
-                "name": "Heightened Awareness",
                 "type": "Insight",
                 "value": "5"
             }
@@ -277973,11 +276899,6 @@
                 "value": 1
             },
             {
-                "name": "Heightened Awareness",
-                "type": "Insight",
-                "value": "2"
-            },
-            {
                 "name": "Listen",
                 "type": "Competence",
                 "value": "13"
@@ -278669,11 +277590,6 @@
                 "name": "Reflex Save",
                 "type": "Quality",
                 "value": "2"
-            },
-            {
-                "name": "Magical Efficiency",
-                "type": "Enhancement",
-                "value": "5"
             }
         ],
         "crafting": [
