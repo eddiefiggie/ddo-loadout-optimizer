@@ -11619,11 +11619,6 @@
                 "value": 1
             },
             {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Resistance",
                 "type": "Resistance",
                 "value": "2"
@@ -11647,11 +11642,6 @@
             },
             {
                 "name": "Life Shield",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Immunity to Fear",
                 "type": "Bool",
                 "value": 1
             },
@@ -12331,11 +12321,6 @@
             },
             {
                 "name": "Impactful",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Metalline",
                 "type": "Bool",
                 "value": 1
             },
@@ -16336,11 +16321,6 @@
                 "value": 1
             },
             {
-                "name": "Metalline",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Smashing",
                 "type": "Bool",
                 "value": 1
@@ -20296,11 +20276,6 @@
                 "name": "Fire Spell Power",
                 "type": "Equipment",
                 "value": "94"
-            },
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -25232,11 +25207,6 @@
                 "value": "104"
             },
             {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Dexterity",
                 "type": "Quality",
                 "value": "2"
@@ -27937,11 +27907,6 @@
                 "value": "7"
             },
             {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Universal Spell Lore",
                 "type": "Exceptional",
                 "value": "3"
@@ -30576,11 +30541,6 @@
                 "value": "5"
             },
             {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Proof Against Poison",
                 "type": "Enhancement",
                 "value": "6"
@@ -31280,11 +31240,6 @@
                 "name": "Healing Amplification",
                 "type": "Competence",
                 "value": "32"
-            },
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -31349,11 +31304,6 @@
                 "name": "False Life",
                 "type": "Vitality",
                 "value": "21"
-            },
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -31380,11 +31330,6 @@
                 "name": "False Life",
                 "type": "Vitality",
                 "value": "27"
-            },
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -31411,11 +31356,6 @@
                 "name": "False Life",
                 "type": "Vitality",
                 "value": "32"
-            },
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -31443,11 +31383,6 @@
                 "name": "False Life",
                 "type": "Vitality",
                 "value": "37"
-            },
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -31475,11 +31410,6 @@
                 "name": "False Life",
                 "type": "Vitality",
                 "value": "43"
-            },
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -31507,11 +31437,6 @@
                 "name": "False Life",
                 "type": "Vitality",
                 "value": "48"
-            },
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -31539,11 +31464,6 @@
                 "name": "False Life",
                 "type": "Vitality",
                 "value": "53"
-            },
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -31571,11 +31491,6 @@
                 "name": "False Life",
                 "type": "Vitality",
                 "value": "11"
-            },
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -31602,11 +31517,6 @@
                 "name": "False Life",
                 "type": "Vitality",
                 "value": "16"
-            },
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -38642,11 +38552,6 @@
                 "value": 1
             },
             {
-                "name": "Metalline",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Smashing",
                 "type": "Bool",
                 "value": 1
@@ -40168,11 +40073,6 @@
             },
             {
                 "name": "Bludgeoning",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Metalline",
                 "type": "Bool",
                 "value": 1
             },
@@ -42673,11 +42573,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Wisdom",
                 "type": "Insight",
@@ -45754,11 +45649,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+3"
-            },
-            {
-                "name": "Metalline",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Pure Good",
@@ -59041,11 +58931,6 @@
                 "value": 1
             },
             {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Resistance",
                 "type": "Resistance",
                 "value": "2"
@@ -59069,11 +58954,6 @@
             },
             {
                 "name": "Life Shield",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Immunity to Fear",
                 "type": "Bool",
                 "value": 1
             },
@@ -59780,11 +59660,6 @@
                 "value": 1
             },
             {
-                "name": "Metalline",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Righteous",
                 "type": "Bool",
                 "value": 1
@@ -59916,11 +59791,6 @@
                 "name": "Sheltering",
                 "type": "Enhancement",
                 "value": "30"
-            },
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Magical Sheltering",
@@ -60809,11 +60679,6 @@
             },
             {
                 "name": "Bludgeoning",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Metalline",
                 "type": "Bool",
                 "value": 1
             },
@@ -64252,11 +64117,6 @@
                 "value": 1
             },
             {
-                "name": "Metalline",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Smashing",
                 "type": "Bool",
                 "value": 1
@@ -64582,11 +64442,6 @@
             },
             {
                 "name": "Bludgeoning",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Metalline",
                 "type": "Bool",
                 "value": 1
             },
@@ -66505,11 +66360,6 @@
                 "value": "2"
             },
             {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Strength",
                 "type": "Enhancement",
                 "value": "11"
@@ -68321,11 +68171,6 @@
                 "value": 1
             },
             {
-                "name": "Metalline",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Gashing",
                 "type": "Bool",
                 "value": 1
@@ -69943,11 +69788,6 @@
                 "name": "Command",
                 "type": "Insight",
                 "value": "5"
-            },
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -71346,11 +71186,6 @@
                 "value": "15"
             },
             {
-                "name": "Metalline",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Improved Banishing",
                 "type": "Bool",
                 "value": 1
@@ -71389,11 +71224,6 @@
                 "name": "Proof Against Disease",
                 "type": "Enhancement",
                 "value": "6"
-            },
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Greater Disease Guard",
@@ -71461,11 +71291,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Roar",
                 "type": "Bool",
@@ -72124,11 +71949,6 @@
                 "value": "11"
             },
             {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Tendon Slice",
                 "type": "Untyped",
                 "value": "9"
@@ -72718,11 +72538,6 @@
                 "name": "Physical Sheltering",
                 "type": "Enhancement",
                 "value": "24"
-            },
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Fearsome",
@@ -74802,11 +74617,6 @@
                 "name": "Proof Against Poison",
                 "type": "Enhancement",
                 "value": "8"
-            },
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Blindness Immunity",
@@ -84376,11 +84186,6 @@
                 "value": 1
             },
             {
-                "name": "Metalline",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Gashing",
                 "type": "Bool",
                 "value": 1
@@ -85790,11 +85595,6 @@
                 "name": "Improved Deception",
                 "type": "Enhancement",
                 "value": "5"
-            },
-            {
-                "name": "Metalline",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Returning",
@@ -92722,11 +92522,6 @@
                 "name": "Flamescale",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Metalline",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -92820,11 +92615,6 @@
                 "value": 1
             },
             {
-                "name": "Metalline",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Aligned",
                 "type": "Bool",
                 "value": 1
@@ -92849,11 +92639,6 @@
             },
             {
                 "name": "Bleed",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Metalline",
                 "type": "Bool",
                 "value": 1
             },
@@ -92886,11 +92671,6 @@
                 "value": 1
             },
             {
-                "name": "Metalline",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Aligned",
                 "type": "Bool",
                 "value": 1
@@ -92915,11 +92695,6 @@
             },
             {
                 "name": "Hemorrhaging",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Metalline",
                 "type": "Bool",
                 "value": 1
             },
@@ -92952,11 +92727,6 @@
                 "value": 1
             },
             {
-                "name": "Metalline",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Aligned",
                 "type": "Bool",
                 "value": 1
@@ -92981,11 +92751,6 @@
             },
             {
                 "name": "Phlebotomizing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Metalline",
                 "type": "Bool",
                 "value": 1
             },
@@ -95806,11 +95571,6 @@
         "affixes": [
             {
                 "name": "Wind Through The Trees",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Immunity to Fear",
                 "type": "Bool",
                 "value": 1
             }
@@ -101680,11 +101440,6 @@
                 "name": "Break Enchantment clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 12,
@@ -101708,11 +101463,6 @@
                 "name": "Hemorrhaging",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 12,
@@ -101734,11 +101484,6 @@
             },
             {
                 "name": "Hemorrhaging",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Immunity to Fear",
                 "type": "Bool",
                 "value": 1
             }
@@ -101767,11 +101512,6 @@
                 "name": "Hemorrhaging",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -101796,11 +101536,6 @@
             },
             {
                 "name": "Hemorrhaging",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Immunity to Fear",
                 "type": "Bool",
                 "value": 1
             }
@@ -101828,11 +101563,6 @@
                 "name": "Hemorrhaging",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -101857,11 +101587,6 @@
             },
             {
                 "name": "Phlebotomizing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Immunity to Fear",
                 "type": "Bool",
                 "value": 1
             }
@@ -107995,11 +107720,6 @@
                 "name": "Spell Resistance",
                 "type": "Enhancement",
                 "value": "22"
-            },
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -108572,11 +108292,6 @@
                 "name": "Command",
                 "type": "Insight",
                 "value": "4"
-            },
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 9,
@@ -109412,11 +109127,6 @@
         "affixes": [
             {
                 "name": "Shadow Walk clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Immunity to Fear",
                 "type": "Bool",
                 "value": 1
             },
@@ -120012,11 +119722,6 @@
                 "value": 1
             },
             {
-                "name": "Metalline",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Righteous",
                 "type": "Bool",
                 "value": 1
@@ -121814,11 +121519,6 @@
             },
             {
                 "name": "Impactful",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Metalline",
                 "type": "Bool",
                 "value": 1
             },
@@ -125469,11 +125169,6 @@
                 "name": "Fire Spell Power",
                 "type": "Equipment",
                 "value": "142"
-            },
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -127722,11 +127417,6 @@
                 "value": "153"
             },
             {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Dexterity",
                 "type": "Quality",
                 "value": "3"
@@ -129825,11 +129515,6 @@
                 "value": "11"
             },
             {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Universal Spell Lore",
                 "type": "Exceptional",
                 "value": "5"
@@ -130376,11 +130061,6 @@
                 "value": "15"
             },
             {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Proof Against Poison",
                 "type": "Enhancement",
                 "value": "12"
@@ -130617,11 +130297,6 @@
                 "name": "Healing Amplification",
                 "type": "Competence",
                 "value": "56"
-            },
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -135276,11 +134951,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Wisdom",
                 "type": "Insight",
@@ -149685,11 +149355,6 @@
                 "name": "Wind Through The Trees",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -156046,11 +155711,6 @@
                 "name": "Command",
                 "type": "Insight",
                 "value": "7"
-            },
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -156395,11 +156055,6 @@
         "affixes": [
             {
                 "name": "Shadow Walk clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Immunity to Fear",
                 "type": "Bool",
                 "value": 1
             },
@@ -156927,11 +156582,6 @@
                 "name": "Magical Sheltering",
                 "type": "Quality",
                 "value": "8"
-            },
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -158044,11 +157694,6 @@
                 "name": "Magical Sheltering",
                 "type": "Quality",
                 "value": "8"
-            },
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -161299,11 +160944,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Roar",
                 "type": "Bool",
@@ -165426,11 +165066,6 @@
                 "value": "34"
             },
             {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fearsome",
                 "type": "Bool",
                 "value": 1
@@ -169259,11 +168894,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Metalline",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Aligned",
@@ -183525,11 +183155,6 @@
                 "value": "142"
             },
             {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fire Resistance",
                 "type": "Enhancement",
                 "value": "50"
@@ -185357,11 +184982,6 @@
                 "value": 1
             },
             {
-                "name": "Metalline",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Keen",
                 "type": "Bool",
                 "value": 1
@@ -186488,11 +186108,6 @@
                 "value": "25"
             },
             {
-                "name": "Metalline",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Proficiency: Greatclub",
                 "type": "Bool",
                 "value": 1
@@ -186562,11 +186177,6 @@
             },
             {
                 "name": "Aligned",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Metalline",
                 "type": "Bool",
                 "value": 1
             }
@@ -188975,11 +188585,6 @@
                 "name": "Spell Resistance",
                 "type": "Enhancement",
                 "value": "41"
-            },
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -190223,11 +189828,6 @@
             },
             {
                 "name": "Poisonous",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Metalline",
                 "type": "Bool",
                 "value": 1
             },
@@ -194047,11 +193647,6 @@
                 "value": "8"
             },
             {
-                "name": "Metalline",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Flametouched Iron",
                 "type": "Bool",
                 "value": 1
@@ -194470,11 +194065,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Roar",
                 "type": "Bool",
@@ -202612,11 +202202,6 @@
                 "value": "4"
             },
             {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Tendon Slice",
                 "type": "Untyped",
                 "value": "3"
@@ -208179,11 +207764,6 @@
                 "name": "Negative Energy Absorption",
                 "type": "Enhancement",
                 "value": "20"
-            },
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Fearsome",
@@ -221416,11 +220996,6 @@
                 "value": "+2"
             },
             {
-                "name": "Metalline",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Aligned",
                 "type": "Bool",
                 "value": 1
@@ -225404,11 +224979,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Will Save",
                 "type": "Penalty",
@@ -237717,11 +237287,6 @@
                 "name": "Vertigo",
                 "type": "Enhancement",
                 "value": "10"
-            },
-            {
-                "name": "Metalline",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -244640,11 +244205,6 @@
         "affixes": [
             {
                 "name": "Smoke Screen",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Immunity to Fear",
                 "type": "Bool",
                 "value": 1
             },
@@ -256967,11 +256527,6 @@
                 "name": "Wounding",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Metalline",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -257472,11 +257027,6 @@
                 "name": "Fire Spell Power",
                 "type": "Equipment",
                 "value": "77"
-            },
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Fire Resistance",
@@ -261264,11 +260814,6 @@
                 "value": 1
             },
             {
-                "name": "Metalline",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Keen",
                 "type": "Bool",
                 "value": 1
@@ -264281,11 +263826,6 @@
                 "value": 1
             },
             {
-                "name": "Metalline",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Spiked",
                 "type": "Bool",
                 "value": 1
@@ -267238,11 +266778,6 @@
                 "value": 1
             },
             {
-                "name": "Metalline",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Spiked",
                 "type": "Bool",
                 "value": 1
@@ -268098,11 +267633,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Metalline",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Shrieking",
@@ -271158,11 +270688,6 @@
                 "value": "13"
             },
             {
-                "name": "Metalline",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Proficiency: Greatclub",
                 "type": "Bool",
                 "value": 1
@@ -271656,11 +271181,6 @@
             },
             {
                 "name": "Aligned",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Metalline",
                 "type": "Bool",
                 "value": 1
             }
@@ -274936,11 +274456,6 @@
                 "name": "Armor-Piercing",
                 "type": "Insight",
                 "value": "10"
-            },
-            {
-                "name": "Metalline",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -276868,11 +276383,6 @@
                 "value": 1
             },
             {
-                "name": "Metalline",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Aligned",
                 "type": "Bool",
                 "value": 1
@@ -277362,11 +276872,6 @@
             },
             {
                 "name": "Holy",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Metalline",
                 "type": "Bool",
                 "value": 1
             },
@@ -278083,11 +277588,6 @@
                 "name": "Spell Resistance",
                 "type": "Enhancement",
                 "value": "25"
-            },
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -278594,11 +278094,6 @@
                 "value": "+3"
             },
             {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Flaming Burst",
                 "type": "Bool",
                 "value": 1
@@ -278628,11 +278123,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+3"
-            },
-            {
-                "name": "Immunity to Fear",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Flaming Burst",
@@ -280454,11 +279944,6 @@
             },
             {
                 "name": "Poisonous",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Metalline",
                 "type": "Bool",
                 "value": 1
             },

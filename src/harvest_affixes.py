@@ -193,20 +193,20 @@ def _fixed_weapon_effects(filenames=("fixed_weapon_effects.csv", "vile_grip.csv"
     return placements
 
 
-def _defensive_effects():
+def _fixed_item_effects(filename):
     placements = {}
-    path = os.path.join(os.path.dirname(SHARD_PATH), "defensive_effects.csv")
+    path = os.path.join(os.path.dirname(SHARD_PATH), filename)
     with open(path, encoding="utf-8", newline="") as stream:
         for row in csv.DictReader(stream):
             if not int(row["copies"]):
                 continue
             key = (row["item_path"], int(row["ml"]), row["category"], row["catalog_name"], row["slot"])
-            if row["effect"] == "Deathblock" and row["printed"] == row["ml"]:
-                grant = {"name": "Deathblock", "type": "Bool", "value": 1}
+            if row["effect"] in {"Deathblock", "Immunity to Fear", "Metalline"} and row["printed"] == row["ml"]:
+                grant = {"name": row["effect"], "type": "Bool", "value": 1}
             elif row["effect"] == "Good Luck" and row["printed"] in {"1", "2", "3", "4", "5"}:
                 grant = {"name": "Good Luck", "type": "Luck", "value": row["printed"]}
             else:
-                raise ValueError(f"Unresolved defensive effect on {key}")
+                raise ValueError(f"Unresolved fixed effect on {key}")
             placements.setdefault(key, []).append((int(row["position"]), grant))
     return placements
 
@@ -223,7 +223,8 @@ def apply(raw_items, shard: dict, switched=SWITCHED):
     stats = {"families": list(switched), "records": 0, "kept_whole": 0, "replaced": 0, "added": 0,
              "unchanged": 0, "problems": []}
     out = []
-    defensive = _defensive_effects()
+    fixed_item_layers = (_fixed_item_effects("fear_metalline.csv"),
+                         _fixed_item_effects("defensive_effects.csv"))
     tiers = _charge_tiers()
     capacities = _artifact_capacities()
     bash_placements = _shield_bashing()
@@ -239,8 +240,10 @@ def apply(raw_items, shard: dict, switched=SWITCHED):
     for it in raw_items:
         identity = (it.get("url"), it.get("ml"))
         item_key = (*identity, it.get("type"), it.get("name"))
-        placements = defensive.get((*item_key, it.get("slot")))
-        if placements:
+        for layer in fixed_item_layers:
+            placements = layer.get((*item_key, it.get("slot")))
+            if not placements:
+                continue
             affixes = list(it.get("affixes") or [])
             for pos, grant in sorted(placements, key=lambda pair: pair[0]):
                 if not 0 <= pos <= len(affixes) or any(a["name"] == grant["name"] for a in affixes):
