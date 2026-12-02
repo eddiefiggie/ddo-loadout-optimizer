@@ -204,6 +204,7 @@ def _fixed_item_effects(filename):
             if row["effect"] in {"Deathblock", "Immunity to Fear", "Metalline"} and row["printed"] == row["ml"]:
                 grant = {"name": row["effect"], "type": "Bool", "value": 1}
             elif (row["effect"], row.get("bonus_type")) in {
+                    ("Stunning", "Enhancement"), ("Armor-Piercing", "Enhancement"),
                     ("Armor-Piercing", "Insight"), ("Assassinate", "Enhancement"), ("Assassinate", "Quality")}:
                 grant = {"name": row["effect"], "type": row["bonus_type"], "value": row["printed"]}
             elif row["effect"] == "Doubleshot" and row["bonus_type"] in {"Enhancement", "Insight", "Quality", "Profane"}:
@@ -230,7 +231,8 @@ def apply(raw_items, shard: dict, switched=SWITCHED):
     stats = {"families": list(switched), "records": 0, "kept_whole": 0, "replaced": 0, "added": 0,
              "unchanged": 0, "problems": []}
     out = []
-    fixed_item_layers = (_fixed_item_effects("fixed_combat_ranks.csv"),
+    fixed_item_layers = (_fixed_item_effects("fixed_enhancement_combat.csv"),
+                         _fixed_item_effects("fixed_combat_ranks.csv"),
                          _fixed_item_effects("fixed_doubleshot.csv"),
                          _fixed_item_effects("ranked_bleeding.csv"),
                          _fixed_item_effects("fear_metalline.csv"),
@@ -257,7 +259,7 @@ def apply(raw_items, shard: dict, switched=SWITCHED):
             affixes = list(it.get("affixes") or [])
             for pos, grant in sorted(placements, key=lambda pair: pair[0]):
                 if not 0 <= pos <= len(affixes) or any(
-                        a["name"] == grant["name"] and (grant["name"] not in {"Doubleshot", "Armor-Piercing", "Assassinate"} or a["type"] == grant["type"])
+                        a["name"] == grant["name"] and (grant["name"] not in {"Doubleshot", "Armor-Piercing", "Assassinate", "Stunning"} or a["type"] == grant["type"])
                         for a in affixes):
                     raise ValueError(f"Recheck {grant['name']} placement on {it['name']}")
                 affixes.insert(pos, grant.copy())

@@ -26,3 +26,23 @@ def test_fixed_combat_rank_receipts():
             totals[effect, typ] += len(hosts)
     assert totals == {("Armor-Piercing", "Insight"): 6, ("Assassinate", "Enhancement"): 35,
                       ("Assassinate", "Quality"): 9}
+
+
+def test_ranked_enhancement_category_receipts():
+    seed = Path(harvest.SHARD_PATH).parent
+    raw = json.loads((seed / "raw/gearplanner_items.json").read_text())
+    meta = json.loads((seed / "wiki_item_meta.json").read_text())["records"]
+    counts = Counter()
+    placements = harvest._fixed_item_effects("fixed_enhancement_combat.csv")
+    with (seed / "fixed_enhancement_combat.csv").open(newline="") as stream:
+        for r in csv.DictReader(stream):
+            key = r["item_path"], int(r["ml"]), r["category"], r["catalog_name"], r["slot"]
+            hosts = [i for i in raw if (i["url"], i["ml"], i["type"], i["name"], i["slot"]) == key]
+            assert len(hosts) == int(r["copies"]) > 0
+            assert "(legacy)" not in r["item_path"] and r["bonus_type"] == "Enhancement"
+            assert meta[r["catalog_name"]]["revid"] == int(r["item_revision"])
+            grant = dict(name=r["effect"], type="Enhancement", value=r["printed"])
+            assert all(grant not in host["affixes"] for host in hosts)
+            assert (int(r["position"]), grant) in placements[key]
+            counts[r["effect"]] += len(hosts)
+    assert counts == {"Stunning": 64, "Armor-Piercing": 64}

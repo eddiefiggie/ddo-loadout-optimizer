@@ -4402,11 +4402,6 @@
                 "value": 1
             },
             {
-                "name": "Stunning",
-                "type": "Enhancement",
-                "value": "10"
-            },
-            {
                 "name": "Attuned to Heroism",
                 "type": "Bool",
                 "value": 1
@@ -6475,11 +6470,6 @@
                 "name": "Deception",
                 "type": "Sneak Attack",
                 "value": "2"
-            },
-            {
-                "name": "Armor-Piercing",
-                "type": "Enhancement",
-                "value": "10"
             }
         ],
         "crafting": [
@@ -6506,11 +6496,6 @@
                 "name": "Deception",
                 "type": "Sneak Attack",
                 "value": "2"
-            },
-            {
-                "name": "Armor-Piercing",
-                "type": "Enhancement",
-                "value": "10"
             }
         ],
         "crafting": [
@@ -6537,11 +6522,6 @@
                 "name": "Deception",
                 "type": "Sneak Attack",
                 "value": "3"
-            },
-            {
-                "name": "Armor-Piercing",
-                "type": "Enhancement",
-                "value": "10"
             }
         ],
         "crafting": [
@@ -14063,11 +14043,6 @@
                 "value": 1
             },
             {
-                "name": "Armor-Piercing",
-                "type": "Enhancement",
-                "value": "10"
-            },
-            {
                 "name": "Relentless Fury",
                 "type": "Bool",
                 "value": 1
@@ -14098,11 +14073,6 @@
                 "name": "Haste Guard",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Armor-Piercing",
-                "type": "Enhancement",
-                "value": "10"
             },
             {
                 "name": "Relentless Fury",
@@ -14137,11 +14107,6 @@
                 "value": 1
             },
             {
-                "name": "Armor-Piercing",
-                "type": "Enhancement",
-                "value": "10"
-            },
-            {
                 "name": "Relentless Fury",
                 "type": "Bool",
                 "value": 1
@@ -14174,11 +14139,6 @@
                 "value": 1
             },
             {
-                "name": "Armor-Piercing",
-                "type": "Enhancement",
-                "value": "10"
-            },
-            {
                 "name": "Relentless Fury",
                 "type": "Bool",
                 "value": 1
@@ -14204,11 +14164,6 @@
                 "name": "Haste Guard",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Armor-Piercing",
-                "type": "Enhancement",
-                "value": "10"
             },
             {
                 "name": "Relentless Fury",
@@ -19105,11 +19060,6 @@
                 "value": "2"
             },
             {
-                "name": "Stunning",
-                "type": "Enhancement",
-                "value": "6"
-            },
-            {
                 "name": "Physical Sheltering",
                 "type": "Quality",
                 "value": "3"
@@ -19519,11 +19469,6 @@
                 "name": "Blazing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Stunning",
-                "type": "Enhancement",
-                "value": "10"
             },
             {
                 "name": "Ribcracker",
@@ -20875,11 +20820,6 @@
                 "name": "Speed",
                 "type": "Enhancement",
                 "value": "30"
-            },
-            {
-                "name": "Armor-Piercing",
-                "type": "Enhancement",
-                "value": "22"
             },
             {
                 "name": "Smite Evil Charges",
@@ -26585,11 +26525,6 @@
     {
         "affixes": [
             {
-                "name": "Stunning",
-                "type": "Enhancement",
-                "value": "9"
-            },
-            {
                 "name": "Accuracy",
                 "type": "Competence",
                 "value": "12"
@@ -28081,11 +28016,6 @@
                 "value": "3"
             },
             {
-                "name": "Armor-Piercing",
-                "type": "Enhancement",
-                "value": "22"
-            },
-            {
                 "name": "Raging Strength",
                 "type": "Untyped",
                 "value": "3"
@@ -28989,11 +28919,6 @@
                 "name": "Electrifying",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Stunning",
-                "type": "Enhancement",
-                "value": "4"
             },
             {
                 "name": "Maiming",
@@ -35733,11 +35658,6 @@
     {
         "affixes": [
             {
-                "name": "Stunning",
-                "type": "Enhancement",
-                "value": "3"
-            },
-            {
                 "name": "Armor Class",
                 "type": "Deflection",
                 "value": "2"
@@ -37421,11 +37341,6 @@
                 "value": 1
             },
             {
-                "name": "Stunning",
-                "type": "Enhancement",
-                "value": "7"
-            },
-            {
                 "name": "Stone Prison",
                 "type": "Bool",
                 "value": 1
@@ -38859,11 +38774,6 @@
                 "name": "Freezing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Armor-Piercing",
-                "type": "Enhancement",
-                "value": "10"
             }
         ],
         "ml": 12,
@@ -38896,11 +38806,6 @@
                 "name": "Freezing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Armor-Piercing",
-                "type": "Enhancement",
-                "value": "12"
             }
         ],
         "ml": 16,
@@ -38933,11 +38838,6 @@
                 "name": "Freezing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Armor-Piercing",
-                "type": "Enhancement",
-                "value": "15"
             }
         ],
         "ml": 20,
@@ -38970,11 +38870,6 @@
                 "name": "Freezing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Armor-Piercing",
-                "type": "Enhancement",
-                "value": "17"
             }
         ],
         "ml": 24,
@@ -39007,11 +38902,6 @@
                 "name": "Freezing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Armor-Piercing",
-                "type": "Enhancement",
-                "value": "20"
             }
         ],
         "ml": 28,
@@ -39044,11 +38934,6 @@
                 "name": "Freezing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Armor-Piercing",
-                "type": "Enhancement",
-                "value": "22"
             }
         ],
         "ml": 32,
@@ -39081,11 +38966,6 @@
                 "name": "Freezing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Armor-Piercing",
-                "type": "Enhancement",
-                "value": "24"
             }
         ],
         "ml": 36,
@@ -39118,11 +38998,6 @@
                 "name": "Freezing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Armor-Piercing",
-                "type": "Enhancement",
-                "value": "5"
             }
         ],
         "ml": 4,
@@ -39155,11 +39030,6 @@
                 "name": "Freezing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Armor-Piercing",
-                "type": "Enhancement",
-                "value": "8"
             }
         ],
         "ml": 8,
@@ -44777,11 +44647,6 @@
                 "value": "20"
             },
             {
-                "name": "Armor-Piercing",
-                "type": "Enhancement",
-                "value": "15"
-            },
-            {
                 "name": "Impact",
                 "type": "Bool",
                 "value": 1
@@ -45607,11 +45472,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Armor-Piercing",
-                "type": "Enhancement",
-                "value": "15"
             },
             {
                 "name": "Deception",
@@ -49190,11 +49050,6 @@
                 "name": "Crippling",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Armor-Piercing",
-                "type": "Enhancement",
-                "value": "12"
             },
             {
                 "name": "Nightshade Venom",
@@ -59013,11 +58868,6 @@
                 "value": 1
             },
             {
-                "name": "Armor-Piercing",
-                "type": "Enhancement",
-                "value": "12"
-            },
-            {
                 "name": "Deadly Spider Venom",
                 "type": "Bool",
                 "value": 1
@@ -60583,11 +60433,6 @@
             },
             {
                 "name": "Vertigo",
-                "type": "Enhancement",
-                "value": "12"
-            },
-            {
-                "name": "Stunning",
                 "type": "Enhancement",
                 "value": "12"
             },
@@ -64414,11 +64259,6 @@
                 "value": "40"
             },
             {
-                "name": "Armor-Piercing",
-                "type": "Enhancement",
-                "value": "20"
-            },
-            {
                 "name": "Impact",
                 "type": "Bool",
                 "value": 1
@@ -64706,11 +64546,6 @@
                 "name": "Greater Maiming",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Armor-Piercing",
-                "type": "Enhancement",
-                "value": "20"
             },
             {
                 "name": "Deception",
@@ -65084,11 +64919,6 @@
                 "name": "Crippling",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Armor-Piercing",
-                "type": "Enhancement",
-                "value": "15"
             },
             {
                 "name": "Nightshade Venom",
@@ -66129,11 +65959,6 @@
                 "name": "Improved Paralyzing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Armor-Piercing",
-                "type": "Enhancement",
-                "value": "15"
             },
             {
                 "name": "Deadly Spider Venom",
@@ -69514,11 +69339,6 @@
                 "value": "6"
             },
             {
-                "name": "Armor-Piercing",
-                "type": "Enhancement",
-                "value": "20"
-            },
-            {
                 "name": "Strength",
                 "type": "Enhancement",
                 "value": "11"
@@ -71602,11 +71422,6 @@
                 "name": "Tendon Slice",
                 "type": "Untyped",
                 "value": "9"
-            },
-            {
-                "name": "Stunning",
-                "type": "Enhancement",
-                "value": "12"
             }
         ],
         "crafting": [
@@ -72718,11 +72533,6 @@
                 "value": "27"
             },
             {
-                "name": "Stunning",
-                "type": "Enhancement",
-                "value": "11"
-            },
-            {
                 "name": "Deadly",
                 "type": "Competence",
                 "value": "8"
@@ -73462,11 +73272,6 @@
                 "value": "+6"
             },
             {
-                "name": "Stunning",
-                "type": "Enhancement",
-                "value": "11"
-            },
-            {
                 "name": "Staggering Blow",
                 "type": "Bool",
                 "value": 1
@@ -73502,11 +73307,6 @@
                 "value": "+7"
             },
             {
-                "name": "Stunning",
-                "type": "Enhancement",
-                "value": "12"
-            },
-            {
                 "name": "Staggering Blow",
                 "type": "Bool",
                 "value": 1
@@ -73540,11 +73340,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+12"
-            },
-            {
-                "name": "Stunning",
-                "type": "Enhancement",
-                "value": "14"
             },
             {
                 "name": "Staggering Blow",
@@ -85578,11 +85373,6 @@
                 "value": 1
             },
             {
-                "name": "Armor-Piercing",
-                "type": "Enhancement",
-                "value": "20"
-            },
-            {
                 "name": "Doublestrike",
                 "type": "Enhancement",
                 "value": "15"
@@ -90817,11 +90607,6 @@
                 "value": 1
             },
             {
-                "name": "Armor-Piercing",
-                "type": "Enhancement",
-                "value": "15"
-            },
-            {
                 "name": "Relentless Fury",
                 "type": "Bool",
                 "value": 1
@@ -90863,11 +90648,6 @@
                 "name": "Haste Guard",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Armor-Piercing",
-                "type": "Enhancement",
-                "value": "15"
             },
             {
                 "name": "Relentless Fury",
@@ -90913,11 +90693,6 @@
                 "value": 1
             },
             {
-                "name": "Armor-Piercing",
-                "type": "Enhancement",
-                "value": "15"
-            },
-            {
                 "name": "Relentless Fury",
                 "type": "Bool",
                 "value": 1
@@ -90961,11 +90736,6 @@
                 "value": 1
             },
             {
-                "name": "Armor-Piercing",
-                "type": "Enhancement",
-                "value": "15"
-            },
-            {
                 "name": "Relentless Fury",
                 "type": "Bool",
                 "value": 1
@@ -91002,11 +90772,6 @@
                 "name": "Haste Guard",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Armor-Piercing",
-                "type": "Enhancement",
-                "value": "15"
             },
             {
                 "name": "Relentless Fury",
@@ -100388,11 +100153,6 @@
                 "value": 1
             },
             {
-                "name": "Stunning",
-                "type": "Enhancement",
-                "value": "10"
-            },
-            {
                 "name": "Taint of Evil",
                 "type": "Bool",
                 "value": 1
@@ -105049,11 +104809,6 @@
                 "name": "Sonic Spell Power",
                 "type": "Equipment",
                 "value": "66"
-            },
-            {
-                "name": "Stunning",
-                "type": "Enhancement",
-                "value": "8"
             }
         ],
         "ml": 12,
@@ -105092,11 +104847,6 @@
                 "name": "Thundering",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Stunning",
-                "type": "Enhancement",
-                "value": "8"
             }
         ],
         "ml": 12,
@@ -105135,11 +104885,6 @@
                 "name": "Thundering",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Stunning",
-                "type": "Enhancement",
-                "value": "10"
             }
         ],
         "ml": 13,
@@ -105178,11 +104923,6 @@
                 "name": "Shrieking",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Stunning",
-                "type": "Enhancement",
-                "value": "10"
             }
         ],
         "ml": 14,
@@ -105221,11 +104961,6 @@
                 "name": "Shrieking",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Stunning",
-                "type": "Enhancement",
-                "value": "10"
             }
         ],
         "ml": 23,
@@ -105263,11 +104998,6 @@
                 "name": "Shrieking",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Stunning",
-                "type": "Enhancement",
-                "value": "10"
             }
         ],
         "ml": 24,
@@ -105305,11 +105035,6 @@
                 "name": "Wailing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Stunning",
-                "type": "Enhancement",
-                "value": "10"
             }
         ],
         "ml": 25,
@@ -108332,11 +108057,6 @@
                 "name": "Armor Class",
                 "type": "Shield",
                 "value": "2"
-            },
-            {
-                "name": "Armor-Piercing",
-                "type": "Enhancement",
-                "value": "10"
             },
             {
                 "name": "Strength",
@@ -115140,11 +114860,6 @@
                 "value": "4"
             },
             {
-                "name": "Armor-Piercing",
-                "type": "Enhancement",
-                "value": "12"
-            },
-            {
                 "name": "Seeker",
                 "type": "Quality",
                 "value": "1"
@@ -115551,11 +115266,6 @@
                 "name": "Slashing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Armor-Piercing",
-                "type": "Enhancement",
-                "value": "9"
             }
         ],
         "crafting": [
@@ -115586,11 +115296,6 @@
                 "name": "Slashing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Armor-Piercing",
-                "type": "Enhancement",
-                "value": "12"
             }
         ],
         "crafting": [
@@ -115621,11 +115326,6 @@
                 "name": "Slashing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Armor-Piercing",
-                "type": "Enhancement",
-                "value": "15"
             }
         ],
         "crafting": [
@@ -115656,11 +115356,6 @@
                 "name": "Slashing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Armor-Piercing",
-                "type": "Enhancement",
-                "value": "18"
             }
         ],
         "crafting": [
@@ -115691,11 +115386,6 @@
                 "name": "Slashing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Armor-Piercing",
-                "type": "Enhancement",
-                "value": "21"
             }
         ],
         "crafting": [
@@ -115726,11 +115416,6 @@
                 "name": "Slashing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Armor-Piercing",
-                "type": "Enhancement",
-                "value": "6"
             }
         ],
         "crafting": [
@@ -121812,11 +121497,6 @@
                 "value": 1
             },
             {
-                "name": "Armor-Piercing",
-                "type": "Enhancement",
-                "value": "20"
-            },
-            {
                 "name": "Relentless Fury",
                 "type": "Bool",
                 "value": 1
@@ -124090,11 +123770,6 @@
                 "name": "Constitution",
                 "type": "Insight",
                 "value": "6"
-            },
-            {
-                "name": "Stunning",
-                "type": "Enhancement",
-                "value": "15"
             },
             {
                 "name": "Physical Sheltering",
@@ -128577,11 +128252,6 @@
     {
         "affixes": [
             {
-                "name": "Stunning",
-                "type": "Enhancement",
-                "value": "15"
-            },
-            {
                 "name": "Accuracy",
                 "type": "Competence",
                 "value": "20"
@@ -131331,11 +131001,6 @@
         "affixes": [
             {
                 "name": "Stunning",
-                "type": "Enhancement",
-                "value": "15"
-            },
-            {
-                "name": "Stunning",
                 "type": "Insight",
                 "value": "6"
             },
@@ -132290,11 +131955,6 @@
                 "name": "Path of the Guarding Stone",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Stunning",
-                "type": "Enhancement",
-                "value": "15"
             },
             {
                 "name": "Legendary Stone Prison",
@@ -157955,11 +157615,6 @@
                 "value": "6"
             },
             {
-                "name": "Armor-Piercing",
-                "type": "Enhancement",
-                "value": "20"
-            },
-            {
                 "name": "Strength",
                 "type": "Quality",
                 "value": "3"
@@ -160356,11 +160011,6 @@
     {
         "affixes": [
             {
-                "name": "Stunning",
-                "type": "Enhancement",
-                "value": "15"
-            },
-            {
                 "name": "Action Boost Charges",
                 "type": "Enhancement",
                 "value": "3"
@@ -162062,11 +161712,6 @@
                 "value": 1
             },
             {
-                "name": "Stunning",
-                "type": "Enhancement",
-                "value": "15"
-            },
-            {
                 "name": "Legendary Stone Prison",
                 "type": "Bool",
                 "value": 1
@@ -162811,11 +162456,6 @@
                 "name": "Dodge",
                 "type": "Enhancement",
                 "value": "13"
-            },
-            {
-                "name": "Armor-Piercing",
-                "type": "Enhancement",
-                "value": "20"
             },
             {
                 "name": "Reflex Save",
@@ -163723,11 +163363,6 @@
                 "name": "Deadly",
                 "type": "Competence",
                 "value": "10"
-            },
-            {
-                "name": "Stunning",
-                "type": "Enhancement",
-                "value": "15"
             },
             {
                 "name": "Seeker",
@@ -166499,11 +166134,6 @@
                 "value": "36"
             },
             {
-                "name": "Stunning",
-                "type": "Enhancement",
-                "value": "16"
-            },
-            {
                 "name": "Deadly",
                 "type": "Competence",
                 "value": "11"
@@ -166724,11 +166354,6 @@
                 "value": "6"
             },
             {
-                "name": "Armor-Piercing",
-                "type": "Enhancement",
-                "value": "20"
-            },
-            {
                 "name": "Fortitude Save",
                 "type": "Insight",
                 "value": "5"
@@ -166797,11 +166422,6 @@
                 "name": "Deadly",
                 "type": "Competence",
                 "value": "10"
-            },
-            {
-                "name": "Stunning",
-                "type": "Enhancement",
-                "value": "15"
             },
             {
                 "name": "Soul of the Elements",
@@ -169222,11 +168842,6 @@
                 "value": "+15"
             },
             {
-                "name": "Stunning",
-                "type": "Enhancement",
-                "value": "16"
-            },
-            {
                 "name": "Staggering Blow",
                 "type": "Bool",
                 "value": 1
@@ -169260,11 +168875,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Stunning",
-                "type": "Enhancement",
-                "value": "18"
             },
             {
                 "name": "Staggering Blow",
@@ -181408,11 +181018,6 @@
                 "value": 1
             },
             {
-                "name": "Stunning",
-                "type": "Enhancement",
-                "value": "15"
-            },
-            {
                 "name": "Legendary Stone Prison",
                 "type": "Bool",
                 "value": 1
@@ -181651,11 +181256,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Armor-Piercing",
-                "type": "Enhancement",
-                "value": "20"
             },
             {
                 "name": "Keen",
@@ -182125,11 +181725,6 @@
             },
             {
                 "name": "Shatter",
-                "type": "Enhancement",
-                "value": "15"
-            },
-            {
-                "name": "Stunning",
                 "type": "Enhancement",
                 "value": "15"
             }
@@ -186108,11 +185703,6 @@
                 "value": "+13"
             },
             {
-                "name": "Armor-Piercing",
-                "type": "Enhancement",
-                "value": "21"
-            },
-            {
                 "name": "Electrifying",
                 "type": "Bool",
                 "value": 1
@@ -188584,11 +188174,6 @@
                 "value": 1
             },
             {
-                "name": "Stunning",
-                "type": "Enhancement",
-                "value": "15"
-            },
-            {
                 "name": "Legendary Stone Prison",
                 "type": "Bool",
                 "value": 1
@@ -188772,11 +188357,6 @@
                 "name": "Path of the Guarding Stone",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Stunning",
-                "type": "Enhancement",
-                "value": "15"
             },
             {
                 "name": "Legendary Stone Prison",
@@ -188984,11 +188564,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Stunning",
-                "type": "Enhancement",
-                "value": "15"
-            },
             {
                 "name": "Vertigo",
                 "type": "Enhancement",
@@ -193321,11 +192896,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Stunning",
-                "type": "Enhancement",
-                "value": "4"
-            },
             {
                 "name": "Action Boost Charges",
                 "type": "Enhancement",
@@ -198289,11 +197859,6 @@
                 "value": 1
             },
             {
-                "name": "Stunning",
-                "type": "Enhancement",
-                "value": "7"
-            },
-            {
                 "name": "Stone Prison",
                 "type": "Bool",
                 "value": 1
@@ -200065,11 +199630,6 @@
                 "value": "7"
             },
             {
-                "name": "Armor-Piercing",
-                "type": "Enhancement",
-                "value": "11"
-            },
-            {
                 "name": "Reflex Save",
                 "type": "Resistance",
                 "value": "7"
@@ -201415,11 +200975,6 @@
                 "name": "Tendon Slice",
                 "type": "Untyped",
                 "value": "3"
-            },
-            {
-                "name": "Stunning",
-                "type": "Enhancement",
-                "value": "5"
             }
         ],
         "crafting": [
@@ -201891,11 +201446,6 @@
                 "name": "Deadly",
                 "type": "Competence",
                 "value": "6"
-            },
-            {
-                "name": "Stunning",
-                "type": "Enhancement",
-                "value": "8"
             },
             {
                 "name": "Seeker",
@@ -203457,11 +203007,6 @@
                 "name": "Doublestrike",
                 "type": "Enhancement",
                 "value": "15"
-            },
-            {
-                "name": "Armor-Piercing",
-                "type": "Enhancement",
-                "value": "21"
             }
         ],
         "crafting": [
@@ -204056,11 +203601,6 @@
                 "name": "Magma Surge",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Stunning",
-                "type": "Enhancement",
-                "value": "10"
             },
             {
                 "name": "Seeker",
@@ -209229,11 +208769,6 @@
                 "name": "Impactful",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Stunning",
-                "type": "Enhancement",
-                "value": "4"
             },
             {
                 "name": "Deadly",
@@ -216077,11 +215612,6 @@
                 "value": "16"
             },
             {
-                "name": "Stunning",
-                "type": "Enhancement",
-                "value": "4"
-            },
-            {
                 "name": "Deadly",
                 "type": "Competence",
                 "value": "3"
@@ -216356,11 +215886,6 @@
                 "value": "3"
             },
             {
-                "name": "Armor-Piercing",
-                "type": "Enhancement",
-                "value": "12"
-            },
-            {
                 "name": "Fortitude Save",
                 "type": "Insight",
                 "value": "3"
@@ -216445,11 +215970,6 @@
                 "name": "Deadly",
                 "type": "Competence",
                 "value": "5"
-            },
-            {
-                "name": "Stunning",
-                "type": "Enhancement",
-                "value": "6"
             },
             {
                 "name": "Soul of the Elements",
@@ -219075,11 +218595,6 @@
                 "name": "Combat Mastery",
                 "type": "Quality",
                 "value": "3"
-            },
-            {
-                "name": "Stunning",
-                "type": "Enhancement",
-                "value": "15"
             }
         ],
         "crafting": [
@@ -223750,11 +223265,6 @@
                 "value": "+4"
             },
             {
-                "name": "Stunning",
-                "type": "Enhancement",
-                "value": "7"
-            },
-            {
                 "name": "Staggering Blow",
                 "type": "Bool",
                 "value": 1
@@ -223788,11 +223298,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Stunning",
-                "type": "Enhancement",
-                "value": "9"
             },
             {
                 "name": "Staggering Blow",
@@ -223830,11 +223335,6 @@
                 "value": "+2"
             },
             {
-                "name": "Stunning",
-                "type": "Enhancement",
-                "value": "4"
-            },
-            {
                 "name": "Staggering Blow",
                 "type": "Bool",
                 "value": 1
@@ -223868,11 +223368,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+3"
-            },
-            {
-                "name": "Stunning",
-                "type": "Enhancement",
-                "value": "6"
             },
             {
                 "name": "Staggering Blow",
@@ -224188,11 +223683,6 @@
                 "name": "Deception",
                 "type": "Sneak Attack",
                 "value": "5"
-            },
-            {
-                "name": "Armor-Piercing",
-                "type": "Enhancement",
-                "value": "15"
             },
             {
                 "name": "Improved Deception",
@@ -225898,11 +225388,6 @@
                 "value": 1
             },
             {
-                "name": "Armor-Piercing",
-                "type": "Enhancement",
-                "value": "15"
-            },
-            {
                 "name": "Relentless Fury",
                 "type": "Bool",
                 "value": 1
@@ -225935,11 +225420,6 @@
                 "value": 1
             },
             {
-                "name": "Armor-Piercing",
-                "type": "Enhancement",
-                "value": "15"
-            },
-            {
                 "name": "Relentless Fury",
                 "type": "Bool",
                 "value": 1
@@ -225965,11 +225445,6 @@
                 "name": "Haste Guard",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Armor-Piercing",
-                "type": "Enhancement",
-                "value": "15"
             },
             {
                 "name": "Relentless Fury",
@@ -225999,11 +225474,6 @@
                 "value": 1
             },
             {
-                "name": "Armor-Piercing",
-                "type": "Enhancement",
-                "value": "15"
-            },
-            {
                 "name": "Relentless Fury",
                 "type": "Bool",
                 "value": 1
@@ -226029,11 +225499,6 @@
                 "name": "Haste Guard",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Armor-Piercing",
-                "type": "Enhancement",
-                "value": "15"
             },
             {
                 "name": "Relentless Fury",
@@ -236728,11 +236193,6 @@
     {
         "affixes": [
             {
-                "name": "Stunning",
-                "type": "Enhancement",
-                "value": "6"
-            },
-            {
                 "name": "Intimidate",
                 "type": "Competence",
                 "value": "12"
@@ -236762,11 +236222,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Stunning",
-                "type": "Enhancement",
-                "value": "9"
-            },
             {
                 "name": "Intimidate",
                 "type": "Competence",
@@ -236798,11 +236253,6 @@
     {
         "affixes": [
             {
-                "name": "Stunning",
-                "type": "Enhancement",
-                "value": "11"
-            },
-            {
                 "name": "Intimidate",
                 "type": "Competence",
                 "value": "17"
@@ -236832,11 +236282,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Stunning",
-                "type": "Enhancement",
-                "value": "13"
-            },
             {
                 "name": "Intimidate",
                 "type": "Competence",
@@ -236868,11 +236313,6 @@
     {
         "affixes": [
             {
-                "name": "Stunning",
-                "type": "Enhancement",
-                "value": "15"
-            },
-            {
                 "name": "Intimidate",
                 "type": "Competence",
                 "value": "20"
@@ -236902,11 +236342,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Stunning",
-                "type": "Enhancement",
-                "value": "4"
-            },
             {
                 "name": "Intimidate",
                 "type": "Competence",
@@ -254527,11 +253962,6 @@
                 "value": 1
             },
             {
-                "name": "Stunning",
-                "type": "Enhancement",
-                "value": "6"
-            },
-            {
                 "name": "Stone Prison",
                 "type": "Bool",
                 "value": 1
@@ -254928,11 +254358,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Armor-Piercing",
-                "type": "Enhancement",
-                "value": "11"
             },
             {
                 "name": "Keen",
@@ -255834,11 +255259,6 @@
             },
             {
                 "name": "Shatter",
-                "type": "Enhancement",
-                "value": "9"
-            },
-            {
-                "name": "Stunning",
                 "type": "Enhancement",
                 "value": "9"
             }
@@ -260677,11 +260097,6 @@
                 "value": 1
             },
             {
-                "name": "Stunning",
-                "type": "Enhancement",
-                "value": "10"
-            },
-            {
                 "name": "Bleed",
                 "type": "Bool",
                 "value": 1
@@ -264061,11 +263476,6 @@
                 "value": 1
             },
             {
-                "name": "Armor-Piercing",
-                "type": "Enhancement",
-                "value": "20"
-            },
-            {
                 "name": "Shrieking",
                 "type": "Bool",
                 "value": 1
@@ -264340,11 +263750,6 @@
                 "name": "Keen",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Armor-Piercing",
-                "type": "Enhancement",
-                "value": "15"
             },
             {
                 "name": "Shrieking",
@@ -270508,11 +269913,6 @@
                 "value": "+5"
             },
             {
-                "name": "Armor-Piercing",
-                "type": "Enhancement",
-                "value": "9"
-            },
-            {
                 "name": "Piercing",
                 "type": "Bool",
                 "value": 1
@@ -270544,11 +269944,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Armor-Piercing",
-                "type": "Enhancement",
-                "value": "9"
             },
             {
                 "name": "Piercing",
@@ -272649,11 +272044,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Armor-Piercing",
-                "type": "Enhancement",
-                "value": "13"
             },
             {
                 "name": "Electrifying",
@@ -274866,11 +274256,6 @@
                 "name": "Treason",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Armor-Piercing",
-                "type": "Enhancement",
-                "value": "10"
             }
         ],
         "crafting": [
@@ -277478,11 +276863,6 @@
                 "value": 1
             },
             {
-                "name": "Stunning",
-                "type": "Enhancement",
-                "value": "7"
-            },
-            {
                 "name": "Stone Prison",
                 "type": "Bool",
                 "value": 1
@@ -277511,11 +276891,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Stunning",
-                "type": "Enhancement",
-                "value": "6"
             },
             {
                 "name": "Riposte",
@@ -277555,11 +276930,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Stunning",
-                "type": "Enhancement",
-                "value": "15"
             },
             {
                 "name": "Riposte",
@@ -277863,11 +277233,6 @@
                 "name": "Path of the Guarding Stone",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Stunning",
-                "type": "Enhancement",
-                "value": "7"
             },
             {
                 "name": "Stone Prison",
@@ -278574,11 +277939,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Stunning",
-                "type": "Enhancement",
-                "value": "6"
-            },
             {
                 "name": "Vertigo",
                 "type": "Enhancement",
