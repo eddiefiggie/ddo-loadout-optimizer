@@ -655,8 +655,10 @@ def test_the_real_seed_resolves_the_real_vocabulary():
     # their retained tooltips; three partial-category compounds stay unchanged.
     # #1052 adds the atomic percentage AC target alongside flat Armor Class.
     assert "Armor Class (%)" in rankable
-    assert report["candidates"] == 27
-    assert report["atomic"] == 27
+    # Dreadkeeper explicitly grants the separately rankable Poison Lore channel.
+    assert "Poison Lore" in rankable
+    assert report["candidates"] == 28
+    assert report["atomic"] == 28
     # The detector's first sweep found three live umbrellas; they must stay
     # MODELED (expanded away), never re-enter the rankable vocabulary silently.
     for name in ("Resistance", "Elemental Resonance", "Combat Mastery",

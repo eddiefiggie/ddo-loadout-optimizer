@@ -149,6 +149,12 @@
       "observed_on": "Item:Astral Spore Pendant",
       "harvested": "2026-08-13"
     },
+    "Poison Lore": {
+      "disposition": "atomic",
+      "evidence": "Dreadkeeper explicitly grants Artifact critical chance to Poison. This priority measures Poison alone.",
+      "source_invocation": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+      "harvested": "2026-12-02"
+    },
     "Poison Resistance": {
       "disposition": "atomic",
       "evidence": "Poison Resistance +33: Passive: +33 Enhancement bonus to your Poison Resistance.",
