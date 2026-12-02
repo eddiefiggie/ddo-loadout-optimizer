@@ -644,11 +644,6 @@
                 "value": 1
             },
             {
-                "name": "Shield Bashing",
-                "type": "Enhancement",
-                "value": "12"
-            },
-            {
                 "name": "Healing Amplification",
                 "type": "Exceptional",
                 "value": "8"
@@ -4042,11 +4037,6 @@
                 "name": "Bludgeoning",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Shield Bashing",
-                "type": "Enhancement",
-                "value": "20"
             },
             {
                 "name": "Healing Amplification",
@@ -8562,11 +8552,6 @@
                 "value": "5"
             },
             {
-                "name": "Shield Bashing",
-                "type": "Enhancement",
-                "value": "14"
-            },
-            {
                 "name": "Feat: Elusive Target",
                 "type": "Bool",
                 "value": 1
@@ -8679,11 +8664,6 @@
                 "value": "5"
             },
             {
-                "name": "Shield Bashing",
-                "type": "Enhancement",
-                "value": "14"
-            },
-            {
                 "name": "Feat: Elusive Target",
                 "type": "Bool",
                 "value": 1
@@ -8723,11 +8703,6 @@
                 "value": "5"
             },
             {
-                "name": "Shield Bashing",
-                "type": "Enhancement",
-                "value": "14"
-            },
-            {
                 "name": "Feat: Elusive Target",
                 "type": "Bool",
                 "value": 1
@@ -8765,11 +8740,6 @@
                 "name": "Magical Sheltering",
                 "type": "Quality",
                 "value": "5"
-            },
-            {
-                "name": "Shield Bashing",
-                "type": "Enhancement",
-                "value": "14"
             },
             {
                 "name": "Feat: Elusive Target",
@@ -11600,11 +11570,6 @@
                 "value": 1
             },
             {
-                "name": "Shield Bashing",
-                "type": "Enhancement",
-                "value": "10"
-            },
-            {
                 "name": "DR",
                 "type": "Piercing",
                 "value": "5"
@@ -11636,11 +11601,6 @@
                 "name": "Improved Bashing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Shield Bashing",
-                "type": "Enhancement",
-                "value": "10"
             },
             {
                 "name": "DR",
@@ -11676,11 +11636,6 @@
                 "value": 1
             },
             {
-                "name": "Shield Bashing",
-                "type": "Enhancement",
-                "value": "10"
-            },
-            {
                 "name": "DR",
                 "type": "Piercing",
                 "value": "10"
@@ -11712,11 +11667,6 @@
                 "name": "Improved Bashing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Shield Bashing",
-                "type": "Enhancement",
-                "value": "10"
             },
             {
                 "name": "DR",
@@ -11752,11 +11702,6 @@
                 "value": 1
             },
             {
-                "name": "Shield Bashing",
-                "type": "Enhancement",
-                "value": "20"
-            },
-            {
                 "name": "DR",
                 "type": "Piercing",
                 "value": "10"
@@ -11788,11 +11733,6 @@
                 "name": "Improved Bashing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Shield Bashing",
-                "type": "Enhancement",
-                "value": "20"
             },
             {
                 "name": "DR",
@@ -20490,11 +20430,6 @@
                 "value": "+5"
             },
             {
-                "name": "Shield Bashing",
-                "type": "Enhancement",
-                "value": "8"
-            },
-            {
                 "name": "Maiming",
                 "type": "Bool",
                 "value": 1
@@ -22604,11 +22539,6 @@
                 "value": "+5"
             },
             {
-                "name": "Shield Bashing",
-                "type": "Enhancement",
-                "value": "11"
-            },
-            {
                 "name": "Shield Spikes",
                 "type": "Bool",
                 "value": 1
@@ -22643,11 +22573,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Shield Bashing",
-                "type": "Enhancement",
-                "value": "11"
             },
             {
                 "name": "False Life (%)",
@@ -22690,11 +22615,6 @@
                 "name": "Acid Blast",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Shield Bashing",
-                "type": "Insight",
-                "value": "4"
             },
             {
                 "name": "Acidic",
@@ -34292,11 +34212,6 @@
                 "name": "Bashing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Shield Bashing",
-                "type": "Enhancement",
-                "value": "23"
             }
         ],
         "crafting": [
@@ -35816,11 +35731,6 @@
                 "name": "Force Blast",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Shield Bashing",
-                "type": "Enhancement",
-                "value": "14"
             },
             {
                 "name": "Impactful",
@@ -43465,16 +43375,6 @@
                 "value": "+5"
             },
             {
-                "name": "Shield Bashing",
-                "type": "Insight",
-                "value": "6"
-            },
-            {
-                "name": "Shield Bashing",
-                "type": "Enhancement",
-                "value": "14"
-            },
-            {
                 "name": "Unholy",
                 "type": "Bool",
                 "value": 1
@@ -43506,16 +43406,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Shield Bashing",
-                "type": "Insight",
-                "value": "6"
-            },
-            {
-                "name": "Shield Bashing",
-                "type": "Enhancement",
-                "value": "14"
             },
             {
                 "name": "Unholy",
@@ -43551,16 +43441,6 @@
                 "value": "+5"
             },
             {
-                "name": "Shield Bashing",
-                "type": "Insight",
-                "value": "6"
-            },
-            {
-                "name": "Shield Bashing",
-                "type": "Enhancement",
-                "value": "14"
-            },
-            {
                 "name": "Unholy",
                 "type": "Bool",
                 "value": 1
@@ -43592,16 +43472,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Shield Bashing",
-                "type": "Insight",
-                "value": "6"
-            },
-            {
-                "name": "Shield Bashing",
-                "type": "Enhancement",
-                "value": "14"
             },
             {
                 "name": "Unholy",
@@ -46052,11 +45922,6 @@
                 "name": "Improved Demonic Shield",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Shield Bashing",
-                "type": "Enhancement",
-                "value": "10"
             },
             {
                 "name": "Bleeding",
@@ -54452,11 +54317,6 @@
                 "value": "+5"
             },
             {
-                "name": "Shield Bashing",
-                "type": "Enhancement",
-                "value": "9"
-            },
-            {
                 "name": "False Life (%)",
                 "type": "Legendary",
                 "value": "5"
@@ -55283,11 +55143,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Shield Bashing",
-                "type": "Enhancement",
-                "value": "9"
             },
             {
                 "name": "False Life (%)",
@@ -56170,11 +56025,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Shield Bashing",
-                "type": "Enhancement",
-                "value": "9"
             },
             {
                 "name": "False Life (%)",
@@ -79726,11 +79576,6 @@
                 "value": 1
             },
             {
-                "name": "Shield Bashing",
-                "type": "Enhancement",
-                "value": "15"
-            },
-            {
                 "name": "Greater Heroism",
                 "type": "Bool",
                 "value": 1
@@ -79842,11 +79687,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+6"
-            },
-            {
-                "name": "Shield Bashing",
-                "type": "Enhancement",
-                "value": "15"
             },
             {
                 "name": "Bludgeoning",
@@ -88708,11 +88548,6 @@
                 "value": 1
             },
             {
-                "name": "Shield Bashing",
-                "type": "Enhancement",
-                "value": "6"
-            },
-            {
                 "name": "Entropic",
                 "type": "Bool",
                 "value": 1
@@ -89243,11 +89078,6 @@
                 "name": "False Life (%)",
                 "type": "Legendary",
                 "value": "20"
-            },
-            {
-                "name": "Shield Bashing",
-                "type": "Enhancement",
-                "value": "10"
             },
             {
                 "name": "Unholy",
@@ -120048,11 +119878,6 @@
                 "value": "+5"
             },
             {
-                "name": "Shield Bashing",
-                "type": "Enhancement",
-                "value": "11"
-            },
-            {
                 "name": "Incite",
                 "type": "Insight",
                 "value": "27"
@@ -120087,11 +119912,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Shield Bashing",
-                "type": "Enhancement",
-                "value": "11"
             },
             {
                 "name": "False Life (%)",
@@ -120134,11 +119954,6 @@
                 "name": "Acid Blast",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Shield Bashing",
-                "type": "Insight",
-                "value": "4"
             },
             {
                 "name": "Acidic",
@@ -122980,11 +122795,6 @@
                 "value": "8"
             },
             {
-                "name": "Shield Bashing",
-                "type": "Enhancement",
-                "value": "22"
-            },
-            {
                 "name": "Feat: Elusive Target",
                 "type": "Bool",
                 "value": 1
@@ -123060,11 +122870,6 @@
                 "value": "8"
             },
             {
-                "name": "Shield Bashing",
-                "type": "Enhancement",
-                "value": "22"
-            },
-            {
                 "name": "Feat: Elusive Target",
                 "type": "Bool",
                 "value": 1
@@ -123105,11 +122910,6 @@
                 "value": "8"
             },
             {
-                "name": "Shield Bashing",
-                "type": "Enhancement",
-                "value": "22"
-            },
-            {
                 "name": "Feat: Elusive Target",
                 "type": "Bool",
                 "value": 1
@@ -123148,11 +122948,6 @@
                 "name": "Magical Sheltering",
                 "type": "Quality",
                 "value": "8"
-            },
-            {
-                "name": "Shield Bashing",
-                "type": "Enhancement",
-                "value": "22"
             },
             {
                 "name": "Feat: Elusive Target",
@@ -127667,11 +127462,6 @@
                 "value": "+12"
             },
             {
-                "name": "Shield Bashing",
-                "type": "Enhancement",
-                "value": "20"
-            },
-            {
                 "name": "Maiming",
                 "type": "Bool",
                 "value": 1
@@ -128262,11 +128052,6 @@
                 "value": "+15"
             },
             {
-                "name": "Shield Bashing",
-                "type": "Enhancement",
-                "value": "23"
-            },
-            {
                 "name": "Shield Spikes",
                 "type": "Bool",
                 "value": 1
@@ -128302,11 +128087,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Shield Bashing",
-                "type": "Enhancement",
-                "value": "23"
             },
             {
                 "name": "False Life (%)",
@@ -128350,11 +128130,6 @@
                 "name": "Lingering Acidic Burn",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Shield Bashing",
-                "type": "Insight",
-                "value": "11"
             },
             {
                 "name": "Acidic",
@@ -134499,11 +134274,6 @@
                 "value": 1
             },
             {
-                "name": "Shield Bashing",
-                "type": "Enhancement",
-                "value": "22"
-            },
-            {
                 "name": "Impactful",
                 "type": "Bool",
                 "value": 1
@@ -137757,16 +137527,6 @@
                 "value": "+15"
             },
             {
-                "name": "Shield Bashing",
-                "type": "Insight",
-                "value": "10"
-            },
-            {
-                "name": "Shield Bashing",
-                "type": "Enhancement",
-                "value": "22"
-            },
-            {
                 "name": "Unholy",
                 "type": "Bool",
                 "value": 1
@@ -137804,16 +137564,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Shield Bashing",
-                "type": "Insight",
-                "value": "10"
-            },
-            {
-                "name": "Shield Bashing",
-                "type": "Enhancement",
-                "value": "22"
             },
             {
                 "name": "Unholy",
@@ -137855,16 +137605,6 @@
                 "value": "+15"
             },
             {
-                "name": "Shield Bashing",
-                "type": "Insight",
-                "value": "10"
-            },
-            {
-                "name": "Shield Bashing",
-                "type": "Enhancement",
-                "value": "22"
-            },
-            {
                 "name": "Unholy",
                 "type": "Bool",
                 "value": 1
@@ -137902,16 +137642,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Shield Bashing",
-                "type": "Insight",
-                "value": "10"
-            },
-            {
-                "name": "Shield Bashing",
-                "type": "Enhancement",
-                "value": "22"
             },
             {
                 "name": "Unholy",
@@ -140488,11 +140218,6 @@
                 "name": "Improved Demonic Shield",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Shield Bashing",
-                "type": "Enhancement",
-                "value": "25"
             },
             {
                 "name": "Revel in Blood (Piercing)",
@@ -143176,11 +142901,6 @@
                 "value": "+16"
             },
             {
-                "name": "Shield Bashing",
-                "type": "Enhancement",
-                "value": "24"
-            },
-            {
                 "name": "False Life (%)",
                 "type": "Legendary",
                 "value": "5"
@@ -144035,11 +143755,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+16"
-            },
-            {
-                "name": "Shield Bashing",
-                "type": "Enhancement",
-                "value": "24"
             },
             {
                 "name": "False Life (%)",
@@ -144956,11 +144671,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+16"
-            },
-            {
-                "name": "Shield Bashing",
-                "type": "Enhancement",
-                "value": "24"
             },
             {
                 "name": "False Life (%)",
@@ -148668,11 +148378,6 @@
                 "value": 1
             },
             {
-                "name": "Shield Bashing",
-                "type": "Enhancement",
-                "value": "20"
-            },
-            {
                 "name": "Entropic",
                 "type": "Bool",
                 "value": 1
@@ -149114,11 +148819,6 @@
                 "name": "False Life (%)",
                 "type": "Legendary",
                 "value": "20"
-            },
-            {
-                "name": "Shield Bashing",
-                "type": "Enhancement",
-                "value": "25"
             },
             {
                 "name": "Unholy",
@@ -163684,11 +163384,6 @@
                 "value": "+15"
             },
             {
-                "name": "Shield Bashing",
-                "type": "Enhancement",
-                "value": "23"
-            },
-            {
                 "name": "Incite",
                 "type": "Insight",
                 "value": "59"
@@ -163724,11 +163419,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Shield Bashing",
-                "type": "Enhancement",
-                "value": "23"
             },
             {
                 "name": "False Life (%)",
@@ -163772,11 +163462,6 @@
                 "name": "Lingering Acidic Burn",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Shield Bashing",
-                "type": "Insight",
-                "value": "11"
             },
             {
                 "name": "Acidic",
@@ -184105,11 +183790,6 @@
                 "value": 1
             },
             {
-                "name": "Shield Bashing",
-                "type": "Enhancement",
-                "value": "21"
-            },
-            {
                 "name": "Greater Heroism",
                 "type": "Bool",
                 "value": 1
@@ -184444,11 +184124,6 @@
                 "value": "+15"
             },
             {
-                "name": "Shield Bashing",
-                "type": "Enhancement",
-                "value": "23"
-            },
-            {
                 "name": "Shield Spikes",
                 "type": "Bool",
                 "value": 1
@@ -184484,11 +184159,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Shield Bashing",
-                "type": "Enhancement",
-                "value": "23"
             },
             {
                 "name": "False Life (%)",
@@ -184534,11 +184204,6 @@
                 "value": 1
             },
             {
-                "name": "Shield Bashing",
-                "type": "Insight",
-                "value": "11"
-            },
-            {
                 "name": "Acidic",
                 "type": "Bool",
                 "value": 1
@@ -184568,11 +184233,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Shield Bashing",
-                "type": "Enhancement",
-                "value": "21"
             },
             {
                 "name": "Bludgeoning",
@@ -191794,11 +191454,6 @@
                 "name": "Lingering Acidic Burn",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Shield Bashing",
-                "type": "Insight",
-                "value": "11"
             },
             {
                 "name": "Acidic",
@@ -202511,11 +202166,6 @@
                 "name": "Improved Bashing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Shield Bashing",
-                "type": "Enhancement",
-                "value": "20"
             },
             {
                 "name": "Proficiency: Tower Shield",
@@ -253809,11 +253459,6 @@
                 "value": "+5"
             },
             {
-                "name": "Shield Bashing",
-                "type": "Enhancement",
-                "value": "11"
-            },
-            {
                 "name": "Shield Spikes",
                 "type": "Bool",
                 "value": 1
@@ -253848,11 +253493,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Shield Bashing",
-                "type": "Enhancement",
-                "value": "11"
             },
             {
                 "name": "False Life (%)",
@@ -253897,11 +253537,6 @@
                 "value": 1
             },
             {
-                "name": "Shield Bashing",
-                "type": "Insight",
-                "value": "4"
-            },
-            {
                 "name": "Acidic",
                 "type": "Bool",
                 "value": 1
@@ -253930,11 +253565,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+2"
-            },
-            {
-                "name": "Shield Bashing",
-                "type": "Enhancement",
-                "value": "5"
             },
             {
                 "name": "Bludgeoning",
@@ -266346,11 +265976,6 @@
                 "value": 1
             },
             {
-                "name": "Shield Bashing",
-                "type": "Enhancement",
-                "value": "10"
-            },
-            {
                 "name": "Melee Alacrity",
                 "type": "Enhancement",
                 "value": "10"
@@ -268099,11 +267724,6 @@
                 "name": "Fiery",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Shield Bashing",
-                "type": "Enhancement",
-                "value": "9"
             },
             {
                 "name": "Impact",
@@ -272202,11 +271822,6 @@
                 "name": "Fiery",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Shield Bashing",
-                "type": "Enhancement",
-                "value": "20"
             },
             {
                 "name": "Impact",
@@ -280887,11 +280502,6 @@
                 "value": 1
             },
             {
-                "name": "Shield Bashing",
-                "type": "Insight",
-                "value": "4"
-            },
-            {
                 "name": "Acidic",
                 "type": "Bool",
                 "value": 1
@@ -282354,11 +281964,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+6"
-            },
-            {
-                "name": "Shield Bashing",
-                "type": "Enhancement",
-                "value": "15"
             },
             {
                 "name": "Shield Spikes",
@@ -284371,11 +283976,6 @@
                 "value": "2"
             },
             {
-                "name": "Shield Bashing",
-                "type": "Enhancement",
-                "value": "9"
-            },
-            {
                 "name": "Undead Bane",
                 "type": "Bool",
                 "value": 1
@@ -284418,11 +284018,6 @@
                 "name": "Riposte",
                 "type": "Insight",
                 "value": "6"
-            },
-            {
-                "name": "Shield Bashing",
-                "type": "Enhancement",
-                "value": "20"
             },
             {
                 "name": "Undead Bane",
@@ -284502,11 +284097,6 @@
                 "name": "Holy",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Shield Bashing",
-                "type": "Enhancement",
-                "value": "21"
             },
             {
                 "name": "Incite",
@@ -284678,11 +284268,6 @@
                 "name": "Holy Burst",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Shield Bashing",
-                "type": "Enhancement",
-                "value": "20"
             }
         ],
         "ml": 18,
@@ -286062,11 +285647,6 @@
                 "value": "+4"
             },
             {
-                "name": "Shield Bashing",
-                "type": "Enhancement",
-                "value": "10"
-            },
-            {
                 "name": "Armor Class",
                 "type": "Natural",
                 "value": "5"
@@ -286108,11 +285688,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Shield Bashing",
-                "type": "Enhancement",
-                "value": "10"
             },
             {
                 "name": "Armor Class",
@@ -286158,11 +285733,6 @@
                 "value": "+5"
             },
             {
-                "name": "Shield Bashing",
-                "type": "Enhancement",
-                "value": "10"
-            },
-            {
                 "name": "Armor Class",
                 "type": "Natural",
                 "value": "5"
@@ -286204,11 +285774,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+6"
-            },
-            {
-                "name": "Shield Bashing",
-                "type": "Enhancement",
-                "value": "20"
             },
             {
                 "name": "Armor Class",
@@ -286254,11 +285819,6 @@
                 "value": "+6"
             },
             {
-                "name": "Shield Bashing",
-                "type": "Enhancement",
-                "value": "20"
-            },
-            {
                 "name": "Armor Class",
                 "type": "Natural",
                 "value": "6"
@@ -286300,11 +285860,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+7"
-            },
-            {
-                "name": "Shield Bashing",
-                "type": "Enhancement",
-                "value": "20"
             },
             {
                 "name": "Armor Class",

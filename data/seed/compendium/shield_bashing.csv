@@ -1,0 +1,90 @@
+item_path,ml,category,catalog_name,position,printed_label,tooltip_type,revision
+/page/Item:Azure_Rotella,18,Large shields,Azure Rotella,2,Shield Bashing +14%,Enhancement,326875
+/page/Item:Breaker_of_Bodies,8,Large shields,Breaker of Bodies,1,Shield Bashing +8,Enhancement,326875
+"/page/Item:Colossus,_the_Breaking_Wall",32,Large shields,"Colossus, the Breaking Wall",4,Shield Bashing +23%,Enhancement,326875
+/page/Item:Defiled_Azure_Rotella,18,Large shields,Defiled Azure Rotella,1,Insightful Shield Bashing +6,Insight,326875
+/page/Item:Defiled_Azure_Rotella,18,Large shields,Defiled Azure Rotella,2,Shield Bashing +14%,Enhancement,326875
+/page/Item:Demon%27s_Door,11,Large shields,Demon's Door,3,Shield Bashing +10%,Enhancement,326875
+/page/Item:Duergarcraft_Large_Shield,11,Large shields,Duergarcraft Large Shield,1,Shield Bashing +9%,Enhancement,326875
+/page/Item:Ferrocrystal_Shield,5,Large shields,Ferrocrystal Shield,2,Shield Bashing +6%,Enhancement,326875
+/page/Item:Large_Shield_of_the_Fallen_Age,13,Large shields,Large Shield of the Fallen Age,1,Shield Bashing +11%,Enhancement,326875
+/page/Item:Large_Shield_of_the_Golden_Age,13,Large shields,Large Shield of the Golden Age,1,Shield Bashing +11%,Enhancement,326875
+/page/Item:Large_Shield_of_the_Oozing_Hunger,11,Large shields,Large Shield of the Oozing Hunger,2,Insightful Shield Bashing +4,Insight,326875
+/page/Item:Legendary_Azure_Rotella,32,Large shields,Legendary Azure Rotella,2,Shield Bashing +22%,Enhancement,326875
+/page/Item:Legendary_Breaker_of_Bodies,28,Large shields,Legendary Breaker of Bodies,1,Shield Bashing +20%,Enhancement,326875
+/page/Item:Legendary_Defiled_Azure_Rotella,32,Large shields,Legendary Defiled Azure Rotella,1,Insightful Shield Bashing +10,Insight,326875
+/page/Item:Legendary_Defiled_Azure_Rotella,32,Large shields,Legendary Defiled Azure Rotella,2,Shield Bashing +22%,Enhancement,326875
+/page/Item:Legendary_Demon%27s_Door,35,Large shields,Legendary Demon's Door,3,Shield Bashing +25%,Enhancement,326875
+/page/Item:Legendary_Duergarcraft_Large_Shield,35,Large shields,Legendary Duergarcraft Large Shield,1,Shield Bashing +24%,Enhancement,326875
+/page/Item:Legendary_Ferrocrystal_Shield,29,Large shields,Legendary Ferrocrystal Shield,2,Shield Bashing +20%,Enhancement,326875
+/page/Item:Legendary_Large_Shield_of_the_Fallen_Age,33,Large shields,Legendary Large Shield of the Fallen Age,1,Shield Bashing +23%,Enhancement,326875
+/page/Item:Legendary_Large_Shield_of_the_Golden_Age,33,Large shields,Legendary Large Shield of the Golden Age,1,Shield Bashing +23%,Enhancement,326875
+/page/Item:Legendary_Large_Shield_of_the_Oozing_Hunger,35,Large shields,Legendary Large Shield of the Oozing Hunger,2,Insightful Shield Bashing +11,Insight,326875
+/page/Item:Talon,14,Large shields,Talon,3,Shield Bashing +10%,Enhancement,326875
+/page/Item:The_Best_Defense,10,Large shields,The Best Defense,2,Shield Bashing +9,Enhancement,326875
+/page/Item:The_Legendary_Best_Defense,29,Large shields,The Legendary Best Defense,2,Shield Bashing +20,Enhancement,326875
+/page/Item:Vengeful_Calamity,29,Large shields,Vengeful Calamity,2,Shield Bashing +21,Enhancement,326875
+/page/Item:Vengeful_Protector,18,Large shields,Vengeful Protector,5,Shield Bashing +20%,Enhancement,326875
+/page/Item:Wall_of_Wood_(level_15),15,Large shields,Wall of Wood (level 15),2,Shield Bashing +10%,Enhancement,326875
+/page/Item:Wall_of_Wood_(level_16),16,Large shields,Wall of Wood (level 16),2,Shield Bashing +10%,Enhancement,326875
+/page/Item:Wall_of_Wood_(level_17),17,Large shields,Wall of Wood (level 17),2,Shield Bashing +10%,Enhancement,326875
+/page/Item:Wall_of_Wood_(level_22),22,Large shields,Wall of Wood (level 22),2,Shield Bashing +20%,Enhancement,326875
+/page/Item:Wall_of_Wood_(level_23),23,Large shields,Wall of Wood (level 23),2,Shield Bashing +20%,Enhancement,326875
+/page/Item:Wall_of_Wood_(level_24),24,Large shields,Wall of Wood (level 24),2,Shield Bashing +20%,Enhancement,326875
+/page/Item:A_Garbage_Can_Lid%3F,15,Small shields,A Garbage Can Lid?,3,Shield Bashing +12,Enhancement,326877
+/page/Item:An_Inexplicably_Legendary_Garbage_Can_Lid%3F,29,Small shields,An Inexplicably Legendary Garbage Can Lid?,3,Shield Bashing +20%,Enhancement,326877
+/page/Item:Azure_Targe,18,Small shields,Azure Targe,2,Shield Bashing +14%,Enhancement,326877
+/page/Item:Defiled_Azure_Targe,18,Small shields,Defiled Azure Targe,1,Insightful Shield Bashing +6,Insight,326877
+/page/Item:Defiled_Azure_Targe,18,Small shields,Defiled Azure Targe,2,Shield Bashing +14%,Enhancement,326877
+/page/Item:Duergarcraft_Small_Shield,11,Small shields,Duergarcraft Small Shield,1,Shield Bashing +9%,Enhancement,326877
+/page/Item:Epic_Smash_%27n_Grabber,20,Small shields,Epic Smash 'n Grabber,1,Shield Bashing +15%,Enhancement,326877
+/page/Item:Legendary_Azure_Targe,32,Small shields,Legendary Azure Targe,2,Shield Bashing +22%,Enhancement,326877
+/page/Item:Legendary_Defiled_Azure_Targe,32,Small shields,Legendary Defiled Azure Targe,1,Insightful Shield Bashing +10,Insight,326877
+/page/Item:Legendary_Defiled_Azure_Targe,32,Small shields,Legendary Defiled Azure Targe,2,Shield Bashing +22%,Enhancement,326877
+/page/Item:Legendary_Duergarcraft_Small_Shield,35,Small shields,Legendary Duergarcraft Small Shield,1,Shield Bashing +24%,Enhancement,326877
+/page/Item:Legendary_Small_Shield_of_the_Fallen_Age,33,Small shields,Legendary Small Shield of the Fallen Age,1,Shield Bashing +23%,Enhancement,326877
+/page/Item:Legendary_Small_Shield_of_the_Golden_Age,33,Small shields,Legendary Small Shield of the Golden Age,1,Shield Bashing +23%,Enhancement,326877
+/page/Item:Legendary_Small_Shield_of_the_Oozing_Hunger,35,Small shields,Legendary Small Shield of the Oozing Hunger,2,Insightful Shield Bashing +11,Insight,326877
+/page/Item:Legendary_Smash_%27n_Grabber,30,Small shields,Legendary Smash 'n Grabber,1,Shield Bashing +21,Enhancement,326877
+/page/Item:Small_Shield_of_the_Fallen_Age,13,Small shields,Small Shield of the Fallen Age,1,Shield Bashing +11%,Enhancement,326877
+/page/Item:Small_Shield_of_the_Golden_Age,13,Small shields,Small Shield of the Golden Age,1,Shield Bashing +11%,Enhancement,326877
+/page/Item:Small_Shield_of_the_Oozing_Hunger,11,Small shields,Small Shield of the Oozing Hunger,2,Insightful Shield Bashing +4,Insight,326877
+/page/Item:Smash_%27n_Grabber,3,Small shields,Smash 'n Grabber,1,Shield Bashing +5%,Enhancement,326877
+/page/Item:Twisted_Metal,21,Small shields,Twisted Metal,1,Shield Bashing +15,Enhancement,326877
+/page/Item:Azure_Tower,18,Tower shields,Azure Tower,2,Shield Bashing +14%,Enhancement,326878
+/page/Item:Bastion_(level_16),16,Tower shields,Bastion (level 16),2,Shield Bashing +10%,Enhancement,326878
+/page/Item:Bastion_(level_17),17,Tower shields,Bastion (level 17),2,Shield Bashing +10%,Enhancement,326878
+/page/Item:Bastion_(level_18),18,Tower shields,Bastion (level 18),2,Shield Bashing +10%,Enhancement,326878
+/page/Item:Bastion_(level_23),23,Tower shields,Bastion (level 23),2,Shield Bashing +10%,Enhancement,326878
+/page/Item:Bastion_(level_24),24,Tower shields,Bastion (level 24),2,Shield Bashing +20%,Enhancement,326878
+/page/Item:Bastion_(level_25),25,Tower shields,Bastion (level 25),2,Shield Bashing +20%,Enhancement,326878
+/page/Item:Defiled_Azure_Tower,18,Tower shields,Defiled Azure Tower,1,Insightful Shield Bashing +6,Insight,326878
+/page/Item:Defiled_Azure_Tower,18,Tower shields,Defiled Azure Tower,2,Shield Bashing +14%,Enhancement,326878
+/page/Item:Epic_Skull_of_the_Sea,20,Tower shields,Epic Skull of the Sea,3,Shield Bashing +15%,Enhancement,326878
+/page/Item:Fiendish_Requisition,11,Tower shields,Fiendish Requisition,3,Shield Bashing +10%,Enhancement,326878
+/page/Item:Legendary_Azure_Tower,32,Tower shields,Legendary Azure Tower,2,Shield Bashing +22%,Enhancement,326878
+/page/Item:Legendary_Defiled_Azure_Tower,32,Tower shields,Legendary Defiled Azure Tower,1,Insightful Shield Bashing +10,Insight,326878
+/page/Item:Legendary_Defiled_Azure_Tower,32,Tower shields,Legendary Defiled Azure Tower,2,Shield Bashing +22%,Enhancement,326878
+/page/Item:Legendary_Fiendish_Requisition,35,Tower shields,Legendary Fiendish Requisition,3,Shield Bashing +25%,Enhancement,326878
+/page/Item:Legendary_Skull_of_the_Sea,30,Tower shields,Legendary Skull of the Sea,3,Shield Bashing +21%,Enhancement,326878
+/page/Item:Legendary_Tower_Shield_of_the_Oozing_Hunger,35,Tower shields,Legendary Tower Shield of the Oozing Hunger,2,Insightful Shield Bashing +11,Insight,326878
+/page/Item:Madstone_Aegis,24,Tower shields,Madstone Aegis,2,Shield Bashing +20%,Enhancement,326878
+/page/Item:Tower_Shield_of_the_Oozing_Hunger,11,Tower shields,Tower Shield of the Oozing Hunger,2,Insightful Shield Bashing +4,Insight,326878
+/page/Item:Azure_Buckler,18,Bucklers,Azure Buckler,2,Shield Bashing +14%,Enhancement,326874
+/page/Item:Buckler_of_the_Fallen_Age,13,Bucklers,Buckler of the Fallen Age,1,Shield Bashing +11%,Enhancement,326874
+/page/Item:Buckler_of_the_Golden_Age,13,Bucklers,Buckler of the Golden Age,1,Shield Bashing +11%,Enhancement,326874
+/page/Item:Buckler_of_the_Oozing_Hunger,11,Bucklers,Buckler of the Oozing Hunger,2,Insightful Shield Bashing +4,Insight,326874
+/page/Item:Defiled_Azure_Buckler,18,Bucklers,Defiled Azure Buckler,1,Insightful Shield Bashing +6,Insight,326874
+/page/Item:Defiled_Azure_Buckler,18,Bucklers,Defiled Azure Buckler,2,Shield Bashing +14%,Enhancement,326874
+/page/Item:Duergarcraft_Buckler,11,Bucklers,Duergarcraft Buckler,1,Shield Bashing +9%,Enhancement,326874
+/page/Item:Legendary_Azure_Buckler,32,Bucklers,Legendary Azure Buckler,2,Shield Bashing +22%,Enhancement,326874
+/page/Item:Legendary_Buckler_of_the_Fallen_Age,33,Bucklers,Legendary Buckler of the Fallen Age,1,Shield Bashing +23%,Enhancement,326874
+/page/Item:Legendary_Buckler_of_the_Golden_Age,33,Bucklers,Legendary Buckler of the Golden Age,1,Shield Bashing +23%,Enhancement,326874
+/page/Item:Legendary_Buckler_of_the_Oozing_Hunger,35,Bucklers,Legendary Buckler of the Oozing Hunger,2,Insightful Shield Bashing +11,Insight,326874
+/page/Item:Legendary_Defiled_Azure_Buckler,32,Bucklers,Legendary Defiled Azure Buckler,1,Insightful Shield Bashing +10,Insight,326874
+/page/Item:Legendary_Defiled_Azure_Buckler,32,Bucklers,Legendary Defiled Azure Buckler,2,Shield Bashing +22%,Enhancement,326874
+/page/Item:Legendary_Duergarcraft_Buckler,35,Bucklers,Legendary Duergarcraft Buckler,1,Shield Bashing +24%,Enhancement,326874
+/page/Item:Van_Richten%27s_Cane,10,Bucklers,Van Richten's Cane,3,Shield Bashing +9,Enhancement,326874
+/page/Item:Van_Richten%27s_Legendary_Cane,29,Bucklers,Van Richten's Legendary Cane,3,Shield Bashing +20,Enhancement,326874
+/page/Item:Core_of_a_War_Machine,18,Orbs,Core of a War Machine,2,Shield Bashing +14%,Enhancement,629135
+/page/Item:Legendary_Core_of_a_War_Machine,32,Orbs,Legendary Core of a War Machine,2,Shield Bashing +22%,Enhancement,631982
