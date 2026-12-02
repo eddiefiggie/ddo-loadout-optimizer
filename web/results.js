@@ -830,7 +830,7 @@ function statChipEntries(v, idx2, maps, contribIdx, craftStated) {
   // test callers, and any future one — keeps every credited point visible here
   // rather than dropping it into a section that does not exist.
   craftStated = !!craftStated;
-  const printed = (v.affixes || []).map((a) => [a, null]);
+  const printed = Proj.displayedItemAffixes(v).map((a) => [a, null]);
   const crafted = [];
   if (!craftStated && maps && idx2 != null && idx2 >= 0) {
     const take = (arr) => { for (const o of arr || []) for (const a of Proj.craftAffixRecords(o)) crafted.push([a, "craft"]); };

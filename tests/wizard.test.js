@@ -3024,7 +3024,7 @@ test("#745: the wiring — every writer of links has exactly its one rule", () =
   // A preset landing links; a saved-bundle replace clears.
   assert.ok(/const _before = \(state\.priorities \|\| \[\]\)\.slice\(\);\s*state\.priorities = addBundle\(/.test(wire), "the preset apply captures the list before landing");
   assert.ok(/state\.priorityLinks = linksAfterBundle\(_before, state\.priorities, state\.priorityLinks\)/.test(wire), "and links the landed run");
-  const saved = srcBetween(wire, "const next = applySavedBundle(rec, state.priorities, vocab);", "renderRanked();", "saved apply");
+  const saved = srcBetween(wire, "const next = applySavedBundle(rec, state.priorities, vocab, state.declaredCredits);", "renderRanked();", "saved apply");
   assert.ok(/state\.priorityLinks = \[\];/.test(saved), "a whole-list replace clears links rather than pruning by name");
   // Load restores AFTER the migration and both heals.
   const load = srcBetween(wire, "state.priorities = healUtilityTier(", "state.slotConstraints = i.slotConstraints", "load path");
