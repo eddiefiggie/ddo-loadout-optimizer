@@ -1,0 +1,132 @@
+effect,revision,item_path,printed,bonus_type,ml,slot,category,catalog_name,item_revision,position,copies
+Wounding,479194,/page/Item:Ancient_Vulkoorim_Dagger,Wounding 2,Bool,10,Weapon,Daggers,Ancient Vulkoorim Dagger,671177,4,1
+Wounding,479194,/page/Item:Blade_of_Fury,Wounding 2,Bool,10,Weapon,Great Swords,Blade of Fury,687197,3,1
+Wounding,479194,/page/Item:Sting,Wounding 2,Bool,10,Weapon,Short Swords,Sting,672892,2,1
+Wounding,479194,/page/Item:Crippling_Fury_Blade,Wounding 2,Bool,12,Weapon,Great Swords,Crippling Fury Blade,629216,3,1
+Wounding,479194,/page/Item:Crippling_Fury_Shortsword,Wounding 2,Bool,12,Weapon,Short Swords,Crippling Fury Shortsword,672986,3,1
+Wounding,479194,/page/Item:Maiming_Fury_Blade,Wounding 2,Bool,12,Weapon,Great Swords,Maiming Fury Blade,633390,3,1
+Wounding,479194,/page/Item:Maiming_Fury_Shortsword,Wounding 2,Bool,12,Weapon,Short Swords,Maiming Fury Shortsword,672987,3,1
+Wounding,479194,/page/Item:Vampiric_Fury_Blade,Wounding 2,Bool,12,Weapon,Great Swords,Vampiric Fury Blade,635691,3,1
+Wounding,479194,/page/Item:Vampiric_Fury_Shortsword,Wounding 2,Bool,12,Weapon,Short Swords,Vampiric Fury Shortsword,672988,3,1
+Wounding,479194,/page/Item:Vengeful_Fury_Blade,Wounding 2,Bool,12,Weapon,Great Swords,Vengeful Fury Blade,635701,3,1
+Wounding,479194,/page/Item:Vengeful_Fury_Shortsword,Wounding 2,Bool,12,Weapon,Short Swords,Vengeful Fury Shortsword,672989,3,1
+Wounding,479194,/page/Item:Nightshade_Shooter,Wounding 2,Bool,15,Weapon,Light Crossbows,Nightshade Shooter,691388,3,1
+Wounding,479194,/page/Item:Wave_of_Despair,Wounding 2,Bool,15,Weapon,Bastard Swords,Wave of Despair,635784,2,1
+Wounding,479194,/page/Item:Wave_of_Sorrow,Wounding 2,Bool,15,Weapon,Great Swords,Wave of Sorrow,635785,2,1
+Wounding,479194,/page/Item:Epic_Ancient_Vulkoorim_Dagger,Wounding 2,Bool,20,Weapon,Daggers,Epic Ancient Vulkoorim Dagger,671174,4,1
+Wounding,479194,/page/Item:Epic_Goldcursed_Dagger,Wounding 2,Bool,20,Weapon,Daggers,Epic Goldcursed Dagger,671189,3,1
+Wounding,479194,/page/Item:Epic_Sting,Wounding 2,Bool,20,Weapon,Short Swords,Epic Sting,672847,2,1
+Wounding,508431,/page/Item:Soul%27s_Sorrow,Wounding 3,Bool,28,Weapon,Bastard Swords,Soul's Sorrow,634906,3,1
+Wounding,508431,/page/Item:Legendary_Wave_of_Despair,Wounding 3,Bool,28,Weapon,Bastard Swords,Legendary Wave of Despair,633175,2,1
+Wounding,508431,/page/Item:Legendary_Wave_of_Sorrow,Wounding 3,Bool,28,Weapon,Great Swords,Legendary Wave of Sorrow,633176,2,1
+Wounding,508431,"/page/Item:Suffering,_the_Half_of_Whole",Wounding 3,Bool,28,Weapon,Daggers,"Suffering, the Half of Whole",687361,3,1
+Wounding,508431,/page/Item:Reflection_of_Angdrelve,Wounding 3,Bool,28,Weapon,Great Swords,Reflection of Angdrelve,717015,3,1
+Wounding,508431,/page/Item:Legendary_Goldcursed_Dagger,Wounding 3,Bool,30,Weapon,Daggers,Legendary Goldcursed Dagger,671228,3,1
+Wounding,508431,/page/Item:Legendary_Ancient_Vulkoorim_Dagger,Wounding 3,Bool,30,Weapon,Daggers,Legendary Ancient Vulkoorim Dagger,671229,4,1
+Wounding,508431,/page/Item:Legendary_Sting,Wounding 3,Bool,30,Weapon,Short Swords,Legendary Sting,672871,2,1
+Wounding,508431,/page/Item:Legendary_Nightshade_Shooter,Wounding 3,Bool,29,Weapon,Light Crossbows,Legendary Nightshade Shooter,691389,3,1
+Wounding,508431,/page/Item:Legendary_Blade_of_Fury,Wounding 3,Bool,31,Weapon,Great Swords,Legendary Blade of Fury,687198,3,1
+Wounding,508431,/page/Item:Legendary_Crippling_Fury_Blade,Wounding 3,Bool,31,Weapon,Great Swords,Legendary Crippling Fury Blade,632000,3,1
+Wounding,508431,/page/Item:Legendary_Crippling_Fury_Shortsword,Wounding 3,Bool,31,Weapon,Short Swords,Legendary Crippling Fury Shortsword,672859,3,1
+Wounding,508431,/page/Item:Legendary_Maiming_Fury_Blade,Wounding 3,Bool,31,Weapon,Great Swords,Legendary Maiming Fury Blade,632581,3,1
+Wounding,508431,/page/Item:Legendary_Maiming_Fury_Shortsword,Wounding 3,Bool,31,Weapon,Short Swords,Legendary Maiming Fury Shortsword,672866,3,1
+Wounding,508431,/page/Item:Legendary_Vampiric_Fury_Blade,Wounding 3,Bool,31,Weapon,Great Swords,Legendary Vampiric Fury Blade,633141,3,1
+Wounding,508431,/page/Item:Legendary_Vampiric_Fury_Shortsword,Wounding 3,Bool,31,Weapon,Short Swords,Legendary Vampiric Fury Shortsword,672873,3,1
+Wounding,508431,/page/Item:Legendary_Vengeful_Fury_Blade,Wounding 3,Bool,31,Weapon,Great Swords,Legendary Vengeful Fury Blade,633146,3,1
+Wounding,508431,/page/Item:Legendary_Vengeful_Fury_Shortsword,Wounding 3,Bool,31,Weapon,Short Swords,Legendary Vengeful Fury Shortsword,672874,3,1
+Wounding,353151,/page/Item:Tiefling_Assassin%27s_Blade,Wounding,Bool,4,Weapon,Short Swords,Tiefling Assassin's Blade,678012,2,1
+Wounding,353151,/page/Item:Blade_of_the_High_Priestess,Wounding,Bool,21,Weapon,Daggers,Blade of the High Priestess,671190,5,1
+Wounding,353151,/page/Item:Spinal_Tap,Wounding,Bool,7,Weapon,Bastard Swords,Spinal Tap,700633,4,1
+Relentless Fury,352994,/page/Item:Black_Dragonhide_Armor,Relentless Fury,Bool,14,Armor,Light armor,Black Dragonhide Armor,708565,2,1
+Relentless Fury,352994,/page/Item:Black_Dragonplate_Armor,Relentless Fury,Bool,14,Armor,Heavy armor,Black Dragonplate Armor,628566,2,1
+Relentless Fury,352994,/page/Item:Black_Dragonscale_Armor,Relentless Fury,Bool,14,Armor,Medium armor,Black Dragonscale Armor,708250,2,1
+Relentless Fury,352994,/page/Item:Black_Dragonscale_Docent,Relentless Fury,Bool,14,Armor,Docents,Black Dragonscale Docent,628568,2,1
+Relentless Fury,352994,/page/Item:Black_Dragonscale_Robe,Relentless Fury,Bool,14,Armor,Cloth armor,Black Dragonscale Robe,708655,1,1
+Relentless Fury,352994,/page/Item:Flawless_Black_Dragonhide_Armor,Relentless Fury,Bool,25,Armor,Light armor,Flawless Black Dragonhide Armor,708600,2,1
+Relentless Fury,352994,/page/Item:Flawless_Black_Dragonplate_Armor,Relentless Fury,Bool,25,Armor,Heavy armor,Flawless Black Dragonplate Armor,708438,2,1
+Relentless Fury,352994,/page/Item:Flawless_Black_Dragonscale_Armor,Relentless Fury,Bool,25,Armor,Medium armor,Flawless Black Dragonscale Armor,708247,2,1
+Relentless Fury,352994,/page/Item:Flawless_Black_Dragonscale_Docent,Relentless Fury,Bool,25,Armor,Docents,Flawless Black Dragonscale Docent,630941,2,1
+Relentless Fury,352994,/page/Item:Flawless_Black_Dragonscale_Robe,Relentless Fury,Bool,25,Armor,Cloth armor,Flawless Black Dragonscale Robe,708679,1,1
+Relentless Fury,352994,/page/Item:Giantcraft_Breastplate,Relentless Fury,Bool,10,Armor,Medium armor,Giantcraft Breastplate,708267,3,1
+Relentless Fury,352994,/page/Item:Giantcraft_Docent,Relentless Fury,Bool,10,Armor,Docents,Giantcraft Docent,668404,3,1
+Relentless Fury,352994,/page/Item:Giantcraft_Leather_Armor,Relentless Fury,Bool,10,Armor,Light armor,Giantcraft Leather Armor,708557,3,1
+Relentless Fury,352994,/page/Item:Giantcraft_Plate_Armor,Relentless Fury,Bool,10,Armor,Heavy armor,Giantcraft Plate Armor,708392,3,1
+Relentless Fury,352994,/page/Item:Giantcraft_Robe,Relentless Fury,Bool,10,Armor,Cloth armor,Giantcraft Robe,708658,2,1
+Relentless Fury,352994,/page/Item:Restored_Giantcraft_Breastplate,Relentless Fury,Bool,23,Armor,Medium armor,Restored Giantcraft Breastplate,708255,2,1
+Relentless Fury,352994,/page/Item:Restored_Giantcraft_Docent,Relentless Fury,Bool,23,Armor,Docents,Restored Giantcraft Docent,668403,2,1
+Relentless Fury,352994,/page/Item:Restored_Giantcraft_Leather_Armor,Relentless Fury,Bool,23,Armor,Light armor,Restored Giantcraft Leather Armor,708593,2,1
+Relentless Fury,352994,/page/Item:Restored_Giantcraft_Plate_Armor,Relentless Fury,Bool,23,Armor,Heavy armor,Restored Giantcraft Plate Armor,708444,2,1
+Relentless Fury,352994,/page/Item:Restored_Giantcraft_Robe,Relentless Fury,Bool,23,Armor,Cloth armor,Restored Giantcraft Robe,708676,1,1
+Haste Guard,697802,/page/Item:Black_Dragonhide_Armor,Haste Guard,Bool,14,Armor,Light armor,Black Dragonhide Armor,708565,1,1
+Haste Guard,697802,/page/Item:Black_Dragonplate_Armor,Haste Guard,Bool,14,Armor,Heavy armor,Black Dragonplate Armor,628566,1,1
+Haste Guard,697802,/page/Item:Black_Dragonscale_Armor,Haste Guard,Bool,14,Armor,Medium armor,Black Dragonscale Armor,708250,1,1
+Haste Guard,697802,/page/Item:Black_Dragonscale_Docent,Haste Guard,Bool,14,Armor,Docents,Black Dragonscale Docent,628568,1,1
+Haste Guard,697802,/page/Item:Black_Dragonscale_Robe,Haste Guard,Bool,14,Armor,Cloth armor,Black Dragonscale Robe,708655,0,1
+Haste Guard,697802,/page/Item:Flawless_Black_Dragonhide_Armor,Haste Guard,Bool,25,Armor,Light armor,Flawless Black Dragonhide Armor,708600,1,1
+Haste Guard,697802,/page/Item:Flawless_Black_Dragonplate_Armor,Haste Guard,Bool,25,Armor,Heavy armor,Flawless Black Dragonplate Armor,708438,1,1
+Haste Guard,697802,/page/Item:Flawless_Black_Dragonscale_Armor,Haste Guard,Bool,25,Armor,Medium armor,Flawless Black Dragonscale Armor,708247,1,1
+Haste Guard,697802,/page/Item:Flawless_Black_Dragonscale_Docent,Haste Guard,Bool,25,Armor,Docents,Flawless Black Dragonscale Docent,630941,1,1
+Haste Guard,697802,/page/Item:Flawless_Black_Dragonscale_Robe,Haste Guard,Bool,25,Armor,Cloth armor,Flawless Black Dragonscale Robe,708679,0,1
+Haste Guard,697802,/page/Item:Giantcraft_Breastplate,Haste Guard,Bool,10,Armor,Medium armor,Giantcraft Breastplate,708267,1,1
+Haste Guard,697802,/page/Item:Giantcraft_Docent,Haste Guard,Bool,10,Armor,Docents,Giantcraft Docent,668404,1,1
+Haste Guard,697802,/page/Item:Giantcraft_Leather_Armor,Haste Guard,Bool,10,Armor,Light armor,Giantcraft Leather Armor,708557,1,1
+Haste Guard,697802,/page/Item:Giantcraft_Plate_Armor,Haste Guard,Bool,10,Armor,Heavy armor,Giantcraft Plate Armor,708392,1,1
+Haste Guard,697802,/page/Item:Giantcraft_Robe,Haste Guard,Bool,10,Armor,Cloth armor,Giantcraft Robe,708658,0,1
+Haste Guard,697802,/page/Item:Restored_Giantcraft_Breastplate,Haste Guard,Bool,23,Armor,Medium armor,Restored Giantcraft Breastplate,708255,1,1
+Haste Guard,697802,/page/Item:Restored_Giantcraft_Docent,Haste Guard,Bool,23,Armor,Docents,Restored Giantcraft Docent,668403,1,1
+Haste Guard,697802,/page/Item:Restored_Giantcraft_Leather_Armor,Haste Guard,Bool,23,Armor,Light armor,Restored Giantcraft Leather Armor,708593,1,1
+Haste Guard,697802,/page/Item:Restored_Giantcraft_Plate_Armor,Haste Guard,Bool,23,Armor,Heavy armor,Restored Giantcraft Plate Armor,708444,1,1
+Haste Guard,697802,/page/Item:Restored_Giantcraft_Robe,Haste Guard,Bool,23,Armor,Cloth armor,Restored Giantcraft Robe,708676,0,1
+Relentless Fury,352994,/page/Item:Executioner%27s_Helm,Relentless Fury,Bool,8,Helm,Head items,Executioner's Helm,630686,1,1
+Relentless Fury,352994,/page/Item:Legendary_Executioner%27s_Helm,Relentless Fury,Bool,28,Helm,Head items,Legendary Executioner's Helm,632173,1,1
+Relentless Fury,352994,/page/Item:Wind_Howler_Mask,Relentless Fury,Bool,28,Helm,Head items,Wind Howler Mask,635824,1,1
+Relentless Fury,352994,/page/Item:Legendary_Family_Recruit_Sigil,Relentless Fury,Bool,29,Necklace,Neck items,Legendary Family Recruit Sigil,632188,2,1
+Relentless Fury,352994,/page/Item:Legendary_Dagger_of_the_Liturgist,Relentless Fury,Bool,29,Weapon,Daggers,Legendary Dagger of the Liturgist,687362,1,1
+Relentless Fury,352994,/page/Item:Legendary_Black_Dragonscale_Tasset,Relentless Fury,Bool,29,Belt,Waist items,Legendary Black Dragonscale Tasset,631825,1,1
+Relentless Fury,352994,/page/Item:Legendary_Raptor_Teeth_Necklace,Relentless Fury,Bool,29,Necklace,Neck items,Legendary Raptor Teeth Necklace,632725,1,1
+Relentless Fury,352994,/page/Item:Cloak_of_the_Hunter,Relentless Fury,Bool,29,Cloak,Back items,Cloak of the Hunter,629049,0,1
+Relentless Fury,352994,/page/Item:Family_Recruit_Sigil,Relentless Fury,Bool,15,Necklace,Neck items,Family Recruit Sigil,630722,2,1
+Relentless Fury,352994,/page/Item:Black_Dragonscale_Tasset,Relentless Fury,Bool,5,Belt,Waist items,Black Dragonscale Tasset,628570,2,1
+Relentless Fury,352994,/page/Item:Epic_Lizardfolk_Tooth_Necklace,Relentless Fury,Bool,20,Necklace,Neck items,Epic Lizardfolk Tooth Necklace,630211,3,1
+Relentless Fury,352994,/page/Item:Legendary_Lizardfolk_Tooth_Necklace,Relentless Fury,Bool,30,Necklace,Neck items,Legendary Lizardfolk Tooth Necklace,632557,3,1
+Relentless Fury,352994,/page/Item:Raptor_Teeth_Necklace,Relentless Fury,Bool,6,Necklace,Neck items,Raptor Teeth Necklace,634124,0,1
+Relentless Fury,352994,/page/Item:The_Furious_Voyage,Relentless Fury,Bool,32,Boots,Feet items,The Furious Voyage,636051,3,1
+Relentless Fury,352994,/page/Item:Goggles_of_the_Berserker,Relentless Fury,Bool,13,Goggles,Eye items,Goggles of the Berserker,685187,1,1
+Relentless Fury,352994,/page/Item:Legendary_Goggles_of_the_Berserker,Relentless Fury,Bool,33,Goggles,Eye items,Legendary Goggles of the Berserker,685337,1,1
+Relentless Fury,352994,/page/Item:Dracolich%27s_Eye,Relentless Fury,Bool,33,Necklace,Neck items,Dracolich's Eye,685142,0,1
+Relentless Fury,352994,/page/Item:The_Skull_of_the_Horned_King,Relentless Fury,Bool,35,Helm,Head items,The Skull of the Horned King,714102,0,1
+Haste Guard,697802,/page/Item:Crimson_Chain,Haste Guard,Bool,12,Armor,Light armor,Crimson Chain,708315,4,1
+Haste Guard,697802,/page/Item:Epic_Emerald_Guard,Haste Guard,Bool,27,Armor,Heavy armor,Epic Emerald Guard,708434,4,1
+Haste Guard,697802,/page/Item:Epic_Scales_of_Surety,Haste Guard,Bool,27,Armor,Medium armor,Epic Scales of Surety,684814,4,1
+Haste Guard,697802,/page/Item:Legendary_Smuggler%27s_Gear,Haste Guard,Bool,30,Armor,Light armor,Legendary Smuggler's Gear,632955,4,1
+Haste Guard,697802,/page/Item:Epic_Smuggler%27s_Gear,Haste Guard,Bool,20,Armor,Light armor,Epic Smuggler's Gear,630449,4,1
+Haste Guard,697802,/page/Item:Smuggler%27s_Gear,Haste Guard,Bool,3,Armor,Light armor,Smuggler's Gear,634892,3,1
+Legendary Demonic Shield,509118,/page/Item:Legendary_Bracers_of_the_Demon%27s_Consort,Legendary Demonic Shield,Bool,30,Bracers,Wrist items,Legendary Bracers of the Demon's Consort,631875,1,1
+Legendary Demonic Shield,509118,/page/Item:Perfected_Bracers_of_the_Demon%27s_Consort,Legendary Demonic Shield,Bool,30,Bracers,Wrist items,Perfected Bracers of the Demon's Consort,633915,1,1
+Legendary Demonic Shield,509118,/page/Item:Legendary_Diabolist%27s_Ring,Legendary Demonic Shield,Bool,30,Ring,Finger items,Legendary Diabolist's Ring,689607,4,1
+Legendary Demonic Shield,509118,/page/Item:Legendary_Infested_Chainmail,Legendary Demonic Shield,Bool,30,Armor,Light armor,Legendary Infested Chainmail,644166,4,1
+Legendary Demonic Shield,509118,/page/Item:Legendary_Infested_Scalemail,Legendary Demonic Shield,Bool,30,Armor,Medium armor,Legendary Infested Scalemail,644167,4,1
+Legendary Demonic Shield,509118,/page/Item:Legendary_Infested_Armor,Legendary Demonic Shield,Bool,30,Armor,Heavy armor,Legendary Infested Armor,632492,4,1
+Legendary Demonic Shield,509118,/page/Item:Legendary_Robe_of_the_Warblade,Legendary Demonic Shield,Bool,33,Armor,Cloth armor,Legendary Robe of the Warblade,685426,3,1
+Legendary Demonic Shield,509118,/page/Item:Legendary_Medium_Armor_of_the_Warblade,Legendary Demonic Shield,Bool,33,Armor,Medium armor,Legendary Medium Armor of the Warblade,685401,3,1
+Legendary Demonic Shield,509118,/page/Item:Legendary_Heavy_Armor_of_the_Warblade,Legendary Demonic Shield,Bool,33,Armor,Heavy armor,Legendary Heavy Armor of the Warblade,685364,3,1
+Legendary Demonic Shield,509118,/page/Item:Legendary_Light_Armor_of_the_Warblade,Legendary Demonic Shield,Bool,33,Armor,Light armor,Legendary Light Armor of the Warblade,685396,3,1
+Legendary Demonic Shield,509118,/page/Item:Legendary_Docent_of_the_Warblade,Legendary Demonic Shield,Bool,33,Armor,Docents,Legendary Docent of the Warblade,685307,3,1
+Legendary Demonic Shield,509118,/page/Item:Legendary_Outfit_of_the_Warblade,Legendary Demonic Shield,Bool,33,Armor,Cloth armor,Legendary Outfit of the Warblade,685410,3,1
+Legendary Demonic Shield,509118,/page/Item:Scales_of_Demogorgon,Legendary Demonic Shield,Bool,11,Armor,Heavy armor,Scales of Demogorgon,699161,3,1
+Legendary Demonic Shield,509118,/page/Item:Baphomet%27s_Brutality,Legendary Demonic Shield,Bool,11,Armor,Medium armor,Baphomet's Brutality,707732,2,1
+Legendary Demonic Shield,509118,/page/Item:Legendary_Scales_of_Demogorgon,Legendary Demonic Shield,Bool,35,Armor,Heavy armor,Legendary Scales of Demogorgon,699722,3,1
+Legendary Demonic Shield,509118,/page/Item:Legendary_Baphomet%27s_Brutality,Legendary Demonic Shield,Bool,35,Armor,Medium armor,Legendary Baphomet's Brutality,707733,2,1
+Legendary Demonic Shield,509118,/page/Item:Legendary_Abyssal_Compass,Legendary Demonic Shield,Bool,35,Trinket,Trinket items,Legendary Abyssal Compass,699719,2,1
+Legendary Demonic Shield,509118,/page/Item:The_Sixth_Toe_of_the_Shadow_King,Legendary Demonic Shield,Bool,35,Trinket,Trinket items,The Sixth Toe of the Shadow King,715901,3,1
+Invisibility Guard,697806,/page/Item:Drow_Piwafwi,Invisibility Guard,Bool,20,Cloak,Back items,Drow Piwafwi,693731,2,1
+Invisibility Guard,697806,/page/Item:Epic_Cloak_of_the_Zephyr,Invisibility Guard,Bool,20,Cloak,Back items,Epic Cloak of the Zephyr,629934,2,1
+Invisibility Guard,697806,/page/Item:Token_of_the_Proven,Invisibility Guard,Bool,13,Trinket,Trinket items,Token of the Proven,635557,1,1
+Invisibility Guard,697806,/page/Item:Epic_Token_of_the_Proven,Invisibility Guard,Bool,28,Trinket,Trinket items,Epic Token of the Proven,630560,1,1
+Invisibility Guard,697806,/page/Item:The_Invisible_Cloak_of_Strahd,Invisibility Guard,Bool,28,Cloak,Back items,The Invisible Cloak of Strahd,681144,0,1
+Invisibility Guard,697806,/page/Item:Cloak_of_the_Zephyr,Invisibility Guard,Bool,11,Cloak,Back items,Cloak of the Zephyr,629066,2,1
+Invisibility Guard,697806,/page/Item:Legendary_Cloak_of_the_Zephyr,Invisibility Guard,Bool,30,Cloak,Back items,Legendary Cloak of the Zephyr,631959,2,1
+Invisibility Guard,697806,/page/Item:Legendary_Belt_of_the_Black_Sands,Invisibility Guard,Bool,31,Belt,Waist items,Legendary Belt of the Black Sands,631815,1,1
+Invisibility Guard,697806,/page/Item:Belt_of_the_Black_Sands,Invisibility Guard,Bool,7,Belt,Waist items,Belt of the Black Sands,628531,2,1
+Invisibility Guard,697806,/page/Item:Legendary_Cloak_of_Night_(level_32),Invisibility Guard,Bool,32,Cloak,Back items,Legendary Cloak of Night (level 32),722700,0,1
+Invisibility Guard,697806,/page/Item:Legendary_Cloak_of_Night_(level_36),Invisibility Guard,Bool,36,Cloak,Back items,Legendary Cloak of Night (level 36),722707,0,1
