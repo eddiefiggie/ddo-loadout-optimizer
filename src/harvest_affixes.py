@@ -233,10 +233,14 @@ def _fixed_item_effects(filename):
                                        "Utter Disintegration Guard", "Relentless Fury", "Haste Guard", "Legendary Demonic Shield",
                                        "Invisibility Guard"} and row["printed"] == row["effect"]):
                 grant = {"name": row["effect"], "type": "Bool", "value": 1}
+            elif row["effect"] in {"Feat: Mobility", "Reinforced Fists"} and row["printed"] == "1" and row["bonus_type"] == "Bool":
+                grant = {"name": row["effect"], "type": "Bool", "value": 1}
             elif row["effect"] in {"Improved Vorpal", "Greater Vorpal", "Superior Vorpal", "Sovereign Vorpal"}:
                 grant = {"name": row["effect"], "type": "Bool", "value": 1}
             elif (row["effect"], row.get("bonus_type")) in {
-                    ("Assassinate", "Insight"), ("Underwater Action", "Competence"),
+                    ("Melee Alacrity", "Enhancement"), ("Ranged Alacrity", "Enhancement"),
+                    ("Magical Efficiency", "Enhancement"), ("Heightened Awareness", "Insight"),
+                    ("Lifesealed", "Enhancement"), ("Hallowed", "Enhancement"), ("Assassinate", "Insight"), ("Underwater Action", "Competence"),
                     ("Proof Against Poison", "Enhancement"), ("Proof Against Disease", "Enhancement"),
                     ("Shatter", "Enhancement"), ("Vertigo", "Enhancement"),
                     ("Stunning", "Enhancement"), ("Armor-Piercing", "Enhancement"),
@@ -266,7 +270,8 @@ def apply(raw_items, shard: dict, switched=SWITCHED):
     stats = {"families": list(switched), "records": 0, "kept_whole": 0, "replaced": 0, "added": 0,
              "unchanged": 0, "problems": []}
     out = []
-    fixed_item_layers = (_fixed_item_effects("fixed_reactive_guards.csv"),
+    fixed_item_layers = (_fixed_item_effects("fixed_ranked_equipment.csv"),
+                         _fixed_item_effects("fixed_reactive_guards.csv"),
                          _fixed_item_effects("fixed_guard_procs.csv"),
                          _fixed_rune_arm_grants(),
                          _fixed_item_effects("fixed_sensory_defense.csv"),
