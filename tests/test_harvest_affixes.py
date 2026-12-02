@@ -362,3 +362,49 @@ def test_shield_bonus_table_replaces_only_exact_shield_fields():
     for changed in [dict(control, ml=0), dict(control, type="Orbs"), dict(control, url="")]:
         result, _ = HA.apply([changed], {})
         assert not shield_affixes(result[0])
+
+
+def test_rendered_armor_table_fingerprints_and_affix_placement():
+    import csv
+    import hashlib
+    from collections import defaultdict
+    from pathlib import Path
+
+    directory = Path(HA.SHARD_PATH).parent
+    def read(name):
+        with (directory / name).open(encoding="utf-8", newline="") as stream:
+            return list(csv.DictReader(stream))
+
+    groups = defaultdict(list)
+    for row in read("armor_ac.csv"):
+        suffix = row["item_path"].removeprefix("/page/Item:")
+        groups[row["armor_type"], suffix[0].upper()].append(
+            "|".join((suffix, row["minimum_level"], row["armor_class"])))
+    expected = {(r["armor_type"], r["group"]): (int(r["row_count"]), r["sha256"])
+                for r in read("armor_ac_groups.csv")}
+    assert len(expected) == 63 and sum(n for n, _ in expected.values()) == 605
+    assert set(groups) == set(expected)
+    for key, lines in groups.items():
+        digest = hashlib.sha256("\n".join(sorted(lines)).encode()).hexdigest()
+        assert (len(lines), digest) == expected[key]
+
+    bonuses = HA._armor_bonuses()
+    with open(planner_items.RAW_PATH, encoding="utf-8") as stream:
+        raw = json.load(stream)
+    def identity(item):
+        return item.get("url"), item.get("ml")
+    def armor_affixes(item):
+        return [a for a in item["affixes"] if (a["name"], a.get("type")) == ("Armor Class", "Armor")]
+
+    migrated = [item for item in raw if identity(item) in bonuses]
+    assert len(migrated) == len(bonuses) == 598
+    assert all(not armor_affixes(item) for item in migrated)
+    restored, _ = HA.apply(migrated, HA.load())
+    for item in restored:
+        source = {"name": "Armor Class", "type": "Armor", "value": bonuses[identity(item)]}
+        assert armor_affixes(item) == [source]
+        assert item["affixes"][0] == source
+    sample = migrated[0]
+    for change in [dict(sample, ml=0), dict(sample, type="Cloth armor"), dict(sample, url="")]:
+        controls, _ = HA.apply([change], {})
+        assert not armor_affixes(controls[0])
