@@ -5,6 +5,7 @@ native affixes via `src.planner_items`. These tests cover reader-to-built-datase
 integration; `test_planner_items.py` covers the reader's mapping in detail. The
 legacy base-seed merge + wiki-shard union were purged in U7 (gear-planner is the
 single authority)."""
+import json
 import os
 import sys
 from collections import Counter
@@ -51,6 +52,13 @@ def test_records_carry_value_apart_from_a_tiny_empty_tail():
              if not (r["affixes"] or r.get("seal_slots") or r["enhancements"]
                      or r["augment_slots"] or r.get("lamordia_slots")
                      or r.get("nearly_complete") or r.get("lost_purpose"))]
+    # These hosts obtain their actual grants from the Wiki tier overlay during
+    # the build. The reader previously counted their acquisition placeholder.
+    with open(os.path.join(ROOT, "data/seed/compendium/cannith_challenge_tiers.json")) as source:
+        tiers = json.load(source)["items"]
+    covered = {name for name in empty if tiers.get(name, {}).get("final")}
+    assert len(covered) == 33
+    empty = [name for name in empty if name not in covered]
     assert len(empty) < 20, f"{len(empty)} empty records — reader likely dropped content: {empty[:10]}"
 
 
