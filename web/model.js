@@ -2877,6 +2877,9 @@ function poolStatNames(model) {
   for (const slot of (model && model.worn) || []) {
     for (const v of slot.variants || []) {
       _collectStatNames(out, v.affixes);
+      for (const group of v.roll_groups || []) {
+        for (const opt of group.options || []) _collectStatNames(out, opt.affixes || [opt]);
+      }
       for (const s of v.scaling || []) if (s && s.stat) out.add(s.stat);
       for (const t of v.parsed_set_bonuses || []) _collectStatNames(out, t.affixes);
     }
