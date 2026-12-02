@@ -14602,13 +14602,7 @@
         "url": "/page/Item:Bladesworn_Bandolier"
     },
     {
-        "affixes": [
-            {
-                "name": "VotAU",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 11,
         "name": "Blasting Chime (level 11)",
         "quests": [
@@ -14619,13 +14613,7 @@
         "url": "/page/Item:Blasting_Chime_(level_11)"
     },
     {
-        "affixes": [
-            {
-                "name": "VotAU",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 15,
         "name": "Blasting Chime (level 15)",
         "quests": [
@@ -14663,13 +14651,7 @@
         "url": "/page/Item:Blasting_Chime_(level_3)"
     },
     {
-        "affixes": [
-            {
-                "name": "VotAU",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 7,
         "name": "Blasting Chime (level 7)",
         "quests": [
@@ -18369,13 +18351,7 @@
         "url": "/page/Item:Bracers_of_Twisting_Shade_(level_25)"
     },
     {
-        "affixes": [
-            {
-                "name": "VotAU",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 11,
         "name": "Bracers of Wind (level 11)",
         "quests": [
@@ -18386,13 +18362,7 @@
         "url": "/page/Item:Bracers_of_Wind_(level_11)"
     },
     {
-        "affixes": [
-            {
-                "name": "VotAU",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 15,
         "name": "Bracers of Wind (level 15)",
         "quests": [
@@ -18430,13 +18400,7 @@
         "url": "/page/Item:Bracers_of_Wind_(level_3)"
     },
     {
-        "affixes": [
-            {
-                "name": "VotAU",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 7,
         "name": "Bracers of Wind (level 7)",
         "quests": [
@@ -29528,13 +29492,7 @@
         "url": "/page/Item:Cloak_of_Faith"
     },
     {
-        "affixes": [
-            {
-                "name": "VotAU",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 11,
         "name": "Cloak of Flames (level 11)",
         "quests": [
@@ -29545,13 +29503,7 @@
         "url": "/page/Item:Cloak_of_Flames_(level_11)"
     },
     {
-        "affixes": [
-            {
-                "name": "VotAU",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 15,
         "name": "Cloak of Flames (level 15)",
         "quests": [
@@ -29584,13 +29536,7 @@
         "url": "/page/Item:Cloak_of_Flames_(level_3)"
     },
     {
-        "affixes": [
-            {
-                "name": "VotAU",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 7,
         "name": "Cloak of Flames (level 7)",
         "quests": [
@@ -58681,13 +58627,7 @@
         "url": "/page/Item:Epic_Blademark%27s_Docent"
     },
     {
-        "affixes": [
-            {
-                "name": "VotAU",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 20,
         "name": "Epic Blasting Chime",
         "quests": [
@@ -59338,13 +59278,7 @@
         "url": "/page/Item:Epic_Bracers_of_Deftness"
     },
     {
-        "affixes": [
-            {
-                "name": "VotAU",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 20,
         "name": "Epic Bracers of Wind",
         "quests": [
@@ -61029,13 +60963,7 @@
         "url": "/page/Item:Epic_Cinderfingers"
     },
     {
-        "affixes": [
-            {
-                "name": "VotAU",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 20,
         "name": "Epic Cloak of Flames",
         "quests": [
@@ -66647,13 +66575,7 @@
         "url": "/page/Item:Epic_Frozen_Plate"
     },
     {
-        "affixes": [
-            {
-                "name": "VotAU",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 20,
         "name": "Epic Frozen Tunic",
         "quests": [
@@ -70023,13 +69945,7 @@
         "url": "/page/Item:Epic_Morningstar_of_the_Heretic"
     },
     {
-        "affixes": [
-            {
-                "name": "VotAU",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 20,
         "name": "Epic Mournlode Breastplate",
         "quests": [
@@ -70040,13 +69956,7 @@
         "url": "/page/Item:Epic_Mournlode_Breastplate"
     },
     {
-        "affixes": [
-            {
-                "name": "VotAU",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 20,
         "name": "Epic Mournlode Chain",
         "quests": [
@@ -70057,13 +69967,7 @@
         "url": "/page/Item:Epic_Mournlode_Chain"
     },
     {
-        "affixes": [
-            {
-                "name": "VotAU",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 20,
         "name": "Epic Mournlode Docent",
         "quests": [
@@ -70074,13 +69978,7 @@
         "url": "/page/Item:Epic_Mournlode_Docent"
     },
     {
-        "affixes": [
-            {
-                "name": "VotAU",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 20,
         "name": "Epic Mournlode Fullplate",
         "quests": [
@@ -72254,13 +72152,7 @@
         "url": "/page/Item:Epic_Ring_of_Elemental_Essence"
     },
     {
-        "affixes": [
-            {
-                "name": "VotAU",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 20,
         "name": "Epic Ring of Master Artifice",
         "quests": [
@@ -72706,13 +72598,7 @@
         "url": "/page/Item:Epic_Ring_of_the_Silver_Concord"
     },
     {
-        "affixes": [
-            {
-                "name": "VotAU",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 20,
         "name": "Epic Ring of the Stalker",
         "quests": [
@@ -73037,13 +72923,7 @@
         "url": "/page/Item:Epic_Robe_of_Shadow_(level_28)"
     },
     {
-        "affixes": [
-            {
-                "name": "VotAU",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 20,
         "name": "Epic Rock Boots",
         "quests": [
@@ -76045,13 +75925,7 @@
         "url": "/page/Item:Epic_Souleater"
     },
     {
-        "affixes": [
-            {
-                "name": "VotAU",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 20,
         "name": "Epic Spare Hand",
         "quests": [
@@ -91497,13 +91371,7 @@
         "url": "/page/Item:Frozen_Sword_Fish"
     },
     {
-        "affixes": [
-            {
-                "name": "VotAU",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 12,
         "name": "Frozen Tunic (level 12)",
         "quests": [
@@ -91514,13 +91382,7 @@
         "url": "/page/Item:Frozen_Tunic_(level_12)"
     },
     {
-        "affixes": [
-            {
-                "name": "VotAU",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 16,
         "name": "Frozen Tunic (level 16)",
         "quests": [
@@ -91558,13 +91420,7 @@
         "url": "/page/Item:Frozen_Tunic_(level_4)"
     },
     {
-        "affixes": [
-            {
-                "name": "VotAU",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 8,
         "name": "Frozen Tunic (level 8)",
         "quests": [
@@ -200598,13 +200454,7 @@
         "url": "/page/Item:Moss_Weave_Cloak"
     },
     {
-        "affixes": [
-            {
-                "name": "VotAU",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 4,
         "name": "Mournlode Breastplate (Level 4)",
         "quests": [
@@ -200615,13 +200465,7 @@
         "url": "/page/Item:Mournlode_Breastplate_(Level_4)"
     },
     {
-        "affixes": [
-            {
-                "name": "VotAU",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 12,
         "name": "Mournlode Breastplate (level 12)",
         "quests": [
@@ -200632,13 +200476,7 @@
         "url": "/page/Item:Mournlode_Breastplate_(level_12)"
     },
     {
-        "affixes": [
-            {
-                "name": "VotAU",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 16,
         "name": "Mournlode Breastplate (level 16)",
         "quests": [
@@ -200649,13 +200487,7 @@
         "url": "/page/Item:Mournlode_Breastplate_(level_16)"
     },
     {
-        "affixes": [
-            {
-                "name": "VotAU",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 8,
         "name": "Mournlode Breastplate (level 8)",
         "quests": [
@@ -200666,13 +200498,7 @@
         "url": "/page/Item:Mournlode_Breastplate_(level_8)"
     },
     {
-        "affixes": [
-            {
-                "name": "VotAU",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 12,
         "name": "Mournlode Chain (level 12)",
         "quests": [
@@ -200683,13 +200509,7 @@
         "url": "/page/Item:Mournlode_Chain_(level_12)"
     },
     {
-        "affixes": [
-            {
-                "name": "VotAU",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 16,
         "name": "Mournlode Chain (level 16)",
         "quests": [
@@ -200700,13 +200520,7 @@
         "url": "/page/Item:Mournlode_Chain_(level_16)"
     },
     {
-        "affixes": [
-            {
-                "name": "VotAU",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 4,
         "name": "Mournlode Chain (level 4)",
         "quests": [
@@ -200717,13 +200531,7 @@
         "url": "/page/Item:Mournlode_Chain_(level_4)"
     },
     {
-        "affixes": [
-            {
-                "name": "VotAU",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 8,
         "name": "Mournlode Chain (level 8)",
         "quests": [
@@ -200734,13 +200542,7 @@
         "url": "/page/Item:Mournlode_Chain_(level_8)"
     },
     {
-        "affixes": [
-            {
-                "name": "VotAU",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 12,
         "name": "Mournlode Docent (level 12)",
         "quests": [
@@ -200751,13 +200553,7 @@
         "url": "/page/Item:Mournlode_Docent_(level_12)"
     },
     {
-        "affixes": [
-            {
-                "name": "VotAU",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 16,
         "name": "Mournlode Docent (level 16)",
         "quests": [
@@ -200768,13 +200564,7 @@
         "url": "/page/Item:Mournlode_Docent_(level_16)"
     },
     {
-        "affixes": [
-            {
-                "name": "VotAU",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 4,
         "name": "Mournlode Docent (level 4)",
         "quests": [
@@ -200785,13 +200575,7 @@
         "url": "/page/Item:Mournlode_Docent_(level_4)"
     },
     {
-        "affixes": [
-            {
-                "name": "VotAU",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 8,
         "name": "Mournlode Docent (level 8)",
         "quests": [
@@ -200802,13 +200586,7 @@
         "url": "/page/Item:Mournlode_Docent_(level_8)"
     },
     {
-        "affixes": [
-            {
-                "name": "VotAU",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 12,
         "name": "Mournlode Fullplate (level 12)",
         "quests": [
@@ -200819,13 +200597,7 @@
         "url": "/page/Item:Mournlode_Fullplate_(level_12)"
     },
     {
-        "affixes": [
-            {
-                "name": "VotAU",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 16,
         "name": "Mournlode Fullplate (level 16)",
         "quests": [
@@ -200836,13 +200608,7 @@
         "url": "/page/Item:Mournlode_Fullplate_(level_16)"
     },
     {
-        "affixes": [
-            {
-                "name": "VotAU",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 4,
         "name": "Mournlode Fullplate (level 4)",
         "quests": [
@@ -200853,13 +200619,7 @@
         "url": "/page/Item:Mournlode_Fullplate_(level_4)"
     },
     {
-        "affixes": [
-            {
-                "name": "VotAU",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 8,
         "name": "Mournlode Fullplate (level 8)",
         "quests": [
@@ -220926,13 +220686,7 @@
         "url": "/page/Item:Ring_of_Magical_Attunement"
     },
     {
-        "affixes": [
-            {
-                "name": "VotAU",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 11,
         "name": "Ring of Master Artifice (level 11)",
         "quests": [
@@ -220943,13 +220697,7 @@
         "url": "/page/Item:Ring_of_Master_Artifice_(level_11)"
     },
     {
-        "affixes": [
-            {
-                "name": "VotAU",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 15,
         "name": "Ring of Master Artifice (level 15)",
         "quests": [
@@ -220997,13 +220745,7 @@
         "url": "/page/Item:Ring_of_Master_Artifice_(level_3)"
     },
     {
-        "affixes": [
-            {
-                "name": "VotAU",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 7,
         "name": "Ring of Master Artifice (level 7)",
         "quests": [
@@ -222636,13 +222378,7 @@
         "url": "/page/Item:Ring_of_the_Silver_Tongue"
     },
     {
-        "affixes": [
-            {
-                "name": "VotAU",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 11,
         "name": "Ring of the Stalker (level 11)",
         "quests": [
@@ -222653,13 +222389,7 @@
         "url": "/page/Item:Ring_of_the_Stalker_(level_11)"
     },
     {
-        "affixes": [
-            {
-                "name": "VotAU",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 15,
         "name": "Ring of the Stalker (level 15)",
         "quests": [
@@ -222692,13 +222422,7 @@
         "url": "/page/Item:Ring_of_the_Stalker_(level_3)"
     },
     {
-        "affixes": [
-            {
-                "name": "VotAU",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 7,
         "name": "Ring of the Stalker (level 7)",
         "quests": [
@@ -224921,13 +224645,7 @@
         "url": "/page/Item:Rocard,_Champion%27s_Cuffs"
     },
     {
-        "affixes": [
-            {
-                "name": "VotAU",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 11,
         "name": "Rock Boots (level 11)",
         "quests": [
@@ -224938,13 +224656,7 @@
         "url": "/page/Item:Rock_Boots_(level_11)"
     },
     {
-        "affixes": [
-            {
-                "name": "VotAU",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 15,
         "name": "Rock Boots (level 15)",
         "quests": [
@@ -224982,13 +224694,7 @@
         "url": "/page/Item:Rock_Boots_(level_3)"
     },
     {
-        "affixes": [
-            {
-                "name": "VotAU",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 7,
         "name": "Rock Boots (level 7)",
         "quests": [
@@ -242170,13 +241876,7 @@
         "url": "/page/Item:Souvenir_Coin"
     },
     {
-        "affixes": [
-            {
-                "name": "VotAU",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 11,
         "name": "Spare Hand (level 11)",
         "quests": [
@@ -242187,13 +241887,7 @@
         "url": "/page/Item:Spare_Hand_(level_11)"
     },
     {
-        "affixes": [
-            {
-                "name": "VotAU",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 15,
         "name": "Spare Hand (level 15)",
         "quests": [
@@ -242236,13 +241930,7 @@
         "url": "/page/Item:Spare_Hand_(level_3)"
     },
     {
-        "affixes": [
-            {
-                "name": "VotAU",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 7,
         "name": "Spare Hand (level 7)",
         "quests": [

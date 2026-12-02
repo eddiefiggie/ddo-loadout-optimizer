@@ -153,3 +153,13 @@ per variant into this shard's `raw` shape. The bane and proc lines — `Dragon B
 
 Harvest method: `docs/wiki-evidence/harvest-method.md`. All 33 blocks were verified
 byte-faithful against the live pages by per-item hash before transcription was trusted.
+
+### Upgrade metadata (#1173 and #1174)
+
+On December 2, 2026 the 52 complete item infoboxes in [the item revision ledger](upgrade-metadata.tsv)
+identified Vaults of the Artificers acquisition and contained no VotAU enchantment.
+The [loot table](https://ddowiki.com/index.php?oldid=682775) describes sequential upgrades
+and the tier reset when increasing minimum level. The [Upgradeable page](https://ddowiki.com/index.php?oldid=406570)
+explains the tier headings. The three ML24 legacy Glass Cannons (699603, 699604, 699606)
+print their individual tier markers. The ML8 Calomel Falchion (730461) prints all three
+as headings with nested grants, replacements and a socket. These headings remain visible.

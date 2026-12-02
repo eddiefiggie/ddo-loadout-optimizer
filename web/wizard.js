@@ -2965,7 +2965,7 @@ function applySavedBundle(bundle, ranked, vocab, declaredCredits) {
   const b = bundle || {};
   const cur = Array.isArray(ranked) ? ranked : [];
   const keepTier = cur.includes(_utilitySentinel);
-  const tierCleanup = _datasetNormalizer().retireUpgradeTier({...b, declaredCredits});
+  const tierCleanup = _datasetNormalizer().retireMetadataTargets({...b, declaredCredits});
   const judged = bundleStaleNames({...b, ...tierCleanup.changes}, vocab);
   const stats = judged.priorities;
   const keep = new Set(stats);
@@ -6959,7 +6959,7 @@ ${(() => {
       const _dnMig = _datasetNormalizer();
       state.expandedAwayMigrated = null;
       if (_dnMig && _dnMig.migratePriorities) {
-        const tierCleanup = _dnMig.retireUpgradeTier(state);
+        const tierCleanup = _dnMig.retireMetadataTargets(state);
         Object.assign(state, tierCleanup.changes);
         // Split full-value credits before the orphan-removal loop below.
         Object.assign(state, migrateSavedBonusChoices(state, pickerVocabulary(dataset)));

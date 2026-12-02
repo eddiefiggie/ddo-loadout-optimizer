@@ -623,43 +623,53 @@ function installCrossAdd(map) {
   }
 }
 
-/** Walk a loaded dataset once, normalizing every item[] variant in place, and
- *  return the same dataset object (for convenient chaining). Also installs the
- *  stacking-equivalence map from `metadata.stacking_equivalence` so the solver's
- *  bucket keys collapse equivalent affix types (Insight Natural -> Insight), and
- *  the cross-add map from `metadata.cross_add` (U1 #290/#291). */
 const UPGRADE_TIER_MARKER = "Upgradeable - Tier";
-function isUpgradeTierMarker(name) {
-  return typeof name === "string" && name.trim().toLowerCase() === UPGRADE_TIER_MARKER.toLowerCase();
+const RETIRED_METADATA = new Map([
+  ["upgradeable - tier", UPGRADE_TIER_MARKER],
+  ["votau", "VotAU"],
+]);
+
+function metadataLabel(name) {
+  return typeof name === "string" && RETIRED_METADATA.get(name.trim().toLowerCase());
 }
 
-// Active settings only. Old saved result snapshots still describe their original solve.
-function retireUpgradeTier(settings) {
+// Only active settings pass through here. Saved snapshots keep their original solve.
+function retireMetadataTargets(settings) {
   const changes = {};
-  const removed = new Set();
+  const removals = new Map();
+  function keep(name, role) {
+    const label = metadataLabel(name);
+    if (!label) return true;
+    if (!removals.has(label)) removals.set(label, new Set());
+    removals.get(label).add(role);
+    return false;
+  }
   for (const key of ["priorities", "targets", "affixes"]) {
     const list = settings[key];
-    if (Array.isArray(list) && list.some(isUpgradeTierMarker)) {
-      changes[key] = list.filter(name => !isUpgradeTierMarker(name));
-      removed.add("priority");
-    }
+    if (!Array.isArray(list)) continue;
+    const kept = list.filter(name => keep(name, "priority"));
+    if (kept.length !== list.length) changes[key] = kept;
   }
-  for (const [key, label] of [["targetFloors", "minimum"], ["floors", "minimum"],
+  for (const [key, role] of [["targetFloors", "minimum"], ["floors", "minimum"],
     ["targetCaps", "maximum"], ["caps", "maximum"], ["userCaps", "maximum"],
     ["declaredCredits", "credit"], ["credits", "credit"]]) {
     const map = settings[key];
     if (!map) continue;
     const entries = Object.entries(map);
-    const kept = entries.filter(([name, row]) => !isUpgradeTierMarker(label === "credit" ? row && row.stat : name));
+    const kept = entries.filter(([name, row]) => keep(role === "credit" ? row && row.stat : name, role));
     if (kept.length === entries.length) continue;
     changes[key] = Array.isArray(map) ? kept.map(([, row]) => row) : Object.fromEntries(kept);
-    removed.add(label);
   }
-  const notice = removed.size ? '“Upgradeable - Tier” describes item upgrades. Removed from active settings: ' +
-    [...removed].join(", ") + ". Your saved result is unchanged." : null;
-  return {changes, notice};
+  const notice = [...removals].map(([name, roles]) =>
+    'Removed “' + name + '” from active settings (' + [...roles].join(", ") + ').').join(" ");
+  return {changes, notice: notice ? notice + " Your saved result is unchanged." : null};
 }
 
+/** Walk a loaded dataset once, normalizing every item[] variant in place, and
+ *  return the same dataset object (for convenient chaining). Also installs the
+ *  stacking-equivalence map from `metadata.stacking_equivalence` so the solver's
+ *  bucket keys collapse equivalent affix types (Insight Natural -> Insight), and
+ *  the cross-add map from `metadata.cross_add` (U1 #290/#291). */
 function normalizeDataset(dataset) {
   if (!dataset || !Array.isArray(dataset.items)) return dataset;
   const meta = dataset.metadata || {};
@@ -1619,7 +1629,9 @@ function buildPickerVocabulary(dataset) {
   }
   const labelMap = {};
   for (const key of labelKeys) labelMap[key] = provenanceLabels[key].to.slice();
-  for (const names of [suggest, known, magnitude, presence, untypedOnly]) names.delete(UPGRADE_TIER_MARKER);
+  for (const names of [suggest, known, magnitude, presence, untypedOnly]) {
+    for (const name of RETIRED_METADATA.values()) names.delete(name);
+  }
   return { suggestions: [...suggest].sort(), known, canonical, presence, magnitude, untypedOnly,
            utilityCounting, utilityNotCounted,
            // #348 (U3) — the container's default contents AND order, derived from
@@ -1694,7 +1706,7 @@ function retiredLabelFor(vocab, name) {
  *  started spelling one enchantment the way this build already scored it, so the
  *  priority keeps working and only its name changed. Say that. */
 function retiredLabelMessage(vocab, name) {
-  if (isUpgradeTierMarker(name)) return '"Upgradeable - Tier" describes item upgrades and cannot be ranked.';
+  if (metadataLabel(name)) return metadataLabel(name) + " is item metadata and cannot be ranked.";
   const to = retiredLabelFor(vocab, name);
   return to ? `"${name}" is now recorded as ${to.join(", ")} — same enchantment, ` +
     `new name, so rank ${to.length > 1 ? "those" : "that"} instead.` : null;
@@ -1735,7 +1747,7 @@ function migratePriorities(priorities, vocab) {
   const known = (vocab && vocab.known instanceof Set) ? vocab.known : null;
   const canonicalFn = (vocab && typeof vocab.canonical === "function") ? vocab.canonical : null;
   for (const p of (Array.isArray(priorities) ? priorities : [])) {
-    if (isUpgradeTierMarker(p)) {
+    if (metadataLabel(p)) {
       retired.push({ from: p, to: [] });
       continue;
     }
@@ -1822,9 +1834,9 @@ function migrationMessage(substitutions, droppedBounds, droppedCredits, opts) {
  *  was consumed — the game data simply renamed one enchantment onto the base stat
  *  this build was already scoring it as. */
 function _retiredSentence(retired) {
-  if (retired.some(s => isUpgradeTierMarker(s.from))) {
-    const other = retired.filter(s => !isUpgradeTierMarker(s.from));
-    return '"Upgradeable - Tier" describes item upgrades and has been removed from your ranking.' +
+  if (retired.some(s => metadataLabel(s.from))) {
+    const other = retired.filter(s => !metadataLabel(s.from));
+    return retired.filter(s => metadataLabel(s.from)).map(s => metadataLabel(s.from) + " is item metadata and has been removed from your ranking.").join(" ") +
       (other.length ? " " + _retiredSentence(other) : "");
   }
   const parts = retired.map((s) => `"${s.from}" -> ${s.to.join(", ")}`);
@@ -1947,11 +1959,11 @@ function migrateCredits(credits, vocab) {
 // Browser: expose a global so app.js can normalize the fetched dataset without a
 // module system. Node: CommonJS export for the tests + parity harness.
 if (typeof window !== "undefined") {
-  window.DatasetNormalizer = { COMPOSITE_COMPONENTS, COMPOSITE_COMPONENT_TYPES, companionHintFor, COMPANION_STATS, familyHintFor, AFFIX_FAMILIES, familyCarrierCounts, normalizeDataset, retireUpgradeTier, normalizeItem, normalizeAffix, isNoiseAffix, parseAffixValue, buildPickerVocabulary, presenceWordCapCasualties, migrateLoadout, expandedAwayFor, expandedAwayMessage, migratePriorities, migrationMessage, migrateCredits, compoundSpellTargets, isProvenanceLabel, retiredLabelFor, retiredLabelMessage, PROVENANCE_LABEL_FALLBACK, EXPANDED_AWAY_FALLBACK };
+  window.DatasetNormalizer = { COMPOSITE_COMPONENTS, COMPOSITE_COMPONENT_TYPES, companionHintFor, COMPANION_STATS, familyHintFor, AFFIX_FAMILIES, familyCarrierCounts, normalizeDataset, retireMetadataTargets, normalizeItem, normalizeAffix, isNoiseAffix, parseAffixValue, buildPickerVocabulary, presenceWordCapCasualties, migrateLoadout, expandedAwayFor, expandedAwayMessage, migratePriorities, migrationMessage, migrateCredits, compoundSpellTargets, isProvenanceLabel, retiredLabelFor, retiredLabelMessage, PROVENANCE_LABEL_FALLBACK, EXPANDED_AWAY_FALLBACK };
 }
 if (typeof module !== "undefined" && module.exports) {
   module.exports = { UTILITY_CONTAINER_OPT_IN, UTILITY_CONTAINER_DEFAULT_ORDER, defaultUtilityOrder,
     COMPANION_STATS, companionHintFor,
     AFFIX_FAMILIES, familyHintFor, familyCarrierCounts,
-    COMPOSITE_COMPONENTS, COMPOSITE_COMPONENT_TYPES, normalizeDataset, retireUpgradeTier, normalizeItem, normalizeAffix, isNoiseAffix, parseAffixValue, buildPickerVocabulary, presenceWordCapCasualties, migrateLoadout, expandedAwayFor, expandedAwayMessage, migratePriorities, migrationMessage, migrateCredits, compoundSpellTargets, isProvenanceLabel, retiredLabelFor, retiredLabelMessage, PROVENANCE_LABEL_FALLBACK, EXPANDED_AWAY_FALLBACK, UTILITY_TIER1_PRESENCE };
+    COMPOSITE_COMPONENTS, COMPOSITE_COMPONENT_TYPES, normalizeDataset, retireMetadataTargets, normalizeItem, normalizeAffix, isNoiseAffix, parseAffixValue, buildPickerVocabulary, presenceWordCapCasualties, migrateLoadout, expandedAwayFor, expandedAwayMessage, migratePriorities, migrationMessage, migrateCredits, compoundSpellTargets, isProvenanceLabel, retiredLabelFor, retiredLabelMessage, PROVENANCE_LABEL_FALLBACK, EXPANDED_AWAY_FALLBACK, UTILITY_TIER1_PRESENCE };
 }

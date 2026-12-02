@@ -3077,7 +3077,7 @@ async function probeConcession(model, program, highs, stat, targetList, perTarge
 }
 
 async function solveLexicographic(model, highs, opts = {}) {
-  const tierCleanup = (typeof window !== "undefined" && window.DatasetNormalizer || require("./dataset.js")).retireUpgradeTier(model);
+  const tierCleanup = (typeof window !== "undefined" && window.DatasetNormalizer || require("./dataset.js")).retireMetadataTargets(model);
   if (tierCleanup.notice) model = { ...model, ...tierCleanup.changes };
   let program = buildProgram(model);
   // #582 — ABANDON-AFTER-STAGE. Opt-in, and silent when nobody opts in.
