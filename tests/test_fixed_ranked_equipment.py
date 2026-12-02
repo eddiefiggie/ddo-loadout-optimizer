@@ -8,6 +8,7 @@ from src import harvest_affixes
 
 def test_ranked_equipment_receipts_match_catalog_identity_and_copy_counts():
     seed = Path(harvest_affixes.SHARD_PATH).parent
+    metadata = json.loads((seed / "wiki_item_meta.json").read_text())["records"]
     hosts = defaultdict(list)
     for item in json.loads((seed / "raw/gearplanner_items.json").read_text()):
         hosts[item["url"], item["ml"], item["type"], item["name"], item["slot"]].append(item)
@@ -19,6 +20,9 @@ def test_ranked_equipment_receipts_match_catalog_identity_and_copy_counts():
             key = row["item_path"], int(row["ml"]), row["category"], row["catalog_name"], row["slot"]
             rank = row["printed"]
             grant = dict(name=row["effect"], type=row["bonus_type"], value=1 if row["bonus_type"] == "Bool" else rank)
+            item = metadata[row["catalog_name"]]
+            assert (item["ml"], item["type"], item["slot"], item["revid"]) == (
+                key[1], key[2], key[4], int(row["item_revision"]))
             assert len(hosts[key]) == int(row["copies"])
             assert all(grant not in host["affixes"] for host in hosts[key])
             assert (int(row["position"]), grant) in placements[key]
