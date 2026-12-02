@@ -139,6 +139,13 @@ def _artifact_capacities():
                 for row in csv.DictReader(stream)}
 
 
+def _shield_bonuses():
+    path = os.path.join(os.path.dirname(SHARD_PATH), "shield_bonuses.csv")
+    with open(path, encoding="utf-8", newline="") as stream:
+        return {(row["item_path"], int(row["minimum_level"]), row["shield_type"]): row["shield_bonus"]
+                for row in csv.DictReader(stream) if row["migration"] == "match"}
+
+
 def apply(raw_items, shard: dict, switched=SWITCHED):
     recs = shard.get("records") or {}
     stats = {"families": list(switched), "records": 0, "kept_whole": 0, "replaced": 0, "added": 0,
@@ -146,8 +153,15 @@ def apply(raw_items, shard: dict, switched=SWITCHED):
     out = []
     tiers = _charge_tiers()
     capacities = _artifact_capacities()
+    shields = _shield_bonuses()
     for it in raw_items:
         identity = (it.get("url"), it.get("ml"))
+        shield = shields.get((*identity, it.get("type")))
+        if shield is not None:
+            affixes = it.get("affixes") or []
+            if any(a.get("name") == "Armor Class" and a.get("type") == "Shield" for a in affixes):
+                raise ValueError(f"Duplicate shield bonus for {it['name']}")
+            it = dict(it, affixes=[{"name": "Armor Class", "type": "Shield", "value": shield}, *affixes])
         capacity = capacities.get(identity)
         # The Admiral already receives its complete individual-item receipt below.
         if capacity is not None and identity[0] != "/page/Item:The_Brass_Admiral":

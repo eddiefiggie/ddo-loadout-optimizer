@@ -328,3 +328,37 @@ def test_minor_artifact_capacity_matches_each_printed_item_and_level():
     for changed in [dict(voice, ml=29), dict(voice, url="/page/Item:Voice_of_the_Master")]:
         unmatched, _ = HA.apply([changed], HA.load())
         assert not any(a["name"] == name for a in unmatched[0]["affixes"])
+
+
+def test_shield_bonus_table_replaces_only_exact_shield_fields():
+    from collections import Counter
+
+    bonuses = HA._shield_bonuses()
+    assert Counter(kind for _, _, kind in bonuses) == {
+        "Large shields": 119, "Small shields": 48, "Bucklers": 56, "Tower shields": 72,
+    }
+    with open(planner_items.RAW_PATH, encoding="utf-8") as stream:
+        raw = json.load(stream)
+
+    def key(item):
+        return item.get("url"), item.get("ml"), item.get("type")
+
+    def shield_affixes(item):
+        return [a for a in item["affixes"] if a["name"] == "Armor Class" and a.get("type") == "Shield"]
+
+    migrated = [i for i in raw if key(i) in bonuses]
+    assert len(migrated) == len(bonuses) == 295
+    assert all(not shield_affixes(i) for i in migrated)
+    restored, _ = HA.apply(migrated, HA.load())
+    for item in restored:
+        expected = {"name": "Armor Class", "type": "Shield", "value": bonuses[key(item)]}
+        assert shield_affixes(item) == [expected]
+        assert item["affixes"][0] == expected
+
+    held = [i for i in raw if "Spectre Deflector (" in i["name"]]
+    assert len(held) == 9
+    assert all(key(i) not in bonuses and shield_affixes(i) for i in held)
+    control = migrated[0]
+    for changed in [dict(control, ml=0), dict(control, type="Orbs"), dict(control, url="")]:
+        result, _ = HA.apply([changed], {})
+        assert not shield_affixes(result[0])
