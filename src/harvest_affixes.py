@@ -167,6 +167,13 @@ def _cloth_armor_grants():
     return grants
 
 
+def _fixed_destruction():
+    path = os.path.join(os.path.dirname(SHARD_PATH), "fixed_destruction.csv")
+    with open(path, encoding="utf-8", newline="") as stream:
+        return {(r["item_path"], int(r["ml"]), r["category"].replace("_", " "), r["catalog_name"]):
+                (r["effect"], int(r["position"])) for r in csv.DictReader(stream)}
+
+
 def apply(raw_items, shard: dict, switched=SWITCHED):
     recs = shard.get("records") or {}
     stats = {"families": list(switched), "records": 0, "kept_whole": 0, "replaced": 0, "added": 0,
@@ -177,8 +184,17 @@ def apply(raw_items, shard: dict, switched=SWITCHED):
     shields = _shield_bonuses()
     armor = _armor_bonuses()
     cloth = _cloth_armor_grants()
+    fixed_destruction = _fixed_destruction()
     for it in raw_items:
         identity = (it.get("url"), it.get("ml"))
+        fixed = fixed_destruction.get((*identity, it.get("type"), it.get("name")))
+        if fixed and it.get("slot") == "Weapon":
+            effect, position = fixed
+            affixes = list(it.get("affixes") or [])
+            if position > len(affixes) or any(a["name"] in {"Destruction", "Improved Destruction"} for a in affixes):
+                raise ValueError(f"Recheck fixed Destruction placement for {it['name']}")
+            affixes.insert(position, {"name": effect, "type": "Bool", "value": 1})
+            it = dict(it, affixes=affixes)
         if it.get("type") == "Cloth armor" and identity in cloth:
             affixes = list(it.get("affixes") or [])
             if any(a["name"] == "Armor Class" and a.get("type") == "Armor" for a in affixes):
