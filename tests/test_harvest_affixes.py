@@ -408,3 +408,44 @@ def test_rendered_armor_table_fingerprints_and_affix_placement():
     for change in [dict(sample, ml=0), dict(sample, type="Cloth armor"), dict(sample, url="")]:
         controls, _ = HA.apply([change], {})
         assert not armor_affixes(controls[0])
+
+
+def test_cloth_armor_receipt_and_order():
+    import csv
+    import hashlib
+    from pathlib import Path
+
+    with (Path(HA.SHARD_PATH).parent / "cloth_armor_ac.csv").open() as stream:
+        rows = list(csv.DictReader(stream))
+    lines = ["|".join((r["item_path"].removeprefix("/page/Item:"), r["minimum_level"],
+                       r["armor_class"], r["named_bonus"])) for r in rows]
+    assert len(set(lines)) == len(rows) == 251
+    assert hashlib.sha256("\n".join(sorted(lines)).encode()).hexdigest() == (
+        "256817f38a8bdd74f6937801e0cd173a78d21dc49e82adea7ce977d8ded92f0b")
+    with open(planner_items.RAW_PATH) as stream:
+        raw = [i for i in json.load(stream) if i["type"] == "Cloth armor"]
+    receipt = {(r["item_path"], int(r["minimum_level"])): r for r in rows}
+    grants = HA._cloth_armor_grants()
+    assert len(grants) == 219 and sum(map(len, grants.values())) == 273
+    result, _ = HA.apply(raw, HA.load())
+    assert {(i["url"], i["ml"]) for i in raw} == set(receipt)
+    for original, item in zip(raw, result):
+        key = (item["url"], item["ml"])
+        row = receipt[key]
+        def armor_fields(record):
+            return [(idx, a["value"]) for idx, a in enumerate(record["affixes"])
+                    if a["name"] == "Armor Class" and a.get("type") == "Armor"]
+        if key in grants:
+            assert not armor_fields(original)
+            assert armor_fields(item) == grants[key]
+        elif row["source_route"] == "absent":
+            assert row["armor_class"] == "0" and not armor_fields(item)
+        else:
+            assert armor_fields(item) == [(0, row["armor_class"])]
+    sample = next(i for i in result if (i["url"], i["ml"]) in grants)
+    try:
+        HA.apply([sample], {})
+    except ValueError as error:
+        assert "Duplicate cloth armor bonus" in str(error)
+    else:
+        raise AssertionError("duplicate legacy cloth armor AC accepted")

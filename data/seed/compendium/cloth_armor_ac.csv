@@ -1,0 +1,252 @@
+item_path,minimum_level,armor_class,named_bonus,named_index,source_route
+/page/Item:Aberrant_Robe,6,5,Armor Bonus +5,1,table
+/page/Item:Alchemical_Apprentice%27s_Robe,1,0,,,absent
+/page/Item:Antithesis,12,6,Armor Bonus +6,1,table
+/page/Item:Apprentice%27s_Robe,1,0,,,absent
+/page/Item:Barovian_Nobles%27_Regalia,10,5,,,table
+/page/Item:Black_Dragonscale_Robe,14,8,Armor Bonus +8,1,table
+/page/Item:Blue_Dragonscale_Robe,14,8,Armor Bonus +8,1,table
+/page/Item:Brimstone_Boulder_Warden%27s_Robe,6,3,,,table
+/page/Item:Cloth_of_the_Faithful,16,7,Armor Bonus +7,2,table
+/page/Item:Cormyrian_Breeches,16,0,,,absent
+/page/Item:Cormyrian_Green_Dragonscale_Robe,23,9,Armor Bonus +9,1,table
+/page/Item:Cormyrian_Red_Dragonscale_Robe,23,9,Armor Bonus +9,1,table
+/page/Item:Cormyrian_Robes,16,0,,,absent
+/page/Item:Crisis_Gi,13,5,,,table
+/page/Item:Crisis_Mantle,13,5,,,table
+/page/Item:Dampened_Robe_of_Dissonance,7,0,,,absent
+/page/Item:Deep_Arcanum,15,5,,,table
+/page/Item:Delera%27s_Vestment,6,3,,,table
+/page/Item:Diabolist%27s_Robe,4,2,,,table
+/page/Item:Dinosaur_Bone_Outfit,31,15,,,table
+/page/Item:Dinosaur_Bone_Robe,31,15,,,table
+/page/Item:Disciple_of_the_Dawn,10,5,,,table
+/page/Item:Disciple%27s_Robe,1,0,,,absent
+/page/Item:Dockworker%27s_Outfit,3,2,,,table
+/page/Item:Downcast_Brawler%27s_Garb,8,4,,,table
+/page/Item:Downcast_Robe,8,4,,,table
+/page/Item:Dragoncraft_Robe,10,5,Armor Bonus +5,1,table
+/page/Item:Dragoncrafted_Robe,10,4,Armor Bonus +4,1,table
+/page/Item:Dragonsoul_Vestments_(level_12),12,5,,,table
+/page/Item:Dragonsoul_Vestments_(level_16),16,5,,,table
+/page/Item:Dragonsoul_Vestments_(level_20),20,6,,,table
+/page/Item:Dragonsoul_Vestments_(level_24),24,7,,,table
+/page/Item:Dragonsoul_Vestments_(level_28),28,14,,,table
+/page/Item:Dragonsoul_Vestments_(level_32),32,15,,,table
+/page/Item:Dragonsoul_Vestments_(level_36),36,15,,,table
+/page/Item:Dragonsoul_Vestments_(level_4),4,2,,,table
+/page/Item:Dragonsoul_Vestments_(level_8),8,4,,,table
+/page/Item:Dragontouched_Shroud,16,6,Armor Bonus +6,1,table
+/page/Item:Dragontouched_Vestments,16,6,Armor Bonus +6,1,table
+/page/Item:Drow_Priestess%27_Mantle,11,5,,,table
+/page/Item:Duergarcraft_Outfit,11,5,,,table
+/page/Item:Duergarcraft_Robe,11,5,,,table
+/page/Item:Dusty_Adventuring_Garb,15,5,,,table
+/page/Item:Eladrin_Regalia,15,5,,,table
+/page/Item:Elfcraft_Robe,10,5,Armor Bonus +5,1,table
+/page/Item:Elfcrafted_Robe,10,3,Armor Bonus +3,1,table
+/page/Item:Emissary%27s_Vestments,10,4,,,table
+/page/Item:Enlightened_Robes,6,5,Armor Bonus +5,1,table
+/page/Item:Enlightened_Vestments,14,6,Armor Bonus +6,1,table
+/page/Item:Epic_Brimstone_Boulder_Warden%27s_Robe,25,10,,,table
+/page/Item:Epic_Crisis_Gi,27,15,,,table
+/page/Item:Epic_Crisis_Mantle,27,15,,,table
+/page/Item:Epic_Delera%27s_Vestment,25,7,,,table
+/page/Item:Epic_Diabolist%27s_Robe,20,6,,,table
+/page/Item:Epic_Dockworker%27s_Outfit,20,6,,,table
+/page/Item:Epic_Frozen_Tunic,20,7,,,table
+/page/Item:Epic_Illusionist%27s_Garb,20,6,,,table
+/page/Item:Epic_Ironweave_Robe,20,6,,,individual
+/page/Item:Epic_Red_Dragonscale_Robe,20,6,,,table
+/page/Item:Epic_Robe_of_Dissonance,20,6,,,individual
+/page/Item:Epic_Robe_of_Duality,23,11,Armor Bonus +11,4,table
+/page/Item:Epic_Robe_of_Fire,20,0,,,absent
+/page/Item:Epic_Robe_of_Insight,28,12,,,table
+/page/Item:Epic_Robe_of_Shadow_(level_20),20,0,,,absent
+/page/Item:Epic_Robe_of_Shadow_(level_24),24,0,,,absent
+/page/Item:Epic_Robe_of_Shadow_(level_28),28,0,,,absent
+/page/Item:Epic_Shadowshimmer_Cladding,25,10,,,table
+/page/Item:Epic_Ship-Mage%27s_Attire,20,6,,,table
+/page/Item:Epic_Vulkoorim_Dervish_Robe,20,0,,,absent
+/page/Item:Experiment_Garb,17,5,,,table
+/page/Item:Fancy_Flayer%27s_Date_Night_Duds,18,5,,,table
+/page/Item:Feyweave_Robe,17,5,,,table
+/page/Item:Firefly_Garb,29,15,,,table
+/page/Item:Flawless_Black_Dragonscale_Robe,25,10,Armor Bonus +10,1,table
+/page/Item:Flawless_Blue_Dragonscale_Robe,25,10,Armor Bonus +10,1,table
+/page/Item:Flawless_White_Dragonscale_Robe,25,10,Armor Bonus +10,1,table
+/page/Item:Frostflame_Robe,12,0,,,absent
+/page/Item:Frozen_Tunic_(level_12),12,5,,,table
+/page/Item:Frozen_Tunic_(level_16),16,6,,,table
+/page/Item:Frozen_Tunic_(level_4),4,3,Armor Bonus +3,1,table
+/page/Item:Frozen_Tunic_(level_8),8,4,,,table
+/page/Item:Garb_of_the_Spring_Winds,5,2,,,table
+/page/Item:Garments_of_Equilibrium,12,0,,,absent
+/page/Item:Giantcraft_Robe,10,5,Armor Bonus +5,1,table
+/page/Item:Giantcrafted_Robe,10,4,Armor Bonus +4,2,table
+/page/Item:Gravekeeper%27s_Brawler_Garb,8,4,,,table
+/page/Item:Gravekeeper%27s_Robe,8,4,,,table
+/page/Item:Great_Forge_Outfit,11,5,,,table
+/page/Item:Great_Forge_Robe,11,5,,,table
+/page/Item:Icy_Raiment,14,6,Armor Bonus +6,1,table
+/page/Item:Illusionist%27s_Garb,4,3,,,table
+/page/Item:Infused_Chaosrobe,14,0,,,absent
+/page/Item:Ironweave_Robe,10,5,Armor Bonus +5,1,table
+/page/Item:Lamordian_Brawler%27s_Garb,8,4,,,table
+/page/Item:Lamordian_Robe,8,4,,,table
+/page/Item:Lawrence%27s_Robe_of_Trivial_Knowledge,1,0,,,absent
+/page/Item:Legendary_Barovian_Nobles%27_Regalia,29,15,,,table
+/page/Item:Legendary_Deep_Arcanum,28,13,,,table
+/page/Item:Legendary_Diabolist%27s_Robe,30,15,,,table
+/page/Item:Legendary_Disciple_of_the_Dawn,29,14,,,table
+/page/Item:Legendary_Dockworker%27s_Outfit,30,15,,,table
+/page/Item:Legendary_Downcast_Brawler%27s_Garb,34,15,,,table
+/page/Item:Legendary_Downcast_Robe,34,15,,,table
+/page/Item:Legendary_Drow_Priestess%27_Mantle,35,16,,,table
+/page/Item:Legendary_Duergarcraft_Outfit,35,16,,,table
+/page/Item:Legendary_Duergarcraft_Robe,35,16,,,table
+/page/Item:Legendary_Emissary%27s_Vestments,28,14,,,table
+/page/Item:Legendary_Experiment_Garb,29,15,,,table
+/page/Item:Legendary_Fancy_Flayer%27s_Date_Night_Duds,32,15,,,table
+/page/Item:Legendary_Feyweave_Robe,29,15,,,table
+/page/Item:Legendary_Frostflame_Robe,31,15,,,table
+/page/Item:Legendary_Garb_of_the_Spring_Winds,29,15,,,table
+/page/Item:Legendary_Garments_of_Equilibrium,31,15,,,table
+/page/Item:Legendary_Gravekeeper%27s_Brawler_Garb,34,15,,,table
+/page/Item:Legendary_Gravekeeper%27s_Robe,34,15,,,table
+/page/Item:Legendary_Great_Forge_Outfit,35,16,,,table
+/page/Item:Legendary_Great_Forge_Robe,35,16,,,table
+/page/Item:Legendary_Illusionist%27s_Garb,30,15,,,table
+/page/Item:Legendary_Ironweave_Robe,30,15,,,table
+/page/Item:Legendary_Lamordian_Brawler%27s_Garb,34,15,,,table
+/page/Item:Legendary_Lamordian_Robe,34,15,,,table
+/page/Item:Legendary_Order%27s_Garb,29,15,,,table
+/page/Item:Legendary_Outfit_of_Moonlight,33,15,,,table
+/page/Item:Legendary_Outfit_of_Sunlight,33,15,,,table
+/page/Item:Legendary_Outfit_of_the_Artblade,33,15,,,table
+/page/Item:Legendary_Outfit_of_the_Crownblade,33,15,,,table
+/page/Item:Legendary_Outfit_of_the_Warblade,33,15,,,table
+/page/Item:Legendary_Red_Dragonscale_Robe,30,15,,,table
+/page/Item:Legendary_Robe_of_Dissonance,30,15,,,individual
+/page/Item:Legendary_Robe_of_Fire,30,15,,,table
+/page/Item:Legendary_Robe_of_Moonlight,33,15,,,table
+/page/Item:Legendary_Robe_of_Shadow_(level_32),32,0,,,absent
+/page/Item:Legendary_Robe_of_Shadow_(level_36),36,0,,,absent
+/page/Item:Legendary_Robe_of_Sunlight,33,15,,,table
+/page/Item:Legendary_Robe_of_the_Artblade,33,15,,,table
+/page/Item:Legendary_Robe_of_the_Autumn_Winds,29,15,,,table
+/page/Item:Legendary_Robe_of_the_Crownblade,33,15,,,table
+/page/Item:Legendary_Robe_of_the_Locus,31,15,,,table
+/page/Item:Legendary_Robe_of_the_Warblade,33,15,,,table
+/page/Item:Legendary_Robes_of_the_Black_Earth,31,15,,,table
+/page/Item:Legendary_Robes_of_the_Crushing_Wave,31,15,,,table
+/page/Item:Legendary_Robes_of_the_Dreadkeeper,29,15,,,table
+/page/Item:Legendary_Robes_of_the_Eternal_Flame,31,15,,,table
+/page/Item:Legendary_Robes_of_the_Howling_Hatred,31,15,,,table
+/page/Item:Legendary_Ship-Mage%27s_Attire,30,15,,,table
+/page/Item:Legendary_Slave_Rags,28,13,,,table
+/page/Item:Legendary_Stalker%27s_Outfit,31,15,,,table
+/page/Item:Legendary_Turncoat,29,15,,,table
+/page/Item:Legendary_University_Bulwark%27s_Outfit,32,15,,,table
+/page/Item:Legendary_University_Bulwark%27s_Robe,32,15,,,table
+/page/Item:Legendary_University_Spellshield%27s_Outfit,32,15,,,table
+/page/Item:Legendary_University_Spellshield%27s_Robe,32,15,,,table
+/page/Item:Legendary_Vulkoorim_Dervish_Robe,30,15,,,table
+/page/Item:Legendary_Webs_of_the_Drow_Penitent,35,16,,,table
+/page/Item:Legendary_Wildwood_Outfit,29,15,,,table
+/page/Item:Mantle_of_Escher,28,15,,,table
+/page/Item:Martial_Outfit_(level_16),16,7,Armor Bonus +7,1,table
+/page/Item:Martial_Outfit_(level_27),27,12,Armor Bonus +12,1,table
+/page/Item:Necromantic_Robe,2,3,Armor Bonus +3,1,table
+/page/Item:Nullcloth_Gown,10,0,,,absent
+/page/Item:Order%27s_Garb,15,5,,,table
+/page/Item:Outfit_of_Moonlight,13,5,,,table
+/page/Item:Outfit_of_Sunlight,13,5,,,table
+/page/Item:Outfit_of_the_Artblade,13,5,,,table
+/page/Item:Outfit_of_the_Artblade%27s_Reflection,33,15,,,table
+/page/Item:Outfit_of_the_Celestial_Avenger,27,19,,,table
+/page/Item:Outfit_of_the_Celestial_Guardian,27,21,,,table
+/page/Item:Outfit_of_the_Crownblade,13,5,,,table
+/page/Item:Outfit_of_the_Crownblade%27s_Reflection,33,15,,,table
+/page/Item:Outfit_of_the_Warblade,13,5,,,table
+/page/Item:Outfit_of_the_Warblade%27s_Reflection,33,15,,,table
+/page/Item:Pall_of_Blood,4,4,Armor Bonus +4,1,table
+/page/Item:Patience_Through_Peril,28,15,,,table
+/page/Item:Quicksilver_Cassock,8,5,Armor Bonus +5,1,table
+/page/Item:Raiment_of_the_Fervent,16,7,Armor Bonus +7,2,table
+/page/Item:Red_Robes_of_Charity,1,1,,,table
+/page/Item:Regalia_of_the_Phoenix,18,0,,,absent
+/page/Item:Restored_Dragoncraft_Robe,23,9,Armor Bonus +9,1,table
+/page/Item:Restored_Elfcraft_Robe,23,9,Armor Bonus +9,1,table
+/page/Item:Restored_Giantcraft_Robe,23,9,Armor Bonus +9,1,table
+/page/Item:Reveler%27s_Regalia,1,0,,,absent
+/page/Item:Robe_of_Acid,6,5,Armor Bonus +5,1,table
+/page/Item:Robe_of_Arcane_Power,8,0,,,absent
+/page/Item:Robe_of_Arcane_Puissance,8,6,Armor Bonus +6,1,table
+/page/Item:Robe_of_Armor_%2B1,1,1,Armor Bonus +1,1,table
+/page/Item:Robe_of_Dissonance,7,3,,,table
+/page/Item:Robe_of_Duality,2,2,,,table
+/page/Item:Robe_of_Fire,10,6,Armor Bonus +6,1,table
+/page/Item:Robe_of_Insight,14,5,,,table
+/page/Item:Robe_of_Moonlight,13,5,,,table
+/page/Item:Robe_of_Potency,8,6,Armor Bonus +6,1,table
+/page/Item:Robe_of_Resistance,2,0,,,absent
+/page/Item:Robe_of_Resonance_(level_12),12,5,,,table
+/page/Item:Robe_of_Resonance_(level_16),16,5,,,table
+/page/Item:Robe_of_Resonance_(level_20),20,6,,,table
+/page/Item:Robe_of_Resonance_(level_24),24,7,,,table
+/page/Item:Robe_of_Resonance_(level_28),28,14,,,table
+/page/Item:Robe_of_Resonance_(level_32),32,15,,,table
+/page/Item:Robe_of_Resonance_(level_36),36,15,,,table
+/page/Item:Robe_of_Resonance_(level_4),4,2,,,table
+/page/Item:Robe_of_Resonance_(level_8),8,4,,,table
+/page/Item:Robe_of_Shadow_(level_12),12,0,,,absent
+/page/Item:Robe_of_Shadow_(level_16),16,0,,,absent
+/page/Item:Robe_of_Shadow_(level_4),4,0,,,absent
+/page/Item:Robe_of_Shadow_(level_8),8,0,,,absent
+/page/Item:Robe_of_Sunlight,13,5,,,table
+/page/Item:Robe_of_Winter,6,5,Armor Bonus +5,1,table
+/page/Item:Robe_of_the_Artblade,13,5,,,table
+/page/Item:Robe_of_the_Artblade%27s_Reflection,33,15,,,table
+/page/Item:Robe_of_the_Autumn_Winds,5,2,,,table
+/page/Item:Robe_of_the_Celestial_Sage,27,19,,,table
+/page/Item:Robe_of_the_Crownblade,13,5,,,table
+/page/Item:Robe_of_the_Crownblade%27s_Reflection,33,15,,,table
+/page/Item:Robe_of_the_Locus,7,3,,,table
+/page/Item:Robe_of_the_Magi,14,7,Armor Bonus +7,2,table
+/page/Item:Robe_of_the_Warblade,13,5,,,table
+/page/Item:Robe_of_the_Warblade%27s_Reflection,33,15,,,table
+/page/Item:Robes_of_the_Black_Earth,8,3,,,table
+/page/Item:Robes_of_the_Crushing_Wave,8,3,,,table
+/page/Item:Robes_of_the_Dreadkeeper,17,5,,,table
+/page/Item:Robes_of_the_Eternal_Flame,8,3,,,table
+/page/Item:Robes_of_the_Howling_Hatred,8,3,,,table
+/page/Item:Sage%27s_Vestments_(level_16),16,7,Armor Bonus +7,1,table
+/page/Item:Sage%27s_Vestments_(level_27),27,12,Armor Bonus +12,1,table
+/page/Item:Sewer_Smock,2,3,Armor Bonus +3,1,table
+/page/Item:Shadowscale_Outfit,26,11,Armor Bonus +10,2,table
+/page/Item:Shadowscale_Robe,26,11,Armor Bonus +10,2,table
+/page/Item:Shadowshimmer_Cladding,6,3,,,table
+/page/Item:Shen%27s_Robe,1,0,,,absent
+/page/Item:Ship-Mage%27s_Attire,3,2,,,table
+/page/Item:Shroud_of_the_Abbot,14,4,Armor Bonus +4,1,table
+/page/Item:Slave_Rags,8,3,,,table
+/page/Item:Spider_Silk_Robe,6,5,Armor Bonus +5,1,table
+/page/Item:Spider-spun_Caparison,22,9,Armor Bonus +9,1,table
+/page/Item:Spidersilk_Robes,22,9,Armor Bonus +9,1,table
+/page/Item:Stalker%27s_Outfit,7,3,,,table
+/page/Item:Starter_Rags,1,0,,,absent
+/page/Item:Thanatos_Weave,8,5,Armor Bonus +5,1,table
+/page/Item:Trailblazer%27s_Outfit,15,4,,,table
+/page/Item:Turncoat,15,5,,,table
+/page/Item:University_Bulwark%27s_Outfit,18,5,,,table
+/page/Item:University_Bulwark%27s_Robe,18,5,,,table
+/page/Item:University_Spellshield%27s_Outfit,18,5,,,table
+/page/Item:University_Spellshield%27s_Robe,18,5,,,table
+/page/Item:Vestments_of_Light,2,3,Armor Bonus +3,2,table
+/page/Item:Vestments_of_the_Sun_Soul,20,9,Armor Bonus +9,1,table
+/page/Item:Vulkoorim_Dervish_Robe,10,6,Armor Bonus +6,1,table
+/page/Item:War_Wizard%27s_Robes,20,0,,,absent
+/page/Item:Webs_of_the_Drow_Penitent,11,5,,,table
+/page/Item:White_Dragonscale_Robe,14,8,Armor Bonus +8,1,table
+/page/Item:Wildwood_Outfit,15,5,,,table
