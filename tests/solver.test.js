@@ -1161,6 +1161,56 @@ async function withCrossAdd(map, fn) {
     assert.strictEqual(r.effective.Intelligence, 7, "the user cap from the query clamps end-to-end");
   });
 
+  const floorReuseModel = () => ({
+    mlCap: 36, targets: ["Wisdom", "Conditioning", "Fortification"],
+    floors: { Conditioning: 10, Fortification: 150 },
+    worn: [slot("Ring", [item("ring", "Ring", [
+      ["Conditioning", "Legendary", 10], ["Wisdom", "Enhancement", 12],
+      ["Fortification", "Enhancement", 200]])])],
+  });
+
+  await test("#1142: reuse identical joint LP and certified floor, keep the below-maximum priority", async () => {
+    const model = floorReuseModel();
+    const calls = [];
+    const result = await S.solveLexicographic(model, { solve(lp, ...options) {
+      calls.push([lp, options]);
+      return highs.solve(lp, ...options);
+    } });
+    assert.strictEqual(result.status, "optimal");
+    assert.deepStrictEqual(result.perTarget, { Wisdom: 12, Conditioning: 10, Fortification: 200 });
+    assert.deepStrictEqual(result.floorReport, []);
+    const program = S.buildProgram(model);
+    const floors = Object.entries(model.floors).map(([stat, value]) => ({ stat, value, floor: true }));
+    const lpFor = (objectiveStat, locks) => S.encodeStage(program, { objectiveStat, sense: "max", locks });
+    assert.strictEqual(calls.filter(([lp]) => lp === lpFor("Wisdom", floors)).length, 1);
+    const afterWisdom = [...floors, {stat: "Wisdom", value: 12}];
+    assert.ok(!calls.some(([lp]) => lp === lpFor("Conditioning", afterWisdom)));
+    assert.ok(calls.some(([lp, options]) => !options.length &&
+      lp === lpFor("Fortification", [...afterWisdom, {stat: "Conditioning", value: 10}])));
+    const withoutFloors = await S.solveLexicographic({...model, floors: {}}, highs);
+    assert.deepStrictEqual(result.chosen, withoutFloors.chosen);
+    assert.deepStrictEqual(result.effective, withoutFloors.effective);
+  });
+
+  await test("#1142: a failed joint solve is retried and cancellation still visits a certified priority", async () => {
+    const model = floorReuseModel();
+    model.floors.Fortification = 200; // Relaxing this floor reproduces the same LP.
+    let count = 0;
+    const joint = S.encodeStage(S.buildProgram(model), { objectiveStat: "Wisdom", sense: "max",
+      locks: Object.entries(model.floors).map(([stat, value]) => ({stat, value, floor: true})) });
+    const result = await S.solveLexicographic(model, { solve(lp, ...options) {
+      if (lp === joint && ++count === 1) return {Status: "Infeasible"};
+      return highs.solve(lp, ...options);
+    } });
+    assert.strictEqual(count, 2);
+    assert.strictEqual(result.status, "optimal");
+    let boundaries = 0;
+    const cancelled = await S.solveLexicographic(model, highs, {abandon: () => ++boundaries === 3});
+    assert.strictEqual(cancelled.status, "abandoned");
+    assert.match(cancelled.abandonedAt, /priority pass 2/);
+    assert.strictEqual(cancelled.chosen, undefined);
+  });
+
   await test("U2: reachable floor is met, then the rest is maximized", async () => {
     // Floor B >= 10 forces the B item; A is then maximized in the other slot.
     const model = {

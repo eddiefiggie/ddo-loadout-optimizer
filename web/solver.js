@@ -2815,11 +2815,32 @@ function outbidReportFor(model, targetList, perTarget, floorReport) {
     t !== _UTILITY_SENTINEL && reachable.has(t) && !unmet.has(t) && scoredZero(t));
 }
 
-function probeMax(program, highs, stat, locks) {
+// Certify the upper bound independently of HiGHS's numerical stopping
+// tolerance. Only handle a single uncapped select-one bucket, as in #1142.
+function floorAtBucketMaximum(program, stat, value) {
+  if (program.cappedStats[stat] != null || program.softCaps?.[stat]) return false;
+  let maximum = null;
+  for (const [key, zs] of program.zByBucket) {
+    if (!zs.length || !bucketCountsFor(key, stat)) continue;
+    if (maximum !== null || program.penaltyKeys?.has(key)) return false;
+    maximum = 0;
+    for (const z of zs) {
+      if (!Number.isSafeInteger(z.value)) return false;
+      maximum = Math.max(maximum, z.value);
+    }
+  }
+  return maximum === value;
+}
+
+function optimalProbeValue(program, highs, stat, locks) {
   const res = highs.solve(encodeStage(program, { objectiveStat: stat, sense: "max", locks }));
-  if (res.Status !== "Optimal") return 0;
+  if (res.Status !== "Optimal") return null;
   const prim = (name) => (res.Columns[name] ? res.Columns[name].Primal : 0);
   return effectiveOf(program, prim, stat);
+}
+
+function probeMax(program, highs, stat, locks) {
+  return optimalProbeValue(program, highs, stat, locks) ?? 0;
 }
 
 /** #345 (U2, R2/R6) — which higher-ranked priority bound an outbid target, and
@@ -3165,6 +3186,9 @@ async function solveLexicographic(model, highs, opts = {}) {
   // set solves and, if not, relax floors in reverse-priority order until it does —
   // so the solve never bails to infeasible while eligible items exist.
   const floorReport = [];
+  const fixedByFloor = new Map();
+  // One solve-local witness, only from the default-option joint floor probe.
+  let jointWitness = null;
   const floorEntries = Object.entries(model.floors || {}).filter(([, f]) => f != null && Number(f) > 0);
   if (floorEntries.length) {
     const rankOf = (s) => { const i = program.targetList.indexOf(s); return i === -1 ? Infinity : i; };
@@ -3172,14 +3196,21 @@ async function solveLexicographic(model, highs, opts = {}) {
       .map(([stat, f]) => ({ stat, floor: Number(f), value: 0 }))
       .sort((a, b) => rankOf(a.stat) - rankOf(b.stat)); // highest priority first
     for (const fl of floors) {
-      const achieved = probeMax(program, highs, fl.stat, []);
+      fl.maximum = optimalProbeValue(program, highs, fl.stat, []);
+      const achieved = fl.maximum ?? 0;
       fl.value = achieved >= fl.floor ? fl.floor : achieved;
     }
     const floorLocks = (list) => list.map((fl) => ({ stat: fl.stat, value: fl.value, floor: true }));
     // #91 (KTD1) — the sentinel is never fed to the floors machinery's probe
     // objective (effectiveExpr): use the first REAL ranked stat.
     const probeStat = program.targetList.find((s) => s !== _UTILITY_SENTINEL) || floors[0].stat;
-    const jointOk = () => highs.solve(encodeStage(program, { objectiveStat: probeStat, sense: "max", locks: floorLocks(floors) })).Status === "Optimal";
+    const jointOk = () => {
+      const lp = encodeStage(program, { objectiveStat: probeStat, sense: "max", locks: floorLocks(floors) });
+      if (jointWitness && jointWitness.lp === lp) return true;
+      const result = highs.solve(lp);
+      jointWitness = result.Status === "Optimal" ? { lp, result } : null;
+      return jointWitness !== null;
+    };
     for (let i = floors.length - 1; i >= 0 && !jointOk(); i--) {
       // Relax the lowest-priority floor to what is reachable under the others.
       const others = floors.filter((_, j) => j !== i);
@@ -3187,6 +3218,11 @@ async function solveLexicographic(model, highs, opts = {}) {
     }
     const useFloors = jointOk() ? floors : []; // last-resort: drop floors rather than bail
     for (const fl of floors) if (fl.value < fl.floor) floorReport.push({ stat: fl.stat, floor: fl.floor, achieved: fl.value });
+    for (const fl of useFloors) {
+      if (fl.maximum === fl.value && floorAtBucketMaximum(program, fl.stat, fl.value)) {
+        fixedByFloor.set(fl.stat, fl.value);
+      }
+    }
     locks.push(...floorLocks(useFloors));
   }
 
@@ -3326,7 +3362,17 @@ async function solveLexicographic(model, highs, opts = {}) {
       utilityCount = utilitySecured.length;
       continue;
     }
-    const res = highs.solve(encodeStage(program, { objectiveStat: stat, sense: "max", locks, extra: utilityExtra }));
+    if (fixedByFloor.has(stat)) {
+      // A feasible floor attains the unrestricted optimum. Subsequent locks
+      // only restrict this model. Keep the normal ranked lock and reporting.
+      const value = fixedByFloor.get(stat);
+      perTarget[stat] = value;
+      locks.push({ stat, value });
+      continue;
+    }
+    const lp = encodeStage(program, { objectiveStat: stat, sense: "max", locks, extra: utilityExtra });
+    const res = jointWitness && jointWitness.lp === lp ? jointWitness.result : highs.solve(lp);
+    jointWitness = null;
     if (res.Status !== "Optimal") return _stageFailure(stat, res.Status);
     // #326 — only this stage's achieved value is needed; effectiveOf reads it
     // without paying readSolution's placement-array + visibility construction.
