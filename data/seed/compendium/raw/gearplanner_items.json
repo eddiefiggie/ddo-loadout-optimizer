@@ -29,11 +29,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "6"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+1"
@@ -3688,11 +3683,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "7"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+2"
@@ -5082,11 +5072,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "10"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+6"
@@ -5618,11 +5603,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "21"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -5982,11 +5962,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "21"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -6028,11 +6003,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "21"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -6076,11 +6046,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "14"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -6122,11 +6087,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "14"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -6170,11 +6130,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "25"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -6217,11 +6172,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "7"
-            },
-            {
                 "name": "Rage clicky",
                 "type": "Bool",
                 "value": 1
@@ -6246,11 +6196,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "25"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -6293,11 +6238,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "9"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -6757,11 +6697,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "9"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+4"
@@ -6793,11 +6728,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "10"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -6828,11 +6758,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "10"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -8931,11 +8856,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "13"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+4"
@@ -9721,11 +9641,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "21"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -12163,11 +12078,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "22"
-            },
-            {
                 "name": "Nightshield clicky",
                 "type": "Bool",
                 "value": 1
@@ -12667,11 +12577,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "6"
-            },
-            {
                 "name": "Masterwork",
                 "type": "Bool",
                 "value": 1
@@ -12694,11 +12599,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "5"
-            },
-            {
                 "name": "Masterwork",
                 "type": "Bool",
                 "value": 1
@@ -12720,11 +12620,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "4"
-            },
             {
                 "name": "Masterwork",
                 "type": "Bool",
@@ -13148,11 +13043,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "21"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -14713,11 +14603,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "11"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -14755,11 +14640,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "22"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -14796,11 +14676,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "17"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -15936,11 +15811,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "20"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -16151,11 +16021,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "15"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -16597,11 +16462,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "17"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -17061,11 +16921,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "11"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -17103,11 +16958,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "22"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -17144,11 +16994,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "17"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -21084,11 +20929,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "19"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -21122,11 +20962,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "16"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -21157,11 +20992,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "29"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -21230,11 +21060,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "29"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+14"
@@ -21301,11 +21126,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "20"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -22351,11 +22171,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "20"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -22831,11 +22646,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "17"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -22881,11 +22691,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "17"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -23444,11 +23249,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "20"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -25260,11 +25060,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "5"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -27166,11 +26961,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "15"
-            },
-            {
                 "name": "Upgradeable - Tier",
                 "type": "Untyped",
                 "value": "1"
@@ -27212,11 +27002,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "20"
-            },
             {
                 "name": "Upgradeable - Tier",
                 "type": "Untyped",
@@ -27265,11 +27050,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "9"
-            },
-            {
                 "name": "Upgradeable - Tier",
                 "type": "Untyped",
                 "value": "1"
@@ -27307,11 +27087,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "14"
-            },
-            {
                 "name": "Upgradeable - Tier",
                 "type": "Untyped",
                 "value": "1"
@@ -27348,11 +27123,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "16"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -27394,11 +27164,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "21"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -27439,11 +27204,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "10"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+2"
@@ -27483,11 +27243,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "15"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -27891,11 +27646,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "21"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -28000,11 +27750,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "14"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -28037,11 +27782,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "14"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -28084,11 +27824,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "14"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -28129,11 +27864,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "15"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -28177,11 +27907,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "16"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+7"
@@ -28223,11 +27948,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "24"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -28271,11 +27991,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "25"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -28317,11 +28032,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "49"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -28365,11 +28075,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "9"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+2"
@@ -28411,11 +28116,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "13"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+4"
@@ -28456,11 +28156,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "13"
-            },
             {
                 "name": "Nightshield clicky",
                 "type": "Bool",
@@ -28570,11 +28265,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "25"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -30791,11 +30481,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "33"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -34053,11 +33738,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "34"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -34103,11 +33783,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "17"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -34152,11 +33827,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "21"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -34198,11 +33868,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "21"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -34243,11 +33908,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "22"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -34291,11 +33951,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "23"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+7"
@@ -34337,11 +33992,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "32"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -34385,11 +34035,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "33"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -34431,11 +34076,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "54"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -34479,11 +34119,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "12"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+2"
@@ -34524,11 +34159,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "20"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -34754,11 +34384,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "15"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -35429,11 +35054,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "15"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -35717,11 +35337,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "22"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -36191,11 +35806,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "12"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -36712,11 +36322,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "15"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+6"
@@ -36764,11 +36369,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "28"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+6"
@@ -36815,11 +36415,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "22"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -37001,11 +36596,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "15"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+6"
@@ -37053,11 +36643,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "28"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+6"
@@ -37104,11 +36689,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "22"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -38939,11 +38519,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "10"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -39415,11 +38990,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "14"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -39507,11 +39077,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "25"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -39552,11 +39117,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "21"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -42307,11 +41867,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "15"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+3"
@@ -42486,11 +42041,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "9"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -47051,11 +46601,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "13"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -47235,11 +46780,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "13"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -47404,11 +46944,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "10"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+2"
@@ -47444,11 +46979,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "10"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -48267,11 +47797,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "4"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -49201,11 +48726,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "25"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -49878,11 +49398,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "40"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -49909,11 +49424,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "33"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -51827,11 +51337,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "13"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -51888,11 +51393,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "24"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -52110,11 +51610,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "20"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -52358,11 +51853,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "13"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -52622,11 +52112,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "12"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+4"
@@ -52691,11 +52176,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "8"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+4"
@@ -52727,11 +52207,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "16"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -52802,11 +52277,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "12"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+4"
@@ -52856,11 +52326,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "8"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+4"
@@ -52892,11 +52357,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "16"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -53478,11 +52938,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "17"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -53532,11 +52987,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "11"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -53558,11 +53008,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "22"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -54728,11 +54173,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "7"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+4"
@@ -54853,11 +54293,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "13"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -55466,11 +54901,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "7"
-            },
-            {
                 "name": "Upgradeable - Tier",
                 "type": "Untyped",
                 "value": "1"
@@ -55517,11 +54947,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "9"
-            },
             {
                 "name": "Upgradeable - Tier",
                 "type": "Untyped",
@@ -55570,11 +54995,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "4"
-            },
-            {
                 "name": "Upgradeable - Tier",
                 "type": "Untyped",
                 "value": "1"
@@ -55606,11 +55026,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "6"
-            },
             {
                 "name": "Upgradeable - Tier",
                 "type": "Untyped",
@@ -55648,11 +55063,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "8"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -55694,11 +55104,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "10"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -55739,11 +55144,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "5"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+2"
@@ -55783,11 +55183,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "7"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -55959,11 +55354,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "21"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -56042,11 +55432,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "14"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -57377,11 +56762,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "25"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -60528,11 +59908,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "14"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -60699,11 +60074,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "12"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+4"
@@ -60773,11 +60143,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "8"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+4"
@@ -60809,11 +60174,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "16"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -60889,11 +60249,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "11"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+3"
@@ -60925,11 +60280,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "8"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -60994,11 +60344,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "15"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -61098,11 +60443,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "22"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -61191,11 +60531,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "9"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -61588,11 +60923,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "27"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+6"
@@ -61727,11 +61057,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "22"
-            },
             {
                 "name": "Nightshield clicky",
                 "type": "Bool",
@@ -61987,11 +61312,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "15"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+4"
@@ -62084,11 +61404,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "15"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -62132,11 +61447,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "20"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -63025,11 +62335,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "14"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -65778,11 +65083,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "26"
-            },
-            {
                 "name": "Upgradeable - Tier",
                 "type": "Untyped",
                 "value": "1"
@@ -65829,11 +65129,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "30"
-            },
             {
                 "name": "Upgradeable - Tier",
                 "type": "Untyped",
@@ -65882,11 +65177,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "26"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+6"
@@ -65926,11 +65216,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "31"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -65972,11 +65257,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "40"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+12"
@@ -66016,11 +65296,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "30"
-            },
             {
                 "name": "Nightshield clicky",
                 "type": "Bool",
@@ -66736,11 +66011,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "26"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+10"
@@ -66829,11 +66099,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "33"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -67241,11 +66506,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "34"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -67335,11 +66595,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "51"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -67381,11 +66636,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "45"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -68044,11 +67294,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "36"
-            },
-            {
                 "name": "Nightshield clicky",
                 "type": "Bool",
                 "value": 1
@@ -68209,11 +67454,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "17"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+6"
@@ -68294,11 +67534,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "26"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -69121,11 +68356,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "13"
-            },
-            {
                 "name": "Upgradeable - Tier",
                 "type": "Untyped",
                 "value": "1"
@@ -69172,11 +68402,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "14"
-            },
             {
                 "name": "Upgradeable - Tier",
                 "type": "Untyped",
@@ -69225,11 +68450,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "13"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+6"
@@ -69270,11 +68490,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "15"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+7"
@@ -69314,11 +68529,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "21"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -69992,11 +69202,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "36"
-            },
             {
                 "name": "Nightshield clicky",
                 "type": "Bool",
@@ -72492,11 +71697,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "26"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+6"
@@ -72555,11 +71755,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "26"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -74120,11 +73315,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "19"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+10"
@@ -74344,11 +73534,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "26"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+6"
@@ -74400,11 +73585,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "14"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+6"
@@ -74452,11 +73632,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "18"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -74785,11 +73960,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "15"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -75515,11 +74685,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "15"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+6"
@@ -76170,11 +75335,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "19"
-            },
-            {
                 "name": "VotAU",
                 "type": "Bool",
                 "value": 1
@@ -76191,11 +75351,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "14"
-            },
             {
                 "name": "VotAU",
                 "type": "Bool",
@@ -76230,11 +75385,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "29"
-            },
             {
                 "name": "VotAU",
                 "type": "Bool",
@@ -76464,11 +75614,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "12"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -77521,11 +76666,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "16"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+6"
@@ -77680,11 +76820,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "13"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -78010,11 +77145,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "14"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+6"
@@ -78070,11 +77200,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "27"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+6"
@@ -78129,11 +77254,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "21"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -79790,11 +78910,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "21"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+6"
@@ -80125,11 +79240,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "30"
-            },
             {
                 "name": "Nightshield clicky",
                 "type": "Bool",
@@ -81943,11 +81053,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "16"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+6"
@@ -82522,11 +81627,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "16"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -83349,11 +82449,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "14"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+6"
@@ -83490,11 +82585,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "26"
-            },
             {
                 "name": "Stoneskin clicky",
                 "type": "Bool",
@@ -85494,11 +84584,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "26"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+6"
@@ -85582,11 +84667,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "20"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -85711,11 +84791,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "15"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+6"
@@ -85756,11 +84831,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "27"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -86252,11 +85322,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "25"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+6"
@@ -86585,11 +85650,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "13"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+6"
@@ -86631,11 +85691,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "26"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -86790,11 +85845,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "13"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -88915,11 +87965,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "17"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+3"
@@ -89605,11 +88650,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "3"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -90699,11 +89739,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "9"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -92609,11 +91644,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "12"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -93077,11 +92107,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "17"
-            },
-            {
                 "name": "Fire Shield (Cold)",
                 "type": "Bool",
                 "value": 1
@@ -93124,11 +92149,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "18"
-            },
             {
                 "name": "Fire Shield (Cold)",
                 "type": "Bool",
@@ -93173,11 +92193,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "18"
-            },
-            {
                 "name": "Fire Shield (Cold)",
                 "type": "Bool",
                 "value": 1
@@ -93220,11 +92235,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "23"
-            },
             {
                 "name": "Fire Shield (Cold)",
                 "type": "Bool",
@@ -93269,11 +92279,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "23"
-            },
-            {
                 "name": "Fire Shield (Cold)",
                 "type": "Bool",
                 "value": 1
@@ -93316,11 +92321,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "24"
-            },
             {
                 "name": "Fire Shield (Cold)",
                 "type": "Bool",
@@ -93414,11 +92414,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "18"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -96987,11 +95982,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "17"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+7"
@@ -97040,11 +96030,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "32"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+7"
@@ -97092,11 +96077,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "26"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -97247,11 +96227,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "17"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+7"
@@ -97300,11 +96275,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "32"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+7"
@@ -97352,11 +96322,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "26"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -97507,11 +96472,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "17"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+7"
@@ -97560,11 +96520,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "32"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+7"
@@ -97612,11 +96567,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "26"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -97806,11 +96756,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "18"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -100174,11 +99119,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "16"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+4"
@@ -100366,11 +99306,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "18"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -100395,11 +99330,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "25"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -100438,11 +99368,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "11"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -100872,11 +99797,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "10"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -101445,11 +100365,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "5"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -102165,11 +101080,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "12"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+4"
@@ -102239,11 +101149,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "8"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+4"
@@ -102275,11 +101180,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "16"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -102514,11 +101414,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "13"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -102550,11 +101445,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "10"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -102614,11 +101504,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "17"
-            },
             {
                 "name": "Shield clicky",
                 "type": "Bool",
@@ -103821,11 +102706,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "18"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -104005,11 +102885,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "18"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -105274,11 +104149,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "6"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+2"
@@ -106223,11 +105093,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "17"
-            },
-            {
                 "name": "Gorgon Breath clicky",
                 "type": "Bool",
                 "value": 1
@@ -106454,11 +105319,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "25"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -106500,11 +105360,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "25"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -106545,11 +105400,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "26"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -106593,11 +105443,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "28"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+7"
@@ -106639,11 +105484,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "39"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -106687,11 +105527,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "40"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -106733,11 +105568,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "57"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -106781,11 +105611,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "17"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+2"
@@ -106826,11 +105651,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "24"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -106955,11 +105775,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "24"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -107186,11 +106001,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "20"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -107470,11 +106280,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "13"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+4"
@@ -107536,11 +106341,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "10"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -107992,11 +106792,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "21"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -108033,11 +106828,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "14"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -108253,11 +107043,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "25"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -110736,11 +109521,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "15"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+3"
@@ -110823,11 +109603,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "15"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -112822,11 +111597,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "24"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -113099,11 +111869,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "26"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -113147,11 +111912,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "58"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -113193,11 +111953,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "18"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -113242,11 +111997,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "26"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -113290,11 +112040,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "58"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -113336,11 +112081,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "18"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -113385,11 +112125,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "18"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+3"
@@ -113432,11 +112167,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "18"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -113481,11 +112211,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "26"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -113528,11 +112253,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "58"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -115240,11 +113960,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "16"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -115267,11 +113982,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "28"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -115296,11 +114006,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "10"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -115323,11 +114028,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "19"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -115352,11 +114052,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "18"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -115379,11 +114074,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "31"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -115515,11 +114205,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "14"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+6"
@@ -115561,11 +114246,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "33"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -116475,11 +115155,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "14"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -117513,11 +116188,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "7"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+3"
@@ -117624,11 +116294,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "16"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -118787,11 +117452,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "11"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+2"
@@ -118833,11 +117493,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "8"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+2"
@@ -118878,11 +117533,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "8"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -119070,11 +117720,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "17"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -119936,11 +118581,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "8"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+3"
@@ -120456,11 +119096,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "13"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+4"
@@ -120556,11 +119191,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "13"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -120940,11 +119570,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "17"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -122246,11 +120871,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "10"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -122912,11 +121532,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "6"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -123582,11 +122197,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "12"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -123918,11 +122528,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "24"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+4"
@@ -124145,11 +122750,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "20"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -124397,11 +122997,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "13"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -124795,11 +123390,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "22"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+14"
@@ -124862,11 +123452,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "22"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+14"
@@ -124928,11 +123513,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "22"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -125001,11 +123581,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "13"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+6"
@@ -125058,11 +123633,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "12"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+4"
@@ -125095,11 +123665,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "13"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -125134,11 +123699,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "13"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -125171,11 +123731,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "17"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -125220,11 +123775,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "17"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+6"
@@ -125267,11 +123817,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "18"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -126518,11 +125063,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "24"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -127133,11 +125673,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "54"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -127180,11 +125715,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "54"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -127229,11 +125759,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "49"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -127276,11 +125801,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "49"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -127325,11 +125845,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "57"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -127372,11 +125887,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "57"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -127784,11 +126294,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "49"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -128201,11 +126706,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "55"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -129971,11 +128471,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "40"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -130124,11 +128619,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "33"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -132678,11 +131168,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "40"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -132797,11 +131282,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "40"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -133223,11 +131703,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "40"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -136174,11 +134649,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "43"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -136218,11 +134688,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "43"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -138216,11 +136681,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "33"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+14"
@@ -138766,11 +137226,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "33"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -139147,11 +137602,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "25"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -140030,11 +138480,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "33"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -145280,11 +143725,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "30"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -145556,11 +143996,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "40"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -146755,11 +145190,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "57"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -146983,11 +145413,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "54"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -147239,11 +145664,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "49"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -147670,11 +146090,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "22"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+14"
@@ -148008,11 +146423,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "24"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -148052,11 +146462,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "24"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -148182,11 +146587,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "55"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+16"
@@ -148267,11 +146667,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "50"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -149635,11 +148030,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "58"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -151570,11 +149960,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "33"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -151618,11 +150003,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "40"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -152044,11 +150424,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "38"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -154700,11 +153075,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "25"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -154892,11 +153262,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "40"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -158289,11 +156654,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "40"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -158379,11 +156739,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "40"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -160583,11 +158938,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "40"
-            },
-            {
                 "name": "Gorgon Breath clicky",
                 "type": "Bool",
                 "value": 1
@@ -160740,11 +159090,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "57"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -160978,11 +159323,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "54"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -161271,11 +159611,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "49"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -161311,11 +159646,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "22"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -161483,11 +159813,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "55"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+16"
@@ -161525,11 +159850,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "50"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -161750,11 +160070,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "58"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -164526,11 +162841,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "33"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+14"
@@ -164679,11 +162989,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "58"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -164728,11 +163033,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "40"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -164775,11 +163075,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "58"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -164825,11 +163120,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "40"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -164872,11 +163162,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "40"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -164921,11 +163206,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "40"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -164968,11 +163248,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "58"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -167465,11 +165740,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "40"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -167521,11 +165791,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "25"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -167576,11 +165841,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "33"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -167794,11 +166054,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "49"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -167915,11 +166170,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "49"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -168560,11 +166810,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "23"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+14"
@@ -169112,11 +167357,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "24"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -169292,11 +167532,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "57"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -169527,11 +167762,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "54"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -169787,11 +168017,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "49"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -170269,11 +168494,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "50"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -170318,11 +168538,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "25"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -170365,11 +168580,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "50"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -170415,11 +168625,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "25"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -170462,11 +168667,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "25"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -170511,11 +168711,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "25"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -170558,11 +168753,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "50"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -173414,11 +171604,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "25"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -173614,11 +171799,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "30"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -174159,11 +172339,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "55"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -174208,11 +172383,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "33"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -174255,11 +172425,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "55"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -174305,11 +172470,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "33"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -174352,11 +172512,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "33"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -174401,11 +172556,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "33"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -174448,11 +172598,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "55"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -175042,11 +173187,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "23"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+14"
@@ -175545,11 +173685,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "25"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -177127,11 +175262,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "49"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -179346,11 +177476,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "40"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -179395,11 +177520,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "40"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -179443,11 +177563,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "39"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -179757,11 +177872,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "33"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -180401,11 +178511,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "22"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -180764,11 +178869,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "25"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -180823,11 +178923,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "40"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -180881,11 +178976,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "45"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -181172,11 +179262,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "33"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -181473,11 +179558,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "25"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -183845,11 +181925,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "33"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -184546,11 +182621,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "40"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -184898,11 +182968,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "39"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+14"
@@ -184943,11 +183008,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "58"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -184997,11 +183057,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "33"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+14"
@@ -185042,11 +183097,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "40"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -185166,11 +183216,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "33"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -185216,11 +183261,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "49"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -190405,11 +188445,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "33"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -191579,11 +189614,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "25"
-            },
-            {
                 "name": "Displacement clicky",
                 "type": "Bool",
                 "value": 1
@@ -191678,11 +189708,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "25"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -191723,11 +189748,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "33"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -193140,11 +191160,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "33"
-            },
-            {
                 "name": "Cloudkill clicky",
                 "type": "Bool",
                 "value": 1
@@ -193453,11 +191468,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "35"
-            },
             {
                 "name": "Stoneskin clicky",
                 "type": "Bool",
@@ -194355,11 +192365,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "33"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -196591,11 +194596,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "25"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -196711,11 +194711,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "35"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -197593,11 +195588,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "50"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -198802,11 +196792,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "40"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -199825,11 +197810,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "33"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -199964,11 +197944,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "40"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -200011,11 +197986,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "25"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -200374,11 +198344,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "33"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -200513,11 +198478,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "40"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -200560,11 +198520,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "25"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -200745,11 +198700,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "25"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -200833,11 +198783,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "40"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -201655,11 +199600,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "25"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -202286,11 +200226,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "40"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -202741,11 +200676,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "25"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -202921,11 +200851,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "25"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -204117,11 +202042,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "10"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+2"
@@ -204245,11 +202165,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "6"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -204425,11 +202340,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "15"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -204473,11 +202383,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "50"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -204519,11 +202424,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "10"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -204568,11 +202468,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "15"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -204616,11 +202511,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "50"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -204662,11 +202552,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "10"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -204711,11 +202596,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "10"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+3"
@@ -204758,11 +202638,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "10"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -204807,11 +202682,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "15"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -204854,11 +202724,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "50"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -207470,11 +205335,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "4"
-            },
-            {
                 "name": "",
                 "type": "Bool",
                 "value": 1
@@ -209988,11 +207848,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "4"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+1"
@@ -211172,11 +209027,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "31"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -212224,11 +210074,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "10"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+3"
@@ -212838,11 +210683,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "12"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -213897,11 +211737,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "22"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -213945,11 +211780,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "55"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -213991,11 +211821,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "13"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -214040,11 +211865,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "22"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -214088,11 +211908,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "55"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -214134,11 +211949,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "13"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -214183,11 +211993,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "13"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+3"
@@ -214230,11 +212035,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "13"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -214279,11 +212079,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "22"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -214326,11 +212121,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "55"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -215475,11 +213265,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "18"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+4"
@@ -216276,11 +214061,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "10"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -216351,11 +214131,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "6"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -216485,11 +214260,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "9"
-            },
-            {
                 "name": "Haste clicky",
                 "type": "Bool",
                 "value": 1
@@ -216516,11 +214286,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "9"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -219338,11 +217103,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "7"
-            },
-            {
                 "name": "VotAU",
                 "type": "Bool",
                 "value": 1
@@ -219359,11 +217119,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "11"
-            },
             {
                 "name": "VotAU",
                 "type": "Bool",
@@ -219382,11 +217137,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "15"
-            },
-            {
                 "name": "VotAU",
                 "type": "Bool",
                 "value": 1
@@ -219403,11 +217153,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "10"
-            },
             {
                 "name": "VotAU",
                 "type": "Bool",
@@ -219426,11 +217171,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "8"
-            },
-            {
                 "name": "VotAU",
                 "type": "Bool",
                 "value": 1
@@ -219447,11 +217187,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "11"
-            },
             {
                 "name": "VotAU",
                 "type": "Bool",
@@ -219470,11 +217205,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "5"
-            },
-            {
                 "name": "VotAU",
                 "type": "Bool",
                 "value": 1
@@ -219491,11 +217221,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "7"
-            },
             {
                 "name": "VotAU",
                 "type": "Bool",
@@ -219582,11 +217307,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "19"
-            },
-            {
                 "name": "VotAU",
                 "type": "Bool",
                 "value": 1
@@ -219603,11 +217323,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "24"
-            },
             {
                 "name": "VotAU",
                 "type": "Bool",
@@ -219626,11 +217341,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "9"
-            },
-            {
                 "name": "VotAU",
                 "type": "Bool",
                 "value": 1
@@ -219647,11 +217357,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "14"
-            },
             {
                 "name": "VotAU",
                 "type": "Bool",
@@ -220551,11 +218256,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "8"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -221214,11 +218914,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "14"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -223466,11 +221161,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "11"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -223593,11 +221283,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "10"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -223623,11 +221308,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "17"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -225737,11 +223417,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "16"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+4"
@@ -225771,11 +223446,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "21"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -225807,11 +223477,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "26"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+6"
@@ -225841,11 +223506,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "31"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -225877,11 +223537,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "42"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+14"
@@ -225911,11 +223566,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "10"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -226308,11 +223958,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "35"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -226739,11 +224384,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "9"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -227317,11 +224957,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "11"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -229078,11 +226713,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "13"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+4"
@@ -229298,11 +226928,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "16"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -233600,11 +231225,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "11"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+3"
@@ -233631,11 +231251,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "17"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -233681,11 +231296,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "17"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+2"
@@ -233730,11 +231340,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "9"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+1"
@@ -233756,11 +231361,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "40"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -233807,11 +231407,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "20"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -233855,11 +231450,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "39"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -233922,11 +231512,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "39"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -235627,11 +233212,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "12"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+2"
@@ -236205,11 +233785,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "26"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+6"
@@ -236313,11 +233888,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "19"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -237693,11 +235263,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "9"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -239372,11 +236937,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "13"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -239740,11 +237300,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "12"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -239822,11 +237377,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "9"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -240014,11 +237564,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "20"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+6"
@@ -240083,11 +237628,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "13"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+6"
@@ -240119,11 +237659,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "26"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -240194,11 +237729,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "20"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+6"
@@ -240268,11 +237798,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "13"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+6"
@@ -240304,11 +237829,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "26"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -240384,11 +237904,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "20"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+6"
@@ -240458,11 +237973,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "13"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+6"
@@ -240494,11 +238004,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "26"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -246115,11 +243620,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "12"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+4"
@@ -246299,11 +243799,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "9"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+1"
@@ -246350,11 +243845,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "13"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -247146,11 +244636,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "8"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -248097,11 +245582,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "17"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+2"
@@ -248817,11 +246297,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "33"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+14"
@@ -248883,11 +246358,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "33"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -248951,11 +246421,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "19"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+4"
@@ -248996,11 +246461,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "25"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -249049,11 +246509,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "17"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+4"
@@ -249095,11 +246550,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "13"
-            },
-            {
                 "name": "Nightshield clicky",
                 "type": "Bool",
                 "value": 1
@@ -249136,11 +246586,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "7"
-            },
-            {
                 "name": "Scare clicky",
                 "type": "Bool",
                 "value": 1
@@ -249165,11 +246610,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "20"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -249364,11 +246804,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "10"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+2"
@@ -249457,11 +246892,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "13"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -249557,11 +246987,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "5"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+1"
@@ -249586,11 +247011,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "19"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -250596,11 +248016,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "9"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+4"
@@ -250828,11 +248243,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "9"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -252107,11 +249517,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "9"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+4"
@@ -252328,11 +249733,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "21"
-            },
-            {
                 "name": "Shadow Phase clicky",
                 "type": "Bool",
                 "value": 1
@@ -252383,11 +249783,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "36"
-            },
-            {
                 "name": "Shadow Phase clicky",
                 "type": "Bool",
                 "value": 1
@@ -252437,11 +249832,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "30"
-            },
             {
                 "name": "Shadow Phase clicky",
                 "type": "Bool",
@@ -252960,11 +250350,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "12"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+4"
@@ -253000,11 +250385,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "13"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -253042,11 +250422,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "13"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -253082,11 +250457,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "17"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -253124,11 +250494,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "18"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+7"
@@ -253164,11 +250529,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "18"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -255007,11 +252367,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "17"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -260084,11 +257439,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "10"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -260861,11 +258211,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "13"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -263416,11 +260761,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "9"
-            },
-            {
                 "name": "Blur clicky",
                 "type": "Bool",
                 "value": 1
@@ -263493,11 +260833,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "11"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -263595,11 +260930,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "12"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -267727,11 +265057,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "8"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+3"
@@ -269181,11 +266506,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "3"
-            },
-            {
                 "name": "Starter",
                 "type": "Bool",
                 "value": 1
@@ -269648,11 +266968,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "10"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -270269,11 +267584,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "6"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+2"
@@ -270337,11 +267647,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "5"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+2"
@@ -270367,11 +267672,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "20"
-            },
             {
                 "name": "Stoneskin clicky",
                 "type": "Bool",
@@ -270906,11 +268206,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "40"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -271853,11 +269148,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "12"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+2"
@@ -272575,11 +269865,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "10"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -276322,11 +273607,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "10"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+3"
@@ -276422,11 +273702,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "9"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -276664,11 +273939,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "20"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+4"
@@ -276755,11 +274025,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "6"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -276871,11 +274136,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "5"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+2"
@@ -276906,11 +274166,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "9"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -277229,11 +274484,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "21"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -278343,11 +275593,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "15"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -281182,11 +278427,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "12"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -282101,11 +279341,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "9"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+2"
@@ -282283,11 +279518,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "33"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -282501,11 +279731,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "25"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -282717,11 +279942,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "25"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -282765,11 +279985,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "25"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -282854,11 +280069,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "33"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -283133,11 +280343,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "9"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+2"
@@ -283408,11 +280613,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "15"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -284274,11 +281474,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "14"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+4"
@@ -284313,11 +281508,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "17"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -284354,11 +281544,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "20"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+6"
@@ -284393,11 +281578,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "23"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -284434,11 +281614,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "33"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+14"
@@ -284473,11 +281648,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "8"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -284577,11 +281747,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "55"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -285026,11 +282191,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "14"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -289575,11 +286735,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "9"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+4"
@@ -290842,11 +287997,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "16"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -293077,11 +290227,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "9"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+2"
@@ -293185,11 +290330,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "15"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -293322,11 +290462,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "20"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -293368,11 +290503,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "12"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -293722,11 +290852,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "15"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -293858,11 +290983,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "20"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -293904,11 +291024,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "12"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -294230,11 +291345,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "6"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+3"
@@ -294377,11 +291487,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "17"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -295276,11 +292381,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "24"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
@@ -296163,11 +293263,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "9"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -297259,11 +294354,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "13"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+3"
@@ -297364,11 +294454,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "20"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -297572,11 +294657,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "6"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -297942,11 +295022,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "11"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+4"
@@ -297989,11 +295064,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "12"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -298038,11 +295108,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "12"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -298085,11 +295150,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "15"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -298134,11 +295194,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "16"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+7"
@@ -298181,11 +295236,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "16"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -298290,11 +295340,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "11"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -298332,11 +295377,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "22"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -298373,11 +295413,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "17"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -298590,11 +295625,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "7"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+3"
@@ -298743,11 +295773,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "12"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -298924,11 +295949,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "12"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -300043,11 +297063,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "7"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+3"
@@ -300777,11 +297792,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "15"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",

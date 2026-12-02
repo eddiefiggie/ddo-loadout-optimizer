@@ -146,6 +146,13 @@ def _shield_bonuses():
                 for row in csv.DictReader(stream) if row["migration"] == "match"}
 
 
+def _armor_bonuses():
+    path = os.path.join(os.path.dirname(SHARD_PATH), "armor_ac.csv")
+    with open(path, encoding="utf-8", newline="") as stream:
+        return {(row["item_path"], int(row["minimum_level"])): row["armor_class"]
+                for row in csv.DictReader(stream) if row["migrated"] == "yes"}
+
+
 def apply(raw_items, shard: dict, switched=SWITCHED):
     recs = shard.get("records") or {}
     stats = {"families": list(switched), "records": 0, "kept_whole": 0, "replaced": 0, "added": 0,
@@ -154,9 +161,17 @@ def apply(raw_items, shard: dict, switched=SWITCHED):
     tiers = _charge_tiers()
     capacities = _artifact_capacities()
     shields = _shield_bonuses()
+    armor = _armor_bonuses()
     for it in raw_items:
         identity = (it.get("url"), it.get("ml"))
-        shield = shields.get((*identity, it.get("type")))
+        key = (*identity, it.get("type"))
+        armor_bonus = armor.get(identity) if it.get("type") in {"Light armor", "Medium armor", "Heavy armor"} else None
+        if armor_bonus is not None:
+            affixes = it.get("affixes") or []
+            if any(a.get("name") == "Armor Class" and a.get("type") == "Armor" for a in affixes):
+                raise ValueError(f"Duplicate armor bonus for {it['name']}")
+            it = dict(it, affixes=[{"name": "Armor Class", "type": "Armor", "value": armor_bonus}, *affixes])
+        shield = shields.get(key)
         if shield is not None:
             affixes = it.get("affixes") or []
             if any(a.get("name") == "Armor Class" and a.get("type") == "Shield" for a in affixes):
