@@ -35429,11 +35429,6 @@
                 "name": "Accursed Flame",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -38138,11 +38133,6 @@
                 "name": "Hardened Spikes",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Destruction",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -38676,11 +38666,6 @@
                 "value": 1
             },
             {
-                "name": "Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Crippling",
                 "type": "Bool",
                 "value": 1
@@ -38764,11 +38749,6 @@
                 "name": "Armor-Piercing",
                 "type": "Enhancement",
                 "value": "11"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -44037,11 +44017,6 @@
                 "value": "+5"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Unholy",
                 "type": "Bool",
                 "value": 1
@@ -44075,11 +44050,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Unholy",
@@ -44297,11 +44267,6 @@
                 "value": "+5"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Unholy",
                 "type": "Bool",
                 "value": 1
@@ -44337,11 +44302,6 @@
                 "value": "+5"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Unholy",
                 "type": "Bool",
                 "value": 1
@@ -44375,11 +44335,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Unholy",
@@ -44467,11 +44422,6 @@
                 "value": "+5"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Unholy",
                 "type": "Bool",
                 "value": 1
@@ -44505,11 +44455,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Unholy",
@@ -44637,11 +44582,6 @@
                 "value": "+5"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Unholy",
                 "type": "Bool",
                 "value": 1
@@ -44675,11 +44615,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Unholy",
@@ -44717,11 +44652,6 @@
                 "value": "+5"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Unholy",
                 "type": "Bool",
                 "value": 1
@@ -44755,11 +44685,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Unholy",
@@ -44797,11 +44722,6 @@
                 "value": "+5"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Unholy",
                 "type": "Bool",
                 "value": 1
@@ -44835,11 +44755,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Unholy",
@@ -44877,11 +44792,6 @@
                 "value": "+5"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Unholy",
                 "type": "Bool",
                 "value": 1
@@ -44915,11 +44825,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Unholy",
@@ -44957,11 +44862,6 @@
                 "value": "+5"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Unholy",
                 "type": "Bool",
                 "value": 1
@@ -44997,11 +44897,6 @@
                 "value": "+5"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Unholy",
                 "type": "Bool",
                 "value": 1
@@ -45035,11 +44930,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Unholy",
@@ -45122,11 +45012,6 @@
                 "value": "+5"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Unholy",
                 "type": "Bool",
                 "value": 1
@@ -45160,11 +45045,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Unholy",
@@ -45202,11 +45082,6 @@
                 "value": "+5"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Unholy",
                 "type": "Bool",
                 "value": 1
@@ -45240,11 +45115,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Unholy",
@@ -45282,11 +45152,6 @@
                 "value": "+5"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Unholy",
                 "type": "Bool",
                 "value": 1
@@ -45322,11 +45187,6 @@
                 "value": "+5"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Unholy",
                 "type": "Bool",
                 "value": 1
@@ -45362,11 +45222,6 @@
                 "value": "+5"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Unholy",
                 "type": "Bool",
                 "value": 1
@@ -45400,11 +45255,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Unholy",
@@ -45440,11 +45290,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Unholy",
@@ -45527,11 +45372,6 @@
                 "value": "+5"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Unholy",
                 "type": "Bool",
                 "value": 1
@@ -45607,11 +45447,6 @@
                 "value": "+5"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Unholy",
                 "type": "Bool",
                 "value": 1
@@ -45645,11 +45480,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Unholy",
@@ -45687,11 +45517,6 @@
                 "value": "+5"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Unholy",
                 "type": "Bool",
                 "value": 1
@@ -45725,11 +45550,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Unholy",
@@ -45812,11 +45632,6 @@
                 "value": "+5"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Unholy",
                 "type": "Bool",
                 "value": 1
@@ -45852,11 +45667,6 @@
                 "value": "+5"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Unholy",
                 "type": "Bool",
                 "value": 1
@@ -45890,11 +45700,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Unholy",
@@ -45937,11 +45742,6 @@
                 "value": "+5"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Unholy",
                 "type": "Bool",
                 "value": 1
@@ -45975,11 +45775,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Unholy",
@@ -46020,11 +45815,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Unholy",
@@ -46110,11 +45900,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Unholy",
@@ -46970,11 +46755,6 @@
                 "name": "Human Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Destruction",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -47008,11 +46788,6 @@
             },
             {
                 "name": "Entropic",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Destruction",
                 "type": "Bool",
                 "value": 1
             }
@@ -47050,11 +46825,6 @@
                 "name": "Gashing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Destruction",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -47090,11 +46860,6 @@
                 "name": "Monstrous Humanoid Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Destruction",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -47128,11 +46893,6 @@
             },
             {
                 "name": "Monstrous Humanoid Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Destruction",
                 "type": "Bool",
                 "value": 1
             }
@@ -55065,11 +54825,6 @@
                 "name": "Banishing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -55104,11 +54859,6 @@
             },
             {
                 "name": "Banishing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             }
@@ -55297,11 +55047,6 @@
                 "name": "Banishing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -55371,11 +55116,6 @@
                 "name": "Banishing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -55410,11 +55150,6 @@
             },
             {
                 "name": "Banishing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -55496,11 +55231,6 @@
                 "name": "Banishing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -55535,11 +55265,6 @@
             },
             {
                 "name": "Banishing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             }
@@ -55578,11 +55303,6 @@
                 "name": "Banishing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -55617,11 +55337,6 @@
             },
             {
                 "name": "Banishing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             }
@@ -55660,11 +55375,6 @@
                 "name": "Banishing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -55699,11 +55409,6 @@
             },
             {
                 "name": "Banishing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             }
@@ -55742,11 +55447,6 @@
                 "name": "Banishing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -55781,11 +55481,6 @@
             },
             {
                 "name": "Banishing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             }
@@ -55824,11 +55519,6 @@
                 "name": "Banishing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -55865,11 +55555,6 @@
                 "name": "Banishing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -55904,11 +55589,6 @@
             },
             {
                 "name": "Banishing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             }
@@ -55980,11 +55660,6 @@
                 "name": "Banishing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -56021,11 +55696,6 @@
                 "name": "Banishing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -56060,11 +55730,6 @@
             },
             {
                 "name": "Banishing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             }
@@ -56144,11 +55809,6 @@
                 "name": "Banishing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -56183,11 +55843,6 @@
             },
             {
                 "name": "Banishing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             }
@@ -56226,11 +55881,6 @@
                 "name": "Banishing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -56265,11 +55915,6 @@
             },
             {
                 "name": "Banishing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             }
@@ -56308,11 +55953,6 @@
                 "name": "Banishing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -56347,11 +55987,6 @@
             },
             {
                 "name": "Banishing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             }
@@ -56390,11 +56025,6 @@
                 "name": "Banishing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -56431,11 +56061,6 @@
                 "name": "Banishing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -56470,11 +56095,6 @@
             },
             {
                 "name": "Banishing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             }
@@ -56589,11 +56209,6 @@
                 "name": "Banishing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -56628,11 +56243,6 @@
             },
             {
                 "name": "Banishing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             }
@@ -56671,11 +56281,6 @@
                 "name": "Banishing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -56710,11 +56315,6 @@
             },
             {
                 "name": "Banishing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             }
@@ -56837,11 +56437,6 @@
                 "name": "Banishing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -56878,11 +56473,6 @@
                 "name": "Banishing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -56917,11 +56507,6 @@
             },
             {
                 "name": "Banishing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             }
@@ -56995,11 +56580,6 @@
                 "value": 1
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Returning",
                 "type": "Bool",
                 "value": 1
@@ -57037,11 +56617,6 @@
             },
             {
                 "name": "Banishing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             }
@@ -57123,11 +56698,6 @@
                 "value": 1
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Returning",
                 "type": "Bool",
                 "value": 1
@@ -57165,11 +56735,6 @@
             },
             {
                 "name": "Banishing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -57298,11 +56863,6 @@
             },
             {
                 "name": "Banishing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             }
@@ -65227,11 +64787,6 @@
                 "value": 1
             },
             {
-                "name": "Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Shocking Blast",
                 "type": "Bool",
                 "value": 1
@@ -65986,11 +65541,6 @@
                 "name": "Hardened Spikes",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -66061,11 +65611,6 @@
                 "name": "Armor-Piercing",
                 "type": "Enhancement",
                 "value": "19"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -71885,11 +71430,6 @@
                 "name": "Wounding",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Destruction",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -72825,11 +72365,6 @@
                 "name": "Construct Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -72860,11 +72395,6 @@
                 "name": "Construct Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -72893,11 +72423,6 @@
             },
             {
                 "name": "Construct Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             }
@@ -73531,11 +73056,6 @@
             },
             {
                 "name": "Keen",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             }
@@ -78745,11 +78265,6 @@
                 "value": 1
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Greater Maiming",
                 "type": "Bool",
                 "value": 1
@@ -78781,11 +78296,6 @@
             },
             {
                 "name": "Greater Human Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -79916,11 +79426,6 @@
                 "value": "+6"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Sonic Blast",
                 "type": "Bool",
                 "value": 1
@@ -79964,11 +79469,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+6"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Sonic Blast",
@@ -80432,11 +79932,6 @@
                 "value": 1
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Keen",
                 "type": "Bool",
                 "value": 1
@@ -80472,11 +79967,6 @@
                 "value": 1
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Keen",
                 "type": "Bool",
                 "value": 1
@@ -80512,11 +80002,6 @@
                 "value": 1
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Keen",
                 "type": "Bool",
                 "value": 1
@@ -80552,11 +80037,6 @@
                 "value": 1
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Keen",
                 "type": "Bool",
                 "value": 1
@@ -80592,11 +80072,6 @@
                 "value": 1
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Keen",
                 "type": "Bool",
                 "value": 1
@@ -80628,11 +80103,6 @@
             },
             {
                 "name": "Construct Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -81153,11 +80623,6 @@
                 "name": "Seeker",
                 "type": "Insight",
                 "value": "6"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Enhancement Bonus (Weapon)",
@@ -82574,11 +82039,6 @@
                 "value": 1
             },
             {
-                "name": "Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Righteous",
                 "type": "Bool",
                 "value": 1
@@ -82610,11 +82070,6 @@
             },
             {
                 "name": "Unnatural Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -82654,11 +82109,6 @@
                 "value": 1
             },
             {
-                "name": "Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Righteous",
                 "type": "Bool",
                 "value": 1
@@ -82694,11 +82144,6 @@
                 "value": 1
             },
             {
-                "name": "Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Righteous",
                 "type": "Bool",
                 "value": 1
@@ -82730,11 +82175,6 @@
             },
             {
                 "name": "Unnatural Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -82779,11 +82219,6 @@
                 "value": 1
             },
             {
-                "name": "Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Righteous",
                 "type": "Bool",
                 "value": 1
@@ -82815,11 +82250,6 @@
             },
             {
                 "name": "Unnatural Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -82859,11 +82289,6 @@
                 "value": 1
             },
             {
-                "name": "Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Righteous",
                 "type": "Bool",
                 "value": 1
@@ -82895,11 +82320,6 @@
             },
             {
                 "name": "Unnatural Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -82939,11 +82359,6 @@
                 "value": 1
             },
             {
-                "name": "Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Righteous",
                 "type": "Bool",
                 "value": 1
@@ -82975,11 +82390,6 @@
             },
             {
                 "name": "Unnatural Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -83019,11 +82429,6 @@
                 "value": 1
             },
             {
-                "name": "Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Righteous",
                 "type": "Bool",
                 "value": 1
@@ -83055,11 +82460,6 @@
             },
             {
                 "name": "Unnatural Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -83099,11 +82499,6 @@
                 "value": 1
             },
             {
-                "name": "Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Righteous",
                 "type": "Bool",
                 "value": 1
@@ -83135,11 +82530,6 @@
             },
             {
                 "name": "Unnatural Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -83179,11 +82569,6 @@
                 "value": 1
             },
             {
-                "name": "Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Righteous",
                 "type": "Bool",
                 "value": 1
@@ -83215,11 +82600,6 @@
             },
             {
                 "name": "Unnatural Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -83259,11 +82639,6 @@
                 "value": 1
             },
             {
-                "name": "Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Righteous",
                 "type": "Bool",
                 "value": 1
@@ -83295,11 +82670,6 @@
             },
             {
                 "name": "Unnatural Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -83339,11 +82709,6 @@
                 "value": 1
             },
             {
-                "name": "Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Righteous",
                 "type": "Bool",
                 "value": 1
@@ -83375,11 +82740,6 @@
             },
             {
                 "name": "Unnatural Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -83419,11 +82779,6 @@
                 "value": 1
             },
             {
-                "name": "Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Righteous",
                 "type": "Bool",
                 "value": 1
@@ -83455,11 +82810,6 @@
             },
             {
                 "name": "Unnatural Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -83499,11 +82849,6 @@
                 "value": 1
             },
             {
-                "name": "Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Righteous",
                 "type": "Bool",
                 "value": 1
@@ -83539,11 +82884,6 @@
                 "value": 1
             },
             {
-                "name": "Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Righteous",
                 "type": "Bool",
                 "value": 1
@@ -83575,11 +82915,6 @@
             },
             {
                 "name": "Unnatural Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -83619,11 +82954,6 @@
                 "value": 1
             },
             {
-                "name": "Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Righteous",
                 "type": "Bool",
                 "value": 1
@@ -83655,11 +82985,6 @@
             },
             {
                 "name": "Unnatural Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -83739,11 +83064,6 @@
                 "value": 1
             },
             {
-                "name": "Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Righteous",
                 "type": "Bool",
                 "value": 1
@@ -83775,11 +83095,6 @@
             },
             {
                 "name": "Unnatural Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -83819,11 +83134,6 @@
                 "value": 1
             },
             {
-                "name": "Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Righteous",
                 "type": "Bool",
                 "value": 1
@@ -83855,11 +83165,6 @@
             },
             {
                 "name": "Unnatural Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -83899,11 +83204,6 @@
                 "value": 1
             },
             {
-                "name": "Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Righteous",
                 "type": "Bool",
                 "value": 1
@@ -83939,11 +83239,6 @@
                 "value": 1
             },
             {
-                "name": "Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Righteous",
                 "type": "Bool",
                 "value": 1
@@ -83975,11 +83270,6 @@
             },
             {
                 "name": "Unnatural Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -84024,11 +83314,6 @@
                 "value": 1
             },
             {
-                "name": "Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Righteous",
                 "type": "Bool",
                 "value": 1
@@ -84060,11 +83345,6 @@
             },
             {
                 "name": "Unnatural Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -84105,11 +83385,6 @@
             },
             {
                 "name": "Unnatural Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -84195,11 +83470,6 @@
             },
             {
                 "name": "Unnatural Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -86105,11 +85375,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+6"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Shocking Blast",
@@ -89440,11 +88705,6 @@
                 "value": 1
             },
             {
-                "name": "Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Maiming",
                 "type": "Bool",
                 "value": 1
@@ -89477,11 +88737,6 @@
             },
             {
                 "name": "Feybane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -89522,11 +88777,6 @@
                 "value": 1
             },
             {
-                "name": "Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Maiming",
                 "type": "Bool",
                 "value": 1
@@ -89563,11 +88813,6 @@
                 "value": 1
             },
             {
-                "name": "Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Maiming",
                 "type": "Bool",
                 "value": 1
@@ -89600,11 +88845,6 @@
             },
             {
                 "name": "Feybane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -89650,11 +88890,6 @@
                 "value": 1
             },
             {
-                "name": "Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Maiming",
                 "type": "Bool",
                 "value": 1
@@ -89687,11 +88922,6 @@
             },
             {
                 "name": "Feybane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -89732,11 +88962,6 @@
                 "value": 1
             },
             {
-                "name": "Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Maiming",
                 "type": "Bool",
                 "value": 1
@@ -89769,11 +88994,6 @@
             },
             {
                 "name": "Feybane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -89814,11 +89034,6 @@
                 "value": 1
             },
             {
-                "name": "Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Maiming",
                 "type": "Bool",
                 "value": 1
@@ -89851,11 +89066,6 @@
             },
             {
                 "name": "Feybane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -89896,11 +89106,6 @@
                 "value": 1
             },
             {
-                "name": "Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Maiming",
                 "type": "Bool",
                 "value": 1
@@ -89933,11 +89138,6 @@
             },
             {
                 "name": "Feybane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -89978,11 +89178,6 @@
                 "value": 1
             },
             {
-                "name": "Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Maiming",
                 "type": "Bool",
                 "value": 1
@@ -90015,11 +89210,6 @@
             },
             {
                 "name": "Feybane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -90060,11 +89250,6 @@
                 "value": 1
             },
             {
-                "name": "Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Maiming",
                 "type": "Bool",
                 "value": 1
@@ -90097,11 +89282,6 @@
             },
             {
                 "name": "Feybane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -90142,11 +89322,6 @@
                 "value": 1
             },
             {
-                "name": "Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Maiming",
                 "type": "Bool",
                 "value": 1
@@ -90179,11 +89354,6 @@
             },
             {
                 "name": "Feybane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -90224,11 +89394,6 @@
                 "value": 1
             },
             {
-                "name": "Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Maiming",
                 "type": "Bool",
                 "value": 1
@@ -90261,11 +89426,6 @@
             },
             {
                 "name": "Feybane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -90306,11 +89466,6 @@
                 "value": 1
             },
             {
-                "name": "Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Maiming",
                 "type": "Bool",
                 "value": 1
@@ -90343,11 +89498,6 @@
             },
             {
                 "name": "Feybane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -90388,11 +89538,6 @@
                 "value": 1
             },
             {
-                "name": "Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Maiming",
                 "type": "Bool",
                 "value": 1
@@ -90429,11 +89574,6 @@
                 "value": 1
             },
             {
-                "name": "Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Maiming",
                 "type": "Bool",
                 "value": 1
@@ -90466,11 +89606,6 @@
             },
             {
                 "name": "Feybane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -90511,11 +89646,6 @@
                 "value": 1
             },
             {
-                "name": "Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Maiming",
                 "type": "Bool",
                 "value": 1
@@ -90548,11 +89678,6 @@
             },
             {
                 "name": "Feybane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -90593,11 +89718,6 @@
                 "value": 1
             },
             {
-                "name": "Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Maiming",
                 "type": "Bool",
                 "value": 1
@@ -90630,11 +89750,6 @@
             },
             {
                 "name": "Feybane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -90675,11 +89790,6 @@
                 "value": 1
             },
             {
-                "name": "Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Maiming",
                 "type": "Bool",
                 "value": 1
@@ -90716,11 +89826,6 @@
                 "value": 1
             },
             {
-                "name": "Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Maiming",
                 "type": "Bool",
                 "value": 1
@@ -90753,11 +89858,6 @@
             },
             {
                 "name": "Feybane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -90847,11 +89947,6 @@
                 "value": 1
             },
             {
-                "name": "Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Maiming",
                 "type": "Bool",
                 "value": 1
@@ -90884,11 +89979,6 @@
             },
             {
                 "name": "Feybane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -90929,11 +90019,6 @@
                 "value": 1
             },
             {
-                "name": "Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Maiming",
                 "type": "Bool",
                 "value": 1
@@ -90970,11 +90055,6 @@
                 "value": 1
             },
             {
-                "name": "Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Maiming",
                 "type": "Bool",
                 "value": 1
@@ -91007,11 +90087,6 @@
             },
             {
                 "name": "Feybane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -91053,11 +90128,6 @@
             },
             {
                 "name": "Feybane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -91145,11 +90215,6 @@
             },
             {
                 "name": "Feybane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -91248,11 +90313,6 @@
             },
             {
                 "name": "Accursed Flame",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             }
@@ -97394,11 +96454,6 @@
             },
             {
                 "name": "Screeching",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -105284,11 +104339,6 @@
             },
             {
                 "name": "Soul Eating",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -114460,11 +113510,6 @@
                 "name": "Construct Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Destruction",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -114493,11 +113538,6 @@
             },
             {
                 "name": "Construct Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Destruction",
                 "type": "Bool",
                 "value": 1
             }
@@ -114530,11 +113570,6 @@
                 "name": "Construct Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Destruction",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -114563,11 +113598,6 @@
             },
             {
                 "name": "Construct Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Destruction",
                 "type": "Bool",
                 "value": 1
             }
@@ -134956,11 +133986,6 @@
                 "value": 1
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Shocking Blast",
                 "type": "Bool",
                 "value": 1
@@ -138181,11 +137206,6 @@
                 "value": 1
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Crippling",
                 "type": "Bool",
                 "value": 1
@@ -140618,11 +139638,6 @@
                 "value": "+15"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Unholy",
                 "type": "Bool",
                 "value": 1
@@ -140662,11 +139677,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Unholy",
@@ -140914,11 +139924,6 @@
                 "value": "+15"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Unholy",
                 "type": "Bool",
                 "value": 1
@@ -140960,11 +139965,6 @@
                 "value": "+15"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Unholy",
                 "type": "Bool",
                 "value": 1
@@ -141004,11 +140004,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Unholy",
@@ -141108,11 +140103,6 @@
                 "value": "+15"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Unholy",
                 "type": "Bool",
                 "value": 1
@@ -141152,11 +140142,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Unholy",
@@ -141302,11 +140287,6 @@
                 "value": "+15"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Unholy",
                 "type": "Bool",
                 "value": 1
@@ -141346,11 +140326,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Unholy",
@@ -141394,11 +140369,6 @@
                 "value": "+15"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Unholy",
                 "type": "Bool",
                 "value": 1
@@ -141438,11 +140408,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Unholy",
@@ -141486,11 +140451,6 @@
                 "value": "+15"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Unholy",
                 "type": "Bool",
                 "value": 1
@@ -141530,11 +140490,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Unholy",
@@ -141578,11 +140533,6 @@
                 "value": "+15"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Unholy",
                 "type": "Bool",
                 "value": 1
@@ -141622,11 +140572,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Unholy",
@@ -141670,11 +140615,6 @@
                 "value": "+15"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Unholy",
                 "type": "Bool",
                 "value": 1
@@ -141716,11 +140656,6 @@
                 "value": "+15"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Unholy",
                 "type": "Bool",
                 "value": 1
@@ -141760,11 +140695,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Unholy",
@@ -141859,11 +140789,6 @@
                 "value": "+15"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Unholy",
                 "type": "Bool",
                 "value": 1
@@ -141903,11 +140828,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Unholy",
@@ -141951,11 +140871,6 @@
                 "value": "+15"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Unholy",
                 "type": "Bool",
                 "value": 1
@@ -141995,11 +140910,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Unholy",
@@ -142043,11 +140953,6 @@
                 "value": "+15"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Unholy",
                 "type": "Bool",
                 "value": 1
@@ -142089,11 +140994,6 @@
                 "value": "+15"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Unholy",
                 "type": "Bool",
                 "value": 1
@@ -142135,11 +141035,6 @@
                 "value": "+15"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Unholy",
                 "type": "Bool",
                 "value": 1
@@ -142179,11 +141074,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Unholy",
@@ -142225,11 +141115,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Unholy",
@@ -142324,11 +141209,6 @@
                 "value": "+15"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Unholy",
                 "type": "Bool",
                 "value": 1
@@ -142416,11 +141296,6 @@
                 "value": "+15"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Unholy",
                 "type": "Bool",
                 "value": 1
@@ -142460,11 +141335,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Unholy",
@@ -142508,11 +141378,6 @@
                 "value": "+15"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Unholy",
                 "type": "Bool",
                 "value": 1
@@ -142552,11 +141417,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Unholy",
@@ -142651,11 +141511,6 @@
                 "value": "+15"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Unholy",
                 "type": "Bool",
                 "value": 1
@@ -142697,11 +141552,6 @@
                 "value": "+15"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Unholy",
                 "type": "Bool",
                 "value": 1
@@ -142741,11 +141591,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Unholy",
@@ -142794,11 +141639,6 @@
                 "value": "+15"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Unholy",
                 "type": "Bool",
                 "value": 1
@@ -142838,11 +141678,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Unholy",
@@ -142889,11 +141724,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Unholy",
@@ -142991,11 +141821,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Unholy",
@@ -143528,11 +142353,6 @@
                 "name": "Human Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -143610,11 +142430,6 @@
                 "name": "Gashing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -143651,11 +142466,6 @@
                 "name": "Monstrous Humanoid Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -143690,11 +142500,6 @@
             },
             {
                 "name": "Monstrous Humanoid Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             }
@@ -145966,11 +144771,6 @@
                 "name": "Banishing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -146006,11 +144806,6 @@
             },
             {
                 "name": "Banishing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             }
@@ -146204,11 +144999,6 @@
                 "name": "Banishing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -146280,11 +145070,6 @@
                 "name": "Banishing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -146320,11 +145105,6 @@
             },
             {
                 "name": "Banishing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -146408,11 +145188,6 @@
                 "name": "Banishing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -146448,11 +145223,6 @@
             },
             {
                 "name": "Banishing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             }
@@ -146492,11 +145262,6 @@
                 "name": "Banishing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -146534,11 +145299,6 @@
                 "name": "Banishing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -146574,11 +145334,6 @@
             },
             {
                 "name": "Banishing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             }
@@ -146660,11 +145415,6 @@
                 "name": "Banishing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -146700,11 +145450,6 @@
             },
             {
                 "name": "Banishing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             }
@@ -146744,11 +145489,6 @@
                 "name": "Banishing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -146786,11 +145526,6 @@
                 "name": "Banishing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -146826,11 +145561,6 @@
             },
             {
                 "name": "Banishing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             }
@@ -146904,11 +145634,6 @@
                 "name": "Banishing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -146946,11 +145671,6 @@
                 "name": "Banishing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -146986,11 +145706,6 @@
             },
             {
                 "name": "Banishing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             }
@@ -147072,11 +145787,6 @@
                 "name": "Banishing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -147112,11 +145822,6 @@
             },
             {
                 "name": "Banishing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             }
@@ -147156,11 +145861,6 @@
                 "name": "Banishing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -147196,11 +145896,6 @@
             },
             {
                 "name": "Banishing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             }
@@ -147240,11 +145935,6 @@
                 "name": "Banishing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -147280,11 +145970,6 @@
             },
             {
                 "name": "Banishing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             }
@@ -147324,11 +146009,6 @@
                 "name": "Banishing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -147366,11 +146046,6 @@
                 "name": "Banishing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -147406,11 +146081,6 @@
             },
             {
                 "name": "Banishing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             }
@@ -147570,11 +146240,6 @@
                 "name": "Banishing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -147612,11 +146277,6 @@
                 "name": "Banishing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -147652,11 +146312,6 @@
             },
             {
                 "name": "Banishing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             }
@@ -147782,11 +146437,6 @@
                 "name": "Banishing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -147822,11 +146472,6 @@
             },
             {
                 "name": "Banishing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             }
@@ -147944,11 +146589,6 @@
                 "value": 1
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Returning",
                 "type": "Bool",
                 "value": 1
@@ -147987,11 +146627,6 @@
             },
             {
                 "name": "Banishing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             }
@@ -148075,11 +146710,6 @@
                 "value": 1
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Returning",
                 "type": "Bool",
                 "value": 1
@@ -148118,11 +146748,6 @@
             },
             {
                 "name": "Banishing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -148254,11 +146879,6 @@
             },
             {
                 "name": "Banishing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             }
@@ -150725,11 +149345,6 @@
                 "value": 1
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Maiming",
                 "type": "Bool",
                 "value": 1
@@ -150762,11 +149377,6 @@
             },
             {
                 "name": "Feybane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -150807,11 +149417,6 @@
                 "value": 1
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Maiming",
                 "type": "Bool",
                 "value": 1
@@ -150844,11 +149449,6 @@
             },
             {
                 "name": "Feybane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -150889,11 +149489,6 @@
                 "value": 1
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Maiming",
                 "type": "Bool",
                 "value": 1
@@ -150926,11 +149521,6 @@
             },
             {
                 "name": "Feybane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -150971,11 +149561,6 @@
                 "value": 1
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Maiming",
                 "type": "Bool",
                 "value": 1
@@ -151008,11 +149593,6 @@
             },
             {
                 "name": "Feybane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -151053,11 +149633,6 @@
                 "value": 1
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Maiming",
                 "type": "Bool",
                 "value": 1
@@ -151090,11 +149665,6 @@
             },
             {
                 "name": "Feybane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -151135,11 +149705,6 @@
                 "value": 1
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Maiming",
                 "type": "Bool",
                 "value": 1
@@ -151172,11 +149737,6 @@
             },
             {
                 "name": "Feybane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -151217,11 +149777,6 @@
                 "value": 1
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Maiming",
                 "type": "Bool",
                 "value": 1
@@ -151254,11 +149809,6 @@
             },
             {
                 "name": "Feybane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -151299,11 +149849,6 @@
                 "value": 1
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Maiming",
                 "type": "Bool",
                 "value": 1
@@ -151336,11 +149881,6 @@
             },
             {
                 "name": "Feybane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -151381,11 +149921,6 @@
                 "value": 1
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Maiming",
                 "type": "Bool",
                 "value": 1
@@ -151418,11 +149953,6 @@
             },
             {
                 "name": "Feybane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -151463,11 +149993,6 @@
                 "value": 1
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Maiming",
                 "type": "Bool",
                 "value": 1
@@ -151500,11 +150025,6 @@
             },
             {
                 "name": "Feybane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -151545,11 +150065,6 @@
                 "value": 1
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Maiming",
                 "type": "Bool",
                 "value": 1
@@ -151582,11 +150097,6 @@
             },
             {
                 "name": "Feybane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -151627,11 +150137,6 @@
                 "value": 1
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Maiming",
                 "type": "Bool",
                 "value": 1
@@ -151668,11 +150173,6 @@
                 "value": 1
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Maiming",
                 "type": "Bool",
                 "value": 1
@@ -151709,11 +150209,6 @@
                 "value": 1
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Maiming",
                 "type": "Bool",
                 "value": 1
@@ -151746,11 +150241,6 @@
             },
             {
                 "name": "Feybane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -151791,11 +150281,6 @@
                 "value": 1
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Maiming",
                 "type": "Bool",
                 "value": 1
@@ -151828,11 +150313,6 @@
             },
             {
                 "name": "Feybane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -151914,11 +150394,6 @@
                 "value": 1
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Maiming",
                 "type": "Bool",
                 "value": 1
@@ -151951,11 +150426,6 @@
             },
             {
                 "name": "Feybane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -151996,11 +150466,6 @@
                 "value": 1
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Maiming",
                 "type": "Bool",
                 "value": 1
@@ -152033,11 +150498,6 @@
             },
             {
                 "name": "Feybane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -152127,11 +150587,6 @@
                 "value": 1
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Maiming",
                 "type": "Bool",
                 "value": 1
@@ -152168,11 +150623,6 @@
                 "value": 1
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Maiming",
                 "type": "Bool",
                 "value": 1
@@ -152205,11 +150655,6 @@
             },
             {
                 "name": "Feybane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -152255,11 +150700,6 @@
                 "value": 1
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Maiming",
                 "type": "Bool",
                 "value": 1
@@ -152292,11 +150732,6 @@
             },
             {
                 "name": "Feybane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -152338,11 +150773,6 @@
             },
             {
                 "name": "Feybane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -152425,11 +150855,6 @@
             },
             {
                 "name": "Feybane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -155348,11 +153773,6 @@
                 "value": 1
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Maiming",
                 "type": "Bool",
                 "value": 1
@@ -158207,11 +156627,6 @@
             },
             {
                 "name": "Wounding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -164000,11 +162415,6 @@
                 "name": "Construct Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -164033,11 +162443,6 @@
             },
             {
                 "name": "Construct Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             }
@@ -166501,11 +164906,6 @@
             },
             {
                 "name": "Keen",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             }
@@ -170602,11 +169002,6 @@
             },
             {
                 "name": "Reverberating",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -175518,11 +173913,6 @@
                 "value": 1
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fetters of Unreality",
                 "type": "Bool",
                 "value": 1
@@ -175556,11 +173946,6 @@
             },
             {
                 "name": "Maiming",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -175602,11 +173987,6 @@
                 "value": 1
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fetters of Unreality",
                 "type": "Bool",
                 "value": 1
@@ -175640,11 +174020,6 @@
             },
             {
                 "name": "Maiming",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -175686,11 +174061,6 @@
                 "value": 1
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fetters of Unreality",
                 "type": "Bool",
                 "value": 1
@@ -175724,11 +174094,6 @@
             },
             {
                 "name": "Maiming",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -175770,11 +174135,6 @@
                 "value": 1
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fetters of Unreality",
                 "type": "Bool",
                 "value": 1
@@ -175808,11 +174168,6 @@
             },
             {
                 "name": "Maiming",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -175896,11 +174251,6 @@
                 "value": 1
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fetters of Unreality",
                 "type": "Bool",
                 "value": 1
@@ -175934,11 +174284,6 @@
             },
             {
                 "name": "Maiming",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -176018,11 +174363,6 @@
             },
             {
                 "name": "Maiming",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -181079,11 +179419,6 @@
                 "value": 1
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Adamantine",
                 "type": "Bool",
                 "value": 1
@@ -182970,11 +181305,6 @@
                 "value": 1
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Lightning Strike",
                 "type": "Bool",
                 "value": 1
@@ -183800,11 +182130,6 @@
                 "value": "+15"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Sonic Blast",
                 "type": "Bool",
                 "value": 1
@@ -183849,11 +182174,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Sonic Blast",
@@ -184097,11 +182417,6 @@
                 "value": "+15"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Coruscating",
                 "type": "Bool",
                 "value": 1
@@ -184137,11 +182452,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Coruscating",
@@ -184369,11 +182679,6 @@
                 "value": "+15"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Coruscating",
                 "type": "Bool",
                 "value": 1
@@ -184411,11 +182716,6 @@
                 "value": "+15"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Coruscating",
                 "type": "Bool",
                 "value": 1
@@ -184451,11 +182751,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Coruscating",
@@ -184547,11 +182842,6 @@
                 "value": "+15"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Coruscating",
                 "type": "Bool",
                 "value": 1
@@ -184587,11 +182877,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Coruscating",
@@ -184725,11 +183010,6 @@
                 "value": "+15"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Coruscating",
                 "type": "Bool",
                 "value": 1
@@ -184765,11 +183045,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Coruscating",
@@ -184809,11 +183084,6 @@
                 "value": "+15"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Coruscating",
                 "type": "Bool",
                 "value": 1
@@ -184849,11 +183119,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Coruscating",
@@ -184893,11 +183158,6 @@
                 "value": "+15"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Coruscating",
                 "type": "Bool",
                 "value": 1
@@ -184933,11 +183193,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Coruscating",
@@ -184977,11 +183232,6 @@
                 "value": "+15"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Coruscating",
                 "type": "Bool",
                 "value": 1
@@ -185017,11 +183267,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Coruscating",
@@ -185061,11 +183306,6 @@
                 "value": "+15"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Coruscating",
                 "type": "Bool",
                 "value": 1
@@ -185103,11 +183343,6 @@
                 "value": "+15"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Coruscating",
                 "type": "Bool",
                 "value": 1
@@ -185143,11 +183378,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Coruscating",
@@ -185234,11 +183464,6 @@
                 "value": "+15"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Coruscating",
                 "type": "Bool",
                 "value": 1
@@ -185274,11 +183499,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Coruscating",
@@ -185318,11 +183538,6 @@
                 "value": "+15"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Coruscating",
                 "type": "Bool",
                 "value": 1
@@ -185358,11 +183573,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Coruscating",
@@ -185402,11 +183612,6 @@
                 "value": "+15"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Coruscating",
                 "type": "Bool",
                 "value": 1
@@ -185444,11 +183649,6 @@
                 "value": "+15"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Coruscating",
                 "type": "Bool",
                 "value": 1
@@ -185486,11 +183686,6 @@
                 "value": "+15"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Coruscating",
                 "type": "Bool",
                 "value": 1
@@ -185526,11 +183721,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Coruscating",
@@ -185568,11 +183758,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Coruscating",
@@ -185659,11 +183844,6 @@
                 "value": "+15"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Coruscating",
                 "type": "Bool",
                 "value": 1
@@ -185743,11 +183923,6 @@
                 "value": "+15"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Coruscating",
                 "type": "Bool",
                 "value": 1
@@ -185783,11 +183958,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Coruscating",
@@ -185827,11 +183997,6 @@
                 "value": "+15"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Coruscating",
                 "type": "Bool",
                 "value": 1
@@ -185867,11 +184032,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Coruscating",
@@ -185958,11 +184118,6 @@
                 "value": "+15"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Coruscating",
                 "type": "Bool",
                 "value": 1
@@ -186000,11 +184155,6 @@
                 "value": "+15"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Coruscating",
                 "type": "Bool",
                 "value": 1
@@ -186040,11 +184190,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Coruscating",
@@ -186089,11 +184234,6 @@
                 "value": "+15"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Coruscating",
                 "type": "Bool",
                 "value": 1
@@ -186129,11 +184269,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Coruscating",
@@ -186176,11 +184311,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Coruscating",
@@ -186270,11 +184400,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Coruscating",
@@ -186454,11 +184579,6 @@
                 "value": 1
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Keen",
                 "type": "Bool",
                 "value": 1
@@ -186494,11 +184614,6 @@
                 "value": 1
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Keen",
                 "type": "Bool",
                 "value": 1
@@ -186530,11 +184645,6 @@
             },
             {
                 "name": "Construct Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -186570,11 +184680,6 @@
             },
             {
                 "name": "Construct Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -190906,11 +189011,6 @@
             },
             {
                 "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             }
@@ -198188,11 +196288,6 @@
                 "value": 1
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Vampirism",
                 "type": "Bool",
                 "value": 1
@@ -198394,11 +196489,6 @@
             },
             {
                 "name": "Reverberating",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -200736,11 +198826,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Shocking Blast",
@@ -208409,11 +206494,6 @@
                 "value": 1
             },
             {
-                "name": "Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Maiming",
                 "type": "Bool",
                 "value": 1
@@ -212239,11 +210319,6 @@
                 "name": "Force Blast",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Destruction",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 10,
@@ -212276,11 +210351,6 @@
             },
             {
                 "name": "Force Blast",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             }
@@ -212317,11 +210387,6 @@
                 "name": "Force Blast",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 20,
@@ -212356,11 +210421,6 @@
                 "name": "Force Blast",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 25,
@@ -212393,11 +210453,6 @@
             },
             {
                 "name": "Force Blast",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             }
@@ -213505,11 +211560,6 @@
             },
             {
                 "name": "Fracturing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -227286,11 +225336,6 @@
                 "value": 1
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Guardbreaking",
                 "type": "Bool",
                 "value": 1
@@ -227521,11 +225566,6 @@
                 "value": 1
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Guardbreaking",
                 "type": "Bool",
                 "value": 1
@@ -227671,11 +225711,6 @@
                 "value": 1
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Guardbreaking",
                 "type": "Bool",
                 "value": 1
@@ -227804,11 +225839,6 @@
             },
             {
                 "name": "Maiming",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -227953,11 +225983,6 @@
                 "value": 1
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Guardbreaking",
                 "type": "Bool",
                 "value": 1
@@ -227990,11 +226015,6 @@
             },
             {
                 "name": "Maiming",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -228035,11 +226055,6 @@
                 "value": 1
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Guardbreaking",
                 "type": "Bool",
                 "value": 1
@@ -228072,11 +226087,6 @@
             },
             {
                 "name": "Maiming",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -228117,11 +226127,6 @@
                 "value": 1
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Guardbreaking",
                 "type": "Bool",
                 "value": 1
@@ -228154,11 +226159,6 @@
             },
             {
                 "name": "Maiming",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -228298,11 +226298,6 @@
                 "value": 1
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Guardbreaking",
                 "type": "Bool",
                 "value": 1
@@ -228335,11 +226330,6 @@
             },
             {
                 "name": "Maiming",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -228531,11 +226521,6 @@
             },
             {
                 "name": "Maiming",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -228907,11 +226892,6 @@
             },
             {
                 "name": "Blunt Trauma",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -234117,11 +232097,6 @@
                 "name": "Legendary Freezing Ice",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -234975,11 +232950,6 @@
             },
             {
                 "name": "Legendary Freezing Ice",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
             }
@@ -242200,11 +240170,6 @@
                 "value": 1
             },
             {
-                "name": "Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Adamantine",
                 "type": "Bool",
                 "value": 1
@@ -242750,11 +240715,6 @@
                 "name": "Keen",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Destruction",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 12,
@@ -242773,11 +240733,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+3"
-            },
-            {
-                "name": "Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Bloodletter",
@@ -242801,11 +240756,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+4"
-            },
-            {
-                "name": "Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Bloodletter",
@@ -242834,11 +240784,6 @@
                 "value": "+5"
             },
             {
-                "name": "Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Bloodletter",
                 "type": "Bool",
                 "value": 1
@@ -242863,11 +240808,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+6"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Bloodletter",
@@ -242895,11 +240835,6 @@
                 "value": "+7"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Bloodletter",
                 "type": "Bool",
                 "value": 1
@@ -242923,11 +240858,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+7"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Bloodletter",
@@ -244769,11 +242699,6 @@
                 "value": 1
             },
             {
-                "name": "Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Maiming",
                 "type": "Bool",
                 "value": 1
@@ -244805,11 +242730,6 @@
             },
             {
                 "name": "Lesser Human Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -247140,11 +245060,6 @@
                 "value": 1
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Lightning Strike",
                 "type": "Bool",
                 "value": 1
@@ -247760,11 +245675,6 @@
             },
             {
                 "name": "Limb Chopper",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Destruction",
                 "type": "Bool",
                 "value": 1
             }
@@ -251292,11 +249202,6 @@
                 "value": "+5"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Coruscating",
                 "type": "Bool",
                 "value": 1
@@ -251331,11 +249236,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Coruscating",
@@ -251558,11 +249458,6 @@
                 "value": "+5"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Coruscating",
                 "type": "Bool",
                 "value": 1
@@ -251599,11 +249494,6 @@
                 "value": "+5"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Coruscating",
                 "type": "Bool",
                 "value": 1
@@ -251638,11 +249528,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Coruscating",
@@ -251732,11 +249617,6 @@
                 "value": "+5"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Coruscating",
                 "type": "Bool",
                 "value": 1
@@ -251771,11 +249651,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Coruscating",
@@ -251906,11 +249781,6 @@
                 "value": "+5"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Coruscating",
                 "type": "Bool",
                 "value": 1
@@ -251945,11 +249815,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Coruscating",
@@ -251988,11 +249853,6 @@
                 "value": "+5"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Coruscating",
                 "type": "Bool",
                 "value": 1
@@ -252027,11 +249887,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Coruscating",
@@ -252070,11 +249925,6 @@
                 "value": "+5"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Coruscating",
                 "type": "Bool",
                 "value": 1
@@ -252109,11 +249959,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Coruscating",
@@ -252152,11 +249997,6 @@
                 "value": "+5"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Coruscating",
                 "type": "Bool",
                 "value": 1
@@ -252191,11 +250031,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Coruscating",
@@ -252234,11 +250069,6 @@
                 "value": "+5"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Coruscating",
                 "type": "Bool",
                 "value": 1
@@ -252275,11 +250105,6 @@
                 "value": "+5"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Coruscating",
                 "type": "Bool",
                 "value": 1
@@ -252314,11 +250139,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Coruscating",
@@ -252403,11 +250223,6 @@
                 "value": "+5"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Coruscating",
                 "type": "Bool",
                 "value": 1
@@ -252442,11 +250257,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Coruscating",
@@ -252485,11 +250295,6 @@
                 "value": "+5"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Coruscating",
                 "type": "Bool",
                 "value": 1
@@ -252524,11 +250329,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Coruscating",
@@ -252567,11 +250367,6 @@
                 "value": "+5"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Coruscating",
                 "type": "Bool",
                 "value": 1
@@ -252608,11 +250403,6 @@
                 "value": "+5"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Coruscating",
                 "type": "Bool",
                 "value": 1
@@ -252649,11 +250439,6 @@
                 "value": "+5"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Coruscating",
                 "type": "Bool",
                 "value": 1
@@ -252688,11 +250473,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Coruscating",
@@ -252729,11 +250509,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Coruscating",
@@ -252818,11 +250593,6 @@
                 "value": "+5"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Coruscating",
                 "type": "Bool",
                 "value": 1
@@ -252900,11 +250670,6 @@
                 "value": "+5"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Coruscating",
                 "type": "Bool",
                 "value": 1
@@ -252939,11 +250704,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Coruscating",
@@ -252982,11 +250742,6 @@
                 "value": "+5"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Coruscating",
                 "type": "Bool",
                 "value": 1
@@ -253021,11 +250776,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Coruscating",
@@ -253110,11 +250860,6 @@
                 "value": "+5"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Coruscating",
                 "type": "Bool",
                 "value": 1
@@ -253151,11 +250896,6 @@
                 "value": "+5"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Coruscating",
                 "type": "Bool",
                 "value": 1
@@ -253190,11 +250930,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Coruscating",
@@ -253238,11 +250973,6 @@
                 "value": "+5"
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Coruscating",
                 "type": "Bool",
                 "value": 1
@@ -253277,11 +251007,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Coruscating",
@@ -253323,11 +251048,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Coruscating",
@@ -253415,11 +251135,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Coruscating",
@@ -253808,11 +251523,6 @@
                 "value": 1
             },
             {
-                "name": "Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Keen",
                 "type": "Bool",
                 "value": 1
@@ -253848,11 +251558,6 @@
                 "value": 1
             },
             {
-                "name": "Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Keen",
                 "type": "Bool",
                 "value": 1
@@ -253888,11 +251593,6 @@
                 "value": 1
             },
             {
-                "name": "Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Keen",
                 "type": "Bool",
                 "value": 1
@@ -253928,11 +251628,6 @@
                 "value": 1
             },
             {
-                "name": "Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Keen",
                 "type": "Bool",
                 "value": 1
@@ -253968,11 +251663,6 @@
                 "value": 1
             },
             {
-                "name": "Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Keen",
                 "type": "Bool",
                 "value": 1
@@ -254008,11 +251698,6 @@
                 "value": 1
             },
             {
-                "name": "Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Keen",
                 "type": "Bool",
                 "value": 1
@@ -254048,11 +251733,6 @@
                 "value": 1
             },
             {
-                "name": "Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Keen",
                 "type": "Bool",
                 "value": 1
@@ -254084,11 +251764,6 @@
             },
             {
                 "name": "Construct Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -259149,11 +256824,6 @@
                 "name": "Seeker",
                 "type": "Exceptional",
                 "value": "3"
-            },
-            {
-                "name": "Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Enhancement Bonus (Weapon)",
@@ -266725,11 +264395,6 @@
             },
             {
                 "name": "Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Destruction",
                 "type": "Bool",
                 "value": 1
             }
@@ -274623,11 +272288,6 @@
                 "name": "Accursed Flame",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -281005,11 +278665,6 @@
                 "name": "Accursed Flame",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -286226,11 +283881,6 @@
                 "value": 1
             },
             {
-                "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Armor-Piercing",
                 "type": "Insight",
                 "value": "10"
@@ -290351,11 +288001,6 @@
                 "value": 1
             },
             {
-                "name": "Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Vampirism",
                 "type": "Bool",
                 "value": 1
@@ -290774,11 +288419,6 @@
             },
             {
                 "name": "Reverberating",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Destruction",
                 "type": "Bool",
                 "value": 1
             },
@@ -296515,11 +294155,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Destruction",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Shocking Blast",
