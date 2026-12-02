@@ -132,14 +132,31 @@ def _charge_tiers():
                 for r in csv.DictReader(stream) if r["legacy_affix_index"]}
 
 
+def _artifact_capacities():
+    path = os.path.join(os.path.dirname(SHARD_PATH), "minor_artifact_capacity.csv")
+    with open(path, encoding="utf-8", newline="") as stream:
+        return {(row["path"], int(row["minimum_level"])): row["maximum_filigree_slots"]
+                for row in csv.DictReader(stream)}
+
+
 def apply(raw_items, shard: dict, switched=SWITCHED):
     recs = shard.get("records") or {}
     stats = {"families": list(switched), "records": 0, "kept_whole": 0, "replaced": 0, "added": 0,
              "unchanged": 0, "problems": []}
     out = []
     tiers = _charge_tiers()
+    capacities = _artifact_capacities()
     for it in raw_items:
-        charge = tiers.get((it.get("url"), it.get("ml")))
+        identity = (it.get("url"), it.get("ml"))
+        capacity = capacities.get(identity)
+        # The Admiral already receives its complete individual-item receipt below.
+        if capacity is not None and identity[0] != "/page/Item:The_Brass_Admiral":
+            affixes = it.get("affixes") or []
+            if any(a["name"] == "Max Filigree Slots" for a in affixes):
+                raise ValueError(f"Duplicate filigree capacity for {it['name']}")
+            slots = {"name": "Max Filigree Slots", "type": "Untyped", "value": capacity}
+            it = dict(it, affixes=[slots, *affixes])
+        charge = tiers.get(identity)
         if charge:
             index, tier = charge
             affixes = list(it.get("affixes") or [])
