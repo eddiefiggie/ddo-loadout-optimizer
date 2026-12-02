@@ -153,6 +153,20 @@ def _armor_bonuses():
                 for row in csv.DictReader(stream) if row["migrated"] == "yes"}
 
 
+def _cloth_armor_grants():
+    path = os.path.join(os.path.dirname(SHARD_PATH), "cloth_armor_ac.csv")
+    grants = {}
+    with open(path, encoding="utf-8", newline="") as stream:
+        for row in csv.DictReader(stream):
+            if row["source_route"] != "table":
+                continue
+            placements = [(0, row["armor_class"])]
+            if row["named_bonus"]:
+                placements.append((int(row["named_index"]), row["named_bonus"].removeprefix("Armor Bonus +")))
+            grants[(row["item_path"], int(row["minimum_level"]))] = placements
+    return grants
+
+
 def apply(raw_items, shard: dict, switched=SWITCHED):
     recs = shard.get("records") or {}
     stats = {"families": list(switched), "records": 0, "kept_whole": 0, "replaced": 0, "added": 0,
@@ -162,8 +176,18 @@ def apply(raw_items, shard: dict, switched=SWITCHED):
     capacities = _artifact_capacities()
     shields = _shield_bonuses()
     armor = _armor_bonuses()
+    cloth = _cloth_armor_grants()
     for it in raw_items:
         identity = (it.get("url"), it.get("ml"))
+        if it.get("type") == "Cloth armor" and identity in cloth:
+            affixes = list(it.get("affixes") or [])
+            if any(a["name"] == "Armor Class" and a.get("type") == "Armor" for a in affixes):
+                raise ValueError(f"Duplicate cloth armor bonus for {it['name']}")
+            for index, value in cloth[identity]:
+                if index > len(affixes):
+                    raise ValueError(f"Recheck cloth armor bonus placement for {it['name']}")
+                affixes.insert(index, {"name": "Armor Class", "type": "Armor", "value": value})
+            it = dict(it, affixes=affixes)
         key = (*identity, it.get("type"))
         armor_bonus = armor.get(identity) if it.get("type") in {"Light armor", "Medium armor", "Heavy armor"} else None
         if armor_bonus is not None:
