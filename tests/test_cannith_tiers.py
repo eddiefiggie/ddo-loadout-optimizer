@@ -317,11 +317,11 @@ def test_a_slot_that_uses_both_spellings_resolves_to_neither():
     for key in [("Enhancement Bonus", "Weapon"), ("Enhancement Bonus", "Armor"),
                 ("Life Shield", "Weapon")]:
         _true(m.get(key), f"{key} must still resolve — its slot carries no bare form")
-    # 397c673 — 22, not 23. The single departure is `("Craftable", "Trinket")`:
-    # the refresh's `[Crafted]` restructure removed the `Craftable` marker affix
-    # from the roster entirely, so there is no such name left to slot-qualify.
-    # Everything else in the map is byte-identical to the pre-refresh set.
-    _eq(len(m), 22, "the slot-qualified map's size, re-ratified deliberately")
+    # Wiki-owned Prototype grants no longer supply raw planner spelling pairs.
+    for name in ("Alchemical", "Legendary Alchemical Crafting"):
+        for slot in ("Weapon", "Offhand"):
+            _true((name, slot) not in m, f"unexpected raw Prototype spelling for {name} on {slot}")
+    _eq(len(m), 18, "the remaining raw slot-qualified map's size")
     _true(("Craftable", "Trinket") not in m,
           "the `Craftable` marker is gone upstream; if it returns, re-ratify the size")
 
