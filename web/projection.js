@@ -117,6 +117,7 @@
 
   function affixLabel(a, opts) {
     if (!a) return "";
+    if (a.effect_detail && !a.stat && !a.name) return a.effect_detail;
     const name = a.name != null ? a.name : a.stat;
     // A COLLAPSED expansion whose members do not share one magnitude (see
     // `collapseExpansions`). `parts` holds the member labels this same function
@@ -2115,6 +2116,14 @@
    *  from `set_bonus`. A wildcard/chosen-membership slot completes a set without
    *  carrying it in item data, so reading the static field alone dropped the piece
    *  that made the bonus happen out of every source list. */
+  function displayedTierGrants(tier, build) {
+    const equippedShield = choice => typeof isEquippedShield === "function"
+      ? isEquippedShield(choice) : require("./model.js").isEquippedShield(choice);
+    const grants = (tier.affixes || []).filter(a => !a.requires_shield || (build.chosen || []).some(equippedShield));
+    if (tier.effect_detail) grants.push({effect_detail: tier.effect_detail});
+    return grants;
+  }
+
   function activeSetDetail(result) {
     const contributors = setContributors(result);
     const yields = new Map();
@@ -2127,7 +2136,7 @@
       for (const t of c.variant.parsed_set_bonuses || []) {
         if (t.pieces_required == null) continue;
         const k = `${t.set}||${t.pieces_required}`;
-        if (!tierAffixes.has(k) && (t.affixes || []).length) tierAffixes.set(k, t.affixes);
+        if (!tierAffixes.has(k) && (t.affixes || []).length) tierAffixes.set(k, displayedTierGrants(t, result));
       }
     }
     const suppressed = suppressedHostIds(result);
@@ -2193,7 +2202,9 @@
         if (t.pieces_required == null) continue;
         if (!tiers.has(t.set)) tiers.set(t.set, new Map());
         const byN = tiers.get(t.set);
-        if (!byN.has(t.pieces_required)) byN.set(t.pieces_required, t.affixes || []);
+        if (!byN.has(t.pieces_required)) {
+          byN.set(t.pieces_required, displayedTierGrants(t, build));
+        }
       }
     }
     // Augment Set copies: the set's only "pieces". Host read verbatim from the
@@ -2663,7 +2674,7 @@
       // not stack. Cueless in exports for the `vikEmpty` reason.
       case "ncEmpty": return `${o.pool || `Nearly Completed (${o.category})`}: `
         + "left empty — no option adds to your ranked stats";
-      case "roll": return o.affixes ? `Drop roll: ${o.name}, ${craftAffixes(o)}${o.effect_detail ? ", " + o.effect_detail : ""}` : `${o.origin === "drop" ? "Drop roll" : "Choice"}: ${craftValue(o)}`;
+      case "roll": return o.affixes ? `Drop roll: ${o.name}, ${craftAffixes(o)}${o.effect_detail ? ", " + o.effect_detail : ""}` : `${o.origin === "drop" ? "Drop roll" : "Choice"}: ${craftValue(o)}${o.effect_detail ? ", " + o.effect_detail : ""}`;
       case "vik": return `Slot ${vikSlotName(o)} Viktranium augment: ${craftAffixes(o)}`;
       // #370 — a declared slot the solve left empty. Says why, so the player can
       // tell "no option helps your priorities" apart from "this tool has no data
@@ -3823,7 +3834,10 @@
     if (misses.length) {
       entries.push({ id: "floor-not-reached", title: "FLOOR NOT REACHED", class: NOTICE_ACTIONABLE,
         sentence: misses.map((m) => `Couldn't reach your floor of ${e(m.floor)} ${e(m.stat)}`
-          + ` — best achievable was ${e(m.achieved)}.`).join(" ") });
+          + ` — best achievable was ${e(m.achieved)}.`
+          + (["Axeblock", "Hammerblock", "Spearblock"].includes(m.stat)
+            ? ` Shield of Morning rolls count only toward the separate ${e(m.stat)} (Shield of Morning) presence priority.`
+            : m.stat === "Tendon Slice" ? " Worn roll procs count toward Tendon Slice (on hit), separately from duration." : "")).join(" ") });
     }
     const held = f.heldCaps || [];
     if (held.length) {

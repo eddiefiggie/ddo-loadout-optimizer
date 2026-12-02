@@ -1867,6 +1867,10 @@ function shieldTypes() {
   return (T && T.offHandTypesForStyle && T.offHandTypesForStyle("sword-board")) || [];
 }
 
+function isEquippedShield(choice) {
+  return choice.slot === "Off Hand" && shieldTypes().includes(choice.variant.type);
+}
+
 // U1 (issue #107) — is the Off Hand constrained to hold a SHIELD? True when the
 // player's off-hand pick names a shield type, OR a shield variant is pinned to the
 // Off Hand slot. A shield occupies a hand, so a two-handed Main Hand weapon becomes
@@ -2505,7 +2509,16 @@ function buildModel(variants, query, dinoInserts = [], nearlyComplete = [], vikt
       || (offWeaponAllow != null && b.category === "weapon" && offHandWeaponOk(b, offWeaponAllow)))) {
     blockEmptiedSlots.push("Off Hand");
   }
-  const offHand = dominanceFilter(offHandPool, targetSet, mlCap, 1, pinnedIds, withArt, false, ncPerItemLive, essencePool);
+  const pruneOffHand = pool => dominanceFilter(pool, targetSet, mlCap, 1, pinnedIds, withArt, false, ncPerItemLive, essencePool);
+  let offHand;
+  if (targetSet.has("Armor Class") && elig.some(v => (v.parsed_set_bonuses || []).some(t =>
+      (t.affixes || []).some(a => a.requires_shield)))) {
+    // A better orb cannot substitute for a shield that activates Siren's shield AC.
+    const types = new Set(shieldTypes());
+    const kept = new Set([...pruneOffHand(offHandPool.filter(v => types.has(v.type))),
+      ...pruneOffHand(offHandPool.filter(v => !types.has(v.type)))]);
+    offHand = offHandPool.filter(v => kept.has(v));
+  } else offHand = pruneOffHand(offHandPool);
   if (offHand.length) worn.push({ slot: "Off Hand", cardinality: 1, variants: offHand });
 
   // Augment pool: augments (category augment) as a compatible-color-capacity
@@ -2864,6 +2877,9 @@ function poolStatNames(model) {
   for (const slot of (model && model.worn) || []) {
     for (const v of slot.variants || []) {
       _collectStatNames(out, v.affixes);
+      for (const group of v.roll_groups || []) {
+        for (const opt of group.options || []) _collectStatNames(out, opt.affixes || [opt]);
+      }
       for (const s of v.scaling || []) if (s && s.stat) out.add(s.stat);
       for (const t of v.parsed_set_bonuses || []) _collectStatNames(out, t.affixes);
     }
@@ -2892,7 +2908,7 @@ function poolStatNames(model) {
 }
 
 if (typeof module !== "undefined" && module.exports) {
-  module.exports = { poolStatNames, setIntrinsicCaps, setIntrinsicSoftCaps, softCapFor, setSplitMechanics, splitMechanicFor, setConditionalDisclosures, conditionalDisclosureFor, setTierRenameFamilies, tierRenamesFor,
+  module.exports = { isEquippedShield, poolStatNames, setIntrinsicCaps, setIntrinsicSoftCaps, softCapFor, setSplitMechanics, splitMechanicFor, setConditionalDisclosures, conditionalDisclosureFor, setTierRenameFamilies, tierRenamesFor,
     intrinsicCapFor, statCeilingHintFor, CEILING_DISCLOSURES, MRR_CAP_BY_ARMOR, setEssenceCoverage, essenceCoverage, craftedMlOf, queryGates, DUPLICABLE_RINGS, twinIdOf, isTwinId, originalIdOf, isTwinEligible, isWeaponTwinEligible,
     buildModel, originExclusionView, normalizeCredits, normalizeExclusions, CREDIT_BONUS_TYPES, MAX_CREDIT_VALUE, eligible, variantConflict,
     slotReachabilityFor, slotReachabilityReport, filterEligiblePool,

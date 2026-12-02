@@ -51,6 +51,10 @@ def apply(catalog):
     for name in [*hosts, "Seal of House Dun'Robar", "Hide of the Goristro"]:
         pool = catalog[TACTICS] if name == "Hide of the Goristro" else general
         options = pool[name] + [option(stat, "Enhancement", 10) for stat in ("Shatter", "Stunning", "Vertigo")]
+        detail = ("Tendon Slice +10 (linked Hamstring effect; chance unverified)." if name == "Hide of the Goristro"
+                  else "10% chance to Hamstring on damaging attacks.")
+        options.append({**option("Tendon Slice (on hit)", "Bool", 1),
+                        "choice_name": "Tendon Slice", "effect_detail": detail + " Ranks presence only. Adds no duration or stacked proc chance."})
         if name != "Hide of the Goristro":
             options.append(combat_mastery(5))
         pool[name] = sorted(options, key=lambda row: row.get("roll_name") or row["affixes"][0]["name"])

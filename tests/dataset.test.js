@@ -815,6 +815,11 @@ test("picker: no dropdown suggestion is unsourced (dead-entry guard)", () => {
   const add = (n) => { if (n) supplied.add(String(n).trim().toLowerCase()); };
   for (const it of realData.items || []) {
     for (const a of it.affixes || []) add(a.name || a.stat);
+    for (const group of it.roll_groups || []) {
+      for (const opt of group.options || []) {
+        for (const grant of opt.affixes || [opt]) add(grant.stat);
+      }
+    }
     for (const sc of it.scaling || []) add(sc.stat);
     // #675 — BOTH set-bonus fields. `set_bonus` is the RAW gear-planner form: its
     // per-tier text lives under `piece_bonuses` as prose, and it carries no

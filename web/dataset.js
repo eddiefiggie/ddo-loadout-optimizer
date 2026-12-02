@@ -1308,6 +1308,18 @@ function buildPickerVocabulary(dataset) {
   // magnitude). Sentence/clicky/flavor Bool lines are filtered out here but stay
   // free-typeable via `known`.
   const presence = new Set();
+  // Descriptive outcomes have their own presence priority, separate from numeric
+  // block strength, Hamstring duration and crafted proc chance.
+  for (const host of ds.items || []) {
+    for (const group of host.roll_groups || []) {
+      for (const option of group.options || []) {
+        if (option.choice_name && PRESENCE_TYPES.has(option.bonus_type)) {
+          suggest.add(option.stat);
+          presence.add(option.stat);
+        }
+      }
+    }
+  }
   for (const [name, type] of _itemAffixTriples(ds)) {
     if (PRESENCE_TYPES.has(type) && _isPresenceTargetable(name)) { const c = canonical(name); suggest.add(c); presence.add(c); }
   }

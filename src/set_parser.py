@@ -151,6 +151,9 @@ def parse_set_bonuses(set_bonus_list) -> list:
                 for grant in affixes:
                     if (grant["stat"], grant["bonus_type"], grant["unit"]) == ("Armor Class", "Artifact", "pct"):
                         grant["stat"] = "Armor Class (%)"
+            if n == 2 and name in ("Epic Siren's Ward", "Legendary Siren's Ward"):
+                affixes.append({"stat": "Armor Class", "bonus_type": "Artifact", "value": 3,
+                                "unit": "flat", "requires_shield": True, "raw": "+3 Artifact shield AC"})
             flagged += list((s.get("quarantined") or {}).get(label) or [])
             if n is None:
                 flagged = flagged + [{"raw": label, "reason": "no numeric piece count"}]
@@ -162,6 +165,9 @@ def parse_set_bonuses(set_bonus_list) -> list:
                 "flagged": flagged,
                 "wiki_url": wiki_url,
                 "raw": text,
+                **({"effect_detail": "On vorpal: applies Vulkoorim Constitution Poison."}
+                   if n == 2 and name in ("Vulkoor's Cunning", "Epic Vulkoor's Cunning", "Legendary Vulkoor's Cunning")
+                   else {}),
                 **({"required_items": list(s["required_items"])} if s.get("required_items") else {}),
                 **({"verification_note": s["verification_note"]} if s.get("verification_note") else {}),
             })

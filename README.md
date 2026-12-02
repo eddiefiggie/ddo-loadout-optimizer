@@ -4,7 +4,7 @@
 
 🎮 **Play it now:** https://eddiefiggie.github.io/ddo-loadout-optimizer/ · **Code:** https://github.com/eddiefiggie/ddo-loadout-optimizer
 
-Release 12022026.9 corrects Enhanced Ghostly on 18 items and Insightful Void Lore on three items. It also sources 174 fixed ward and lore placements from DDO Wiki.
+Release 12022026.10 corrects random drop choices on Star of Day, The Changestone and Fell Shiv. Shield of Morning blocks and worn Tendon Slice rolls now disclose their conditional effects. Siren’s Ward grants shield AC with an equipped shield, and Vulkoor’s Cunning shows its on-vorpal poison.
 
 Release 12012026.16 sources 355 named weapon enchantments from Wiki equipment lists.
 
@@ -34,7 +34,7 @@ Release 12012026.4 sources 126 rune arm charge tiers from the Wiki.
 
 Release 12012026.3 extends raid exclusion to Dinosaur Bone Cloak and Helmet following an internal audit. Thanks to [Jeronimo, forum post #426](https://forums.ddo.com/index.php?threads/ddo-loadout-optimizer-your-best-in-slot-gear-proven-by-math.29709/post-465260), for the original Dinosaur Bone Runearm reproduction.
 
-**Current build:** 12022026.9 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
+**Current build:** 12022026.10 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
 
 
 ---

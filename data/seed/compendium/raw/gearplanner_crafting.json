@@ -1361,138 +1361,18 @@
         ]
     },
     "One of the following": {
-        "Drow Dagger of the Weapon Master": [
-            {
-                "affixes": [
-                    {
-                        "name": "Tendon Slice",
-                        "type": "Untyped",
-                        "value": "10"
-                    }
-                ]
-            }
-        ],
-        "Drow Greataxe of the Weapon Master": [
-            {
-                "affixes": [
-                    {
-                        "name": "Tendon Slice",
-                        "type": "Untyped",
-                        "value": "10"
-                    }
-                ]
-            }
-        ],
-        "Drow Khopesh of the Weapon Master": [
-            {
-                "affixes": [
-                    {
-                        "name": "Tendon Slice",
-                        "type": "Untyped",
-                        "value": "10"
-                    }
-                ]
-            }
-        ],
-        "Drow Light Mace of the Weapon Master": [
-            {
-                "affixes": [
-                    {
-                        "name": "Tendon Slice",
-                        "type": "Untyped",
-                        "value": "10"
-                    }
-                ]
-            }
-        ],
-        "Drow Longsword of the Weapon Master": [
-            {
-                "affixes": [
-                    {
-                        "name": "Tendon Slice",
-                        "type": "Untyped",
-                        "value": "10"
-                    }
-                ]
-            }
-        ],
-        "Drow Maul of the Weapon Master": [
-            {
-                "affixes": [
-                    {
-                        "name": "Tendon Slice",
-                        "type": "Untyped",
-                        "value": "10"
-                    }
-                ]
-            }
-        ],
-        "Drow Quarterstaff of the Weapon Master": [
-            {
-                "affixes": [
-                    {
-                        "name": "Tendon Slice",
-                        "type": "Untyped",
-                        "value": "10"
-                    }
-                ]
-            }
-        ],
-        "Drow Rapier of the Weapon Master": [
-            {
-                "affixes": [
-                    {
-                        "name": "Tendon Slice",
-                        "type": "Untyped",
-                        "value": "10"
-                    }
-                ]
-            }
-        ],
-        "Drow Scimitar of the Weapon Master": [
-            {
-                "affixes": [
-                    {
-                        "name": "Tendon Slice",
-                        "type": "Untyped",
-                        "value": "10"
-                    }
-                ]
-            }
-        ],
-        "Drow Shortsword of the Weapon Master": [
-            {
-                "affixes": [
-                    {
-                        "name": "Tendon Slice",
-                        "type": "Untyped",
-                        "value": "10"
-                    }
-                ]
-            }
-        ],
-        "Drow Warhammer of the Weapon Master": [
-            {
-                "affixes": [
-                    {
-                        "name": "Tendon Slice",
-                        "type": "Untyped",
-                        "value": "10"
-                    }
-                ]
-            }
-        ],
-        "Duergar Waraxe of the Weapon Master": [
-            {
-                "affixes": [
-                    {
-                        "name": "Tendon Slice",
-                        "type": "Untyped",
-                        "value": "10"
-                    }
-                ]
-            }
-        ],
+        "Drow Dagger of the Weapon Master": [],
+        "Drow Greataxe of the Weapon Master": [],
+        "Drow Khopesh of the Weapon Master": [],
+        "Drow Light Mace of the Weapon Master": [],
+        "Drow Longsword of the Weapon Master": [],
+        "Drow Maul of the Weapon Master": [],
+        "Drow Quarterstaff of the Weapon Master": [],
+        "Drow Rapier of the Weapon Master": [],
+        "Drow Scimitar of the Weapon Master": [],
+        "Drow Shortsword of the Weapon Master": [],
+        "Drow Warhammer of the Weapon Master": [],
+        "Duergar Waraxe of the Weapon Master": [],
         "Fell Shiv (level 25)": [
             {
                 "affixes": [
@@ -1500,15 +1380,6 @@
                         "name": "Dazing",
                         "type": "Enhancement",
                         "value": "11"
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Debilitating",
-                        "type": "Bool",
-                        "value": 1
                     }
                 ]
             },
@@ -1568,15 +1439,6 @@
             {
                 "affixes": [
                     {
-                        "name": "Debilitating",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Deception",
                         "value": "6"
                     }
@@ -1624,15 +1486,6 @@
                         "name": "Dazing",
                         "type": "Enhancement",
                         "value": "11"
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Debilitating",
-                        "type": "Bool",
-                        "value": 1
                     }
                 ]
             },
@@ -2041,51 +1894,14 @@
                 ]
             }
         ],
-        "Seal of House Dun'Robar": [
-            {
-                "affixes": [
-                    {
-                        "name": "Tendon Slice",
-                        "type": "Untyped",
-                        "value": "10"
-                    }
-                ]
-            }
-        ],
+        "Seal of House Dun'Robar": [],
         "Shield of Morning (level 17)": [
-            {
-                "affixes": [
-                    {
-                        "name": "Axeblock",
-                        "type": "Untyped",
-                        "value": "4"
-                    }
-                ]
-            },
             {
                 "affixes": [
                     {
                         "name": "Bashing",
                         "type": "Bool",
                         "value": 1
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Hammerblock",
-                        "type": "Untyped",
-                        "value": "4"
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Spearblock",
-                        "type": "Untyped",
-                        "value": "4"
                     }
                 ]
             }
@@ -2094,36 +1910,9 @@
             {
                 "affixes": [
                     {
-                        "name": "Axeblock",
-                        "type": "Untyped",
-                        "value": "4"
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Bashing",
                         "type": "Bool",
                         "value": 1
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Hammerblock",
-                        "type": "Untyped",
-                        "value": "4"
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Spearblock",
-                        "type": "Untyped",
-                        "value": "4"
                     }
                 ]
             }
@@ -2132,36 +1921,9 @@
             {
                 "affixes": [
                     {
-                        "name": "Axeblock",
-                        "type": "Untyped",
-                        "value": "4"
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Bashing",
                         "type": "Bool",
                         "value": 1
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Hammerblock",
-                        "type": "Untyped",
-                        "value": "4"
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Spearblock",
-                        "type": "Untyped",
-                        "value": "4"
                     }
                 ]
             }
@@ -2170,36 +1932,9 @@
             {
                 "affixes": [
                     {
-                        "name": "Axeblock",
-                        "type": "Untyped",
-                        "value": "7"
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Bashing",
                         "type": "Bool",
                         "value": 1
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Hammerblock",
-                        "type": "Untyped",
-                        "value": "7"
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Spearblock",
-                        "type": "Untyped",
-                        "value": "7"
                     }
                 ]
             }
@@ -2208,36 +1943,9 @@
             {
                 "affixes": [
                     {
-                        "name": "Axeblock",
-                        "type": "Untyped",
-                        "value": "7"
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Bashing",
                         "type": "Bool",
                         "value": 1
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Hammerblock",
-                        "type": "Untyped",
-                        "value": "7"
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Spearblock",
-                        "type": "Untyped",
-                        "value": "7"
                     }
                 ]
             }
@@ -2246,36 +1954,9 @@
             {
                 "affixes": [
                     {
-                        "name": "Axeblock",
-                        "type": "Untyped",
-                        "value": "7"
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Bashing",
                         "type": "Bool",
                         "value": 1
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Hammerblock",
-                        "type": "Untyped",
-                        "value": "7"
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Spearblock",
-                        "type": "Untyped",
-                        "value": "7"
                     }
                 ]
             }
@@ -2296,17 +1977,6 @@
             {
                 "name": "Eminence of Winter",
                 "set": "Eminence of Winter"
-            }
-        ],
-        "The Changestone": [
-            {
-                "affixes": [
-                    {
-                        "name": "Speed",
-                        "type": "Enhancement",
-                        "value": "30"
-                    }
-                ]
             }
         ]
     },
@@ -2477,17 +2147,7 @@
         ]
     },
     "One of the following tactics bonuses": {
-        "Hide of the Goristro": [
-            {
-                "affixes": [
-                    {
-                        "name": "Tendon Slice",
-                        "type": "Untyped",
-                        "value": "10"
-                    }
-                ]
-            }
-        ]
+        "Hide of the Goristro": []
     },
     "Orange Augment Slot": {
         "*": [
