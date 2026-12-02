@@ -179,14 +179,15 @@ def _cloth_armor_grants():
 
 
 def _fixed_weapon_effects():
-    path = os.path.join(os.path.dirname(SHARD_PATH), "fixed_weapon_effects.csv")
     placements = {}
-    with open(path, encoding="utf-8", newline="") as stream:
-        for row in csv.DictReader(stream):
-            if int(row["copies"]) == 0:
-                continue
-            key = (row["item_path"], int(row["ml"]), row["category"].replace("_", " "), row["catalog_name"])
-            placements.setdefault(key, []).append((int(row["position"]), row["effect"]))
+    for filename in ("fixed_weapon_effects.csv", "vile_grip.csv"):
+        path = os.path.join(os.path.dirname(SHARD_PATH), filename)
+        with open(path, encoding="utf-8", newline="") as stream:
+            for row in csv.DictReader(stream):
+                if int(row["copies"]) == 0:
+                    continue
+                key = (row["item_path"], int(row["ml"]), row["category"].replace("_", " "), row["catalog_name"])
+                placements.setdefault(key, []).append((int(row["position"]), row["effect"]))
     return placements
 
 
