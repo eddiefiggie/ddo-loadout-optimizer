@@ -23,6 +23,7 @@ sys.path.insert(0, ROOT)
 
 import build_dataset  # noqa: E402
 from src import untyped_rankable  # noqa: E402
+from src import harvest_affixes
 from src import utility_procs  # noqa: E402
 from src import vocabulary  # noqa: E402
 from src import name_corrections  # noqa: E402
@@ -89,7 +90,10 @@ def _real_bool_names():
 
 
 def _real_counting_set():
-    recs = _real_records()
+    # Build the vocabulary from both Wiki-owned grants and remaining upstream grants.
+    raw = vocabulary._load(vocabulary.ITEMS_PATH)
+    recs, _ = harvest_affixes.apply(raw, harvest_affixes.load())
+    name_corrections.apply(recs, name_corrections.load(NAME_SHARD))
     untyped_allow, _ = untyped_rankable.load(
         os.path.join(ROOT, "data", "seed", "compendium", "untyped_rankable.json"))
     rankable = build_dataset.rankable_affixes(recs, untyped_allow)
