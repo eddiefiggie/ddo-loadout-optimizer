@@ -12,6 +12,7 @@ from collections import Counter
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
+from src import harvest_affixes
 from src import planner_items as P  # noqa: E402
 
 
@@ -45,7 +46,7 @@ def test_records_carry_value_apart_from_a_tiny_empty_tail():
     # Nearly every record must contribute something: a native affix, a seal/set
     # marker, an augment slot, or a host choice-slot marker. A handful of raw
     # catalog placeholders are genuinely empty; guard the empty tail stays tiny.
-    recs, _ = _reader()
+    recs, _ = P.load_planner_items(harvest_affixes=harvest_affixes.load())
     empty = [r["name"] for r in recs
              if not (r["affixes"] or r.get("seal_slots") or r["enhancements"]
                      or r["augment_slots"] or r.get("lamordia_slots")

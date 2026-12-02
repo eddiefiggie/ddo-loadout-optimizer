@@ -1,0 +1,128 @@
+item_path,ml,imbue,blast,catalog_name,slot,item_revision,imbue_position,blast_position
+/page/Item:Acid_Rune_Arm,5,Acid II,Acid Shot,Acid Rune Arm,Offhand,682877,0,1
+/page/Item:Animus,19,Fire IV,Exploding Fire Shot,Animus,Offhand,699552,0,1
+/page/Item:Archaic_Device,20,Force IV,Force Shot,Archaic Device,Offhand,628290,0,1
+/page/Item:Arcing_Sky_(level_13),13,Electrical III,Electrical Blast,Arcing Sky (level 13),Offhand,682853,0,1
+/page/Item:Arcing_Sky_(level_23),23,Electrical IV,Electrical Blast,Arcing Sky (level 23),Offhand,648803,0,1
+/page/Item:Arcing_Sky_(level_24),24,Electrical V,Electrical Blast,Arcing Sky (level 24),Offhand,648805,0,1
+/page/Item:Arcing_Sky_(level_25),25,Electrical V,Electrical Blast,Arcing Sky (level 25),Offhand,648807,0,1
+/page/Item:Arm_of_the_Archons,13,Force IV,Force Shot,Arm of the Archons,Offhand,628311,0,1
+/page/Item:Blight_Inferno,10,Fire III,Corrupted Fire Blast,Blight Inferno,Offhand,628614,0,1
+/page/Item:Breaking_the_Bank,15,Fire IV,Gold Shot,Breaking the Bank,Offhand,628769,0,1
+/page/Item:Candlelight,3,Light I,Light Spirals,Candlelight,Offhand,682834,0,1
+/page/Item:Chill_of_Winter_(level_13),13,Cold III,Cold Bolts,Chill of Winter (level 13),Offhand,699566,0,1
+/page/Item:Chill_of_Winter_(level_23),23,Cold IV,Cold Bolts,Chill of Winter (level 23),Offhand,648976,0,1
+/page/Item:Chill_of_Winter_(level_24),24,Cold V,Cold Bolts,Chill of Winter (level 24),Offhand,648973,0,1
+/page/Item:Chill_of_Winter_(level_25),25,Cold V,Cold Bolts,Chill of Winter (level 25),Offhand,648975,0,1
+/page/Item:Chimera%27s_Breath,5,Electrical II,Electrical Blast,Chimera's Breath,Offhand,718043,0,1
+/page/Item:Chulchannad%27s_Claw,5,Cold I,Cold Bolts,Chulchannad's Claw,Offhand,682835,0,1
+/page/Item:Coronach_(historic),7,Light II,Disrupt Undead,Coronach (historic),Offhand,682836,1,2
+/page/Item:Coronach,7,Light II,Light Spirals,Coronach,Offhand,682849,0,1
+/page/Item:Corruption_of_Nature_(level_15),15,Acid III,Acid Shot,Corruption of Nature (level 15),Offhand,664489,0,1
+/page/Item:Corruption_of_Nature_(level_16),16,Acid IV,Acid Shot,Corruption of Nature (level 16),Offhand,664490,0,1
+/page/Item:Corruption_of_Nature_(level_17),17,Acid IV,Acid Shot,Corruption of Nature (level 17),Offhand,664491,0,1
+/page/Item:Corruption_of_Nature_(level_22),22,Acid IV,Acid Shot,Corruption of Nature (level 22),Offhand,664488,0,1
+/page/Item:Corruption_of_Nature_(level_23),23,Acid V,Acid Shot,Corruption of Nature (level 23),Offhand,664492,0,1
+/page/Item:Corruption_of_Nature_(level_24),24,Acid V,Acid Shot,Corruption of Nature (level 24),Offhand,629170,0,1
+/page/Item:Dinosaur_Bone_Runearm,31,Evil Shot VI,Corrupted Fire Blast,Dinosaur Bone Runearm,Offhand,629520,0,1
+/page/Item:Driftwood,29,Tidal Shot VI,Salt Shot,Driftwood,Offhand,629643,0,1
+/page/Item:Echoes_of_Night,4,Sonic I,Sonic Blast,Echoes of Night,Offhand,691101,0,1
+/page/Item:Envenomed_Craft,11,Acid II,Acid Shot,Envenomed Craft,Offhand,707433,0,1
+/page/Item:Epic_Arm_of_the_Archons,28,Force VI,Force Shot,Epic Arm of the Archons,Offhand,629824,0,1
+/page/Item:Epic_Candlelight,23,Light IV,Light Spirals,Epic Candlelight,Offhand,629896,0,1
+/page/Item:Epic_Coronach,25,Light IV,Light Spirals,Epic Coronach,Offhand,699587,0,1
+/page/Item:Epic_Resplendence,26,Light IV,Light Spirals,Epic Resplendence,Offhand,630317,0,1
+/page/Item:Epic_Whirling_Words,27,Bludgeon VI,Book Shot,Epic Whirling Words,Offhand,630591,0,1
+/page/Item:Fire_Rune_Arm,5,Fire II,Fire Blast,Fire Rune Arm,Offhand,682876,0,1
+/page/Item:Flame_Warden,1,Fire I,Fire Blast,Flame Warden,Offhand,699593,0,1
+/page/Item:Flicker,3,Electrical I,Electrical Lash,Flicker,Offhand,699596,0,1
+/page/Item:Force_Rune_Arm,5,Force II,Force Shot,Force Rune Arm,Offhand,682859,0,1
+/page/Item:Forge%27s_Flame,11,Fire II,Fire Blast,Forge's Flame,Offhand,707437,0,1
+/page/Item:Frozen_Contraption,8,Cold II,Cold Bolts,Frozen Contraption,Offhand,685918,0,1
+/page/Item:Glass_Cannon_(legacy)_(tier_1),24,"Fire V, Bludgeon V",Exploding Cannon Shot,Glass Cannon (legacy) (tier 1),Offhand,699603,0,1
+/page/Item:Glass_Cannon_(legacy)_(tier_2),24,"Fire V, Bludgeon V",Exploding Cannon Shot,Glass Cannon (legacy) (tier 2),Offhand,699604,0,1
+/page/Item:Glass_Cannon_(legacy)_(tier_3),24,"Fire V, Bludgeon V",Exploding Cannon Shot,Glass Cannon (legacy) (tier 3),Offhand,699606,0,1
+/page/Item:Glass_Cannon,24,"Bludgeon V, Fire V",Exploding Cannon Shot,Glass Cannon,Offhand,716589,0,1
+/page/Item:Glorious_Obscenity,17,Acid IV,Acid Shot,Glorious Obscenity,Offhand,699609,0,1
+/page/Item:Greater_Acid_Rune_Arm,13,Acid III,Acid Shot,Greater Acid Rune Arm,Offhand,699616,0,1
+/page/Item:Greater_Fire_Rune_Arm,13,Fire III,Fire Blast,Greater Fire Rune Arm,Offhand,699617,0,1
+/page/Item:Greater_Force_Rune_Arm,13,Force III,Force Shot,Greater Force Rune Arm,Offhand,699615,0,1
+/page/Item:Greater_Ice_Rune_Arm,13,Cold III,Cold Bolts,Greater Ice Rune Arm,Offhand,699619,0,1
+/page/Item:Greater_Lightning_Rune_Arm,13,Electrical III,Electrical Blast,Greater Lightning Rune Arm,Offhand,699621,0,1
+/page/Item:Greater_Radiant_Rune_Arm,13,Light III,Light Spirals,Greater Radiant Rune Arm,Offhand,699623,0,1
+/page/Item:Hand_of_the_Tombs,9,Fire II,Exploding Fire Shot,Hand of the Tombs,Offhand,682842,0,1
+/page/Item:Ice_Rune_Arm,5,Cold II,Cold Bolts,Ice Rune Arm,Offhand,699627,0,1
+/page/Item:Khyber%27s_Fury,5,Fire I,Exploding Fire Shot,Khyber's Fury,Offhand,682837,0,1
+/page/Item:Knives_Eternal,26,Knife Shot VI,Knife Shot,Knives Eternal,Offhand,699631,0,1
+/page/Item:Legendary_Blight_Inferno,29,Fire VI,Corrupted Fire Blast,Legendary Blight Inferno,Offhand,631841,0,1
+/page/Item:Legendary_Breaking_the_Bank,29,Fire V,Gold Shot,Legendary Breaking the Bank,Offhand,631889,0,1
+/page/Item:Legendary_Echoes_of_Night,33,Sonic VI,Sonic Blast,Legendary Echoes of Night,Offhand,690528,0,1
+/page/Item:Legendary_Envenomed_Craft,35,Acid VI,Acid Shot,Legendary Envenomed Craft,Offhand,707431,0,1
+/page/Item:Legendary_Forge%27s_Flame,35,Fire VI,Fire Blast,Legendary Forge's Flame,Offhand,707440,0,1
+/page/Item:Legendary_Frozen_Contraption,34,Cold VI,Cold Bolts,Legendary Frozen Contraption,Offhand,678718,0,1
+/page/Item:Legendary_Lucid_Dreams,29,Force VI,Force Shot,Legendary Lucid Dreams,Offhand,632566,0,1
+/page/Item:Legendary_Necronomicannon,29,Evil Shot VI,Book Shot,Legendary Necronomicannon,Offhand,722687,0,1
+/page/Item:Legendary_Ol%27_Ironsides,31,Fire VI,Exploding Cannon Shot,Legendary Ol' Ironsides,Offhand,632650,0,1
+/page/Item:Legendary_Prototype_I:_Siren_Test,32,Sonic VI,Sonic Blast,Legendary Prototype I: Siren Test,Offhand,690527,0,1
+/page/Item:Legendary_Prototype_II:_Cooling_Mechanism,32,Cold VI,Cold Bolts,Legendary Prototype II: Cooling Mechanism,Offhand,690529,0,1
+/page/Item:Legendary_Prototype_III:_Propulsion_Module,32,Fire VI,Exploding Fire Shot,Legendary Prototype III: Propulsion Module,Offhand,690530,0,1
+/page/Item:Legendary_Prototype_IV:_Discharge_System,32,Electrical VI,Electrical Blast,Legendary Prototype IV: Discharge System,Offhand,690531,0,1
+/page/Item:Legendary_Prototype_V:_Byproduct_Disposal,32,Acid VI,Acid Shot,Legendary Prototype V: Byproduct Disposal,Offhand,690532,0,1
+/page/Item:Legendary_Prototype_VI:_Impact_Redistributor,32,Force VI,Force Shot,Legendary Prototype VI: Impact Redistributor,Offhand,690533,0,1
+/page/Item:Legendary_Prototype_VII:_Flash_Transferal,32,Light VI,Light Spirals,Legendary Prototype VII: Flash Transferal,Offhand,690534,0,1
+/page/Item:Legendary_Quarantine,29,Cold VI,Cold Bolts,Legendary Quarantine,Offhand,690535,0,1
+/page/Item:Legendary_Rune_Arm_of_Nature%27s_Wrath,33,Force VI,Bee Shot,Legendary Rune Arm of Nature's Wrath,Offhand,690542,0,1
+/page/Item:Legendary_Rune_Arm_of_the_Great_Decay,33,Acid VI,Acid Shot,Legendary Rune Arm of the Great Decay,Offhand,690543,0,1
+/page/Item:Legendary_Suppressive_Fire,29,Fire VI,Corrupted Exploding Fire Shot,Legendary Suppressive Fire,Offhand,633011,0,1
+/page/Item:Legendary_Toven%27s_Hammer,29,Electrical VI,Electrical Storm,Legendary Toven's Hammer,Offhand,633097,0,1
+/page/Item:Legendary_Trial_by_Fire,31,Fire VI,Fire Blast,Legendary Trial by Fire,Offhand,637514,0,1
+/page/Item:Legendary_Unbridled_Power,34,Electrical VI,Electrical Blast,Legendary Unbridled Power,Offhand,659862,0,1
+/page/Item:Lightning_Rune_Arm,5,Electrical II,Electrical Blast,Lightning Rune Arm,Offhand,699640,0,1
+/page/Item:Lucid_Dreams,19,Force IV,Force Shot,Lucid Dreams,Offhand,682848,0,1
+/page/Item:Machination_of_Madness,27,Knife Shot VI,Bee Shot,Machination of Madness,Offhand,690653,0,1
+/page/Item:Necronomicannon,5,Evil Shot I,Book Shot,Necronomicannon,Offhand,676775,0,1
+/page/Item:Ol%27_Ironsides,7,Fire III,Exploding Cannon Shot,Ol' Ironsides,Offhand,633809,0,1
+/page/Item:Prototype_I:_Siren_Test,18,Sonic IV,Sonic Blast,Prototype I: Siren Test,Offhand,690547,0,1
+/page/Item:Prototype_II:_Cooling_Mechanism,18,Cold IV,Cold Bolts,Prototype II: Cooling Mechanism,Offhand,690548,0,1
+/page/Item:Prototype_III:_Propulsion_Module,18,Fire IV,Exploding Fire Shot,Prototype III: Propulsion Module,Offhand,690549,0,1
+/page/Item:Prototype_IV:_Discharge_System,18,Electrical IV,Electrical Blast,Prototype IV: Discharge System,Offhand,690550,0,1
+/page/Item:Prototype_V:_Byproduct_Disposal,18,Acid IV,Acid Shot,Prototype V: Byproduct Disposal,Offhand,690551,0,1
+/page/Item:Prototype_VI:_Impact_Redistributor,18,Force IV,Force Shot,Prototype VI: Impact Redistributor,Offhand,690552,0,1
+/page/Item:Prototype_VII:_Flash_Transferal,18,Light IV,Light Spirals,Prototype VII: Flash Transferal,Offhand,690553,0,1
+/page/Item:Quarantine,14,Cold IV,Cold Bolts,Quarantine,Offhand,690554,0,1
+/page/Item:Radiant_Rune_Arm,5,Light II,Light Spirals,Radiant Rune Arm,Offhand,699654,0,1
+/page/Item:Recoyle,9,Force II,Force Shot,Recoyle,Offhand,682840,0,1
+/page/Item:Resplendence,18,Light IV,Light Spirals,Resplendence,Offhand,699669,0,1
+/page/Item:Rune_Arm_of_Nature%27s_Wrath,13,Force IV,Bee Shot,Rune Arm of Nature's Wrath,Offhand,690561,0,1
+/page/Item:Rune_Arm_of_the_Great_Decay,13,Acid IV,Acid Shot,Rune Arm of the Great Decay,Offhand,690562,0,1
+"/page/Item:Sir_Squilliam_III,_Esq.",3,Tidal Shot II,Salt Shot,"Sir Squilliam III, Esq.",Offhand,634799,0,1
+"/page/Item:Sir_Squilliam_IV,_Esq.",20,Tidal Shot VI,Salt Shot,"Sir Squilliam IV, Esq.",Offhand,659345,0,1
+"/page/Item:Sir_Squilliam_V,_Esq.",30,Tidal Shot VI,Salt Shot,"Sir Squilliam V, Esq.",Offhand,634801,0,1
+/page/Item:St._Mu%27Ray%27s_Fire,24,Electrical VI,Electrical Storm,St. Mu'Ray's Fire,Offhand,699676,0,1
+/page/Item:Strinati%27s_Hand_Cannon,5,Fire II,Exploding Cannon Shot,Strinati's Hand Cannon,Offhand,682871,0,1
+/page/Item:Suppressive_Fire,10,Fire III,Corrupted Exploding Fire Shot,Suppressive Fire,Offhand,635119,0,1
+/page/Item:The_Arc_Welder_(close_range),15,Electrical IV,Electrical Blast,The Arc Welder (close range),Offhand,635287,0,1
+/page/Item:The_Arc_Welder_(long_range),15,Electrical IV,Electrical Storm,The Arc Welder (long range),Offhand,635288,0,1
+/page/Item:The_Demon_Engine,32,Fire VI,Fire Blast,The Demon Engine,Offhand,635316,0,1
+/page/Item:The_Devourer%27s_Hunger,7,Cold II,Cold Bolts,The Devourer's Hunger,Offhand,682846,0,1
+/page/Item:The_Disciplinator,9,Electrical II,Electrical Lash,The Disciplinator,Offhand,682843,0,1
+/page/Item:The_Dragon_Keeper,1,Fire I,Fire Blast,The Dragon Keeper,Offhand,635326,0,1
+/page/Item:The_Dumpster_Fire,15,"Bludgeon IV, Fire IV",Trash Shot,The Dumpster Fire,Offhand,635332,0,1
+/page/Item:The_Legendary_Arc_Welder_(close_range),28,Electrical VI,Electrical Blast,The Legendary Arc Welder (close range),Offhand,635368,0,1
+/page/Item:The_Legendary_Arc_Welder_(long_range),28,Electrical VI,Electrical Storm,The Legendary Arc Welder (long range),Offhand,635369,0,1
+/page/Item:The_Legendary_Dumpster_Fire,29,"Bludgeon V, Fire V",Trash Shot,The Legendary Dumpster Fire,Offhand,635373,0,1
+/page/Item:The_Pea_Shooter,7,Acid II,Acid Shot,The Pea Shooter,Offhand,682838,0,1
+/page/Item:The_Turmoil_Within_(level_13),13,Acid III,Acid Shot,The Turmoil Within (level 13),Offhand,699740,0,1
+/page/Item:The_Turmoil_Within_(level_23),23,Acid IV,Acid Shot,The Turmoil Within (level 23),Offhand,699743,0,1
+/page/Item:The_Turmoil_Within_(level_24),24,Acid V,Acid Shot,The Turmoil Within (level 24),Offhand,699744,0,1
+/page/Item:The_Turmoil_Within_(level_25),25,Acid V,Acid Shot,The Turmoil Within (level 25),Offhand,699746,0,1
+/page/Item:The_Unspeakable_Maw,35,Acid VI,Acid Shot,The Unspeakable Maw,Offhand,714122,0,1
+/page/Item:Thought_Spike_(starter),1,Force I,Force Shot,Thought Spike (starter),Offhand,699751,0,1
+/page/Item:Thought_Spike,1,Force I,Force Shot,Thought Spike,Offhand,682833,0,1
+/page/Item:Tira%27s_Splendor,15,Light IV,Light Spirals,Tira's Splendor,Offhand,682841,0,1
+/page/Item:Titan%27s_Fist,11,Force III,Force Shot,Titan's Fist,Offhand,682851,0,1
+/page/Item:Toven%27s_Hammer,19,Electrical IV,Electrical Storm,Toven's Hammer,Offhand,695815,0,1
+/page/Item:Toven%27s_Prototype,29,Force VI,Force Shot,Toven's Prototype,Offhand,658897,0,1
+/page/Item:Trial_by_Fire,11,Fire II,Fire Blast,Trial by Fire,Offhand,682845,0,1
+/page/Item:Unbridled_Power,8,Electrical II,Electrical Blast,Unbridled Power,Offhand,688717,0,1
+/page/Item:Whirling_Words,14,Bludgeon IV,Book Shot,Whirling Words,Offhand,635793,0,1

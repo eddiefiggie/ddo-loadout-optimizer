@@ -948,18 +948,7 @@
         "url": "/page/Item:Acera,_the_Dissolution_of_All"
     },
     {
-        "affixes": [
-            {
-                "name": "Rune Arm Imbue: Acid",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Acid Shot",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "Essence Crafting: Rune Arm - Extra",
             "Essence Crafting: Rune Arm - Prefix",
@@ -4266,16 +4255,6 @@
     {
         "affixes": [
             {
-                "name": "Rune Arm Imbue: Fire",
-                "type": "Untyped",
-                "value": "4"
-            },
-            {
-                "name": "Exploding Fire Shot",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Banishing Weapons",
                 "type": "Bool",
                 "value": 1
@@ -4988,16 +4967,6 @@
     {
         "affixes": [
             {
-                "name": "Rune Arm Imbue: Force",
-                "type": "Untyped",
-                "value": "4"
-            },
-            {
-                "name": "Force Shot",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Potency",
                 "type": "Equipment",
                 "value": "60"
@@ -5104,18 +5073,7 @@
         "url": "/page/Item:Archivist%27s_Necklace"
     },
     {
-        "affixes": [
-            {
-                "name": "Rune Arm Imbue: Electrical",
-                "type": "Untyped",
-                "value": "3"
-            },
-            {
-                "name": "Electrical Blast",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "Essence Crafting: Rune Arm - Extra",
             "Essence Crafting: Rune Arm - Prefix",
@@ -5133,16 +5091,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Rune Arm Imbue: Electrical",
-                "type": "Untyped",
-                "value": "4"
-            },
-            {
-                "name": "Electrical Blast",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Dodge",
                 "type": "Enhancement",
@@ -5170,16 +5118,6 @@
     {
         "affixes": [
             {
-                "name": "Rune Arm Imbue: Electrical",
-                "type": "Untyped",
-                "value": "5"
-            },
-            {
-                "name": "Electrical Blast",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Dodge",
                 "type": "Enhancement",
                 "value": "8"
@@ -5205,16 +5143,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Rune Arm Imbue: Electrical",
-                "type": "Untyped",
-                "value": "5"
-            },
-            {
-                "name": "Electrical Blast",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Dodge",
                 "type": "Enhancement",
@@ -5620,16 +5548,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Rune Arm Imbue: Force",
-                "type": "Untyped",
-                "value": "4"
-            },
-            {
-                "name": "Force Shot",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Force Spell Power",
                 "type": "Equipment",
@@ -15396,16 +15314,6 @@
     {
         "affixes": [
             {
-                "name": "Rune Arm Imbue: Fire",
-                "type": "Untyped",
-                "value": "3"
-            },
-            {
-                "name": "Corrupted Fire Blast",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fire Spell Power",
                 "type": "Equipment",
                 "value": "77"
@@ -20071,16 +19979,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Rune Arm Imbue: Fire",
-                "type": "Untyped",
-                "value": "4"
-            },
-            {
-                "name": "Gold Shot",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Potency",
                 "type": "Equipment",
@@ -24830,16 +24728,6 @@
     {
         "affixes": [
             {
-                "name": "Rune Arm Imbue: Light",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Light Spirals",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "8"
@@ -28543,16 +28431,6 @@
     {
         "affixes": [
             {
-                "name": "Rune Arm Imbue: Cold",
-                "type": "Untyped",
-                "value": "3"
-            },
-            {
-                "name": "Cold Bolts",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Freezing Ice Guard",
                 "type": "Bool",
                 "value": 1
@@ -28575,16 +28453,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Rune Arm Imbue: Cold",
-                "type": "Untyped",
-                "value": "4"
-            },
-            {
-                "name": "Cold Bolts",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Freezing Ice Guard",
                 "type": "Bool",
@@ -28612,16 +28480,6 @@
     {
         "affixes": [
             {
-                "name": "Rune Arm Imbue: Cold",
-                "type": "Untyped",
-                "value": "5"
-            },
-            {
-                "name": "Cold Bolts",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Freezing Ice Guard",
                 "type": "Bool",
                 "value": 1
@@ -28647,16 +28505,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Rune Arm Imbue: Cold",
-                "type": "Untyped",
-                "value": "5"
-            },
-            {
-                "name": "Cold Bolts",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Freezing Ice Guard",
                 "type": "Bool",
@@ -28750,16 +28598,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Rune Arm Imbue: Electrical",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Electrical Blast",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Proficiency: Bastard Sword",
                 "type": "Bool",
@@ -28964,18 +28802,7 @@
         "url": "/page/Item:Chord_of_Reprisals"
     },
     {
-        "affixes": [
-            {
-                "name": "Rune Arm Imbue: Cold",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Cold Bolts",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "Essence Crafting: Rune Arm - Extra",
             "Essence Crafting: Rune Arm - Prefix",
@@ -35345,16 +35172,6 @@
     {
         "affixes": [
             {
-                "name": "Rune Arm Imbue: Light",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Light Spirals",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Life Shield",
                 "type": "Bool",
                 "value": 1
@@ -35384,16 +35201,6 @@
         "affixes": [
             {
                 "name": "Maximum Charge Tier",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Rune Arm Imbue: Light",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Disrupt Undead",
                 "type": "Bool",
                 "value": 1
             },
@@ -35908,16 +35715,6 @@
     {
         "affixes": [
             {
-                "name": "Rune Arm Imbue: Acid",
-                "type": "Untyped",
-                "value": "3"
-            },
-            {
-                "name": "Acid Shot",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acid Spell Power",
                 "type": "Equipment",
                 "value": "78"
@@ -35945,16 +35742,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Rune Arm Imbue: Acid",
-                "type": "Untyped",
-                "value": "4"
-            },
-            {
-                "name": "Acid Shot",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Acid Spell Power",
                 "type": "Equipment",
@@ -35984,16 +35771,6 @@
     {
         "affixes": [
             {
-                "name": "Rune Arm Imbue: Acid",
-                "type": "Untyped",
-                "value": "4"
-            },
-            {
-                "name": "Acid Shot",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acid Spell Power",
                 "type": "Equipment",
                 "value": "84"
@@ -36021,16 +35798,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Rune Arm Imbue: Acid",
-                "type": "Untyped",
-                "value": "4"
-            },
-            {
-                "name": "Acid Shot",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Acid Spell Power",
                 "type": "Equipment",
@@ -36065,16 +35832,6 @@
     {
         "affixes": [
             {
-                "name": "Rune Arm Imbue: Acid",
-                "type": "Untyped",
-                "value": "5"
-            },
-            {
-                "name": "Acid Shot",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acid Spell Power",
                 "type": "Equipment",
                 "value": "108"
@@ -36107,16 +35864,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Rune Arm Imbue: Acid",
-                "type": "Untyped",
-                "value": "5"
-            },
-            {
-                "name": "Acid Shot",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Acid Spell Power",
                 "type": "Equipment",
@@ -46563,18 +46310,7 @@
         "url": "/page/Item:Dinosaur_Bone_Robe"
     },
     {
-        "affixes": [
-            {
-                "name": "Rune Arm Imbue: Evil Shot",
-                "type": "Untyped",
-                "value": "6"
-            },
-            {
-                "name": "Corrupted Fire Blast",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "Fang (Armor)",
             "Fang (Weapon)",
@@ -51340,16 +51076,6 @@
     {
         "affixes": [
             {
-                "name": "Rune Arm Imbue: Tidal Shot",
-                "type": "Untyped",
-                "value": "6"
-            },
-            {
-                "name": "Salt Shot",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Force Spell Power",
                 "type": "Insight",
                 "value": "74"
@@ -55690,16 +55416,6 @@
     {
         "affixes": [
             {
-                "name": "Rune Arm Imbue: Sonic",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Sonic Blast",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Sonic Spell Power",
                 "type": "Equipment",
                 "value": "56"
@@ -58682,16 +58398,6 @@
     {
         "affixes": [
             {
-                "name": "Rune Arm Imbue: Acid",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Acid Shot",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acid Intensity",
                 "type": "Enhancement",
                 "value": "12"
@@ -59090,16 +58796,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Rune Arm Imbue: Force",
-                "type": "Untyped",
-                "value": "6"
-            },
-            {
-                "name": "Force Shot",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Force Spell Power",
                 "type": "Equipment",
@@ -61397,16 +61093,6 @@
     {
         "affixes": [
             {
-                "name": "Rune Arm Imbue: Light",
-                "type": "Untyped",
-                "value": "4"
-            },
-            {
-                "name": "Light Spirals",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Superior Undead Guard",
                 "type": "Bool",
                 "value": 1
@@ -62677,16 +62363,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Rune Arm Imbue: Light",
-                "type": "Untyped",
-                "value": "4"
-            },
-            {
-                "name": "Light Spirals",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Life Shield",
                 "type": "Bool",
@@ -73328,16 +73004,6 @@
     {
         "affixes": [
             {
-                "name": "Rune Arm Imbue: Light",
-                "type": "Untyped",
-                "value": "4"
-            },
-            {
-                "name": "Light Spirals",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Radiance",
                 "type": "Equipment",
                 "value": "150"
@@ -81253,16 +80919,6 @@
     {
         "affixes": [
             {
-                "name": "Rune Arm Imbue: Bludgeon",
-                "type": "Untyped",
-                "value": "6"
-            },
-            {
-                "name": "Book Shot",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Spell Resistance",
                 "type": "Insight",
                 "value": "14"
@@ -86559,18 +86215,7 @@
         "url": "/page/Item:Fintan%27s_Bite"
     },
     {
-        "affixes": [
-            {
-                "name": "Rune Arm Imbue: Fire",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Fire Blast",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "Essence Crafting: Rune Arm - Extra",
             "Essence Crafting: Rune Arm - Prefix",
@@ -88235,18 +87880,7 @@
         "url": "/page/Item:Flame_Sphere"
     },
     {
-        "affixes": [
-            {
-                "name": "Rune Arm Imbue: Fire",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Fire Blast",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "Essence Crafting: Rune Arm - Extra",
             "Essence Crafting: Rune Arm - Prefix",
@@ -90869,18 +90503,7 @@
         "url": "/page/Item:Fleshshaper%27s_Docent"
     },
     {
-        "affixes": [
-            {
-                "name": "Rune Arm Imbue: Electrical",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Electrical Lash",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "Essence Crafting: Rune Arm - Extra",
             "Essence Crafting: Rune Arm - Prefix",
@@ -91404,18 +91027,7 @@
         "url": "/page/Item:Footfalls_of_the_Dracolich"
     },
     {
-        "affixes": [
-            {
-                "name": "Rune Arm Imbue: Force",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Force Shot",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "Essence Crafting: Rune Arm - Extra",
             "Essence Crafting: Rune Arm - Prefix",
@@ -91640,16 +91252,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Rune Arm Imbue: Fire",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Fire Blast",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Fire Intensity",
                 "type": "Enhancement",
@@ -92990,16 +92592,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Rune Arm Imbue: Cold",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Cold Bolts",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Cold Spell Power",
                 "type": "Insight",
@@ -96242,16 +95834,6 @@
     {
         "affixes": [
             {
-                "name": "Rune Arm Imbue: Bludgeon V, Fire",
-                "type": "Untyped",
-                "value": "5"
-            },
-            {
-                "name": "Exploding Cannon Shot",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Force Spell Power",
                 "type": "Equipment",
                 "value": "125"
@@ -96287,16 +95869,6 @@
     {
         "affixes": [
             {
-                "name": "Rune Arm Imbue: Fire V, Bludgeon",
-                "type": "Untyped",
-                "value": "5"
-            },
-            {
-                "name": "Exploding Cannon Shot",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Upgradeable - Tier",
                 "type": "Untyped",
                 "value": "1"
@@ -96318,16 +95890,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Rune Arm Imbue: Fire V, Bludgeon",
-                "type": "Untyped",
-                "value": "5"
-            },
-            {
-                "name": "Exploding Cannon Shot",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Upgradeable - Tier",
                 "type": "Untyped",
@@ -96355,16 +95917,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Rune Arm Imbue: Fire V, Bludgeon",
-                "type": "Untyped",
-                "value": "5"
-            },
-            {
-                "name": "Exploding Cannon Shot",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Upgradeable - Tier",
                 "type": "Untyped",
@@ -97092,16 +96644,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Rune Arm Imbue: Acid",
-                "type": "Untyped",
-                "value": "4"
-            },
-            {
-                "name": "Acid Shot",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Mind Turbulence",
                 "type": "Bool",
@@ -101173,18 +100715,7 @@
         "url": "/page/Item:Greatclub_of_the_Undying_Age"
     },
     {
-        "affixes": [
-            {
-                "name": "Rune Arm Imbue: Acid",
-                "type": "Untyped",
-                "value": "3"
-            },
-            {
-                "name": "Acid Shot",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "Essence Crafting: Rune Arm - Extra",
             "Essence Crafting: Rune Arm - Prefix",
@@ -101286,18 +100817,7 @@
         "url": "/page/Item:Greater_Cunning_Trinket"
     },
     {
-        "affixes": [
-            {
-                "name": "Rune Arm Imbue: Fire",
-                "type": "Untyped",
-                "value": "3"
-            },
-            {
-                "name": "Fire Blast",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "Essence Crafting: Rune Arm - Extra",
             "Essence Crafting: Rune Arm - Prefix",
@@ -101313,18 +100833,7 @@
         "url": "/page/Item:Greater_Fire_Rune_Arm"
     },
     {
-        "affixes": [
-            {
-                "name": "Rune Arm Imbue: Force",
-                "type": "Untyped",
-                "value": "3"
-            },
-            {
-                "name": "Force Shot",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "Essence Crafting: Rune Arm - Extra",
             "Essence Crafting: Rune Arm - Prefix",
@@ -101340,18 +100849,7 @@
         "url": "/page/Item:Greater_Force_Rune_Arm"
     },
     {
-        "affixes": [
-            {
-                "name": "Rune Arm Imbue: Cold",
-                "type": "Untyped",
-                "value": "3"
-            },
-            {
-                "name": "Cold Bolts",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "Essence Crafting: Rune Arm - Extra",
             "Essence Crafting: Rune Arm - Prefix",
@@ -101367,18 +100865,7 @@
         "url": "/page/Item:Greater_Ice_Rune_Arm"
     },
     {
-        "affixes": [
-            {
-                "name": "Rune Arm Imbue: Electrical",
-                "type": "Untyped",
-                "value": "3"
-            },
-            {
-                "name": "Electrical Blast",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "Essence Crafting: Rune Arm - Extra",
             "Essence Crafting: Rune Arm - Prefix",
@@ -101426,18 +100913,7 @@
         "url": "/page/Item:Greater_Nimble_Trinket"
     },
     {
-        "affixes": [
-            {
-                "name": "Rune Arm Imbue: Light",
-                "type": "Untyped",
-                "value": "3"
-            },
-            {
-                "name": "Light Spirals",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "Essence Crafting: Rune Arm - Extra",
             "Essence Crafting: Rune Arm - Prefix",
@@ -104594,16 +104070,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Rune Arm Imbue: Fire",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Exploding Fire Shot",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Disrupting Weapons",
                 "type": "Bool",
@@ -108668,18 +108134,7 @@
         "url": "/page/Item:Hyrsam%27s_Fiddle"
     },
     {
-        "affixes": [
-            {
-                "name": "Rune Arm Imbue: Cold",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Cold Bolts",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "Essence Crafting: Rune Arm - Extra",
             "Essence Crafting: Rune Arm - Prefix",
@@ -113710,18 +113165,7 @@
         "url": "/page/Item:Khopesh_of_the_Undying_Age"
     },
     {
-        "affixes": [
-            {
-                "name": "Rune Arm Imbue: Fire",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Exploding Fire Shot",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "Essence Crafting: Rune Arm - Extra",
             "Essence Crafting: Rune Arm - Prefix",
@@ -114431,16 +113875,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Rune Arm Imbue: Knife Shot",
-                "type": "Untyped",
-                "value": "6"
-            },
-            {
-                "name": "Knife Shot",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Spike Guard",
                 "type": "Bool",
@@ -121471,16 +120905,6 @@
     {
         "affixes": [
             {
-                "name": "Rune Arm Imbue: Fire",
-                "type": "Untyped",
-                "value": "6"
-            },
-            {
-                "name": "Corrupted Fire Blast",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fire Spell Power",
                 "type": "Equipment",
                 "value": "142"
@@ -123602,16 +123026,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Rune Arm Imbue: Fire",
-                "type": "Untyped",
-                "value": "5"
-            },
-            {
-                "name": "Gold Shot",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Potency",
                 "type": "Equipment",
@@ -140899,16 +140313,6 @@
     {
         "affixes": [
             {
-                "name": "Rune Arm Imbue: Sonic",
-                "type": "Untyped",
-                "value": "6"
-            },
-            {
-                "name": "Sonic Blast",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Sonic Spell Power",
                 "type": "Equipment",
                 "value": "156"
@@ -141561,16 +140965,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Rune Arm Imbue: Acid",
-                "type": "Untyped",
-                "value": "6"
-            },
-            {
-                "name": "Acid Shot",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Acid Intensity",
                 "type": "Enhancement",
@@ -146182,16 +145576,6 @@
     {
         "affixes": [
             {
-                "name": "Rune Arm Imbue: Fire",
-                "type": "Untyped",
-                "value": "6"
-            },
-            {
-                "name": "Fire Blast",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fire Intensity",
                 "type": "Enhancement",
                 "value": "24"
@@ -146862,16 +146246,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Rune Arm Imbue: Cold",
-                "type": "Untyped",
-                "value": "6"
-            },
-            {
-                "name": "Cold Bolts",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Cold Spell Power",
                 "type": "Insight",
@@ -159891,16 +159265,6 @@
     {
         "affixes": [
             {
-                "name": "Rune Arm Imbue: Force",
-                "type": "Untyped",
-                "value": "6"
-            },
-            {
-                "name": "Force Shot",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Spell Lore",
                 "type": "Equipment",
                 "value": "12"
@@ -163551,16 +162915,6 @@
     {
         "affixes": [
             {
-                "name": "Rune Arm Imbue: Evil Shot",
-                "type": "Untyped",
-                "value": "6"
-            },
-            {
-                "name": "Book Shot",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Ghostly",
                 "type": "Bool",
                 "value": 1
@@ -164113,16 +163467,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Rune Arm Imbue: Fire",
-                "type": "Untyped",
-                "value": "6"
-            },
-            {
-                "name": "Exploding Cannon Shot",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Fire Lore",
                 "type": "Equipment",
@@ -167179,16 +166523,6 @@
     {
         "affixes": [
             {
-                "name": "Rune Arm Imbue: Sonic",
-                "type": "Untyped",
-                "value": "6"
-            },
-            {
-                "name": "Sonic Blast",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Sonic Spell Power",
                 "type": "Insight",
                 "value": "76"
@@ -167228,16 +166562,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Rune Arm Imbue: Cold",
-                "type": "Untyped",
-                "value": "6"
-            },
-            {
-                "name": "Cold Bolts",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Cold Spell Power",
                 "type": "Insight",
@@ -167279,16 +166603,6 @@
     {
         "affixes": [
             {
-                "name": "Rune Arm Imbue: Fire",
-                "type": "Untyped",
-                "value": "6"
-            },
-            {
-                "name": "Exploding Fire Shot",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fire Spell Power",
                 "type": "Insight",
                 "value": "76"
@@ -167328,16 +166642,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Rune Arm Imbue: Electrical",
-                "type": "Untyped",
-                "value": "6"
-            },
-            {
-                "name": "Electrical Blast",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Electric Spell Power",
                 "type": "Insight",
@@ -167379,16 +166683,6 @@
     {
         "affixes": [
             {
-                "name": "Rune Arm Imbue: Acid",
-                "type": "Untyped",
-                "value": "6"
-            },
-            {
-                "name": "Acid Shot",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acid Spell Power",
                 "type": "Insight",
                 "value": "76"
@@ -167429,16 +166723,6 @@
     {
         "affixes": [
             {
-                "name": "Rune Arm Imbue: Force",
-                "type": "Untyped",
-                "value": "6"
-            },
-            {
-                "name": "Force Shot",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Force Spell Power",
                 "type": "Insight",
                 "value": "76"
@@ -167478,16 +166762,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Rune Arm Imbue: Light",
-                "type": "Untyped",
-                "value": "6"
-            },
-            {
-                "name": "Light Spirals",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Radiance",
                 "type": "Insight",
@@ -167598,16 +166872,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Rune Arm Imbue: Cold",
-                "type": "Untyped",
-                "value": "6"
-            },
-            {
-                "name": "Cold Bolts",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Cold Spell Power",
                 "type": "Equipment",
@@ -171206,16 +170470,6 @@
     {
         "affixes": [
             {
-                "name": "Rune Arm Imbue: Force",
-                "type": "Untyped",
-                "value": "6"
-            },
-            {
-                "name": "Bee Shot",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Force Spell Power",
                 "type": "Insight",
                 "value": "78"
@@ -171253,16 +170507,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Rune Arm Imbue: Acid",
-                "type": "Untyped",
-                "value": "6"
-            },
-            {
-                "name": "Acid Shot",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Acid Spell Power",
                 "type": "Insight",
@@ -181077,16 +180321,6 @@
     {
         "affixes": [
             {
-                "name": "Rune Arm Imbue: Fire",
-                "type": "Untyped",
-                "value": "6"
-            },
-            {
-                "name": "Corrupted Exploding Fire Shot",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fire Spell Power",
                 "type": "Equipment",
                 "value": "142"
@@ -185145,16 +184379,6 @@
     {
         "affixes": [
             {
-                "name": "Rune Arm Imbue: Electrical",
-                "type": "Untyped",
-                "value": "6"
-            },
-            {
-                "name": "Electrical Storm",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Intelligence",
                 "type": "Insight",
                 "value": "6"
@@ -185488,16 +184712,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Rune Arm Imbue: Fire",
-                "type": "Untyped",
-                "value": "6"
-            },
-            {
-                "name": "Fire Blast",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "False Life",
                 "type": "Vitality",
@@ -186009,16 +185223,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Rune Arm Imbue: Electrical",
-                "type": "Untyped",
-                "value": "6"
-            },
-            {
-                "name": "Electrical Blast",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Electric Spell Power",
                 "type": "Insight",
@@ -191642,18 +190846,7 @@
         "url": "/page/Item:Lightning_Rod"
     },
     {
-        "affixes": [
-            {
-                "name": "Rune Arm Imbue: Electrical",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Electrical Blast",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "Essence Crafting: Rune Arm - Extra",
             "Essence Crafting: Rune Arm - Prefix",
@@ -193279,16 +192472,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Rune Arm Imbue: Force",
-                "type": "Untyped",
-                "value": "4"
-            },
-            {
-                "name": "Force Shot",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Nightmare Guard",
                 "type": "Bool",
@@ -195356,16 +194539,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Rune Arm Imbue: Knife Shot",
-                "type": "Untyped",
-                "value": "6"
-            },
-            {
-                "name": "Bee Shot",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Taint of Chaos",
                 "type": "Bool",
@@ -206822,16 +205995,6 @@
     {
         "affixes": [
             {
-                "name": "Rune Arm Imbue: Evil Shot",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Book Shot",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Ghostly",
                 "type": "Bool",
                 "value": 1
@@ -211252,16 +210415,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Rune Arm Imbue: Fire",
-                "type": "Untyped",
-                "value": "3"
-            },
-            {
-                "name": "Exploding Cannon Shot",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Fire Lore",
                 "type": "Equipment",
@@ -219798,16 +218951,6 @@
     {
         "affixes": [
             {
-                "name": "Rune Arm Imbue: Sonic",
-                "type": "Untyped",
-                "value": "4"
-            },
-            {
-                "name": "Sonic Blast",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Sonic Spell Power",
                 "type": "Insight",
                 "value": "52"
@@ -219846,16 +218989,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Rune Arm Imbue: Cold",
-                "type": "Untyped",
-                "value": "4"
-            },
-            {
-                "name": "Cold Bolts",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Cold Spell Power",
                 "type": "Insight",
@@ -219896,16 +219029,6 @@
     {
         "affixes": [
             {
-                "name": "Rune Arm Imbue: Fire",
-                "type": "Untyped",
-                "value": "4"
-            },
-            {
-                "name": "Exploding Fire Shot",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fire Spell Power",
                 "type": "Insight",
                 "value": "52"
@@ -219944,16 +219067,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Rune Arm Imbue: Electrical",
-                "type": "Untyped",
-                "value": "4"
-            },
-            {
-                "name": "Electrical Blast",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Electric Spell Power",
                 "type": "Insight",
@@ -219994,16 +219107,6 @@
     {
         "affixes": [
             {
-                "name": "Rune Arm Imbue: Acid",
-                "type": "Untyped",
-                "value": "4"
-            },
-            {
-                "name": "Acid Shot",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acid Spell Power",
                 "type": "Insight",
                 "value": "52"
@@ -220043,16 +219146,6 @@
     {
         "affixes": [
             {
-                "name": "Rune Arm Imbue: Force",
-                "type": "Untyped",
-                "value": "4"
-            },
-            {
-                "name": "Force Shot",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Force Spell Power",
                 "type": "Insight",
                 "value": "52"
@@ -220091,16 +219184,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Rune Arm Imbue: Light",
-                "type": "Untyped",
-                "value": "4"
-            },
-            {
-                "name": "Light Spirals",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Radiance",
                 "type": "Insight",
@@ -220490,16 +219573,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Rune Arm Imbue: Cold",
-                "type": "Untyped",
-                "value": "4"
-            },
-            {
-                "name": "Cold Bolts",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Cold Spell Power",
                 "type": "Equipment",
@@ -221424,18 +220497,7 @@
         "url": "/page/Item:Radiant_Ring_of_Taer_Valaestas"
     },
     {
-        "affixes": [
-            {
-                "name": "Rune Arm Imbue: Light",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Light Spirals",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "Essence Crafting: Rune Arm - Extra",
             "Essence Crafting: Rune Arm - Prefix",
@@ -222544,18 +221606,7 @@
         "url": "/page/Item:Rebellion"
     },
     {
-        "affixes": [
-            {
-                "name": "Rune Arm Imbue: Force",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Force Shot",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "Essence Crafting: Rune Arm - Extra",
             "Essence Crafting: Rune Arm - Prefix",
@@ -223811,16 +222862,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Rune Arm Imbue: Light",
-                "type": "Untyped",
-                "value": "4"
-            },
-            {
-                "name": "Light Spirals",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Radiance",
                 "type": "Equipment",
@@ -230211,16 +229252,6 @@
     {
         "affixes": [
             {
-                "name": "Rune Arm Imbue: Force",
-                "type": "Untyped",
-                "value": "4"
-            },
-            {
-                "name": "Bee Shot",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Force Spell Power",
                 "type": "Insight",
                 "value": "43"
@@ -230257,16 +229288,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Rune Arm Imbue: Acid",
-                "type": "Untyped",
-                "value": "4"
-            },
-            {
-                "name": "Acid Shot",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Acid Spell Power",
                 "type": "Insight",
@@ -243690,16 +242711,6 @@
     {
         "affixes": [
             {
-                "name": "Rune Arm Imbue: Tidal Shot",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Salt Shot",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Armor Class",
                 "type": "Natural",
                 "value": "3"
@@ -243739,16 +242750,6 @@
     {
         "affixes": [
             {
-                "name": "Rune Arm Imbue: Tidal Shot",
-                "type": "Untyped",
-                "value": "6"
-            },
-            {
-                "name": "Salt Shot",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Armor Class",
                 "type": "Natural",
                 "value": "9"
@@ -243787,16 +242788,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Rune Arm Imbue: Tidal Shot",
-                "type": "Untyped",
-                "value": "6"
-            },
-            {
-                "name": "Salt Shot",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Armor Class",
                 "type": "Natural",
@@ -250112,16 +249103,6 @@
     {
         "affixes": [
             {
-                "name": "Rune Arm Imbue: Electrical",
-                "type": "Untyped",
-                "value": "6"
-            },
-            {
-                "name": "Electrical Storm",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Electric Spell Power",
                 "type": "Equipment",
                 "value": "114"
@@ -253338,18 +252319,7 @@
         "url": "/page/Item:Straw_Hat"
     },
     {
-        "affixes": [
-            {
-                "name": "Rune Arm Imbue: Fire",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Exploding Cannon Shot",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "Essence Crafting: Rune Arm - Extra",
             "Essence Crafting: Rune Arm - Prefix",
@@ -254015,16 +252985,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Rune Arm Imbue: Fire",
-                "type": "Untyped",
-                "value": "3"
-            },
-            {
-                "name": "Corrupted Exploding Fire Shot",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Fire Spell Power",
                 "type": "Equipment",
@@ -259279,16 +258239,6 @@
     {
         "affixes": [
             {
-                "name": "Rune Arm Imbue: Electrical",
-                "type": "Untyped",
-                "value": "4"
-            },
-            {
-                "name": "Electrical Blast",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Electric Spell Power",
                 "type": "Equipment",
                 "value": "94"
@@ -259323,16 +258273,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Rune Arm Imbue: Electrical",
-                "type": "Untyped",
-                "value": "4"
-            },
-            {
-                "name": "Electrical Storm",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Electric Spell Power",
                 "type": "Equipment",
@@ -261003,16 +259943,6 @@
     {
         "affixes": [
             {
-                "name": "Rune Arm Imbue: Fire",
-                "type": "Untyped",
-                "value": "6"
-            },
-            {
-                "name": "Fire Blast",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Power of the Firestorm",
                 "type": "Equipment",
                 "value": "158"
@@ -261051,18 +259981,7 @@
         "url": "/page/Item:The_Demon_Engine"
     },
     {
-        "affixes": [
-            {
-                "name": "Rune Arm Imbue: Cold",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Cold Bolts",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "Essence Crafting: Rune Arm - Extra",
             "Essence Crafting: Rune Arm - Prefix",
@@ -261371,16 +260290,6 @@
     {
         "affixes": [
             {
-                "name": "Rune Arm Imbue: Electrical",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Electrical Lash",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Smiting Weapons",
                 "type": "Bool",
                 "value": 1
@@ -261443,16 +260352,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Rune Arm Imbue: Fire",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Fire Blast",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Fire Spell Power",
                 "type": "Equipment",
@@ -261688,16 +260587,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Rune Arm Imbue: Bludgeon IV, Fire",
-                "type": "Untyped",
-                "value": "4"
-            },
-            {
-                "name": "Trash Shot",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Fire Spell Power",
                 "type": "Equipment",
@@ -263493,16 +262382,6 @@
     {
         "affixes": [
             {
-                "name": "Rune Arm Imbue: Electrical",
-                "type": "Untyped",
-                "value": "6"
-            },
-            {
-                "name": "Electrical Blast",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Electric Spell Power",
                 "type": "Equipment",
                 "value": "142"
@@ -263537,16 +262416,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Rune Arm Imbue: Electrical",
-                "type": "Untyped",
-                "value": "6"
-            },
-            {
-                "name": "Electrical Storm",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Electric Spell Power",
                 "type": "Equipment",
@@ -263694,16 +262563,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Rune Arm Imbue: Bludgeon V, Fire",
-                "type": "Untyped",
-                "value": "5"
-            },
-            {
-                "name": "Trash Shot",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Fire Spell Power",
                 "type": "Equipment",
@@ -265750,18 +264609,7 @@
         "url": "/page/Item:The_Only_Exception_(level_5)"
     },
     {
-        "affixes": [
-            {
-                "name": "Rune Arm Imbue: Acid",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Acid Shot",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "Essence Crafting: Rune Arm - Extra",
             "Essence Crafting: Rune Arm - Prefix",
@@ -267072,16 +265920,6 @@
     {
         "affixes": [
             {
-                "name": "Rune Arm Imbue: Acid",
-                "type": "Untyped",
-                "value": "3"
-            },
-            {
-                "name": "Acid Shot",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Accuracy",
                 "type": "Competence",
                 "value": "2"
@@ -267110,16 +265948,6 @@
     {
         "affixes": [
             {
-                "name": "Rune Arm Imbue: Acid",
-                "type": "Untyped",
-                "value": "4"
-            },
-            {
-                "name": "Acid Shot",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Accuracy",
                 "type": "Competence",
                 "value": "4"
@@ -267146,16 +265974,6 @@
     {
         "affixes": [
             {
-                "name": "Rune Arm Imbue: Acid",
-                "type": "Untyped",
-                "value": "5"
-            },
-            {
-                "name": "Acid Shot",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Accuracy",
                 "type": "Competence",
                 "value": "4"
@@ -267181,16 +265999,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Rune Arm Imbue: Acid",
-                "type": "Untyped",
-                "value": "5"
-            },
-            {
-                "name": "Acid Shot",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Accuracy",
                 "type": "Competence",
@@ -267319,16 +266127,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Rune Arm Imbue: Acid",
-                "type": "Untyped",
-                "value": "6"
-            },
-            {
-                "name": "Acid Shot",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Acid Lore",
                 "type": "Equipment",
@@ -268414,18 +267212,7 @@
         "url": "/page/Item:Thornlord"
     },
     {
-        "affixes": [
-            {
-                "name": "Rune Arm Imbue: Force",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Force Shot",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "Essence Crafting: Rune Arm - Extra",
             "Essence Crafting: Rune Arm - Prefix",
@@ -268441,18 +267228,7 @@
         "url": "/page/Item:Thought_Spike"
     },
     {
-        "affixes": [
-            {
-                "name": "Rune Arm Imbue: Force",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Force Shot",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "Essence Crafting: Rune Arm - Extra",
             "Essence Crafting: Rune Arm - Prefix",
@@ -270888,16 +269664,6 @@
     {
         "affixes": [
             {
-                "name": "Rune Arm Imbue: Light",
-                "type": "Untyped",
-                "value": "4"
-            },
-            {
-                "name": "Light Spirals",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Tira's Splendor",
                 "type": "Bool",
                 "value": 1
@@ -270960,18 +269726,7 @@
         "url": "/page/Item:Titan_Control_Matrix"
     },
     {
-        "affixes": [
-            {
-                "name": "Rune Arm Imbue: Force",
-                "type": "Untyped",
-                "value": "3"
-            },
-            {
-                "name": "Force Shot",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "Essence Crafting: Rune Arm - Extra",
             "Essence Crafting: Rune Arm - Prefix",
@@ -271815,16 +270570,6 @@
     {
         "affixes": [
             {
-                "name": "Rune Arm Imbue: Electrical",
-                "type": "Untyped",
-                "value": "4"
-            },
-            {
-                "name": "Electrical Storm",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Lightning Strike Weapons",
                 "type": "Bool",
                 "value": 1
@@ -271852,16 +270597,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Rune Arm Imbue: Force",
-                "type": "Untyped",
-                "value": "6"
-            },
-            {
-                "name": "Force Shot",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Legendary Alchemical Crafting (Prototype)",
                 "type": "Bool",
@@ -272881,18 +271616,7 @@
         "url": "/page/Item:Tremor,_the_Breaker_of_Bones"
     },
     {
-        "affixes": [
-            {
-                "name": "Rune Arm Imbue: Fire",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Fire Blast",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "Essence Crafting: Rune Arm - Extra",
             "Essence Crafting: Rune Arm - Prefix",
@@ -273784,16 +272508,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Rune Arm Imbue: Electrical",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Electrical Blast",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Electric Spell Power",
                 "type": "Insight",
@@ -278280,16 +276994,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Rune Arm Imbue: Bludgeon",
-                "type": "Untyped",
-                "value": "4"
-            },
-            {
-                "name": "Book Shot",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Spell Resistance",
                 "type": "Insight",

@@ -56,7 +56,9 @@ def _raises(exc, fn, *args, **kwargs):
 
 
 def _real_records():
-    recs = vocabulary._load(vocabulary.ITEMS_PATH)
+    # Build the vocabulary from both Wiki-owned grants and remaining upstream grants.
+    raw = vocabulary._load(vocabulary.ITEMS_PATH)
+    recs, _ = harvest_affixes.apply(raw, harvest_affixes.load())
     name_corrections.apply(recs, name_corrections.load(NAME_SHARD))
     return recs
 
@@ -90,10 +92,7 @@ def _real_bool_names():
 
 
 def _real_counting_set():
-    # Build the vocabulary from both Wiki-owned grants and remaining upstream grants.
-    raw = vocabulary._load(vocabulary.ITEMS_PATH)
-    recs, _ = harvest_affixes.apply(raw, harvest_affixes.load())
-    name_corrections.apply(recs, name_corrections.load(NAME_SHARD))
+    recs = _real_records()
     untyped_allow, _ = untyped_rankable.load(
         os.path.join(ROOT, "data", "seed", "compendium", "untyped_rankable.json"))
     rankable = build_dataset.rankable_affixes(recs, untyped_allow)

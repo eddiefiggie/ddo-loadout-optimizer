@@ -193,6 +193,25 @@ def _fixed_weapon_effects(filenames=("fixed_weapon_effects.csv", "vile_grip.csv"
     return placements
 
 
+def _fixed_rune_arm_grants():
+    """Fixed Imbue and Blast cells from the rendered Rune Arms category, revision 622595."""
+    placements = {}
+    ranks = {"I": "1", "II": "2", "III": "3", "IV": "4", "V": "5", "VI": "6"}
+    path = os.path.join(os.path.dirname(SHARD_PATH), "fixed_rune_arm_grants.csv")
+    with open(path, encoding="utf-8", newline="") as stream:
+        for row in csv.DictReader(stream):
+            key = (row["item_path"], int(row["ml"]), "Rune Arms", row["catalog_name"], row["slot"])
+            if key in placements:
+                raise ValueError(f"Duplicate rune arm receipt on {key}")
+            name, rank = row["imbue"].rsplit(" ", 1)
+            placements[key] = [
+                (int(row["imbue_position"]), {"name": "Rune Arm Imbue: " + name,
+                                              "type": "Untyped", "value": ranks[rank]}),
+                (int(row["blast_position"]), {"name": row["blast"], "type": "Bool", "value": 1}),
+            ]
+    return placements
+
+
 def _fixed_item_effects(filename):
     placements = {}
     path = os.path.join(os.path.dirname(SHARD_PATH), filename)
@@ -239,7 +258,8 @@ def apply(raw_items, shard: dict, switched=SWITCHED):
     stats = {"families": list(switched), "records": 0, "kept_whole": 0, "replaced": 0, "added": 0,
              "unchanged": 0, "problems": []}
     out = []
-    fixed_item_layers = (_fixed_item_effects("fixed_sensory_defense.csv"),
+    fixed_item_layers = (_fixed_rune_arm_grants(),
+                         _fixed_item_effects("fixed_sensory_defense.csv"),
                          _fixed_item_effects("fixed_vorpal_insight.csv"),
                          _fixed_item_effects("fixed_enhancement_combat.csv"),
                          _fixed_item_effects("fixed_combat_ranks.csv"),
