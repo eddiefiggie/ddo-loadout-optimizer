@@ -435,7 +435,8 @@ test("the classified affix population matches the reviewed dataset census", () =
   // The 18 legacy Cove tiers add 224 normalized affixes, including 56 overridable item affixes.
   // #1103 restores the separately engraved Melee Alacrity on the two lower Swiftness tiers.
   // #1107 adds 25 generated Heroism components and one engraved Smite Evil charge.
-  assert.strictEqual(total, 46443, "post-normalize pool size");
+  // #1169 adds three derived Poison Lore components from Insightful Void Lore.
+  assert.strictEqual(total, 46446, "post-normalize pool size");
   // 20,578 not 20,774: the earlier figure was derived with a `via`-only test,
   // which counts the unstamped composite components (161 then, 565 now) as engraved. Applying all
   // five classes through the real predicate is what produces this number.

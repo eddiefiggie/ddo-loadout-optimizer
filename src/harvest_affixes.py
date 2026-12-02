@@ -262,8 +262,10 @@ def _fixed_item_effects(filename):
                 # Keep the normal Negative Lore -> Void Lore alias. Poison is
                 # independently rankable in the wizard and shares this grant.
                 for offset, name in enumerate(("Negative Lore", "Poison Lore")):
-                    placements.setdefault(key, []).append((int(row["position"]) + offset, {
-                        "name": name, "type": "Insight", "value": row["printed"]}))
+                    grant = {"name": name, "type": "Insight", "value": row["printed"]}
+                    if name == "Poison Lore":
+                        grant["via"] = "Void Lore"
+                    placements.setdefault(key, []).append((int(row["position"]) + offset, grant))
                 continue
             elif row["effect"] == "Doubleshot" and row["bonus_type"] in {"Enhancement", "Insight", "Quality", "Profane"}:
                 grant = {"name": "Doubleshot", "type": row["bonus_type"], "value": row["printed"]}
