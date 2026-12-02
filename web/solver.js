@@ -1108,7 +1108,8 @@ function buildProgram(model) {
         const placement = opt.affixes ? {name: opt.roll_name, affixes: grants} :
           {stat: opt.stat, bonus_type: opt.bonus_type, value: opt.value, unit: opt.unit || "flat"};
         rollMeta.set(n, {item: xv.variant.variant_id, ...placement,
-          ...(xv.variant.roll_groups.length > 1 ? {origin: "drop", group: group.raw} : {}),
+          ...(xv.variant.roll_groups.length > 1 || opt.effect_detail ? {origin: "drop", group: group.raw} : {}),
+          ...(opt.choice_name ? {choice_name: opt.choice_name} : {}),
           ...(opt.effect_detail ? {effect_detail: opt.effect_detail} : {})});
         slotVars.push(n);
         extraConstraints.push(`${n} - ${xv.name} <= 0`);
@@ -1621,6 +1622,7 @@ function buildProgram(model) {
     }
     if (low != null) pinnedTierOf.set(setName, low);
   }
+  let shieldGate;
   const setPinsBound = [];   // {set, pieces_required, var} — what actually got forced
 
   for (const [setName, byLabel] of setTiers) {
@@ -1686,7 +1688,20 @@ function buildProgram(model) {
         // No override marker: a set tier's bonus type is a catalog-level claim
         // shared by every member, which the plan's Scope Boundaries rule out as a
         // per-player override — a mistyped tier is a data correction.
-        zByBucket.get(k).push(zOf([sa], val, null));
+        const gates = [sa];
+        if (tier.affixes.some(a => a.requires_shield && k === `${a.stat}||${_equivType(a.bonus_type)}`)) {
+          if (shieldGate === undefined) {
+            const shields = xVars.filter(typeof isEquippedShield === "function" ? isEquippedShield : require("./model.js").isEquippedShield);
+            shieldGate = shields.length ? "shieldEquipped" : null;
+            if (shieldGate) {
+              extraVars.push(shieldGate);
+              extraConstraints.push(`${shieldGate} - ${shields.map(x => x.name).join(" - ")} = 0`);
+            }
+          }
+          if (!shieldGate) continue;
+          gates.push(shieldGate);
+        }
+        zByBucket.get(k).push(zOf(gates, val, null));
       }
     }
   }

@@ -60,13 +60,56 @@ atest("verified Shadowfell, Dun'Robar and Changestone physical outcomes", async 
   assert.equal(seal.effective.Stunning, 10);
   checkReport(seal, ["Strength","Stunning"]);
   const stone = await solve("The Changestone", ["Strength","Wisdom","Doublestrike","Doubleshot","Deadly"]);
-  assert.equal(stone.rollPlaced.length, 3);
+  assert.equal(stone.rollPlaced.length, 4);
   assert.equal(stone.effective.Strength, 13);
   assert.equal(stone.effective.Doublestrike, 15);
-  assert.equal(stone.effective.Deadly, 5);
+  assert.equal(stone.effective.Deadly, 16);
   checkReport(stone, ["Strength","Doublestrike","Deadly"]);
   const accuracy = await solve("The Changestone", ["Accuracy"]);
   assert.equal(accuracy.effective.Accuracy, 31);
   checkReport(accuracy, ["Competence","Insight"]);
   assert.equal(hosts.size, 14);
+});
+
+atest("confirmed physical outcomes coexist only within their printed menus", async () => {
+  const { dataset, highs } = await solveEnv();
+  async function roll(name, targets) {
+    const host = dataset.items.find(i => i.variant_id === name);
+    const r = await solveLexicographic({targets, mlCap: 36, worn: [{slot: host.slot,
+      cardinality: 1, variants: [{...host, affixes: [], scaling: [], parsed_set_bonuses: [], set_bonus: []}]}]}, highs);
+    assert.equal(r.status, "optimal");
+    return r;
+  }
+  for (const proc of ["Fiery Detonation", "Radiance (enchantment)"]) {
+    const r = await roll("Star of Day", [proc, "Disruption", "Radiance"]);
+    assert.equal(r.effective[proc], 1);
+    assert.equal(r.effective.Disruption, 1);
+    assert.equal(r.effective.Radiance || 0, 0);
+    assert.equal(r.rollPlaced.length, 2);
+  }
+  const stone = await roll("The Changestone", ["Sneak Attack Damage", "Movement Speed", "Seeker"]);
+  for (const [stat, value] of Object.entries({"Sneak Attack Damage":17, "Movement Speed":30}))
+    assert.equal(stone.effective[stat], value);
+  assert.equal(stone.effective.Seeker || 0, 0);
+  const speed = stone.rollPlaced.find(o => o.name === "Speed");
+  assert.deepStrictEqual(speed.affixes.map(a => a.value), [30, 15, 15]);
+  for (const ml of [25, 26, 27]) {
+    const name = "Fell Shiv (level " + ml + ")";
+    for (const tactic of ["Stunning", "Shatter", "Vertigo"]) {
+      const r = await roll(name, [tactic, "Weakening", "Enfeebling", "Doublestrike"]);
+      assert.equal(r.effective[tactic], 10);
+      assert.equal(r.effective.Weakening, 1);
+      assert.equal(r.effective.Enfeebling, 1);
+      assert.equal(r.effective.Doublestrike || 0, 0);
+      assert.equal(r.rollPlaced.length, 1);
+    }
+    const tendon = await roll(name, ["Tendon Slice (on hit)", "Doublestrike", "Tendon Slice Proc Chance"]);
+    assert.equal(tendon.rollPlaced[0].name, "Debilitating (Tendon Slice)");
+    assert.equal(tendon.effective["Tendon Slice (on hit)"], 1);
+    assert.equal(tendon.effective["Tendon Slice Proc Chance"] || 0, 0);
+    assert.equal(tendon.effective.Doublestrike || 0, 0);
+    const r = await roll(name, ["Doublestrike", "Stunning"]);
+    assert.equal(r.effective.Doublestrike, 6);
+    assert.equal(r.effective.Stunning || 0, 0);
+  }
 });

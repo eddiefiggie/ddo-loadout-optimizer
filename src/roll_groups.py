@@ -173,7 +173,9 @@ def build(catalog: dict = None) -> dict:
                     if spell_focus.is_universal(o["stat"]):
                         universal += 1
                         continue
-                    readable.append({**o, "raw": label})
+                    readable.append({**o, "raw": label,
+                                     **({"choice_name": opt["choice_name"]} if opt.get("choice_name") else {}),
+                                     **({"effect_detail": opt["effect_detail"]} if opt.get("effect_detail") else {})})
             if not readable:
                 continue
             by_host.setdefault(host, []).append({

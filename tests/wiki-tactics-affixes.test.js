@@ -32,8 +32,8 @@ test("Slaver's crafted proc chance and worn duration score independently; percen
   for (const [tier, hostName, chance, lore, fort] of [
     ["heroic", "Chains", 4, 10, 87], ["legendary", "Legendary Chains", 10, 21, 177],
   ]) {
-    const hosts = [hostName, "Belt of Whirling Blades"].map(name => dataset.items.find(i => i.variant_id === name));
-    const targets = ["Tendon Slice", "Tendon Slice Proc Chance", "Acid Lore", "Fortification"];
+    const hosts = [hostName, "Belt of Whirling Blades", "Seal of House Dun'Robar"].map(name => dataset.items.find(i => i.variant_id === name));
+    const targets = ["Tendon Slice", "Tendon Slice Proc Chance", "Acid Lore", "Fortification", "Tendon Slice (on hit)"];
     const slotConstraints = Object.fromEntries(hosts.map(i => [i.slot, { type: "pin", variant_id: i.variant_id }]));
     async function solve(blocklist) {
       const model = buildModel(hosts, { mlCap: 34, targets, slotConstraints, blocklist, craftingRung: "everything" },
@@ -42,7 +42,7 @@ test("Slaver's crafted proc chance and worn duration score independently; percen
     }
     const result = await solve([]);
     assert.equal(result.status, "optimal");
-    assert.deepStrictEqual(targets.map(k => result.effective[k]), [6, chance, lore, fort]);
+    assert.deepStrictEqual(targets.map(k => result.effective[k]), [6, chance, lore, fort, 1]);
     const key = "craft:slavers:Extra|" + tier + ":Tendon Slice +" + chance + " (Enhancement)";
     assert.equal(index.find(row => row.id === key).name, "Tendon Slice Proc Chance +" + chance + "%");
     assert.equal((await solve([key])).effective["Tendon Slice Proc Chance"], 0);
