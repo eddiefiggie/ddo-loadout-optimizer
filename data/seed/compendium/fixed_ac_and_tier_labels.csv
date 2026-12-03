@@ -1,0 +1,126 @@
+effect,revision,item_path,printed,bonus_type,ml,slot,category,catalog_name,item_revision,position,copies,printed_ml
+Armor Class,628522,/page/Item:Belt_of_Myriad_Pockets,3,Deflection,3,Belt,Waist items,Belt of Myriad Pockets,628522,1,1,3
+Armor Class,628551,/page/Item:Belt_of_the_White_Abishai,3,Deflection,5,Belt,Waist items,Belt of the White Abishai,628551,1,1,5
+Armor Class,644430,/page/Item:Bronzed_Bracers,4,Deflection,7,Bracers,Wrist items,Bronzed Bracers,644430,1,1,7
+Armor Class,708395,/page/Item:Stonemeld_Plate_Armor,5,Deflection,10,Armor,Heavy armor,Stonemeld Plate Armor,708395,5,1,10
+Armor Class,635576,/page/Item:Tourney_Armor,5,Deflection,10,Armor,Light armor,Tourney Armor,635576,2,1,10
+Armor Class,707391,/page/Item:Duergarcraft_Cowl,5,Deflection,11,Helm,Head items,Duergarcraft Cowl,707391,1,1,11
+Armor Class,629679,/page/Item:Dusk_Heart,5,Deflection,11,Trinket,Trinket items,Dusk Heart,629679,3,1,11
+Armor Class,707279,/page/Item:Shaped_Duergarcraft_Cowl,5,Deflection,11,Helm,Head items,Shaped Duergarcraft Cowl,707279,1,1,11
+Armor Class,685028,/page/Item:Armor_of_Sunset,6,Deflection,13,Armor,Heavy armor,Armor of Sunset,685028,4,1,13
+Armor Class,685117,/page/Item:Docent_of_Sunlight,6,Deflection,13,Armor,Docents,Docent of Sunlight,685117,4,1,13
+Armor Class,685231,/page/Item:Helm_of_the_Crownblade,6,Deflection,13,Helm,Head items,Helm of the Crownblade,685231,3,1,13
+Armor Class,634758,/page/Item:Signet_of_Lamannia,6,Deflection,16,Ring,Finger items,Signet of Lamannia,634758,2,1,16
+Armor Class,635770,/page/Item:War-Rune_Pendant,7,Deflection,18,Necklace,Neck items,War-Rune Pendant,635770,1,1,18
+Armor Class,629830,/page/Item:Epic_Belt_of_Myriad_Pockets,8,Deflection,20,Belt,Waist items,Epic Belt of Myriad Pockets,629830,2,1,20
+Armor Class,658851,/page/Item:Epic_Belt_of_the_White_Abishai,8,Deflection,20,Belt,Waist items,Epic Belt of the White Abishai,658851,1,1,20
+Armor Class,631811,/page/Item:Legendary_Belt_of_Myriad_Pockets,11,Deflection,30,Belt,Waist items,Legendary Belt of Myriad Pockets,631811,2,1,30
+Armor Class,631818,/page/Item:Legendary_Belt_of_the_Mroranon,11,Deflection,30,Belt,Waist items,Legendary Belt of the Mroranon,631818,3,1,30
+Armor Class,631821,/page/Item:Legendary_Belt_of_the_White_Abishai,11,Deflection,30,Belt,Waist items,Legendary Belt of the White Abishai,631821,1,1,30
+Armor Class,632141,/page/Item:Legendary_Dusk_Heart,11,Deflection,30,Trinket,Trinket items,Legendary Dusk Heart,632141,4,1,30
+Armor Class,632498,/page/Item:Legendary_Ironweave_Robe,11,Deflection,30,Armor,Cloth armor,Legendary Ironweave Robe,632498,5,1,30
+Armor Class,632523,/page/Item:Legendary_Kundarak_Warding_Bracers,11,Deflection,30,Bracers,Wrist items,Legendary Kundarak Warding Bracers,632523,2,1,30
+Armor Class,632637,/page/Item:Legendary_Necklace_of_Venom,11,Deflection,30,Necklace,Neck items,Legendary Necklace of Venom,632637,1,1,30
+Armor Class,632773,/page/Item:Legendary_Ring_of_the_Mire,11,Deflection,30,Ring,Finger items,Legendary Ring of the Mire,632773,2,1,30
+Armor Class,632814,/page/Item:Legendary_Saltiron_Plate,11,Deflection,30,Armor,Heavy armor,Legendary Saltiron Plate,632814,3,1,30
+Armor Class,632938,/page/Item:Legendary_Siren%27s_Belt,11,Deflection,30,Belt,Waist items,Legendary Siren's Belt,632938,1,1,30
+Armor Class,632970,/page/Item:Legendary_Spiked_Turban,11,Deflection,30,Helm,Head items,Legendary Spiked Turban,632970,1,1,30
+Armor Class,632986,/page/Item:Legendary_Stonemeld_Plate_Armor,11,Deflection,30,Armor,Heavy armor,Legendary Stonemeld Plate Armor,632986,5,1,30
+Armor Class,633096,/page/Item:Legendary_Tourney_Armor,11,Deflection,30,Armor,Light armor,Legendary Tourney Armor,633096,2,1,30
+Armor Class,631897,/page/Item:Legendary_Bronzed_Bracers,11,Deflection,31,Bracers,Wrist items,Legendary Bronzed Bracers,631897,0,1,31
+Armor Class,632650,/page/Item:Legendary_Ol%27_Ironsides,11,Deflection,31,Offhand,Rune Arms,Legendary Ol' Ironsides,632650,2,1,31
+Armor Class,632925,/page/Item:Legendary_Signet_of_Lamannia,11,Deflection,31,Ring,Finger items,Legendary Signet of Lamannia,632925,2,1,31
+Armor Class,633167,/page/Item:Legendary_War-Rune_Pendant,11,Deflection,32,Necklace,Neck items,Legendary War-Rune Pendant,633167,1,1,32
+Armor Class,685263,/page/Item:Legendary_Armor_of_Sunset,12,Deflection,33,Armor,Heavy armor,Legendary Armor of Sunset,685263,4,1,33
+Armor Class,685304,/page/Item:Legendary_Docent_of_Sunlight,12,Deflection,33,Armor,Docents,Legendary Docent of Sunlight,685304,4,1,33
+Armor Class,685369,/page/Item:Legendary_Helm_of_the_Crownblade,12,Deflection,33,Helm,Head items,Legendary Helm of the Crownblade,685369,3,1,33
+Armor Class,707413,/page/Item:Legendary_Duergarcraft_Cowl,12,Deflection,35,Helm,Head items,Legendary Duergarcraft Cowl,707413,1,1,35
+Armor Class,707274,/page/Item:Legendary_Shaped_Duergarcraft_Cowl,12,Deflection,35,Helm,Head items,Legendary Shaped Duergarcraft Cowl,707274,1,1,35
+Armor Class,631612,/page/Item:Jeeka%27s_Spangle,2,Armor,1,Trinket,Trinket items,Jeeka's Spangle,631612,0,1,None
+Armor Class,628580,/page/Item:Black_Widow_Bracers,4,Armor,3,Bracers,Wrist items,Black Widow Bracers,628580,0,1,3
+Armor Class,696586,/page/Item:Jidz-Tet%27ka,4,Armor,5,Bracers,Wrist items,Jidz-Tet'ka,696586,1,1,5
+Armor Class,678372,/page/Item:Scorched_Bracers,4,Armor,5,Bracers,Wrist items,Scorched Bracers,678372,2,1,5
+Armor Class,629173,/page/Item:Corsair%27s_Cufflinks,5,Armor,5,Bracers,Wrist items,Corsair's Cufflinks,629173,0,1,5
+Armor Class,634802,/page/Item:Siren%27s_Belt,5,Armor,7,Belt,Waist items,Siren's Belt,634802,0,1,7
+Armor Class,628716,/page/Item:Bracers_of_Deftness,6,Armor,11,Bracers,Wrist items,Bracers of Deftness,628716,0,1,11
+Armor Class,628559,/page/Item:Bete_Noir,7,Armor,11,Bracers,Wrist items,Bete Noir,628559,2,1,11
+Armor Class,629632,/page/Item:Dream_Collar,6,Armor,12,Necklace,Neck items,Dream Collar,629632,2,1,12
+Armor Class,635281,/page/Item:Tharne%27s_Bracers,6,Armor,13,Bracers,Wrist items,Tharne's Bracers,635281,1,1,13
+Armor Class,635708,/page/Item:Ventilated_Bracers,6,Armor,13,Bracers,Wrist items,Ventilated Bracers,635708,0,1,13
+Armor Class,629856,/page/Item:Epic_Bracers_of_Deftness,9,Armor,20,Bracers,Wrist items,Epic Bracers of Deftness,629856,0,1,20
+Armor Class,696587,/page/Item:Epic_Jidz-Tet%27ka,9,Armor,20,Bracers,Wrist items,Epic Jidz-Tet'ka,696587,0,1,20
+Armor Class,632938,/page/Item:Legendary_Siren%27s_Belt,13,Armor,30,Belt,Waist items,Legendary Siren's Belt,632938,0,1,30
+Armor Class,629830,/page/Item:Epic_Belt_of_Myriad_Pockets,9,Shield,20,Belt,Waist items,Epic Belt of Myriad Pockets,629830,3,1,20
+Armor Class,631811,/page/Item:Legendary_Belt_of_Myriad_Pockets,13,Shield,30,Belt,Waist items,Legendary Belt of Myriad Pockets,631811,3,1,30
+Armor Class,632814,/page/Item:Legendary_Saltiron_Plate,13,Shield,30,Armor,Heavy armor,Legendary Saltiron Plate,632814,4,1,30
+Armor Class,632938,/page/Item:Legendary_Siren%27s_Belt,13,Shield,30,Belt,Waist items,Legendary Siren's Belt,632938,2,1,30
+Armor Class,632970,/page/Item:Legendary_Spiked_Turban,13,Shield,30,Helm,Head items,Legendary Spiked Turban,632970,0,1,30
+Armor Class,629632,/page/Item:Dream_Collar,6,Shield,12,Necklace,Neck items,Dream Collar,629632,3,1,12
+Armor Class,726887,/page/Item:Epic_Scorched_Bracers,9,Armor,20,Bracers,Wrist items,Epic Scorched Bracers,630384,2,1,20
+Armor Class,690522,/page/Item:Epic_Shaman%27s_Band,9,Armor,20,Ring,Finger items,Epic Shaman's Band,690522,2,1,20
+Armor Class,667962,/page/Item:Epic_Siren%27s_Belt,9,Armor,20,Belt,Waist items,Epic Siren's Belt,667962,0,1,20
+Armor Class,635768,/page/Item:War_Wizard%27s_Bracers,9,Armor,20,Bracers,Wrist items,War Wizard's Bracers,635768,0,1,20
+Armor Class,635707,/page/Item:Ventilated_Armbands,10,Armor,25,Bracers,Wrist items,Ventilated Armbands,635707,0,1,25
+Armor Class,684825,/page/Item:Shroud_of_Ardent,13,Armor,26,Necklace,Neck items,Shroud of Ardent,684825,3,1,26
+Armor Class,632134,/page/Item:Legendary_Dream_Collar,13,Armor,29,Necklace,Neck items,Legendary Dream Collar,632134,2,1,29
+Armor Class,633067,/page/Item:Legendary_Tharne%27s_Bracers,13,Armor,29,Bracers,Wrist items,Legendary Tharne's Bracers,633067,1,1,29
+Armor Class,631871,/page/Item:Legendary_Bracers_of_Deftness,13,Armor,30,Bracers,Wrist items,Legendary Bracers of Deftness,631871,0,1,30
+Armor Class,632500,/page/Item:Legendary_Jidz-Tet%27ka,13,Armor,30,Bracers,Wrist items,Legendary Jidz-Tet'ka,632500,0,1,30
+Armor Class,690544,/page/Item:Legendary_Shaman%27s_Band,13,Armor,30,Ring,Finger items,Legendary Shaman's Band,690544,2,1,30
+Armor Class,720070,/page/Item:Legendary_Scorched_Bracers,14,Armor,30,Bracers,Wrist items,Legendary Scorched Bracers,720070,2,1,30
+Armor Class,633923,/page/Item:Perfected_Jidz-Tet%27ka,14,Armor,30,Bracers,Wrist items,Perfected Jidz-Tet'ka,633923,0,1,30
+Armor Class,667962,/page/Item:Epic_Siren%27s_Belt,9,Shield,20,Belt,Waist items,Epic Siren's Belt,667962,2,1,20
+Armor Class,632134,/page/Item:Legendary_Dream_Collar,13,Shield,29,Necklace,Neck items,Legendary Dream Collar,632134,3,1,29
+Armor Class,628534,/page/Item:Belt_of_the_Green_Abishai,4,Shield,5,Belt,Waist items,Belt of the Green Abishai,628534,1,1,5
+Armor Class,629629,/page/Item:Dread_Stalker%27s_Skullcap,5,Shield,7,Helm,Head items,Dread Stalker's Skullcap,629629,3,1,7
+Armor Class,631302,/page/Item:Greenpine_Gauntlets,5,Shield,7,Gloves,Hand items,Greenpine Gauntlets,631302,2,1,7
+Armor Class,708270,/page/Item:Dragoncraft_Breastplate,4,Shield,10,Armor,Medium armor,Dragoncraft Breastplate,708270,3,1,10
+Armor Class,665914,/page/Item:Dragoncraft_Docent,4,Shield,10,Armor,Docents,Dragoncraft Docent,665914,3,1,10
+Armor Class,708560,/page/Item:Dragoncraft_Leather_Armor,4,Shield,10,Armor,Light armor,Dragoncraft Leather Armor,708560,3,1,10
+Armor Class,708391,/page/Item:Dragoncraft_Plate_Armor,4,Shield,10,Armor,Heavy armor,Dragoncraft Plate Armor,708391,3,1,10
+Armor Class,708645,/page/Item:Dragoncraft_Robe,4,Shield,10,Armor,Cloth armor,Dragoncraft Robe,708645,2,1,10
+Armor Class,708642,/page/Item:Barovian_Nobles%27_Regalia,6,Shield,10,Armor,Cloth armor,Barovian Nobles' Regalia,708642,3,1,10
+Armor Class,633485,/page/Item:Memory_of_Fine_Regalia,6,Shield,10,Armor,Docents,Memory of Fine Regalia,633485,2,1,10
+Armor Class,634994,/page/Item:Spiked_Turban,6,Shield,11,Helm,Head items,Spiked Turban,634994,0,1,11
+Armor Class,722356,/page/Item:Hide_of_the_Fallen,2,Shield,13,Cloak,Back items,Hide of the Fallen,722356,1,1,13
+Armor Class,708566,/page/Item:White_Dragonhide_Armor,4,Shield,14,Armor,Light armor,White Dragonhide Armor,708566,3,1,14
+Armor Class,708404,/page/Item:White_Dragonplate_Armor,4,Shield,14,Armor,Heavy armor,White Dragonplate Armor,708404,3,1,14
+Armor Class,708248,/page/Item:White_Dragonscale_Armor,4,Shield,14,Armor,Medium armor,White Dragonscale Armor,708248,3,1,14
+Armor Class,635808,/page/Item:White_Dragonscale_Docent,4,Shield,14,Armor,Docents,White Dragonscale Docent,635808,3,1,14
+Armor Class,708660,/page/Item:White_Dragonscale_Robe,4,Shield,14,Armor,Cloth armor,White Dragonscale Robe,708660,2,1,14
+Armor Class,628174,/page/Item:Aetherband,8,Shield,15,Bracers,Wrist items,Aetherband,628174,2,1,15
+Armor Class,679864,/page/Item:Stonework_Beam,8,Shield,15,Weapon,Quarterstaffs,Stonework Beam,679864,4,1,15
+Armor Class,634756,/page/Item:Signet_of_Daanvi,8,Shield,16,Ring,Finger items,Signet of Daanvi,634756,3,1,16
+Armor Class,668425,/page/Item:University_Sentry%27s_Helm,9,Shield,18,Helm,Head items,University Sentry's Helm,668425,2,1,18
+Armor Class,658849,/page/Item:Epic_Belt_of_the_Green_Abishai,9,Shield,20,Belt,Waist items,Epic Belt of the Green Abishai,658849,1,1,20
+Armor Class,630366,/page/Item:Epic_Saltiron_Plate,9,Shield,20,Armor,Heavy armor,Epic Saltiron Plate,630366,4,1,20
+Armor Class,689830,/page/Item:Epic_Shaman%27s_Beads,9,Shield,20,Necklace,Neck items,Epic Shaman's Beads,689830,2,1,20
+Armor Class,630470,/page/Item:Epic_Spiked_Turban,9,Shield,20,Helm,Head items,Epic Spiked Turban,630470,0,1,20
+Armor Class,708254,/page/Item:Restored_Dragoncraft_Breastplate,6,Shield,23,Armor,Medium armor,Restored Dragoncraft Breastplate,708254,3,1,23
+Armor Class,665915,/page/Item:Restored_Dragoncraft_Docent,6,Shield,23,Armor,Docents,Restored Dragoncraft Docent,665915,3,1,23
+Armor Class,708595,/page/Item:Restored_Dragoncraft_Leather_Armor,6,Shield,23,Armor,Light armor,Restored Dragoncraft Leather Armor,708595,3,1,23
+Armor Class,708429,/page/Item:Restored_Dragoncraft_Plate_Armor,6,Shield,23,Armor,Heavy armor,Restored Dragoncraft Plate Armor,708429,3,1,23
+Armor Class,708673,/page/Item:Restored_Dragoncraft_Robe,6,Shield,23,Armor,Cloth armor,Restored Dragoncraft Robe,708673,2,1,23
+Armor Class,708677,/page/Item:Epic_Robe_of_Duality,11,Shield,23,Armor,Cloth armor,Epic Robe of Duality,708677,3,1,23
+Armor Class,708599,/page/Item:Flawless_White_Dragonhide_Armor,6,Shield,25,Armor,Light armor,Flawless White Dragonhide Armor,708599,3,1,25
+Armor Class,708439,/page/Item:Flawless_White_Dragonplate_Armor,6,Shield,25,Armor,Heavy armor,Flawless White Dragonplate Armor,708439,3,1,25
+Armor Class,708252,/page/Item:Flawless_White_Dragonscale_Armor,6,Shield,25,Armor,Medium armor,Flawless White Dragonscale Armor,708252,3,1,25
+Armor Class,630951,/page/Item:Flawless_White_Dragonscale_Docent,6,Shield,25,Armor,Docents,Flawless White Dragonscale Docent,630951,3,1,25
+Armor Class,708681,/page/Item:Flawless_White_Dragonscale_Robe,6,Shield,25,Armor,Cloth armor,Flawless White Dragonscale Robe,708681,2,1,25
+Armor Class,630153,/page/Item:Epic_Headman%27s_Hood,11,Shield,25,Helm,Head items,Epic Headman's Hood,630153,3,1,25
+Armor Class,722355,/page/Item:Epic_Hide_of_the_Fallen,6,Shield,28,Cloak,Back items,Epic Hide of the Fallen,722355,1,1,28
+Armor Class,679865,/page/Item:Legendary_Stonework_Beam,13,Shield,28,Weapon,Quarterstaffs,Legendary Stonework Beam,679865,4,1,28
+Armor Class,629535,/page/Item:Direwolf_Belt,13,Shield,29,Belt,Waist items,Direwolf Belt,629535,3,1,29
+Armor Class,631742,/page/Item:Legendary_Aetherband,13,Shield,29,Bracers,Wrist items,Legendary Aetherband,631742,2,1,29
+Armor Class,631800,/page/Item:Legendary_Barovian_Nobles%27_Regalia,13,Shield,29,Armor,Cloth armor,Legendary Barovian Nobles' Regalia,631800,3,1,29
+Armor Class,632613,/page/Item:Legendary_Memory_of_Fine_Regalia,13,Shield,29,Armor,Docents,Legendary Memory of Fine Regalia,632613,2,1,29
+Armor Class,632652,/page/Item:Legendary_Omniscience,13,Shield,29,Ring,Finger items,Legendary Omniscience,632652,0,1,29
+Armor Class,689840,/page/Item:Legendary_Shaman%27s_Beads,13,Shield,30,Necklace,Neck items,Legendary Shaman's Beads,689840,2,1,30
+Armor Class,631817,/page/Item:Legendary_Belt_of_the_Green_Abishai,14,Shield,30,Belt,Waist items,Legendary Belt of the Green Abishai,631817,1,1,30
+Armor Class,632132,/page/Item:Legendary_Dread_Stalker%27s_Skullcap,14,Shield,31,Helm,Head items,Legendary Dread Stalker's Skullcap,632132,3,1,31
+Armor Class,632419,/page/Item:Legendary_Greenpine_Gauntlets,14,Shield,31,Gloves,Hand items,Legendary Greenpine Gauntlets,632419,1,1,31
+Armor Class,632923,/page/Item:Legendary_Signet_of_Daanvi,14,Shield,31,Ring,Finger items,Legendary Signet of Daanvi,632923,3,1,31
+Armor Class,668426,/page/Item:Legendary_University_Sentry%27s_Helm,14,Shield,32,Helm,Head items,Legendary University Sentry's Helm,668426,2,1,32
+Upgradeable - Tier,699603,/page/Item:Glass_Cannon_(legacy)_(tier_1),1,Untyped,24,Offhand,Rune Arms,Glass Cannon (legacy) (tier 1),699603,0,1,24
+Upgradeable - Tier,699604,/page/Item:Glass_Cannon_(legacy)_(tier_2),2,Untyped,24,Offhand,Rune Arms,Glass Cannon (legacy) (tier 2),699604,0,1,24
+Upgradeable - Tier,699606,/page/Item:Glass_Cannon_(legacy)_(tier_3),3,Untyped,24,Offhand,Rune Arms,Glass Cannon (legacy) (tier 3),699606,0,1,24
