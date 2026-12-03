@@ -1776,11 +1776,6 @@
                 "value": "+5"
             },
             {
-                "name": "Mithral",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Silver Flame",
                 "type": "Bool",
                 "value": 1
@@ -5802,11 +5797,6 @@
                 "value": 1
             },
             {
-                "name": "Adamantine",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fortification",
                 "type": "Enhancement",
                 "value": "100"
@@ -7546,11 +7536,6 @@
                 "name": "Evocation Focus",
                 "type": "Equipment",
                 "value": "5"
-            },
-            {
-                "name": "Feat: Quick Draw",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -8032,11 +8017,6 @@
                 "value": "5"
             },
             {
-                "name": "Feat: Elusive Target",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Diversion",
                 "type": "Insight",
                 "value": "6"
@@ -8139,11 +8119,6 @@
                 "value": "5"
             },
             {
-                "name": "Feat: Elusive Target",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Incite",
                 "type": "Insight",
                 "value": "35"
@@ -8178,11 +8153,6 @@
                 "value": "5"
             },
             {
-                "name": "Feat: Elusive Target",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Diversion",
                 "type": "Insight",
                 "value": "6"
@@ -8215,11 +8185,6 @@
                 "name": "Magical Sheltering",
                 "type": "Quality",
                 "value": "5"
-            },
-            {
-                "name": "Feat: Elusive Target",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Incite",
@@ -10424,11 +10389,6 @@
                 "value": "+5"
             },
             {
-                "name": "Silver",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Holy",
                 "type": "Bool",
                 "value": 1
@@ -10766,11 +10726,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Silver",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Holy",
@@ -11196,11 +11151,6 @@
                 "name": "Spell Resistance",
                 "type": "Enhancement",
                 "value": "30"
-            },
-            {
-                "name": "Mithral",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -15084,11 +15034,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Adamantine",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -15536,11 +15481,6 @@
                 "value": 1
             },
             {
-                "name": "Feat: Bow Strength",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Monstrous Humanoid Bane",
                 "type": "Bool",
                 "value": 1
@@ -15572,11 +15512,6 @@
             },
             {
                 "name": "Crippling",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Feat: Bow Strength",
                 "type": "Bool",
                 "value": 1
             },
@@ -15948,11 +15883,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Feat: Quick Draw",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Lesser Displacement",
                 "type": "Bool",
@@ -17480,11 +17410,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Feat: Precise Shot",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -17506,11 +17431,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Feat: Precise Shot",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -19426,11 +19346,6 @@
                 "value": "+5"
             },
             {
-                "name": "Mithral",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Armor Class",
                 "type": "Deflection",
                 "value": "4"
@@ -19457,11 +19372,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Mithral",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Dexterity",
@@ -21023,11 +20933,6 @@
                 "name": "Acid Resistance",
                 "type": "Enhancement",
                 "value": "24"
-            },
-            {
-                "name": "Adamantine",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -21059,11 +20964,6 @@
                 "name": "Fortitude Save",
                 "type": "Resistance",
                 "value": "5"
-            },
-            {
-                "name": "Adamantine",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 12,
@@ -21553,11 +21453,6 @@
                 "name": "Cold Resistance",
                 "type": "Enhancement",
                 "value": "14"
-            },
-            {
-                "name": "Mithral",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -24719,11 +24614,6 @@
                 "name": "Resistance",
                 "type": "Resistance",
                 "value": "4"
-            },
-            {
-                "name": "Mithral",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 16,
@@ -25383,11 +25273,6 @@
                 "value": "+5"
             },
             {
-                "name": "Mithral",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Armor Class",
                 "type": "Deflection",
                 "value": "4"
@@ -25798,11 +25683,6 @@
                 "name": "Spell Resistance",
                 "type": "Enhancement",
                 "value": "30"
-            },
-            {
-                "name": "Mithral",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -26023,11 +25903,6 @@
                 "name": "Dodge",
                 "type": "Enhancement",
                 "value": "6"
-            },
-            {
-                "name": "Feat: Quick Draw",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -26068,11 +25943,6 @@
                 "name": "Resistance",
                 "type": "Quality",
                 "value": "2"
-            },
-            {
-                "name": "Mithral",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -35230,11 +35100,6 @@
                 "name": "Dodge",
                 "type": "Enhancement",
                 "value": "6"
-            },
-            {
-                "name": "Mithral",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -37352,11 +37217,6 @@
             },
             {
                 "name": "Polycurse",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Cold Iron",
                 "type": "Bool",
                 "value": 1
             }
@@ -42518,11 +42378,6 @@
                 "value": "+5"
             },
             {
-                "name": "Adamantine",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fire Resistance",
                 "type": "Enhancement",
                 "value": "20"
@@ -42875,11 +42730,6 @@
                 "value": 1
             },
             {
-                "name": "Feat: Bow Strength",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Monstrous Humanoid Bane",
                 "type": "Bool",
                 "value": 1
@@ -42906,11 +42756,6 @@
             },
             {
                 "name": "Crippling",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Feat: Bow Strength",
                 "type": "Bool",
                 "value": 1
             },
@@ -45427,11 +45272,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Cold Iron",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 18,
@@ -52223,11 +52063,6 @@
                 "value": 1
             },
             {
-                "name": "Cold Iron",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "If equipped on a character with Follower of the Blood of Vol",
                 "type": "Bool",
                 "value": 1
@@ -54264,11 +54099,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Mithral",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -54397,11 +54227,6 @@
                 "name": "Potency",
                 "type": "Equipment",
                 "value": "40"
-            },
-            {
-                "name": "Mithral",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 10,
@@ -54498,11 +54323,6 @@
                 "name": "Potency",
                 "type": "Equipment",
                 "value": "40"
-            },
-            {
-                "name": "Mithral",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 10,
@@ -54549,11 +54369,6 @@
                 "value": "+3"
             },
             {
-                "name": "Mithral",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Arcane Lore",
                 "type": "Bool",
                 "value": 1
@@ -54579,11 +54394,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+3"
-            },
-            {
-                "name": "Mithral",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Arcane Lore",
@@ -54643,11 +54453,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+3"
-            },
-            {
-                "name": "Mithral",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Arcane Lore",
@@ -54805,11 +54610,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+4"
-            },
-            {
-                "name": "Mithral",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -55331,11 +55131,6 @@
                 "name": "Accuracy",
                 "type": "Competence",
                 "value": "2"
-            },
-            {
-                "name": "Mithral",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -58882,11 +58677,6 @@
                 "name": "Resistance",
                 "type": "Resistance",
                 "value": "5"
-            },
-            {
-                "name": "Mithral",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 20,
@@ -60568,11 +60358,6 @@
             },
             {
                 "name": "Polycurse",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Cold Iron",
                 "type": "Bool",
                 "value": 1
             }
@@ -63775,11 +63560,6 @@
                 "name": "Weaken Undead",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Adamantine",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -63883,11 +63663,6 @@
             },
             {
                 "name": "Weaken Undead",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Adamantine",
                 "type": "Bool",
                 "value": 1
             }
@@ -64227,11 +64002,6 @@
             },
             {
                 "name": "Weaken Undead",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Adamantine",
                 "type": "Bool",
                 "value": 1
             },
@@ -65698,11 +65468,6 @@
                 "value": 1
             },
             {
-                "name": "Feat: Precise Shot",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Scorching Ray clicky",
                 "type": "Bool",
                 "value": 1
@@ -65727,11 +65492,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+6"
-            },
-            {
-                "name": "Cold Iron",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Doublestrike",
@@ -66913,11 +66673,6 @@
                 "name": "Reflex Save",
                 "type": "Resistance",
                 "value": "9"
-            },
-            {
-                "name": "Mithral",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -67176,11 +66931,6 @@
             },
             {
                 "name": "Holy",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Flametouched Iron",
                 "type": "Bool",
                 "value": 1
             }
@@ -72358,11 +72108,6 @@
                 "name": "Distant Diversion",
                 "type": "Enhancement",
                 "value": "15"
-            },
-            {
-                "name": "Cold Iron",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -72393,11 +72138,6 @@
                 "name": "Distant Diversion",
                 "type": "Enhancement",
                 "value": "15"
-            },
-            {
-                "name": "Cold Iron",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -73234,11 +72974,6 @@
                 "name": "Axeblock",
                 "type": "Untyped",
                 "value": "10"
-            },
-            {
-                "name": "Mithral",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -74395,11 +74130,6 @@
                 "name": "Seeker",
                 "type": "Enhancement",
                 "value": "9"
-            },
-            {
-                "name": "Silver",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -75759,11 +75489,6 @@
                 "value": "+6"
             },
             {
-                "name": "Silver",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Unnatural Bane",
                 "type": "Bool",
                 "value": 1
@@ -75857,11 +75582,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+6"
-            },
-            {
-                "name": "Silver",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Unnatural Bane",
@@ -76119,11 +75839,6 @@
                 "value": "+6"
             },
             {
-                "name": "Silver",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Unnatural Bane",
                 "type": "Bool",
                 "value": 1
@@ -76207,11 +75922,6 @@
                 "name": "Magical Sheltering",
                 "type": "Enhancement",
                 "value": "24"
-            },
-            {
-                "name": "Mithral",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -76249,11 +75959,6 @@
                 "name": "Acid Resistance",
                 "type": "Enhancement",
                 "value": "36"
-            },
-            {
-                "name": "Mithral",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -76357,11 +76062,6 @@
             },
             {
                 "name": "Godly Wrath",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Cold Iron",
                 "type": "Bool",
                 "value": 1
             }
@@ -76479,11 +76179,6 @@
             },
             {
                 "name": "Godly Wrath",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Cold Iron",
                 "type": "Bool",
                 "value": 1
             }
@@ -76900,11 +76595,6 @@
                 "name": "DR",
                 "type": "Adamantine",
                 "value": "15"
-            },
-            {
-                "name": "Mithral",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Greater Nimbleness",
@@ -77459,11 +77149,6 @@
             },
             {
                 "name": "Superior Undead Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Flametouched Iron",
                 "type": "Bool",
                 "value": 1
             }
@@ -80637,11 +80322,6 @@
                 "value": 1
             },
             {
-                "name": "Mithral",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Archmagi",
                 "type": "Bool",
                 "value": 1
@@ -81056,11 +80736,6 @@
                 "name": "Doublestrike",
                 "type": "Enhancement",
                 "value": "15"
-            },
-            {
-                "name": "Cold Iron",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -81954,11 +81629,6 @@
                 "name": "Feybane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Crystal",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -82021,11 +81691,6 @@
                 "name": "Magical Sheltering",
                 "type": "Quality",
                 "value": "2"
-            },
-            {
-                "name": "Crystal",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -82224,11 +81889,6 @@
             },
             {
                 "name": "Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Crystal",
                 "type": "Bool",
                 "value": 1
             },
@@ -84474,11 +84134,6 @@
                 "value": 1
             },
             {
-                "name": "Feat: First Blood",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Returning",
                 "type": "Bool",
                 "value": 1
@@ -85506,11 +85161,6 @@
                 "name": "Monstrous Humanoid Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Flametouched Iron",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -85764,11 +85414,6 @@
             },
             {
                 "name": "Monstrous Humanoid Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Flametouched Iron",
                 "type": "Bool",
                 "value": 1
             },
@@ -87405,11 +87050,6 @@
             },
             {
                 "name": "Freedom of Movement",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Feat: Elusive Target",
                 "type": "Bool",
                 "value": 1
             }
@@ -89209,11 +88849,6 @@
                 "value": "+5"
             },
             {
-                "name": "Mithral",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fortification",
                 "type": "Enhancement",
                 "value": "100"
@@ -89787,11 +89422,6 @@
                 "name": "Holy",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Cold Iron",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -90192,11 +89822,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+1"
-            },
-            {
-                "name": "Mithral",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -90895,11 +90520,6 @@
                 "name": "Vengeful",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Adamantine",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 10,
@@ -90964,11 +90584,6 @@
             },
             {
                 "name": "Vengeful",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Adamantine",
                 "type": "Bool",
                 "value": 1
             }
@@ -91151,11 +90766,6 @@
                 "value": "+5"
             },
             {
-                "name": "Adamantine",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fortification",
                 "type": "Enhancement",
                 "value": "25"
@@ -91181,11 +90791,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Adamantine",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Fortification",
@@ -91245,11 +90850,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Adamantine",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Fortification",
@@ -92331,11 +91931,6 @@
                 "name": "Command",
                 "type": "Competence",
                 "value": "2"
-            },
-            {
-                "name": "Adamantine",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -93772,11 +93367,6 @@
                 "value": 1
             },
             {
-                "name": "Feat: Bow Strength",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Monstrous Humanoid Bane",
                 "type": "Bool",
                 "value": 1
@@ -93801,11 +93391,6 @@
             },
             {
                 "name": "Crippling",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Feat: Bow Strength",
                 "type": "Bool",
                 "value": 1
             },
@@ -94700,11 +94285,6 @@
                 "name": "Force Spell Power",
                 "type": "Equipment",
                 "value": "155"
-            },
-            {
-                "name": "Feat: Elusive Target",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -101631,11 +101211,6 @@
                 "value": 1
             },
             {
-                "name": "Feat: Precise Shot",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Scorching Ray clicky",
                 "type": "Bool",
                 "value": 1
@@ -101668,11 +101243,6 @@
             },
             {
                 "name": "Keen",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Cold Iron",
                 "type": "Bool",
                 "value": 1
             },
@@ -101716,11 +101286,6 @@
                 "name": "Doublestrike",
                 "type": "Enhancement",
                 "value": "15"
-            },
-            {
-                "name": "Cold Iron",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -102813,11 +102378,6 @@
                 "name": "Spell Resistance",
                 "type": "Enhancement",
                 "value": "10"
-            },
-            {
-                "name": "Crystal",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -102942,11 +102502,6 @@
                 "name": "Spell Resistance",
                 "type": "Enhancement",
                 "value": "40"
-            },
-            {
-                "name": "Feat: Elusive Target",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -105807,11 +105362,6 @@
                 "value": 1
             },
             {
-                "name": "Feat: Bow Strength",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Monstrous Humanoid Bane",
                 "type": "Bool",
                 "value": 1
@@ -105843,11 +105393,6 @@
             },
             {
                 "name": "Crippling",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Feat: Bow Strength",
                 "type": "Bool",
                 "value": 1
             },
@@ -106240,11 +105785,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+4"
-            },
-            {
-                "name": "Mithral",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Electric Resistance",
@@ -108001,11 +107541,6 @@
                 "value": "+5"
             },
             {
-                "name": "Mithral",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Positive Spell Power",
                 "type": "Equipment",
                 "value": "60"
@@ -108634,11 +108169,6 @@
                 "name": "Keen",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Cold Iron",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -109078,11 +108608,6 @@
                 "name": "Enchantment Focus",
                 "type": "Equipment",
                 "value": "4"
-            },
-            {
-                "name": "Feat: Augment Summoning",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Enchantment Focus",
@@ -110312,11 +109837,6 @@
                 "name": "Reflex Save",
                 "type": "Resistance",
                 "value": "6"
-            },
-            {
-                "name": "Mithral",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 10,
@@ -113855,11 +113375,6 @@
                 "name": "Evocation Focus",
                 "type": "Equipment",
                 "value": "7"
-            },
-            {
-                "name": "Feat: Quick Draw",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -113967,11 +113482,6 @@
                 "value": "8"
             },
             {
-                "name": "Feat: Elusive Target",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Diversion",
                 "type": "Insight",
                 "value": "10"
@@ -114042,11 +113552,6 @@
                 "value": "8"
             },
             {
-                "name": "Feat: Elusive Target",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Incite",
                 "type": "Insight",
                 "value": "57"
@@ -114082,11 +113587,6 @@
                 "value": "8"
             },
             {
-                "name": "Feat: Elusive Target",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Diversion",
                 "type": "Insight",
                 "value": "10"
@@ -114120,11 +113620,6 @@
                 "name": "Magical Sheltering",
                 "type": "Quality",
                 "value": "8"
-            },
-            {
-                "name": "Feat: Elusive Target",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Incite",
@@ -116765,11 +116260,6 @@
     {
         "affixes": [
             {
-                "name": "Feat: Quick Draw",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Lesser Displacement",
                 "type": "Bool",
                 "value": 1
@@ -118835,11 +118325,6 @@
                 "name": "Doublestrike",
                 "type": "Insight",
                 "value": "7"
-            },
-            {
-                "name": "Adamantine",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -119192,11 +118677,6 @@
                 "name": "Cold Resistance",
                 "type": "Enhancement",
                 "value": "50"
-            },
-            {
-                "name": "Mithral",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -122574,11 +122054,6 @@
                 "name": "Dodge",
                 "type": "Enhancement",
                 "value": "13"
-            },
-            {
-                "name": "Feat: Quick Draw",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -125706,11 +125181,6 @@
             },
             {
                 "name": "Legendary Air Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Mithral",
                 "type": "Bool",
                 "value": 1
             }
@@ -132451,11 +131921,6 @@
                 "value": "40"
             },
             {
-                "name": "Feat: Elusive Target",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Physical Sheltering",
                 "type": "Enhancement",
                 "value": "41"
@@ -137840,11 +137305,6 @@
                 "name": "Improved Destruction",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Crystal",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -137923,11 +137383,6 @@
                 "name": "Feybane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Crystal",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -137990,11 +137445,6 @@
                 "name": "Magical Sheltering",
                 "type": "Quality",
                 "value": "8"
-            },
-            {
-                "name": "Crystal",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -138193,11 +137643,6 @@
             },
             {
                 "name": "Improved Destruction",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Crystal",
                 "type": "Bool",
                 "value": 1
             },
@@ -138423,11 +137868,6 @@
             },
             {
                 "name": "Ghost Touch",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Silver",
                 "type": "Bool",
                 "value": 1
             },
@@ -139777,11 +139217,6 @@
                 "name": "Monstrous Humanoid Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Flametouched Iron",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -139872,11 +139307,6 @@
                 "name": "Monstrous Humanoid Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Flametouched Iron",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -139965,11 +139395,6 @@
             },
             {
                 "name": "Monstrous Humanoid Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Flametouched Iron",
                 "type": "Bool",
                 "value": 1
             }
@@ -140225,11 +139650,6 @@
             },
             {
                 "name": "Monstrous Humanoid Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Flametouched Iron",
                 "type": "Bool",
                 "value": 1
             },
@@ -147884,11 +147304,6 @@
                 "value": 1
             },
             {
-                "name": "Feat: Precise Shot",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Scorching Ray clicky",
                 "type": "Bool",
                 "value": 1
@@ -147933,11 +147348,6 @@
                 "name": "Incite",
                 "type": "Enhancement",
                 "value": "129"
-            },
-            {
-                "name": "Cold Iron",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -148402,11 +147812,6 @@
                 "name": "Spell Resistance",
                 "type": "Enhancement",
                 "value": "38"
-            },
-            {
-                "name": "Crystal",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -150764,11 +150169,6 @@
                 "value": "7"
             },
             {
-                "name": "Feat: Augment Summoning",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Enchantment Focus",
                 "type": "Insight",
                 "value": "3"
@@ -151323,11 +150723,6 @@
                 "name": "Reflex Save",
                 "type": "Resistance",
                 "value": "12"
-            },
-            {
-                "name": "Mithral",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -155760,11 +155155,6 @@
                 "name": "Evocation Focus",
                 "type": "Equipment",
                 "value": "7"
-            },
-            {
-                "name": "Feat: Quick Draw",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -170748,11 +170138,6 @@
                 "name": "Axeblock",
                 "type": "Untyped",
                 "value": "10"
-            },
-            {
-                "name": "Mithral",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -172898,11 +172283,6 @@
                 "name": "Seeker",
                 "type": "Enhancement",
                 "value": "14"
-            },
-            {
-                "name": "Silver",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -174222,11 +173602,6 @@
                 "name": "Improved Deception",
                 "type": "Enhancement",
                 "value": "5"
-            },
-            {
-                "name": "Cold Iron",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Legendary Inevitable Balance",
@@ -175676,11 +175051,6 @@
                 "name": "Construct Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Adamantine",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -175786,11 +175156,6 @@
                 "name": "Construct Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Adamantine",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -175894,11 +175259,6 @@
             },
             {
                 "name": "Construct Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Adamantine",
                 "type": "Bool",
                 "value": 1
             }
@@ -176198,11 +175558,6 @@
                 "value": 1
             },
             {
-                "name": "Adamantine",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Returning",
                 "type": "Bool",
                 "value": 1
@@ -176494,11 +175849,6 @@
                 "name": "Legendary Brilliance Guard",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Mithral",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -176539,11 +175889,6 @@
                 "name": "Acid Resistance",
                 "type": "Enhancement",
                 "value": "51"
-            },
-            {
-                "name": "Mithral",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -176611,11 +175956,6 @@
                 "name": "Godly Wrath",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Cold Iron",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -176649,11 +175989,6 @@
             },
             {
                 "name": "Godly Wrath",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Cold Iron",
                 "type": "Bool",
                 "value": 1
             }
@@ -178459,11 +177794,6 @@
                 "name": "DR",
                 "type": "Adamantine",
                 "value": "30"
-            },
-            {
-                "name": "Mithral",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Greater Nimbleness",
@@ -181291,11 +180621,6 @@
                 "name": "Shield Spikes",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Flametouched Iron",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -183397,11 +182722,6 @@
                 "name": "Sonic Guard",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Mithral",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 14,
@@ -184619,11 +183939,6 @@
                 "name": "Solar",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Flametouched Iron",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -184664,16 +183979,6 @@
                 "name": "DR",
                 "type": "-",
                 "value": "3"
-            },
-            {
-                "name": "Adamantine",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Mithral",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 18,
@@ -191872,11 +191177,6 @@
                 "name": "Evocation Focus",
                 "type": "Equipment",
                 "value": "5"
-            },
-            {
-                "name": "Feat: Quick Draw",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -194537,11 +193837,6 @@
                 "name": "Fire Resistance",
                 "type": "Enhancement",
                 "value": "10"
-            },
-            {
-                "name": "Mithral",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 8,
@@ -194660,11 +193955,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+1"
-            },
-            {
-                "name": "Mithral",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 4,
@@ -194682,11 +193972,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+1"
-            },
-            {
-                "name": "Mithral",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 4,
@@ -195493,11 +194778,6 @@
                 "name": "Seeker",
                 "type": "Enhancement",
                 "value": "10"
-            },
-            {
-                "name": "Adamantine",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Attuned to Heroism",
@@ -196392,11 +195672,6 @@
                 "value": "+15"
             },
             {
-                "name": "Silver",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Holy",
                 "type": "Bool",
                 "value": 1
@@ -196505,11 +195780,6 @@
                 "value": "+15"
             },
             {
-                "name": "Silver",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Holy",
                 "type": "Bool",
                 "value": 1
@@ -196616,11 +195886,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Silver",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Holy",
@@ -196965,11 +196230,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Silver",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Holy",
@@ -200676,11 +199936,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Adamantine",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -200777,11 +200032,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Adamantine",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -200889,11 +200139,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Adamantine",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -200915,11 +200160,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Adamantine",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -204224,11 +203464,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+3"
-            },
-            {
-                "name": "Mithral",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Intimidate",
@@ -208772,11 +208007,6 @@
                 "value": 1
             },
             {
-                "name": "Feat: Bow Strength",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Monstrous Humanoid Bane",
                 "type": "Bool",
                 "value": 1
@@ -208803,11 +208033,6 @@
             },
             {
                 "name": "Crippling",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Feat: Bow Strength",
                 "type": "Bool",
                 "value": 1
             },
@@ -212253,11 +211478,6 @@
             },
             {
                 "name": "Pure Good",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Cold Iron",
                 "type": "Bool",
                 "value": 1
             }
@@ -216079,11 +215299,6 @@
                 "name": "Potency",
                 "type": "Equipment",
                 "value": "72"
-            },
-            {
-                "name": "Mithral",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 23,
@@ -216128,11 +215343,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+6"
-            },
-            {
-                "name": "Adamantine",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 23,
@@ -216184,11 +215394,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+6"
-            },
-            {
-                "name": "Adamantine",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 23,
@@ -222222,11 +221427,6 @@
                 "name": "Keen",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Cold Iron",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -224085,11 +223285,6 @@
                 "name": "Accuracy",
                 "type": "Competence",
                 "value": "2"
-            },
-            {
-                "name": "Mithral",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -224532,11 +223727,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Adamantine",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -228327,11 +227517,6 @@
                 "name": "Distant Diversion",
                 "type": "Enhancement",
                 "value": "6"
-            },
-            {
-                "name": "Cold Iron",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -228362,11 +227547,6 @@
                 "name": "Distant Diversion",
                 "type": "Enhancement",
                 "value": "6"
-            },
-            {
-                "name": "Cold Iron",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -229627,11 +228807,6 @@
                 "name": "Command",
                 "type": "Competence",
                 "value": "2"
-            },
-            {
-                "name": "Adamantine",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -234257,11 +233432,6 @@
                 "name": "Axeblock",
                 "type": "Untyped",
                 "value": "5"
-            },
-            {
-                "name": "Mithral",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -236688,11 +235858,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+4"
-            },
-            {
-                "name": "Mithral",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Twilight",
@@ -245014,11 +244179,6 @@
                 "value": "5"
             },
             {
-                "name": "Cold Iron",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Inevitable Balance",
                 "type": "Bool",
                 "value": 1
@@ -246918,11 +246078,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+1"
-            },
-            {
-                "name": "Silver",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -247098,11 +246253,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+1"
-            },
-            {
-                "name": "Silver",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Returning",
@@ -248315,11 +247465,6 @@
                 "name": "Construct Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Adamantine",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -248423,11 +247568,6 @@
             },
             {
                 "name": "Construct Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Adamantine",
                 "type": "Bool",
                 "value": 1
             }
@@ -248723,11 +247863,6 @@
             },
             {
                 "name": "Construct Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Adamantine",
                 "type": "Bool",
                 "value": 1
             },
@@ -249317,11 +248452,6 @@
                 "value": "+4"
             },
             {
-                "name": "Mithral",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "DR",
                 "type": "Evil",
                 "value": "5"
@@ -249377,11 +248507,6 @@
                 "name": "Acid Resistance",
                 "type": "Enhancement",
                 "value": "30"
-            },
-            {
-                "name": "Mithral",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -249470,11 +248595,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+4"
-            },
-            {
-                "name": "Cold Iron",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Good Blast",
@@ -249569,11 +248689,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+4"
-            },
-            {
-                "name": "Cold Iron",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Good Blast",
@@ -250065,11 +249180,6 @@
             },
             {
                 "name": "Holy",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Cold Iron",
                 "type": "Bool",
                 "value": 1
             }
@@ -257477,11 +256587,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Adamantine",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -262290,11 +261395,6 @@
                 "value": "5"
             },
             {
-                "name": "Mithral",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Superior Nimbleness",
                 "type": "Bool",
                 "value": 1
@@ -263543,13 +262643,7 @@
         "url": "/page/Item:Tunnelworm_Champion%27s_Belt"
     },
     {
-        "affixes": [
-            {
-                "name": "Mithral",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 1,
         "name": "Turbine Shield",
         "quests": [
@@ -264007,11 +263101,6 @@
             },
             {
                 "name": "True Law",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Cold Iron",
                 "type": "Bool",
                 "value": 1
             },
@@ -265655,11 +264744,6 @@
                 "name": "Undead Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Silver",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -265687,11 +264771,6 @@
             },
             {
                 "name": "Undead Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Silver",
                 "type": "Bool",
                 "value": 1
             }
@@ -265763,11 +264842,6 @@
                 "name": "Incite",
                 "type": "Quality",
                 "value": "27"
-            },
-            {
-                "name": "Mithral",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -265894,11 +264968,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Mithral",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Incite",
@@ -267717,11 +266786,6 @@
             },
             {
                 "name": "Undead Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Flametouched Iron",
                 "type": "Bool",
                 "value": 1
             }
