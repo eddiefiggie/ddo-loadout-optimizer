@@ -24,7 +24,7 @@ const { solveLexicographic } = require("../web/solver.js");
       }
     }
   });
-  for (const [prefix, power, lore] of [["", 25, 5], ["Legendary ", 30, 6]]) {
+  for (const [prefix, power, lore, bracersLore] of [["", 25, 5, 15], ["Legendary ", 30, 6, 21]]) {
     const ids = ["Robes of the Dreadkeeper", "Necromancer's Bracers", "Skin-tight Gloves"];
     const members = ids.map(name => dataset.items.find(v => v.variant_id === prefix + name));
     for (const [count, overlap] of [[2, false], [3, false], [3, true]]) {
@@ -42,7 +42,9 @@ const { solveLexicographic } = require("../web/solver.js");
         const result = await solveLexicographic(buildModel(pool, { mlCap: 36, targets, declaredCredits, slotConstraints }), highs);
         assert.strictEqual(result.status, "optimal");
         for (const [i, stat] of targets.entries()) {
-          assert.strictEqual(result.perTarget[stat], count === 2 ? 0 : values[i] + Number(overlap));
+          const equipment = stat === "Poison Lore" ? bracersLore : 0;
+          const artifact = count === 2 ? 0 : values[i] + Number(overlap);
+          assert.strictEqual(result.perTarget[stat], equipment + artifact);
           const bonuses = (result.breakdown[stat] || []).filter(a => a.sourceKind === "set");
           assert.deepStrictEqual(bonuses.map(a => [a.bonus_type, a.value]), count === 3 && !overlap ? [["Artifact", values[i]]] : []);
         }
