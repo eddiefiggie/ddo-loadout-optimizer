@@ -230,6 +230,18 @@ def _fixed_item_effects(filename):
                         "Fire Guard III", "Fire Guard VIII", "Fire Guard X",
                     } and row["printed"].rsplit(" ", 1)[0] == row["effect"]):
                 grant = {"name": row["effect"], "type": "Bool", "value": 1}
+            elif (filename == "fixed_armor_shield_labels.csv" and row["bonus_type"] == "Bool"
+                  and (row["effect"] == row["printed"] or
+                       (row["effect"], row["printed"]) in {
+                           ("Bashing", "Bashing IV"), ("Bashing", "Bashing 2"), ("Bashing", "Bashing 3"),
+                           ("Bashing", "Bashing 4"), ("Bashing", "Bashing 5"), ("Bashing", "Bashing 6"),
+                           ("Bashing", "Bashing 7"), ("Maiming", "Maiming 2"), ("Maiming", "Maiming 6"),
+                           ("Chitinous Covering", "Chitinous Covering +19%"),
+                           ("Chitinous Covering", "Chitinous Covering +34%"),
+                           ("Cursed Defiance", "Hidden effect: Cursed Defiance"), ("Acid Guard", "Acid Guard VIII"),
+                           ("Demonic Drain (1% chance)", "Hidden effect: Demonic Drain (1% chance)"),
+                           ("Acid Guard", "Acid Guard +2"), ("Stone Paws", "Hidden effect: Stone Paws")})):
+                grant = {"name": row["effect"], "type": "Bool", "value": 1}
             elif (filename == "fixed_weapon_effect_labels.csv" and row["slot"] == "Weapon"
                   and row["bonus_type"] == "Bool" and (
                       row["printed"] == row["effect"] or
@@ -349,7 +361,8 @@ def apply(raw_items, shard: dict, switched=SWITCHED):
     recipe_headings = _fixed_item_effects("cannith_recipe_headings.csv")
     recipe_headings.update(_fixed_item_effects("cove_tier_labels.csv"))
     equipment_lore = _fixed_item_effects("fixed_equipment_lore.csv")
-    fixed_item_layers = (_fixed_item_effects("fixed_weapon_effect_labels.csv"),
+    fixed_item_layers = (_fixed_item_effects("fixed_armor_shield_labels.csv"),
+                         _fixed_item_effects("fixed_weapon_effect_labels.csv"),
                          _fixed_item_effects("fixed_guard_immunities.csv"),
                          _fixed_item_effects("fixed_material_labels.csv"),
                          _fixed_item_effects("fixed_item_feats.csv"), equipment_lore,

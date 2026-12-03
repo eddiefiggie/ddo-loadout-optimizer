@@ -1776,16 +1776,6 @@
                 "value": "+5"
             },
             {
-                "name": "Silver Flame",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Spikes",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Holy",
                 "type": "Bool",
                 "value": 1
@@ -1810,11 +1800,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+4"
-            },
-            {
-                "name": "Bashing",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 15,
@@ -4136,11 +4121,6 @@
                 "name": "Constitution",
                 "type": "Enhancement",
                 "value": "6"
-            },
-            {
-                "name": "Undead Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 18,
@@ -6061,11 +6041,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Bone Paws",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Constitution",
                 "type": "Enhancement",
@@ -9103,16 +9078,6 @@
                 "value": "10"
             },
             {
-                "name": "Corrosive Salt Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Vulnerability Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Sheltering",
                 "type": "Enhancement",
                 "value": "12"
@@ -10900,11 +10865,6 @@
                 "value": "+4"
             },
             {
-                "name": "Improved Bashing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "DR",
                 "type": "Piercing",
                 "value": "5"
@@ -10931,11 +10891,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Improved Bashing",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "DR",
@@ -10966,11 +10921,6 @@
                 "value": "+5"
             },
             {
-                "name": "Improved Bashing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "DR",
                 "type": "Piercing",
                 "value": "10"
@@ -10997,11 +10947,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+6"
-            },
-            {
-                "name": "Improved Bashing",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "DR",
@@ -11032,11 +10977,6 @@
                 "value": "+7"
             },
             {
-                "name": "Improved Bashing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "DR",
                 "type": "Piercing",
                 "value": "10"
@@ -11063,11 +11003,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+7"
-            },
-            {
-                "name": "Improved Bashing",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "DR",
@@ -11198,11 +11133,6 @@
                 "name": "Haggle",
                 "type": "Enhancement",
                 "value": "3"
-            },
-            {
-                "name": "Regeneration",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 1,
@@ -11226,11 +11156,6 @@
                 "name": "Haggle",
                 "type": "Enhancement",
                 "value": "3"
-            },
-            {
-                "name": "Regeneration",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 1,
@@ -11668,11 +11593,6 @@
                 "name": "Darkwood",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Twilight",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 1,
@@ -12007,21 +11927,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Antimagic Spike",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Telekinesis Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Metal Fatigue",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 14,
@@ -12040,21 +11945,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Antimagic Spike",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Telekinesis Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Metal Fatigue",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 14,
@@ -14275,11 +14165,6 @@
                 "name": "Physical Sheltering",
                 "type": "Enhancement",
                 "value": "9"
-            },
-            {
-                "name": "Invulnerability",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -14876,11 +14761,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+4"
-            },
-            {
-                "name": "Bashing",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 15,
@@ -17498,11 +17378,6 @@
     {
         "affixes": [
             {
-                "name": "Bone Paws",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Doublestrike",
                 "type": "Quality",
                 "value": "1"
@@ -18101,21 +17976,6 @@
     {
         "affixes": [
             {
-                "name": "Demonic Curse",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Demonic Retribution",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Demonic Drain (1% chance)",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Combat Mastery",
                 "type": "Enhancement",
                 "value": "5"
@@ -18242,11 +18102,6 @@
             },
             {
                 "name": "Archmagi",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Fire Shield (Cold)",
                 "type": "Bool",
                 "value": 1
             }
@@ -19155,16 +19010,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Bashing",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -19259,11 +19104,6 @@
                 "name": "Armor Class",
                 "type": "Deflection",
                 "value": "4"
-            },
-            {
-                "name": "Destruction",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 14,
@@ -19457,11 +19297,6 @@
                 "name": "False Life",
                 "type": "Vitality",
                 "value": "20"
-            },
-            {
-                "name": "Amaunator's Blessing",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 20,
@@ -21345,11 +21180,6 @@
                 "value": "11"
             },
             {
-                "name": "Avalanche",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Cold Resistance",
                 "type": "Enhancement",
                 "value": "14"
@@ -21397,11 +21227,6 @@
                 "name": "Physical Sheltering",
                 "type": "Enhancement",
                 "value": "20"
-            },
-            {
-                "name": "Embodiment of Law",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -23901,11 +23726,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Negative Energy Spike",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Negative Energy Absorption",
@@ -28375,13 +28195,7 @@
         "url": "/page/Item:Cloak_of_Flames_(level_7)"
     },
     {
-        "affixes": [
-            {
-                "name": "Fire Shield (Cold)",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "Yellow Augment Slot",
             "Colorless Augment Slot"
@@ -31068,11 +30882,6 @@
                 "value": "+3"
             },
             {
-                "name": "Fire Shield (Cold)",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Constitution",
                 "type": "Enhancement",
                 "value": "4"
@@ -31328,11 +31137,6 @@
             },
             {
                 "name": "Impact",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Bashing",
                 "type": "Bool",
                 "value": 1
             }
@@ -31949,11 +31753,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+3"
-            },
-            {
-                "name": "Fire Shield (Cold)",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Constitution",
@@ -33510,16 +33309,6 @@
                 "name": "Holy Blast",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Blinding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Paragon Light Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -34438,11 +34227,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+4"
-            },
-            {
-                "name": "Chitinous Covering",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Armor Class",
@@ -35807,11 +35591,6 @@
     {
         "affixes": [
             {
-                "name": "Fire Shield (Cold)",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Cerulean Wave",
                 "type": "Bool",
                 "value": 1
@@ -36794,11 +36573,6 @@
                 "name": "Negative Amplification",
                 "type": "Quality",
                 "value": "7"
-            },
-            {
-                "name": "Sinister Chill",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Negative Spell Power",
@@ -37942,11 +37716,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+3"
-            },
-            {
-                "name": "Dampened",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 6,
@@ -37994,11 +37763,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Dampened",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Sonic Resistance",
                 "type": "Enhancement",
@@ -39008,11 +38772,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Negative Energy Spike",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Negative Energy Absorption clicky",
@@ -42264,11 +42023,6 @@
                 "name": "Physical Sheltering",
                 "type": "Enhancement",
                 "value": "9"
-            },
-            {
-                "name": "Invulnerability",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -42290,11 +42044,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Greater Nimbleness",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -42581,11 +42330,6 @@
             },
             {
                 "name": "Healers Bounty",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Bashing",
                 "type": "Bool",
                 "value": 1
             }
@@ -45193,11 +44937,6 @@
                 "name": "Cold Resistance",
                 "type": "Enhancement",
                 "value": "20"
-            },
-            {
-                "name": "Cursed Defiance",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 10,
@@ -47399,11 +47138,6 @@
                 "value": "+4"
             },
             {
-                "name": "Sacred",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Wizardry",
                 "type": "Enhancement",
                 "value": "3"
@@ -48386,11 +48120,6 @@
                 "name": "False Life",
                 "type": "Vitality",
                 "value": "19"
-            },
-            {
-                "name": "Don't Count Me Out!",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Enhancement Bonus (Armor)",
@@ -55294,11 +55023,6 @@
                 "value": "+3"
             },
             {
-                "name": "Acid Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Absorb Enchantment Spells clicky",
                 "type": "Bool",
                 "value": 1
@@ -55326,11 +55050,6 @@
                 "value": "+3"
             },
             {
-                "name": "Acid Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Absorb Enchantment Spells clicky",
                 "type": "Bool",
                 "value": 1
@@ -55356,11 +55075,6 @@
                 "name": "Haggle",
                 "type": "Enhancement",
                 "value": "3"
-            },
-            {
-                "name": "Regeneration",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 1,
@@ -55383,11 +55097,6 @@
                 "name": "Haggle",
                 "type": "Enhancement",
                 "value": "3"
-            },
-            {
-                "name": "Regeneration",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 1,
@@ -55465,11 +55174,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Banishing Fists",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Wisdom",
                 "type": "Enhancement",
@@ -56294,11 +55998,6 @@
                 "name": "Dodge",
                 "type": "Enhancement",
                 "value": "11"
-            },
-            {
-                "name": "Greater Regeneration",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "augmentUpgrades": {
@@ -57354,21 +57053,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Demonic Curse",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Demonic Retribution",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Demonic Drain (1% chance)",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Combat Mastery",
                 "type": "Enhancement",
@@ -58827,11 +58511,6 @@
                 "value": "40"
             },
             {
-                "name": "Fire Shield (Cold)",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fire Shield (Cold) Miss-Guard",
                 "type": "Bool",
                 "value": 1
@@ -59077,11 +58756,6 @@
                 "name": "Electric Spell Power",
                 "type": "Equipment",
                 "value": "111"
-            },
-            {
-                "name": "Lightning Storm Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -59143,11 +58817,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+10"
-            },
-            {
-                "name": "Fire Shield (Cold)",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Constitution",
@@ -59234,11 +58903,6 @@
                 "value": "+10"
             },
             {
-                "name": "Fire Shield (Cold)",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Constitution",
                 "type": "Enhancement",
                 "value": "11"
@@ -59308,16 +58972,6 @@
             },
             {
                 "name": "Holy Blast",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Greater Sirocco",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Epic Paragon Light Guard",
                 "type": "Bool",
                 "value": 1
             }
@@ -62000,11 +61654,6 @@
                 "name": "Fortification",
                 "type": "Insight",
                 "value": "50"
-            },
-            {
-                "name": "Greater Nimbleness",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "augmentUpgrades": {
@@ -65658,11 +65307,6 @@
                 "value": "+10"
             },
             {
-                "name": "Fire Shield (Cold) Miss-Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Constitution",
                 "type": "Enhancement",
                 "value": "11"
@@ -65877,11 +65521,6 @@
                 "value": "111"
             },
             {
-                "name": "Greater Disease Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Sheltering",
                 "type": "Enhancement",
                 "value": "24"
@@ -65923,11 +65562,6 @@
                 "value": "111"
             },
             {
-                "name": "Greater Disease Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Sheltering",
                 "type": "Enhancement",
                 "value": "24"
@@ -65964,11 +65598,6 @@
                 "name": "Fortification",
                 "type": "Enhancement",
                 "value": "111"
-            },
-            {
-                "name": "Greater Disease Guard",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Sheltering",
@@ -66552,11 +66181,6 @@
                 "name": "Strength",
                 "type": "Enhancement",
                 "value": "11"
-            },
-            {
-                "name": "Greater Disease Guard",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Curse of Clumsiness",
@@ -68754,11 +68378,6 @@
                 "value": 1
             },
             {
-                "name": "Superior Nimbleness",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Accuracy",
                 "type": "Competence",
                 "value": "15"
@@ -69830,11 +69449,6 @@
                 "name": "Feather Falling",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Improved Earthen Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -70072,11 +69686,6 @@
                 "name": "Fire Resistance",
                 "type": "Enhancement",
                 "value": "36"
-            },
-            {
-                "name": "Fire Shield (Hot)",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -70629,19 +70238,9 @@
                 "value": "111"
             },
             {
-                "name": "Greater Undead Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Healing Amplification",
                 "type": "Competence",
                 "value": "38"
-            },
-            {
-                "name": "Lesser Turning",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -70880,11 +70479,6 @@
                 "name": "Fortification",
                 "type": "Insight",
                 "value": "50"
-            },
-            {
-                "name": "Greater Nimbleness",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "augmentUpgrades": {
@@ -71611,11 +71205,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+10"
-            },
-            {
-                "name": "Banishing Fists",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Constitution",
@@ -72835,11 +72424,6 @@
                 "name": "Shield Spikes",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Greater Heroism",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -73291,11 +72875,6 @@
                 "value": "+6"
             },
             {
-                "name": "Protection from Evil",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Ghostbane",
                 "type": "Bool",
                 "value": 1
@@ -73331,11 +72910,6 @@
                 "value": "+7"
             },
             {
-                "name": "Protection from Evil",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Ghostbane",
                 "type": "Bool",
                 "value": 1
@@ -73369,11 +72943,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+12"
-            },
-            {
-                "name": "Protection from Evil",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Ghostbane",
@@ -73843,16 +73412,6 @@
                 "name": "Hardened Exterior",
                 "type": "Profane",
                 "value": "2"
-            },
-            {
-                "name": "Orlassk's Prison",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Stone Paws",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -76088,11 +75647,6 @@
                 "name": "DR",
                 "type": "Adamantine",
                 "value": "15"
-            },
-            {
-                "name": "Greater Nimbleness",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -76386,11 +75940,6 @@
                 "name": "Open Lock",
                 "type": "Competence",
                 "value": "17"
-            },
-            {
-                "name": "Greater Nimbleness",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -77003,16 +76552,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+8"
-            },
-            {
-                "name": "Improved Heroism",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Blinding",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Reflex Save",
@@ -79775,11 +79314,6 @@
                 "value": "+5"
             },
             {
-                "name": "Twilight",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Archmagi",
                 "type": "Bool",
                 "value": 1
@@ -81879,11 +81413,6 @@
     {
         "affixes": [
             {
-                "name": "Fire Shield (Cold)",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fire Absorption",
                 "type": "Enhancement",
                 "value": "20"
@@ -81902,11 +81431,6 @@
                 "name": "Resistance",
                 "type": "Resistance",
                 "value": "4"
-            },
-            {
-                "name": "Lesser Regeneration",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 15,
@@ -81921,11 +81445,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Fire Shield (Cold)",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Fire Absorption",
                 "type": "Enhancement",
@@ -81945,11 +81464,6 @@
                 "name": "Resistance",
                 "type": "Resistance",
                 "value": "4"
-            },
-            {
-                "name": "Lesser Regeneration",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 16,
@@ -81964,11 +81478,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Fire Shield (Cold)",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Fire Absorption",
                 "type": "Enhancement",
@@ -81988,11 +81497,6 @@
                 "name": "Resistance",
                 "type": "Resistance",
                 "value": "5"
-            },
-            {
-                "name": "Improved Regeneration",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 17,
@@ -82008,11 +81512,6 @@
     {
         "affixes": [
             {
-                "name": "Fire Shield (Cold)",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fire Absorption",
                 "type": "Enhancement",
                 "value": "33"
@@ -82031,11 +81530,6 @@
                 "name": "Resistance",
                 "type": "Resistance",
                 "value": "6"
-            },
-            {
-                "name": "Improved Regeneration",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 22,
@@ -82051,11 +81545,6 @@
     {
         "affixes": [
             {
-                "name": "Fire Shield (Cold)",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fire Absorption",
                 "type": "Enhancement",
                 "value": "33"
@@ -82074,11 +81563,6 @@
                 "name": "Resistance",
                 "type": "Resistance",
                 "value": "6"
-            },
-            {
-                "name": "Greater Regeneration",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 23,
@@ -82093,11 +81577,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Fire Shield (Cold)",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Fire Absorption",
                 "type": "Enhancement",
@@ -82117,11 +81596,6 @@
                 "name": "Resistance",
                 "type": "Resistance",
                 "value": "7"
-            },
-            {
-                "name": "Greater Regeneration",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 24,
@@ -85933,11 +85407,6 @@
                 "value": "20"
             },
             {
-                "name": "Fleshmaker",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Power Drain",
                 "type": "Bool",
                 "value": 1
@@ -85964,11 +85433,6 @@
                 "name": "Negative Energy Absorption",
                 "type": "Enhancement",
                 "value": "20"
-            },
-            {
-                "name": "Fleshmaker",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Power Drain",
@@ -88172,11 +87636,6 @@
                 "name": "Cold Lore",
                 "type": "Equipment",
                 "value": "8"
-            },
-            {
-                "name": "Minor Freezing Ice",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 4,
@@ -89888,11 +89347,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+4"
-            },
-            {
-                "name": "Vengeful",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 10,
@@ -89910,11 +89364,6 @@
                 "name": "Armor Class",
                 "type": "Armor",
                 "value": "5"
-            },
-            {
-                "name": "Vengeful",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 10,
@@ -89932,11 +89381,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+4"
-            },
-            {
-                "name": "Vengeful",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 10,
@@ -89954,11 +89398,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+4"
-            },
-            {
-                "name": "Vengeful",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 10,
@@ -89971,13 +89410,7 @@
         "url": "/page/Item:Giantcraft_Plate_Armor"
     },
     {
-        "affixes": [
-            {
-                "name": "Vengeful",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 10,
         "name": "Giantcraft Robe",
         "quests": [
@@ -92136,11 +91569,6 @@
         "affixes": [
             {
                 "name": "Blurry",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Regeneration",
                 "type": "Bool",
                 "value": 1
             },
@@ -97775,11 +97203,6 @@
                 "name": "Constitution",
                 "type": "Enhancement",
                 "value": "9"
-            },
-            {
-                "name": "Acid Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 26,
@@ -99331,11 +98754,6 @@
                 "name": "Healing Amplification",
                 "type": "Exceptional",
                 "value": "10"
-            },
-            {
-                "name": "Greater Nimbleness",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -101553,11 +100971,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Heroism",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 16,
@@ -101576,11 +100989,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+10"
-            },
-            {
-                "name": "Greater Heroism",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 27,
@@ -101599,11 +101007,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Heroism",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 16,
@@ -101622,11 +101025,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+10"
-            },
-            {
-                "name": "Greater Heroism",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 27,
@@ -101645,11 +101043,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Heroism",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 16,
@@ -101668,11 +101061,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+10"
-            },
-            {
-                "name": "Greater Heroism",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 27,
@@ -102157,11 +101545,6 @@
                 "value": "+11"
             },
             {
-                "name": "Improved Bashing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Armor Class",
                 "type": "Natural",
                 "value": "11"
@@ -102195,11 +101578,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+3"
-            },
-            {
-                "name": "Bashing",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Armor Class",
@@ -103084,11 +102462,6 @@
                 "value": "59"
             },
             {
-                "name": "Thorn Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Protection from Evil",
                 "type": "Deflection",
                 "value": "1"
@@ -103620,11 +102993,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+3"
-            },
-            {
-                "name": "Fire Shield (Cold) Miss-Guard",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Constitution",
@@ -104816,11 +104184,6 @@
                 "value": "56"
             },
             {
-                "name": "Disease Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Sheltering",
                 "type": "Enhancement",
                 "value": "8"
@@ -104855,11 +104218,6 @@
                 "name": "Fortification",
                 "type": "Enhancement",
                 "value": "56"
-            },
-            {
-                "name": "Disease Guard",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Sheltering",
@@ -104898,11 +104256,6 @@
                 "value": "56"
             },
             {
-                "name": "Disease Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Sheltering",
                 "type": "Enhancement",
                 "value": "8"
@@ -104929,11 +104282,6 @@
     {
         "affixes": [
             {
-                "name": "Spell Turmoil",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Lesser Evocation Augmentation",
                 "value": "9"
             },
@@ -104955,11 +104303,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Spell Turmoil",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Lesser Evocation Augmentation",
                 "value": "9"
@@ -105068,11 +104411,6 @@
                 "name": "Electric Resistance",
                 "type": "Enhancement",
                 "value": "10"
-            },
-            {
-                "name": "Lightning Bolt Ward",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 10,
@@ -106961,11 +106299,6 @@
     {
         "affixes": [
             {
-                "name": "Undead Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Faith",
                 "type": "Bool",
                 "value": 1
@@ -107875,11 +107208,6 @@
                 "name": "False Life",
                 "type": "Vitality",
                 "value": "19"
-            },
-            {
-                "name": "Don't Count Me Out!",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -109076,11 +108404,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+3"
-            },
-            {
-                "name": "Heroism",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -110379,11 +109702,6 @@
                 "name": "Hide",
                 "type": "Competence",
                 "value": "15"
-            },
-            {
-                "name": "Woodsman's Guile",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 20,
@@ -114654,11 +113972,6 @@
                 "name": "Intelligence",
                 "type": "Enhancement",
                 "value": "13"
-            },
-            {
-                "name": "Greater Boon of Undeath",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -116324,11 +115637,6 @@
     {
         "affixes": [
             {
-                "name": "Bone Paws",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Doublestrike",
                 "type": "Quality",
                 "value": "3"
@@ -116588,11 +115896,6 @@
                 "value": "11"
             },
             {
-                "name": "Demonic Drain (1% chance)",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Strength",
                 "type": "Enhancement",
                 "value": "14"
@@ -116656,11 +115959,6 @@
                 "name": "Wizardry",
                 "type": "Enhancement",
                 "value": "283"
-            },
-            {
-                "name": "Fire Shield (Cold)",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Cold Absorption",
@@ -117077,16 +116375,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+12"
-            },
-            {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Bashing",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -117510,11 +116798,6 @@
                 "value": "12"
             },
             {
-                "name": "Unstoppable Staggering Blow",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Doublestrike",
                 "type": "Insight",
                 "value": "7"
@@ -117857,16 +117140,6 @@
                 "value": "16"
             },
             {
-                "name": "Legendary Avalanche",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Shield of Snow",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Cold Resistance",
                 "type": "Enhancement",
                 "value": "50"
@@ -117914,11 +117187,6 @@
                 "name": "Physical Sheltering",
                 "type": "Enhancement",
                 "value": "35"
-            },
-            {
-                "name": "Embodiment of Law",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -121356,11 +120624,6 @@
                 "name": "Electric Resistance",
                 "type": "Enhancement",
                 "value": "54"
-            },
-            {
-                "name": "Legendary Lightningstorm Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -122454,11 +121717,6 @@
                 "name": "Electric Spell Power",
                 "type": "Equipment",
                 "value": "151"
-            },
-            {
-                "name": "Lightning Storm Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -123599,21 +122857,6 @@
                 "name": "Holy Blast",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Blinding Fear",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Epic Paragon Light Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Legendary Brilliance Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -124142,11 +123385,6 @@
                 "value": "+15"
             },
             {
-                "name": "Chitinous Covering",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Armor Class",
                 "type": "Natural",
                 "value": "13"
@@ -124356,11 +123594,6 @@
                 "name": "Dodge",
                 "type": "Enhancement",
                 "value": "14"
-            },
-            {
-                "name": "Legendary Air Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -124969,11 +124202,6 @@
     {
         "affixes": [
             {
-                "name": "Fire Shield (Cold)",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Paragon Cerulean Wave",
                 "type": "Bool",
                 "value": 1
@@ -125237,11 +124465,6 @@
                 "name": "Negative Amplification",
                 "type": "Quality",
                 "value": "15"
-            },
-            {
-                "name": "Sinister Chill",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Negative Spell Power",
@@ -129012,11 +128235,6 @@
                 "value": "+16"
             },
             {
-                "name": "Revel in Blood (Piercing)",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Shield Spikes",
                 "type": "Bool",
                 "value": 1
@@ -130884,11 +130102,6 @@
                 "name": "False Life",
                 "type": "Vitality",
                 "value": "44"
-            },
-            {
-                "name": "Don't Count Me Out!",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Enhancement Bonus (Armor)",
@@ -136790,11 +136003,6 @@
                 "name": "Intelligence",
                 "type": "Quality",
                 "value": "3"
-            },
-            {
-                "name": "Greater Boon of Undeath",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -136896,11 +136104,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+16"
-            },
-            {
-                "name": "Revel in Blood (Piercing)",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "False Life (%)",
@@ -139945,11 +139148,6 @@
                 "name": "Charisma",
                 "type": "Enhancement",
                 "value": "13"
-            },
-            {
-                "name": "Legendary Brilliance Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -140287,11 +139485,6 @@
                 "name": "Concentration",
                 "type": "Competence",
                 "value": "21"
-            },
-            {
-                "name": "Superior Reinforced Fists",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Resistance",
@@ -145495,11 +144688,6 @@
                 "name": "Healing Amplification",
                 "type": "Exceptional",
                 "value": "14"
-            },
-            {
-                "name": "Epic Nimbleness",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -148201,11 +147389,6 @@
                 "value": "151"
             },
             {
-                "name": "Legendary Disease Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Sheltering",
                 "type": "Enhancement",
                 "value": "36"
@@ -148247,11 +147430,6 @@
                 "value": "151"
             },
             {
-                "name": "Legendary Disease Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Sheltering",
                 "type": "Enhancement",
                 "value": "36"
@@ -148291,11 +147469,6 @@
                 "name": "Fortification",
                 "type": "Enhancement",
                 "value": "151"
-            },
-            {
-                "name": "Legendary Disease Guard",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Sheltering",
@@ -149189,11 +148362,6 @@
                 "name": "False Life",
                 "type": "Vitality",
                 "value": "44"
-            },
-            {
-                "name": "Don't Count Me Out!",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -151868,11 +151036,6 @@
                 "name": "Spell Penetration",
                 "type": "Equipment",
                 "value": "9"
-            },
-            {
-                "name": "Legendary Disease Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -155022,16 +154185,6 @@
                 "name": "Magical Sheltering",
                 "type": "Quality",
                 "value": "8"
-            },
-            {
-                "name": "Block Elements",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Mirror Shield",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -159832,11 +158985,6 @@
                 "value": 1
             },
             {
-                "name": "Superior Nimbleness",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Accuracy",
                 "type": "Competence",
                 "value": "21"
@@ -160281,11 +159429,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Fire Shield (Hot)",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Seeker",
                 "type": "Enhancement",
@@ -162190,11 +161333,6 @@
                 "value": "51"
             },
             {
-                "name": "Fire Shield (Hot)",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fire Spell Power",
                 "type": "Quality",
                 "value": "36"
@@ -162811,11 +161949,6 @@
                 "name": "Combat Mastery",
                 "type": "Insight",
                 "value": "5"
-            },
-            {
-                "name": "Improved Earthen Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -163623,19 +162756,9 @@
                 "value": "146"
             },
             {
-                "name": "Greater Undead Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Healing Amplification",
                 "type": "Competence",
                 "value": "54"
-            },
-            {
-                "name": "Greater Turning",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Angelic Grace",
@@ -165637,11 +164760,6 @@
                 "name": "Light Absorption",
                 "type": "Enhancement",
                 "value": "23"
-            },
-            {
-                "name": "Legendary Brilliance Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -167762,11 +166880,6 @@
                 "value": "277"
             },
             {
-                "name": "Greater Boon of Undeath",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "False Life",
                 "type": "Profane",
                 "value": "45"
@@ -169505,16 +168618,6 @@
                 "name": "Shield Spikes",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Spike Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Greater Heroism",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -170118,11 +169221,6 @@
                 "name": "Spot",
                 "type": "Competence",
                 "value": "21"
-            },
-            {
-                "name": "Epic Nimbleness",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -170488,11 +169586,6 @@
                 "name": "Electric Resistance",
                 "type": "Enhancement",
                 "value": "51"
-            },
-            {
-                "name": "Legendary Lightningstorm Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -174637,11 +173730,6 @@
                 "name": "Magical Sheltering",
                 "type": "Enhancement",
                 "value": "34"
-            },
-            {
-                "name": "Legendary Brilliance Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -175329,11 +174417,6 @@
                 "value": "53"
             },
             {
-                "name": "Improved Earthen Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Physical Sheltering",
                 "type": "Insight",
                 "value": "17"
@@ -175454,11 +174537,6 @@
                 "name": "Fortification",
                 "type": "Insight",
                 "value": "84"
-            },
-            {
-                "name": "Revel in Blood (Slashing)",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Freedom of Movement",
@@ -176572,11 +175650,6 @@
                 "name": "DR",
                 "type": "Adamantine",
                 "value": "30"
-            },
-            {
-                "name": "Greater Nimbleness",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -178355,11 +177428,6 @@
                 "name": "Open Lock",
                 "type": "Competence",
                 "value": "20"
-            },
-            {
-                "name": "Epic Nimbleness",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -179855,11 +178923,6 @@
                 "value": "+16"
             },
             {
-                "name": "Superior Reinforced Fists",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Ki",
                 "type": "Untyped",
                 "value": "5"
@@ -180459,11 +179522,6 @@
     {
         "affixes": [
             {
-                "name": "Greater Boon of Undeath",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Negative Amplification",
                 "type": "Profane",
                 "value": "53"
@@ -180675,11 +179733,6 @@
             },
             {
                 "name": "Bonesplitter",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Bashing",
                 "type": "Bool",
                 "value": 1
             },
@@ -182679,11 +181732,6 @@
                 "value": "+5"
             },
             {
-                "name": "Superior Stability",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Armor Class",
                 "type": "Deflection",
                 "value": "4"
@@ -184226,11 +183274,6 @@
             },
             {
                 "name": "Panacea clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Eternal Faith",
                 "type": "Bool",
                 "value": 1
             }
@@ -186643,16 +185686,6 @@
                 "value": "+7"
             },
             {
-                "name": "Improved Bashing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Proficiency: Tower Shield",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Attuned to Heroism",
                 "type": "Bool",
                 "value": 1
@@ -186733,11 +185766,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Proficiency: Tower Shield",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -187780,11 +186808,6 @@
                 "name": "Fortification",
                 "type": "Enhancement",
                 "value": "145"
-            },
-            {
-                "name": "Raging Inferno",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -189105,11 +188128,6 @@
                 "value": 1
             },
             {
-                "name": "Regeneration",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Spell Absorption clicky",
                 "type": "Bool",
                 "value": 1
@@ -189458,13 +188476,7 @@
         "url": "/page/Item:Marshreed_Cloak"
     },
     {
-        "affixes": [
-            {
-                "name": "Heroism",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 16,
         "name": "Martial Outfit (level 16)",
         "pack": "Shadowfell Conspiracy",
@@ -189476,13 +188488,7 @@
         "url": "/page/Item:Martial_Outfit_(level_16)"
     },
     {
-        "affixes": [
-            {
-                "name": "Greater Heroism",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 27,
         "name": "Martial Outfit (level 27)",
         "pack": "Shadowfell Conspiracy",
@@ -192287,16 +191293,6 @@
                 "name": "Magical Sheltering",
                 "type": "Quality",
                 "value": "3"
-            },
-            {
-                "name": "Block Elements",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Mirror Shield",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -193394,11 +192390,6 @@
                 "name": "Wizardry",
                 "type": "Enhancement",
                 "value": "2"
-            },
-            {
-                "name": "Lesser Arcane Sigil",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 4,
@@ -197801,11 +196792,6 @@
                 "name": "Seeker",
                 "type": "Enhancement",
                 "value": "8"
-            },
-            {
-                "name": "Demonic Might",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 23,
@@ -197839,11 +196825,6 @@
                 "name": "Seeker",
                 "type": "Enhancement",
                 "value": "8"
-            },
-            {
-                "name": "Demonic Might",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 24,
@@ -197877,11 +196858,6 @@
                 "name": "Seeker",
                 "type": "Enhancement",
                 "value": "10"
-            },
-            {
-                "name": "Demonic Might",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 25,
@@ -201147,11 +200123,6 @@
                 "value": "20"
             },
             {
-                "name": "Magical Null",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Cold Resistance",
                 "type": "Enhancement",
                 "value": "10"
@@ -201198,11 +200169,6 @@
                 "name": "Will Save",
                 "type": "Resistance",
                 "value": "12"
-            },
-            {
-                "name": "Magical Null",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -201808,11 +200774,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+2"
-            },
-            {
-                "name": "Everbright",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -203136,11 +202097,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Heroism",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 16,
@@ -203159,11 +202115,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+10"
-            },
-            {
-                "name": "Greater Heroism",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 27,
@@ -203843,21 +202794,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Symbiotic Flexibility",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Diehard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Symbiotic Backlash",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Armor Class",
@@ -205089,11 +204025,6 @@
                 "value": "12"
             },
             {
-                "name": "Demonic Drain (1% chance)",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Strength",
                 "type": "Enhancement",
                 "value": "14"
@@ -205143,11 +204074,6 @@
                 "name": "Electric Resistance",
                 "type": "Enhancement",
                 "value": "56"
-            },
-            {
-                "name": "Legendary Lightningstorm Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "artifact": true,
@@ -210137,11 +209063,6 @@
                 "name": "DR",
                 "type": "-",
                 "value": "5"
-            },
-            {
-                "name": "Knight's Loyalty",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 20,
@@ -210262,16 +209183,6 @@
             {
                 "name": "Improved Bashing",
                 "value": "10"
-            },
-            {
-                "name": "Block Elements",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Zhentarim Attuned",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 26,
@@ -211489,11 +210400,6 @@
                 "value": "3"
             },
             {
-                "name": "Greater Nimbleness",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Roar",
                 "type": "Bool",
                 "value": 1
@@ -212287,11 +211193,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Fire Shield (Hot)",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Seeker",
                 "type": "Enhancement",
@@ -214166,11 +213067,6 @@
     {
         "affixes": [
             {
-                "name": "Undead Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "20"
@@ -215504,13 +214400,7 @@
         "url": "/page/Item:Ring_of_Time"
     },
     {
-        "affixes": [
-            {
-                "name": "Regeneration",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "Green Augment Slot"
         ],
@@ -217192,11 +216082,6 @@
                 "name": "Fire Resistance",
                 "type": "Enhancement",
                 "value": "21"
-            },
-            {
-                "name": "Fire Shield (Hot)",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -220541,13 +219426,7 @@
         "url": "/page/Item:Sage%27s_Spectacles_(level_27)"
     },
     {
-        "affixes": [
-            {
-                "name": "Heroism",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 16,
         "name": "Sage's Vestments (level 16)",
         "pack": "Shadowfell Conspiracy",
@@ -220559,13 +219438,7 @@
         "url": "/page/Item:Sage%27s_Vestments_(level_16)"
     },
     {
-        "affixes": [
-            {
-                "name": "Greater Heroism",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 27,
         "name": "Sage's Vestments (level 27)",
         "pack": "Shadowfell Conspiracy",
@@ -220819,11 +219692,6 @@
                 "name": "Positive Spell Power",
                 "type": "Equipment",
                 "value": "53"
-            },
-            {
-                "name": "Minor Turning",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -225656,11 +224524,6 @@
                 "value": "+3"
             },
             {
-                "name": "Banishing Fists",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Constitution",
                 "type": "Enhancement",
                 "value": "4"
@@ -226886,11 +225749,6 @@
             },
             {
                 "name": "Absorb Petrification clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Stone Prison Guard",
                 "type": "Bool",
                 "value": 1
             }
@@ -229236,11 +228094,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+4"
-            },
-            {
-                "name": "Eternal Faith",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "False Life",
@@ -231686,11 +230539,6 @@
     {
         "affixes": [
             {
-                "name": "Undead Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Intelligence",
                 "type": "Enhancement",
                 "value": "4"
@@ -232283,11 +231131,6 @@
                 "name": "Resistance",
                 "type": "Resistance",
                 "value": "10"
-            },
-            {
-                "name": "Hardened Spikes",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "augmentUpgrades": {
@@ -233616,16 +232459,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+2"
-            },
-            {
-                "name": "Thorn Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Heroism",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -234196,11 +233029,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+4"
-            },
-            {
-                "name": "Twilight",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 12,
@@ -234993,11 +233821,6 @@
                 "name": "Spot",
                 "type": "Competence",
                 "value": "10"
-            },
-            {
-                "name": "Greater Nimbleness",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -237819,11 +236642,6 @@
                 "value": "+4"
             },
             {
-                "name": "Protection from Evil",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Ghostbane",
                 "type": "Bool",
                 "value": 1
@@ -237857,11 +236675,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Protection from Evil",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Ghostbane",
@@ -237899,11 +236712,6 @@
                 "value": "+2"
             },
             {
-                "name": "Protection from Evil",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Ghostbane",
                 "type": "Bool",
                 "value": 1
@@ -237932,11 +236740,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+3"
-            },
-            {
-                "name": "Protection from Evil",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Ghostbane",
@@ -241059,16 +239862,6 @@
                 "name": "Hardened Exterior",
                 "type": "Profane",
                 "value": "1"
-            },
-            {
-                "name": "Orlassk's Prison",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Stone Paws",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -246346,16 +245139,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Spikes",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -246449,11 +245232,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+2"
-            },
-            {
-                "name": "Unraveling Enchantments",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 5,
@@ -246472,11 +245250,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+1"
-            },
-            {
-                "name": "Unraveling Enchantments",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 5,
@@ -246708,11 +245481,6 @@
                 "name": "Magical Sheltering",
                 "type": "Enhancement",
                 "value": "20"
-            },
-            {
-                "name": "Light Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 16,
@@ -246775,11 +245543,6 @@
                 "name": "Physical Sheltering",
                 "type": "Enhancement",
                 "value": "4"
-            },
-            {
-                "name": "Lesser Undead Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -246816,11 +245579,6 @@
                 "name": "Magical Sheltering",
                 "type": "Enhancement",
                 "value": "20"
-            },
-            {
-                "name": "Light Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 16,
@@ -246875,11 +245633,6 @@
                 "name": "Physical Sheltering",
                 "type": "Enhancement",
                 "value": "4"
-            },
-            {
-                "name": "Lesser Undead Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -246906,11 +245659,6 @@
                 "name": "Physical Sheltering",
                 "type": "Enhancement",
                 "value": "4"
-            },
-            {
-                "name": "Lesser Undead Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -247127,11 +245875,6 @@
             },
             {
                 "name": "Healers Bounty",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Bashing",
                 "type": "Bool",
                 "value": 1
             }
@@ -249157,11 +247900,6 @@
                 "value": "8"
             },
             {
-                "name": "Heroism",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Darkwood",
                 "type": "Bool",
                 "value": 1
@@ -250968,11 +249706,6 @@
                 "name": "False Life (%)",
                 "type": "Legendary",
                 "value": "20"
-            },
-            {
-                "name": "Bottled Heart",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -252549,11 +251282,6 @@
                 "name": "Physical Sheltering",
                 "type": "Insight",
                 "value": "17"
-            },
-            {
-                "name": "Mirror Shield",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -253196,11 +251924,6 @@
                 "value": "+4"
             },
             {
-                "name": "Bashing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Bludgeoning",
                 "type": "Bool",
                 "value": 1
@@ -253234,11 +251957,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Bashing",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Bludgeoning",
@@ -253276,11 +251994,6 @@
                 "value": "+6"
             },
             {
-                "name": "Bashing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Bludgeoning",
                 "type": "Bool",
                 "value": 1
@@ -253314,11 +252027,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+7"
-            },
-            {
-                "name": "Bashing",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Bludgeoning",
@@ -253356,11 +252064,6 @@
                 "value": "+14"
             },
             {
-                "name": "Bashing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Bludgeoning",
                 "type": "Bool",
                 "value": 1
@@ -253394,11 +252097,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+2"
-            },
-            {
-                "name": "Bashing",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Bludgeoning",
@@ -255353,16 +254051,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Murderous Spikes",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Revel in Blood (Shield)",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -259456,11 +258144,6 @@
                 "name": "DR",
                 "type": "Adamantine",
                 "value": "5"
-            },
-            {
-                "name": "Superior Nimbleness",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -263106,11 +261789,6 @@
     {
         "affixes": [
             {
-                "name": "Air Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Disable Device",
                 "type": "Enhancement",
                 "value": "5"
@@ -263147,11 +261825,6 @@
                 "name": "Open Lock",
                 "type": "Enhancement",
                 "value": "3"
-            },
-            {
-                "name": "Air Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -264736,11 +263409,6 @@
     {
         "affixes": [
             {
-                "name": "Improved Earthen Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Armor Class",
                 "type": "Deflection",
                 "value": "10"
@@ -264789,11 +263457,6 @@
             },
             {
                 "name": "Undead Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Undead Guard",
                 "type": "Bool",
                 "value": 1
             }
@@ -267762,16 +266425,6 @@
                 "value": "+3"
             },
             {
-                "name": "Lesser Heroism",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Blinding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Reflex Save",
                 "type": "Resistance",
                 "value": "4"
@@ -267804,11 +266457,6 @@
             },
             {
                 "name": "Lesser Boneshatter",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Bashing",
                 "type": "Bool",
                 "value": 1
             },

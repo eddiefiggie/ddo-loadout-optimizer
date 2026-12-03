@@ -1,0 +1,270 @@
+effect,revision,item_path,printed,bonus_type,ml,slot,category,catalog_name,item_revision,position,copies,source_page
+Corrosive Salt Guard,326874,/page/Item:Barnacled_Buckler,Corrosive Salt Guard,Bool,24,Offhand,Bucklers,Barnacled Buckler,628429,2,1,https://ddowiki.com/page/Category:Bucklers
+Vulnerability Guard,326874,/page/Item:Barnacled_Buckler,Vulnerability Guard,Bool,24,Offhand,Bucklers,Barnacled Buckler,628429,3,1,https://ddowiki.com/page/Category:Bucklers
+Chitinous Covering,326874,/page/Item:Crabshell_Buckler,Chitinous Covering +19%,Bool,9,Offhand,Bucklers,Crabshell Buckler,629195,1,1,https://ddowiki.com/page/Category:Bucklers
+Protection from Evil,722696,/page/Item:Epic_Spectre_Deflector_(level_20),Protection from Evil,Bool,20,Offhand,Bucklers,Epic Spectre Deflector (level 20),722696,2,1,https://ddowiki.com/page/Item:Epic_Spectre_Deflector_(level_20)
+Protection from Evil,722697,/page/Item:Epic_Spectre_Deflector_(level_24),Protection from Evil,Bool,24,Offhand,Bucklers,Epic Spectre Deflector (level 24),722697,2,1,https://ddowiki.com/page/Item:Epic_Spectre_Deflector_(level_24)
+Protection from Evil,722698,/page/Item:Epic_Spectre_Deflector_(level_28),Protection from Evil,Bool,28,Offhand,Bucklers,Epic Spectre Deflector (level 28),722698,2,1,https://ddowiki.com/page/Item:Epic_Spectre_Deflector_(level_28)
+Chitinous Covering,326874,/page/Item:Legendary_Crabshell_Buckler,Chitinous Covering +34%,Bool,29,Offhand,Bucklers,Legendary Crabshell Buckler,631993,1,1,https://ddowiki.com/page/Category:Bucklers
+Protection from Evil,722694,/page/Item:Spectre_Deflector_(level_12),Protection from Evil,Bool,12,Offhand,Bucklers,Spectre Deflector (level 12),722694,2,1,https://ddowiki.com/page/Item:Spectre_Deflector_(level_12)
+Protection from Evil,722695,/page/Item:Spectre_Deflector_(level_16),Protection from Evil,Bool,16,Offhand,Bucklers,Spectre Deflector (level 16),722695,2,1,https://ddowiki.com/page/Item:Spectre_Deflector_(level_16)
+Protection from Evil,722692,/page/Item:Spectre_Deflector_(level_4),Protection from Evil,Bool,4,Offhand,Bucklers,Spectre Deflector (level 4),722692,2,1,https://ddowiki.com/page/Item:Spectre_Deflector_(level_4)
+Protection from Evil,722693,/page/Item:Spectre_Deflector_(level_8),Protection from Evil,Bool,8,Offhand,Bucklers,Spectre Deflector (level 8),722693,2,1,https://ddowiki.com/page/Item:Spectre_Deflector_(level_8)
+Antimagic Spike,535846,/page/Item:Beholder_Plate_Armor,Antimagic Spike,Bool,14,Armor,Heavy armor,Beholder Plate Armor,708405,1,1,https://ddowiki.com/page/Category:Heavy_armor
+Metal Fatigue,535846,/page/Item:Beholder_Plate_Armor,Metal Fatigue,Bool,14,Armor,Heavy armor,Beholder Plate Armor,708405,3,1,https://ddowiki.com/page/Category:Heavy_armor
+Telekinesis Guard,535846,/page/Item:Beholder_Plate_Armor,Telekinesis Guard,Bool,14,Armor,Heavy armor,Beholder Plate Armor,708405,2,1,https://ddowiki.com/page/Category:Heavy_armor
+Embodiment of Law,535846,/page/Item:Bulwark_of_True_Law,Embodiment of Law,Bool,16,Armor,Heavy armor,Bulwark of True Law,628830,5,1,https://ddowiki.com/page/Category:Heavy_armor
+Fire Shield (Cold),535846,/page/Item:Confiscated_Heavy_Mail,Fire Shield (Cold),Bool,6,Armor,Heavy armor,Confiscated Heavy Mail,673319,1,1,https://ddowiki.com/page/Category:Heavy_armor
+Dampened,535846,/page/Item:Dampened_Frozen_Plate,Dampened,Bool,6,Armor,Heavy armor,Dampened Frozen Plate,708370,1,1,https://ddowiki.com/page/Category:Heavy_armor
+Sacred,535846,/page/Item:Dragoncrafted_Plate_Armor,Sacred,Bool,10,Armor,Heavy armor,Dragoncrafted Plate Armor,708394,1,1,https://ddowiki.com/page/Category:Heavy_armor
+Fire Shield (Cold),535846,/page/Item:Epic_Confiscated_Heavy_Mail,Fire Shield (Cold),Bool,25,Armor,Heavy armor,Epic Confiscated Heavy Mail,629938,1,1,https://ddowiki.com/page/Category:Heavy_armor
+Greater Nimbleness,535846,/page/Item:Epic_Emerald_Guard,Greater Nimbleness,Bool,27,Armor,Heavy armor,Epic Emerald Guard,708434,5,1,https://ddowiki.com/page/Category:Heavy_armor
+Greater Disease Guard,535846,/page/Item:Epic_Infested_Armor,Greater Disease Guard,Bool,20,Armor,Heavy armor,Epic Infested Armor,630187,2,1,https://ddowiki.com/page/Category:Heavy_armor
+Fire Shield (Cold),535846,/page/Item:Firebreak_(level_15),Fire Shield (Cold),Bool,15,Armor,Heavy armor,Firebreak (level 15),708451,0,1,https://ddowiki.com/page/Category:Heavy_armor
+Lesser Regeneration,535846,/page/Item:Firebreak_(level_15),Lesser Regeneration,Bool,15,Armor,Heavy armor,Firebreak (level 15),708451,5,1,https://ddowiki.com/page/Category:Heavy_armor
+Fire Shield (Cold),535846,/page/Item:Firebreak_(level_16),Fire Shield (Cold),Bool,16,Armor,Heavy armor,Firebreak (level 16),708452,0,1,https://ddowiki.com/page/Category:Heavy_armor
+Lesser Regeneration,535846,/page/Item:Firebreak_(level_16),Lesser Regeneration,Bool,16,Armor,Heavy armor,Firebreak (level 16),708452,5,1,https://ddowiki.com/page/Category:Heavy_armor
+Fire Shield (Cold),535846,/page/Item:Firebreak_(level_17),Fire Shield (Cold),Bool,17,Armor,Heavy armor,Firebreak (level 17),708453,0,1,https://ddowiki.com/page/Category:Heavy_armor
+Improved Regeneration,535846,/page/Item:Firebreak_(level_17),Improved Regeneration,Bool,17,Armor,Heavy armor,Firebreak (level 17),708453,5,1,https://ddowiki.com/page/Category:Heavy_armor
+Fire Shield (Cold),535846,/page/Item:Firebreak_(level_22),Fire Shield (Cold),Bool,22,Armor,Heavy armor,Firebreak (level 22),708454,0,1,https://ddowiki.com/page/Category:Heavy_armor
+Improved Regeneration,535846,/page/Item:Firebreak_(level_22),Improved Regeneration,Bool,22,Armor,Heavy armor,Firebreak (level 22),708454,5,1,https://ddowiki.com/page/Category:Heavy_armor
+Fire Shield (Cold),535846,/page/Item:Firebreak_(level_23),Fire Shield (Cold),Bool,23,Armor,Heavy armor,Firebreak (level 23),708455,0,1,https://ddowiki.com/page/Category:Heavy_armor
+Greater Regeneration,535846,/page/Item:Firebreak_(level_23),Greater Regeneration,Bool,23,Armor,Heavy armor,Firebreak (level 23),708455,5,1,https://ddowiki.com/page/Category:Heavy_armor
+Fire Shield (Cold),535846,/page/Item:Firebreak_(level_24),Fire Shield (Cold),Bool,24,Armor,Heavy armor,Firebreak (level 24),708456,0,1,https://ddowiki.com/page/Category:Heavy_armor
+Greater Regeneration,535846,/page/Item:Firebreak_(level_24),Greater Regeneration,Bool,24,Armor,Heavy armor,Firebreak (level 24),708456,5,1,https://ddowiki.com/page/Category:Heavy_armor
+Vengeful,535846,/page/Item:Giantcraft_Plate_Armor,Vengeful,Bool,10,Armor,Heavy armor,Giantcraft Plate Armor,708392,1,1,https://ddowiki.com/page/Category:Heavy_armor
+Heroism,535846,/page/Item:Hero%27s_Plate_(level_16),Heroism,Bool,16,Armor,Heavy armor,Hero's Plate (level 16),708414,1,1,https://ddowiki.com/page/Category:Heavy_armor
+Greater Heroism,535846,/page/Item:Hero%27s_Plate_(level_27),Greater Heroism,Bool,27,Armor,Heavy armor,Hero's Plate (level 27),708436,1,1,https://ddowiki.com/page/Category:Heavy_armor
+Disease Guard,535846,/page/Item:Infested_Armor,Disease Guard,Bool,4,Armor,Heavy armor,Infested Armor,708363,2,1,https://ddowiki.com/page/Category:Heavy_armor
+Unstoppable Staggering Blow,535846,/page/Item:Legendary_Brutish_Cuirass,Unstoppable Staggering Blow,Bool,31,Armor,Heavy armor,Legendary Brutish Cuirass,631898,3,1,https://ddowiki.com/page/Category:Heavy_armor
+Embodiment of Law,535846,/page/Item:Legendary_Bulwark_of_True_Law,Embodiment of Law,Bool,31,Armor,Heavy armor,Legendary Bulwark of True Law,631905,5,1,https://ddowiki.com/page/Category:Heavy_armor
+Legendary Brilliance Guard,535846,/page/Item:Legendary_Full_Plate_of_the_Ringleader,Legendary Brilliance Guard,Bool,30,Armor,Heavy armor,Legendary Full Plate of the Ringleader,632311,4,1,https://ddowiki.com/page/Category:Heavy_armor
+Legendary Disease Guard,535846,/page/Item:Legendary_Infested_Armor,Legendary Disease Guard,Bool,30,Armor,Heavy armor,Legendary Infested Armor,632492,2,1,https://ddowiki.com/page/Category:Heavy_armor
+Magical Null,535846,/page/Item:Nullscale_Armor,Magical Null,Bool,28,Armor,Heavy armor,Nullscale Armor,681145,4,1,https://ddowiki.com/page/Category:Heavy_armor
+Knight's Loyalty,535846,/page/Item:Purple_Dragon_Armor,Knight's Loyalty,Bool,20,Armor,Heavy armor,Purple Dragon Armor,708418,4,1,https://ddowiki.com/page/Category:Heavy_armor
+Lesser Undead Guard,535846,/page/Item:Templar%27s_Mail,Lesser Undead Guard,Bool,2,Armor,Heavy armor,Templar's Mail,708244,2,1,https://ddowiki.com/page/Category:Heavy_armor
+Silver Flame,326875,/page/Item:Aegis_of_Flame,Silver Flame,Bool,16,Offhand,Large shields,Aegis of Flame,628170,1,1,https://ddowiki.com/page/Category:Large_shields
+Spikes,326875,/page/Item:Aegis_of_Flame,Spikes,Bool,16,Offhand,Large shields,Aegis of Flame,628170,2,1,https://ddowiki.com/page/Category:Large_shields
+Bashing,326875,/page/Item:Aegis_of_the_Deep,Bashing IV,Bool,15,Offhand,Large shields,Aegis of the Deep,691309,1,1,https://ddowiki.com/page/Category:Large_shields
+Regeneration,326875,/page/Item:Battered_Marketplace_Shield_(angular),Regeneration,Bool,1,Offhand,Large shields,Battered Marketplace Shield (angular),677537,2,1,https://ddowiki.com/page/Category:Large_shields
+Regeneration,326875,/page/Item:Battered_Marketplace_Shield_(round),Regeneration,Bool,1,Offhand,Large shields,Battered Marketplace Shield (round),677538,2,1,https://ddowiki.com/page/Category:Large_shields
+Twilight,326875,/page/Item:Battleworn_Shield_of_Cyre,Twilight,Bool,1,Offhand,Large shields,Battleworn Shield of Cyre,628499,2,1,https://ddowiki.com/page/Category:Large_shields
+Bashing,326875,/page/Item:Blockade,Bashing IV,Bool,15,Offhand,Large shields,Blockade,628617,1,1,https://ddowiki.com/page/Category:Large_shields
+Bashing,326875,/page/Item:Breaker_of_Bodies,Bashing 2,Bool,8,Offhand,Large shields,Breaker of Bodies,628767,2,1,https://ddowiki.com/page/Category:Large_shields
+Maiming,326875,/page/Item:Breaker_of_Bodies,Maiming 2,Bool,8,Offhand,Large shields,Breaker of Bodies,628767,1,1,https://ddowiki.com/page/Category:Large_shields
+Negative Energy Spike,326875,/page/Item:Carved_Bone_Shield,Negative Energy Spike,Bool,12,Offhand,Large shields,Carved Bone Shield,628888,1,1,https://ddowiki.com/page/Category:Large_shields
+Bashing,326875,"/page/Item:Colossus,_the_Breaking_Wall",Bashing 7,Bool,32,Offhand,Large shields,"Colossus, the Breaking Wall",629096,3,1,https://ddowiki.com/page/Category:Large_shields
+Blinding,326875,/page/Item:Coronation_Shield,Blinding,Bool,10,Offhand,Large shields,Coronation Shield,678459,4,1,https://ddowiki.com/page/Category:Large_shields
+Paragon Light Guard,326875,/page/Item:Coronation_Shield,Paragon Light Guard,Bool,10,Offhand,Large shields,Coronation Shield,678459,5,1,https://ddowiki.com/page/Category:Large_shields
+Negative Energy Spike,326875,/page/Item:Death%27s_Door,Negative Energy Spike,Bool,14,Offhand,Large shields,Death's Door,693581,1,1,https://ddowiki.com/page/Category:Large_shields
+Bashing,326875,/page/Item:Devil%27s_Defense,Bashing 6,Bool,27,Offhand,Large shields,Devil's Defense,629454,4,1,https://ddowiki.com/page/Category:Large_shields
+Acid Guard,326875,/page/Item:Enhanced_Phiarlan_Veil_Shield_(angular),Acid Guard +2,Bool,4,Offhand,Large shields,Enhanced Phiarlan Veil Shield (angular),675788,2,1,https://ddowiki.com/page/Category:Large_shields
+Acid Guard,326875,/page/Item:Enhanced_Phiarlan_Veil_Shield_(round),Acid Guard +2,Bool,4,Offhand,Large shields,Enhanced Phiarlan Veil Shield (round),675793,2,1,https://ddowiki.com/page/Category:Large_shields
+Regeneration,326875,/page/Item:Enhanced_Stormreach_Marketplace_Shield_(angular),Regeneration,Bool,1,Offhand,Large shields,Enhanced Stormreach Marketplace Shield (angular),675784,2,1,https://ddowiki.com/page/Category:Large_shields
+Regeneration,326875,/page/Item:Enhanced_Stormreach_Marketplace_Shield_(round),Regeneration,Bool,1,Offhand,Large shields,Enhanced Stormreach Marketplace Shield (round),675792,2,1,https://ddowiki.com/page/Category:Large_shields
+Epic Paragon Light Guard,326875,/page/Item:Epic_Coronation_Shield,Epic Paragon Light Guard,Bool,20,Offhand,Large shields,Epic Coronation Shield,629940,4,1,https://ddowiki.com/page/Category:Large_shields
+Greater Sirocco,326875,/page/Item:Epic_Coronation_Shield,Greater Sirocco,Bool,20,Offhand,Large shields,Epic Coronation Shield,629940,3,1,https://ddowiki.com/page/Category:Large_shields
+Greater Undead Guard,326875,/page/Item:Epic_Saltiron_Targe,Greater Undead Guard,Bool,20,Offhand,Large shields,Epic Saltiron Targe,630367,4,1,https://ddowiki.com/page/Category:Large_shields
+Lesser Turning,326875,/page/Item:Epic_Saltiron_Targe,Lesser Turning,Bool,20,Offhand,Large shields,Epic Saltiron Targe,630367,6,1,https://ddowiki.com/page/Category:Large_shields
+Blinding,326875,/page/Item:Epic_Wrath_of_Siberys,Blinding,Bool,25,Offhand,Large shields,Epic Wrath of Siberys,630598,3,1,https://ddowiki.com/page/Category:Large_shields
+Improved Heroism,326875,/page/Item:Epic_Wrath_of_Siberys,Improved Heroism,Bool,25,Offhand,Large shields,Epic Wrath of Siberys,630598,2,1,https://ddowiki.com/page/Category:Large_shields
+Twilight,326875,/page/Item:Fanion,Twilight,Bool,14,Offhand,Large shields,Fanion,630732,1,1,https://ddowiki.com/page/Category:Large_shields
+Bashing,326875,/page/Item:Legendary_Breaker_of_Bodies,Bashing 6,Bool,28,Offhand,Large shields,Legendary Breaker of Bodies,631887,2,1,https://ddowiki.com/page/Category:Large_shields
+Maiming,326875,/page/Item:Legendary_Breaker_of_Bodies,Maiming 6,Bool,28,Offhand,Large shields,Legendary Breaker of Bodies,631887,1,1,https://ddowiki.com/page/Category:Large_shields
+Blinding Fear,326875,/page/Item:Legendary_Coronation_Shield,Blinding Fear,Bool,30,Offhand,Large shields,Legendary Coronation Shield,631983,3,1,https://ddowiki.com/page/Category:Large_shields
+Epic Paragon Light Guard,326875,/page/Item:Legendary_Coronation_Shield,Epic Paragon Light Guard,Bool,30,Offhand,Large shields,Legendary Coronation Shield,631983,4,1,https://ddowiki.com/page/Category:Large_shields
+Legendary Brilliance Guard,326875,/page/Item:Legendary_Coronation_Shield,Legendary Brilliance Guard,Bool,30,Offhand,Large shields,Legendary Coronation Shield,631983,5,1,https://ddowiki.com/page/Category:Large_shields
+Revel in Blood (Piercing),326875,/page/Item:Legendary_Demon%27s_Door,Revel in Blood (Piercing),Bool,35,Offhand,Large shields,Legendary Demon's Door,700226,1,1,https://ddowiki.com/page/Category:Large_shields
+Greater Turning,326875,/page/Item:Legendary_Saltiron_Targe,Greater Turning,Bool,30,Offhand,Large shields,Legendary Saltiron Targe,632815,6,1,https://ddowiki.com/page/Category:Large_shields
+Greater Undead Guard,326875,/page/Item:Legendary_Saltiron_Targe,Greater Undead Guard,Bool,30,Offhand,Large shields,Legendary Saltiron Targe,632815,4,1,https://ddowiki.com/page/Category:Large_shields
+Bashing,326875,/page/Item:Legendary_Wreckage_of_the_Beachcomber,Bashing 6,Bool,31,Offhand,Large shields,Legendary Wreckage of the Beachcomber,633195,3,1,https://ddowiki.com/page/Category:Large_shields
+Superior Stability,326875,/page/Item:Light_and_Darkness,Superior Stability,Bool,18,Offhand,Large shields,Light and Darkness,633251,1,1,https://ddowiki.com/page/Category:Large_shields
+Eternal Faith,326875,/page/Item:Lorikk%27s_Champion,Eternal Faith,Bool,14,Offhand,Large shields,Lorikk's Champion,633290,2,1,https://ddowiki.com/page/Category:Large_shields
+Everbright,326875,/page/Item:Ooze_Guard,Everbright,Bool,2,Offhand,Large shields,Ooze Guard,633817,2,1,https://ddowiki.com/page/Category:Large_shields
+Minor Turning,326875,/page/Item:Saltiron_Targe,Minor Turning,Bool,3,Offhand,Large shields,Saltiron Targe,634449,4,1,https://ddowiki.com/page/Category:Large_shields
+Stone Prison Guard,326875,/page/Item:Shield_of_Reflecting,Stone Prison Guard,Bool,10,Offhand,Large shields,Shield of Reflecting,634637,4,1,https://ddowiki.com/page/Category:Large_shields
+Eternal Faith,326875,/page/Item:Shining_Wall,Eternal Faith,Bool,15,Offhand,Large shields,Shining Wall,634701,1,1,https://ddowiki.com/page/Category:Large_shields
+Twilight,326875,/page/Item:Skyvault_Shield_(historic),Twilight,Bool,12,Offhand,Large shields,Skyvault Shield (historic),634864,1,1,https://ddowiki.com/page/Category:Large_shields
+Maiming,326875,/page/Item:Talon,Maiming,Bool,14,Offhand,Large shields,Talon,635246,1,1,https://ddowiki.com/page/Category:Large_shields
+Spikes,326875,/page/Item:Talon,Spikes,Bool,14,Offhand,Large shields,Talon,635246,2,1,https://ddowiki.com/page/Category:Large_shields
+Murderous Spikes,326875,/page/Item:The_Vengeance_Manifest,Murderous Spikes,Bool,34,Offhand,Large shields,The Vengeance Manifest,665642,1,1,https://ddowiki.com/page/Category:Large_shields
+Revel in Blood (Shield),326875,/page/Item:The_Vengeance_Manifest,Revel in Blood (Shield),Bool,34,Offhand,Large shields,The Vengeance Manifest,665642,2,1,https://ddowiki.com/page/Category:Large_shields
+Undead Guard,326875,/page/Item:Ward_of_Undeath,Undead Guard,Bool,10,Offhand,Large shields,Ward of Undeath,635773,4,1,https://ddowiki.com/page/Category:Large_shields
+Blinding,326875,/page/Item:Wrath_of_Siberys,Blinding,Bool,6,Offhand,Large shields,Wrath of Siberys,635865,3,1,https://ddowiki.com/page/Category:Large_shields
+Lesser Heroism,326875,/page/Item:Wrath_of_Siberys,Lesser Heroism,Bool,6,Offhand,Large shields,Wrath of Siberys,635865,2,1,https://ddowiki.com/page/Category:Large_shields
+Bashing,326875,/page/Item:Wreckage_of_the_Beachcomber,Bashing,Bool,7,Offhand,Large shields,Wreckage of the Beachcomber,635866,3,1,https://ddowiki.com/page/Category:Large_shields
+Destruction,412487,/page/Item:Breastplate_of_Destruction,Destruction,Bool,14,Armor,Light armor,Breastplate of Destruction,708265,2,1,https://ddowiki.com/page/Category:Light_armor
+Greater Nimbleness,412487,/page/Item:Desecrated_Leathers,Greater Nimbleness,Bool,12,Armor,Light armor,Desecrated Leathers,708563,1,1,https://ddowiki.com/page/Category:Light_armor
+Fire Shield (Cold) Miss-Guard,412487,/page/Item:Epic_Illicit_Warding_Armor,Fire Shield (Cold) Miss-Guard,Bool,25,Armor,Light armor,Epic Illicit Warding Armor,630182,1,1,https://ddowiki.com/page/Category:Light_armor
+Greater Disease Guard,412487,/page/Item:Epic_Infested_Chainmail,Greater Disease Guard,Bool,20,Armor,Light armor,Epic Infested Chainmail,708305,2,1,https://ddowiki.com/page/Category:Light_armor
+Superior Nimbleness,412487,/page/Item:Epic_Rakshasa_Hide,Superior Nimbleness,Bool,20,Armor,Light armor,Epic Rakshasa Hide,708466,2,1,https://ddowiki.com/page/Category:Light_armor
+Greater Nimbleness,412487,/page/Item:Epic_Tourney_Armor,Greater Nimbleness,Bool,20,Armor,Light armor,Epic Tourney Armor,630562,5,1,https://ddowiki.com/page/Category:Light_armor
+Greater Nimbleness,412487,/page/Item:Epic_Utility_Vest,Greater Nimbleness,Bool,20,Armor,Light armor,Epic Utility Vest,708580,5,1,https://ddowiki.com/page/Category:Light_armor
+Vengeful,412487,/page/Item:Giantcraft_Leather_Armor,Vengeful,Bool,10,Armor,Light armor,Giantcraft Leather Armor,708557,1,1,https://ddowiki.com/page/Category:Light_armor
+Heroism,412487,/page/Item:Hero%27s_Leathers_(level_16),Heroism,Bool,16,Armor,Light armor,Hero's Leathers (level 16),708574,1,1,https://ddowiki.com/page/Category:Light_armor
+Greater Heroism,412487,/page/Item:Hero%27s_Leathers_(level_27),Greater Heroism,Bool,27,Armor,Light armor,Hero's Leathers (level 27),708603,1,1,https://ddowiki.com/page/Category:Light_armor
+Fire Shield (Cold) Miss-Guard,412487,/page/Item:Illicit_Warding_Armor,Fire Shield (Cold) Miss-Guard,Bool,6,Armor,Light armor,Illicit Warding Armor,631523,1,1,https://ddowiki.com/page/Category:Light_armor
+Disease Guard,412487,/page/Item:Infested_Chainmail,Disease Guard,Bool,4,Armor,Light armor,Infested Chainmail,708325,2,1,https://ddowiki.com/page/Category:Light_armor
+Don't Count Me Out!,412487,/page/Item:Kindred_Spirit,Don't Count Me Out!,Bool,10,Armor,Light armor,Kindred Spirit,722637,4,1,https://ddowiki.com/page/Category:Light_armor
+Woodsman's Guile,412487,/page/Item:Leathers_of_the_Woodsman,Woodsman's Guile,Bool,20,Armor,Light armor,Leathers of the Woodsman,708582,3,1,https://ddowiki.com/page/Category:Light_armor
+Legendary Air Guard,412487,/page/Item:Legendary_Crimson_Chain,Legendary Air Guard,Bool,31,Armor,Light armor,Legendary Crimson Chain,631996,4,1,https://ddowiki.com/page/Category:Light_armor
+Legendary Disease Guard,412487,/page/Item:Legendary_Infested_Chainmail,Legendary Disease Guard,Bool,30,Armor,Light armor,Legendary Infested Chainmail,644166,2,1,https://ddowiki.com/page/Category:Light_armor
+Don't Count Me Out!,412487,/page/Item:Legendary_Kindred_Spirit,Don't Count Me Out!,Bool,29,Armor,Light armor,Legendary Kindred Spirit,722632,4,1,https://ddowiki.com/page/Category:Light_armor
+Superior Nimbleness,412487,/page/Item:Legendary_Rakshasa_Hide,Superior Nimbleness,Bool,30,Armor,Light armor,Legendary Rakshasa Hide,632722,2,1,https://ddowiki.com/page/Category:Light_armor
+Epic Nimbleness,412487,/page/Item:Legendary_Snakeskin_Vest,Epic Nimbleness,Bool,31,Armor,Light armor,Legendary Snakeskin Vest,708605,3,1,https://ddowiki.com/page/Category:Light_armor
+Revel in Blood (Slashing),412487,/page/Item:Legendary_The_Shadow_King%27s_Cruelty,Revel in Blood (Slashing),Bool,35,Armor,Light armor,Legendary The Shadow King's Cruelty,715878,3,1,https://ddowiki.com/page/Category:Light_armor
+Greater Nimbleness,412487,/page/Item:Legendary_Tourney_Armor,Greater Nimbleness,Bool,30,Armor,Light armor,Legendary Tourney Armor,633096,4,1,https://ddowiki.com/page/Category:Light_armor
+Epic Nimbleness,412487,/page/Item:Legendary_Utility_Vest,Epic Nimbleness,Bool,30,Armor,Light armor,Legendary Utility Vest,633137,5,1,https://ddowiki.com/page/Category:Light_armor
+Diehard,412487,/page/Item:Parasitic_Breastplate,Diehard,Bool,14,Armor,Light armor,Parasitic Breastplate,633874,2,1,https://ddowiki.com/page/Category:Light_armor
+Symbiotic Backlash,412487,/page/Item:Parasitic_Breastplate,Symbiotic Backlash,Bool,14,Armor,Light armor,Parasitic Breastplate,633874,3,1,https://ddowiki.com/page/Category:Light_armor
+Symbiotic Flexibility,412487,/page/Item:Parasitic_Breastplate,Symbiotic Flexibility,Bool,14,Armor,Light armor,Parasitic Breastplate,633874,1,1,https://ddowiki.com/page/Category:Light_armor
+Greater Nimbleness,412487,/page/Item:Rakshasa_Hide,Greater Nimbleness,Bool,16,Armor,Light armor,Rakshasa Hide,708467,2,1,https://ddowiki.com/page/Category:Light_armor
+Greater Nimbleness,412487,/page/Item:Snakeskin_Vest,Greater Nimbleness,Bool,8,Armor,Light armor,Snakeskin Vest,708555,3,1,https://ddowiki.com/page/Category:Light_armor
+Lesser Undead Guard,412487,/page/Item:Templar%27s_Leather,Lesser Undead Guard,Bool,2,Armor,Light armor,Templar's Leather,708541,2,1,https://ddowiki.com/page/Category:Light_armor
+Superior Nimbleness,412487,/page/Item:Tourney_Armor,Superior Nimbleness,Bool,10,Armor,Light armor,Tourney Armor,635576,4,1,https://ddowiki.com/page/Category:Light_armor
+Amaunator's Blessing,412492,/page/Item:Breastplate_of_the_Shining_Sun,Amaunator's Blessing,Bool,20,Armor,Medium armor,Breastplate of the Shining Sun,708258,4,1,https://ddowiki.com/page/Category:Medium_armor
+Fire Shield (Cold),412492,/page/Item:Coldharbor_Cladding,Fire Shield (Cold),Bool,6,Armor,Medium armor,Coldharbor Cladding,629088,1,1,https://ddowiki.com/page/Category:Medium_armor
+Invulnerability,412492,/page/Item:Deneith_Heavy_Chain,Invulnerability,Bool,5,Armor,Medium armor,Deneith Heavy Chain,708323,2,1,https://ddowiki.com/page/Category:Medium_armor
+Fire Shield (Cold),412492,/page/Item:Epic_Coldharbor_Cladding,Fire Shield (Cold),Bool,25,Armor,Medium armor,Epic Coldharbor Cladding,629936,1,1,https://ddowiki.com/page/Category:Medium_armor
+Greater Disease Guard,412492,/page/Item:Epic_Infested_Scalemail,Greater Disease Guard,Bool,20,Armor,Medium armor,Epic Infested Scalemail,664358,2,1,https://ddowiki.com/page/Category:Medium_armor
+Greater Nimbleness,412492,/page/Item:Epic_Scales_of_Surety,Greater Nimbleness,Bool,27,Armor,Medium armor,Epic Scales of Surety,684814,5,1,https://ddowiki.com/page/Category:Medium_armor
+Fleshmaker,412492,/page/Item:Fleshshaper%27s_Brigandine,Fleshmaker,Bool,14,Armor,Medium armor,Fleshshaper's Brigandine,708282,2,1,https://ddowiki.com/page/Category:Medium_armor
+Vengeful,412492,/page/Item:Giantcraft_Breastplate,Vengeful,Bool,10,Armor,Medium armor,Giantcraft Breastplate,708267,1,1,https://ddowiki.com/page/Category:Medium_armor
+Greater Nimbleness,412492,/page/Item:Hardened_Hide_Armor,Greater Nimbleness,Bool,17,Armor,Medium armor,Hardened Hide Armor,708465,4,1,https://ddowiki.com/page/Category:Medium_armor
+Heroism,412492,/page/Item:Hero%27s_Breastplate_(level_16),Heroism,Bool,16,Armor,Medium armor,Hero's Breastplate (level 16),708263,1,1,https://ddowiki.com/page/Category:Medium_armor
+Greater Heroism,412492,/page/Item:Hero%27s_Breastplate_(level_27),Greater Heroism,Bool,27,Armor,Medium armor,Hero's Breastplate (level 27),708253,1,1,https://ddowiki.com/page/Category:Medium_armor
+Disease Guard,412492,/page/Item:Infested_Scalemail,Disease Guard,Bool,4,Armor,Medium armor,Infested Scalemail,631554,2,1,https://ddowiki.com/page/Category:Medium_armor
+Lightning Bolt Ward,412492,/page/Item:Insulated_Armor,Lightning Bolt Ward,Bool,10,Armor,Medium armor,Insulated Armor,708450,2,1,https://ddowiki.com/page/Category:Medium_armor
+Epic Nimbleness,412492,/page/Item:Legendary_Hardened_Hide_Armor,Epic Nimbleness,Bool,28,Armor,Medium armor,Legendary Hardened Hide Armor,636707,4,1,https://ddowiki.com/page/Category:Medium_armor
+Legendary Disease Guard,412492,/page/Item:Legendary_Infested_Scalemail,Legendary Disease Guard,Bool,30,Armor,Medium armor,Legendary Infested Scalemail,644167,2,1,https://ddowiki.com/page/Category:Medium_armor
+Legendary Brilliance Guard,412492,/page/Item:Legendary_Templar%27s_Bastion,Legendary Brilliance Guard,Bool,30,Armor,Medium armor,Legendary Templar's Bastion,633060,4,1,https://ddowiki.com/page/Category:Medium_armor
+Raging Inferno,412492,/page/Item:Mail_of_the_Mroranon,Raging Inferno,Bool,28,Armor,Medium armor,Mail of the Mroranon,681157,4,1,https://ddowiki.com/page/Category:Medium_armor
+Unraveling Enchantments,412492,/page/Item:Tarnished_Deneith_Heavy_Chain,Unraveling Enchantments,Bool,5,Armor,Medium armor,Tarnished Deneith Heavy Chain,708324,1,1,https://ddowiki.com/page/Category:Medium_armor
+Light Guard,412492,/page/Item:Templar%27s_Bastion,Light Guard,Bool,16,Armor,Medium armor,Templar's Bastion,708411,4,1,https://ddowiki.com/page/Category:Medium_armor
+Lesser Undead Guard,412492,/page/Item:Templar%27s_Chain,Lesser Undead Guard,Bool,2,Armor,Medium armor,Templar's Chain,708327,2,1,https://ddowiki.com/page/Category:Medium_armor
+Improved Bashing,326877,/page/Item:Horseshoe_Crab_Shield_(level_26),Improved Bashing,Bool,26,Offhand,Small shields,Horseshoe Crab Shield (level 26),700838,1,1,https://ddowiki.com/page/Category:Small_shields
+Bashing,326877,/page/Item:Horseshoe_Crab_Shield_(level_7),Bashing,Bool,7,Offhand,Small shields,Horseshoe Crab Shield (level 7),700839,1,1,https://ddowiki.com/page/Category:Small_shields
+Hardened Spikes,326877,/page/Item:Silver_Lining,Hardened Spikes,Bool,27,Offhand,Small shields,Silver Lining,653022,4,1,https://ddowiki.com/page/Category:Small_shields
+Improved Bashing,326878,/page/Item:Bastion_(level_16),Improved Bashing,Bool,16,Offhand,Tower shields,Bastion (level 16),648860,1,1,https://ddowiki.com/page/Category:Tower_shields
+Improved Bashing,326878,/page/Item:Bastion_(level_17),Improved Bashing,Bool,17,Offhand,Tower shields,Bastion (level 17),648863,1,1,https://ddowiki.com/page/Category:Tower_shields
+Improved Bashing,326878,/page/Item:Bastion_(level_18),Improved Bashing,Bool,18,Offhand,Tower shields,Bastion (level 18),648865,1,1,https://ddowiki.com/page/Category:Tower_shields
+Improved Bashing,326878,/page/Item:Bastion_(level_23),Improved Bashing,Bool,23,Offhand,Tower shields,Bastion (level 23),648867,1,1,https://ddowiki.com/page/Category:Tower_shields
+Improved Bashing,326878,/page/Item:Bastion_(level_24),Improved Bashing,Bool,24,Offhand,Tower shields,Bastion (level 24),648895,1,1,https://ddowiki.com/page/Category:Tower_shields
+Improved Bashing,326878,/page/Item:Bastion_(level_25),Improved Bashing,Bool,25,Offhand,Tower shields,Bastion (level 25),648892,1,1,https://ddowiki.com/page/Category:Tower_shields
+Avalanche,326878,/page/Item:Bulwark_of_Snow,Avalanche,Bool,5,Offhand,Tower shields,Bulwark of Snow,628829,2,1,https://ddowiki.com/page/Category:Tower_shields
+Greater Heroism,326878,/page/Item:Epic_Skull_of_the_Sea,Greater Heroism,Bool,20,Offhand,Tower shields,Epic Skull of the Sea,630433,2,1,https://ddowiki.com/page/Category:Tower_shields
+Orlassk's Prison,326878,/page/Item:Epic_Stone_Wall,Orlassk's Prison,Bool,26,Offhand,Tower shields,Epic Stone Wall,630480,4,1,https://ddowiki.com/page/Category:Tower_shields
+Stone Paws,630480,/page/Item:Epic_Stone_Wall,Hidden effect: Stone Paws,Bool,26,Offhand,Tower shields,Epic Stone Wall,630480,5,1,https://ddowiki.com/page/Item:Epic_Stone_Wall
+Heroism,326878,/page/Item:Kundarak_Trooper%27s_Shield,Heroism,Bool,8,Offhand,Tower shields,Kundarak Trooper's Shield,631699,1,1,https://ddowiki.com/page/Category:Tower_shields
+Legendary Avalanche,326878,/page/Item:Legendary_Bulwark_of_Snow,Legendary Avalanche,Bool,29,Offhand,Tower shields,Legendary Bulwark of Snow,631904,2,1,https://ddowiki.com/page/Category:Tower_shields
+Shield of Snow,326878,/page/Item:Legendary_Bulwark_of_Snow,Shield of Snow,Bool,29,Offhand,Tower shields,Legendary Bulwark of Snow,631904,3,1,https://ddowiki.com/page/Category:Tower_shields
+Revel in Blood (Piercing),326878,/page/Item:Legendary_Fiendish_Requisition,Revel in Blood (Piercing),Bool,35,Offhand,Tower shields,Legendary Fiendish Requisition,700227,1,1,https://ddowiki.com/page/Category:Tower_shields
+Block Elements,326878,/page/Item:Legendary_Mirrorplate_Tower,Block Elements,Bool,29,Offhand,Tower shields,Legendary Mirrorplate Tower,632620,3,1,https://ddowiki.com/page/Category:Tower_shields
+Mirror Shield,326878,/page/Item:Legendary_Mirrorplate_Tower,Mirror Shield,Bool,29,Offhand,Tower shields,Legendary Mirrorplate Tower,632620,4,1,https://ddowiki.com/page/Category:Tower_shields
+Greater Heroism,326878,/page/Item:Legendary_Skull_of_the_Sea,Greater Heroism,Bool,30,Offhand,Tower shields,Legendary Skull of the Sea,663466,3,1,https://ddowiki.com/page/Category:Tower_shields
+Spike Guard,326878,/page/Item:Legendary_Skull_of_the_Sea,Spike Guard,Bool,30,Offhand,Tower shields,Legendary Skull of the Sea,663466,2,1,https://ddowiki.com/page/Category:Tower_shields
+Improved Bashing,326878,/page/Item:Madstone_Aegis,Improved Bashing,Bool,24,Offhand,Tower shields,Madstone Aegis,633357,1,1,https://ddowiki.com/page/Category:Tower_shields
+Proficiency: Tower Shield,326878,/page/Item:Madstone_Aegis,Proficiency: Tower Shield,Bool,24,Offhand,Tower shields,Madstone Aegis,633357,2,1,https://ddowiki.com/page/Category:Tower_shields
+Proficiency: Tower Shield,326878,/page/Item:Madstone_Shield,Proficiency: Tower Shield,Bool,14,Offhand,Tower shields,Madstone Shield,633360,1,1,https://ddowiki.com/page/Category:Tower_shields
+Block Elements,326878,/page/Item:Mirrorplate_Tower,Block Elements,Bool,10,Offhand,Tower shields,Mirrorplate Tower,633502,3,1,https://ddowiki.com/page/Category:Tower_shields
+Mirror Shield,326878,/page/Item:Mirrorplate_Tower,Mirror Shield,Bool,10,Offhand,Tower shields,Mirrorplate Tower,633502,4,1,https://ddowiki.com/page/Category:Tower_shields
+Block Elements,326878,/page/Item:Purple_Dragon_Shield,Block Elements,Bool,26,Offhand,Tower shields,Purple Dragon Shield,634074,4,1,https://ddowiki.com/page/Category:Tower_shields
+Zhentarim Attuned,326878,/page/Item:Purple_Dragon_Shield,Zhentarim Attuned,Bool,26,Offhand,Tower shields,Purple Dragon Shield,634074,5,1,https://ddowiki.com/page/Category:Tower_shields
+Heroism,326878,/page/Item:Skull_of_the_Sea,Heroism,Bool,3,Offhand,Tower shields,Skull of the Sea,634837,2,1,https://ddowiki.com/page/Category:Tower_shields
+Thorn Guard,326878,/page/Item:Skull_of_the_Sea,Thorn Guard,Bool,3,Offhand,Tower shields,Skull of the Sea,634837,1,1,https://ddowiki.com/page/Category:Tower_shields
+Orlassk's Prison,326878,/page/Item:Stone_Wall,Orlassk's Prison,Bool,18,Offhand,Tower shields,Stone Wall,635066,4,1,https://ddowiki.com/page/Category:Tower_shields
+Stone Paws,635066,/page/Item:Stone_Wall,Hidden effect: Stone Paws,Bool,18,Offhand,Tower shields,Stone Wall,635066,5,1,https://ddowiki.com/page/Item:Stone_Wall
+Bashing,326878,/page/Item:Terminus,Bashing 6,Bool,27,Offhand,Tower shields,Terminus,659982,4,1,https://ddowiki.com/page/Category:Tower_shields
+Heroism,326878,/page/Item:The_Darkwood_Skull,Heroism,Bool,4,Offhand,Tower shields,The Darkwood Skull,716593,2,1,https://ddowiki.com/page/Category:Tower_shields
+Bottled Heart,326878,/page/Item:The_Heart%27s_Walls,Bottled Heart,Bool,34,Offhand,Tower shields,The Heart's Walls,665643,2,1,https://ddowiki.com/page/Category:Tower_shields
+Mirror Shield,326878,/page/Item:The_Lunar_Eclipse,Mirror Shield,Bool,29,Offhand,Tower shields,The Lunar Eclipse,635388,4,1,https://ddowiki.com/page/Category:Tower_shields
+Bashing,326878,/page/Item:The_Mother_Board_(level_10),Bashing 3,Bool,10,Offhand,Tower shields,The Mother Board (level 10),635403,1,1,https://ddowiki.com/page/Category:Tower_shields
+Bashing,326878,/page/Item:The_Mother_Board_(level_15),Bashing 4,Bool,15,Offhand,Tower shields,The Mother Board (level 15),635404,1,1,https://ddowiki.com/page/Category:Tower_shields
+Bashing,326878,/page/Item:The_Mother_Board_(level_20),Bashing 4,Bool,20,Offhand,Tower shields,The Mother Board (level 20),635405,1,1,https://ddowiki.com/page/Category:Tower_shields
+Bashing,326878,/page/Item:The_Mother_Board_(level_25),Bashing 5,Bool,25,Offhand,Tower shields,The Mother Board (level 25),635406,1,1,https://ddowiki.com/page/Category:Tower_shields
+Bashing,326878,/page/Item:The_Mother_Board_(level_30),Bashing 6,Bool,30,Offhand,Tower shields,The Mother Board (level 30),635407,1,1,https://ddowiki.com/page/Category:Tower_shields
+Bashing,326878,/page/Item:The_Mother_Board_(level_5),Bashing 2,Bool,5,Offhand,Tower shields,The Mother Board (level 5),635408,1,1,https://ddowiki.com/page/Category:Tower_shields
+Antimagic Spike,412496,/page/Item:Beholder_Plate_Docent,Antimagic Spike,Bool,14,Armor,Docents,Beholder Plate Docent,628510,1,1,https://ddowiki.com/page/Category:Docents
+Telekinesis Guard,412496,/page/Item:Beholder_Plate_Docent,Telekinesis Guard,Bool,14,Armor,Docents,Beholder Plate Docent,628510,2,1,https://ddowiki.com/page/Category:Docents
+Metal Fatigue,412496,/page/Item:Beholder_Plate_Docent,Metal Fatigue,Bool,14,Armor,Docents,Beholder Plate Docent,628510,3,1,https://ddowiki.com/page/Category:Docents
+Invulnerability,412496,/page/Item:Blademark%27s_Docent,Invulnerability,Bool,5,Armor,Docents,Blademark's Docent,628597,2,1,https://ddowiki.com/page/Category:Docents
+Cursed Defiance,412496,/page/Item:Docent_of_Defiance,Hidden effect: Cursed Defiance,Bool,10,Armor,Docents,Docent of Defiance,675417,4,1,https://ddowiki.com/page/Category:Docents
+Don't Count Me Out!,412496,/page/Item:Dreadcursed_Defender,Don't Count Me Out!,Bool,10,Armor,Docents,Dreadcursed Defender,629630,3,1,https://ddowiki.com/page/Category:Docents
+Fleshmaker,412496,/page/Item:Fleshshaper%27s_Docent,Fleshmaker,Bool,14,Armor,Docents,Fleshshaper's Docent,630955,2,1,https://ddowiki.com/page/Category:Docents
+Vengeful,412496,/page/Item:Giantcraft_Docent,Vengeful,Bool,10,Armor,Docents,Giantcraft Docent,668404,1,1,https://ddowiki.com/page/Category:Docents
+Spell Turmoil,412496,/page/Item:Infused_Chaos_Docent,Spell Turmoil,Bool,14,Armor,Docents,Infused Chaos Docent,687196,0,1,https://ddowiki.com/page/Category:Docents
+Don't Count Me Out!,412496,/page/Item:Legendary_Dreadcursed_Defender,Don't Count Me Out!,Bool,29,Armor,Docents,Legendary Dreadcursed Defender,632133,3,1,https://ddowiki.com/page/Category:Docents
+Lesser Arcane Sigil,412496,/page/Item:Morleth%27s_Docent,Lesser Arcane Sigil,Bool,4,Armor,Docents,Morleth's Docent,633538,2,1,https://ddowiki.com/page/Category:Docents
+Heroism,412496,/page/Item:Outsider%27s_Furs_(level_16),Heroism,Bool,16,Armor,Docents,Outsider's Furs (level 16),649621,1,1,https://ddowiki.com/page/Category:Docents
+Greater Heroism,412496,/page/Item:Outsider%27s_Furs_(level_27),Greater Heroism,Bool,27,Armor,Docents,Outsider's Furs (level 27),649630,1,1,https://ddowiki.com/page/Category:Docents
+Unraveling Enchantments,412496,/page/Item:Tarnished_Blademark%27s_Docent,Unraveling Enchantments,Bool,5,Armor,Docents,Tarnished Blademark's Docent,635248,1,1,https://ddowiki.com/page/Category:Docents
+Light Guard,412496,/page/Item:Templar%27s_Docent,Light Guard,Bool,16,Armor,Docents,Templar's Docent,635260,4,1,https://ddowiki.com/page/Category:Docents
+Dampened,512261,/page/Item:Dampened_Robe_of_Dissonance,Dampened,Bool,7,Armor,Cloth armor,Dampened Robe of Dissonance,686648,0,1,https://ddowiki.com/page/Category:Cloth_armor
+Banishing Fists,512261,/page/Item:Enlightened_Vestments,Banishing Fists,Bool,14,Armor,Cloth armor,Enlightened Vestments,708516,0,1,https://ddowiki.com/page/Category:Cloth_armor
+Fire Shield (Hot),512261,/page/Item:Epic_Robe_of_Fire,Fire Shield (Hot),Bool,20,Armor,Cloth armor,Epic Robe of Fire,689634,3,1,https://ddowiki.com/page/Category:Cloth_armor
+Banishing Fists,512261,/page/Item:Epic_Shadowshimmer_Cladding,Banishing Fists,Bool,25,Armor,Cloth armor,Epic Shadowshimmer Cladding,630394,1,1,https://ddowiki.com/page/Category:Cloth_armor
+Minor Freezing Ice,512261,/page/Item:Frozen_Tunic_(level_4),Minor Freezing Ice,Bool,4,Armor,Cloth armor,Frozen Tunic (level 4),708510,2,1,https://ddowiki.com/page/Category:Cloth_armor
+Vengeful,512261,/page/Item:Giantcraft_Robe,Vengeful,Bool,10,Armor,Cloth armor,Giantcraft Robe,708658,0,1,https://ddowiki.com/page/Category:Cloth_armor
+Spell Turmoil,512261,/page/Item:Infused_Chaosrobe,Spell Turmoil,Bool,14,Armor,Cloth armor,Infused Chaosrobe,708654,0,1,https://ddowiki.com/page/Category:Cloth_armor
+Superior Reinforced Fists,512261,/page/Item:Legendary_Garments_of_Equilibrium,Superior Reinforced Fists,Bool,31,Armor,Cloth armor,Legendary Garments of Equilibrium,632319,3,1,https://ddowiki.com/page/Category:Cloth_armor
+Fire Shield (Hot),512261,/page/Item:Legendary_Robe_of_Fire,Fire Shield (Hot),Bool,30,Armor,Cloth armor,Legendary Robe of Fire,689263,4,1,https://ddowiki.com/page/Category:Cloth_armor
+Greater Boon of Undeath,512261,/page/Item:Legendary_Ship-Mage%27s_Attire,Greater Boon of Undeath,Bool,30,Armor,Cloth armor,Legendary Ship-Mage's Attire,632904,4,1,https://ddowiki.com/page/Category:Cloth_armor
+Superior Reinforced Fists,512261,/page/Item:Legendary_Webs_of_the_Drow_Penitent,Superior Reinforced Fists,Bool,35,Armor,Cloth armor,Legendary Webs of the Drow Penitent,718242,1,1,https://ddowiki.com/page/Category:Cloth_armor
+Heroism,512261,/page/Item:Martial_Outfit_(level_16),Heroism,Bool,16,Armor,Cloth armor,Martial Outfit (level 16),708525,0,1,https://ddowiki.com/page/Category:Cloth_armor
+Greater Heroism,512261,/page/Item:Martial_Outfit_(level_27),Greater Heroism,Bool,27,Armor,Cloth armor,Martial Outfit (level 27),708533,0,1,https://ddowiki.com/page/Category:Cloth_armor
+Magical Null,512261,/page/Item:Nullcloth_Gown,Magical Null,Bool,10,Armor,Cloth armor,Nullcloth Gown,708643,1,1,https://ddowiki.com/page/Category:Cloth_armor
+Fire Shield (Hot),512261,/page/Item:Robe_of_Fire,Fire Shield (Hot),Bool,10,Armor,Cloth armor,Robe of Fire,689258,3,1,https://ddowiki.com/page/Category:Cloth_armor
+Heroism,512261,/page/Item:Sage%27s_Vestments_(level_16),Heroism,Bool,16,Armor,Cloth armor,Sage's Vestments (level 16),708665,0,1,https://ddowiki.com/page/Category:Cloth_armor
+Greater Heroism,512261,/page/Item:Sage%27s_Vestments_(level_27),Greater Heroism,Bool,27,Armor,Cloth armor,Sage's Vestments (level 27),708684,0,1,https://ddowiki.com/page/Category:Cloth_armor
+Banishing Fists,512261,/page/Item:Shadowshimmer_Cladding,Banishing Fists,Bool,6,Armor,Cloth armor,Shadowshimmer Cladding,686717,1,1,https://ddowiki.com/page/Category:Cloth_armor
+Fire Shield (Cold),206371,/page/Item:Cloak_of_Ice,Fire Shield (Cold),Bool,13,Cloak,Back items,Cloak of Ice,629018,0,1,https://ddowiki.com/page/Category:Back_items
+Fire Shield (Cold),206371,/page/Item:Epic_Cloak_of_Ice,Fire Shield (Cold),Bool,27,Cloak,Back items,Epic Cloak of Ice,684809,1,1,https://ddowiki.com/page/Category:Back_items
+Lightning Storm Guard,206371,/page/Item:Epic_Cloak_of_the_Zephyr,Lightning Storm Guard,Bool,20,Cloak,Back items,Epic Cloak of the Zephyr,629934,4,1,https://ddowiki.com/page/Category:Back_items
+Greater Boon of Undeath,206371,/page/Item:Legendary_Black_Velvet_Capelet,Greater Boon of Undeath,Bool,29,Cloak,Back items,Legendary Black Velvet Capelet,631829,3,1,https://ddowiki.com/page/Category:Back_items
+Lightning Storm Guard,206371,/page/Item:Legendary_Cloak_of_the_Zephyr,Lightning Storm Guard,Bool,30,Cloak,Back items,Legendary Cloak of the Zephyr,631959,4,1,https://ddowiki.com/page/Category:Back_items
+Regeneration,206371,/page/Item:Mantle_of_the_Worldshaper,Regeneration,Bool,5,Cloak,Back items,Mantle of the Worldshaper,700356,1,1,https://ddowiki.com/page/Category:Back_items
+Fire Shield (Hot),206368,/page/Item:Legendary_Red_Dragonscale_Boots,Fire Shield (Hot),Bool,29,Boots,Feet items,Legendary Red Dragonscale Boots,632732,0,1,https://ddowiki.com/page/Category:Feet_items
+Legendary Lightningstorm Guard,206368,/page/Item:Legendary_Sparksoles,Legendary Lightningstorm Guard,Bool,30,Boots,Feet items,Legendary Sparksoles,632964,4,1,https://ddowiki.com/page/Category:Feet_items
+Fire Shield (Hot),206368,/page/Item:Red_Dragonscale_Boots,Fire Shield (Hot),Bool,5,Boots,Feet items,Red Dragonscale Boots,634161,0,1,https://ddowiki.com/page/Category:Feet_items
+Improved Earthen Guard,650636,/page/Item:Epic_Ring_of_the_Mire,Improved Earthen Guard,Bool,20,Ring,Finger items,Epic Ring of the Mire,630337,3,1,https://ddowiki.com/page/Category:Finger_items
+Improved Earthen Guard,650636,/page/Item:Legendary_Rockslide_Ring,Improved Earthen Guard,Bool,29,Ring,Finger items,Legendary Rockslide Ring,632794,2,1,https://ddowiki.com/page/Category:Finger_items
+Improved Earthen Guard,650636,/page/Item:Legendary_The_Earth_and_the_Sky,Improved Earthen Guard,Bool,31,Ring,Finger items,Legendary The Earth and the Sky,633073,2,1,https://ddowiki.com/page/Category:Finger_items
+Regeneration,650636,/page/Item:Ring_of_Troll%27s_Regeneration,Regeneration,Bool,5,Ring,Finger items,Ring of Troll's Regeneration,634270,0,1,https://ddowiki.com/page/Category:Finger_items
+Undead Guard,650636,/page/Item:Signet_of_the_Silver_Flame,Undead Guard,Bool,7,Ring,Finger items,Signet of the Silver Flame,634763,0,1,https://ddowiki.com/page/Category:Finger_items
+Improved Earthen Guard,650636,/page/Item:Ward_Token,Improved Earthen Guard,Bool,26,Ring,Finger items,Ward Token,635772,0,1,https://ddowiki.com/page/Category:Finger_items
+Greater Disease Guard,206372,/page/Item:Epic_Linen_Wraps,Greater Disease Guard,Bool,25,Gloves,Hand items,Epic Linen Wraps,630207,1,1,https://ddowiki.com/page/Category:Hand_items
+Regeneration,206372,/page/Item:Gloves_of_Tranquility,Regeneration,Bool,5,Gloves,Hand items,Gloves of Tranquility,631144,1,1,https://ddowiki.com/page/Category:Hand_items
+Acid Guard,206372,/page/Item:Guardian%27s_Gauntlets_(level_26),Acid Guard VIII,Bool,26,Gloves,Hand items,Guardian's Gauntlets (level 26),649931,1,1,https://ddowiki.com/page/Category:Hand_items
+Legendary Lightningstorm Guard,206372,/page/Item:Legendary_Charged_Gauntlets,Legendary Lightningstorm Guard,Bool,30,Gloves,Hand items,Legendary Charged Gauntlets,720064,4,1,https://ddowiki.com/page/Category:Hand_items
+Demonic Might,206372,/page/Item:Nether_Grasps_(level_23),Demonic Might,Bool,23,Gloves,Hand items,Nether Grasps (level 23),649253,4,1,https://ddowiki.com/page/Category:Hand_items
+Demonic Might,206372,/page/Item:Nether_Grasps_(level_24),Demonic Might,Bool,24,Gloves,Hand items,Nether Grasps (level 24),649313,4,1,https://ddowiki.com/page/Category:Hand_items
+Demonic Might,206372,/page/Item:Nether_Grasps_(level_25),Demonic Might,Bool,25,Gloves,Hand items,Nether Grasps (level 25),649311,4,1,https://ddowiki.com/page/Category:Hand_items
+Legendary Lightningstorm Guard,206372,/page/Item:Perfected_Charged_Gauntlets,Legendary Lightningstorm Guard,Bool,30,Gloves,Hand items,Perfected Charged Gauntlets,633916,4,1,https://ddowiki.com/page/Category:Hand_items
+Bone Paws,206374,/page/Item:Aspect_of_the_Wild_Hunt,Bone Paws,Bool,29,Helm,Head items,Aspect of the Wild Hunt,628332,0,1,https://ddowiki.com/page/Category:Head_items
+Fire Shield (Cold),206374,/page/Item:Crown_of_Snow,Fire Shield (Cold),Bool,5,Helm,Head items,Crown of Snow,691043,0,1,https://ddowiki.com/page/Category:Head_items
+Fire Shield (Cold),206374,/page/Item:Legendary_Crown_of_Snow,Fire Shield (Cold),Bool,29,Helm,Head items,Legendary Crown of Snow,689546,0,1,https://ddowiki.com/page/Category:Head_items
+Legendary Brilliance Guard,206374,/page/Item:Legendary_Shining_Crest_of_St._Markus,Legendary Brilliance Guard,Bool,30,Helm,Head items,Legendary Shining Crest of St. Markus,632852,3,1,https://ddowiki.com/page/Category:Head_items
+Thorn Guard,206376,/page/Item:Icon_of_Mielikki,Thorn Guard,Bool,5,Necklace,Neck items,Icon of Mielikki,685236,1,1,https://ddowiki.com/page/Category:Neck_items
+Greater Boon of Undeath,206376,/page/Item:Legendary_Winter_Court_Necklace,Greater Boon of Undeath,Bool,29,Necklace,Neck items,Legendary Winter Court Necklace,633190,0,1,https://ddowiki.com/page/Category:Neck_items
+Undead Guard,353097,/page/Item:Kaelth%27s_Touch,Undead Guard,Bool,9,Trinket,Trinket items,Kaelth's Touch,631634,0,1,https://ddowiki.com/page/Category:Trinket_items
+Legendary Disease Guard,353097,/page/Item:Legendary_Long-Lost_Charm,Legendary Disease Guard,Bool,31,Trinket,Trinket items,Legendary Long-Lost Charm,690568,2,1,https://ddowiki.com/page/Category:Trinket_items
+Undead Guard,206367,/page/Item:Ann_Velsing%27s_Belt,Undead Guard,Bool,18,Belt,Waist items,Ann Velsing's Belt,628269,1,1,https://ddowiki.com/page/Category:Waist_items
+Greater Regeneration,206367,/page/Item:Epic_Belt_of_Thoughtful_Rememberance,Greater Regeneration,Bool,27,Belt,Waist items,Epic Belt of Thoughtful Rememberance,684803,6,1,https://ddowiki.com/page/Category:Waist_items
+Greater Boon of Undeath,206367,/page/Item:Legendary_Festering_Mummy_Wrappings,Greater Boon of Undeath,Bool,28,Belt,Waist items,Legendary Festering Mummy Wrappings,632237,3,1,https://ddowiki.com/page/Category:Waist_items
+Bone Paws,206369,/page/Item:Bracelets_of_Flourishing_Fauna,Bone Paws,Bool,13,Bracers,Wrist items,Bracelets of Flourishing Fauna,685045,0,1,https://ddowiki.com/page/Category:Wrist_items
+Demonic Curse,206369,/page/Item:Bracers_of_the_Demon%27s_Consort,Demonic Curse,Bool,11,Bracers,Wrist items,Bracers of the Demon's Consort,628732,0,1,https://ddowiki.com/page/Category:Wrist_items
+Demonic Drain (1% chance),206369,/page/Item:Bracers_of_the_Demon%27s_Consort,Hidden effect: Demonic Drain (1% chance),Bool,11,Bracers,Wrist items,Bracers of the Demon's Consort,628732,2,1,https://ddowiki.com/page/Category:Wrist_items
+Demonic Retribution,206369,/page/Item:Bracers_of_the_Demon%27s_Consort,Demonic Retribution,Bool,11,Bracers,Wrist items,Bracers of the Demon's Consort,628732,1,1,https://ddowiki.com/page/Category:Wrist_items
+Fire Shield (Cold),206369,/page/Item:Bracers_of_the_Glacier,Fire Shield (Cold),Bool,13,Bracers,Wrist items,Bracers of the Glacier,628736,2,1,https://ddowiki.com/page/Category:Wrist_items
+Sinister Chill,206369,/page/Item:Cuffs_of_the_Forbidden,Sinister Chill,Bool,13,Bracers,Wrist items,Cuffs of the Forbidden,685112,2,1,https://ddowiki.com/page/Category:Wrist_items
+Demonic Curse,206369,/page/Item:Epic_Bracers_of_the_Demon%27s_Consort,Demonic Curse,Bool,20,Bracers,Wrist items,Epic Bracers of the Demon's Consort,629864,0,1,https://ddowiki.com/page/Category:Wrist_items
+Demonic Drain (1% chance),206369,/page/Item:Epic_Bracers_of_the_Demon%27s_Consort,Hidden effect: Demonic Drain (1% chance),Bool,20,Bracers,Wrist items,Epic Bracers of the Demon's Consort,629864,2,1,https://ddowiki.com/page/Category:Wrist_items
+Demonic Retribution,206369,/page/Item:Epic_Bracers_of_the_Demon%27s_Consort,Demonic Retribution,Bool,20,Bracers,Wrist items,Epic Bracers of the Demon's Consort,629864,1,1,https://ddowiki.com/page/Category:Wrist_items
+Bone Paws,206369,/page/Item:Legendary_Bracelets_of_Flourishing_Fauna,Bone Paws,Bool,33,Bracers,Wrist items,Legendary Bracelets of Flourishing Fauna,685278,0,1,https://ddowiki.com/page/Category:Wrist_items
+Demonic Drain (1% chance),206369,/page/Item:Legendary_Bracers_of_the_Demon%27s_Consort,Hidden effect: Demonic Drain (1% chance),Bool,30,Bracers,Wrist items,Legendary Bracers of the Demon's Consort,631875,2,1,https://ddowiki.com/page/Category:Wrist_items
+Fire Shield (Cold),206369,/page/Item:Legendary_Bracers_of_the_Glacier,Fire Shield (Cold),Bool,29,Bracers,Wrist items,Legendary Bracers of the Glacier,631877,2,1,https://ddowiki.com/page/Category:Wrist_items
+Sinister Chill,206369,/page/Item:Legendary_Cuffs_of_the_Forbidden,Sinister Chill,Bool,33,Bracers,Wrist items,Legendary Cuffs of the Forbidden,685301,2,1,https://ddowiki.com/page/Category:Wrist_items
+Demonic Drain (1% chance),206369,/page/Item:Perfected_Bracers_of_the_Demon%27s_Consort,Hidden effect: Demonic Drain (1% chance),Bool,30,Bracers,Wrist items,Perfected Bracers of the Demon's Consort,633915,2,1,https://ddowiki.com/page/Category:Wrist_items
+Undead Guard,206369,/page/Item:Righteous_Bracers,Undead Guard,Bool,7,Bracers,Wrist items,Righteous Bracers,634224,0,1,https://ddowiki.com/page/Category:Wrist_items
+Air Guard,206369,/page/Item:Ventilated_Armbands,Air Guard,Bool,25,Bracers,Wrist items,Ventilated Armbands,635707,0,1,https://ddowiki.com/page/Category:Wrist_items
+Air Guard,206369,/page/Item:Ventilated_Bracers,Air Guard,Bool,13,Bracers,Wrist items,Ventilated Bracers,635708,2,1,https://ddowiki.com/page/Category:Wrist_items
