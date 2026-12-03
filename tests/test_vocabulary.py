@@ -282,8 +282,16 @@ def test_cooccurring_pairs_never_share_a_canonical():
 
 
 def test_detector_finds_cooccurring_pairs_and_is_deterministic():
-    det1 = V.detect_cooccurring_distinct()
-    det2 = V.detect_cooccurring_distinct()
+    # Fixed weapon receipts now own part of the evidence (including Freezing Ice).
+    from src.harvest_affixes import _fixed_item_effects
+    weapon_grants = _fixed_item_effects("fixed_weapon_effect_labels.csv")
+    items = V._load(V.ITEMS_PATH)
+    for item in items:
+        key = item["url"], item["ml"], item["type"], item["name"], item["slot"]
+        for _, grant in weapon_grants.get(key, ()):
+            item["affixes"].append(grant)
+    det1 = V.detect_cooccurring_distinct(items)
+    det2 = V.detect_cooccurring_distinct(items)
     assert det1 == det2, "detector must be deterministic"
     keys = {frozenset(e["pair"]) for e in det1}
     for a, b in _COOCCUR_DISTINCT:
@@ -292,7 +300,6 @@ def test_detector_finds_cooccurring_pairs_and_is_deterministic():
     for e in det1:
         assert e["reason"].startswith("co-occurs on ")
     # every detected pair actually co-occurs on the named item (evidence is real)
-    items = V._load(V.ITEMS_PATH)
     by_item = {it.get("name"): {a["name"] for a in it.get("affixes") or []
                                 if isinstance(a, dict) and isinstance(a.get("name"), str)}
                for it in items}

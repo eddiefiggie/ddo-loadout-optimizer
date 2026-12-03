@@ -3183,11 +3183,6 @@
                 "name": "Elf Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Proficiency: Khopesh",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 12,
@@ -3211,11 +3206,6 @@
                 "name": "Elf Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Proficiency: Khopesh",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 13,
@@ -3237,11 +3227,6 @@
             },
             {
                 "name": "Elf Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Proficiency: Khopesh",
                 "type": "Bool",
                 "value": 1
             }
@@ -3270,11 +3255,6 @@
                 "name": "Greater Elf Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Proficiency: Khopesh",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -3300,11 +3280,6 @@
                 "name": "Greater Elf Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Proficiency: Khopesh",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -3328,11 +3303,6 @@
             },
             {
                 "name": "Greater Elf Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Proficiency: Khopesh",
                 "type": "Bool",
                 "value": 1
             }
@@ -7685,11 +7655,6 @@
                 "value": 1
             },
             {
-                "name": "Legendary Slicing Winds",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Twining Hemlock",
                 "type": "Bool",
                 "value": 1
@@ -11903,11 +11868,6 @@
                 "value": 1
             },
             {
-                "name": "Disruption",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Armor-Piercing",
                 "type": "Enhancement",
                 "value": "11"
@@ -15374,11 +15334,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Life Stealing",
@@ -19568,11 +19523,6 @@
                 "value": 1
             },
             {
-                "name": "Roaring",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Slicing Winds",
                 "type": "Bool",
                 "value": 1
@@ -23043,11 +22993,6 @@
                 "name": "Hemorrhaging",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Utter Disintegration",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -24805,11 +24750,6 @@
                 "value": "+7"
             },
             {
-                "name": "Supreme Good",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Radiance (enchantment)",
                 "type": "Bool",
                 "value": 1
@@ -25985,11 +25925,6 @@
                 "value": 1
             },
             {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Chaos Absorption",
                 "type": "Enhancement",
                 "value": "15"
@@ -26353,11 +26288,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+6"
-            },
-            {
-                "name": "Conflagrating",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 23,
@@ -26375,11 +26305,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+6"
-            },
-            {
-                "name": "Conflagrating",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 24,
@@ -26397,11 +26322,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+7"
-            },
-            {
-                "name": "Conflagrating",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -27235,11 +27155,6 @@
             },
             {
                 "name": "Shocking Touch",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Unraveling Enchantments",
                 "type": "Bool",
                 "value": 1
             }
@@ -28174,11 +28089,6 @@
             },
             {
                 "name": "Limb Chopper",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Cursespewing",
                 "type": "Bool",
                 "value": 1
             },
@@ -31263,11 +31173,6 @@
                 "value": 1
             },
             {
-                "name": "Overwhelming Shockwave",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Ghost Touch",
                 "type": "Bool",
                 "value": 1
@@ -32180,11 +32085,6 @@
             },
             {
                 "name": "Cursed Maelstrom",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Accursed Flame",
                 "type": "Bool",
                 "value": 1
             }
@@ -33702,11 +33602,6 @@
                 "name": "Positive Spell Power",
                 "type": "Equipment",
                 "value": "36"
-            },
-            {
-                "name": "Unraveling Enchantments",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 5,
@@ -35551,11 +35446,6 @@
                 "value": "+2"
             },
             {
-                "name": "Slowburst",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Entangling Yarn",
                 "type": "Bool",
                 "value": 1
@@ -35592,11 +35482,6 @@
             },
             {
                 "name": "Animal Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Vampirism",
                 "type": "Bool",
                 "value": 1
             }
@@ -36205,11 +36090,6 @@
             },
             {
                 "name": "Chilling",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Minor Freezing Ice",
                 "type": "Bool",
                 "value": 1
             }
@@ -37691,11 +37571,6 @@
                 "name": "Corrosive Salt",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -38086,11 +37961,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Dampened",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
@@ -39373,11 +39243,6 @@
             },
             {
                 "name": "Negative Energy Spike",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Lesser Vampirism",
                 "type": "Bool",
                 "value": 1
             },
@@ -41928,11 +41793,6 @@
                 "value": 1
             },
             {
-                "name": "Legendary Slay Living",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Identity Crisis",
                 "type": "Bool",
                 "value": 1
@@ -42529,11 +42389,6 @@
                 "value": "+5"
             },
             {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Life Stealing",
                 "type": "Bool",
                 "value": 1
@@ -42901,11 +42756,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+3"
-            },
-            {
-                "name": "Pure Good",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -48846,11 +48696,6 @@
                 "value": "+7"
             },
             {
-                "name": "Greater Good",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Greater Evil Outsider Bane",
                 "type": "Bool",
                 "value": 1
@@ -52611,17 +52456,7 @@
                 "value": "+5"
             },
             {
-                "name": "Greater Stone Prison",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Rock Shattering",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Unwieldy",
                 "type": "Bool",
                 "value": 1
             }
@@ -55262,16 +55097,6 @@
                 "value": "+5"
             },
             {
-                "name": "Greater Good",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Absolute Law",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Evil Outsider Bane",
                 "type": "Bool",
                 "value": 1
@@ -55855,11 +55680,6 @@
                 "value": "+15"
             },
             {
-                "name": "Legendary Virulent Poison",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Keen",
                 "type": "Bool",
                 "value": 1
@@ -55889,11 +55709,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Legendary Virulent Poison",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Keen",
@@ -65150,11 +64965,6 @@
                 "value": "+6"
             },
             {
-                "name": "Greater Disruption Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Heal",
                 "type": "Competence",
                 "value": "17"
@@ -68512,11 +68322,6 @@
                 "value": 1
             },
             {
-                "name": "Epic Telekinetic",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Greater Flaming Blast",
                 "type": "Bool",
                 "value": 1
@@ -69507,11 +69312,6 @@
                 "name": "Solar",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Greater Bleeding",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -69578,11 +69378,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+12"
-            },
-            {
-                "name": "Improved Banishing",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Bloodletter",
@@ -70944,11 +70739,6 @@
                 "name": "Greater Human Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Greater Maiming",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -70972,11 +70762,6 @@
             },
             {
                 "name": "Greater Human Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Greater Maiming",
                 "type": "Bool",
                 "value": 1
             }
@@ -73313,11 +73098,6 @@
                 "value": 1
             },
             {
-                "name": "Demonic Might",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Feeding",
                 "type": "Bool",
                 "value": 1
@@ -73658,11 +73438,6 @@
             },
             {
                 "name": "Greater Human Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Greater Bleeding",
                 "type": "Bool",
                 "value": 1
             },
@@ -77174,11 +76949,6 @@
                 "name": "Light Bringer",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Greater Sunburst",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 24,
@@ -77209,11 +76979,6 @@
             },
             {
                 "name": "Light Bringer",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Greater Sunburst",
                 "type": "Bool",
                 "value": 1
             }
@@ -79904,11 +79669,6 @@
                 "name": "Cloudburst",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Pure Good",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 16,
@@ -81686,11 +81446,6 @@
             },
             {
                 "name": "Cursed Maelstrom",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Accursed Flame",
                 "type": "Bool",
                 "value": 1
             }
@@ -86483,11 +86238,6 @@
                 "value": "+2"
             },
             {
-                "name": "Disruption",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Bludgeoning",
                 "type": "Bool",
                 "value": 1
@@ -86521,11 +86271,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+3"
-            },
-            {
-                "name": "Disruption",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Bludgeoning",
@@ -87189,11 +86934,6 @@
                 "value": "+5"
             },
             {
-                "name": "Greater Good",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Positive Spell Power",
                 "type": "Equipment",
                 "value": "90"
@@ -87225,11 +86965,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+6"
-            },
-            {
-                "name": "Greater Good",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Positive Spell Power",
@@ -87265,11 +87000,6 @@
                 "value": "+7"
             },
             {
-                "name": "Supreme Good",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Positive Spell Power",
                 "type": "Equipment",
                 "value": "114"
@@ -87301,11 +87031,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+7"
-            },
-            {
-                "name": "Supreme Good",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Positive Spell Power",
@@ -90118,11 +89843,6 @@
                 "name": "Screaming",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Roaring",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -90146,11 +89866,6 @@
             },
             {
                 "name": "Screaming",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Roaring",
                 "type": "Bool",
                 "value": 1
             }
@@ -98555,11 +98270,6 @@
                 "name": "Screaming",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Roaring",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -98827,16 +98537,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+4"
-            },
-            {
-                "name": "Disruption",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Greater Disruption Guard",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Heal",
@@ -99515,11 +99215,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Sovereign Nightmares",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Acid Vulnerability",
@@ -100888,11 +100583,6 @@
                 "name": "Keen",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -102203,11 +101893,6 @@
                 "value": "+15"
             },
             {
-                "name": "Legendary Freezing Ice",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Chilling",
                 "type": "Bool",
                 "value": 1
@@ -103322,11 +103007,6 @@
                 "name": "Slicing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Freezing Ice",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 21,
@@ -103348,11 +103028,6 @@
             },
             {
                 "name": "Bitter Frostbite",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Legendary Freezing Ice",
                 "type": "Bool",
                 "value": 1
             },
@@ -103874,11 +103549,6 @@
             },
             {
                 "name": "Legendary Paralysis",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Legendary Slay Living",
                 "type": "Bool",
                 "value": 1
             },
@@ -104915,11 +104585,6 @@
                 "value": "+5"
             },
             {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Life Stealing",
                 "type": "Bool",
                 "value": 1
@@ -105086,17 +104751,7 @@
                 "value": "+3"
             },
             {
-                "name": "Blinding Embers",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fiery",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Fire Vulnerability",
                 "type": "Bool",
                 "value": 1
             },
@@ -105126,17 +104781,7 @@
                 "value": "+3"
             },
             {
-                "name": "Blinding Embers",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fiery",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Fire Vulnerability",
                 "type": "Bool",
                 "value": 1
             },
@@ -105398,11 +105043,6 @@
             },
             {
                 "name": "Unbalancing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Unwieldy",
                 "type": "Bool",
                 "value": 1
             }
@@ -106309,11 +105949,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Impellent",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 18,
@@ -106332,16 +105967,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+6"
-            },
-            {
-                "name": "Greater Stone Prison",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Impellent",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 23,
@@ -106360,16 +105985,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+7"
-            },
-            {
-                "name": "Greater Stone Prison",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Impellent",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 24,
@@ -106388,11 +106003,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+7"
-            },
-            {
-                "name": "Greater Stone Prison",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Cosmic",
@@ -106480,11 +106090,6 @@
                 "value": 1
             },
             {
-                "name": "Lesser Vampirism",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Constitution Poison, Lesser",
                 "type": "Bool",
                 "value": 1
@@ -106514,11 +106119,6 @@
             },
             {
                 "name": "Bleed",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Lesser Vampirism",
                 "type": "Bool",
                 "value": 1
             },
@@ -106556,11 +106156,6 @@
                 "value": 1
             },
             {
-                "name": "Lesser Vampirism",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Constitution Poison, Greater",
                 "type": "Bool",
                 "value": 1
@@ -106590,11 +106185,6 @@
             },
             {
                 "name": "Hemorrhaging",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Lesser Vampirism",
                 "type": "Bool",
                 "value": 1
             },
@@ -109196,11 +108786,6 @@
             },
             {
                 "name": "Electrifying",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Maiming",
                 "type": "Bool",
                 "value": 1
             }
@@ -115164,11 +114749,6 @@
                 "value": 1
             },
             {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Armor-Piercing",
                 "type": "Enhancement",
                 "value": "21"
@@ -115668,11 +115248,6 @@
             },
             {
                 "name": "Limb Chopper",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Maiming",
                 "type": "Bool",
                 "value": 1
             },
@@ -116591,11 +116166,6 @@
                 "value": "+15"
             },
             {
-                "name": "Sovereign Lightning Strike",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Shocking Blast",
                 "type": "Bool",
                 "value": 1
@@ -116643,11 +116213,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Sovereign Lightning Strike",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Shocking Blast",
@@ -122013,11 +121578,6 @@
                 "value": 1
             },
             {
-                "name": "Utter Disintegration",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Legendary Chimera's Ferocity",
                 "type": "Bool",
                 "value": 1
@@ -124968,11 +124528,6 @@
                 "value": "+15"
             },
             {
-                "name": "Overwhelming Shockwave",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Reverberating",
                 "type": "Bool",
                 "value": 1
@@ -125033,11 +124588,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Legendary Slowburst",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Legendary Entangling Yarn",
@@ -125952,11 +125502,6 @@
             },
             {
                 "name": "Corrosive Salt",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Maiming",
                 "type": "Bool",
                 "value": 1
             }
@@ -129622,11 +129167,6 @@
                 "value": 1
             },
             {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Human Bane",
                 "type": "Bool",
                 "value": 1
@@ -131692,11 +131232,6 @@
             },
             {
                 "name": "Axiomatic",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Maiming",
                 "type": "Bool",
                 "value": 1
             }
@@ -133963,11 +133498,6 @@
             },
             {
                 "name": "Evil Outsider Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Sovereign Banishing",
                 "type": "Bool",
                 "value": 1
             },
@@ -139641,11 +139171,6 @@
             },
             {
                 "name": "Screeching",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Maiming",
                 "type": "Bool",
                 "value": 1
             }
@@ -145551,11 +145076,6 @@
                 "value": "+15"
             },
             {
-                "name": "Greater Disruption Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Heal",
                 "type": "Competence",
                 "value": "21"
@@ -146838,11 +146358,6 @@
                 "value": "16"
             },
             {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Incite",
                 "type": "Enhancement",
                 "value": "129"
@@ -147409,11 +146924,6 @@
             },
             {
                 "name": "Limb Chopper",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Maiming",
                 "type": "Bool",
                 "value": 1
             },
@@ -148436,11 +147946,6 @@
                 "value": 1
             },
             {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Human Bane",
                 "type": "Bool",
                 "value": 1
@@ -148631,17 +148136,7 @@
                 "value": "+15"
             },
             {
-                "name": "Legendary Blinding Embers",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fiery",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Fire Vulnerability",
                 "type": "Bool",
                 "value": 1
             },
@@ -148671,17 +148166,7 @@
                 "value": "+15"
             },
             {
-                "name": "Legendary Blinding Embers",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fiery",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Fire Vulnerability",
                 "type": "Bool",
                 "value": 1
             },
@@ -149967,11 +149452,6 @@
             },
             {
                 "name": "Shocking Blast",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Maiming",
                 "type": "Bool",
                 "value": 1
             },
@@ -153095,11 +152575,6 @@
                 "name": "Unbalancing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Unwieldy",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -153723,11 +153198,6 @@
                 "name": "Legendary Demon Fever",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -153759,11 +153229,6 @@
                 "name": "Legendary Demon Fever",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Maiming",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -153785,11 +153250,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Overwhelming Shockwave",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Reverberating",
@@ -153824,11 +153284,6 @@
             },
             {
                 "name": "Path of the Guarding Stone",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Maiming",
                 "type": "Bool",
                 "value": 1
             }
@@ -155332,11 +154787,6 @@
                 "name": "Freezing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Antimagic Spike",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -156701,19 +156151,9 @@
                 "value": 1
             },
             {
-                "name": "Utter Disintegration",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fortitude Save",
                 "type": "Resistance",
                 "value": "12"
-            },
-            {
-                "name": "Legendary Virulent Poison",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Returning",
@@ -158999,11 +158439,6 @@
             },
             {
                 "name": "Limb Chopper",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Maiming",
                 "type": "Bool",
                 "value": 1
             },
@@ -163407,11 +162842,6 @@
                 "value": "+15"
             },
             {
-                "name": "Overwhelming Shockwave",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Reverberating",
                 "type": "Bool",
                 "value": 1
@@ -163444,11 +162874,6 @@
             },
             {
                 "name": "Frostbite",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Legendary Slowburst",
                 "type": "Bool",
                 "value": 1
             }
@@ -169797,17 +169222,7 @@
                 "value": "+15"
             },
             {
-                "name": "Greater Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Keen",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Greater Maiming",
                 "type": "Bool",
                 "value": 1
             },
@@ -171111,11 +170526,6 @@
             },
             {
                 "name": "Tidal",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Cold Vulnerability",
                 "type": "Bool",
                 "value": 1
             }
@@ -175068,11 +174478,6 @@
             },
             {
                 "name": "Freezing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Legendary Freezing Ice",
                 "type": "Bool",
                 "value": 1
             },
@@ -179150,11 +178555,6 @@
                 "value": "+15"
             },
             {
-                "name": "Overwhelming Shockwave",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Reverberating",
                 "type": "Bool",
                 "value": 1
@@ -179313,11 +178713,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Overwhelming Shockwave",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Reverberating",
@@ -180325,11 +179720,6 @@
                 "name": "Anarchic",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Slay Living",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -181044,11 +180434,6 @@
             },
             {
                 "name": "Freezing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Sovereign Banishing",
                 "type": "Bool",
                 "value": 1
             },
@@ -187215,11 +186600,6 @@
                 "name": "Unbalancing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Unwieldy",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -191857,11 +191237,6 @@
             },
             {
                 "name": "Freezing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Antimagic Spike",
                 "type": "Bool",
                 "value": 1
             }
@@ -196684,11 +196059,6 @@
                 "name": "Coruscating",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Improved Disruption",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -199188,11 +198558,6 @@
                 "name": "Keen",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -199517,11 +198882,6 @@
             },
             {
                 "name": "Life Stealing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Nightmares",
                 "type": "Bool",
                 "value": 1
             },
@@ -201942,11 +201302,6 @@
                 "name": "Parrying",
                 "type": "Insight",
                 "value": "8"
-            },
-            {
-                "name": "Absolute Law",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Keen",
@@ -207060,11 +206415,6 @@
                 "value": 1
             },
             {
-                "name": "Telekinetic",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Flaming Blast",
                 "type": "Bool",
                 "value": 1
@@ -207163,11 +206513,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Life Stealing",
@@ -207664,11 +207009,6 @@
                 "name": "Light Bringer",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Greater Sunburst",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 24,
@@ -207699,11 +207039,6 @@
             },
             {
                 "name": "Light Bringer",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Greater Sunburst",
                 "type": "Bool",
                 "value": 1
             }
@@ -207738,11 +207073,6 @@
                 "name": "Light Bringer",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Greater Sunburst",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 32,
@@ -207775,11 +207105,6 @@
                 "name": "Light Bringer",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Greater Sunburst",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 36,
@@ -207802,11 +207127,6 @@
                 "name": "Lesser Undead Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Incandescence",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 4,
@@ -207827,11 +207147,6 @@
             },
             {
                 "name": "Undead Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Incandescence",
                 "type": "Bool",
                 "value": 1
             }
@@ -209080,11 +208395,6 @@
                 "value": "3"
             },
             {
-                "name": "Deception",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Curse Vector",
                 "type": "Bool",
                 "value": 1
@@ -209116,11 +208426,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Cold Vulnerability",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Icy Blast",
@@ -209196,11 +208501,6 @@
             },
             {
                 "name": "Aligned",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Maiming",
                 "type": "Bool",
                 "value": 1
             },
@@ -210703,11 +210003,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Pure Good",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -213135,11 +212430,6 @@
                 "name": "Coruscating",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Disruption",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 15,
@@ -213337,11 +212627,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Overwhelming Shockwave",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Blunt Trauma",
@@ -214623,11 +213908,6 @@
             },
             {
                 "name": "True Law",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Pure Good",
                 "type": "Bool",
                 "value": 1
             }
@@ -217538,11 +216818,6 @@
                 "value": "+5"
             },
             {
-                "name": "Absolute Law",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Aligned",
                 "type": "Bool",
                 "value": 1
@@ -217571,11 +216846,6 @@
                 "value": "+5"
             },
             {
-                "name": "Absolute Law",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Aligned",
                 "type": "Bool",
                 "value": 1
@@ -217604,11 +216874,6 @@
                 "value": "+6"
             },
             {
-                "name": "Absolute Law",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Aligned",
                 "type": "Bool",
                 "value": 1
@@ -217637,11 +216902,6 @@
                 "value": "+6"
             },
             {
-                "name": "Absolute Law",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Aligned",
                 "type": "Bool",
                 "value": 1
@@ -217670,11 +216930,6 @@
                 "value": "+7"
             },
             {
-                "name": "Supreme Law",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Aligned",
                 "type": "Bool",
                 "value": 1
@@ -217703,11 +216958,6 @@
                 "value": "+7"
             },
             {
-                "name": "Supreme Law",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Aligned",
                 "type": "Bool",
                 "value": 1
@@ -217734,11 +216984,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+7"
-            },
-            {
-                "name": "Supreme Law",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Aligned",
@@ -217767,11 +217012,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+7"
-            },
-            {
-                "name": "Supreme Law",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Aligned",
@@ -219716,11 +218956,6 @@
             },
             {
                 "name": "Frostbite",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Slowburst",
                 "type": "Bool",
                 "value": 1
             }
@@ -226390,11 +225625,6 @@
                 "value": "8"
             },
             {
-                "name": "Sovereign Nightmares",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Force Spell Power",
                 "type": "Insight",
                 "value": "74"
@@ -227313,11 +226543,6 @@
                 "name": "Disintegrate",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -228024,16 +227249,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Everbright",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Impellent",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Blinding Flash clicky",
@@ -233671,11 +232886,6 @@
                 "value": "+7"
             },
             {
-                "name": "Supreme Good",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Cloudburst",
                 "type": "Bool",
                 "value": 1
@@ -236225,11 +235435,6 @@
                 "name": "Echoes of Angdrelve",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Legendary Slay Living",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -236259,11 +235464,6 @@
             },
             {
                 "name": "Feeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Vampirism",
                 "type": "Bool",
                 "value": 1
             }
@@ -236589,11 +235789,6 @@
             },
             {
                 "name": "Tidal",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Cold Vulnerability",
                 "type": "Bool",
                 "value": 1
             }
@@ -239022,11 +238217,6 @@
                 "name": "Nightshade Venom",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -240191,11 +239381,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Life Stealing",
@@ -243958,11 +243143,6 @@
                 "value": "+7"
             },
             {
-                "name": "Conflagrating",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fire Spell Power",
                 "type": "Equipment",
                 "value": "114"
@@ -247121,11 +246301,6 @@
                 "value": 1
             },
             {
-                "name": "Freezing Ice",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Dragon's Edge",
                 "type": "Enhancement",
                 "value": "3"
@@ -248130,11 +247305,6 @@
                 "value": 1
             },
             {
-                "name": "Nightmares",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acid Resistance",
                 "type": "Insight",
                 "value": "10"
@@ -248713,17 +247883,7 @@
                 "value": "+5"
             },
             {
-                "name": "Improved Banishing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Improved Smiting",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Disruption",
                 "type": "Bool",
                 "value": 1
             },
@@ -249324,11 +248484,6 @@
                 "name": "Cursed Maelstrom",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Accursed Flame",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -249528,11 +248683,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Legendary Electric Storm",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Cursed Maelstrom",
@@ -250985,11 +250135,6 @@
                 "value": 1
             },
             {
-                "name": "Overwhelming Shockwave",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Screeching",
                 "type": "Bool",
                 "value": 1
@@ -251439,11 +250584,6 @@
                 "name": "Chilling",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Minor Freezing Ice",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -251699,11 +250839,6 @@
                 "value": 1
             },
             {
-                "name": "Telekinetic",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Limb Chopper",
                 "type": "Bool",
                 "value": 1
@@ -251870,11 +251005,6 @@
             },
             {
                 "name": "Piercing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Maiming",
                 "type": "Bool",
                 "value": 1
             }
@@ -252828,11 +251958,6 @@
                 "value": 1
             },
             {
-                "name": "Telekinetic",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Limb Chopper",
                 "type": "Bool",
                 "value": 1
@@ -252866,11 +251991,6 @@
             },
             {
                 "name": "Piercing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Maiming",
                 "type": "Bool",
                 "value": 1
             }
@@ -255247,11 +254367,6 @@
             },
             {
                 "name": "Cursed Maelstrom",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Accursed Flame",
                 "type": "Bool",
                 "value": 1
             }
@@ -259384,11 +258499,6 @@
                 "value": "+7"
             },
             {
-                "name": "Supreme Good",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Crushing Wave",
                 "type": "Bool",
                 "value": 1
@@ -259959,11 +259069,6 @@
                 "value": 1
             },
             {
-                "name": "Legendary Slicing Winds",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Legendary Telekinetic",
                 "type": "Bool",
                 "value": 1
@@ -259994,11 +259099,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Acid Arrow",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 12,
@@ -260017,11 +259117,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Acid Arrow",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 12,
@@ -260040,11 +259135,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Acid Arrow",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 12,
@@ -260063,11 +259153,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Acid Arrow",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 12,
@@ -260086,11 +259171,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Acid Arrow",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 13,
@@ -260109,11 +259189,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Acid Arrow",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 13,
@@ -260132,11 +259207,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Improved Acid Arrow",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -260158,11 +259228,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Improved Acid Arrow",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -260184,11 +259249,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+6"
-            },
-            {
-                "name": "Greater Acid Arrow",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -260209,11 +259269,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+6"
-            },
-            {
-                "name": "Greater Acid Arrow",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -260234,11 +259289,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+7"
-            },
-            {
-                "name": "Superior Acid Arrow",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -260259,11 +259309,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+7"
-            },
-            {
-                "name": "Superior Acid Arrow",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -260284,11 +259329,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+7"
-            },
-            {
-                "name": "Sovereign Acid Arrow",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -260310,11 +259350,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+7"
-            },
-            {
-                "name": "Sovereign Acid Arrow",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -261247,11 +260282,6 @@
             },
             {
                 "name": "Deception",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Deception",
                 "type": "Sneak Attack",
                 "value": "3"
             },
@@ -262129,11 +261159,6 @@
             },
             {
                 "name": "True Law",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Pure Good",
                 "type": "Bool",
                 "value": 1
             }
@@ -263632,11 +262657,6 @@
                 "name": "Demon Fever",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -263665,11 +262685,6 @@
             },
             {
                 "name": "Demon Fever",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Vampirism",
                 "type": "Bool",
                 "value": 1
             }
@@ -263730,11 +262745,6 @@
             },
             {
                 "name": "Path of the Guarding Stone",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Vampirism",
                 "type": "Bool",
                 "value": 1
             }
@@ -264867,11 +263877,6 @@
                 "value": 1
             },
             {
-                "name": "Cold Vulnerability",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Conjure Ice Arrow clicky",
                 "type": "Bool",
                 "value": 1
@@ -264905,11 +263910,6 @@
             },
             {
                 "name": "Chilling",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Cold Vulnerability",
                 "type": "Bool",
                 "value": 1
             },
@@ -266235,11 +265235,6 @@
             },
             {
                 "name": "Anarchic",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Slay Living",
                 "type": "Bool",
                 "value": 1
             }
@@ -268667,11 +267662,6 @@
                 "name": "Light Bringer",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Greater Sunburst",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 32,
@@ -268704,11 +267694,6 @@
                 "name": "Light Bringer",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Greater Sunburst",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 36,
@@ -268731,11 +267716,6 @@
                 "name": "Lesser Undead Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Incandescence",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 4,
@@ -268756,11 +267736,6 @@
             },
             {
                 "name": "Undead Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Incandescence",
                 "type": "Bool",
                 "value": 1
             }

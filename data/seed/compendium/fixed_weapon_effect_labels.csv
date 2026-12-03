@@ -95,3 +95,188 @@ Improved Cursespewing,671061,/page/Item:Watcher%27s_Blade,Improved Cursespewing,
 Slay Living,671062,/page/Item:Wave_of_Sorrow,Slay Living,Bool,15,Weapon,Great Swords,Wave of Sorrow,635785,3,1
 Telekinetic,671062,/page/Item:Wave_of_Wailing,Telekinetic 45,Bool,11,Weapon,Great Swords,Wave of Wailing,699183,4,1
 Telekinetic,671062,/page/Item:Whirlwind,Telekinetic,Bool,10,Weapon,Great Swords,Whirlwind,635794,1,1
+Conflagrating,670917,/page/Item:Charoush%27s_Inferno_(level_23),Conflagrating,Bool,23,Weapon,Bastard Swords,Charoush's Inferno (level 23),648941,1,1
+Conflagrating,670917,/page/Item:Charoush%27s_Inferno_(level_24),Conflagrating,Bool,24,Weapon,Bastard Swords,Charoush's Inferno (level 24),648952,1,1
+Conflagrating,670917,/page/Item:Charoush%27s_Inferno_(level_25),Conflagrating,Bool,25,Weapon,Bastard Swords,Charoush's Inferno (level 25),648971,1,1
+Unraveling Enchantments,670917,/page/Item:Chipped_Bastard_Sword,Unraveling Enchantments,Bool,5,Weapon,Bastard Swords,Chipped Bastard Sword,628974,2,1
+Greater Bleeding,670917,/page/Item:Epic_Spinal_Tap,Greater Bleeding,Bool,26,Weapon,Bastard Swords,Epic Spinal Tap,700640,2,1
+Legendary Slay Living,670917,"/page/Item:Ignition,_the_Fear_and_Flame",Legendary Slay Living,Bool,32,Weapon,Bastard Swords,"Ignition, the Fear and Flame",631521,3,1
+Utter Disintegration,670917,/page/Item:Legendary_Chimera%27s_Fang,Utter Disintegration,Bool,30,Weapon,Bastard Swords,Legendary Chimera's Fang,640319,3,1
+Slay Living,670917,/page/Item:Legendary_Wave_of_Despair,Slay Living,Bool,28,Weapon,Bastard Swords,Legendary Wave of Despair,633175,3,1
+Nightmares,670917,"/page/Item:Nightmare,_the_Fallen_Moon",Nightmares,Bool,23,Weapon,Bastard Swords,"Nightmare, the Fallen Moon",633732,4,1
+Pure Good,670917,/page/Item:Prysuul%27s_Bane,Pure Good,Bool,10,Weapon,Bastard Swords,Prysuul's Bane,634065,1,1
+Legendary Slay Living,670917,/page/Item:Soul%27s_Sorrow,Legendary Slay Living,Bool,28,Weapon,Bastard Swords,Soul's Sorrow,634906,3,1
+Accursed Flame,670917,/page/Item:The_Shattered_Hilt_of_Constellation,Accursed Flame,Bool,29,Weapon,Bastard Swords,The Shattered Hilt of Constellation,681148,2,1
+Slay Living,670917,/page/Item:Wave_of_Despair,Slay Living,Bool,15,Weapon,Bastard Swords,Wave of Despair,635784,3,1
+Pure Good,670930,/page/Item:Devout_Handwraps,Pure Good,Bool,8,Weapon,Handwraps,Devout Handwraps,672339,1,1
+Greater Sunburst,670930,/page/Item:Epic_Wraps_of_Endless_Light_(level_24),Greater Sunburst,Bool,24,Weapon,Handwraps,Epic Wraps of Endless Light (level 24),722813,4,1
+Greater Sunburst,670930,/page/Item:Epic_Wraps_of_Endless_Light_(level_28),Greater Sunburst,Bool,28,Weapon,Handwraps,Epic Wraps of Endless Light (level 28),722811,4,1
+Accursed Flame,670930,/page/Item:Fetters_of_the_Forgewraith,Accursed Flame,Bool,29,Weapon,Handwraps,Fetters of the Forgewraith,672355,2,1
+Sovereign Nightmares,670930,/page/Item:Handwraps_of_the_Hound,Sovereign Nightmares,Bool,29,Weapon,Handwraps,Handwraps of the Hound,672361,1,1
+Lesser Vampirism,670930,/page/Item:Ivy_Wraps_(level_15),Lesser Vampirism,Bool,15,Weapon,Handwraps,Ivy Wraps (level 15),672364,3,1
+Lesser Vampirism,670930,/page/Item:Ivy_Wraps_(level_16),Lesser Vampirism,Bool,16,Weapon,Handwraps,Ivy Wraps (level 16),672365,3,1
+Lesser Vampirism,670930,/page/Item:Ivy_Wraps_(level_17),Lesser Vampirism,Bool,17,Weapon,Handwraps,Ivy Wraps (level 17),672366,3,1
+Lesser Vampirism,670930,/page/Item:Ivy_Wraps_(level_22),Lesser Vampirism,Bool,22,Weapon,Handwraps,Ivy Wraps (level 22),672367,3,1
+Sovereign Banishing,670930,/page/Item:Legendary_Dwarven_Brawler%27s_Wraps,Sovereign Banishing,Bool,28,Weapon,Handwraps,Legendary Dwarven Brawler's Wraps,672377,3,1
+Legendary Freezing Ice,670930,/page/Item:Legendary_Tailara%27s_Wraps,Legendary Freezing Ice,Bool,34,Weapon,Handwraps,Legendary Tailara's Wraps,683276,3,1
+Freezing Ice,670930,/page/Item:Tailara%27s_Wraps,Freezing Ice,Bool,10,Weapon,Handwraps,Tailara's Wraps,683275,3,1
+Nightmares,670930,/page/Item:Thaarak_Wraps,Nightmares,Bool,18,Weapon,Handwraps,Thaarak Wraps,672417,4,1
+Legendary Electric Storm,670930,/page/Item:The_Claws_of_the_Balor,Legendary Electric Storm,Bool,32,Weapon,Handwraps,The Claws of the Balor,672418,1,1
+Greater Sunburst,670930,/page/Item:Wraps_of_Endless_Light_(level_32),Greater Sunburst,Bool,32,Weapon,Handwraps,Wraps of Endless Light (level 32),722810,4,1
+Greater Sunburst,670930,/page/Item:Wraps_of_Endless_Light_(level_36),Greater Sunburst,Bool,36,Weapon,Handwraps,Wraps of Endless Light (level 36),722740,4,1
+Incandescence,670930,/page/Item:Wraps_of_Endless_Light_(level_4),Incandescence,Bool,4,Weapon,Handwraps,Wraps of Endless Light (level 4),722802,2,1
+Incandescence,670930,/page/Item:Wraps_of_Endless_Light_(level_8),Incandescence,Bool,8,Weapon,Handwraps,Wraps of Endless Light (level 8),722803,2,1
+Disruption,671054,/page/Item:Beacon_of_Night,Disruption,Bool,14,Weapon,Heavy Maces,Beacon of Night,628505,2,1
+Slowburst,671054,/page/Item:Crochet_Crusher,Slowburst,Bool,4,Weapon,Heavy Maces,Crochet Crusher,629228,1,1
+Greater Good,671054,/page/Item:Forgotten_Light_(level_18),Greater Good,Bool,18,Weapon,Heavy Maces,Forgotten Light (level 18),649112,2,1
+Greater Good,671054,/page/Item:Forgotten_Light_(level_23),Greater Good,Bool,23,Weapon,Heavy Maces,Forgotten Light (level 23),649125,2,1
+Supreme Good,671054,/page/Item:Forgotten_Light_(level_24),Supreme Good,Bool,24,Weapon,Heavy Maces,Forgotten Light (level 24),649117,2,1
+Supreme Good,671054,/page/Item:Forgotten_Light_(level_25),Supreme Good,Bool,25,Weapon,Heavy Maces,Forgotten Light (level 25),649131,2,1
+Legendary Slowburst,671054,/page/Item:Legendary_Crochet_Crusher,Legendary Slowburst,Bool,32,Weapon,Heavy Maces,Legendary Crochet Crusher,669971,1,1
+Legendary Slowburst,671054,/page/Item:Legendary_Rope_and_Pulley,Legendary Slowburst,Bool,31,Weapon,Heavy Maces,Legendary Rope and Pulley,632796,3,1
+Disruption,671054,/page/Item:Redeem,Disruption,Bool,15,Weapon,Heavy Maces,Redeem,713068,2,1
+Slowburst,671054,/page/Item:Rope_and_Pulley,Slowburst,Bool,7,Weapon,Heavy Maces,Rope and Pulley,634380,3,1
+Overwhelming Shockwave,671054,"/page/Item:The_Everstorm,_Maelstrom_Courser",Overwhelming Shockwave,Bool,29,Weapon,Heavy Maces,"The Everstorm, Maelstrom Courser",635338,2,1
+Epic Telekinetic,670920,/page/Item:Epic_Periron%27s_Talon,Epic Telekinetic,Bool,26,Weapon,Heavy Picks,Epic Periron's Talon,700639,2,1
+Overwhelming Shockwave,670920,/page/Item:Legendary_Crippling_Rocksplitter,Overwhelming Shockwave,Bool,31,Weapon,Heavy Picks,Legendary Crippling Rocksplitter,632002,1,1
+Overwhelming Shockwave,670920,/page/Item:Legendary_Maiming_Rocksplitter,Overwhelming Shockwave,Bool,31,Weapon,Heavy Picks,Legendary Maiming Rocksplitter,632583,1,1
+Overwhelming Shockwave,670920,/page/Item:Legendary_Rocksplitter,Overwhelming Shockwave,Bool,31,Weapon,Heavy Picks,Legendary Rocksplitter,632795,1,1
+Overwhelming Shockwave,670920,/page/Item:Legendary_Vampiric_Rocksplitter,Overwhelming Shockwave,Bool,31,Weapon,Heavy Picks,Legendary Vampiric Rocksplitter,633143,1,1
+Overwhelming Shockwave,670920,/page/Item:Legendary_Vengeful_Rocksplitter,Overwhelming Shockwave,Bool,31,Weapon,Heavy Picks,Legendary Vengeful Rocksplitter,633148,1,1
+Telekinetic,670920,/page/Item:Periron%27s_Talon,Telekinetic,Bool,7,Weapon,Heavy Picks,Periron's Talon,700632,2,1
+Utter Disintegration,670929,"/page/Item:Calamity,_a_Brush_with_Death",Utter Disintegration,Bool,28,Weapon,Khopeshes,"Calamity, a Brush with Death",654107,3,1
+Impellent,670929,/page/Item:Ironwood_Khopesh_(level_18),Impellent,Bool,18,Weapon,Khopeshes,Ironwood Khopesh (level 18),649649,1,1
+Greater Stone Prison,670929,/page/Item:Ironwood_Khopesh_(level_23),Greater Stone Prison,Bool,23,Weapon,Khopeshes,Ironwood Khopesh (level 23),649653,1,1
+Impellent,670929,/page/Item:Ironwood_Khopesh_(level_23),Impellent,Bool,23,Weapon,Khopeshes,Ironwood Khopesh (level 23),649653,2,1
+Greater Stone Prison,670929,/page/Item:Ironwood_Khopesh_(level_24),Greater Stone Prison,Bool,24,Weapon,Khopeshes,Ironwood Khopesh (level 24),649652,1,1
+Impellent,670929,/page/Item:Ironwood_Khopesh_(level_24),Impellent,Bool,24,Weapon,Khopeshes,Ironwood Khopesh (level 24),649652,2,1
+Greater Stone Prison,670929,/page/Item:Ironwood_Khopesh_(level_25),Greater Stone Prison,Bool,25,Weapon,Khopeshes,Ironwood Khopesh (level 25),649658,1,1
+Sovereign Banishing,670929,/page/Item:Legendary_Wing_of_Tailara,Sovereign Banishing,Bool,34,Weapon,Khopeshes,Legendary Wing of Tailara,683739,3,1
+Greater Sunburst,670921,/page/Item:Pick_of_Endless_Light_(level_24),Greater Sunburst,Bool,24,Weapon,Light Picks,Pick of Endless Light (level 24),722792,4,1
+Greater Sunburst,670921,/page/Item:Pick_of_Endless_Light_(level_28),Greater Sunburst,Bool,28,Weapon,Light Picks,Pick of Endless Light (level 28),722747,4,1
+Greater Sunburst,670921,/page/Item:Pick_of_Endless_Light_(level_32),Greater Sunburst,Bool,32,Weapon,Light Picks,Pick of Endless Light (level 32),722786,4,1
+Greater Sunburst,670921,/page/Item:Pick_of_Endless_Light_(level_36),Greater Sunburst,Bool,36,Weapon,Light Picks,Pick of Endless Light (level 36),722749,4,1
+Incandescence,670921,/page/Item:Pick_of_Endless_Light_(level_4),Incandescence,Bool,4,Weapon,Light Picks,Pick of Endless Light (level 4),722787,2,1
+Incandescence,670921,/page/Item:Pick_of_Endless_Light_(level_8),Incandescence,Bool,8,Weapon,Light Picks,Pick of Endless Light (level 8),722788,2,1
+Legendary Virulent Poison,671066,"/page/Item:Eon,_the_Poisoned_Reign",Legendary Virulent Poison,Bool,31,Weapon,Long Bows,"Eon, the Poisoned Reign",629816,1,2
+Greater Maiming,671066,/page/Item:Epic_Sapphire_Sting,Greater Maiming,Bool,26,Weapon,Long Bows,Epic Sapphire Sting,700646,2,2
+Roaring,671066,/page/Item:Giant%27s_Roar,Roaring,Bool,6,Weapon,Long Bows,Giant's Roar,631063,2,2
+Blinding Embers,671066,/page/Item:Inferno_Sniper,Blinding Embers,Bool,9,Weapon,Long Bows,Inferno Sniper,631551,1,2
+Fire Vulnerability,671066,/page/Item:Inferno_Sniper,Fire Vulnerability,Bool,9,Weapon,Long Bows,Inferno Sniper,631551,3,2
+Sovereign Lightning Strike,671066,/page/Item:Legendary_Bow_of_the_Elements_(Air),Sovereign Lightning Strike,Bool,30,Weapon,Long Bows,Legendary Bow of the Elements (Air),720054,2,2
+Fire Vulnerability,671066,/page/Item:Legendary_Inferno_Sniper,Fire Vulnerability,Bool,29,Weapon,Long Bows,Legendary Inferno Sniper,632491,3,2
+Legendary Blinding Embers,671066,/page/Item:Legendary_Inferno_Sniper,Legendary Blinding Embers,Bool,29,Weapon,Long Bows,Legendary Inferno Sniper,632491,1,2
+Absolute Law,671066,/page/Item:Roadwatch_Bow_(level_18),Absolute Law,Bool,18,Weapon,Long Bows,Roadwatch Bow (level 18),649704,1,2
+Absolute Law,671066,/page/Item:Roadwatch_Bow_(level_23),Absolute Law,Bool,23,Weapon,Long Bows,Roadwatch Bow (level 23),649683,1,2
+Supreme Law,671066,/page/Item:Roadwatch_Bow_(level_24),Supreme Law,Bool,24,Weapon,Long Bows,Roadwatch Bow (level 24),649708,1,2
+Supreme Law,671066,/page/Item:Roadwatch_Bow_(level_25),Supreme Law,Bool,25,Weapon,Long Bows,Roadwatch Bow (level 25),649711,1,2
+Acid Arrow,671066,/page/Item:Tortured_Livewood_Bow_(historic),Acid Arrow,Bool,12,Weapon,Long Bows,Tortured Livewood Bow (historic),666361,1,2
+Acid Arrow,671066,/page/Item:Tortured_Livewood_Bow_(level_12),Acid Arrow,Bool,12,Weapon,Long Bows,Tortured Livewood Bow (level 12),649831,1,2
+Acid Arrow,671066,/page/Item:Tortured_Livewood_Bow_(level_13),Acid Arrow,Bool,13,Weapon,Long Bows,Tortured Livewood Bow (level 13),649851,1,2
+Improved Acid Arrow,671066,/page/Item:Tortured_Livewood_Bow_(level_14),Improved Acid Arrow,Bool,14,Weapon,Long Bows,Tortured Livewood Bow (level 14),649836,1,2
+Greater Acid Arrow,671066,/page/Item:Tortured_Livewood_Bow_(level_23),Greater Acid Arrow,Bool,23,Weapon,Long Bows,Tortured Livewood Bow (level 23),649841,1,2
+Superior Acid Arrow,671066,/page/Item:Tortured_Livewood_Bow_(level_24),Superior Acid Arrow,Bool,24,Weapon,Long Bows,Tortured Livewood Bow (level 24),649840,1,2
+Sovereign Acid Arrow,671066,/page/Item:Tortured_Livewood_Bow_(level_25),Sovereign Acid Arrow,Bool,25,Weapon,Long Bows,Tortured Livewood Bow (level 25),649856,1,2
+Cold Vulnerability,671066,"/page/Item:Void,_the_Endless_Cold",Cold Vulnerability,Bool,28,Weapon,Long Bows,"Void, the Endless Cold",635734,3,2
+Maiming,671053,/page/Item:Dagger_of_the_Deep_Ones,Maiming 2,Bool,6,Weapon,Daggers,Dagger of the Deep Ones,679872,3,1
+Disruption,671053,/page/Item:Flotsam_(level_4),Disruption,Bool,4,Weapon,Daggers,Flotsam (level 4),717001,1,1
+Disruption,671053,/page/Item:Flotsam_(level_8),Disruption,Bool,8,Weapon,Daggers,Flotsam (level 8),717002,1,1
+Maiming,671053,/page/Item:Legendary_Dagger_of_the_Deep_Ones,Maiming 6,Bool,27,Weapon,Daggers,Legendary Dagger of the Deep Ones,679868,3,1
+Deception,671053,/page/Item:Polycurse_Dagger,Deception,Bool,14,Weapon,Daggers,Polycurse Dagger,713098,3,1
+Maiming,671053,/page/Item:Poniard_of_Pain,Maiming 2,Bool,4,Weapon,Daggers,Poniard of Pain,678677,2,1
+Legendary Slay Living,671067,"/page/Item:Demise,_the_Beginning_of_the_Fall",Legendary Slay Living,Bool,32,Weapon,Dwarven War Axes,"Demise, the Beginning of the Fall",629441,3,1
+Legendary Freezing Ice,671067,"/page/Item:Hoarfrost,_Herald_of_the_Bitter_Ice",Legendary Freezing Ice,Bool,29,Weapon,Dwarven War Axes,"Hoarfrost, Herald of the Bitter Ice",631460,1,1
+Maiming,671067,/page/Item:Legendary_Drowhunter,Maiming 6,Bool,28,Weapon,Dwarven War Axes,Legendary Drowhunter,632138,3,1
+Telekinetic,671067,/page/Item:The_Heart_of_Gauntlgrym,Telekinetic 45,Bool,11,Weapon,Dwarven War Axes,The Heart of Gauntlgrym,709955,3,1
+Telekinetic,671067,/page/Item:The_Legendary_Heart_of_Gauntlgrym,Telekinetic 117,Bool,35,Weapon,Dwarven War Axes,The Legendary Heart of Gauntlgrym,709954,3,1
+Improved Cursespewing,670965,"/page/Item:Cleaver,_Hewer_of_Suffering",Improved Cursespewing,Bool,23,Weapon,Great Axes,"Cleaver, Hewer of Suffering",629004,3,1
+Improved Banishing,670965,/page/Item:Epic_Riftmaker,Improved Banishing,Bool,28,Weapon,Great Axes,Epic Riftmaker,630321,1,1
+Maiming,670965,/page/Item:Hellstroke_Great_Axe,Maiming 2,Bool,4,Weapon,Great Axes,Hellstroke Great Axe,631407,3,1
+Legendary Freezing Ice,670965,"/page/Item:Iceshard,_the_Bitter_Bite",Legendary Freezing Ice,Bool,33,Weapon,Great Axes,"Iceshard, the Bitter Bite",631507,2,1
+Maiming,670965,/page/Item:Legendary_Hellstroke_Great_Axe,Maiming 6,Bool,30,Weapon,Great Axes,Legendary Hellstroke Great Axe,632453,3,1
+Vampirism,670965,/page/Item:Spider%27s_Bite,Vampirism 1,Bool,11,Weapon,Great Axes,Spider's Bite,703001,4,1
+Overwhelming Shockwave,670925,"/page/Item:Collapse,_the_Crusher_of_Souls",Overwhelming Shockwave,Bool,32,Weapon,Great Clubs,"Collapse, the Crusher of Souls",706173,4,1
+Dampened,670925,/page/Item:Dampened_Greatclub_of_the_Scrag,Dampened,Bool,7,Weapon,Great Clubs,Dampened Greatclub of the Scrag,629305,0,1
+Everbright,670925,/page/Item:Shining_Devastation,Everbright,Bool,14,Weapon,Great Clubs,Shining Devastation,634650,1,1
+Impellent,670925,/page/Item:Shining_Devastation,Impellent,Bool,14,Weapon,Great Clubs,Shining Devastation,634650,2,1
+Accursed Flame,671062,"/page/Item:Constellation,_Cursed_Blade",Accursed Flame,Bool,29,Weapon,Great Swords,"Constellation, Cursed Blade",681149,2,1
+Unwieldy,671062,/page/Item:Insanity,Unwieldy,Bool,14,Weapon,Great Swords,Insanity,693595,4,1
+Unwieldy,671062,/page/Item:Legendary_Madness_of_the_Demon_Lords,Unwieldy,Bool,35,Weapon,Great Swords,Legendary Madness of the Demon Lords,700230,4,1
+Maiming,671062,/page/Item:Legendary_Maiming_Fury_Blade,Maiming 6,Bool,31,Weapon,Great Swords,Legendary Maiming Fury Blade,632581,3,1
+Unwieldy,671062,/page/Item:Madness_of_the_Demon_Lords,Unwieldy,Bool,11,Weapon,Great Swords,Madness of the Demon Lords,699487,3,1
+Vampirism,671062,/page/Item:Nightbringer%27s_Wake,Vampirism 1,Bool,4,Weapon,Great Swords,Nightbringer's Wake,678670,4,1
+Vampirism,671062,/page/Item:Vampiric_Fury_Blade,Vampirism 1,Bool,12,Weapon,Great Swords,Vampiric Fury Blade,635691,3,1
+Minor Freezing Ice,671058,/page/Item:Crystalline_Frostaxe,Minor Freezing Ice,Bool,4,Weapon,Hand Axes,Crystalline Frostaxe,671276,2,1
+Maiming,671058,/page/Item:Legendary_Forgotten_Axe,Maiming 6,Bool,28,Weapon,Hand Axes,Legendary Forgotten Axe,713295,3,1
+Greater Bleeding,671058,/page/Item:Legendary_Sinister_Handaxe,Greater Bleeding,Bool,29,Weapon,Hand Axes,Legendary Sinister Handaxe,671299,1,1
+Greater Maiming,671058,/page/Item:Legendary_Sinister_Handaxe,Greater Maiming,Bool,29,Weapon,Hand Axes,Legendary Sinister Handaxe,671299,3,1
+Legendary Slicing Winds,671058,/page/Item:Tornado,Legendary Slicing Winds,Bool,28,Weapon,Hand Axes,Tornado,671298,2,1
+Vampirism,670930,/page/Item:Crocodile_Maw,Vampirism 1,Bool,3,Weapon,Handwraps,Crocodile Maw,672336,2,1
+Maiming,670930,/page/Item:Legendary_Bladed_Handwraps,Maiming 6,Bool,31,Weapon,Handwraps,Legendary Bladed Handwraps,672371,2,1
+Maiming,670930,/page/Item:Legendary_Maiming_Stonedust_Wraps,Maiming 6,Bool,31,Weapon,Handwraps,Legendary Maiming Stonedust Wraps,672383,2,1
+Vampirism,670930,/page/Item:Shards_of_the_Deep,Vampirism 1,Bool,11,Weapon,Handwraps,Shards of the Deep,706976,4,1
+Vampirism,670930,/page/Item:Vampiric_Stonedust_Wraps,Vampirism 1,Bool,12,Weapon,Handwraps,Vampiric Stonedust Wraps,672403,2,1
+Proficiency: Khopesh,670929,/page/Item:Allegiance_(level_12),Proficiency: Khopesh,Bool,12,Weapon,Khopeshes,Allegiance (level 12),648765,2,1
+Proficiency: Khopesh,670929,/page/Item:Allegiance_(level_13),Proficiency: Khopesh,Bool,13,Weapon,Khopeshes,Allegiance (level 13),648767,2,1
+Proficiency: Khopesh,670929,/page/Item:Allegiance_(level_14),Proficiency: Khopesh,Bool,14,Weapon,Khopeshes,Allegiance (level 14),648769,2,1
+Proficiency: Khopesh,670929,/page/Item:Allegiance_(level_23),Proficiency: Khopesh,Bool,23,Weapon,Khopeshes,Allegiance (level 23),648771,2,1
+Proficiency: Khopesh,670929,/page/Item:Allegiance_(level_24),Proficiency: Khopesh,Bool,24,Weapon,Khopeshes,Allegiance (level 24),648773,2,1
+Proficiency: Khopesh,670929,/page/Item:Allegiance_(level_25),Proficiency: Khopesh,Bool,25,Weapon,Khopeshes,Allegiance (level 25),648775,2,1
+Vampirism,670929,/page/Item:Chaosblade,Vampirism 1,Bool,12,Weapon,Khopeshes,Chaosblade,628938,2,1
+Maiming,670929,/page/Item:Legendary_Bloody_Hooked_Blade,Maiming 6,Bool,31,Weapon,Khopeshes,Legendary Bloody Hooked Blade,631844,2,1
+Maiming,670929,/page/Item:Legendary_Destructive_Hooked_Blade,Maiming 6,Bool,31,Weapon,Khopeshes,Legendary Destructive Hooked Blade,632107,2,1
+Maiming,670929,/page/Item:Legendary_Hooked_Blade,Maiming 6,Bool,31,Weapon,Khopeshes,Legendary Hooked Blade,632467,2,1
+Maiming,670929,/page/Item:Legendary_Infectious_Hooked_Blade,Maiming 6,Bool,31,Weapon,Khopeshes,Legendary Infectious Hooked Blade,632487,2,1
+Maiming,670929,/page/Item:Legendary_Petrifying_Hooked_Blade,Maiming 6,Bool,31,Weapon,Khopeshes,Legendary Petrifying Hooked Blade,632691,2,1
+Absolute Law,671061,/page/Item:Enduring_Conviction,Absolute Law,Bool,14,Weapon,Long Swords,Enduring Conviction,645967,2,1
+Greater Good,671061,/page/Item:Enduring_Conviction,Greater Good,Bool,14,Weapon,Long Swords,Enduring Conviction,645967,1,1
+Absolute Law,671061,/page/Item:Oathblade,Absolute Law,Bool,20,Weapon,Long Swords,Oathblade,678007,2,1
+Pure Good,671061,/page/Item:Retribution,Pure Good,Bool,8,Weapon,Long Swords,Retribution,634214,3,1
+Supreme Good,671061,"/page/Item:Tinah,_Sword_of_the_Sea",Supreme Good,Bool,23,Weapon,Long Swords,"Tinah, Sword of the Sea",635546,1,1
+Greater Disruption Guard,670924,/page/Item:Epic_Hammer_of_Life,Greater Disruption Guard,Bool,20,Weapon,Mauls,Epic Hammer of Life,640358,1,1
+Disruption,670924,/page/Item:Hammer_of_Life,Disruption,Bool,10,Weapon,Mauls,Hammer of Life,631351,1,1
+Greater Disruption Guard,670924,/page/Item:Hammer_of_Life,Greater Disruption Guard,Bool,10,Weapon,Mauls,Hammer of Life,631351,2,1
+Greater Disruption Guard,670924,/page/Item:Legendary_Hammer_of_Life,Greater Disruption Guard,Bool,30,Weapon,Mauls,Legendary Hammer of Life,632426,2,1
+Vampirism,671052,/page/Item:Bloody_Shadow_Staff,Vampirism 1,Bool,12,Weapon,Quarterstaffs,Bloody Shadow Staff,628630,1,1
+Roaring,671052,/page/Item:Breeze,Roaring,Bool,14,Weapon,Quarterstaffs,Breeze,691302,2,1
+Vampirism,671052,/page/Item:Destructive_Shadow_Staff,Vampirism 1,Bool,12,Weapon,Quarterstaffs,Destructive Shadow Staff,629450,1,1
+Greater Good,671052,/page/Item:Dreampiercer,Greater Good,Bool,25,Weapon,Quarterstaffs,Dreampiercer,690610,1,1
+Demonic Might,671052,/page/Item:Epic_Souleater,Demonic Might,Bool,20,Weapon,Quarterstaffs,Epic Souleater,640376,2,1
+Vampirism,671052,/page/Item:Infectious_Shadow_Staff,Vampirism 1,Bool,12,Weapon,Quarterstaffs,Infectious Shadow Staff,631547,1,1
+Cold Vulnerability,671052,/page/Item:Legendary_Spearfisher,Cold Vulnerability,Bool,31,Weapon,Quarterstaffs,Legendary Spearfisher,632965,3,1
+Vampirism,671052,/page/Item:Petrifying_Shadow_Staff,Vampirism 1,Bool,12,Weapon,Quarterstaffs,Petrifying Shadow Staff,633942,1,1
+Supreme Good,671052,"/page/Item:Sireth,_Spear_of_the_Sky",Supreme Good,Bool,23,Weapon,Quarterstaffs,"Sireth, Spear of the Sky",682240,1,1
+Vampirism,671052,/page/Item:Souleater,Vampirism 1,Bool,7,Weapon,Quarterstaffs,Souleater,634907,3,1
+Cold Vulnerability,671052,/page/Item:Spearfisher,Cold Vulnerability,Bool,7,Weapon,Quarterstaffs,Spearfisher,634919,3,1
+Vampirism,671052,/page/Item:Staff_of_the_Shadow,Vampirism 1,Bool,12,Weapon,Quarterstaffs,Staff of the Shadow,635017,1,1
+Unraveling Enchantments,670919,/page/Item:Corroded_Rapier,Unraveling Enchantments,Bool,5,Weapon,Rapiers,Corroded Rapier,672646,3,1
+Improved Disruption,670919,/page/Item:Mutineer%27s_Blade,Improved Disruption,Bool,24,Weapon,Rapiers,Mutineer's Blade,672690,5,1
+Cold Vulnerability,670919,/page/Item:Pomura%27s_Impaler,Cold Vulnerability,Bool,29,Weapon,Rapiers,Pomura's Impaler,672693,2,1
+Minor Freezing Ice,670919,/page/Item:The_Frozen_Skull,Minor Freezing Ice,Bool,4,Weapon,Rapiers,The Frozen Skull,672704,2,1
+Pure Good,670919,/page/Item:Tyrzza%27s_Bane,Pure Good,Bool,10,Weapon,Rapiers,Tyrzza's Bane,672710,2,1
+Pure Good,671063,/page/Item:Fang_of_Siberys,Pure Good,Bool,16,Weapon,Scimitars,Fang of Siberys,672748,3,1
+Maiming,671063,/page/Item:Kron%27zek%27s_Cruelty,Maiming 2,Bool,4,Weapon,Scimitars,Kron'zek's Cruelty,672760,2,1
+Maiming,671063,/page/Item:Legendary_Kron%27zek%27s_Cruelty,Maiming 6,Bool,30,Weapon,Scimitars,Legendary Kron'zek's Cruelty,672772,3,1
+Antimagic Spike,671063,/page/Item:Legendary_Menzoberranzan%27s_Memory,Antimagic Spike 117,Bool,35,Weapon,Scimitars,Legendary Menzoberranzan's Memory,699951,4,1
+Antimagic Spike,671063,/page/Item:Menzoberranzan%27s_Memory,Antimagic Spike 45,Bool,11,Weapon,Scimitars,Menzoberranzan's Memory,699170,4,1
+Conflagrating,671063,/page/Item:Swailing_Blade_(level_24),Conflagrating,Bool,24,Weapon,Scimitars,Swailing Blade (level 24),672805,2,1
+Supreme Good,706056,"/page/Item:Celestia,_Brightest_Star_of_Day",Supreme Good,Bool,23,Weapon,Short Swords,"Celestia, Brightest Star of Day",695375,1,1
+Roaring,706056,/page/Item:Gwylan%27s_Blade,Roaring,Bool,6,Weapon,Short Swords,Gwylan's Blade,672855,3,1
+Maiming,706056,/page/Item:Legendary_Maiming_Fury_Shortsword,Maiming 6,Bool,31,Weapon,Short Swords,Legendary Maiming Fury Shortsword,672866,3,1
+Accursed Flame,706056,/page/Item:The_Broken_Blade_of_Constellation,Accursed Flame,Bool,29,Weapon,Short Swords,The Broken Blade of Constellation,681147,2,1
+Deception,706056,/page/Item:Treason,Deception,Bool,14,Weapon,Short Swords,Treason,677097,1,1
+Vampirism,706056,/page/Item:Vampiric_Fury_Shortsword,Vampirism 1,Bool,12,Weapon,Short Swords,Vampiric Fury Shortsword,672988,3,1
+Lesser Vampirism,670592,/page/Item:Death%27s_Touch,Lesser Vampirism,Bool,18,Weapon,Sickles,Death's Touch,690585,3,1
+Freezing Ice,670592,/page/Item:Icerazor,Freezing Ice,Bool,21,Weapon,Sickles,Icerazor,672928,5,1
+Sovereign Nightmares,670592,/page/Item:Shadowscythe,Sovereign Nightmares,Bool,29,Weapon,Sickles,Shadowscythe,690576,4,1
+Maiming,670592,/page/Item:The_Hedge_Trimmer,Maiming 2,Bool,7,Weapon,Sickles,The Hedge Trimmer,672969,3,1
+Maiming,670592,/page/Item:The_Legendary_Hedge_Trimmer,Maiming 6,Bool,29,Weapon,Sickles,The Legendary Hedge Trimmer,672971,3,1
+Legendary Slicing Winds,670936,/page/Item:Autumn%27s_Veil,Legendary Slicing Winds,Bool,29,Weapon,Throwing Daggers,Autumn's Veil,667682,3,1
+Greater Bleeding,670936,/page/Item:Epic_Return_to_Sender,Greater Bleeding,Bool,28,Weapon,Throwing Daggers,Epic Return to Sender,722360,3,1
+Legendary Virulent Poison,670936,/page/Item:Legendary_Noxious_Fang,Legendary Virulent Poison,Bool,30,Weapon,Throwing Daggers,Legendary Noxious Fang,713340,4,1
+Utter Disintegration,670936,/page/Item:Legendary_Noxious_Fang,Utter Disintegration,Bool,30,Weapon,Throwing Daggers,Legendary Noxious Fang,713340,2,1
+Greater Stone Prison,670923,/page/Item:Earthshatter_Warhammer,Greater Stone Prison,Bool,16,Weapon,War Hammers,Earthshatter Warhammer,629699,1,1
+Unwieldy,670923,/page/Item:Earthshatter_Warhammer,Unwieldy,Bool,16,Weapon,War Hammers,Earthshatter Warhammer,629699,3,1
+Overwhelming Shockwave,670923,/page/Item:Reflection_of_Whelm,Overwhelming Shockwave,Bool,28,Weapon,War Hammers,Reflection of Whelm,634176,1,1
+Improved Banishing,670923,/page/Item:The_Banhammer,Improved Banishing,Bool,15,Weapon,War Hammers,The Banhammer,669994,1,1
+Improved Disruption,670923,/page/Item:The_Banhammer,Improved Disruption,Bool,15,Weapon,War Hammers,The Banhammer,669994,3,1

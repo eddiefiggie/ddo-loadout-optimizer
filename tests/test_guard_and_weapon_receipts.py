@@ -13,16 +13,17 @@ def test_guard_and_weapon_receipts_restore_exactly_one_fixed_presence():
     for host in json.loads((seed / "raw/gearplanner_items.json").read_text()):
         key = host["url"], host["ml"], host["type"], host["name"], host["slot"]
         keys[key] += 1
-        raw_grants.update((key, a["name"]) for a in host["affixes"])
-    for filename, count in (("fixed_guard_immunities.csv", 107), ("fixed_weapon_effect_labels.csv", 96)):
+        raw_grants.update((key, a["name"], a.get("type")) for a in host["affixes"])
+    for filename, count in (("fixed_guard_immunities.csv", 107), ("fixed_weapon_effect_labels.csv", 281)):
         restored = harvest_affixes._fixed_item_effects(filename)
         with (seed / filename).open(newline="") as stream:
             receipts = list(csv.DictReader(stream))
         assert sum(len(entries) for entries in restored.values()) == len(receipts) == count
+        assert sum(int(row["copies"]) for row in receipts) == (301 if filename == "fixed_weapon_effect_labels.csv" else 107)
         for row in receipts:
             key = row["item_path"], int(row["ml"]), row["category"], row["catalog_name"], row["slot"]
-            assert keys[key] == int(row["copies"]) == 1
-            assert (key, row["effect"]) not in raw_grants
+            assert keys[key] == int(row["copies"])
+            assert (key, row["effect"], "Bool") not in raw_grants
             grant = dict(name=row["effect"], type="Bool", value=1)
             assert restored[key].count((int(row["position"]), grant)) == 1
             assert not row["catalog_name"].startswith(("Flame Blade (", "Thorn Blade (", "Shadowblade ("))
