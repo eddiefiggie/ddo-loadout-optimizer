@@ -230,6 +230,24 @@ def _fixed_item_effects(filename):
                         "Fire Guard III", "Fire Guard VIII", "Fire Guard X",
                     } and row["printed"].rsplit(" ", 1)[0] == row["effect"]):
                 grant = {"name": row["effect"], "type": "Bool", "value": 1}
+            elif (filename == "fixed_weapon_effect_labels.csv" and row["slot"] == "Weapon"
+                  and row["bonus_type"] == "Bool" and (
+                      row["printed"] == row["effect"] or
+                      (row["effect"], row["printed"]) in {
+                          ("Critical Weakening", "Critical Weakening 1"), ("Critical Weakening", "Critical Weakening 2"),
+                          ("Critical Weakening", "Critical Weakening 3"), ("Critical Wounding", "Critical Wounding 2"),
+                          ("Critical Wounding", "Critical Wounding 3"), ("Telekinetic", "Telekinetic 45"),
+                          ("Telekinetic", "Telekinetic 117"), ("Freezing Ice", "Freezing Ice 45"),
+                          ("Freezing Ice", "Freezing Ice 117")})):
+                grant = {"name": row["effect"], "type": "Bool", "value": 1}
+            elif (filename == "fixed_guard_immunities.csv" and row["bonus_type"] == "Bool"
+                  and row["effect"] == row["printed"] and row["effect"] in {
+                      "Immunity to Slippery Surfaces", "Fascination Guard", "Whirlwind Ward",
+                      "Nullmagic Guard", "Earthgrab Guard", "Legendary Nightmare Guard",
+                      "Greater Thorn Guard", "Freezing Ice Guard", "Web Immunity", "Sonic Guard",
+                      "Superior Undead Guard", "Legendary Magma Surge Guard", "Intercession Ward",
+                      "Disintegration Guard", "Earthen Guard", "Legendary Stone Guard", "Petrification Immunity"}):
+                grant = {"name": row["effect"], "type": "Bool", "value": 1}
             elif (filename == "fixed_material_labels.csv" and row["bonus_type"] == "Bool"
                   and ((row["effect"] in {"Mithral", "Adamantine", "Crystal", "Flametouched Iron", "Cold Iron"}
                         and row["printed"] == row["effect"])
@@ -329,7 +347,9 @@ def apply(raw_items, shard: dict, switched=SWITCHED):
     recipe_headings = _fixed_item_effects("cannith_recipe_headings.csv")
     recipe_headings.update(_fixed_item_effects("cove_tier_labels.csv"))
     equipment_lore = _fixed_item_effects("fixed_equipment_lore.csv")
-    fixed_item_layers = (_fixed_item_effects("fixed_material_labels.csv"),
+    fixed_item_layers = (_fixed_item_effects("fixed_weapon_effect_labels.csv"),
+                         _fixed_item_effects("fixed_guard_immunities.csv"),
+                         _fixed_item_effects("fixed_material_labels.csv"),
                          _fixed_item_effects("fixed_item_feats.csv"), equipment_lore,
                          _fixed_item_effects("fixed_category_procs.csv"),
                          _fixed_item_effects("fixed_longsword_proficiency.csv"),

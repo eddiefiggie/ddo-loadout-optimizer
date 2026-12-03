@@ -1,0 +1,28 @@
+import csv
+import json
+from collections import Counter
+from pathlib import Path
+
+from src import harvest_affixes
+
+
+def test_guard_and_weapon_receipts_restore_exactly_one_fixed_presence():
+    seed = Path(harvest_affixes.SHARD_PATH).parent
+    keys = Counter()
+    raw_grants = set()
+    for host in json.loads((seed / "raw/gearplanner_items.json").read_text()):
+        key = host["url"], host["ml"], host["type"], host["name"], host["slot"]
+        keys[key] += 1
+        raw_grants.update((key, a["name"]) for a in host["affixes"])
+    for filename, count in (("fixed_guard_immunities.csv", 107), ("fixed_weapon_effect_labels.csv", 96)):
+        restored = harvest_affixes._fixed_item_effects(filename)
+        with (seed / filename).open(newline="") as stream:
+            receipts = list(csv.DictReader(stream))
+        assert sum(len(entries) for entries in restored.values()) == len(receipts) == count
+        for row in receipts:
+            key = row["item_path"], int(row["ml"]), row["category"], row["catalog_name"], row["slot"]
+            assert keys[key] == int(row["copies"]) == 1
+            assert (key, row["effect"]) not in raw_grants
+            grant = dict(name=row["effect"], type="Bool", value=1)
+            assert restored[key].count((int(row["position"]), grant)) == 1
+            assert not row["catalog_name"].startswith(("Flame Blade (", "Thorn Blade (", "Shadowblade ("))
