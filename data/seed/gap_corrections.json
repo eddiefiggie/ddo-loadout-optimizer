@@ -7,7 +7,8 @@
   "ophaels_cincture": "Wiki (Item:Ophael's_Cincture) category tags: Strength/Constitution/Dexterity/Intelligence/Wisdom/Charisma +15, Insightful +7 each, Quality +3 each — i.e. +15/+7/+3 to ALL ability scores. gear-planner captured only Deception (Enhancement +12, Insight +6) and Seeker (+15); it lacks every ability score. This overlay restores the 18 missing ability affixes (6 abilities x Enhancement 15 / Insight 7 / Quality 3). Deception/Seeker are NOT restored (gear-planner already has them).",
   "status_2026_08_02": "Ophael's Cincture entry REMOVED. Its 18 ability-score affixes were NOT a genuine affix gap: the DDO wiki Enchantments list only Deception/Insightful Deception/Seeker + the 'Sealed in Undeath' slot. The ability scores are the Undeath seal POOL (all 18 outcomes), already modeled as a SINGLE-PICK via the item's seal_slots. The gap-fill duplicated the seal pool as flat all-apply affixes, over-counting (a chosen seal grants ONE, not all six/eighteen). Reverting; the seal slot provides the single ability-score bonus.",
   "status_2026_09_22": "SCOPE WIDENED, deliberately. The 397c673 refresh collapsed 45 `X [Crafted]` records onto their base name and the surviving record carries the SMALLER pre-craft affix block, so 21 items silently lost 39 affixes the DDO wiki still states outright. 24 of the 45 lost only a `Craftable*` marker and are left alone. This is the same class as the Orcus' Reign entry (#288): the stat is absent from gear-planner's native parse ENTIRELY, which is the scope note's own definition of a genuine gap — not a retype and not a synonym. Each restored affix is the (name, type, value) triple gear-planner itself carried at 767a7f7, with the stat and magnitude re-confirmed on the item's own RENDERED wiki page (action=parse) on 2026-09-22. Retire these entries if upstream restores the fuller parse. TWO TYPE READINGS ARE NOT SETTLED and are restored as-was rather than re-adjudicated here: The Disciplinator and Toven's Hammer carry `Fortification/Insight` in gear-planner while the wiki engraves 'Exceptional Fortification (+10%)'. Filed as follow-up rather than changed silently. SETTLED 2026-10-16 (#862): Insight is correct — the rendered tooltip says the ability 'is considered an Insight bonus when determining stacking'; see docs/wiki-evidence/exceptional-fortification.md.",
-  "finesse_dexterity": "#895 — Finesse grants an Enhancement bonus to Dexterity alongside Weapon Finesse (ddowiki Finesse: '+2 enhancement bonus'; Finesse +X: '+X'). Three records carry it as a guaranteed enchantment and get the Dexterity here. Dream Edge is deliberately NOT included: its Finesse is one of ~40 'Random effect' options on the page, not a guaranteed enchantment, which is also why gear-planner omits it."
+  "finesse_dexterity": "#895 — Finesse grants an Enhancement bonus to Dexterity alongside Weapon Finesse (ddowiki Finesse: '+2 enhancement bonus'; Finesse +X: '+X'). Three records carry it as a guaranteed enchantment and get the Dexterity here. Dream Edge is deliberately NOT included: its Finesse is one of ~40 'Random effect' options on the page, not a guaranteed enchantment, which is also why gear-planner omits it.",
+  "swashbuckler_1184": "Direct Wiki item revisions in ML4/8/12/16/20/24 order: 635141, 635142, 635139, 635140, 630483, 630484. Only tier-invariant bonuses. Parrying I supplies Insight AC and saves. Guardbreaking represents conditional proc presence. Plain counterattack Riposte is distinct from passive ranked Riposte."
  },
  "Orcus' Reign": [
   {
@@ -435,6 +436,316 @@
    "verified": "2026-10-17",
    "issue": 895,
    "note": "#895 — the Dexterity half of Finesse, which gear-planner does not parse: it stores the effect as a bare `Finesse` presence (admitted as rankable by #864) and no Dexterity affix. Rendered tooltip: 'Finesse +13: This weapon has a Small air elemental bound to it. The wielder can use a finesse weapon as if he had the Weapon Finesse feat. In addition, the weapon grants a +13 enhancement bonus to the wielder's Dexterity score.'"
+  }
+ ],
+ "Swashbuckler (legacy) (level 4)": [
+  {
+   "name": "Doublestrike",
+   "type": "Enhancement",
+   "value": "3",
+   "wiki_url": "https://ddowiki.com/page/Item:Swashbuckler_(legacy)_(level_4)",
+   "verified": "2026-12-03",
+   "revision": 635141
+  },
+  {
+   "name": "Armor Class",
+   "type": "Insight",
+   "value": "1",
+   "wiki_url": "https://ddowiki.com/page/Item:Swashbuckler_(legacy)_(level_4)",
+   "verified": "2026-12-03",
+   "revision": 635141
+  },
+  {
+   "name": "Fortitude Save",
+   "type": "Insight",
+   "value": "1",
+   "wiki_url": "https://ddowiki.com/page/Item:Swashbuckler_(legacy)_(level_4)",
+   "verified": "2026-12-03",
+   "revision": 635141
+  },
+  {
+   "name": "Reflex Save",
+   "type": "Insight",
+   "value": "1",
+   "wiki_url": "https://ddowiki.com/page/Item:Swashbuckler_(legacy)_(level_4)",
+   "verified": "2026-12-03",
+   "revision": 635141
+  },
+  {
+   "name": "Will Save",
+   "type": "Insight",
+   "value": "1",
+   "wiki_url": "https://ddowiki.com/page/Item:Swashbuckler_(legacy)_(level_4)",
+   "verified": "2026-12-03",
+   "revision": 635141
+  }
+ ],
+ "Swashbuckler (legacy) (level 8)": [
+  {
+   "name": "Doublestrike",
+   "type": "Enhancement",
+   "value": "3",
+   "wiki_url": "https://ddowiki.com/page/Item:Swashbuckler_(legacy)_(level_8)",
+   "verified": "2026-12-03",
+   "revision": 635142
+  },
+  {
+   "name": "Armor Class",
+   "type": "Insight",
+   "value": "1",
+   "wiki_url": "https://ddowiki.com/page/Item:Swashbuckler_(legacy)_(level_8)",
+   "verified": "2026-12-03",
+   "revision": 635142
+  },
+  {
+   "name": "Fortitude Save",
+   "type": "Insight",
+   "value": "1",
+   "wiki_url": "https://ddowiki.com/page/Item:Swashbuckler_(legacy)_(level_8)",
+   "verified": "2026-12-03",
+   "revision": 635142
+  },
+  {
+   "name": "Reflex Save",
+   "type": "Insight",
+   "value": "1",
+   "wiki_url": "https://ddowiki.com/page/Item:Swashbuckler_(legacy)_(level_8)",
+   "verified": "2026-12-03",
+   "revision": 635142
+  },
+  {
+   "name": "Will Save",
+   "type": "Insight",
+   "value": "1",
+   "wiki_url": "https://ddowiki.com/page/Item:Swashbuckler_(legacy)_(level_8)",
+   "verified": "2026-12-03",
+   "revision": 635142
+  },
+  {
+   "name": "Guardbreaking",
+   "type": "Bool",
+   "value": "1",
+   "wiki_url": "https://ddowiki.com/page/Item:Swashbuckler_(legacy)_(level_8)",
+   "verified": "2026-12-03",
+   "revision": 635142
+  }
+ ],
+ "Swashbuckler (legacy) (level 12)": [
+  {
+   "name": "Armor Class",
+   "type": "Insight",
+   "value": "1",
+   "wiki_url": "https://ddowiki.com/page/Item:Swashbuckler_(legacy)_(level_12)",
+   "verified": "2026-12-03",
+   "revision": 635139
+  },
+  {
+   "name": "Fortitude Save",
+   "type": "Insight",
+   "value": "1",
+   "wiki_url": "https://ddowiki.com/page/Item:Swashbuckler_(legacy)_(level_12)",
+   "verified": "2026-12-03",
+   "revision": 635139
+  },
+  {
+   "name": "Reflex Save",
+   "type": "Insight",
+   "value": "1",
+   "wiki_url": "https://ddowiki.com/page/Item:Swashbuckler_(legacy)_(level_12)",
+   "verified": "2026-12-03",
+   "revision": 635139
+  },
+  {
+   "name": "Will Save",
+   "type": "Insight",
+   "value": "1",
+   "wiki_url": "https://ddowiki.com/page/Item:Swashbuckler_(legacy)_(level_12)",
+   "verified": "2026-12-03",
+   "revision": 635139
+  },
+  {
+   "name": "Guardbreaking",
+   "type": "Bool",
+   "value": "1",
+   "wiki_url": "https://ddowiki.com/page/Item:Swashbuckler_(legacy)_(level_12)",
+   "verified": "2026-12-03",
+   "revision": 635139
+  }
+ ],
+ "Swashbuckler (legacy) (level 16)": [
+  {
+   "name": "Doublestrike",
+   "type": "Enhancement",
+   "value": "6",
+   "wiki_url": "https://ddowiki.com/page/Item:Swashbuckler_(legacy)_(level_16)",
+   "verified": "2026-12-03",
+   "revision": 635140
+  },
+  {
+   "name": "Guardbreaking",
+   "type": "Bool",
+   "value": "1",
+   "wiki_url": "https://ddowiki.com/page/Item:Swashbuckler_(legacy)_(level_16)",
+   "verified": "2026-12-03",
+   "revision": 635140
+  }
+ ],
+ "Epic Swashbuckler (legacy) (level 20)": [
+  {
+   "name": "Doublestrike",
+   "type": "Enhancement",
+   "value": "6",
+   "wiki_url": "https://ddowiki.com/page/Item:Epic_Swashbuckler_(legacy)_(level_20)",
+   "verified": "2026-12-03",
+   "revision": 630483
+  },
+  {
+   "name": "Guardbreaking",
+   "type": "Bool",
+   "value": "1",
+   "wiki_url": "https://ddowiki.com/page/Item:Epic_Swashbuckler_(legacy)_(level_20)",
+   "verified": "2026-12-03",
+   "revision": 630483
+  }
+ ],
+ "Epic Swashbuckler (legacy) (level 24)": [
+  {
+   "name": "Doublestrike",
+   "type": "Enhancement",
+   "value": "7",
+   "wiki_url": "https://ddowiki.com/page/Item:Epic_Swashbuckler_(legacy)_(level_24)",
+   "verified": "2026-12-03",
+   "revision": 630484
+  },
+  {
+   "name": "Guardbreaking",
+   "type": "Bool",
+   "value": "1",
+   "wiki_url": "https://ddowiki.com/page/Item:Epic_Swashbuckler_(legacy)_(level_24)",
+   "verified": "2026-12-03",
+   "revision": 630484
+  }
+ ],
+ "Brigand's Cutlass (legacy) (level 4)": [
+  {
+   "name": "Intimidate",
+   "type": "Competence",
+   "value": "5",
+   "wiki_url": "https://ddowiki.com/page/Item:Brigand%27s_Cutlass_(legacy)_(level_4)",
+   "verified": "2026-12-03",
+   "revision": 672719
+  },
+  {
+   "name": "Anarchic",
+   "type": "Bool",
+   "value": "1",
+   "wiki_url": "https://ddowiki.com/page/Item:Brigand%27s_Cutlass_(legacy)_(level_4)",
+   "verified": "2026-12-03",
+   "revision": 672719
+  }
+ ],
+ "Brigand's Cutlass (legacy) (level 8)": [
+  {
+   "name": "Intimidate",
+   "type": "Competence",
+   "value": "7",
+   "wiki_url": "https://ddowiki.com/page/Item:Brigand%27s_Cutlass_(legacy)_(level_8)",
+   "verified": "2026-12-03",
+   "revision": 672720
+  },
+  {
+   "name": "Anarchic",
+   "type": "Bool",
+   "value": "1",
+   "wiki_url": "https://ddowiki.com/page/Item:Brigand%27s_Cutlass_(legacy)_(level_8)",
+   "verified": "2026-12-03",
+   "revision": 672720
+  }
+ ],
+ "Brigand's Cutlass (legacy) (level 16)": [
+  {
+   "name": "Intimidate",
+   "type": "Competence",
+   "value": "13",
+   "wiki_url": "https://ddowiki.com/page/Item:Brigand%27s_Cutlass_(legacy)_(level_16)",
+   "verified": "2026-12-03",
+   "revision": 672718
+  },
+  {
+   "name": "Anarchic Burst",
+   "type": "Bool",
+   "value": "1",
+   "wiki_url": "https://ddowiki.com/page/Item:Brigand%27s_Cutlass_(legacy)_(level_16)",
+   "verified": "2026-12-03",
+   "revision": 672718
+  },
+  {
+   "name": "Vorpal",
+   "type": "Bool",
+   "value": "1",
+   "wiki_url": "https://ddowiki.com/page/Item:Brigand%27s_Cutlass_(legacy)_(level_16)",
+   "verified": "2026-12-03",
+   "revision": 672718
+  },
+  {
+   "name": "Incite",
+   "type": "Enhancement",
+   "value": "15",
+   "wiki_url": "https://ddowiki.com/page/Item:Brigand%27s_Cutlass_(legacy)_(level_16)",
+   "verified": "2026-12-03",
+   "revision": 672718
+  }
+ ],
+ "Epic Brigand's Cutlass (legacy) (level 20)": [
+  {
+   "name": "Intimidate",
+   "type": "Competence",
+   "value": "15",
+   "wiki_url": "https://ddowiki.com/page/Item:Epic_Brigand%27s_Cutlass_(legacy)_(level_20)",
+   "verified": "2026-12-03",
+   "revision": 672735
+  },
+  {
+   "name": "Anarchic Burst",
+   "type": "Bool",
+   "value": "1",
+   "wiki_url": "https://ddowiki.com/page/Item:Epic_Brigand%27s_Cutlass_(legacy)_(level_20)",
+   "verified": "2026-12-03",
+   "revision": 672735
+  },
+  {
+   "name": "Vorpal",
+   "type": "Bool",
+   "value": "1",
+   "wiki_url": "https://ddowiki.com/page/Item:Epic_Brigand%27s_Cutlass_(legacy)_(level_20)",
+   "verified": "2026-12-03",
+   "revision": 672735
+  }
+ ],
+ "Epic Brigand's Cutlass (legacy) (level 24)": [
+  {
+   "name": "Intimidate",
+   "type": "Competence",
+   "value": "17",
+   "wiki_url": "https://ddowiki.com/page/Item:Epic_Brigand%27s_Cutlass_(legacy)_(level_24)",
+   "verified": "2026-12-03",
+   "revision": 672736
+  },
+  {
+   "name": "Anarchic Burst",
+   "type": "Bool",
+   "value": "1",
+   "wiki_url": "https://ddowiki.com/page/Item:Epic_Brigand%27s_Cutlass_(legacy)_(level_24)",
+   "verified": "2026-12-03",
+   "revision": 672736
+  },
+  {
+   "name": "Vorpal",
+   "type": "Bool",
+   "value": "1",
+   "wiki_url": "https://ddowiki.com/page/Item:Epic_Brigand%27s_Cutlass_(legacy)_(level_24)",
+   "verified": "2026-12-03",
+   "revision": 672736
   }
  ]
 }

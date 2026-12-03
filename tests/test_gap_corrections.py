@@ -85,6 +85,18 @@ def test_overlay_carries_exactly_the_sanctioned_entries():
         # #895 — the Dexterity half of Finesse, which gear-planner stores only as a
         # bare `Finesse` presence. Each value is read off the item's own tooltip.
         "Axe of the Unseen Blow", "Epic Midnight Greetings", "Legendary Midnight Greetings",
+        # Tier-invariant equipment grants from exact legacy Cove item pages.
+        "Brigand's Cutlass (legacy) (level 16)",
+        "Brigand's Cutlass (legacy) (level 4)",
+        "Brigand's Cutlass (legacy) (level 8)",
+        "Epic Brigand's Cutlass (legacy) (level 20)",
+        "Epic Brigand's Cutlass (legacy) (level 24)",
+        "Epic Swashbuckler (legacy) (level 20)",
+        "Epic Swashbuckler (legacy) (level 24)",
+        "Swashbuckler (legacy) (level 12)",
+        "Swashbuckler (legacy) (level 16)",
+        "Swashbuckler (legacy) (level 4)",
+        "Swashbuckler (legacy) (level 8)",
     ]), sorted(corrections)
     # Every restored affix cites the page it was re-read on, and the 2026-09-22 batch
     # says which snapshot it is repairing — an overlay entry with no provenance is how
