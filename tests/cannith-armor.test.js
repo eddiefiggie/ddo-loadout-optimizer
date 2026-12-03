@@ -78,3 +78,17 @@ test("Mournlode armor and Docents never score weapon or bare Offhand enhancement
     if (host.ml === 4) assert.deepStrictEqual(host.augment_slots_norm.colors, []);
   }
 });
+
+test("ordinary weapon and Offhand enhancement still score in their respective channels", async () => {
+  const {dataset, highs} = await solveEnv();
+  const armor = "Enhancement Bonus (Armor)", weapon = "Enhancement Bonus (Weapon)", offhand = "Enhancement Bonus";
+  for (const [id, expected] of [
+    ["+1 Intimidating Dagger of Acid", {[armor]: 0, [weapon]: 1, [offhand]: 0}],
+    ["Sphere of Waves", {[armor]: 0, [weapon]: 0, [offhand]: 15}],
+  ]) {
+    const host = dataset.items.find(v => v.variant_id === id);
+    const r = await solveLexicographic({targets: [armor, weapon, offhand], mlCap: 36,
+      worn: [{slot: host.slot, cardinality: 1, variants: [host]}]}, highs);
+    assert.deepStrictEqual(r.effective, expected, id);
+  }
+});
