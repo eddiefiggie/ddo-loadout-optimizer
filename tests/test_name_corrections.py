@@ -285,7 +285,8 @@ def test_the_shipping_shard_applies_cleanly_to_the_real_roster():
     #   `Negative Spell Power` (155 -> 157), new carriers in the U81.4 Night Revels
     #   gear. No other source name moved.
     # The Wiki layers restore 11 Cold Lore and three Negative Lore placements after the raw-only census.
-    assert cov["affixes_renamed"] == 1440, cov["affixes_renamed"]
+    # #1190 moved twelve raw Negative Lore rows to the fixed Equipment receipt layer.
+    assert cov["affixes_renamed"] == 1428, cov["affixes_renamed"]
     # whatever the count, no source spelling may survive the pass
     for e in shard:
         assert not any(a.get("name") == e["source_name"]
