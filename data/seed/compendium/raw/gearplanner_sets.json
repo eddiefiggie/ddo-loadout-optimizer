@@ -1725,33 +1725,6 @@
             "threshold": 3
         }
     ],
-    "Epic Marshwalker": [
-        {
-            "affixes": [
-                {
-                    "name": "Speed",
-                    "type": "Enhancement",
-                    "value": "30"
-                },
-                {
-                    "name": "all Saving Throws",
-                    "type": "Artifact",
-                    "value": "3"
-                },
-                {
-                    "name": "Jump",
-                    "type": "Artifact",
-                    "value": "5"
-                },
-                {
-                    "name": "Tumble",
-                    "type": "Artifact",
-                    "value": "5"
-                }
-            ],
-            "threshold": 2
-        }
-    ],
     "Epic Menechtarun Scavenger": [
         {
             "affixes": [
@@ -3744,38 +3717,6 @@
             "threshold": 3
         }
     ],
-    "Legendary Marshwalker": [
-        {
-            "affixes": [
-                {
-                    "name": "Speed",
-                    "type": "Enhancement",
-                    "value": "30"
-                },
-                {
-                    "name": "Dexterity",
-                    "type": "Artifact",
-                    "value": "3"
-                },
-                {
-                    "name": "all Saving Throws",
-                    "type": "Artifact",
-                    "value": "3"
-                },
-                {
-                    "name": "Jump",
-                    "type": "Artifact",
-                    "value": "7"
-                },
-                {
-                    "name": "Tumble",
-                    "type": "Artifact",
-                    "value": "7"
-                }
-            ],
-            "threshold": 2
-        }
-    ],
     "Legendary Menechtarun Scavenger": [
         {
             "affixes": [
@@ -5017,28 +4958,6 @@
                     "name": "Sheltering",
                     "type": "Artifact",
                     "value": "30"
-                }
-            ],
-            "threshold": 2
-        }
-    ],
-    "Marshwalker": [
-        {
-            "affixes": [
-                {
-                    "name": "Speed",
-                    "type": "Enhancement",
-                    "value": "30"
-                },
-                {
-                    "name": "Jump",
-                    "type": "Artifact",
-                    "value": "3"
-                },
-                {
-                    "name": "Tumble",
-                    "type": "Artifact",
-                    "value": "3"
                 }
             ],
             "threshold": 2

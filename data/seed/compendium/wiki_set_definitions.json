@@ -1241,5 +1241,26 @@
     "piece_bonuses": {
       "2 Pieces": "+3 Artifact bonus to Well Rounded; +1 Artifact bonus to Critical Multiplier on a roll of 19-20"
     }
+  },
+  "Marshwalker": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+30 bonus to Speed; +3 Artifact bonus to Jump; +3 Artifact bonus to Tumble"
+    }
+  },
+  "Epic Marshwalker": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+30 bonus to Speed; +3 Artifact bonus to all Saving Throws; +5 Artifact bonus to Jump; +5 Artifact bonus to Tumble"
+    }
+  },
+  "Legendary Marshwalker": {
+    "source": "DDO Wiki: Named item sets, revision 730838",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=730838",
+    "piece_bonuses": {
+      "2 Pieces": "+30 bonus to Speed; +3 Artifact bonus to Dexterity; +3 Artifact bonus to all Saving Throws; +7 Artifact bonus to Jump; +7 Artifact bonus to Tumble"
+    }
   }
 }

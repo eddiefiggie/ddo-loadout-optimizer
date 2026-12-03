@@ -1111,11 +1111,6 @@
     {
         "affixes": [
             {
-                "name": "Speed",
-                "type": "Enhancement",
-                "value": "10"
-            },
-            {
                 "name": "Jump",
                 "type": "Competence",
                 "value": "7"
@@ -1830,11 +1825,6 @@
                 "name": "Bashing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Riposte",
-                "type": "Insight",
-                "value": "4"
             }
         ],
         "ml": 15,
@@ -6120,13 +6110,7 @@
         "url": "/page/Item:Asbestos_Booties"
     },
     {
-        "affixes": [
-            {
-                "name": "Speed",
-                "type": "Enhancement",
-                "value": "30"
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "Green Augment Slot"
         ],
@@ -8115,11 +8099,6 @@
                 "name": "Lesser Displacement",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Riposte",
-                "type": "Insight",
-                "value": "6"
             }
         ],
         "crafting": [
@@ -9222,11 +9201,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+7"
-            },
-            {
-                "name": "Riposte",
-                "type": "Insight",
-                "value": "8"
             },
             {
                 "name": "Elemental Resistance",
@@ -14123,11 +14097,6 @@
                 "name": "Speed",
                 "type": "Enhancement",
                 "value": "30"
-            },
-            {
-                "name": "Riposte",
-                "type": "Insight",
-                "value": "4"
             }
         ],
         "crafting": [
@@ -14794,11 +14763,6 @@
                 "value": "+5"
             },
             {
-                "name": "Proficiency: Longsword",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Positive Spell Power",
                 "type": "Equipment",
                 "value": "87"
@@ -14843,11 +14807,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Proficiency: Longsword",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Positive Spell Power",
@@ -14895,11 +14854,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Proficiency: Longsword",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Positive Spell Power",
@@ -15082,11 +15036,6 @@
                 "name": "Bashing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Riposte",
-                "type": "Insight",
-                "value": "4"
             }
         ],
         "ml": 15,
@@ -16471,11 +16420,6 @@
                 "value": "+5"
             },
             {
-                "name": "Proficiency: Longsword",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Sonic Spell Power",
                 "type": "Equipment",
                 "value": "87"
@@ -16520,11 +16464,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Proficiency: Longsword",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Sonic Spell Power",
@@ -16572,11 +16511,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Proficiency: Longsword",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Sonic Spell Power",
@@ -16761,13 +16695,7 @@
         "url": "/page/Item:Boots_of_Fleet_and_Fortune"
     },
     {
-        "affixes": [
-            {
-                "name": "Speed",
-                "type": "Enhancement",
-                "value": "5"
-            }
-        ],
+        "affixes": [],
         "ml": 1,
         "name": "Boots of Minor Striding",
         "quests": [
@@ -16818,11 +16746,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Speed",
-                "type": "Enhancement",
-                "value": "15"
-            },
             {
                 "name": "Jump",
                 "type": "Competence",
@@ -17000,13 +16923,7 @@
         "url": "/page/Item:Boots_of_the_Innocent"
     },
     {
-        "affixes": [
-            {
-                "name": "Speed",
-                "type": "Enhancement",
-                "value": "5"
-            }
-        ],
+        "affixes": [],
         "ml": 1,
         "name": "Boots of the Long Step",
         "quests": [
@@ -17029,9 +16946,6 @@
         "pack": "The Red Fens",
         "quests": [
             "Fathom the Depths"
-        ],
-        "sets": [
-            "Marshwalker"
         ],
         "slot": "Boots",
         "type": "Feet items",
@@ -17074,11 +16988,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Speed",
-                "type": "Enhancement",
-                "value": "30"
-            },
             {
                 "name": "Dexterity",
                 "type": "Insight",
@@ -19516,11 +19425,6 @@
                 "name": "Bashing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Riposte",
-                "type": "Insight",
-                "value": "2"
             }
         ],
         "crafting": [
@@ -22086,11 +21990,6 @@
                 "value": "+5"
             },
             {
-                "name": "Proficiency: Longsword",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fire Spell Power",
                 "type": "Equipment",
                 "value": "87"
@@ -22135,11 +22034,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Proficiency: Longsword",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Fire Spell Power",
@@ -22187,11 +22081,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Proficiency: Longsword",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Fire Spell Power",
@@ -23928,11 +23817,6 @@
     {
         "affixes": [
             {
-                "name": "Speed",
-                "type": "Enhancement",
-                "value": "30"
-            },
-            {
                 "name": "Feather Falling",
                 "type": "Bool",
                 "value": 1
@@ -24723,11 +24607,6 @@
                 "value": "+5"
             },
             {
-                "name": "Proficiency: Longsword",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acid Spell Power",
                 "type": "Equipment",
                 "value": "87"
@@ -24772,11 +24651,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Proficiency: Longsword",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Acid Spell Power",
@@ -24824,11 +24698,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Proficiency: Longsword",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Acid Spell Power",
@@ -28816,11 +28685,6 @@
                 "name": "Jump",
                 "type": "Competence",
                 "value": "10"
-            },
-            {
-                "name": "Speed",
-                "type": "Enhancement",
-                "value": "20"
             }
         ],
         "crafting": [
@@ -32469,11 +32333,6 @@
                 "value": 1
             },
             {
-                "name": "Riposte",
-                "type": "Insight",
-                "value": "2"
-            },
-            {
                 "name": "Dodge",
                 "type": "Enhancement",
                 "value": "5"
@@ -34983,11 +34842,6 @@
                 "name": "Jump",
                 "type": "Competence",
                 "value": "5"
-            },
-            {
-                "name": "Speed",
-                "type": "Enhancement",
-                "value": "15"
             }
         ],
         "ml": 5,
@@ -40132,11 +39986,6 @@
                 "value": "+5"
             },
             {
-                "name": "Proficiency: Longsword",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Negative Spell Power",
                 "type": "Equipment",
                 "value": "87"
@@ -40181,11 +40030,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Proficiency: Longsword",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Negative Spell Power",
@@ -40233,11 +40077,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Proficiency: Longsword",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Negative Spell Power",
@@ -46274,11 +46113,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Speed",
-                "type": "Enhancement",
-                "value": "25"
             }
         ],
         "crafting": [
@@ -55870,11 +55704,6 @@
                 "value": "+8"
             },
             {
-                "name": "Riposte",
-                "type": "Insight",
-                "value": "7"
-            },
-            {
                 "name": "Guardbreaking",
                 "type": "Bool",
                 "value": 1
@@ -56564,11 +56393,6 @@
                 "name": "Evocation Focus",
                 "type": "Insight",
                 "value": "2"
-            },
-            {
-                "name": "Proficiency: Longsword",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 15,
@@ -58205,9 +58029,6 @@
         "name": "Epic Boots of the Mire",
         "quests": [
             "Altar of Epic Rituals"
-        ],
-        "sets": [
-            "Epic Marshwalker"
         ],
         "slot": "Boots",
         "type": "Feet items",
@@ -63404,11 +63225,6 @@
                 "name": "Dexterity",
                 "type": "Enhancement",
                 "value": "11"
-            },
-            {
-                "name": "Riposte",
-                "type": "Insight",
-                "value": "9"
             },
             {
                 "name": "Ghostly",
@@ -70071,11 +69887,6 @@
                 "value": "-50"
             },
             {
-                "name": "Speed",
-                "type": "Enhancement",
-                "value": "15"
-            },
-            {
                 "name": "Stealth Strike",
                 "type": "Bool",
                 "value": 1
@@ -71276,9 +71087,6 @@
         "name": "Epic Ring of the Mire",
         "quests": [
             "Altar of Epic Rituals"
-        ],
-        "sets": [
-            "Epic Marshwalker"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -73567,11 +73375,6 @@
                 "value": "4"
             },
             {
-                "name": "Riposte",
-                "type": "Insight",
-                "value": "10"
-            },
-            {
                 "name": "Balance",
                 "type": "Competence",
                 "value": "20"
@@ -73980,11 +73783,6 @@
                 "name": "Bluff",
                 "type": "Competence",
                 "value": "19"
-            },
-            {
-                "name": "Speed",
-                "type": "Enhancement",
-                "value": "30"
             }
         ],
         "crafting": [
@@ -74472,11 +74270,6 @@
                 "name": "Bludgeoning",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Riposte",
-                "type": "Insight",
-                "value": "4"
             },
             {
                 "name": "Parrying",
@@ -78134,11 +77927,6 @@
                 "name": "Heroic Inspiration",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Speed",
-                "type": "Enhancement",
-                "value": "30"
             }
         ],
         "artifact": true,
@@ -88979,11 +88767,6 @@
                 "value": "+4"
             },
             {
-                "name": "Riposte",
-                "type": "Insight",
-                "value": "4"
-            },
-            {
                 "name": "Fortification",
                 "type": "Enhancement",
                 "value": "100"
@@ -89173,11 +88956,6 @@
                 "value": "+5"
             },
             {
-                "name": "Proficiency: Longsword",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Cold Spell Power",
                 "type": "Equipment",
                 "value": "87"
@@ -89222,11 +89000,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Proficiency: Longsword",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Cold Spell Power",
@@ -89274,11 +89047,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Proficiency: Longsword",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Cold Spell Power",
@@ -93290,11 +93058,6 @@
                 "value": "+5"
             },
             {
-                "name": "Proficiency: Longsword",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Radiance",
                 "type": "Equipment",
                 "value": "87"
@@ -93339,11 +93102,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Proficiency: Longsword",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Radiance",
@@ -93391,11 +93149,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Proficiency: Longsword",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Radiance",
@@ -99660,13 +99413,7 @@
         "url": "/page/Item:Guardian%27s_Boots_(level_27)"
     },
     {
-        "affixes": [
-            {
-                "name": "Riposte",
-                "type": "Insight",
-                "value": "8"
-            }
-        ],
+        "affixes": [],
         "ml": 15,
         "name": "Guardian's Bracers (level 15)",
         "pack": "Shadowfell Conspiracy",
@@ -99679,11 +99426,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Riposte",
-                "type": "Insight",
-                "value": "9"
-            },
             {
                 "name": "Fire Guard",
                 "type": "Bool",
@@ -100321,11 +100063,6 @@
                 "name": "Balance",
                 "type": "Competence",
                 "value": "10"
-            },
-            {
-                "name": "Speed",
-                "type": "Enhancement",
-                "value": "30"
             }
         ],
         "ml": 9,
@@ -100349,11 +100086,6 @@
                 "name": "Dexterity",
                 "type": "Enhancement",
                 "value": "8"
-            },
-            {
-                "name": "Speed",
-                "type": "Enhancement",
-                "value": "30"
             },
             {
                 "name": "Potency",
@@ -109041,13 +108773,7 @@
         "url": "/page/Item:Jolly_Roger_Bomb"
     },
     {
-        "affixes": [
-            {
-                "name": "Speed",
-                "type": "Enhancement",
-                "value": "25"
-            }
-        ],
+        "affixes": [],
         "ml": 12,
         "name": "Jorgundal's Collar (level 12)",
         "pack": "Ruins of Gianthold",
@@ -109059,13 +108785,7 @@
         "url": "/page/Item:Jorgundal%27s_Collar_(level_12)"
     },
     {
-        "affixes": [
-            {
-                "name": "Speed",
-                "type": "Enhancement",
-                "value": "25"
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "Colorless Augment Slot"
         ],
@@ -109080,13 +108800,7 @@
         "url": "/page/Item:Jorgundal%27s_Collar_(level_13)"
     },
     {
-        "affixes": [
-            {
-                "name": "Speed",
-                "type": "Enhancement",
-                "value": "30"
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "Colorless Augment Slot"
         ],
@@ -109101,13 +108815,7 @@
         "url": "/page/Item:Jorgundal%27s_Collar_(level_14)"
     },
     {
-        "affixes": [
-            {
-                "name": "Speed",
-                "type": "Enhancement",
-                "value": "30"
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "Yellow Augment Slot"
         ],
@@ -109121,13 +108829,7 @@
         "url": "/page/Item:Jorgundal%27s_Collar_(level_23)"
     },
     {
-        "affixes": [
-            {
-                "name": "Speed",
-                "type": "Enhancement",
-                "value": "30"
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "Yellow Augment Slot",
             "Colorless Augment Slot"
@@ -109142,13 +108844,7 @@
         "url": "/page/Item:Jorgundal%27s_Collar_(level_24)"
     },
     {
-        "affixes": [
-            {
-                "name": "Speed",
-                "type": "Enhancement",
-                "value": "30"
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "Green Augment Slot",
             "Colorless Augment Slot"
@@ -110242,11 +109938,6 @@
                 "value": "+5"
             },
             {
-                "name": "Proficiency: Longsword",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Force Spell Power",
                 "type": "Equipment",
                 "value": "87"
@@ -110291,11 +109982,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Proficiency: Longsword",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Force Spell Power",
@@ -110343,11 +110029,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Proficiency: Longsword",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Force Spell Power",
@@ -111126,13 +110807,7 @@
         "url": "/page/Item:Kron%27zek%27s_Cruelty"
     },
     {
-        "affixes": [
-            {
-                "name": "Speed",
-                "type": "Enhancement",
-                "value": "10"
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "Green Augment Slot"
         ],
@@ -117353,11 +117028,6 @@
                 "value": "+15"
             },
             {
-                "name": "Proficiency: Longsword",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Positive Spell Power",
                 "type": "Equipment",
                 "value": "156"
@@ -117403,11 +117073,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Proficiency: Longsword",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Positive Spell Power",
@@ -118086,11 +117751,6 @@
                 "value": "+15"
             },
             {
-                "name": "Proficiency: Longsword",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Sonic Spell Power",
                 "type": "Equipment",
                 "value": "156"
@@ -118136,11 +117796,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Proficiency: Longsword",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Sonic Spell Power",
@@ -118385,9 +118040,6 @@
         ],
         "ml": 30,
         "name": "Legendary Boots of the Mire",
-        "sets": [
-            "Legendary Marshwalker"
-        ],
         "slot": "Boots",
         "type": "Feet items",
         "url": "/page/Item:Legendary_Boots_of_the_Mire"
@@ -119523,11 +119175,6 @@
                 "name": "Bashing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Riposte",
-                "type": "Insight",
-                "value": "6"
             }
         ],
         "crafting": [
@@ -120438,11 +120085,6 @@
                 "value": "+15"
             },
             {
-                "name": "Proficiency: Longsword",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fire Spell Power",
                 "type": "Equipment",
                 "value": "156"
@@ -120488,11 +120130,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Proficiency: Longsword",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Fire Spell Power",
@@ -123182,11 +122819,6 @@
                 "value": "+15"
             },
             {
-                "name": "Proficiency: Longsword",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acid Spell Power",
                 "type": "Equipment",
                 "value": "156"
@@ -123232,11 +122864,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Proficiency: Longsword",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Acid Spell Power",
@@ -125692,11 +125319,6 @@
                 "name": "Shocking Blast",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Riposte",
-                "type": "Insight",
-                "value": "6"
             },
             {
                 "name": "Dodge",
@@ -128812,11 +128434,6 @@
                 "value": "+15"
             },
             {
-                "name": "Proficiency: Longsword",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Negative Spell Power",
                 "type": "Equipment",
                 "value": "156"
@@ -128862,11 +128479,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Proficiency: Longsword",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Negative Spell Power",
@@ -142056,11 +141668,6 @@
                 "value": "+15"
             },
             {
-                "name": "Proficiency: Longsword",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Cold Spell Power",
                 "type": "Equipment",
                 "value": "156"
@@ -142106,11 +141713,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Proficiency: Longsword",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Cold Spell Power",
@@ -143864,11 +143466,6 @@
                 "value": "+15"
             },
             {
-                "name": "Proficiency: Longsword",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Radiance",
                 "type": "Equipment",
                 "value": "156"
@@ -143914,11 +143511,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Proficiency: Longsword",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Radiance",
@@ -152098,11 +151690,6 @@
                 "value": "+15"
             },
             {
-                "name": "Proficiency: Longsword",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Force Spell Power",
                 "type": "Equipment",
                 "value": "156"
@@ -152148,11 +151735,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Proficiency: Longsword",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Force Spell Power",
@@ -157650,11 +157232,6 @@
                 "value": "+15"
             },
             {
-                "name": "Proficiency: Longsword",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Reconstruction",
                 "type": "Equipment",
                 "value": "156"
@@ -157700,11 +157277,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Proficiency: Longsword",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Reconstruction",
@@ -159458,11 +159030,6 @@
     {
         "affixes": [
             {
-                "name": "Riposte",
-                "type": "Insight",
-                "value": "6"
-            },
-            {
                 "name": "Resistance",
                 "type": "Resistance",
                 "value": "11"
@@ -160123,11 +159690,6 @@
                 "name": "Constitution",
                 "type": "Quality",
                 "value": "3"
-            },
-            {
-                "name": "Riposte",
-                "type": "Insight",
-                "value": "6"
             },
             {
                 "name": "Lesser Displacement",
@@ -161828,11 +161390,6 @@
                 "name": "Armor Class",
                 "type": "Quality",
                 "value": "3"
-            },
-            {
-                "name": "Riposte",
-                "type": "Insight",
-                "value": "7"
             }
         ],
         "crafting": [
@@ -164993,9 +164550,6 @@
         ],
         "ml": 30,
         "name": "Legendary Ring of the Mire",
-        "sets": [
-            "Legendary Marshwalker"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Legendary_Ring_of_the_Mire"
@@ -171156,11 +170710,6 @@
                 "value": "+15"
             },
             {
-                "name": "Proficiency: Longsword",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Electric Spell Power",
                 "type": "Equipment",
                 "value": "156"
@@ -171206,11 +170755,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Proficiency: Longsword",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Electric Spell Power",
@@ -173174,11 +172718,6 @@
                 "name": "Bludgeoning",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Riposte",
-                "type": "Insight",
-                "value": "6"
             },
             {
                 "name": "Parrying",
@@ -183031,11 +182570,6 @@
                 "name": "Incite",
                 "type": "Enhancement",
                 "value": "120"
-            },
-            {
-                "name": "Riposte",
-                "type": "Insight",
-                "value": "6"
             }
         ],
         "crafting": [
@@ -184630,11 +184164,6 @@
                 "name": "Jump",
                 "type": "Competence",
                 "value": "10"
-            },
-            {
-                "name": "Speed",
-                "type": "Enhancement",
-                "value": "20"
             }
         ],
         "crafting": [
@@ -190175,11 +189704,6 @@
                 "value": "48"
             },
             {
-                "name": "Speed",
-                "type": "Enhancement",
-                "value": "20"
-            },
-            {
                 "name": "Madstone Rage clicky",
                 "type": "Bool",
                 "value": 1
@@ -193247,11 +192771,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+1"
-            },
-            {
-                "name": "Riposte",
-                "type": "Insight",
-                "value": "6"
             }
         ],
         "crafting": [
@@ -193274,11 +192793,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+1"
-            },
-            {
-                "name": "Riposte",
-                "type": "Insight",
-                "value": "7"
             }
         ],
         "crafting": [
@@ -193301,11 +192815,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+1"
-            },
-            {
-                "name": "Riposte",
-                "type": "Insight",
-                "value": "8"
             }
         ],
         "crafting": [
@@ -193328,11 +192837,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+1"
-            },
-            {
-                "name": "Riposte",
-                "type": "Insight",
-                "value": "10"
             }
         ],
         "crafting": [
@@ -193355,11 +192859,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+1"
-            },
-            {
-                "name": "Riposte",
-                "type": "Insight",
-                "value": "11"
             }
         ],
         "crafting": [
@@ -193382,11 +192881,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+1"
-            },
-            {
-                "name": "Riposte",
-                "type": "Insight",
-                "value": "12"
             }
         ],
         "crafting": [
@@ -194659,11 +194153,6 @@
                 "value": "+5"
             },
             {
-                "name": "Proficiency: Longsword",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Reconstruction",
                 "type": "Equipment",
                 "value": "87"
@@ -194708,11 +194197,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Proficiency: Longsword",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Reconstruction",
@@ -194760,11 +194244,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Proficiency: Longsword",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Reconstruction",
@@ -196259,11 +195738,6 @@
                 "name": "Mithral",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Speed",
-                "type": "Enhancement",
-                "value": "15"
             }
         ],
         "ml": 4,
@@ -204301,11 +203775,6 @@
                 "name": "Tumble",
                 "type": "Competence",
                 "value": "3"
-            },
-            {
-                "name": "Speed",
-                "type": "Enhancement",
-                "value": "5"
             }
         ],
         "ml": 1,
@@ -207690,11 +207159,6 @@
                 "name": "Tumble",
                 "type": "Competence",
                 "value": "3"
-            },
-            {
-                "name": "Speed",
-                "type": "Enhancement",
-                "value": "5"
             }
         ],
         "ml": 1,
@@ -211464,11 +210928,6 @@
                 "name": "Armor Class",
                 "type": "Quality",
                 "value": "1"
-            },
-            {
-                "name": "Riposte",
-                "type": "Insight",
-                "value": "3"
             }
         ],
         "crafting": [
@@ -214405,13 +213864,7 @@
         "url": "/page/Item:Quarterstaff_of_the_Undying_Age"
     },
     {
-        "affixes": [
-            {
-                "name": "Speed",
-                "type": "Enhancement",
-                "value": "25"
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "Blue Augment Slot"
         ],
@@ -216853,11 +216306,6 @@
         "affixes": [
             {
                 "name": "Required Trait: Lawful (UMD",
-                "value": "20"
-            },
-            {
-                "name": "Speed",
-                "type": "Enhancement",
                 "value": "20"
             },
             {
@@ -220217,9 +219665,6 @@
         "pack": "The Red Fens",
         "quests": [
             "Into the Deep"
-        ],
-        "sets": [
-            "Marshwalker"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -233531,11 +232976,6 @@
                 "value": "2"
             },
             {
-                "name": "Riposte",
-                "type": "Insight",
-                "value": "5"
-            },
-            {
                 "name": "Balance",
                 "type": "Competence",
                 "value": "15"
@@ -234355,11 +233795,6 @@
                 "value": "+5"
             },
             {
-                "name": "Proficiency: Longsword",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Electric Spell Power",
                 "type": "Equipment",
                 "value": "87"
@@ -234404,11 +233839,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Proficiency: Longsword",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Electric Spell Power",
@@ -234456,11 +233886,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Proficiency: Longsword",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Electric Spell Power",
@@ -239862,11 +239287,6 @@
     {
         "affixes": [
             {
-                "name": "Riposte",
-                "type": "Insight",
-                "value": "1"
-            },
-            {
                 "name": "Combat Mastery",
                 "type": "Insight",
                 "value": "2"
@@ -244814,11 +244234,6 @@
     {
         "affixes": [
             {
-                "name": "Speed",
-                "type": "Enhancement",
-                "value": "25"
-            },
-            {
                 "name": "Dodge",
                 "type": "Enhancement",
                 "value": "5"
@@ -247156,11 +246571,6 @@
                 "name": "Balance",
                 "type": "Competence",
                 "value": "10"
-            },
-            {
-                "name": "Speed",
-                "type": "Enhancement",
-                "value": "20"
             }
         ],
         "crafting": [
@@ -247182,11 +246592,6 @@
                 "name": "Balance",
                 "type": "Competence",
                 "value": "11"
-            },
-            {
-                "name": "Speed",
-                "type": "Enhancement",
-                "value": "25"
             }
         ],
         "crafting": [
@@ -247208,11 +246613,6 @@
                 "name": "Balance",
                 "type": "Competence",
                 "value": "13"
-            },
-            {
-                "name": "Speed",
-                "type": "Enhancement",
-                "value": "30"
             }
         ],
         "crafting": [
@@ -247234,11 +246634,6 @@
                 "name": "Balance",
                 "type": "Competence",
                 "value": "17"
-            },
-            {
-                "name": "Speed",
-                "type": "Enhancement",
-                "value": "30"
             }
         ],
         "crafting": [
@@ -247260,11 +246655,6 @@
                 "name": "Balance",
                 "type": "Competence",
                 "value": "20"
-            },
-            {
-                "name": "Speed",
-                "type": "Enhancement",
-                "value": "30"
             }
         ],
         "crafting": [
@@ -247286,11 +246676,6 @@
                 "name": "Balance",
                 "type": "Competence",
                 "value": "20"
-            },
-            {
-                "name": "Speed",
-                "type": "Enhancement",
-                "value": "30"
             }
         ],
         "crafting": [
@@ -265017,11 +264402,6 @@
     {
         "affixes": [
             {
-                "name": "Speed",
-                "type": "Enhancement",
-                "value": "25"
-            },
-            {
                 "name": "Ghostly",
                 "type": "Bool",
                 "value": 1
@@ -265049,11 +264429,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Speed",
-                "type": "Enhancement",
-                "value": "30"
-            },
             {
                 "name": "Ghostly",
                 "type": "Bool",
@@ -265083,11 +264458,6 @@
     {
         "affixes": [
             {
-                "name": "Speed",
-                "type": "Enhancement",
-                "value": "30"
-            },
-            {
                 "name": "Ghostly",
                 "type": "Bool",
                 "value": 1
@@ -265115,11 +264485,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Speed",
-                "type": "Enhancement",
-                "value": "30"
-            },
             {
                 "name": "Ghostly",
                 "type": "Bool",
@@ -265149,11 +264514,6 @@
     {
         "affixes": [
             {
-                "name": "Speed",
-                "type": "Enhancement",
-                "value": "30"
-            },
-            {
                 "name": "Ghostly",
                 "type": "Bool",
                 "value": 1
@@ -265181,11 +264541,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Speed",
-                "type": "Enhancement",
-                "value": "30"
-            },
             {
                 "name": "Ghostly",
                 "type": "Bool",
@@ -267794,11 +267149,6 @@
                 "value": "+5"
             },
             {
-                "name": "Riposte",
-                "type": "Insight",
-                "value": "2"
-            },
-            {
                 "name": "Undead Bane",
                 "type": "Bool",
                 "value": 1
@@ -267831,11 +267181,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Riposte",
-                "type": "Insight",
-                "value": "6"
             },
             {
                 "name": "Undead Bane",
@@ -270194,11 +269539,6 @@
                 "name": "Incite",
                 "type": "Enhancement",
                 "value": "59"
-            },
-            {
-                "name": "Riposte",
-                "type": "Insight",
-                "value": "2"
             }
         ],
         "crafting": [
@@ -271346,11 +270686,6 @@
                 "name": "Conjuration Focus",
                 "type": "Insight",
                 "value": "2"
-            },
-            {
-                "name": "Proficiency: Longsword",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 15,
