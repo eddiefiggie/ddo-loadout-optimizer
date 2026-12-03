@@ -4,7 +4,7 @@
 
 🎮 **Play it now:** https://eddiefiggie.github.io/ddo-loadout-optimizer/ · **Code:** https://github.com/eddiefiggie/ddo-loadout-optimizer
 
-Release 12032026.11 sources 216 fixed weapon and accessory effect placements from verified Wiki entries.
+Release 12032026.11 sources 208 fixed weapon and accessory effect placements from verified Wiki entries.
 
 Release 12022026.14 sources 122 fixed Armor Class bonuses and three legacy Glass Cannon tier labels from individual DDO Wiki item pages.
 

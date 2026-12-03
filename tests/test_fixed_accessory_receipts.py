@@ -15,7 +15,7 @@ def test_accessory_source_positions_copies_and_held_labels():
         hosts[key].append(item)
     for filename, expected in (("fixed_alchemical_attunements.csv", 19),
                                ("fixed_accessory_families.csv", 179),
-                               ("fixed_named_effect_families.csv", 216)):
+                               ("fixed_named_effect_families.csv", 208)):
         placements = harvest_affixes._fixed_item_effects(filename)
         with (seed / filename).open(newline="") as stream:
             rows = list(csv.DictReader(stream))
@@ -29,3 +29,8 @@ def test_accessory_source_positions_copies_and_held_labels():
     assert sum(grant["name"] == "Faith" for item in items for grant in item["affixes"]) >= 7
     assert any(item["name"] == "The Repulsor Boots" and any(
         grant["name"] == "Jet Propulsion" for grant in item["affixes"]) for item in items)
+
+    for prefix in ("", "Legendary "):
+        for suffix in ("Blasphemy", "Obscurity", "Radiance", "Virtue"):
+            host = next(item for item in items if item["name"] == prefix + "Sunken " + suffix)
+            assert dict(name=prefix + "Inevitable Balance", type="Bool", value=1) in host["affixes"]

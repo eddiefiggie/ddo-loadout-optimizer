@@ -170167,6 +170167,11 @@
                 "name": "Keen",
                 "type": "Bool",
                 "value": 1
+            },
+            {
+                "name": "Legendary Inevitable Balance",
+                "type": "Bool",
+                "value": 1
             }
         ],
         "crafting": [
@@ -170223,6 +170228,11 @@
                 "name": "Improved Deception",
                 "type": "Enhancement",
                 "value": "5"
+            },
+            {
+                "name": "Legendary Inevitable Balance",
+                "type": "Bool",
+                "value": 1
             }
         ],
         "crafting": [
@@ -170256,6 +170266,11 @@
             },
             {
                 "name": "Sovereign Banishing",
+                "type": "Bool",
+                "value": 1
+            },
+            {
+                "name": "Legendary Inevitable Balance",
                 "type": "Bool",
                 "value": 1
             }
@@ -170322,6 +170337,11 @@
             },
             {
                 "name": "Axiomatic",
+                "type": "Bool",
+                "value": 1
+            },
+            {
+                "name": "Legendary Inevitable Balance",
                 "type": "Bool",
                 "value": 1
             }
@@ -239425,6 +239445,11 @@
                 "name": "Keen",
                 "type": "Bool",
                 "value": 1
+            },
+            {
+                "name": "Inevitable Balance",
+                "type": "Bool",
+                "value": 1
             }
         ],
         "crafting": [
@@ -239481,6 +239506,11 @@
                 "name": "Improved Deception",
                 "type": "Enhancement",
                 "value": "5"
+            },
+            {
+                "name": "Inevitable Balance",
+                "type": "Bool",
+                "value": 1
             }
         ],
         "crafting": [
@@ -239509,6 +239539,11 @@
             },
             {
                 "name": "Keen",
+                "type": "Bool",
+                "value": 1
+            },
+            {
+                "name": "Inevitable Balance",
                 "type": "Bool",
                 "value": 1
             }
@@ -239575,6 +239610,11 @@
             },
             {
                 "name": "Axiomatic",
+                "type": "Bool",
+                "value": 1
+            },
+            {
+                "name": "Inevitable Balance",
                 "type": "Bool",
                 "value": 1
             }
