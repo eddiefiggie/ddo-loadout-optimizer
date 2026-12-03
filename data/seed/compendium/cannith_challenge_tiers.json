@@ -867,7 +867,8 @@
      "type": "Insight",
      "value": 2,
      "wiki_line": "Heightened Awareness 2",
-     "revision": 629014
+     "revision": 629014,
+     "via": "Heightened Awareness"
     },
     {
      "name": "Fire Absorption",
@@ -919,7 +920,8 @@
      "type": "Insight",
      "value": 2,
      "wiki_line": "Heightened Awareness 2",
-     "revision": 629015
+     "revision": 629015,
+     "via": "Heightened Awareness"
     },
     {
      "name": "Fire Absorption",
@@ -963,7 +965,8 @@
      "type": "Insight",
      "value": 1,
      "wiki_line": "Heightened Awareness 1",
-     "revision": 629017
+     "revision": 629017,
+     "via": "Heightened Awareness"
     }
    ]
   },
@@ -1732,7 +1735,8 @@
      "type": "Insight",
      "value": 4,
      "wiki_line": "Heightened Awareness 4",
-     "revision": 629930
+     "revision": 629930,
+     "via": "Heightened Awareness"
     },
     {
      "name": "Fire Absorption",
@@ -1924,21 +1928,24 @@
      "type": "Resistance",
      "value": 9,
      "wiki_line": "Resistance +9",
-     "revision": 675426
+     "revision": 675426,
+     "via": "Resistance"
     },
     {
      "name": "Reflex Save",
      "type": "Resistance",
      "value": 9,
      "wiki_line": "Resistance +9",
-     "revision": 675426
+     "revision": 675426,
+     "via": "Resistance"
     },
     {
      "name": "Will Save",
      "type": "Resistance",
      "value": 9,
      "wiki_line": "Resistance +9",
-     "revision": 675426
+     "revision": 675426,
+     "via": "Resistance"
     },
     {
      "name": "Protection from Evil",
@@ -2191,21 +2198,24 @@
      "type": "Insight",
      "value": 4,
      "wiki_line": "Insightful Deception +4",
-     "revision": 630340
+     "revision": 630340,
+     "via": "Insightful Deception"
     },
     {
      "name": "Sneak Attack Damage",
      "type": "Insight",
      "value": 6,
      "wiki_line": "Insightful Deception +4",
-     "revision": 630340
+     "revision": 630340,
+     "via": "Insightful Deception"
     },
     {
      "name": "Sneak Attack Damage",
      "type": "Enhancement",
      "value": 12,
      "wiki_line": "Deception +8",
-     "revision": 630340
+     "revision": 630340,
+     "via": "Deception"
     }
    ]
   },
@@ -2313,49 +2323,56 @@
      "type": "Insight",
      "value": 5,
      "wiki_line": "Riposte +5",
-     "revision": 630457
+     "revision": 630457,
+     "via": "Riposte"
     },
     {
      "name": "Fortitude Save",
      "type": "Insight",
      "value": 5,
      "wiki_line": "Riposte +5",
-     "revision": 630457
+     "revision": 630457,
+     "via": "Riposte"
     },
     {
      "name": "Reflex Save",
      "type": "Insight",
      "value": 5,
      "wiki_line": "Riposte +5",
-     "revision": 630457
+     "revision": 630457,
+     "via": "Riposte"
     },
     {
      "name": "Will Save",
      "type": "Insight",
      "value": 5,
      "wiki_line": "Riposte +5",
-     "revision": 630457
+     "revision": 630457,
+     "via": "Riposte"
     },
     {
      "name": "Vertigo",
      "type": "Insight",
      "value": 5,
      "wiki_line": "Insightful Combat Mastery +5",
-     "revision": 630457
+     "revision": 630457,
+     "via": "Insightful Combat Mastery"
     },
     {
      "name": "Stunning",
      "type": "Insight",
      "value": 5,
      "wiki_line": "Insightful Combat Mastery +5",
-     "revision": 630457
+     "revision": 630457,
+     "via": "Insightful Combat Mastery"
     },
     {
      "name": "Shatter",
      "type": "Insight",
      "value": 5,
      "wiki_line": "Insightful Combat Mastery +5",
-     "revision": 630457
+     "revision": 630457,
+     "via": "Insightful Combat Mastery"
     },
     {
      "name": "Use Magic Device",
@@ -2413,21 +2430,24 @@
      "type": "Resistance",
      "value": 6,
      "wiki_line": "Resistance +6",
-     "revision": 675425
+     "revision": 675425,
+     "via": "Resistance"
     },
     {
      "name": "Reflex Save",
      "type": "Resistance",
      "value": 6,
      "wiki_line": "Resistance +6",
-     "revision": 675425
+     "revision": 675425,
+     "via": "Resistance"
     },
     {
      "name": "Will Save",
      "type": "Resistance",
      "value": 6,
      "wiki_line": "Resistance +6",
-     "revision": 675425
+     "revision": 675425,
+     "via": "Resistance"
     },
     {
      "name": "Protection from Evil",
@@ -2486,21 +2506,24 @@
      "type": "Resistance",
      "value": 7,
      "wiki_line": "Resistance +7",
-     "revision": 675424
+     "revision": 675424,
+     "via": "Resistance"
     },
     {
      "name": "Reflex Save",
      "type": "Resistance",
      "value": 7,
      "wiki_line": "Resistance +7",
-     "revision": 675424
+     "revision": 675424,
+     "via": "Resistance"
     },
     {
      "name": "Will Save",
      "type": "Resistance",
      "value": 7,
      "wiki_line": "Resistance +7",
-     "revision": 675424
+     "revision": 675424,
+     "via": "Resistance"
     },
     {
      "name": "Protection from Evil",
@@ -2549,21 +2572,24 @@
      "type": "Resistance",
      "value": 3,
      "wiki_line": "Resistance +3",
-     "revision": 675423
+     "revision": 675423,
+     "via": "Resistance"
     },
     {
      "name": "Reflex Save",
      "type": "Resistance",
      "value": 3,
      "wiki_line": "Resistance +3",
-     "revision": 675423
+     "revision": 675423,
+     "via": "Resistance"
     },
     {
      "name": "Will Save",
      "type": "Resistance",
      "value": 3,
      "wiki_line": "Resistance +3",
-     "revision": 675423
+     "revision": 675423,
+     "via": "Resistance"
     }
    ]
   },
@@ -2607,21 +2633,24 @@
      "type": "Resistance",
      "value": 5,
      "wiki_line": "Resistance +5",
-     "revision": 675422
+     "revision": 675422,
+     "via": "Resistance"
     },
     {
      "name": "Reflex Save",
      "type": "Resistance",
      "value": 5,
      "wiki_line": "Resistance +5",
-     "revision": 675422
+     "revision": 675422,
+     "via": "Resistance"
     },
     {
      "name": "Will Save",
      "type": "Resistance",
      "value": 5,
      "wiki_line": "Resistance +5",
-     "revision": 675422
+     "revision": 675422,
+     "via": "Resistance"
     }
    ]
   },
@@ -3321,14 +3350,16 @@
      "type": "Insight",
      "value": 3,
      "wiki_line": "Insightful Deception +3",
-     "revision": 649374
+     "revision": 649374,
+     "via": "Insightful Deception"
     },
     {
      "name": "Sneak Attack Damage",
      "type": "Insight",
      "value": 5,
      "wiki_line": "Insightful Deception +3",
-     "revision": 649374
+     "revision": 649374,
+     "via": "Insightful Deception"
     }
    ]
   },
@@ -3373,14 +3404,16 @@
      "type": "Insight",
      "value": 3,
      "wiki_line": "Insightful Deception +3",
-     "revision": 649376
+     "revision": 649376,
+     "via": "Insightful Deception"
     },
     {
      "name": "Sneak Attack Damage",
      "type": "Insight",
      "value": 5,
      "wiki_line": "Insightful Deception +3",
-     "revision": 649376
+     "revision": 649376,
+     "via": "Insightful Deception"
     }
    ]
   },
@@ -3409,14 +3442,16 @@
      "type": "Insight",
      "value": 2,
      "wiki_line": "Insightful Deception +2",
-     "revision": 649387
+     "revision": 649387,
+     "via": "Insightful Deception"
     },
     {
      "name": "Sneak Attack Damage",
      "type": "Insight",
      "value": 3,
      "wiki_line": "Insightful Deception +2",
-     "revision": 649387
+     "revision": 649387,
+     "via": "Insightful Deception"
     }
    ]
   },
@@ -3598,49 +3633,56 @@
      "type": "Insight",
      "value": 3,
      "wiki_line": "Riposte +3",
-     "revision": 706066
+     "revision": 706066,
+     "via": "Riposte"
     },
     {
      "name": "Fortitude Save",
      "type": "Insight",
      "value": 3,
      "wiki_line": "Riposte +3",
-     "revision": 706066
+     "revision": 706066,
+     "via": "Riposte"
     },
     {
      "name": "Reflex Save",
      "type": "Insight",
      "value": 3,
      "wiki_line": "Riposte +3",
-     "revision": 706066
+     "revision": 706066,
+     "via": "Riposte"
     },
     {
      "name": "Will Save",
      "type": "Insight",
      "value": 3,
      "wiki_line": "Riposte +3",
-     "revision": 706066
+     "revision": 706066,
+     "via": "Riposte"
     },
     {
      "name": "Vertigo",
      "type": "Insight",
      "value": 3,
      "wiki_line": "Insightful Combat Mastery +3",
-     "revision": 706066
+     "revision": 706066,
+     "via": "Insightful Combat Mastery"
     },
     {
      "name": "Stunning",
      "type": "Insight",
      "value": 3,
      "wiki_line": "Insightful Combat Mastery +3",
-     "revision": 706066
+     "revision": 706066,
+     "via": "Insightful Combat Mastery"
     },
     {
      "name": "Shatter",
      "type": "Insight",
      "value": 3,
      "wiki_line": "Insightful Combat Mastery +3",
-     "revision": 706066
+     "revision": 706066,
+     "via": "Insightful Combat Mastery"
     }
    ]
   },
@@ -3685,49 +3727,56 @@
      "type": "Insight",
      "value": 4,
      "wiki_line": "Riposte +4",
-     "revision": 706065
+     "revision": 706065,
+     "via": "Riposte"
     },
     {
      "name": "Fortitude Save",
      "type": "Insight",
      "value": 4,
      "wiki_line": "Riposte +4",
-     "revision": 706065
+     "revision": 706065,
+     "via": "Riposte"
     },
     {
      "name": "Reflex Save",
      "type": "Insight",
      "value": 4,
      "wiki_line": "Riposte +4",
-     "revision": 706065
+     "revision": 706065,
+     "via": "Riposte"
     },
     {
      "name": "Will Save",
      "type": "Insight",
      "value": 4,
      "wiki_line": "Riposte +4",
-     "revision": 706065
+     "revision": 706065,
+     "via": "Riposte"
     },
     {
      "name": "Vertigo",
      "type": "Insight",
      "value": 4,
      "wiki_line": "Insightful Combat Mastery +4",
-     "revision": 706065
+     "revision": 706065,
+     "via": "Insightful Combat Mastery"
     },
     {
      "name": "Stunning",
      "type": "Insight",
      "value": 4,
      "wiki_line": "Insightful Combat Mastery +4",
-     "revision": 706065
+     "revision": 706065,
+     "via": "Insightful Combat Mastery"
     },
     {
      "name": "Shatter",
      "type": "Insight",
      "value": 4,
      "wiki_line": "Insightful Combat Mastery +4",
-     "revision": 706065
+     "revision": 706065,
+     "via": "Insightful Combat Mastery"
     }
    ]
   },
@@ -3764,49 +3813,56 @@
      "type": "Insight",
      "value": 2,
      "wiki_line": "Riposte +2",
-     "revision": 706064
+     "revision": 706064,
+     "via": "Riposte"
     },
     {
      "name": "Fortitude Save",
      "type": "Insight",
      "value": 2,
      "wiki_line": "Riposte +2",
-     "revision": 706064
+     "revision": 706064,
+     "via": "Riposte"
     },
     {
      "name": "Reflex Save",
      "type": "Insight",
      "value": 2,
      "wiki_line": "Riposte +2",
-     "revision": 706064
+     "revision": 706064,
+     "via": "Riposte"
     },
     {
      "name": "Will Save",
      "type": "Insight",
      "value": 2,
      "wiki_line": "Riposte +2",
-     "revision": 706064
+     "revision": 706064,
+     "via": "Riposte"
     },
     {
      "name": "Vertigo",
      "type": "Insight",
      "value": 3,
      "wiki_line": "Insightful Combat Mastery +3",
-     "revision": 706064
+     "revision": 706064,
+     "via": "Insightful Combat Mastery"
     },
     {
      "name": "Stunning",
      "type": "Insight",
      "value": 3,
      "wiki_line": "Insightful Combat Mastery +3",
-     "revision": 706064
+     "revision": 706064,
+     "via": "Insightful Combat Mastery"
     },
     {
      "name": "Shatter",
      "type": "Insight",
      "value": 3,
      "wiki_line": "Insightful Combat Mastery +3",
-     "revision": 706064
+     "revision": 706064,
+     "via": "Insightful Combat Mastery"
     }
    ]
   }

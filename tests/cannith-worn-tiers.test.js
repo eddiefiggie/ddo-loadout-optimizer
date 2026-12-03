@@ -4,6 +4,7 @@ const {test} = require("./_harness");
 const {solveEnv} = require("./parity/capture_golden");
 const {buildModel} = require("../web/model");
 const {solveLexicographic} = require("../web/solver");
+const Overrides = require("../web/overrides");
 const entries = require("../data/seed/compendium/cannith_challenge_tiers.json").items;
 
 test("verified worn bonuses rank on pinned hosts and use the strongest same-type source", async () => {
@@ -23,6 +24,10 @@ test("verified worn bonuses rank on pinned hosts and use the strongest same-type
         const typed = grants.filter(a => a.type === checked.type);
         assert.equal(typed.length, 1, id + " " + name);
         assert.equal(typed[0].value, checked.value);
+        if (checked.via) {
+          assert.equal(typed[0].via, checked.via);
+          assert.equal(Overrides.isEligible(typed[0], host), false);
+        }
         const other = grants.filter(a => a.type !== checked.type).reduce((s,a) => s+a.value, 0);
         expected[name] = other + checked.value;
         if (offset !== null && checked.type !== "Bool") {
