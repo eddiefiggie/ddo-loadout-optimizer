@@ -1,0 +1,64 @@
+effect,revision,item_path,printed,bonus_type,ml,slot,category,catalog_name,item_revision,position,copies
+Void Lore,707441,/page/Item:Cracked_Symbol_of_Lolth,12,Equipment,11,Necklace,Neck items,Cracked Symbol of Lolth,707441,1,1
+Void Lore,630578,/page/Item:Epic_Vulkoorim_Pendant,16,Equipment,20,Necklace,Neck items,Epic Vulkoorim Pendant,630578,1,1
+Healing Lore,630578,/page/Item:Epic_Vulkoorim_Pendant,16,Equipment,20,Necklace,Neck items,Epic Vulkoorim Pendant,630578,0,1
+Void Lore,630709,/page/Item:Eyes_of_the_Lady_of_Rot_and_Decay,10,Equipment,8,Goggles,Eye items,Eyes of the Lady of Rot and Decay,630709,0,1
+Void Lore,707449,/page/Item:Legendary_Cracked_Symbol_of_Lolth,24,Equipment,35,Necklace,Neck items,Legendary Cracked Symbol of Lolth,707449,1,1
+Void Lore,632638,/page/Item:Legendary_Necromancer%27s_Bracers,21,Equipment,29,Bracers,Wrist items,Legendary Necromancer's Bracers,632638,1,1
+Void Lore,685430,/page/Item:Legendary_Sewersight,23,Equipment,33,Goggles,Eye items,Legendary Sewersight,685430,1,1
+Void Lore,713511,/page/Item:Legendary_Sickle_of_Vile_Attunement,21,Equipment,29,Weapon,Sickles,Legendary Sickle of Vile Attunement,713511,2,1
+Void Lore,633677,/page/Item:Necromancer%27s_Bracers,15,Equipment,17,Bracers,Wrist items,Necromancer's Bracers,633677,1,1
+Void Lore,685532,/page/Item:Sewersight,8,Equipment,4,Goggles,Eye items,Sewersight,685532,1,1
+Void Lore,713510,/page/Item:Sickle_of_Vile_Attunement,7,Equipment,3,Weapon,Sickles,Sickle of Vile Attunement,713510,2,1
+Void Lore,635639,/page/Item:Twisted_Talisman,10,Equipment,7,Necklace,Neck items,Twisted Talisman,635639,2,1
+Void Lore,691106,"/page/Item:Wither,_the_Venomous_Voice",24,Equipment,33,Weapon,Sickles,"Wither, the Venomous Voice",691106,3,1
+Kinetic Lore,691102,"/page/Item:Collision,_the_Unstoppable_Arcana",24,Equipment,33,Weapon,Handwraps,"Collision, the Unstoppable Arcana",691102,3,1
+Kinetic Lore,691115,/page/Item:Dark_Powers%27_Demands,12,Equipment,15,Weapon,Sickles,Dark Powers' Demands,691115,1,1
+Kinetic Lore,629823,/page/Item:Epic_Arcanum_Stave,18,Equipment,23,Weapon,Clubs,Epic Arcanum Stave,629823,2,1
+Kinetic Lore,644866,/page/Item:Fish_Stick,8,Equipment,3,Weapon,Clubs,Fish Stick,644866,3,1
+Kinetic Lore,703551,/page/Item:Fraz-Urb%27luu%27s_Reign,25,Equipment,35,Boots,Feet items,Fraz-Urb'luu's Reign,703551,0,1
+Kinetic Lore,640718,/page/Item:Kinetic_Sphere,7,Equipment,3,Offhand,Orbs,Kinetic Sphere,640718,2,1
+Kinetic Lore,642559,/page/Item:Legendary_Fish_Stick,23,Equipment,33,Weapon,Clubs,Legendary Fish Stick,642559,3,1
+Kinetic Lore,640719,/page/Item:Legendary_Kinetic_Sphere,21,Equipment,29,Offhand,Orbs,Legendary Kinetic Sphere,640719,2,1
+Kinetic Lore,707447,/page/Item:Legendary_Ruler_of_Ruin,24,Equipment,35,Ring,Finger items,Legendary Ruler of Ruin,707447,1,1
+Kinetic Lore,707445,/page/Item:Ruler_of_Ruin,12,Equipment,11,Ring,Finger items,Ruler of Ruin,707445,1,1
+Kinetic Lore,685540,/page/Item:Thayan_Pactmage%27s_Bangle,24,Equipment,33,Bracers,Wrist items,Thayan Pactmage's Bangle,685540,1,1
+Lightning Lore,691394,"/page/Item:Amplin,_the_Channeling_Bolt",24,Equipment,33,Weapon,Quarterstaffs,"Amplin, the Channeling Bolt",691394,3,1
+Lightning Lore,689431,/page/Item:Attunement_Gauntlets,14,Equipment,15,Gloves,Hand items,Attunement Gauntlets,689431,1,1
+Lightning Lore,689475,/page/Item:Legendary_Attunement_Gauntlets,21,Equipment,29,Gloves,Hand items,Legendary Attunement Gauntlets,689475,1,1
+Lightning Lore,711505,/page/Item:Legendary_Lightning_Soles,24,Equipment,35,Boots,Feet items,Legendary Lightning Soles,711505,1,1
+Lightning Lore,722368,/page/Item:Lightning_Coil,21,Equipment,28,Weapon,Light Maces,Lightning Coil,722368,3,1
+Lightning Lore,707450,/page/Item:Lightning_Soles,12,Equipment,11,Boots,Feet items,Lightning Soles,707450,1,1
+Lightning Lore,640710,/page/Item:Orb_of_Electricity,17,Equipment,21,Offhand,Orbs,Orb of Electricity,640710,2,1
+Lightning Lore,634265,/page/Item:Ring_of_Spring%27s_Storms,9,Equipment,5,Ring,Finger items,Ring of Spring's Storms,634265,0,1
+Lightning Lore,691105,"/page/Item:Statica,_the_Concentrated_Charge",24,Equipment,33,Weapon,Repeating Heavy Crossbows,"Statica, the Concentrated Charge",691105,3,1
+Sonic Lore,688882,"/page/Item:Clank,_the_Echo_of_Despair",24,Equipment,33,Weapon,Battle Axes,"Clank, the Echo of Despair",688882,3,1
+Sonic Lore,707442,/page/Item:Legendary_Minotaur_Calling_Horn,24,Equipment,35,Trinket,Trinket items,Legendary Minotaur Calling Horn,707442,1,1
+Sonic Lore,700286,/page/Item:Legendary_The_Wicked_Pull,25,Equipment,35,Weapon,Great Clubs,Legendary The Wicked Pull,700286,5,1
+Sonic Lore,707453,/page/Item:Minotaur_Calling_Horn,12,Equipment,11,Trinket,Trinket items,Minotaur Calling Horn,707453,1,1
+Sonic Lore,634265,/page/Item:Ring_of_Spring%27s_Storms,9,Equipment,5,Ring,Finger items,Ring of Spring's Storms,634265,2,1
+Sonic Lore,706213,"/page/Item:Soniar,_the_Echo_of_Pain",24,Equipment,33,Weapon,War Hammers,"Soniar, the Echo of Pain",706213,3,1
+Sonic Lore,635390,/page/Item:The_Magic_Conch,9,Equipment,6,Trinket,Trinket items,The Magic Conch,635390,2,1
+Sonic Lore,699661,/page/Item:The_Wicked_Pull,13,Equipment,11,Weapon,Great Clubs,The Wicked Pull,699661,5,1
+Sonic Lore,691460,"/page/Item:Vivace,_the_Dreamcarver",22,Equipment,29,Weapon,Rapiers,"Vivace, the Dreamcarver",691460,4,1
+Spell Lore,707295,/page/Item:Sporesphere,5,Equipment,11,Offhand,Orbs,Sporesphere,707295,2,1
+Spell Lore,707294,/page/Item:Legendary_Sporesphere,13,Equipment,35,Offhand,Orbs,Legendary Sporesphere,707294,2,1
+Spell Lore,635421,/page/Item:The_Only_Exception_(level_5),3,Equipment,5,Armor,Medium armor,The Only Exception (level 5),635421,2,1
+Spell Lore,635416,/page/Item:The_Only_Exception_(level_10),5,Equipment,10,Armor,Medium armor,The Only Exception (level 10),635416,2,1
+Spell Lore,635417,/page/Item:The_Only_Exception_(level_15),7,Equipment,15,Armor,Medium armor,The Only Exception (level 15),635417,2,1
+Spell Lore,635418,/page/Item:The_Only_Exception_(level_20),8,Equipment,20,Armor,Medium armor,The Only Exception (level 20),635418,2,1
+Spell Lore,635419,/page/Item:The_Only_Exception_(level_25),10,Equipment,25,Armor,Medium armor,The Only Exception (level 25),635419,2,1
+Spell Lore,635420,/page/Item:The_Only_Exception_(level_30),12,Equipment,30,Armor,Medium armor,The Only Exception (level 30),635420,2,1
+Healing Lore,685172,/page/Item:Epic_Icon_of_Mielikki,20,Equipment,27,Necklace,Neck items,Epic Icon of Mielikki,685172,1,1
+Healing Lore,631122,/page/Item:Globe_of_Incandescence,17,Equipment,21,Offhand,Orbs,Globe of Incandescence,631122,2,1
+Healing Lore,685236,/page/Item:Icon_of_Mielikki,9,Equipment,5,Necklace,Neck items,Icon of Mielikki,685236,1,1
+Healing Lore,707456,/page/Item:Legendary_Signet_of_the_Prince_of_Pleasure,24,Equipment,35,Ring,Finger items,Legendary Signet of the Prince of Pleasure,707456,1,1
+Healing Lore,633436,/page/Item:Mask_of_Comedy,8,Equipment,4,Helm,Head items,Mask of Comedy,633436,2,1
+Healing Lore,707454,/page/Item:Signet_of_the_Prince_of_Pleasure,12,Equipment,11,Ring,Finger items,Signet of the Prince of Pleasure,707454,1,1
+Repair Lore,644430,/page/Item:Bronzed_Bracers,10,Equipment,7,Bracers,Wrist items,Bronzed Bracers,644430,1,1
+Repair Lore,707246,/page/Item:Karazikar%27s_Cube,12,Equipment,11,Trinket,Trinket items,Karazikar's Cube,707246,1,1
+Repair Lore,631897,/page/Item:Legendary_Bronzed_Bracers,22,Equipment,31,Bracers,Wrist items,Legendary Bronzed Bracers,631897,0,1
+Repair Lore,711509,/page/Item:Legendary_Karazikar%27s_Cube,24,Equipment,35,Trinket,Trinket items,Legendary Karazikar's Cube,711509,1,1
+Radiance Lore,707458,/page/Item:Legendary_Mad_Angels%27_Manacles,24,Equipment,35,Bracers,Wrist items,Legendary Mad Angels' Manacles,707458,1,1
+Radiance Lore,707448,/page/Item:Mad_Angels%27_Manacles,12,Equipment,11,Bracers,Wrist items,Mad Angels' Manacles,707448,1,1
+Radiance Lore,691084,/page/Item:Wild_Blade,12,Equipment,15,Weapon,Long Swords,Wild Blade,691084,1,1

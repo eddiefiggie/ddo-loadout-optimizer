@@ -440,7 +440,8 @@ test("the classified affix population matches the reviewed dataset census", () =
   // The 19 Cannith armors add 117 fixed grants (85 eligible worn magnitudes).
   // #1181 adds 76 worn grant rows, including three Boolean spell presences.
   // #1184/#1185 restore 23 typed magnitudes and 13 named proc presences.
-  assert.strictEqual(total, 46350, "post-normalize pool size");
+  // #1190 derives twelve Poison Lore components from fixed Equipment Void Lore.
+  assert.strictEqual(total, 46362, "post-normalize pool size");
   // 20,578 not 20,774: the earlier figure was derived with a `via`-only test,
   // which counts the unstamped composite components (161 then, 565 now) as engraved. Applying all
   // five classes through the real predicate is what produces this number.
