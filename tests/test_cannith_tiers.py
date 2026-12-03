@@ -178,6 +178,13 @@ def test_every_final_is_rederived_from_its_own_raw():
     known = set(ds["metadata"]["affix_registry"])
     aliases = ds["metadata"]["affix_aliases"]
     planner = _planner()
+    # Reconstruct historical type evidence whose ownership moved to fixed Wiki receipts.
+    from src.harvest_affixes import _fixed_item_effects
+    fixed = _fixed_item_effects("fixed_armor_shield_labels.csv")
+    for host in planner:
+        key = host["url"], host["ml"], host["type"], host["name"], host["slot"]
+        for _, grant in fixed.get(key, ()):
+            host["affixes"].append(grant)
 
     import re
     def fam_of(n):
@@ -366,7 +373,11 @@ def test_a_slot_that_uses_both_spellings_resolves_to_neither():
     for name in ("Alchemical", "Legendary Alchemical Crafting"):
         for slot in ("Weapon", "Offhand"):
             _true((name, slot) not in m, f"unexpected raw Prototype spelling for {name} on {slot}")
-    _eq(len(m), 18, "the remaining raw slot-qualified map's size")
+    # These six spelling pairs are now carried by fixed Wiki receipts.
+    for name, slot in [("Fire Shield", s) for s in ("Cloak", "Bracers", "Helm", "Boots")] + [
+            ("Revel in Blood", "Armor"), ("Demonic Drain", "Bracers")]:
+        _true((name, slot) not in m, f"unexpected residual spelling for {name} on {slot}")
+    _eq(len(m), 12, "the remaining raw slot-qualified map's size")
     _true(("Craftable", "Trinket") not in m,
           "the `Craftable` marker is gone upstream; if it returns, re-ratify the size")
 
