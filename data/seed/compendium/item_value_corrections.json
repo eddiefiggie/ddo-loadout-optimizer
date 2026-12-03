@@ -742,5 +742,630 @@
       "verified": "2026-08-30",
       "issue": 639
     }
+  ],
+  "_note_1192": "Direct item observations confirmed in #1192 against Efficient Metamagic revision 682740. The twenty Defiled Reliquary sceptres also have Clubs revision 671051. Rank I discounts Maximize by 2 SP and rank II by 4 SP. Enhancement is the existing matching key. The Wiki confirms strongest item effect per feat and does not name its type.",
+  "Arcane Shard": [
+    {
+      "name": "Efficient Metamagic - Maximize",
+      "type": "Enhancement",
+      "from": "2",
+      "to": "4",
+      "tooltip": "Maximize II (4 SP reduction)",
+      "wiki_url": "https://ddowiki.com/page/Item:Arcane_Shard",
+      "verified": "2026-12-03, item revision 628289, ML 10; #1192",
+      "evidence_format": "Rank and discount transcribed from direct observations."
+    }
+  ],
+  "Blood-Red Lenses": [
+    {
+      "name": "Efficient Metamagic - Maximize",
+      "type": "Enhancement",
+      "from": "2",
+      "to": "4",
+      "tooltip": "Maximize II (4 SP reduction)",
+      "wiki_url": "https://ddowiki.com/page/Item:Blood-Red_Lenses",
+      "verified": "2026-12-03, item revision 645735, ML 15; #1192",
+      "evidence_format": "Rank and discount transcribed from direct observations."
+    }
+  ],
+  "Blurfingered Gloves": [
+    {
+      "name": "Efficient Metamagic - Maximize",
+      "type": "Enhancement",
+      "from": "1",
+      "to": "2",
+      "tooltip": "Maximize I (2 SP reduction)",
+      "wiki_url": "https://ddowiki.com/page/Item:Blurfingered_Gloves",
+      "verified": "2026-12-03, item revision 628649, ML 10; #1192",
+      "evidence_format": "Rank and discount transcribed from direct observations."
+    }
+  ],
+  "Conduit of the Arcane": [
+    {
+      "name": "Efficient Metamagic - Maximize",
+      "type": "Enhancement",
+      "from": "1",
+      "to": "2",
+      "tooltip": "Maximize I (2 SP reduction)",
+      "wiki_url": "https://ddowiki.com/page/Item:Conduit_of_the_Arcane",
+      "verified": "2026-12-03, item revision 629109, ML 3; #1192",
+      "evidence_format": "Rank and discount transcribed from direct observations."
+    }
+  ],
+  "Defiled Reliquary Blessed Sceptre": [
+    {
+      "name": "Efficient Metamagic - Maximize",
+      "type": "Enhancement",
+      "from": "1",
+      "to": "2",
+      "tooltip": "Maximize I (2 SP reduction)",
+      "wiki_url": "https://ddowiki.com/page/Item:Defiled_Reliquary_Blessed_Sceptre",
+      "verified": "2026-12-03, item revision 629387, ML 18; #1192",
+      "evidence_format": "Rank and discount transcribed from direct observations."
+    }
+  ],
+  "Defiled Reliquary Booming Sceptre": [
+    {
+      "name": "Efficient Metamagic - Maximize",
+      "type": "Enhancement",
+      "from": "1",
+      "to": "2",
+      "tooltip": "Maximize I (2 SP reduction)",
+      "wiki_url": "https://ddowiki.com/page/Item:Defiled_Reliquary_Booming_Sceptre",
+      "verified": "2026-12-03, item revision 629388, ML 18; #1192",
+      "evidence_format": "Rank and discount transcribed from direct observations."
+    }
+  ],
+  "Defiled Reliquary Burning Sceptre": [
+    {
+      "name": "Efficient Metamagic - Maximize",
+      "type": "Enhancement",
+      "from": "1",
+      "to": "2",
+      "tooltip": "Maximize I (2 SP reduction)",
+      "wiki_url": "https://ddowiki.com/page/Item:Defiled_Reliquary_Burning_Sceptre",
+      "verified": "2026-12-03, item revision 629389, ML 18; #1192",
+      "evidence_format": "Rank and discount transcribed from direct observations."
+    }
+  ],
+  "Defiled Reliquary Caustic Sceptre": [
+    {
+      "name": "Efficient Metamagic - Maximize",
+      "type": "Enhancement",
+      "from": "1",
+      "to": "2",
+      "tooltip": "Maximize I (2 SP reduction)",
+      "wiki_url": "https://ddowiki.com/page/Item:Defiled_Reliquary_Caustic_Sceptre",
+      "verified": "2026-12-03, item revision 629390, ML 18; #1192",
+      "evidence_format": "Rank and discount transcribed from direct observations."
+    }
+  ],
+  "Defiled Reliquary Deathly Sceptre": [
+    {
+      "name": "Efficient Metamagic - Maximize",
+      "type": "Enhancement",
+      "from": "1",
+      "to": "2",
+      "tooltip": "Maximize I (2 SP reduction)",
+      "wiki_url": "https://ddowiki.com/page/Item:Defiled_Reliquary_Deathly_Sceptre",
+      "verified": "2026-12-03, item revision 629394, ML 18; #1192",
+      "evidence_format": "Rank and discount transcribed from direct observations."
+    }
+  ],
+  "Defiled Reliquary Freezing Sceptre": [
+    {
+      "name": "Efficient Metamagic - Maximize",
+      "type": "Enhancement",
+      "from": "1",
+      "to": "2",
+      "tooltip": "Maximize I (2 SP reduction)",
+      "wiki_url": "https://ddowiki.com/page/Item:Defiled_Reliquary_Freezing_Sceptre",
+      "verified": "2026-12-03, item revision 629397, ML 18; #1192",
+      "evidence_format": "Rank and discount transcribed from direct observations."
+    }
+  ],
+  "Defiled Reliquary Gleaming Sceptre": [
+    {
+      "name": "Efficient Metamagic - Maximize",
+      "type": "Enhancement",
+      "from": "1",
+      "to": "2",
+      "tooltip": "Maximize I (2 SP reduction)",
+      "wiki_url": "https://ddowiki.com/page/Item:Defiled_Reliquary_Gleaming_Sceptre",
+      "verified": "2026-12-03, item revision 629398, ML 18; #1192",
+      "evidence_format": "Rank and discount transcribed from direct observations."
+    }
+  ],
+  "Defiled Reliquary Kinetic Sceptre": [
+    {
+      "name": "Efficient Metamagic - Maximize",
+      "type": "Enhancement",
+      "from": "1",
+      "to": "2",
+      "tooltip": "Maximize I (2 SP reduction)",
+      "wiki_url": "https://ddowiki.com/page/Item:Defiled_Reliquary_Kinetic_Sceptre",
+      "verified": "2026-12-03, item revision 629410, ML 18; #1192",
+      "evidence_format": "Rank and discount transcribed from direct observations."
+    }
+  ],
+  "Defiled Reliquary Mending Sceptre": [
+    {
+      "name": "Efficient Metamagic - Maximize",
+      "type": "Enhancement",
+      "from": "1",
+      "to": "2",
+      "tooltip": "Maximize I (2 SP reduction)",
+      "wiki_url": "https://ddowiki.com/page/Item:Defiled_Reliquary_Mending_Sceptre",
+      "verified": "2026-12-03, item revision 629420, ML 18; #1192",
+      "evidence_format": "Rank and discount transcribed from direct observations."
+    }
+  ],
+  "Defiled Reliquary Shocking Sceptre": [
+    {
+      "name": "Efficient Metamagic - Maximize",
+      "type": "Enhancement",
+      "from": "1",
+      "to": "2",
+      "tooltip": "Maximize I (2 SP reduction)",
+      "wiki_url": "https://ddowiki.com/page/Item:Defiled_Reliquary_Shocking_Sceptre",
+      "verified": "2026-12-03, item revision 629427, ML 18; #1192",
+      "evidence_format": "Rank and discount transcribed from direct observations."
+    }
+  ],
+  "Disordered Vision": [
+    {
+      "name": "Efficient Metamagic - Maximize",
+      "type": "Enhancement",
+      "from": "2",
+      "to": "4",
+      "tooltip": "Maximize II (4 SP reduction)",
+      "wiki_url": "https://ddowiki.com/page/Item:Disordered_Vision",
+      "verified": "2026-12-03, item revision 629543, ML 15; #1192",
+      "evidence_format": "Rank and discount transcribed from direct observations."
+    }
+  ],
+  "Dusk Lenses": [
+    {
+      "name": "Efficient Metamagic - Maximize",
+      "type": "Enhancement",
+      "from": "1",
+      "to": "2",
+      "tooltip": "Maximize I (2 SP reduction)",
+      "wiki_url": "https://ddowiki.com/page/Item:Dusk_Lenses",
+      "verified": "2026-12-03, item revision 629680, ML 15; #1192",
+      "evidence_format": "Rank and discount transcribed from direct observations."
+    }
+  ],
+  "Epic Ornamented Dagger (legacy) (level 20)": [
+    {
+      "name": "Efficient Metamagic - Maximize",
+      "type": "Enhancement",
+      "from": "2",
+      "to": "4",
+      "tooltip": "Maximize II (4 SP reduction)",
+      "wiki_url": "https://ddowiki.com/page/Item:Epic_Ornamented_Dagger_(legacy)_(level_20)",
+      "verified": "2026-12-03, item revision 671181, ML 20; #1192",
+      "evidence_format": "Rank and discount transcribed from direct observations."
+    }
+  ],
+  "Epic Ornamented Dagger (legacy) (level 24)": [
+    {
+      "name": "Efficient Metamagic - Maximize",
+      "type": "Enhancement",
+      "from": "2",
+      "to": "4",
+      "tooltip": "Maximize II (4 SP reduction)",
+      "wiki_url": "https://ddowiki.com/page/Item:Epic_Ornamented_Dagger_(legacy)_(level_24)",
+      "verified": "2026-12-03, item revision 671196, ML 24; #1192",
+      "evidence_format": "Rank and discount transcribed from direct observations."
+    }
+  ],
+  "Epic Ring of the Red Abishai": [
+    {
+      "name": "Efficient Metamagic - Maximize",
+      "type": "Enhancement",
+      "from": "2",
+      "to": "4",
+      "tooltip": "Maximize II (4 SP reduction)",
+      "wiki_url": "https://ddowiki.com/page/Item:Epic_Ring_of_the_Red_Abishai",
+      "verified": "2026-12-03, item revision 690519, ML 20; #1192",
+      "evidence_format": "Rank and discount transcribed from direct observations."
+    }
+  ],
+  "Epic Shaman's Beads": [
+    {
+      "name": "Efficient Metamagic - Maximize",
+      "type": "Enhancement",
+      "from": "2",
+      "to": "4",
+      "tooltip": "Maximize II (4 SP reduction)",
+      "wiki_url": "https://ddowiki.com/page/Item:Epic_Shaman%27s_Beads",
+      "verified": "2026-12-03, item revision 689830, ML 20; #1192",
+      "evidence_format": "Rank and discount transcribed from direct observations."
+    }
+  ],
+  "Epic Staff of Arcane Power": [
+    {
+      "name": "Efficient Metamagic - Maximize",
+      "type": "Enhancement",
+      "from": "2",
+      "to": "4",
+      "tooltip": "Maximize II (4 SP reduction)",
+      "wiki_url": "https://ddowiki.com/page/Item:Epic_Staff_of_Arcane_Power",
+      "verified": "2026-12-03, item revision 689889, ML 20; #1192",
+      "evidence_format": "Rank and discount transcribed from direct observations."
+    }
+  ],
+  "Epic Vulkoorim Dervish Robe": [
+    {
+      "name": "Efficient Metamagic - Maximize",
+      "type": "Enhancement",
+      "from": "2",
+      "to": "4",
+      "tooltip": "Maximize II (4 SP reduction)",
+      "wiki_url": "https://ddowiki.com/page/Item:Epic_Vulkoorim_Dervish_Robe",
+      "verified": "2026-12-03, item revision 686654, ML 20; #1192",
+      "evidence_format": "Rank and discount transcribed from direct observations."
+    }
+  ],
+  "Gloves of the Glacier": [
+    {
+      "name": "Efficient Metamagic - Maximize",
+      "type": "Enhancement",
+      "from": "2",
+      "to": "4",
+      "tooltip": "Maximize II (4 SP reduction)",
+      "wiki_url": "https://ddowiki.com/page/Item:Gloves_of_the_Glacier",
+      "verified": "2026-12-03, item revision 631147, ML 13; #1192",
+      "evidence_format": "Rank and discount transcribed from direct observations."
+    }
+  ],
+  "Greater Cunning Trinket": [
+    {
+      "name": "Efficient Metamagic - Maximize",
+      "type": "Enhancement",
+      "from": "1",
+      "to": "2",
+      "tooltip": "Maximize I (2 SP reduction)",
+      "wiki_url": "https://ddowiki.com/page/Item:Greater_Cunning_Trinket",
+      "verified": "2026-12-03, item revision 690606, ML 4; #1192",
+      "evidence_format": "Rank and discount transcribed from direct observations."
+    }
+  ],
+  "Helm of the Artblade": [
+    {
+      "name": "Efficient Metamagic - Maximize",
+      "type": "Enhancement",
+      "from": "1",
+      "to": "2",
+      "tooltip": "Maximize I (2 SP reduction)",
+      "wiki_url": "https://ddowiki.com/page/Item:Helm_of_the_Artblade",
+      "verified": "2026-12-03, item revision 685230, ML 13; #1192",
+      "evidence_format": "Rank and discount transcribed from direct observations."
+    }
+  ],
+  "Legendary Blurfingered Gloves": [
+    {
+      "name": "Efficient Metamagic - Maximize",
+      "type": "Enhancement",
+      "from": "2",
+      "to": "4",
+      "tooltip": "Maximize II (4 SP reduction)",
+      "wiki_url": "https://ddowiki.com/page/Item:Legendary_Blurfingered_Gloves",
+      "verified": "2026-12-03, item revision 631849, ML 29; #1192",
+      "evidence_format": "Rank and discount transcribed from direct observations."
+    }
+  ],
+  "Legendary Conduit of the Arcane": [
+    {
+      "name": "Efficient Metamagic - Maximize",
+      "type": "Enhancement",
+      "from": "2",
+      "to": "4",
+      "tooltip": "Maximize II (4 SP reduction)",
+      "wiki_url": "https://ddowiki.com/page/Item:Legendary_Conduit_of_the_Arcane",
+      "verified": "2026-12-03, item revision 631976, ML 29; #1192",
+      "evidence_format": "Rank and discount transcribed from direct observations."
+    }
+  ],
+  "Legendary Defiled Reliquary Blessed Sceptre": [
+    {
+      "name": "Efficient Metamagic - Maximize",
+      "type": "Enhancement",
+      "from": "2",
+      "to": "4",
+      "tooltip": "Maximize II (4 SP reduction)",
+      "wiki_url": "https://ddowiki.com/page/Item:Legendary_Defiled_Reliquary_Blessed_Sceptre",
+      "verified": "2026-12-03, item revision 632055, ML 32; #1192",
+      "evidence_format": "Rank and discount transcribed from direct observations."
+    }
+  ],
+  "Legendary Defiled Reliquary Booming Sceptre": [
+    {
+      "name": "Efficient Metamagic - Maximize",
+      "type": "Enhancement",
+      "from": "2",
+      "to": "4",
+      "tooltip": "Maximize II (4 SP reduction)",
+      "wiki_url": "https://ddowiki.com/page/Item:Legendary_Defiled_Reliquary_Booming_Sceptre",
+      "verified": "2026-12-03, item revision 632056, ML 32; #1192",
+      "evidence_format": "Rank and discount transcribed from direct observations."
+    }
+  ],
+  "Legendary Defiled Reliquary Burning Sceptre": [
+    {
+      "name": "Efficient Metamagic - Maximize",
+      "type": "Enhancement",
+      "from": "2",
+      "to": "4",
+      "tooltip": "Maximize II (4 SP reduction)",
+      "wiki_url": "https://ddowiki.com/page/Item:Legendary_Defiled_Reliquary_Burning_Sceptre",
+      "verified": "2026-12-03, item revision 632057, ML 32; #1192",
+      "evidence_format": "Rank and discount transcribed from direct observations."
+    }
+  ],
+  "Legendary Defiled Reliquary Caustic Sceptre": [
+    {
+      "name": "Efficient Metamagic - Maximize",
+      "type": "Enhancement",
+      "from": "2",
+      "to": "4",
+      "tooltip": "Maximize II (4 SP reduction)",
+      "wiki_url": "https://ddowiki.com/page/Item:Legendary_Defiled_Reliquary_Caustic_Sceptre",
+      "verified": "2026-12-03, item revision 632058, ML 32; #1192",
+      "evidence_format": "Rank and discount transcribed from direct observations."
+    }
+  ],
+  "Legendary Defiled Reliquary Deathly Sceptre": [
+    {
+      "name": "Efficient Metamagic - Maximize",
+      "type": "Enhancement",
+      "from": "2",
+      "to": "4",
+      "tooltip": "Maximize II (4 SP reduction)",
+      "wiki_url": "https://ddowiki.com/page/Item:Legendary_Defiled_Reliquary_Deathly_Sceptre",
+      "verified": "2026-12-03, item revision 632062, ML 32; #1192",
+      "evidence_format": "Rank and discount transcribed from direct observations."
+    }
+  ],
+  "Legendary Defiled Reliquary Freezing Sceptre": [
+    {
+      "name": "Efficient Metamagic - Maximize",
+      "type": "Enhancement",
+      "from": "2",
+      "to": "4",
+      "tooltip": "Maximize II (4 SP reduction)",
+      "wiki_url": "https://ddowiki.com/page/Item:Legendary_Defiled_Reliquary_Freezing_Sceptre",
+      "verified": "2026-12-03, item revision 632065, ML 32; #1192",
+      "evidence_format": "Rank and discount transcribed from direct observations."
+    }
+  ],
+  "Legendary Defiled Reliquary Gleaming Sceptre": [
+    {
+      "name": "Efficient Metamagic - Maximize",
+      "type": "Enhancement",
+      "from": "2",
+      "to": "4",
+      "tooltip": "Maximize II (4 SP reduction)",
+      "wiki_url": "https://ddowiki.com/page/Item:Legendary_Defiled_Reliquary_Gleaming_Sceptre",
+      "verified": "2026-12-03, item revision 632066, ML 32; #1192",
+      "evidence_format": "Rank and discount transcribed from direct observations."
+    }
+  ],
+  "Legendary Defiled Reliquary Kinetic Sceptre": [
+    {
+      "name": "Efficient Metamagic - Maximize",
+      "type": "Enhancement",
+      "from": "2",
+      "to": "4",
+      "tooltip": "Maximize II (4 SP reduction)",
+      "wiki_url": "https://ddowiki.com/page/Item:Legendary_Defiled_Reliquary_Kinetic_Sceptre",
+      "verified": "2026-12-03, item revision 632078, ML 32; #1192",
+      "evidence_format": "Rank and discount transcribed from direct observations."
+    }
+  ],
+  "Legendary Defiled Reliquary Mending Sceptre": [
+    {
+      "name": "Efficient Metamagic - Maximize",
+      "type": "Enhancement",
+      "from": "2",
+      "to": "4",
+      "tooltip": "Maximize II (4 SP reduction)",
+      "wiki_url": "https://ddowiki.com/page/Item:Legendary_Defiled_Reliquary_Mending_Sceptre",
+      "verified": "2026-12-03, item revision 632087, ML 32; #1192",
+      "evidence_format": "Rank and discount transcribed from direct observations."
+    }
+  ],
+  "Legendary Defiled Reliquary Shocking Sceptre": [
+    {
+      "name": "Efficient Metamagic - Maximize",
+      "type": "Enhancement",
+      "from": "2",
+      "to": "4",
+      "tooltip": "Maximize II (4 SP reduction)",
+      "wiki_url": "https://ddowiki.com/page/Item:Legendary_Defiled_Reliquary_Shocking_Sceptre",
+      "verified": "2026-12-03, item revision 632094, ML 32; #1192",
+      "evidence_format": "Rank and discount transcribed from direct observations."
+    }
+  ],
+  "Legendary Dusk Lenses": [
+    {
+      "name": "Efficient Metamagic - Maximize",
+      "type": "Enhancement",
+      "from": "2",
+      "to": "4",
+      "tooltip": "Maximize II (4 SP reduction)",
+      "wiki_url": "https://ddowiki.com/page/Item:Legendary_Dusk_Lenses",
+      "verified": "2026-12-03, item revision 632142, ML 29; #1192",
+      "evidence_format": "Rank and discount transcribed from direct observations."
+    }
+  ],
+  "Legendary Gloves of the Glacier": [
+    {
+      "name": "Efficient Metamagic - Maximize",
+      "type": "Enhancement",
+      "from": "2",
+      "to": "4",
+      "tooltip": "Maximize II (4 SP reduction)",
+      "wiki_url": "https://ddowiki.com/page/Item:Legendary_Gloves_of_the_Glacier",
+      "verified": "2026-12-03, item revision 706158, ML 29; #1192",
+      "evidence_format": "Rank and discount transcribed from direct observations."
+    }
+  ],
+  "Legendary Helm of the Artblade": [
+    {
+      "name": "Efficient Metamagic - Maximize",
+      "type": "Enhancement",
+      "from": "2",
+      "to": "4",
+      "tooltip": "Maximize II (4 SP reduction)",
+      "wiki_url": "https://ddowiki.com/page/Item:Legendary_Helm_of_the_Artblade",
+      "verified": "2026-12-03, item revision 685368, ML 33; #1192",
+      "evidence_format": "Rank and discount transcribed from direct observations."
+    }
+  ],
+  "Legendary Ring of the Red Abishai": [
+    {
+      "name": "Efficient Metamagic - Maximize",
+      "type": "Enhancement",
+      "from": "2",
+      "to": "4",
+      "tooltip": "Maximize II (4 SP reduction)",
+      "wiki_url": "https://ddowiki.com/page/Item:Legendary_Ring_of_the_Red_Abishai",
+      "verified": "2026-12-03, item revision 690540, ML 30; #1192",
+      "evidence_format": "Rank and discount transcribed from direct observations."
+    }
+  ],
+  "Legendary Shaman's Beads": [
+    {
+      "name": "Efficient Metamagic - Maximize",
+      "type": "Enhancement",
+      "from": "2",
+      "to": "4",
+      "tooltip": "Maximize II (4 SP reduction)",
+      "wiki_url": "https://ddowiki.com/page/Item:Legendary_Shaman%27s_Beads",
+      "verified": "2026-12-03, item revision 689840, ML 30; #1192",
+      "evidence_format": "Rank and discount transcribed from direct observations."
+    }
+  ],
+  "Legendary Staff of Arcane Power": [
+    {
+      "name": "Efficient Metamagic - Maximize",
+      "type": "Enhancement",
+      "from": "2",
+      "to": "4",
+      "tooltip": "Maximize II (4 SP reduction)",
+      "wiki_url": "https://ddowiki.com/page/Item:Legendary_Staff_of_Arcane_Power",
+      "verified": "2026-12-03, item revision 720050, ML 30; #1192",
+      "evidence_format": "Rank and discount transcribed from direct observations."
+    }
+  ],
+  "Legendary Storm Signet": [
+    {
+      "name": "Efficient Metamagic - Maximize",
+      "type": "Enhancement",
+      "from": "2",
+      "to": "4",
+      "tooltip": "Maximize II (4 SP reduction)",
+      "wiki_url": "https://ddowiki.com/page/Item:Legendary_Storm_Signet",
+      "verified": "2026-12-03, item revision 642564, ML 33; #1192",
+      "evidence_format": "Rank and discount transcribed from direct observations."
+    }
+  ],
+  "Legendary Vizeran's Band": [
+    {
+      "name": "Efficient Metamagic - Maximize",
+      "type": "Enhancement",
+      "from": "2",
+      "to": "4",
+      "tooltip": "Maximize II (4 SP reduction)",
+      "wiki_url": "https://ddowiki.com/page/Item:Legendary_Vizeran%27s_Band",
+      "verified": "2026-12-03, item revision 707248, ML 35; #1192",
+      "evidence_format": "Rank and discount transcribed from direct observations."
+    }
+  ],
+  "Legendary Vulkoorim Dervish Robe": [
+    {
+      "name": "Efficient Metamagic - Maximize",
+      "type": "Enhancement",
+      "from": "2",
+      "to": "4",
+      "tooltip": "Maximize II (4 SP reduction)",
+      "wiki_url": "https://ddowiki.com/page/Item:Legendary_Vulkoorim_Dervish_Robe",
+      "verified": "2026-12-03, item revision 633155, ML 30; #1192",
+      "evidence_format": "Rank and discount transcribed from direct observations."
+    }
+  ],
+  "Mantle of the Deep": [
+    {
+      "name": "Efficient Metamagic - Maximize",
+      "type": "Enhancement",
+      "from": "2",
+      "to": "4",
+      "tooltip": "Maximize II (4 SP reduction)",
+      "wiki_url": "https://ddowiki.com/page/Item:Mantle_of_the_Deep",
+      "verified": "2026-12-03, item revision 690655, ML 15; #1192",
+      "evidence_format": "Rank and discount transcribed from direct observations."
+    }
+  ],
+  "Plume of Adherence": [
+    {
+      "name": "Efficient Metamagic - Maximize",
+      "type": "Enhancement",
+      "from": "1",
+      "to": "2",
+      "tooltip": "Maximize I (2 SP reduction)",
+      "wiki_url": "https://ddowiki.com/page/Item:Plume_of_Adherence",
+      "verified": "2026-12-03, item revision 633996, ML 15; #1192",
+      "evidence_format": "Rank and discount transcribed from direct observations."
+    }
+  ],
+  "Ring of the Red Abishai": [
+    {
+      "name": "Efficient Metamagic - Maximize",
+      "type": "Enhancement",
+      "from": "1",
+      "to": "2",
+      "tooltip": "Maximize I (2 SP reduction)",
+      "wiki_url": "https://ddowiki.com/page/Item:Ring_of_the_Red_Abishai",
+      "verified": "2026-12-03, item revision 690559, ML 5; #1192",
+      "evidence_format": "Rank and discount transcribed from direct observations."
+    }
+  ],
+  "Storm Signet": [
+    {
+      "name": "Efficient Metamagic - Maximize",
+      "type": "Enhancement",
+      "from": "1",
+      "to": "2",
+      "tooltip": "Maximize I (2 SP reduction)",
+      "wiki_url": "https://ddowiki.com/page/Item:Storm_Signet",
+      "verified": "2026-12-03, item revision 642566, ML 3; #1192",
+      "evidence_format": "Rank and discount transcribed from direct observations."
+    }
+  ],
+  "Vizeran's Band": [
+    {
+      "name": "Efficient Metamagic - Maximize",
+      "type": "Enhancement",
+      "from": "1",
+      "to": "2",
+      "tooltip": "Maximize I (2 SP reduction)",
+      "wiki_url": "https://ddowiki.com/page/Item:Vizeran%27s_Band",
+      "verified": "2026-12-03, item revision 707244, ML 11; #1192",
+      "evidence_format": "Rank and discount transcribed from direct observations."
+    }
+  ],
+  "Vulkoorim Dervish Robe": [
+    {
+      "name": "Efficient Metamagic - Maximize",
+      "type": "Enhancement",
+      "from": "1",
+      "to": "2",
+      "tooltip": "Maximize I (2 SP reduction)",
+      "wiki_url": "https://ddowiki.com/page/Item:Vulkoorim_Dervish_Robe",
+      "verified": "2026-12-03, item revision 686684, ML 10; #1192",
+      "evidence_format": "Rank and discount transcribed from direct observations."
+    }
   ]
 }

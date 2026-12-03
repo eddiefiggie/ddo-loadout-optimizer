@@ -218,7 +218,61 @@ LIVE_639 = {
 #: #879 — the `[Upgraded]` twin of a #619 carrier. A correction is keyed on the
 #: record name; the upgrade leaves Power Store alone, so the evidence is #619's.
 LIVE_879 = {"Staff of the Petitioner [Upgraded]"}
-LIVE = LIVE_619 | LIVE_632 | LIVE_615 | LIVE_639 | LIVE_879
+LIVE_1192 = {
+    'Arcane Shard',
+    'Blood-Red Lenses',
+    'Blurfingered Gloves',
+    'Conduit of the Arcane',
+    'Defiled Reliquary Blessed Sceptre',
+    'Defiled Reliquary Booming Sceptre',
+    'Defiled Reliquary Burning Sceptre',
+    'Defiled Reliquary Caustic Sceptre',
+    'Defiled Reliquary Deathly Sceptre',
+    'Defiled Reliquary Freezing Sceptre',
+    'Defiled Reliquary Gleaming Sceptre',
+    'Defiled Reliquary Kinetic Sceptre',
+    'Defiled Reliquary Mending Sceptre',
+    'Defiled Reliquary Shocking Sceptre',
+    'Disordered Vision',
+    'Dusk Lenses',
+    'Epic Ornamented Dagger (legacy) (level 20)',
+    'Epic Ornamented Dagger (legacy) (level 24)',
+    'Epic Ring of the Red Abishai',
+    "Epic Shaman's Beads",
+    'Epic Staff of Arcane Power',
+    'Epic Vulkoorim Dervish Robe',
+    'Gloves of the Glacier',
+    'Greater Cunning Trinket',
+    'Helm of the Artblade',
+    'Legendary Blurfingered Gloves',
+    'Legendary Conduit of the Arcane',
+    'Legendary Defiled Reliquary Blessed Sceptre',
+    'Legendary Defiled Reliquary Booming Sceptre',
+    'Legendary Defiled Reliquary Burning Sceptre',
+    'Legendary Defiled Reliquary Caustic Sceptre',
+    'Legendary Defiled Reliquary Deathly Sceptre',
+    'Legendary Defiled Reliquary Freezing Sceptre',
+    'Legendary Defiled Reliquary Gleaming Sceptre',
+    'Legendary Defiled Reliquary Kinetic Sceptre',
+    'Legendary Defiled Reliquary Mending Sceptre',
+    'Legendary Defiled Reliquary Shocking Sceptre',
+    'Legendary Dusk Lenses',
+    'Legendary Gloves of the Glacier',
+    'Legendary Helm of the Artblade',
+    'Legendary Ring of the Red Abishai',
+    "Legendary Shaman's Beads",
+    'Legendary Staff of Arcane Power',
+    'Legendary Storm Signet',
+    "Legendary Vizeran's Band",
+    'Legendary Vulkoorim Dervish Robe',
+    'Mantle of the Deep',
+    'Plume of Adherence',
+    'Ring of the Red Abishai',
+    'Storm Signet',
+    "Vizeran's Band",
+    'Vulkoorim Dervish Robe',
+}
+LIVE = LIVE_1192 | LIVE_619 | LIVE_632 | LIVE_615 | LIVE_639 | LIVE_879
 
 
 def test_the_only_live_corrections_are_declared_and_the_retirement_is_on_the_record():
@@ -269,7 +323,7 @@ def test_the_shipped_shard_carries_its_wiki_evidence():
     # #639 — 62: +8, the Mind Drain (4) and Power Drain (4) carriers.
     # #879 — 63: +1, the `[Upgraded]` Staff of the Petitioner.
     # Facet of Condensed Power now comes directly from its Wiki item record.
-    assert seen == 63, seen
+    assert seen == 63 + 52, seen
 
 
 def test_a_retired_correction_is_one_upstream_actually_adopted():
