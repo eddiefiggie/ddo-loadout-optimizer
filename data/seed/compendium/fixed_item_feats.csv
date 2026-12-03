@@ -1,0 +1,33 @@
+effect,revision,item_path,printed,bonus_type,ml,slot,category,catalog_name,position,copies
+Feat: Quick Draw,689431,/page/Item:Attunement_Gauntlets,Feat: Quick Draw,Bool,15,Gloves,Hand items,Attunement Gauntlets,2,1
+Feat: Elusive Target,628399,/page/Item:Azure_Buckler,Feat: Elusive Target,Bool,18,Offhand,Bucklers,Azure Buckler,2,1
+Feat: Elusive Target,628402,/page/Item:Azure_Rotella,Feat: Elusive Target,Bool,18,Offhand,Large shields,Azure Rotella,2,1
+Feat: Elusive Target,628403,/page/Item:Azure_Targe,Feat: Elusive Target,Bool,18,Offhand,Small shields,Azure Targe,2,1
+Feat: Elusive Target,628404,/page/Item:Azure_Tower,Feat: Elusive Target,Bool,18,Offhand,Tower shields,Azure Tower,2,1
+Feat: Bow Strength,628632,/page/Item:Bloody_War_Bow,Feat: Bow Strength,Bool,12,Weapon,Long Bows,Bloody War Bow,2,2
+Feat: Quick Draw,628649,/page/Item:Blurfingered_Gloves,Feat: Quick Draw,Bool,10,Gloves,Hand items,Blurfingered Gloves,0,1
+Feat: Precise Shot,628708,/page/Item:Bow_of_the_Elements_(Ice),Feat: Precise Shot,Bool,12,Weapon,Long Bows,Bow of the Elements (Ice),1,2
+Feat: Quick Draw,628934,/page/Item:Chamber_Boots,Feat: Quick Draw,Bool,12,Boots,Feet items,Chamber Boots,3,1
+Feat: Bow Strength,629452,/page/Item:Destructive_War_Bow,Feat: Bow Strength,Bool,12,Weapon,Long Bows,Destructive War Bow,2,2
+Feat: Precise Shot,668708,/page/Item:Epic_Hellfire_Crossbow,Feat: Precise Shot,Bool,20,Weapon,Repeating Heavy Crossbows,Epic Hellfire Crossbow,3,1
+Feat: First Blood,667697,"/page/Item:Flamefang,_the_Blazing_Bite",Feat: First Blood,Bool,33,Weapon,Throwing Daggers,"Flamefang, the Blazing Bite",2,1
+Feat: Elusive Target,685176,/page/Item:Footfalls_of_the_Dracolich,Feat: Elusive Target,Bool,33,Boots,Feet items,Footfalls of the Dracolich,2,1
+Feat: Bow Strength,631171,/page/Item:Gnollish_War_Bow,Feat: Bow Strength,Bool,12,Weapon,Long Bows,Gnollish War Bow,2,2
+Feat: Elusive Target,689473,/page/Item:Gorth%27s_Mage_Hand,Feat: Elusive Target,Bool,31,Gloves,Hand items,Gorth's Mage Hand,3,1
+Feat: Precise Shot,668705,/page/Item:Hellfire_Crossbow,Feat: Precise Shot,Bool,4,Weapon,Repeating Light Crossbows,Hellfire Crossbow,2,1
+Feat: Elusive Target,631456,/page/Item:Hide_of_the_Hunter,Feat: Elusive Target,Bool,29,Armor,Light armor,Hide of the Hunter,4,1
+Feat: Bow Strength,631549,/page/Item:Infectious_War_Bow,Feat: Bow Strength,Bool,12,Weapon,Long Bows,Infectious War Bow,2,2
+Feat: Augment Summoning,689833,/page/Item:Kindred_Pendant,Augment Summoning,Bool,10,Necklace,Neck items,Kindred Pendant,2,1
+Feat: Quick Draw,689475,/page/Item:Legendary_Attunement_Gauntlets,Feat: Quick Draw,Bool,29,Gloves,Hand items,Legendary Attunement Gauntlets,2,1
+Feat: Elusive Target,631787,/page/Item:Legendary_Azure_Buckler,Feat: Elusive Target,Bool,32,Offhand,Bucklers,Legendary Azure Buckler,2,1
+Feat: Elusive Target,631789,/page/Item:Legendary_Azure_Rotella,Feat: Elusive Target,Bool,32,Offhand,Large shields,Legendary Azure Rotella,2,1
+Feat: Elusive Target,631790,/page/Item:Legendary_Azure_Targe,Feat: Elusive Target,Bool,32,Offhand,Small shields,Legendary Azure Targe,2,1
+Feat: Elusive Target,631791,/page/Item:Legendary_Azure_Tower,Feat: Elusive Target,Bool,32,Offhand,Tower shields,Legendary Azure Tower,2,1
+Feat: Quick Draw,631849,/page/Item:Legendary_Blurfingered_Gloves,Feat: Quick Draw,Bool,29,Gloves,Hand items,Legendary Blurfingered Gloves,0,1
+Feat: Quick Draw,631927,/page/Item:Legendary_Chamber_Boots,Feat: Quick Draw,Bool,29,Boots,Feet items,Legendary Chamber Boots,3,1
+Feat: Elusive Target,730994,/page/Item:Legendary_Drow_Captain%27s_Mask,Feat: Elusive Target,Bool,35,Helm,Head items,Legendary Drow Captain's Mask,2,1
+Feat: Precise Shot,668710,/page/Item:Legendary_Hellfire_Crossbow,Feat: Precise Shot,Bool,30,Weapon,Repeating Heavy Crossbows,Legendary Hellfire Crossbow,3,1
+Feat: Augment Summoning,689169,/page/Item:Legendary_Kindred_Pendant,Augment Summoning,Bool,29,Necklace,Neck items,Legendary Kindred Pendant,2,1
+Feat: Quick Draw,689370,/page/Item:Legendary_Mastermaker%27s_Fingers,Feat: Quick Draw,Bool,29,Gloves,Hand items,Legendary Mastermaker's Fingers,3,1
+Feat: Quick Draw,689369,/page/Item:Mastermaker%27s_Fingers,Feat: Quick Draw,Bool,15,Gloves,Hand items,Mastermaker's Fingers,3,1
+Feat: Bow Strength,633944,/page/Item:Petrifying_War_Bow,Feat: Bow Strength,Bool,12,Weapon,Long Bows,Petrifying War Bow,2,2

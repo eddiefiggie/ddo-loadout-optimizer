@@ -1,0 +1,148 @@
+effect,revision,item_path,printed,bonus_type,ml,slot,category,catalog_name,item_revision,position,copies
+Mithral,326875,/page/Item:Aegis_of_Flame,Mithral,Bool,16,Offhand,Large shields,Aegis of Flame,628170,1,1
+Adamantine,326875,/page/Item:Arrondi,Adamantine,Bool,14,Offhand,Large shields,Arrondi,628323,2,1
+Mithral,412492,/page/Item:Bastion_of_Fealty,Mithral,Bool,16,Armor,Medium armor,Bastion of Fealty,708409,3,1
+Adamantine,326875,/page/Item:Blood%27s_Bellows,Adamantine,Bool,16,Offhand,Large shields,Blood's Bellows,628620,2,1
+Mithral,412487,/page/Item:Breastplate_of_Destruction,Mithral,Bool,14,Armor,Light armor,Breastplate of Destruction,708265,1,1
+Mithral,412487,/page/Item:Breastplate_of_Vol,Mithral,Bool,14,Armor,Light armor,Breastplate of Vol,708264,1,1
+Mithral,412492,/page/Item:Cavalry_Plate_(legacy)_(level_16),Mithral,Bool,16,Armor,Medium armor,Cavalry Plate (legacy) (level 16),708410,4,1
+Mithral,412487,/page/Item:Chain_Shirt_of_Crippling,Mithral,Bool,14,Armor,Light armor,Chain Shirt of Crippling,708296,1,1
+Mithral,412487,/page/Item:Chain_of_Conviction,Mithral,Bool,16,Armor,Light armor,Chain of Conviction,708311,3,1
+Mithral,326875,/page/Item:Champion_of_the_Twins,Mithral,Bool,29,Offhand,Large shields,Champion of the Twins,681140,5,1
+Mithral,412487,/page/Item:Crimson_Chain,Mithral,Bool,12,Armor,Light armor,Crimson Chain,708315,4,1
+Adamantine,412492,/page/Item:Demonic_Breastplate,Adamantine,Bool,10,Armor,Medium armor,Demonic Breastplate,708268,1,1
+Mithral,412487,/page/Item:Elemental_Mithral_Breastplate,Mithral,Bool,8,Armor,Light armor,Elemental Mithral Breastplate,708276,1,1
+Mithral,412487,/page/Item:Elfcraft_Breastplate,Mithral,Bool,10,Armor,Light armor,Elfcraft Breastplate,708272,4,1
+Mithral,412492,/page/Item:Elfcraft_Plate_Armor,Mithral,Bool,10,Armor,Medium armor,Elfcraft Plate Armor,708387,4,1
+Mithral,412487,/page/Item:Elfcrafted_Chain_Armor,Mithral,Bool,10,Armor,Light armor,Elfcrafted Chain Armor,708271,1,1
+Mithral,412487,/page/Item:Elfcrafted_Chain_Shirt,Mithral,Bool,10,Armor,Light armor,Elfcrafted Chain Shirt,708295,1,1
+Mithral,412492,/page/Item:Elfcrafted_Plate_Armor,Mithral,Bool,10,Armor,Medium armor,Elfcrafted Plate Armor,708386,1,1
+Mithral,412487,/page/Item:Elven_Chain,Mithral,Bool,6,Armor,Light armor,Elven Chain,708321,1,1
+Mithral,412492,/page/Item:Emerald_Guard,Mithral,Bool,16,Armor,Medium armor,Emerald Guard,629779,3,1
+Mithral,412492,/page/Item:Epic_Cavalry_Plate_(legacy)_(level_20),Mithral,Bool,20,Armor,Medium armor,Epic Cavalry Plate (legacy) (level 20),708416,4,1
+Mithral,412487,/page/Item:Epic_Kundarak_Delving_Suit,Mithral,Bool,20,Armor,Light armor,Epic Kundarak Delving Suit,708303,5,1
+Mithral,412487,/page/Item:Epic_Silken_Mail,Mithral,Bool,20,Armor,Light armor,Epic Silken Mail,683620,5,1
+Mithral,412492,/page/Item:Epic_Templar%27s_Bastion,Mithral,Bool,20,Armor,Medium armor,Epic Templar's Bastion,708417,4,1
+Mithral,412487,/page/Item:Epic_Tourney_Armor,Mithral,Bool,20,Armor,Light armor,Epic Tourney Armor,630562,5,1
+Flametouched Iron,326875,/page/Item:Epic_Ward_of_Undeath,Flametouched Iron,Bool,20,Offhand,Large shields,Epic Ward of Undeath,630589,5,1
+Mithral,326875,/page/Item:Fanion,Mithral,Bool,14,Offhand,Large shields,Fanion,630732,2,1
+Crystal,326875,/page/Item:Ferrocrystal_Shield,Crystal,Bool,5,Offhand,Large shields,Ferrocrystal Shield,630799,4,1
+Mithral,412492,/page/Item:Full_Plate_of_the_Defender,Mithral,Bool,14,Armor,Medium armor,Full Plate of the Defender,708403,1,1
+Mithral,412487,/page/Item:Gerard%27s_Mail,Mithral,Bool,1,Armor,Light armor,Gerard's Mail,708286,1,1
+Adamantine,412492,/page/Item:Giantcraft_Breastplate,Adamantine,Bool,10,Armor,Medium armor,Giantcraft Breastplate,708267,2,1
+Adamantine,412492,/page/Item:Giantcrafted_Chain_Armor,Adamantine,Bool,10,Armor,Medium armor,Giantcrafted Chain Armor,708317,1,1
+Adamantine,412487,/page/Item:Giantcrafted_Chain_Shirt,Adamantine,Bool,10,Armor,Light armor,Giantcrafted Chain Shirt,708294,1,1
+Mithral,412492,/page/Item:Insulated_Armor,Mithral,Bool,10,Armor,Medium armor,Insulated Armor,708450,1,1
+Mithral,412492,/page/Item:Jinx%27s_Vexation,Mithral,Bool,10,Armor,Medium armor,Jinx's Vexation,708385,1,1
+Mithral,412487,/page/Item:Kundarak_Delving_Suit,Mithral,Bool,10,Armor,Light armor,Kundarak Delving Suit,708319,5,1
+Mithral,412487,/page/Item:Legendary_Crimson_Chain,Mithral,Bool,31,Armor,Light armor,Legendary Crimson Chain,631996,5,1
+Crystal,326875,/page/Item:Legendary_Ferrocrystal_Shield,Crystal,Bool,29,Offhand,Large shields,Legendary Ferrocrystal Shield,632228,4,1
+Mithral,412487,/page/Item:Legendary_Kundarak_Delving_Suit,Mithral,Bool,30,Armor,Light armor,Legendary Kundarak Delving Suit,632522,5,1
+Mithral,412487,/page/Item:Legendary_Silken_Mail,Mithral,Bool,30,Armor,Light armor,Legendary Silken Mail,632929,5,1
+Mithral,412492,/page/Item:Legendary_Templar%27s_Bastion,Mithral,Bool,30,Armor,Medium armor,Legendary Templar's Bastion,633060,5,1
+Mithral,412487,/page/Item:Legendary_Tourney_Armor,Mithral,Bool,30,Armor,Light armor,Legendary Tourney Armor,633096,4,1
+Flametouched Iron,326875,/page/Item:Legendary_Ward_of_Undeath,Flametouched Iron,Bool,30,Offhand,Large shields,Legendary Ward of Undeath,633168,6,1
+Adamantine,326875,/page/Item:Light_and_Darkness,Adamantine,Bool,18,Offhand,Large shields,Light and Darkness,633251,5,1
+Mithral,326875,/page/Item:Light_and_Darkness,Mithral,Bool,18,Offhand,Large shields,Light and Darkness,633251,6,1
+Mithral,412487,/page/Item:Mithral_Breastplate_of_the_Elements,Mithral,Bool,8,Armor,Light armor,Mithral Breastplate of the Elements,708277,3,1
+Mithral,412492,/page/Item:Mithral_Full_Plate_of_Speed_(Haste_version),Mithral,Bool,4,Armor,Medium armor,Mithral Full Plate of Speed (Haste version),708360,2,1
+Mithral,412492,/page/Item:Mithral_Full_Plate_of_Speed_(Striding_version),Mithral,Bool,4,Armor,Medium armor,Mithral Full Plate of Speed (Striding version),708359,1,1
+Adamantine,326875,/page/Item:Nightforge_Aegis,Adamantine,Bool,8,Offhand,Large shields,Nightforge Aegis,633719,1,1
+Adamantine,412492,/page/Item:Nightforge_Darkscale,Adamantine,Bool,8,Armor,Medium armor,Nightforge Darkscale,708479,1,1
+Adamantine,412487,/page/Item:Nightforge_Mesh,Adamantine,Bool,8,Armor,Light armor,Nightforge Mesh,708293,1,1
+Mithral,412492,/page/Item:Orcish_Privateer%27s_Plate,Mithral,Bool,4,Armor,Medium armor,Orcish Privateer's Plate,708358,1,1
+Mithral,412492,/page/Item:Restored_Elfcraft_Plate_Armor,Mithral,Bool,23,Armor,Medium armor,Restored Elfcraft Plate Armor,708427,4,1
+Adamantine,412492,/page/Item:Restored_Giantcraft_Breastplate,Adamantine,Bool,23,Armor,Medium armor,Restored Giantcraft Breastplate,708255,1,1
+Mithral,412487,/page/Item:Scales_of_Surety,Mithral,Bool,16,Armor,Light armor,Scales of Surety,708313,3,1
+Mithral,412487,/page/Item:Silken_Mail,Mithral,Bool,10,Armor,Light armor,Silken Mail,708318,5,1
+Mithral,326875,/page/Item:Skyvault_Shield_(historic),Mithral,Bool,12,Offhand,Large shields,Skyvault Shield (historic),634864,1,1
+Mithral,412492,/page/Item:Templar%27s_Bastion,Mithral,Bool,16,Armor,Medium armor,Templar's Bastion,708411,1,1
+Mithral,412487,/page/Item:Tourney_Armor,Mithral,Bool,10,Armor,Light armor,Tourney Armor,635576,4,1
+Mithral,326875,/page/Item:Turbine_Shield,Mithral,Bool,1,Offhand,Large shields,Turbine Shield,635628,0,1
+Mithral,326875,/page/Item:Vengeful_Calamity,Mithral,Bool,29,Offhand,Large shields,Vengeful Calamity,654029,3,1
+Mithral,326875,/page/Item:Vengeful_Protector,Mithral,Bool,18,Offhand,Large shields,Vengeful Protector,635703,1,1
+Flametouched Iron,326875,/page/Item:Ward_of_Undeath,Flametouched Iron,Bool,10,Offhand,Large shields,Ward of Undeath,635773,5,1
+Silver,670933,/page/Item:Barovian%27s_Repeating_Light_Crossbow,"Silver , Alchemical",Bool,10,Weapon,Repeating Light Crossbows,Barovian's Repeating Light Crossbow,666443,1,1
+Silver,671068,/page/Item:Barovian%27s_Throwing_Hammer,"Silver , Alchemical",Bool,10,Weapon,Throwing Hammers,Barovian's Throwing Hammer,722783,1,1
+Adamantine,535846,/page/Item:Brutish_Cuirass,Adamantine,Bool,12,Armor,Heavy armor,Brutish Cuirass,708398,5,1
+Adamantine,535846,/page/Item:Brutish_Cuirass_(historic),Adamantine,Bool,12,Armor,Heavy armor,Brutish Cuirass (historic),708401,3,1
+Mithral,326878,/page/Item:Bulwark_of_Snow,Mithral,Bool,5,Offhand,Tower shields,Bulwark of Snow,628829,4,1
+Cold Iron,671124,/page/Item:Cursed_Shard,Cold Iron,Bool,6,Weapon,Daggers,Cursed Shard,671124,3,1
+Cold Iron,671061,/page/Item:Divine_Vengeance,Cold Iron,Bool,18,Weapon,Long Swords,Divine Vengeance,645969,1,1
+Cold Iron,713099,/page/Item:Dull_Dagger,Cold Iron,Bool,29,Weapon,Daggers,Dull Dagger,713099,2,1
+Cold Iron,671192,/page/Item:Epic_Cursed_Shard,Cold Iron,Bool,21,Weapon,Daggers,Epic Cursed Shard,671192,3,1
+Adamantine,671052,/page/Item:Epic_Ethereal_Quarterstaff,Adamantine,Bool,20,Weapon,Quarterstaffs,Epic Ethereal Quarterstaff,679723,4,1
+Adamantine,670933,/page/Item:Epic_Ethereal_Repeating_Light_Crossbow,Adamantine,Bool,20,Weapon,Repeating Light Crossbows,Epic Ethereal Repeating Light Crossbow,666457,4,1
+Adamantine,671068,/page/Item:Epic_Ethereal_Throwing_Hammer,Adamantine,Bool,20,Weapon,Throwing Hammers,Epic Ethereal Throwing Hammer,687439,4,1
+Cold Iron,670965,/page/Item:Epic_Hellstroke_Great_Axe,Cold Iron,Bool,20,Weapon,Great Axes,Epic Hellstroke Great Axe,640360,1,1
+Flametouched Iron,671052,/page/Item:Epic_Light_Unending,Flametouched Iron,Bool,28,Weapon,Quarterstaffs,Epic Light Unending,630206,4,1
+Cold Iron,671066,/page/Item:Epic_Shadowstrike,Cold Iron,Bool,21,Weapon,Long Bows,Epic Shadowstrike,690084,3,2
+Silver,671052,/page/Item:Epic_Staff_of_Nat_Gann,"Silver , Alchemical",Bool,20,Weapon,Quarterstaffs,Epic Staff of Nat Gann,640373,5,1
+Silver,671052,/page/Item:Epic_Sworn_Silver_Quarterstaff,"Silver , Alchemical",Bool,20,Weapon,Quarterstaffs,Epic Sworn Silver Quarterstaff,679754,1,1
+Silver,670933,/page/Item:Epic_Sworn_Silver_Repeating_Light_Crossbow,"Silver , Alchemical",Bool,20,Weapon,Repeating Light Crossbows,Epic Sworn Silver Repeating Light Crossbow,666456,1,1
+Silver,671068,/page/Item:Epic_Sworn_Silver_Throwing_Hammer,"Silver , Alchemical",Bool,20,Weapon,Throwing Hammers,Epic Sworn Silver Throwing Hammer,687503,1,1
+Mithral,326878,/page/Item:Epic_Templar%27s_Bulwark,Mithral,Bool,20,Offhand,Tower shields,Epic Templar's Bulwark,630537,5,1
+Cold Iron,671067,/page/Item:Epic_Templar%27s_Justice,Cold Iron,Bool,20,Weapon,Dwarven War Axes,Epic Templar's Justice,640369,4,1
+Cold Iron,670917,/page/Item:Epic_Templar%27s_Retribution,Cold Iron,Bool,20,Weapon,Bastard Swords,Epic Templar's Retribution,640368,4,1
+Cold Iron,671061,/page/Item:Fellblade_(longsword),Cold Iron,Bool,26,Weapon,Long Swords,Fellblade (longsword),630755,4,1
+Crystal,670933,/page/Item:Ferrocrystal_Repeating_Light_Crossbow,Crystal,Bool,5,Weapon,Repeating Light Crossbows,Ferrocrystal Repeating Light Crossbow,666439,2,1
+Crystal,671068,/page/Item:Ferrocrystal_Throwing_Hammer,Crystal,Bool,5,Weapon,Throwing Hammers,Ferrocrystal Throwing Hammer,667611,3,1
+Flametouched Iron,670933,/page/Item:Flamesalt_Repeating_Light_Crossbow,Flametouched Iron,Bool,5,Weapon,Repeating Light Crossbows,Flamesalt Repeating Light Crossbow,666440,3,1
+Flametouched Iron,671068,/page/Item:Flamesalt_Throwing_Hammer,Flametouched Iron,Bool,5,Weapon,Throwing Hammers,Flamesalt Throwing Hammer,667612,3,1
+Cold Iron,670965,/page/Item:Garzuul%27s_Bane,Cold Iron,Bool,10,Weapon,Great Axes,Garzuul's Bane,631033,2,1
+Adamantine,535846,/page/Item:Giantcraft_Plate_Armor,Adamantine,Bool,10,Armor,Heavy armor,Giantcraft Plate Armor,708392,2,1
+Adamantine,535846,/page/Item:Giantcrafted_Plate_Armor,Adamantine,Bool,10,Armor,Heavy armor,Giantcrafted Plate Armor,708388,2,1
+Adamantine,535846,/page/Item:Gleaming_Adamantine_Plate,Adamantine,Bool,8,Armor,Heavy armor,Gleaming Adamantine Plate,708372,2,1
+Cold Iron,670965,/page/Item:Hellstroke_Great_Axe,Cold Iron,Bool,4,Weapon,Great Axes,Hellstroke Great Axe,631407,3,1
+Cold Iron,671054,/page/Item:Hellstroke_Heavy_Mace,Cold Iron,Bool,28,Weapon,Heavy Maces,Hellstroke Heavy Mace,631408,4,1
+Crystal,326874,/page/Item:Hexbreaker,Crystal,Bool,5,Offhand,Bucklers,Hexbreaker,631452,5,1
+Cold Iron,730464,/page/Item:Keeper_of_the_Crimson_Covenant,Cold Iron,Bool,29,Weapon,Daggers,Keeper of the Crimson Covenant,730464,6,1
+Adamantine,535846,/page/Item:Legendary_Brutish_Cuirass,Adamantine,Bool,31,Armor,Heavy armor,Legendary Brutish Cuirass,631898,5,1
+Mithral,326878,/page/Item:Legendary_Bulwark_of_Snow,Mithral,Bool,29,Offhand,Tower shields,Legendary Bulwark of Snow,631904,5,1
+Crystal,671052,/page/Item:Legendary_Ferrocrystal_Quarterstaff,Crystal,Bool,29,Weapon,Quarterstaffs,Legendary Ferrocrystal Quarterstaff,632223,3,1
+Crystal,670933,/page/Item:Legendary_Ferrocrystal_Repeating_Light_Crossbow,Crystal,Bool,29,Weapon,Repeating Light Crossbows,Legendary Ferrocrystal Repeating Light Crossbow,666469,2,1
+Crystal,671068,/page/Item:Legendary_Ferrocrystal_Throwing_Hammer,Crystal,Bool,29,Weapon,Throwing Hammers,Legendary Ferrocrystal Throwing Hammer,667632,3,1
+Silver,671061,"/page/Item:Legendary_Fimbric,_Lost_Longsword","Silver , Alchemical",Bool,31,Weapon,Long Swords,"Legendary Fimbric, Lost Longsword",635902,4,1
+Flametouched Iron,671061,/page/Item:Legendary_Flamesalt_Longsword,Flametouched Iron,Bool,29,Weapon,Long Swords,Legendary Flamesalt Longsword,632277,3,1
+Flametouched Iron,671052,/page/Item:Legendary_Flamesalt_Quarterstaff,Flametouched Iron,Bool,29,Weapon,Quarterstaffs,Legendary Flamesalt Quarterstaff,632280,3,1
+Flametouched Iron,670933,/page/Item:Legendary_Flamesalt_Repeating_Light_Crossbow,Flametouched Iron,Bool,29,Weapon,Repeating Light Crossbows,Legendary Flamesalt Repeating Light Crossbow,666470,3,1
+Flametouched Iron,671068,/page/Item:Legendary_Flamesalt_Throwing_Hammer,Flametouched Iron,Bool,29,Weapon,Throwing Hammers,Legendary Flamesalt Throwing Hammer,667633,3,1
+Cold Iron,670965,/page/Item:Legendary_Hellstroke_Great_Axe,Cold Iron,Bool,30,Weapon,Great Axes,Legendary Hellstroke Great Axe,632453,5,1
+Crystal,326874,/page/Item:Legendary_Hexbreaker,Crystal,Bool,29,Offhand,Bucklers,Legendary Hexbreaker,632465,5,1
+Silver,671052,/page/Item:Legendary_Staff_of_Nat_Gann,"Silver , Alchemical",Bool,30,Weapon,Quarterstaffs,Legendary Staff of Nat Gann,632975,5,1
+Cold Iron,670928,/page/Item:Legendary_Sunken_Obscurity,Cold Iron,Bool,29,Weapon,Kamas,Legendary Sunken Obscurity,672470,4,1
+Adamantine,671061,/page/Item:Legendary_Syranian_Longsword,Adamantine,Bool,29,Weapon,Long Swords,Legendary Syranian Longsword,633041,4,1
+Adamantine,671052,/page/Item:Legendary_Syranian_Quarterstaff,Adamantine,Bool,29,Weapon,Quarterstaffs,Legendary Syranian Quarterstaff,679756,4,1
+Adamantine,670933,/page/Item:Legendary_Syranian_Repeating_Light_Crossbow,Adamantine,Bool,29,Weapon,Repeating Light Crossbows,Legendary Syranian Repeating Light Crossbow,666468,4,1
+Adamantine,671068,/page/Item:Legendary_Syranian_Throwing_Hammer,Adamantine,Bool,29,Weapon,Throwing Hammers,Legendary Syranian Throwing Hammer,667631,4,1
+Mithral,326878,/page/Item:Legendary_Templar%27s_Bulwark,Mithral,Bool,30,Offhand,Tower shields,Legendary Templar's Bulwark,633061,5,1
+Cold Iron,671067,/page/Item:Legendary_Templar%27s_Justice,Cold Iron,Bool,30,Weapon,Dwarven War Axes,Legendary Templar's Justice,633063,4,1
+Cold Iron,670917,/page/Item:Legendary_Templar%27s_Retribution,Cold Iron,Bool,30,Weapon,Bastard Swords,Legendary Templar's Retribution,633064,4,1
+Mithral,326878,/page/Item:Levik%27s_Defender,Mithral,Bool,14,Offhand,Tower shields,Levik's Defender,633221,3,1
+Flametouched Iron,671052,/page/Item:Light_Unending,Flametouched Iron,Bool,13,Weapon,Quarterstaffs,Light Unending,633250,2,1
+Adamantine,670923,"/page/Item:Mornh,_Hammer_of_the_Mountains",Adamantine,Bool,23,Weapon,War Hammers,"Mornh, Hammer of the Mountains",633539,4,1
+Silver,671061,/page/Item:Morninglord%27s_Longsword,"Silver , Alchemical",Bool,29,Weapon,Long Swords,Morninglord's Longsword,633563,1,1
+Silver,671052,/page/Item:Morninglord%27s_Quarterstaff,"Silver , Alchemical",Bool,29,Weapon,Quarterstaffs,Morninglord's Quarterstaff,681344,1,1
+Silver,670933,/page/Item:Morninglord%27s_Repeating_Light_Crossbow,"Silver , Alchemical",Bool,29,Weapon,Repeating Light Crossbows,Morninglord's Repeating Light Crossbow,666466,1,1
+Silver,671068,/page/Item:Morninglord%27s_Throwing_Hammer,"Silver , Alchemical",Bool,29,Weapon,Throwing Hammers,Morninglord's Throwing Hammer,722784,1,1
+Adamantine,535846,/page/Item:Nightforge_Plate,Adamantine,Bool,8,Armor,Heavy armor,Nightforge Plate,708373,1,1
+Cold Iron,670917,/page/Item:Prysuul%27s_Bane,Cold Iron,Bool,10,Weapon,Bastard Swords,Prysuul's Bane,634065,2,1
+Adamantine,535846,/page/Item:Restored_Giantcraft_Plate_Armor,Adamantine,Bool,23,Armor,Heavy armor,Restored Giantcraft Plate Armor,708444,1,1
+Cold Iron,671063,/page/Item:Rusted_Shamshir,Cold Iron,Bool,6,Weapon,Scimitars,Rusted Shamshir,672794,3,1
+Adamantine,535846,/page/Item:Scavenged_Warplate,Adamantine,Bool,8,Armor,Heavy armor,Scavenged Warplate,708382,1,1
+Cold Iron,671066,/page/Item:Shadowstrike,Cold Iron,Bool,6,Weapon,Long Bows,Shadowstrike,690085,3,2
+Adamantine,535846,/page/Item:Shining_Adamantine_Plate,Adamantine,Bool,8,Armor,Heavy armor,Shining Adamantine Plate,708384,2,1
+Cold Iron,670928,/page/Item:Sunken_Obscurity,Cold Iron,Bool,15,Weapon,Kamas,Sunken Obscurity,672483,4,1
+Silver,670933,/page/Item:Sworn_Silver_Repeating_Light_Crossbow,"Silver , Alchemical",Bool,2,Weapon,Repeating Light Crossbows,Sworn Silver Repeating Light Crossbow,666436,1,1
+Silver,671068,/page/Item:Sworn_Silver_Throwing_Hammer,"Silver , Alchemical",Bool,2,Weapon,Throwing Hammers,Sworn Silver Throwing Hammer,687502,1,1
+Adamantine,671052,/page/Item:Syranian_Quarterstaff,Adamantine,Bool,15,Weapon,Quarterstaffs,Syranian Quarterstaff,635229,4,1
+Adamantine,670933,/page/Item:Syranian_Repeating_Light_Crossbow,Adamantine,Bool,15,Weapon,Repeating Light Crossbows,Syranian Repeating Light Crossbow,666451,4,1
+Adamantine,671068,/page/Item:Syranian_Throwing_Hammer,Adamantine,Bool,15,Weapon,Throwing Hammers,Syranian Throwing Hammer,667620,4,1
+Mithral,326878,/page/Item:Templar%27s_Bulwark,Mithral,Bool,16,Offhand,Tower shields,Templar's Bulwark,635258,5,1
+Cold Iron,671067,/page/Item:Templar%27s_Justice,Cold Iron,Bool,16,Weapon,Dwarven War Axes,Templar's Justice,635261,1,1
+Cold Iron,670917,/page/Item:Templar%27s_Retribution,Cold Iron,Bool,16,Weapon,Bastard Swords,Templar's Retribution,635264,1,1
+Cold Iron,670592,/page/Item:Tharkuul%27s_Bane,Cold Iron,Bool,10,Weapon,Sickles,Tharkuul's Bane,672968,2,1
+Adamantine,671052,/page/Item:The_Staff_of_Shadow,Adamantine,Bool,28,Weapon,Quarterstaffs,The Staff of Shadow,722375,1,1
+Cold Iron,670919,/page/Item:Tyrzza%27s_Bane,Cold Iron,Bool,10,Weapon,Rapiers,Tyrzza's Bane,672710,2,1
+Silver,326874,/page/Item:Van_Richten%27s_Cane,"Silver , Alchemical",Bool,10,Offhand,Bucklers,Van Richten's Cane,635695,2,1
+Silver,326874,/page/Item:Van_Richten%27s_Legendary_Cane,"Silver , Alchemical",Bool,29,Offhand,Bucklers,Van Richten's Legendary Cane,635696,2,1
