@@ -196,6 +196,9 @@ def test_every_final_is_rederived_from_its_own_raw():
     _eq(len(receipts), 100)
     held_key = ("/page/Item:Epic_Elemental_Longbow_of_Earth", "Acid Resistance")
     _eq({key for key, r in receipts.items() if r["status"] != "verified"}, {held_key})
+    with open(os.path.join(os.path.dirname(SHARD), "cannith_worn_tooltips.csv")) as source:
+        worn = {(r["item"], r["wiki"]): r for r in csv.DictReader(source)}
+    _eq(len(worn), 107)
     seen = set()
     checked = slots_seen = slots_only_seen = typed_only_seen = 0
     for name, entry in shard["items"].items():
@@ -228,6 +231,14 @@ def test_every_final_is_rederived_from_its_own_raw():
                 expected.append((stat, receipt["type"], values[-1], p["unit"],
                                  "DDO Wiki item tooltip rev " + receipt["revision"]))
                 seen.add(key)
+                continue
+            worn_key = (entry["wiki_url"].split("Item:")[1], wiki_stat)
+            if worn_key in worn:
+                r = worn[worn_key]
+                _eq((int(r["printed_value"]), r["printed_unit"]), (p["value"], p["unit"]))
+                guard = wiki_stat in ("Sonic Guard", "Undead Guard")
+                expected.append((r["target"], r["type"], 1 if guard else p["value"],
+                                 "bool" if guard else p["unit"], "DDO Wiki item tooltip rev " + r["revision"]))
                 continue
             if wiki_stat not in known:
                 continue
@@ -551,3 +562,14 @@ def test_the_reported_item_carries_the_values_the_report_named():
     _in(("Fire Lore", "Equipment", "18"), got)
 
 
+
+
+def test_worn_direct_components_reference_their_hosts_final_lines():
+    with open(os.path.join(os.path.dirname(SHARD), "cannith_worn_tooltips.csv")) as source:
+        revisions = {r["item"]: int(r["revision"]) for r in csv.DictReader(source)}
+    _eq(len(revisions), 33)
+    for entry in _shard()["items"].values():
+        resolved = CT.resolve_lines(entry["raw"])
+        for grant in entry.get("direct_final", []):
+            _in(grant["wiki_line"], resolved, entry["wiki_url"])
+            _eq(grant["revision"], revisions[entry["wiki_url"].split("Item:")[1]])

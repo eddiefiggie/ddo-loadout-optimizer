@@ -1,0 +1,108 @@
+item,revision,wiki,target,type,printed_value,printed_unit
+Blasting_Chime_(level_11),690612,Weaken Construct,Weaken Construct,Bool,1,bool
+Blasting_Chime_(level_11),690612,Anthem,Anthem,Bool,1,bool
+Blasting_Chime_(level_11),690612,Sonic Lore,Sonic Lore,Equipment,14,percent
+Blasting_Chime_(level_11),690612,Resonance,Sonic Spell Power,Equipment,94,flat
+Blasting_Chime_(level_11),690612,Sonic Guard,Sonic Guard,Bool,4,flat
+Blasting_Chime_(level_15),689177,Weaken Construct,Weaken Construct,Bool,1,bool
+Blasting_Chime_(level_15),689177,Anthem,Anthem,Bool,1,bool
+Blasting_Chime_(level_15),689177,Resonance,Sonic Spell Power,Equipment,108,flat
+Blasting_Chime_(level_15),689177,Sonic Lore,Sonic Lore,Equipment,16,percent
+Blasting_Chime_(level_7),648902,Weaken Construct,Weaken Construct,Bool,1,bool
+Blasting_Chime_(level_7),648902,Sonic Guard,Sonic Guard,Bool,3,flat
+Blasting_Chime_(level_7),648902,Sonic Lore,Sonic Lore,Equipment,12,percent
+Blasting_Chime_(level_7),648902,Resonance,Sonic Spell Power,Equipment,79,flat
+Bracers_of_Wind_(level_11),628726,Blurry,Blurry,Bool,1,bool
+Bracers_of_Wind_(level_11),628726,Magnetism,Electric Spell Power,Equipment,94,flat
+Bracers_of_Wind_(level_11),628726,Lightning Lore,Lightning Lore,Equipment,14,percent
+Bracers_of_Wind_(level_15),628727,Blurry,Blurry,Bool,1,bool
+Bracers_of_Wind_(level_15),628727,Air Guard,Air Guard,Bool,1,bool
+Bracers_of_Wind_(level_15),628727,Magnetism,Electric Spell Power,Equipment,108,flat
+Bracers_of_Wind_(level_15),628727,Lightning Lore,Lightning Lore,Equipment,16,percent
+Bracers_of_Wind_(level_7),628729,Blurry,Blurry,Bool,1,bool
+Bracers_of_Wind_(level_7),628729,Magnetism,Electric Spell Power,Equipment,79,flat
+Bracers_of_Wind_(level_7),628729,Lightning Lore,Lightning Lore,Equipment,12,percent
+Cloak_of_Flames_(level_11),629014,Combustion,Fire Spell Power,Equipment,94,flat
+Cloak_of_Flames_(level_11),629014,Fire Lore,Fire Lore,Equipment,14,percent
+Cloak_of_Flames_(level_15),629015,Fire Shield (Hot),Fire Shield (Hot),Bool,1,bool
+Cloak_of_Flames_(level_15),629015,Combustion,Fire Spell Power,Equipment,108,flat
+Cloak_of_Flames_(level_15),629015,Fire Lore,Fire Lore,Equipment,16,percent
+Cloak_of_Flames_(level_7),629017,Combustion,Fire Spell Power,Equipment,79,flat
+Cloak_of_Flames_(level_7),629017,Fire Lore,Fire Lore,Equipment,12,percent
+Epic_Blasting_Chime,689176,Weaken Construct,Weaken Construct,Bool,1,bool
+Epic_Blasting_Chime,689176,Anthem,Anthem,Bool,1,bool
+Epic_Blasting_Chime,689176,Sonic Lore,Sonic Lore,Equipment,18,percent
+Epic_Blasting_Chime,689176,Resonance,Sonic Spell Power,Equipment,122,flat
+Epic_Bracers_of_Wind,629857,Blurry,Blurry,Bool,1,bool
+Epic_Bracers_of_Wind,629857,Air Guard,Air Guard,Bool,1,bool
+Epic_Bracers_of_Wind,629857,Magnetism,Electric Spell Power,Equipment,122,flat
+Epic_Bracers_of_Wind,629857,Lightning Lore,Lightning Lore,Equipment,18,percent
+Epic_Cloak_of_Flames,629930,Fire Shield (Hot),Fire Shield (Hot),Bool,1,bool
+Epic_Cloak_of_Flames,629930,Combustion,Fire Spell Power,Equipment,122,flat
+Epic_Cloak_of_Flames,629930,Fire Lore,Fire Lore,Equipment,18,percent
+Epic_Mournlode_Docent,675426,Weaken Undead,Weaken Undead,Bool,1,bool
+Epic_Mournlode_Docent,675426,Enhancement Bonus,Enhancement Bonus (Armor),Enhancement,6,flat
+Epic_Mournlode_Docent,675426,Undead Guard,Undead Guard,Bool,5,flat
+Epic_Ring_of_Master_Artifice,630324,Greater Auto-Repair,Greater Auto-Repair,Bool,1,bool
+Epic_Ring_of_Master_Artifice,630324,Wizardry,Wizardry,Enhancement,220,flat
+Epic_Ring_of_Master_Artifice,630324,Reconstruction,Reconstruction,Equipment,122,flat
+Epic_Ring_of_Master_Artifice,630324,Repair Lore,Repair Lore,Equipment,18,percent
+Epic_Ring_of_the_Stalker,630340,Manslayer,Manslayer,Bool,1,bool
+Epic_Ring_of_the_Stalker,630340,Ghostly,Ghostly,Bool,1,bool
+Epic_Ring_of_the_Stalker,630340,Seeker,Seeker,Enhancement,11,flat
+Epic_Ring_of_the_Stalker,630340,Deception,Deception,Enhancement,8,flat
+Epic_Rock_Boots,630346,Stone Prison Guard,Stone Prison Guard,Bool,1,bool
+Epic_Rock_Boots,630346,Earthgrab Guard,Earthgrab Guard,Bool,1,bool
+Epic_Rock_Boots,630346,Immunity to Slippery Surfaces,Immunity to Slippery Surfaces,Bool,1,bool
+Epic_Rock_Boots,630346,Corrosion,Acid Spell Power,Equipment,122,flat
+Epic_Rock_Boots,630346,Acid Lore,Acid Lore,Equipment,18,percent
+Epic_Spare_Hand,630457,Staggering Blow,Staggering Blow,Bool,1,bool
+Epic_Spare_Hand,630457,Disable Device,Disable Device,Competence,18,flat
+Epic_Spare_Hand,630457,Open Lock,Open Lock,Competence,18,flat
+Mournlode_Docent_(level_12),675425,Enhancement Bonus,Enhancement Bonus (Armor),Enhancement,4,flat
+Mournlode_Docent_(level_12),675425,Undead Guard,Undead Guard,Bool,4,flat
+Mournlode_Docent_(level_16),675424,Undead Guard,Undead Guard,Bool,4,flat
+Mournlode_Docent_(level_16),675424,Weaken Undead,Weaken Undead,Bool,1,bool
+Mournlode_Docent_(level_16),675424,Enhancement Bonus,Enhancement Bonus (Armor),Enhancement,5,flat
+Mournlode_Docent_(level_4),675423,Enhancement Bonus,Enhancement Bonus (Armor),Enhancement,1,flat
+Mournlode_Docent_(level_4),675423,Undead Guard,Undead Guard,Bool,2,flat
+Mournlode_Docent_(level_8),675422,Enhancement Bonus,Enhancement Bonus (Armor),Enhancement,3,flat
+Mournlode_Docent_(level_8),675422,Undead Guard,Undead Guard,Bool,3,flat
+Ring_of_Master_Artifice_(level_11),650155,Improved Auto-Repair,Improved Auto-Repair,Bool,1,bool
+Ring_of_Master_Artifice_(level_11),650155,Wizardry,Wizardry,Enhancement,154,flat
+Ring_of_Master_Artifice_(level_11),650155,Reconstruction,Reconstruction,Equipment,94,flat
+Ring_of_Master_Artifice_(level_11),650155,Repair Lore,Repair Lore,Equipment,14,percent
+Ring_of_Master_Artifice_(level_15),650171,Improved Auto-Repair,Improved Auto-Repair,Bool,1,bool
+Ring_of_Master_Artifice_(level_15),650171,Wizardry,Wizardry,Enhancement,187,flat
+Ring_of_Master_Artifice_(level_15),650171,Reconstruction,Reconstruction,Equipment,108,flat
+Ring_of_Master_Artifice_(level_15),650171,Repair Lore,Repair Lore,Equipment,16,percent
+Ring_of_Master_Artifice_(level_7),650177,Auto-Repair,Auto-Repair,Bool,1,bool
+Ring_of_Master_Artifice_(level_7),650177,Wizardry,Wizardry,Enhancement,118,flat
+Ring_of_Master_Artifice_(level_7),650177,Reconstruction,Reconstruction,Equipment,79,flat
+Ring_of_Master_Artifice_(level_7),650177,Repair Lore,Repair Lore,Equipment,12,percent
+Ring_of_the_Stalker_(level_11),649374,Manslayer,Manslayer,Bool,1,bool
+Ring_of_the_Stalker_(level_11),649374,Seeker,Seeker,Enhancement,8,flat
+Ring_of_the_Stalker_(level_15),649376,Manslayer,Manslayer,Bool,1,bool
+Ring_of_the_Stalker_(level_15),649376,Ethereal,Ethereal,Bool,1,bool
+Ring_of_the_Stalker_(level_15),649376,Seeker,Seeker,Enhancement,9,flat
+Ring_of_the_Stalker_(level_7),649387,Seeker,Seeker,Enhancement,6,flat
+Rock_Boots_(level_11),649712,Stone Prison Guard,Stone Prison Guard,Bool,1,bool
+Rock_Boots_(level_11),649712,Immunity to Slippery Surfaces,Immunity to Slippery Surfaces,Bool,1,bool
+Rock_Boots_(level_11),649712,Corrosion,Acid Spell Power,Equipment,94,flat
+Rock_Boots_(level_11),649712,Acid Lore,Acid Lore,Equipment,14,percent
+Rock_Boots_(level_15),649715,Stone Prison Guard,Stone Prison Guard,Bool,1,bool
+Rock_Boots_(level_15),649715,Earthgrab Guard,Earthgrab Guard,Bool,1,bool
+Rock_Boots_(level_15),649715,Immunity to Slippery Surfaces,Immunity to Slippery Surfaces,Bool,1,bool
+Rock_Boots_(level_15),649715,Corrosion,Acid Spell Power,Equipment,108,flat
+Rock_Boots_(level_15),649715,Acid Lore,Acid Lore,Equipment,16,percent
+Rock_Boots_(level_7),634367,Lesser Stone Prison Guard,Lesser Stone Prison Guard,Bool,1,bool
+Rock_Boots_(level_7),634367,Corrosion,Acid Spell Power,Equipment,79,flat
+Rock_Boots_(level_7),634367,Acid Lore,Acid Lore,Equipment,12,percent
+Spare_Hand_(level_11),706066,Staggering Blow,Staggering Blow,Bool,1,bool
+Spare_Hand_(level_11),706066,Disable Device,Disable Device,Competence,16,flat
+Spare_Hand_(level_11),706066,Open Lock,Open Lock,Competence,16,flat
+Spare_Hand_(level_15),706065,Staggering Blow,Staggering Blow,Bool,1,bool
+Spare_Hand_(level_15),706065,Disable Device,Disable Device,Competence,17,flat
+Spare_Hand_(level_15),706065,Open Lock,Open Lock,Competence,17,flat
+Spare_Hand_(level_7),706064,Disable Device,Disable Device,Competence,13,flat
+Spare_Hand_(level_7),706064,Open Lock,Open Lock,Competence,13,flat
