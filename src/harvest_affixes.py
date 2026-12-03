@@ -259,7 +259,8 @@ def _fixed_item_effects(filename):
                     ("Acid Lore", "Equipment"),
                     ("Cold Lore", "Equipment"),
                     ("Fire Lore", "Equipment"),
-                    ("Healing Lore", "Equipment"),
+                    ("Healing Lore", "Equipment"), ("Spell Lore", "Equipment"),
+                    ("Sonic Lore", "Equipment"), ("Repair Lore", "Equipment"),
                     ("Kinetic Lore", "Equipment"),
                     ("Lightning Lore", "Equipment"),
                     ("Radiance Lore", "Equipment"),
@@ -279,11 +280,13 @@ def _fixed_item_effects(filename):
                   and row["printed"] in {"1", "2", "3"}):
                 # Preserve the catalog label for display. The scorer already excludes it.
                 grant = {"name": row["effect"], "type": row["bonus_type"], "value": row["printed"]}
+            elif row["effect"] == "Void Lore" and filename == "fixed_equipment_lore.csv" and row["bonus_type"] == "Equipment":
+                grant = {"name": "Negative Lore", "type": "Equipment", "value": row["printed"]}
             elif row["effect"] == "Insightful Void Lore" and row["bonus_type"] == "Insight":
                 # Keep the normal Negative Lore -> Void Lore alias. Poison is
                 # independently rankable in the wizard and shares this grant.
                 for offset, name in enumerate(("Negative Lore", "Poison Lore")):
-                    grant = {"name": name, "type": "Insight", "value": row["printed"]}
+                    grant = {"name": name, "type": row["bonus_type"], "value": row["printed"]}
                     if name == "Poison Lore":
                         grant["via"] = "Void Lore"
                     placements.setdefault(key, []).append((int(row["position"]) + offset, grant))
@@ -314,7 +317,9 @@ def apply(raw_items, shard: dict, switched=SWITCHED):
     out = []
     recipe_headings = _fixed_item_effects("cannith_recipe_headings.csv")
     recipe_headings.update(_fixed_item_effects("cove_tier_labels.csv"))
-    fixed_item_layers = (_fixed_item_effects("fixed_category_procs.csv"),
+    equipment_lore = _fixed_item_effects("fixed_equipment_lore.csv")
+    fixed_item_layers = (equipment_lore,
+                         _fixed_item_effects("fixed_category_procs.csv"),
                          _fixed_item_effects("fixed_longsword_proficiency.csv"),
                          _fixed_item_effects("fixed_speed_riposte.csv"), recipe_headings,
                          _fixed_item_effects("fixed_ac_and_tier_labels.csv"),
@@ -552,4 +557,15 @@ def apply(raw_items, shard: dict, switched=SWITCHED):
                 raise ValueError(f"Recheck absorption on {it['name']}: expected one legacy presence")
             matches[0]["name"] = ABSORB_ENCHANTMENTS
         out.append(dict(it, affixes=affixes))
+    # Other receipt layers restore original positions first. Then insert the
+    # derived component beside its source without shifting those positions.
+    for index, item in enumerate(out):
+        key = (item.get("url"), item.get("ml"), item.get("type"), item.get("name"), item.get("slot"))
+        for _, source in equipment_lore.get(key, []):
+            if source["name"] == "Negative Lore":
+                affixes = list(item["affixes"])
+                position = affixes.index(source)
+                poison = dict(source, name="Poison Lore", via="Void Lore")
+                affixes.insert(position + 1, poison)
+                out[index] = dict(item, affixes=affixes)
     return out, stats

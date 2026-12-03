@@ -31,6 +31,26 @@ const { resolveBundle } = require("../web/wizard");
       }
     }
   });
+  await atest("Fixed Equipment Void Lore grants both channels and stacks with Insight", async () => {
+    const targets = ["Void Lore", "Poison Lore"];
+    const item = name => dataset.items.find(row => row.variant_id === name);
+    const expected = value => ({ "Void Lore": value, "Poison Lore": value });
+    const receipts = [
+      ["Cracked Symbol of Lolth", 12], ["Epic Vulkoorim Pendant", 16],
+      ["Eyes of the Lady of Rot and Decay", 10], ["Legendary Cracked Symbol of Lolth", 24],
+      ["Legendary Necromancer's Bracers", 21], ["Legendary Sewersight", 23],
+      ["Legendary Sickle of Vile Attunement", 21], ["Necromancer's Bracers", 15],
+      ["Sewersight", 8], ["Sickle of Vile Attunement", 7], ["Twisted Talisman", 10],
+      ["Wither, the Venomous Voice", 24],
+    ];
+    for (const [name, value] of receipts) {
+      assert.deepStrictEqual(await pinned([item(name)], targets), expected(value), name);
+    }
+    const overlap = [item("Cracked Symbol of Lolth"), item("Legendary Sewersight")];
+    assert.deepStrictEqual(await pinned(overlap, targets), expected(23));
+    assert.deepStrictEqual(await pinned([...overlap, item("Drow Priestess' Mantle")], targets), expected(31));
+    assert.deepStrictEqual(await pinned([item("Epic Vulkoorim Pendant")], ["Healing Lore"]), { "Healing Lore": 16 });
+  });
   await atest("Insightful Void Lore credits both wizard targets once and uses the strongest Insight", async () => {
     const targets = ["Void Lore", "Poison Lore"];
     assert.ok(resolveBundle("Negative", vocab).includes(targets[0]));

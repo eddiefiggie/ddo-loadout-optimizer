@@ -3554,11 +3554,6 @@
                 "value": 1
             },
             {
-                "name": "Lightning Lore",
-                "type": "Equipment",
-                "value": "24"
-            },
-            {
                 "name": "Spell Focus Mastery",
                 "type": "Quality",
                 "value": "2"
@@ -7546,11 +7541,6 @@
                 "name": "Electric Spell Power",
                 "type": "Equipment",
                 "value": "94"
-            },
-            {
-                "name": "Lightning Lore",
-                "type": "Equipment",
-                "value": "14"
             },
             {
                 "name": "Evocation Focus",
@@ -20907,11 +20897,6 @@
                 "value": "17"
             },
             {
-                "name": "Repair Lore",
-                "type": "Equipment",
-                "value": "10"
-            },
-            {
                 "name": "Reconstruction",
                 "type": "Equipment",
                 "value": "66"
@@ -28168,11 +28153,6 @@
                 "value": 1
             },
             {
-                "name": "Sonic Lore",
-                "type": "Equipment",
-                "value": "24"
-            },
-            {
                 "name": "Spell Focus Mastery",
                 "type": "Quality",
                 "value": "2"
@@ -31626,11 +31606,6 @@
                 "value": 1
             },
             {
-                "name": "Kinetic Lore",
-                "type": "Equipment",
-                "value": "24"
-            },
-            {
                 "name": "Spell Focus Mastery",
                 "type": "Quality",
                 "value": "2"
@@ -34875,11 +34850,6 @@
             {
                 "name": "Void Intensity",
                 "type": "Enhancement",
-                "value": "12"
-            },
-            {
-                "name": "Negative Lore",
-                "type": "Equipment",
                 "value": "12"
             },
             {
@@ -38648,11 +38618,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+3"
-            },
-            {
-                "name": "Kinetic Lore",
-                "type": "Equipment",
-                "value": "12"
             },
             {
                 "name": "Evocation Focus",
@@ -56557,11 +56522,6 @@
                 "value": "+6"
             },
             {
-                "name": "Kinetic Lore",
-                "type": "Equipment",
-                "value": "18"
-            },
-            {
                 "name": "Force Spell Power",
                 "type": "Equipment",
                 "value": "122"
@@ -66300,11 +66260,6 @@
                 "name": "Positive Spell Power",
                 "type": "Equipment",
                 "value": "135"
-            },
-            {
-                "name": "Healing Lore",
-                "type": "Equipment",
-                "value": "20"
             },
             {
                 "name": "Greater Thorn Guard",
@@ -77452,16 +77407,6 @@
     {
         "affixes": [
             {
-                "name": "Healing Lore",
-                "type": "Equipment",
-                "value": "16"
-            },
-            {
-                "name": "Negative Lore",
-                "type": "Equipment",
-                "value": "16"
-            },
-            {
                 "name": "Positive Spell Power",
                 "type": "Equipment",
                 "value": "111"
@@ -79972,11 +79917,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Negative Lore",
-                "type": "Equipment",
-                "value": "10"
-            },
             {
                 "name": "Spellcraft",
                 "type": "Insight",
@@ -83975,11 +83915,6 @@
                 "name": "Force Spell Power",
                 "type": "Equipment",
                 "value": "52"
-            },
-            {
-                "name": "Kinetic Lore",
-                "type": "Equipment",
-                "value": "8"
             },
             {
                 "name": "Mystic Diversion",
@@ -88268,11 +88203,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Kinetic Lore",
-                "type": "Equipment",
-                "value": "25"
-            },
             {
                 "name": "Command",
                 "type": "Competence",
@@ -92699,11 +92629,6 @@
                 "name": "Orb Bonus",
                 "type": "Orb",
                 "value": "+6"
-            },
-            {
-                "name": "Healing Lore",
-                "type": "Equipment",
-                "value": "17"
             },
             {
                 "name": "Positive Spell Power",
@@ -104291,11 +104216,6 @@
                 "value": "59"
             },
             {
-                "name": "Healing Lore",
-                "type": "Equipment",
-                "value": "9"
-            },
-            {
                 "name": "Thorn Guard",
                 "type": "Bool",
                 "value": 1
@@ -108445,11 +108365,6 @@
                 "value": "12"
             },
             {
-                "name": "Repair Lore",
-                "type": "Equipment",
-                "value": "12"
-            },
-            {
                 "name": "Rune Arm Focus",
                 "type": "Equipment",
                 "value": "4"
@@ -109415,11 +109330,6 @@
                 "name": "Orb Bonus",
                 "type": "Orb",
                 "value": "+1"
-            },
-            {
-                "name": "Kinetic Lore",
-                "type": "Equipment",
-                "value": "7"
             },
             {
                 "name": "Force Spell Power",
@@ -113940,11 +113850,6 @@
                 "name": "Electric Spell Power",
                 "type": "Equipment",
                 "value": "142"
-            },
-            {
-                "name": "Lightning Lore",
-                "type": "Equipment",
-                "value": "21"
             },
             {
                 "name": "Evocation Focus",
@@ -118880,11 +118785,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Repair Lore",
-                "type": "Equipment",
-                "value": "22"
-            },
             {
                 "name": "Reconstruction",
                 "type": "Equipment",
@@ -125626,11 +125526,6 @@
             {
                 "name": "Void Intensity",
                 "type": "Enhancement",
-                "value": "24"
-            },
-            {
-                "name": "Negative Lore",
-                "type": "Equipment",
                 "value": "24"
             },
             {
@@ -138964,11 +138859,6 @@
                 "value": "156"
             },
             {
-                "name": "Kinetic Lore",
-                "type": "Equipment",
-                "value": "23"
-            },
-            {
                 "name": "Mystic Diversion",
                 "type": "Enhancement",
                 "value": "23"
@@ -150574,11 +150464,6 @@
                 "value": "24"
             },
             {
-                "name": "Repair Lore",
-                "type": "Equipment",
-                "value": "24"
-            },
-            {
                 "name": "Rune Arm Focus",
                 "type": "Equipment",
                 "value": "13"
@@ -151052,11 +150937,6 @@
                 "name": "Orb Bonus",
                 "type": "Orb",
                 "value": "+15"
-            },
-            {
-                "name": "Kinetic Lore",
-                "type": "Equipment",
-                "value": "21"
             },
             {
                 "name": "Force Spell Power",
@@ -153330,11 +153210,6 @@
                 "value": "24"
             },
             {
-                "name": "Lightning Lore",
-                "type": "Equipment",
-                "value": "24"
-            },
-            {
                 "name": "Speed",
                 "type": "Enhancement",
                 "value": "30"
@@ -154269,11 +154144,6 @@
             {
                 "name": "Radiance Intensity",
                 "type": "Enhancement",
-                "value": "24"
-            },
-            {
-                "name": "Radiance Lore",
-                "type": "Equipment",
                 "value": "24"
             },
             {
@@ -156758,11 +156628,6 @@
                 "value": "24"
             },
             {
-                "name": "Sonic Lore",
-                "type": "Equipment",
-                "value": "24"
-            },
-            {
                 "name": "Sounding",
                 "type": "Bool",
                 "value": 1
@@ -157647,11 +157512,6 @@
                 "name": "Negative Spell Power",
                 "type": "Equipment",
                 "value": "142"
-            },
-            {
-                "name": "Negative Lore",
-                "type": "Equipment",
-                "value": "21"
             },
             {
                 "name": "Parrying",
@@ -164945,11 +164805,6 @@
                 "value": "24"
             },
             {
-                "name": "Kinetic Lore",
-                "type": "Equipment",
-                "value": "24"
-            },
-            {
                 "name": "Force Absorption",
                 "type": "Enhancement",
                 "value": "17"
@@ -166731,11 +166586,6 @@
                 "name": "Negative Spell Power",
                 "type": "Equipment",
                 "value": "156"
-            },
-            {
-                "name": "Negative Lore",
-                "type": "Equipment",
-                "value": "23"
             },
             {
                 "name": "Wizardry",
@@ -170357,11 +170207,6 @@
                 "value": "+15"
             },
             {
-                "name": "Negative Lore",
-                "type": "Equipment",
-                "value": "21"
-            },
-            {
                 "name": "Negative Spell Power",
                 "type": "Equipment",
                 "value": "142"
@@ -170854,11 +170699,6 @@
             {
                 "name": "Healing Intensity",
                 "type": "Enhancement",
-                "value": "24"
-            },
-            {
-                "name": "Healing Lore",
-                "type": "Equipment",
                 "value": "24"
             },
             {
@@ -172881,11 +172721,6 @@
             {
                 "name": "Void Intensity",
                 "type": "Insight",
-                "value": "13"
-            },
-            {
-                "name": "Spell Lore",
-                "type": "Equipment",
                 "value": "13"
             },
             {
@@ -177545,11 +177380,6 @@
                 "name": "Rupturing Echo",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Sonic Lore",
-                "type": "Equipment",
-                "value": "25"
             },
             {
                 "name": "Proficiency: Greatclub",
@@ -184874,11 +184704,6 @@
                 "value": 1
             },
             {
-                "name": "Lightning Lore",
-                "type": "Equipment",
-                "value": "21"
-            },
-            {
                 "name": "Electric Spell Power",
                 "type": "Equipment",
                 "value": "145"
@@ -185004,11 +184829,6 @@
             {
                 "name": "Lightning Intensity",
                 "type": "Enhancement",
-                "value": "12"
-            },
-            {
-                "name": "Lightning Lore",
-                "type": "Equipment",
                 "value": "12"
             },
             {
@@ -188694,11 +188514,6 @@
                 "value": "12"
             },
             {
-                "name": "Radiance Lore",
-                "type": "Equipment",
-                "value": "12"
-            },
-            {
                 "name": "Magical Sheltering",
                 "type": "Quality",
                 "value": "3"
@@ -191723,11 +191538,6 @@
                 "value": "3"
             },
             {
-                "name": "Healing Lore",
-                "type": "Equipment",
-                "value": "8"
-            },
-            {
                 "name": "Positive Spell Power",
                 "type": "Equipment",
                 "value": "55"
@@ -194375,11 +194185,6 @@
             {
                 "name": "Sonic Intensity",
                 "type": "Enhancement",
-                "value": "12"
-            },
-            {
-                "name": "Sonic Lore",
-                "type": "Equipment",
                 "value": "12"
             },
             {
@@ -199484,11 +199289,6 @@
                 "value": "101"
             },
             {
-                "name": "Negative Lore",
-                "type": "Equipment",
-                "value": "15"
-            },
-            {
                 "name": "Parrying",
                 "type": "Insight",
                 "value": "3"
@@ -204249,11 +204049,6 @@
                 "name": "Orb Bonus",
                 "type": "Orb",
                 "value": "+6"
-            },
-            {
-                "name": "Lightning Lore",
-                "type": "Equipment",
-                "value": "17"
             },
             {
                 "name": "Electric Spell Power",
@@ -217890,19 +217685,9 @@
     {
         "affixes": [
             {
-                "name": "Lightning Lore",
-                "type": "Equipment",
-                "value": "9"
-            },
-            {
                 "name": "Electric Spell Power",
                 "type": "Equipment",
                 "value": "59"
-            },
-            {
-                "name": "Sonic Lore",
-                "type": "Equipment",
-                "value": "9"
             },
             {
                 "name": "Sonic Spell Power",
@@ -222104,11 +221889,6 @@
             {
                 "name": "Kinetic Intensity",
                 "type": "Enhancement",
-                "value": "12"
-            },
-            {
-                "name": "Kinetic Lore",
-                "type": "Equipment",
                 "value": "12"
             },
             {
@@ -227009,11 +226789,6 @@
                 "name": "Negative Spell Power",
                 "type": "Equipment",
                 "value": "56"
-            },
-            {
-                "name": "Negative Lore",
-                "type": "Equipment",
-                "value": "8"
             },
             {
                 "name": "Wizardry",
@@ -233589,11 +233364,6 @@
                 "value": "+3"
             },
             {
-                "name": "Negative Lore",
-                "type": "Equipment",
-                "value": "7"
-            },
-            {
                 "name": "Negative Spell Power",
                 "type": "Equipment",
                 "value": "47"
@@ -234335,11 +234105,6 @@
             {
                 "name": "Healing Intensity",
                 "type": "Enhancement",
-                "value": "12"
-            },
-            {
-                "name": "Healing Lore",
-                "type": "Equipment",
                 "value": "12"
             },
             {
@@ -238080,11 +237845,6 @@
                 "value": 1
             },
             {
-                "name": "Sonic Lore",
-                "type": "Equipment",
-                "value": "24"
-            },
-            {
                 "name": "Spell Focus Mastery",
                 "type": "Quality",
                 "value": "2"
@@ -241620,11 +241380,6 @@
                 "value": "7"
             },
             {
-                "name": "Spell Lore",
-                "type": "Equipment",
-                "value": "5"
-            },
-            {
                 "name": "Wizardry",
                 "type": "Insight",
                 "value": "60"
@@ -242977,11 +242732,6 @@
                 "name": "Lightning Lash",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Lightning Lore",
-                "type": "Equipment",
-                "value": "24"
             },
             {
                 "name": "Spell Focus Mastery",
@@ -250396,11 +250146,6 @@
                 "value": "162"
             },
             {
-                "name": "Kinetic Lore",
-                "type": "Equipment",
-                "value": "24"
-            },
-            {
                 "name": "Power in Pact",
                 "type": "Enhancement",
                 "value": "3"
@@ -255611,11 +255356,6 @@
                 "value": 1
             },
             {
-                "name": "Sonic Lore",
-                "type": "Equipment",
-                "value": "9"
-            },
-            {
                 "name": "Sonic Spell Power",
                 "type": "Equipment",
                 "value": "63"
@@ -256595,11 +256335,6 @@
                 "value": "6"
             },
             {
-                "name": "Spell Lore",
-                "type": "Equipment",
-                "value": "5"
-            },
-            {
                 "name": "Accuracy",
                 "type": "Competence",
                 "value": "9"
@@ -256628,11 +256363,6 @@
                 "name": "Doublestrike",
                 "type": "Enhancement",
                 "value": "9"
-            },
-            {
-                "name": "Spell Lore",
-                "type": "Equipment",
-                "value": "7"
             },
             {
                 "name": "Accuracy",
@@ -256665,11 +256395,6 @@
                 "value": "11"
             },
             {
-                "name": "Spell Lore",
-                "type": "Equipment",
-                "value": "8"
-            },
-            {
                 "name": "Accuracy",
                 "type": "Competence",
                 "value": "15"
@@ -256698,11 +256423,6 @@
                 "name": "Doublestrike",
                 "type": "Enhancement",
                 "value": "13"
-            },
-            {
-                "name": "Spell Lore",
-                "type": "Equipment",
-                "value": "10"
             },
             {
                 "name": "Accuracy",
@@ -256735,11 +256455,6 @@
                 "value": "15"
             },
             {
-                "name": "Spell Lore",
-                "type": "Equipment",
-                "value": "12"
-            },
-            {
                 "name": "Accuracy",
                 "type": "Competence",
                 "value": "21"
@@ -256768,11 +256483,6 @@
                 "name": "Doublestrike",
                 "type": "Enhancement",
                 "value": "4"
-            },
-            {
-                "name": "Spell Lore",
-                "type": "Equipment",
-                "value": "3"
             },
             {
                 "name": "Accuracy",
@@ -258505,11 +258215,6 @@
                 "name": "Screeching",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Sonic Lore",
-                "type": "Equipment",
-                "value": "13"
             },
             {
                 "name": "Proficiency: Greatclub",
@@ -264152,11 +263857,6 @@
                 "value": 1
             },
             {
-                "name": "Negative Lore",
-                "type": "Equipment",
-                "value": "10"
-            },
-            {
                 "name": "Negative Spell Power",
                 "type": "Equipment",
                 "value": "66"
@@ -266993,11 +266693,6 @@
                 "value": "20"
             },
             {
-                "name": "Sonic Lore",
-                "type": "Equipment",
-                "value": "22"
-            },
-            {
                 "name": "Sonic Spell Power",
                 "type": "Equipment",
                 "value": "148"
@@ -269461,11 +269156,6 @@
                 "value": "+3"
             },
             {
-                "name": "Radiance Lore",
-                "type": "Equipment",
-                "value": "12"
-            },
-            {
                 "name": "Conjuration Focus",
                 "type": "Insight",
                 "value": "2"
@@ -270358,11 +270048,6 @@
                 "name": "Grip of Venom",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Negative Lore",
-                "type": "Equipment",
-                "value": "24"
             },
             {
                 "name": "Spell Focus Mastery",
