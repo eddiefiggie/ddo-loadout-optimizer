@@ -1,6 +1,6 @@
 # Fixed armor and shield labels
 
-The [185 receipts](../../data/seed/compendium/fixed_armor_shield_labels.csv) cover 152 item paths. Internal Chrome turn 01a23d94-5c7a-71e3-95dc-e17d23ddb8b1 checked seven category tables (call_2a91cbb097d54f50a4d599deade5da3e) and nine individual pages (call_cd45362f27784fef867dae4f8b5fc181). Each receipt preserves catalog position, literal label and source page. Percentages and ranks retain the existing Boolean representation.
+The first 185 of the [269 receipts](../../data/seed/compendium/fixed_armor_shield_labels.csv) cover 152 item paths. Internal Chrome turn 01a23d94-5c7a-71e3-95dc-e17d23ddb8b1 checked seven category tables (call_2a91cbb097d54f50a4d599deade5da3e) and nine individual pages (call_cd45362f27784fef867dae4f8b5fc181). Each receipt preserves catalog position, literal label and source page. Percentages and ranks retain the existing Boolean representation.
 
 The Spectre Deflector category rows print ML1. The seven specific item pages at revisions 722692 through 722698 establish ML4/8/12/16/20/24/28 with fixed Protection from Evil. Stone Wall and Epic Stone Wall explicitly print “Hidden effect: Stone Paws” on the individual pages, revisions 635066 and 630480 respectively. Each also has the separately confirmed Orlassk's Prison category receipt.
 
