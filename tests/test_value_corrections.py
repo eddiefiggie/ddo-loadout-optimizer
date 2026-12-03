@@ -285,15 +285,19 @@ def test_a_retired_correction_is_one_upstream_actually_adopted():
     checked = 0
     for item, entries in _retired_entries().items():
         raw = _raw_affixes(item)
-        if item == "Zuggtmoy's Reign":
-            # Its verified +25 Acid Lore moved from the refreshed upstream row
-            # to the item-specific Wiki receipt at revision 703584.
+        # These exact refreshed values now come from item-specific Wiki receipts.
+        lore_sources = {
+            "Zuggtmoy's Reign": ("fixed_wards_lore.csv", "Acid Lore", "703584", "/page/Item:Zuggtmoy%27s_Reign"),
+            "Fraz-Urb'luu's Reign": ("fixed_equipment_lore.csv", "Kinetic Lore", "703551", "/page/Item:Fraz-Urb%27luu%27s_Reign"),
+        }
+        if item in lore_sources:
             import csv
+            filename, effect, revision, path = lore_sources[item]
             seed = os.path.join(ROOT, "data", "seed", "compendium")
-            with open(os.path.join(seed, "fixed_wards_lore.csv"), newline="") as stream:
+            with open(os.path.join(seed, filename), newline="") as stream:
                 receipt, = [r for r in csv.DictReader(stream)
-                            if r["catalog_name"] == item and r["effect"] == "Acid Lore"]
-            assert receipt["revision"] == "703584" and receipt["item_path"] == "/page/Item:Zuggtmoy%27s_Reign"
+                            if r["catalog_name"] == item and r["effect"] == effect]
+            assert receipt["revision"] == revision and receipt["item_path"] == path
             raw.append({"name": receipt["effect"], "type": receipt["bonus_type"], "value": receipt["printed"]})
         assert raw, f"{item}: no such record in the refreshed raw to verify against"
         for e in entries:
