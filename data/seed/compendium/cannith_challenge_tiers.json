@@ -5,7 +5,7 @@
   "harvested": "2026-08-29 (33 worn); 2026-09-18 (80 weapons, #591 half B)",
   "source": "ddowiki.com item pages, same-origin paced harvest per docs/wiki-evidence/harvest-method.md",
   "why": "gear-planner emits NO enchantments for a Vaults item whose wiki page uses the 'Upgradeable - Tier N' layout; it emits only a marker affix (VotAU on worn gear, 'Upgradeable - Tier' on weapons). 97 of the 140 Vaults variants are stat-less as a result. This shard covers the 33 WORN variants; the 64 weapon variants are tracked separately (see _meta.weapons_deferred).",
-  "scope": "Worn gear AND the 80 Vaults weapon variants. The worn entries carry resolved affixes AND slots; the weapon entries are `admit: slots_only` — the tier-granted augment slot and nothing else, per #591's re-scope. Their bane and proc enchantments stay unvalued permanently (#331, closed not-planned).",
+  "scope": "33 historical worn variants and 80 weapon variants. The weapons admit typed passive grants and tier-granted slots. Individual item tooltip receipts in cannith_weapon_tooltips.csv source all 100 weapon grant types; Epic Earth longbow Acid Resistance retains its base magnitude pending clarification.",
   "weapons_deferred": "RESOLVED 2026-09-18 by #591 half B. The 80 weapon variants (18 families) are harvested and in this shard. Their tier text came from the PER-VARIANT item pages, not the family pages' {{Turnin}} wikitext the 2026-09-06 mapping described: every variant has its own page carrying the same rendered Enchantments block the worn entries use, which is what `raw_is_authoritative` below has always asked for. That route needs no wikitext and no clipboard paste, because rendered text carries no template pipes. scripts/browser/harvest_cannith_weapon_variants.js is what ran; harvest_cannith_weapon_families.js is kept for the full per-(level, tier) matrix, which this does not supersede.",
   "tier_choice": "final - the fully-upgraded Tier 3 state. Matches the project's founding position that theoretical best-in-slot assumes access to everything (README, and the attainability non-goal in AGENTS.md). Every tier's raw text is kept below so a different choice never needs a re-harvest.",
   "raw_is_authoritative": "`raw` is the verbatim rendered Enchantments block, tier headers included, with ' / ' separating lines. `final` is DERIVED from it by src/cannith_tiers.py, and tests/test_cannith_tiers.py re-derives every entry and fails on any disagreement - so a hand-edited `final` cannot ship.",
@@ -306,15 +306,15 @@
    "slot": "Weapon",
    "raw": "Upgradeable - Tier 1 / +3 Enhancement Bonus / Dragon Bane 3 / Tidal Burst / Upgradeable - Tier 2 / +3 Enhancement Bonus → +4 Enhancement Bonus / Upgradeable - Tier 3 / Dragon Bane 3 → Dragon Bane 4 / Adds Purple Augment Slot",
    "admit": "typed_only",
-   "admit_reason": "#792 — admits the slot-qualified `Enhancement Bonus (Weapon)` and not the bane/proc lines. The cut is by TYPE: a bane line carries a magnitude and still resolves to `Bool`, the family #331 closed as permanently unvalued. This entry was `slots_only` until the join was keyed on the host slot; the enchantment was always in its `raw` and was refused because a slot-blind lookup answered with the two-record Offhand spelling.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
      "type": "Enhancement",
-     "value": 3,
+     "value": 4,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 666381"
     }
    ],
    "quarantined": [],
@@ -328,15 +328,15 @@
    "slot": "Weapon",
    "raw": "Upgradeable - Tier 1 / +4 Enhancement Bonus / Dragon Bane 4 / Tidal Burst / Crushing Wave / Upgradeable - Tier 2 / +4 Enhancement Bonus → +5 Enhancement Bonus / Upgradeable - Tier 3 / Adds Purple Augment Slot",
    "admit": "typed_only",
-   "admit_reason": "#792 — admits the slot-qualified `Enhancement Bonus (Weapon)` and not the bane/proc lines. The cut is by TYPE: a bane line carries a magnitude and still resolves to `Bool`, the family #331 closed as permanently unvalued. This entry was `slots_only` until the join was keyed on the host slot; the enchantment was always in its `raw` and was refused because a slot-blind lookup answered with the two-record Offhand spelling.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
      "type": "Enhancement",
-     "value": 4,
+     "value": 5,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 666392"
     }
    ],
    "quarantined": [],
@@ -350,7 +350,7 @@
    "slot": "Weapon",
    "raw": "+1 Enhancement Bonus / Dragon Bane 2 / Tidal",
    "admit": "typed_only",
-   "admit_reason": "#792 — admits the slot-qualified `Enhancement Bonus (Weapon)` and not the bane/proc lines. The cut is by TYPE: a bane line carries a magnitude and still resolves to `Bool`, the family #331 closed as permanently unvalued. This entry was `slots_only` until the join was keyed on the host slot; the enchantment was always in its `raw` and was refused because a slot-blind lookup answered with the two-record Offhand spelling.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
@@ -358,7 +358,7 @@
      "value": 1,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 666438"
     }
    ],
    "quarantined": [],
@@ -370,15 +370,15 @@
    "slot": "Weapon",
    "raw": "Upgradeable - Tier 1 / +2 Enhancement Bonus / Dragon Bane 2 / Tidal / Upgradeable - Tier 2 / +2 Enhancement Bonus → +3 Enhancement Bonus / Dragon Bane 2 → Dragon Bane 3 / Upgradeable - Tier 3 / Adds Purple Augment Slot",
    "admit": "typed_only",
-   "admit_reason": "#792 — admits the slot-qualified `Enhancement Bonus (Weapon)` and not the bane/proc lines. The cut is by TYPE: a bane line carries a magnitude and still resolves to `Bool`, the family #331 closed as permanently unvalued. This entry was `slots_only` until the join was keyed on the host slot; the enchantment was always in its `raw` and was refused because a slot-blind lookup answered with the two-record Offhand spelling.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
      "type": "Enhancement",
-     "value": 2,
+     "value": 3,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 666441"
     }
    ],
    "quarantined": [],
@@ -392,15 +392,15 @@
    "slot": "Weapon",
    "raw": "Upgradeable - Tier 1 / +3 Enhancement Bonus / Dragon Bane 3 / Tidal Burst / Upgradeable - Tier 2 / +3 Enhancement Bonus → +4 Enhancement Bonus / Upgradeable - Tier 3 / Dragon Bane 3 → Dragon Bane 4 / Adds Purple Augment Slot",
    "admit": "typed_only",
-   "admit_reason": "#792 — admits the slot-qualified `Enhancement Bonus (Weapon)` and not the bane/proc lines. The cut is by TYPE: a bane line carries a magnitude and still resolves to `Bool`, the family #331 closed as permanently unvalued. This entry was `slots_only` until the join was keyed on the host slot; the enchantment was always in its `raw` and was refused because a slot-blind lookup answered with the two-record Offhand spelling.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
      "type": "Enhancement",
-     "value": 3,
+     "value": 4,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 730458"
     }
    ],
    "quarantined": [],
@@ -414,15 +414,15 @@
    "slot": "Weapon",
    "raw": "Upgradeable - Tier 1 / +4 Enhancement Bonus / Dragon Bane 4 / Tidal Burst / Crushing Wave / Upgradeable - Tier 2 / +4 Enhancement Bonus → +5 Enhancement Bonus / Upgradeable - Tier 3 / Adds Purple Augment Slot",
    "admit": "typed_only",
-   "admit_reason": "#792 — admits the slot-qualified `Enhancement Bonus (Weapon)` and not the bane/proc lines. The cut is by TYPE: a bane line carries a magnitude and still resolves to `Bool`, the family #331 closed as permanently unvalued. This entry was `slots_only` until the join was keyed on the host slot; the enchantment was always in its `raw` and was refused because a slot-blind lookup answered with the two-record Offhand spelling.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
      "type": "Enhancement",
-     "value": 4,
+     "value": 5,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 730459"
     }
    ],
    "quarantined": [],
@@ -436,7 +436,7 @@
    "slot": "Weapon",
    "raw": "+1 Enhancement Bonus / Dragon Bane 2 / Tidal",
    "admit": "typed_only",
-   "admit_reason": "#792 — admits the slot-qualified `Enhancement Bonus (Weapon)` and not the bane/proc lines. The cut is by TYPE: a bane line carries a magnitude and still resolves to `Bool`, the family #331 closed as permanently unvalued. This entry was `slots_only` until the join was keyed on the host slot; the enchantment was always in its `raw` and was refused because a slot-blind lookup answered with the two-record Offhand spelling.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
@@ -444,7 +444,7 @@
      "value": 1,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 730460"
     }
    ],
    "quarantined": [],
@@ -456,15 +456,15 @@
    "slot": "Weapon",
    "raw": "Upgradeable - Tier 1 / +2 Enhancement Bonus / Dragon Bane 2 / Tidal / Upgradeable - Tier 2 / +2 Enhancement Bonus → +3 Enhancement Bonus / Dragon Bane 2 → Dragon Bane 3 / Upgradeable - Tier 3 / Adds Purple Augment Slot",
    "admit": "typed_only",
-   "admit_reason": "#792 — admits the slot-qualified `Enhancement Bonus (Weapon)` and not the bane/proc lines. The cut is by TYPE: a bane line carries a magnitude and still resolves to `Bool`, the family #331 closed as permanently unvalued. This entry was `slots_only` until the join was keyed on the host slot; the enchantment was always in its `raw` and was refused because a slot-blind lookup answered with the two-record Offhand spelling.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
      "type": "Enhancement",
-     "value": 2,
+     "value": 3,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 730461"
     }
    ],
    "quarantined": [],
@@ -478,15 +478,15 @@
    "slot": "Weapon",
    "raw": "Upgradeable - Tier 1 / +3 Enhancement Bonus / Dragon Bane 3 / Tidal Burst / Upgradeable - Tier 2 / +3 Enhancement Bonus → +4 Enhancement Bonus / Upgradeable - Tier 3 / Dragon Bane 3 → Dragon Bane 4 / Adds Purple Augment Slot",
    "admit": "typed_only",
-   "admit_reason": "#792 — admits the slot-qualified `Enhancement Bonus (Weapon)` and not the bane/proc lines. The cut is by TYPE: a bane line carries a magnitude and still resolves to `Bool`, the family #331 closed as permanently unvalued. This entry was `slots_only` until the join was keyed on the host slot; the enchantment was always in its `raw` and was refused because a slot-blind lookup answered with the two-record Offhand spelling.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
      "type": "Enhancement",
-     "value": 3,
+     "value": 4,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 672642"
     }
    ],
    "quarantined": [],
@@ -500,15 +500,15 @@
    "slot": "Weapon",
    "raw": "Upgradeable - Tier 1 / +4 Enhancement Bonus / Dragon Bane 4 / Tidal Burst / Crushing Wave / Upgradeable - Tier 2 / +4 Enhancement Bonus → +5 Enhancement Bonus / Upgradeable - Tier 3 / Adds Purple Augment Slot",
    "admit": "typed_only",
-   "admit_reason": "#792 — admits the slot-qualified `Enhancement Bonus (Weapon)` and not the bane/proc lines. The cut is by TYPE: a bane line carries a magnitude and still resolves to `Bool`, the family #331 closed as permanently unvalued. This entry was `slots_only` until the join was keyed on the host slot; the enchantment was always in its `raw` and was refused because a slot-blind lookup answered with the two-record Offhand spelling.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
      "type": "Enhancement",
-     "value": 4,
+     "value": 5,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 672643"
     }
    ],
    "quarantined": [],
@@ -522,7 +522,7 @@
    "slot": "Weapon",
    "raw": "+1 Enhancement Bonus / Dragon Bane 2 / Tidal",
    "admit": "typed_only",
-   "admit_reason": "#792 — admits the slot-qualified `Enhancement Bonus (Weapon)` and not the bane/proc lines. The cut is by TYPE: a bane line carries a magnitude and still resolves to `Bool`, the family #331 closed as permanently unvalued. This entry was `slots_only` until the join was keyed on the host slot; the enchantment was always in its `raw` and was refused because a slot-blind lookup answered with the two-record Offhand spelling.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
@@ -530,7 +530,7 @@
      "value": 1,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 672644"
     }
    ],
    "quarantined": [],
@@ -542,15 +542,15 @@
    "slot": "Weapon",
    "raw": "Upgradeable - Tier 1 / +2 Enhancement Bonus / Dragon Bane 2 / Tidal / Upgradeable - Tier 2 / +2 Enhancement Bonus → +3 Enhancement Bonus / Dragon Bane 2 → Dragon Bane 3 / Upgradeable - Tier 3 / Adds Purple Augment Slot",
    "admit": "typed_only",
-   "admit_reason": "#792 — admits the slot-qualified `Enhancement Bonus (Weapon)` and not the bane/proc lines. The cut is by TYPE: a bane line carries a magnitude and still resolves to `Bool`, the family #331 closed as permanently unvalued. This entry was `slots_only` until the join was keyed on the host slot; the enchantment was always in its `raw` and was refused because a slot-blind lookup answered with the two-record Offhand spelling.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
      "type": "Enhancement",
-     "value": 2,
+     "value": 3,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 672645"
     }
    ],
    "quarantined": [],
@@ -564,15 +564,15 @@
    "slot": "Weapon",
    "raw": "Upgradeable - Tier 1 / +3 Enhancement Bonus / Dragon Bane 3 / Tidal Burst / Upgradeable - Tier 2 / +3 Enhancement Bonus → +4 Enhancement Bonus / Upgradeable - Tier 3 / Dragon Bane 3 → Dragon Bane 4 / Adds Purple Augment Slot",
    "admit": "typed_only",
-   "admit_reason": "#792 — admits the slot-qualified `Enhancement Bonus (Weapon)` and not the bane/proc lines. The cut is by TYPE: a bane line carries a magnitude and still resolves to `Bool`, the family #331 closed as permanently unvalued. This entry was `slots_only` until the join was keyed on the host slot; the enchantment was always in its `raw` and was refused because a slot-blind lookup answered with the two-record Offhand spelling.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
      "type": "Enhancement",
-     "value": 3,
+     "value": 4,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 672726"
     }
    ],
    "quarantined": [],
@@ -586,15 +586,15 @@
    "slot": "Weapon",
    "raw": "Upgradeable - Tier 1 / +4 Enhancement Bonus / Dragon Bane 4 / Tidal Burst / Crushing Wave / Upgradeable - Tier 2 / +4 Enhancement Bonus → +5 Enhancement Bonus / Upgradeable - Tier 3 / Adds Purple Augment Slot",
    "admit": "typed_only",
-   "admit_reason": "#792 — admits the slot-qualified `Enhancement Bonus (Weapon)` and not the bane/proc lines. The cut is by TYPE: a bane line carries a magnitude and still resolves to `Bool`, the family #331 closed as permanently unvalued. This entry was `slots_only` until the join was keyed on the host slot; the enchantment was always in its `raw` and was refused because a slot-blind lookup answered with the two-record Offhand spelling.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
      "type": "Enhancement",
-     "value": 4,
+     "value": 5,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 672727"
     }
    ],
    "quarantined": [],
@@ -608,7 +608,7 @@
    "slot": "Weapon",
    "raw": "+1 Enhancement Bonus / Dragon Bane 2 / Tidal",
    "admit": "typed_only",
-   "admit_reason": "#792 — admits the slot-qualified `Enhancement Bonus (Weapon)` and not the bane/proc lines. The cut is by TYPE: a bane line carries a magnitude and still resolves to `Bool`, the family #331 closed as permanently unvalued. This entry was `slots_only` until the join was keyed on the host slot; the enchantment was always in its `raw` and was refused because a slot-blind lookup answered with the two-record Offhand spelling.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
@@ -616,7 +616,7 @@
      "value": 1,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 672728"
     }
    ],
    "quarantined": [],
@@ -628,15 +628,15 @@
    "slot": "Weapon",
    "raw": "Upgradeable - Tier 1 / +2 Enhancement Bonus / Dragon Bane 2 / Tidal / Upgradeable - Tier 2 / +2 Enhancement Bonus → +3 Enhancement Bonus / Dragon Bane 2 → Dragon Bane 3 / Upgradeable - Tier 3 / Adds Purple Augment Slot",
    "admit": "typed_only",
-   "admit_reason": "#792 — admits the slot-qualified `Enhancement Bonus (Weapon)` and not the bane/proc lines. The cut is by TYPE: a bane line carries a magnitude and still resolves to `Bool`, the family #331 closed as permanently unvalued. This entry was `slots_only` until the join was keyed on the host slot; the enchantment was always in its `raw` and was refused because a slot-blind lookup answered with the two-record Offhand spelling.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
      "type": "Enhancement",
-     "value": 2,
+     "value": 3,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 672729"
     }
    ],
    "quarantined": [],
@@ -650,15 +650,15 @@
    "slot": "Weapon",
    "raw": "Upgradeable - Tier 1 / +3 Enhancement Bonus / Dragon Bane 3 / Tidal Burst / Upgradeable - Tier 2 / +3 Enhancement Bonus → +4 Enhancement Bonus / Upgradeable - Tier 3 / Dragon Bane 3 → Dragon Bane 4 / Adds Purple Augment Slot",
    "admit": "typed_only",
-   "admit_reason": "#792 — admits the slot-qualified `Enhancement Bonus (Weapon)` and not the bane/proc lines. The cut is by TYPE: a bane line carries a magnitude and still resolves to `Bool`, the family #331 closed as permanently unvalued. This entry was `slots_only` until the join was keyed on the host slot; the enchantment was always in its `raw` and was refused because a slot-blind lookup answered with the two-record Offhand spelling.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
      "type": "Enhancement",
-     "value": 3,
+     "value": 4,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 628866"
     }
    ],
    "quarantined": [],
@@ -672,15 +672,15 @@
    "slot": "Weapon",
    "raw": "Upgradeable - Tier 1 / +4 Enhancement Bonus / Dragon Bane 4 / Tidal Burst / Crushing Wave / Upgradeable - Tier 2 / +4 Enhancement Bonus → +5 Enhancement Bonus / Upgradeable - Tier 3 / Adds Purple Augment Slot",
    "admit": "typed_only",
-   "admit_reason": "#792 — admits the slot-qualified `Enhancement Bonus (Weapon)` and not the bane/proc lines. The cut is by TYPE: a bane line carries a magnitude and still resolves to `Bool`, the family #331 closed as permanently unvalued. This entry was `slots_only` until the join was keyed on the host slot; the enchantment was always in its `raw` and was refused because a slot-blind lookup answered with the two-record Offhand spelling.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
      "type": "Enhancement",
-     "value": 4,
+     "value": 5,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 628867"
     }
    ],
    "quarantined": [],
@@ -694,7 +694,7 @@
    "slot": "Weapon",
    "raw": "+1 Enhancement Bonus / Dragon Bane 2 / Tidal",
    "admit": "typed_only",
-   "admit_reason": "#792 — admits the slot-qualified `Enhancement Bonus (Weapon)` and not the bane/proc lines. The cut is by TYPE: a bane line carries a magnitude and still resolves to `Bool`, the family #331 closed as permanently unvalued. This entry was `slots_only` until the join was keyed on the host slot; the enchantment was always in its `raw` and was refused because a slot-blind lookup answered with the two-record Offhand spelling.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
@@ -702,7 +702,7 @@
      "value": 1,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 648954"
     }
    ],
    "quarantined": [],
@@ -714,15 +714,15 @@
    "slot": "Weapon",
    "raw": "Upgradeable - Tier 1 / +2 Enhancement Bonus / Dragon Bane 2 / Tidal / Upgradeable - Tier 2 / +2 Enhancement Bonus → +3 Enhancement Bonus / Dragon Bane 2 → Dragon Bane 3 / Upgradeable - Tier 3 / Adds Purple Augment Slot",
    "admit": "typed_only",
-   "admit_reason": "#792 — admits the slot-qualified `Enhancement Bonus (Weapon)` and not the bane/proc lines. The cut is by TYPE: a bane line carries a magnitude and still resolves to `Bool`, the family #331 closed as permanently unvalued. This entry was `slots_only` until the join was keyed on the host slot; the enchantment was always in its `raw` and was refused because a slot-blind lookup answered with the two-record Offhand spelling.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
      "type": "Enhancement",
-     "value": 2,
+     "value": 3,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 628868"
     }
    ],
    "quarantined": [],
@@ -736,15 +736,15 @@
    "slot": "Weapon",
    "raw": "Upgradeable - Tier 1 / +3 Enhancement Bonus / Dragon Bane 3 / Tidal Burst / Upgradeable - Tier 2 / +3 Enhancement Bonus → +4 Enhancement Bonus / Upgradeable - Tier 3 / Dragon Bane 3 → Dragon Bane 4 / Adds Purple Augment Slot",
    "admit": "typed_only",
-   "admit_reason": "#792 — admits the slot-qualified `Enhancement Bonus (Weapon)` and not the bane/proc lines. The cut is by TYPE: a bane line carries a magnitude and still resolves to `Bool`, the family #331 closed as permanently unvalued. This entry was `slots_only` until the join was keyed on the host slot; the enchantment was always in its `raw` and was refused because a slot-blind lookup answered with the two-record Offhand spelling.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
      "type": "Enhancement",
-     "value": 3,
+     "value": 4,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 672330"
     }
    ],
    "quarantined": [],
@@ -758,15 +758,15 @@
    "slot": "Weapon",
    "raw": "Upgradeable - Tier 1 / +4 Enhancement Bonus / Dragon Bane 4 / Tidal Burst / Crushing Wave / Upgradeable - Tier 2 / +4 Enhancement Bonus → +5 Enhancement Bonus / Upgradeable - Tier 3 / Adds Purple Augment Slot",
    "admit": "typed_only",
-   "admit_reason": "#792 — admits the slot-qualified `Enhancement Bonus (Weapon)` and not the bane/proc lines. The cut is by TYPE: a bane line carries a magnitude and still resolves to `Bool`, the family #331 closed as permanently unvalued. This entry was `slots_only` until the join was keyed on the host slot; the enchantment was always in its `raw` and was refused because a slot-blind lookup answered with the two-record Offhand spelling.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
      "type": "Enhancement",
-     "value": 4,
+     "value": 5,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 672331"
     }
    ],
    "quarantined": [],
@@ -780,7 +780,7 @@
    "slot": "Weapon",
    "raw": "+1 Enhancement Bonus / Dragon Bane 2 / Tidal",
    "admit": "typed_only",
-   "admit_reason": "#792 — admits the slot-qualified `Enhancement Bonus (Weapon)` and not the bane/proc lines. The cut is by TYPE: a bane line carries a magnitude and still resolves to `Bool`, the family #331 closed as permanently unvalued. This entry was `slots_only` until the join was keyed on the host slot; the enchantment was always in its `raw` and was refused because a slot-blind lookup answered with the two-record Offhand spelling.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
@@ -788,7 +788,7 @@
      "value": 1,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 672332"
     }
    ],
    "quarantined": [],
@@ -800,15 +800,15 @@
    "slot": "Weapon",
    "raw": "Upgradeable - Tier 1 / +2 Enhancement Bonus / Dragon Bane 2 / Tidal / Upgradeable - Tier 2 / +2 Enhancement Bonus → +3 Enhancement Bonus / Dragon Bane 2 → Dragon Bane 3 / Upgradeable - Tier 3 / Adds Purple Augment Slot",
    "admit": "typed_only",
-   "admit_reason": "#792 — admits the slot-qualified `Enhancement Bonus (Weapon)` and not the bane/proc lines. The cut is by TYPE: a bane line carries a magnitude and still resolves to `Bool`, the family #331 closed as permanently unvalued. This entry was `slots_only` until the join was keyed on the host slot; the enchantment was always in its `raw` and was refused because a slot-blind lookup answered with the two-record Offhand spelling.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
      "type": "Enhancement",
-     "value": 2,
+     "value": 3,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 672333"
     }
    ],
    "quarantined": [],
@@ -937,23 +937,23 @@
    "slot": "Weapon",
    "raw": "Upgradeable - Tier 1 / +3 Enhancement Bonus / Flaming Burst / Brilliance / Metalline / Cold Resistance +24 / Upgradeable - Tier 2 / +3 Enhancement Bonus → +4 Enhancement Bonus / Cold Resistance +24 → Cold Resistance +26 / Upgradeable - Tier 3 / Cold Resistance +26 → Cold Resistance +29 / Adds Purple Augment Slot",
    "admit": "typed_only",
-   "admit_reason": "#784 — the weapons admit their tier enchantments whose bonus type is SOURCED, and not the bane/proc lines. The cut is by TYPE, not by whether a line carries a number: `Dragon Bane 3` has a magnitude and resolves to `Bool`, because it is bane damage vs a creature type — the family #331 closed as permanently unvalued, and this optimizer does not score it. What is admitted is the four Elemental Resistances — one spelling each, slot-independent — typed from a gear-planner sibling or the catalog-wide uniform type, never from the wiki row. `Enhancement Bonus` is ALSO refused, for a different reason: gear-planner spells it per slot (`(Weapon)` on 3,325 records, `(Armor)` on 1,234) while the wiki row says only '+2 Enhancement Bonus', so the sibling lookup misses and the slot-blind uniform fallback answers with a two-record Offhand spelling. Emitting that on 80 weapons would name a stat 3,325 weapons do not use. The refused lines stay in `raw` verbatim, so admitting them later needs no re-harvest.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
      "type": "Enhancement",
-     "value": 3,
+     "value": 4,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 629732"
     },
     {
      "name": "Cold Resistance",
      "type": "Enhancement",
-     "value": 24,
+     "value": 29,
      "unit": "flat",
      "wiki_name": "Cold Resistance",
-     "type_source": "Elemental Greataxe of Fire family sibling"
+     "type_source": "DDO Wiki item tooltip rev 629732"
     }
    ],
    "quarantined": [],
@@ -967,23 +967,23 @@
    "slot": "Weapon",
    "raw": "Upgradeable - Tier 1 / +4 Enhancement Bonus / Flaming Burst / Brilliance / Metalline / Incineration / Cold Resistance +30 / Upgradeable - Tier 2 / +4 Enhancement Bonus → +5 Enhancement Bonus / Cold Resistance +30 → Cold Resistance +32 / Upgradeable - Tier 3 / Cold Resistance +32 → Cold Resistance +35 / Adds Purple Augment Slot",
    "admit": "typed_only",
-   "admit_reason": "#784 — the weapons admit their tier enchantments whose bonus type is SOURCED, and not the bane/proc lines. The cut is by TYPE, not by whether a line carries a number: `Dragon Bane 3` has a magnitude and resolves to `Bool`, because it is bane damage vs a creature type — the family #331 closed as permanently unvalued, and this optimizer does not score it. What is admitted is the four Elemental Resistances — one spelling each, slot-independent — typed from a gear-planner sibling or the catalog-wide uniform type, never from the wiki row. `Enhancement Bonus` is ALSO refused, for a different reason: gear-planner spells it per slot (`(Weapon)` on 3,325 records, `(Armor)` on 1,234) while the wiki row says only '+2 Enhancement Bonus', so the sibling lookup misses and the slot-blind uniform fallback answers with a two-record Offhand spelling. Emitting that on 80 weapons would name a stat 3,325 weapons do not use. The refused lines stay in `raw` verbatim, so admitting them later needs no re-harvest.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
      "type": "Enhancement",
-     "value": 4,
+     "value": 5,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 629733"
     },
     {
      "name": "Cold Resistance",
      "type": "Enhancement",
-     "value": 30,
+     "value": 35,
      "unit": "flat",
      "wiki_name": "Cold Resistance",
-     "type_source": "Elemental Greataxe of Fire family sibling"
+     "type_source": "DDO Wiki item tooltip rev 629733"
     }
    ],
    "quarantined": [],
@@ -997,7 +997,7 @@
    "slot": "Weapon",
    "raw": "+1 Enhancement Bonus / Flaming / Cold Resistance +11",
    "admit": "typed_only",
-   "admit_reason": "#784 — the weapons admit their tier enchantments whose bonus type is SOURCED, and not the bane/proc lines. The cut is by TYPE, not by whether a line carries a number: `Dragon Bane 3` has a magnitude and resolves to `Bool`, because it is bane damage vs a creature type — the family #331 closed as permanently unvalued, and this optimizer does not score it. What is admitted is the four Elemental Resistances — one spelling each, slot-independent — typed from a gear-planner sibling or the catalog-wide uniform type, never from the wiki row. `Enhancement Bonus` is ALSO refused, for a different reason: gear-planner spells it per slot (`(Weapon)` on 3,325 records, `(Armor)` on 1,234) while the wiki row says only '+2 Enhancement Bonus', so the sibling lookup misses and the slot-blind uniform fallback answers with a two-record Offhand spelling. Emitting that on 80 weapons would name a stat 3,325 weapons do not use. The refused lines stay in `raw` verbatim, so admitting them later needs no re-harvest.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
@@ -1005,7 +1005,7 @@
      "value": 1,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 649077"
     },
     {
      "name": "Cold Resistance",
@@ -1013,7 +1013,7 @@
      "value": 11,
      "unit": "flat",
      "wiki_name": "Cold Resistance",
-     "type_source": "Elemental Greataxe of Fire family sibling"
+     "type_source": "DDO Wiki item tooltip rev 649077"
     }
    ],
    "quarantined": [],
@@ -1025,23 +1025,23 @@
    "slot": "Weapon",
    "raw": "Upgradeable - Tier 1 / +2 Enhancement Bonus / Flaming / Incandescence / Cold Resistance +18 / Upgradeable - Tier 2 / +2 Enhancement Bonus → +3 Enhancement Bonus / Cold Resistance +18 → Cold Resistance +20 / Upgradeable - Tier 3 / Cold Resistance +20 → Cold Resistance +22 / Adds Purple Augment Slot",
    "admit": "typed_only",
-   "admit_reason": "#784 — the weapons admit their tier enchantments whose bonus type is SOURCED, and not the bane/proc lines. The cut is by TYPE, not by whether a line carries a number: `Dragon Bane 3` has a magnitude and resolves to `Bool`, because it is bane damage vs a creature type — the family #331 closed as permanently unvalued, and this optimizer does not score it. What is admitted is the four Elemental Resistances — one spelling each, slot-independent — typed from a gear-planner sibling or the catalog-wide uniform type, never from the wiki row. `Enhancement Bonus` is ALSO refused, for a different reason: gear-planner spells it per slot (`(Weapon)` on 3,325 records, `(Armor)` on 1,234) while the wiki row says only '+2 Enhancement Bonus', so the sibling lookup misses and the slot-blind uniform fallback answers with a two-record Offhand spelling. Emitting that on 80 weapons would name a stat 3,325 weapons do not use. The refused lines stay in `raw` verbatim, so admitting them later needs no re-harvest.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
      "type": "Enhancement",
-     "value": 2,
+     "value": 3,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 629734"
     },
     {
      "name": "Cold Resistance",
      "type": "Enhancement",
-     "value": 18,
+     "value": 22,
      "unit": "flat",
      "wiki_name": "Cold Resistance",
-     "type_source": "Elemental Greataxe of Fire family sibling"
+     "type_source": "DDO Wiki item tooltip rev 629734"
     }
    ],
    "quarantined": [],
@@ -1055,23 +1055,23 @@
    "slot": "Weapon",
    "raw": "Upgradeable - Tier 1 / +3 Enhancement Bonus / Icy Burst / Paralyzing / Crushing Wave / Fire Resistance +24 / Upgradeable - Tier 2 / +3 Enhancement Bonus → +4 Enhancement Bonus / Fire Resistance +24 → Fire Resistance +26 / Upgradeable - Tier 3 / Fire Resistance +26 → Fire Resistance +29 / Adds Purple Augment Slot",
    "admit": "typed_only",
-   "admit_reason": "#784 — the weapons admit their tier enchantments whose bonus type is SOURCED, and not the bane/proc lines. The cut is by TYPE, not by whether a line carries a number: `Dragon Bane 3` has a magnitude and resolves to `Bool`, because it is bane damage vs a creature type — the family #331 closed as permanently unvalued, and this optimizer does not score it. What is admitted is the four Elemental Resistances — one spelling each, slot-independent — typed from a gear-planner sibling or the catalog-wide uniform type, never from the wiki row. `Enhancement Bonus` is ALSO refused, for a different reason: gear-planner spells it per slot (`(Weapon)` on 3,325 records, `(Armor)` on 1,234) while the wiki row says only '+2 Enhancement Bonus', so the sibling lookup misses and the slot-blind uniform fallback answers with a two-record Offhand spelling. Emitting that on 80 weapons would name a stat 3,325 weapons do not use. The refused lines stay in `raw` verbatim, so admitting them later needs no re-harvest.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
      "type": "Enhancement",
-     "value": 3,
+     "value": 4,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 629736"
     },
     {
      "name": "Fire Resistance",
      "type": "Enhancement",
-     "value": 24,
+     "value": 29,
      "unit": "flat",
      "wiki_name": "Fire Resistance",
-     "type_source": "Elemental Khopesh of Water family sibling"
+     "type_source": "DDO Wiki item tooltip rev 629736"
     }
    ],
    "quarantined": [],
@@ -1085,23 +1085,23 @@
    "slot": "Weapon",
    "raw": "Upgradeable - Tier 1 / +4 Enhancement Bonus / Icy Burst / Paralyzing / Crushing Wave / Slowburst / Fire Resistance +30 / Upgradeable - Tier 2 / +4 Enhancement Bonus → +5 Enhancement Bonus / Fire Resistance +30 → Fire Resistance +32 / Upgradeable - Tier 3 / Fire Resistance +32 → Fire Resistance +35 / Adds Purple Augment Slot",
    "admit": "typed_only",
-   "admit_reason": "#784 — the weapons admit their tier enchantments whose bonus type is SOURCED, and not the bane/proc lines. The cut is by TYPE, not by whether a line carries a number: `Dragon Bane 3` has a magnitude and resolves to `Bool`, because it is bane damage vs a creature type — the family #331 closed as permanently unvalued, and this optimizer does not score it. What is admitted is the four Elemental Resistances — one spelling each, slot-independent — typed from a gear-planner sibling or the catalog-wide uniform type, never from the wiki row. `Enhancement Bonus` is ALSO refused, for a different reason: gear-planner spells it per slot (`(Weapon)` on 3,325 records, `(Armor)` on 1,234) while the wiki row says only '+2 Enhancement Bonus', so the sibling lookup misses and the slot-blind uniform fallback answers with a two-record Offhand spelling. Emitting that on 80 weapons would name a stat 3,325 weapons do not use. The refused lines stay in `raw` verbatim, so admitting them later needs no re-harvest.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
      "type": "Enhancement",
-     "value": 4,
+     "value": 5,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 629737"
     },
     {
      "name": "Fire Resistance",
      "type": "Enhancement",
-     "value": 30,
+     "value": 35,
      "unit": "flat",
      "wiki_name": "Fire Resistance",
-     "type_source": "Elemental Khopesh of Water family sibling"
+     "type_source": "DDO Wiki item tooltip rev 629737"
     }
    ],
    "quarantined": [],
@@ -1115,7 +1115,7 @@
    "slot": "Weapon",
    "raw": "+1 Enhancement Bonus / Frost / Fire Resistance +11",
    "admit": "typed_only",
-   "admit_reason": "#784 — the weapons admit their tier enchantments whose bonus type is SOURCED, and not the bane/proc lines. The cut is by TYPE, not by whether a line carries a number: `Dragon Bane 3` has a magnitude and resolves to `Bool`, because it is bane damage vs a creature type — the family #331 closed as permanently unvalued, and this optimizer does not score it. What is admitted is the four Elemental Resistances — one spelling each, slot-independent — typed from a gear-planner sibling or the catalog-wide uniform type, never from the wiki row. `Enhancement Bonus` is ALSO refused, for a different reason: gear-planner spells it per slot (`(Weapon)` on 3,325 records, `(Armor)` on 1,234) while the wiki row says only '+2 Enhancement Bonus', so the sibling lookup misses and the slot-blind uniform fallback answers with a two-record Offhand spelling. Emitting that on 80 weapons would name a stat 3,325 weapons do not use. The refused lines stay in `raw` verbatim, so admitting them later needs no re-harvest.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
@@ -1123,7 +1123,7 @@
      "value": 1,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 649081"
     },
     {
      "name": "Fire Resistance",
@@ -1131,7 +1131,7 @@
      "value": 11,
      "unit": "flat",
      "wiki_name": "Fire Resistance",
-     "type_source": "Elemental Khopesh of Water family sibling"
+     "type_source": "DDO Wiki item tooltip rev 649081"
     }
    ],
    "quarantined": [],
@@ -1143,23 +1143,23 @@
    "slot": "Weapon",
    "raw": "Upgradeable - Tier 1 / +2 Enhancement Bonus / Frost / Slowburst / Fire Resistance +18 / Upgradeable - Tier 2 / +2 Enhancement Bonus → +3 Enhancement Bonus / Fire Resistance +18 → Fire Resistance +20 / Upgradeable - Tier 3 / Fire Resistance +20 → Fire Resistance +22 / Adds Purple Augment Slot",
    "admit": "typed_only",
-   "admit_reason": "#784 — the weapons admit their tier enchantments whose bonus type is SOURCED, and not the bane/proc lines. The cut is by TYPE, not by whether a line carries a number: `Dragon Bane 3` has a magnitude and resolves to `Bool`, because it is bane damage vs a creature type — the family #331 closed as permanently unvalued, and this optimizer does not score it. What is admitted is the four Elemental Resistances — one spelling each, slot-independent — typed from a gear-planner sibling or the catalog-wide uniform type, never from the wiki row. `Enhancement Bonus` is ALSO refused, for a different reason: gear-planner spells it per slot (`(Weapon)` on 3,325 records, `(Armor)` on 1,234) while the wiki row says only '+2 Enhancement Bonus', so the sibling lookup misses and the slot-blind uniform fallback answers with a two-record Offhand spelling. Emitting that on 80 weapons would name a stat 3,325 weapons do not use. The refused lines stay in `raw` verbatim, so admitting them later needs no re-harvest.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
      "type": "Enhancement",
-     "value": 2,
+     "value": 3,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 629738"
     },
     {
      "name": "Fire Resistance",
      "type": "Enhancement",
-     "value": 18,
+     "value": 22,
      "unit": "flat",
      "wiki_name": "Fire Resistance",
-     "type_source": "Elemental Khopesh of Water family sibling"
+     "type_source": "DDO Wiki item tooltip rev 629738"
     }
    ],
    "quarantined": [],
@@ -1173,23 +1173,23 @@
    "slot": "Weapon",
    "raw": "Upgradeable - Tier 1 / +3 Enhancement Bonus / Acid Burst / Acid Arrow / Destruction / Acid Resistance +24 / Upgradeable - Tier 2 / +3 Enhancement Bonus → +4 Enhancement Bonus / Acid Resistance +24 → Acid Resistance +26 / Upgradeable - Tier 3 / Acid Resistance +26 → Acid Resistance +29 / Adds Purple Augment Slot",
    "admit": "typed_only",
-   "admit_reason": "#784 — the weapons admit their tier enchantments whose bonus type is SOURCED, and not the bane/proc lines. The cut is by TYPE, not by whether a line carries a number: `Dragon Bane 3` has a magnitude and resolves to `Bool`, because it is bane damage vs a creature type — the family #331 closed as permanently unvalued, and this optimizer does not score it. What is admitted is the four Elemental Resistances — one spelling each, slot-independent — typed from a gear-planner sibling or the catalog-wide uniform type, never from the wiki row. `Enhancement Bonus` is ALSO refused, for a different reason: gear-planner spells it per slot (`(Weapon)` on 3,325 records, `(Armor)` on 1,234) while the wiki row says only '+2 Enhancement Bonus', so the sibling lookup misses and the slot-blind uniform fallback answers with a two-record Offhand spelling. Emitting that on 80 weapons would name a stat 3,325 weapons do not use. The refused lines stay in `raw` verbatim, so admitting them later needs no re-harvest.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
      "type": "Enhancement",
-     "value": 3,
+     "value": 4,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 629739"
     },
     {
      "name": "Acid Resistance",
      "type": "Enhancement",
-     "value": 24,
+     "value": 29,
      "unit": "flat",
      "wiki_name": "Acid Resistance",
-     "type_source": "Elemental Longbow of Earth family sibling"
+     "type_source": "DDO Wiki item tooltip rev 629739"
     }
    ],
    "quarantined": [],
@@ -1203,23 +1203,23 @@
    "slot": "Weapon",
    "raw": "Upgradeable - Tier 1 / +4 Enhancement Bonus / Acid Burst / Greater Acid Arrow / Stone Prison / Destruction / Acid Resistance +30 / Upgradeable - Tier 2 / +4 Enhancement Bonus → +5 Enhancement Bonus / Acid Resistance +30 → Acid Resistance +32 / Upgradeable - Tier 3 / Acid Resistance +32 → Acid Resistance +35 / Adds Purple Augment Slot",
    "admit": "typed_only",
-   "admit_reason": "#784 — the weapons admit their tier enchantments whose bonus type is SOURCED, and not the bane/proc lines. The cut is by TYPE, not by whether a line carries a number: `Dragon Bane 3` has a magnitude and resolves to `Bool`, because it is bane damage vs a creature type — the family #331 closed as permanently unvalued, and this optimizer does not score it. What is admitted is the four Elemental Resistances — one spelling each, slot-independent — typed from a gear-planner sibling or the catalog-wide uniform type, never from the wiki row. `Enhancement Bonus` is ALSO refused, for a different reason: gear-planner spells it per slot (`(Weapon)` on 3,325 records, `(Armor)` on 1,234) while the wiki row says only '+2 Enhancement Bonus', so the sibling lookup misses and the slot-blind uniform fallback answers with a two-record Offhand spelling. Emitting that on 80 weapons would name a stat 3,325 weapons do not use. The refused lines stay in `raw` verbatim, so admitting them later needs no re-harvest.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
      "type": "Enhancement",
-     "value": 4,
+     "value": 5,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 629740"
     },
     {
      "name": "Acid Resistance",
      "type": "Enhancement",
-     "value": 30,
+     "value": 35,
      "unit": "flat",
      "wiki_name": "Acid Resistance",
-     "type_source": "Elemental Longbow of Earth family sibling"
+     "type_source": "DDO Wiki item tooltip rev 629740"
     }
    ],
    "quarantined": [],
@@ -1233,7 +1233,7 @@
    "slot": "Weapon",
    "raw": "+1 Enhancement Bonus / Acid / Acid Resistance +11",
    "admit": "typed_only",
-   "admit_reason": "#784 — the weapons admit their tier enchantments whose bonus type is SOURCED, and not the bane/proc lines. The cut is by TYPE, not by whether a line carries a number: `Dragon Bane 3` has a magnitude and resolves to `Bool`, because it is bane damage vs a creature type — the family #331 closed as permanently unvalued, and this optimizer does not score it. What is admitted is the four Elemental Resistances — one spelling each, slot-independent — typed from a gear-planner sibling or the catalog-wide uniform type, never from the wiki row. `Enhancement Bonus` is ALSO refused, for a different reason: gear-planner spells it per slot (`(Weapon)` on 3,325 records, `(Armor)` on 1,234) while the wiki row says only '+2 Enhancement Bonus', so the sibling lookup misses and the slot-blind uniform fallback answers with a two-record Offhand spelling. Emitting that on 80 weapons would name a stat 3,325 weapons do not use. The refused lines stay in `raw` verbatim, so admitting them later needs no re-harvest.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
@@ -1241,7 +1241,7 @@
      "value": 1,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 629741"
     },
     {
      "name": "Acid Resistance",
@@ -1249,7 +1249,7 @@
      "value": 11,
      "unit": "flat",
      "wiki_name": "Acid Resistance",
-     "type_source": "Elemental Longbow of Earth family sibling"
+     "type_source": "DDO Wiki item tooltip rev 629741"
     }
    ],
    "quarantined": [],
@@ -1261,23 +1261,23 @@
    "slot": "Weapon",
    "raw": "Upgradeable - Tier 1 / +2 Enhancement Bonus / Acid / Acid Arrow / Acid Resistance +18 / Upgradeable - Tier 2 / +2 Enhancement Bonus → +3 Enhancement Bonus / Acid Resistance +18 → Acid Resistance +20 / Upgradeable - Tier 3 / Acid Resistance +20 → Acid Resistance +22 / Adds Purple Augment Slot",
    "admit": "typed_only",
-   "admit_reason": "#784 — the weapons admit their tier enchantments whose bonus type is SOURCED, and not the bane/proc lines. The cut is by TYPE, not by whether a line carries a number: `Dragon Bane 3` has a magnitude and resolves to `Bool`, because it is bane damage vs a creature type — the family #331 closed as permanently unvalued, and this optimizer does not score it. What is admitted is the four Elemental Resistances — one spelling each, slot-independent — typed from a gear-planner sibling or the catalog-wide uniform type, never from the wiki row. `Enhancement Bonus` is ALSO refused, for a different reason: gear-planner spells it per slot (`(Weapon)` on 3,325 records, `(Armor)` on 1,234) while the wiki row says only '+2 Enhancement Bonus', so the sibling lookup misses and the slot-blind uniform fallback answers with a two-record Offhand spelling. Emitting that on 80 weapons would name a stat 3,325 weapons do not use. The refused lines stay in `raw` verbatim, so admitting them later needs no re-harvest.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
      "type": "Enhancement",
-     "value": 2,
+     "value": 3,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 629742"
     },
     {
      "name": "Acid Resistance",
      "type": "Enhancement",
-     "value": 18,
+     "value": 22,
      "unit": "flat",
      "wiki_name": "Acid Resistance",
-     "type_source": "Elemental Longbow of Earth family sibling"
+     "type_source": "DDO Wiki item tooltip rev 629742"
     }
    ],
    "quarantined": [],
@@ -1291,23 +1291,23 @@
    "slot": "Weapon",
    "raw": "Upgradeable - Tier 1 / +3 Enhancement Bonus / Shocking Burst / Screaming / Roaring / Electric Resistance +24 / Upgradeable - Tier 2 / +3 Enhancement Bonus → +4 Enhancement Bonus / Electric Resistance +24 → Electric Resistance +26 / Upgradeable - Tier 3 / Electric Resistance +26 → Electric Resistance +29 / Adds Purple Augment Slot",
    "admit": "typed_only",
-   "admit_reason": "#784 — the weapons admit their tier enchantments whose bonus type is SOURCED, and not the bane/proc lines. The cut is by TYPE, not by whether a line carries a number: `Dragon Bane 3` has a magnitude and resolves to `Bool`, because it is bane damage vs a creature type — the family #331 closed as permanently unvalued, and this optimizer does not score it. What is admitted is the four Elemental Resistances — one spelling each, slot-independent — typed from a gear-planner sibling or the catalog-wide uniform type, never from the wiki row. `Enhancement Bonus` is ALSO refused, for a different reason: gear-planner spells it per slot (`(Weapon)` on 3,325 records, `(Armor)` on 1,234) while the wiki row says only '+2 Enhancement Bonus', so the sibling lookup misses and the slot-blind uniform fallback answers with a two-record Offhand spelling. Emitting that on 80 weapons would name a stat 3,325 weapons do not use. The refused lines stay in `raw` verbatim, so admitting them later needs no re-harvest.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
      "type": "Enhancement",
-     "value": 3,
+     "value": 4,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 672652"
     },
     {
      "name": "Electric Resistance",
      "type": "Enhancement",
-     "value": 24,
+     "value": 29,
      "unit": "flat",
      "wiki_name": "Electric Resistance",
-     "type_source": "Elemental Rapier of Air family sibling"
+     "type_source": "DDO Wiki item tooltip rev 672652"
     }
    ],
    "quarantined": [],
@@ -1321,23 +1321,23 @@
    "slot": "Weapon",
    "raw": "Upgradeable - Tier 1 / +4 Enhancement Bonus / Shocking Burst / Screaming / Roaring / Sirocco / Electric Resistance +30 / Upgradeable - Tier 2 / +4 Enhancement Bonus → +5 Enhancement Bonus / Electric Resistance +30 → Electric Resistance +32 / Upgradeable - Tier 3 / Electric Resistance +32 → Electric Resistance +35 / Adds Purple Augment Slot",
    "admit": "typed_only",
-   "admit_reason": "#784 — the weapons admit their tier enchantments whose bonus type is SOURCED, and not the bane/proc lines. The cut is by TYPE, not by whether a line carries a number: `Dragon Bane 3` has a magnitude and resolves to `Bool`, because it is bane damage vs a creature type — the family #331 closed as permanently unvalued, and this optimizer does not score it. What is admitted is the four Elemental Resistances — one spelling each, slot-independent — typed from a gear-planner sibling or the catalog-wide uniform type, never from the wiki row. `Enhancement Bonus` is ALSO refused, for a different reason: gear-planner spells it per slot (`(Weapon)` on 3,325 records, `(Armor)` on 1,234) while the wiki row says only '+2 Enhancement Bonus', so the sibling lookup misses and the slot-blind uniform fallback answers with a two-record Offhand spelling. Emitting that on 80 weapons would name a stat 3,325 weapons do not use. The refused lines stay in `raw` verbatim, so admitting them later needs no re-harvest.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
      "type": "Enhancement",
-     "value": 4,
+     "value": 5,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 672653"
     },
     {
      "name": "Electric Resistance",
      "type": "Enhancement",
-     "value": 30,
+     "value": 35,
      "unit": "flat",
      "wiki_name": "Electric Resistance",
-     "type_source": "Elemental Rapier of Air family sibling"
+     "type_source": "DDO Wiki item tooltip rev 672653"
     }
    ],
    "quarantined": [],
@@ -1351,7 +1351,7 @@
    "slot": "Weapon",
    "raw": "+1 Enhancement Bonus / Shock / Electric Resistance +11",
    "admit": "typed_only",
-   "admit_reason": "#784 — the weapons admit their tier enchantments whose bonus type is SOURCED, and not the bane/proc lines. The cut is by TYPE, not by whether a line carries a number: `Dragon Bane 3` has a magnitude and resolves to `Bool`, because it is bane damage vs a creature type — the family #331 closed as permanently unvalued, and this optimizer does not score it. What is admitted is the four Elemental Resistances — one spelling each, slot-independent — typed from a gear-planner sibling or the catalog-wide uniform type, never from the wiki row. `Enhancement Bonus` is ALSO refused, for a different reason: gear-planner spells it per slot (`(Weapon)` on 3,325 records, `(Armor)` on 1,234) while the wiki row says only '+2 Enhancement Bonus', so the sibling lookup misses and the slot-blind uniform fallback answers with a two-record Offhand spelling. Emitting that on 80 weapons would name a stat 3,325 weapons do not use. The refused lines stay in `raw` verbatim, so admitting them later needs no re-harvest.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
@@ -1359,7 +1359,7 @@
      "value": 1,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 672654"
     },
     {
      "name": "Electric Resistance",
@@ -1367,7 +1367,7 @@
      "value": 11,
      "unit": "flat",
      "wiki_name": "Electric Resistance",
-     "type_source": "Elemental Rapier of Air family sibling"
+     "type_source": "DDO Wiki item tooltip rev 672654"
     }
    ],
    "quarantined": [],
@@ -1379,23 +1379,23 @@
    "slot": "Weapon",
    "raw": "Upgradeable - Tier 1 / +2 Enhancement Bonus / Shock / Screaming / Electric Resistance +18 / Upgradeable - Tier 2 / +2 Enhancement Bonus → +3 Enhancement Bonus / Electric Resistance +18 → Electric Resistance +20 / Upgradeable - Tier 3 / Electric Resistance +20 → Electric Resistance +22 / Adds Purple Augment Slot",
    "admit": "typed_only",
-   "admit_reason": "#784 — the weapons admit their tier enchantments whose bonus type is SOURCED, and not the bane/proc lines. The cut is by TYPE, not by whether a line carries a number: `Dragon Bane 3` has a magnitude and resolves to `Bool`, because it is bane damage vs a creature type — the family #331 closed as permanently unvalued, and this optimizer does not score it. What is admitted is the four Elemental Resistances — one spelling each, slot-independent — typed from a gear-planner sibling or the catalog-wide uniform type, never from the wiki row. `Enhancement Bonus` is ALSO refused, for a different reason: gear-planner spells it per slot (`(Weapon)` on 3,325 records, `(Armor)` on 1,234) while the wiki row says only '+2 Enhancement Bonus', so the sibling lookup misses and the slot-blind uniform fallback answers with a two-record Offhand spelling. Emitting that on 80 weapons would name a stat 3,325 weapons do not use. The refused lines stay in `raw` verbatim, so admitting them later needs no re-harvest.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
      "type": "Enhancement",
-     "value": 2,
+     "value": 3,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 672655"
     },
     {
      "name": "Electric Resistance",
      "type": "Enhancement",
-     "value": 18,
+     "value": 22,
      "unit": "flat",
      "wiki_name": "Electric Resistance",
-     "type_source": "Elemental Rapier of Air family sibling"
+     "type_source": "DDO Wiki item tooltip rev 672655"
     }
    ],
    "quarantined": [],
@@ -1513,15 +1513,15 @@
    "slot": "Weapon",
    "raw": "Upgradeable - Tier 1 / +5 Enhancement Bonus / Dragon Bane 4 / Tidal Burst / Crushing Wave / Corrosive Salt / Upgradeable - Tier 2 / +5 Enhancement Bonus → +6 Enhancement Bonus / Dragon Bane 4 → Dragon Bane 5 / Adds Colorless Augment Slot / Upgradeable - Tier 3 / Adds Lifedrinker / Adds Purple Augment Slot",
    "admit": "typed_only",
-   "admit_reason": "#792 — admits the slot-qualified `Enhancement Bonus (Weapon)` and not the bane/proc lines. The cut is by TYPE: a bane line carries a magnitude and still resolves to `Bool`, the family #331 closed as permanently unvalued. This entry was `slots_only` until the join was keyed on the host slot; the enchantment was always in its `raw` and was refused because a slot-blind lookup answered with the two-record Offhand spelling.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
      "type": "Enhancement",
-     "value": 5,
+     "value": 6,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 666398"
     }
    ],
    "quarantined": [],
@@ -1536,15 +1536,15 @@
    "slot": "Weapon",
    "raw": "Upgradeable - Tier 1 / +5 Enhancement Bonus / Dragon Bane 4 / Tidal Burst / Crushing Wave / Corrosive Salt / Upgradeable - Tier 2 / +5 Enhancement Bonus → +6 Enhancement Bonus / Dragon Bane 4 → Dragon Bane 5 / Adds Colorless Augment Slot / Upgradeable - Tier 3 / Adds Lifedrinker / Adds Purple Augment Slot",
    "admit": "typed_only",
-   "admit_reason": "#792 — admits the slot-qualified `Enhancement Bonus (Weapon)` and not the bane/proc lines. The cut is by TYPE: a bane line carries a magnitude and still resolves to `Bool`, the family #331 closed as permanently unvalued. This entry was `slots_only` until the join was keyed on the host slot; the enchantment was always in its `raw` and was refused because a slot-blind lookup answered with the two-record Offhand spelling.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
      "type": "Enhancement",
-     "value": 5,
+     "value": 6,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 629891"
     }
    ],
    "quarantined": [],
@@ -1559,15 +1559,15 @@
    "slot": "Weapon",
    "raw": "Upgradeable - Tier 1 / +5 Enhancement Bonus / Dragon Bane 4 / Tidal Burst / Crushing Wave / Corrosive Salt / Upgradeable - Tier 2 / +5 Enhancement Bonus → +6 Enhancement Bonus / Dragon Bane 4 → Dragon Bane 5 / Adds Colorless Augment Slot / Upgradeable - Tier 3 / Adds Lifedrinker / Adds Purple Augment Slot",
    "admit": "typed_only",
-   "admit_reason": "#792 — admits the slot-qualified `Enhancement Bonus (Weapon)` and not the bane/proc lines. The cut is by TYPE: a bane line carries a magnitude and still resolves to `Bool`, the family #331 closed as permanently unvalued. This entry was `slots_only` until the join was keyed on the host slot; the enchantment was always in its `raw` and was refused because a slot-blind lookup answered with the two-record Offhand spelling.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
      "type": "Enhancement",
-     "value": 5,
+     "value": 6,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 629892"
     }
    ],
    "quarantined": [],
@@ -1582,15 +1582,15 @@
    "slot": "Weapon",
    "raw": "Upgradeable - Tier 1 / +5 Enhancement Bonus / Dragon Bane 4 / Tidal Burst / Crushing Wave / Corrosive Salt / Upgradeable - Tier 2 / +5 Enhancement Bonus → +6 Enhancement Bonus / Dragon Bane 4 → Dragon Bane 5 / Adds Colorless Augment Slot / Upgradeable - Tier 3 / Adds Lifedrinker / Adds Purple Augment Slot",
    "admit": "typed_only",
-   "admit_reason": "#792 — admits the slot-qualified `Enhancement Bonus (Weapon)` and not the bane/proc lines. The cut is by TYPE: a bane line carries a magnitude and still resolves to `Bool`, the family #331 closed as permanently unvalued. This entry was `slots_only` until the join was keyed on the host slot; the enchantment was always in its `raw` and was refused because a slot-blind lookup answered with the two-record Offhand spelling.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
      "type": "Enhancement",
-     "value": 5,
+     "value": 6,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 672660"
     }
    ],
    "quarantined": [],
@@ -1605,15 +1605,15 @@
    "slot": "Weapon",
    "raw": "Upgradeable - Tier 1 / +5 Enhancement Bonus / Dragon Bane 4 / Tidal Burst / Crushing Wave / Corrosive Salt / Upgradeable - Tier 2 / +5 Enhancement Bonus → +6 Enhancement Bonus / Dragon Bane 4 → Dragon Bane 5 / Adds Colorless Augment Slot / Upgradeable - Tier 3 / Adds Lifedrinker / Adds Purple Augment Slot",
    "admit": "typed_only",
-   "admit_reason": "#792 — admits the slot-qualified `Enhancement Bonus (Weapon)` and not the bane/proc lines. The cut is by TYPE: a bane line carries a magnitude and still resolves to `Bool`, the family #331 closed as permanently unvalued. This entry was `slots_only` until the join was keyed on the host slot; the enchantment was always in its `raw` and was refused because a slot-blind lookup answered with the two-record Offhand spelling.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
      "type": "Enhancement",
-     "value": 5,
+     "value": 6,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 672740"
     }
    ],
    "quarantined": [],
@@ -1628,15 +1628,15 @@
    "slot": "Weapon",
    "raw": "Upgradeable - Tier 1 / +5 Enhancement Bonus / Dragon Bane 4 / Tidal Burst / Crushing Wave / Corrosive Salt / Upgradeable - Tier 2 / +5 Enhancement Bonus → +6 Enhancement Bonus / Dragon Bane 4 → Dragon Bane 5 / Adds Colorless Augment Slot / Upgradeable - Tier 3 / Adds Lifedrinker / Adds Purple Augment Slot",
    "admit": "typed_only",
-   "admit_reason": "#792 — admits the slot-qualified `Enhancement Bonus (Weapon)` and not the bane/proc lines. The cut is by TYPE: a bane line carries a magnitude and still resolves to `Bool`, the family #331 closed as permanently unvalued. This entry was `slots_only` until the join was keyed on the host slot; the enchantment was always in its `raw` and was refused because a slot-blind lookup answered with the two-record Offhand spelling.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
      "type": "Enhancement",
-     "value": 5,
+     "value": 6,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 672343"
     }
    ],
    "quarantined": [],
@@ -1697,23 +1697,23 @@
    "slot": "Weapon",
    "raw": "Upgradeable - Tier 1 / +5 Enhancement Bonus / Flaming Burst / Brilliance / Metalline / Greater Incineration / Magma Surge / Cold Resistance +36 / Upgradeable - Tier 2 / +5 Enhancement Bonus → +6 Enhancement Bonus / Cold Resistance +36 → Cold Resistance +38 / Adds Colorless Augment Slot / Upgradeable - Tier 3 / Cold Resistance +38 → Cold Resistance +41 / Adds Purple Augment Slot",
    "admit": "typed_only",
-   "admit_reason": "#784 — the weapons admit their tier enchantments whose bonus type is SOURCED, and not the bane/proc lines. The cut is by TYPE, not by whether a line carries a number: `Dragon Bane 3` has a magnitude and resolves to `Bool`, because it is bane damage vs a creature type — the family #331 closed as permanently unvalued, and this optimizer does not score it. What is admitted is the four Elemental Resistances — one spelling each, slot-independent — typed from a gear-planner sibling or the catalog-wide uniform type, never from the wiki row. `Enhancement Bonus` is ALSO refused, for a different reason: gear-planner spells it per slot (`(Weapon)` on 3,325 records, `(Armor)` on 1,234) while the wiki row says only '+2 Enhancement Bonus', so the sibling lookup misses and the slot-blind uniform fallback answers with a two-record Offhand spelling. Emitting that on 80 weapons would name a stat 3,325 weapons do not use. The refused lines stay in `raw` verbatim, so admitting them later needs no re-harvest.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
      "type": "Enhancement",
-     "value": 5,
+     "value": 6,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 630024"
     },
     {
      "name": "Cold Resistance",
      "type": "Enhancement",
-     "value": 36,
+     "value": 41,
      "unit": "flat",
      "wiki_name": "Cold Resistance",
-     "type_source": "Elemental Greataxe of Fire family sibling"
+     "type_source": "DDO Wiki item tooltip rev 630024"
     }
    ],
    "quarantined": [],
@@ -1728,23 +1728,23 @@
    "slot": "Weapon",
    "raw": "Upgradeable - Tier 1 / +5 Enhancement Bonus / Icy Burst / Improved Paralyzing / Crushing Wave / Slowburst / Freezing Ice / On items: While you are wearing this item, your melee, ranged, and unarmed attacks gain the Freezing Ice ability. (When the weapon is used, an icy power occasionally comes to the surface, attempting to freeze an enemy solid and encase them in ice.) - (duration: 9 seconds) / On weapons: This Weapon stores the pitiless immovable power of the ice deep within. When this weapon is used, this power occasionally comes to the surface, attempting to freeze an enemy solid and encase them in ice. / Fire Resistance +36 / Upgradeable - Tier 2 / +5 Enhancement Bonus → +6 Enhancement Bonus / Fire Resistance +36 → Fire Resistance +38 / Adds Colorless Augment Slot / Upgradeable - Tier 3 / Fire Resistance +38 → Fire Resistance +41 / Adds Purple Augment Slot",
    "admit": "typed_only",
-   "admit_reason": "#784 — the weapons admit their tier enchantments whose bonus type is SOURCED, and not the bane/proc lines. The cut is by TYPE, not by whether a line carries a number: `Dragon Bane 3` has a magnitude and resolves to `Bool`, because it is bane damage vs a creature type — the family #331 closed as permanently unvalued, and this optimizer does not score it. What is admitted is the four Elemental Resistances — one spelling each, slot-independent — typed from a gear-planner sibling or the catalog-wide uniform type, never from the wiki row. `Enhancement Bonus` is ALSO refused, for a different reason: gear-planner spells it per slot (`(Weapon)` on 3,325 records, `(Armor)` on 1,234) while the wiki row says only '+2 Enhancement Bonus', so the sibling lookup misses and the slot-blind uniform fallback answers with a two-record Offhand spelling. Emitting that on 80 weapons would name a stat 3,325 weapons do not use. The refused lines stay in `raw` verbatim, so admitting them later needs no re-harvest.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
      "type": "Enhancement",
-     "value": 5,
+     "value": 6,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 630025"
     },
     {
      "name": "Fire Resistance",
      "type": "Enhancement",
-     "value": 36,
+     "value": 41,
      "unit": "flat",
      "wiki_name": "Fire Resistance",
-     "type_source": "Elemental Khopesh of Water family sibling"
+     "type_source": "DDO Wiki item tooltip rev 630025"
     }
    ],
    "quarantined": [],
@@ -1759,15 +1759,15 @@
    "slot": "Weapon",
    "raw": "Upgradeable - Tier 1 / +5 Enhancement Bonus / Acid Burst / Greater Acid Arrow / Greater Stone Prison / Improved Destruction / Disintegration / Acid Resistance +36 / Upgradeable - Tier 2 / +5 Enhancement Bonus → +6 Enhancement Bonus / Acid Resistance +35 → Acid Resistance +38 / Adds Colorless Augment Slot / Upgradeable - Tier 3 / Acid Resistance +38 → Acid Resistance +41 / Adds Purple Augment Slot",
    "admit": "typed_only",
-   "admit_reason": "#784 — the weapons admit their tier enchantments whose bonus type is SOURCED, and not the bane/proc lines. The cut is by TYPE, not by whether a line carries a number: `Dragon Bane 3` has a magnitude and resolves to `Bool`, because it is bane damage vs a creature type — the family #331 closed as permanently unvalued, and this optimizer does not score it. What is admitted is the four Elemental Resistances — one spelling each, slot-independent — typed from a gear-planner sibling or the catalog-wide uniform type, never from the wiki row. `Enhancement Bonus` is ALSO refused, for a different reason: gear-planner spells it per slot (`(Weapon)` on 3,325 records, `(Armor)` on 1,234) while the wiki row says only '+2 Enhancement Bonus', so the sibling lookup misses and the slot-blind uniform fallback answers with a two-record Offhand spelling. Emitting that on 80 weapons would name a stat 3,325 weapons do not use. The refused lines stay in `raw` verbatim, so admitting them later needs no re-harvest.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
      "type": "Enhancement",
-     "value": 5,
+     "value": 6,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 630026"
     },
     {
      "name": "Acid Resistance",
@@ -1775,7 +1775,7 @@
      "value": 36,
      "unit": "flat",
      "wiki_name": "Acid Resistance",
-     "type_source": "Elemental Longbow of Earth family sibling"
+     "type_source": "DDO Wiki item tooltip rev 630026"
     }
    ],
    "quarantined": [],
@@ -1790,23 +1790,23 @@
    "slot": "Weapon",
    "raw": "Upgradeable - Tier 1 / +5 Enhancement Bonus / Shocking Burst / Screaming / Improved Roaring / Greater Sirocco / Slicing Winds / Electric Resistance +36 / Upgradeable - Tier 2 / +5 Enhancement Bonus → +6 Enhancement Bonus / Electric Resistance +36 → Electric Resistance +38 / Adds Colorless Augment Slot / Upgradeable - Tier 3 / Electric Resistance +38 → Electric Resistance +41 / Adds Purple Augment Slot",
    "admit": "typed_only",
-   "admit_reason": "#784 — the weapons admit their tier enchantments whose bonus type is SOURCED, and not the bane/proc lines. The cut is by TYPE, not by whether a line carries a number: `Dragon Bane 3` has a magnitude and resolves to `Bool`, because it is bane damage vs a creature type — the family #331 closed as permanently unvalued, and this optimizer does not score it. What is admitted is the four Elemental Resistances — one spelling each, slot-independent — typed from a gear-planner sibling or the catalog-wide uniform type, never from the wiki row. `Enhancement Bonus` is ALSO refused, for a different reason: gear-planner spells it per slot (`(Weapon)` on 3,325 records, `(Armor)` on 1,234) while the wiki row says only '+2 Enhancement Bonus', so the sibling lookup misses and the slot-blind uniform fallback answers with a two-record Offhand spelling. Emitting that on 80 weapons would name a stat 3,325 weapons do not use. The refused lines stay in `raw` verbatim, so admitting them later needs no re-harvest.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
      "type": "Enhancement",
-     "value": 5,
+     "value": 6,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 672662"
     },
     {
      "name": "Electric Resistance",
      "type": "Enhancement",
-     "value": 36,
+     "value": 41,
      "unit": "flat",
      "wiki_name": "Electric Resistance",
-     "type_source": "Elemental Rapier of Air family sibling"
+     "type_source": "DDO Wiki item tooltip rev 672662"
     }
    ],
    "quarantined": [],
@@ -1879,15 +1879,15 @@
    "slot": "Weapon",
    "raw": "Upgradeable - Tier 1 / +5 Enhancement Bonus / Righteous / Undead Bane 4 / Brilliance / Radiant Blast / Upgradeable - Tier 2 / +5 Enhancement Bonus → +6 Enhancement Bonus / Undead Bane 4 → Undead Bane 5 / Adds Colorless Augment Slot / Upgradeable - Tier 3 / Adds Blinding Flash / Adds Purple Augment Slot",
    "admit": "typed_only",
-   "admit_reason": "#792 — admits the slot-qualified `Enhancement Bonus (Weapon)` and not the bane/proc lines. The cut is by TYPE: a bane line carries a magnitude and still resolves to `Bool`, the family #331 closed as permanently unvalued. This entry was `slots_only` until the join was keyed on the host slot; the enchantment was always in its `raw` and was refused because a slot-blind lookup answered with the two-record Offhand spelling.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
      "type": "Enhancement",
-     "value": 5,
+     "value": 6,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 730657"
     }
    ],
    "quarantined": [],
@@ -1902,15 +1902,15 @@
    "slot": "Weapon",
    "raw": "Upgradeable - Tier 1 / +5 Enhancement Bonus / Righteous / Undead Bane 4 / Brilliance / Radiant Blast / Upgradeable - Tier 2 / +5 Enhancement Bonus → +6 Enhancement Bonus / Undead Bane 4 → Undead Bane 5 / Adds Colorless Augment Slot / Upgradeable - Tier 3 / Adds Blinding Flash / Adds Purple Augment Slot",
    "admit": "typed_only",
-   "admit_reason": "#792 — admits the slot-qualified `Enhancement Bonus (Weapon)` and not the bane/proc lines. The cut is by TYPE: a bane line carries a magnitude and still resolves to `Bool`, the family #331 closed as permanently unvalued. This entry was `slots_only` until the join was keyed on the host slot; the enchantment was always in its `raw` and was refused because a slot-blind lookup answered with the two-record Offhand spelling.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
      "type": "Enhancement",
-     "value": 5,
+     "value": 6,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 630248"
     }
    ],
    "quarantined": [],
@@ -1925,15 +1925,15 @@
    "slot": "Weapon",
    "raw": "Upgradeable - Tier 1 / +5 Enhancement Bonus / Righteous / Undead Bane 4 / Brilliance / Radiant Blast / Upgradeable - Tier 2 / +5 Enhancement Bonus → +6 Enhancement Bonus / Undead Bane 4 → Undead Bane 5 / Adds Colorless Augment Slot / Upgradeable - Tier 3 / Adds Blinding Flash / Adds Purple Augment Slot",
    "admit": "typed_only",
-   "admit_reason": "#792 — admits the slot-qualified `Enhancement Bonus (Weapon)` and not the bane/proc lines. The cut is by TYPE: a bane line carries a magnitude and still resolves to `Bool`, the family #331 closed as permanently unvalued. This entry was `slots_only` until the join was keyed on the host slot; the enchantment was always in its `raw` and was refused because a slot-blind lookup answered with the two-record Offhand spelling.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
      "type": "Enhancement",
-     "value": 5,
+     "value": 6,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 630249"
     }
    ],
    "quarantined": [],
@@ -1948,15 +1948,15 @@
    "slot": "Weapon",
    "raw": "Upgradeable - Tier 1 / +5 Enhancement Bonus / Righteous / Undead Bane 4 / Brilliance / Radiant Blast / Upgradeable - Tier 2 / +5 Enhancement Bonus → +6 Enhancement Bonus / Undead Bane 4 → Undead Bane 5 / Adds Colorless Augment Slot / Upgradeable - Tier 3 / Adds Blinding Flash / Adds Purple Augment Slot",
    "admit": "typed_only",
-   "admit_reason": "#792 — admits the slot-qualified `Enhancement Bonus (Weapon)` and not the bane/proc lines. The cut is by TYPE: a bane line carries a magnitude and still resolves to `Bool`, the family #331 closed as permanently unvalued. This entry was `slots_only` until the join was keyed on the host slot; the enchantment was always in its `raw` and was refused because a slot-blind lookup answered with the two-record Offhand spelling.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
      "type": "Enhancement",
-     "value": 5,
+     "value": 6,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 630250"
     }
    ],
    "quarantined": [],
@@ -1971,15 +1971,15 @@
    "slot": "Weapon",
    "raw": "Upgradeable - Tier 1 / +5 Enhancement Bonus / Righteous / Undead Bane 4 / Brilliance / Radiant Blast / Upgradeable - Tier 2 / +5 Enhancement Bonus → +6 Enhancement Bonus / Undead Bane 4 → Undead Bane 5 / Adds Colorless Augment Slot / Upgradeable - Tier 3 / Adds Blinding Flash / Adds Purple Augment Slot",
    "admit": "typed_only",
-   "admit_reason": "#792 — admits the slot-qualified `Enhancement Bonus (Weapon)` and not the bane/proc lines. The cut is by TYPE: a bane line carries a magnitude and still resolves to `Bool`, the family #331 closed as permanently unvalued. This entry was `slots_only` until the join was keyed on the host slot; the enchantment was always in its `raw` and was refused because a slot-blind lookup answered with the two-record Offhand spelling.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
      "type": "Enhancement",
-     "value": 5,
+     "value": 6,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 713484"
     }
    ],
    "quarantined": [],
@@ -1994,15 +1994,15 @@
    "slot": "Weapon",
    "raw": "Upgradeable - Tier 1 / +5 Enhancement Bonus / Righteous / Undead Bane 4 / Brilliance / Radiant Blast / Upgradeable - Tier 2 / +5 Enhancement Bonus → +6 Enhancement Bonus / Undead Bane 4 → Undead Bane 5 / Adds Colorless Augment Slot / Upgradeable - Tier 3 / Adds Blinding Flash / Adds Purple Augment Slot",
    "admit": "typed_only",
-   "admit_reason": "#792 — admits the slot-qualified `Enhancement Bonus (Weapon)` and not the bane/proc lines. The cut is by TYPE: a bane line carries a magnitude and still resolves to `Bool`, the family #331 closed as permanently unvalued. This entry was `slots_only` until the join was keyed on the host slot; the enchantment was always in its `raw` and was refused because a slot-blind lookup answered with the two-record Offhand spelling.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
      "type": "Enhancement",
-     "value": 5,
+     "value": 6,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 641231"
     }
    ],
    "quarantined": [],
@@ -2395,15 +2395,15 @@
    "slot": "Weapon",
    "raw": "Upgradeable - Tier 1 / +3 Enhancement Bonus / Righteous / Undead Bane 3 / Brilliance / Upgradeable - Tier 2 / +3 Enhancement Bonus → +4 Enhancement Bonus / Upgradeable - Tier 3 / Undead Bane 3 → Undead Bane 4 / Adds Purple Augment Slot",
    "admit": "typed_only",
-   "admit_reason": "#792 — admits the slot-qualified `Enhancement Bonus (Weapon)` and not the bane/proc lines. The cut is by TYPE: a bane line carries a magnitude and still resolves to `Bool`, the family #331 closed as permanently unvalued. This entry was `slots_only` until the join was keyed on the host slot; the enchantment was always in its `raw` and was refused because a slot-blind lookup answered with the two-record Offhand spelling.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
      "type": "Enhancement",
-     "value": 3,
+     "value": 4,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 730675"
     }
    ],
    "quarantined": [],
@@ -2417,15 +2417,15 @@
    "slot": "Weapon",
    "raw": "Upgradeable - Tier 1 / +4 Enhancement Bonus / Righteous / Undead Bane 4 / Brilliance / Upgradeable - Tier 2 / +4 Enhancement Bonus → +5 Enhancement Bonus / Upgradeable - Tier 3 / Adds Purple Augment Slot",
    "admit": "typed_only",
-   "admit_reason": "#792 — admits the slot-qualified `Enhancement Bonus (Weapon)` and not the bane/proc lines. The cut is by TYPE: a bane line carries a magnitude and still resolves to `Bool`, the family #331 closed as permanently unvalued. This entry was `slots_only` until the join was keyed on the host slot; the enchantment was always in its `raw` and was refused because a slot-blind lookup answered with the two-record Offhand spelling.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
      "type": "Enhancement",
-     "value": 4,
+     "value": 5,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 730676"
     }
    ],
    "quarantined": [],
@@ -2439,7 +2439,7 @@
    "slot": "Weapon",
    "raw": "+1 Enhancement Bonus / Righteous / Undead Bane 2",
    "admit": "typed_only",
-   "admit_reason": "#792 — admits the slot-qualified `Enhancement Bonus (Weapon)` and not the bane/proc lines. The cut is by TYPE: a bane line carries a magnitude and still resolves to `Bool`, the family #331 closed as permanently unvalued. This entry was `slots_only` until the join was keyed on the host slot; the enchantment was always in its `raw` and was refused because a slot-blind lookup answered with the two-record Offhand spelling.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
@@ -2447,7 +2447,7 @@
      "value": 1,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 730673"
     }
    ],
    "quarantined": [],
@@ -2459,15 +2459,15 @@
    "slot": "Weapon",
    "raw": "Upgradeable - Tier 1 / +2 Enhancement Bonus / Righteous / Undead Bane 2 / Incandescence / Upgradeable - Tier 2 / +2 Enhancement Bonus → +3 Enhancement Bonus / Undead Bane 2 → Undead Bane 3 / Upgradeable - Tier 3 / Adds Purple Augment Slot",
    "admit": "typed_only",
-   "admit_reason": "#792 — admits the slot-qualified `Enhancement Bonus (Weapon)` and not the bane/proc lines. The cut is by TYPE: a bane line carries a magnitude and still resolves to `Bool`, the family #331 closed as permanently unvalued. This entry was `slots_only` until the join was keyed on the host slot; the enchantment was always in its `raw` and was refused because a slot-blind lookup answered with the two-record Offhand spelling.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
      "type": "Enhancement",
-     "value": 2,
+     "value": 3,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 730674"
     }
    ],
    "quarantined": [],
@@ -2481,15 +2481,15 @@
    "slot": "Weapon",
    "raw": "Upgradeable - Tier 1 / +3 Enhancement Bonus / Righteous / Undead Bane 3 / Brilliance / Upgradeable - Tier 2 / +3 Enhancement Bonus → +4 Enhancement Bonus / Upgradeable - Tier 3 / Undead Bane 3 → Undead Bane 4 / Adds Purple Augment Slot",
    "admit": "typed_only",
-   "admit_reason": "#792 — admits the slot-qualified `Enhancement Bonus (Weapon)` and not the bane/proc lines. The cut is by TYPE: a bane line carries a magnitude and still resolves to `Bool`, the family #331 closed as permanently unvalued. This entry was `slots_only` until the join was keyed on the host slot; the enchantment was always in its `raw` and was refused because a slot-blind lookup answered with the two-record Offhand spelling.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
      "type": "Enhancement",
-     "value": 3,
+     "value": 4,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 633609"
     }
    ],
    "quarantined": [],
@@ -2503,15 +2503,15 @@
    "slot": "Weapon",
    "raw": "Upgradeable - Tier 1 / +4 Enhancement Bonus / Righteous / Undead Bane 4 / Brilliance / Upgradeable - Tier 2 / +4 Enhancement Bonus → +5 Enhancement Bonus / Upgradeable - Tier 3 / Adds Purple Augment Slot",
    "admit": "typed_only",
-   "admit_reason": "#792 — admits the slot-qualified `Enhancement Bonus (Weapon)` and not the bane/proc lines. The cut is by TYPE: a bane line carries a magnitude and still resolves to `Bool`, the family #331 closed as permanently unvalued. This entry was `slots_only` until the join was keyed on the host slot; the enchantment was always in its `raw` and was refused because a slot-blind lookup answered with the two-record Offhand spelling.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
      "type": "Enhancement",
-     "value": 4,
+     "value": 5,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 633610"
     }
    ],
    "quarantined": [],
@@ -2525,7 +2525,7 @@
    "slot": "Weapon",
    "raw": "+1 Enhancement Bonus / Righteous / Undead Bane 2",
    "admit": "typed_only",
-   "admit_reason": "#792 — admits the slot-qualified `Enhancement Bonus (Weapon)` and not the bane/proc lines. The cut is by TYPE: a bane line carries a magnitude and still resolves to `Bool`, the family #331 closed as permanently unvalued. This entry was `slots_only` until the join was keyed on the host slot; the enchantment was always in its `raw` and was refused because a slot-blind lookup answered with the two-record Offhand spelling.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
@@ -2533,7 +2533,7 @@
      "value": 1,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 650069"
     }
    ],
    "quarantined": [],
@@ -2545,15 +2545,15 @@
    "slot": "Weapon",
    "raw": "Upgradeable - Tier 1 / +2 Enhancement Bonus / Righteous / Undead Bane 2 / Incandescence / Upgradeable - Tier 2 / +2 Enhancement Bonus → +3 Enhancement Bonus / Undead Bane 2 → Undead Bane 3 / Upgradeable - Tier 3 / Adds Purple Augment Slot",
    "admit": "typed_only",
-   "admit_reason": "#792 — admits the slot-qualified `Enhancement Bonus (Weapon)` and not the bane/proc lines. The cut is by TYPE: a bane line carries a magnitude and still resolves to `Bool`, the family #331 closed as permanently unvalued. This entry was `slots_only` until the join was keyed on the host slot; the enchantment was always in its `raw` and was refused because a slot-blind lookup answered with the two-record Offhand spelling.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
      "type": "Enhancement",
-     "value": 2,
+     "value": 3,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 633611"
     }
    ],
    "quarantined": [],
@@ -2567,15 +2567,15 @@
    "slot": "Weapon",
    "raw": "Upgradeable - Tier 1 / +3 Enhancement Bonus / Righteous / Undead Bane 3 / Brilliance / Upgradeable - Tier 2 / +3 Enhancement Bonus → +4 Enhancement Bonus / Upgradeable - Tier 3 / Undead Bane 3 → Undead Bane 4 / Adds Purple Augment Slot",
    "admit": "typed_only",
-   "admit_reason": "#792 — admits the slot-qualified `Enhancement Bonus (Weapon)` and not the bane/proc lines. The cut is by TYPE: a bane line carries a magnitude and still resolves to `Bool`, the family #331 closed as permanently unvalued. This entry was `slots_only` until the join was keyed on the host slot; the enchantment was always in its `raw` and was refused because a slot-blind lookup answered with the two-record Offhand spelling.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
      "type": "Enhancement",
-     "value": 3,
+     "value": 4,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 645966"
     }
    ],
    "quarantined": [],
@@ -2589,15 +2589,15 @@
    "slot": "Weapon",
    "raw": "Upgradeable - Tier 1 / +4 Enhancement Bonus / Righteous / Undead Bane 4 / Brilliance / Upgradeable - Tier 2 / +4 Enhancement Bonus → +5 Enhancement Bonus / Upgradeable - Tier 3 / Adds Purple Augment Slot",
    "admit": "typed_only",
-   "admit_reason": "#792 — admits the slot-qualified `Enhancement Bonus (Weapon)` and not the bane/proc lines. The cut is by TYPE: a bane line carries a magnitude and still resolves to `Bool`, the family #331 closed as permanently unvalued. This entry was `slots_only` until the join was keyed on the host slot; the enchantment was always in its `raw` and was refused because a slot-blind lookup answered with the two-record Offhand spelling.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
      "type": "Enhancement",
-     "value": 4,
+     "value": 5,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 645964"
     }
    ],
    "quarantined": [],
@@ -2611,7 +2611,7 @@
    "slot": "Weapon",
    "raw": "+1 Enhancement Bonus / Righteous / Undead Bane 2",
    "admit": "typed_only",
-   "admit_reason": "#792 — admits the slot-qualified `Enhancement Bonus (Weapon)` and not the bane/proc lines. The cut is by TYPE: a bane line carries a magnitude and still resolves to `Bool`, the family #331 closed as permanently unvalued. This entry was `slots_only` until the join was keyed on the host slot; the enchantment was always in its `raw` and was refused because a slot-blind lookup answered with the two-record Offhand spelling.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
@@ -2619,7 +2619,7 @@
      "value": 1,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 650055"
     }
    ],
    "quarantined": [],
@@ -2631,15 +2631,15 @@
    "slot": "Weapon",
    "raw": "Upgradeable - Tier 1 / +2 Enhancement Bonus / Righteous / Undead Bane 2 / Incandescence / Upgradeable - Tier 2 / +2 Enhancement Bonus → +3 Enhancement Bonus / Undead Bane 2 → Undead Bane 3 / Upgradeable - Tier 3 / Adds Purple Augment Slot",
    "admit": "typed_only",
-   "admit_reason": "#792 — admits the slot-qualified `Enhancement Bonus (Weapon)` and not the bane/proc lines. The cut is by TYPE: a bane line carries a magnitude and still resolves to `Bool`, the family #331 closed as permanently unvalued. This entry was `slots_only` until the join was keyed on the host slot; the enchantment was always in its `raw` and was refused because a slot-blind lookup answered with the two-record Offhand spelling.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
      "type": "Enhancement",
-     "value": 2,
+     "value": 3,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 645965"
     }
    ],
    "quarantined": [],
@@ -2653,15 +2653,15 @@
    "slot": "Weapon",
    "raw": "Upgradeable - Tier 1 / +3 Enhancement Bonus / Righteous / Undead Bane 3 / Brilliance / Upgradeable - Tier 2 / +3 Enhancement Bonus → +4 Enhancement Bonus / Upgradeable - Tier 3 / Undead Bane 3 → Undead Bane 4 / Adds Purple Augment Slot",
    "admit": "typed_only",
-   "admit_reason": "#792 — admits the slot-qualified `Enhancement Bonus (Weapon)` and not the bane/proc lines. The cut is by TYPE: a bane line carries a magnitude and still resolves to `Bool`, the family #331 closed as permanently unvalued. This entry was `slots_only` until the join was keyed on the host slot; the enchantment was always in its `raw` and was refused because a slot-blind lookup answered with the two-record Offhand spelling.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
      "type": "Enhancement",
-     "value": 3,
+     "value": 4,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 730471"
     }
    ],
    "quarantined": [],
@@ -2675,15 +2675,15 @@
    "slot": "Weapon",
    "raw": "Upgradeable - Tier 1 / +4 Enhancement Bonus / Righteous / Undead Bane 4 / Brilliance / Upgradeable - Tier 2 / +4 Enhancement Bonus → +5 Enhancement Bonus / Upgradeable - Tier 3 / Adds Purple Augment Slot",
    "admit": "typed_only",
-   "admit_reason": "#792 — admits the slot-qualified `Enhancement Bonus (Weapon)` and not the bane/proc lines. The cut is by TYPE: a bane line carries a magnitude and still resolves to `Bool`, the family #331 closed as permanently unvalued. This entry was `slots_only` until the join was keyed on the host slot; the enchantment was always in its `raw` and was refused because a slot-blind lookup answered with the two-record Offhand spelling.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
      "type": "Enhancement",
-     "value": 4,
+     "value": 5,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 730470"
     }
    ],
    "quarantined": [],
@@ -2697,7 +2697,7 @@
    "slot": "Weapon",
    "raw": "+1 Enhancement Bonus / Righteous / Undead Bane 2",
    "admit": "typed_only",
-   "admit_reason": "#792 — admits the slot-qualified `Enhancement Bonus (Weapon)` and not the bane/proc lines. The cut is by TYPE: a bane line carries a magnitude and still resolves to `Bool`, the family #331 closed as permanently unvalued. This entry was `slots_only` until the join was keyed on the host slot; the enchantment was always in its `raw` and was refused because a slot-blind lookup answered with the two-record Offhand spelling.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
@@ -2705,7 +2705,7 @@
      "value": 1,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 730469"
     }
    ],
    "quarantined": [],
@@ -2717,15 +2717,15 @@
    "slot": "Weapon",
    "raw": "Upgradeable - Tier 1 / +2 Enhancement Bonus / Righteous / Undead Bane 2 / Incandescence / Upgradeable - Tier 2 / +2 Enhancement Bonus → +3 Enhancement Bonus / Undead Bane 2 → Undead Bane 3 / Upgradeable - Tier 3 / Adds Purple Augment Slot",
    "admit": "typed_only",
-   "admit_reason": "#792 — admits the slot-qualified `Enhancement Bonus (Weapon)` and not the bane/proc lines. The cut is by TYPE: a bane line carries a magnitude and still resolves to `Bool`, the family #331 closed as permanently unvalued. This entry was `slots_only` until the join was keyed on the host slot; the enchantment was always in its `raw` and was refused because a slot-blind lookup answered with the two-record Offhand spelling.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
      "type": "Enhancement",
-     "value": 2,
+     "value": 3,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 730468"
     }
    ],
    "quarantined": [],
@@ -2739,15 +2739,15 @@
    "slot": "Weapon",
    "raw": "Upgradeable - Tier 1 / +3 Enhancement Bonus / Righteous / Undead Bane 3 / Brilliance / Upgradeable - Tier 2 / +3 Enhancement Bonus → +4 Enhancement Bonus / Upgradeable - Tier 3 / Undead Bane 3 → Undead Bane 4 / Adds Purple Augment Slot",
    "admit": "typed_only",
-   "admit_reason": "#792 — admits the slot-qualified `Enhancement Bonus (Weapon)` and not the bane/proc lines. The cut is by TYPE: a bane line carries a magnitude and still resolves to `Bool`, the family #331 closed as permanently unvalued. This entry was `slots_only` until the join was keyed on the host slot; the enchantment was always in its `raw` and was refused because a slot-blind lookup answered with the two-record Offhand spelling.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
      "type": "Enhancement",
-     "value": 3,
+     "value": 4,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 672880"
     }
    ],
    "quarantined": [],
@@ -2761,15 +2761,15 @@
    "slot": "Weapon",
    "raw": "Upgradeable - Tier 1 / +4 Enhancement Bonus / Righteous / Undead Bane 4 / Brilliance / Upgradeable - Tier 2 / +4 Enhancement Bonus → +5 Enhancement Bonus / Upgradeable - Tier 3 / Adds Purple Augment Slot",
    "admit": "typed_only",
-   "admit_reason": "#792 — admits the slot-qualified `Enhancement Bonus (Weapon)` and not the bane/proc lines. The cut is by TYPE: a bane line carries a magnitude and still resolves to `Bool`, the family #331 closed as permanently unvalued. This entry was `slots_only` until the join was keyed on the host slot; the enchantment was always in its `raw` and was refused because a slot-blind lookup answered with the two-record Offhand spelling.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
      "type": "Enhancement",
-     "value": 4,
+     "value": 5,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 672881"
     }
    ],
    "quarantined": [],
@@ -2783,7 +2783,7 @@
    "slot": "Weapon",
    "raw": "+1 Enhancement Bonus / Righteous / Undead Bane 2",
    "admit": "typed_only",
-   "admit_reason": "#792 — admits the slot-qualified `Enhancement Bonus (Weapon)` and not the bane/proc lines. The cut is by TYPE: a bane line carries a magnitude and still resolves to `Bool`, the family #331 closed as permanently unvalued. This entry was `slots_only` until the join was keyed on the host slot; the enchantment was always in its `raw` and was refused because a slot-blind lookup answered with the two-record Offhand spelling.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
@@ -2791,7 +2791,7 @@
      "value": 1,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 672882"
     }
    ],
    "quarantined": [],
@@ -2803,15 +2803,15 @@
    "slot": "Weapon",
    "raw": "Upgradeable - Tier 1 / +2 Enhancement Bonus / Righteous / Undead Bane 2 / Incandescence / Upgradeable - Tier 2 / +2 Enhancement Bonus → +3 Enhancement Bonus / Undead Bane 2 → Undead Bane 3 / Upgradeable - Tier 3 / Adds Purple Augment Slot",
    "admit": "typed_only",
-   "admit_reason": "#792 — admits the slot-qualified `Enhancement Bonus (Weapon)` and not the bane/proc lines. The cut is by TYPE: a bane line carries a magnitude and still resolves to `Bool`, the family #331 closed as permanently unvalued. This entry was `slots_only` until the join was keyed on the host slot; the enchantment was always in its `raw` and was refused because a slot-blind lookup answered with the two-record Offhand spelling.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
      "type": "Enhancement",
-     "value": 2,
+     "value": 3,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 672883"
     }
    ],
    "quarantined": [],
@@ -2825,15 +2825,15 @@
    "slot": "Weapon",
    "raw": "Upgradeable - Tier 1 / +3 Enhancement Bonus / Righteous / Undead Bane 3 / Brilliance / Upgradeable - Tier 2 / +3 Enhancement Bonus → +4 Enhancement Bonus / Upgradeable - Tier 3 / Undead Bane 3 → Undead Bane 4 / Adds Purple Augment Slot",
    "admit": "typed_only",
-   "admit_reason": "#792 — admits the slot-qualified `Enhancement Bonus (Weapon)` and not the bane/proc lines. The cut is by TYPE: a bane line carries a magnitude and still resolves to `Bool`, the family #331 closed as permanently unvalued. This entry was `slots_only` until the join was keyed on the host slot; the enchantment was always in its `raw` and was refused because a slot-blind lookup answered with the two-record Offhand spelling.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
      "type": "Enhancement",
-     "value": 3,
+     "value": 4,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 641228"
     }
    ],
    "quarantined": [],
@@ -2847,15 +2847,15 @@
    "slot": "Weapon",
    "raw": "Upgradeable - Tier 1 / +4 Enhancement Bonus / Righteous / Undead Bane 4 / Brilliance / Upgradeable - Tier 2 / +4 Enhancement Bonus → +5 Enhancement Bonus / Upgradeable - Tier 3 / Adds Purple Augment Slot",
    "admit": "typed_only",
-   "admit_reason": "#792 — admits the slot-qualified `Enhancement Bonus (Weapon)` and not the bane/proc lines. The cut is by TYPE: a bane line carries a magnitude and still resolves to `Bool`, the family #331 closed as permanently unvalued. This entry was `slots_only` until the join was keyed on the host slot; the enchantment was always in its `raw` and was refused because a slot-blind lookup answered with the two-record Offhand spelling.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
      "type": "Enhancement",
-     "value": 4,
+     "value": 5,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 641229"
     }
    ],
    "quarantined": [],
@@ -2869,7 +2869,7 @@
    "slot": "Weapon",
    "raw": "+1 Enhancement Bonus / Righteous / Undead Bane 2",
    "admit": "typed_only",
-   "admit_reason": "#792 — admits the slot-qualified `Enhancement Bonus (Weapon)` and not the bane/proc lines. The cut is by TYPE: a bane line carries a magnitude and still resolves to `Bool`, the family #331 closed as permanently unvalued. This entry was `slots_only` until the join was keyed on the host slot; the enchantment was always in its `raw` and was refused because a slot-blind lookup answered with the two-record Offhand spelling.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
@@ -2877,7 +2877,7 @@
      "value": 1,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 650080"
     }
    ],
    "quarantined": [],
@@ -2889,15 +2889,15 @@
    "slot": "Weapon",
    "raw": "Upgradeable - Tier 1 / +2 Enhancement Bonus / Righteous / Undead Bane 2 / Incandescence / Upgradeable - Tier 2 / +2 Enhancement Bonus → +3 Enhancement Bonus / Undead Bane 2 → Undead Bane 3 / Upgradeable - Tier 3 / Adds Purple Augment Slot",
    "admit": "typed_only",
-   "admit_reason": "#792 — admits the slot-qualified `Enhancement Bonus (Weapon)` and not the bane/proc lines. The cut is by TYPE: a bane line carries a magnitude and still resolves to `Bool`, the family #331 closed as permanently unvalued. This entry was `slots_only` until the join was keyed on the host slot; the enchantment was always in its `raw` and was refused because a slot-blind lookup answered with the two-record Offhand spelling.",
+   "admit_reason": "Item tooltip confirms weapon Enhancement to attack and damage. Only verified passive typed grants are admitted; bane and proc lines stay outside scoring.",
    "final": [
     {
      "name": "Enhancement Bonus (Weapon)",
      "type": "Enhancement",
-     "value": 2,
+     "value": 3,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Weapon slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 641230"
     }
    ],
    "quarantined": [],
