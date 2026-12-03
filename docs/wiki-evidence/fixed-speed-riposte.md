@@ -1,0 +1,7 @@
+# Fixed Striding, ranged Speed and Riposte
+
+The internal Chrome inspection on 2026-12-03 (receipt 01a23b72-d771-7525-b0bf-f129d08354e5) confirmed the individual revisions in fixed_speed_riposte.csv. The first 42 receipts cover 41 Striding grants and one ranged Speed grant. The next 14 cover Riposte through Guardian's Bracers (level 26). A second internal Chrome inspection (01a23b80-2bf0-7516-8942-c92c8d8c36d8) confirmed the remaining 19 Riposte items. Each position is a zero-based offset in the prior raw affix array. The template column preserves the Arabic or Roman rank used by the existing component expansion.
+
+Boots of Minor Striding, Boots of the Long Step, Nimble Grasp and Pathfinder's Boots print ML None. Their pre-existing catalog ML is 1. Madstone Boots has fixed Striding 20% at raw offset 2; the optional 20% to 30% recipe is a separate entry. Epic Quiver of Alacrity has 30% Enhancement movement speed and 15% Enhancement ranged attack speed. Riposte's Insight AC and saves come from each exact rank's existing receipt. Its conditional damage does not supply a passive damage magnitude.
+
+The rendered [Long Swords category](https://ddowiki.com/index.php?title=Category:Long_Swords&oldid=671061) explicitly listed Proficiency: Longsword as a fixed enchantment on the 52 item paths in fixed_longsword_proficiency.csv. The category revision supplies the grant evidence; the item revision identifies the existing catalog identity. Weapon classification or required proficiency alone supplies no grant.

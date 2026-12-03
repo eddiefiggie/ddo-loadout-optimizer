@@ -235,7 +235,7 @@ def _fixed_item_effects(filename):
                                        "Invisibility Guard", "Incredible Potential", "Trace of Madness",
                                        "Alchemical (Prototype)", "Green Steel", "Legendary Green Steel", "Malleable",
                                        "Fusible", "Legendary Alchemical Crafting (Prototype)",
-                                       "Suppressed Power", "Dragontouched"} and row["printed"] == row["effect"]):
+                                       "Suppressed Power", "Dragontouched", "Proficiency: Longsword"} and row["printed"] == row["effect"]):
                 grant = {"name": row["effect"], "type": "Bool", "value": 1}
             elif row["effect"] in {"Feat: Mobility", "Reinforced Fists", "Demonic Shield", "Improved Demonic Shield",
                                    "Psychic Ward", "Stone Prison", "Legendary Stone Prison", "Boon of Undeath",
@@ -244,6 +244,7 @@ def _fixed_item_effects(filename):
             elif row["effect"] in {"Improved Vorpal", "Greater Vorpal", "Superior Vorpal", "Sovereign Vorpal"}:
                 grant = {"name": row["effect"], "type": "Bool", "value": 1}
             elif (row["effect"], row.get("bonus_type")) in {
+                    ("Speed", "Enhancement"), ("Riposte", "Insight"),
                     ("Armor Class", "Shield"), ("Armor Class", "Armor"), ("Armor Class", "Deflection"),
                     ("Acid Lore", "Equipment"),
                     ("Cold Lore", "Equipment"),
@@ -303,7 +304,8 @@ def apply(raw_items, shard: dict, switched=SWITCHED):
     out = []
     recipe_headings = _fixed_item_effects("cannith_recipe_headings.csv")
     recipe_headings.update(_fixed_item_effects("cove_tier_labels.csv"))
-    fixed_item_layers = (recipe_headings,
+    fixed_item_layers = (_fixed_item_effects("fixed_longsword_proficiency.csv"),
+                         _fixed_item_effects("fixed_speed_riposte.csv"), recipe_headings,
                          _fixed_item_effects("fixed_ac_and_tier_labels.csv"),
                          _fixed_item_effects("fixed_upgrade_properties.csv"),
                          _fixed_item_effects("fixed_ghostly_void.csv"),

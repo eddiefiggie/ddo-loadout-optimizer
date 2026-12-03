@@ -28,6 +28,17 @@ RULINGS_PATH = os.path.join(ROOT, "data", "seed", "compendium", "harvest_meta_ru
 FIELDS = ("ml", "slot", "type", "quests", "worn_slots")
 
 
+# Fixed ordinary memberships from the item tooltips in marshwalker-set-speed.md.
+_MARSHWALKER_MEMBERS = {
+    'Boots of the Mire': (628681, 'Marshwalker'),
+    'Epic Boots of the Mire': (629853, 'Epic Marshwalker'),
+    'Epic Ring of the Mire': (630337, 'Epic Marshwalker'),
+    'Legendary Boots of the Mire': (631861, 'Legendary Marshwalker'),
+    'Legendary Ring of the Mire': (632773, 'Legendary Marshwalker'),
+    'Ring of the Mire': (634298, 'Marshwalker'),
+}
+
+
 def load(path: str = SHARD_PATH) -> dict:
     with open(path, encoding="utf-8") as fh:
         shard = json.load(fh)
@@ -85,6 +96,11 @@ def apply(raw_items, shard: dict, rulings: dict | None = None):
             if name != "Sir Squilliam IV, Esq." or it["quests"] != ["Epic Crafting"]:
                 stats["problems"].append(f"{name}: upstream now records a quest; review the empty direct quest")
         fixed = dict(it)
+        if name in _MARSHWALKER_MEMBERS:
+            revision, set_name = _MARSHWALKER_MEMBERS[name]
+            if h.get("revid") != revision or it.get("sets"):
+                stats["problems"].append(f"{name}: recheck fixed membership and item revision")
+            fixed["sets"] = [set_name]
         for f in FIELDS:
             if rulings.get((name, f)) == "gp":
                 stats[f]["ruled_gp"] += 1

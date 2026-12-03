@@ -95,3 +95,7 @@ in the same pass and have no set-bonus channel to expand.
   *not*, including the Arabic switch that would have supplied the wrong 15%.
 - GitHub #171, #134 (made `Speed` expanded-away for items only), #169 (built the
   set-bonus expansion path and the orphan assertion).
+
+## December 3 source transfer
+
+The second internal Chrome inspection (01a23b80-2bf0-7516-8942-c92c8d8c36d8) confirmed the two-piece thresholds and all typed values above on both ordinary pieces and each tier's Gem. The fixed boots and ring item revisions, respectively, are 628681 and 634298 at ML7, 629853 and 630337 at ML20, and 631861 and 632773 at ML30. The corresponding Gem revisions are 684173 (ML5), 684169 (ML20), and 684172 (ML30). Each Gem offers its set only in Random set 1. The ordinary memberships are applied by the item metadata overlay from the six revision-specific receipts. The serialized set text preserves the existing rendering of the movement-only grant.
