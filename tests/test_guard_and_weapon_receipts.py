@@ -13,7 +13,7 @@ def test_guard_and_weapon_receipts_restore_exactly_one_fixed_presence():
     for host in json.loads((seed / "raw/gearplanner_items.json").read_text()):
         key = host["url"], host["ml"], host["type"], host["name"], host["slot"]
         keys[key] += 1
-        raw_grants.update((key, a["name"], a["type"]) for a in host["affixes"])
+        raw_grants.update((key, a["name"], a.get("type")) for a in host["affixes"])
     for filename, count in (("fixed_guard_immunities.csv", 107), ("fixed_weapon_effect_labels.csv", 281)):
         restored = harvest_affixes._fixed_item_effects(filename)
         with (seed / filename).open(newline="") as stream:
