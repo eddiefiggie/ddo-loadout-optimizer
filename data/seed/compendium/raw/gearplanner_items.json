@@ -1136,11 +1136,6 @@
                 "name": "DR",
                 "type": "Adamantine",
                 "value": "30"
-            },
-            {
-                "name": "Maker's Touch",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -1258,11 +1253,6 @@
     {
         "affixes": [
             {
-                "name": "Adamantine Lined",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+3"
@@ -1284,11 +1274,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Adamantine Lined",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
@@ -1312,11 +1297,6 @@
     {
         "affixes": [
             {
-                "name": "Adamantine Lined",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+4"
@@ -1338,11 +1318,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Adamantine Lined",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
@@ -1366,11 +1341,6 @@
     {
         "affixes": [
             {
-                "name": "Adamantine Lined",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+7"
@@ -1392,11 +1362,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Adamantine Lined",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
@@ -3119,11 +3084,6 @@
                 "value": "6"
             },
             {
-                "name": "Alchemical Conservation",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Greater Elemental Energy",
                 "type": "Bool",
                 "value": 1
@@ -3685,11 +3645,6 @@
             },
             {
                 "name": "Magi",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Anathema",
                 "type": "Bool",
                 "value": 1
             }
@@ -7610,11 +7565,6 @@
                 "value": 1
             },
             {
-                "name": "Twining Hemlock",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Returning",
                 "type": "Bool",
                 "value": 1
@@ -8588,11 +8538,6 @@
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "26"
-            },
-            {
-                "name": "Temperance of Belief",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -11403,16 +11348,6 @@
                 "name": "Spiked",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Raging Focus",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Vengeful Fury",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -13201,11 +13136,6 @@
                 "name": "Taint of Evil",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Cursed Level Drain",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -13467,11 +13397,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Blackscale Ferocity",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Armor-Piercing",
                 "type": "Enhancement",
@@ -14234,11 +14159,6 @@
     {
         "affixes": [
             {
-                "name": "Weaken Construct",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Sonic Lore",
                 "type": "Equipment",
                 "value": "8"
@@ -14997,21 +14917,6 @@
                 "name": "Healing Amplification",
                 "type": "Competence",
                 "value": "54"
-            },
-            {
-                "name": "Calamitous Blows",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Bloodrage Defense",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Rune-fueled Warding",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -15340,11 +15245,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+3"
-            },
-            {
-                "name": "Transmuted Platinum",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Bludgeoning",
@@ -15847,11 +15747,6 @@
                 "name": "Combat Mastery",
                 "type": "Insight",
                 "value": "4"
-            },
-            {
-                "name": "Rockslide",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Dexterity",
@@ -16740,11 +16635,6 @@
     {
         "affixes": [
             {
-                "name": "Quenched",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Power of the Frozen Storm",
                 "type": "Insight",
                 "value": "74"
@@ -16992,11 +16882,6 @@
                 "name": "Aligned",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Overfocus",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 14,
@@ -17033,11 +16918,6 @@
             },
             {
                 "name": "Aligned",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Overfocus",
                 "type": "Bool",
                 "value": 1
             }
@@ -17277,11 +17157,6 @@
                 "name": "Evocation Focus",
                 "type": "Equipment",
                 "value": "2"
-            },
-            {
-                "name": "Feeds Off Madness",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 20,
@@ -19734,11 +19609,6 @@
                 "value": "2"
             },
             {
-                "name": "Overwhelming Despair",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Power of the Flames of Darkness",
                 "type": "Equipment",
                 "value": "162"
@@ -21010,16 +20880,6 @@
                 "name": "Spell Penetration",
                 "type": "Equipment",
                 "value": "3"
-            },
-            {
-                "name": "Bless Ward",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Bane of the Depths",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -25779,11 +25639,6 @@
                 "value": "+15"
             },
             {
-                "name": "Stormreaver's Thunderclap",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Cursed Maelstrom",
                 "type": "Bool",
                 "value": 1
@@ -27972,11 +27827,6 @@
     {
         "affixes": [
             {
-                "name": "Chaotic Curse",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Enchantment Focus",
                 "type": "Equipment",
                 "value": "1"
@@ -29144,11 +28994,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Extra Smite",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Parrying",
                 "type": "Insight",
@@ -30906,11 +30751,6 @@
                 "name": "Resistance",
                 "type": "Quality",
                 "value": "1"
-            },
-            {
-                "name": "Temperance of Belief",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -34114,11 +33954,6 @@
                 "name": "Soundproof",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Alchemical Conservation",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -35224,11 +35059,6 @@
     {
         "affixes": [
             {
-                "name": "Winged Allure",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Enchantment Focus",
                 "type": "Equipment",
                 "value": "3"
@@ -35428,11 +35258,6 @@
     {
         "affixes": [
             {
-                "name": "Cerulean Wave",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Spell Focus Mastery",
                 "type": "Equipment",
                 "value": "2"
@@ -35578,11 +35403,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+3"
-            },
-            {
-                "name": "Transmuted Platinum",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Bludgeoning",
@@ -36594,11 +36414,6 @@
                 "name": "Weakening",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Polycurse",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -36988,11 +36803,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+3"
-            },
-            {
-                "name": "Transmuted Platinum",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Bludgeoning",
@@ -37574,11 +37384,6 @@
             },
             {
                 "name": "True Chaos",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Cold Touch",
                 "type": "Bool",
                 "value": 1
             },
@@ -39064,11 +38869,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Permanent Nihil",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Force Absorption",
                 "type": "Enhancement",
@@ -41605,11 +41405,6 @@
                 "value": 1
             },
             {
-                "name": "Overfocus",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Aligned",
                 "type": "Bool",
                 "value": 1
@@ -41642,11 +41437,6 @@
             },
             {
                 "name": "Stealth Strike",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Overfocus",
                 "type": "Bool",
                 "value": 1
             },
@@ -46673,11 +46463,6 @@
                 "name": "Deadly",
                 "type": "Competence",
                 "value": "10"
-            },
-            {
-                "name": "Shadow Spike",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -51502,11 +51287,6 @@
                 "name": "Evocation Focus",
                 "type": "Equipment",
                 "value": "7"
-            },
-            {
-                "name": "Brazen Brilliance",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -52076,11 +51856,6 @@
                 "value": 1
             },
             {
-                "name": "Revel in Blood (Slashing)",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Serrated",
                 "type": "Bool",
                 "value": 1
@@ -52107,11 +51882,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Eternal Holy Burst",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Constitution",
                 "type": "Enhancement",
@@ -52439,11 +52209,6 @@
                 "name": "Undead Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Brazen Brilliance",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -52489,11 +52254,6 @@
             },
             {
                 "name": "Orcus' Magic: Nightmares",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Overwhelming Despair",
                 "type": "Bool",
                 "value": 1
             }
@@ -53743,11 +53503,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Temperance of Belief",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Strength of Purpose",
                 "type": "Bool",
@@ -56377,11 +56132,6 @@
                 "value": "+6"
             },
             {
-                "name": "Transmuted Platinum (Epic)",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Bludgeoning",
                 "type": "Bool",
                 "value": 1
@@ -56420,11 +56170,6 @@
                 "name": "Combat Mastery",
                 "type": "Insight",
                 "value": "5"
-            },
-            {
-                "name": "Rockslide",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Dexterity",
@@ -57460,16 +57205,6 @@
                 "name": "Spell Penetration",
                 "type": "Equipment",
                 "value": "6"
-            },
-            {
-                "name": "Bless Ward",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Bane of the Depths",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -58153,11 +57888,6 @@
                 "name": "Armor Class",
                 "type": "Natural",
                 "value": "9"
-            },
-            {
-                "name": "Chimera's Vitality",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -59367,11 +59097,6 @@
                 "value": "+6"
             },
             {
-                "name": "Transmuted Platinum (Epic)",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Bludgeoning",
                 "type": "Bool",
                 "value": 1
@@ -59443,11 +59168,6 @@
             },
             {
                 "name": "Weakening",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Polycurse",
                 "type": "Bool",
                 "value": 1
             }
@@ -59659,11 +59379,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+6"
-            },
-            {
-                "name": "Transmuted Platinum (Epic)",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Bludgeoning",
@@ -61559,11 +61274,6 @@
                 "name": "Ghostbane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Silver Threaded",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -63139,11 +62849,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+6"
-            },
-            {
-                "name": "Transmuted Platinum (Epic)",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Bludgeoning",
@@ -66065,11 +65770,6 @@
                 "name": "Litany of the Dead II - Combat Bonus",
                 "type": "Profane",
                 "value": "4"
-            },
-            {
-                "name": "Light of Dawn",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "augmentUpgrades": {
@@ -73833,11 +73533,6 @@
                 "value": "+6"
             },
             {
-                "name": "Silver Threaded",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Unnatural Bane",
                 "type": "Bool",
                 "value": 1
@@ -75548,11 +75243,6 @@
                 "value": 1
             },
             {
-                "name": "Blood Sacrifice",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Negative Lore",
                 "type": "Equipment",
                 "value": "16"
@@ -76572,11 +76262,6 @@
             },
             {
                 "name": "Ghostbane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Silver Threaded",
                 "type": "Bool",
                 "value": 1
             }
@@ -77750,11 +77435,6 @@
                 "value": "+3"
             },
             {
-                "name": "Transmuted Platinum",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Bludgeoning",
                 "type": "Bool",
                 "value": 1
@@ -78563,11 +78243,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Faeryfire Curse",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Illusory Death",
                 "value": "3"
@@ -81030,13 +80705,7 @@
         "url": "/page/Item:Fine_Finesse"
     },
     {
-        "affixes": [
-            {
-                "name": "Fleshmaker",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "Colorless Augment Slot"
         ],
@@ -85526,11 +85195,6 @@
     {
         "affixes": [
             {
-                "name": "Nymph's Healing Empowerment",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Healing Lore",
                 "type": "Equipment",
                 "value": "21"
@@ -88055,11 +87719,6 @@
     {
         "affixes": [
             {
-                "name": "Temperance of Belief",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Strength of Purpose",
                 "type": "Bool",
                 "value": 1
@@ -88123,11 +87782,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Touch of Immortality",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Positive Spell Power",
                 "type": "Equipment",
@@ -88281,11 +87935,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Stormreaver's Thunderclap",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Armor Class",
                 "type": "Deflection",
@@ -93830,16 +93479,6 @@
                 "value": "15"
             },
             {
-                "name": "Winged Allure",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Notable Target",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Armor Class",
                 "type": "Natural",
                 "value": "16"
@@ -97159,11 +96798,6 @@
                 "name": "Blurry",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Guidance of Shar",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -97190,11 +96824,6 @@
                 "name": "Blurry",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Guidance of Shar",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -97219,11 +96848,6 @@
             },
             {
                 "name": "Blurry",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Guidance of Shar",
                 "type": "Bool",
                 "value": 1
             }
@@ -97360,11 +96984,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Halcyon Mind",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Dexterity",
                 "type": "Enhancement",
@@ -100914,11 +100533,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+2"
-            },
-            {
-                "name": "Cold Touch",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -100984,11 +100598,6 @@
                 "name": "Wisdom",
                 "type": "Exceptional",
                 "value": "1"
-            },
-            {
-                "name": "Embrace of the Spider Queen",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 21,
@@ -101913,11 +101522,6 @@
                 "value": "+15"
             },
             {
-                "name": "Sounding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Sonic Spell Power",
                 "type": "Insight",
                 "value": "77"
@@ -102566,11 +102170,6 @@
             {
                 "name": "Lesser Divine Augmentation",
                 "value": "9"
-            },
-            {
-                "name": "Alchemical Conservation",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Use Magic Device",
@@ -104105,11 +103704,6 @@
                 "name": "Spot",
                 "type": "Competence",
                 "value": "13"
-            },
-            {
-                "name": "Secret Door Detection",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -104131,11 +103725,6 @@
                 "name": "Spot",
                 "type": "Competence",
                 "value": "15"
-            },
-            {
-                "name": "Secret Door Detection",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -104157,11 +103746,6 @@
                 "name": "Spot",
                 "type": "Competence",
                 "value": "15"
-            },
-            {
-                "name": "Secret Door Detection",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -106272,11 +105856,6 @@
                 "name": "Will Save",
                 "type": "Resistance",
                 "value": "6"
-            },
-            {
-                "name": "Battle-Scarred",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 11,
@@ -108790,11 +108369,6 @@
             {
                 "name": "Radiant Glory",
                 "value": "2"
-            },
-            {
-                "name": "Zhentarim Attuned",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -110098,13 +109672,7 @@
         "url": "/page/Item:Legendary_Agarta%27s_Belt"
     },
     {
-        "affixes": [
-            {
-                "name": "Sound and Silence",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "artifact": true,
         "crafting": [
             "Dolorous (Accessory)",
@@ -111921,11 +111489,6 @@
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "56"
-            },
-            {
-                "name": "Temperance of Belief",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -113351,11 +112914,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Blackscale Ferocity",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Acid Resistance",
                 "type": "Enhancement",
@@ -116622,16 +116180,6 @@
                 "name": "Spell Penetration",
                 "type": "Equipment",
                 "value": "9"
-            },
-            {
-                "name": "Bless Ward",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Bane of the Depths",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -120317,11 +119865,6 @@
                 "name": "Armor Class",
                 "type": "Natural",
                 "value": "13"
-            },
-            {
-                "name": "Chimera's Vitality",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -121536,11 +121079,6 @@
                 "name": "Resistance",
                 "type": "Quality",
                 "value": "2"
-            },
-            {
-                "name": "Temperance of Belief",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -123460,11 +122998,6 @@
     {
         "affixes": [
             {
-                "name": "Winged Allure",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Enchantment Focus",
                 "type": "Equipment",
                 "value": "7"
@@ -123610,11 +123143,6 @@
                 "value": "2"
             },
             {
-                "name": "Shadow Spike",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Accuracy",
                 "type": "Competence",
                 "value": "20"
@@ -123681,11 +123209,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Paragon Cerulean Wave",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Spell Focus Mastery",
                 "type": "Equipment",
@@ -127631,16 +127154,6 @@
                 "value": 1
             },
             {
-                "name": "Revel in Blood (Piercing)",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Overfocus",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Aligned",
                 "type": "Bool",
                 "value": 1
@@ -127674,16 +127187,6 @@
             },
             {
                 "name": "Stealth Strike",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Revel in Blood (Piercing)",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Overfocus",
                 "type": "Bool",
                 "value": 1
             },
@@ -128908,11 +128411,6 @@
                 "name": "Armor-Piercing",
                 "type": "Enhancement",
                 "value": "21"
-            },
-            {
-                "name": "Twining Hemlock",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -132836,11 +132334,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Temperance of Belief",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Strength of Purpose",
                 "type": "Bool",
@@ -139038,11 +138531,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Temperance of Belief",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Strength of Purpose",
                 "type": "Bool",
@@ -146005,11 +145493,6 @@
                 "value": "9"
             },
             {
-                "name": "Alchemical Conservation",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Use Magic Device",
                 "type": "Competence",
                 "value": "5"
@@ -147516,11 +146999,6 @@
                 "name": "Will Save",
                 "type": "Resistance",
                 "value": "12"
-            },
-            {
-                "name": "Battle-Scarred",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -151112,11 +150590,6 @@
                 "value": "122"
             },
             {
-                "name": "Revel in Blood (Slashing)",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Unbalancing",
                 "type": "Bool",
                 "value": 1
@@ -151157,11 +150630,6 @@
                 "name": "Fortitude Save",
                 "type": "Resistance",
                 "value": "12"
-            },
-            {
-                "name": "Battle-Scarred",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -152194,11 +151662,6 @@
                 "name": "Constitution",
                 "type": "Enhancement",
                 "value": "13"
-            },
-            {
-                "name": "Raging Resilience",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Doublestrike",
@@ -153479,11 +152942,6 @@
                 "name": "Sonic Intensity",
                 "type": "Enhancement",
                 "value": "24"
-            },
-            {
-                "name": "Sounding",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -153750,11 +153208,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Balanced Ki Strike",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Ki",
                 "type": "Untyped",
@@ -154589,11 +154042,6 @@
                 "name": "Poisonous",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Twining Hemlock",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -154693,11 +154141,6 @@
             },
             {
                 "name": "Unholy",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Revel in Blood (Slashing)",
                 "type": "Bool",
                 "value": 1
             },
@@ -155802,11 +155245,6 @@
                 "value": "6"
             },
             {
-                "name": "Melodic Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Soundproof",
                 "type": "Bool",
                 "value": 1
@@ -155883,11 +155321,6 @@
     {
         "affixes": [
             {
-                "name": "Sea Attunement",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Cold Spell Power",
                 "type": "Equipment",
                 "value": "142"
@@ -155916,11 +155349,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Sky Attunement",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Fire Spell Power",
                 "type": "Equipment",
@@ -156268,11 +155696,6 @@
                 "name": "Deadly",
                 "type": "Competence",
                 "value": "10"
-            },
-            {
-                "name": "Soul of the Elements",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -157576,11 +156999,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Transmuted Platinum (Epic)",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Impact",
@@ -162757,11 +162175,6 @@
                 "name": "Positive Spell Power",
                 "type": "Equipment",
                 "value": "149"
-            },
-            {
-                "name": "Fragmented",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -162808,11 +162221,6 @@
                 "name": "Healing Lore",
                 "type": "Equipment",
                 "value": "22"
-            },
-            {
-                "name": "Fragmented",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -169577,11 +168985,6 @@
                 "name": "Spell Penetration",
                 "type": "Quality",
                 "value": "3"
-            },
-            {
-                "name": "Equipoised Focus",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -170062,11 +169465,6 @@
                 "name": "Parrying",
                 "type": "Insight",
                 "value": "6"
-            },
-            {
-                "name": "Sink Like a Brick",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -173273,11 +172671,6 @@
                 "name": "Reflex Save",
                 "type": "Resistance",
                 "value": "12"
-            },
-            {
-                "name": "Battle-Scarred",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -173455,11 +172848,6 @@
                 "name": "Raging Strength",
                 "type": "Untyped",
                 "value": "3"
-            },
-            {
-                "name": "Calamitous Blows",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -173566,11 +172954,6 @@
                 "name": "Smite Evil Charges",
                 "type": "Untyped",
                 "value": "3"
-            },
-            {
-                "name": "Temperance of Belief",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Turn Undead",
@@ -174002,11 +173385,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Bloody Thorns",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Wisdom",
                 "type": "Enhancement",
@@ -175550,11 +174928,6 @@
                 "value": 1
             },
             {
-                "name": "Blood Sacrifice",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Negative Lore",
                 "type": "Equipment",
                 "value": "21"
@@ -176769,11 +176142,6 @@
                 "name": "Doublestrike",
                 "type": "Insight",
                 "value": "6"
-            },
-            {
-                "name": "Extra Smite",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Charisma",
@@ -179917,11 +179285,6 @@
                 "name": "Spellcraft",
                 "type": "Competence",
                 "value": "20"
-            },
-            {
-                "name": "Zhentarim Attuned",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 26,
@@ -185268,11 +184631,6 @@
                 "name": "Fortitude Save",
                 "type": "Resistance",
                 "value": "6"
-            },
-            {
-                "name": "Battle-Scarred",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 11,
@@ -185329,11 +184687,6 @@
         "affixes": [
             {
                 "name": "Magestar Absorption clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Zhentarim Attuned",
                 "type": "Bool",
                 "value": 1
             }
@@ -187097,11 +186450,6 @@
                 "value": "6"
             },
             {
-                "name": "Raging Resilience",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Doublestrike",
                 "type": "Enhancement",
                 "value": "6"
@@ -187444,11 +186792,6 @@
                 "name": "Use Magic Device",
                 "type": "Competence",
                 "value": "3"
-            },
-            {
-                "name": "Zhentarim Attuned",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 26,
@@ -191308,11 +190651,6 @@
     {
         "affixes": [
             {
-                "name": "Balanced Ki Strike",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Ki",
                 "type": "Untyped",
                 "value": "1"
@@ -194884,11 +194222,6 @@
                 "value": "6"
             },
             {
-                "name": "Rockslide",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Stunning",
                 "type": "Exceptional",
                 "value": "2"
@@ -195350,11 +194683,6 @@
                 "name": "Dexterity",
                 "type": "Insight",
                 "value": "3"
-            },
-            {
-                "name": "Zhentarim Attuned",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -198688,11 +198016,6 @@
                 "name": "Perform",
                 "type": "Competence",
                 "value": "13"
-            },
-            {
-                "name": "Nightsinger",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -198715,11 +198038,6 @@
                 "name": "Perform",
                 "type": "Competence",
                 "value": "15"
-            },
-            {
-                "name": "Nightsinger",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -198742,11 +198060,6 @@
                 "name": "Perform",
                 "type": "Competence",
                 "value": "15"
-            },
-            {
-                "name": "Nightsinger",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -199863,11 +199176,6 @@
                 "name": "Keen",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Cold Touch",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 1,
@@ -200762,11 +200070,6 @@
                 "value": "155"
             },
             {
-                "name": "Sound and Silence",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Soundproof",
                 "type": "Bool",
                 "value": 1
@@ -200795,11 +200098,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Stormreaver's Thunderclap",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Planar Searing",
@@ -202373,11 +201671,6 @@
     {
         "affixes": [
             {
-                "name": "Overwhelming Despair",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Enchanting Death",
                 "value": "3"
             },
@@ -202591,11 +201884,6 @@
                 "value": "2"
             },
             {
-                "name": "Melodic Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Soundproof",
                 "type": "Bool",
                 "value": 1
@@ -202693,11 +201981,6 @@
     {
         "affixes": [
             {
-                "name": "Sea Attunement",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Cold Spell Power",
                 "type": "Equipment",
                 "value": "94"
@@ -202726,11 +202009,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Sky Attunement",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Fire Spell Power",
                 "type": "Equipment",
@@ -203009,11 +202287,6 @@
                 "value": "7"
             },
             {
-                "name": "Thunderstruck",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Attuned to Heroism",
                 "type": "Bool",
                 "value": 1
@@ -203138,11 +202411,6 @@
                 "name": "Deadly",
                 "type": "Competence",
                 "value": "5"
-            },
-            {
-                "name": "Soul of the Elements",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -204063,11 +203331,6 @@
                 "value": 1
             },
             {
-                "name": "The Mummy's Gift",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Enchantment Focus",
                 "type": "Equipment",
                 "value": "11"
@@ -204137,11 +203400,6 @@
                 "name": "Spell Focus Mastery",
                 "type": "Profane",
                 "value": "2"
-            },
-            {
-                "name": "Blood Sacrifice",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "artifact": true,
@@ -204161,11 +203419,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Vulkoor's Bite",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Dark Restoration Lore",
                 "type": "Equipment",
@@ -206215,11 +205468,6 @@
                 "value": "+5"
             },
             {
-                "name": "Transmuted Platinum",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Impact",
                 "type": "Bool",
                 "value": 1
@@ -206490,11 +205738,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Polycurse",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Deception",
@@ -210557,11 +209800,6 @@
                 "value": "+15"
             },
             {
-                "name": "Thorny Crown of Madness",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Echoes of Angdrelve",
                 "type": "Bool",
                 "value": 1
@@ -211483,11 +210721,6 @@
                 "name": "Elemental Resistance",
                 "type": "Competence",
                 "value": "15"
-            },
-            {
-                "name": "Sounding",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -216663,11 +215896,6 @@
                 "name": "Acid Lore",
                 "type": "Equipment",
                 "value": "8"
-            },
-            {
-                "name": "Lesser Stone Prison Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 3,
@@ -217076,11 +216304,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Thorn of the Rose",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Deception",
                 "type": "Enhancement",
@@ -218648,11 +217871,6 @@
             },
             {
                 "name": "Legendary Slicing Winds",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Twining Hemlock",
                 "type": "Bool",
                 "value": 1
             },
@@ -220272,11 +219490,6 @@
                 "value": "77"
             },
             {
-                "name": "Fragmented",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Stone to Flesh clicky",
                 "type": "Bool",
                 "value": 1
@@ -220317,11 +219530,6 @@
                 "name": "Healing Lore",
                 "type": "Equipment",
                 "value": "12"
-            },
-            {
-                "name": "Fragmented",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Cone of Cold clicky",
@@ -231468,11 +230676,6 @@
                 "name": "Constitution",
                 "type": "Enhancement",
                 "value": "8"
-            },
-            {
-                "name": "Thunderstruck",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -233363,11 +232566,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Thorny Crown of Madness",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Echoes of Angdrelve",
@@ -236554,11 +235752,6 @@
                 "value": "+15"
             },
             {
-                "name": "Glass Shards",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Keen",
                 "type": "Bool",
                 "value": 1
@@ -237040,11 +236233,6 @@
                 "name": "Irian's Might",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Brazen Brilliance",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -237128,11 +236316,6 @@
                 "name": "Spell Penetration",
                 "type": "Quality",
                 "value": "1"
-            },
-            {
-                "name": "Equipoised Focus",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -237179,11 +236362,6 @@
                 "name": "Lesser Arcane Augmentation",
                 "type": "Untyped",
                 "value": "9"
-            },
-            {
-                "name": "Equipoised Focus",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -237427,11 +236605,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Stormreaver's Thunderclap",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Lesser Displacement",
                 "type": "Bool",
@@ -238936,11 +238109,6 @@
                 "name": "Parrying",
                 "type": "Insight",
                 "value": "3"
-            },
-            {
-                "name": "Sink Like a Brick",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -240824,11 +239992,6 @@
                 "value": "30"
             },
             {
-                "name": "Suppress Madness",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Constitution",
                 "type": "Exceptional",
                 "value": "1"
@@ -241814,11 +240977,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+1"
-            },
-            {
-                "name": "Silver Threaded",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -242589,11 +241747,6 @@
             },
             {
                 "name": "Anthem Melody: La Victoria!",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Sounding",
                 "type": "Bool",
                 "value": 1
             }
@@ -244946,11 +244099,6 @@
                 "name": "Reflex Save",
                 "type": "Resistance",
                 "value": "6"
-            },
-            {
-                "name": "Battle-Scarred",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 11,
@@ -245387,16 +244535,6 @@
                 "value": "+15"
             },
             {
-                "name": "Thorny Crown of Madness",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Glass Shards",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Cursed Maelstrom",
                 "type": "Bool",
                 "value": 1
@@ -245430,16 +244568,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Thorny Crown of Madness",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Glass Shards",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Cursed Maelstrom",
@@ -245607,11 +244735,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Bloody Thorns",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Resistance",
                 "type": "Insight",
@@ -246109,11 +245232,6 @@
                 "name": "Raging Strength",
                 "type": "Untyped",
                 "value": "1"
-            },
-            {
-                "name": "Calamitous Blows",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -246232,16 +245350,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Murderous Point",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Revel in Blood (Piercing)",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -246392,11 +245500,6 @@
                 "value": 1
             },
             {
-                "name": "Revel in Blood (Piercing)",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Yeenoghu's Butchery",
                 "type": "Bool",
                 "value": 1
@@ -246429,11 +245532,6 @@
                 "value": 1
             },
             {
-                "name": "Revel in Blood (Piercing)",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Yeenoghu's Butchery",
                 "type": "Bool",
                 "value": 1
@@ -246462,11 +245560,6 @@
             },
             {
                 "name": "Legendary Vacuum",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Revel in Blood (Piercing)",
                 "type": "Bool",
                 "value": 1
             },
@@ -246557,11 +245650,6 @@
             },
             {
                 "name": "Murderous Edge",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Revel in Blood (Slashing)",
                 "type": "Bool",
                 "value": 1
             }
@@ -246949,11 +246037,6 @@
                 "value": "2"
             },
             {
-                "name": "Temperance of Belief",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Turn Undead",
                 "type": "Enhancement",
                 "value": "9"
@@ -247039,17 +246122,7 @@
                 "value": 1
             },
             {
-                "name": "Revel in Blood (Piercing)",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Serrated",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Murderous Point",
                 "type": "Bool",
                 "value": 1
             }
@@ -247168,11 +246241,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Lifeblood of the Undead Prince",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "False Life",
                 "type": "Enhancement",
@@ -247988,11 +247056,6 @@
                 "value": 1
             },
             {
-                "name": "Revel in Blood (Piercing)",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Elasticity",
                 "type": "Bool",
                 "value": 1
@@ -248026,11 +247089,6 @@
             },
             {
                 "name": "Legendary Slime",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Revel in Blood (Piercing)",
                 "type": "Bool",
                 "value": 1
             },
@@ -248153,11 +247211,6 @@
                 "name": "Armor Class",
                 "type": "Natural",
                 "value": "14"
-            },
-            {
-                "name": "Hound's Blood",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Hound's Bones",
@@ -248366,11 +247419,6 @@
             },
             {
                 "name": "Keen",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Glass Shards",
                 "type": "Bool",
                 "value": 1
             },
@@ -248683,11 +247731,6 @@
                 "name": "Resistance",
                 "type": "Resistance",
                 "value": "11"
-            },
-            {
-                "name": "Devil's Blood",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Devil's Bones",
@@ -251571,16 +250614,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Murderous Point",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Revel in Blood (Piercing)",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -251647,11 +250680,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Lifeblood of the Undead Prince",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Constitution",
                 "type": "Enhancement",
@@ -251823,11 +250851,6 @@
             },
             {
                 "name": "Murderous Edge",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Revel in Blood (Slashing)",
                 "type": "Bool",
                 "value": 1
             }
@@ -252252,11 +251275,6 @@
     {
         "affixes": [
             {
-                "name": "Shielded by Moonlight",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Smoke Screen",
                 "type": "Enhancement",
                 "value": "40"
@@ -252323,16 +251341,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Murderous Point",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Revel in Blood (Piercing)",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -252439,11 +251447,6 @@
     {
         "affixes": [
             {
-                "name": "Thorn of the Rose",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Resistance",
                 "type": "Insight",
                 "value": "6"
@@ -252528,19 +251531,9 @@
     {
         "affixes": [
             {
-                "name": "Soul of the Elements",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Resistance",
                 "type": "Insight",
                 "value": "6"
-            },
-            {
-                "name": "Brazen Brilliance",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "artifact": true,
@@ -253206,11 +252199,6 @@
                 "name": "Sonic Spell Power",
                 "type": "Equipment",
                 "value": "86"
-            },
-            {
-                "name": "Equipoised Focus",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -253321,11 +252309,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Legendary Freezing Gale",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Resistance",
                 "type": "Insight",
@@ -253948,11 +252931,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Bloody Thorns",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Wisdom",
                 "type": "Enhancement",
@@ -256330,11 +255308,6 @@
                 "value": "6"
             },
             {
-                "name": "Treason",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Disable Device",
                 "type": "Competence",
                 "value": "10"
@@ -256473,11 +255446,6 @@
                 "name": "Smite Evil Charges",
                 "type": "Untyped",
                 "value": "2"
-            },
-            {
-                "name": "Eternal Holy Burst",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -257116,13 +256084,7 @@
         "url": "/page/Item:Totemic_Staff_of_Splinterskull"
     },
     {
-        "affixes": [
-            {
-                "name": "Lesser Undead Guard",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 5,
         "name": "Touch of the Silver Flame",
         "quests": [
@@ -258686,11 +257648,6 @@
         "affixes": [
             {
                 "name": "Blood Sacrifice clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Blood Sacrifice",
                 "type": "Bool",
                 "value": 1
             },

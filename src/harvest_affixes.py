@@ -230,6 +230,13 @@ def _fixed_item_effects(filename):
                         "Fire Guard III", "Fire Guard VIII", "Fire Guard X",
                     } and row["printed"].rsplit(" ", 1)[0] == row["effect"]):
                 grant = {"name": row["effect"], "type": "Bool", "value": 1}
+            elif (filename == "fixed_named_effect_families.csv" and row["bonus_type"] == "Bool"
+                  and (row["effect"] == row["printed"] or
+                       ((row["effect"], row["printed"]) in {("Anathema", "Hidden effect: Anathema"),
+                                                       ("Cursed Level Drain", "Hidden effect: Cursed Level Drain")}) or
+                       (row["effect"] == "Thorny Crown of Madness" and row["printed"] in {
+                           "Thorny Crown of Madness 6", "Thorny Crown of Madness 7"}))):
+                grant = {"name": row["effect"], "type": "Bool", "value": 1}
             elif (filename == "fixed_accessory_families.csv" and row["bonus_type"] == "Bool"
                   and (row["effect"] == row["printed"] or (row["effect"], row["printed"]) in {
                       ("Madstone Reaction", "Hidden effect: Madstone Reaction"),
@@ -371,7 +378,8 @@ def apply(raw_items, shard: dict, switched=SWITCHED):
     recipe_headings = _fixed_item_effects("cannith_recipe_headings.csv")
     recipe_headings.update(_fixed_item_effects("cove_tier_labels.csv"))
     equipment_lore = _fixed_item_effects("fixed_equipment_lore.csv")
-    fixed_item_layers = (_fixed_item_effects("fixed_accessory_families.csv"),
+    fixed_item_layers = (_fixed_item_effects("fixed_named_effect_families.csv"),
+                         _fixed_item_effects("fixed_accessory_families.csv"),
                          _fixed_item_effects("fixed_alchemical_attunements.csv"),
                          _fixed_item_effects("fixed_armor_shield_labels.csv"),
                          _fixed_item_effects("fixed_weapon_effect_labels.csv"),
