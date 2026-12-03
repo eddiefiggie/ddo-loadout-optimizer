@@ -1,0 +1,15 @@
+# Cannith armor tier receipts
+
+The 19 current item pages in [the item ledger](../../data/seed/compendium/cannith_armor_tiers.json) were directly inspected in internal Chrome. Each entry identifies its precise ML, item URL and observed revision. The progression arrays retain the successive printed values. The final rows use the existing pipeline names (Cold Spell Power → Glaciation, Cold Lore → Ice Lore, Ki → Enhanced Ki). Tier 2 adds the Colorless socket on epic items; Tier 3 adds Green on every tiered item. ML4 Mournlode armor has a flat list and no socket.
+
+The four Tunics explicitly replace their armor-type AC at Tier 2. Replace that one base value under a stale-value check. Mournlode armor instead lists a separately rankable Enhancement Bonus (Armor). Keep the existing published armor-type AC and credit Protection as Deflection AC, and Resistance once to each save. No final armor-type AC number was supplied for upgraded Mournlode armor. The independent Enhancement Bonus target is not also added to the aggregate AC score.
+
+Undead Guard retains named presence only. The conditional Good damage dice against undead and the epic Fullplate's printed rank 4 are recorded as ranks, not passive damage. Protection from Evil, Healers Bounty, Weaken Undead, the admitted freezing procs and Fire Shield (Cold) likewise use existing presence targets. Weaken Undead’s conditional 20% fortification reduction is not passive bypass. Enhanced Ki uses the existing +1 on-hit Ki representation; see [its stacking ruling](enhanced-ki-override.md).
+
+Lesser Freezing Ice has no exact registered label. The two Breastplates with ten daily absorption charges have no verified passive equivalent. The three epic negative absorption percentages have no stated stacking type. These receipts are retained under held. No sibling supplied a missing value.
+
+The historical report is [peng’s forum post #214](https://forums.ddo.com/index.php?threads/ddo-loadout-optimizer-your-best-in-slot-gear-proven-by-math.29709/post-426092), August 14, 2026 report 2, tracked by #313 (stats) and #591 (sockets). The 19-host follow-up was identified by the #1174 internal source audit. The historical report named Epic Cloak of Flames; it did not enumerate these 19 armor items.
+
+### Bonus-type provenance and #792
+
+The new 19-item receipt supplies the fixed types directly: Equipment for the Tunics’ cold spell power and lore, Armor for their armor bonus, Enhancement for the explicitly armor-qualified enhancement, Deflection for Protection and Resistance for the saves. Bool denotes a conditional enchantment’s presence. Enhanced Ki retains the established Untyped on-hit Ki representation; the item supplies +1 and the on-hit condition, without an explicit stacking-type label. The original 113 Cannith records still use the existing slot-qualified, sibling and catalog-unanimity checks in the historical shard rederivation. The new receipt does not consult those type joins. Its input spellings still pass through the common name normalization and slot registry.

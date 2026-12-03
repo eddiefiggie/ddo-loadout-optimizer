@@ -390,7 +390,7 @@ def test_the_build_stamps_what_the_overlay_actually_did():
     # the two-record Offhand spelling; 80 - 16 = 64 newly-filled weapons, 33 + 64 = 97.
     # The 16 that fill nothing are the level-4 rows, and they are the corroboration
     # rather than the leftover: see the skip count below.
-    _eq(cov["items_filled"], 97)
+    _eq(cov["items_filled"], 116)
     _eq(cov["missing_from_roster"], [],
                      "an overlay entry naming an item the roster lacks is a stale key")
     _gt(cov["affixes_added"], 0)
@@ -414,7 +414,7 @@ def test_the_build_stamps_what_the_overlay_actually_did():
     # the level-4 rows, not upgradeable and correctly slotless.
     # A skip means the wiki half and gear-planner now both claim these slots —
     # worth a look, not a silent pass.
-    _eq((cov["items_slotted"], cov["slots_added"]), (96, 120))
+    _eq((cov["items_slotted"], cov["slots_added"]), (112, 140))
     _eq(cov["slots_skipped_already_present"], 0)
 
 def test_every_shard_slot_reaches_its_variant_as_host_capacity():
