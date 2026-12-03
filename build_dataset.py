@@ -420,8 +420,12 @@ def load_cannith_tiers(path: str = CANNITH_TIERS_PATH) -> dict:
         return {}
     with open(path, encoding="utf-8") as fh:
         raw = json.load(fh)
+    return _cannith_overlay(raw.get("items") or {})
+
+
+def _cannith_overlay(items):
     out = {}
-    for name, entry in (raw.get("items") or {}).items():
+    for name, entry in items.items():
         rows = [{"name": a["name"], "type": a["type"], "value": str(a["value"])}
                 for a in entry.get("final") or []]
         slots = [str(x) for x in entry.get("slots") or []]
@@ -903,8 +907,16 @@ def build() -> dict:
     # against the frozen crafting-slot registry that `assert_crafting_vocab` above
     # checked the native markers against, so the overlay cannot admit a label it
     # would have rejected.
+    armor_path = os.path.join(os.path.dirname(CANNITH_TIERS_PATH), "cannith_armor_tiers.json")
+    with open(armor_path, encoding="utf-8") as fh:
+        armor_tiers = json.load(fh)["items"]
+    # The Tunics print a replacement for the existing armor-type AC value.
+    # An additive overlay would skip that key and leave the base tier equipped.
+    value_corrections_mod.apply(planner_records, {
+        name: [entry["tier_ac"]] for name, entry in armor_tiers.items() if "tier_ac" in entry
+    })
     _cannith_coverage = apply_cannith_tiers(
-        planner_records, load_cannith_tiers(),
+        planner_records, {**load_cannith_tiers(), **_cannith_overlay(armor_tiers)},
         known_slots=set(vocabulary_mod._registry_list(
             vocabulary_mod._load(vocabulary_mod.CRAFTING_SLOT_REGISTRY_PATH), "crafting_slots")))
     # #207 — wiki-sourced VALUE corrections. Separate from the additive overlay

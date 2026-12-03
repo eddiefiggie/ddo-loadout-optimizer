@@ -1,0 +1,1152 @@
+{
+  "items": {
+    "Mournlode Breastplate (Level 4)": {
+      "wiki_url": "https://ddowiki.com/page/Item:Mournlode_Breastplate_(Level_4)",
+      "revision": 708279,
+      "ml": 4,
+      "final": [
+        {
+          "name": "Enhancement Bonus (Armor)",
+          "type": "Enhancement",
+          "value": 1
+        },
+        {
+          "name": "Armor Class",
+          "type": "Deflection",
+          "value": 3
+        },
+        {
+          "name": "Fortitude Save",
+          "type": "Resistance",
+          "value": 3
+        },
+        {
+          "name": "Reflex Save",
+          "type": "Resistance",
+          "value": 3
+        },
+        {
+          "name": "Will Save",
+          "type": "Resistance",
+          "value": 3
+        },
+        {
+          "name": "Undead Guard",
+          "type": "Bool",
+          "value": 1
+        }
+      ],
+      "slots": [],
+      "held": [],
+      "progression": {
+        "Enhancement Bonus": [
+          1
+        ],
+        "Protection": [
+          3
+        ],
+        "Resistance": [
+          3
+        ],
+        "Undead Guard": [
+          2
+        ]
+      }
+    },
+    "Mournlode Breastplate (level 8)": {
+      "wiki_url": "https://ddowiki.com/page/Item:Mournlode_Breastplate_(level_8)",
+      "revision": 708275,
+      "ml": 8,
+      "final": [
+        {
+          "name": "Enhancement Bonus (Armor)",
+          "type": "Enhancement",
+          "value": 3
+        },
+        {
+          "name": "Armor Class",
+          "type": "Deflection",
+          "value": 5
+        },
+        {
+          "name": "Fortitude Save",
+          "type": "Resistance",
+          "value": 5
+        },
+        {
+          "name": "Reflex Save",
+          "type": "Resistance",
+          "value": 5
+        },
+        {
+          "name": "Will Save",
+          "type": "Resistance",
+          "value": 5
+        },
+        {
+          "name": "Undead Guard",
+          "type": "Bool",
+          "value": 1
+        }
+      ],
+      "slots": [
+        "Green Augment Slot"
+      ],
+      "held": [],
+      "progression": {
+        "Enhancement Bonus": [
+          2,
+          3
+        ],
+        "Protection": [
+          4,
+          5
+        ],
+        "Resistance": [
+          4,
+          5
+        ],
+        "Undead Guard": [
+          2,
+          3
+        ]
+      }
+    },
+    "Mournlode Breastplate (level 12)": {
+      "wiki_url": "https://ddowiki.com/page/Item:Mournlode_Breastplate_(level_12)",
+      "revision": 708266,
+      "ml": 12,
+      "final": [
+        {
+          "name": "Enhancement Bonus (Armor)",
+          "type": "Enhancement",
+          "value": 4
+        },
+        {
+          "name": "Armor Class",
+          "type": "Deflection",
+          "value": 6
+        },
+        {
+          "name": "Fortitude Save",
+          "type": "Resistance",
+          "value": 6
+        },
+        {
+          "name": "Reflex Save",
+          "type": "Resistance",
+          "value": 6
+        },
+        {
+          "name": "Will Save",
+          "type": "Resistance",
+          "value": 6
+        },
+        {
+          "name": "Undead Guard",
+          "type": "Bool",
+          "value": 1
+        },
+        {
+          "name": "Protection from Evil",
+          "type": "Bool",
+          "value": 1
+        }
+      ],
+      "slots": [
+        "Green Augment Slot"
+      ],
+      "held": [],
+      "progression": {
+        "Enhancement Bonus": [
+          3,
+          4
+        ],
+        "Protection": [
+          5,
+          6
+        ],
+        "Resistance": [
+          5,
+          6
+        ],
+        "Undead Guard": [
+          3,
+          4
+        ]
+      }
+    },
+    "Mournlode Breastplate (level 16)": {
+      "wiki_url": "https://ddowiki.com/page/Item:Mournlode_Breastplate_(level_16)",
+      "revision": 708261,
+      "ml": 16,
+      "final": [
+        {
+          "name": "Enhancement Bonus (Armor)",
+          "type": "Enhancement",
+          "value": 5
+        },
+        {
+          "name": "Armor Class",
+          "type": "Deflection",
+          "value": 7
+        },
+        {
+          "name": "Fortitude Save",
+          "type": "Resistance",
+          "value": 7
+        },
+        {
+          "name": "Reflex Save",
+          "type": "Resistance",
+          "value": 7
+        },
+        {
+          "name": "Will Save",
+          "type": "Resistance",
+          "value": 7
+        },
+        {
+          "name": "Undead Guard",
+          "type": "Bool",
+          "value": 1
+        },
+        {
+          "name": "Protection from Evil",
+          "type": "Bool",
+          "value": 1
+        }
+      ],
+      "slots": [
+        "Green Augment Slot"
+      ],
+      "held": [
+        "10 daily negative energy/energy drain absorption charges"
+      ],
+      "progression": {
+        "Enhancement Bonus": [
+          4,
+          5
+        ],
+        "Protection": [
+          6,
+          7
+        ],
+        "Resistance": [
+          6,
+          7
+        ],
+        "Undead Guard": [
+          4
+        ]
+      }
+    },
+    "Epic Mournlode Breastplate": {
+      "wiki_url": "https://ddowiki.com/page/Item:Epic_Mournlode_Breastplate",
+      "revision": 708476,
+      "ml": 20,
+      "final": [
+        {
+          "name": "Enhancement Bonus (Armor)",
+          "type": "Enhancement",
+          "value": 6
+        },
+        {
+          "name": "Armor Class",
+          "type": "Deflection",
+          "value": 9
+        },
+        {
+          "name": "Fortitude Save",
+          "type": "Resistance",
+          "value": 9
+        },
+        {
+          "name": "Reflex Save",
+          "type": "Resistance",
+          "value": 9
+        },
+        {
+          "name": "Will Save",
+          "type": "Resistance",
+          "value": 9
+        },
+        {
+          "name": "Undead Guard",
+          "type": "Bool",
+          "value": 1
+        },
+        {
+          "name": "Protection from Evil",
+          "type": "Bool",
+          "value": 1
+        }
+      ],
+      "slots": [
+        "Colorless Augment Slot",
+        "Green Augment Slot"
+      ],
+      "held": [
+        "10 daily negative energy/energy drain absorption charges",
+        "30% passive Negative Energy Absorption: stacking type unstated"
+      ],
+      "progression": {
+        "Enhancement Bonus": [
+          5,
+          6
+        ],
+        "Protection": [
+          8,
+          9
+        ],
+        "Resistance": [
+          8,
+          9
+        ],
+        "Undead Guard": [
+          4,
+          5
+        ]
+      }
+    },
+    "Mournlode Chain (level 4)": {
+      "wiki_url": "https://ddowiki.com/page/Item:Mournlode_Chain_(level_4)",
+      "revision": 708326,
+      "ml": 4,
+      "final": [
+        {
+          "name": "Enhancement Bonus (Armor)",
+          "type": "Enhancement",
+          "value": 1
+        },
+        {
+          "name": "Armor Class",
+          "type": "Deflection",
+          "value": 3
+        },
+        {
+          "name": "Fortitude Save",
+          "type": "Resistance",
+          "value": 3
+        },
+        {
+          "name": "Reflex Save",
+          "type": "Resistance",
+          "value": 3
+        },
+        {
+          "name": "Will Save",
+          "type": "Resistance",
+          "value": 3
+        },
+        {
+          "name": "Undead Guard",
+          "type": "Bool",
+          "value": 1
+        }
+      ],
+      "slots": [],
+      "held": [],
+      "progression": {
+        "Enhancement Bonus": [
+          1
+        ],
+        "Protection": [
+          3
+        ],
+        "Resistance": [
+          3
+        ],
+        "Undead Guard": [
+          2
+        ]
+      }
+    },
+    "Mournlode Chain (level 8)": {
+      "wiki_url": "https://ddowiki.com/page/Item:Mournlode_Chain_(level_8)",
+      "revision": 708320,
+      "ml": 8,
+      "final": [
+        {
+          "name": "Enhancement Bonus (Armor)",
+          "type": "Enhancement",
+          "value": 3
+        },
+        {
+          "name": "Armor Class",
+          "type": "Deflection",
+          "value": 5
+        },
+        {
+          "name": "Fortitude Save",
+          "type": "Resistance",
+          "value": 5
+        },
+        {
+          "name": "Reflex Save",
+          "type": "Resistance",
+          "value": 5
+        },
+        {
+          "name": "Will Save",
+          "type": "Resistance",
+          "value": 5
+        },
+        {
+          "name": "Undead Guard",
+          "type": "Bool",
+          "value": 1
+        }
+      ],
+      "slots": [
+        "Green Augment Slot"
+      ],
+      "held": [],
+      "progression": {
+        "Enhancement Bonus": [
+          2,
+          3
+        ],
+        "Protection": [
+          4,
+          5
+        ],
+        "Resistance": [
+          4,
+          5
+        ],
+        "Undead Guard": [
+          2,
+          3
+        ]
+      }
+    },
+    "Mournlode Chain (level 12)": {
+      "wiki_url": "https://ddowiki.com/page/Item:Mournlode_Chain_(level_12)",
+      "revision": 708316,
+      "ml": 12,
+      "final": [
+        {
+          "name": "Enhancement Bonus (Armor)",
+          "type": "Enhancement",
+          "value": 4
+        },
+        {
+          "name": "Armor Class",
+          "type": "Deflection",
+          "value": 6
+        },
+        {
+          "name": "Fortitude Save",
+          "type": "Resistance",
+          "value": 6
+        },
+        {
+          "name": "Reflex Save",
+          "type": "Resistance",
+          "value": 6
+        },
+        {
+          "name": "Will Save",
+          "type": "Resistance",
+          "value": 6
+        },
+        {
+          "name": "Undead Guard",
+          "type": "Bool",
+          "value": 1
+        },
+        {
+          "name": "Protection from Evil",
+          "type": "Bool",
+          "value": 1
+        }
+      ],
+      "slots": [
+        "Green Augment Slot"
+      ],
+      "held": [],
+      "progression": {
+        "Enhancement Bonus": [
+          3,
+          4
+        ],
+        "Protection": [
+          5,
+          6
+        ],
+        "Resistance": [
+          5,
+          6
+        ],
+        "Undead Guard": [
+          3,
+          4
+        ]
+      }
+    },
+    "Mournlode Chain (level 16)": {
+      "wiki_url": "https://ddowiki.com/page/Item:Mournlode_Chain_(level_16)",
+      "revision": 708312,
+      "ml": 16,
+      "final": [
+        {
+          "name": "Enhancement Bonus (Armor)",
+          "type": "Enhancement",
+          "value": 5
+        },
+        {
+          "name": "Armor Class",
+          "type": "Deflection",
+          "value": 7
+        },
+        {
+          "name": "Fortitude Save",
+          "type": "Resistance",
+          "value": 7
+        },
+        {
+          "name": "Reflex Save",
+          "type": "Resistance",
+          "value": 7
+        },
+        {
+          "name": "Will Save",
+          "type": "Resistance",
+          "value": 7
+        },
+        {
+          "name": "Undead Guard",
+          "type": "Bool",
+          "value": 1
+        },
+        {
+          "name": "Protection from Evil",
+          "type": "Bool",
+          "value": 1
+        },
+        {
+          "name": "Weaken Undead",
+          "type": "Bool",
+          "value": 1
+        }
+      ],
+      "slots": [
+        "Green Augment Slot"
+      ],
+      "held": [],
+      "progression": {
+        "Enhancement Bonus": [
+          4,
+          5
+        ],
+        "Protection": [
+          6,
+          7
+        ],
+        "Resistance": [
+          6,
+          7
+        ],
+        "Undead Guard": [
+          4
+        ]
+      }
+    },
+    "Epic Mournlode Chain": {
+      "wiki_url": "https://ddowiki.com/page/Item:Epic_Mournlode_Chain",
+      "revision": 708475,
+      "ml": 20,
+      "final": [
+        {
+          "name": "Enhancement Bonus (Armor)",
+          "type": "Enhancement",
+          "value": 6
+        },
+        {
+          "name": "Armor Class",
+          "type": "Deflection",
+          "value": 9
+        },
+        {
+          "name": "Fortitude Save",
+          "type": "Resistance",
+          "value": 9
+        },
+        {
+          "name": "Reflex Save",
+          "type": "Resistance",
+          "value": 9
+        },
+        {
+          "name": "Will Save",
+          "type": "Resistance",
+          "value": 9
+        },
+        {
+          "name": "Undead Guard",
+          "type": "Bool",
+          "value": 1
+        },
+        {
+          "name": "Protection from Evil",
+          "type": "Bool",
+          "value": 1
+        },
+        {
+          "name": "Weaken Undead",
+          "type": "Bool",
+          "value": 1
+        }
+      ],
+      "slots": [
+        "Colorless Augment Slot",
+        "Green Augment Slot"
+      ],
+      "held": [
+        "30% passive Negative Energy Absorption: stacking type unstated"
+      ],
+      "progression": {
+        "Enhancement Bonus": [
+          5,
+          6
+        ],
+        "Protection": [
+          8,
+          9
+        ],
+        "Resistance": [
+          8,
+          9
+        ],
+        "Undead Guard": [
+          4,
+          5
+        ]
+      }
+    },
+    "Frozen Tunic (level 8)": {
+      "wiki_url": "https://ddowiki.com/page/Item:Frozen_Tunic_(level_8)",
+      "revision": 708511,
+      "ml": 8,
+      "final": [
+        {
+          "name": "Cold Spell Power",
+          "type": "Equipment",
+          "value": 79
+        },
+        {
+          "name": "Cold Lore",
+          "type": "Equipment",
+          "value": 12
+        },
+        {
+          "name": "Minor Freezing Ice",
+          "type": "Bool",
+          "value": 1
+        }
+      ],
+      "slots": [
+        "Green Augment Slot"
+      ],
+      "held": [],
+      "progression": {
+        "Glaciation": [
+          69,
+          74,
+          79
+        ],
+        "Ice Lore": [
+          10,
+          11,
+          12
+        ],
+        "Armor Bonus": [
+          4,
+          5
+        ]
+      },
+      "tier_ac": {
+        "name": "Armor Class",
+        "type": "Armor",
+        "from": 4,
+        "to": 5
+      }
+    },
+    "Frozen Tunic (level 12)": {
+      "wiki_url": "https://ddowiki.com/page/Item:Frozen_Tunic_(level_12)",
+      "revision": 708515,
+      "ml": 12,
+      "final": [
+        {
+          "name": "Cold Spell Power",
+          "type": "Equipment",
+          "value": 94
+        },
+        {
+          "name": "Cold Lore",
+          "type": "Equipment",
+          "value": 14
+        }
+      ],
+      "slots": [
+        "Green Augment Slot"
+      ],
+      "held": [
+        "Lesser Freezing Ice: no exact registered presence label"
+      ],
+      "progression": {
+        "Glaciation": [
+          82,
+          88,
+          94
+        ],
+        "Ice Lore": [
+          12,
+          13,
+          14
+        ],
+        "Armor Bonus": [
+          5,
+          6
+        ]
+      },
+      "tier_ac": {
+        "name": "Armor Class",
+        "type": "Armor",
+        "from": 5,
+        "to": 6
+      }
+    },
+    "Frozen Tunic (level 16)": {
+      "wiki_url": "https://ddowiki.com/page/Item:Frozen_Tunic_(level_16)",
+      "revision": 708526,
+      "ml": 16,
+      "final": [
+        {
+          "name": "Cold Spell Power",
+          "type": "Equipment",
+          "value": 108
+        },
+        {
+          "name": "Cold Lore",
+          "type": "Equipment",
+          "value": 16
+        },
+        {
+          "name": "Fire Shield (Cold)",
+          "type": "Bool",
+          "value": 1
+        },
+        {
+          "name": "Ki",
+          "type": "Untyped",
+          "value": 1
+        }
+      ],
+      "slots": [
+        "Green Augment Slot"
+      ],
+      "held": [
+        "Lesser Freezing Ice: no exact registered presence label"
+      ],
+      "progression": {
+        "Glaciation": [
+          96,
+          102,
+          108
+        ],
+        "Ice Lore": [
+          14,
+          15,
+          16
+        ],
+        "Armor Bonus": [
+          6,
+          7
+        ]
+      },
+      "tier_ac": {
+        "name": "Armor Class",
+        "type": "Armor",
+        "from": 6,
+        "to": 7
+      }
+    },
+    "Epic Frozen Tunic": {
+      "wiki_url": "https://ddowiki.com/page/Item:Epic_Frozen_Tunic",
+      "revision": 708530,
+      "ml": 20,
+      "final": [
+        {
+          "name": "Cold Spell Power",
+          "type": "Equipment",
+          "value": 122
+        },
+        {
+          "name": "Cold Lore",
+          "type": "Equipment",
+          "value": 18
+        },
+        {
+          "name": "Freezing Ice",
+          "type": "Bool",
+          "value": 1
+        },
+        {
+          "name": "Fire Shield (Cold)",
+          "type": "Bool",
+          "value": 1
+        },
+        {
+          "name": "Ki",
+          "type": "Untyped",
+          "value": 1
+        }
+      ],
+      "slots": [
+        "Colorless Augment Slot",
+        "Green Augment Slot"
+      ],
+      "held": [],
+      "progression": {
+        "Glaciation": [
+          110,
+          116,
+          122
+        ],
+        "Ice Lore": [
+          16,
+          17,
+          18
+        ],
+        "Armor Bonus": [
+          7,
+          8
+        ]
+      },
+      "tier_ac": {
+        "name": "Armor Class",
+        "type": "Armor",
+        "from": 7,
+        "to": 8
+      }
+    },
+    "Mournlode Fullplate (level 4)": {
+      "wiki_url": "https://ddowiki.com/page/Item:Mournlode_Fullplate_(level_4)",
+      "revision": 708377,
+      "ml": 4,
+      "final": [
+        {
+          "name": "Enhancement Bonus (Armor)",
+          "type": "Enhancement",
+          "value": 1
+        },
+        {
+          "name": "Armor Class",
+          "type": "Deflection",
+          "value": 3
+        },
+        {
+          "name": "Fortitude Save",
+          "type": "Resistance",
+          "value": 3
+        },
+        {
+          "name": "Reflex Save",
+          "type": "Resistance",
+          "value": 3
+        },
+        {
+          "name": "Will Save",
+          "type": "Resistance",
+          "value": 3
+        },
+        {
+          "name": "Undead Guard",
+          "type": "Bool",
+          "value": 1
+        }
+      ],
+      "slots": [],
+      "held": [],
+      "progression": {
+        "Enhancement Bonus": [
+          1
+        ],
+        "Protection": [
+          3
+        ],
+        "Resistance": [
+          3
+        ],
+        "Undead Guard": [
+          2
+        ]
+      }
+    },
+    "Mournlode Fullplate (level 8)": {
+      "wiki_url": "https://ddowiki.com/page/Item:Mournlode_Fullplate_(level_8)",
+      "revision": 708376,
+      "ml": 8,
+      "final": [
+        {
+          "name": "Enhancement Bonus (Armor)",
+          "type": "Enhancement",
+          "value": 3
+        },
+        {
+          "name": "Armor Class",
+          "type": "Deflection",
+          "value": 5
+        },
+        {
+          "name": "Fortitude Save",
+          "type": "Resistance",
+          "value": 5
+        },
+        {
+          "name": "Reflex Save",
+          "type": "Resistance",
+          "value": 5
+        },
+        {
+          "name": "Will Save",
+          "type": "Resistance",
+          "value": 5
+        },
+        {
+          "name": "Undead Guard",
+          "type": "Bool",
+          "value": 1
+        }
+      ],
+      "slots": [
+        "Green Augment Slot"
+      ],
+      "held": [],
+      "progression": {
+        "Enhancement Bonus": [
+          2,
+          3
+        ],
+        "Protection": [
+          4,
+          5
+        ],
+        "Resistance": [
+          4,
+          5
+        ],
+        "Undead Guard": [
+          2,
+          3
+        ]
+      }
+    },
+    "Mournlode Fullplate (level 12)": {
+      "wiki_url": "https://ddowiki.com/page/Item:Mournlode_Fullplate_(level_12)",
+      "revision": 708399,
+      "ml": 12,
+      "final": [
+        {
+          "name": "Enhancement Bonus (Armor)",
+          "type": "Enhancement",
+          "value": 4
+        },
+        {
+          "name": "Armor Class",
+          "type": "Deflection",
+          "value": 6
+        },
+        {
+          "name": "Fortitude Save",
+          "type": "Resistance",
+          "value": 6
+        },
+        {
+          "name": "Reflex Save",
+          "type": "Resistance",
+          "value": 6
+        },
+        {
+          "name": "Will Save",
+          "type": "Resistance",
+          "value": 6
+        },
+        {
+          "name": "Undead Guard",
+          "type": "Bool",
+          "value": 1
+        },
+        {
+          "name": "Protection from Evil",
+          "type": "Bool",
+          "value": 1
+        }
+      ],
+      "slots": [
+        "Green Augment Slot"
+      ],
+      "held": [],
+      "progression": {
+        "Enhancement Bonus": [
+          3,
+          4
+        ],
+        "Protection": [
+          5,
+          6
+        ],
+        "Resistance": [
+          5,
+          6
+        ],
+        "Undead Guard": [
+          3,
+          4
+        ]
+      }
+    },
+    "Mournlode Fullplate (level 16)": {
+      "wiki_url": "https://ddowiki.com/page/Item:Mournlode_Fullplate_(level_16)",
+      "revision": 708412,
+      "ml": 16,
+      "final": [
+        {
+          "name": "Enhancement Bonus (Armor)",
+          "type": "Enhancement",
+          "value": 5
+        },
+        {
+          "name": "Armor Class",
+          "type": "Deflection",
+          "value": 7
+        },
+        {
+          "name": "Fortitude Save",
+          "type": "Resistance",
+          "value": 7
+        },
+        {
+          "name": "Reflex Save",
+          "type": "Resistance",
+          "value": 7
+        },
+        {
+          "name": "Will Save",
+          "type": "Resistance",
+          "value": 7
+        },
+        {
+          "name": "Undead Guard",
+          "type": "Bool",
+          "value": 1
+        },
+        {
+          "name": "Protection from Evil",
+          "type": "Bool",
+          "value": 1
+        },
+        {
+          "name": "Healers Bounty",
+          "type": "Bool",
+          "value": 1
+        }
+      ],
+      "slots": [
+        "Green Augment Slot"
+      ],
+      "held": [],
+      "progression": {
+        "Enhancement Bonus": [
+          4,
+          5
+        ],
+        "Protection": [
+          6,
+          7
+        ],
+        "Resistance": [
+          6,
+          7
+        ],
+        "Undead Guard": [
+          4
+        ]
+      }
+    },
+    "Epic Mournlode Fullplate": {
+      "wiki_url": "https://ddowiki.com/page/Item:Epic_Mournlode_Fullplate",
+      "revision": 708462,
+      "ml": 20,
+      "final": [
+        {
+          "name": "Enhancement Bonus (Armor)",
+          "type": "Enhancement",
+          "value": 6
+        },
+        {
+          "name": "Armor Class",
+          "type": "Deflection",
+          "value": 9
+        },
+        {
+          "name": "Fortitude Save",
+          "type": "Resistance",
+          "value": 9
+        },
+        {
+          "name": "Reflex Save",
+          "type": "Resistance",
+          "value": 9
+        },
+        {
+          "name": "Will Save",
+          "type": "Resistance",
+          "value": 9
+        },
+        {
+          "name": "Undead Guard",
+          "type": "Bool",
+          "value": 1
+        },
+        {
+          "name": "Protection from Evil",
+          "type": "Bool",
+          "value": 1
+        },
+        {
+          "name": "Healers Bounty",
+          "type": "Bool",
+          "value": 1
+        }
+      ],
+      "slots": [
+        "Colorless Augment Slot",
+        "Green Augment Slot"
+      ],
+      "held": [
+        "30% passive Negative Energy Absorption: stacking type unstated"
+      ],
+      "progression": {
+        "Enhancement Bonus": [
+          5,
+          6
+        ],
+        "Protection": [
+          8,
+          9
+        ],
+        "Resistance": [
+          8,
+          9
+        ],
+        "Undead Guard": [
+          4,
+          4
+        ]
+      }
+    }
+  }
+}
