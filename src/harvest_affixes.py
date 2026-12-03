@@ -234,6 +234,8 @@ def _fixed_item_effects(filename):
                   and row["bonus_type"] == "Bool" and (
                       row["printed"] == row["effect"] or
                       (row["effect"], row["printed"]) in {
+                          ("Maiming", "Maiming 2"), ("Maiming", "Maiming 6"), ("Vampirism", "Vampirism 1"),
+                          ("Antimagic Spike", "Antimagic Spike 45"), ("Antimagic Spike", "Antimagic Spike 117"),
                           ("Critical Weakening", "Critical Weakening 1"), ("Critical Weakening", "Critical Weakening 2"),
                           ("Critical Weakening", "Critical Weakening 3"), ("Critical Wounding", "Critical Wounding 2"),
                           ("Critical Wounding", "Critical Wounding 3"), ("Telekinetic", "Telekinetic 45"),
@@ -395,7 +397,7 @@ def apply(raw_items, shard: dict, switched=SWITCHED):
             for pos, grant in sorted(placements, key=lambda pair: pair[0]):
                 if not 0 <= pos <= len(affixes) or any(
                         a["name"] == grant["name"] and (layer is not recipe_headings or a["value"] == grant["value"])
-                        and (grant["name"] not in {"Armor Class", "Doubleshot", "Armor-Piercing", "Assassinate", "Stunning", "Vertigo"} or a["type"] == grant["type"])
+                        and (grant["name"] not in {"Armor Class", "Doubleshot", "Armor-Piercing", "Assassinate", "Stunning", "Vertigo", "Deception"} or a["type"] == grant["type"])
                         for a in affixes):
                     raise ValueError(f"Recheck {grant['name']} placement on {it['name']}")
                 affixes.insert(pos, grant.copy())
