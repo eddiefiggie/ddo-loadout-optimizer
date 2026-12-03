@@ -14,19 +14,32 @@ test("fully upgraded Cannith armor grants only its verified passive values and c
     assert.strictEqual(host.ml, receipt.ml);
     assert.deepStrictEqual(host.augment_slots_norm.colors, receipt.slots.map(s => s.split(" ")[0]));
     const targets = ["Armor Class", "Glaciation", "Ice Lore", "Fortitude Save", "Reflex Save",
-      "Will Save", "Undead Guard", "Negative Energy Absorption"];
+      "Will Save", "Enhancement Bonus (Armor)", "Undead Guard", "Negative Energy Absorption"];
     const r = await solveLexicographic({targets, mlCap: 36,
       worn: [{slot: "Armor", cardinality: 1, variants: [host]}]}, highs);
     assert.strictEqual(r.status, "optimal", id);
     const final = key => receipt.progression[key].at(-1);
     if (receipt.tier_ac) {
-      assert.strictEqual(r.effective["Armor Class"], final("Armor Bonus"));
+      const expected = {8: [4, 5], 12: [5, 6], 16: [6, 7], 20: [7, 8]}[host.ml];
+      assert.deepStrictEqual([receipt.tier_ac.from, receipt.tier_ac.to], expected);
+      assert.deepStrictEqual(host.affixes.filter(a => a.name === "Armor Class" && a.type === "Armor")
+        .map(a => a.value), [expected[1]]);
+      assert.deepStrictEqual(host.augment_slots_norm.colors, host.ml === 20 ? ["Colorless", "Green"] : ["Green"]);
+      assert.strictEqual(r.effective["Armor Class"], expected[1]);
       assert.strictEqual(r.effective.Glaciation, final("Glaciation"));
       assert.strictEqual(r.effective["Ice Lore"], final("Ice Lore"));
     } else {
       const armor = host.affixes.filter(a => a.name === "Armor Class" && a.type === "Armor");
       assert.strictEqual(armor.length, 1);
       assert.strictEqual(r.effective["Armor Class"], Number(armor[0].value) + final("Protection"));
+      const enhancement = "Enhancement Bonus (Armor)";
+      assert.strictEqual(r.effective[enhancement], final("Enhancement Bonus"));
+      const withoutEnhancement = {...host, affixes: host.affixes.filter(a => a.name !== enhancement)};
+      const control = await solveLexicographic({targets, mlCap: 36,
+        worn: [{slot: "Armor", cardinality: 1, variants: [withoutEnhancement]}]}, highs);
+      assert.strictEqual(control.status, "optimal");
+      assert.strictEqual(control.effective[enhancement] || 0, 0);
+      assert.strictEqual(control.effective["Armor Class"], r.effective["Armor Class"], id);
       for (const save of ["Fortitude Save", "Reflex Save", "Will Save"]) {
         assert.strictEqual(r.effective[save], final("Resistance"));
       }
