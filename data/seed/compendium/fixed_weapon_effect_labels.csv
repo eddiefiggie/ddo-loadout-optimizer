@@ -1,0 +1,97 @@
+effect,revision,item_path,printed,bonus_type,ml,slot,category,catalog_name,item_revision,position,copies
+Lightning Lash,671052,"/page/Item:Amplin,_the_Channeling_Bolt",Lightning Lash,Bool,33,Weapon,Quarterstaffs,"Amplin, the Channeling Bolt",691394,2,1
+Slay Living,671053,/page/Item:Blade_of_the_High_Priestess,Slay Living,Bool,21,Weapon,Daggers,Blade of the High Priestess,671190,4,1
+Improved Cursespewing,671052,/page/Item:Branch_of_Vile_Curses_(level_13),Improved Cursespewing,Bool,13,Weapon,Quarterstaffs,Branch of Vile Curses (level 13),690623,2,1
+Improved Cursespewing,671052,/page/Item:Branch_of_Vile_Curses_(level_14),Improved Cursespewing,Bool,14,Weapon,Quarterstaffs,Branch of Vile Curses (level 14),690621,2,1
+Improved Cursespewing,671052,/page/Item:Branch_of_Vile_Curses_(level_15),Improved Cursespewing,Bool,15,Weapon,Quarterstaffs,Branch of Vile Curses (level 15),690622,2,1
+Telekinetic,671052,/page/Item:Breeze,Telekinetic,Bool,14,Weapon,Quarterstaffs,Breeze,691302,3,1
+Greater Sunburst,706056,"/page/Item:Celestia,_Brightest_Star_of_Day",Greater Sunburst,Bool,23,Weapon,Short Swords,"Celestia, Brightest Star of Day",695375,3,1
+Lightning Lash,671052,"/page/Item:Conduct,_the_Bolt_of_Rage",Lightning Lash,Bool,33,Weapon,Quarterstaffs,"Conduct, the Bolt of Rage",629108,1,1
+Legendary Electric Storm,671052,"/page/Item:Conduct,_the_Bolt_of_Rage",Legendary Electric Storm,Bool,33,Weapon,Quarterstaffs,"Conduct, the Bolt of Rage",629108,2,1
+Improved Destruction,671052,/page/Item:Defiled_Reliquary_Quarterstaff,Improved Destruction,Bool,18,Weapon,Quarterstaffs,Defiled Reliquary Quarterstaff,629422,1,1
+Improved Destruction,671068,/page/Item:Defiled_Reliquary_Throwing_Hammer,Improved Destruction,Bool,18,Weapon,Throwing Hammers,Defiled Reliquary Throwing Hammer,667622,1,1
+Improved Destruction,671068,/page/Item:Duergarcraft_Throwing_Hammer,Improved Destruction,Bool,11,Weapon,Throwing Hammers,Duergarcraft Throwing Hammer,702493,3,1
+Sovereign Nightmares,671062,/page/Item:Eidolon_of_the_Shadow,Sovereign Nightmares,Bool,29,Weapon,Great Swords,Eidolon of the Shadow,629712,5,1
+Greater Maiming,671053,/page/Item:Epic_Dice,Greater Maiming,Bool,28,Weapon,Daggers,Epic Dice,677116,1,1
+Superior Disruption,671053,/page/Item:Epic_Flotsam_(level_28),Superior Disruption,Bool,28,Weapon,Daggers,Epic Flotsam (level 28),717007,1,1
+Blinding Embers,706056,/page/Item:Epic_Garos%27_Malice,Blinding Embers,Bool,20,Weapon,Short Swords,Epic Garos' Malice,672845,2,1
+Improved Banishing,671052,/page/Item:Epic_Light_Unending,Improved Banishing,Bool,28,Weapon,Quarterstaffs,Epic Light Unending,630206,2,1
+Improved Cursespewing,671063,/page/Item:Epic_Mirage,Improved Cursespewing,Bool,20,Weapon,Scimitars,Epic Mirage,672745,5,1
+Critical Weakening,671053,/page/Item:Epic_Phiarlan_Spy_Dagger,Critical Weakening 2,Bool,20,Weapon,Daggers,Epic Phiarlan Spy Dagger,671175,4,1
+Epic Telekinetic,671061,/page/Item:Epic_Sirocco,Epic Telekinetic,Bool,20,Weapon,Long Swords,Epic Sirocco,645297,1,1
+Greater Bleeding,671053,/page/Item:Epic_Slice,Greater Bleeding,Bool,28,Weapon,Daggers,Epic Slice,671208,0,1
+Critical Wounding,706056,/page/Item:Epic_Sting,Critical Wounding 2,Bool,20,Weapon,Short Swords,Epic Sting,672847,2,1
+Destruction,671052,/page/Item:Epic_Sworn_Silver_Quarterstaff,Destruction,Bool,20,Weapon,Quarterstaffs,Epic Sworn Silver Quarterstaff,679754,2,1
+Destruction,671068,/page/Item:Epic_Sworn_Silver_Throwing_Hammer,Destruction,Bool,20,Weapon,Throwing Hammers,Epic Sworn Silver Throwing Hammer,687503,2,1
+Epic Telekinetic,671062,/page/Item:Epic_Whirlwind,Epic Telekinetic,Bool,20,Weapon,Great Swords,Epic Whirlwind,640364,1,1
+Sovereign Nightmares,706056,"/page/Item:Esper,_the_Shadowblade",Sovereign Nightmares,Bool,29,Weapon,Short Swords,"Esper, the Shadowblade",686434,5,1
+Improved Banishing,671061,/page/Item:Fellblade_(longsword),Improved Banishing,Bool,26,Weapon,Long Swords,Fellblade (longsword),630755,1,1
+Destruction,671068,/page/Item:Ferrocrystal_Throwing_Hammer,Destruction,Bool,5,Weapon,Throwing Hammers,Ferrocrystal Throwing Hammer,667611,2,1
+Legendary Slay Living,706056,"/page/Item:Finality,_the_Fall_of_the_Sun",Legendary Slay Living,Bool,33,Weapon,Short Swords,"Finality, the Fall of the Sun",672851,2,1
+Improved Disruption,671053,/page/Item:Flotsam_(level_12),Improved Disruption,Bool,12,Weapon,Daggers,Flotsam (level 12),717003,1,1
+Improved Disruption,671053,/page/Item:Flotsam_(level_16),Improved Disruption,Bool,16,Weapon,Daggers,Flotsam (level 16),717004,1,1
+Utter Disintegration,671063,/page/Item:Legendary_Cruel_Nobility,Utter Disintegration,Bool,30,Weapon,Scimitars,Legendary Cruel Nobility,672767,2,1
+Improved Destruction,671052,/page/Item:Legendary_Defiled_Reliquary_Quarterstaff,Improved Destruction,Bool,32,Weapon,Quarterstaffs,Legendary Defiled Reliquary Quarterstaff,632089,1,1
+Improved Destruction,671068,/page/Item:Legendary_Defiled_Reliquary_Throwing_Hammer,Improved Destruction,Bool,32,Weapon,Throwing Hammers,Legendary Defiled Reliquary Throwing Hammer,667637,1,1
+Improved Destruction,671052,/page/Item:Legendary_Destructive_Shadow_Staff,Improved Destruction,Bool,31,Weapon,Quarterstaffs,Legendary Destructive Shadow Staff,632108,3,1
+Improved Destruction,671062,/page/Item:Legendary_Duergarcraft_Greatsword,Improved Destruction,Bool,35,Weapon,Great Swords,Legendary Duergarcraft Greatsword,701544,3,1
+Improved Destruction,671052,/page/Item:Legendary_Duergarcraft_Quarterstaff,Improved Destruction,Bool,35,Weapon,Quarterstaffs,Legendary Duergarcraft Quarterstaff,702033,3,1
+Improved Destruction,706056,/page/Item:Legendary_Duergarcraft_Shortsword,Improved Destruction,Bool,35,Weapon,Short Swords,Legendary Duergarcraft Shortsword,710073,3,1
+Improved Destruction,671068,/page/Item:Legendary_Duergarcraft_Throwing_Hammer,Improved Destruction,Bool,35,Weapon,Throwing Hammers,Legendary Duergarcraft Throwing Hammer,701573,3,1
+Legendary Virulent Poison,706056,/page/Item:Legendary_Envenomed_Blade,Legendary Virulent Poison,Bool,30,Weapon,Short Swords,Legendary Envenomed Blade,632168,4,1
+Improved Destruction,671052,/page/Item:Legendary_Ferrocrystal_Quarterstaff,Improved Destruction,Bool,29,Weapon,Quarterstaffs,Legendary Ferrocrystal Quarterstaff,632223,2,1
+Improved Destruction,671068,/page/Item:Legendary_Ferrocrystal_Throwing_Hammer,Improved Destruction,Bool,29,Weapon,Throwing Hammers,Legendary Ferrocrystal Throwing Hammer,667632,2,1
+Sovereign Lightning Strike,671053,/page/Item:Legendary_Flint,Sovereign Lightning Strike,Bool,30,Weapon,Daggers,Legendary Flint,671231,2,1
+Superior Disruption,671053,/page/Item:Legendary_Flotsam_(level_32),Superior Disruption,Bool,32,Weapon,Daggers,Legendary Flotsam (level 32),718276,1,1
+Superior Disruption,671053,/page/Item:Legendary_Flotsam_(level_36),Superior Disruption,Bool,36,Weapon,Daggers,Legendary Flotsam (level 36),717009,1,1
+Legendary Blinding Embers,706056,/page/Item:Legendary_Garos%27_Malice,Legendary Blinding Embers,Bool,30,Weapon,Short Swords,Legendary Garos' Malice,672864,2,1
+Legendary Slay Living,671053,/page/Item:Legendary_Greenstone_Dagger,Legendary Slay Living,Bool,29,Weapon,Daggers,Legendary Greenstone Dagger,687248,1,1
+Legendary Slay Living,671062,/page/Item:Legendary_Greenstone_Greatsword,Legendary Slay Living,Bool,29,Weapon,Great Swords,Legendary Greenstone Greatsword,687251,1,1
+Legendary Electric Storm,671063,/page/Item:Legendary_Kron%27zek%27s_Cruelty,Legendary Electric Storm,Bool,30,Weapon,Scimitars,Legendary Kron'zek's Cruelty,672772,2,1
+Sovereign Vorpal,671061,/page/Item:Legendary_Longsword_of_the_Golden_Age,Sovereign Vorpal,Bool,33,Weapon,Long Swords,Legendary Longsword of the Golden Age,632562,3,1
+Freezing Ice,671063,/page/Item:Legendary_Menzoberranzan%27s_Memory,Freezing Ice 117,Bool,35,Weapon,Scimitars,Legendary Menzoberranzan's Memory,699951,3,1
+Improved Destruction,671052,/page/Item:Legendary_Perfected_Quarterstaff_of_the_Weapon_Master,Improved Destruction,Bool,35,Weapon,Quarterstaffs,Legendary Perfected Quarterstaff of the Weapon Master,709946,2,1
+Improved Destruction,706056,/page/Item:Legendary_Perfected_Shortsword_of_the_Weapon_Master,Improved Destruction,Bool,35,Weapon,Short Swords,Legendary Perfected Shortsword of the Weapon Master,709950,2,1
+Critical Weakening,671053,/page/Item:Legendary_Phiarlan_Spy_Dagger,Critical Weakening 3,Bool,30,Weapon,Daggers,Legendary Phiarlan Spy Dagger,671227,3,1
+Legendary Freezing Ice,671053,/page/Item:Legendary_Poniard_of_Pain,Legendary Freezing Ice,Bool,33,Weapon,Daggers,Legendary Poniard of Pain,678678,2,1
+Sovereign Vorpal,671052,/page/Item:Legendary_Quarterstaff_of_the_Golden_Age,Sovereign Vorpal,Bool,33,Weapon,Quarterstaffs,Legendary Quarterstaff of the Golden Age,632721,3,1
+Improved Destruction,671052,/page/Item:Legendary_Shining_Reliquary_Quarterstaff,Improved Destruction,Bool,32,Weapon,Quarterstaffs,Legendary Shining Reliquary Quarterstaff,632889,1,1
+Improved Destruction,671068,/page/Item:Legendary_Shining_Reliquary_Throwing_Hammer,Improved Destruction,Bool,32,Weapon,Throwing Hammers,Legendary Shining Reliquary Throwing Hammer,667636,1,1
+Legendary Virulent Poison,706056,/page/Item:Legendary_Sting,Legendary Virulent Poison,Bool,30,Weapon,Short Swords,Legendary Sting,672871,1,1
+Critical Wounding,706056,/page/Item:Legendary_Sting,Critical Wounding 3,Bool,30,Weapon,Short Swords,Legendary Sting,672871,2,1
+Sovereign Banishing,671053,/page/Item:Legendary_Sunslice,Sovereign Banishing,Bool,29,Weapon,Daggers,Legendary Sunslice,713091,3,1
+Sovereign Vorpal,671068,/page/Item:Legendary_Throwing_Hammer_of_the_Golden_Age,Sovereign Vorpal,Bool,33,Weapon,Throwing Hammers,Legendary Throwing Hammer of the Golden Age,667639,3,1
+Legendary Slowburst,671061,/page/Item:Legendary_Timeblade,Legendary Slowburst,Bool,30,Weapon,Long Swords,Legendary Timeblade,633091,3,1
+Slay Living,671062,/page/Item:Legendary_Wave_of_Sorrow,Slay Living,Bool,28,Weapon,Great Swords,Legendary Wave of Sorrow,633176,3,1
+Telekinetic,671062,/page/Item:Legendary_Wave_of_Wailing,Telekinetic 117,Bool,35,Weapon,Great Swords,Legendary Wave of Wailing,699984,4,1
+Freezing Ice,671063,/page/Item:Leopard%27s_Chill,Freezing Ice,Bool,7,Weapon,Scimitars,Leopard's Chill,700631,2,1
+Sovereign Vorpal,671061,/page/Item:Longsword_of_the_Undying_Age,Sovereign Vorpal,Bool,33,Weapon,Long Swords,Longsword of the Undying Age,633288,2,1
+Freezing Ice,671063,/page/Item:Menzoberranzan%27s_Memory,Freezing Ice 45,Bool,11,Weapon,Scimitars,Menzoberranzan's Memory,699170,3,1
+Utter Disintegration,671063,/page/Item:Nightshard,Utter Disintegration,Bool,28,Weapon,Scimitars,Nightshard,687382,3,1
+Legendary Electric Storm,671062,"/page/Item:Outburst,_the_Electric_End",Legendary Electric Storm,Bool,32,Weapon,Great Swords,"Outburst, the Electric End",695376,1,1
+Sovereign Lightning Strike,671062,"/page/Item:Outburst,_the_Electric_End",Sovereign Lightning Strike,Bool,32,Weapon,Great Swords,"Outburst, the Electric End",695376,2,1
+Legendary Slicing Winds,671062,"/page/Item:Outburst,_the_Electric_End",Legendary Slicing Winds,Bool,32,Weapon,Great Swords,"Outburst, the Electric End",695376,4,1
+Overwhelming Shockwave,671068,/page/Item:Overwhelming_Impact,Overwhelming Shockwave,Bool,28,Weapon,Throwing Hammers,Overwhelming Impact,667628,1,1
+Critical Weakening,671053,/page/Item:Phiarlan_Spy_Dagger,Critical Weakening 1,Bool,4,Weapon,Daggers,Phiarlan Spy Dagger,671106,2,1
+Sovereign Vorpal,671052,/page/Item:Quarterstaff_of_the_Undying_Age,Sovereign Vorpal,Bool,33,Weapon,Quarterstaffs,Quarterstaff of the Undying Age,634080,2,1
+Legendary Freezing Ice,671053,"/page/Item:Raellia,_the_Frostblade",Legendary Freezing Ice,Bool,29,Weapon,Daggers,"Raellia, the Frostblade",634109,5,1
+Legendary Freezing Ice,671061,/page/Item:Rauven_of_the_Frost,Legendary Freezing Ice,Bool,29,Weapon,Long Swords,Rauven of the Frost,634135,5,1
+Legendary Slay Living,671062,/page/Item:Reflection_of_Angdrelve,Legendary Slay Living,Bool,28,Weapon,Great Swords,Reflection of Angdrelve,717015,3,1
+Legendary Freezing Ice,671063,/page/Item:Reflection_of_The_Frostblade,Legendary Freezing Ice,Bool,28,Weapon,Scimitars,Reflection of The Frostblade,672786,1,1
+Legendary Electric Storm,671061,/page/Item:Reflection_of_the_Warblade,Legendary Electric Storm,Bool,33,Weapon,Long Swords,Reflection of the Warblade,634179,3,1
+Improved Destruction,671052,/page/Item:Shining_Reliquary_Quarterstaff,Improved Destruction,Bool,18,Weapon,Quarterstaffs,Shining Reliquary Quarterstaff,634687,1,1
+Improved Destruction,671068,/page/Item:Shining_Reliquary_Throwing_Hammer,Improved Destruction,Bool,18,Weapon,Throwing Hammers,Shining Reliquary Throwing Hammer,667621,1,1
+Telekinetic,671061,/page/Item:Sirocco,Telekinetic,Bool,10,Weapon,Long Swords,Sirocco,634805,1,1
+Improved Destruction,671052,/page/Item:Spear_of_the_Mournlands,Improved Destruction,Bool,29,Weapon,Quarterstaffs,Spear of the Mournlands,690183,5,1
+Critical Wounding,706056,/page/Item:Sting,Critical Wounding 2,Bool,10,Weapon,Short Swords,Sting,672892,2,1
+Nightmares,671062,/page/Item:Terror,Nightmares,Bool,18,Weapon,Great Swords,Terror,705514,2,1
+Minor Freezing Ice,706056,/page/Item:The_Ice_Dragon%27s_Tooth,Minor Freezing Ice,Bool,4,Weapon,Short Swords,The Ice Dragon's Tooth,672898,2,1
+Minor Freezing Ice,671062,/page/Item:The_Sword_of_Snow,Minor Freezing Ice,Bool,4,Weapon,Great Swords,The Sword of Snow,635437,2,1
+Sovereign Vorpal,671068,/page/Item:Throwing_Hammer_of_the_Undying_Age,Sovereign Vorpal,Bool,33,Weapon,Throwing Hammers,Throwing Hammer of the Undying Age,667640,2,1
+Slowburst,671061,/page/Item:Timeblade,Slowburst,Bool,4,Weapon,Long Swords,Timeblade,635544,2,1
+Freezing Ice,671061,"/page/Item:Tinah,_Sword_of_the_Sea",Freezing Ice,Bool,23,Weapon,Long Swords,"Tinah, Sword of the Sea",635546,3,1
+Legendary Blinding Embers,671063,"/page/Item:Valorius,_the_Flameblade",Legendary Blinding Embers,Bool,29,Weapon,Scimitars,"Valorius, the Flameblade",635683,5,1
+Improved Cursespewing,671061,/page/Item:Watcher%27s_Blade,Improved Cursespewing,Bool,16,Weapon,Long Swords,Watcher's Blade,663193,1,1
+Slay Living,671062,/page/Item:Wave_of_Sorrow,Slay Living,Bool,15,Weapon,Great Swords,Wave of Sorrow,635785,3,1
+Telekinetic,671062,/page/Item:Wave_of_Wailing,Telekinetic 45,Bool,11,Weapon,Great Swords,Wave of Wailing,699183,4,1
+Telekinetic,671062,/page/Item:Whirlwind,Telekinetic,Bool,10,Weapon,Great Swords,Whirlwind,635794,1,1

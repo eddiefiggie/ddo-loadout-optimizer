@@ -45,7 +45,12 @@ def test_fixed_rows_match_all_direct_table_fingerprints_and_variant_counts():
         else:
             held[item["type"]] += len(old)
     assert actual == expected and sum(actual.values()) == 473
-    assert +held == {"Great Swords": 1, "Short Swords": 2, "Quarterstaffs": 11,
+    # Later direct receipts account for individual members of the original 24 holds.
+    supplemental = Counter()
+    for row in rows("fixed_weapon_effect_labels.csv"):
+        if row["effect"] in EFFECTS:
+            supplemental[row["category"]] += int(row["copies"])
+    assert held + supplemental == {"Great Swords": 1, "Short Swords": 2, "Quarterstaffs": 11,
                      "Throwing Hammers": 9, "Light armor": 1}
 
 
