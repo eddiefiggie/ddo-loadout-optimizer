@@ -6,6 +6,7 @@ re-derives the second from the first for all 113 entries. A hand-edited `final` 
 one failure mode nobody could catch by reading, because a wrong stat is
 indistinguishable from a right one in a finished loadout — cannot ship past it.
 """
+import csv
 import json
 import os
 import sys
@@ -190,13 +191,45 @@ def test_every_final_is_rederived_from_its_own_raw():
     _true(CT.assert_penalty_is_negative(planner), "Penalty affixes were inspected")
 
     _true(shard["items"], "refuse to pass over an empty shard")
+    with open(os.path.join(os.path.dirname(SHARD), "cannith_weapon_tooltips.csv")) as source:
+        receipts = {(row["item_path"], row["stat"]): row for row in csv.DictReader(source)}
+    _eq(len(receipts), 100)
+    held_key = ("/page/Item:Epic_Elemental_Longbow_of_Earth", "Acid Resistance")
+    _eq({key for key, r in receipts.items() if r["status"] != "verified"}, {held_key})
+    seen = set()
     checked = slots_seen = slots_only_seen = typed_only_seen = 0
     for name, entry in shard["items"].items():
         fam = fam_of(name)
         expected = []
         for line in CT.resolve_lines(entry["raw"]):
             kind, p = CT.parse_line(line)
-            if kind != "affix" or p["name"] in BUNDLED or p["name"] not in known:
+            if kind != "affix" or p["name"] in BUNDLED:
+                continue
+            wiki_stat = p["name"]
+            stat = "Enhancement Bonus (Weapon)" if wiki_stat == "Enhancement Bonus" else wiki_stat
+            key = (entry["wiki_url"].removeprefix("https://ddowiki.com"), stat)
+            if key in receipts:
+                receipt = receipts[key]
+                _eq(entry["slot"], "Weapon")
+                if key == held_key:
+                    _eq(receipt["status"], "hold")
+                    _eq(receipt["progression"], "36;35>38>41")
+                    _in("Acid Resistance +35 → Acid Resistance +38", entry["raw"].split(" / "))
+                    _in("Acid Resistance +38 → Acid Resistance +41", entry["raw"].split(" / "))
+                    values = [36]
+                else:
+                    values = [int(v) for v in receipt["progression"].split(">")]
+                _eq(values[0], p["value"])
+                # Verify each literal replacement against this item's own retained block.
+                def label(value):
+                    return f"+{value} Enhancement Bonus" if wiki_stat == "Enhancement Bonus" else f"{wiki_stat} +{value}"
+                for old, new in zip(values, values[1:]):
+                    _in(f"{label(old)} → {label(new)}", entry["raw"].split(" / "))
+                expected.append((stat, receipt["type"], values[-1], p["unit"],
+                                 "DDO Wiki item tooltip rev " + receipt["revision"]))
+                seen.add(key)
+                continue
+            if wiki_stat not in known:
                 continue
             # #792 — THE join, read from the module rather than restated. Keyed on
             # the host's own SLOT first: gear-planner spells some affixes per slot
@@ -260,6 +293,7 @@ def test_every_final_is_rederived_from_its_own_raw():
         slots_seen += len(entry["slots"])
         checked += 1
     # #591 half B — 113 not 33: the 80 weapon variants joined the 33 worn ones.
+    _eq(seen, set(receipts))
     _eq(checked, 113, "every entry re-derived")
     # 120 not 40: +80. The 64 weapons that grant a slot contribute 80 labels, not
     # 64, because the 16 Epic variants add a Colorless slot at Tier 2 AND a Purple
