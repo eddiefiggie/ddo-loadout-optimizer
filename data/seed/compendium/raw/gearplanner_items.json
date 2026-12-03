@@ -1133,11 +1133,6 @@
                 "value": "53"
             },
             {
-                "name": "Greater Auto-Repair",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "DR",
                 "type": "Adamantine",
                 "value": "30"
@@ -1910,11 +1905,6 @@
                 "value": "+15"
             },
             {
-                "name": "Alchemical Air Attunement",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Keen",
                 "type": "Bool",
                 "value": 1
@@ -1945,11 +1935,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Alchemical Air Attunement",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Keen",
@@ -4484,11 +4469,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Subtle Target",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Improved Deception",
                 "type": "Enhancement",
@@ -8831,11 +8811,6 @@
                 "name": "Turn Undead",
                 "type": "Enhancement",
                 "value": "7"
-            },
-            {
-                "name": "Lesser Turning",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -8950,11 +8925,6 @@
                 "value": "3"
             },
             {
-                "name": "Unstoppable Staggering Blow",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Sheltering",
                 "type": "Quality",
                 "value": "11"
@@ -9012,11 +8982,6 @@
                 "name": "Accuracy",
                 "type": "Competence",
                 "value": "4"
-            },
-            {
-                "name": "Heroism",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -11448,11 +11413,6 @@
                 "name": "Vengeful Fury",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Spike Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -11541,11 +11501,6 @@
                 "name": "Charisma",
                 "type": "Enhancement",
                 "value": "2"
-            },
-            {
-                "name": "Heroism",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -13645,11 +13600,6 @@
     {
         "affixes": [
             {
-                "name": "Heroism",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Magical Sheltering",
                 "type": "Enhancement",
                 "value": "13"
@@ -15062,11 +15012,6 @@
                 "name": "Rune-fueled Warding",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Unnatural",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -16233,13 +16178,7 @@
         "url": "/page/Item:Booming_Longsword_of_the_Undying_Age"
     },
     {
-        "affixes": [
-            {
-                "name": "Anchoring",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 18,
         "name": "Boots of Anchoring",
         "quests": [
@@ -16851,11 +16790,6 @@
                 "value": "148"
             },
             {
-                "name": "Alchemical Earth Attunement",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Spell Penetration",
                 "type": "Equipment",
                 "value": "9"
@@ -16888,11 +16822,6 @@
                 "name": "Fire Spell Power",
                 "type": "Equipment",
                 "value": "148"
-            },
-            {
-                "name": "Alchemical Fire Attunement",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Arcane Augmentation",
@@ -16929,11 +16858,6 @@
                 "value": "148"
             },
             {
-                "name": "Alchemical Water Attunement",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Legendary Elemental Energy",
                 "type": "Bool",
                 "value": 1
@@ -16966,11 +16890,6 @@
                 "name": "Electric Spell Power",
                 "type": "Equipment",
                 "value": "148"
-            },
-            {
-                "name": "Alchemical Air Attunement",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Spell Focus Mastery",
@@ -17381,11 +17300,6 @@
                 "name": "Doublestrike",
                 "type": "Quality",
                 "value": "1"
-            },
-            {
-                "name": "Druidic Survival Mastery",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "True Seeing",
@@ -18320,28 +18234,7 @@
         "url": "/page/Item:Bracers_of_the_Sun_Soul"
     },
     {
-        "affixes": [
-            {
-                "name": "Paragon Evil Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Paragon Good Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Paragon Light Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Paragon Negative Guard",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "Green Augment Slot"
         ],
@@ -24598,11 +24491,6 @@
     {
         "affixes": [
             {
-                "name": "Improved Auto-Repair",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Repair Amplification",
                 "type": "Insight",
                 "value": "15"
@@ -25844,16 +25732,6 @@
                 "value": "20"
             },
             {
-                "name": "Heroism",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Chaosguard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Dodge",
                 "type": "Enhancement",
                 "value": "4"
@@ -25935,11 +25813,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Shocking Blow",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Strength",
                 "type": "Enhancement",
@@ -28874,11 +28747,6 @@
     {
         "affixes": [
             {
-                "name": "Heroism",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Charisma",
                 "type": "Enhancement",
                 "value": "8"
@@ -28917,11 +28785,6 @@
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "14"
-            },
-            {
-                "name": "Ice Barrier",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -30708,16 +30571,6 @@
     {
         "affixes": [
             {
-                "name": "Improved Quelling Strikes",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Greater Dispelling Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Magical Sheltering",
                 "type": "Insight",
                 "value": "16"
@@ -30910,13 +30763,7 @@
         "url": "/page/Item:Coldharbor_Cladding"
     },
     {
-        "affixes": [
-            {
-                "name": "Marksmanship",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "Dolorous (Accessory)",
             "Melancholic (Accessory)",
@@ -34294,11 +34141,6 @@
                 "name": "Void Intensity",
                 "type": "Enhancement",
                 "value": "12"
-            },
-            {
-                "name": "Poison Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -35381,11 +35223,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Crown of Summer",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Winged Allure",
                 "type": "Bool",
@@ -37960,11 +37797,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Occultation",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Hide",
                 "type": "Competence",
@@ -44420,11 +44252,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Superior Reinforced Fists",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Deception",
                 "type": "Enhancement",
@@ -55318,11 +55145,6 @@
     {
         "affixes": [
             {
-                "name": "Poison Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Constitution",
                 "type": "Enhancement",
                 "value": "4"
@@ -55860,11 +55682,6 @@
                 "name": "Accuracy",
                 "type": "Competence",
                 "value": "10"
-            },
-            {
-                "name": "Greater Heroism",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -56747,11 +56564,6 @@
                 "name": "Speed",
                 "type": "Enhancement",
                 "value": "15"
-            },
-            {
-                "name": "Greater Heroism",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "augmentUpgrades": {
@@ -58293,11 +58105,6 @@
     {
         "affixes": [
             {
-                "name": "Greater Shocking Blow",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Strength",
                 "type": "Enhancement",
                 "value": "9"
@@ -58509,11 +58316,6 @@
                 "name": "Fire Resistance",
                 "type": "Enhancement",
                 "value": "40"
-            },
-            {
-                "name": "Fire Shield (Cold) Miss-Guard",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Freezing Ice",
@@ -59473,11 +59275,6 @@
             },
             {
                 "name": "Freedom of Movement",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Acidic Reaping",
                 "type": "Bool",
                 "value": 1
             }
@@ -61719,11 +61516,6 @@
     {
         "affixes": [
             {
-                "name": "Greater Poison Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Constitution",
                 "type": "Enhancement",
                 "value": "9"
@@ -63509,11 +63301,6 @@
     {
         "affixes": [
             {
-                "name": "Druidic Survival Mastery",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Strength",
                 "type": "Enhancement",
                 "value": "12"
@@ -64872,11 +64659,6 @@
                 "value": "9"
             },
             {
-                "name": "Magma Surge Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Improved Fire Augmentation",
                 "type": "Untyped",
                 "value": "9"
@@ -64905,11 +64687,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Druidic Survival Mastery",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Strength",
                 "type": "Enhancement",
@@ -65641,11 +65418,6 @@
                 "name": "Physical Sheltering",
                 "type": "Quality",
                 "value": "7"
-            },
-            {
-                "name": "Greater Reinforced Fists",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -66894,11 +66666,6 @@
                 "name": "Move Silently",
                 "type": "Competence",
                 "value": "18"
-            },
-            {
-                "name": "Epic Noxious Venom Spike",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -68112,11 +67879,6 @@
     {
         "affixes": [
             {
-                "name": "Epic Transmuted Platinum Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Magical Sheltering",
                 "type": "Insight",
                 "value": "12"
@@ -68265,11 +68027,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Improved Quelling Strikes",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Fortification",
                 "type": "Enhancement",
@@ -72459,11 +72216,6 @@
                 "name": "Negative Spell Power",
                 "type": "Insight",
                 "value": "55"
-            },
-            {
-                "name": "Trap the Soul Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -76005,11 +75757,6 @@
                 "value": "40"
             },
             {
-                "name": "Greater Heroism",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Armor Class",
                 "type": "Natural",
                 "value": "9"
@@ -78281,11 +78028,6 @@
                 "value": "36"
             },
             {
-                "name": "Legendary Ice Shards Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Cold Absorption",
                 "type": "Enhancement",
                 "value": "37"
@@ -79248,11 +78990,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Druidic Survival Mastery",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Strength",
                 "type": "Enhancement",
@@ -81090,16 +80827,6 @@
                 "name": "Deception",
                 "type": "Enhancement",
                 "value": "8"
-            },
-            {
-                "name": "Marksmanship",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Shrieking Bolt",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -85362,11 +85089,6 @@
     {
         "affixes": [
             {
-                "name": "Superior Reinforced Fists",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Armor Class",
                 "type": "Natural",
                 "value": "13"
@@ -86632,13 +86354,7 @@
         "url": "/page/Item:Four_Eyes"
     },
     {
-        "affixes": [
-            {
-                "name": "Protection from Evil",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "Colorless Augment Slot"
         ],
@@ -88205,11 +87921,6 @@
                 "value": "2"
             },
             {
-                "name": "Auto-Repair",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Electric Spell Power",
                 "type": "Equipment",
                 "value": "77"
@@ -88395,11 +88106,6 @@
                 "name": "Healing Lore",
                 "type": "Equipment",
                 "value": "5"
-            },
-            {
-                "name": "Eternal Faith",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -88431,11 +88137,6 @@
                 "name": "Healing Lore",
                 "type": "Equipment",
                 "value": "6"
-            },
-            {
-                "name": "Eternal Faith",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Attuned to Heroism",
@@ -89825,11 +89526,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Minor Turning",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Healing Lore",
                 "type": "Equipment",
@@ -91573,11 +91269,6 @@
                 "value": 1
             },
             {
-                "name": "Improved Quelling Strikes",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Magical Sheltering",
                 "type": "Insight",
                 "value": "4"
@@ -92562,11 +92253,6 @@
         "affixes": [
             {
                 "name": "Sight Beyond Sight",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Marksmanship",
                 "type": "Bool",
                 "value": 1
             },
@@ -95229,11 +94915,6 @@
                 "name": "Seeker",
                 "type": "Insight",
                 "value": "2"
-            },
-            {
-                "name": "Shocking Blow",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 4,
@@ -95737,13 +95418,7 @@
         "url": "/page/Item:Green_Steel_Battle_Axe"
     },
     {
-        "affixes": [
-            {
-                "name": "Taint of Shavarath",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 11,
         "name": "Green Steel Belt",
         "quests": [
@@ -95754,13 +95429,7 @@
         "url": "/page/Item:Green_Steel_Belt"
     },
     {
-        "affixes": [
-            {
-                "name": "Taint of Shavarath",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 11,
         "name": "Green Steel Bracers",
         "quests": [
@@ -95822,13 +95491,7 @@
         "url": "/page/Item:Green_Steel_Falchion"
     },
     {
-        "affixes": [
-            {
-                "name": "Taint of Shavarath",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 11,
         "name": "Green Steel Goggles",
         "quests": [
@@ -95992,13 +95655,7 @@
         "url": "/page/Item:Green_Steel_Heavy_Pick"
     },
     {
-        "affixes": [
-            {
-                "name": "Taint of Shavarath",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 11,
         "name": "Green Steel Helm",
         "quests": [
@@ -96213,13 +95870,7 @@
         "url": "/page/Item:Green_Steel_Morningstar"
     },
     {
-        "affixes": [
-            {
-                "name": "Taint of Shavarath",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 11,
         "name": "Green Steel Necklace",
         "quests": [
@@ -96488,13 +96139,7 @@
         "url": "/page/Item:Green_Steel_Warhammer"
     },
     {
-        "affixes": [
-            {
-                "name": "Taint of Shavarath",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 11,
         "name": "Green Steel Weave Boots",
         "quests": [
@@ -96505,13 +96150,7 @@
         "url": "/page/Item:Green_Steel_Weave_Boots"
     },
     {
-        "affixes": [
-            {
-                "name": "Taint of Shavarath",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 11,
         "name": "Green Steel Weave Cloak",
         "quests": [
@@ -96522,13 +96161,7 @@
         "url": "/page/Item:Green_Steel_Weave_Cloak"
     },
     {
-        "affixes": [
-            {
-                "name": "Taint of Shavarath",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 11,
         "name": "Green Steel Weave Gloves",
         "quests": [
@@ -100663,16 +100296,6 @@
                 "value": 1
             },
             {
-                "name": "Druidic Survival Mastery",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Druidic Stoneshape",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Combat Mastery",
                 "type": "Quality",
                 "value": "3"
@@ -100733,11 +100356,6 @@
     {
         "affixes": [
             {
-                "name": "Crown of Summer",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Accuracy",
                 "type": "Legendary",
                 "value": "2"
@@ -100773,11 +100391,6 @@
                 "name": "Resistance",
                 "type": "Quality",
                 "value": "1"
-            },
-            {
-                "name": "Crown of Summer",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Action Boost Charges",
@@ -101136,11 +100749,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Druidic Survival Mastery",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Strength",
                 "type": "Enhancement",
@@ -102482,11 +102090,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Superior Heroism",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Intimidate",
                 "type": "Competence",
@@ -106249,11 +105852,6 @@
                 "name": "Acid Absorption",
                 "type": "Insight",
                 "value": "15"
-            },
-            {
-                "name": "Raging Inferno",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "artifact": true,
@@ -106297,13 +105895,7 @@
         "url": "/page/Item:Jungle_Cloak"
     },
     {
-        "affixes": [
-            {
-                "name": "Faith",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 9,
         "name": "Kaelth's Touch",
         "quests": [
@@ -108059,11 +107651,6 @@
                 "name": "Archmagi",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Confounding Enchantment",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 18,
@@ -108085,11 +107672,6 @@
                 "name": "Intelligence",
                 "type": "Enhancement",
                 "value": "6"
-            },
-            {
-                "name": "Confounding Enchantment",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 18,
@@ -111214,11 +110796,6 @@
                 "name": "Spell Focus Mastery",
                 "type": "Profane",
                 "value": "2"
-            },
-            {
-                "name": "Legendary Ice Shards Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -111380,11 +110957,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Subtle Target",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Improved Deception",
                 "type": "Enhancement",
@@ -112271,11 +111843,6 @@
     {
         "affixes": [
             {
-                "name": "Superior Reinforced Fists",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Deception",
                 "type": "Insight",
                 "value": "6"
@@ -112533,11 +112100,6 @@
                 "name": "Turn Undead",
                 "type": "Enhancement",
                 "value": "14"
-            },
-            {
-                "name": "Greater Turning",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -112993,11 +112555,6 @@
                 "name": "Doublestrike",
                 "type": "Quality",
                 "value": "3"
-            },
-            {
-                "name": "Greater Heroism",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -113891,11 +113448,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Greater Heroism",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Magical Sheltering",
                 "type": "Enhancement",
@@ -115642,11 +115194,6 @@
                 "value": "3"
             },
             {
-                "name": "Druidic Survival Mastery",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "True Seeing",
                 "type": "Bool",
                 "value": 1
@@ -115886,11 +115433,6 @@
     {
         "affixes": [
             {
-                "name": "Legendary Demonic Curse",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Combat Mastery",
                 "type": "Enhancement",
                 "value": "11"
@@ -116084,28 +115626,7 @@
         "url": "/page/Item:Legendary_Bracers_of_the_Spider_Queen"
     },
     {
-        "affixes": [
-            {
-                "name": "Epic Paragon Evil Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Epic Paragon Good Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Epic Paragon Light Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Epic Paragon Negative Guard",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "Green Augment Slot"
         ],
@@ -120168,11 +119689,6 @@
     {
         "affixes": [
             {
-                "name": "Greater Auto-Repair",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Repair Amplification",
                 "type": "Insight",
                 "value": "27"
@@ -120605,11 +120121,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Sovereign Lightning Strike",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Strength",
                 "type": "Enhancement",
@@ -121344,11 +120855,6 @@
     {
         "affixes": [
             {
-                "name": "Greater Heroism",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Charisma",
                 "type": "Enhancement",
                 "value": "14"
@@ -121388,11 +120894,6 @@
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "50"
-            },
-            {
-                "name": "Legendary Ice Barrier",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -121962,13 +121463,7 @@
         "url": "/page/Item:Legendary_Cold_Iron_Bracers"
     },
     {
-        "affixes": [
-            {
-                "name": "Greater Marksmanship",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "Dolorous (Accessory)",
             "Melancholic (Accessory)",
@@ -123418,11 +122913,6 @@
                 "name": "Void Intensity",
                 "type": "Enhancement",
                 "value": "24"
-            },
-            {
-                "name": "Legendary Virulent Poison Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -123908,11 +123398,6 @@
                 "name": "Freedom of Movement",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Acidic Reaping",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -123974,11 +123459,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Crown of Summer",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Winged Allure",
                 "type": "Bool",
@@ -133816,11 +133296,6 @@
     {
         "affixes": [
             {
-                "name": "Legendary Virulent Poison Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Constitution",
                 "type": "Enhancement",
                 "value": "14"
@@ -138444,11 +137919,6 @@
                 "value": "3"
             },
             {
-                "name": "Superior Reinforced Fists",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Ki",
                 "type": "Untyped",
                 "value": "4"
@@ -139540,11 +139010,6 @@
                 "value": "3"
             },
             {
-                "name": "Greater Auto-Repair",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Electric Spell Power",
                 "type": "Equipment",
                 "value": "142"
@@ -140178,11 +139643,6 @@
     {
         "affixes": [
             {
-                "name": "Superior Reinforced Fists",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Improved Deception",
                 "type": "Enhancement",
                 "value": "21"
@@ -140423,11 +139883,6 @@
             },
             {
                 "name": "Strength of Purpose",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Quelling Strikes",
                 "type": "Bool",
                 "value": 1
             },
@@ -140900,11 +140355,6 @@
         "affixes": [
             {
                 "name": "Sight Beyond Sight",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Greater Marksmanship",
                 "type": "Bool",
                 "value": 1
             },
@@ -142871,13 +142321,7 @@
         "url": "/page/Item:Legendary_Green_Steel_Battle_Axe"
     },
     {
-        "affixes": [
-            {
-                "name": "Legendary Taint of Shavarath",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "T1 (Equipment)",
             "T2 (Equipment)",
@@ -142893,13 +142337,7 @@
         "url": "/page/Item:Legendary_Green_Steel_Belt"
     },
     {
-        "affixes": [
-            {
-                "name": "Legendary Taint of Shavarath",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "T1 (Equipment)",
             "T2 (Equipment)",
@@ -143008,13 +142446,7 @@
         "url": "/page/Item:Legendary_Green_Steel_Falchion"
     },
     {
-        "affixes": [
-            {
-                "name": "Legendary Taint of Shavarath",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "T1 (Equipment)",
             "T2 (Equipment)",
@@ -143228,13 +142660,7 @@
         "url": "/page/Item:Legendary_Green_Steel_Heavy_Pick"
     },
     {
-        "affixes": [
-            {
-                "name": "Legendary Taint of Shavarath",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "T1 (Equipment)",
             "T2 (Equipment)",
@@ -143514,13 +142940,7 @@
         "url": "/page/Item:Legendary_Green_Steel_Morningstar"
     },
     {
-        "affixes": [
-            {
-                "name": "Legendary Taint of Shavarath",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "T1 (Equipment)",
             "T2 (Equipment)",
@@ -143864,13 +143284,7 @@
         "url": "/page/Item:Legendary_Green_Steel_Warhammer"
     },
     {
-        "affixes": [
-            {
-                "name": "Legendary Taint of Shavarath",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "T1 (Equipment)",
             "T2 (Equipment)",
@@ -143886,13 +143300,7 @@
         "url": "/page/Item:Legendary_Green_Steel_Weave_Boots"
     },
     {
-        "affixes": [
-            {
-                "name": "Legendary Taint of Shavarath",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "T1 (Equipment)",
             "T2 (Equipment)",
@@ -143908,13 +143316,7 @@
         "url": "/page/Item:Legendary_Green_Steel_Weave_Cloak"
     },
     {
-        "affixes": [
-            {
-                "name": "Legendary Taint of Shavarath",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "T1 (Equipment)",
             "T2 (Equipment)",
@@ -145867,11 +145269,6 @@
     {
         "affixes": [
             {
-                "name": "Crown of Summer",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Accuracy",
                 "type": "Legendary",
                 "value": "5"
@@ -145908,11 +145305,6 @@
                 "name": "Resistance",
                 "type": "Quality",
                 "value": "2"
-            },
-            {
-                "name": "Crown of Summer",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Action Boost Charges",
@@ -146543,11 +145935,6 @@
                 "name": "Ki",
                 "type": "Untyped",
                 "value": "5"
-            },
-            {
-                "name": "Superior Reinforced Fists",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -151415,11 +150802,6 @@
                 "name": "Doublestrike",
                 "type": "Insight",
                 "value": "6"
-            },
-            {
-                "name": "Druidic Stoneshape",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -152691,11 +152073,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "High Spirits",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Fortification",
                 "type": "Insight",
@@ -154384,11 +153761,6 @@
                 "value": "3"
             },
             {
-                "name": "Greater Reinforced Fists",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Concentration",
                 "type": "Competence",
                 "value": "20"
@@ -154920,11 +154292,6 @@
                 "value": 1
             },
             {
-                "name": "High Spirits",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Charisma",
                 "type": "Enhancement",
                 "value": "13"
@@ -155096,11 +154463,6 @@
                 "name": "Diplomacy",
                 "type": "Quality",
                 "value": "5"
-            },
-            {
-                "name": "Subtle Target",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -155125,11 +154487,6 @@
                 "name": "Accuracy",
                 "type": "Competence",
                 "value": "23"
-            },
-            {
-                "name": "Greater Marksmanship",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -156907,11 +156264,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Greater Reinforced Fists",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Deadly",
                 "type": "Competence",
@@ -160680,11 +160032,6 @@
                 "value": "3"
             },
             {
-                "name": "Greater Marksmanship",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Distant Diversion",
                 "type": "Enhancement",
                 "value": "22"
@@ -160948,11 +160295,6 @@
                 "name": "Power of the Frozen Depths",
                 "type": "Equipment",
                 "value": "142"
-            },
-            {
-                "name": "Crushing Wave Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -162483,11 +161825,6 @@
                 "name": "Power of the Silver Flame",
                 "type": "Equipment",
                 "value": "146"
-            },
-            {
-                "name": "Greater Turning",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Heal",
@@ -168657,11 +167994,6 @@
                 "name": "Negative Spell Power",
                 "type": "Insight",
                 "value": "73"
-            },
-            {
-                "name": "Trap the Soul Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -173502,13 +172834,7 @@
         "url": "/page/Item:Legendary_Syranian_Warhammer"
     },
     {
-        "affixes": [
-            {
-                "name": "Greater Marksmanship",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "Sun Augment Slot",
             "Green Augment Slot",
@@ -174122,11 +173448,6 @@
             },
             {
                 "name": "Bloodrage",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Raging Inferno",
                 "type": "Bool",
                 "value": 1
             },
@@ -176388,11 +175709,6 @@
     {
         "affixes": [
             {
-                "name": "Improved Quelling Strikes",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Accuracy",
                 "type": "Insight",
                 "value": "9"
@@ -177843,11 +177159,6 @@
                 "name": "Wisdom",
                 "type": "Enhancement",
                 "value": "15"
-            },
-            {
-                "name": "Druidic Stoneshape",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Constitution",
@@ -179366,16 +178677,6 @@
                 "value": 1
             },
             {
-                "name": "Greater Marksmanship",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Greater Shrieking Bolt",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Deception",
                 "type": "Enhancement",
                 "value": "11"
@@ -180045,11 +179346,6 @@
                 "name": "Deception",
                 "type": "Sneak Attack",
                 "value": "3"
-            },
-            {
-                "name": "Overfocus",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 15,
@@ -182718,11 +182014,6 @@
                 "name": "Sheltering",
                 "type": "Insight",
                 "value": "21"
-            },
-            {
-                "name": "Alchemical Earth Attunement",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "artifact": true,
@@ -182787,11 +182078,6 @@
                 "name": "Spell Penetration",
                 "type": "Equipment",
                 "value": "6"
-            },
-            {
-                "name": "Improved Disease Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -183242,11 +182528,6 @@
                 "name": "Doublestrike",
                 "type": "Insight",
                 "value": "2"
-            },
-            {
-                "name": "Druidic Stoneshape",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -185717,11 +184998,6 @@
                 "name": "Madstone Rage clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Madstone Reaction",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -186381,11 +185657,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Alchemical Fire Attunement",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Speed",
                 "type": "Enhancement",
@@ -187666,11 +186937,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "High Spirits",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Fortification",
                 "type": "Insight",
@@ -189931,11 +189197,6 @@
                 "name": "Move Silently",
                 "type": "Competence",
                 "value": "8"
-            },
-            {
-                "name": "Noxious Venom Spike",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -191793,11 +191054,6 @@
     {
         "affixes": [
             {
-                "name": "Pierce Adamantine",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Accuracy",
                 "type": "Insight",
                 "value": "10"
@@ -191829,11 +191085,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Pierce Silver",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Deadly",
                 "type": "Competence",
@@ -195768,11 +195019,6 @@
                 "value": 1
             },
             {
-                "name": "High Spirits",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Charisma",
                 "type": "Enhancement",
                 "value": "4"
@@ -196090,11 +195336,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Eidolon Summons",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Ghostly",
                 "type": "Bool",
@@ -196649,11 +195890,6 @@
                 "name": "Diplomacy",
                 "type": "Quality",
                 "value": "3"
-            },
-            {
-                "name": "Subtle Target",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -197444,11 +196680,6 @@
                 "name": "Accuracy",
                 "type": "Competence",
                 "value": "5"
-            },
-            {
-                "name": "Marksmanship",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -201083,11 +200314,6 @@
                 "name": "Necromancy Focus",
                 "type": "Quality",
                 "value": "4"
-            },
-            {
-                "name": "Raging Inferno",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "artifact": true,
@@ -202340,11 +201566,6 @@
                 "name": "Armor-Piercing",
                 "type": "Insight",
                 "value": "11"
-            },
-            {
-                "name": "Legendary Electric Storm",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -204015,11 +203236,6 @@
     {
         "affixes": [
             {
-                "name": "Legendary Demonic Curse",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Combat Mastery",
                 "type": "Enhancement",
                 "value": "12"
@@ -204056,11 +203272,6 @@
     {
         "affixes": [
             {
-                "name": "Sovereign Lightning Strike",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Strength",
                 "type": "Enhancement",
                 "value": "14"
@@ -204096,11 +203307,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Alchemical Fire Attunement",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Fire Lore",
                 "type": "Equipment",
@@ -204175,16 +203381,6 @@
         "affixes": [
             {
                 "name": "Call Lightning Storm clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Alchemical Air Attunement",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Legendary Electric Storm",
                 "type": "Bool",
                 "value": 1
             },
@@ -204772,11 +203968,6 @@
                 "name": "Enchantment Focus",
                 "type": "Equipment",
                 "value": "11"
-            },
-            {
-                "name": "Legendary Cacophonic Guard",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Anthem Melody: La Victoria!",
@@ -206509,11 +205700,6 @@
                 "name": "Greater Heroism clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Chaosguard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 9,
@@ -207077,11 +206263,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Transmuted Platinum Guard",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Magical Sheltering",
                 "type": "Insight",
@@ -210021,11 +209202,6 @@
     {
         "affixes": [
             {
-                "name": "Quori Mind Shield",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Constitution",
                 "type": "Enhancement",
                 "value": "14"
@@ -211820,11 +210996,6 @@
             {
                 "name": "Required Trait: Lawful (UMD",
                 "value": "20"
-            },
-            {
-                "name": "Chaosguard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 9,
@@ -213632,11 +212803,6 @@
                 "name": "Repair Lore",
                 "type": "Equipment",
                 "value": "8"
-            },
-            {
-                "name": "Auto-Repair",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 3,
@@ -214958,11 +214124,6 @@
                 "name": "Power of the Frozen Depths",
                 "type": "Equipment",
                 "value": "63"
-            },
-            {
-                "name": "Crushing Wave Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -218526,11 +217687,6 @@
                 "value": 1
             },
             {
-                "name": "Pierce Cold Iron",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Spell Save",
                 "type": "Resistance",
                 "value": "11"
@@ -218899,11 +218055,6 @@
     {
         "affixes": [
             {
-                "name": "Lesser Turning",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Wisdom",
                 "type": "Enhancement",
                 "value": "5"
@@ -218931,11 +218082,6 @@
         "affixes": [
             {
                 "name": "Negative Energy Absorption clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Eternal Faith",
                 "type": "Bool",
                 "value": 1
             }
@@ -219712,16 +218858,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Scorching Sun",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Greater Dispelling Guard",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Smite Evil Charges",
                 "type": "Untyped",
@@ -230110,13 +229246,7 @@
         "url": "/page/Item:Sign_of_Xoriat"
     },
     {
-        "affixes": [
-            {
-                "name": "Lesser Turning",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 5,
         "name": "Signal of the Silver Flame",
         "quests": [
@@ -230715,11 +229845,6 @@
                 "name": "Deadly",
                 "type": "Competence",
                 "value": "11"
-            },
-            {
-                "name": "Brilliant Silver Scales",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -230803,11 +229928,6 @@
         "affixes": [
             {
                 "name": "Negative Energy Absorption clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Protection from Evil",
                 "type": "Bool",
                 "value": 1
             }
@@ -231651,11 +230771,6 @@
                 "name": "Spell Resistance",
                 "type": "Enhancement",
                 "value": "39"
-            },
-            {
-                "name": "Alchemical Water Attunement",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Legendary Ice Shards Guard",
@@ -245022,13 +244137,7 @@
         "url": "/page/Item:Tail_of_Suulomades"
     },
     {
-        "affixes": [
-            {
-                "name": "Marksmanship",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "Sun Augment Slot",
             "Blue Augment Slot"
@@ -246499,11 +245608,6 @@
     {
         "affixes": [
             {
-                "name": "Alchemical Earth Attunement",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Bloody Thorns",
                 "type": "Bool",
                 "value": 1
@@ -246592,13 +245696,7 @@
         "url": "/page/Item:The_Band_Immaterial"
     },
     {
-        "affixes": [
-            {
-                "name": "Memory of Binding",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "artifact": true,
         "crafting": [
             "Dolorous (Accessory)",
@@ -247004,11 +246102,6 @@
             },
             {
                 "name": "Blood Rage",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Raging Inferno",
                 "type": "Bool",
                 "value": 1
             },
@@ -247802,11 +246895,6 @@
     {
         "affixes": [
             {
-                "name": "Superior Reinforced Fists",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Deception",
                 "type": "Enhancement",
                 "value": "11"
@@ -248094,11 +247182,6 @@
                 "name": "Armor Class",
                 "type": "Natural",
                 "value": "16"
-            },
-            {
-                "name": "Legendary Demonic Curse",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -249532,13 +248615,7 @@
         "url": "/page/Item:The_Hallowed_Splinters"
     },
     {
-        "affixes": [
-            {
-                "name": "Memory of Shattered Life",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "artifact": true,
         "crafting": [
             "Dolorous (Accessory)",
@@ -251190,13 +250267,7 @@
         "url": "/page/Item:The_Legendary_Willbreaker"
     },
     {
-        "affixes": [
-            {
-                "name": "Memory of Animated Objects",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "artifact": true,
         "crafting": [
             "Dolorous (Accessory)",
@@ -251518,13 +250589,7 @@
         "url": "/page/Item:The_Mark_IV"
     },
     {
-        "affixes": [
-            {
-                "name": "Memory of Butchery",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "artifact": true,
         "crafting": [
             "Dolorous (Accessory)",
@@ -253374,11 +252439,6 @@
     {
         "affixes": [
             {
-                "name": "Alchemical Air Attunement",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Thorn of the Rose",
                 "type": "Bool",
                 "value": 1
@@ -253468,11 +252528,6 @@
     {
         "affixes": [
             {
-                "name": "Alchemical Fire Attunement",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Soul of the Elements",
                 "type": "Bool",
                 "value": 1
@@ -253533,11 +252588,6 @@
     {
         "affixes": [
             {
-                "name": "Alchemical Earth Attunement",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acid Spell Power",
                 "type": "Equipment",
                 "value": "168"
@@ -253572,11 +252622,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Alchemical Air Attunement",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Electric Spell Power",
                 "type": "Equipment",
@@ -253613,11 +252658,6 @@
     {
         "affixes": [
             {
-                "name": "Alchemical Fire Attunement",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fire Spell Power",
                 "type": "Equipment",
                 "value": "168"
@@ -253652,11 +252692,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Alchemical Water Attunement",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Cold Spell Power",
                 "type": "Equipment",
@@ -254085,11 +253120,6 @@
                 "name": "Enchantment Focus",
                 "type": "Insight",
                 "value": "7"
-            },
-            {
-                "name": "Greater Marksmanship",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -254291,11 +253321,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Alchemical Water Attunement",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Legendary Freezing Gale",
                 "type": "Bool",
@@ -257445,11 +256470,6 @@
     {
         "affixes": [
             {
-                "name": "Crown of Summer",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Smite Evil Charges",
                 "type": "Untyped",
                 "value": "2"
@@ -257526,18 +256546,7 @@
         "url": "/page/Item:Tokala%27s_Belt"
     },
     {
-        "affixes": [
-            {
-                "name": "Lesser Turning",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Eternal Faith",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 9,
         "name": "Token of the Faithful",
         "pack": "Delera's Tomb",
@@ -259177,13 +258186,7 @@
         "url": "/page/Item:Trial_by_Fire"
     },
     {
-        "affixes": [
-            {
-                "name": "Greater Marksmanship",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "artifact": true,
         "crafting": [
             "Sealed in Gloom",
@@ -259896,11 +258899,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Improved Quelling Strikes",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Accuracy",
                 "type": "Insight",
@@ -261900,11 +260898,6 @@
                 "value": "3"
             },
             {
-                "name": "Druidic Stoneshape",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Constitution",
                 "type": "Insight",
                 "value": "1"
@@ -262161,11 +261154,6 @@
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "30"
-            },
-            {
-                "name": "Greater Heroism",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Armor Class",
@@ -265222,22 +264210,12 @@
                 "value": 1
             },
             {
-                "name": "Marksmanship",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Proficiency: Longbow",
                 "type": "Bool",
                 "value": 1
             },
             {
                 "name": "Proficiency: Shortbow",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Shrieking Bolt",
                 "type": "Bool",
                 "value": 1
             },

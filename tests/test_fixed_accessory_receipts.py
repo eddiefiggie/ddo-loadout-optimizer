@@ -1,0 +1,30 @@
+import csv
+import json
+from collections import defaultdict
+from pathlib import Path
+
+from src import harvest_affixes
+
+
+def test_accessory_source_positions_copies_and_held_labels():
+    seed = Path(harvest_affixes.SHARD_PATH).parent
+    hosts = defaultdict(list)
+    items = json.loads((seed / "raw/gearplanner_items.json").read_text())
+    for item in items:
+        key = item["url"], item["ml"], item["type"], item["name"], item["slot"]
+        hosts[key].append(item)
+    for filename, expected in (("fixed_alchemical_attunements.csv", 19),
+                               ("fixed_accessory_families.csv", 179)):
+        placements = harvest_affixes._fixed_item_effects(filename)
+        with (seed / filename).open(newline="") as stream:
+            rows = list(csv.DictReader(stream))
+        assert sum(int(row["copies"]) for row in rows) == expected
+        for row in rows:
+            key = row["item_path"], int(row["ml"]), row["category"], row["catalog_name"], row["slot"]
+            assert len(hosts[key]) == int(row["copies"])
+            grant = dict(name=row["effect"], type="Bool", value=1)
+            assert all(grant not in host["affixes"] for host in hosts[key])
+            assert placements[key].count((int(row["position"]), grant)) == 1
+    assert sum(grant["name"] == "Faith" for item in items for grant in item["affixes"]) >= 7
+    assert any(item["name"] == "The Repulsor Boots" and any(
+        grant["name"] == "Jet Propulsion" for grant in item["affixes"]) for item in items)
