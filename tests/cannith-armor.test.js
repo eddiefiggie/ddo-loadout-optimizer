@@ -62,3 +62,19 @@ test("a pinned Epic Frozen Tunic actually hosts a scored augment", async () => {
   assert.deepStrictEqual(result.augmentsPlaced.map(a => a.variant_id), [diamond.variant_id]);
   assert.deepStrictEqual(result.effective, {Glaciation: 122, Strength: 5});
 });
+
+test("Mournlode armor and Docents never score weapon or bare Offhand enhancement (#792)", async () => {
+  const {dataset, highs} = await solveEnv();
+  const armor = "Enhancement Bonus (Armor)", weapon = "Enhancement Bonus (Weapon)", offhand = "Enhancement Bonus";
+  const hosts = dataset.items.filter(v => /^(?:Epic )?Mournlode (?:Docent|Chain|Breastplate|Fullplate)(?: \(|$)/.test(v.variant_id));
+  assert.strictEqual(hosts.length, 20);
+  for (const host of hosts) {
+    const expected = {4: 1, 8: 3, 12: 4, 16: 5, 20: 6}[host.ml];
+    const records = host.affixes.filter(a => a.name.startsWith("Enhancement Bonus"));
+    assert.deepStrictEqual(records.map(a => [a.name, a.type, a.value]), [[armor, "Enhancement", expected]]);
+    const r = await solveLexicographic({targets: [armor, weapon, offhand], mlCap: 36,
+      worn: [{slot: "Armor", cardinality: 1, variants: [host]}]}, highs);
+    assert.deepStrictEqual(r.effective, {[armor]: expected, [weapon]: 0, [offhand]: 0});
+    if (host.ml === 4) assert.deepStrictEqual(host.augment_slots_norm.colors, []);
+  }
+});
