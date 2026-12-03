@@ -1,0 +1,226 @@
+effect,revision,item_path,printed,bonus_type,ml,slot,category,catalog_name,item_revision,position,copies
+Flaming Burst,670917,/page/Item:Charoush%27s_Inferno_(historic),Flaming Burst,Bool,12,Weapon,Bastard Swords,Charoush's Inferno (historic),628952,1,1
+Flaming Burst,670917,/page/Item:Charoush%27s_Inferno_(level_12),Flaming Burst,Bool,12,Weapon,Bastard Swords,Charoush's Inferno (level 12),648930,1,1
+Incineration,670917,/page/Item:Charoush%27s_Inferno_(level_12),Incineration,Bool,12,Weapon,Bastard Swords,Charoush's Inferno (level 12),648930,2,1
+Incineration,670917,/page/Item:Charoush%27s_Inferno_(level_13),Incineration,Bool,13,Weapon,Bastard Swords,Charoush's Inferno (level 13),648927,2,1
+Incineration,670917,/page/Item:Charoush%27s_Inferno_(level_14),Incineration,Bool,14,Weapon,Bastard Swords,Charoush's Inferno (level 14),648940,2,1
+Incineration,670917,/page/Item:Charoush%27s_Inferno_(level_23),Incineration,Bool,23,Weapon,Bastard Swords,Charoush's Inferno (level 23),648941,2,1
+Greater Incineration,670917,/page/Item:Charoush%27s_Inferno_(level_24),Greater Incineration,Bool,24,Weapon,Bastard Swords,Charoush's Inferno (level 24),648952,2,1
+Greater Incineration,670917,/page/Item:Charoush%27s_Inferno_(level_25),Greater Incineration,Bool,25,Weapon,Bastard Swords,Charoush's Inferno (level 25),648971,2,1
+Disintegration,670917,/page/Item:Epic_Chimera%27s_Fang,Disintegration,Bool,20,Weapon,Bastard Swords,Epic Chimera's Fang,640346,3,1
+Holy Burst,670917,/page/Item:Epic_Templar%27s_Retribution,Holy Burst 4,Bool,20,Weapon,Bastard Swords,Epic Templar's Retribution,640368,1,1
+Holy Burst,670917,/page/Item:Legendary_Templar%27s_Retribution,Holy Burst 6,Bool,30,Weapon,Bastard Swords,Legendary Templar's Retribution,633064,1,1
+Holy Burst,670917,/page/Item:Templar%27s_Retribution,Holy Burst 4,Bool,16,Weapon,Bastard Swords,Templar's Retribution,635264,2,1
+Paralyzing,671053,/page/Item:%2B2_Intimidating_Dagger_of_Paralyzing_Acid,Paralyzing,Bool,8,Weapon,Daggers,+2 Intimidating Dagger of Paralyzing Acid,671128,1,1
+Disintegration,671053,"/page/Item:Agony,_the_Knife_in_the_Dark",Disintegration,Bool,23,Weapon,Daggers,"Agony, the Knife in the Dark",671194,4,1
+Improved Paralyzing,671053,/page/Item:Blade_of_the_High_Priestess,Improved Paralyzing,Bool,21,Weapon,Daggers,Blade of the High Priestess,671190,3,1
+Lightning Strike,671053,/page/Item:Epic_Flint,Lightning Strike,Bool,20,Weapon,Daggers,Epic Flint,671179,2,1
+Greater Disruption,671053,/page/Item:Epic_Flotsam_(level_20),Greater Disruption,Bool,20,Weapon,Daggers,Epic Flotsam (level 20),717005,1,1
+Greater Disruption,671053,/page/Item:Epic_Flotsam_(level_24),Greater Disruption,Bool,24,Weapon,Daggers,Epic Flotsam (level 24),717006,1,1
+Improved Paralyzing,671053,/page/Item:Epic_Phiarlan_Spy_Dagger,Improved Paralyzing,Bool,20,Weapon,Daggers,Epic Phiarlan Spy Dagger,671175,5,1
+Lightning Strike,671053,/page/Item:Flint,Lightning Strike,Bool,10,Weapon,Daggers,Flint,671136,2,1
+Fetters of Unreality,671053,"/page/Item:Pain,_the_Half_of_Whole",Fetters of Unreality,Bool,28,Weapon,Daggers,"Pain, the Half of Whole",671210,1,1
+Paralyzing,671053,/page/Item:The_Dragon_Dagger,Paralyzing,Bool,10,Weapon,Daggers,The Dragon Dagger,718181,3,1
+Life Shield,535846,/page/Item:Cavalry_Plate_(legacy)_(level_12),Life Shield,Bool,12,Armor,Heavy armor,Cavalry Plate (legacy) (level 12),708400,1,1
+Life Shield,535846,/page/Item:Cavalry_Plate_(legacy)_(level_4),Life Shield,Bool,4,Armor,Heavy armor,Cavalry Plate (legacy) (level 4),708366,1,1
+Life Shield,535846,/page/Item:Cavalry_Plate_(legacy)_(level_8),Life Shield,Bool,8,Armor,Heavy armor,Cavalry Plate (legacy) (level 8),708375,1,1
+Life Shield,535846,/page/Item:Cavalry_Plate_(level_12),Life Shield,Bool,12,Armor,Heavy armor,Cavalry Plate (level 12),717896,1,1
+Life Shield,535846,/page/Item:Cavalry_Plate_(level_16),Life Shield,Bool,16,Armor,Heavy armor,Cavalry Plate (level 16),717895,1,1
+Life Shield,535846,/page/Item:Cavalry_Plate_(level_4),Life Shield,Bool,4,Armor,Heavy armor,Cavalry Plate (level 4),717898,1,1
+Life Shield,535846,/page/Item:Cavalry_Plate_(level_8),Life Shield,Bool,8,Armor,Heavy armor,Cavalry Plate (level 8),717897,1,1
+Fire Guard,535846,/page/Item:Epic_Red_Dragonplate_Armor,Fire Guard II,Bool,20,Armor,Heavy armor,Epic Red Dragonplate Armor,708419,5,1
+Incineration Guard,535846,/page/Item:Epic_Red_Dragonplate_Armor,Incineration Guard,Bool,20,Armor,Heavy armor,Epic Red Dragonplate Armor,708419,6,1
+Fire Guard,535846,/page/Item:Legendary_Red_Dragonplate_Armor,Fire Guard X,Bool,30,Armor,Heavy armor,Legendary Red Dragonplate Armor,632730,5,1
+Incineration Guard,535846,/page/Item:Legendary_Red_Dragonplate_Armor,Incineration Guard,Bool,30,Armor,Heavy armor,Legendary Red Dragonplate Armor,632730,6,1
+Lightning Strike,671066,/page/Item:Bow_of_the_Elements_(Air),Lightning Strike,Bool,10,Weapon,Long Bows,Bow of the Elements (Air),628707,2,2
+Icy Burst,671066,/page/Item:Bow_of_the_Elements_(Ice),Icy Burst,Bool,12,Weapon,Long Bows,Bow of the Elements (Ice),628708,1,2
+Holy Burst,671066,/page/Item:Bow_of_the_Silver_Flame,Holy Burst 4,Bool,16,Weapon,Long Bows,Bow of the Silver Flame,628710,1,2
+Critical Befouling,671066,/page/Item:Cheap_Shot_(level_10),Critical Befouling 2,Bool,10,Weapon,Long Bows,Cheap Shot (level 10),628955,2,2
+Critical Befouling,671066,/page/Item:Cheap_Shot_(level_15),Critical Befouling 2,Bool,15,Weapon,Long Bows,Cheap Shot (level 15),628956,2,2
+Critical Befouling,671066,/page/Item:Cheap_Shot_(level_20),Critical Befouling 2,Bool,20,Weapon,Long Bows,Cheap Shot (level 20),628957,2,2
+Critical Befouling,671066,/page/Item:Cheap_Shot_(level_25),Critical Befouling 3,Bool,25,Weapon,Long Bows,Cheap Shot (level 25),628958,2,2
+Critical Befouling,671066,/page/Item:Cheap_Shot_(level_30),Critical Befouling 3,Bool,30,Weapon,Long Bows,Cheap Shot (level 30),628959,2,2
+Critical Befouling,671066,/page/Item:Cheap_Shot_(level_5),Critical Befouling 1,Bool,5,Weapon,Long Bows,Cheap Shot (level 5),628960,2,2
+Anarchic Burst,671066,/page/Item:Demogorgon%27s_Sinew,Anarchic Burst 3,Bool,11,Weapon,Long Bows,Demogorgon's Sinew,699166,1,2
+Paralyzing,671066,/page/Item:Demogorgon%27s_Sinew,Paralyzing 45,Bool,11,Weapon,Long Bows,Demogorgon's Sinew,699166,2,2
+Lightning Strike,671066,/page/Item:Epic_Bow_of_the_Elements_(Air),Lightning Strike,Bool,20,Weapon,Long Bows,Epic Bow of the Elements (Air),640343,2,2
+Holy Burst,671066,/page/Item:Epic_Bow_of_the_Silver_Flame,Holy Burst 4,Bool,20,Weapon,Long Bows,Epic Bow of the Silver Flame,640344,1,2
+Disintegration,671066,/page/Item:Epic_Shadowstrike,Disintegration,Bool,21,Weapon,Long Bows,Epic Shadowstrike,690084,3,2
+Holy Burst,671066,/page/Item:Legendary_Bow_of_the_Silver_Flame,Holy Burst 6,Bool,30,Weapon,Long Bows,Legendary Bow of the Silver Flame,640318,1,2
+Anarchic Burst,671066,/page/Item:Legendary_Demogorgon%27s_Sinew,Anarchic Burst 7,Bool,35,Weapon,Long Bows,Legendary Demogorgon's Sinew,714159,1,2
+Paralyzing,671066,/page/Item:Legendary_Demogorgon%27s_Sinew,Paralyzing 117,Bool,35,Weapon,Long Bows,Legendary Demogorgon's Sinew,714159,2,2
+Disintegration,671066,/page/Item:Shadowstrike,Disintegration,Bool,6,Weapon,Long Bows,Shadowstrike,690085,3,2
+Flaming Burst,671066,/page/Item:Unwavering_Ardency,Flaming Burst,Bool,14,Weapon,Long Bows,Unwavering Ardency,635678,1,2
+Holy Burst,671055,/page/Item:Epic_Ship-Chaplain%27s_Sidearm_(level_20),Holy Burst,Bool,20,Weapon,Morningstars,Epic Ship-Chaplain's Sidearm (level 20),716673,3,1
+Holy Burst,671055,/page/Item:Epic_Ship-Chaplain%27s_Sidearm_(level_24),Holy Burst,Bool,24,Weapon,Morningstars,Epic Ship-Chaplain's Sidearm (level 24),716672,3,1
+Holy Burst,671055,/page/Item:Epic_Ship-Chaplain%27s_Sidearm_(level_28),Holy Burst,Bool,28,Weapon,Morningstars,Epic Ship-Chaplain's Sidearm (level 28),716671,3,1
+Fetters of Unreality,671055,/page/Item:Lamplighter,Fetters of Unreality,Bool,29,Weapon,Morningstars,Lamplighter,641211,2,1
+Holy Burst,671055,/page/Item:Legendary_Ship-Chaplain%27s_Sidearm_(level_32),Holy Burst,Bool,32,Weapon,Morningstars,Legendary Ship-Chaplain's Sidearm (level 32),718269,3,1
+Holy Burst,671055,/page/Item:Legendary_Ship-Chaplain%27s_Sidearm_(level_36),Holy Burst,Bool,36,Weapon,Morningstars,Legendary Ship-Chaplain's Sidearm (level 36),716669,3,1
+Holy Burst,671055,/page/Item:Ship-Chaplain%27s_Sidearm_(level_12),Holy Burst,Bool,12,Weapon,Morningstars,Ship-Chaplain's Sidearm (level 12),716675,3,1
+Holy Burst,671055,/page/Item:Ship-Chaplain%27s_Sidearm_(level_16),Holy Burst,Bool,16,Weapon,Morningstars,Ship-Chaplain's Sidearm (level 16),716674,3,1
+Holy Burst,671055,/page/Item:Ship-Chaplain%27s_Sidearm_(level_4),Holy Burst,Bool,4,Weapon,Morningstars,Ship-Chaplain's Sidearm (level 4),716677,3,1
+Holy Burst,671055,/page/Item:Ship-Chaplain%27s_Sidearm_(level_8),Holy Burst,Bool,8,Weapon,Morningstars,Ship-Chaplain's Sidearm (level 8),716676,3,1
+Paralyzing,671055,/page/Item:The_Butcher%27s_Mouth,Paralyzing 122,Bool,35,Weapon,Morningstars,The Butcher's Mouth,714115,3,1
+Shockwave,671052,/page/Item:Bone_Crusher,Shockwave,Bool,18,Weapon,Quarterstaffs,Bone Crusher,681348,4,1
+Paralyzing,671052,/page/Item:Elemental_Bloom,Paralyzing,Bool,7,Weapon,Quarterstaffs,Elemental Bloom,700651,3,1
+Shockwave,671052,/page/Item:Epic_Bone_Crusher,Shockwave,Bool,26,Weapon,Quarterstaffs,Epic Bone Crusher,681349,4,1
+Improved Paralyzing,671052,/page/Item:Epic_Elemental_Bloom,Improved Paralyzing,Bool,26,Weapon,Quarterstaffs,Epic Elemental Bloom,700637,3,1
+Greater Incineration,671052,/page/Item:Epic_Luminous_Truth,Greater Incineration,Bool,20,Weapon,Quarterstaffs,Epic Luminous Truth,640382,6,1
+Incineration Guard,671052,/page/Item:Epic_Tinder,Incineration Guard,Bool,20,Weapon,Quarterstaffs,Epic Tinder,684099,6,1
+Greater Incineration,671052,/page/Item:Epic_Tinder,Greater Incineration,Bool,20,Weapon,Quarterstaffs,Epic Tinder,684099,7,1
+Overwhelming Incineration,671052,/page/Item:Legendary_Luminous_Truth,Overwhelming Incineration,Bool,30,Weapon,Quarterstaffs,Legendary Luminous Truth,632567,6,1
+Improved Paralyzing,671052,/page/Item:Legendary_Stonework_Beam,Improved Paralyzing,Bool,28,Weapon,Quarterstaffs,Legendary Stonework Beam,679865,2,1
+Overwhelming Incineration,671052,/page/Item:Legendary_Tinder,Overwhelming Incineration,Bool,30,Weapon,Quarterstaffs,Legendary Tinder,645956,7,1
+Incineration,671052,/page/Item:Luminous_Truth,Incineration,Bool,16,Weapon,Quarterstaffs,Luminous Truth,633302,6,1
+Shockwave,671052,/page/Item:Mythic_Bone_Crusher,Shockwave,Bool,26,Weapon,Quarterstaffs,Mythic Bone Crusher,633655,4,1
+Vorpal,671052,/page/Item:Quarterstaff_of_the_Golden_Age,Vorpal,Bool,13,Weapon,Quarterstaffs,Quarterstaff of the Golden Age,634079,3,1
+Lightning Strike,671052,"/page/Item:Sireth,_Spear_of_the_Sky",Lightning Strike,Bool,23,Weapon,Quarterstaffs,"Sireth, Spear of the Sky",682240,2,1
+Paralyzing,671052,/page/Item:Stonework_Beam,Paralyzing,Bool,15,Weapon,Quarterstaffs,Stonework Beam,679864,2,1
+Shockwave,671052,/page/Item:Trailblazer%27s_Branch,Shockwave,Bool,15,Weapon,Quarterstaffs,Trailblazer's Branch,635583,2,1
+Axiomatic Burst,671063,/page/Item:Commodore_Alaina%27s_Cutlass,Axiomatic Burst 2,Bool,7,Weapon,Scimitars,Commodore Alaina's Cutlass,672730,1,1
+Axiomatic Burst,671063,/page/Item:Cruel_Nobility,Axiomatic Burst 4,Bool,16,Weapon,Scimitars,Cruel Nobility,672731,1,1
+Disintegration,671063,/page/Item:Cruel_Nobility,Disintegration,Bool,16,Weapon,Scimitars,Cruel Nobility,672731,3,1
+Axiomatic Burst,671063,/page/Item:Epic_Cruel_Nobility,Axiomatic Burst 4,Bool,20,Weapon,Scimitars,Epic Cruel Nobility,672741,1,1
+Disintegration,671063,/page/Item:Epic_Cruel_Nobility,Disintegration,Bool,20,Weapon,Scimitars,Epic Cruel Nobility,672741,3,1
+Lightning Strike,671063,/page/Item:Epic_Kron%27zek%27s_Cruelty,Lightning Strike,Bool,20,Weapon,Scimitars,Epic Kron'zek's Cruelty,672743,2,1
+Overwhelming Incineration,671063,"/page/Item:Kindling,_the_Twin_Flames_of_the_City",Overwhelming Incineration,Bool,33,Weapon,Scimitars,"Kindling, the Twin Flames of the City",672759,3,1
+Axiomatic Burst,671063,/page/Item:Legendary_Commodore_Alaina%27s_Cutlass,Axiomatic Burst 6,Bool,31,Weapon,Scimitars,Legendary Commodore Alaina's Cutlass,672766,1,1
+Axiomatic Burst,671063,/page/Item:Legendary_Cruel_Nobility,Axiomatic Burst 6,Bool,30,Weapon,Scimitars,Legendary Cruel Nobility,672767,1,1
+Flaming Burst,671063,/page/Item:Swailing_Blade_(level_15),Flaming Burst,Bool,15,Weapon,Scimitars,Swailing Blade (level 15),672800,2,1
+Incineration,671063,/page/Item:Swailing_Blade_(level_15),Incineration,Bool,15,Weapon,Scimitars,Swailing Blade (level 15),672800,3,1
+Flaming Burst,671063,/page/Item:Swailing_Blade_(level_16),Flaming Burst,Bool,16,Weapon,Scimitars,Swailing Blade (level 16),672801,2,1
+Incineration,671063,/page/Item:Swailing_Blade_(level_16),Incineration,Bool,16,Weapon,Scimitars,Swailing Blade (level 16),672801,3,1
+Incineration,671063,/page/Item:Swailing_Blade_(level_17),Incineration,Bool,17,Weapon,Scimitars,Swailing Blade (level 17),672802,3,1
+Incineration,671063,/page/Item:Swailing_Blade_(level_22),Incineration,Bool,22,Weapon,Scimitars,Swailing Blade (level 22),672803,3,1
+Incineration,671063,/page/Item:Swailing_Blade_(level_23),Incineration,Bool,23,Weapon,Scimitars,Swailing Blade (level 23),672804,3,1
+Greater Incineration,671063,/page/Item:Swailing_Blade_(level_24),Greater Incineration,Bool,24,Weapon,Scimitars,Swailing Blade (level 24),672805,3,1
+Overwhelming Incineration,671063,"/page/Item:Valorius,_the_Flameblade",Overwhelming Incineration,Bool,29,Weapon,Scimitars,"Valorius, the Flameblade",635683,5,1
+Icy Burst,670592,/page/Item:Icerazor,Icy Burst,Bool,21,Weapon,Sickles,Icerazor,672928,5,1
+Lightning Strike,670592,/page/Item:Thunderstorm_Crescent_(level_15),Lightning Strike,Bool,15,Weapon,Sickles,Thunderstorm Crescent (level 15),672975,3,1
+Shocking Burst,670592,/page/Item:Thunderstorm_Crescent_(level_16),Shocking Burst,Bool,16,Weapon,Sickles,Thunderstorm Crescent (level 16),672976,2,1
+Lightning Strike,670592,/page/Item:Thunderstorm_Crescent_(level_16),Lightning Strike,Bool,16,Weapon,Sickles,Thunderstorm Crescent (level 16),672976,3,1
+Lightning Strike,670592,/page/Item:Thunderstorm_Crescent_(level_17),Lightning Strike,Bool,17,Weapon,Sickles,Thunderstorm Crescent (level 17),672977,3,1
+Lightning Strike,670592,/page/Item:Thunderstorm_Crescent_(level_22),Lightning Strike,Bool,22,Weapon,Sickles,Thunderstorm Crescent (level 22),672978,3,1
+Lightning Strike,670592,/page/Item:Thunderstorm_Crescent_(level_23),Lightning Strike,Bool,23,Weapon,Sickles,Thunderstorm Crescent (level 23),672979,3,1
+Lightning Strike,670592,/page/Item:Thunderstorm_Crescent_(level_24),Lightning Strike,Bool,24,Weapon,Sickles,Thunderstorm Crescent (level 24),672980,3,1
+Paralyzing,670592,/page/Item:Widowblight,Paralyzing,Bool,10,Weapon,Sickles,Widowblight,672984,1,1
+Acid Burst,671059,/page/Item:Iron_Cleaver,Acid Burst,Bool,6,Weapon,Battle Axes,Iron Cleaver,631584,1,1
+Fetters of Unreality,671059,"/page/Item:Untold,_Crack_in_the_Sky",Fetters of Unreality,Bool,29,Weapon,Battle Axes,"Untold, Crack in the Sky",635677,1,1
+Paralyzing,671051,/page/Item:Cruel_Baton,Paralyzing,Bool,8,Weapon,Clubs,Cruel Baton,705115,1,1
+Improved Paralyzing,671069,/page/Item:Coffin_Nail,Improved Paralyzing,Bool,24,Weapon,Darts,Coffin Nail,668714,3,1
+Icy Burst,671069,/page/Item:Snowball,Icy Burst,Bool,1,Weapon,Darts,Snowball,668171,0,1
+Holy Burst,671067,/page/Item:Epic_Templar%27s_Justice,Holy Burst 4,Bool,20,Weapon,Dwarven War Axes,Epic Templar's Justice,640369,1,1
+Shockwave,671067,/page/Item:Kiksum,Shockwave,Bool,15,Weapon,Dwarven War Axes,Kiksum,691303,3,1
+Holy Burst,671067,/page/Item:Legendary_Templar%27s_Justice,Holy Burst 6,Bool,30,Weapon,Dwarven War Axes,Legendary Templar's Justice,633063,1,1
+Holy Burst,671067,/page/Item:Templar%27s_Justice,Holy Burst 4,Bool,16,Weapon,Dwarven War Axes,Templar's Justice,635261,2,1
+Fetters of Unreality,671067,/page/Item:The_Hunter%27s_Axe,Fetters of Unreality,Bool,29,Weapon,Dwarven War Axes,The Hunter's Axe,635356,3,1
+Disintegration,671064,"/page/Item:Breach,_The_Dividing_Blade",Disintegration,Bool,23,Weapon,Falchions,"Breach, The Dividing Blade",628766,2,1
+Incineration Guard,671064,/page/Item:Epic_Xuum,Incineration Guard,Bool,20,Weapon,Falchions,Epic Xuum,660295,6,1
+Greater Incineration,671064,/page/Item:Epic_Xuum,Greater Incineration,Bool,20,Weapon,Falchions,Epic Xuum,660295,7,1
+Overwhelming Incineration,671064,/page/Item:Legendary_Xuum,Overwhelming Incineration,Bool,30,Weapon,Falchions,Legendary Xuum,720066,7,1
+Overwhelming Incineration,671064,/page/Item:Mirana_of_the_Flame,Overwhelming Incineration,Bool,29,Weapon,Falchions,Mirana of the Flame,633501,5,1
+Holy Burst,670965,/page/Item:Legendary_Antique_Greataxe,Holy Burst 6,Bool,30,Weapon,Great Axes,Legendary Antique Greataxe,640315,3,1
+Fetters of Unreality,670965,"/page/Item:Torn,_That_Which_Renders_Despair",Fetters of Unreality,Bool,28,Weapon,Great Axes,"Torn, That Which Renders Despair",635564,1,1
+Shockwave,670965,/page/Item:Wreckis,Shockwave,Bool,15,Weapon,Great Axes,Wreckis,691307,3,1
+Anarchic Burst,670925,/page/Item:Epic_Greatclub_of_the_Scrag,Anarchic Burst 4,Bool,20,Weapon,Great Clubs,Epic Greatclub of the Scrag,640436,2,1
+Anarchic Burst,670925,/page/Item:Legendary_Greatclub_of_the_Scrag,Anarchic Burst 6,Bool,30,Weapon,Great Clubs,Legendary Greatclub of the Scrag,632365,2,1
+Fetters of Unreality,670931,"/page/Item:Volley,_Arbalest_of_the_Damned",Fetters of Unreality,Bool,28,Weapon,Great Crossbows,"Volley, Arbalest of the Damned",666233,3,1
+Paralyzing,670931,/page/Item:Warden%27s_Hand_Turret,Paralyzing,Bool,8,Weapon,Great Crossbows,Warden's Hand Turret,669741,1,1
+Shocking Burst,671062,/page/Item:Cloudburst,Shocking Burst,Bool,14,Weapon,Great Swords,Cloudburst,629070,1,1
+Overwhelming Incineration,671058,"/page/Item:Char,_the_Hellstorm%27s_Edge",Overwhelming Incineration,Bool,32,Weapon,Hand Axes,"Char, the Hellstorm's Edge",671312,2,1
+Incineration,671058,/page/Item:Firesplitter,Incineration,Bool,7,Weapon,Hand Axes,Firesplitter,671279,2,1
+Shockwave,671058,/page/Item:Gettis,Shockwave,Bool,15,Weapon,Hand Axes,Gettis,691306,3,1
+Incineration,671058,/page/Item:Legendary_Firesplitter,Incineration,Bool,31,Weapon,Hand Axes,Legendary Firesplitter,671308,2,1
+Fetters of Unreality,671058,/page/Item:The_Hunter%27s_Handaxe,Fetters of Unreality,Bool,29,Weapon,Hand Axes,The Hunter's Handaxe,671305,3,1
+Flaming Burst,670930,/page/Item:Fernian_Wraps,Flaming Burst,Bool,8,Weapon,Handwraps,Fernian Wraps,672353,1,1
+Flaming Burst,670930,/page/Item:Scorching_Wraps,Flaming Burst,Bool,4,Weapon,Handwraps,Scorching Wraps,672405,1,1
+Shocking Burst,670930,/page/Item:Storm%27s_Harness,Shocking Burst,Bool,27,Weapon,Handwraps,Storm's Harness,699528,4,1
+Acid Burst,670930,/page/Item:Thaarak_Wraps,Acid Burst,Bool,18,Weapon,Handwraps,Thaarak Wraps,672417,2,1
+Overwhelming Incineration,670930,/page/Item:The_Claws_of_the_Balor,Overwhelming Incineration,Bool,32,Weapon,Handwraps,The Claws of the Balor,672418,1,1
+Anarchic Burst,670930,/page/Item:Unstable_Handwraps,Anarchic Burst,Bool,16,Weapon,Handwraps,Unstable Handwraps,672402,1,1
+Axiomatic Burst,670930,/page/Item:Unstable_Handwraps,Axiomatic Burst,Bool,16,Weapon,Handwraps,Unstable Handwraps,672402,2,1
+Lightning Strike,671056,/page/Item:Epic_Storm,Lightning Strike,Bool,20,Weapon,Heavy Crossbows,Epic Storm,666283,2,1
+Lightning Strike,671056,/page/Item:Storm,Lightning Strike,Bool,12,Weapon,Heavy Crossbows,Storm,666275,2,1
+Holy Burst,671054,/page/Item:Legendary_Selune%27s_Favor,Holy Burst 7,Bool,33,Weapon,Heavy Maces,Legendary Selune's Favor,678674,4,1
+Shockwave,671054,/page/Item:Return,Shockwave,Bool,15,Weapon,Heavy Maces,Return,713067,2,1
+Holy Burst,671054,/page/Item:Selune%27s_Favor,Holy Burst 2,Bool,4,Weapon,Heavy Maces,Selune's Favor,678673,4,1
+Paralyzing,671054,/page/Item:The_Butcher%27s_Teeth,Paralyzing 122,Bool,35,Weapon,Heavy Maces,The Butcher's Teeth,714116,3,1
+Paralyzing,670920,/page/Item:Legendary_Oblivium_Mattock,Paralyzing 117,Bool,35,Weapon,Heavy Picks,Legendary Oblivium Mattock,699948,3,1
+Paralyzing,670920,/page/Item:Oblivium_Mattock,Paralyzing 45,Bool,11,Weapon,Heavy Picks,Oblivium Mattock,699164,3,1
+Overwhelming Incineration,670928,"/page/Item:Spur,_the_Claw_of_Death",Overwhelming Incineration,Bool,33,Weapon,Kamas,"Spur, the Claw of Death",672481,3,1
+Overwhelming Incineration,670928,/page/Item:The_Inferno%27s_Desire,Overwhelming Incineration,Bool,29,Weapon,Kamas,The Inferno's Desire,672490,2,1
+Fetters of Unreality,670929,"/page/Item:Calamity,_a_Brush_with_Death",Fetters of Unreality,Bool,28,Weapon,Khopeshes,"Calamity, a Brush with Death",654107,1,1
+Fetters of Unreality,670929,/page/Item:The_Wicked_Blade,Fetters of Unreality,Bool,29,Weapon,Khopeshes,The Wicked Blade,687509,1,1
+Disintegration,671060,/page/Item:Epic_Midnight_Greetings,Disintegration,Bool,20,Weapon,Kukris,Epic Midnight Greetings,672501,2,1
+Improved Paralyzing,671060,/page/Item:Epic_Midnight_Greetings,Improved Paralyzing,Bool,20,Weapon,Kukris,Epic Midnight Greetings,672501,3,1
+Fetters of Unreality,671060,/page/Item:The_Hunter%27s_Darkblade,Fetters of Unreality,Bool,29,Weapon,Kukris,The Hunter's Darkblade,672535,4,1
+Lightning Strike,671057,/page/Item:Legendary_Screamshatter,Lightning Strike,Bool,29,Weapon,Light Crossbows,Legendary Screamshatter,687507,3,1
+Lightning Strike,671057,/page/Item:Screamshatter,Lightning Strike,Bool,17,Weapon,Light Crossbows,Screamshatter,687506,3,1
+Shockwave,670922,/page/Item:Re-forged_Hammer,Shockwave,Bool,15,Weapon,Light Hammers,Re-forged Hammer,672577,1,1
+Paralyzing,670591,/page/Item:The_Butcher%27s_Tongue,Paralyzing 122,Bool,35,Weapon,Light Maces,The Butcher's Tongue,714117,3,1
+Fire Guard,412487,/page/Item:Epic_Red_Dragonhide_Armor,Fire Guard II,Bool,20,Armor,Light armor,Epic Red Dragonhide Armor,708588,5,1
+Incineration Guard,412487,/page/Item:Epic_Red_Dragonhide_Armor,Incineration Guard,Bool,20,Armor,Light armor,Epic Red Dragonhide Armor,708588,6,1
+Fire Guard,412487,/page/Item:Legendary_Red_Dragonhide_Armor,Fire Guard X,Bool,30,Armor,Light armor,Legendary Red Dragonhide Armor,632729,5,1
+Incineration Guard,412487,/page/Item:Legendary_Red_Dragonhide_Armor,Incineration Guard,Bool,30,Armor,Light armor,Legendary Red Dragonhide Armor,632729,6,1
+Acid Burst,671061,/page/Item:Dragon_Sword_of_Acid,Acid Burst,Bool,14,Weapon,Long Swords,Dragon Sword of Acid,629601,1,1
+Improved Paralyzing,671061,/page/Item:Epic_Timeblade,Improved Paralyzing,Bool,20,Weapon,Long Swords,Epic Timeblade,640367,1,1
+Flaming Burst,671061,/page/Item:Flametongue,Flaming Burst,Bool,4,Weapon,Long Swords,Flametongue,630929,1,1
+Paralyzing,671061,/page/Item:Timeblade,Paralyzing,Bool,4,Weapon,Long Swords,Timeblade,635544,1,1
+Greater Disruption,670924,/page/Item:Epic_Hammer_of_Life,Greater Disruption,Bool,20,Weapon,Mauls,Epic Hammer of Life,640358,1,1
+Greater Disruption,670924,/page/Item:Legendary_Hammer_of_Life,Greater Disruption,Bool,30,Weapon,Mauls,Legendary Hammer of Life,632426,2,1
+Life Shield,412492,/page/Item:Deneith_Heavy_Chain,Life Shield,Bool,5,Armor,Medium armor,Deneith Heavy Chain,708323,2,1
+Life Shield,412492,/page/Item:Epic_Deneith_Heavy_Chain,Life Shield,Bool,20,Armor,Medium armor,Epic Deneith Heavy Chain,708301,1,1
+Fire Guard,412492,/page/Item:Epic_Red_Dragonscale_Armor,Fire Guard II,Bool,20,Armor,Medium armor,Epic Red Dragonscale Armor,708487,5,1
+Incineration Guard,412492,/page/Item:Epic_Red_Dragonscale_Armor,Incineration Guard,Bool,20,Armor,Medium armor,Epic Red Dragonscale Armor,708487,6,1
+Fire Guard,412492,/page/Item:Legendary_Red_Dragonscale_Armor,Fire Guard X,Bool,30,Armor,Medium armor,Legendary Red Dragonscale Armor,632731,5,1
+Incineration Guard,412492,/page/Item:Legendary_Red_Dragonscale_Armor,Incineration Guard,Bool,30,Armor,Medium armor,Legendary Red Dragonscale Armor,632731,6,1
+Shockwave,670919,/page/Item:Bloody_Bite,Shockwave,Bool,15,Weapon,Rapiers,Bloody Bite,672640,2,1
+Fetters of Unreality,670919,"/page/Item:Flow,_the_Piercer_of_Hearts",Fetters of Unreality,Bool,28,Weapon,Rapiers,"Flow, the Piercer of Hearts",672671,1,1
+Turbulent Burst,670919,/page/Item:Turbulent_Epee,Turbulent Burst,Bool,14,Weapon,Rapiers,Turbulent Epee,672709,1,1
+Incineration,670932,/page/Item:Epic_Hellfire_Crossbow,Incineration,Bool,20,Weapon,Repeating Heavy Crossbows,Epic Hellfire Crossbow,668708,3,1
+Holy Burst,670932,/page/Item:Epic_Silver_Slinger,Holy Burst 4,Bool,20,Weapon,Repeating Heavy Crossbows,Epic Silver Slinger,666397,1,1
+Overwhelming Incineration,670932,/page/Item:Legendary_Hellfire_Crossbow,Overwhelming Incineration,Bool,30,Weapon,Repeating Heavy Crossbows,Legendary Hellfire Crossbow,668710,3,1
+Holy Burst,670932,/page/Item:Legendary_Silver_Slinger,Holy Burst 6,Bool,30,Weapon,Repeating Heavy Crossbows,Legendary Silver Slinger,666413,1,1
+Holy Burst,670932,/page/Item:Silver_Slinger,Holy Burst 4,Bool,16,Weapon,Repeating Heavy Crossbows,Silver Slinger,666390,1,1
+Paralyzing,706056,/page/Item:Envenomed_Blade,Paralyzing,Bool,16,Weapon,Short Swords,Envenomed Blade,629814,2,1
+Improved Paralyzing,706056,/page/Item:Epic_Envenomed_Blade,Improved Paralyzing,Bool,20,Weapon,Short Swords,Epic Envenomed Blade,640352,2,1
+Greater Incineration,706056,/page/Item:Epic_Garos%27_Malice,Greater Incineration,Bool,20,Weapon,Short Swords,Epic Garos' Malice,672845,3,1
+Overwhelming Incineration,706056,/page/Item:Legendary_Garos%27_Malice,Overwhelming Incineration,Bool,30,Weapon,Short Swords,Legendary Garos' Malice,672864,3,1
+Icy Burst,671070,/page/Item:Snowstar,Icy Burst,Bool,8,Weapon,Shurikens,Snowstar,668699,2,1
+Disintegration,670936,/page/Item:Epic_Noxious_Fang,Disintegration,Bool,20,Weapon,Throwing Daggers,Epic Noxious Fang,713339,2,1
+Improved Paralyzing,670936,/page/Item:Epic_Return_to_Sender,Improved Paralyzing,Bool,28,Weapon,Throwing Daggers,Epic Return to Sender,722360,4,1
+Critical Befouling,670936,/page/Item:Noxious_Fang,Critical Befouling 1,Bool,4,Weapon,Throwing Daggers,Noxious Fang,713341,2,1
+Paralyzing,670936,/page/Item:Return_to_Sender,Paralyzing,Bool,14,Weapon,Throwing Daggers,Return to Sender,722374,4,1
+Vorpal,671068,/page/Item:Throwing_Hammer_of_the_Golden_Age,Vorpal,Bool,13,Weapon,Throwing Hammers,Throwing Hammer of the Golden Age,667619,3,1
+Shockwave,670923,/page/Item:Legendary_Stormreach_Guardian%27s_Hammer,Shockwave,Bool,29,Weapon,War Hammers,Legendary Stormreach Guardian's Hammer,632992,4,1
+Shockwave,670923,/page/Item:Stormreach_Guardian%27s_Hammer,Shockwave,Bool,14,Weapon,War Hammers,Stormreach Guardian's Hammer,635084,4,1
+Fire Guard,630847,/page/Item:Firemouth%27s_Cloak,Fire Guard III,Bool,7,Cloak,Back items,Firemouth's Cloak,630847,0,1
+Fire Guard,708653,/page/Item:Antithesis,Fire Guard II,Bool,12,Armor,Cloth armor,Antithesis,708653,2,1
+Fire Guard,630316,/page/Item:Epic_Red_Dragonscale_Robe,Fire Guard II,Bool,20,Armor,Cloth armor,Epic Red Dragonscale Robe,630316,5,1
+Incineration Guard,630316,/page/Item:Epic_Red_Dragonscale_Robe,Incineration Guard,Bool,20,Armor,Cloth armor,Epic Red Dragonscale Robe,630316,6,1
+Incineration Guard,689634,/page/Item:Epic_Robe_of_Fire,Incineration Guard,Bool,20,Armor,Cloth armor,Epic Robe of Fire,689634,4,1
+Fire Guard,632734,/page/Item:Legendary_Red_Dragonscale_Robe,Fire Guard X,Bool,30,Armor,Cloth armor,Legendary Red Dragonscale Robe,632734,5,1
+Incineration Guard,632734,/page/Item:Legendary_Red_Dragonscale_Robe,Incineration Guard,Bool,30,Armor,Cloth armor,Legendary Red Dragonscale Robe,632734,6,1
+Life Shield,628597,/page/Item:Blademark%27s_Docent,Life Shield,Bool,5,Armor,Docents,Blademark's Docent,628597,2,1
+Life Shield,629841,/page/Item:Epic_Blademark%27s_Docent,Life Shield,Bool,20,Armor,Docents,Epic Blademark's Docent,629841,2,1
+Fire Guard,630315,/page/Item:Epic_Red_Dragonscale_Docent,Fire Guard II,Bool,20,Armor,Docents,Epic Red Dragonscale Docent,630315,5,1
+Incineration Guard,630315,/page/Item:Epic_Red_Dragonscale_Docent,Incineration Guard,Bool,20,Armor,Docents,Epic Red Dragonscale Docent,630315,6,1
+Fire Guard,632733,/page/Item:Legendary_Red_Dragonscale_Docent,Fire Guard II,Bool,30,Armor,Docents,Legendary Red Dragonscale Docent,632733,5,1
+Incineration Guard,632733,/page/Item:Legendary_Red_Dragonscale_Docent,Incineration Guard,Bool,30,Armor,Docents,Legendary Red Dragonscale Docent,632733,6,1
+Fire Guard,628983,/page/Item:Cinder%27s_Dance,Fire Guard I,Bool,7,Ring,Finger items,Cinder's Dance,628983,2,1
+Life Shield,677532,/page/Item:Battered_Guardian_Shield_(angular),Life Shield,Bool,10,Offhand,Large shields,Battered Guardian Shield (angular),677532,1,1
+Life Shield,677533,/page/Item:Battered_Guardian_Shield_(round),Life Shield,Bool,10,Offhand,Large shields,Battered Guardian Shield (round),677533,1,1
+Life Shield,675845,/page/Item:Enhanced_Guardian_of_Stormreach_Shield_(angular),Life Shield,Bool,10,Offhand,Large shields,Enhanced Guardian of Stormreach Shield (angular),675845,1,1
+Life Shield,675846,/page/Item:Enhanced_Guardian_of_Stormreach_Shield_(round),Life Shield,Bool,10,Offhand,Large shields,Enhanced Guardian of Stormreach Shield (round),675846,1,1
+Vorpal,635295,/page/Item:The_Best_Defense,Vorpal,Bool,10,Offhand,Large shields,The Best Defense,635295,3,1
+Holy Burst,635703,/page/Item:Vengeful_Protector,Holy Burst,Bool,18,Offhand,Large shields,Vengeful Protector,635703,4,1
+Incineration,668705,/page/Item:Hellfire_Crossbow,Incineration,Bool,4,Weapon,Repeating Light Crossbows,Hellfire Crossbow,668705,2,1
+Vorpal,666448,/page/Item:Repeating_Light_Crossbow_of_the_Golden_Age,Vorpal,Bool,13,Weapon,Repeating Light Crossbows,Repeating Light Crossbow of the Golden Age,666448,3,1
+Life Shield,682849,/page/Item:Coronach,Life Shield,Bool,7,Offhand,Rune Arms,Coronach,682849,0,1
+Life Shield,682836,/page/Item:Coronach_(historic),Life Shield,Bool,7,Offhand,Rune Arms,Coronach (historic),682836,1,1
+Life Shield,699587,/page/Item:Epic_Coronach,Life Shield,Bool,25,Offhand,Rune Arms,Epic Coronach,699587,0,1
+Life Shield,630317,/page/Item:Epic_Resplendence,Life Shield,Bool,26,Offhand,Rune Arms,Epic Resplendence,630317,2,1
+Life Shield,699669,/page/Item:Resplendence,Life Shield,Bool,18,Offhand,Rune Arms,Resplendence,699669,2,1
+Fire Guard,628977,/page/Item:Chord_of_Reprisals,Fire Guard II,Bool,13,Belt,Waist items,Chord of Reprisals,628977,0,1
+Fire Guard,649922,/page/Item:Guardian%27s_Bracers_(level_26),Fire Guard VIII,Bool,26,Bracers,Wrist items,Guardian's Bracers (level 26),649922,0,1

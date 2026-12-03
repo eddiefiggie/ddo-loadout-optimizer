@@ -511,11 +511,6 @@
                 "value": "+2"
             },
             {
-                "name": "Paralyzing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Intimidate",
                 "type": "Competence",
                 "value": "3"
@@ -2131,11 +2126,6 @@
             },
             {
                 "name": "Hemorrhaging",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Disintegration",
                 "type": "Bool",
                 "value": 1
             },
@@ -4302,11 +4292,6 @@
                 "name": "Resistance",
                 "type": "Resistance",
                 "value": "4"
-            },
-            {
-                "name": "Fire Guard",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Ice Guard",
@@ -11249,11 +11234,6 @@
                 "value": "+3"
             },
             {
-                "name": "Life Shield",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Resistance",
                 "type": "Resistance",
                 "value": "2"
@@ -11274,11 +11254,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+3"
-            },
-            {
-                "name": "Life Shield",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Resistance",
@@ -14252,11 +14227,6 @@
                 "value": "72"
             },
             {
-                "name": "Improved Paralyzing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Bewildering",
                 "type": "Bool",
                 "value": 1
@@ -14425,11 +14395,6 @@
                 "name": "Physical Sheltering",
                 "type": "Enhancement",
                 "value": "9"
-            },
-            {
-                "name": "Life Shield",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Invulnerability",
@@ -15412,11 +15377,6 @@
                 "value": 1
             },
             {
-                "name": "Shockwave",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Proficiency: Rapier",
                 "type": "Bool",
                 "value": 1
@@ -16210,11 +16170,6 @@
             },
             {
                 "name": "Rockslide",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Shockwave",
                 "type": "Bool",
                 "value": 1
             },
@@ -17456,11 +17411,6 @@
                 "value": "+5"
             },
             {
-                "name": "Lightning Strike",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Shocking Blast",
                 "type": "Bool",
                 "value": 1
@@ -17504,11 +17454,6 @@
                 "value": "+5"
             },
             {
-                "name": "Lightning Strike",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Shocking Blast",
                 "type": "Bool",
                 "value": 1
@@ -17547,11 +17492,6 @@
                 "value": "+5"
             },
             {
-                "name": "Icy Burst",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Feat: Precise Shot",
                 "type": "Bool",
                 "value": 1
@@ -17578,11 +17518,6 @@
                 "value": "+5"
             },
             {
-                "name": "Icy Burst",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Feat: Precise Shot",
                 "type": "Bool",
                 "value": 1
@@ -17607,11 +17542,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Holy Burst",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Undead Bane",
@@ -17644,11 +17574,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Holy Burst",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Undead Bane",
@@ -19380,11 +19305,6 @@
             },
             {
                 "name": "Shrieking",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Disintegration",
                 "type": "Bool",
                 "value": 1
             },
@@ -23285,11 +23205,6 @@
                 "value": "+15"
             },
             {
-                "name": "Fetters of Unreality",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Crippling Flames",
                 "type": "Bool",
                 "value": 1
@@ -24774,11 +24689,6 @@
                 "value": "+3"
             },
             {
-                "name": "Life Shield",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "20"
@@ -24848,11 +24758,6 @@
                 "value": "+1"
             },
             {
-                "name": "Life Shield",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "5"
@@ -24880,11 +24785,6 @@
                 "value": "+2"
             },
             {
-                "name": "Life Shield",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "10"
@@ -24910,11 +24810,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+4"
-            },
-            {
-                "name": "Life Shield",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "False Life",
@@ -24952,11 +24847,6 @@
                 "value": "+5"
             },
             {
-                "name": "Life Shield",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "30"
@@ -24992,11 +24882,6 @@
                 "value": "+2"
             },
             {
-                "name": "Life Shield",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "12"
@@ -25030,11 +24915,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+3"
-            },
-            {
-                "name": "Life Shield",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "False Life",
@@ -26471,11 +26351,6 @@
                 "value": 1
             },
             {
-                "name": "Overwhelming Incineration",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Cursed Maelstrom",
                 "type": "Bool",
                 "value": 1
@@ -26593,11 +26468,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Flaming Burst",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 12,
@@ -26616,16 +26486,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+4"
-            },
-            {
-                "name": "Flaming Burst",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Incineration",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 12,
@@ -26649,11 +26509,6 @@
                 "name": "Blazing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Incineration",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 13,
@@ -26675,11 +26530,6 @@
             },
             {
                 "name": "Blazing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Incineration",
                 "type": "Bool",
                 "value": 1
             }
@@ -26708,11 +26558,6 @@
                 "name": "Conflagrating",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Incineration",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 23,
@@ -26735,11 +26580,6 @@
                 "name": "Conflagrating",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Greater Incineration",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 24,
@@ -26760,11 +26600,6 @@
             },
             {
                 "name": "Conflagrating",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Greater Incineration",
                 "type": "Bool",
                 "value": 1
             }
@@ -26855,11 +26690,6 @@
                 "value": 1
             },
             {
-                "name": "Critical Befouling",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Keen",
                 "type": "Bool",
                 "value": 1
@@ -26890,11 +26720,6 @@
                 "value": 1
             },
             {
-                "name": "Critical Befouling",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Keen",
                 "type": "Bool",
                 "value": 1
@@ -26925,11 +26750,6 @@
                 "value": 1
             },
             {
-                "name": "Critical Befouling",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Keen",
                 "type": "Bool",
                 "value": 1
@@ -26960,11 +26780,6 @@
                 "value": 1
             },
             {
-                "name": "Critical Befouling",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Keen",
                 "type": "Bool",
                 "value": 1
@@ -26995,11 +26810,6 @@
                 "value": 1
             },
             {
-                "name": "Critical Befouling",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Keen",
                 "type": "Bool",
                 "value": 1
@@ -27030,11 +26840,6 @@
                 "value": 1
             },
             {
-                "name": "Critical Befouling",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Keen",
                 "type": "Bool",
                 "value": 1
@@ -27065,11 +26870,6 @@
                 "value": 1
             },
             {
-                "name": "Critical Befouling",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Keen",
                 "type": "Bool",
                 "value": 1
@@ -27100,11 +26900,6 @@
                 "value": 1
             },
             {
-                "name": "Critical Befouling",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Keen",
                 "type": "Bool",
                 "value": 1
@@ -27135,11 +26930,6 @@
                 "value": 1
             },
             {
-                "name": "Critical Befouling",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Keen",
                 "type": "Bool",
                 "value": 1
@@ -27170,11 +26960,6 @@
                 "value": 1
             },
             {
-                "name": "Critical Befouling",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Keen",
                 "type": "Bool",
                 "value": 1
@@ -27205,11 +26990,6 @@
                 "value": 1
             },
             {
-                "name": "Critical Befouling",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Keen",
                 "type": "Bool",
                 "value": 1
@@ -27236,11 +27016,6 @@
             },
             {
                 "name": "Poisonous",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Critical Befouling",
                 "type": "Bool",
                 "value": 1
             },
@@ -27758,11 +27533,6 @@
     {
         "affixes": [
             {
-                "name": "Fire Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Cold Resistance",
                 "type": "Enhancement",
                 "value": "20"
@@ -27835,11 +27605,6 @@
                 "name": "Tumble",
                 "type": "Competence",
                 "value": "11"
-            },
-            {
-                "name": "Fire Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 7,
@@ -30640,11 +30405,6 @@
                 "value": "+5"
             },
             {
-                "name": "Shocking Burst",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Cloudburst",
                 "type": "Bool",
                 "value": 1
@@ -31555,11 +31315,6 @@
                 "value": 1
             },
             {
-                "name": "Improved Paralyzing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Improved Slowburst",
                 "type": "Bool",
                 "value": 1
@@ -32321,11 +32076,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+3"
-            },
-            {
-                "name": "Axiomatic Burst",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Shocking Blast",
@@ -34025,11 +33775,6 @@
     {
         "affixes": [
             {
-                "name": "Life Shield",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Coronach",
                 "type": "Bool",
                 "value": 1
@@ -34054,11 +33799,6 @@
         "affixes": [
             {
                 "name": "Maximum Charge Tier",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Life Shield",
                 "type": "Bool",
                 "value": 1
             }
@@ -36524,11 +36264,6 @@
                 "value": "+4"
             },
             {
-                "name": "Paralyzing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Manslayer",
                 "type": "Bool",
                 "value": 1
@@ -36564,17 +36299,7 @@
                 "value": "+5"
             },
             {
-                "name": "Axiomatic Burst",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Evil Blast",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Disintegration",
                 "type": "Bool",
                 "value": 1
             }
@@ -42579,16 +42304,6 @@
                 "value": "+5"
             },
             {
-                "name": "Anarchic Burst",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Paralyzing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Anarchic",
                 "type": "Bool",
                 "value": 1
@@ -42618,16 +42333,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Anarchic Burst",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Paralyzing",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Anarchic",
@@ -43005,11 +42710,6 @@
                 "name": "Physical Sheltering",
                 "type": "Enhancement",
                 "value": "9"
-            },
-            {
-                "name": "Life Shield",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Invulnerability",
@@ -47910,11 +47610,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Acid Burst",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Dragon Bane",
@@ -54113,11 +53808,6 @@
                 "value": 1
             },
             {
-                "name": "Paralyzing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Bewildering",
                 "type": "Bool",
                 "value": 1
@@ -56121,11 +55811,6 @@
                 "value": "+3"
             },
             {
-                "name": "Life Shield",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Resistance",
                 "type": "Resistance",
                 "value": "2"
@@ -56146,11 +55831,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+3"
-            },
-            {
-                "name": "Life Shield",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Resistance",
@@ -56479,11 +56159,6 @@
             },
             {
                 "name": "Poison Blast",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Paralyzing",
                 "type": "Bool",
                 "value": 1
             },
@@ -57580,11 +57255,6 @@
                 "value": "15"
             },
             {
-                "name": "Life Shield",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "36"
@@ -57822,11 +57492,6 @@
                 "value": 1
             },
             {
-                "name": "Shockwave",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Dexterity",
                 "type": "Enhancement",
                 "value": "11"
@@ -58047,11 +57712,6 @@
                 "value": "+6"
             },
             {
-                "name": "Lightning Strike",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Shocking Blast",
                 "type": "Bool",
                 "value": 1
@@ -58101,11 +57761,6 @@
                 "value": "+6"
             },
             {
-                "name": "Lightning Strike",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Shocking Blast",
                 "type": "Bool",
                 "value": 1
@@ -58150,11 +57805,6 @@
                 "value": "+6"
             },
             {
-                "name": "Holy Burst",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Undead Bane",
                 "type": "Bool",
                 "value": 1
@@ -58188,11 +57838,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+6"
-            },
-            {
-                "name": "Holy Burst",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Undead Bane",
@@ -59658,11 +59303,6 @@
                 "value": 1
             },
             {
-                "name": "Disintegration",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Greater Chimera's Ferocity",
                 "type": "Bool",
                 "value": 1
@@ -60239,11 +59879,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Life Shield",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Coronach",
                 "type": "Bool",
@@ -60867,17 +60502,7 @@
                 "value": "+6"
             },
             {
-                "name": "Axiomatic Burst",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Evil Blast",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Disintegration",
                 "type": "Bool",
                 "value": 1
             }
@@ -61533,11 +61158,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+6"
-            },
-            {
-                "name": "Life Shield",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Physical Sheltering",
@@ -62727,11 +62347,6 @@
                 "value": 1
             },
             {
-                "name": "Improved Paralyzing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Bewildering",
                 "type": "Bool",
                 "value": 1
@@ -63047,11 +62662,6 @@
             },
             {
                 "name": "Poison Blast",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Paralyzing",
                 "type": "Bool",
                 "value": 1
             },
@@ -65058,11 +64668,6 @@
                 "value": "+6"
             },
             {
-                "name": "Lightning Strike",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Shocking Blast",
                 "type": "Bool",
                 "value": 1
@@ -65106,11 +64711,6 @@
                 "value": "+6"
             },
             {
-                "name": "Greater Disruption",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Bludgeoning",
                 "type": "Bool",
                 "value": 1
@@ -65144,11 +64744,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+7"
-            },
-            {
-                "name": "Greater Disruption",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Bludgeoning",
@@ -65383,11 +64978,6 @@
             },
             {
                 "name": "Blinding Embers",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Greater Incineration",
                 "type": "Bool",
                 "value": 1
             }
@@ -65850,11 +65440,6 @@
                 "value": 1
             },
             {
-                "name": "Anarchic Burst",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Icy Blast",
                 "type": "Bool",
                 "value": 1
@@ -66036,11 +65621,6 @@
                 "value": "+6"
             },
             {
-                "name": "Greater Disruption",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Greater Disruption Guard",
                 "type": "Bool",
                 "value": 1
@@ -66154,11 +65734,6 @@
             },
             {
                 "name": "Flaming Blast",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Incineration",
                 "type": "Bool",
                 "value": 1
             },
@@ -67269,11 +66844,6 @@
                 "value": 1
             },
             {
-                "name": "Lightning Strike",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Keen",
                 "type": "Bool",
                 "value": 1
@@ -67986,11 +67556,6 @@
                 "name": "Coruscating",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Greater Incineration",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -68483,16 +68048,6 @@
                 "value": "17"
             },
             {
-                "name": "Disintegration",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Paralyzing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Finesse",
                 "value": "9"
             },
@@ -68942,11 +68497,6 @@
             },
             {
                 "name": "Poisonous",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Disintegration",
                 "type": "Bool",
                 "value": 1
             },
@@ -69556,11 +69106,6 @@
             },
             {
                 "name": "Critical Weakening",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Paralyzing",
                 "type": "Bool",
                 "value": 1
             }
@@ -70227,16 +69772,6 @@
                 "name": "Fire Resistance",
                 "type": "Enhancement",
                 "value": "36"
-            },
-            {
-                "name": "Fire Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Incineration Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -70282,16 +69817,6 @@
                 "name": "Fire Resistance",
                 "type": "Enhancement",
                 "value": "36"
-            },
-            {
-                "name": "Fire Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Incineration Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -70337,16 +69862,6 @@
                 "name": "Fire Resistance",
                 "type": "Enhancement",
                 "value": "36"
-            },
-            {
-                "name": "Fire Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Incineration Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -70392,16 +69907,6 @@
                 "name": "Fire Resistance",
                 "type": "Enhancement",
                 "value": "36"
-            },
-            {
-                "name": "Fire Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Incineration Guard",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Fortification",
@@ -70452,16 +69957,6 @@
                 "name": "Fire Resistance",
                 "type": "Enhancement",
                 "value": "36"
-            },
-            {
-                "name": "Fire Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Incineration Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -70490,11 +69985,6 @@
             },
             {
                 "name": "Ghostly",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Life Shield",
                 "type": "Bool",
                 "value": 1
             },
@@ -70536,11 +70026,6 @@
             },
             {
                 "name": "Greater Bleeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Paralyzing",
                 "type": "Bool",
                 "value": 1
             }
@@ -71317,11 +70802,6 @@
             },
             {
                 "name": "Fire Shield (Hot)",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Incineration Guard",
                 "type": "Bool",
                 "value": 1
             }
@@ -72925,11 +72405,6 @@
                 "value": "15"
             },
             {
-                "name": "Disintegration",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Cold Iron",
                 "type": "Bool",
                 "value": 1
@@ -72963,11 +72438,6 @@
                 "name": "Distant Diversion",
                 "type": "Enhancement",
                 "value": "15"
-            },
-            {
-                "name": "Disintegration",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Cold Iron",
@@ -73416,11 +72886,6 @@
                 "value": 1
             },
             {
-                "name": "Holy Burst",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Deadly",
                 "type": "Insight",
                 "value": "3"
@@ -73456,11 +72921,6 @@
                 "value": 1
             },
             {
-                "name": "Holy Burst",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Deadly",
                 "type": "Insight",
                 "value": "4"
@@ -73492,11 +72952,6 @@
             },
             {
                 "name": "Ghostbane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Holy Burst",
                 "type": "Bool",
                 "value": 1
             },
@@ -73955,11 +73410,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+6"
-            },
-            {
-                "name": "Holy Burst",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Undead Bane",
@@ -75264,11 +74714,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+6"
-            },
-            {
-                "name": "Lightning Strike",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Shocking Blast",
@@ -76946,11 +76391,6 @@
                 "value": "+6"
             },
             {
-                "name": "Holy Burst",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Good Blast",
                 "type": "Bool",
                 "value": 1
@@ -77071,11 +76511,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+6"
-            },
-            {
-                "name": "Holy Burst",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Good Blast",
@@ -77331,11 +76766,6 @@
                 "value": "+6"
             },
             {
-                "name": "Improved Paralyzing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Doublestrike",
                 "type": "Enhancement",
                 "value": "11"
@@ -77400,16 +76830,6 @@
                 "name": "Fire Spell Power",
                 "type": "Equipment",
                 "value": "111"
-            },
-            {
-                "name": "Incineration Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Greater Incineration",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -78551,16 +77971,6 @@
                 "name": "Fire Spell Power",
                 "type": "Equipment",
                 "value": "111"
-            },
-            {
-                "name": "Incineration Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Greater Incineration",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -81760,11 +81170,6 @@
                 "value": "+4"
             },
             {
-                "name": "Flaming Burst",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Reflex Save",
                 "type": "Resistance",
                 "value": "4"
@@ -83788,11 +83193,6 @@
     {
         "affixes": [
             {
-                "name": "Fire Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Strength",
                 "type": "Enhancement",
                 "value": "5"
@@ -83867,11 +83267,6 @@
             },
             {
                 "name": "Flaming Blast",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Incineration",
                 "type": "Bool",
                 "value": 1
             },
@@ -86496,11 +85891,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+1"
-            },
-            {
-                "name": "Flaming Burst",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -87736,11 +87126,6 @@
                 "value": "+5"
             },
             {
-                "name": "Lightning Strike",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Shocking Blast",
                 "type": "Bool",
                 "value": 1
@@ -87938,11 +87323,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Fetters of Unreality",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Bewildering",
@@ -90952,11 +90332,6 @@
             },
             {
                 "name": "Piercing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Shockwave",
                 "type": "Bool",
                 "value": 1
             }
@@ -99425,13 +98800,7 @@
         "url": "/page/Item:Guardian%27s_Bracers_(level_15)"
     },
     {
-        "affixes": [
-            {
-                "name": "Fire Guard",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 26,
         "name": "Guardian's Bracers (level 26)",
         "pack": "Shadowfell Conspiracy",
@@ -102337,11 +101706,6 @@
                 "value": 1
             },
             {
-                "name": "Incineration",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Feat: Precise Shot",
                 "type": "Bool",
                 "value": 1
@@ -104838,11 +104202,6 @@
             },
             {
                 "name": "Slicing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Icy Burst",
                 "type": "Bool",
                 "value": 1
             },
@@ -107480,11 +106839,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+3"
-            },
-            {
-                "name": "Acid Burst",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -109699,11 +109053,6 @@
                 "name": "Slashing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Shockwave",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 15,
@@ -109781,11 +109130,6 @@
             },
             {
                 "name": "Dripping with Magma",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Overwhelming Incineration",
                 "type": "Bool",
                 "value": 1
             }
@@ -111851,11 +111195,6 @@
             },
             {
                 "name": "Impact",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Fetters of Unreality",
                 "type": "Bool",
                 "value": 1
             },
@@ -114021,11 +113360,6 @@
             },
             {
                 "name": "Righteous",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Holy Burst",
                 "type": "Bool",
                 "value": 1
             }
@@ -118332,11 +117666,6 @@
                 "value": "+15"
             },
             {
-                "name": "Holy Burst",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Undead Bane",
                 "type": "Bool",
                 "value": 1
@@ -118370,11 +117699,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Holy Burst",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Undead Bane",
@@ -125311,11 +124635,6 @@
                 "value": "+15"
             },
             {
-                "name": "Axiomatic Burst",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Shocking Blast",
                 "type": "Bool",
                 "value": 1
@@ -127200,11 +126519,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Axiomatic Burst",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Evil Blast",
@@ -130947,16 +130261,6 @@
                 "value": "+16"
             },
             {
-                "name": "Anarchic Burst",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Paralyzing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Anarchic",
                 "type": "Bool",
                 "value": 1
@@ -130987,16 +130291,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+16"
-            },
-            {
-                "name": "Anarchic Burst",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Paralyzing",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Anarchic",
@@ -139399,11 +138693,6 @@
                 "value": 1
             },
             {
-                "name": "Incineration",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fire Absorption",
                 "type": "Enhancement",
                 "value": "36"
@@ -142682,11 +141971,6 @@
                 "name": "Legendary Blinding Embers",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Overwhelming Incineration",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -145742,11 +145026,6 @@
                 "value": 1
             },
             {
-                "name": "Anarchic Burst",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Icy Blast",
                 "type": "Bool",
                 "value": 1
@@ -147464,11 +146743,6 @@
                 "value": "+15"
             },
             {
-                "name": "Greater Disruption",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Greater Disruption Guard",
                 "type": "Bool",
                 "value": 1
@@ -148716,11 +147990,6 @@
             },
             {
                 "name": "Flaming Blast",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Overwhelming Incineration",
                 "type": "Bool",
                 "value": 1
             },
@@ -154950,11 +154219,6 @@
                 "name": "Coruscating",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Overwhelming Incineration",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -158808,11 +158072,6 @@
             },
             {
                 "name": "Disintegrate",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Paralyzing",
                 "type": "Bool",
                 "value": 1
             },
@@ -162781,16 +162040,6 @@
                 "name": "Fire Resistance",
                 "type": "Enhancement",
                 "value": "54"
-            },
-            {
-                "name": "Fire Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Incineration Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -162835,16 +162084,6 @@
                 "name": "Fire Resistance",
                 "type": "Enhancement",
                 "value": "54"
-            },
-            {
-                "name": "Fire Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Incineration Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -162889,16 +162128,6 @@
                 "name": "Fire Resistance",
                 "type": "Enhancement",
                 "value": "54"
-            },
-            {
-                "name": "Fire Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Incineration Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -162984,16 +162213,6 @@
                 "value": "54"
             },
             {
-                "name": "Fire Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Incineration Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fortification",
                 "type": "Insight",
                 "value": "10"
@@ -163041,16 +162260,6 @@
                 "name": "Fire Resistance",
                 "type": "Enhancement",
                 "value": "54"
-            },
-            {
-                "name": "Fire Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Incineration Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -167304,11 +166513,6 @@
                 "name": "Screeching",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Lightning Strike",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -167424,11 +166628,6 @@
             },
             {
                 "name": "Impactful",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Holy Burst",
                 "type": "Bool",
                 "value": 1
             },
@@ -170405,11 +169604,6 @@
                 "value": 1
             },
             {
-                "name": "Holy Burst",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Deadly",
                 "type": "Insight",
                 "value": "5"
@@ -170441,11 +169635,6 @@
             },
             {
                 "name": "Ghostbane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Holy Burst",
                 "type": "Bool",
                 "value": 1
             },
@@ -171850,11 +171039,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Holy Burst",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Undead Bane",
@@ -174565,11 +173749,6 @@
                 "value": 1
             },
             {
-                "name": "Improved Paralyzing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Deception",
                 "type": "Quality",
                 "value": "2"
@@ -174767,11 +173946,6 @@
             },
             {
                 "name": "Ghost Touch",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Shockwave",
                 "type": "Bool",
                 "value": 1
             }
@@ -177589,11 +176763,6 @@
                 "value": "+15"
             },
             {
-                "name": "Holy Burst",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Good Blast",
                 "type": "Bool",
                 "value": 1
@@ -177632,11 +176801,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Holy Burst",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Good Blast",
@@ -179250,11 +178414,6 @@
             },
             {
                 "name": "Legendary Magma Surge Guard",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Overwhelming Incineration",
                 "type": "Bool",
                 "value": 1
             }
@@ -183817,11 +182976,6 @@
                 "name": "Legendary Magma Surge Guard",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Overwhelming Incineration",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -187543,11 +186697,6 @@
             },
             {
                 "name": "Coruscating",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Incineration",
                 "type": "Bool",
                 "value": 1
             }
@@ -195345,11 +194494,6 @@
                 "value": 1
             },
             {
-                "name": "Overwhelming Incineration",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Legendary Blinding Embers",
                 "type": "Bool",
                 "value": 1
@@ -199790,11 +198934,6 @@
                 "value": 1
             },
             {
-                "name": "Shockwave",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Stunning",
                 "type": "Exceptional",
                 "value": "2"
@@ -204196,11 +203335,6 @@
                 "value": 1
             },
             {
-                "name": "Critical Befouling",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fortitude Save",
                 "type": "Resistance",
                 "value": "4"
@@ -204558,11 +203692,6 @@
             },
             {
                 "name": "Disintegrate",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Paralyzing",
                 "type": "Bool",
                 "value": 1
             },
@@ -206693,11 +205822,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Fetters of Unreality",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Improved Deception",
@@ -213772,11 +212896,6 @@
                 "value": 1
             },
             {
-                "name": "Vorpal",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Entropic",
                 "type": "Bool",
                 "value": 1
@@ -215555,11 +214674,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+3"
-            },
-            {
-                "name": "Shockwave",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 15,
@@ -216588,11 +215702,6 @@
                 "value": 1
             },
             {
-                "name": "Vorpal",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Entropic",
                 "type": "Bool",
                 "value": 1
@@ -216876,11 +215985,6 @@
             },
             {
                 "name": "Ghostly",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Life Shield",
                 "type": "Bool",
                 "value": 1
             },
@@ -217358,11 +216462,6 @@
                 "name": "Bludgeoning",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Shockwave",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 15,
@@ -217393,11 +216492,6 @@
             },
             {
                 "name": "Phlebotomizing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Paralyzing",
                 "type": "Bool",
                 "value": 1
             }
@@ -226477,11 +225571,6 @@
                 "value": "+2"
             },
             {
-                "name": "Flaming Burst",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Spiked",
                 "type": "Bool",
                 "value": 1
@@ -226922,11 +226011,6 @@
                 "name": "Screeching",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Lightning Strike",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -227250,11 +226334,6 @@
             },
             {
                 "name": "Impactful",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Holy Burst",
                 "type": "Bool",
                 "value": 1
             },
@@ -229475,11 +228554,6 @@
                 "value": "6"
             },
             {
-                "name": "Disintegration",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Cold Iron",
                 "type": "Bool",
                 "value": 1
@@ -229513,11 +228587,6 @@
                 "name": "Distant Diversion",
                 "type": "Enhancement",
                 "value": "6"
-            },
-            {
-                "name": "Disintegration",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Cold Iron",
@@ -233017,11 +232086,6 @@
                 "value": 1
             },
             {
-                "name": "Holy Burst",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Deadly",
                 "type": "Insight",
                 "value": "2"
@@ -233053,11 +232117,6 @@
             },
             {
                 "name": "Ghostbane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Holy Burst",
                 "type": "Bool",
                 "value": 1
             },
@@ -233097,11 +232156,6 @@
                 "value": 1
             },
             {
-                "name": "Holy Burst",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Deadly",
                 "type": "Insight",
                 "value": "1"
@@ -233133,11 +232187,6 @@
             },
             {
                 "name": "Ghostbane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Holy Burst",
                 "type": "Bool",
                 "value": 1
             },
@@ -236136,11 +235185,6 @@
                 "value": "+5"
             },
             {
-                "name": "Holy Burst",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Undead Bane",
                 "type": "Bool",
                 "value": 1
@@ -236560,11 +235604,6 @@
             },
             {
                 "name": "Supreme Good",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Lightning Strike",
                 "type": "Bool",
                 "value": 1
             },
@@ -238741,13 +237780,7 @@
         "url": "/page/Item:Snare,_the_Chained_Band"
     },
     {
-        "affixes": [
-            {
-                "name": "Icy Burst",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 1,
         "name": "Snowball",
         "quests": [
@@ -238810,11 +237843,6 @@
             },
             {
                 "name": "Returning",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Icy Burst",
                 "type": "Bool",
                 "value": 1
             }
@@ -242632,11 +241660,6 @@
                 "name": "Legendary Paralysis",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Overwhelming Incineration",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -245086,11 +244109,6 @@
                 "value": 1
             },
             {
-                "name": "Paralyzing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Deception",
                 "type": "Quality",
                 "value": "1"
@@ -245146,11 +244164,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Lightning Strike",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Shocking Blast",
@@ -245284,11 +244297,6 @@
                 "value": 1
             },
             {
-                "name": "Shocking Burst",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Shocking Blast",
                 "type": "Bool",
                 "value": 1
@@ -245402,11 +244410,6 @@
             },
             {
                 "name": "Ghost Touch",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Shockwave",
                 "type": "Bool",
                 "value": 1
             }
@@ -246822,16 +245825,6 @@
                 "value": "+4"
             },
             {
-                "name": "Flaming Burst",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Incineration",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fire Spell Power",
                 "type": "Equipment",
                 "value": "78"
@@ -246858,16 +245851,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Flaming Burst",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Incineration",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Fire Spell Power",
@@ -246899,11 +245882,6 @@
             },
             {
                 "name": "Blazing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Incineration",
                 "type": "Bool",
                 "value": 1
             },
@@ -246941,11 +245919,6 @@
                 "value": 1
             },
             {
-                "name": "Incineration",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fire Spell Power",
                 "type": "Equipment",
                 "value": "102"
@@ -246979,11 +245952,6 @@
                 "value": 1
             },
             {
-                "name": "Incineration",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fire Spell Power",
                 "type": "Equipment",
                 "value": "108"
@@ -247013,11 +245981,6 @@
             },
             {
                 "name": "Conflagrating",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Greater Incineration",
                 "type": "Bool",
                 "value": 1
             },
@@ -250764,11 +249727,6 @@
                 "value": 1
             },
             {
-                "name": "Holy Burst",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Good Blast",
                 "type": "Bool",
                 "value": 1
@@ -250864,11 +249822,6 @@
             },
             {
                 "name": "Cold Iron",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Holy Burst",
                 "type": "Bool",
                 "value": 1
             },
@@ -251235,11 +250188,6 @@
             },
             {
                 "name": "Phantasmal Killer clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Acid Burst",
                 "type": "Bool",
                 "value": 1
             },
@@ -251924,11 +250872,6 @@
                 "name": "Impact",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Vorpal",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -252545,11 +251488,6 @@
                 "value": 1
             },
             {
-                "name": "Paralyzing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Yeenoghu's Butchery",
                 "type": "Bool",
                 "value": 1
@@ -252587,11 +251525,6 @@
                 "value": 1
             },
             {
-                "name": "Paralyzing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Yeenoghu's Butchery",
                 "type": "Bool",
                 "value": 1
@@ -252625,11 +251558,6 @@
             },
             {
                 "name": "Revel in Blood (Piercing)",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Paralyzing",
                 "type": "Bool",
                 "value": 1
             },
@@ -252682,11 +251610,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Overwhelming Incineration",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Legendary Electric Storm",
@@ -253635,11 +252558,6 @@
             },
             {
                 "name": "Screeching",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Paralyzing",
                 "type": "Bool",
                 "value": 1
             },
@@ -255138,11 +254056,6 @@
                 "value": 1
             },
             {
-                "name": "Fetters of Unreality",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Force Spell Power",
                 "type": "Insight",
                 "value": "74"
@@ -255189,11 +254102,6 @@
                 "value": 1
             },
             {
-                "name": "Fetters of Unreality",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Negative Spell Power",
                 "type": "Insight",
                 "value": "74"
@@ -255231,11 +254139,6 @@
             },
             {
                 "name": "Sonic Blast",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Fetters of Unreality",
                 "type": "Bool",
                 "value": 1
             },
@@ -255434,11 +254337,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Overwhelming Incineration",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Mind Tear",
@@ -259557,11 +258455,6 @@
                 "value": "+15"
             },
             {
-                "name": "Fetters of Unreality",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Keen",
                 "type": "Bool",
                 "value": 1
@@ -260962,11 +259855,6 @@
                 "value": 1
             },
             {
-                "name": "Vorpal",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Entropic",
                 "type": "Bool",
                 "value": 1
@@ -262272,11 +261160,6 @@
                 "value": 1
             },
             {
-                "name": "Lightning Strike",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Electric Spell Power",
                 "type": "Equipment",
                 "value": "78"
@@ -262303,16 +261186,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Shocking Burst",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Lightning Strike",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Electric Spell Power",
@@ -262344,11 +261217,6 @@
             },
             {
                 "name": "Voltaic",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Lightning Strike",
                 "type": "Bool",
                 "value": 1
             },
@@ -262386,11 +261254,6 @@
                 "value": 1
             },
             {
-                "name": "Lightning Strike",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Electric Spell Power",
                 "type": "Equipment",
                 "value": "102"
@@ -262424,11 +261287,6 @@
                 "value": 1
             },
             {
-                "name": "Lightning Strike",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Electric Spell Power",
                 "type": "Equipment",
                 "value": "108"
@@ -262458,11 +261316,6 @@
             },
             {
                 "name": "Electrifying",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Lightning Strike",
                 "type": "Bool",
                 "value": 1
             },
@@ -262608,11 +261461,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+2"
-            },
-            {
-                "name": "Paralyzing",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Doublestrike",
@@ -263244,11 +262092,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Fetters of Unreality",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -264021,11 +262864,6 @@
             },
             {
                 "name": "Bludgeoning",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Shockwave",
                 "type": "Bool",
                 "value": 1
             }
@@ -265022,11 +263860,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Turbulent Burst",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Treason",
@@ -266615,16 +265448,6 @@
                 "value": "+5"
             },
             {
-                "name": "Anarchic Burst",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Axiomatic Burst",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Lawful Outsider Bane",
                 "type": "Bool",
                 "value": 1
@@ -266656,11 +265479,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Fetters of Unreality",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Greater Electric Storm",
@@ -266695,11 +265513,6 @@
                 "value": "+3"
             },
             {
-                "name": "Flaming Burst",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Smoke Screen",
                 "type": "Bool",
                 "value": 1
@@ -266724,11 +265537,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+3"
-            },
-            {
-                "name": "Flaming Burst",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Smoke Screen",
@@ -266860,11 +265668,6 @@
             },
             {
                 "name": "Flaming Blast",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Overwhelming Incineration",
                 "type": "Bool",
                 "value": 1
             },
@@ -267406,11 +266209,6 @@
                 "name": "Healing Amplification",
                 "type": "Exceptional",
                 "value": "20"
-            },
-            {
-                "name": "Holy Burst",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 18,
@@ -268371,11 +267169,6 @@
                 "value": 1
             },
             {
-                "name": "Fetters of Unreality",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Blunted Ammunition",
                 "type": "Bool",
                 "value": 1
@@ -269324,11 +268117,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+4"
-            },
-            {
-                "name": "Paralyzing",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Manslayer",
@@ -270625,11 +269413,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+3"
-            },
-            {
-                "name": "Paralyzing",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Bewildering",
@@ -272446,11 +271229,6 @@
             },
             {
                 "name": "Piercing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Shockwave",
                 "type": "Bool",
                 "value": 1
             }
