@@ -16118,11 +16118,6 @@
     {
         "affixes": [
             {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
                 "name": "Deadly",
                 "type": "Competence",
                 "value": "1"
@@ -19925,11 +19920,6 @@
     {
         "affixes": [
             {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+3"
@@ -19948,16 +19938,6 @@
                 "name": "Mortal Strike",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Enhancement",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
             }
         ],
         "ml": 12,
@@ -19970,23 +19950,7 @@
         "url": "/page/Item:Brigand%27s_Cutlass_(legacy)_(level_12)"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Enhancement",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Enhancement",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 16,
         "name": "Brigand's Cutlass (legacy) (level 16)",
         "quests": [
@@ -19997,23 +19961,7 @@
         "url": "/page/Item:Brigand%27s_Cutlass_(legacy)_(level_16)"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Enhancement",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Enhancement",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 4,
         "name": "Brigand's Cutlass (legacy) (level 4)",
         "quests": [
@@ -20024,23 +19972,7 @@
         "url": "/page/Item:Brigand%27s_Cutlass_(legacy)_(level_4)"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Enhancement",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Enhancement",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 8,
         "name": "Brigand's Cutlass (legacy) (level 8)",
         "quests": [
@@ -23551,23 +23483,7 @@
         "url": "/page/Item:Calitomes%27_Sash"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 12,
         "name": "Calomel Banded Heavy Repeater (level 12)",
         "quests": [
@@ -23578,23 +23494,7 @@
         "url": "/page/Item:Calomel_Banded_Heavy_Repeater_(level_12)"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 16,
         "name": "Calomel Banded Heavy Repeater (level 16)",
         "quests": [
@@ -23632,23 +23532,7 @@
         "url": "/page/Item:Calomel_Banded_Light_Repeater_(level_4)"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 8,
         "name": "Calomel Banded Light Repeater (level 8)",
         "quests": [
@@ -23659,23 +23543,7 @@
         "url": "/page/Item:Calomel_Banded_Light_Repeater_(level_8)"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 12,
         "name": "Calomel Falchion (level 12)",
         "quests": [
@@ -23686,23 +23554,7 @@
         "url": "/page/Item:Calomel_Falchion_(level_12)"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 16,
         "name": "Calomel Falchion (level 16)",
         "quests": [
@@ -23740,23 +23592,7 @@
         "url": "/page/Item:Calomel_Falchion_(level_4)"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 8,
         "name": "Calomel Falchion (level 8)",
         "quests": [
@@ -23767,23 +23603,7 @@
         "url": "/page/Item:Calomel_Falchion_(level_8)"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 12,
         "name": "Calomel Rapier (level 12)",
         "quests": [
@@ -23794,23 +23614,7 @@
         "url": "/page/Item:Calomel_Rapier_(level_12)"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 16,
         "name": "Calomel Rapier (level 16)",
         "quests": [
@@ -23848,23 +23652,7 @@
         "url": "/page/Item:Calomel_Rapier_(level_4)"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 8,
         "name": "Calomel Rapier (level 8)",
         "quests": [
@@ -23875,23 +23663,7 @@
         "url": "/page/Item:Calomel_Rapier_(level_8)"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 12,
         "name": "Calomel Scimitar (level 12)",
         "quests": [
@@ -23902,23 +23674,7 @@
         "url": "/page/Item:Calomel_Scimitar_(level_12)"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 16,
         "name": "Calomel Scimitar (level 16)",
         "quests": [
@@ -23956,23 +23712,7 @@
         "url": "/page/Item:Calomel_Scimitar_(level_4)"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 8,
         "name": "Calomel Scimitar (level 8)",
         "quests": [
@@ -23983,23 +23723,7 @@
         "url": "/page/Item:Calomel_Scimitar_(level_8)"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 12,
         "name": "Calomel Strung Long Bow (level 12)",
         "quests": [
@@ -24010,23 +23734,7 @@
         "url": "/page/Item:Calomel_Strung_Long_Bow_(level_12)"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 12,
         "name": "Calomel Strung Long Bow (level 12)",
         "quests": [
@@ -24037,23 +23745,7 @@
         "url": "/page/Item:Calomel_Strung_Long_Bow_(level_12)"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 16,
         "name": "Calomel Strung Long Bow (level 16)",
         "quests": [
@@ -24064,23 +23756,7 @@
         "url": "/page/Item:Calomel_Strung_Long_Bow_(level_16)"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 16,
         "name": "Calomel Strung Long Bow (level 16)",
         "quests": [
@@ -24145,23 +23821,7 @@
         "url": "/page/Item:Calomel_Strung_Long_Bow_(level_4)"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 8,
         "name": "Calomel Strung Long Bow (level 8)",
         "quests": [
@@ -24172,23 +23832,7 @@
         "url": "/page/Item:Calomel_Strung_Long_Bow_(level_8)"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 8,
         "name": "Calomel Strung Long Bow (level 8)",
         "quests": [
@@ -24199,23 +23843,7 @@
         "url": "/page/Item:Calomel_Strung_Long_Bow_(level_8)"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 12,
         "name": "Calomel Studded Handwraps (level 12)",
         "quests": [
@@ -24226,23 +23854,7 @@
         "url": "/page/Item:Calomel_Studded_Handwraps_(level_12)"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 16,
         "name": "Calomel Studded Handwraps (level 16)",
         "quests": [
@@ -24280,23 +23892,7 @@
         "url": "/page/Item:Calomel_Studded_Handwraps_(level_4)"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 8,
         "name": "Calomel Studded Handwraps (level 8)",
         "quests": [
@@ -25304,11 +24900,6 @@
     {
         "affixes": [
             {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+3"
@@ -25345,11 +24936,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -25388,11 +24974,6 @@
     {
         "affixes": [
             {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+1"
@@ -25424,11 +25005,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -38064,11 +37640,6 @@
     {
         "affixes": [
             {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
                 "name": "Pirate Cleverness",
                 "type": "Bool",
                 "value": 1
@@ -38337,11 +37908,6 @@
     {
         "affixes": [
             {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+3"
@@ -38383,11 +37949,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
             {
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
@@ -38431,11 +37992,6 @@
     {
         "affixes": [
             {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+1"
@@ -38462,11 +38018,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
             {
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
@@ -51011,11 +50562,6 @@
     {
         "affixes": [
             {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+3"
@@ -51052,11 +50598,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -51095,11 +50636,6 @@
     {
         "affixes": [
             {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+1"
@@ -51121,11 +50657,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -54999,23 +54530,7 @@
         "url": "/page/Item:Elemental_Fury_(level_28)"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 12,
         "name": "Elemental Greataxe of Fire (level 12)",
         "quests": [
@@ -55026,23 +54541,7 @@
         "url": "/page/Item:Elemental_Greataxe_of_Fire_(level_12)"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 16,
         "name": "Elemental Greataxe of Fire (level 16)",
         "quests": [
@@ -55080,23 +54579,7 @@
         "url": "/page/Item:Elemental_Greataxe_of_Fire_(level_4)"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 8,
         "name": "Elemental Greataxe of Fire (level 8)",
         "quests": [
@@ -55107,23 +54590,7 @@
         "url": "/page/Item:Elemental_Greataxe_of_Fire_(level_8)"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 12,
         "name": "Elemental Khopesh of Water (level 12)",
         "quests": [
@@ -55134,23 +54601,7 @@
         "url": "/page/Item:Elemental_Khopesh_of_Water_(level_12)"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 16,
         "name": "Elemental Khopesh of Water (level 16)",
         "quests": [
@@ -55188,23 +54639,7 @@
         "url": "/page/Item:Elemental_Khopesh_of_Water_(level_4)"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 8,
         "name": "Elemental Khopesh of Water (level 8)",
         "quests": [
@@ -55215,23 +54650,7 @@
         "url": "/page/Item:Elemental_Khopesh_of_Water_(level_8)"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 12,
         "name": "Elemental Longbow of Earth (level 12)",
         "quests": [
@@ -55242,23 +54661,7 @@
         "url": "/page/Item:Elemental_Longbow_of_Earth_(level_12)"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 12,
         "name": "Elemental Longbow of Earth (level 12)",
         "quests": [
@@ -55269,23 +54672,7 @@
         "url": "/page/Item:Elemental_Longbow_of_Earth_(level_12)"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 16,
         "name": "Elemental Longbow of Earth (level 16)",
         "quests": [
@@ -55296,23 +54683,7 @@
         "url": "/page/Item:Elemental_Longbow_of_Earth_(level_16)"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 16,
         "name": "Elemental Longbow of Earth (level 16)",
         "quests": [
@@ -55377,23 +54748,7 @@
         "url": "/page/Item:Elemental_Longbow_of_Earth_(level_4)"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 8,
         "name": "Elemental Longbow of Earth (level 8)",
         "quests": [
@@ -55404,23 +54759,7 @@
         "url": "/page/Item:Elemental_Longbow_of_Earth_(level_8)"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 8,
         "name": "Elemental Longbow of Earth (level 8)",
         "quests": [
@@ -55457,23 +54796,7 @@
         "url": "/page/Item:Elemental_Mithral_Breastplate"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 12,
         "name": "Elemental Rapier of Air (level 12)",
         "quests": [
@@ -55484,23 +54807,7 @@
         "url": "/page/Item:Elemental_Rapier_of_Air_(level_12)"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 16,
         "name": "Elemental Rapier of Air (level 16)",
         "quests": [
@@ -55538,23 +54845,7 @@
         "url": "/page/Item:Elemental_Rapier_of_Air_(level_4)"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 8,
         "name": "Elemental Rapier of Air (level 8)",
         "quests": [
@@ -59455,23 +58746,7 @@
         "url": "/page/Item:Epic_Brawn%27s_Spirits"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Enhancement",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Enhancement",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 20,
         "name": "Epic Brigand's Cutlass (legacy) (level 20)",
         "quests": [
@@ -59482,23 +58757,7 @@
         "url": "/page/Item:Epic_Brigand%27s_Cutlass_(legacy)_(level_20)"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Enhancement",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Enhancement",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 24,
         "name": "Epic Brigand's Cutlass (legacy) (level 24)",
         "quests": [
@@ -59861,23 +59120,7 @@
         "url": "/page/Item:Epic_Bullywug_Priestess%27_Staff"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 20,
         "name": "Epic Calomel Banded Heavy Repeater",
         "quests": [
@@ -59888,23 +59131,7 @@
         "url": "/page/Item:Epic_Calomel_Banded_Heavy_Repeater"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 20,
         "name": "Epic Calomel Falchion",
         "quests": [
@@ -59915,23 +59142,7 @@
         "url": "/page/Item:Epic_Calomel_Falchion"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 20,
         "name": "Epic Calomel Long Bow",
         "quests": [
@@ -59942,23 +59153,7 @@
         "url": "/page/Item:Epic_Calomel_Long_Bow"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 20,
         "name": "Epic Calomel Long Bow",
         "quests": [
@@ -59969,23 +59164,7 @@
         "url": "/page/Item:Epic_Calomel_Long_Bow"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 20,
         "name": "Epic Calomel Rapier",
         "quests": [
@@ -59996,23 +59175,7 @@
         "url": "/page/Item:Epic_Calomel_Rapier"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 20,
         "name": "Epic Calomel Scimitar",
         "quests": [
@@ -60023,23 +59186,7 @@
         "url": "/page/Item:Epic_Calomel_Scimitar"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 20,
         "name": "Epic Calomel Studded Handwraps",
         "quests": [
@@ -60291,11 +59438,6 @@
     {
         "affixes": [
             {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+6"
@@ -60332,11 +59474,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -62049,11 +61186,6 @@
     {
         "affixes": [
             {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -62095,11 +61227,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
             {
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
@@ -63338,11 +62465,6 @@
     {
         "affixes": [
             {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+6"
@@ -63379,11 +62501,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -63812,23 +62929,7 @@
         "url": "/page/Item:Epic_Elemental_Bloom"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 20,
         "name": "Epic Elemental Greataxe of Fire",
         "quests": [
@@ -63839,23 +62940,7 @@
         "url": "/page/Item:Epic_Elemental_Greataxe_of_Fire"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 20,
         "name": "Epic Elemental Khopesh of Water",
         "quests": [
@@ -63866,23 +62951,7 @@
         "url": "/page/Item:Epic_Elemental_Khopesh_of_Water"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 20,
         "name": "Epic Elemental Longbow of Earth",
         "quests": [
@@ -63893,23 +62962,7 @@
         "url": "/page/Item:Epic_Elemental_Longbow_of_Earth"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 20,
         "name": "Epic Elemental Longbow of Earth",
         "quests": [
@@ -63920,23 +62973,7 @@
         "url": "/page/Item:Epic_Elemental_Longbow_of_Earth"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 20,
         "name": "Epic Elemental Rapier of Air",
         "quests": [
@@ -69833,23 +68870,7 @@
         "url": "/page/Item:Epic_Mournlode_Fullplate"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 20,
         "name": "Epic Mournlode Greataxe",
         "quests": [
@@ -69860,23 +68881,7 @@
         "url": "/page/Item:Epic_Mournlode_Greataxe"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 20,
         "name": "Epic Mournlode Light Mace",
         "quests": [
@@ -69887,23 +68892,7 @@
         "url": "/page/Item:Epic_Mournlode_Light_Mace"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 20,
         "name": "Epic Mournlode Longsword",
         "quests": [
@@ -69914,23 +68903,7 @@
         "url": "/page/Item:Epic_Mournlode_Longsword"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 20,
         "name": "Epic Mournlode Maul",
         "quests": [
@@ -69941,23 +68914,7 @@
         "url": "/page/Item:Epic_Mournlode_Maul"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 20,
         "name": "Epic Mournlode Shortsword",
         "quests": [
@@ -69968,23 +68925,7 @@
         "url": "/page/Item:Epic_Mournlode_Shortsword"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 20,
         "name": "Epic Mournlode Warhammer",
         "quests": [
@@ -70271,11 +69212,6 @@
     {
         "affixes": [
             {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
                 "name": "Universal Spell Power",
                 "type": "Implement",
                 "value": "15"
@@ -70317,11 +69253,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
             {
                 "name": "Universal Spell Power",
                 "type": "Implement",
@@ -71205,11 +70136,6 @@
     {
         "affixes": [
             {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -71246,11 +70172,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
             {
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
@@ -76594,23 +75515,7 @@
         "url": "/page/Item:Epic_Storm"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Enhancement",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Enhancement",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Insight",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 20,
         "name": "Epic Swashbuckler (legacy) (level 20)",
         "quests": [
@@ -76621,23 +75526,7 @@
         "url": "/page/Item:Epic_Swashbuckler_(legacy)_(level_20)"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Enhancement",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Enhancement",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Insight",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 24,
         "name": "Epic Swashbuckler (legacy) (level 24)",
         "quests": [
@@ -98908,11 +97797,6 @@
     {
         "affixes": [
             {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            },
-            {
                 "name": "Deadly",
                 "type": "Competence",
                 "value": "1"
@@ -98956,11 +97840,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            },
             {
                 "name": "Pirate Cleverness",
                 "type": "Bool",
@@ -99058,11 +97937,6 @@
     {
         "affixes": [
             {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            },
-            {
                 "name": "Accuracy",
                 "type": "Competence",
                 "value": "1"
@@ -99105,11 +97979,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            },
             {
                 "name": "Pirate Vitality",
                 "type": "Bool",
@@ -185741,11 +184610,6 @@
     {
         "affixes": [
             {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
                 "name": "Deadly",
                 "type": "Competence",
                 "value": "1"
@@ -185788,11 +184652,6 @@
     {
         "affixes": [
             {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
                 "name": "Pirate Cleverness",
                 "type": "Bool",
                 "value": 1
@@ -185809,11 +184668,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
             {
                 "name": "Accuracy",
                 "type": "Competence",
@@ -185894,11 +184748,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
             {
                 "name": "Pirate Vitality",
                 "type": "Bool",
@@ -200137,23 +198986,7 @@
         "url": "/page/Item:Mournlode_Fullplate_(level_8)"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 12,
         "name": "Mournlode Greataxe (level 12)",
         "quests": [
@@ -200164,23 +198997,7 @@
         "url": "/page/Item:Mournlode_Greataxe_(level_12)"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 16,
         "name": "Mournlode Greataxe (level 16)",
         "quests": [
@@ -200218,23 +199035,7 @@
         "url": "/page/Item:Mournlode_Greataxe_(level_4)"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 8,
         "name": "Mournlode Greataxe (level 8)",
         "quests": [
@@ -200245,23 +199046,7 @@
         "url": "/page/Item:Mournlode_Greataxe_(level_8)"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 12,
         "name": "Mournlode Light Mace (level 12)",
         "quests": [
@@ -200272,23 +199057,7 @@
         "url": "/page/Item:Mournlode_Light_Mace_(level_12)"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 16,
         "name": "Mournlode Light Mace (level 16)",
         "quests": [
@@ -200326,23 +199095,7 @@
         "url": "/page/Item:Mournlode_Light_Mace_(level_4)"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 8,
         "name": "Mournlode Light Mace (level 8)",
         "quests": [
@@ -200353,23 +199106,7 @@
         "url": "/page/Item:Mournlode_Light_Mace_(level_8)"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 12,
         "name": "Mournlode Longsword (level 12)",
         "quests": [
@@ -200380,23 +199117,7 @@
         "url": "/page/Item:Mournlode_Longsword_(level_12)"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 16,
         "name": "Mournlode Longsword (level 16)",
         "quests": [
@@ -200434,23 +199155,7 @@
         "url": "/page/Item:Mournlode_Longsword_(level_4)"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 8,
         "name": "Mournlode Longsword (level 8)",
         "quests": [
@@ -200461,23 +199166,7 @@
         "url": "/page/Item:Mournlode_Longsword_(level_8)"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 12,
         "name": "Mournlode Maul (level 12)",
         "quests": [
@@ -200488,23 +199177,7 @@
         "url": "/page/Item:Mournlode_Maul_(level_12)"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 16,
         "name": "Mournlode Maul (level 16)",
         "quests": [
@@ -200542,23 +199215,7 @@
         "url": "/page/Item:Mournlode_Maul_(level_4)"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 8,
         "name": "Mournlode Maul (level 8)",
         "quests": [
@@ -200569,23 +199226,7 @@
         "url": "/page/Item:Mournlode_Maul_(level_8)"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 12,
         "name": "Mournlode Shortsword (level 12)",
         "quests": [
@@ -200596,23 +199237,7 @@
         "url": "/page/Item:Mournlode_Shortsword_(level_12)"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 16,
         "name": "Mournlode Shortsword (level 16)",
         "quests": [
@@ -200650,23 +199275,7 @@
         "url": "/page/Item:Mournlode_Shortsword_(level_4)"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 8,
         "name": "Mournlode Shortsword (level 8)",
         "quests": [
@@ -200677,23 +199286,7 @@
         "url": "/page/Item:Mournlode_Shortsword_(level_8)"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 12,
         "name": "Mournlode Warhammer (level 12)",
         "quests": [
@@ -200704,23 +199297,7 @@
         "url": "/page/Item:Mournlode_Warhammer_(level_12)"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 16,
         "name": "Mournlode Warhammer (level 16)",
         "quests": [
@@ -200758,23 +199335,7 @@
         "url": "/page/Item:Mournlode_Warhammer_(level_4)"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 8,
         "name": "Mournlode Warhammer (level 8)",
         "quests": [
@@ -205762,11 +204323,6 @@
     {
         "affixes": [
             {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
                 "name": "Accuracy",
                 "type": "Competence",
                 "value": "1"
@@ -207438,11 +205994,6 @@
     {
         "affixes": [
             {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
                 "name": "Universal Spell Power",
                 "type": "Implement",
                 "value": "9"
@@ -207474,11 +206025,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
             {
                 "name": "Universal Spell Power",
                 "type": "Implement",
@@ -207517,11 +206063,6 @@
     {
         "affixes": [
             {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
                 "name": "Universal Spell Power",
                 "type": "Implement",
                 "value": "3"
@@ -207558,11 +206099,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
             {
                 "name": "Universal Spell Power",
                 "type": "Implement",
@@ -217087,11 +215623,6 @@
     {
         "affixes": [
             {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+3"
@@ -217123,11 +215654,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
             {
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
@@ -217166,11 +215692,6 @@
     {
         "affixes": [
             {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+1"
@@ -217197,11 +215718,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
             {
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
@@ -245463,11 +243979,6 @@
     {
         "affixes": [
             {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
-            {
                 "name": "Pirate Vitality",
                 "type": "Bool",
                 "value": 1
@@ -249168,23 +247679,7 @@
         "url": "/page/Item:Swampscale_Armor"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Enhancement",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Enhancement",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Enhancement",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 12,
         "name": "Swashbuckler (legacy) (level 12)",
         "quests": [
@@ -249195,23 +247690,7 @@
         "url": "/page/Item:Swashbuckler_(legacy)_(level_12)"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Enhancement",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Enhancement",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Insight",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 16,
         "name": "Swashbuckler (legacy) (level 16)",
         "quests": [
@@ -249222,23 +247701,7 @@
         "url": "/page/Item:Swashbuckler_(legacy)_(level_16)"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Enhancement",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Enhancement",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 4,
         "name": "Swashbuckler (legacy) (level 4)",
         "quests": [
@@ -249249,23 +247712,7 @@
         "url": "/page/Item:Swashbuckler_(legacy)_(level_4)"
     },
     {
-        "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Enhancement",
-                "value": "1"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Enhancement",
-                "value": "2"
-            },
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "ml": 8,
         "name": "Swashbuckler (legacy) (level 8)",
         "quests": [
