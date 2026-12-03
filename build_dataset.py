@@ -428,6 +428,12 @@ def _cannith_overlay(items):
     for name, entry in items.items():
         rows = [{"name": a["name"], "type": a["type"], "value": str(a["value"])}
                 for a in entry.get("final") or []]
+        for grant in entry.get("direct_final", []):
+            row = {k: grant[k] for k in ("name", "type")}
+            row["value"] = str(grant["value"])
+            if "via" in grant:
+                row["via"] = grant["via"]
+            rows.append(row)
         slots = [str(x) for x in entry.get("slots") or []]
         if rows or slots:
             out[name] = {"affixes": rows, "slots": slots}

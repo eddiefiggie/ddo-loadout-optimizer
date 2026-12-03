@@ -1,0 +1,9 @@
+# Cannith Challenge worn tier receipts (#1181)
+
+Internal Chrome verification covered the 33 ML-specific Wiki pages in the [receipt ledger](../../data/seed/compendium/cannith_worn_tooltips.csv). The historical tier block is retained on each host. Apply replacements in sequence and use the final worn state. The direct component rows identify the exact final line and revision; some grants originate before tier 3 and persist. The raw affix fallback census stays at 4,237.
+
+The ledger sources 107 of 108 historical grant types. For Sonic Guard and Undead Guard its printed value is the conditional damage dice count, while the normalized named effect has Boolean value 1. Weaken Construct, Weaken Undead, Air Guard, Fire Shield (Hot) and the auto-repair effects keep named presence. Their trigger, duration or charges do not grant a persistent numeric benefit. Cacophonic Guard lacks an exact ordinary presence mapping. Construct-only Repair Systems and activated repair spells remain descriptive in the retained text. The optional Mythic Boot Boost is excluded from fixed bonuses.
+
+The Epic Docent's 30% Negative Energy Absorption still lacks a printed stacking type. Its existing Enhancement placement remains the one historical worn type join. Armor enhancement stays a separate objective. Protection supplies Deflection AC. Riposte supplies Insight AC and saves. Combat Mastery maps only to Stunning, Shatter and Vertigo. Deception uses qualifying sneak hit and sneak damage buckets. Existing Ghostly normalization already supplies both +5 Enhancement skills; incorporeality and melee bypass receive no new numeric score.
+
+The five original Epic reproductions and the lower-ML controls are covered by pinned native solves. The completed batch changes 25 gear records, adding 76 grants and converting seven conditional guard ranks to Boolean presence. All sockets, 9,207 other gear records and 435 Essence recipes match .15.

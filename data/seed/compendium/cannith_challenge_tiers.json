@@ -17,7 +17,8 @@
    "Speed"
   ],
   "weapons_measured": "80 variants, 0 pages missing, 0 refused for carrying guard characters. 64 grant a slot; the other 16 are the level-4 rows, which are not upgradeable and correctly derive none — kept in the shard rather than dropped so their raw proves the absence. 80 labels, not 64: the 16 Epic variants add a Colorless slot at Tier 2 AND a Purple at Tier 3, which #591's body did not anticipate (it named Purple only). Cross-check: the family pages' Turnin rows independently show 4 Purple rows per family, on Tier 3 of levels 8/12/16/Epic, and level 4 with no tier at all — two sources, same answer.",
-  "slots_only": "#591 half B. A weapon entry admits its augment slot and NOT the enchantments its own `raw` would yield (315 affix instances across the 80: Enhancement Bonus on all 80, the four Elemental Resistances, and ~215 bane/proc presence flags). The issue puts them out of scope twice and asks for a separate follow-up rather than folding them in. `test_every_final_is_rederived_from_its_own_raw` honours the marker AND guards it: an entry whose raw derives nothing cannot declare slots_only, so the marker can never decorate an empty harvest, and it must state a reason."
+  "slots_only": "#591 half B. A weapon entry admits its augment slot and NOT the enchantments its own `raw` would yield (315 affix instances across the 80: Enhancement Bonus on all 80, the four Elemental Resistances, and ~215 bane/proc presence flags). The issue puts them out of scope twice and asks for a separate follow-up rather than folding them in. `test_every_final_is_rederived_from_its_own_raw` honours the marker AND guards it: an entry whose raw derives nothing cannot declare slots_only, so the marker can never decorate an empty harvest, and it must state a reason.",
+  "worn_receipts": "Individual item tooltip revisions in cannith_worn_tooltips.csv source 107 historical grants. The Epic Docent absorption type remains historical. direct_final records carry additional item-specific components of the resolved tier lines."
  },
  "items": {
   "Blasting Chime (level 11)": {
@@ -32,7 +33,7 @@
      "value": 1,
      "unit": "bool",
      "wiki_name": "Weaken Construct",
-     "type_source": "Blasting Chime family sibling"
+     "type_source": "DDO Wiki item tooltip rev 690612"
     },
     {
      "name": "Anthem",
@@ -40,7 +41,7 @@
      "value": 1,
      "unit": "bool",
      "wiki_name": "Anthem",
-     "type_source": "catalog-wide uniform type"
+     "type_source": "DDO Wiki item tooltip rev 690612"
     },
     {
      "name": "Sonic Lore",
@@ -48,7 +49,7 @@
      "value": 14,
      "unit": "percent",
      "wiki_name": "Sonic Lore",
-     "type_source": "Blasting Chime family sibling"
+     "type_source": "DDO Wiki item tooltip rev 690612"
     },
     {
      "name": "Sonic Spell Power",
@@ -56,24 +57,28 @@
      "value": 94,
      "unit": "flat",
      "wiki_name": "Resonance",
-     "type_source": "Blasting Chime family sibling"
+     "type_source": "DDO Wiki item tooltip rev 690612"
     },
     {
      "name": "Sonic Guard",
      "type": "Bool",
-     "value": 4,
-     "unit": "flat",
+     "value": 1,
+     "unit": "bool",
      "wiki_name": "Sonic Guard",
-     "type_source": "catalog-wide uniform type"
+     "type_source": "DDO Wiki item tooltip rev 690612"
     }
    ],
    "slots": [
     "Green Augment Slot"
    ],
-   "quarantined": [
+   "quarantined": [],
+   "direct_final": [
     {
-     "raw": "Evocation Focus I",
-     "reason": "affix name 'Evocation Focus I' is not in the catalog vocabulary"
+     "name": "Evocation Focus",
+     "type": "Equipment",
+     "value": 1,
+     "wiki_line": "Evocation Focus I",
+     "revision": 690612
     }
    ]
   },
@@ -89,7 +94,7 @@
      "value": 1,
      "unit": "bool",
      "wiki_name": "Weaken Construct",
-     "type_source": "Blasting Chime family sibling"
+     "type_source": "DDO Wiki item tooltip rev 689177"
     },
     {
      "name": "Anthem",
@@ -97,7 +102,7 @@
      "value": 1,
      "unit": "bool",
      "wiki_name": "Anthem",
-     "type_source": "catalog-wide uniform type"
+     "type_source": "DDO Wiki item tooltip rev 689177"
     },
     {
      "name": "Sonic Spell Power",
@@ -105,7 +110,7 @@
      "value": 108,
      "unit": "flat",
      "wiki_name": "Resonance",
-     "type_source": "Blasting Chime family sibling"
+     "type_source": "DDO Wiki item tooltip rev 689177"
     },
     {
      "name": "Sonic Lore",
@@ -113,7 +118,7 @@
      "value": 16,
      "unit": "percent",
      "wiki_name": "Sonic Lore",
-     "type_source": "Blasting Chime family sibling"
+     "type_source": "DDO Wiki item tooltip rev 689177"
     }
    ],
    "slots": [
@@ -123,10 +128,15 @@
     {
      "raw": "Cacophonic Guard",
      "reason": "affix name 'Cacophonic Guard' is not in the catalog vocabulary"
-    },
+    }
+   ],
+   "direct_final": [
     {
-     "raw": "Evocation Focus I",
-     "reason": "affix name 'Evocation Focus I' is not in the catalog vocabulary"
+     "name": "Evocation Focus",
+     "type": "Equipment",
+     "value": 1,
+     "wiki_line": "Evocation Focus I",
+     "revision": 689177
     }
    ]
   },
@@ -142,15 +152,15 @@
      "value": 1,
      "unit": "bool",
      "wiki_name": "Weaken Construct",
-     "type_source": "Blasting Chime family sibling"
+     "type_source": "DDO Wiki item tooltip rev 648902"
     },
     {
      "name": "Sonic Guard",
      "type": "Bool",
-     "value": 3,
-     "unit": "flat",
+     "value": 1,
+     "unit": "bool",
      "wiki_name": "Sonic Guard",
-     "type_source": "catalog-wide uniform type"
+     "type_source": "DDO Wiki item tooltip rev 648902"
     },
     {
      "name": "Sonic Lore",
@@ -158,7 +168,7 @@
      "value": 12,
      "unit": "percent",
      "wiki_name": "Sonic Lore",
-     "type_source": "Blasting Chime family sibling"
+     "type_source": "DDO Wiki item tooltip rev 648902"
     },
     {
      "name": "Sonic Spell Power",
@@ -166,7 +176,7 @@
      "value": 79,
      "unit": "flat",
      "wiki_name": "Resonance",
-     "type_source": "Blasting Chime family sibling"
+     "type_source": "DDO Wiki item tooltip rev 648902"
     }
    ],
    "slots": [
@@ -186,7 +196,7 @@
      "value": 1,
      "unit": "bool",
      "wiki_name": "Blurry",
-     "type_source": "Bracers of Wind family sibling"
+     "type_source": "DDO Wiki item tooltip rev 628726"
     },
     {
      "name": "Electric Spell Power",
@@ -194,7 +204,7 @@
      "value": 94,
      "unit": "flat",
      "wiki_name": "Magnetism",
-     "type_source": "Bracers of Wind family sibling"
+     "type_source": "DDO Wiki item tooltip rev 628726"
     },
     {
      "name": "Lightning Lore",
@@ -202,16 +212,20 @@
      "value": 14,
      "unit": "percent",
      "wiki_name": "Lightning Lore",
-     "type_source": "Bracers of Wind family sibling"
+     "type_source": "DDO Wiki item tooltip rev 628726"
     }
    ],
    "slots": [
     "Green Augment Slot"
    ],
-   "quarantined": [
+   "quarantined": [],
+   "direct_final": [
     {
-     "raw": "Dodge +8%",
-     "reason": "bonus type unsourced: no sibling in the 'Bracers of Wind' family carries 'Dodge', and the catalog assigns it more than one type"
+     "name": "Dodge",
+     "type": "Enhancement",
+     "value": 8,
+     "wiki_line": "Dodge +8%",
+     "revision": 628726
     }
    ]
   },
@@ -227,7 +241,7 @@
      "value": 1,
      "unit": "bool",
      "wiki_name": "Blurry",
-     "type_source": "Bracers of Wind family sibling"
+     "type_source": "DDO Wiki item tooltip rev 628727"
     },
     {
      "name": "Air Guard",
@@ -235,7 +249,7 @@
      "value": 1,
      "unit": "bool",
      "wiki_name": "Air Guard",
-     "type_source": "catalog-wide uniform type"
+     "type_source": "DDO Wiki item tooltip rev 628727"
     },
     {
      "name": "Electric Spell Power",
@@ -243,7 +257,7 @@
      "value": 108,
      "unit": "flat",
      "wiki_name": "Magnetism",
-     "type_source": "Bracers of Wind family sibling"
+     "type_source": "DDO Wiki item tooltip rev 628727"
     },
     {
      "name": "Lightning Lore",
@@ -251,16 +265,20 @@
      "value": 16,
      "unit": "percent",
      "wiki_name": "Lightning Lore",
-     "type_source": "Bracers of Wind family sibling"
+     "type_source": "DDO Wiki item tooltip rev 628727"
     }
    ],
    "slots": [
     "Green Augment Slot"
    ],
-   "quarantined": [
+   "quarantined": [],
+   "direct_final": [
     {
-     "raw": "Dodge +9%",
-     "reason": "bonus type unsourced: no sibling in the 'Bracers of Wind' family carries 'Dodge', and the catalog assigns it more than one type"
+     "name": "Dodge",
+     "type": "Enhancement",
+     "value": 9,
+     "wiki_line": "Dodge +9%",
+     "revision": 628727
     }
    ]
   },
@@ -276,7 +294,7 @@
      "value": 1,
      "unit": "bool",
      "wiki_name": "Blurry",
-     "type_source": "Bracers of Wind family sibling"
+     "type_source": "DDO Wiki item tooltip rev 628729"
     },
     {
      "name": "Electric Spell Power",
@@ -284,7 +302,7 @@
      "value": 79,
      "unit": "flat",
      "wiki_name": "Magnetism",
-     "type_source": "Bracers of Wind family sibling"
+     "type_source": "DDO Wiki item tooltip rev 628729"
     },
     {
      "name": "Lightning Lore",
@@ -292,7 +310,7 @@
      "value": 12,
      "unit": "percent",
      "wiki_name": "Lightning Lore",
-     "type_source": "Bracers of Wind family sibling"
+     "type_source": "DDO Wiki item tooltip rev 628729"
     }
    ],
    "slots": [
@@ -828,7 +846,7 @@
      "value": 94,
      "unit": "flat",
      "wiki_name": "Combustion",
-     "type_source": "Cloak of Flames family sibling"
+     "type_source": "DDO Wiki item tooltip rev 629014"
     },
     {
      "name": "Fire Lore",
@@ -836,20 +854,28 @@
      "value": 14,
      "unit": "percent",
      "wiki_name": "Fire Lore",
-     "type_source": "Cloak of Flames family sibling"
+     "type_source": "DDO Wiki item tooltip rev 629014"
     }
    ],
    "slots": [
     "Green Augment Slot"
    ],
-   "quarantined": [
+   "quarantined": [],
+   "direct_final": [
     {
-     "raw": "Heightened Awareness 2",
-     "reason": "'Heightened Awareness' is a bundled enchantment whose numbers live in its tooltip; admitting it folded would insert an instance its split shard has no evidence for"
+     "name": "Armor Class",
+     "type": "Insight",
+     "value": 2,
+     "wiki_line": "Heightened Awareness 2",
+     "revision": 629014,
+     "via": "Heightened Awareness"
     },
     {
-     "raw": "Fire Absorption +24%",
-     "reason": "bonus type unsourced: no sibling in the 'Cloak of Flames' family carries 'Fire Absorption', and the catalog assigns it more than one type"
+     "name": "Fire Absorption",
+     "type": "Enhancement",
+     "value": 24,
+     "wiki_line": "Fire Absorption +24%",
+     "revision": 629014
     }
    ]
   },
@@ -865,7 +891,7 @@
      "value": 1,
      "unit": "bool",
      "wiki_name": "Fire Shield (Hot)",
-     "type_source": "catalog-wide uniform type"
+     "type_source": "DDO Wiki item tooltip rev 629015"
     },
     {
      "name": "Fire Spell Power",
@@ -873,7 +899,7 @@
      "value": 108,
      "unit": "flat",
      "wiki_name": "Combustion",
-     "type_source": "Cloak of Flames family sibling"
+     "type_source": "DDO Wiki item tooltip rev 629015"
     },
     {
      "name": "Fire Lore",
@@ -881,20 +907,28 @@
      "value": 16,
      "unit": "percent",
      "wiki_name": "Fire Lore",
-     "type_source": "Cloak of Flames family sibling"
+     "type_source": "DDO Wiki item tooltip rev 629015"
     }
    ],
    "slots": [
     "Green Augment Slot"
    ],
-   "quarantined": [
+   "quarantined": [],
+   "direct_final": [
     {
-     "raw": "Heightened Awareness 2",
-     "reason": "'Heightened Awareness' is a bundled enchantment whose numbers live in its tooltip; admitting it folded would insert an instance its split shard has no evidence for"
+     "name": "Armor Class",
+     "type": "Insight",
+     "value": 2,
+     "wiki_line": "Heightened Awareness 2",
+     "revision": 629015,
+     "via": "Heightened Awareness"
     },
     {
-     "raw": "Fire Absorption +27%",
-     "reason": "bonus type unsourced: no sibling in the 'Cloak of Flames' family carries 'Fire Absorption', and the catalog assigns it more than one type"
+     "name": "Fire Absorption",
+     "type": "Enhancement",
+     "value": 27,
+     "wiki_line": "Fire Absorption +27%",
+     "revision": 629015
     }
    ]
   },
@@ -910,7 +944,7 @@
      "value": 79,
      "unit": "flat",
      "wiki_name": "Combustion",
-     "type_source": "Cloak of Flames family sibling"
+     "type_source": "DDO Wiki item tooltip rev 629017"
     },
     {
      "name": "Fire Lore",
@@ -918,16 +952,21 @@
      "value": 12,
      "unit": "percent",
      "wiki_name": "Fire Lore",
-     "type_source": "Cloak of Flames family sibling"
+     "type_source": "DDO Wiki item tooltip rev 629017"
     }
    ],
    "slots": [
     "Green Augment Slot"
    ],
-   "quarantined": [
+   "quarantined": [],
+   "direct_final": [
     {
-     "raw": "Heightened Awareness 1",
-     "reason": "'Heightened Awareness' is a bundled enchantment whose numbers live in its tooltip; admitting it folded would insert an instance its split shard has no evidence for"
+     "name": "Armor Class",
+     "type": "Insight",
+     "value": 1,
+     "wiki_line": "Heightened Awareness 1",
+     "revision": 629017,
+     "via": "Heightened Awareness"
     }
    ]
   },
@@ -1415,7 +1454,7 @@
      "value": 1,
      "unit": "bool",
      "wiki_name": "Weaken Construct",
-     "type_source": "Blasting Chime family sibling"
+     "type_source": "DDO Wiki item tooltip rev 689176"
     },
     {
      "name": "Anthem",
@@ -1423,7 +1462,7 @@
      "value": 1,
      "unit": "bool",
      "wiki_name": "Anthem",
-     "type_source": "catalog-wide uniform type"
+     "type_source": "DDO Wiki item tooltip rev 689176"
     },
     {
      "name": "Sonic Lore",
@@ -1431,7 +1470,7 @@
      "value": 18,
      "unit": "percent",
      "wiki_name": "Sonic Lore",
-     "type_source": "Blasting Chime family sibling"
+     "type_source": "DDO Wiki item tooltip rev 689176"
     },
     {
      "name": "Sonic Spell Power",
@@ -1439,7 +1478,7 @@
      "value": 122,
      "unit": "flat",
      "wiki_name": "Resonance",
-     "type_source": "Blasting Chime family sibling"
+     "type_source": "DDO Wiki item tooltip rev 689176"
     }
    ],
    "slots": [
@@ -1450,10 +1489,15 @@
     {
      "raw": "Cacophonic Guard",
      "reason": "affix name 'Cacophonic Guard' is not in the catalog vocabulary"
-    },
+    }
+   ],
+   "direct_final": [
     {
-     "raw": "Evocation Focus II",
-     "reason": "affix name 'Evocation Focus II' is not in the catalog vocabulary"
+     "name": "Evocation Focus",
+     "type": "Equipment",
+     "value": 2,
+     "wiki_line": "Evocation Focus II",
+     "revision": 689176
     }
    ]
   },
@@ -1469,7 +1513,7 @@
      "value": 1,
      "unit": "bool",
      "wiki_name": "Blurry",
-     "type_source": "Bracers of Wind family sibling"
+     "type_source": "DDO Wiki item tooltip rev 629857"
     },
     {
      "name": "Air Guard",
@@ -1477,7 +1521,7 @@
      "value": 1,
      "unit": "bool",
      "wiki_name": "Air Guard",
-     "type_source": "catalog-wide uniform type"
+     "type_source": "DDO Wiki item tooltip rev 629857"
     },
     {
      "name": "Electric Spell Power",
@@ -1485,7 +1529,7 @@
      "value": 122,
      "unit": "flat",
      "wiki_name": "Magnetism",
-     "type_source": "Bracers of Wind family sibling"
+     "type_source": "DDO Wiki item tooltip rev 629857"
     },
     {
      "name": "Lightning Lore",
@@ -1493,17 +1537,21 @@
      "value": 18,
      "unit": "percent",
      "wiki_name": "Lightning Lore",
-     "type_source": "Bracers of Wind family sibling"
+     "type_source": "DDO Wiki item tooltip rev 629857"
     }
    ],
    "slots": [
     "Colorless Augment Slot",
     "Green Augment Slot"
    ],
-   "quarantined": [
+   "quarantined": [],
+   "direct_final": [
     {
-     "raw": "Dodge +11%",
-     "reason": "bonus type unsourced: no sibling in the 'Bracers of Wind' family carries 'Dodge', and the catalog assigns it more than one type"
+     "name": "Dodge",
+     "type": "Enhancement",
+     "value": 11,
+     "wiki_line": "Dodge +11%",
+     "revision": 629857
     }
    ]
   },
@@ -1657,7 +1705,7 @@
      "value": 1,
      "unit": "bool",
      "wiki_name": "Fire Shield (Hot)",
-     "type_source": "catalog-wide uniform type"
+     "type_source": "DDO Wiki item tooltip rev 629930"
     },
     {
      "name": "Fire Spell Power",
@@ -1665,7 +1713,7 @@
      "value": 122,
      "unit": "flat",
      "wiki_name": "Combustion",
-     "type_source": "Cloak of Flames family sibling"
+     "type_source": "DDO Wiki item tooltip rev 629930"
     },
     {
      "name": "Fire Lore",
@@ -1673,21 +1721,29 @@
      "value": 18,
      "unit": "percent",
      "wiki_name": "Fire Lore",
-     "type_source": "Cloak of Flames family sibling"
+     "type_source": "DDO Wiki item tooltip rev 629930"
     }
    ],
    "slots": [
     "Colorless Augment Slot",
     "Green Augment Slot"
    ],
-   "quarantined": [
+   "quarantined": [],
+   "direct_final": [
     {
-     "raw": "Heightened Awareness 4",
-     "reason": "'Heightened Awareness' is a bundled enchantment whose numbers live in its tooltip; admitting it folded would insert an instance its split shard has no evidence for"
+     "name": "Armor Class",
+     "type": "Insight",
+     "value": 4,
+     "wiki_line": "Heightened Awareness 4",
+     "revision": 629930,
+     "via": "Heightened Awareness"
     },
     {
-     "raw": "Fire Absorption +30%",
-     "reason": "bonus type unsourced: no sibling in the 'Cloak of Flames' family carries 'Fire Absorption', and the catalog assigns it more than one type"
+     "name": "Fire Absorption",
+     "type": "Enhancement",
+     "value": 30,
+     "wiki_line": "Fire Absorption +30%",
+     "revision": 629930
     }
    ]
   },
@@ -1827,7 +1883,7 @@
      "value": 1,
      "unit": "bool",
      "wiki_name": "Weaken Undead",
-     "type_source": "catalog-wide uniform type"
+     "type_source": "DDO Wiki item tooltip rev 675426"
     },
     {
      "name": "Enhancement Bonus (Armor)",
@@ -1835,15 +1891,15 @@
      "value": 6,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Armor slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 675426"
     },
     {
      "name": "Undead Guard",
      "type": "Bool",
-     "value": 5,
-     "unit": "flat",
+     "value": 1,
+     "unit": "bool",
      "wiki_name": "Undead Guard",
-     "type_source": "catalog-wide uniform type"
+     "type_source": "DDO Wiki item tooltip rev 675426"
     },
     {
      "name": "Negative Energy Absorption",
@@ -1858,18 +1914,45 @@
     "Colorless Augment Slot",
     "Green Augment Slot"
    ],
-   "quarantined": [
+   "quarantined": [],
+   "direct_final": [
     {
-     "raw": "Protection from Evil",
-     "reason": "bonus type unsourced: no sibling in the 'Mournlode Docent' family carries 'Protection from Evil', and the catalog assigns it more than one type"
+     "name": "Armor Class",
+     "type": "Deflection",
+     "value": 9,
+     "wiki_line": "Protection +9",
+     "revision": 675426
     },
     {
-     "raw": "Protection +9",
-     "reason": "affix name 'Protection' is not in the catalog vocabulary"
+     "name": "Fortitude Save",
+     "type": "Resistance",
+     "value": 9,
+     "wiki_line": "Resistance +9",
+     "revision": 675426,
+     "via": "Resistance"
     },
     {
-     "raw": "Resistance +9",
-     "reason": "bonus type unsourced: no sibling in the 'Mournlode Docent' family carries 'Resistance', and the catalog assigns it more than one type"
+     "name": "Reflex Save",
+     "type": "Resistance",
+     "value": 9,
+     "wiki_line": "Resistance +9",
+     "revision": 675426,
+     "via": "Resistance"
+    },
+    {
+     "name": "Will Save",
+     "type": "Resistance",
+     "value": 9,
+     "wiki_line": "Resistance +9",
+     "revision": 675426,
+     "via": "Resistance"
+    },
+    {
+     "name": "Protection from Evil",
+     "type": "Bool",
+     "value": 1,
+     "wiki_line": "Protection from Evil",
+     "revision": 675426
     }
    ]
   },
@@ -2023,7 +2106,7 @@
      "value": 1,
      "unit": "bool",
      "wiki_name": "Greater Auto-Repair",
-     "type_source": "catalog-wide uniform type"
+     "type_source": "DDO Wiki item tooltip rev 630324"
     },
     {
      "name": "Wizardry",
@@ -2031,7 +2114,7 @@
      "value": 220,
      "unit": "flat",
      "wiki_name": "Wizardry",
-     "type_source": "Ring of Master Artifice family sibling"
+     "type_source": "DDO Wiki item tooltip rev 630324"
     },
     {
      "name": "Reconstruction",
@@ -2039,7 +2122,7 @@
      "value": 122,
      "unit": "flat",
      "wiki_name": "Reconstruction",
-     "type_source": "Ring of Master Artifice family sibling"
+     "type_source": "DDO Wiki item tooltip rev 630324"
     },
     {
      "name": "Repair Lore",
@@ -2047,7 +2130,7 @@
      "value": 18,
      "unit": "percent",
      "wiki_name": "Repair Lore",
-     "type_source": "Ring of Master Artifice family sibling"
+     "type_source": "DDO Wiki item tooltip rev 630324"
     }
    ],
    "slots": [
@@ -2077,7 +2160,7 @@
      "value": 1,
      "unit": "bool",
      "wiki_name": "Manslayer",
-     "type_source": "catalog-wide uniform type"
+     "type_source": "DDO Wiki item tooltip rev 630340"
     },
     {
      "name": "Ghostly",
@@ -2085,7 +2168,7 @@
      "value": 1,
      "unit": "bool",
      "wiki_name": "Ghostly",
-     "type_source": "catalog-wide uniform type"
+     "type_source": "DDO Wiki item tooltip rev 630340"
     },
     {
      "name": "Seeker",
@@ -2093,7 +2176,7 @@
      "value": 11,
      "unit": "flat",
      "wiki_name": "Seeker",
-     "type_source": "Ring of the Stalker family sibling"
+     "type_source": "DDO Wiki item tooltip rev 630340"
     },
     {
      "name": "Deception",
@@ -2101,17 +2184,38 @@
      "value": 8,
      "unit": "flat",
      "wiki_name": "Deception",
-     "type_source": "Ring of the Stalker family sibling"
+     "type_source": "DDO Wiki item tooltip rev 630340"
     }
    ],
    "slots": [
     "Colorless Augment Slot",
     "Green Augment Slot"
    ],
-   "quarantined": [
+   "quarantined": [],
+   "direct_final": [
     {
-     "raw": "Insightful Deception +4",
-     "reason": "affix name 'Insightful Deception' is not in the catalog vocabulary"
+     "name": "Deception",
+     "type": "Insight",
+     "value": 4,
+     "wiki_line": "Insightful Deception +4",
+     "revision": 630340,
+     "via": "Insightful Deception"
+    },
+    {
+     "name": "Sneak Attack Damage",
+     "type": "Insight",
+     "value": 6,
+     "wiki_line": "Insightful Deception +4",
+     "revision": 630340,
+     "via": "Insightful Deception"
+    },
+    {
+     "name": "Sneak Attack Damage",
+     "type": "Enhancement",
+     "value": 12,
+     "wiki_line": "Deception +8",
+     "revision": 630340,
+     "via": "Deception"
     }
    ]
   },
@@ -2127,7 +2231,7 @@
      "value": 1,
      "unit": "bool",
      "wiki_name": "Stone Prison Guard",
-     "type_source": "catalog-wide uniform type"
+     "type_source": "DDO Wiki item tooltip rev 630346"
     },
     {
      "name": "Earthgrab Guard",
@@ -2135,7 +2239,7 @@
      "value": 1,
      "unit": "bool",
      "wiki_name": "Earthgrab Guard",
-     "type_source": "catalog-wide uniform type"
+     "type_source": "DDO Wiki item tooltip rev 630346"
     },
     {
      "name": "Immunity to Slippery Surfaces",
@@ -2143,7 +2247,7 @@
      "value": 1,
      "unit": "bool",
      "wiki_name": "Immunity to Slippery Surfaces",
-     "type_source": "catalog-wide uniform type"
+     "type_source": "DDO Wiki item tooltip rev 630346"
     },
     {
      "name": "Acid Spell Power",
@@ -2151,7 +2255,7 @@
      "value": 122,
      "unit": "flat",
      "wiki_name": "Corrosion",
-     "type_source": "Rock Boots family sibling"
+     "type_source": "DDO Wiki item tooltip rev 630346"
     },
     {
      "name": "Acid Lore",
@@ -2159,17 +2263,21 @@
      "value": 18,
      "unit": "percent",
      "wiki_name": "Acid Lore",
-     "type_source": "Rock Boots family sibling"
+     "type_source": "DDO Wiki item tooltip rev 630346"
     }
    ],
    "slots": [
     "Colorless Augment Slot",
     "Green Augment Slot"
    ],
-   "quarantined": [
+   "quarantined": [],
+   "direct_final": [
     {
-     "raw": "Acid Absorption +30%",
-     "reason": "bonus type unsourced: no sibling in the 'Rock Boots' family carries 'Acid Absorption', and the catalog assigns it more than one type"
+     "name": "Acid Absorption",
+     "type": "Enhancement",
+     "value": 30,
+     "wiki_line": "Acid Absorption +30%",
+     "revision": 630346
     }
    ]
   },
@@ -2185,7 +2293,7 @@
      "value": 1,
      "unit": "bool",
      "wiki_name": "Staggering Blow",
-     "type_source": "catalog-wide uniform type"
+     "type_source": "DDO Wiki item tooltip rev 630457"
     },
     {
      "name": "Disable Device",
@@ -2193,7 +2301,7 @@
      "value": 18,
      "unit": "flat",
      "wiki_name": "Disable Device",
-     "type_source": "Spare Hand family sibling"
+     "type_source": "DDO Wiki item tooltip rev 630457"
     },
     {
      "name": "Open Lock",
@@ -2201,29 +2309,84 @@
      "value": 18,
      "unit": "flat",
      "wiki_name": "Open Lock",
-     "type_source": "Spare Hand family sibling"
+     "type_source": "DDO Wiki item tooltip rev 630457"
     }
    ],
    "slots": [
     "Colorless Augment Slot",
     "Green Augment Slot"
    ],
-   "quarantined": [
+   "quarantined": [],
+   "direct_final": [
     {
-     "raw": "Riposte +5",
-     "reason": "'Riposte' is a bundled enchantment whose numbers live in its tooltip; admitting it folded would insert an instance its split shard has no evidence for"
+     "name": "Armor Class",
+     "type": "Insight",
+     "value": 5,
+     "wiki_line": "Riposte +5",
+     "revision": 630457,
+     "via": "Riposte"
     },
     {
-     "raw": "Insightful Combat Mastery +5",
-     "reason": "affix name 'Insightful Combat Mastery' is not in the catalog vocabulary"
+     "name": "Fortitude Save",
+     "type": "Insight",
+     "value": 5,
+     "wiki_line": "Riposte +5",
+     "revision": 630457,
+     "via": "Riposte"
     },
     {
-     "raw": "Use Magic Device +4",
-     "reason": "bonus type unsourced: no sibling in the 'Spare Hand' family carries 'Use Magic Device', and the catalog assigns it more than one type"
+     "name": "Reflex Save",
+     "type": "Insight",
+     "value": 5,
+     "wiki_line": "Riposte +5",
+     "revision": 630457,
+     "via": "Riposte"
     },
     {
-     "raw": "Doublestrike 12%",
-     "reason": "bonus type unsourced: no sibling in the 'Spare Hand' family carries 'Doublestrike', and the catalog assigns it more than one type"
+     "name": "Will Save",
+     "type": "Insight",
+     "value": 5,
+     "wiki_line": "Riposte +5",
+     "revision": 630457,
+     "via": "Riposte"
+    },
+    {
+     "name": "Vertigo",
+     "type": "Insight",
+     "value": 5,
+     "wiki_line": "Insightful Combat Mastery +5",
+     "revision": 630457,
+     "via": "Insightful Combat Mastery"
+    },
+    {
+     "name": "Stunning",
+     "type": "Insight",
+     "value": 5,
+     "wiki_line": "Insightful Combat Mastery +5",
+     "revision": 630457,
+     "via": "Insightful Combat Mastery"
+    },
+    {
+     "name": "Shatter",
+     "type": "Insight",
+     "value": 5,
+     "wiki_line": "Insightful Combat Mastery +5",
+     "revision": 630457,
+     "via": "Insightful Combat Mastery"
+    },
+    {
+     "name": "Use Magic Device",
+     "type": "Competence",
+     "value": 4,
+     "wiki_line": "Use Magic Device +4",
+     "revision": 630457
+    },
+    {
+     "name": "Doublestrike",
+     "type": "Enhancement",
+     "value": 12,
+     "wiki_line": "Doublestrike 12%",
+     "revision": 630457
     }
    ]
   },
@@ -2239,32 +2402,59 @@
      "value": 4,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Armor slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 675425"
     },
     {
      "name": "Undead Guard",
      "type": "Bool",
-     "value": 4,
-     "unit": "flat",
+     "value": 1,
+     "unit": "bool",
      "wiki_name": "Undead Guard",
-     "type_source": "catalog-wide uniform type"
+     "type_source": "DDO Wiki item tooltip rev 675425"
     }
    ],
    "slots": [
     "Green Augment Slot"
    ],
-   "quarantined": [
+   "quarantined": [],
+   "direct_final": [
     {
-     "raw": "Protection from Evil",
-     "reason": "bonus type unsourced: no sibling in the 'Mournlode Docent' family carries 'Protection from Evil', and the catalog assigns it more than one type"
+     "name": "Armor Class",
+     "type": "Deflection",
+     "value": 6,
+     "wiki_line": "Protection +6",
+     "revision": 675425
     },
     {
-     "raw": "Protection +6",
-     "reason": "affix name 'Protection' is not in the catalog vocabulary"
+     "name": "Fortitude Save",
+     "type": "Resistance",
+     "value": 6,
+     "wiki_line": "Resistance +6",
+     "revision": 675425,
+     "via": "Resistance"
     },
     {
-     "raw": "Resistance +6",
-     "reason": "bonus type unsourced: no sibling in the 'Mournlode Docent' family carries 'Resistance', and the catalog assigns it more than one type"
+     "name": "Reflex Save",
+     "type": "Resistance",
+     "value": 6,
+     "wiki_line": "Resistance +6",
+     "revision": 675425,
+     "via": "Resistance"
+    },
+    {
+     "name": "Will Save",
+     "type": "Resistance",
+     "value": 6,
+     "wiki_line": "Resistance +6",
+     "revision": 675425,
+     "via": "Resistance"
+    },
+    {
+     "name": "Protection from Evil",
+     "type": "Bool",
+     "value": 1,
+     "wiki_line": "Protection from Evil",
+     "revision": 675425
     }
    ]
   },
@@ -2277,10 +2467,10 @@
     {
      "name": "Undead Guard",
      "type": "Bool",
-     "value": 4,
-     "unit": "flat",
+     "value": 1,
+     "unit": "bool",
      "wiki_name": "Undead Guard",
-     "type_source": "catalog-wide uniform type"
+     "type_source": "DDO Wiki item tooltip rev 675424"
     },
     {
      "name": "Weaken Undead",
@@ -2288,7 +2478,7 @@
      "value": 1,
      "unit": "bool",
      "wiki_name": "Weaken Undead",
-     "type_source": "catalog-wide uniform type"
+     "type_source": "DDO Wiki item tooltip rev 675424"
     },
     {
      "name": "Enhancement Bonus (Armor)",
@@ -2296,24 +2486,51 @@
      "value": 5,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Armor slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 675424"
     }
    ],
    "slots": [
     "Green Augment Slot"
    ],
-   "quarantined": [
+   "quarantined": [],
+   "direct_final": [
     {
-     "raw": "Protection from Evil",
-     "reason": "bonus type unsourced: no sibling in the 'Mournlode Docent' family carries 'Protection from Evil', and the catalog assigns it more than one type"
+     "name": "Armor Class",
+     "type": "Deflection",
+     "value": 7,
+     "wiki_line": "Protection +7",
+     "revision": 675424
     },
     {
-     "raw": "Protection +7",
-     "reason": "affix name 'Protection' is not in the catalog vocabulary"
+     "name": "Fortitude Save",
+     "type": "Resistance",
+     "value": 7,
+     "wiki_line": "Resistance +7",
+     "revision": 675424,
+     "via": "Resistance"
     },
     {
-     "raw": "Resistance +7",
-     "reason": "bonus type unsourced: no sibling in the 'Mournlode Docent' family carries 'Resistance', and the catalog assigns it more than one type"
+     "name": "Reflex Save",
+     "type": "Resistance",
+     "value": 7,
+     "wiki_line": "Resistance +7",
+     "revision": 675424,
+     "via": "Resistance"
+    },
+    {
+     "name": "Will Save",
+     "type": "Resistance",
+     "value": 7,
+     "wiki_line": "Resistance +7",
+     "revision": 675424,
+     "via": "Resistance"
+    },
+    {
+     "name": "Protection from Evil",
+     "type": "Bool",
+     "value": 1,
+     "wiki_line": "Protection from Evil",
+     "revision": 675424
     }
    ]
   },
@@ -2329,26 +2546,50 @@
      "value": 1,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Armor slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 675423"
     },
     {
      "name": "Undead Guard",
      "type": "Bool",
-     "value": 2,
-     "unit": "flat",
+     "value": 1,
+     "unit": "bool",
      "wiki_name": "Undead Guard",
-     "type_source": "catalog-wide uniform type"
+     "type_source": "DDO Wiki item tooltip rev 675423"
     }
    ],
    "slots": [],
-   "quarantined": [
+   "quarantined": [],
+   "direct_final": [
     {
-     "raw": "Protection +3",
-     "reason": "affix name 'Protection' is not in the catalog vocabulary"
+     "name": "Armor Class",
+     "type": "Deflection",
+     "value": 3,
+     "wiki_line": "Protection +3",
+     "revision": 675423
     },
     {
-     "raw": "Resistance +3",
-     "reason": "bonus type unsourced: no sibling in the 'Mournlode Docent' family carries 'Resistance', and the catalog assigns it more than one type"
+     "name": "Fortitude Save",
+     "type": "Resistance",
+     "value": 3,
+     "wiki_line": "Resistance +3",
+     "revision": 675423,
+     "via": "Resistance"
+    },
+    {
+     "name": "Reflex Save",
+     "type": "Resistance",
+     "value": 3,
+     "wiki_line": "Resistance +3",
+     "revision": 675423,
+     "via": "Resistance"
+    },
+    {
+     "name": "Will Save",
+     "type": "Resistance",
+     "value": 3,
+     "wiki_line": "Resistance +3",
+     "revision": 675423,
+     "via": "Resistance"
     }
    ]
   },
@@ -2364,28 +2605,52 @@
      "value": 3,
      "unit": "flat",
      "wiki_name": "Enhancement Bonus",
-     "type_source": "Armor slot-qualified spelling"
+     "type_source": "DDO Wiki item tooltip rev 675422"
     },
     {
      "name": "Undead Guard",
      "type": "Bool",
-     "value": 3,
-     "unit": "flat",
+     "value": 1,
+     "unit": "bool",
      "wiki_name": "Undead Guard",
-     "type_source": "catalog-wide uniform type"
+     "type_source": "DDO Wiki item tooltip rev 675422"
     }
    ],
    "slots": [
     "Green Augment Slot"
    ],
-   "quarantined": [
+   "quarantined": [],
+   "direct_final": [
     {
-     "raw": "Protection +5",
-     "reason": "affix name 'Protection' is not in the catalog vocabulary"
+     "name": "Armor Class",
+     "type": "Deflection",
+     "value": 5,
+     "wiki_line": "Protection +5",
+     "revision": 675422
     },
     {
-     "raw": "Resistance +5",
-     "reason": "bonus type unsourced: no sibling in the 'Mournlode Docent' family carries 'Resistance', and the catalog assigns it more than one type"
+     "name": "Fortitude Save",
+     "type": "Resistance",
+     "value": 5,
+     "wiki_line": "Resistance +5",
+     "revision": 675422,
+     "via": "Resistance"
+    },
+    {
+     "name": "Reflex Save",
+     "type": "Resistance",
+     "value": 5,
+     "wiki_line": "Resistance +5",
+     "revision": 675422,
+     "via": "Resistance"
+    },
+    {
+     "name": "Will Save",
+     "type": "Resistance",
+     "value": 5,
+     "wiki_line": "Resistance +5",
+     "revision": 675422,
+     "via": "Resistance"
     }
    ]
   },
@@ -2917,7 +3182,7 @@
      "value": 1,
      "unit": "bool",
      "wiki_name": "Improved Auto-Repair",
-     "type_source": "catalog-wide uniform type"
+     "type_source": "DDO Wiki item tooltip rev 650155"
     },
     {
      "name": "Wizardry",
@@ -2925,7 +3190,7 @@
      "value": 154,
      "unit": "flat",
      "wiki_name": "Wizardry",
-     "type_source": "Ring of Master Artifice family sibling"
+     "type_source": "DDO Wiki item tooltip rev 650155"
     },
     {
      "name": "Reconstruction",
@@ -2933,7 +3198,7 @@
      "value": 94,
      "unit": "flat",
      "wiki_name": "Reconstruction",
-     "type_source": "Ring of Master Artifice family sibling"
+     "type_source": "DDO Wiki item tooltip rev 650155"
     },
     {
      "name": "Repair Lore",
@@ -2941,7 +3206,7 @@
      "value": 14,
      "unit": "percent",
      "wiki_name": "Repair Lore",
-     "type_source": "Ring of Master Artifice family sibling"
+     "type_source": "DDO Wiki item tooltip rev 650155"
     }
    ],
    "slots": [
@@ -2966,7 +3231,7 @@
      "value": 1,
      "unit": "bool",
      "wiki_name": "Improved Auto-Repair",
-     "type_source": "catalog-wide uniform type"
+     "type_source": "DDO Wiki item tooltip rev 650171"
     },
     {
      "name": "Wizardry",
@@ -2974,7 +3239,7 @@
      "value": 187,
      "unit": "flat",
      "wiki_name": "Wizardry",
-     "type_source": "Ring of Master Artifice family sibling"
+     "type_source": "DDO Wiki item tooltip rev 650171"
     },
     {
      "name": "Reconstruction",
@@ -2982,7 +3247,7 @@
      "value": 108,
      "unit": "flat",
      "wiki_name": "Reconstruction",
-     "type_source": "Ring of Master Artifice family sibling"
+     "type_source": "DDO Wiki item tooltip rev 650171"
     },
     {
      "name": "Repair Lore",
@@ -2990,7 +3255,7 @@
      "value": 16,
      "unit": "percent",
      "wiki_name": "Repair Lore",
-     "type_source": "Ring of Master Artifice family sibling"
+     "type_source": "DDO Wiki item tooltip rev 650171"
     }
    ],
    "slots": [
@@ -3015,7 +3280,7 @@
      "value": 1,
      "unit": "bool",
      "wiki_name": "Auto-Repair",
-     "type_source": "Ring of Master Artifice family sibling"
+     "type_source": "DDO Wiki item tooltip rev 650177"
     },
     {
      "name": "Wizardry",
@@ -3023,7 +3288,7 @@
      "value": 118,
      "unit": "flat",
      "wiki_name": "Wizardry",
-     "type_source": "Ring of Master Artifice family sibling"
+     "type_source": "DDO Wiki item tooltip rev 650177"
     },
     {
      "name": "Reconstruction",
@@ -3031,7 +3296,7 @@
      "value": 79,
      "unit": "flat",
      "wiki_name": "Reconstruction",
-     "type_source": "Ring of Master Artifice family sibling"
+     "type_source": "DDO Wiki item tooltip rev 650177"
     },
     {
      "name": "Repair Lore",
@@ -3039,7 +3304,7 @@
      "value": 12,
      "unit": "percent",
      "wiki_name": "Repair Lore",
-     "type_source": "Ring of Master Artifice family sibling"
+     "type_source": "DDO Wiki item tooltip rev 650177"
     }
    ],
    "slots": [
@@ -3064,7 +3329,7 @@
      "value": 1,
      "unit": "bool",
      "wiki_name": "Manslayer",
-     "type_source": "catalog-wide uniform type"
+     "type_source": "DDO Wiki item tooltip rev 649374"
     },
     {
      "name": "Seeker",
@@ -3072,16 +3337,29 @@
      "value": 8,
      "unit": "flat",
      "wiki_name": "Seeker",
-     "type_source": "Ring of the Stalker family sibling"
+     "type_source": "DDO Wiki item tooltip rev 649374"
     }
    ],
    "slots": [
     "Green Augment Slot"
    ],
-   "quarantined": [
+   "quarantined": [],
+   "direct_final": [
     {
-     "raw": "Insightful Deception +3",
-     "reason": "affix name 'Insightful Deception' is not in the catalog vocabulary"
+     "name": "Deception",
+     "type": "Insight",
+     "value": 3,
+     "wiki_line": "Insightful Deception +3",
+     "revision": 649374,
+     "via": "Insightful Deception"
+    },
+    {
+     "name": "Sneak Attack Damage",
+     "type": "Insight",
+     "value": 5,
+     "wiki_line": "Insightful Deception +3",
+     "revision": 649374,
+     "via": "Insightful Deception"
     }
    ]
   },
@@ -3097,7 +3375,7 @@
      "value": 1,
      "unit": "bool",
      "wiki_name": "Manslayer",
-     "type_source": "catalog-wide uniform type"
+     "type_source": "DDO Wiki item tooltip rev 649376"
     },
     {
      "name": "Ethereal",
@@ -3105,7 +3383,7 @@
      "value": 1,
      "unit": "bool",
      "wiki_name": "Ethereal",
-     "type_source": "catalog-wide uniform type"
+     "type_source": "DDO Wiki item tooltip rev 649376"
     },
     {
      "name": "Seeker",
@@ -3113,16 +3391,29 @@
      "value": 9,
      "unit": "flat",
      "wiki_name": "Seeker",
-     "type_source": "Ring of the Stalker family sibling"
+     "type_source": "DDO Wiki item tooltip rev 649376"
     }
    ],
    "slots": [
     "Green Augment Slot"
    ],
-   "quarantined": [
+   "quarantined": [],
+   "direct_final": [
     {
-     "raw": "Insightful Deception +3",
-     "reason": "affix name 'Insightful Deception' is not in the catalog vocabulary"
+     "name": "Deception",
+     "type": "Insight",
+     "value": 3,
+     "wiki_line": "Insightful Deception +3",
+     "revision": 649376,
+     "via": "Insightful Deception"
+    },
+    {
+     "name": "Sneak Attack Damage",
+     "type": "Insight",
+     "value": 5,
+     "wiki_line": "Insightful Deception +3",
+     "revision": 649376,
+     "via": "Insightful Deception"
     }
    ]
   },
@@ -3138,16 +3429,29 @@
      "value": 6,
      "unit": "flat",
      "wiki_name": "Seeker",
-     "type_source": "Ring of the Stalker family sibling"
+     "type_source": "DDO Wiki item tooltip rev 649387"
     }
    ],
    "slots": [
     "Green Augment Slot"
    ],
-   "quarantined": [
+   "quarantined": [],
+   "direct_final": [
     {
-     "raw": "Insightful Deception +2",
-     "reason": "affix name 'Insightful Deception' is not in the catalog vocabulary"
+     "name": "Deception",
+     "type": "Insight",
+     "value": 2,
+     "wiki_line": "Insightful Deception +2",
+     "revision": 649387,
+     "via": "Insightful Deception"
+    },
+    {
+     "name": "Sneak Attack Damage",
+     "type": "Insight",
+     "value": 3,
+     "wiki_line": "Insightful Deception +2",
+     "revision": 649387,
+     "via": "Insightful Deception"
     }
    ]
   },
@@ -3163,7 +3467,7 @@
      "value": 1,
      "unit": "bool",
      "wiki_name": "Stone Prison Guard",
-     "type_source": "catalog-wide uniform type"
+     "type_source": "DDO Wiki item tooltip rev 649712"
     },
     {
      "name": "Immunity to Slippery Surfaces",
@@ -3171,7 +3475,7 @@
      "value": 1,
      "unit": "bool",
      "wiki_name": "Immunity to Slippery Surfaces",
-     "type_source": "catalog-wide uniform type"
+     "type_source": "DDO Wiki item tooltip rev 649712"
     },
     {
      "name": "Acid Spell Power",
@@ -3179,7 +3483,7 @@
      "value": 94,
      "unit": "flat",
      "wiki_name": "Corrosion",
-     "type_source": "Rock Boots family sibling"
+     "type_source": "DDO Wiki item tooltip rev 649712"
     },
     {
      "name": "Acid Lore",
@@ -3187,7 +3491,7 @@
      "value": 14,
      "unit": "percent",
      "wiki_name": "Acid Lore",
-     "type_source": "Rock Boots family sibling"
+     "type_source": "DDO Wiki item tooltip rev 649712"
     }
    ],
    "slots": [
@@ -3212,7 +3516,7 @@
      "value": 1,
      "unit": "bool",
      "wiki_name": "Stone Prison Guard",
-     "type_source": "catalog-wide uniform type"
+     "type_source": "DDO Wiki item tooltip rev 649715"
     },
     {
      "name": "Earthgrab Guard",
@@ -3220,7 +3524,7 @@
      "value": 1,
      "unit": "bool",
      "wiki_name": "Earthgrab Guard",
-     "type_source": "catalog-wide uniform type"
+     "type_source": "DDO Wiki item tooltip rev 649715"
     },
     {
      "name": "Immunity to Slippery Surfaces",
@@ -3228,7 +3532,7 @@
      "value": 1,
      "unit": "bool",
      "wiki_name": "Immunity to Slippery Surfaces",
-     "type_source": "catalog-wide uniform type"
+     "type_source": "DDO Wiki item tooltip rev 649715"
     },
     {
      "name": "Acid Spell Power",
@@ -3236,7 +3540,7 @@
      "value": 108,
      "unit": "flat",
      "wiki_name": "Corrosion",
-     "type_source": "Rock Boots family sibling"
+     "type_source": "DDO Wiki item tooltip rev 649715"
     },
     {
      "name": "Acid Lore",
@@ -3244,7 +3548,7 @@
      "value": 16,
      "unit": "percent",
      "wiki_name": "Acid Lore",
-     "type_source": "Rock Boots family sibling"
+     "type_source": "DDO Wiki item tooltip rev 649715"
     }
    ],
    "slots": [
@@ -3264,7 +3568,7 @@
      "value": 1,
      "unit": "bool",
      "wiki_name": "Lesser Stone Prison Guard",
-     "type_source": "Rock Boots family sibling"
+     "type_source": "DDO Wiki item tooltip rev 634367"
     },
     {
      "name": "Acid Spell Power",
@@ -3272,7 +3576,7 @@
      "value": 79,
      "unit": "flat",
      "wiki_name": "Corrosion",
-     "type_source": "Rock Boots family sibling"
+     "type_source": "DDO Wiki item tooltip rev 634367"
     },
     {
      "name": "Acid Lore",
@@ -3280,7 +3584,7 @@
      "value": 12,
      "unit": "percent",
      "wiki_name": "Acid Lore",
-     "type_source": "Rock Boots family sibling"
+     "type_source": "DDO Wiki item tooltip rev 634367"
     }
    ],
    "slots": [
@@ -3300,7 +3604,7 @@
      "value": 1,
      "unit": "bool",
      "wiki_name": "Staggering Blow",
-     "type_source": "catalog-wide uniform type"
+     "type_source": "DDO Wiki item tooltip rev 706066"
     },
     {
      "name": "Disable Device",
@@ -3308,7 +3612,7 @@
      "value": 16,
      "unit": "flat",
      "wiki_name": "Disable Device",
-     "type_source": "Spare Hand family sibling"
+     "type_source": "DDO Wiki item tooltip rev 706066"
     },
     {
      "name": "Open Lock",
@@ -3316,20 +3620,69 @@
      "value": 16,
      "unit": "flat",
      "wiki_name": "Open Lock",
-     "type_source": "Spare Hand family sibling"
+     "type_source": "DDO Wiki item tooltip rev 706066"
     }
    ],
    "slots": [
     "Green Augment Slot"
    ],
-   "quarantined": [
+   "quarantined": [],
+   "direct_final": [
     {
-     "raw": "Insightful Combat Mastery +3",
-     "reason": "affix name 'Insightful Combat Mastery' is not in the catalog vocabulary"
+     "name": "Armor Class",
+     "type": "Insight",
+     "value": 3,
+     "wiki_line": "Riposte +3",
+     "revision": 706066,
+     "via": "Riposte"
     },
     {
-     "raw": "Riposte +3",
-     "reason": "'Riposte' is a bundled enchantment whose numbers live in its tooltip; admitting it folded would insert an instance its split shard has no evidence for"
+     "name": "Fortitude Save",
+     "type": "Insight",
+     "value": 3,
+     "wiki_line": "Riposte +3",
+     "revision": 706066,
+     "via": "Riposte"
+    },
+    {
+     "name": "Reflex Save",
+     "type": "Insight",
+     "value": 3,
+     "wiki_line": "Riposte +3",
+     "revision": 706066,
+     "via": "Riposte"
+    },
+    {
+     "name": "Will Save",
+     "type": "Insight",
+     "value": 3,
+     "wiki_line": "Riposte +3",
+     "revision": 706066,
+     "via": "Riposte"
+    },
+    {
+     "name": "Vertigo",
+     "type": "Insight",
+     "value": 3,
+     "wiki_line": "Insightful Combat Mastery +3",
+     "revision": 706066,
+     "via": "Insightful Combat Mastery"
+    },
+    {
+     "name": "Stunning",
+     "type": "Insight",
+     "value": 3,
+     "wiki_line": "Insightful Combat Mastery +3",
+     "revision": 706066,
+     "via": "Insightful Combat Mastery"
+    },
+    {
+     "name": "Shatter",
+     "type": "Insight",
+     "value": 3,
+     "wiki_line": "Insightful Combat Mastery +3",
+     "revision": 706066,
+     "via": "Insightful Combat Mastery"
     }
    ]
   },
@@ -3345,7 +3698,7 @@
      "value": 1,
      "unit": "bool",
      "wiki_name": "Staggering Blow",
-     "type_source": "catalog-wide uniform type"
+     "type_source": "DDO Wiki item tooltip rev 706065"
     },
     {
      "name": "Disable Device",
@@ -3353,7 +3706,7 @@
      "value": 17,
      "unit": "flat",
      "wiki_name": "Disable Device",
-     "type_source": "Spare Hand family sibling"
+     "type_source": "DDO Wiki item tooltip rev 706065"
     },
     {
      "name": "Open Lock",
@@ -3361,20 +3714,69 @@
      "value": 17,
      "unit": "flat",
      "wiki_name": "Open Lock",
-     "type_source": "Spare Hand family sibling"
+     "type_source": "DDO Wiki item tooltip rev 706065"
     }
    ],
    "slots": [
     "Green Augment Slot"
    ],
-   "quarantined": [
+   "quarantined": [],
+   "direct_final": [
     {
-     "raw": "Insightful Combat Mastery +4",
-     "reason": "affix name 'Insightful Combat Mastery' is not in the catalog vocabulary"
+     "name": "Armor Class",
+     "type": "Insight",
+     "value": 4,
+     "wiki_line": "Riposte +4",
+     "revision": 706065,
+     "via": "Riposte"
     },
     {
-     "raw": "Riposte +4",
-     "reason": "'Riposte' is a bundled enchantment whose numbers live in its tooltip; admitting it folded would insert an instance its split shard has no evidence for"
+     "name": "Fortitude Save",
+     "type": "Insight",
+     "value": 4,
+     "wiki_line": "Riposte +4",
+     "revision": 706065,
+     "via": "Riposte"
+    },
+    {
+     "name": "Reflex Save",
+     "type": "Insight",
+     "value": 4,
+     "wiki_line": "Riposte +4",
+     "revision": 706065,
+     "via": "Riposte"
+    },
+    {
+     "name": "Will Save",
+     "type": "Insight",
+     "value": 4,
+     "wiki_line": "Riposte +4",
+     "revision": 706065,
+     "via": "Riposte"
+    },
+    {
+     "name": "Vertigo",
+     "type": "Insight",
+     "value": 4,
+     "wiki_line": "Insightful Combat Mastery +4",
+     "revision": 706065,
+     "via": "Insightful Combat Mastery"
+    },
+    {
+     "name": "Stunning",
+     "type": "Insight",
+     "value": 4,
+     "wiki_line": "Insightful Combat Mastery +4",
+     "revision": 706065,
+     "via": "Insightful Combat Mastery"
+    },
+    {
+     "name": "Shatter",
+     "type": "Insight",
+     "value": 4,
+     "wiki_line": "Insightful Combat Mastery +4",
+     "revision": 706065,
+     "via": "Insightful Combat Mastery"
     }
    ]
   },
@@ -3390,7 +3792,7 @@
      "value": 13,
      "unit": "flat",
      "wiki_name": "Disable Device",
-     "type_source": "Spare Hand family sibling"
+     "type_source": "DDO Wiki item tooltip rev 706064"
     },
     {
      "name": "Open Lock",
@@ -3398,20 +3800,69 @@
      "value": 13,
      "unit": "flat",
      "wiki_name": "Open Lock",
-     "type_source": "Spare Hand family sibling"
+     "type_source": "DDO Wiki item tooltip rev 706064"
     }
    ],
    "slots": [
     "Green Augment Slot"
    ],
-   "quarantined": [
+   "quarantined": [],
+   "direct_final": [
     {
-     "raw": "Riposte +2",
-     "reason": "'Riposte' is a bundled enchantment whose numbers live in its tooltip; admitting it folded would insert an instance its split shard has no evidence for"
+     "name": "Armor Class",
+     "type": "Insight",
+     "value": 2,
+     "wiki_line": "Riposte +2",
+     "revision": 706064,
+     "via": "Riposte"
     },
     {
-     "raw": "Insightful Combat Mastery +3",
-     "reason": "affix name 'Insightful Combat Mastery' is not in the catalog vocabulary"
+     "name": "Fortitude Save",
+     "type": "Insight",
+     "value": 2,
+     "wiki_line": "Riposte +2",
+     "revision": 706064,
+     "via": "Riposte"
+    },
+    {
+     "name": "Reflex Save",
+     "type": "Insight",
+     "value": 2,
+     "wiki_line": "Riposte +2",
+     "revision": 706064,
+     "via": "Riposte"
+    },
+    {
+     "name": "Will Save",
+     "type": "Insight",
+     "value": 2,
+     "wiki_line": "Riposte +2",
+     "revision": 706064,
+     "via": "Riposte"
+    },
+    {
+     "name": "Vertigo",
+     "type": "Insight",
+     "value": 3,
+     "wiki_line": "Insightful Combat Mastery +3",
+     "revision": 706064,
+     "via": "Insightful Combat Mastery"
+    },
+    {
+     "name": "Stunning",
+     "type": "Insight",
+     "value": 3,
+     "wiki_line": "Insightful Combat Mastery +3",
+     "revision": 706064,
+     "via": "Insightful Combat Mastery"
+    },
+    {
+     "name": "Shatter",
+     "type": "Insight",
+     "value": 3,
+     "wiki_line": "Insightful Combat Mastery +3",
+     "revision": 706064,
+     "via": "Insightful Combat Mastery"
     }
    ]
   }
