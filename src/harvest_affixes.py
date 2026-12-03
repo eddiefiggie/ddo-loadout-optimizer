@@ -263,10 +263,11 @@ def _fixed_item_effects(filename):
                     ("Stunning", "Enhancement"), ("Armor-Piercing", "Enhancement"),
                     ("Armor-Piercing", "Insight"), ("Assassinate", "Enhancement"), ("Assassinate", "Quality")}:
                 grant = {"name": row["effect"], "type": row["bonus_type"], "value": row["printed"]}
-            elif (row["effect"] == "Upgradeable - Tier" and row["bonus_type"] == "Untyped"
+            elif (row["effect"] == "Upgradeable - Tier" and (row["bonus_type"] == "Untyped" or
+                       (filename == "cove_tier_labels.csv" and row["bonus_type"] in {"Enhancement", "Insight"}))
                   and row["printed"] in {"1", "2", "3"}):
                 # Preserve the catalog label for display. The scorer already excludes it.
-                grant = {"name": row["effect"], "type": "Untyped", "value": row["printed"]}
+                grant = {"name": row["effect"], "type": row["bonus_type"], "value": row["printed"]}
             elif row["effect"] == "Insightful Void Lore" and row["bonus_type"] == "Insight":
                 # Keep the normal Negative Lore -> Void Lore alias. Poison is
                 # independently rankable in the wizard and shares this grant.
@@ -300,7 +301,10 @@ def apply(raw_items, shard: dict, switched=SWITCHED):
     stats = {"families": list(switched), "records": 0, "kept_whole": 0, "replaced": 0, "added": 0,
              "unchanged": 0, "problems": []}
     out = []
-    fixed_item_layers = (_fixed_item_effects("fixed_ac_and_tier_labels.csv"),
+    recipe_headings = _fixed_item_effects("cannith_recipe_headings.csv")
+    recipe_headings.update(_fixed_item_effects("cove_tier_labels.csv"))
+    fixed_item_layers = (recipe_headings,
+                         _fixed_item_effects("fixed_ac_and_tier_labels.csv"),
                          _fixed_item_effects("fixed_upgrade_properties.csv"),
                          _fixed_item_effects("fixed_ghostly_void.csv"),
                          _fixed_item_effects("fixed_wards_lore.csv"),
@@ -336,9 +340,12 @@ def apply(raw_items, shard: dict, switched=SWITCHED):
             if not placements:
                 continue
             affixes = list(it.get("affixes") or [])
+            if layer is recipe_headings and any(a["name"] == "Upgradeable - Tier" for a in affixes):
+                raise ValueError(f"Recheck upgrade tier labels on {it['name']}")
             for pos, grant in sorted(placements, key=lambda pair: pair[0]):
                 if not 0 <= pos <= len(affixes) or any(
-                        a["name"] == grant["name"] and (grant["name"] not in {"Armor Class", "Doubleshot", "Armor-Piercing", "Assassinate", "Stunning", "Vertigo"} or a["type"] == grant["type"])
+                        a["name"] == grant["name"] and (layer is not recipe_headings or a["value"] == grant["value"])
+                        and (grant["name"] not in {"Armor Class", "Doubleshot", "Armor-Piercing", "Assassinate", "Stunning", "Vertigo"} or a["type"] == grant["type"])
                         for a in affixes):
                     raise ValueError(f"Recheck {grant['name']} placement on {it['name']}")
                 affixes.insert(pos, grant.copy())
