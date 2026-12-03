@@ -220,7 +220,17 @@ def _fixed_item_effects(filename):
             if not int(row["copies"]):
                 continue
             key = (row["item_path"], int(row["ml"]), row["category"], row["catalog_name"], row["slot"])
-            if row["effect"] in {"Deathblock", "Immunity to Fear", "Metalline"} and row["printed"] == row["ml"]:
+            if filename == "fixed_category_procs.csv" and row["bonus_type"] == "Bool" and (
+                    row["printed"] == row["effect"] or row["printed"] in {
+                        "Critical Befouling 1", "Critical Befouling 2", "Critical Befouling 3",
+                        "Holy Burst 2", "Holy Burst 7", "Anarchic Burst 4", "Anarchic Burst 6",
+                        "Anarchic Burst 3", "Anarchic Burst 7", "Paralyzing 45", "Paralyzing 117",
+                        "Paralyzing 122", "Holy Burst 4", "Holy Burst 6", "Axiomatic Burst 2",
+                        "Axiomatic Burst 4", "Axiomatic Burst 6", "Fire Guard I", "Fire Guard II",
+                        "Fire Guard III", "Fire Guard VIII", "Fire Guard X",
+                    } and row["printed"].rsplit(" ", 1)[0] == row["effect"]):
+                grant = {"name": row["effect"], "type": "Bool", "value": 1}
+            elif row["effect"] in {"Deathblock", "Immunity to Fear", "Metalline"} and row["printed"] == row["ml"]:
                 grant = {"name": row["effect"], "type": "Bool", "value": 1}
             elif (row["effect"] in {"True Seeing", "Blindness Immunity", "Underwater Action"}
                   and row.get("bonus_type") == "Bool" and row["printed"] == "1"):
@@ -304,7 +314,8 @@ def apply(raw_items, shard: dict, switched=SWITCHED):
     out = []
     recipe_headings = _fixed_item_effects("cannith_recipe_headings.csv")
     recipe_headings.update(_fixed_item_effects("cove_tier_labels.csv"))
-    fixed_item_layers = (_fixed_item_effects("fixed_longsword_proficiency.csv"),
+    fixed_item_layers = (_fixed_item_effects("fixed_category_procs.csv"),
+                         _fixed_item_effects("fixed_longsword_proficiency.csv"),
                          _fixed_item_effects("fixed_speed_riposte.csv"), recipe_headings,
                          _fixed_item_effects("fixed_ac_and_tier_labels.csv"),
                          _fixed_item_effects("fixed_upgrade_properties.csv"),
