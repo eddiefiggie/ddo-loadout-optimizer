@@ -2022,11 +2022,6 @@
                 "name": "Spell Penetration",
                 "type": "Insight",
                 "value": "3"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Shield",
-                "value": "8"
             }
         ],
         "crafting": [
@@ -5644,11 +5639,6 @@
                 "name": "Incite",
                 "type": "Enhancement",
                 "value": "69"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Deflection",
-                "value": "6"
             }
         ],
         "crafting": [
@@ -9410,11 +9400,6 @@
                 "name": "Fortification",
                 "type": "Enhancement",
                 "value": "77"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Shield",
-                "value": "6"
             }
         ],
         "crafting": [
@@ -12609,11 +12594,6 @@
                 "name": "Constitution",
                 "type": "Insight",
                 "value": "1"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Deflection",
-                "value": "3"
             }
         ],
         "crafting": [
@@ -12994,11 +12974,6 @@
                 "value": "1"
             },
             {
-                "name": "Armor Class",
-                "type": "Shield",
-                "value": "4"
-            },
-            {
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "14"
@@ -13374,11 +13349,6 @@
                 "value": "1"
             },
             {
-                "name": "Armor Class",
-                "type": "Deflection",
-                "value": "3"
-            },
-            {
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "14"
@@ -13547,11 +13517,6 @@
                 "name": "Taint of Evil",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "7"
             },
             {
                 "name": "Cursed Level Drain",
@@ -14094,13 +14059,7 @@
         "url": "/page/Item:Black_Velvet_Capelet"
     },
     {
-        "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "4"
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "Colorless Augment Slot"
         ],
@@ -18000,11 +17959,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "6"
-            },
-            {
                 "name": "Dodge",
                 "type": "Enhancement",
                 "value": "6"
@@ -21195,11 +21149,6 @@
                 "name": "Repair Amplification",
                 "type": "Enhancement",
                 "value": "17"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Deflection",
-                "value": "4"
             },
             {
                 "name": "Repair Lore",
@@ -35425,11 +35374,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "5"
-            },
-            {
                 "name": "Haggle",
                 "type": "Competence",
                 "value": "5"
@@ -46122,11 +46066,6 @@
                 "name": "Seeker",
                 "type": "Insight",
                 "value": "6"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Shield",
-                "value": "13"
             }
         ],
         "crafting": [
@@ -46958,11 +46897,6 @@
                 "name": "Deadly",
                 "type": "Quality",
                 "value": "2"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Deflection",
-                "value": "6"
             }
         ],
         "crafting": [
@@ -48658,11 +48592,6 @@
                 "name": "Armor Class",
                 "type": "Deflection",
                 "value": "4"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Shield",
-                "value": "4"
             }
         ],
         "ml": 10,
@@ -48689,11 +48618,6 @@
             {
                 "name": "Armor Class",
                 "type": "Deflection",
-                "value": "4"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Shield",
                 "value": "4"
             }
         ],
@@ -48722,11 +48646,6 @@
                 "name": "Armor Class",
                 "type": "Deflection",
                 "value": "4"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Shield",
-                "value": "4"
             }
         ],
         "ml": 10,
@@ -48754,11 +48673,6 @@
                 "name": "Armor Class",
                 "type": "Deflection",
                 "value": "4"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Shield",
-                "value": "4"
             }
         ],
         "ml": 10,
@@ -48780,11 +48694,6 @@
             {
                 "name": "Armor Class",
                 "type": "Deflection",
-                "value": "4"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Shield",
                 "value": "4"
             }
         ],
@@ -49839,11 +49748,6 @@
                 "name": "Parrying",
                 "type": "Insight",
                 "value": "2"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Shield",
-                "value": "5"
             }
         ],
         "crafting": [
@@ -49945,16 +49849,6 @@
                 "name": "True Seeing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "6"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Shield",
-                "value": "6"
             }
         ],
         "crafting": [
@@ -51679,11 +51573,6 @@
                 "name": "Dodge",
                 "type": "Insight",
                 "value": "2"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Deflection",
-                "value": "5"
             },
             {
                 "name": "Fortitude Save",
@@ -53411,11 +53300,6 @@
                 "name": "Dodge",
                 "type": "Enhancement",
                 "value": "6"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Deflection",
-                "value": "5"
             }
         ],
         "crafting": [
@@ -58152,16 +58036,6 @@
                 "name": "Physical Sheltering",
                 "type": "Enhancement",
                 "value": "24"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Deflection",
-                "value": "8"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Shield",
-                "value": "9"
             }
         ],
         "crafting": [
@@ -58326,11 +58200,6 @@
                 "value": "4"
             },
             {
-                "name": "Armor Class",
-                "type": "Shield",
-                "value": "9"
-            },
-            {
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "36"
@@ -58437,11 +58306,6 @@
                 "name": "Charisma",
                 "type": "Insight",
                 "value": "4"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Deflection",
-                "value": "8"
             },
             {
                 "name": "False Life",
@@ -59248,11 +59112,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "9"
-            },
             {
                 "name": "Dodge",
                 "type": "Enhancement",
@@ -67377,11 +67236,6 @@
                 "name": "Incite",
                 "type": "Enhancement",
                 "value": "107"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Shield",
-                "value": "11"
             }
         ],
         "crafting": [
@@ -67649,11 +67503,6 @@
                 "name": "Druidic Survival Mastery",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Armor Class",
-                "type": "Shield",
-                "value": "6"
             },
             {
                 "name": "Strength",
@@ -68520,11 +68369,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "9"
-            },
             {
                 "name": "Wisdom",
                 "type": "Exceptional",
@@ -72710,11 +72554,6 @@
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "41"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Shield",
-                "value": "11"
             }
         ],
         "crafting": [
@@ -73268,11 +73107,6 @@
                 "name": "Armor Class",
                 "type": "Deflection",
                 "value": "8"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Shield",
-                "value": "9"
             }
         ],
         "crafting": [
@@ -74069,11 +73903,6 @@
                 "value": "111"
             },
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "9"
-            },
-            {
                 "name": "Physical Sheltering",
                 "type": "Enhancement",
                 "value": "24"
@@ -74442,11 +74271,6 @@
                 "value": "6"
             },
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "9"
-            },
-            {
                 "name": "Reflex Save",
                 "type": "Resistance",
                 "value": "9"
@@ -74479,11 +74303,6 @@
                 "name": "Evocation Focus",
                 "type": "Equipment",
                 "value": "6"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Shield",
-                "value": "9"
             },
             {
                 "name": "Efficient Metamagic - Maximize",
@@ -75455,18 +75274,8 @@
         "affixes": [
             {
                 "name": "Armor Class",
-                "type": "Armor",
-                "value": "9"
-            },
-            {
-                "name": "Armor Class",
                 "type": "Deflection",
                 "value": "8"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Shield",
-                "value": "9"
             }
         ],
         "crafting": [
@@ -76204,11 +76013,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Shield",
-                "value": "9"
-            },
             {
                 "name": "Armor Class",
                 "type": "Deflection",
@@ -88809,11 +88613,6 @@
                 "value": "7"
             },
             {
-                "name": "Armor Class",
-                "type": "Shield",
-                "value": "6"
-            },
-            {
                 "name": "Cold Resistance",
                 "type": "Enhancement",
                 "value": "40"
@@ -88855,11 +88654,6 @@
                 "name": "Armor Class",
                 "type": "Deflection",
                 "value": "7"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Shield",
-                "value": "6"
             },
             {
                 "name": "Cold Resistance",
@@ -88905,11 +88699,6 @@
                 "value": "7"
             },
             {
-                "name": "Armor Class",
-                "type": "Shield",
-                "value": "6"
-            },
-            {
                 "name": "Cold Resistance",
                 "type": "Enhancement",
                 "value": "40"
@@ -88953,11 +88742,6 @@
                 "value": "7"
             },
             {
-                "name": "Armor Class",
-                "type": "Shield",
-                "value": "6"
-            },
-            {
                 "name": "Cold Resistance",
                 "type": "Enhancement",
                 "value": "40"
@@ -88994,11 +88778,6 @@
                 "name": "Armor Class",
                 "type": "Deflection",
                 "value": "7"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Shield",
-                "value": "6"
             },
             {
                 "name": "Cold Resistance",
@@ -94380,11 +94159,6 @@
     {
         "affixes": [
             {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "1"
-            },
-            {
                 "name": "Fortification",
                 "type": "Penalty",
                 "value": "-25"
@@ -94401,11 +94175,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "2"
-            },
             {
                 "name": "Force Spell Power",
                 "type": "Equipment",
@@ -94428,11 +94197,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Upgradeable - Tier",
-                "type": "Untyped",
-                "value": "3"
-            },
             {
                 "name": "Force Spell Power",
                 "type": "Equipment",
@@ -100499,11 +100263,6 @@
                 "value": "5"
             },
             {
-                "name": "Armor Class",
-                "type": "Shield",
-                "value": "5"
-            },
-            {
                 "name": "Fortitude Save",
                 "type": "Resistance",
                 "value": "5"
@@ -104578,11 +104337,6 @@
                 "name": "Resistance",
                 "type": "Quality",
                 "value": "1"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Deflection",
-                "value": "6"
             }
         ],
         "crafting": [
@@ -105220,11 +104974,6 @@
                 "name": "Druidic Survival Mastery",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Armor Class",
-                "type": "Shield",
-                "value": "2"
             },
             {
                 "name": "Strength",
@@ -109957,13 +109706,7 @@
         "url": "/page/Item:Jadescale_Armor"
     },
     {
-        "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "ml": 1,
         "name": "Jeeka's Spangle",
         "quests": [
@@ -110355,11 +110098,6 @@
                 "name": "Tet-zik, The Enlightened Change",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "4"
             },
             {
                 "name": "Will Save",
@@ -114873,11 +114611,6 @@
                 "name": "Spell Penetration",
                 "type": "Insight",
                 "value": "4"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Shield",
-                "value": "13"
             }
         ],
         "crafting": [
@@ -116229,11 +115962,6 @@
                 "name": "Incite",
                 "type": "Enhancement",
                 "value": "133"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Deflection",
-                "value": "12"
             }
         ],
         "crafting": [
@@ -117185,11 +116913,6 @@
                 "name": "Fortification",
                 "type": "Enhancement",
                 "value": "142"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Shield",
-                "value": "13"
             }
         ],
         "crafting": [
@@ -117726,16 +117449,6 @@
                 "value": "34"
             },
             {
-                "name": "Armor Class",
-                "type": "Deflection",
-                "value": "11"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Shield",
-                "value": "13"
-            },
-            {
                 "name": "Legendary Elemental Energy",
                 "type": "Bool",
                 "value": 1
@@ -117979,11 +117692,6 @@
                 "value": "6"
             },
             {
-                "name": "Armor Class",
-                "type": "Shield",
-                "value": "14"
-            },
-            {
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "54"
@@ -118026,11 +117734,6 @@
                 "name": "False Life",
                 "type": "Vitality",
                 "value": "48"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Deflection",
-                "value": "11"
             }
         ],
         "crafting": [
@@ -118129,11 +117832,6 @@
                 "name": "Charisma",
                 "type": "Insight",
                 "value": "6"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Deflection",
-                "value": "11"
             },
             {
                 "name": "False Life",
@@ -120308,11 +120006,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "13"
-            },
-            {
                 "name": "Dodge",
                 "type": "Enhancement",
                 "value": "13"
@@ -121347,11 +121040,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Deflection",
-                "value": "11"
-            },
             {
                 "name": "Repair Lore",
                 "type": "Equipment",
@@ -133759,11 +133447,6 @@
                 "name": "Deadly",
                 "type": "Quality",
                 "value": "3"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Deflection",
-                "value": "12"
             }
         ],
         "crafting": [
@@ -134888,11 +134571,6 @@
                 "name": "Parrying",
                 "type": "Insight",
                 "value": "6"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Shield",
-                "value": "14"
             }
         ],
         "crafting": [
@@ -134964,16 +134642,6 @@
                 "name": "True Seeing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "13"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Shield",
-                "value": "13"
             }
         ],
         "crafting": [
@@ -135762,11 +135430,6 @@
                 "name": "Dodge",
                 "type": "Insight",
                 "value": "7"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Deflection",
-                "value": "12"
             },
             {
                 "name": "Fortitude Save",
@@ -137459,11 +137122,6 @@
                 "name": "Dodge",
                 "type": "Enhancement",
                 "value": "13"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Deflection",
-                "value": "11"
             }
         ],
         "crafting": [
@@ -149003,11 +148661,6 @@
                 "value": "14"
             },
             {
-                "name": "Armor Class",
-                "type": "Shield",
-                "value": "14"
-            },
-            {
                 "name": "Fortitude Save",
                 "type": "Resistance",
                 "value": "12"
@@ -150892,11 +150545,6 @@
                 "name": "Resistance",
                 "type": "Quality",
                 "value": "2"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Deflection",
-                "value": "12"
             }
         ],
         "crafting": [
@@ -152810,11 +152458,6 @@
                 "name": "Electric Spell Power",
                 "type": "Equipment",
                 "value": "151"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Deflection",
-                "value": "11"
             }
         ],
         "crafting": [
@@ -153046,11 +152689,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "13"
-            },
             {
                 "name": "Wisdom",
                 "type": "Exceptional",
@@ -154118,11 +153756,6 @@
             {
                 "name": "Resistance",
                 "type": "Resistance",
-                "value": "11"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Deflection",
                 "value": "11"
             },
             {
@@ -159070,11 +158703,6 @@
                 "value": "142"
             },
             {
-                "name": "Armor Class",
-                "type": "Shield",
-                "value": "13"
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+14"
@@ -160293,11 +159921,6 @@
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "51"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Deflection",
-                "value": "11"
             }
         ],
         "crafting": [
@@ -160902,11 +160525,6 @@
                 "value": "149"
             },
             {
-                "name": "Armor Class",
-                "type": "Deflection",
-                "value": "11"
-            },
-            {
                 "name": "Physical Sheltering",
                 "type": "Enhancement",
                 "value": "35"
@@ -160970,11 +160588,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Shield",
-                "value": "13"
-            },
             {
                 "name": "Riposte",
                 "type": "Insight",
@@ -166495,11 +166108,6 @@
                 "value": "11"
             },
             {
-                "name": "Armor Class",
-                "type": "Deflection",
-                "value": "11"
-            },
-            {
                 "name": "Legendary Stone Guard",
                 "type": "Bool",
                 "value": 1
@@ -168234,16 +167842,6 @@
                 "name": "Sheltering",
                 "type": "Enhancement",
                 "value": "34"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Deflection",
-                "value": "11"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Shield",
-                "value": "13"
             }
         ],
         "crafting": [
@@ -169241,11 +168839,6 @@
                 "value": "151"
             },
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "14"
-            },
-            {
                 "name": "Physical Sheltering",
                 "type": "Enhancement",
                 "value": "36"
@@ -169780,11 +169373,6 @@
                 "value": "8"
             },
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "13"
-            },
-            {
                 "name": "Reflex Save",
                 "type": "Resistance",
                 "value": "12"
@@ -169816,11 +169404,6 @@
                 "value": "8"
             },
             {
-                "name": "Armor Class",
-                "type": "Shield",
-                "value": "13"
-            },
-            {
                 "name": "Efficient Metamagic - Intensify",
                 "type": "Enhancement",
                 "value": "2"
@@ -169850,11 +169433,6 @@
                 "name": "Dodge",
                 "type": "Quality",
                 "value": "3"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Deflection",
-                "value": "12"
             },
             {
                 "name": "Reflex Save",
@@ -173484,11 +173062,6 @@
                 "name": "Resistance",
                 "type": "Resistance",
                 "value": "11"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Shield",
-                "value": "14"
             }
         ],
         "crafting": [
@@ -173551,11 +173124,6 @@
                 "name": "Positive Spell Power",
                 "type": "Equipment",
                 "value": "149"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Deflection",
-                "value": "11"
             },
             {
                 "name": "Physical Sheltering",
@@ -174061,23 +173629,7 @@
         "url": "/page/Item:Legendary_Sinsoul"
     },
     {
-        "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "13"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Deflection",
-                "value": "11"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Shield",
-                "value": "13"
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "Yellow Augment Slot",
             "Colorless Augment Slot"
@@ -175620,16 +175172,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Shield",
-                "value": "13"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Deflection",
-                "value": "11"
-            },
-            {
                 "name": "Resistance",
                 "type": "Resistance",
                 "value": "11"
@@ -176587,11 +176129,6 @@
                 "name": "Physical Sheltering",
                 "type": "Enhancement",
                 "value": "36"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Deflection",
-                "value": "11"
             }
         ],
         "crafting": [
@@ -176628,11 +176165,6 @@
                 "name": "Deception",
                 "type": "Quality",
                 "value": "2"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Shield",
-                "value": "13"
             }
         ],
         "crafting": [
@@ -179823,11 +179355,6 @@
                 "value": "13"
             },
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "13"
-            },
-            {
                 "name": "Parrying",
                 "type": "Insight",
                 "value": "6"
@@ -181527,11 +181054,6 @@
                 "value": "34"
             },
             {
-                "name": "Armor Class",
-                "type": "Deflection",
-                "value": "11"
-            },
-            {
                 "name": "Parrying",
                 "type": "Insight",
                 "value": "6"
@@ -182947,11 +182469,6 @@
             },
             {
                 "name": "Armor Class",
-                "type": "Shield",
-                "value": "14"
-            },
-            {
-                "name": "Armor Class",
                 "type": "Natural",
                 "value": "14"
             }
@@ -184316,11 +183833,6 @@
             {
                 "name": "Combat Mastery",
                 "type": "Enhancement",
-                "value": "11"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Deflection",
                 "value": "11"
             },
             {
@@ -196178,11 +195690,6 @@
                 "name": "Fortification",
                 "type": "Enhancement",
                 "value": "77"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Shield",
-                "value": "6"
             },
             {
                 "name": "Enhancement Bonus (Armor)",
@@ -211302,11 +210809,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "14"
-            },
-            {
                 "name": "Wisdom",
                 "type": "Enhancement",
                 "value": "14"
@@ -219478,11 +218980,6 @@
                 "name": "Armor Class",
                 "type": "Deflection",
                 "value": "7"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Shield",
-                "value": "6"
             }
         ],
         "ml": 23,
@@ -219510,11 +219007,6 @@
                 "name": "Armor Class",
                 "type": "Deflection",
                 "value": "7"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Shield",
-                "value": "6"
             }
         ],
         "ml": 23,
@@ -219542,11 +219034,6 @@
                 "name": "Armor Class",
                 "type": "Deflection",
                 "value": "7"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Shield",
-                "value": "6"
             }
         ],
         "ml": 23,
@@ -219574,11 +219061,6 @@
                 "name": "Armor Class",
                 "type": "Deflection",
                 "value": "7"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Shield",
-                "value": "6"
             }
         ],
         "ml": 23,
@@ -219601,11 +219083,6 @@
                 "name": "Armor Class",
                 "type": "Deflection",
                 "value": "7"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Shield",
-                "value": "6"
             }
         ],
         "ml": 23,
@@ -229005,11 +228482,6 @@
                 "value": "59"
             },
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "4"
-            },
-            {
                 "name": "Physical Sheltering",
                 "type": "Enhancement",
                 "value": "9"
@@ -232348,11 +231820,6 @@
                 "name": "Dodge",
                 "type": "Quality",
                 "value": "1"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Deflection",
-                "value": "5"
             },
             {
                 "name": "Reflex Save",
@@ -236853,11 +236320,6 @@
                 "name": "Sheltering",
                 "type": "Enhancement",
                 "value": "33"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "13"
             }
         ],
         "augmentUpgrades": {
@@ -237699,11 +237161,6 @@
                 "name": "Resistance",
                 "type": "Resistance",
                 "value": "6"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Shield",
-                "value": "8"
             }
         ],
         "crafting": [
@@ -237764,11 +237221,6 @@
                 "name": "Positive Spell Power",
                 "type": "Equipment",
                 "value": "97"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Deflection",
-                "value": "6"
             },
             {
                 "name": "Physical Sheltering",
@@ -239118,13 +238570,7 @@
         "url": "/page/Item:Sir_Squilliam_V,_Esq."
     },
     {
-        "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "5"
-            }
-        ],
+        "affixes": [],
         "ml": 7,
         "name": "Siren's Belt",
         "pack": "The Red Fens",
@@ -244857,11 +244303,6 @@
         "affixes": [
             {
                 "name": "Armor Class",
-                "type": "Shield",
-                "value": "6"
-            },
-            {
-                "name": "Armor Class",
                 "type": "Deflection",
                 "value": "5"
             },
@@ -247669,11 +247110,6 @@
                 "name": "Physical Sheltering",
                 "type": "Enhancement",
                 "value": "14"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Deflection",
-                "value": "5"
             }
         ],
         "ml": 10,
@@ -247732,11 +247168,6 @@
                 "name": "Deception",
                 "type": "Quality",
                 "value": "1"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Shield",
-                "value": "8"
             }
         ],
         "crafting": [
@@ -254130,11 +253561,6 @@
             {
                 "name": "Dexterity",
                 "type": "Enhancement",
-                "value": "6"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Armor",
                 "value": "6"
             }
         ],
@@ -266474,11 +265900,6 @@
                 "value": "14"
             },
             {
-                "name": "Armor Class",
-                "type": "Deflection",
-                "value": "5"
-            },
-            {
                 "name": "Parrying",
                 "type": "Insight",
                 "value": "2"
@@ -269080,11 +268501,6 @@
             },
             {
                 "name": "Armor Class",
-                "type": "Shield",
-                "value": "9"
-            },
-            {
-                "name": "Armor Class",
                 "type": "Natural",
                 "value": "9"
             }
@@ -270303,11 +269719,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "10"
-            },
-            {
                 "name": "Air Guard",
                 "type": "Bool",
                 "value": 1
@@ -270340,11 +269751,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "6"
-            },
             {
                 "name": "Disable Device",
                 "type": "Enhancement",
@@ -271837,11 +271243,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Armor",
-                "value": "9"
-            },
-            {
                 "name": "Spell Penetration",
                 "type": "Equipment",
                 "value": "3"
@@ -271915,11 +271316,6 @@
             {
                 "name": "Combat Mastery",
                 "type": "Enhancement",
-                "value": "7"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Deflection",
                 "value": "7"
             },
             {
@@ -273239,11 +272635,6 @@
                 "value": "5"
             },
             {
-                "name": "Armor Class",
-                "type": "Shield",
-                "value": "4"
-            },
-            {
                 "name": "Cold Resistance",
                 "type": "Enhancement",
                 "value": "30"
@@ -273274,11 +272665,6 @@
                 "name": "Armor Class",
                 "type": "Deflection",
                 "value": "5"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Shield",
-                "value": "4"
             },
             {
                 "name": "Cold Resistance",
@@ -273313,11 +272699,6 @@
                 "value": "5"
             },
             {
-                "name": "Armor Class",
-                "type": "Shield",
-                "value": "4"
-            },
-            {
                 "name": "Cold Resistance",
                 "type": "Enhancement",
                 "value": "30"
@@ -273350,11 +272731,6 @@
                 "value": "5"
             },
             {
-                "name": "Armor Class",
-                "type": "Shield",
-                "value": "4"
-            },
-            {
                 "name": "Cold Resistance",
                 "type": "Enhancement",
                 "value": "30"
@@ -273380,11 +272756,6 @@
                 "name": "Armor Class",
                 "type": "Deflection",
                 "value": "5"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Shield",
-                "value": "4"
             },
             {
                 "name": "Cold Resistance",
