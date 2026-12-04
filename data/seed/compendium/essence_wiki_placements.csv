@@ -1,0 +1,1179 @@
+group,menu,recipe,wiki_revisions
+Armors,Extra,Insightful Acid Resistance,684509
+Armors,Extra,Insightful Balance,730872
+Armors,Extra,Insightful Cold Resistance,684509
+Armors,Extra,Insightful Electric Resistance,684509
+Armors,Extra,Insightful Fire Resistance,684509
+Armors,Extra,Insightful Intimidate,730872
+Armors,Extra,Insightful Light Resistance,684509
+Armors,Extra,Insightful Move Silently,730872
+Armors,Extra,Insightful Negative Resistance,684509
+Armors,Extra,Insightful Poison Resistance,684509
+Armors,Extra,Insightful Sonic Resistance,684509
+Armors,Extra,Parrying,730872
+Armors,Prefix,Acid Absorption,684509
+Armors,Prefix,Cold Absorption,684509
+Armors,Prefix,Combat Mastery,730872
+Armors,Prefix,Combustion,684509
+Armors,Prefix,Commander's,730872
+Armors,Prefix,Constitution,730872
+Armors,Prefix,Convalescent,730872
+Armors,Prefix,Corrosion,684509
+Armors,Prefix,Devotion,684509
+Armors,Prefix,Earth Absorbing,730872
+Armors,Prefix,Electric Absorbing,730872
+Armors,Prefix,Electricity Absorption,684509
+Armors,Prefix,Equilibrium,730872
+Armors,Prefix,Fearsome,730872
+Armors,Prefix,Fire Absorption,684509
+Armors,Prefix,Flame Absorbing,730872
+Armors,Prefix,Flame Attuned,730872
+Armors,Prefix,Fortification,730872
+Armors,Prefix,Frost Absorbing,730872
+Armors,Prefix,Frost Attuned,730872
+Armors,Prefix,Glaciation,684509
+Armors,Prefix,Healthy,730872
+Armors,Prefix,Impulse,684509
+Armors,Prefix,Lesser Arcane Spell Dexterity,730872
+Armors,Prefix,Magnetism,684509
+Armors,Prefix,Nullification,684509
+Armors,Prefix,Poison-Proof,730872
+Armors,Prefix,Radiance,684509
+Armors,Prefix,Reconstruction,684509
+Armors,Prefix,Resonance,684509
+Armors,Prefix,Riveted,730872
+Armors,Prefix,Sacred,730872
+Armors,Prefix,Slaying,730872
+Armors,Prefix,Sneaky,730872
+Armors,Prefix,Sonic Absorption,684509
+Armors,Prefix,Soul Capturing,730872
+Armors,Prefix,Spell Resistance,730872|684509
+Armors,Prefix,Vitality,730872
+Armors,Prefix,Windswept,730872
+Armors,Suffix,Acid Resistance,684509
+Armors,Suffix,Cold Resistance,684509
+Armors,Suffix,Deathblock,730872
+Armors,Suffix,Electric Resistance,684509
+Armors,Suffix,Eternal Faith,730872
+Armors,Suffix,False Life,730872
+Armors,Suffix,Fire Resistance,684509
+Armors,Suffix,Healing Amplification,730872
+Armors,Suffix,Insightful Combat Mastery,730872
+Armors,Suffix,Intimidate,730872
+Armors,Suffix,Invulnerability,730872
+Armors,Suffix,Light Resistance,684509
+Armors,Suffix,Move Silently,730872
+Armors,Suffix,Negative Amplification,730872
+Armors,Suffix,Negative Resistance,684509
+Armors,Suffix,Poison Resistance,684509
+Armors,Suffix,Repair Amplification,730872
+Armors,Suffix,Sonic Resistance,684509
+Belts,Extra,Assassinate,730872
+Belts,Extra,Insightful Balance,730872
+Belts,Extra,Insightful Constitution,730872
+Belts,Extra,Insightful Dodge Bonus,684509
+Belts,Extra,Insightful Move Silently,730872
+Belts,Extra,Insightful Strength,730872
+Belts,Extra,Insightful Swim,730872
+Belts,Extra,Insightful Tumble,730872
+Belts,Prefix,Aiming,730872
+Belts,Prefix,Celebrated,730872
+Belts,Prefix,Constitution,730872
+Belts,Prefix,Diplomacy,730872
+Belts,Prefix,Dodge Bonus,684509
+Belts,Prefix,Doubleshot,730872
+Belts,Prefix,Doublestrike,730872
+Belts,Prefix,Evasive,730872
+Belts,Prefix,Fortifying,730872
+Belts,Prefix,Insightful Diversion,730872
+Belts,Prefix,Lucky,730872
+Belts,Prefix,Move Silently,730872
+Belts,Prefix,Relentless,730872
+Belts,Prefix,Sneaky,730872
+Belts,Prefix,Spell Resistance,730872|684509
+Belts,Prefix,Spellwarded,730872
+Belts,Prefix,Stabilized,730872
+Belts,Suffix,Balance,730872
+Belts,Suffix,Deathblock,730872
+Belts,Suffix,False Life,730872
+Belts,Suffix,Insightful Spell Resistance,730872|684509
+Belts,Suffix,Jump,730872
+Belts,Suffix,Natural Armor,730872
+Belts,Suffix,Parrying,730872
+Belts,Suffix,Shatter,730872
+Belts,Suffix,Strength,730872|684509
+Belts,Suffix,Stunning,730872
+Belts,Suffix,Swim,730872
+Belts,Suffix,Tumble,730872
+Belts,Suffix,Vertigo,730872
+Boots,Extra,Insightful Combat Mastery,730872
+Boots,Extra,Insightful Dexterity,730872
+Boots,Extra,Insightful Dodge Bonus,684509
+Boots,Extra,Insightful Fortification,730872
+Boots,Extra,Insightful Jump,730872
+Boots,Extra,Insightful Move Silently,730872
+Boots,Extra,Insightful Seeker,730872
+Boots,Extra,Insightful Spellsight,730872
+Boots,Extra,Insightful Swim,730872
+Boots,Extra,Insightful Tumble,730872
+Boots,Prefix,Aiming,730872
+Boots,Prefix,Assassin's,730872
+Boots,Prefix,Balance,730872
+Boots,Prefix,Captain's,730872
+Boots,Prefix,Champion's,730872
+Boots,Prefix,Combat Mastery,730872
+Boots,Prefix,Convalescent,730872
+Boots,Prefix,Dexterity,730872
+Boots,Prefix,Dodge Bonus,684509
+Boots,Prefix,Equilibrium,730872
+Boots,Prefix,Feather Fall,730872
+Boots,Prefix,Flowing,730872
+Boots,Prefix,Limber,730872
+Boots,Prefix,Lucky,730872
+Boots,Prefix,Meditative,730872
+Boots,Prefix,Move Silently,730872
+Boots,Prefix,Relentless,730872
+Boots,Prefix,Seeker,730872
+Boots,Prefix,Spellsight,730872
+Boots,Prefix,Stealthy,730872
+Boots,Prefix,Striding,730872
+Boots,Prefix,Tumble,730872
+Boots,Suffix,Diversion,730872
+Boots,Suffix,Insightful Balance,730872
+Boots,Suffix,Insightful Diversion,730872
+Boots,Suffix,Jump,730872
+Boots,Suffix,Parrying,730872
+Boots,Suffix,Sheltering,730872
+Boots,Suffix,Strength,730872|684509
+Boots,Suffix,Swim,730872
+Bracers,Extra,Insightful Fortification,730872
+Bracers,Extra,Insightful Intimidate,730872
+Bracers,Extra,Insightful Spellsight,730872
+Bracers,Extra,Insightful Strength,730872
+Bracers,Extra,Parrying,730872
+Bracers,Extra,Perform,730872
+Bracers,Extra,Sheltering,730872
+Bracers,Prefix,Airwarded,730872
+Bracers,Prefix,Bullying,730872
+Bracers,Prefix,Disease Ward,730872
+Bracers,Prefix,Earthwarded,730872
+Bracers,Prefix,Electric Resistant,730872
+Bracers,Prefix,Enchantment Resistance,730872
+Bracers,Prefix,Firewarded,730872
+Bracers,Prefix,Flame Resistant,730872
+Bracers,Prefix,Fortitude,730872
+Bracers,Prefix,Frost Resistant,730872
+Bracers,Prefix,Icewarded,730872
+Bracers,Prefix,Illusion Resistance,730872
+Bracers,Prefix,Insightful Acid Resistance,684509
+Bracers,Prefix,Insightful Cold Resistance,684509
+Bracers,Prefix,Insightful Electric Resistance,684509
+Bracers,Prefix,Insightful Fire Resistance,684509
+Bracers,Prefix,Insightful Light Resistance,684509
+Bracers,Prefix,Insightful Negative Resistance,684509
+Bracers,Prefix,Insightful Poison Resistance,684509
+Bracers,Prefix,Insightful Sonic Resistance,684509
+Bracers,Prefix,Insightful Spell Resistance,730872|684509
+Bracers,Prefix,Poison Ward,730872
+Bracers,Prefix,Protected,730872
+Bracers,Prefix,Protection,730872
+Bracers,Prefix,Reflex,730872
+Bracers,Prefix,Resistance,684509
+Bracers,Prefix,Spell Saves,730872
+Bracers,Prefix,Spellwarded,730872
+Bracers,Prefix,Strength,730872|684509
+Bracers,Prefix,Will,730872
+Bracers,Suffix,Constitution,730872
+Bracers,Suffix,Dodge Bonus,684509
+Bracers,Suffix,Fortification,730872
+Bracers,Suffix,Insightful Magical Sheltering,730872
+Bracers,Suffix,Insightful Physical Sheltering,730872
+Bracers,Suffix,Intimidate,730872
+Bracers,Suffix,Move Silently,730872
+Bracers,Suffix,Spellsight,730872
+Bracers,Suffix,Tumble,730872
+Cloaks,Extra,Insightful Balance,730872
+Cloaks,Extra,Insightful Charisma,730872
+Cloaks,Extra,Insightful Diversion,730872
+Cloaks,Extra,Insightful Hide,730872
+Cloaks,Extra,Insightful Intelligence,730872
+Cloaks,Extra,Insightful Magical Sheltering,730872
+Cloaks,Extra,Insightful Physical Sheltering,730872
+Cloaks,Extra,Insightful Spell Resistance,730872|684509
+Cloaks,Extra,Insightful Wisdom,730872
+Cloaks,Prefix,Acid Resistance,684509
+Cloaks,Prefix,Balance,730872
+Cloaks,Prefix,Celebrated,730872
+Cloaks,Prefix,Charisma,730872
+Cloaks,Prefix,Cold Resistance,684509
+Cloaks,Prefix,Disease Ward,730872
+Cloaks,Prefix,Diversion,730872
+Cloaks,Prefix,Electric Resistance,684509
+Cloaks,Prefix,Electric Resistant,730872
+Cloaks,Prefix,Enchantment Resistance,730872
+Cloaks,Prefix,Feather Fall,730872
+Cloaks,Prefix,Fire Resistance,684509
+Cloaks,Prefix,Flame Resistant,730872
+Cloaks,Prefix,Fortitude,730872
+Cloaks,Prefix,Frost Resistant,730872
+Cloaks,Prefix,Hide,730872
+Cloaks,Prefix,Illusion Resistance,730872
+Cloaks,Prefix,Intelligence,730872
+Cloaks,Prefix,Light Resistance,684509
+Cloaks,Prefix,Negative Resistance,684509
+Cloaks,Prefix,Plagued,730872
+Cloaks,Prefix,Poison Resistance,684509
+Cloaks,Prefix,Poison Ward,730872
+Cloaks,Prefix,Poisonwarded,730872
+Cloaks,Prefix,Reflex,730872
+Cloaks,Prefix,Sneaky,730872
+Cloaks,Prefix,Sonic Resistance,684509
+Cloaks,Prefix,Spell Resistance,730872|684509
+Cloaks,Prefix,Spell Saves,730872
+Cloaks,Prefix,Spellwarded,730872
+Cloaks,Prefix,Swift,730872
+Cloaks,Prefix,Will,730872
+Cloaks,Prefix,Wisdom,730872
+Cloaks,Suffix,Acid Absorption,684509
+Cloaks,Suffix,Cold Absorption,684509
+Cloaks,Suffix,Diplomacy,730872
+Cloaks,Suffix,Dodge Bonus,684509
+Cloaks,Suffix,Electricity Absorption,684509
+Cloaks,Suffix,Fire Absorption,684509
+Cloaks,Suffix,Insightful Acid Resistance,684509
+Cloaks,Suffix,Insightful Cold Resistance,684509
+Cloaks,Suffix,Insightful Electric Resistance,684509
+Cloaks,Suffix,Insightful Fire Resistance,684509
+Cloaks,Suffix,Insightful Light Resistance,684509
+Cloaks,Suffix,Insightful Negative Resistance,684509
+Cloaks,Suffix,Insightful Poison Resistance,684509
+Cloaks,Suffix,Insightful Sonic Resistance,684509
+Cloaks,Suffix,Intimidate,730872
+Cloaks,Suffix,Natural Armor,730872
+Cloaks,Suffix,Sonic Absorption,684509
+Cloaks,Suffix,Spellsight,730872
+Gloves,Extra,Insightful Accuracy,730872
+Gloves,Extra,Insightful Bluff,730872
+Gloves,Extra,Insightful Combustion,684509
+Gloves,Extra,Insightful Corrosion,684509
+Gloves,Extra,Insightful Devotion,684509
+Gloves,Extra,Insightful Dexterity,730872
+Gloves,Extra,Insightful Glaciation,684509
+Gloves,Extra,Insightful Impulse,684509
+Gloves,Extra,Insightful Incite,730872
+Gloves,Extra,Insightful Magnetism,684509
+Gloves,Extra,Insightful Nullification,684509
+Gloves,Extra,Insightful Open Lock,730872
+Gloves,Extra,Insightful Perform,730872
+Gloves,Extra,Insightful Radiance,684509
+Gloves,Extra,Insightful Reconstruction,684509
+Gloves,Extra,Insightful Repair,730872
+Gloves,Extra,Insightful Resonance,684509
+Gloves,Extra,Insightful Shatter,730872
+Gloves,Extra,Insightful Spell Penetration,730872
+Gloves,Extra,Insightful Strength,730872
+Gloves,Extra,Insightful Stunning,730872
+Gloves,Extra,Insightful Tendon Slice,730872
+Gloves,Extra,Insightful Vertigo,730872
+Gloves,Prefix,Assassinate,730872
+Gloves,Prefix,Aware,730872
+Gloves,Prefix,Bluff,730872
+Gloves,Prefix,Brigand's,730872
+Gloves,Prefix,Combustion,684509
+Gloves,Prefix,Corrosion,684509
+Gloves,Prefix,Devotion,684509
+Gloves,Prefix,Dexterity,730872
+Gloves,Prefix,Disable Device,730872
+Gloves,Prefix,Doubleshot,730872
+Gloves,Prefix,Doublestrike,730872
+Gloves,Prefix,Fletching,730872
+Gloves,Prefix,Glaciation,684509
+Gloves,Prefix,Impulse,684509
+Gloves,Prefix,Initiate's,730872
+Gloves,Prefix,Keen-Eyed,730872
+Gloves,Prefix,Killer's,730872
+Gloves,Prefix,Lesser Arcane Spell Dexterity,730872
+Gloves,Prefix,Lucky,730872
+Gloves,Prefix,Magnetism,684509
+Gloves,Prefix,Melee Alacrity,730872
+Gloves,Prefix,Nullification,684509
+Gloves,Prefix,Open Lock,730872
+Gloves,Prefix,Outlander's,730872
+Gloves,Prefix,Perform,730872
+Gloves,Prefix,Radiance,684509
+Gloves,Prefix,Ranged Alacrity,730872
+Gloves,Prefix,Reconstruction,684509
+Gloves,Prefix,Resonance,684509
+Gloves,Prefix,Sabotaging,730872
+Gloves,Prefix,Sapper's,730872
+Gloves,Prefix,Shatter,730872
+Gloves,Prefix,Silver Flame,730872
+Gloves,Prefix,Spell Penetration,730872
+Gloves,Prefix,Strength,730872|684509
+Gloves,Prefix,Stunning,730872
+Gloves,Prefix,Thieving,730872
+Gloves,Prefix,Tinkering,730872
+Gloves,Prefix,Vertigo,730872
+Gloves,Prefix,Wizardry,730872
+Gloves,Suffix,Armor-Piercing,730872
+Gloves,Suffix,Deadly,730872
+Gloves,Suffix,Heal,730872
+Gloves,Suffix,Healing Amplification,730872
+Gloves,Suffix,Insightful Assassinate,730872
+Gloves,Suffix,Insightful Combat Mastery,730872
+Gloves,Suffix,Insightful Disable Device,730872
+Gloves,Suffix,Intimidate,730872
+Gloves,Suffix,Negative Amplification,730872
+Gloves,Suffix,Repair,730872
+Gloves,Suffix,Repair Amplification,730872
+Gloves,Suffix,Resistance,684509
+Gloves,Suffix,Shield Bashing,730872
+Gloves,Suffix,Spell Lore,684509
+Gloves,Suffix,Tendon Slice,730872
+Goggles,Extra,Assassinate,730872
+Goggles,Extra,Insightful Disable Device,730872
+Goggles,Extra,Insightful Intelligence,730872
+Goggles,Extra,Insightful Search,730872
+Goggles,Extra,Insightful Seeker,730872
+Goggles,Extra,Insightful Spell Penetration,730872
+Goggles,Extra,Insightful Spot,730872
+Goggles,Extra,Insightful Wisdom,730872
+Goggles,Extra,Tendon Slice,730872
+Goggles,Prefix,Abjuration Focus,684509
+Goggles,Prefix,Arcanist's,730872
+Goggles,Prefix,Artificing,730872
+Goggles,Prefix,Blindness Immunity,730872
+Goggles,Prefix,Concentration,730872
+Goggles,Prefix,Conjuration Focus,684509
+Goggles,Prefix,Disable Device,730872
+Goggles,Prefix,Enchanting,730872
+Goggles,Prefix,Enchantment Focus,684509
+Goggles,Prefix,Evocation Focus,684509
+Goggles,Prefix,Explosive,730872
+Goggles,Prefix,Heart's Desire,730872
+Goggles,Prefix,Illusion Focus,684509
+Goggles,Prefix,Intelligence,730872
+Goggles,Prefix,Mind's Eye,730872
+Goggles,Prefix,Necromancy Focus,684509
+Goggles,Prefix,Necromantic,730872
+Goggles,Prefix,Persuasion,730872
+Goggles,Prefix,Sabotaging,730872
+Goggles,Prefix,Search,730872
+Goggles,Prefix,Seeker,730872
+Goggles,Prefix,Soul's Focus,730872
+Goggles,Prefix,Technical,730872
+Goggles,Prefix,Transmutation Focus,684509
+Goggles,Prefix,Underwater Action,730872
+Goggles,Prefix,Wisdom,730872
+Goggles,Suffix,Accuracy,730872
+Goggles,Suffix,Deadly,730872
+Goggles,Suffix,Insightful Abjuration Focus,684509
+Goggles,Suffix,Insightful Concentration,730872
+Goggles,Suffix,Insightful Conjuration Focus,684509
+Goggles,Suffix,Insightful Enchantment Focus,684509
+Goggles,Suffix,Insightful Evocation Focus,684509
+Goggles,Suffix,Insightful Illusion Focus,684509
+Goggles,Suffix,Insightful Necromancy Focus,684509
+Goggles,Suffix,Insightful Transmutation Focus,684509
+Goggles,Suffix,Melee Alacrity,730872
+Goggles,Suffix,Open Lock,730872
+Goggles,Suffix,Ranged Alacrity,730872
+Goggles,Suffix,Spell Penetration,730872
+Goggles,Suffix,Spot,730872
+Headgear,Extra,Acid Resistance,684509
+Headgear,Extra,Cold Resistance,684509
+Headgear,Extra,Electric Resistance,684509
+Headgear,Extra,Fire Resistance,684509
+Headgear,Extra,Insightful Concentration,730872
+Headgear,Extra,Insightful Fortification,730872
+Headgear,Extra,Insightful Haggle,730872
+Headgear,Extra,Insightful Incite,730872
+Headgear,Extra,Insightful Intelligence,730872
+Headgear,Extra,Insightful Listen,730872
+Headgear,Extra,Insightful Magical Sheltering,730872
+Headgear,Extra,Insightful Physical Sheltering,730872
+Headgear,Extra,Insightful Search,730872
+Headgear,Extra,Insightful Spell Focus Mastery,730872
+Headgear,Extra,Insightful Spellsight,730872
+Headgear,Extra,Insightful Spot,730872
+Headgear,Extra,Insightful Wisdom,730872
+Headgear,Extra,Light Resistance,684509
+Headgear,Extra,Negative Resistance,684509
+Headgear,Extra,Poison Resistance,684509
+Headgear,Extra,Sonic Resistance,684509
+Headgear,Prefix,Bulwark,730872
+Headgear,Prefix,Celebrated,730872
+Headgear,Prefix,Concentration,730872
+Headgear,Prefix,Fortification,730872
+Headgear,Prefix,Haggle,730872
+Headgear,Prefix,Heart's Desire,730872
+Headgear,Prefix,Incite,730872
+Headgear,Prefix,Intelligence,730872
+Headgear,Prefix,Intimidate,730872
+Headgear,Prefix,Irksome,730872
+Headgear,Prefix,Listen,730872
+Headgear,Prefix,Lucky,730872
+Headgear,Prefix,Mind's Eye,730872
+Headgear,Prefix,Persuasion,730872
+Headgear,Prefix,Reinforced,730872
+Headgear,Prefix,Sacred,730872
+Headgear,Prefix,Sheltering,730872
+Headgear,Prefix,Soul's Focus,730872
+Headgear,Prefix,Underwater Action,730872
+Headgear,Prefix,Warded,730872
+Headgear,Prefix,Wisdom,730872
+Headgear,Prefix,Wizardry,730872
+Headgear,Suffix,Accuracy,730872
+Headgear,Suffix,Diplomacy,730872
+Headgear,Suffix,Eternal Faith,730872
+Headgear,Suffix,Insightful Intimidate,730872
+Headgear,Suffix,Parrying,730872
+Headgear,Suffix,Resistance,684509
+Headgear,Suffix,Search,730872
+Headgear,Suffix,Spell Focus Mastery,730872
+Headgear,Suffix,Spellsight,730872
+Headgear,Suffix,Spot,730872
+Headgear,Suffix,Stunning,730872
+Melee weapons,Extra,Insightful Assassinate,730872
+Melee weapons,Extra,Insightful Deadly,730872
+Melee weapons,Extra,Insightful Seeker,730872
+Melee weapons,Extra,Insightful Shatter,730872
+Melee weapons,Extra,Insightful Stunning,730872
+Melee weapons,Extra,Insightful Tendon Slice,730872
+Melee weapons,Extra,Insightful Vertigo,730872
+Melee weapons,Extra,Vampirism,730872
+Melee weapons,Prefix,Annihilating,730872
+Melee weapons,Prefix,Armor Destroying,730872
+Melee weapons,Prefix,Armor-Piercing,730872
+Melee weapons,Prefix,Attuned Banishing,730872
+Melee weapons,Prefix,Attuned Disruption,730872
+Melee weapons,Prefix,Attuned Smiting,730872
+Melee weapons,Prefix,Crusading,730872
+Melee weapons,Prefix,Cursed,730872
+Melee weapons,Prefix,Desert Eclipse,730872
+Melee weapons,Prefix,Desert Sand,730872
+Melee weapons,Prefix,Destroying,730872
+Melee weapons,Prefix,Divine Light,730872
+Melee weapons,Prefix,Electrifying,730872
+Melee weapons,Prefix,Frozen,730872
+Melee weapons,Prefix,Ghost Touch,730872
+Melee weapons,Prefix,Honed,730872
+Melee weapons,Prefix,Magmatic,730872
+Melee weapons,Prefix,Mauling,730872
+Melee weapons,Prefix,Melee Alacrity,730872
+Melee weapons,Prefix,Metalline,730872
+Melee weapons,Prefix,Nightmarish,730872
+Melee weapons,Prefix,Pandemonium,730872
+Melee weapons,Prefix,Rebellious,730872
+Melee weapons,Prefix,Resonant,730872
+Melee weapons,Prefix,Riptide,730872
+Melee weapons,Prefix,Sacred,730872
+Melee weapons,Prefix,Seeker,730872
+Melee weapons,Prefix,Silver Flame,730872
+Melee weapons,Prefix,Smoke Aligned,730872
+Melee weapons,Prefix,Songblade,730872
+Melee weapons,Prefix,Soul Stealing,730872
+Melee weapons,Prefix,Sun's Fury,730872
+Melee weapons,Prefix,Tyrannical,730872
+Melee weapons,Prefix,Unbalancing,730872
+Melee weapons,Prefix,Vengeful,730872
+Melee weapons,Prefix,Virulently Poisoned,730872
+Melee weapons,Suffix,Aligned,730872
+Melee weapons,Suffix,Assassinate,730872
+Melee weapons,Suffix,Deadly,730872
+Melee weapons,Suffix,Diversion,730872
+Melee weapons,Suffix,Doublestrike,730872
+Melee weapons,Suffix,Eternal Faith,730872
+Melee weapons,Suffix,Everbright,730872
+Melee weapons,Suffix,Incite,730872
+Melee weapons,Suffix,Shatter,730872
+Melee weapons,Suffix,Stunning,730872
+Melee weapons,Suffix,Tendon Slice,730872
+Melee weapons,Suffix,Vertigo,730872
+Necklaces,Extra,Insightful Charisma,730872
+Necklaces,Extra,Insightful Constitution,730872
+Necklaces,Extra,Insightful Disease Ward,730872
+Necklaces,Extra,Insightful Enchantment Resistance,730872
+Necklaces,Extra,Insightful Heal,730872
+Necklaces,Extra,Insightful Illusion Resistance,730872
+Necklaces,Extra,Insightful Magical Sheltering,730872
+Necklaces,Extra,Insightful Physical Sheltering,730872
+Necklaces,Extra,Insightful Poison Ward,730872
+Necklaces,Extra,Insightful Repair,730872
+Necklaces,Extra,Insightful Search,730872
+Necklaces,Extra,Insightful Spell Saves,730872
+Necklaces,Extra,Insightful Spot,730872
+Necklaces,Extra,Insightful Tumble,730872
+Necklaces,Prefix,Abjuration Focus,684509
+Necklaces,Prefix,Anchored,730872
+Necklaces,Prefix,Brigand's,730872
+Necklaces,Prefix,Changeling,730872
+Necklaces,Prefix,Conjuration Focus,684509
+Necklaces,Prefix,Constitution,730872
+Necklaces,Prefix,Disease Ward,730872
+Necklaces,Prefix,Enchanting,730872
+Necklaces,Prefix,Enchantment Focus,684509
+Necklaces,Prefix,Enchantment Resistance,730872
+Necklaces,Prefix,Evocation Focus,684509
+Necklaces,Prefix,Fortifying,730872
+Necklaces,Prefix,Heal,730872
+Necklaces,Prefix,Illusion Focus,684509
+Necklaces,Prefix,Illusion Resistance,730872
+Necklaces,Prefix,Insightful Spell Resistance,730872|684509
+Necklaces,Prefix,Necromancy Focus,684509
+Necklaces,Prefix,Necromantic,730872
+Necklaces,Prefix,Outlander's,730872
+Necklaces,Prefix,Plagued,730872
+Necklaces,Prefix,Poison Ward,730872
+Necklaces,Prefix,Poisonwarded,730872
+Necklaces,Prefix,Repair,730872
+Necklaces,Prefix,Sacred,730872
+Necklaces,Prefix,Spell Saves,730872
+Necklaces,Prefix,Spellmaster's,730872
+Necklaces,Prefix,Thieving,730872
+Necklaces,Prefix,Transmutation Focus,684509
+Necklaces,Prefix,Tumble,730872
+Necklaces,Prefix,Warded,730872
+Necklaces,Suffix,Bluff,730872
+Necklaces,Suffix,Charisma,730872
+Necklaces,Suffix,Combustion,684509
+Necklaces,Suffix,Corrosion,684509
+Necklaces,Suffix,Devotion,684509
+Necklaces,Suffix,Eternal Faith,730872
+Necklaces,Suffix,False Life,730872
+Necklaces,Suffix,Glaciation,684509
+Necklaces,Suffix,Impulse,684509
+Necklaces,Suffix,Insightful Intimidate,730872
+Necklaces,Suffix,Insightful Wizardry,730872
+Necklaces,Suffix,Magnetism,684509
+Necklaces,Suffix,Natural Armor,730872
+Necklaces,Suffix,Nullification,684509
+Necklaces,Suffix,Radiance,684509
+Necklaces,Suffix,Reconstruction,684509
+Necklaces,Suffix,Resonance,684509
+Necklaces,Suffix,Search,730872
+Necklaces,Suffix,Sheltering,730872
+Necklaces,Suffix,Spellsight,730872
+Necklaces,Suffix,Spot,730872
+Orbs,Extra,Insightful Balance,730872
+Orbs,Extra,Insightful Intimidate,730872
+Orbs,Extra,Insightful Move Silently,730872
+Orbs,Extra,Parrying,730872
+Orbs,Prefix,Anchored,730872
+Orbs,Prefix,Arcanist's,730872
+Orbs,Prefix,Champion's,730872
+Orbs,Prefix,Combat Mastery,730872
+Orbs,Prefix,Constitution,730872
+Orbs,Prefix,Earth Absorbing,730872
+Orbs,Prefix,Electric Absorbing,730872
+Orbs,Prefix,Flame Absorbing,730872
+Orbs,Prefix,Flowing,730872
+Orbs,Prefix,Fortification,730872
+Orbs,Prefix,Frost Absorbing,730872
+Orbs,Prefix,Sacred,730872
+Orbs,Prefix,Sensory,730872
+Orbs,Prefix,Silver Flame,730872
+Orbs,Prefix,Songblade,730872
+Orbs,Prefix,Willful,730872
+Orbs,Suffix,Bashing,730872
+Orbs,Suffix,Deathblock,730872
+Orbs,Suffix,Eternal Faith,730872
+Orbs,Suffix,False Life,730872
+Orbs,Suffix,Insightful Combat Mastery,730872
+Orbs,Suffix,Intimidate,730872
+Orbs,Suffix,Move Silently,730872
+Orbs,Suffix,Sheltering,730872
+Orbs,Suffix,Shield Bashing,730872
+Orbs,Suffix,Shield Spikes,730872
+Orbs,Suffix,Wizardry,730872
+Ranged weapons,Extra,Insightful Assassinate,730872
+Ranged weapons,Extra,Insightful Deadly,730872
+Ranged weapons,Extra,Insightful Seeker,730872
+Ranged weapons,Extra,Insightful Tendon Slice,730872
+Ranged weapons,Extra,Vampirism,730872
+Ranged weapons,Prefix,Annihilating,730872
+Ranged weapons,Prefix,Armor Destroying,730872
+Ranged weapons,Prefix,Armor-Piercing,730872
+Ranged weapons,Prefix,Attuned Banishing,730872
+Ranged weapons,Prefix,Attuned Disruption,730872
+Ranged weapons,Prefix,Attuned Smiting,730872
+Ranged weapons,Prefix,Crusading,730872
+Ranged weapons,Prefix,Cursed,730872
+Ranged weapons,Prefix,Desert Eclipse,730872
+Ranged weapons,Prefix,Desert Sand,730872
+Ranged weapons,Prefix,Destroying,730872
+Ranged weapons,Prefix,Divine Light,730872
+Ranged weapons,Prefix,Electrifying,730872
+Ranged weapons,Prefix,Frozen,730872
+Ranged weapons,Prefix,Ghost Touch,730872
+Ranged weapons,Prefix,Honed,730872
+Ranged weapons,Prefix,Magmatic,730872
+Ranged weapons,Prefix,Mauling,730872
+Ranged weapons,Prefix,Metalline,730872
+Ranged weapons,Prefix,Nightmarish,730872
+Ranged weapons,Prefix,Pandemonium,730872
+Ranged weapons,Prefix,Ranged Alacrity,730872
+Ranged weapons,Prefix,Rebellious,730872
+Ranged weapons,Prefix,Resonant,730872
+Ranged weapons,Prefix,Riptide,730872
+Ranged weapons,Prefix,Sacred,730872
+Ranged weapons,Prefix,Seeker,730872
+Ranged weapons,Prefix,Silver Flame,730872
+Ranged weapons,Prefix,Smoke Aligned,730872
+Ranged weapons,Prefix,Songblade,730872
+Ranged weapons,Prefix,Soul Stealing,730872
+Ranged weapons,Prefix,Sun's Fury,730872
+Ranged weapons,Prefix,Tyrannical,730872
+Ranged weapons,Prefix,Unbalancing,730872
+Ranged weapons,Prefix,Vengeful,730872
+Ranged weapons,Prefix,Virulently Poisoned,730872
+Ranged weapons,Suffix,Aligned,730872
+Ranged weapons,Suffix,Assassinate,730872
+Ranged weapons,Suffix,Deadly,730872
+Ranged weapons,Suffix,Diversion,730872
+Ranged weapons,Suffix,Doubleshot,730872
+Ranged weapons,Suffix,Eternal Faith,730872
+Ranged weapons,Suffix,Everbright,730872
+Ranged weapons,Suffix,Incite,730872
+Ranged weapons,Suffix,Tendon Slice,730872
+Rings,Extra,Insightful Charisma,730872
+Rings,Extra,Insightful Constitution,730872
+Rings,Extra,Insightful Dexterity,730872
+Rings,Extra,Insightful Diplomacy,730872
+Rings,Extra,Insightful Disease Ward,730872
+Rings,Extra,Insightful Enchantment Resistance,730872
+Rings,Extra,Insightful Heal,730872
+Rings,Extra,Insightful Illusion Resistance,730872
+Rings,Extra,Insightful Magical Sheltering,730872
+Rings,Extra,Insightful Physical Sheltering,730872
+Rings,Extra,Insightful Poison Ward,730872
+Rings,Extra,Insightful Repair,730872
+Rings,Extra,Insightful Spell Saves,730872
+Rings,Extra,Insightful Tumble,730872
+Rings,Prefix,Acid Absorption,684509
+Rings,Prefix,Acid Lore,684509
+Rings,Prefix,Aiming,730872
+Rings,Prefix,Anchored,730872
+Rings,Prefix,Arcanist's,730872
+Rings,Prefix,Artificing,730872
+Rings,Prefix,Assassin's,730872
+Rings,Prefix,Balance,730872
+Rings,Prefix,Blindness Immunity,730872
+Rings,Prefix,Brigand's,730872
+Rings,Prefix,Bullying,730872
+Rings,Prefix,Celebrated,730872
+Rings,Prefix,Changeling,730872
+Rings,Prefix,Charisma,730872
+Rings,Prefix,Cold Absorption,684509
+Rings,Prefix,Cold Lore,684509
+Rings,Prefix,Constitution,730872
+Rings,Prefix,Diplomacy,730872
+Rings,Prefix,Earth Absorbing,730872
+Rings,Prefix,Electric Absorbing,730872
+Rings,Prefix,Electricity Absorption,684509
+Rings,Prefix,Electricity Lore,684509
+Rings,Prefix,Enchanting,730872
+Rings,Prefix,Equilibrium,730872
+Rings,Prefix,Evasive,730872
+Rings,Prefix,Explosive,730872
+Rings,Prefix,Feather Fall,730872
+Rings,Prefix,Fire Absorption,684509
+Rings,Prefix,Fire Lore,684509
+Rings,Prefix,Flame Absorbing,730872
+Rings,Prefix,Fletching,730872
+Rings,Prefix,Force Lore,684509
+Rings,Prefix,Fortifying,730872
+Rings,Prefix,Frost Absorbing,730872
+Rings,Prefix,Heart's Desire,730872
+Rings,Prefix,Hide,730872
+Rings,Prefix,Initiate's,730872
+Rings,Prefix,Irksome,730872
+Rings,Prefix,Keen-Eyed,730872
+Rings,Prefix,Light Lore,684509
+Rings,Prefix,Lucky,730872
+Rings,Prefix,Meditative,730872
+Rings,Prefix,Mind's Eye,730872
+Rings,Prefix,Necromantic,730872
+Rings,Prefix,Negative Lore,684509
+Rings,Prefix,Outlander's,730872
+Rings,Prefix,Perform,730872
+Rings,Prefix,Persuasion,730872
+Rings,Prefix,Positive Lore,684509
+Rings,Prefix,Protected,730872
+Rings,Prefix,Reinforced,730872
+Rings,Prefix,Relentless,730872
+Rings,Prefix,Repair Lore,684509
+Rings,Prefix,Sabotaging,730872
+Rings,Prefix,Sacred,730872
+Rings,Prefix,Sensory,730872
+Rings,Prefix,Sneaky,730872
+Rings,Prefix,Sonic Absorption,684509
+Rings,Prefix,Sonic Lore,684509
+Rings,Prefix,Soul's Focus,730872
+Rings,Prefix,Spell Resistance,730872|684509
+Rings,Prefix,Spellmaster's,730872
+Rings,Prefix,Stabilized,730872
+Rings,Prefix,Striding,730872
+Rings,Prefix,Swift,730872
+Rings,Prefix,Technical,730872
+Rings,Prefix,Thieving,730872
+Rings,Prefix,Tinkering,730872
+Rings,Prefix,Underwater Action,730872
+Rings,Prefix,Warded,730872
+Rings,Prefix,Wizardry,730872
+Rings,Suffix,Acid Resistance,684509
+Rings,Suffix,Assassinate,730872
+Rings,Suffix,Bluff,730872
+Rings,Suffix,Cold Resistance,684509
+Rings,Suffix,Combustion,684509
+Rings,Suffix,Corrosion,684509
+Rings,Suffix,Devotion,684509
+Rings,Suffix,Dexterity,730872
+Rings,Suffix,Electric Resistance,684509
+Rings,Suffix,Eternal Faith,730872
+Rings,Suffix,False Life,730872
+Rings,Suffix,Fire Resistance,684509
+Rings,Suffix,Glaciation,684509
+Rings,Suffix,Impulse,684509
+Rings,Suffix,Insightful Balance,730872
+Rings,Suffix,Light Resistance,684509
+Rings,Suffix,Magnetism,684509
+Rings,Suffix,Negative Resistance,684509
+Rings,Suffix,Nullification,684509
+Rings,Suffix,Open Lock,730872
+Rings,Suffix,Poison Resistance,684509
+Rings,Suffix,Protection,730872
+Rings,Suffix,Radiance,684509
+Rings,Suffix,Reconstruction,684509
+Rings,Suffix,Regeneration,730872
+Rings,Suffix,Resonance,684509
+Rings,Suffix,Sheltering,730872
+Rings,Suffix,Sonic Resistance,684509
+Rings,Suffix,Swim,730872
+Rings,Suffix,Tumble,730872
+Rune Arms,Extra,Insightful Balance,730872
+Rune Arms,Extra,Insightful Bluff,730872
+Rune Arms,Extra,Insightful Combustion,684509
+Rune Arms,Extra,Insightful Concentration,730872
+Rune Arms,Extra,Insightful Corrosion,684509
+Rune Arms,Extra,Insightful Devotion,684509
+Rune Arms,Extra,Insightful Diplomacy,730872
+Rune Arms,Extra,Insightful Disable Device,730872
+Rune Arms,Extra,Insightful Glaciation,684509
+Rune Arms,Extra,Insightful Haggle,730872
+Rune Arms,Extra,Insightful Heal,730872
+Rune Arms,Extra,Insightful Hide,730872
+Rune Arms,Extra,Insightful Impulse,684509
+Rune Arms,Extra,Insightful Intimidate,730872
+Rune Arms,Extra,Insightful Jump,730872
+Rune Arms,Extra,Insightful Listen,730872
+Rune Arms,Extra,Insightful Magnetism,684509
+Rune Arms,Extra,Insightful Move Silently,730872
+Rune Arms,Extra,Insightful Nullification,684509
+Rune Arms,Extra,Insightful Open Lock,730872
+Rune Arms,Extra,Insightful Perform,730872
+Rune Arms,Extra,Insightful Radiance,684509
+Rune Arms,Extra,Insightful Reconstruction,684509
+Rune Arms,Extra,Insightful Repair,730872
+Rune Arms,Extra,Insightful Resonance,684509
+Rune Arms,Extra,Insightful Search,730872
+Rune Arms,Extra,Insightful Spell Penetration,730872
+Rune Arms,Extra,Insightful Spellsight,730872
+Rune Arms,Extra,Insightful Spot,730872
+Rune Arms,Extra,Insightful Swim,730872
+Rune Arms,Extra,Insightful Tumble,730872
+Rune Arms,Prefix,Abjuration Focus,684509
+Rune Arms,Prefix,Acid Absorption,684509
+Rune Arms,Prefix,Acid Lore,684509
+Rune Arms,Prefix,Balance,730872
+Rune Arms,Prefix,Blindness Immunity,730872
+Rune Arms,Prefix,Bluff,730872
+Rune Arms,Prefix,Cold Absorption,684509
+Rune Arms,Prefix,Cold Lore,684509
+Rune Arms,Prefix,Concentration,730872
+Rune Arms,Prefix,Conjuration Focus,684509
+Rune Arms,Prefix,Diplomacy,730872
+Rune Arms,Prefix,Disable Device,730872
+Rune Arms,Prefix,Disease Ward,730872
+Rune Arms,Prefix,Electricity Absorption,684509
+Rune Arms,Prefix,Electricity Lore,684509
+Rune Arms,Prefix,Enchantment Focus,684509
+Rune Arms,Prefix,Enchantment Resistance,730872
+Rune Arms,Prefix,Evocation Focus,684509
+Rune Arms,Prefix,Fire Absorption,684509
+Rune Arms,Prefix,Fire Lore,684509
+Rune Arms,Prefix,Force Lore,684509
+Rune Arms,Prefix,Fortitude,730872
+Rune Arms,Prefix,Haggle,730872
+Rune Arms,Prefix,Heal,730872
+Rune Arms,Prefix,Hide,730872
+Rune Arms,Prefix,Illusion Focus,684509
+Rune Arms,Prefix,Illusion Resistance,730872
+Rune Arms,Prefix,Intimidate,730872
+Rune Arms,Prefix,Lesser Arcane Spell Dexterity,730872
+Rune Arms,Prefix,Light Lore,684509
+Rune Arms,Prefix,Listen,730872
+Rune Arms,Prefix,Melee Alacrity,730872
+Rune Arms,Prefix,Move Silently,730872
+Rune Arms,Prefix,Necromancy Focus,684509
+Rune Arms,Prefix,Negative Lore,684509
+Rune Arms,Prefix,Open Lock,730872
+Rune Arms,Prefix,Perform,730872
+Rune Arms,Prefix,Persuasion,730872
+Rune Arms,Prefix,Poison Ward,730872
+Rune Arms,Prefix,Positive Lore,684509
+Rune Arms,Prefix,Ranged Alacrity,730872
+Rune Arms,Prefix,Reflex,730872
+Rune Arms,Prefix,Repair,730872
+Rune Arms,Prefix,Repair Lore,684509
+Rune Arms,Prefix,Search,730872
+Rune Arms,Prefix,Silver Flame,730872
+Rune Arms,Prefix,Sonic Absorption,684509
+Rune Arms,Prefix,Sonic Lore,684509
+Rune Arms,Prefix,Spell Penetration,730872
+Rune Arms,Prefix,Spell Saves,730872
+Rune Arms,Prefix,Spellsight,730872
+Rune Arms,Prefix,Transmutation Focus,684509
+Rune Arms,Prefix,Tumble,730872
+Rune Arms,Prefix,Will,730872
+Rune Arms,Suffix,Combustion,684509
+Rune Arms,Suffix,Corrosion,684509
+Rune Arms,Suffix,Devotion,684509
+Rune Arms,Suffix,Eternal Faith,730872
+Rune Arms,Suffix,False Life,730872
+Rune Arms,Suffix,Glaciation,684509
+Rune Arms,Suffix,Impulse,684509
+Rune Arms,Suffix,Insightful Abjuration Focus,684509
+Rune Arms,Suffix,Insightful Conjuration Focus,684509
+Rune Arms,Suffix,Insightful Enchantment Focus,684509
+Rune Arms,Suffix,Insightful Evocation Focus,684509
+Rune Arms,Suffix,Insightful Illusion Focus,684509
+Rune Arms,Suffix,Insightful Necromancy Focus,684509
+Rune Arms,Suffix,Insightful Transmutation Focus,684509
+Rune Arms,Suffix,Magnetism,684509
+Rune Arms,Suffix,Natural Armor,730872
+Rune Arms,Suffix,Nullification,684509
+Rune Arms,Suffix,Radiance,684509
+Rune Arms,Suffix,Reconstruction,684509
+Rune Arms,Suffix,Resonance,684509
+Shields,Extra,Insightful Acid Resistance,684509
+Shields,Extra,Insightful Balance,730872
+Shields,Extra,Insightful Cold Resistance,684509
+Shields,Extra,Insightful Deadly,730872
+Shields,Extra,Insightful Electric Resistance,684509
+Shields,Extra,Insightful Fire Resistance,684509
+Shields,Extra,Insightful Intimidate,730872
+Shields,Extra,Insightful Light Resistance,684509
+Shields,Extra,Insightful Move Silently,730872
+Shields,Extra,Insightful Negative Resistance,684509
+Shields,Extra,Insightful Poison Resistance,684509
+Shields,Extra,Insightful Sonic Resistance,684509
+Shields,Extra,Parrying,730872
+Shields,Prefix,Acid Absorption,684509
+Shields,Prefix,Cold Absorption,684509
+Shields,Prefix,Combat Mastery,730872
+Shields,Prefix,Combustion,684509
+Shields,Prefix,Convalescent,730872
+Shields,Prefix,Corrosion,684509
+Shields,Prefix,Devotion,684509
+Shields,Prefix,Earth Absorbing,730872
+Shields,Prefix,Electric Absorbing,730872
+Shields,Prefix,Electricity Absorption,684509
+Shields,Prefix,Equilibrium,730872
+Shields,Prefix,Fire Absorption,684509
+Shields,Prefix,Flame Absorbing,730872
+Shields,Prefix,Flame Attuned,730872
+Shields,Prefix,Fortification,730872
+Shields,Prefix,Frost Absorbing,730872
+Shields,Prefix,Frost Attuned,730872
+Shields,Prefix,Frozen,730872
+Shields,Prefix,Glaciation,684509
+Shields,Prefix,Healthy,730872
+Shields,Prefix,Impulse,684509
+Shields,Prefix,Magnetism,684509
+Shields,Prefix,Nullification,684509
+Shields,Prefix,Poison-Proof,730872
+Shields,Prefix,Radiance,684509
+Shields,Prefix,Reconstruction,684509
+Shields,Prefix,Resonance,684509
+Shields,Prefix,Riveted,730872
+Shields,Prefix,Sacred,730872
+Shields,Prefix,Slaying,730872
+Shields,Prefix,Smoke Aligned,730872
+Shields,Prefix,Songblade,730872
+Shields,Prefix,Sonic Absorption,684509
+Shields,Prefix,Soul Capturing,730872
+Shields,Prefix,Spell Resistance,730872|684509
+Shields,Prefix,Windswept,730872
+Shields,Suffix,Acid Resistance,684509
+Shields,Suffix,Bashing,730872
+Shields,Suffix,Cold Resistance,684509
+Shields,Suffix,Deathblock,730872
+Shields,Suffix,Electric Resistance,684509
+Shields,Suffix,Eternal Faith,730872
+Shields,Suffix,False Life,730872
+Shields,Suffix,Fire Resistance,684509
+Shields,Suffix,Insightful Combat Mastery,730872
+Shields,Suffix,Intimidate,730872
+Shields,Suffix,Light Resistance,684509
+Shields,Suffix,Move Silently,730872
+Shields,Suffix,Negative Resistance,684509
+Shields,Suffix,Poison Resistance,684509
+Shields,Suffix,Sheltering,730872
+Shields,Suffix,Shield Bashing,730872
+Shields,Suffix,Shield Spikes,730872
+Shields,Suffix,Sonic Resistance,684509
+Shields,Suffix,Wizardry,730872
+Trinkets,Extra,Insightful Accuracy,730872
+Trinkets,Extra,Insightful Acid Resistance,684509
+Trinkets,Extra,Insightful Assassinate,730872
+Trinkets,Extra,Insightful Balance,730872
+Trinkets,Extra,Insightful Bluff,730872
+Trinkets,Extra,Insightful Charisma,730872
+Trinkets,Extra,Insightful Cold Resistance,684509
+Trinkets,Extra,Insightful Combat Mastery,730872
+Trinkets,Extra,Insightful Combustion,684509
+Trinkets,Extra,Insightful Concentration,730872
+Trinkets,Extra,Insightful Constitution,730872
+Trinkets,Extra,Insightful Corrosion,684509
+Trinkets,Extra,Insightful Deadly,730872
+Trinkets,Extra,Insightful Devotion,684509
+Trinkets,Extra,Insightful Dexterity,730872
+Trinkets,Extra,Insightful Diplomacy,730872
+Trinkets,Extra,Insightful Disable Device,730872
+Trinkets,Extra,Insightful Disease Ward,730872
+Trinkets,Extra,Insightful Diversion,730872
+Trinkets,Extra,Insightful Dodge Bonus,684509
+Trinkets,Extra,Insightful Electric Resistance,684509
+Trinkets,Extra,Insightful Enchantment Resistance,730872
+Trinkets,Extra,Insightful Fire Resistance,684509
+Trinkets,Extra,Insightful Fortification,730872
+Trinkets,Extra,Insightful Glaciation,684509
+Trinkets,Extra,Insightful Haggle,730872
+Trinkets,Extra,Insightful Heal,730872
+Trinkets,Extra,Insightful Hide,730872
+Trinkets,Extra,Insightful Illusion Resistance,730872
+Trinkets,Extra,Insightful Impulse,684509
+Trinkets,Extra,Insightful Incite,730872
+Trinkets,Extra,Insightful Intelligence,730872
+Trinkets,Extra,Insightful Intimidate,730872
+Trinkets,Extra,Insightful Jump,730872
+Trinkets,Extra,Insightful Light Resistance,684509
+Trinkets,Extra,Insightful Listen,730872
+Trinkets,Extra,Insightful Magical Sheltering,730872
+Trinkets,Extra,Insightful Magnetism,684509
+Trinkets,Extra,Insightful Move Silently,730872
+Trinkets,Extra,Insightful Negative Resistance,684509
+Trinkets,Extra,Insightful Nullification,684509
+Trinkets,Extra,Insightful Open Lock,730872
+Trinkets,Extra,Insightful Perform,730872
+Trinkets,Extra,Insightful Physical Sheltering,730872
+Trinkets,Extra,Insightful Poison Resistance,684509
+Trinkets,Extra,Insightful Poison Ward,730872
+Trinkets,Extra,Insightful Radiance,684509
+Trinkets,Extra,Insightful Reconstruction,684509
+Trinkets,Extra,Insightful Repair,730872
+Trinkets,Extra,Insightful Resonance,684509
+Trinkets,Extra,Insightful Search,730872
+Trinkets,Extra,Insightful Seeker,730872
+Trinkets,Extra,Insightful Shatter,730872
+Trinkets,Extra,Insightful Sonic Resistance,684509
+Trinkets,Extra,Insightful Spell Focus Mastery,730872
+Trinkets,Extra,Insightful Spell Penetration,730872
+Trinkets,Extra,Insightful Spell Resistance,730872|684509
+Trinkets,Extra,Insightful Spell Saves,730872
+Trinkets,Extra,Insightful Spellsight,730872
+Trinkets,Extra,Insightful Spot,730872
+Trinkets,Extra,Insightful Strength,730872
+Trinkets,Extra,Insightful Stunning,730872
+Trinkets,Extra,Insightful Swim,730872
+Trinkets,Extra,Insightful Tendon Slice,730872
+Trinkets,Extra,Insightful Tumble,730872
+Trinkets,Extra,Insightful Vertigo,730872
+Trinkets,Extra,Insightful Wisdom,730872
+Trinkets,Extra,Perform,730872
+Trinkets,Prefix,Abjuration Focus,684509
+Trinkets,Prefix,Acid Absorption,684509
+Trinkets,Prefix,Acid Lore,684509
+Trinkets,Prefix,Acid Resistance,684509
+Trinkets,Prefix,Airwarded,730872
+Trinkets,Prefix,Anchored,730872
+Trinkets,Prefix,Assassinate,730872
+Trinkets,Prefix,Balance,730872
+Trinkets,Prefix,Blindness Immunity,730872
+Trinkets,Prefix,Bluff,730872
+Trinkets,Prefix,Captain's,730872
+Trinkets,Prefix,Charisma,730872
+Trinkets,Prefix,Cold Absorption,684509
+Trinkets,Prefix,Cold Lore,684509
+Trinkets,Prefix,Cold Resistance,684509
+Trinkets,Prefix,Combat Mastery,730872
+Trinkets,Prefix,Combustion,684509
+Trinkets,Prefix,Commander's,730872
+Trinkets,Prefix,Concentration,730872
+Trinkets,Prefix,Conjuration Focus,684509
+Trinkets,Prefix,Constitution,730872
+Trinkets,Prefix,Corrosion,684509
+Trinkets,Prefix,Devotion,684509
+Trinkets,Prefix,Dexterity,730872
+Trinkets,Prefix,Diplomacy,730872
+Trinkets,Prefix,Disable Device,730872
+Trinkets,Prefix,Disease Ward,730872
+Trinkets,Prefix,Diversion,730872
+Trinkets,Prefix,Dodge Bonus,684509
+Trinkets,Prefix,Doubleshot,730872
+Trinkets,Prefix,Doublestrike,730872
+Trinkets,Prefix,Earthwarded,730872
+Trinkets,Prefix,Electric Resistance,684509
+Trinkets,Prefix,Electricity Absorption,684509
+Trinkets,Prefix,Electricity Lore,684509
+Trinkets,Prefix,Enchantment Focus,684509
+Trinkets,Prefix,Enchantment Resistance,730872
+Trinkets,Prefix,Evocation Focus,684509
+Trinkets,Prefix,Feather Fall,730872
+Trinkets,Prefix,Fire Absorption,684509
+Trinkets,Prefix,Fire Lore,684509
+Trinkets,Prefix,Fire Resistance,684509
+Trinkets,Prefix,Firewarded,730872
+Trinkets,Prefix,Force Lore,684509
+Trinkets,Prefix,Fortification,730872
+Trinkets,Prefix,Fortitude,730872
+Trinkets,Prefix,Glaciation,684509
+Trinkets,Prefix,Haggle,730872
+Trinkets,Prefix,Heal,730872
+Trinkets,Prefix,Hide,730872
+Trinkets,Prefix,Icewarded,730872
+Trinkets,Prefix,Illusion Focus,684509
+Trinkets,Prefix,Illusion Resistance,730872
+Trinkets,Prefix,Impulse,684509
+Trinkets,Prefix,Incite,730872
+Trinkets,Prefix,Intelligence,730872
+Trinkets,Prefix,Intimidate,730872
+Trinkets,Prefix,Irksome,730872
+Trinkets,Prefix,Killer's,730872
+Trinkets,Prefix,Lesser Arcane Spell Dexterity,730872
+Trinkets,Prefix,Light Lore,684509
+Trinkets,Prefix,Light Resistance,684509
+Trinkets,Prefix,Limber,730872
+Trinkets,Prefix,Listen,730872
+Trinkets,Prefix,Magnetism,684509
+Trinkets,Prefix,Meditative,730872
+Trinkets,Prefix,Melee Alacrity,730872
+Trinkets,Prefix,Move Silently,730872
+Trinkets,Prefix,Necromancy Focus,684509
+Trinkets,Prefix,Negative Lore,684509
+Trinkets,Prefix,Negative Resistance,684509
+Trinkets,Prefix,Nullification,684509
+Trinkets,Prefix,Open Lock,730872
+Trinkets,Prefix,Perform,730872
+Trinkets,Prefix,Persuasion,730872
+Trinkets,Prefix,Poison Resistance,684509
+Trinkets,Prefix,Poison Ward,730872
+Trinkets,Prefix,Positive Lore,684509
+Trinkets,Prefix,Protected,730872
+Trinkets,Prefix,Protection,730872
+Trinkets,Prefix,Radiance,684509
+Trinkets,Prefix,Ranged Alacrity,730872
+Trinkets,Prefix,Reconstruction,684509
+Trinkets,Prefix,Reflex,730872
+Trinkets,Prefix,Repair,730872
+Trinkets,Prefix,Repair Lore,684509
+Trinkets,Prefix,Resistance,684509
+Trinkets,Prefix,Resonance,684509
+Trinkets,Prefix,Sacred,730872
+Trinkets,Prefix,Sapper's,730872
+Trinkets,Prefix,Search,730872
+Trinkets,Prefix,Seeker,730872
+Trinkets,Prefix,Shatter,730872
+Trinkets,Prefix,Sheltering,730872
+Trinkets,Prefix,Silver Flame,730872
+Trinkets,Prefix,Sonic Absorption,684509
+Trinkets,Prefix,Sonic Lore,684509
+Trinkets,Prefix,Sonic Resistance,684509
+Trinkets,Prefix,Spell Penetration,730872
+Trinkets,Prefix,Spell Resistance,730872|684509
+Trinkets,Prefix,Spell Saves,730872
+Trinkets,Prefix,Spellsight,730872
+Trinkets,Prefix,Strength,730872|684509
+Trinkets,Prefix,Striding,730872
+Trinkets,Prefix,Stunning,730872
+Trinkets,Prefix,Transmutation Focus,684509
+Trinkets,Prefix,Tumble,730872
+Trinkets,Prefix,Underwater Action,730872
+Trinkets,Prefix,Vertigo,730872
+Trinkets,Prefix,Will,730872
+Trinkets,Prefix,Wisdom,730872
+Trinkets,Prefix,Wizardry,730872
+Trinkets,Suffix,Accuracy,730872
+Trinkets,Suffix,Acid Absorption,684509
+Trinkets,Suffix,Acid Resistance,684509
+Trinkets,Suffix,Armor-Piercing,730872
+Trinkets,Suffix,Assassinate,730872
+Trinkets,Suffix,Balance,730872
+Trinkets,Suffix,Bluff,730872
+Trinkets,Suffix,Charisma,730872
+Trinkets,Suffix,Cold Absorption,684509
+Trinkets,Suffix,Cold Resistance,684509
+Trinkets,Suffix,Combat Mastery,730872
+Trinkets,Suffix,Combustion,684509
+Trinkets,Suffix,Constitution,730872
+Trinkets,Suffix,Corrosion,684509
+Trinkets,Suffix,Deadly,730872
+Trinkets,Suffix,Devotion,684509
+Trinkets,Suffix,Dexterity,730872
+Trinkets,Suffix,Diplomacy,730872
+Trinkets,Suffix,Diversion,730872
+Trinkets,Suffix,Dodge Bonus,684509
+Trinkets,Suffix,Electric Resistance,684509
+Trinkets,Suffix,Electricity Absorption,684509
+Trinkets,Suffix,Eternal Faith,730872
+Trinkets,Suffix,False Life,730872
+Trinkets,Suffix,Fire Absorption,684509
+Trinkets,Suffix,Fire Resistance,684509
+Trinkets,Suffix,Fortification,730872
+Trinkets,Suffix,Glaciation,684509
+Trinkets,Suffix,Heal,730872
+Trinkets,Suffix,Healing Amplification,730872
+Trinkets,Suffix,Impulse,684509
+Trinkets,Suffix,Intelligence,730872
+Trinkets,Suffix,Intimidate,730872
+Trinkets,Suffix,Jump,730872
+Trinkets,Suffix,Light Resistance,684509
+Trinkets,Suffix,Magnetism,684509
+Trinkets,Suffix,Melee Alacrity,730872
+Trinkets,Suffix,Move Silently,730872
+Trinkets,Suffix,Natural Armor,730872
+Trinkets,Suffix,Negative Amplification,730872
+Trinkets,Suffix,Negative Resistance,684509
+Trinkets,Suffix,Nullification,684509
+Trinkets,Suffix,Open Lock,730872
+Trinkets,Suffix,Parrying,730872
+Trinkets,Suffix,Poison Resistance,684509
+Trinkets,Suffix,Protection,730872
+Trinkets,Suffix,Radiance,684509
+Trinkets,Suffix,Ranged Alacrity,730872
+Trinkets,Suffix,Reconstruction,684509
+Trinkets,Suffix,Regeneration,730872
+Trinkets,Suffix,Repair,730872
+Trinkets,Suffix,Repair Amplification,730872
+Trinkets,Suffix,Resistance,684509
+Trinkets,Suffix,Resonance,684509
+Trinkets,Suffix,Search,730872
+Trinkets,Suffix,Shatter,730872
+Trinkets,Suffix,Sheltering,730872
+Trinkets,Suffix,Shield Bashing,730872
+Trinkets,Suffix,Sonic Absorption,684509
+Trinkets,Suffix,Sonic Resistance,684509
+Trinkets,Suffix,Spell Focus Mastery,730872
+Trinkets,Suffix,Spell Lore,684509
+Trinkets,Suffix,Spell Penetration,730872
+Trinkets,Suffix,Spellsight,730872
+Trinkets,Suffix,Spot,730872
+Trinkets,Suffix,Strength,730872|684509
+Trinkets,Suffix,Stunning,730872
+Trinkets,Suffix,Swim,730872
+Trinkets,Suffix,Tendon Slice,730872
+Trinkets,Suffix,Tumble,730872
+Trinkets,Suffix,Vertigo,730872
+Trinkets,Suffix,Wisdom,730872
+Trinkets,Suffix,Wizardry,730872

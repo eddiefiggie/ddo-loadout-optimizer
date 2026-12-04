@@ -32,6 +32,7 @@ is not an improvement.
 """
 from __future__ import annotations
 
+import csv
 import json
 import os
 import re
@@ -349,6 +350,41 @@ WIKI_PLACEMENT_OVERRIDES = {
 }
 
 
+def wiki_placement_receipts(recipe_names):
+    """Exact positive recipe placements, independent of the pinned slot lists."""
+    path = os.path.join(os.path.dirname(STAT_JOIN), "essence_wiki_placements.csv")
+    result = {}
+    known_groups = {group for groups in SLOT_GROUPS.values() for group in groups}
+    allowed_revisions = {"684509", "730872"}
+    with open(path, encoding="utf-8", newline="") as stream:
+        reader = csv.DictReader(stream)
+        if reader.fieldnames != ["group", "menu", "recipe", "wiki_revisions"]:
+            raise EssenceSourceError("Invalid Wiki placement receipt header")
+        for row in reader:
+            if None in row or not all(row.values()):
+                raise EssenceSourceError(f"Incomplete Wiki placement receipt: {row}")
+            revisions = set(row["wiki_revisions"].split("|"))
+            if (row["recipe"] not in recipe_names or row["group"] not in known_groups
+                    or not revisions <= allowed_revisions):
+                raise EssenceSourceError(f"Invalid Wiki placement receipt: {row}")
+            pair = (row["group"], row["menu"])
+            pairs = result.setdefault(row["recipe"], [])
+            if pair in pairs or pair[1] not in MENUS.values():
+                raise EssenceSourceError(f"Invalid Wiki placement receipt: {row}")
+            pairs.append(pair)
+    if not result:
+        raise EssenceSourceError("Empty Wiki placement receipt table")
+    return result
+
+
+def merge_recipe_placements(pinned, verified):
+    # Retain the existing display order wherever both sources list a pair.
+    # Membership of a verified pair survives removal from the pinned menus.
+    order = {pair: index for index, pair in enumerate(pinned)}
+    fallback = [pair for pair in pinned if pair not in verified]
+    return sorted(fallback + verified, key=lambda pair: order.get(pair, len(order)))
+
+
 def assert_wiki_overrides_are_live(recipes, wiki_groups) -> dict:
     """Every override still earns its place (#840).
 
@@ -477,6 +513,7 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
                             "wiki_placement_overrides": 0}
     umbrella_effects = set()
     no_bucket_types = set()
+    verified_placements = wiki_placement_receipts({r["name"] for r in recipes})
     for r in recipes:
         name = r.get("name")
         ench = r.get("enchantments") or []
@@ -603,7 +640,7 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
                     menu = ov
                 if (group, menu) not in fixed:
                     fixed.append((group, menu))
-            pairs = fixed
+            pairs = merge_recipe_placements(fixed, verified_placements.get(name, []))
         for group, menu in pairs:
                 if True:
                     rec = {"effect": name, "recipe": name, "menu": menu,
