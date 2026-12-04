@@ -601,6 +601,9 @@ def wiki_recipe_with_component_fallback(recipe, rows):
     name = recipe["name"]
     if name not in POISON_RESISTANCE_HOLDS:
         return spellpower_recipe_with_orb_fallback(recipe, rows)
+    resistance = [part for part in recipe["enchantments"] if part["name"] == "Poison Resistance"]
+    if len(resistance) != 1:
+        raise EssenceSourceError(f"Missing or ambiguous poison-resistance fallback for {name}")
     floor = 20 if name in {"Plagued", "Poison-Proof"} else 1
     insight = name == "Insightful Poison Ward"
     ward = "Ins. Poi/Dis ward" if insight else "Poison/Disease ward"
@@ -615,7 +618,7 @@ def wiki_recipe_with_component_fallback(recipe, rows):
         mods = [{"level": ml, "value": int(value) / 100 if stat == "Poison Absorption" else int(value)}
                 for ml, value in enumerate(rows[row], 1) if ml >= floor]
         enchantments.append({"name": stat, "bonus": "Insight" if insight else "Enhancement", "modifiers": mods})
-    return {"name": name, "minItemLevel": floor, "enchantments": enchantments + [{"name": "Poison Resistance", "bonus": "Insight" if insight else "Enhancement"}]}
+    return {"name": name, "minItemLevel": floor, "enchantments": enchantments + resistance}
 
 
 def wiki_spellpower_primary(name, parts, rows):
@@ -1148,6 +1151,36 @@ WIKI_DEFENSE_RECIPES.update({
                     ("Curse Resistance", "Resistance", "Curse saves"))),
 })
 WIKI_FRACTION_COMPONENTS.update({("Lucky", "Dodge"), ("Stabilized", "Negative Absorption")})
+# Table 1b supplies the menus. The individual U81 rows (rev722515)
+# distinguish a conditional save from an unconditional character bonus.
+for scope, target, curve in (
+    ("Enchantment Resistance", "Saves against Enchantment spells", "Ins. Ench/Ill resistance"),
+    ("Illusion Resistance", "Saves against Illusion spells", "Ins. Ench/Ill resistance"),
+    ("Spell Saves", "Saves against spells", "Ins. Spell saves"),
+):
+    WIKI_CONDITIONAL_SAVES["Insightful " + scope] = (
+        target, "Insight", curve, "Applies only to the indicated saving throws.")
+
+U81_PREFIX_CURVES["Watchful Insight AC"] = (4,4,4,5,5,5,5,5,5,6,6,6,6,6,7,7,7)
+WIKI_DEFENSE_RECIPES.update({
+    "Watchful": (20, (("Armor Class", "Insight", "Watchful Insight AC"), ("Dodge", "Enhancement", "Dodge"))),
+    "Silver Flame (New)": (20, (("Hallowed", "Enhancement", "Ability"), ("Sacred", "Enhancement", "Ability"))),
+    "Desert Sand": (20, (("Flaming Blast", None, None), *SPEED_COMPONENTS)),
+    "Honed": (20, (("Vorpal", None, None), *SPEED_COMPONENTS)),
+    "Resonant": (20, (("Sonic Blast", None, None), ("Sonic Lore", "Equipment", "Lore (one type)"))),
+})
+WIKI_FRACTION_COMPONENTS.update({("Watchful","Dodge"), ("Resonant","Sonic Lore")})
+for recipe in ("Desert Sand", "Honed"):
+    WIKI_FRACTION_COMPONENTS.update((recipe, stat) for stat, _, _ in SPEED_COMPONENTS)
+WIKI_WEAPON_PROC_PARTS["Night's Grasp"] = ("Negative Blast", "Maladroit")
+PROC_TEXT.update({
+    "Negative Blast": "{d}d6 negative damage on hit; additional critical damage (amount unprinted)",
+    "Maladroit": "{ability} Dexterity damage per hit",
+    "Desert Sand blast": "{d}d6 fire damage on hit; additional critical damage (amount unprinted)",
+    "Resonant blast": "{d}d6 sonic damage on hit; additional critical damage (amount unprinted)",
+    "Honed vorpal": "+0.5[W]; on vorpal, kills below {hp} HP or deals {d}d20 above it. The unassigned DC is unknown.",
+})
+MIXED_PROC_ROWS = {"Desert Sand":"Desert Sand blast", "Resonant":"Resonant blast", "Honed":"Honed vorpal"}
 WIKI_RECONSTRUCTED_RECIPES = WIKI_DICE_ROWS.keys() | WIKI_STANDALONE_RECIPES | WIKI_DEFENSE_RECIPES.keys() | WIKI_PRESENCE_RECIPES | WIKI_CONDITIONAL_SAVES.keys() | WIKI_WEAPON_PROC_PARTS.keys()
 DEFENSE_RECIPES = {
     "Resistance": (None, SAVE_PARTS),
@@ -1211,7 +1244,9 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
       Physical Sheltering from one craft.
     """
     reconstruct = wiki_groups is not None and wiki_point_rows is not None
-    wiki_only = reconstruct and len(WIKI_RECONSTRUCTED_RECIPES) == 368
+    orb_recipes = set(WIKI_WEAPON_SPELLPOWER) | {"Insightful " + n for n in WIKI_WEAPON_SPELLPOWER}
+    independent_descriptors = WIKI_RECONSTRUCTED_RECIPES | orb_recipes
+    wiki_only = reconstruct and len(independent_descriptors) == 368
     if wiki_only:
         recipes = []
     else:
@@ -1220,14 +1255,14 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
         except FileNotFoundError as exc:
             raise EssenceSourceError(
                 f"Cannot rebuild all 368 recipes without the pinned source: "
-                f"{368 - len(WIKI_RECONSTRUCTED_RECIPES)} still require reconstruction"
+                f"{368 - len(independent_descriptors)} still require reconstruction"
             ) from exc
     if reconstruct:
         # Reconstruct each standalone descriptor and derive menus exclusively
         # from the receipt tables. The point curve is resolved below.
-        partial = POISON_RESISTANCE_HOLDS | set(WIKI_WEAPON_SPELLPOWER) | {
-            "Insightful " + name for name in WIKI_WEAPON_SPELLPOWER}
-        recipes = [r for r in recipes if r["name"] not in WIKI_RECONSTRUCTED_RECIPES | partial]
+        partial = orb_recipes
+        recipes = [wiki_recipe_with_component_fallback(r, wiki_point_rows) for r in recipes
+                   if r["name"] not in WIKI_RECONSTRUCTED_RECIPES | partial]
         recipes.extend(wiki_recipe_with_component_fallback({"name": name}, wiki_point_rows)
                        for name in sorted(partial))
         recipes.extend({"name": name, "minItemLevel": 1, "enchantments": []}
@@ -1421,9 +1456,15 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
                           "Curse Resistance": "Saves against curses"}[raw_stat]
                 part.update(stat=scoped, source_stat=scoped, quarantined=True,
                             effect_detail="Applies only against the stated opponent or effect.")
+            if reconstruct and name in MIXED_PROC_ROWS and not parts:
+                part.update(unit="proc", effect_detail="Conditional weapon effect", magnitude_sourced=True,
+                            magnitude_from="ddowiki", values_by_ml=weapon_proc_values(MIXED_PROC_ROWS[name], wiki_point_rows))
+            if reconstruct and name == "Silver Flame (New)":
+                scoped = {"Hallowed": "Maximum Hit Dice turned", "Sacred": "Effective turning level"}[raw_stat]
+                part.update(stat=scoped, quarantined=True, effect_detail="Requires Turn Undead.")
             parts.append(part)
 
-        if reconstruct and name.removesuffix(" Damaging Effect") in ABILITY_CRITICAL_EFFECTS and parts:
+        if reconstruct and name.endswith(" Damaging Effect") and name.removesuffix(" Damaging Effect") in ABILITY_CRITICAL_EFFECTS and parts:
             parts[0]["effect_detail"] = "Ability damage on a critical hit; does not function on ranged attacks."
 
         proc_parts = WIKI_WEAPON_PROC_PARTS.get(name)
@@ -1526,12 +1567,9 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
                             rec["parts"] = wiki_spellpower_primary(name, rec["parts"], wiki_point_rows)
                         for i, component in enumerate(rec["parts"]):
                             orb = reconstruct and group == "Orbs" and name in partial and component["source_stat"] == "Spellcasting Implement"
-                            poison = reconstruct and name in POISON_RESISTANCE_HOLDS and component["source_stat"] == "Poison Resistance"
-                            if orb or poison:
+                            if orb:
                                 value = dict(component, quarantined=True, sourced=False, magnitude_sourced=False,
-                                             evidence_status="unknown", effect_detail=(
-                                                 "Automatic Implement eligibility on a crafted Orb is unconfirmed."
-                                                 if orb else "Additional poison resistance is documented; its value is unknown."))
+                                             evidence_status="unknown", effect_detail="Automatic Implement eligibility on a crafted Orb is unconfirmed.")
                                 value.pop("values_by_ml", None)
                                 value.pop("magnitude_from", None)
                                 rec["parts"] = [*rec["parts"][:i], value, *rec["parts"][i+1:]]
@@ -1618,7 +1656,7 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
         # Potency has two documented menus but its sole universal component
         # is deliberately withheld by the established applicability rule.
         served = {r["effect"] for menus in groups.values() for rows in menus.values() for r in rows}
-        if (WIKI_RECONSTRUCTED_RECIPES - served != {"Potency"} or served - WIKI_RECONSTRUCTED_RECIPES
+        if (independent_descriptors - served != {"Potency"} or served - independent_descriptors
                 or coverage["umbrella_only_withheld"] != 1
                 or set(verified_placements["Potency"]) != {("Gloves", "Suffix"), ("Trinkets", "Suffix")}):
             raise EssenceSourceError("A reconstructed recipe has no evidenced menu")

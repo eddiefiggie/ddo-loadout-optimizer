@@ -74,7 +74,7 @@ def test_no_two_options_share_a_key():
     # key widened to (tier, skill group) in the same commit, because the added rows
     # collapsed 12 options onto 6 keys under the old tier-only discriminator.
     # #1000 adds six independently blockable Skull ability crafts.
-    assert len(seen) == 1530, f"option population is {len(seen)}, expected 1530"
+    assert len(seen) == 1536, f"option population is {len(seen)}, expected 1536"
 
 
 def test_the_quarterstaff_flag_is_load_bearing():
@@ -105,7 +105,7 @@ def test_the_build_publishes_its_own_coverage():
     # property that matters and is what the widened discriminator restores.
     # #817 — +2 `Dodge` Essence options; see test_no_two_options_share_a_key.
     # #843 — +318 Essence options; see test_no_two_options_share_a_key.
-    assert cov["stamped"] == cov["distinct"] == 1530
+    assert cov["stamped"] == cov["distinct"] == 1536
     assert cov["by_pool"]["slavers"] == 184   # #766
     assert cov["by_pool"][ci.PER_ITEM_POOL] == 147, (
         "the per-item Nearly Complete pools are in scope — a handle that cannot "

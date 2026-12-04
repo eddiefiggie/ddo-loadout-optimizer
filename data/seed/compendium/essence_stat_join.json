@@ -232,10 +232,6 @@
    "instances": 2,
    "reason": "We carry no Insight-typed AC stat of this name."
   },
-  "Insightful Illusion Resistance": {
-   "instances": 1,
-   "reason": "Its base, `Illusion Resistance`, is itself absent."
-  },
   "Light Spell Critical Chance": {
    "instances": 2,
    "reason": "Would join to `Light Lore`, but our catalog carries no such stat (only Acid, Fire, Repair and Sonic Lore)."
