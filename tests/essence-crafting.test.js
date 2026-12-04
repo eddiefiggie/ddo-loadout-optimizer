@@ -438,6 +438,21 @@ async function solve(model) {
     assert.ok(!("craftedNote" in row), "nothing was crafted down, so nothing is explained");
   });
 
+  await test("one-handed melee recipes score on a heavy mace and cannot occupy a two-handed host", async () => {
+    const options = require("../web/data/items.json").essence_crafting.filter(o => o.host_rule === "one-handed melee");
+    assert.equal(options.length, 2);
+    for (const option of options) {
+      for (const [type, eligible] of [["Heavy Maces", true], ["Great Axes", false], ["Handwraps", false]]) {
+        const host = item(type, "Weapon", [], { type, ml:36, minimum_level:36,
+          essence_slots:[{menu:option.menu,family:"Melee"}] });
+        const { result } = await solve({targets:[option.affixes[0].stat], mlCap:36,
+          worn:[slot("Weapon",[host])], essenceCrafting:[option]});
+        assert.equal(result.status, "optimal");
+        assert.equal((result.essPlaced || []).some(p => p.effect === option.effect), eligible);
+      }
+    }
+  });
+
   // #764 — the correctness property of serving four families from one flat pool.
   await test("a host cannot craft another family's option", async () => {
     // Same menu name, different family. Before #764 the solver joined on `menu`
