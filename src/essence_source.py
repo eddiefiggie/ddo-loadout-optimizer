@@ -605,6 +605,8 @@ WIKI_FRACTION_RECIPES = frozenset({"Striding", "Shield Bashing", "Dodge Bonus", 
 WIKI_FRACTION_COMPONENTS = {("Evasive", "Dodge"), ("Brigand's", "Doublestrike")}
 FOCUS_SCHOOLS = ("Abjuration", "Conjuration", "Enchantment", "Evocation", "Illusion", "Necromancy", "Transmutation")
 WIKI_DEFENSE_RECIPES = {
+    "Insightful Spellsight": (1, (("Spellcraft", "Insight", "Ins. Skill"),)),
+    "Diversion": (1, (("Melee Threat", "Enhancement", "Diversion"),)),
     "Sonic Absorption": (1, (("Sonic Absorption", "Enhancement", "Absorption"),)),
     "Spell Focus Mastery": (1, tuple((school + " Spell Focus", "Equipment", "Spell focus Mastery")
                                      for school in FOCUS_SCHOOLS)),
@@ -766,6 +768,10 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
                 fractional = name in WIKI_FRACTION_RECIPES or (name, stat) in WIKI_FRACTION_COMPONENTS
                 modifiers = [{"level": ml, "value": int(value) / 100 if fractional else int(value)}
                              for ml, value in enumerate(wiki_point_rows[row], 1) if ml >= floor]
+                if name == "Diversion":
+                    # The table gives the percent decrease. The bench stores signed threat.
+                    for modifier in modifiers:
+                        modifier["value"] = -modifier["value"] / 100
                 enchantments.append({"name": stat, "bonus": bonus, "modifiers": modifiers})
             recipes.append({"name": name, "minItemLevel": floor, "enchantments": enchantments})
     assert_slot_vocabulary_is_total(recipes)
