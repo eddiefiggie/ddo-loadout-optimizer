@@ -396,5 +396,286 @@
       ],
       "threshold": 2
     }
+  ],
+  "Seasons of the Feywild": [
+    {
+      "affixes": [
+        {
+          "name": "False Life",
+          "type": "Artifact",
+          "value": "10"
+        }
+      ],
+      "threshold": 2
+    },
+    {
+      "affixes": [
+        {
+          "name": "Wizardry",
+          "type": "Artifact",
+          "value": "50"
+        }
+      ],
+      "threshold": 3
+    },
+    {
+      "affixes": [
+        {
+          "name": "Well Rounded",
+          "type": "Artifact",
+          "value": "1"
+        }
+      ],
+      "threshold": 4
+    },
+    {
+      "affixes": [
+        {
+          "name": "Dodge",
+          "type": "Artifact",
+          "value": "1"
+        }
+      ],
+      "threshold": 5
+    },
+    {
+      "affixes": [
+        {
+          "name": "Spell Focus Mastery",
+          "type": "Artifact",
+          "value": "1"
+        }
+      ],
+      "threshold": 6
+    },
+    {
+      "affixes": [
+        {
+          "name": "Sheltering",
+          "type": "Artifact",
+          "value": "5"
+        }
+      ],
+      "threshold": 7
+    }
+  ],
+  "Epic Kundarak Delving Equipment": [
+    {
+      "affixes": [
+        {
+          "name": "Sneak Attack Dice",
+          "type": "Artifact",
+          "value": "2"
+        },
+        {
+          "name": "Damage vs. the Helpless",
+          "type": "Artifact",
+          "value": "10"
+        },
+        {
+          "name": "Doublestrike",
+          "type": "Artifact",
+          "value": "10"
+        },
+        {
+          "name": "Doubleshot",
+          "type": "Artifact",
+          "value": "10"
+        }
+      ],
+      "threshold": 3
+    }
+  ],
+  "Kundarak Delving Equipment": [
+    {
+      "affixes": [
+        {
+          "name": "Sneak Attack Dice",
+          "type": "Artifact",
+          "value": "1"
+        },
+        {
+          "name": "Damage vs. the Helpless",
+          "type": "Artifact",
+          "value": "5"
+        },
+        {
+          "name": "Doublestrike",
+          "type": "Artifact",
+          "value": "5"
+        },
+        {
+          "name": "Doubleshot",
+          "type": "Artifact",
+          "value": "5"
+        }
+      ],
+      "threshold": 3
+    }
+  ],
+  "Legendary Kundarak Delving Equipment": [
+    {
+      "affixes": [
+        {
+          "name": "Sneak Attack Dice",
+          "type": "Artifact",
+          "value": "3"
+        },
+        {
+          "name": "Damage vs. the Helpless",
+          "type": "Artifact",
+          "value": "15"
+        },
+        {
+          "name": "Doublestrike",
+          "type": "Artifact",
+          "value": "15"
+        },
+        {
+          "name": "Doubleshot",
+          "type": "Artifact",
+          "value": "15"
+        }
+      ],
+      "threshold": 3
+    }
+  ],
+  "Legendary Profane Experiment": [
+    {
+      "affixes": [
+        {
+          "name": "Doublestrike",
+          "type": "Artifact",
+          "value": "15"
+        },
+        {
+          "name": "Doubleshot",
+          "type": "Artifact",
+          "value": "15"
+        },
+        {
+          "name": "Constitution",
+          "type": "Artifact",
+          "value": "3"
+        },
+        {
+          "name": "Intelligence",
+          "type": "Artifact",
+          "value": "3"
+        },
+        {
+          "name": "Universal Spell Power",
+          "type": "Artifact",
+          "value": "25"
+        },
+        {
+          "name": "Imbue Dice",
+          "type": "Artifact",
+          "value": "3"
+        }
+      ],
+      "threshold": 3
+    }
+  ],
+  "Profane Experiment": [
+    {
+      "affixes": [
+        {
+          "name": "Doublestrike",
+          "type": "Artifact",
+          "value": "10"
+        },
+        {
+          "name": "Doubleshot",
+          "type": "Artifact",
+          "value": "10"
+        },
+        {
+          "name": "Constitution",
+          "type": "Artifact",
+          "value": "2"
+        },
+        {
+          "name": "Intelligence",
+          "type": "Artifact",
+          "value": "2"
+        },
+        {
+          "name": "Universal Spell Power",
+          "type": "Artifact",
+          "value": "25"
+        },
+        {
+          "name": "Imbue Dice",
+          "type": "Artifact",
+          "value": "1"
+        }
+      ],
+      "threshold": 3
+    }
+  ],
+  "Silent Avenger Set (Heroic)": [
+    {
+      "affixes": [
+        {
+          "name": "Doublestrike",
+          "type": "Artifact",
+          "value": "5"
+        },
+        {
+          "name": "Doubleshot",
+          "type": "Artifact",
+          "value": "5"
+        },
+        {
+          "name": "Sneak Attack Dice",
+          "type": "Artifact",
+          "value": "1"
+        },
+        {
+          "name": "Armor-Piercing",
+          "type": "Artifact",
+          "value": "10"
+        },
+        {
+          "name": "Damage vs. the Helpless",
+          "type": "Artifact",
+          "value": "5"
+        }
+      ],
+      "threshold": 3
+    }
+  ],
+  "Silent Avenger Set (Legendary)": [
+    {
+      "affixes": [
+        {
+          "name": "Doublestrike",
+          "type": "Artifact",
+          "value": "15"
+        },
+        {
+          "name": "Doubleshot",
+          "type": "Artifact",
+          "value": "15"
+        },
+        {
+          "name": "Sneak Attack Dice",
+          "type": "Artifact",
+          "value": "3"
+        },
+        {
+          "name": "Armor-Piercing",
+          "type": "Artifact",
+          "value": "30"
+        },
+        {
+          "name": "Damage vs. the Helpless",
+          "type": "Artifact",
+          "value": "15"
+        }
+      ],
+      "threshold": 3
+    }
   ]
 }
