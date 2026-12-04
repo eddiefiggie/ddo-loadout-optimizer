@@ -1,14 +1,14 @@
 """Complete reviewed source populations for small comparison-CLI fixtures."""
 import json
 from pathlib import Path
-from src import set_catalog as SC
+
 
 NAMES = ("Might of the Abishai", "Epic Might of the Abishai",
          "Legendary Might of the Abishai", "Wayward Warrior", "Wayward Warrior (Legendary)")
 
 
 def catalog_rows(*, ac_only=False):
-    raw = json.loads(Path(SC.CATALOG_PATH).read_text())
+    raw = json.loads((Path(__file__).parent / "fixtures/historical-set-comparisons.json").read_text())
     rows = {name: raw[name] for name in NAMES}
     if ac_only:
         # Old CLI fixtures isolate other phrases. Supply the complete guarded

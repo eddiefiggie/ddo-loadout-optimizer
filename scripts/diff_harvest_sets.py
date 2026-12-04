@@ -41,6 +41,7 @@ import hashlib
 import json
 import os
 import re
+import subprocess
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -53,7 +54,37 @@ from src.affix_parser import BONUS_TYPES  # noqa: E402
 import load_harvest as LH  # noqa: E402
 
 TITLES = os.path.join(ROOT, "data", "harvest_titles", "named-item-sets.json")
-GP_SETS = os.path.join(ROOT, "data", "seed", "compendium", "raw", "gearplanner_sets.json")
+DEFAULT_GP_SETS = os.path.join(ROOT, "data", "seed", "compendium", "raw", "gearplanner_sets.json")
+GP_SETS = DEFAULT_GP_SETS
+
+# The harvest audit compares against the upstream record, including definitions
+# retired from serving. An exported baseline works in a shallow checkout.
+HISTORICAL_SET_REVISION = "18353a8cb2775e79d14c6a3265c13f589ff30ff8"
+
+
+def comparison_catalog():
+    with open(GP_SETS, encoding="utf-8") as fh:
+        active = json.load(fh)
+    if GP_SETS != DEFAULT_GP_SETS:
+        return active
+    baseline = os.environ.get("DDO_SET_COMPARISON_BASELINE")
+    if baseline:
+        with open(baseline, "rb") as fh:
+            payload = fh.read()
+        if hashlib.sha256(payload).hexdigest() != "ebf2171917b7133a22b1fe4d3fe8cec6fb93b75615e9ba8520913c2f2236bf26":
+            raise SystemExit("DDO_SET_COMPARISON_BASELINE does not match the pinned historical catalog")
+        historical = json.loads(payload)
+    else:
+        path = os.path.relpath(GP_SETS, ROOT)
+        ref = f"{HISTORICAL_SET_REVISION}:{path}"
+        try:
+            historical = json.loads(subprocess.check_output(["git", "-C", ROOT, "show", ref]))
+        except (OSError, subprocess.CalledProcessError) as error:
+            raise SystemExit(f"Historical set audit requires {ref} or DDO_SET_COMPARISON_BASELINE") from error
+    historical.update(active)
+    return historical
+
+
 PAGE, TEMPLATE = "Named item sets", "Template:Named item sets"
 COUNT_REVIEW = os.path.join(ROOT, "docs", "wiki-evidence", "set-count-review.json")
 
@@ -770,8 +801,7 @@ def main(argv) -> int:
     if missing:
         print(f"harvest {hid} lacks {missing} — re-run the set-page harvest", file=sys.stderr)
         return 2
-    with open(GP_SETS, encoding="utf-8") as fh:
-        gp_sets = json.load(fh)
+    gp_sets = comparison_catalog()
     report = diff(pages, gp_sets)
     if "--json" in argv:
         print(json.dumps(report, indent=1, ensure_ascii=False))
