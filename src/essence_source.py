@@ -807,6 +807,19 @@ WIKI_WEAPON_PROC_PARTS = {
     "Virulently Poisoned": (("Poison Blast", "d6"), ("Wounding", "Constitution damage")),
 }
 WIKI_ABILITY_DAMAGE_ON_HIT = (2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4)
+# Table 2c rev684509 explicitly assigns these twenty single-stat recipes to
+# the shared Skill row. Competence bonus names Essence Crafting as a source.
+# Table 3b rev704338 supplies 35 levels. At ML31 use the +21 shown in
+# the U81 Listen row (rev722515) on this shared curve, preserving prior output.
+WIKI_ORDINARY_SKILLS = frozenset({
+    "Balance", "Bluff", "Concentration", "Diplomacy", "Disable Device", "Haggle",
+    "Heal", "Hide", "Intimidate", "Jump", "Listen", "Move Silently", "Open Lock",
+    "Perform", "Repair", "Search", "Spellsight", "Spot", "Swim", "Tumble",
+})
+for skill in WIKI_ORDINARY_SKILLS:
+    component = "Spellcraft" if skill == "Spellsight" else skill
+    WIKI_DEFENSE_RECIPES[skill] = (1, ((component, "Competence", "Skill"),))
+
 WIKI_RECONSTRUCTED_RECIPES = WIKI_DICE_ROWS.keys() | WIKI_STANDALONE_RECIPES | WIKI_DEFENSE_RECIPES.keys() | WIKI_PRESENCE_RECIPES | WIKI_CONDITIONAL_SAVES.keys() | WIKI_WEAPON_PROC_PARTS.keys()
 DEFENSE_RECIPES = {
     "Resistance": (None, SAVE_PARTS),
@@ -906,6 +919,10 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
                 fractional = name in WIKI_FRACTION_RECIPES or (name, stat) in WIKI_FRACTION_COMPONENTS
                 modifiers = [{"level": ml, "value": int(value) / 100 if fractional else int(value)}
                              for ml, value in enumerate(wiki_point_rows[row], 1) if ml >= floor]
+                if name in WIKI_ORDINARY_SKILLS:
+                    if modifiers[30] != {"level": 31, "value": 20}:
+                        raise EssenceSourceError("Recheck the main and U81 Skill receipts at ML31")
+                    modifiers[30]["value"] = 21
                 if name == "Diversion":
                     # The table gives the percent decrease. The bench stores signed threat.
                     for modifier in modifiers:

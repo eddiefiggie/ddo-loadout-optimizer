@@ -36,7 +36,7 @@ def test_family_receipts_exclude_unverified_placements_and_differing_curves():
         for rows in menus.values():
             for row in rows:
                 if row["effect"] in {"Insightful Listen", "Insightful Spellsight", "Perform"}:
-                    assert row["magnitude_from"] == ("yourddo" if row["effect"] == "Perform" else "ddowiki")
+                    assert row["magnitude_from"] == "ddowiki"
                 if row["effect"] == "Perform":
                     assert row["values_by_ml"][30] == 21
 
@@ -131,7 +131,7 @@ def test_verified_recipes_rebuild_without_any_pinned_recipe_records():
     pinned = source.load()
     baseline = source.build_catalog(**kwargs)
     remaining = [r for r in pinned if r["name"] not in source.WIKI_RECONSTRUCTED_RECIPES]
-    assert len(pinned) - len(remaining) == 190
+    assert len(pinned) - len(remaining) == 210
     with patch.object(source, "load", return_value=remaining):
         assert source.build_catalog(**kwargs) == baseline
     for name in source.WIKI_ENERGY_RESISTANCES:
@@ -285,3 +285,25 @@ def test_four_weapon_compounds_have_separate_receipted_units_and_shared_floor():
                     assert endpoints == (72, 120)
                 else:
                     assert endpoints == (2, 4)
+
+def test_all_ordinary_skill_curves_and_exact_placements():
+    from src import essence_source as source
+    root = Path(__file__).resolve().parents[1]
+    data = json.loads((root / "web/data/items.json").read_text())
+    shard = json.loads((root / "data/seed/compendium/essence_crafting.json").read_text())
+    curve = list(map(int, shard["values_by_ml"]["effects"]["Skill"]))
+    assert curve[30] == 20
+    curve[30] = 21
+    all_names = {r["name"] for r in source.load()}
+    menus = source.wiki_placement_receipts(all_names)
+    extra = source.wiki_placement_receipts(all_names, "essence_wiki_host_placements.csv")
+    for name in source.WIKI_ORDINARY_SKILLS:
+        found = set()
+        for group, options in data["essence_placements"]["groups"].items():
+            for menu, records in options.items():
+                for r in records:
+                    if r["effect"] == name:
+                        assert r["values_by_ml"] == curve and r["bonus_type"] == "Competence"
+                        assert r["magnitude_from"] == "ddowiki"
+                        found.add((group, menu))
+        assert found == set(menus.get(name, []) + extra.get(name, []))
