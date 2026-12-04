@@ -350,9 +350,9 @@ WIKI_PLACEMENT_OVERRIDES = {
 }
 
 
-def wiki_placement_receipts(recipe_names):
+def wiki_placement_receipts(recipe_names, filename="essence_wiki_placements.csv"):
     """Exact positive recipe placements, independent of the pinned slot lists."""
-    path = os.path.join(os.path.dirname(STAT_JOIN), "essence_wiki_placements.csv")
+    path = os.path.join(os.path.dirname(STAT_JOIN), filename)
     result = {}
     known_groups = {group for groups in SLOT_GROUPS.values() for group in groups}
     allowed_revisions = {"684509", "730872"}
@@ -575,7 +575,11 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
                             "wiki_placement_overrides": 0}
     umbrella_effects = set()
     no_bucket_types = set()
-    verified_placements = wiki_placement_receipts({r["name"] for r in recipes})
+    recipe_names = {r["name"] for r in recipes}
+    verified_placements = wiki_placement_receipts(recipe_names)
+    # These receipts establish host and menu only. Magnitude provenance below
+    # still requires the independently reviewed placement and curve evidence.
+    host_placements = wiki_placement_receipts(recipe_names, "essence_wiki_host_placements.csv")
     for r in recipes:
         name = r.get("name")
         ench = r.get("enchantments") or []
@@ -702,7 +706,7 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
                     menu = ov
                 if (group, menu) not in fixed:
                     fixed.append((group, menu))
-            pairs = merge_recipe_placements(fixed, verified_placements.get(name, []))
+            pairs = merge_recipe_placements(fixed, verified_placements.get(name, []) + host_placements.get(name, []))
         for group, menu in pairs:
                 if True:
                     rec = {"effect": name, "recipe": name, "menu": menu,

@@ -4,6 +4,8 @@
 
 🎮 **Play it now:** https://eddiefiggie.github.io/ddo-loadout-optimizer/ · **Code:** https://github.com/eddiefiggie/ddo-loadout-optimizer
 
+Release 12032026.15 sources 183 additional Essence Crafting placements for melee weapons, ranged weapons and orbs from DDO Wiki.
+
 Release 12032026.14 sources 66 spellpower component curves and 56 elemental resistance curves from DDO Wiki. All level values match the previous release.
 
 Release 12032026.13 uses verified DDO Wiki magnitude curves for 171 Essence Crafting menu placements. All 36 level values agree with the previous build.

@@ -1,0 +1,184 @@
+group,menu,recipe,wiki_revisions
+Melee weapons,Extra,Charisma Damaging Effect,684509|730872
+Melee weapons,Extra,Constitution Damaging Effect,684509|730872
+Melee weapons,Extra,Dexterity Damaging Effect,684509|730872
+Melee weapons,Extra,Intelligence Damaging Effect,684509|730872
+Melee weapons,Extra,Strength Damaging Effect,684509|730872
+Melee weapons,Extra,Wisdom Damaging Effect,684509|730872
+Melee weapons,Prefix,Acid Effect,684509|730872
+Melee weapons,Prefix,Chaos Effect,684509|730872
+Melee weapons,Prefix,Cold Effect,684509|730872
+Melee weapons,Prefix,Combustion,684509|730872
+Melee weapons,Prefix,Corrosion,684509|730872
+Melee weapons,Prefix,Devotion,684509|730872
+Melee weapons,Prefix,Electric Effect,684509|730872
+Melee weapons,Prefix,Evil Effect,684509|730872
+Melee weapons,Prefix,Fire Effect,684509|730872
+Melee weapons,Prefix,Force Effect,684509|730872
+Melee weapons,Prefix,Glaciation,684509|730872
+Melee weapons,Prefix,Good Effect,684509|730872
+Melee weapons,Prefix,Impulse,684509|730872
+Melee weapons,Prefix,Law Effect,684509|730872
+Melee weapons,Prefix,Light Effect,684509|730872
+Melee weapons,Prefix,Magnetism,684509|730872
+Melee weapons,Prefix,Negative Effect,684509|730872
+Melee weapons,Prefix,Nullification,684509|730872
+Melee weapons,Prefix,Poison Effect,684509|730872
+Melee weapons,Prefix,Radiance,684509|730872
+Melee weapons,Prefix,Reconstruction,684509|730872
+Melee weapons,Prefix,Resonance,684509|730872
+Melee weapons,Prefix,Sonic Effect,684509|730872
+Melee weapons,Suffix,Aberration Bane,684509|730872
+Melee weapons,Suffix,Animal Bane,684509|730872
+Melee weapons,Suffix,Bludgeon Effect,684509|730872
+Melee weapons,Suffix,Chaotic Outsider Bane,684509|730872
+Melee weapons,Suffix,Construct Bane,684509|730872
+Melee weapons,Suffix,Dragon Bane,684509|730872
+Melee weapons,Suffix,Dwarf Bane,684509|730872
+Melee weapons,Suffix,Elemental Bane,684509|730872
+Melee weapons,Suffix,Elf Bane,684509|730872
+Melee weapons,Suffix,Evil Outsider Bane,684509|730872
+Melee weapons,Suffix,Giant Bane,684509|730872
+Melee weapons,Suffix,Gnoll Bane,684509|730872
+Melee weapons,Suffix,Goblinoid Bane,684509|730872
+Melee weapons,Suffix,Halfling Bane,684509|730872
+Melee weapons,Suffix,Human Bane,684509|730872
+Melee weapons,Suffix,Incorporeal Bane,684509|730872
+Melee weapons,Suffix,Insightful Combustion,684509|730872
+Melee weapons,Suffix,Insightful Corrosion,684509|730872
+Melee weapons,Suffix,Insightful Devotion,684509|730872
+Melee weapons,Suffix,Insightful Glaciation,684509|730872
+Melee weapons,Suffix,Insightful Impulse,684509|730872
+Melee weapons,Suffix,Insightful Magnetism,684509|730872
+Melee weapons,Suffix,Insightful Nullification,684509|730872
+Melee weapons,Suffix,Insightful Radiance,684509|730872
+Melee weapons,Suffix,Insightful Reconstruction,684509|730872
+Melee weapons,Suffix,Insightful Resonance,684509|730872
+Melee weapons,Suffix,Lawful Outsider Bane,684509|730872
+Melee weapons,Suffix,Monstrous Humanoid Bane,684509|730872
+Melee weapons,Suffix,Ooze Bane,684509|730872
+Melee weapons,Suffix,Orc Bane,684509|730872
+Melee weapons,Suffix,Piercing Effect,684509|730872
+Melee weapons,Suffix,Plant Bane,684509|730872
+Melee weapons,Suffix,Reptilian Bane,684509|730872
+Melee weapons,Suffix,Slashing Effect,684509|730872
+Melee weapons,Suffix,Undead Bane,684509|730872
+Melee weapons,Suffix,Unnatural Bane,684509|730872
+Melee weapons,Suffix,Vermin Bane,684509|730872
+Orbs,Extra,Insightful Acid Resistance,684509|730872
+Orbs,Extra,Insightful Cold Resistance,684509|730872
+Orbs,Extra,Insightful Fire Resistance,684509|730872
+Orbs,Extra,Insightful Light Resistance,684509|730872
+Orbs,Extra,Insightful Negative Resistance,684509|730872
+Orbs,Extra,Insightful Poison Resistance,684509|730872
+Orbs,Extra,Insightful Sonic Resistance,684509|730872
+Orbs,Prefix,Abjuration Focus,684509|730872
+Orbs,Prefix,Acid Absorption,684509|730872
+Orbs,Prefix,Chaos Effect,684509|730872
+Orbs,Prefix,Cold Absorption,684509|730872
+Orbs,Prefix,Combustion,684509|730872
+Orbs,Prefix,Conjuration Focus,684509|730872
+Orbs,Prefix,Corrosion,684509|730872
+Orbs,Prefix,Devotion,684509|730872
+Orbs,Prefix,Electricity Absorption,684509|730872
+Orbs,Prefix,Enchantment Focus,684509|730872
+Orbs,Prefix,Evil Effect,684509|730872
+Orbs,Prefix,Evocation Focus,684509|730872
+Orbs,Prefix,Fire Absorption,684509|730872
+Orbs,Prefix,Glaciation,684509|730872
+Orbs,Prefix,Good Effect,684509|730872
+Orbs,Prefix,Illusion Focus,684509|730872
+Orbs,Prefix,Impulse,684509|730872
+Orbs,Prefix,Law Effect,684509|730872
+Orbs,Prefix,Magnetism,684509|730872
+Orbs,Prefix,Necromancy Focus,684509|730872
+Orbs,Prefix,Nullification,684509|730872
+Orbs,Prefix,Radiance,684509|730872
+Orbs,Prefix,Reconstruction,684509|730872
+Orbs,Prefix,Resonance,684509|730872
+Orbs,Prefix,Sonic Absorption,684509|730872
+Orbs,Prefix,Transmutation Focus,684509|730872
+Orbs,Suffix,Acid Resistance,684509|730872
+Orbs,Suffix,Cold Resistance,684509|730872
+Orbs,Suffix,Electric Resistance,684509|730872
+Orbs,Suffix,Fire Resistance,684509|730872
+Orbs,Suffix,Insightful Abjuration Focus,684509|730872
+Orbs,Suffix,Insightful Combustion,684509|730872
+Orbs,Suffix,Insightful Conjuration Focus,684509|730872
+Orbs,Suffix,Insightful Corrosion,684509|730872
+Orbs,Suffix,Insightful Devotion,684509|730872
+Orbs,Suffix,Insightful Evocation Focus,684509|730872
+Orbs,Suffix,Insightful Glaciation,684509|730872
+Orbs,Suffix,Insightful Illusion Focus,684509|730872
+Orbs,Suffix,Insightful Impulse,684509|730872
+Orbs,Suffix,Insightful Magnetism,684509|730872
+Orbs,Suffix,Insightful Necromancy Focus,684509|730872
+Orbs,Suffix,Insightful Nullification,684509|730872
+Orbs,Suffix,Insightful Radiance,684509|730872
+Orbs,Suffix,Insightful Reconstruction,684509|730872
+Orbs,Suffix,Insightful Resonance,684509|730872
+Orbs,Suffix,Insightful Transmutation Focus,684509|730872
+Orbs,Suffix,Light Resistance,684509|730872
+Orbs,Suffix,Negative Resistance,684509|730872
+Orbs,Suffix,Poison Resistance,684509|730872
+Orbs,Suffix,Sonic Resistance,684509|730872
+Ranged weapons,Prefix,Acid Effect,684509|730872
+Ranged weapons,Prefix,Chaos Effect,684509|730872
+Ranged weapons,Prefix,Cold Effect,684509|730872
+Ranged weapons,Prefix,Combustion,684509|730872
+Ranged weapons,Prefix,Corrosion,684509|730872
+Ranged weapons,Prefix,Devotion,684509|730872
+Ranged weapons,Prefix,Electric Effect,684509|730872
+Ranged weapons,Prefix,Evil Effect,684509|730872
+Ranged weapons,Prefix,Fire Effect,684509|730872
+Ranged weapons,Prefix,Force Effect,684509|730872
+Ranged weapons,Prefix,Glaciation,684509|730872
+Ranged weapons,Prefix,Good Effect,684509|730872
+Ranged weapons,Prefix,Impulse,684509|730872
+Ranged weapons,Prefix,Law Effect,684509|730872
+Ranged weapons,Prefix,Light Effect,684509|730872
+Ranged weapons,Prefix,Magnetism,684509|730872
+Ranged weapons,Prefix,Negative Effect,684509|730872
+Ranged weapons,Prefix,Nullification,684509|730872
+Ranged weapons,Prefix,Poison Effect,684509|730872
+Ranged weapons,Prefix,Radiance,684509|730872
+Ranged weapons,Prefix,Reconstruction,684509|730872
+Ranged weapons,Prefix,Resonance,684509|730872
+Ranged weapons,Prefix,Sonic Effect,684509|730872
+Ranged weapons,Suffix,Aberration Bane,684509|730872
+Ranged weapons,Suffix,Animal Bane,684509|730872
+Ranged weapons,Suffix,Bludgeon Effect,684509|730872
+Ranged weapons,Suffix,Chaotic Outsider Bane,684509|730872
+Ranged weapons,Suffix,Construct Bane,684509|730872
+Ranged weapons,Suffix,Dragon Bane,684509|730872
+Ranged weapons,Suffix,Dwarf Bane,684509|730872
+Ranged weapons,Suffix,Elemental Bane,684509|730872
+Ranged weapons,Suffix,Elf Bane,684509|730872
+Ranged weapons,Suffix,Evil Outsider Bane,684509|730872
+Ranged weapons,Suffix,Giant Bane,684509|730872
+Ranged weapons,Suffix,Gnoll Bane,684509|730872
+Ranged weapons,Suffix,Goblinoid Bane,684509|730872
+Ranged weapons,Suffix,Halfling Bane,684509|730872
+Ranged weapons,Suffix,Human Bane,684509|730872
+Ranged weapons,Suffix,Incorporeal Bane,684509|730872
+Ranged weapons,Suffix,Insightful Combustion,684509|730872
+Ranged weapons,Suffix,Insightful Corrosion,684509|730872
+Ranged weapons,Suffix,Insightful Devotion,684509|730872
+Ranged weapons,Suffix,Insightful Glaciation,684509|730872
+Ranged weapons,Suffix,Insightful Impulse,684509|730872
+Ranged weapons,Suffix,Insightful Magnetism,684509|730872
+Ranged weapons,Suffix,Insightful Nullification,684509|730872
+Ranged weapons,Suffix,Insightful Radiance,684509|730872
+Ranged weapons,Suffix,Insightful Reconstruction,684509|730872
+Ranged weapons,Suffix,Insightful Resonance,684509|730872
+Ranged weapons,Suffix,Lawful Outsider Bane,684509|730872
+Ranged weapons,Suffix,Monstrous Humanoid Bane,684509|730872
+Ranged weapons,Suffix,Ooze Bane,684509|730872
+Ranged weapons,Suffix,Orc Bane,684509|730872
+Ranged weapons,Suffix,Piercing Effect,684509|730872
+Ranged weapons,Suffix,Plant Bane,684509|730872
+Ranged weapons,Suffix,Reptilian Bane,684509|730872
+Ranged weapons,Suffix,Slashing Effect,684509|730872
+Ranged weapons,Suffix,Undead Bane,684509|730872
+Ranged weapons,Suffix,Unnatural Bane,684509|730872
+Ranged weapons,Suffix,Vermin Bane,684509|730872
