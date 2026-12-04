@@ -601,7 +601,7 @@ WIKI_SAVE_COMPONENTS = tuple((stat, "Resistance", "Resistance (save)") for stat 
 WIKI_PROTECTION = ("Deflection AC", "Deflection", "Protection")
 WIKI_FORTIFICATION = ("Fortification", "Enhancement", "Fortification")
 # These standalone curves are percentages serialized as fractions.
-WIKI_FRACTION_RECIPES = frozenset({"Electric Absorbing", "Striding", "Shield Bashing", "Dodge Bonus", "Insightful Fortification", "Insightful Incite"})
+WIKI_FRACTION_RECIPES = frozenset({"Electric Absorbing", "Striding", "Shield Bashing", "Dodge Bonus", "Insightful Dodge Bonus", "Insightful Fortification", "Insightful Incite"})
 WIKI_FRACTION_COMPONENTS = {("Sapper's", "Melee Attack Speed"), ("Captain's", "Dodge"), ("Evasive", "Dodge"), ("Brigand's", "Doublestrike")}
 FOCUS_SCHOOLS = ("Abjuration", "Conjuration", "Enchantment", "Evocation", "Illusion", "Necromancy", "Transmutation")
 WIKI_COMBAT_MASTERY_COMPONENTS = tuple(
@@ -656,6 +656,7 @@ WIKI_DEFENSE_RECIPES = {
     "Shatter": (1, (("Sunder DC", "Enhancement", "Vertigo/Stunning/Shatter"),)),
     "Vertigo": (1, (("Trip DC", "Enhancement", "Vertigo/Stunning/Shatter"),)),
     "Stunning": (1, (("Stunning DC", "Enhancement", "Vertigo/Stunning/Shatter"),)),
+    "Insightful Dodge Bonus": (10, (("Dodge", "Insight", "Ins. Dodge"),)),
     "Dodge Bonus": (1, (("Dodge", "Enhancement", "Dodge"),)),
     "Protection": (1, (WIKI_PROTECTION,)),
     "Protected": (20, (WIKI_PROTECTION, *WIKI_SAVE_COMPONENTS)),
