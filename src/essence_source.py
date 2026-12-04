@@ -919,6 +919,39 @@ WIKI_DEFENSE_RECIPES.update({
                          ("Repair Amplification", "Enhancement", "Amplification"))),
 })
 
+# U81 rev722515 names each critical channel and supplies the complete curves.
+# Table 3b rev704338 independently reproduces both vectors.
+LORE_ELEMENTS = ("Acid", "Cold", "Electric", "Fire", "Force", "Light", "Negative", "Positive", "Repair", "Sonic")
+for element in LORE_ELEMENTS:
+    recipe = ("Electricity" if element == "Electric" else element) + " Lore"
+    component = element + " Spell Critical Chance"
+    WIKI_DEFENSE_RECIPES[recipe] = (1, ((component, "Equipment", "Lore (one type)"),))
+    WIKI_FRACTION_COMPONENTS.add((recipe, component))
+WIKI_DEFENSE_RECIPES["Spell Lore"] = (1, tuple(
+    (element + " Spell Critical Chance", "Equipment", "Lore (all)") for element in LORE_ELEMENTS))
+WIKI_FRACTION_COMPONENTS.update(("Spell Lore", element + " Spell Critical Chance") for element in LORE_ELEMENTS)
+
+ABILITY_CRITICAL_EFFECTS = {
+    "Charisma": "Befouling", "Constitution": "Wounding", "Dexterity": "Maladroit",
+    "Intelligence": "Stupefying", "Strength": "Weakening", "Wisdom": "Bewildering",
+}
+for ability, effect in ABILITY_CRITICAL_EFFECTS.items():
+    WIKI_DEFENSE_RECIPES[ability + " Damaging Effect"] = (1, ((effect, None, "Ability damage effect on crit"),))
+
+# U81 directly prints both of these recipe-specific vectors. At ML13 both
+# sources agree on +2 Insightful Penetration. Other disagreements are retained
+# at their individually documented U81 values.
+U81_RECIPE_CURVES = {
+    "U81 Insightful Penetration": (1,1,1,1,2,2,2,2,2,2,2,2,2,3,3,3,3,3,3,3,3,4,4,4,4,4,4,4,4,5,5,5,5,5,5,5),
+    "U81 Changeling DC": (2,2,2,2,3,3,3,3,3,4,4,4,4,4,5,5,5,5,5,6,6,6,6,6,7,7,7,7,7,8,9,10,11,12,13,14),
+}
+WIKI_DEFENSE_RECIPES.update({
+    "Insightful Spell Penetration": (1, (("Spell Penetration", "Insight", "U81 Insightful Penetration"),)),
+    "Changeling": (20, (("Transmutation Spell Focus", "Equipment", "U81 Changeling DC"),
+                        ("Spell Resistance", "Enhancement", "Spell Resistance (SR)"))),
+    "Willful": (20, (("Wisdom", "Enhancement", "Ability"), ("Will Save", "Resistance", "Reflex/Fortitude/Will"))),
+})
+
 WIKI_RECONSTRUCTED_RECIPES = WIKI_DICE_ROWS.keys() | WIKI_STANDALONE_RECIPES | WIKI_DEFENSE_RECIPES.keys() | WIKI_PRESENCE_RECIPES | WIKI_CONDITIONAL_SAVES.keys() | WIKI_WEAPON_PROC_PARTS.keys()
 DEFENSE_RECIPES = {
     "Resistance": (None, SAVE_PARTS),
@@ -1017,7 +1050,7 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
                     continue
                 fractional = name in WIKI_FRACTION_RECIPES or (name, stat) in WIKI_FRACTION_COMPONENTS
                 modifiers = [{"level": ml, "value": int(value) / 100 if fractional else int(value)}
-                             for ml, value in enumerate(wiki_point_rows[row], 1) if ml >= floor]
+                             for ml, value in enumerate(U81_RECIPE_CURVES[row] if row in U81_RECIPE_CURVES else wiki_point_rows[row], 1) if ml >= floor]
                 if row == "Skill":
                     at_ml31 = modifiers[31 - floor]
                     if at_ml31 != {"level": 31, "value": 20}:
@@ -1159,6 +1192,9 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
                 part["magnitude_from"] = "ddowiki" if reconstruct and name in WIKI_RECONSTRUCTED_RECIPES else "yourddo"
                 part["values_by_ml"] = curve
             parts.append(part)
+
+        if reconstruct and name.removesuffix(" Damaging Effect") in ABILITY_CRITICAL_EFFECTS and parts:
+            parts[0]["effect_detail"] = "Ability damage on a critical hit; does not function on ranged attacks."
 
         proc_parts = WIKI_WEAPON_PROC_PARTS.get(name)
         if name == "Attuned Banishing":
