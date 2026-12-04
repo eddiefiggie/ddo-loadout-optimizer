@@ -602,12 +602,14 @@ WIKI_PROTECTION = ("Deflection AC", "Deflection", "Protection")
 WIKI_FORTIFICATION = ("Fortification", "Enhancement", "Fortification")
 # These standalone curves are percentages serialized as fractions.
 WIKI_FRACTION_RECIPES = frozenset({"Striding", "Shield Bashing", "Dodge Bonus", "Insightful Fortification", "Insightful Incite"})
-WIKI_FRACTION_COMPONENTS = {("Captain's", "Dodge"), ("Evasive", "Dodge"), ("Brigand's", "Doublestrike")}
+WIKI_FRACTION_COMPONENTS = {("Sapper's", "Melee Attack Speed"), ("Captain's", "Dodge"), ("Evasive", "Dodge"), ("Brigand's", "Doublestrike")}
 FOCUS_SCHOOLS = ("Abjuration", "Conjuration", "Enchantment", "Evocation", "Illusion", "Necromancy", "Transmutation")
 WIKI_COMBAT_MASTERY_COMPONENTS = tuple(
     (stat, "Enhancement", "Combat mastery") for stat in ("Stunning DC", "Sunder DC", "Trip DC")
 )
 WIKI_DEFENSE_RECIPES = {
+    "Sapper's": (20, (("Melee Attack Speed", "Enhancement", "Alacrity Ranged/Melee"),
+                      ("Sunder DC", "Enhancement", "Vertigo/Stunning/Shatter"))),
     "Combat Mastery": (1, WIKI_COMBAT_MASTERY_COMPONENTS),
     "Captain's": (20, (("Dodge", "Enhancement", "Dodge"), *WIKI_COMBAT_MASTERY_COMPONENTS)),
     "Commander's": (20, (("Spell Resistance", "Enhancement", "Spell Resistance (SR)"), *WIKI_COMBAT_MASTERY_COMPONENTS)),

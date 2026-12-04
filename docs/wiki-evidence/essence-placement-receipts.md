@@ -108,3 +108,17 @@ Sonic Absorption uses the Enhancement percentage applied after resistance (Cyran
 Insightful Spellsight uses the Insight bonus to Spellcraft documented on Eyes of the Black Earth (630699), with the Spellsight/Spellcraft link (301717, 674282), five Extra placements (684509) and the Insight Skill curve (704338). Ordinary Diversion is an Enhancement percentage decrease in melee threat (617846). The six bench placements preserve their signed values and existing solver quarantine. Insightful Diversion has mixed stored units. Insightful Spell Focus Mastery has the verified school scope (690667), but its curve differs from table 3b, including at legal levels. Both remain held.
 
 [Combat Mastery](https://ddowiki.com/?oldid=618024) and [Legendary Bugkickers](https://ddowiki.com/?oldid=703079) specify an Enhancement bonus to Trip, Improved Trip, Sunder, Improved Sunder, Stunning Blow and Stunning Fist. The existing targets are Trip DC, Sunder DC and Stunning DC. Tables 1b (730872) and 2c (684509) establish six ordinary placements and two each for Captain's and Commander's. Table 3b (704338) supplies all 36 ordinary values and the 17 levels from ML20 for each dual prefix. The served compound order retains Dodge or Spell Resistance first.
+
+Sapper's is a Gloves or Trinkets prefix at ML20–36. Table 1b (730872) names Shatter and Melee Alacrity. [Shatter](https://ddowiki.com/?oldid=637837) grants Enhancement DC to Sunder and Improved Sunder. [Melee Alacrity](https://ddowiki.com/?oldid=612810) grants Enhancement melee attack speed and does not stack with Haste. Both use their respective table 3b curves (704338). The bench keeps its melee speed then Sunder DC order. The existing solver excludes both placements.
+
+Celebrated remains held. [Command](https://ddowiki.com/?oldid=554297) documents Competence bonuses to the six Charisma skills and a Hide penalty of 6, with Insight on some items. The source does not establish that the crafted component grants Insight on the Insightful Skill curve.
+
+### Cases requiring a separate behavior decision
+
+| Recipe family | Current output and Wiki difference | Scope |
+|---|---|---|
+| Ordinary skills | ML31 Competence 21; table 3b gives 20 | 20 recipes, 112 bench placements, 57 solver options |
+| Insightful Spell Focus Mastery | ML13–19 gives 2 versus 1; ML25–29 gives 3 versus 2, on seven schools | Two bench placements, one solver option |
+| Shatter, Stunning, Vertigo | ML1 gives 2 versus 1 | 19 bench placements, nine solver options |
+| Insightful Dodge | Mixed units withhold the curve; Wiki gives 2% at ML10 and 7% at ML34–36 | Three bench placements, one potential Trinket Extra option |
+| Creature Banes | Bench shows 1–7 as flat numbers; Wiki gives 1d10–7d10 against the named creature | 48 bench placements, 19 existing Boolean solver options |
