@@ -858,7 +858,8 @@ def build_placement_catalog(catalog_stats=None, catalog_units=None,
     # `Night Grasp's`, `Silver Flame's` — are logged rather than lost.
     _combined_only = sorted(
         {r["name"] for r in essence_combined.load()["recipes"]}
-        - {r["name"] for r in essence_source.load()})
+        - {r["name"] for r in essence_source.load()}
+        - set(essence_source.WIKI_ENERGY_RESISTANCES))
 
     # #837 — the GROUPS now come from `veteran-software/yourddo`, adopted as the
     # source of truth for Essence Crafting. The ddowiki harvest above still runs

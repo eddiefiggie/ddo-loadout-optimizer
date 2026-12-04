@@ -498,6 +498,9 @@ for recipe in WIKI_ENERGY_RESISTANCES:
 # each of these standalone recipes by name and family. Table 3b rev 704338
 # supplies the vectors and the ML10 Insight floor. Only literal components
 # are listed; the Spellsight and Listen source-component aliases remain held.
+for save in ("Fortitude", "Reflex", "Will"):
+    WIKI_POINT_CURVES[save] = (save + " Save", save + " Save", "Resistance", 1, "Reflex/Fortitude/Will")
+
 for ability in ("Charisma", "Constitution", "Dexterity", "Intelligence", "Strength", "Wisdom"):
     WIKI_POINT_CURVES[ability] = (ability, ability, "Enhancement", 1, "Ability")
     WIKI_POINT_CURVES["Insightful " + ability] = (ability, ability, "Insight", 10, "Ins. Ability")
@@ -562,6 +565,52 @@ def wiki_combined_ability_parts(receipt, group, menu, parts, rows):
     if len(values) != 36 or values != ability.get("values_by_ml"):
         raise EssenceSourceError(f"Conflicting combined ability curve for {receipt['name']!r}")
     return [dict(ability, values_by_ml=values, magnitude_from="ddowiki"), sibling]
+
+
+# Exact persisted order, including independently scoped siblings. Only parts
+# selected by defense_parts receive the direct magnitude.
+SAVE_PARTS = ("Fortitude Save", "Reflex Save", "Will Save")
+SHELTERING_PARTS = ("Magical Sheltering", "Physical Sheltering")
+DEFENSE_RECIPES = {
+    "Resistance": (None, SAVE_PARTS),
+    "Sheltering": (None, SHELTERING_PARTS),
+    "Evasive": ({"Belts", "Rings"}, ("Dodge", "Reflex Save")),
+    "Swift": ({"Cloaks", "Rings"}, ("Melee Attack Speed", "Movement Speed", "Reflex Save")),
+    "Protected": ({"Bracers", "Rings", "Trinkets"}, ("Deflection AC", *SAVE_PARTS)),
+    "Reinforced": ({"Headgear", "Rings"}, ("Deflection AC", "Physical Sheltering")),
+    "Bulwark": ({"Headgear"}, ("Deflection AC", *SHELTERING_PARTS)),
+    "Slaying": ({"Armors", "Shields"}, ("Force Spell Power", "Physical Sheltering")),
+}
+for prefix, element in (("Electric", "Electric"), ("Flame", "Fire"), ("Frost", "Cold")):
+    DEFENSE_RECIPES[prefix + " Resistant"] = ({"Bracers", "Cloaks"}, (element + " Resistance", *SAVE_PARTS))
+
+
+def defense_parts(name, group, menu, parts, rows):
+    hosts, signature = DEFENSE_RECIPES[name]
+    if hosts is not None and (group not in hosts or menu != "Prefix"):
+        return parts
+    if tuple(p["source_stat"] for p in parts) != signature:
+        raise EssenceSourceError(f"Conflicting defense component order for {name!r}")
+    floor = 20 if hosts else 1
+    result = []
+    for p in parts:
+        stat = p["stat"]
+        if stat in SAVE_PARTS:
+            bonus = "Resistance"
+            row = "Reflex/Fortitude/Will" if name in {"Swift", "Evasive"} else "Resistance (save)"
+        elif stat in SHELTERING_PARTS:
+            bonus, row = "Enhancement", "Sheltering"
+        elif name.endswith(" Resistant") and stat == signature[0]:
+            bonus, row = "Enhancement", "Resistance"
+        else:
+            result.append(p)
+            continue
+        values = [None] * (floor - 1) + [int(v) for v in rows[row][floor - 1:]]
+        if (len(values) != 36 or values != p.get("values_by_ml") or p.get("unit") != "flat"
+                or p.get("bonus_type") != bonus or p.get("min_ml") != floor):
+            raise EssenceSourceError(f"Conflicting {stat} curve for {name!r}")
+        result.append(dict(p, values_by_ml=values, magnitude_from="ddowiki"))
+    return result
 
 
 def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
@@ -767,6 +816,8 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
                                                                   not ench[0].get("modifiers"))
                         if name in combined and old_receipt:
                             rec["parts"] = wiki_combined_ability_parts(combined[name], group, menu, parts, wiki_point_rows)
+                        if name in DEFENSE_RECIPES and old_receipt and wiki_point_rows is not None:
+                            rec["parts"] = defense_parts(name, group, menu, parts, wiki_point_rows)
                         rec["stat"] = parts[0]["stat"]
                     if (wiki_point_rows is not None and name in WIKI_POINT_CURVES
                             and (old_receipt or (host_receipt and group == "Orbs"
