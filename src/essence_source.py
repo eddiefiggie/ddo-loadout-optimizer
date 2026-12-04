@@ -905,6 +905,20 @@ WIKI_DEFENSE_RECIPES["Insightful Spell Focus Mastery"] = (
     1, tuple((school + " Spell Focus", "Insight", "Ins. Spell focus Mastery") for school in FOCUS_SCHOOLS)
 )
 
+# Main ML table 704338 gives the complete vectors; older effect-page
+# summaries list different maxima. The served vectors agree with the main table.
+WIKI_DEFENSE_RECIPES.update({
+    "Accuracy": (1, (("Attack", "Competence", "Accuracy"),)),
+    "Spell Penetration": (1, (("Spell Penetration", "Equipment", "Penetration"),)),
+    # The enchantments table 684509 explicitly includes Ring for these two
+    # compound prefixes; host summary 730872 omits it.
+    "Bulwark": (20, (("Deflection AC", "Deflection", "Protection"),
+                     ("Magical Sheltering", "Enhancement", "Sheltering"),
+                     ("Physical Sheltering", "Enhancement", "Sheltering"))),
+    "Convalescent": (20, (("Positive Healing Amplification", "Competence", "Amplification"),
+                         ("Repair Amplification", "Enhancement", "Amplification"))),
+})
+
 WIKI_RECONSTRUCTED_RECIPES = WIKI_DICE_ROWS.keys() | WIKI_STANDALONE_RECIPES | WIKI_DEFENSE_RECIPES.keys() | WIKI_PRESENCE_RECIPES | WIKI_CONDITIONAL_SAVES.keys() | WIKI_WEAPON_PROC_PARTS.keys()
 DEFENSE_RECIPES = {
     "Resistance": (None, SAVE_PARTS),

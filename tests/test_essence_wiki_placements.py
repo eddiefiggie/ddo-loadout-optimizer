@@ -4,7 +4,7 @@ from src import essence_source as source
 
 def test_wiki_placement_receipts_survive_missing_pinned_menus():
     receipts = source.wiki_placement_receipts({r["name"] for r in source.load()})
-    assert sum(map(len, receipts.values())) == 1178
+    assert sum(map(len, receipts.values())) == 1180
     for pairs in receipts.values():
         assert source.merge_recipe_placements([], pairs) == pairs
     # Strip only Perform's placements, keeping its enchantment payload intact.
