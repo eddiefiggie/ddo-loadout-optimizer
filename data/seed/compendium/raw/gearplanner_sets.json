@@ -327,18 +327,6 @@
             "threshold": 3
         }
     ],
-    "Deadly Diabolist": [
-        {
-            "affixes": [
-                {
-                    "name": "Your Summons, Charmed Monsters, and Hirelings gain +4 to all Ability Scores",
-                    "type": "Bool",
-                    "value": 1
-                }
-            ],
-            "threshold": 2
-        }
-    ],
     "Deepwood Sniper": [
         {
             "affixes": [
@@ -531,18 +519,6 @@
                 }
             ],
             "threshold": 7
-        }
-    ],
-    "Epic Deadly Diabolist": [
-        {
-            "affixes": [
-                {
-                    "name": "Your Summons, Charmed Monsters, and Hirelings gain +8 to all Ability Scores",
-                    "type": "Bool",
-                    "value": 1
-                }
-            ],
-            "threshold": 2
         }
     ],
     "Epic Divine Blessing": [
@@ -803,18 +779,6 @@
                     "name": "Critical Multiplier on a roll of 19-20",
                     "type": "Artifact",
                     "value": "1"
-                }
-            ],
-            "threshold": 2
-        }
-    ],
-    "Legendary Deadly Diabolist": [
-        {
-            "affixes": [
-                {
-                    "name": "Your Summons, Charmed Monsters, and Hirelings gain +12 to all Ability Scores",
-                    "type": "Bool",
-                    "value": 1
                 }
             ],
             "threshold": 2
