@@ -1525,8 +1525,8 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
                         if wiki_point_rows is not None:
                             rec["parts"] = wiki_spellpower_primary(name, rec["parts"], wiki_point_rows)
                         for i, component in enumerate(rec["parts"]):
-                            orb = group == "Orbs" and name in partial and component["source_stat"] == "Spellcasting Implement"
-                            poison = name in POISON_RESISTANCE_HOLDS and component["source_stat"] == "Poison Resistance"
+                            orb = reconstruct and group == "Orbs" and name in partial and component["source_stat"] == "Spellcasting Implement"
+                            poison = reconstruct and name in POISON_RESISTANCE_HOLDS and component["source_stat"] == "Poison Resistance"
                             if orb or poison:
                                 value = dict(component, quarantined=True, sourced=False, magnitude_sourced=False,
                                              evidence_status="unknown", effect_detail=(

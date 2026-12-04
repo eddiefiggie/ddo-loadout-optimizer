@@ -4501,6 +4501,10 @@ ${(() => {
         // own sub-rows. The pair is one choice — there is no control to remove
         // half of it, because the game has no such thing.
         const partRows = recipe ? recipe.effects.map((pe, pi) => {
+          if (pe.evidence_status === "unknown") {
+            return `<div class="wz-custom-affix wz-custom-part"><span class="wz-label wz-custom-menu"></span>`
+              + `<span class="wz-custom-autoname">${wzEsc(pe.stat)}</span><span class="wz-help">${wzEsc(pe.effect_detail)}</span></div>`;
+          }
           const supplied = ((chosen && chosen.parts) || [])[pi] || {};
           const flag = isPresenceOnly(vocab.canonical ? vocab.canonical(pe.stat) : pe.stat, vocab);
           // #838 — same rule for a compound half, tested BEFORE the plain flag.
