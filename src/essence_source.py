@@ -600,7 +600,14 @@ WIKI_SAVE_COMPONENTS = tuple((stat, "Resistance", "Resistance (save)") for stat 
 # table 3b (704338) and ordered dual prefixes from tables 1b and 2c.
 WIKI_PROTECTION = ("Deflection AC", "Deflection", "Protection")
 WIKI_FORTIFICATION = ("Fortification", "Enhancement", "Fortification")
+# These three standalone curves are percentages serialized as fractions.
+WIKI_FRACTION_RECIPES = frozenset({"Striding", "Shield Bashing", "Dodge Bonus"})
 WIKI_DEFENSE_RECIPES = {
+    "False Life": (1, (("Hit Points", "Enhancement", "False life"),)),
+    "Vitality": (1, (("Hit Points", "Vitality", "Vitality"),)),
+    "Striding": (1, (("Movement Speed", "Enhancement", "Striding"),)),
+    "Shield Bashing": (1, (("Offhand Shield Bash Chance", "Enhancement", "Shield bashing"),)),
+    "Dodge Bonus": (1, (("Dodge", "Enhancement", "Dodge"),)),
     "Protection": (1, (WIKI_PROTECTION,)),
     "Protected": (20, (WIKI_PROTECTION, *WIKI_SAVE_COMPONENTS)),
     "Reinforced": (20, (WIKI_PROTECTION, ("Physical Sheltering", "Enhancement", "Sheltering"))),
@@ -728,7 +735,7 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
         for name, (floor, components) in WIKI_DEFENSE_RECIPES.items():
             enchantments = []
             for stat, bonus, row in components:
-                modifiers = [{"level": ml, "value": int(value)}
+                modifiers = [{"level": ml, "value": int(value) / 100 if name in WIKI_FRACTION_RECIPES else int(value)}
                              for ml, value in enumerate(wiki_point_rows[row], 1) if ml >= floor]
                 enchantments.append({"name": stat, "bonus": bonus, "modifiers": modifiers})
             recipes.append({"name": name, "minItemLevel": floor, "enchantments": enchantments})
@@ -949,6 +956,21 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
         # This coverage field includes the historic corrections still reflected
         # in the served menus, including recipes reconstructed directly from Wiki.
         coverage["wiki_placement_overrides"] += sum(name in independent for name, _ in WIKI_PLACEMENT_OVERRIDES)
+
+    if wiki_groups is not None and wiki_point_rows is not None:
+        # Preserve the published bench display order independently of which
+        # recipe first introduces a host during reconstruction.
+        host_order = ("Necklaces", "Armors", "Rings", "Belts", "Shields", "Trinkets",
+                      "Rune Arms", "Orbs", "Headgear", "Gloves", "Bracers", "Cloaks",
+                      "Boots", "Goggles", "Melee weapons", "Ranged weapons")
+        suffix_first = {*host_order[:8], "Melee weapons", "Ranged weapons"}
+        ordered = {}
+        for group in dict.fromkeys((*host_order, *groups)):
+            if group in groups:
+                menus = groups[group]
+                order = ("Suffix", "Prefix", "Extra") if group in suffix_first else ("Prefix", "Suffix", "Extra")
+                ordered[group] = {m: menus[m] for m in dict.fromkeys((*order, *menus)) if m in menus}
+        groups = ordered
 
     if catalog_types is not None:
         assert_every_minted_type_has_a_bucket(groups, catalog_types)
