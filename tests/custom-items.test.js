@@ -269,7 +269,7 @@ test("#773 -> #774: a presence-only effect is no longer refused, it is a flag", 
   for (const group of Object.keys(g)) {
     for (const menu of ["Prefix", "Suffix", "Extra"]) {
       for (const row of g[group][menu] || []) {
-        if (row.rankable && !row.sourced && C.isPresenceEffect(row.stat, vocab, ctx)) {
+        if (!row.host_rule && row.rankable && !row.sourced && C.isPresenceEffect(row.stat, vocab, ctx)) {
           rows.push({ group, menu, row });
         }
       }
@@ -1011,7 +1011,7 @@ test("#800: the pair is atomic — half a shard is never offered", () => {
       }
     }
   }
-  assert.strictEqual(compound, 374, "spellpower on ordinary worn items has a single grant");
+  assert.strictEqual(compound, 375, "spellpower on ordinary worn items has a single grant");
 });
 
 test("#800: a combined shard needs ML 20, a third gate from a third source", () => {
@@ -1087,10 +1087,10 @@ test("#837: what the source carries and what the table serves, re-ratified", () 
   // quiet regression to the 523 placements #837 was filed about.
   const cov = raw.essence_placements.source_coverage;
   assert.strictEqual(cov.recipes, 368);
-  assert.strictEqual(cov.placements, 1450);
+  assert.strictEqual(cov.placements, 1452);
   assert.strictEqual(cov.flags + cov.single + cov.compound, cov.placements,
     "every placement is a flag, a single or a compound — none is unclassified");
-  assert.strictEqual(cov.compound, 374);
+  assert.strictEqual(cov.compound, 375);
   // The umbrella withholding is deliberate and counted, not silent.
   assert.deepStrictEqual(cov.umbrella_effects, ["Impulse", "Potency"]);
   // And the four recipes the retired combined pool uniquely carried are logged
@@ -1548,10 +1548,10 @@ test("#838: the population, measured with the app's OWN vocabulary on the built 
       }
     }
   }
-  assert.strictEqual(placements, 19);
-  assert.strictEqual(proc, 111); // Includes the sourced Blasphemous and Wintry proc components.
-  assert.strictEqual(stats.size, 9);
-  assert.ok(stats.has("Flaming Blast") && stats.has("Shocking Blast") && stats.has("Maladroit"));
+  assert.strictEqual(placements, 8);
+  assert.strictEqual(proc, 122); // Includes the sourced Blasphemous and Wintry proc components.
+  assert.strictEqual(stats.size, 4);
+  assert.ok(stats.has("Wounding") && stats.has("Weakening") && stats.has("Maladroit"));
   assert.ok(!stats.has("Gnoll Bane"), "Gnoll Bane is not a flag in the app's vocabulary");
   assert.ok(!stats.has("Vorpal"), "a constant curve is genuinely on/off");
   assert.ok(dice >= 6);
@@ -1646,4 +1646,14 @@ test("Tendon Slice stores the slow duration as a description on every legal menu
     }
   }
   assert.equal(count,9);
+});
+
+test("both one-handed melee receipts constrain the bench picker and saved entry", () => {
+  for (const [menu,effect] of [["Extra","Insightful Balance"],["Suffix","Insightful Combat Mastery"]]) {
+    for (const [type,eligible] of [["Heavy Maces",true],["Great Axes",false],["Handwraps",false]]) {
+      assert.equal(C.effectsFor("Melee weapons",menu,36,ctx,{type}).some(r=>r.effect===effect),eligible);
+      const entry=dagger({type,ml:36,affixes:[{menu,effect}]});
+      assert.equal(C.validateEntry(entry,ctx).ok,eligible);
+    }
+  }
 });

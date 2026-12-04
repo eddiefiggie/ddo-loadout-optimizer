@@ -338,6 +338,7 @@ def build_essence_pool(placements, catalog_stats=None, catalog_presence=None,
                     # The label the host declares, so a reader can join an option back
                     # to the slot it fills without reconstructing the family name.
                     "slot_label": f"Essence Crafting: {family} - {menu}",
+                    **({"host_rule": row["host_rule"]} if row.get("host_rule") else {}),
                     # Carried per option rather than derived in the solver: the
                     # Insight floor rides on the row from the catalog, the Extra slot
                     # gate is applied above, and the solver enforces `hostMl >= min_ml`
@@ -393,7 +394,7 @@ def build_essence_pool(placements, catalog_stats=None, catalog_presence=None,
             "extra_slot_min_ml": EXTRA_SLOT_MIN_ML,
             "note": ("The four host families some catalog item declares a menu on "
                      "(Trinket, Rune Arm, Ring, Melee), read from the same "
-                     "veteran-software/yourddo catalog the item bench uses (#843). "
+                     "DDO Wiki placement catalog the item bench uses. "
                      "A shard is offered when its placement, every enchantment's "
                      "bonus type and ML curve are all sourced and every stat is one "
                      "the catalog ranks; a stat the catalog carries only as an on/off "

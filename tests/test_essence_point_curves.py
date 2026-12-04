@@ -13,14 +13,14 @@ def test_direct_point_curves_preserve_all_levels_and_solver_scope():
     rows = [row for menus in data["essence_placements"]["groups"].values()
             for records in menus.values() for row in records
             if row["effect"] in WIKI_POINT_CURVES and row.get("magnitude_from") == "ddowiki"]
-    assert len(rows) == 255
+    assert len(rows) == 256
     for row in rows:
         component, stat, bonus, floor, family = WIKI_POINT_CURVES[row["effect"]]
         assert (row["source_stat"], row["stat"], row["bonus_type"], row["min_ml"], row["unit"]) == (
             component, stat, bonus, floor, "flat")
         assert row["values_by_ml"] == [int(value) for value in raw[family]]
     offered = [opt for opt in data["essence_crafting"] if opt["effect"] in WIKI_POINT_CURVES]
-    assert len(offered) == 107
+    assert len(offered) == 108
     for opt in offered:
         assert len(opt["affixes"]) == 1
         grant = opt["affixes"][0]
@@ -100,8 +100,7 @@ def test_receipted_host_component_values_survive_removing_pinned_modifiers():
     from src import essence_source as source
     root = Path(__file__).resolve().parents[1]
     rows = json.loads((root / "data/seed/compendium/essence_crafting.json").read_text())["values_by_ml"]["effects"]
-    recipes = source.load()
-    receipts = source.wiki_placement_receipts({r["name"] for r in recipes}, "essence_wiki_host_placements.csv")
+    receipts = source.wiki_placement_receipts(source.wiki_recipe_names(), "essence_wiki_host_placements.csv")
     names = set(source.WIKI_SPELLPOWER_CHANNELS)
     names |= {"Insightful " + n for n in names}
     names |= {n for n, spec in WIKI_POINT_CURVES.items() if spec[-1] == "Resistance"}
@@ -116,11 +115,8 @@ def test_receipted_host_component_values_survive_removing_pinned_modifiers():
         return result
     baseline = selected(source.build_catalog(wiki_point_rows=rows))
     assert len(baseline) == 50
-    for recipe in recipes:
-        if recipe["name"] in names:
-            del recipe["enchantments"][0]["modifiers"]
-    with patch.object(source, "load", return_value=recipes):
-        assert selected(source.build_catalog(wiki_point_rows=rows)) == baseline
+    assert all(p["magnitude_from"] == "ddowiki" for row in baseline.values()
+               for p in row.get("parts", [row]) if p.get("magnitude_sourced"))
 
 
 def test_verified_recipes_rebuild_without_any_pinned_recipe_records():
@@ -132,14 +128,11 @@ def test_verified_recipes_rebuild_without_any_pinned_recipe_records():
     for (effect, group), menu in source.WIKI_PLACEMENT_OVERRIDES.items():
         groups.setdefault(group, {}).setdefault(menu, []).append({"effect": effect})
     kwargs = dict(wiki_groups=groups, wiki_point_rows=shard["values_by_ml"]["effects"])
-    pinned = source.load()
+    raw = root / "data/seed/compendium/raw"
+    assert all(not (raw / filename).exists() for filename in ("yourddo_essence_recipes.json", "YOURDDO_SOURCE.json"))
     baseline = source.build_catalog(**kwargs)
-    remaining = [r for r in pinned if r["name"] not in source.WIKI_RECONSTRUCTED_RECIPES
-                 and r["name"].removeprefix("Insightful ") not in source.WIKI_WEAPON_SPELLPOWER
-                 and r["name"] not in source.POISON_RESISTANCE_HOLDS]
-    assert len(pinned) - len(remaining) == 360
-    with patch.object(source, "load", return_value=remaining):
-        assert source.build_catalog(**kwargs) == baseline
+    assert len(source.wiki_recipe_names()) == len(baseline["recipe_names"]) == 368
+    assert baseline["source"] == "ddowiki"
     for name in source.WIKI_ENERGY_RESISTANCES:
         pairs = {(group, menu) for group, menus in baseline["groups"].items()
                  for menu, options in menus.items() if any(o["effect"] == name for o in options)}
@@ -278,7 +271,11 @@ def test_four_weapon_compounds_have_separate_receipted_units_and_shared_floor():
     for group in ("Melee weapons", "Ranged weapons"):
         records = data["essence_placements"]["groups"][group]["Prefix"]
         for name, expected in WIKI_WEAPON_PROC_PARTS.items():
-            recipe = next(r for r in records if r["effect"] == name)
+            if name == "Dynamic":
+                assert all(r["effect"] != name for r in records)
+                recipe = next(r for r in data["essence_placements"]["groups"]["Shields"]["Prefix"] if r["effect"] == name)
+            else:
+                recipe = next(r for r in records if r["effect"] == name)
             assert recipe["min_ml"] == 20
             assert [p["source_stat"] for p in recipe["parts"]] == list(expected)
             for part in recipe["parts"]:
@@ -302,7 +299,7 @@ def test_all_ordinary_skill_curves_and_exact_placements():
     curve = list(map(int, shard["values_by_ml"]["effects"]["Skill"]))
     assert curve[30] == 20
     curve[30] = 21
-    all_names = {r["name"] for r in source.load()}
+    all_names = source.wiki_recipe_names()
     menus = source.wiki_placement_receipts(all_names)
     extra = source.wiki_placement_receipts(all_names, "essence_wiki_host_placements.csv")
     for name in source.WIKI_ORDINARY_SKILLS:
@@ -358,15 +355,9 @@ def test_spellpower_partial_retirement_needs_only_the_orb_component():
         groups.setdefault(group, {}).setdefault(menu, []).append({"effect": effect})
     kwargs = dict(wiki_point_rows=curves, wiki_groups=groups)
     baseline = source.build_catalog(**kwargs)
-    reduced = []
-    for recipe in source.load():
-        name = recipe["name"]
-        if name.removeprefix("Insightful ") in source.WIKI_WEAPON_SPELLPOWER:
-            recipe = {"name": name, "enchantments": [
-                part for part in recipe["enchantments"] if part["name"] == "Spellcasting Implement"]}
-        reduced.append(recipe)
-    with patch.object(source, "load", return_value=reduced):
-        assert source.build_catalog(**kwargs) == baseline
+    orb = [r for options in baseline["groups"]["Orbs"].values() for r in options
+           if any(p.get("evidence_status") == "unknown" for p in r.get("parts", []))]
+    assert len(orb) == 20
     hosts = {group for group, menus in baseline["groups"].items()
              if any(row["recipe"] == "Earth Attuned" for row in menus.get("Prefix", []))}
     assert hosts == {"Melee weapons", "Ranged weapons"}
@@ -444,11 +435,10 @@ def test_lucky_stabilized_and_warded_scopes_remain_distinct():
 def test_poison_ward_fallback_is_only_the_unquantified_resistance_sibling():
     from src import essence_source as source
     curves = json.loads((Path(__file__).resolve().parents[1] / "data/seed/compendium/essence_crafting.json").read_text())["values_by_ml"]["effects"]
-    for recipe in source.load():
-        if recipe["name"] in source.POISON_RESISTANCE_HOLDS:
-            partial = {"name":recipe["name"],"enchantments":[part for part in recipe["enchantments"]
-                                                             if part["name"] == "Poison Resistance"]}
-            assert source.wiki_recipe_with_component_fallback(partial, curves) == source.wiki_recipe_with_component_fallback(recipe, curves)
+    for name in source.POISON_RESISTANCE_HOLDS:
+        row = source.wiki_recipe_with_component_fallback({"name":name}, curves)
+        assert row["enchantments"][-1]["name"] == "Poison Resistance"
+        assert "modifiers" not in row["enchantments"][-1]
 
 
 def test_u81_scoped_saves_and_unprinted_proc_quantities():

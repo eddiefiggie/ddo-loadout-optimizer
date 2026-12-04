@@ -4413,7 +4413,7 @@ ${(() => {
 
       const menuRows = availMenus.map((menu) => {
         const chosen = affixFor(menu);
-        const rows = M.effectsFor(group, menu, d.ml, ctx);
+        const rows = M.effectsFor(group, menu, d.ml, ctx, {type: d.type});
         const combos = combinedOpts(menu);
         const sel = chosen ? (chosen.combined ? `combined:${chosen.combined}` : chosen.effect) : "";
         // #837 — a recipe in the source of truth occupies ONE slot and may grant

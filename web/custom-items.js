@@ -358,7 +358,7 @@
    *     entry, so offering it would be a picker that leads to a refusal.
    *   - `min_ml`: an Insight-typed effect needs ML 10, stated by the wiki for
    *     insight bonuses specifically. */
-  function effectsFor(group, menu, ml, ctx) {
+  function effectsFor(group, menu, ml, ctx, host) {
     var table = _placements(ctx);
     var groups = (table && table.groups) || {};
     var rows = (groups[group] && groups[group][menu]) || [];
@@ -367,6 +367,7 @@
     var n = Number(ml);
     return rows.filter(function (r) {
       if (isFinite(n) && n < (r.min_ml || 1)) return false;
+      if (r.host_rule && !(_taxonomy() && _taxonomy().canHostEssence(r.host_rule, host))) return false;
       if (r.descriptive_craft || r.evidence_status === "descriptive") return true;
       if (!r.rankable) return false;
       if (!vocab) return true;
@@ -1015,6 +1016,10 @@
       if (!row) {
         errors.push("“" + effect + "” cannot be crafted into the " + menu + " menu of a "
           + group.toLowerCase().replace(/s$/, "") + ".");
+        continue;
+      }
+      if (row.host_rule && !(_taxonomy() && _taxonomy().canHostEssence(row.host_rule, {type:type}))) {
+        errors.push("This craft requires a verified host: " + row.host_rule + ".");
         continue;
       }
       if (!row.rankable && row.evidence_status !== "descriptive") {

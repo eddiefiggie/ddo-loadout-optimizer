@@ -137,12 +137,13 @@ def test_837_the_type_rule_holds_through_the_real_builder_not_a_copy():
     mint a single Enhancement part — which it can only do if the parameter is
     actually threaded through."""
     _, types, units, stats = _built()
-    out = essence_source.build_catalog(catalog_stats=stats, catalog_units=units,
-                                       catalog_types=types - {"Enhancement"})
-    minted = {p.get("bonus_type") for _, p in _parts(out["groups"]) if p.get("type_sourced")}
-    assert "Enhancement" not in minted, "the builder minted a type the catalog it was given lacks"
-    assert "Enhancement" in out["coverage"]["type_no_bucket"]
-    assert out["coverage"]["type_no_bucket_withheld"] > 100, out["coverage"]
+    try:
+        essence_source.build_catalog(catalog_stats=stats, catalog_units=units, catalog_types=types - {"Enhancement"})
+    except essence_source.EssenceSourceError as exc:
+        assert "Missing required Wiki bonus bucket: Enhancement" in str(exc)
+    else:
+        raise AssertionError("published a Wiki catalog requiring a missing bonus bucket")
+
 
 
 # --- units ---------------------------------------------------------------------
@@ -181,7 +182,7 @@ def test_837_an_ambiguous_catalog_unit_withholds_the_magnitude():
     # The counter counts recipe-ENCHANTMENTS, before the slot fan-out; `fl`
     # counts published PLACEMENTS, after it. Two populations — the expected
     # number is read off the raw table rather than pinned or conflated.
-    expected = sum(1 for r in essence_source.load()
+    expected = sum(1 for r in essence_source.wiki_descriptors(json.load(open(os.path.join(ROOT, "data/seed/compendium/essence_crafting.json")))["values_by_ml"]["effects"])
                    for e in (r.get("enchantments") or []) if e.get("name") == "Hit Points")
     assert expected >= 1
     assert out["coverage"]["unit_ambiguous_withheld"] == expected, (
@@ -234,8 +235,14 @@ def test_840_the_six_overrides_are_exactly_the_measured_disagreements():
     assert ov[("Strength", "Belts")] == "Suffix"
 
 
+def _old_menu_fixture():
+    return [{"name": "Spell Resistance", "suffix": ["Waist", "Cloak", "Armor"],
+             "extra": ["Shield", "Trinket"], "prefix": ["Rings"]},
+            {"name": "Strength", "prefix": ["Waist"]}]
+
+
 def test_840_the_override_guard_holds_on_the_real_build():
-    out = essence_source.assert_wiki_overrides_are_live(essence_source.load(), _wiki_groups())
+    out = essence_source.assert_wiki_overrides_are_live(_old_menu_fixture(), _wiki_groups())
     assert out == {"overrides": 6}
 
 
@@ -249,7 +256,7 @@ def test_840_the_override_guard_fails_when_an_entry_goes_stale():
     saved = essence_source.WIKI_PLACEMENT_OVERRIDES
     essence_source.WIKI_PLACEMENT_OVERRIDES = {**saved, ("Spell Resistance", "Rune Arms"): "Prefix"}
     try:
-        essence_source.assert_wiki_overrides_are_live(essence_source.load(), wg)
+        essence_source.assert_wiki_overrides_are_live(_old_menu_fixture(), wg)
     except essence_source.EssenceSourceError as e:
         assert "stale" in str(e)
     else:
@@ -263,7 +270,7 @@ def test_840_the_override_guard_fails_when_it_contradicts_the_harvest():
     saved = essence_source.WIKI_PLACEMENT_OVERRIDES
     essence_source.WIKI_PLACEMENT_OVERRIDES = {**saved, ("Spell Resistance", "Belts"): "Extra"}
     try:
-        essence_source.assert_wiki_overrides_are_live(essence_source.load(), wg)
+        essence_source.assert_wiki_overrides_are_live(_old_menu_fixture(), wg)
     except essence_source.EssenceSourceError as e:
         assert "contradicts the source it cites" in str(e)
     else:
@@ -278,7 +285,7 @@ def test_840_the_override_guard_fails_on_a_no_op():
     saved = essence_source.WIKI_PLACEMENT_OVERRIDES
     essence_source.WIKI_PLACEMENT_OVERRIDES = {**saved, ("Spell Resistance", "Rings"): "Prefix"}
     try:
-        essence_source.assert_wiki_overrides_are_live(essence_source.load(), wg)
+        essence_source.assert_wiki_overrides_are_live(_old_menu_fixture(), wg)
     except essence_source.EssenceSourceError as e:
         assert "already agrees" in str(e)
     else:
@@ -288,7 +295,7 @@ def test_840_the_override_guard_fails_on_a_no_op():
 
 
 def test_840_the_override_guard_refuses_to_inspect_nothing():
-    for recipes, wg in (([], _wiki_groups()), (essence_source.load(), {})):
+    for recipes, wg in (([], _wiki_groups()), (_old_menu_fixture(), {})):
         try:
             essence_source.assert_wiki_overrides_are_live(recipes, wg)
         except essence_source.EssenceSourceError as e:

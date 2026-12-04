@@ -1,34 +1,9 @@
-"""#837 — the Essence Crafting recipe table, from `veteran-software/yourddo`.
+"""Build the Essence bench catalog from independently receipted DDO Wiki recipes.
 
-Adopted 2026-09-20 as the SOURCE OF TRUTH for Essence Crafting, by owner
-decision. It replaces the ddowiki `table 1b` / `table 3b` harvest, which carried
-523 placements against this table's ~1,330 — about 40% of the crafting system,
-with the shortfall concentrated in the slots players craft on most (`Rings`
-Prefix 12 against 77; `Bracers` Prefix 2 against 31).
-
-**Why the wiki harvest could not close it, and it is not diligence.** The recipe
-name is not the enchantment name. Recipe `False Life` grants the enchantment
-`Hit Points (Enhancement)`; `Accuracy` grants `Attack (Competence)`; `Vertigo`
-grants `Trip DC (Enhancement)`. Our bonus-type harvest keyed on the RECIPE name
-and went looking for it on a page describing something else, which is why 21
-effects came back "the wiki does not state a type" across three sweeps (#817,
-#819, #820, #832). This table types the enchantment, because it is keyed by it.
-
-**The shape, which is the part that matters.** A recipe occupies ONE menu slot
-and may grant SEVERAL enchantments — `Sheltering` grants Magical and Physical
-Sheltering together. That is the same one-slot-many-effects structure
-`essence_combined` already models for combined prefixes, and it is why this is a
-schema change rather than a data top-up: the previous model flattened recipe and
-enchantment into a single `effect` key, which cannot express it.
-
-**Trust, and its limits.** 82 of the 87 magnitudes this table shares with our
-independent ddowiki harvest agree exactly at ML30 — two sources built from
-different material landing on the same numbers. The five that differ are
-documented in `raw/YOURDDO_SOURCE.json`; three are a dice-count loss where OUR
-value is richer, and two are a sign (`Diversion` is threat REDUCTION, which we
-read unsigned). Where the two disagree this module prefers the wiki, and says so
-per record, because a source of truth that silently overwrites a better number
-is not an improvement.
+Table 1b and individual enchantment rows own the host menus. Table 2b
+identifies non-scaling shards. Table 3b, individual tooltips, and the
+supplemental U81 table provide component-specific values, units and scope.
+Historical vendor data is documented in git history and is not a build input.
 """
 from __future__ import annotations
 
@@ -46,10 +21,6 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # enforce that exactly three modules read it, and this one reads no part of it.
 # A substring collision is not a reason to loosen a guard, and `recipes` is the
 # more accurate word regardless: a recipe table is what this is.
-RAW = os.path.join(ROOT, "data", "seed", "compendium", "raw",
-                   "yourddo_essence_recipes.json")
-SOURCE = os.path.join(ROOT, "data", "seed", "compendium", "raw",
-                      "YOURDDO_SOURCE.json")
 STAT_JOIN = os.path.join(ROOT, "data", "seed", "compendium",
                          "essence_stat_join.json")
 
@@ -106,16 +77,6 @@ _DICE = re.compile(r"^\s*\d+\s*d\s*\d+\s*$", re.I)
 
 class EssenceSourceError(RuntimeError):
     pass
-
-
-def load(path: str = RAW) -> list:
-    with open(path, encoding="utf-8") as fh:
-        return json.load(fh)
-
-
-def provenance(path: str = SOURCE) -> dict:
-    with open(path, encoding="utf-8") as fh:
-        return json.load(fh)
 
 
 def assert_slot_vocabulary_is_total(recipes) -> dict:
@@ -355,7 +316,7 @@ def wiki_placement_receipts(recipe_names, filename="essence_wiki_placements.csv"
     path = os.path.join(os.path.dirname(STAT_JOIN), filename)
     result = {}
     known_groups = {group for groups in SLOT_GROUPS.values() for group in groups}
-    allowed_revisions = {"684509", "730872"}
+    allowed_revisions = {"684509", "730872", "682645"}
     with open(path, encoding="utf-8", newline="") as stream:
         reader = csv.DictReader(stream)
         if reader.fieldnames != ["group", "menu", "recipe", "wiki_revisions"]:
@@ -1191,6 +1152,26 @@ for recipe, curve in TENDON_RECIPES.items():
 U81_PREFIX_CURVES["Armor Destroying bypass"] = (15,15,16,17,17,18,18,19,20,20,21,21,22,23,23,24,24)
 WIKI_DEFENSE_RECIPES["Armor Destroying"] = (20, (("Fortification Bypass", "Enhancement", "Armor Destroying bypass"),))
 WIKI_FRACTION_COMPONENTS.add(("Armor Destroying", "Fortification Bypass"))
+# U81 rev722515, with placements from tables 1b/2c. Dynamic keeps its
+# existing Shield placement (individual 2c); 1b also lists it on weapons.
+WIKI_WEAPON_PROC_PARTS.update({"Dynamic": ("Shocking Blast", "Lightning Strike"),
+                              "Riptide": ("Tidal", "Chilling")})
+PROC_TEXT.update({"Shocking Blast": "{d}d6 electric on hit; additional critical damage (amount unprinted)",
+                  "Tidal": "{d}d6 on hit; double damage against Fire-trait targets",
+                  "Smoke blast": "{d}d6 fire on hit; additional critical damage (amount unprinted)"})
+WIKI_DEFENSE_RECIPES.update({
+    "Smoke Aligned": (20, (("Concealment", "Enhancement", "Absorption"), ("Flaming Blast", None, None))),
+    "Insightful Balance": (1, (("Balance", "Insight", "Ins. Skill"),)),
+    "Insightful Combat Mastery": (1, tuple((stat, "Insight", "Ins. Combat mastery")
+                                            for stat, _, _ in WIKI_COMBAT_MASTERY_COMPONENTS)),
+})
+WIKI_FRACTION_COMPONENTS.add(("Smoke Aligned", "Concealment"))
+WIKI_FIXED_EFFECT_DETAILS.update({
+    "Sacred": "For Turn Undead users, +2 Enhancement to effective turning level. Excludes Docents.",
+    "Twilight": "Only armor with arcane spell failure is eligible.",
+    "Keen/Impact": "Expands the base critical threat range. Does not stack with Improved Critical. Impact applies to bludgeoning weapons.",
+})
+WIKI_PRESENCE_RECIPES |= {"Sacred", "Twilight", "Keen/Impact"}
 WIKI_RECONSTRUCTED_RECIPES = WIKI_DICE_ROWS.keys() | WIKI_STANDALONE_RECIPES | WIKI_DEFENSE_RECIPES.keys() | WIKI_PRESENCE_RECIPES | WIKI_CONDITIONAL_SAVES.keys() | WIKI_WEAPON_PROC_PARTS.keys()
 DEFENSE_RECIPES = {
     "Resistance": (None, SAVE_PARTS),
@@ -1234,6 +1215,67 @@ def defense_parts(name, group, menu, parts, rows):
     return result
 
 
+def wiki_recipe_names():
+    powers = set(WIKI_WEAPON_SPELLPOWER)
+    return WIKI_RECONSTRUCTED_RECIPES | powers | {"Insightful " + n for n in powers} | POISON_RESISTANCE_HOLDS
+
+
+def wiki_descriptors(wiki_point_rows):
+    partial = wiki_recipe_names() - WIKI_RECONSTRUCTED_RECIPES
+    recipes = []
+    recipes.extend(wiki_recipe_with_component_fallback({"name": name}, wiki_point_rows)
+                   for name in sorted(partial))
+    recipes.extend({"name": name, "minItemLevel": 1, "enchantments": []}
+                   for name in sorted(WIKI_PRESENCE_RECIPES | WIKI_CONDITIONAL_SAVES.keys()))
+    recipes.extend({"name": name, "minItemLevel": 1,
+                    "enchantments": [{"name": WIKI_HIT_EFFECTS.get(name, name)}]}
+                   for name in sorted(WIKI_DICE_ROWS))
+    recipes.extend({"name": name, "minItemLevel": 20,
+                    "enchantments": [{"name": stat} for stat in components]}
+                   for name, components in WIKI_WEAPON_PROC_PARTS.items())
+    for name in sorted(WIKI_STANDALONE_RECIPES):
+        component, _, bonus, floor, _ = WIKI_POINT_CURVES[name]
+        recipes.append({"name": name, "minItemLevel": floor,
+                        "enchantments": [{"name": component, "bonus": bonus}]})
+    for name, (floor, components) in WIKI_DEFENSE_RECIPES.items():
+        enchantments = []
+        for stat, bonus, row in components:
+            if row is None:
+                enchantments.append({"name": stat, "bonus": bonus})
+                continue
+            fractional = name in WIKI_FRACTION_RECIPES or (name, stat) in WIKI_FRACTION_COMPONENTS
+            if row in U81_PREFIX_CURVES:
+                levels = enumerate(U81_PREFIX_CURVES[row], 20)
+            else:
+                values = U81_RECIPE_CURVES[row] if row in U81_RECIPE_CURVES else wiki_point_rows[row]
+                levels = enumerate(values, 1)
+            modifiers = [{"level": ml, "value": int(value) / 100 if fractional else int(value)}
+                         for ml, value in levels if ml >= floor]
+            if row == "Skill":
+                at_ml31 = modifiers[31 - floor]
+                if at_ml31 != {"level": 31, "value": 20}:
+                    raise EssenceSourceError("Recheck the main and U81 Skill receipts at ML31")
+                at_ml31["value"] = 21
+            # Use the main row except where a directly read U81 value
+            # preserves the legal-level value. Insight/Extra require ML10.
+            if row == "Ins. Resistance":
+                if modifiers[31]["value"] != 27:
+                    raise EssenceSourceError("Recheck both ML32 resistance readings")
+                modifiers[31]["value"] = 26
+            if row == "Ins. Spell focus Mastery":
+                for modifier in modifiers:
+                    ml = modifier["level"]
+                    if ml >= 13:
+                        modifier["value"] = 4 if ml >= 33 else 3 if ml >= 25 else 2
+            if name in ("Diversion", "Insightful Diversion"):
+                # The table gives the percent decrease. The bench stores signed threat.
+                for modifier in modifiers:
+                    modifier["value"] = -modifier["value"] / 100
+            enchantments.append({"name": stat, "bonus": bonus, "modifiers": modifiers})
+        recipes.append({"name": name, "minItemLevel": floor, "enchantments": enchantments})
+    return recipes
+
+
 def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
                   catalog_types=None, wiki_groups=None, wiki_point_rows=None) -> dict:
     """The placement catalog, keyed `[group][menu] -> [options]`.
@@ -1253,78 +1295,24 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
     * **compound** — several, in `parts`. `Sheltering` grants Magical AND
       Physical Sheltering from one craft.
     """
-    reconstruct = wiki_groups is not None and wiki_point_rows is not None
-    orb_recipes = set(WIKI_WEAPON_SPELLPOWER) | {"Insightful " + n for n in WIKI_WEAPON_SPELLPOWER}
-    independent_descriptors = WIKI_RECONSTRUCTED_RECIPES | orb_recipes | POISON_RESISTANCE_HOLDS
-    wiki_only = reconstruct and len(independent_descriptors) == 368
-    if wiki_only:
-        recipes = []
-    else:
-        try:
-            recipes = load()
-        except FileNotFoundError as exc:
-            raise EssenceSourceError(
-                f"Cannot rebuild all 368 recipes without the pinned source: "
-                f"{368 - len(independent_descriptors)} still require reconstruction"
-            ) from exc
-    if reconstruct:
-        # Reconstruct each standalone descriptor and derive menus exclusively
-        # from the receipt tables. The point curve is resolved below.
-        partial = orb_recipes | POISON_RESISTANCE_HOLDS
-        recipes = [wiki_recipe_with_component_fallback(r, wiki_point_rows) for r in recipes
-                   if r["name"] not in WIKI_RECONSTRUCTED_RECIPES | partial]
-        recipes.extend(wiki_recipe_with_component_fallback({"name": name}, wiki_point_rows)
-                       for name in sorted(partial))
-        recipes.extend({"name": name, "minItemLevel": 1, "enchantments": []}
-                       for name in sorted(WIKI_PRESENCE_RECIPES | WIKI_CONDITIONAL_SAVES.keys()))
-        recipes.extend({"name": name, "minItemLevel": 1,
-                        "enchantments": [{"name": WIKI_HIT_EFFECTS.get(name, name)}]}
-                       for name in sorted(WIKI_DICE_ROWS))
-        recipes.extend({"name": name, "minItemLevel": 20,
-                        "enchantments": [{"name": stat} for stat in components]}
-                       for name, components in WIKI_WEAPON_PROC_PARTS.items())
-        for name in sorted(WIKI_STANDALONE_RECIPES):
-            component, _, bonus, floor, _ = WIKI_POINT_CURVES[name]
-            recipes.append({"name": name, "minItemLevel": floor,
-                            "enchantments": [{"name": component, "bonus": bonus}]})
-        for name, (floor, components) in WIKI_DEFENSE_RECIPES.items():
-            enchantments = []
-            for stat, bonus, row in components:
-                if row is None:
-                    enchantments.append({"name": stat, "bonus": bonus})
-                    continue
-                fractional = name in WIKI_FRACTION_RECIPES or (name, stat) in WIKI_FRACTION_COMPONENTS
-                if row in U81_PREFIX_CURVES:
-                    levels = enumerate(U81_PREFIX_CURVES[row], 20)
-                else:
-                    values = U81_RECIPE_CURVES[row] if row in U81_RECIPE_CURVES else wiki_point_rows[row]
-                    levels = enumerate(values, 1)
-                modifiers = [{"level": ml, "value": int(value) / 100 if fractional else int(value)}
-                             for ml, value in levels if ml >= floor]
-                if row == "Skill":
-                    at_ml31 = modifiers[31 - floor]
-                    if at_ml31 != {"level": 31, "value": 20}:
-                        raise EssenceSourceError("Recheck the main and U81 Skill receipts at ML31")
-                    at_ml31["value"] = 21
-                # Use the main row except where a directly read U81 value
-                # preserves the legal-level value. Insight/Extra require ML10.
-                if row == "Ins. Resistance":
-                    if modifiers[31]["value"] != 27:
-                        raise EssenceSourceError("Recheck both ML32 resistance readings")
-                    modifiers[31]["value"] = 26
-                if row == "Ins. Spell focus Mastery":
-                    for modifier in modifiers:
-                        ml = modifier["level"]
-                        if ml >= 13:
-                            modifier["value"] = 4 if ml >= 33 else 3 if ml >= 25 else 2
-                if name in ("Diversion", "Insightful Diversion"):
-                    # The table gives the percent decrease. The bench stores signed threat.
-                    for modifier in modifiers:
-                        modifier["value"] = -modifier["value"] / 100
-                enchantments.append({"name": stat, "bonus": bonus, "modifiers": modifiers})
-            recipes.append({"name": name, "minItemLevel": floor, "enchantments": enchantments})
-    if not wiki_only:
-        assert_slot_vocabulary_is_total(recipes)
+    if wiki_point_rows is None or wiki_groups is None:
+        with open(os.path.join(os.path.dirname(STAT_JOIN), "essence_crafting.json"), encoding="utf-8") as fh:
+            shard = json.load(fh)
+        if wiki_point_rows is None:
+            wiki_point_rows = shard["values_by_ml"]["effects"]
+        if wiki_groups is None:
+            wiki_groups = {group: {menu: [{"effect": n} for n in names] for menu, names in menus.items()}
+                           for group, menus in shard["placements"].items()}
+    reconstruct = True
+    independent_descriptors = wiki_recipe_names()
+    if len(independent_descriptors) != 368:
+        raise EssenceSourceError("Incomplete Wiki recipe census")
+    partial = independent_descriptors - WIKI_RECONSTRUCTED_RECIPES
+    recipes = wiki_descriptors(wiki_point_rows)
+    # These recipes explicitly use Enhancement. A caller lacking the bucket
+    # cannot consume the complete, typed Wiki catalog.
+    if catalog_types is not None and "Enhancement" not in catalog_types:
+        raise EssenceSourceError("Missing required Wiki bonus bucket: Enhancement")
     stats = set(catalog_stats or ())
     join = stat_join()
     if reconstruct:
@@ -1443,7 +1431,7 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
                     "sourced": bonus is not None and curve is not None,
                     "unit": unit, "min_ml": floor}
             if curve is not None:
-                part["magnitude_from"] = "ddowiki" if reconstruct and name in WIKI_RECONSTRUCTED_RECIPES else "yourddo"
+                part["magnitude_from"] = "ddowiki"
                 part["values_by_ml"] = curve
             if reconstruct and raw_stat == "Sneak Attack Attack" and name in WIKI_DEFENSE_RECIPES:
                 part["effect_detail"] = ("Enhancement to hit and damage only on qualifying sneak attacks. "
@@ -1484,6 +1472,9 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
                                           for ml, value in enumerate(durations, 1)])
             if reconstruct and name == "Armor Destroying":
                 part["unquantified_effect"] = "Destruction"
+            if reconstruct and name == "Smoke Aligned" and raw_stat == "Flaming Blast":
+                part.update(unit="proc", effect_detail="Conditional weapon effect", magnitude_sourced=True,
+                            magnitude_from="ddowiki", values_by_ml=weapon_proc_values("Smoke blast", wiki_point_rows))
             parts.append(part)
 
         if reconstruct and name.endswith(" Damaging Effect") and name.removesuffix(" Damaging Effect") in ABILITY_CRITICAL_EFFECTS and parts:
@@ -1557,6 +1548,10 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
                            "min_ml": max([r.get("minItemLevel") or 1]
                                          + [p["min_ml"] for p in parts]),
                            "rankable": rankable}
+                    if group == "Melee weapons" and name in {"Insightful Balance", "Insightful Combat Mastery"}:
+                        rec["host_rule"] = "one-handed melee"
+                    if group == "Armors" and name in {"Sacred", "Twilight"}:
+                        rec["host_rule"] = "non-docent" if name == "Sacred" else "positive armor ASF"
                     old_receipt = (group, menu) in verified_placements.get(name, [])
                     host_receipt = (group, menu) in host_placements.get(name, [])
                     parts_for_count = len(parts)
@@ -1681,16 +1676,13 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
 
     if catalog_types is not None:
         assert_every_minted_type_has_a_bucket(groups, catalog_types)
-    if wiki_only:
-        # Potency has two documented menus but its sole universal component
-        # is deliberately withheld by the established applicability rule.
-        served = {r["effect"] for menus in groups.values() for rows in menus.values() for r in rows}
-        if (independent_descriptors - served != {"Potency"} or served - independent_descriptors
-                or coverage["umbrella_only_withheld"] != 1
-                or set(verified_placements["Potency"]) != {("Gloves", "Suffix"), ("Trinkets", "Suffix")}):
-            raise EssenceSourceError("A reconstructed recipe has no evidenced menu")
-        origin = {"source": "ddowiki", "upstream_commit": None}
-    else:
-        origin = provenance()
+    # Potency has two documented menus but its sole universal component
+    # is deliberately withheld by the established applicability rule.
+    served = {r["effect"] for menus in groups.values() for rows in menus.values() for r in rows}
+    if (independent_descriptors - served != {"Potency"} or served - independent_descriptors
+            or coverage["umbrella_only_withheld"] != 1
+            or set(verified_placements["Potency"]) != {("Gloves", "Suffix"), ("Trinkets", "Suffix")}):
+        raise EssenceSourceError("A reconstructed recipe has no evidenced menu")
+    origin = {"source": "ddowiki", "upstream_commit": None}
     return {"groups": groups, "coverage": coverage, "recipe_names": sorted(recipe_names),
             "source": origin["source"], "source_commit": origin["upstream_commit"]}

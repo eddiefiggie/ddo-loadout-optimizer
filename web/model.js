@@ -585,6 +585,7 @@ function essenceOfferKeys(variant, mlCap, essencePool) {
   const declared = new Set(menus.map((m) => `${m.family}||${m.menu}`));
   for (const o of essencePool) {
     if (!declared.has(`${o.family}||${o.menu}`)) continue;
+    if (o.host_rule && !_taxonomy().canHostEssence(o.host_rule, variant)) continue;
     if (ml < (o.min_ml || 1)) continue;
     out.add(`${o.menu}||${o.stat}||${o.bonus_type}`);
   }
@@ -1342,7 +1343,7 @@ function slotReachabilityFor(stat, variants, pools) {
   // twin of the solver bug above, and the one that would have shown a player a
   // route that does not exist.
   chan(p.essenceCrafting, (v) => (v.essence_slots || []),
-    (o, k) => o.family === k.family && o.menu === k.menu, "essence");
+    (o, k, v) => o.family === k.family && o.menu === k.menu && (!o.host_rule || _taxonomy().canHostEssence(o.host_rule, v)), "essence");
 
   // #766 — Slaver's crafting: host `slavers_slots` is `{slot, tier}`, and the
   // option is keyed by the same pair. The tier rides on the slot (read from the
