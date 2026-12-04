@@ -75,6 +75,17 @@ def category_memberships():
                 for r in csv.DictReader(stream)}
 
 
+def apply_category_membership(item, memberships):
+    """Restore the fixed first membership using the exact catalog identity."""
+    key = item.get("url"), item.get("ml"), item.get("type"), item.get("slot")
+    membership = memberships.get(key)
+    if membership is None:
+        return item
+    if membership in item.get("sets", []):
+        raise ValueError(f"{item['name']}: duplicate fixed category membership")
+    return dict(item, sets=[membership, *item.get("sets", [])])
+
+
 def load(path: str = SHARD_PATH) -> dict:
     with open(path, encoding="utf-8") as fh:
         shard = json.load(fh)
@@ -132,13 +143,7 @@ def apply(raw_items, shard: dict, rulings: dict | None = None):
             # The old generic crafting label is superseded by the exact III → IV link.
             if name != "Sir Squilliam IV, Esq." or it["quests"] != ["Epic Crafting"]:
                 stats["problems"].append(f"{name}: upstream now records a quest; review the empty direct quest")
-        fixed = dict(it)
-        identity = (it.get("url"), h.get("ml"), h.get("type"), h.get("slot"))
-        if identity in memberships:
-            membership = memberships[identity]
-            if membership in it.get("sets", []):
-                stats["problems"].append(f"{name}: duplicate fixed category membership")
-            fixed["sets"] = [membership, *it.get("sets", [])]
+        fixed = dict(apply_category_membership(it, memberships))
         if name in _MARSHWALKER_MEMBERS:
             revision, set_name = _MARSHWALKER_MEMBERS[name]
             if h.get("revid") != revision or it.get("sets"):
