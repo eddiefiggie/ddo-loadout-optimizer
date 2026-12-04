@@ -13,14 +13,14 @@ def test_direct_point_curves_preserve_all_levels_and_solver_scope():
     rows = [row for menus in data["essence_placements"]["groups"].values()
             for records in menus.values() for row in records
             if row["effect"] in WIKI_POINT_CURVES and row.get("magnitude_from") == "ddowiki"]
-    assert len(rows) == 247
+    assert len(rows) == 253
     for row in rows:
         component, stat, bonus, floor, family = WIKI_POINT_CURVES[row["effect"]]
         assert (row["source_stat"], row["stat"], row["bonus_type"], row["min_ml"], row["unit"]) == (
             component, stat, bonus, floor, "flat")
         assert row["values_by_ml"] == [int(value) for value in raw[family]]
     offered = [opt for opt in data["essence_crafting"] if opt["effect"] in WIKI_POINT_CURVES]
-    assert len(offered) == 105
+    assert len(offered) == 107
     for opt in offered:
         assert len(opt["affixes"]) == 1
         grant = opt["affixes"][0]
@@ -103,7 +103,7 @@ def test_receipted_host_component_values_survive_removing_pinned_modifiers():
         assert selected(source.build_catalog(wiki_point_rows=rows)) == baseline
 
 
-def test_ordinary_resistance_recipes_rebuild_without_any_pinned_recipe_records():
+def test_verified_recipes_rebuild_without_any_pinned_recipe_records():
     from unittest.mock import patch
     from src import essence_source as source
     root = Path(__file__).resolve().parents[1]
@@ -114,8 +114,8 @@ def test_ordinary_resistance_recipes_rebuild_without_any_pinned_recipe_records()
     kwargs = dict(wiki_groups=groups, wiki_point_rows=shard["values_by_ml"]["effects"])
     pinned = source.load()
     baseline = source.build_catalog(**kwargs)
-    remaining = [r for r in pinned if r["name"] not in source.WIKI_ENERGY_RESISTANCES]
-    assert len(pinned) - len(remaining) == 8
+    remaining = [r for r in pinned if r["name"] not in source.WIKI_RECONSTRUCTED_RECIPES]
+    assert len(pinned) - len(remaining) == 59
     with patch.object(source, "load", return_value=remaining):
         assert source.build_catalog(**kwargs) == baseline
     for name in source.WIKI_ENERGY_RESISTANCES:
@@ -140,3 +140,12 @@ def test_combined_ability_receipts_keep_ml20_floor_and_sibling_ownership():
         first, second = r["parts"]
         assert first["stat"] == names[r["effect"]] and first["values_by_ml"] == values
         assert first["magnitude_from"] == "ddowiki" and "magnitude_from" not in second
+
+
+def test_independent_strength_uses_both_trinket_menus_and_the_wiki_belt_suffix():
+    root = Path(__file__).resolve().parents[1]
+    groups = json.loads((root / "web/data/items.json").read_text())["essence_placements"]["groups"]
+    pairs = {(group, menu) for group, menus in groups.items() for menu, options in menus.items()
+             if any(r["effect"] == "Strength" for r in options)}
+    assert pairs == {("Trinkets", "Prefix"), ("Trinkets", "Suffix"), ("Bracers", "Prefix"),
+                     ("Gloves", "Prefix"), ("Belts", "Suffix"), ("Boots", "Suffix")}

@@ -385,7 +385,7 @@ def merge_recipe_placements(pinned, verified):
     return sorted(fallback + verified, key=lambda pair: order.get(pair, len(order)))
 
 
-def assert_wiki_overrides_are_live(recipes, wiki_groups) -> dict:
+def assert_wiki_overrides_are_live(recipes, wiki_groups, independent_placements=None) -> dict:
     """Every override still earns its place (#840).
 
     Three ways one rots, each checked:
@@ -417,6 +417,12 @@ def assert_wiki_overrides_are_live(recipes, wiki_groups) -> dict:
                 wk.setdefault((row.get("effect"), group), set()).add(menu)
     problems = []
     for pair, menu in WIKI_PLACEMENT_OVERRIDES.items():
+        if independent_placements and pair[0] in independent_placements:
+            expected = {(group, menu) for (effect, group), menu in WIKI_PLACEMENT_OVERRIDES.items()
+                        if effect == pair[0]}
+            if (not expected <= set(independent_placements[pair[0]]) or wk.get(pair) != {menu}):
+                problems.append(f"{pair}: independent recipe contradicts the Wiki override receipt")
+            continue
         if pair not in yd:
             problems.append(f"{pair}: yourddo no longer places this effect on this group — stale")
             continue
@@ -477,6 +483,8 @@ def units_for_stat(catalog_units, stat):
 # Exact standalone recipe, source component, served stat, stacking type, floor
 # and Wiki table 3b row (revision 704338). These recipes use integer points.
 WIKI_POINT_CURVES = {
+    "Healing Amplification": ("Positive Healing Amplification", "Healing Amplification", "Competence", 1, "Amplification"),
+    "Repair Amplification": ("Repair Amplification", "Repair Amplification", "Enhancement", 1, "Amplification"),
     "Deadly": ("Damage", "Deadly", "Competence", 1, "Deadly"),
     "Insightful Deadly": ("Damage", "Deadly", "Insight", 10, "Ins. Deadly"),
     "Natural Armor": ("Natural Armor", "Natural Armor", "Natural", 1, "Natural armor"),
@@ -509,6 +517,22 @@ for skill in ("Balance", "Bluff", "Concentration", "Diplomacy", "Disable Device"
               "Haggle", "Heal", "Hide", "Intimidate", "Jump", "Move Silently",
               "Open Lock", "Perform", "Repair", "Search", "Spot", "Swim", "Tumble"):
     WIKI_POINT_CURVES["Insightful " + skill] = (skill, skill, "Insight", 10, "Ins. Skill")
+
+
+# Complete served menus independently covered by table 1b / table 2c.
+# Keep this roster explicit: future curve receipts do not establish whole recipes.
+WIKI_STANDALONE_RECIPES = frozenset(WIKI_ENERGY_RESISTANCES) | {
+    "Deadly", "Seeker", "Insightful Accuracy", "Insightful Spell Resistance",
+    "Fortitude", "Reflex", "Will", "Healing Amplification", "Repair Amplification",
+    "Charisma", "Dexterity", "Intelligence", "Strength", "Wisdom",
+    "Insightful Charisma", "Insightful Constitution", "Insightful Dexterity",
+    "Insightful Intelligence", "Insightful Strength", "Insightful Wisdom",
+    "Insightful Bluff", "Insightful Concentration", "Insightful Diplomacy",
+    "Insightful Disable Device", "Insightful Haggle", "Insightful Heal", "Insightful Hide",
+    "Insightful Intimidate", "Insightful Jump", "Insightful Move Silently", "Insightful Open Lock",
+    "Insightful Perform", "Insightful Repair", "Insightful Search", "Insightful Spot",
+    "Insightful Swim", "Insightful Tumble",
+}
 
 
 # Spell Power rev 695517, recipe names in enchantments rev 684509, curves
@@ -571,6 +595,21 @@ def wiki_combined_ability_parts(receipt, group, menu, parts, rows):
 # selected by defense_parts receive the direct magnitude.
 SAVE_PARTS = ("Fortitude Save", "Reflex Save", "Will Save")
 SHELTERING_PARTS = ("Magical Sheltering", "Physical Sheltering")
+WIKI_SAVE_COMPONENTS = tuple((stat, "Resistance", "Resistance (save)") for stat in SAVE_PARTS)
+WIKI_DEFENSE_RECIPES = {
+    "Resistance": (1, WIKI_SAVE_COMPONENTS),
+    "Sheltering": (1, tuple((stat, "Enhancement", "Sheltering") for stat in SHELTERING_PARTS)),
+}
+for prefix, element in (("Electric", "Electric"), ("Flame", "Fire"), ("Frost", "Cold")):
+    resistance = (element + " Resistance", "Enhancement", "Resistance")
+    WIKI_DEFENSE_RECIPES[prefix + " Resistant"] = (20, (resistance, *WIKI_SAVE_COMPONENTS))
+# Table 2b (682645) establishes non-scaling shards and their ML1 floor.
+# Each name has a complete host/menu roster and a direct effect receipt.
+WIKI_PRESENCE_RECIPES = frozenset({
+    "Aligned", "Blindness Immunity", "Deathblock", "Everbright", "Feather Fall",
+    "Ghost Touch", "Metalline", "True Seeing", "Underwater Action",
+})
+WIKI_RECONSTRUCTED_RECIPES = WIKI_STANDALONE_RECIPES | WIKI_DEFENSE_RECIPES.keys() | WIKI_PRESENCE_RECIPES
 DEFENSE_RECIPES = {
     "Resistance": (None, SAVE_PARTS),
     "Sheltering": (None, SHELTERING_PARTS),
@@ -634,12 +673,22 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
     """
     recipes = load()
     if wiki_groups is not None and wiki_point_rows is not None:
-        # The ordinary resistance recipes have a single component and a complete
-        # host/menu roster. The two placement tables below supply those menus.
-        recipes = [r for r in recipes if r["name"] not in WIKI_ENERGY_RESISTANCES]
-        recipes.extend({"name": name, "minItemLevel": 1,
-                        "enchantments": [{"name": name, "bonus": "Enhancement"}]}
-                       for name in WIKI_ENERGY_RESISTANCES)
+        # Reconstruct each standalone descriptor and derive menus exclusively
+        # from the receipt tables. The point curve is resolved below.
+        recipes = [r for r in recipes if r["name"] not in WIKI_RECONSTRUCTED_RECIPES]
+        recipes.extend({"name": name, "minItemLevel": 1, "enchantments": []}
+                       for name in sorted(WIKI_PRESENCE_RECIPES))
+        for name in sorted(WIKI_STANDALONE_RECIPES):
+            component, _, bonus, floor, _ = WIKI_POINT_CURVES[name]
+            recipes.append({"name": name, "minItemLevel": floor,
+                            "enchantments": [{"name": component, "bonus": bonus}]})
+        for name, (floor, components) in WIKI_DEFENSE_RECIPES.items():
+            enchantments = []
+            for stat, bonus, row in components:
+                modifiers = [{"level": ml, "value": int(value)}
+                             for ml, value in enumerate(wiki_point_rows[row], 1) if ml >= floor]
+                enchantments.append({"name": stat, "bonus": bonus, "modifiers": modifiers})
+            recipes.append({"name": name, "minItemLevel": floor, "enchantments": enchantments})
     assert_slot_vocabulary_is_total(recipes)
     stats = set(catalog_stats or ())
     join = stat_join()
@@ -851,7 +900,12 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
     coverage["umbrella_effects"] = sorted(umbrella_effects)
     coverage["type_no_bucket"] = sorted(no_bucket_types)
     if wiki_groups is not None:
-        assert_wiki_overrides_are_live(recipes, wiki_groups)
+        independent = ({name: verified_placements[name] for name in WIKI_STANDALONE_RECIPES}
+                       if wiki_point_rows is not None else {})
+        assert_wiki_overrides_are_live(recipes, wiki_groups, independent)
+        # This coverage field includes the historic corrections still reflected
+        # in the served menus, including recipes reconstructed directly from Wiki.
+        coverage["wiki_placement_overrides"] += sum(name in independent for name, _ in WIKI_PLACEMENT_OVERRIDES)
 
     if catalog_types is not None:
         assert_every_minted_type_has_a_bucket(groups, catalog_types)
