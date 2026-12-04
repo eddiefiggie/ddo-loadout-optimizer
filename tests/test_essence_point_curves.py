@@ -41,14 +41,14 @@ def test_family_receipts_exclude_unverified_placements_and_differing_curves():
                     assert row["values_by_ml"][30] == 21
 
 
-def test_deadly_receipt_scope_and_accuracy_maximum_hold():
+def test_deadly_receipt_scope_and_accuracy_main_table_maximum():
     root = Path(__file__).resolve().parents[1]
     groups = json.loads((root / "web/data/items.json").read_text())["essence_placements"]["groups"]
     shield = next(row for row in groups["Shields"]["Extra"] if row["effect"] == "Insightful Deadly")
     assert shield["magnitude_from"] == "yourddo"
     accuracy = next(row for row in groups["Trinkets"]["Suffix"] if row["effect"] == "Accuracy")
     assert accuracy["values_by_ml"][-1] == 24
-    assert accuracy["magnitude_from"] == "yourddo"
+    assert accuracy["magnitude_from"] == "ddowiki"
 
 
 def test_spellpower_primary_and_weapon_implement_receipts():
