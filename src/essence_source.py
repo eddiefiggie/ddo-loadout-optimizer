@@ -711,7 +711,9 @@ WIKI_BANE_RECIPES = frozenset(f"{creature} Bane" for creature in (
     "Human", "Incorporeal", "Lawful Outsider", "Monstrous Humanoid", "Ooze", "Orc",
     "Plant", "Reptilian", "Undead", "Unnatural", "Vermin",
 ))
-WIKI_RECONSTRUCTED_RECIPES = WIKI_BANE_RECIPES | WIKI_STANDALONE_RECIPES | WIKI_DEFENSE_RECIPES.keys() | WIKI_PRESENCE_RECIPES
+WIKI_DICE_ROWS = {**dict.fromkeys(WIKI_BANE_RECIPES, "Bane"),
+                  "Bashing": "Bashing", "Shield Spikes": "Shield spikes", "Vampirism": "Vampirism"}
+WIKI_RECONSTRUCTED_RECIPES = WIKI_DICE_ROWS.keys() | WIKI_STANDALONE_RECIPES | WIKI_DEFENSE_RECIPES.keys() | WIKI_PRESENCE_RECIPES
 DEFENSE_RECIPES = {
     "Resistance": (None, SAVE_PARTS),
     "Sheltering": (None, SHELTERING_PARTS),
@@ -781,7 +783,7 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
         recipes.extend({"name": name, "minItemLevel": 1, "enchantments": []}
                        for name in sorted(WIKI_PRESENCE_RECIPES))
         recipes.extend({"name": name, "minItemLevel": 1, "enchantments": [{"name": name}]}
-                       for name in sorted(WIKI_BANE_RECIPES))
+                       for name in sorted(WIKI_DICE_ROWS))
         for name in sorted(WIKI_STANDALONE_RECIPES):
             component, _, bonus, floor, _ = WIKI_POINT_CURVES[name]
             recipes.append({"name": name, "minItemLevel": floor,
@@ -919,8 +921,8 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
                 part["values_by_ml"] = curve
             parts.append(part)
 
-        if name in WIKI_BANE_RECIPES and wiki_point_rows is not None:
-            parts[0].update(values_by_ml=list(wiki_point_rows["Bane"]), unit="dice",
+        if name in WIKI_DICE_ROWS and wiki_point_rows is not None:
+            parts[0].update(values_by_ml=list(wiki_point_rows[WIKI_DICE_ROWS[name]]), unit="dice",
                             magnitude_sourced=True, magnitude_from="ddowiki")
 
         # The three dice effects keep the wiki's richer magnitude.

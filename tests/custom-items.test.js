@@ -1055,7 +1055,7 @@ test("#837: what the source carries and what the table serves, re-ratified", () 
   // quiet regression to the 523 placements #837 was filed about.
   const cov = raw.essence_placements.source_coverage;
   assert.strictEqual(cov.recipes, 368);
-  assert.strictEqual(cov.placements, 1465);
+  assert.strictEqual(cov.placements, 1462);
   assert.strictEqual(cov.flags + cov.single + cov.compound, cov.placements,
     "every placement is a flag, a single or a compound — none is unclassified");
   assert.ok(cov.compound > 400, `${cov.compound} compound placements`);
@@ -1375,8 +1375,8 @@ test("#817: what still asks is smaller, and is not a skill", () => {
       }
     }
   }
-  assert.strictEqual(n, 165);
-  assert.strictEqual(asking.size, 75);
+  assert.strictEqual(n, 127);
+  assert.strictEqual(asking.size, 56);
   assert.ok(n / total < 0.12,
     `${n} of ${total} placements still ask — worse than the 11.1% #837 landed at`);
   assert.ok(!asking.has("Dodge"), "Dodge is sourced from the `Dodge bonus` page");
@@ -1520,8 +1520,8 @@ test("#838: the population, measured with the app's OWN vocabulary on the built 
     }
   }
   assert.ok(placements > 100, `only ${placements} — the predicate or the vocabulary broke`);
-  assert.strictEqual(placements, 196);
-  assert.strictEqual(stats.size, 66);
+  assert.strictEqual(placements, 158);
+  assert.strictEqual(stats.size, 47);
   assert.ok(stats.has("Flaming Blast") && stats.has("Anarchic") && stats.has("Freezing Ice"));
   assert.ok(!stats.has("Gnoll Bane"), "Gnoll Bane is not a flag in the app's vocabulary");
   assert.ok(!stats.has("Vorpal"), "a constant curve is genuinely on/off");
