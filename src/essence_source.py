@@ -603,7 +603,12 @@ WIKI_FORTIFICATION = ("Fortification", "Enhancement", "Fortification")
 # These standalone curves are percentages serialized as fractions.
 WIKI_FRACTION_RECIPES = frozenset({"Striding", "Shield Bashing", "Dodge Bonus", "Insightful Fortification", "Insightful Incite"})
 WIKI_FRACTION_COMPONENTS = {("Evasive", "Dodge"), ("Brigand's", "Doublestrike")}
+FOCUS_SCHOOLS = ("Abjuration", "Conjuration", "Enchantment", "Evocation", "Illusion", "Necromancy", "Transmutation")
 WIKI_DEFENSE_RECIPES = {
+    "Spell Focus Mastery": (1, tuple((school + " Spell Focus", "Equipment", "Spell focus Mastery")
+                                     for school in FOCUS_SCHOOLS)),
+    "Parrying": (1, tuple((stat, "Insight", "Parrying")
+                          for stat in ("Fortitude Save", "Insight AC", "Reflex Save", "Will Save"))),
     # Both effects are simultaneous. Keep their published bench order;
     # the combined-prefix table prints the ability first in each case.
     "Anchored": (20, (("Conjuration Spell Focus", "Equipment", "Spell Focus (one type)"),
@@ -649,8 +654,7 @@ for recipe, element in (("Frost Attuned", "Cold"), ("Flame Attuned", "Fire"), ("
         (element + " Spell Power", "Equipment", "Spellpower"),
     ))
 
-for school in ("Abjuration", "Conjuration", "Enchantment", "Evocation",
-               "Illusion", "Necromancy", "Transmutation"):
+for school in FOCUS_SCHOOLS:
     component = school + " Spell Focus"
     WIKI_DEFENSE_RECIPES[school + " Focus"] = (1, ((component, "Equipment", "Spell Focus (one type)"),))
     if school != "Enchantment":  # Orb suffix differs from the served roster.
