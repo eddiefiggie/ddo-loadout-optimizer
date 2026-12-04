@@ -3372,9 +3372,6 @@
         "quests": [
             "Needle in a Fey Stack"
         ],
-        "sets": [
-            "Seasons of the Feywild"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Amber_Pendant"
@@ -11770,9 +11767,6 @@
         "quests": [
             "The Curse of Strahd"
         ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
-        ],
         "slot": "Trinket",
         "type": "Trinket items",
         "url": "/page/Item:Bell_of_Warding"
@@ -12489,9 +12483,6 @@
         "quests": [
             "The Thornwright"
         ],
-        "sets": [
-            "Seasons of the Feywild"
-        ],
         "slot": "Belt",
         "type": "Waist items",
         "url": "/page/Item:Belt_of_the_Ram"
@@ -13084,9 +13075,6 @@
         "quests": [
             "Wake Me Up Inside"
         ],
-        "sets": [
-            "Seasons of the Feywild"
-        ],
         "slot": "Armor",
         "type": "Docents",
         "url": "/page/Item:Bittersnow"
@@ -13217,9 +13205,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "Wake Me Up Inside"
-        ],
-        "sets": [
-            "Seasons of the Feywild"
         ],
         "slot": "Belt",
         "type": "Waist items",
@@ -13387,9 +13372,6 @@
         "pack": "Sinister Secret of Saltmarsh",
         "quests": [
             "Saltmarsh"
-        ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -19229,9 +19211,6 @@
         "quests": [
             "The Thornwright"
         ],
-        "sets": [
-            "Seasons of the Feywild"
-        ],
         "slot": "Armor",
         "type": "Docents",
         "url": "/page/Item:Brightsun"
@@ -20699,9 +20678,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "Quid Pro Quo"
-        ],
-        "sets": [
-            "Seasons of the Feywild"
         ],
         "slot": "Offhand",
         "type": "Tower shields",
@@ -27353,9 +27329,6 @@
         "quests": [
             "The Knight Who Cried Windmill"
         ],
-        "sets": [
-            "Seasons of the Feywild"
-        ],
         "slot": "Armor",
         "type": "Docents",
         "url": "/page/Item:Clearwater"
@@ -27522,9 +27495,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "The Knight Who Cried Windmill"
-        ],
-        "sets": [
-            "Seasons of the Feywild"
         ],
         "slot": "Cloak",
         "type": "Back items",
@@ -27943,9 +27913,6 @@
         "quests": [
             "Witch Hunt"
         ],
-        "sets": [
-            "Seasons of the Feywild"
-        ],
         "slot": "Cloak",
         "type": "Back items",
         "url": "/page/Item:Cloak_of_Spring"
@@ -27981,9 +27948,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "Wake Me Up Inside"
-        ],
-        "sets": [
-            "Seasons of the Feywild"
         ],
         "slot": "Cloak",
         "type": "Back items",
@@ -28377,9 +28341,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "Combatting Corruption"
-        ],
-        "sets": [
-            "Seasons of the Feywild"
         ],
         "slot": "Cloak",
         "type": "Back items",
@@ -30281,9 +30242,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "Immortality Lessons"
-        ],
-        "sets": [
-            "Seasons of the Feywild"
         ],
         "slot": "Bracers",
         "type": "Wrist items",
@@ -34762,9 +34720,6 @@
         "quests": [
             "Immortality Lessons"
         ],
-        "sets": [
-            "Seasons of the Feywild"
-        ],
         "slot": "Helm",
         "type": "Head items",
         "url": "/page/Item:Crown_of_Butterflies"
@@ -34827,9 +34782,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "The Endless Revels"
-        ],
-        "sets": [
-            "Seasons of the Feywild"
         ],
         "slot": "Helm",
         "type": "Head items",
@@ -34895,9 +34847,6 @@
         "quests": [
             "Make Believe"
         ],
-        "sets": [
-            "Seasons of the Feywild"
-        ],
         "slot": "Helm",
         "type": "Head items",
         "url": "/page/Item:Crown_of_Leaves"
@@ -34955,9 +34904,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "The Legend of the Lost Locket"
-        ],
-        "sets": [
-            "Seasons of the Feywild"
         ],
         "slot": "Helm",
         "type": "Head items",
@@ -37450,9 +37396,6 @@
         "quests": [
             "Make Believe"
         ],
-        "sets": [
-            "Seasons of the Feywild"
-        ],
         "slot": "Armor",
         "type": "Docents",
         "url": "/page/Item:Darkmoss"
@@ -38004,9 +37947,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "Make Believe"
-        ],
-        "sets": [
-            "Seasons of the Feywild"
         ],
         "slot": "Gloves",
         "type": "Hand items",
@@ -38821,9 +38761,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "A Frosty Reception"
-        ],
-        "sets": [
-            "Seasons of the Feywild"
         ],
         "slot": "Boots",
         "type": "Feet items",
@@ -43650,9 +43587,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "Quid Pro Quo"
-        ],
-        "sets": [
-            "Seasons of the Feywild"
         ],
         "slot": "Belt",
         "type": "Waist items",
@@ -50911,9 +50845,6 @@
         "quests": [
             "Combatting Corruption"
         ],
-        "sets": [
-            "Seasons of the Feywild"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Duskbone_Ring"
@@ -51470,9 +51401,6 @@
         "quests": [
             "Old Baba's Hut"
         ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
-        ],
         "slot": "Trinket",
         "type": "Trinket items",
         "url": "/page/Item:Echo_of_Ravenkind"
@@ -51747,9 +51675,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "Old Baba's Hut"
-        ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
         ],
         "slot": "Trinket",
         "type": "Trinket items",
@@ -77118,9 +77043,6 @@
         "quests": [
             "Saltmarsh"
         ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
-        ],
         "slot": "Helm",
         "type": "Head items",
         "url": "/page/Item:Explorer_of_the_Depths"
@@ -79482,9 +79404,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "Combatting Corruption"
-        ],
-        "sets": [
-            "Seasons of the Feywild"
         ],
         "slot": "Offhand",
         "type": "Large shields",
@@ -84137,9 +84056,6 @@
         "quests": [
             "The Curse of Strahd"
         ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Fleetfoot_Necklace"
@@ -86827,9 +86743,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "Witch Hunt"
-        ],
-        "sets": [
-            "Seasons of the Feywild"
         ],
         "slot": "Armor",
         "type": "Cloth armor",
@@ -90256,9 +90169,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "The Icemount Curse"
-        ],
-        "sets": [
-            "Seasons of the Feywild"
         ],
         "slot": "Gloves",
         "type": "Hand items",
@@ -94317,9 +94227,6 @@
         "quests": [
             "Needle in a Fey Stack"
         ],
-        "sets": [
-            "Seasons of the Feywild"
-        ],
         "slot": "Bracers",
         "type": "Wrist items",
         "url": "/page/Item:Green_Dragonscale_Bracers"
@@ -96498,9 +96405,6 @@
         "quests": [
             "Immortality Lessons"
         ],
-        "sets": [
-            "Seasons of the Feywild"
-        ],
         "slot": "Offhand",
         "type": "Orbs",
         "url": "/page/Item:Hallowsphere"
@@ -97097,9 +97001,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "The Curse of Strahd"
-        ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
         ],
         "slot": "Trinket",
         "type": "Trinket items",
@@ -99625,9 +99526,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "Witch Hunt"
-        ],
-        "sets": [
-            "Seasons of the Feywild"
         ],
         "slot": "Offhand",
         "type": "Bucklers",
@@ -108801,9 +108699,6 @@
         "quests": [
             "Mad Tea Party"
         ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Legendary_Adversion"
@@ -109538,9 +109433,6 @@
         "quests": [
             "The Haunting of Saltmarsh"
         ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
-        ],
         "slot": "Goggles",
         "type": "Eye items",
         "url": "/page/Item:Legendary_Amethyst_Loupe"
@@ -109612,9 +109504,6 @@
         "pack": "Sinister Secret of Saltmarsh",
         "quests": [
             "Rest for the Night"
-        ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
         ],
         "slot": "Necklace",
         "type": "Neck items",
@@ -111615,9 +111504,6 @@
         "quests": [
             "Swim at Your Own Risk"
         ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
-        ],
         "slot": "Belt",
         "type": "Waist items",
         "url": "/page/Item:Legendary_Belt_of_Myriad_Pockets"
@@ -112760,9 +112646,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "Mad Tea Party"
-        ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
         ],
         "slot": "Offhand",
         "type": "Rune Arms",
@@ -114236,9 +114119,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "A Raven at the Door"
-        ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
         ],
         "slot": "Bracers",
         "type": "Wrist items",
@@ -119133,9 +119013,6 @@
         "quests": [
             "What Sleeps Below"
         ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
-        ],
         "slot": "Gloves",
         "type": "Hand items",
         "url": "/page/Item:Legendary_Cinderfingers"
@@ -121141,9 +121018,6 @@
         "quests": [
             "Danger at Dunwater"
         ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
-        ],
         "slot": "Goggles",
         "type": "Eye items",
         "url": "/page/Item:Legendary_Corroded_Iron_Lenses"
@@ -122111,9 +121985,6 @@
         "quests": [
             "Swim at Your Own Risk"
         ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
-        ],
         "slot": "Boots",
         "type": "Feet items",
         "url": "/page/Item:Legendary_Crocodile_Skin_Boots"
@@ -122150,9 +122021,6 @@
         "pack": "Sinister Secret of Saltmarsh",
         "quests": [
             "Swim at Your Own Risk"
-        ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
         ],
         "slot": "Trinket",
         "type": "Trinket items",
@@ -122492,9 +122360,6 @@
         "quests": [
             "Oath of Vengeance"
         ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
-        ],
         "slot": "Gloves",
         "type": "Hand items",
         "url": "/page/Item:Legendary_Crumbling_Gloves"
@@ -122715,9 +122580,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "Oath of Vengeance"
-        ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -123482,9 +123344,6 @@
         "quests": [
             "Death House"
         ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Legendary_Dawn%27s_Herald-Charm"
@@ -123765,9 +123624,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "Sealed in Amber"
-        ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -127452,9 +127308,6 @@
         "quests": [
             "Under the Cover of Darkness"
         ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
-        ],
         "slot": "Armor",
         "type": "Cloth armor",
         "url": "/page/Item:Legendary_Dockworker%27s_Outfit"
@@ -128362,9 +128215,6 @@
         "pack": "Sinister Secret of Saltmarsh",
         "quests": [
             "Rest for the Night"
-        ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
         ],
         "slot": "Bracers",
         "type": "Wrist items",
@@ -132041,9 +131891,6 @@
         "pack": "Sinister Secret of Saltmarsh",
         "quests": [
             "The Final Enemy"
-        ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -136239,9 +136086,6 @@
         "quests": [
             "Death House"
         ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
-        ],
         "slot": "Boots",
         "type": "Feet items",
         "url": "/page/Item:Legendary_Flightfoot_Greaves"
@@ -137617,9 +137461,6 @@
         "quests": [
             "Wrath of the Earth"
         ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
-        ],
         "slot": "Goggles",
         "type": "Eye items",
         "url": "/page/Item:Legendary_Garstone%27s_Lenses"
@@ -137684,9 +137525,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "Sunrise"
-        ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
         ],
         "slot": "Gloves",
         "type": "Hand items",
@@ -138778,9 +138616,6 @@
         "pack": "Sinister Secret of Saltmarsh",
         "quests": [
             "Saltmarsh"
-        ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
         ],
         "slot": "Gloves",
         "type": "Hand items",
@@ -144736,9 +144571,6 @@
         "quests": [
             "Down You Go"
         ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
-        ],
         "slot": "Offhand",
         "type": "Orbs",
         "url": "/page/Item:Legendary_Immaculate_Globe"
@@ -146131,9 +145963,6 @@
         "quests": [
             "Death House"
         ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Legendary_Keylock_Ring"
@@ -146280,9 +146109,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "Oath of Vengeance"
-        ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
         ],
         "slot": "Necklace",
         "type": "Neck items",
@@ -146514,9 +146340,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "The Final Vintage"
-        ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
         ],
         "slot": "Gloves",
         "type": "Hand items",
@@ -148915,9 +148738,6 @@
         "quests": [
             "Danger at Dunwater"
         ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Legendary_Lizardfolk_Tooth_Necklace"
@@ -149360,9 +149180,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "An Invitation to Dinner"
-        ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
         ],
         "slot": "Bracers",
         "type": "Wrist items",
@@ -150750,9 +150567,6 @@
         "quests": [
             "Into the Mists"
         ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
-        ],
         "slot": "Cloak",
         "type": "Back items",
         "url": "/page/Item:Legendary_Mantle_of_Fury"
@@ -150969,9 +150783,6 @@
         "pack": "Sinister Secret of Saltmarsh",
         "quests": [
             "The Hijacked Haul"
-        ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
         ],
         "slot": "Cloak",
         "type": "Back items",
@@ -152090,9 +151901,6 @@
         "quests": [
             "The Final Vintage"
         ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
-        ],
         "slot": "Offhand",
         "type": "Tower shields",
         "url": "/page/Item:Legendary_Mirrorplate_Tower"
@@ -152971,9 +152779,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "Death House"
-        ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
         ],
         "slot": "Goggles",
         "type": "Eye items",
@@ -154737,9 +154542,6 @@
         "quests": [
             "An Invitation to Dinner"
         ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Legendary_Perfect_Pinnacle"
@@ -155590,9 +155392,6 @@
         "quests": [
             "A Raven at the Door"
         ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
-        ],
         "slot": "Cloak",
         "type": "Back items",
         "url": "/page/Item:Legendary_Phasecloak"
@@ -156257,9 +156056,6 @@
         "pack": "Sinister Secret of Saltmarsh",
         "quests": [
             "Rest for the Night"
-        ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
         ],
         "slot": "Armor",
         "type": "Medium armor",
@@ -157390,9 +157186,6 @@
         "quests": [
             "A Raven at the Door"
         ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Legendary_Reflective_Bloodstone"
@@ -158206,9 +157999,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "Fresh-baked Dreams"
-        ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -160307,9 +160097,6 @@
         "quests": [
             "Under the Cover of Darkness"
         ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
-        ],
         "slot": "Cloak",
         "type": "Back items",
         "url": "/page/Item:Legendary_Sailcloth_Cloak"
@@ -160347,9 +160134,6 @@
         "quests": [
             "Saltmarsh"
         ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Legendary_Salt-Pearl_Ring"
@@ -160386,9 +160170,6 @@
         "pack": "Sinister Secret of Saltmarsh",
         "quests": [
             "What Sleeps Below"
-        ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
         ],
         "slot": "Bracers",
         "type": "Wrist items",
@@ -160432,9 +160213,6 @@
         "quests": [
             "Back to Basics"
         ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
-        ],
         "slot": "Armor",
         "type": "Docents",
         "url": "/page/Item:Legendary_Saltiron_Docent"
@@ -160465,9 +160243,6 @@
         "pack": "Sinister Secret of Saltmarsh",
         "quests": [
             "The Hijacked Haul"
-        ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
         ],
         "slot": "Armor",
         "type": "Heavy armor",
@@ -160514,9 +160289,6 @@
         "pack": "Sinister Secret of Saltmarsh",
         "quests": [
             "The Hijacked Haul"
-        ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
         ],
         "slot": "Offhand",
         "type": "Large shields",
@@ -160996,9 +160768,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "The Final Vintage"
-        ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
         ],
         "slot": "Cloak",
         "type": "Back items",
@@ -161878,9 +161647,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "Sealed in Amber"
-        ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
         ],
         "slot": "Boots",
         "type": "Feet items",
@@ -164617,9 +164383,6 @@
         "quests": [
             "The Final Enemy"
         ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
-        ],
         "slot": "Armor",
         "type": "Cloth armor",
         "url": "/page/Item:Legendary_Ship-Mage%27s_Attire"
@@ -165917,9 +165680,6 @@
         "quests": [
             "Down You Go"
         ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
-        ],
         "slot": "Trinket",
         "type": "Trinket items",
         "url": "/page/Item:Legendary_Silver_Pocketwatch"
@@ -166029,9 +165789,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "Into the Mists"
-        ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
         ],
         "slot": "Cloak",
         "type": "Back items",
@@ -166324,9 +166081,6 @@
         "quests": [
             "Saltmarsh"
         ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
-        ],
         "slot": "Offhand",
         "type": "Tower shields",
         "url": "/page/Item:Legendary_Skull_of_the_Sea"
@@ -166358,9 +166112,6 @@
         "pack": "Sinister Secret of Saltmarsh",
         "quests": [
             "The Final Enemy"
-        ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
         ],
         "slot": "Helm",
         "type": "Head items",
@@ -166397,9 +166148,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "A Raven at the Door"
-        ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -166756,9 +166504,6 @@
         "quests": [
             "What Sleeps Below"
         ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
-        ],
         "slot": "Offhand",
         "type": "Small shields",
         "url": "/page/Item:Legendary_Smash_%27n_Grabber"
@@ -166795,9 +166540,6 @@
         "pack": "Sinister Secret of Saltmarsh",
         "quests": [
             "The Haunting of Saltmarsh"
-        ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
         ],
         "slot": "Helm",
         "type": "Head items",
@@ -166840,9 +166582,6 @@
         "quests": [
             "The Haunting of Saltmarsh"
         ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
-        ],
         "slot": "Armor",
         "type": "Light armor",
         "url": "/page/Item:Legendary_Smuggler%27s_Gear"
@@ -166879,9 +166618,6 @@
         "pack": "Sinister Secret of Saltmarsh",
         "quests": [
             "Danger at Dunwater"
-        ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
         ],
         "slot": "Belt",
         "type": "Waist items",
@@ -167047,9 +166783,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "Wrath of the Earth"
-        ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
         ],
         "slot": "Boots",
         "type": "Feet items",
@@ -167276,9 +167009,6 @@
         "pack": "Sinister Secret of Saltmarsh",
         "quests": [
             "Down You Go"
-        ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
         ],
         "slot": "Boots",
         "type": "Feet items",
@@ -169028,9 +168758,6 @@
         "quests": [
             "Mad Tea Party"
         ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
-        ],
         "slot": "Goggles",
         "type": "Eye items",
         "url": "/page/Item:Legendary_Summoner%27s_Spectacles"
@@ -169429,9 +169156,6 @@
         "quests": [
             "The Final Vintage"
         ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
-        ],
         "slot": "Offhand",
         "type": "Rune Arms",
         "url": "/page/Item:Legendary_Suppressive_Fire"
@@ -169688,9 +169412,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "An Invitation to Dinner"
-        ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
         ],
         "slot": "Goggles",
         "type": "Eye items",
@@ -173980,9 +173701,6 @@
         "quests": [
             "Mad Tea Party"
         ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
-        ],
         "slot": "Cloak",
         "type": "Back items",
         "url": "/page/Item:Legendary_Twisthallow_Cloak"
@@ -175621,9 +175339,6 @@
         "quests": [
             "Into the Mists"
         ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
-        ],
         "slot": "Belt",
         "type": "Waist items",
         "url": "/page/Item:Legendary_Vistani_Fighter%27s_Sash"
@@ -176299,9 +176014,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "Into the Mists"
-        ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
         ],
         "slot": "Offhand",
         "type": "Small shields",
@@ -176997,9 +176709,6 @@
         "pack": "Sinister Secret of Saltmarsh",
         "quests": [
             "Back to Basics"
-        ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
         ],
         "slot": "Offhand",
         "type": "Bucklers",
@@ -179637,9 +179346,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "The Thornwright"
-        ],
-        "sets": [
-            "Seasons of the Feywild"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -189262,9 +188968,6 @@
         "quests": [
             "Old Baba's Hut"
         ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
-        ],
         "slot": "Gloves",
         "type": "Hand items",
         "url": "/page/Item:Molten_Silver_Gauntlets"
@@ -193160,9 +192863,6 @@
         "quests": [
             "The Endless Revels"
         ],
-        "sets": [
-            "Seasons of the Feywild"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Necklace_of_Bottled_Sunlight"
@@ -193628,9 +193328,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "The Feywild"
-        ],
-        "sets": [
-            "Seasons of the Feywild"
         ],
         "slot": "Offhand",
         "type": "Rune Arms",
@@ -197160,9 +196857,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "A Frosty Reception"
-        ],
-        "sets": [
-            "Seasons of the Feywild"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -201365,9 +201059,6 @@
         "quests": [
             "Lahar"
         ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
-        ],
         "slot": "Gloves",
         "type": "Hand items",
         "url": "/page/Item:Perfected_Cinderfingers"
@@ -202006,9 +201697,6 @@
         "name": "Perfected Salt-Pearl Ring",
         "quests": [
             "Lahar"
-        ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -203880,9 +203568,6 @@
         "quests": [
             "The Endless Revels"
         ],
-        "sets": [
-            "Seasons of the Feywild"
-        ],
         "slot": "Armor",
         "type": "Heavy armor",
         "url": "/page/Item:Plate_of_the_Summer_Solstice"
@@ -203923,9 +203608,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "A Frosty Reception"
-        ],
-        "sets": [
-            "Seasons of the Feywild"
         ],
         "slot": "Armor",
         "type": "Heavy armor",
@@ -208335,9 +208017,6 @@
         "quests": [
             "The Thornwright"
         ],
-        "sets": [
-            "Seasons of the Feywild"
-        ],
         "slot": "Boots",
         "type": "Feet items",
         "url": "/page/Item:Red_Dragonscale_Boots"
@@ -210548,9 +210227,6 @@
         "quests": [
             "Make Believe"
         ],
-        "sets": [
-            "Seasons of the Feywild"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Ring_of_Fall%27s_Decay"
@@ -211357,9 +211033,6 @@
         "quests": [
             "The Icemount Curse"
         ],
-        "sets": [
-            "Seasons of the Feywild"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Ring_of_Spring%27s_Storms"
@@ -211430,9 +211103,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "The Legend of the Lost Locket"
-        ],
-        "sets": [
-            "Seasons of the Feywild"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -211627,9 +211297,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "Quid Pro Quo"
-        ],
-        "sets": [
-            "Seasons of the Feywild"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -212150,9 +211817,6 @@
         "pack": "Sinister Secret of Saltmarsh",
         "quests": [
             "Saltmarsh"
-        ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -213985,9 +213649,6 @@
         "quests": [
             "Needle in a Fey Stack"
         ],
-        "sets": [
-            "Seasons of the Feywild"
-        ],
         "slot": "Armor",
         "type": "Cloth armor",
         "url": "/page/Item:Robe_of_the_Autumn_Winds"
@@ -214606,9 +214267,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "The Knight Who Cried Windmill"
-        ],
-        "sets": [
-            "Seasons of the Feywild"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -216976,9 +216634,6 @@
         "pack": "Sinister Secret of Saltmarsh",
         "quests": [
             "Saltmarsh"
-        ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
         ],
         "slot": "Trinket",
         "type": "Trinket items",
@@ -228612,9 +228267,6 @@
         "quests": [
             "Under the Cover of Darkness"
         ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
-        ],
         "slot": "Offhand",
         "type": "Rune Arms",
         "url": "/page/Item:Sir_Squilliam_V,_Esq."
@@ -230822,9 +230474,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "Quid Pro Quo"
-        ],
-        "sets": [
-            "Seasons of the Feywild"
         ],
         "slot": "Armor",
         "type": "Medium armor",
@@ -238211,9 +237860,6 @@
         "quests": [
             "Immortality Lessons"
         ],
-        "sets": [
-            "Seasons of the Feywild"
-        ],
         "slot": "Armor",
         "type": "Medium armor",
         "url": "/page/Item:Sunscale"
@@ -243921,9 +243567,6 @@
         "quests": [
             "Saltmarsh"
         ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
-        ],
         "slot": "Helm",
         "type": "Head items",
         "url": "/page/Item:The_Brass_Admiral"
@@ -246911,9 +246554,6 @@
         "quests": [
             "Wake Me Up Inside"
         ],
-        "sets": [
-            "Seasons of the Feywild"
-        ],
         "slot": "Armor",
         "type": "Light armor",
         "url": "/page/Item:The_Leaf_Mail"
@@ -247014,9 +246654,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "Oath of Vengeance"
-        ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
         ],
         "slot": "Offhand",
         "type": "Large shields",
@@ -247605,9 +247242,6 @@
         "quests": [
             "Fresh-baked Dreams"
         ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
-        ],
         "slot": "Offhand",
         "type": "Orbs",
         "url": "/page/Item:The_Legendary_Mistfallen"
@@ -247828,9 +247462,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "The Icemount Curse"
-        ],
-        "sets": [
-            "Seasons of the Feywild"
         ],
         "slot": "Armor",
         "type": "Light armor",
@@ -250373,9 +250004,6 @@
         "quests": [
             "Saltmarsh"
         ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
-        ],
         "slot": "Trinket",
         "type": "Trinket items",
         "url": "/page/Item:The_Two-Headed_Platinum_Piece"
@@ -251407,9 +251035,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "Witch Hunt"
-        ],
-        "sets": [
-            "Seasons of the Feywild"
         ],
         "slot": "Boots",
         "type": "Feet items",
@@ -257624,9 +257249,6 @@
         "quests": [
             "The Endless Revels"
         ],
-        "sets": [
-            "Seasons of the Feywild"
-        ],
         "slot": "Bracers",
         "type": "Wrist items",
         "url": "/page/Item:Vambrace_of_the_Summer_Court"
@@ -257881,9 +257503,6 @@
         "quests": [
             "Ravens' Bane"
         ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
-        ],
         "slot": "Offhand",
         "type": "Bucklers",
         "url": "/page/Item:Van_Richten%27s_Legendary_Cane"
@@ -257915,9 +257534,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "Old Baba's Hut"
-        ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
         ],
         "slot": "Goggles",
         "type": "Eye items",
@@ -258583,9 +258199,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "The Icemount Curse"
-        ],
-        "sets": [
-            "Seasons of the Feywild"
         ],
         "slot": "Bracers",
         "type": "Wrist items",
@@ -261882,9 +261495,6 @@
         "quests": [
             "Needle in a Fey Stack"
         ],
-        "sets": [
-            "Seasons of the Feywild"
-        ],
         "slot": "Boots",
         "type": "Feet items",
         "url": "/page/Item:Windriders"
@@ -261967,9 +261577,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "A Frosty Reception"
-        ],
-        "sets": [
-            "Seasons of the Feywild"
         ],
         "slot": "Necklace",
         "type": "Neck items",

@@ -145,3 +145,27 @@ def test_manifestations_keep_empty_farming_and_squilliam_rejects_new_drops():
         _, stats = HM.apply([{"name": name, "quests": quests}], subset)
         assert bool(stats["problems"]) == stale
     assert not items["Sun Flask"].get("acquisition_routes")
+
+
+def test_fixed_category_rosters_preserve_exact_hosts_and_copy_counts():
+    import csv
+    from collections import Counter
+
+    seed = os.path.dirname(HM.SHARD_PATH)
+    with open(os.path.join(seed, "fixed_category_memberships.csv"), newline="") as stream:
+        rows = list(csv.DictReader(stream))
+    with open(os.path.join(seed, "raw", "gearplanner_items.json")) as stream:
+        raw = json.load(stream)
+    members = HM.category_memberships()
+    receipts = {(row["item_path"], int(row["ml"]), row["category"], row["slot"]): row for row in rows}
+    assert len(rows) == len(receipts) == len(members) == 389
+    copies = Counter()
+    for item in raw:
+        identity = item["url"], item["ml"], item["type"], item["slot"]
+        if identity in receipts:
+            assert members[identity] not in item.get("sets", [])
+            copies[identity] += 1
+    assert copies == {key: int(row["copies"]) for key, row in receipts.items()}
+    assert sum(copies.values()) == 390
+    assert Counter(row["category_revision"] for row in rows) == {
+        "518799": 97, "518599": 57, "548598": 39, "548597": 65, "460396": 49, "388750": 42, "495988": 40}
