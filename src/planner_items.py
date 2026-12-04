@@ -399,12 +399,15 @@ def load_planner_items(path: str = RAW_PATH, verified_seal_types=None,
     # Read BEFORE the overlay, which rewrites both records of a pair to the wiki slot.
     gp_dual = _gp_dual_slot_pairs(raw)
     harvest_stats = None
+    from src import harvest_meta as harvest_meta_mod
     if harvest_meta is not None:
-        from src import harvest_meta as harvest_meta_mod
         raw, harvest_stats = harvest_meta_mod.apply(raw, harvest_meta[0], harvest_meta[1])
         if harvest_stats["problems"]:
             raise SystemExit("harvested item metadata no longer describes the vendored dump (#906):\n  "
                              + "\n  ".join(harvest_stats["problems"]))
+    else:
+        memberships = harvest_meta_mod.category_memberships()
+        raw = [harvest_meta_mod.apply_category_membership(item, memberships) for item in raw]
     affix_stats = None
     if harvest_affixes is not None:
         from src import harvest_affixes as harvest_affixes_mod
