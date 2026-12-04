@@ -28,3 +28,12 @@ Total Wiki-owned placements: 855. Remaining fallback: 610. The ambiguous dual Ac
 ## Individual enchantment placements
 
 Direct Chrome inspection of Essence Crafting enchantments revision 684509 on December 3 at 4:14 p.m. Pacific supplied individual recipe names and the three menu columns. Exact intersections add 323 placements, including 87 offered solver choices. The cumulative counts are 1,178 of 1,465 bench placements, 529 of 639 solver candidate placements and 383 of 435 offered options. The remaining 287 placements retain the pinned fallback. Generic Weapons, unspecified Orb applicability, restricted or compound identities, and differing literal names remain held. These receipts establish placement only. The generated dataset matches the merged baseline byte for byte.
+
+## Same-value curve transfers in 12032026.13
+
+The placement ledger continues to govern equipment group and menu. For 37 standalone recipe identities, 171 of those placements also read their 36 integer-point magnitudes from [table 3b, revision 704338](https://ddowiki.com/index.php?title=Essence_Crafting/table_3b&oldid=704338). These yield 75 offered solver options. The existing component, unit, bonus type, minimum level and value order must agree before the source tag changes. The generated build ID changes with these tags.
+
+- Five individually matched recipes are Natural Armor, Seeker, Insightful Accuracy and both ranks of Spell Resistance. Their crafting-specific type evidence is retained in essence_bonus_type.json.
+- The table 2c transclusion on [the enchantments page, revision 684509](https://ddowiki.com/index.php?title=Essence_Crafting_enchantments&oldid=684509) identifies the six abilities, their Insightful counterparts and the 18 literal Insightful skill components represented here. The previously established Insight type rule and ML10 floor apply. Insightful Listen and Insightful Spellsight remain held for component evidence. Ordinary skill vectors differ at ML31.
+- [Deadly, revision 682765](https://ddowiki.com/index.php?title=Deadly&oldid=682765) corroborates five Deadly Suffix placements and three Insightful Deadly Extra placements. The shield Extra retains its previous magnitude source.
+- [Accuracy, revision 682766](https://ddowiki.com/index.php?title=Accuracy&oldid=682766) states a crafting range of +2 to +23. The retained ordinary table and emitted vector reach +24. All three ordinary Accuracy placements remain held. Insightful Accuracy reaches +11 in both sources.
