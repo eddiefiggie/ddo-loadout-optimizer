@@ -23,3 +23,24 @@ At ML29 the [winter](https://ddowiki.com/index.php?oldid=460477), [autumn](https
 The [heroic](https://ddowiki.com/index.php?oldid=388770), [epic](https://ddowiki.com/index.php?oldid=500096) and [legendary](https://ddowiki.com/index.php?oldid=500351) Abishai rosters support 20 ML5, 20 ML20 and 21 ML30 fixed placements. Legendary Helm of Frost uses the existing Helm-to-Helmet slot normalization in planner_items.py. Gem of Many Facets variants retain their selectable sets.
 
 The rendered Vulkoor’s Chosen tables confirm 12 [heroic](https://ddowiki.com/index.php?oldid=495997), 12 [epic](https://ddowiki.com/index.php?oldid=500086), and 14 [legendary](https://ddowiki.com/index.php?oldid=504895) fixed memberships by item path, printed type and minimum level. The Legendary category also prints Vulkoor’s Bite for Perfected Vulkoorim Pendant. The .6 raw and parsed membership lists contain only Legendary Vulkoor’s Chosen for this item. The transfer preserves its existing output. Selectable Gem of Many Facets entries remain outside the fixed roster.
+
+Eight rendered Temple rosters supply 70 fixed memberships on 66 distinct items. At ML8 and ML31 respectively the category revisions are Inferno 523788/523793, Monolith 523789/523794, Tempest 523791/523795, and Tide 523790/523796. Each set counts once per matching item regardless of repeated tooltip links. The Flame and the Frost retains Inferno then Tide, and The Earth and the Sky retains Monolith then Tempest, at both tiers. Flame Priest’s Focus uses the existing Helm-to-Helmet normalization.
+
+The following rendered rosters establish 123 distinct fixed memberships and 128 catalog placements. Bow of the Elements (Air) has two catalog copies at each tier. Epic and Legendary Thornlord each have two. Selectable and random memberships are excluded.
+
+- [Epic Menechtarun Scavenger](https://ddowiki.com/page/Category:Epic_Menechtarun_Scavenger_set_items) ([revision 500092](https://ddowiki.com/index.php?oldid=500092))
+- [Epic Oasis of Morality](https://ddowiki.com/page/Category:Epic_Oasis_of_Morality_set_items) ([revision 500343](https://ddowiki.com/index.php?oldid=500343))
+- [Epic Soul of the Red Dragon](https://ddowiki.com/page/Category:Epic_Soul_of_the_Red_Dragon_set_items) ([revision 500355](https://ddowiki.com/index.php?oldid=500355))
+- [Epic Windlasher's Ferocity](https://ddowiki.com/page/Category:Epic_Windlasher%27s_Ferocity_set_items) ([revision 500341](https://ddowiki.com/index.php?oldid=500341))
+- [Legendary Menechtarun Scavenger](https://ddowiki.com/page/Category:Legendary_Menechtarun_Scavenger_set_items) ([revision 504903](https://ddowiki.com/index.php?oldid=504903))
+- [Legendary Oasis of Morality](https://ddowiki.com/page/Category:Legendary_Oasis_of_Morality_set_items) ([revision 504908](https://ddowiki.com/index.php?oldid=504908))
+- [Legendary Soul of the Red Dragon](https://ddowiki.com/page/Category:Legendary_Soul_of_the_Red_Dragon_set_items) ([revision 500363](https://ddowiki.com/index.php?oldid=500363))
+- [Legendary Windlasher's Ferocity](https://ddowiki.com/page/Category:Legendary_Windlasher%27s_Ferocity_set_items) ([revision 504897](https://ddowiki.com/index.php?oldid=504897))
+- [Oasis of Morality](https://ddowiki.com/page/Category:Oasis_of_Morality_set_items) ([revision 499650](https://ddowiki.com/index.php?oldid=499650))
+- [The Desert's Starless Nights](https://ddowiki.com/page/Category:The_Desert%27s_Starless_Nights_set_items) ([revision 499651](https://ddowiki.com/index.php?oldid=499651))
+- [The Desert's Writhing Storm](https://ddowiki.com/page/Category:The_Desert%27s_Writhing_Storm_set_items) ([revision 500339](https://ddowiki.com/index.php?oldid=500339))
+- [The Epic Desert's Starless Nights](https://ddowiki.com/page/Category:The_Epic_Desert%27s_Starless_Nights_set_items) ([revision 500346](https://ddowiki.com/index.php?oldid=500346))
+- [The Epic Desert's Writhing Storm](https://ddowiki.com/page/Category:The_Epic_Desert%27s_Writhing_Storm_set_items) ([revision 500342](https://ddowiki.com/index.php?oldid=500342))
+- [The Legendary Desert's Starless Nights](https://ddowiki.com/page/Category:The_Legendary_Desert%27s_Starless_Nights_set_items) ([revision 509180](https://ddowiki.com/index.php?oldid=509180))
+- [The Legendary Desert's Writhing Storm](https://ddowiki.com/page/Category:The_Legendary_Desert%27s_Writhing_Storm_set_items) ([revision 504891](https://ddowiki.com/index.php?oldid=504891))
+- [Windlasher's Ferocity](https://ddowiki.com/page/Category:Windlasher%27s_Ferocity_set_items) ([revision 500347](https://ddowiki.com/index.php?oldid=500347))
