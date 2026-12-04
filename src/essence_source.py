@@ -604,6 +604,12 @@ WIKI_FORTIFICATION = ("Fortification", "Enhancement", "Fortification")
 WIKI_FRACTION_RECIPES = frozenset({"Striding", "Shield Bashing", "Dodge Bonus", "Insightful Fortification", "Insightful Incite"})
 WIKI_FRACTION_COMPONENTS = {("Evasive", "Dodge"), ("Brigand's", "Doublestrike")}
 WIKI_DEFENSE_RECIPES = {
+    # Both effects are simultaneous. Keep their published bench order;
+    # the combined-prefix table prints the ability first in each case.
+    "Anchored": (20, (("Conjuration Spell Focus", "Equipment", "Spell Focus (one type)"),
+                      ("Constitution", "Enhancement", "Ability"))),
+    "Soul's Focus": (20, (("Spell Points", "Enhancement", "Wizardry"),
+                          ("Wisdom", "Enhancement", "Ability"))),
     "Brigand's": (20, (("Damage", "Competence", "Deadly"), ("Doublestrike", "Enhancement", "Doublestrike"))),
     "Necromantic": (20, (("Necromancy Spell Focus", "Equipment", "Spell Focus (one type)"), ("Deathblock", None, None))),
     "Healthy": (20, (("Constitution", "Enhancement", "Ability"), ("Hit Points", "Vitality", "Vitality"))),
