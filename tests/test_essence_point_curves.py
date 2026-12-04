@@ -115,7 +115,7 @@ def test_verified_standalone_recipes_rebuild_without_any_pinned_recipe_records()
     pinned = source.load()
     baseline = source.build_catalog(**kwargs)
     remaining = [r for r in pinned if r["name"] not in source.WIKI_STANDALONE_RECIPES]
-    assert len(pinned) - len(remaining) == 44
+    assert len(pinned) - len(remaining) == 45
     with patch.object(source, "load", return_value=remaining):
         assert source.build_catalog(**kwargs) == baseline
     for name in source.WIKI_ENERGY_RESISTANCES:
@@ -140,3 +140,12 @@ def test_combined_ability_receipts_keep_ml20_floor_and_sibling_ownership():
         first, second = r["parts"]
         assert first["stat"] == names[r["effect"]] and first["values_by_ml"] == values
         assert first["magnitude_from"] == "ddowiki" and "magnitude_from" not in second
+
+
+def test_independent_strength_uses_both_trinket_menus_and_the_wiki_belt_suffix():
+    root = Path(__file__).resolve().parents[1]
+    groups = json.loads((root / "web/data/items.json").read_text())["essence_placements"]["groups"]
+    pairs = {(group, menu) for group, menus in groups.items() for menu, options in menus.items()
+             if any(r["effect"] == "Strength" for r in options)}
+    assert pairs == {("Trinkets", "Prefix"), ("Trinkets", "Suffix"), ("Bracers", "Prefix"),
+                     ("Gloves", "Prefix"), ("Belts", "Suffix"), ("Boots", "Suffix")}

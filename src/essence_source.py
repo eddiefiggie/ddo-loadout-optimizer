@@ -385,7 +385,7 @@ def merge_recipe_placements(pinned, verified):
     return sorted(fallback + verified, key=lambda pair: order.get(pair, len(order)))
 
 
-def assert_wiki_overrides_are_live(recipes, wiki_groups) -> dict:
+def assert_wiki_overrides_are_live(recipes, wiki_groups, independent_placements=None) -> dict:
     """Every override still earns its place (#840).
 
     Three ways one rots, each checked:
@@ -417,6 +417,12 @@ def assert_wiki_overrides_are_live(recipes, wiki_groups) -> dict:
                 wk.setdefault((row.get("effect"), group), set()).add(menu)
     problems = []
     for pair, menu in WIKI_PLACEMENT_OVERRIDES.items():
+        if independent_placements and pair[0] in independent_placements:
+            expected = {(group, menu) for (effect, group), menu in WIKI_PLACEMENT_OVERRIDES.items()
+                        if effect == pair[0]}
+            if (not expected <= set(independent_placements[pair[0]]) or wk.get(pair) != {menu}):
+                problems.append(f"{pair}: independent recipe contradicts the Wiki override receipt")
+            continue
         if pair not in yd:
             problems.append(f"{pair}: yourddo no longer places this effect on this group — stale")
             continue
@@ -518,7 +524,7 @@ for skill in ("Balance", "Bluff", "Concentration", "Diplomacy", "Disable Device"
 WIKI_STANDALONE_RECIPES = frozenset(WIKI_ENERGY_RESISTANCES) | {
     "Deadly", "Seeker", "Insightful Accuracy", "Insightful Spell Resistance",
     "Fortitude", "Reflex", "Will", "Healing Amplification", "Repair Amplification",
-    "Charisma", "Dexterity", "Intelligence", "Wisdom",
+    "Charisma", "Dexterity", "Intelligence", "Strength", "Wisdom",
     "Insightful Charisma", "Insightful Constitution", "Insightful Dexterity",
     "Insightful Intelligence", "Insightful Strength", "Insightful Wisdom",
     "Insightful Bluff", "Insightful Concentration", "Insightful Diplomacy",
@@ -870,7 +876,12 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
     coverage["umbrella_effects"] = sorted(umbrella_effects)
     coverage["type_no_bucket"] = sorted(no_bucket_types)
     if wiki_groups is not None:
-        assert_wiki_overrides_are_live(recipes, wiki_groups)
+        independent = ({name: verified_placements[name] for name in WIKI_STANDALONE_RECIPES}
+                       if wiki_point_rows is not None else {})
+        assert_wiki_overrides_are_live(recipes, wiki_groups, independent)
+        # This coverage field includes the historic corrections still reflected
+        # in the served menus, including recipes reconstructed directly from Wiki.
+        coverage["wiki_placement_overrides"] += sum(name in independent for name, _ in WIKI_PLACEMENT_OVERRIDES)
 
     if catalog_types is not None:
         assert_every_minted_type_has_a_bucket(groups, catalog_types)
