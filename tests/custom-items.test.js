@@ -82,6 +82,10 @@ const manualTable = structuredClone(placements);
 const manualRow = manualTable.groups.Trinkets.Extra.find(r => r.effect === "Insightful Dodge Bonus");
 delete manualRow.values_by_ml;
 manualRow.magnitude_sourced = manualRow.sourced = false;
+// Preserve coverage of an unknown type with a known scalar magnitude.
+const untyped = manualTable.groups["Melee weapons"].Suffix.find(r => r.effect === "Deadly");
+untyped.type_sourced = untyped.sourced = false;
+untyped.bonus_type = null;
 const manualCtx = { ...ctx, placements: manualTable };
 function playerValued(over) {
   return Object.assign({
@@ -212,7 +216,7 @@ const REFUSALS = [
   // #837 — `Assassinate` is typed by the source now, so its type is no longer
   // the player's to get wrong. `Tendon Slice` is the case that remains.
   ["a bonus type outside the list",
-   dagger({ affixes: [{ menu: "Suffix", effect: "Tendon Slice", bonus_type: "Shiny", value: 3 }] }), /bonus type/i],
+   dagger({ affixes: [{ menu: "Suffix", effect: "Deadly", bonus_type: "Shiny", value: 3 }] }), /bonus type/i, manualCtx],
   ["a zero value",
    playerValued({ affixes: [{ menu: "Extra", effect: "Insightful Dodge Bonus", bonus_type: "Insight", value: 0 }] }), /above zero/i, manualCtx],
   ["a negative value",
@@ -1007,7 +1011,7 @@ test("#800: the pair is atomic — half a shard is never offered", () => {
       }
     }
   }
-  assert.strictEqual(compound, 377, "spellpower on ordinary worn items has a single grant");
+  assert.strictEqual(compound, 374, "spellpower on ordinary worn items has a single grant");
 });
 
 test("#800: a combined shard needs ML 20, a third gate from a third source", () => {
@@ -1108,12 +1112,8 @@ test("#810: a magnitude the wiki publishes is filled, even when the type is not"
   // types it Enhancement (its enchantment is `Assassinate DC`), which is exactly
   // the improvement #837 bought.
   //
-  // `Tendon Slice` is now the only effect left that still fits this case — the
-  // table values it, types nothing, and the vocabulary does not class it a flag.
-  // Most of the others that would have fitted are carried as Bool by real items,
-  // so they mint as on/off and never reach this branch at all.
-  const row = C.placementFor("Melee weapons", "Suffix", "Tendon Slice", ctx);
-  assert.strictEqual(row.magnitude_sourced, true, "the table values Tendon Slice");
+  const row = C.placementFor("Melee weapons", "Suffix", "Deadly", manualCtx);
+  assert.strictEqual(row.magnitude_sourced, true);
   assert.strictEqual(row.type_sourced, false, "…and does not type it");
   assert.strictEqual(row.sourced, false, "so it is not FULLY sourced");
   // And the graduation is asserted, not just described.
@@ -1122,7 +1122,7 @@ test("#810: a magnitude the wiki publishes is filled, even when the type is not"
     "Assassinate is typed by the source of truth now");
 
   const v = C.validateEntry(dagger({ ml: 36, affixes: [
-    { menu: "Suffix", effect: "Tendon Slice", bonus_type: "Quality", value: 999 }] }), ctx);
+    { menu: "Suffix", effect: "Deadly", bonus_type: "Quality", value: 999 }] }), manualCtx);
   assert.deepStrictEqual(v.errors, [], v.errors.join(" | "));
   const a = v.entry.affixes[0];
   assert.strictEqual(a.value, Number(row.values_by_ml[35]), "the ML 36 row, not the 999");
@@ -1315,7 +1315,7 @@ test("#815: every Insightful placement is typed Insight, and nothing else defaul
     }
   }
   assert.ok(insight > 100, `a real Insightful population: ${insight}`);
-  assert.strictEqual(askedNonInsightful, 82,
+  assert.strictEqual(askedNonInsightful, 74,
     "the non-Insightful half still asks — no Enhancement-by-default");
 });
 
@@ -1403,8 +1403,8 @@ test("#817: what still asks is smaller, and is not a skill", () => {
       }
     }
   }
-  assert.strictEqual(n, 82);
-  assert.strictEqual(asking.size, 37);
+  assert.strictEqual(n, 74);
+  assert.strictEqual(asking.size, 35);
   assert.ok(n / total < 0.12,
     `${n} of ${total} placements still ask — worse than the 11.1% #837 landed at`);
   assert.ok(!asking.has("Dodge"), "Dodge is sourced from the `Dodge bonus` page");
@@ -1548,13 +1548,14 @@ test("#838: the population, measured with the app's OWN vocabulary on the built 
       }
     }
   }
-  assert.strictEqual(placements, 30);
-  assert.strictEqual(proc, 92); // Includes the sourced Blasphemous and Wintry proc components.
-  assert.strictEqual(stats.size, 12);
-  assert.ok(stats.has("Flaming Blast") && stats.has("Negative Blast") && stats.has("Maladroit"));
+  assert.strictEqual(placements, 19);
+  assert.strictEqual(proc, 111); // Includes the sourced Blasphemous and Wintry proc components.
+  assert.strictEqual(stats.size, 9);
+  assert.ok(stats.has("Flaming Blast") && stats.has("Shocking Blast") && stats.has("Maladroit"));
   assert.ok(!stats.has("Gnoll Bane"), "Gnoll Bane is not a flag in the app's vocabulary");
   assert.ok(!stats.has("Vorpal"), "a constant curve is genuinely on/off");
-  assert.ok(dice >= 6 && constant >= 1, "the excluded cases must still be present to be excluded");
+  assert.ok(dice >= 6);
+  assert.equal(constant, 0, "Honed now carries its sourced Vorpal proc");
 });
 
 test("#838: the predicate refuses dice, constant curves, and non-flags", () => {
@@ -1595,8 +1596,54 @@ test("#838: the bench tests the valued-flag branch BEFORE the on/off branch, in 
   assert.ok(main.indexOf("isFlagWithCurve(row") > -1, "the main row must consult the predicate");
   assert.ok(main.indexOf("isFlagWithCurve(row") < main.indexOf("isPresenceOnly(vocab.canonical ? vocab.canonical(row.stat)"),
     "main row: the valued-flag branch must precede the on/off branch");
-  const part = wiz.slice(wiz.indexOf("const partRows = recipe"), wiz.indexOf("const partRows = recipe") + 2500);
+  const part = wiz.slice(wiz.indexOf("const partRows = recipe"), wiz.indexOf("const partRows = recipe") + 4500);
   assert.ok(part.indexOf("flagValued") > -1 && part.indexOf("isFlagWithCurve(pe") > -1, "part rows must consult it too");
   assert.ok(part.indexOf(": flagValued") > -1 && part.indexOf(": flagValued") < part.indexOf(": flag\n"), "part rows: a sourced curve precedes bare presence");
 });
 
+
+test("poison wards survive a save and restore without manufacturing flat resistance", () => {
+  let checked = 0;
+  for (const [group, menus] of Object.entries(placements.groups)) {
+    for (const [menu, rows] of Object.entries(menus)) {
+      for (const row of rows.filter((r) => r.descriptive_craft)) {
+        const slot = Object.keys(placements.slot_groups).find((s) => placements.slot_groups[s].includes(group));
+        const type = { Shields: "Bucklers", "Rune Arms": "Rune Arms" }[group];
+        for (const ml of [20, 36]) {
+          const v = C.validateEntry({ uid: 1, name: "Ward test", slot, type, ml, augments: [],
+            affixes: [{ menu, effect: row.effect }] }, ctx);
+          assert.ok(v.ok, JSON.stringify(v.errors));
+          assert.ok(v.entry.affixes[0].descriptions.some((s) => s.includes("amount is unknown")));
+          assert.deepStrictEqual(C.validateEntry(JSON.parse(JSON.stringify(v.entry)), ctx).entry, v.entry);
+          const native = C.toVariant(v.entry, ctx).affixes;
+          assert.ok(!native.some((a) => a.name === "Poison Resistance"));
+          assert.equal(native.some((a) => a.name === "Poison Absorption"), row.effect === "Poison-Proof");
+          checked++;
+        }
+      }
+    }
+  }
+  assert.equal(checked, 24);
+});
+
+test("Tendon Slice stores the slow duration as a description on every legal menu", () => {
+  let count = 0;
+  for (const [group, menus] of Object.entries(placements.groups)) {
+    for (const [menu, rows] of Object.entries(menus)) {
+      for (const row of rows.filter((r) => r.evidence_status === "descriptive")) {
+        const slot = slotForGroup(group);
+        const type = {"Melee weapons":"Daggers", "Ranged weapons":"Long Bows"}[group];
+        assert.ok(C.effectsFor(group,menu,36,ctx).includes(row));
+        const v = C.validateEntry({ uid: 1, name: "Slow test", slot, type, ml:36, augments:[],
+          affixes:[{menu, effect:row.effect, bonus_type:"Quality", value:999}] }, ctx);
+        assert.ok(v.ok, v.errors.join(" | "));
+        const affix = v.entry.affixes[0];
+        assert.deepStrictEqual(affix.parts, []);
+        assert.ok(affix.descriptions[0].includes(row.effect.startsWith("Insightful") ? "5 seconds" : "12 seconds"));
+        assert.ok(!C.toVariant(v.entry,ctx).affixes.some(a => a.name.includes("Tendon")));
+        count++;
+      }
+    }
+  }
+  assert.equal(count,9);
+});

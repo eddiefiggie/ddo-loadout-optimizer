@@ -4441,7 +4441,9 @@ ${(() => {
         // on `value > 0`. The craft is inert, and the player is told so where
         // they choose it rather than discovering it from a result that never
         // moved.
-        if (row && row.unit === "dice") {
+        if (row && row.evidence_status === "descriptive") {
+          tail = `<span class="wz-help">${wzEsc(row.effect_detail)} Duration: ${wzEsc(M.sourcedRawValueAt(row, d.ml))}.</span>`;
+        } else if (row && row.unit === "dice") {
           const dv = M.sourcedRawValueAt ? M.sourcedRawValueAt(row, d.ml) : null;
           const bane = row.effect.endsWith(" Bane");
           const detail = row.effect_detail ? wzEsc(row.effect_detail) : bane
@@ -4501,6 +4503,12 @@ ${(() => {
         // own sub-rows. The pair is one choice — there is no control to remove
         // half of it, because the game has no such thing.
         const partRows = recipe ? recipe.effects.map((pe, pi) => {
+          if (picked && picked.descriptive_craft && pe.quarantined && pe.magnitude_sourced) {
+            const value = M.sourcedValueAt(pe, d.ml);
+            return `<div class="wz-custom-affix wz-custom-part"><span class="wz-label wz-custom-menu"></span>`
+              + `<span class="wz-custom-autoname">${wzEsc(pe.stat)} +${wzEsc(value)} ${wzEsc(pe.bonus_type)}</span>`
+              + `<span class="wz-help">${wzEsc(pe.effect_detail)}</span></div>`;
+          }
           if (pe.evidence_status === "unknown") {
             return `<div class="wz-custom-affix wz-custom-part"><span class="wz-label wz-custom-menu"></span>`
               + `<span class="wz-custom-autoname">${wzEsc(pe.stat)}</span><span class="wz-help">${wzEsc(pe.effect_detail)}</span></div>`;

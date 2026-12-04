@@ -601,9 +601,6 @@ def wiki_recipe_with_component_fallback(recipe, rows):
     name = recipe["name"]
     if name not in POISON_RESISTANCE_HOLDS:
         return spellpower_recipe_with_orb_fallback(recipe, rows)
-    resistance = [part for part in recipe["enchantments"] if part["name"] == "Poison Resistance"]
-    if len(resistance) != 1:
-        raise EssenceSourceError(f"Missing or ambiguous poison-resistance fallback for {name}")
     floor = 20 if name in {"Plagued", "Poison-Proof"} else 1
     insight = name == "Insightful Poison Ward"
     ward = "Ins. Poi/Dis ward" if insight else "Poison/Disease ward"
@@ -618,7 +615,7 @@ def wiki_recipe_with_component_fallback(recipe, rows):
         mods = [{"level": ml, "value": int(value) / 100 if stat == "Poison Absorption" else int(value)}
                 for ml, value in enumerate(rows[row], 1) if ml >= floor]
         enchantments.append({"name": stat, "bonus": "Insight" if insight else "Enhancement", "modifiers": mods})
-    return {"name": name, "minItemLevel": floor, "enchantments": enchantments + resistance}
+    return {"name": name, "minItemLevel": floor, "enchantments": enchantments + [{"name": "Poison Resistance", "bonus": "Insight" if insight else "Enhancement"}]}
 
 
 def wiki_spellpower_primary(name, parts, rows):
@@ -1181,6 +1178,11 @@ PROC_TEXT.update({
     "Honed vorpal": "+0.5[W]; on vorpal, kills below {hp} HP or deals {d}d20 above it. The unassigned DC is unknown.",
 })
 MIXED_PROC_ROWS = {"Desert Sand":"Desert Sand blast", "Resonant":"Resonant blast", "Honed":"Honed vorpal"}
+# Rev722515 gives the on-hit probability, slow percentage and duration.
+# Seconds cannot be ranked as a numerical character stat.
+TENDON_RECIPES = {"Tendon Slice": "Tendon slice", "Insightful Tendon Slice": "Ins. Tendon slice"}
+for recipe, curve in TENDON_RECIPES.items():
+    WIKI_DEFENSE_RECIPES[recipe] = (10 if recipe.startswith("Insightful") else 1, ((recipe, None, curve),))
 WIKI_RECONSTRUCTED_RECIPES = WIKI_DICE_ROWS.keys() | WIKI_STANDALONE_RECIPES | WIKI_DEFENSE_RECIPES.keys() | WIKI_PRESENCE_RECIPES | WIKI_CONDITIONAL_SAVES.keys() | WIKI_WEAPON_PROC_PARTS.keys()
 DEFENSE_RECIPES = {
     "Resistance": (None, SAVE_PARTS),
@@ -1245,7 +1247,7 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
     """
     reconstruct = wiki_groups is not None and wiki_point_rows is not None
     orb_recipes = set(WIKI_WEAPON_SPELLPOWER) | {"Insightful " + n for n in WIKI_WEAPON_SPELLPOWER}
-    independent_descriptors = WIKI_RECONSTRUCTED_RECIPES | orb_recipes
+    independent_descriptors = WIKI_RECONSTRUCTED_RECIPES | orb_recipes | POISON_RESISTANCE_HOLDS
     wiki_only = reconstruct and len(independent_descriptors) == 368
     if wiki_only:
         recipes = []
@@ -1260,7 +1262,7 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
     if reconstruct:
         # Reconstruct each standalone descriptor and derive menus exclusively
         # from the receipt tables. The point curve is resolved below.
-        partial = orb_recipes
+        partial = orb_recipes | POISON_RESISTANCE_HOLDS
         recipes = [wiki_recipe_with_component_fallback(r, wiki_point_rows) for r in recipes
                    if r["name"] not in WIKI_RECONSTRUCTED_RECIPES | partial]
         recipes.extend(wiki_recipe_with_component_fallback({"name": name}, wiki_point_rows)
@@ -1466,6 +1468,12 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
             if reconstruct and name == "Silver Flame (New)":
                 scoped = {"Hallowed": "Maximum Hit Dice turned", "Sacred": "Effective turning level"}[raw_stat]
                 part.update(stat=scoped, quarantined=True, effect_detail="Requires Turn Undead.")
+            if reconstruct and name in TENDON_RECIPES:
+                durations = wiki_point_rows[TENDON_RECIPES[name]]
+                part.update(quarantined=True, unit="proc", magnitude_sourced=True, magnitude_from="ddowiki",
+                            evidence_status="descriptive", effect_detail="On hit: 6% chance to slow target movement by 50%.",
+                            values_by_ml=[str(value) + " seconds" if ml >= floor else None
+                                          for ml, value in enumerate(durations, 1)])
             parts.append(part)
 
         if reconstruct and name.endswith(" Damaging Effect") and name.removesuffix(" Damaging Effect") in ABILITY_CRITICAL_EFFECTS and parts:
@@ -1571,9 +1579,16 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
                             rec["parts"] = wiki_spellpower_primary(name, rec["parts"], wiki_point_rows)
                         for i, component in enumerate(rec["parts"]):
                             orb = reconstruct and group == "Orbs" and name in partial and component["source_stat"] == "Spellcasting Implement"
-                            if orb:
+                            poison = reconstruct and name in POISON_RESISTANCE_HOLDS and component["source_stat"] == "Poison Resistance"
+                            if poison:
+                                # Proof Against Poison rev474480 distinguishes the saving throw
+                                # from flat damage reduction. U81 gives no amount for the latter.
+                                rec["descriptive_craft"] = True
+                            if orb or poison:
                                 value = dict(component, quarantined=True, sourced=False, magnitude_sourced=False,
-                                             evidence_status="unknown", effect_detail="Automatic Implement eligibility on a crafted Orb is unconfirmed.")
+                                             evidence_status="unknown", effect_detail=(
+                                                 "Automatic Implement eligibility on a crafted Orb is unconfirmed." if orb else
+                                                 "The tooltip lists additional poison resistance. Its amount is unknown and receives no credit." ))
                                 value.pop("values_by_ml", None)
                                 value.pop("magnitude_from", None)
                                 rec["parts"] = [*rec["parts"][:i], value, *rec["parts"][i+1:]]

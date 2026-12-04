@@ -135,8 +135,9 @@ def test_verified_recipes_rebuild_without_any_pinned_recipe_records():
     pinned = source.load()
     baseline = source.build_catalog(**kwargs)
     remaining = [r for r in pinned if r["name"] not in source.WIKI_RECONSTRUCTED_RECIPES
-                 and r["name"].removeprefix("Insightful ") not in source.WIKI_WEAPON_SPELLPOWER]
-    assert len(pinned) - len(remaining) == 352
+                 and r["name"].removeprefix("Insightful ") not in source.WIKI_WEAPON_SPELLPOWER
+                 and r["name"] not in source.POISON_RESISTANCE_HOLDS]
+    assert len(pinned) - len(remaining) == 358
     with patch.object(source, "load", return_value=remaining):
         assert source.build_catalog(**kwargs) == baseline
     for name in source.WIKI_ENERGY_RESISTANCES:
@@ -471,4 +472,7 @@ def test_u81_scoped_saves_and_unprinted_proc_quantities():
     assert find("Belts", "Prefix", "Watchful")["parts"][0]["values_by_ml"][-1] == 7
     assert len([r for r in groups["Orbs"]["Prefix"] + groups["Orbs"]["Suffix"]
                 if any(p.get("evidence_status") == "unknown" for p in r.get("parts", []))]) == 20
-    assert find("Trinkets", "Prefix", "Poison Ward")["parts"][-1]["values_by_ml"][-1] == 12
+    poison = find("Trinkets", "Prefix", "Poison Ward")
+    assert poison["descriptive_craft"] and poison["parts"][-1]["evidence_status"] == "unknown"
+    assert "values_by_ml" not in poison["parts"][-1]
+    assert poison["parts"][0]["values_by_ml"][-1] == 12

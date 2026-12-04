@@ -366,8 +366,9 @@
     var vocab = c.vocab;
     var n = Number(ml);
     return rows.filter(function (r) {
-      if (!r.rankable) return false;
       if (isFinite(n) && n < (r.min_ml || 1)) return false;
+      if (r.descriptive_craft || r.evidence_status === "descriptive") return true;
+      if (!r.rankable) return false;
       if (!vocab) return true;
       return _canDeclare(r.stat, vocab, c) || _isPresenceOnly(r.stat, vocab, c);
     });
@@ -1016,7 +1017,7 @@
           + group.toLowerCase().replace(/s$/, "") + ".");
         continue;
       }
-      if (!row.rankable) {
+      if (!row.rankable && row.evidence_status !== "descriptive") {
         errors.push("“" + effect + "” is not a stat this build can rank, so nothing could score it.");
         continue;
       }
@@ -1026,6 +1027,11 @@
         continue;
       }
 
+      if (row.evidence_status === "descriptive") {
+        affixes.push({ menu: menu, effect: effect, parts: [], sourced: false,
+                       descriptions: [row.effect_detail + " Duration: " + sourcedRawValueAt(row, ml) + "."] });
+        continue;
+      }
       // #837 — a recipe in the source of truth occupies ONE slot and may grant
       // SEVERAL enchantments. That is the same shape the retired combined
       // prefixes had, so it mints the same `parts` row — one menu entry, several
@@ -1059,6 +1065,18 @@
                         sourced: !!cp.sourced });
         }
         if (cbad) continue;
+        if (row.descriptive_craft) {
+          // Preserve the selected menu and verified conditional description on
+          // save. Only actual scored parts enter nativeAffixes and the solver.
+          affixes.push({ menu: menu, effect: effect, parts: cparts,
+                         descriptions: row.parts.filter(function (p) { return p.effect_detail; })
+                           .map(function (p) {
+                             var value = p.magnitude_sourced ? sourcedValueAt(p, ml) : null;
+                             return (value == null ? p.stat : p.stat + " +" + value + " " + p.bonus_type)
+                               + ". " + p.effect_detail;
+                           }), sourced: false });
+          continue;
+        }
         if (!cparts.length) {
           errors.push("“" + effect + "” grants nothing this build can rank.");
           continue;
