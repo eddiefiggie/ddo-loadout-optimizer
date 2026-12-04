@@ -1,0 +1,7 @@
+# Insightful Listen and Negative Amplification
+
+The main [slot table](https://ddowiki.com/index.php?oldid=730872) and [enchantment rows](https://ddowiki.com/index.php?oldid=684509) agree on the three placements for each recipe. The [main scaling table](https://ddowiki.com/index.php?oldid=704338) supplies Ins. Skill and Amplification. Its 36 values per row match both the existing served vectors and the corresponding [supplemental U81 tooltip transcription](https://ddowiki.com/index.php?title=Talk:Essence_Crafting&oldid=722515). The latter is a community talk-page contribution. It provides craft-specific type and applicability alongside the main tables.
+
+Insightful Listen uses Insight skill points and the Extra ML10 floor on Helms, Trinkets and Rune Arms. Negative Amplification uses Profane rating points in the Armor, Gloves and Trinket suffix menus starting at ML1. Its tooltip describes vulnerability to negative energy and increased negative healing for undead. This transfer preserves the existing eligibility and scoring implementation.
+
+Celebrated and the Corrosion recipes retain their existing sources. In particular Celebrated's served Insight skills reach 11 at ML36 versus 8 in the supplemental Command row. Insightful Corrosion's served Acid spell power at ML23 is 61 versus 60 in the supplemental row, and its Implement component ends at 34 versus 36. The material also distinguishes Extra from Suffix Implement applicability. No other recipe or conflicting main-table scaling is certified by this comparison.

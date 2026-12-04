@@ -608,6 +608,10 @@ WIKI_COMBAT_MASTERY_COMPONENTS = tuple(
     (stat, "Enhancement", "Combat mastery") for stat in ("Stunning DC", "Sunder DC", "Trip DC")
 )
 WIKI_DEFENSE_RECIPES = {
+    # The slot tables and full main-table curves agree with the crafted
+    # tooltip transcription on Talk:Essence Crafting (U81), rev 722515.
+    "Insightful Listen": (1, (("Insightful Listen", "Insight", "Ins. Skill"),)),
+    "Negative Amplification": (1, (("Negative Healing Amplification", "Profane", "Amplification"),)),
     "Sapper's": (20, (("Melee Attack Speed", "Enhancement", "Alacrity Ranged/Melee"),
                       ("Sunder DC", "Enhancement", "Vertigo/Stunning/Shatter"))),
     "Combat Mastery": (1, WIKI_COMBAT_MASTERY_COMPONENTS),
