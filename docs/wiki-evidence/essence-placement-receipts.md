@@ -45,3 +45,15 @@ The placement ledger continues to govern equipment group and menu. For 37 standa
 [Energy Resistance revision 636802](https://ddowiki.com/index.php?title=Energy_Resistance&oldid=636802) identifies flat Enhancement points of the corresponding energy resistance. Seven receipted placements per type across Acid, Cold, Electric, Fire, Light, Negative, Poison and Sonic use the ordinary Resistance curve. All 56 match at every level. The eight Orb placements retain their previous source, and Insightful variants retain theirs because their vectors differ.
 
 [Spell Lore revision 682774](https://ddowiki.com/index.php?title=Spell_Lore&oldid=682774) gives crafted maxima of 23% for one type and 13% for all types. The current curves and catalog reach 24% and 14%. All lore transfers are held pending reconciliation.
+
+## Host-specific placements in 12032026.15
+
+The December 4 03:44 UTC Chrome reading of table 1b revision 730872 distinguishes Melee weapons, Ranged weapons and Orbs. Enchantments revision 684509 supplies the individual effect names for the grouped rows. Each CSV key identifies one existing bench menu placement.
+
+| Host | Prefix | Suffix | Extra | Added |
+|---|---:|---:|---:|---:|
+| Melee weapons | 23 | 37 | 6 | 66 |
+| Ranged weapons | 23 | 37 | 0 | 60 |
+| Orbs | 26 | 24 | 7 | 57 |
+
+The 183 receipts bring coverage to 1,361 of 1,465. The remaining 104 keys comprise 16 melee, 28 ranged, 10 orb and 50 other placements. All ten one-type lore recipes on each host remain pending a host-specific list of eligible lore types. Ranged ability damage has an explicit functionality restriction. Joint Keen/Impact, discrepant host/menu keys and differing literal names remain on fallback. The six melee ability damage receipts establish placement only. The ordered menus, all recipe components, curves and all solver dispositions retain their existing behavior.
