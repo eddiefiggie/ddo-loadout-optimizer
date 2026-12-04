@@ -5493,11 +5493,6 @@
     {
         "affixes": [
             {
-                "name": "Rage clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+3"
@@ -10922,11 +10917,6 @@
     {
         "affixes": [
             {
-                "name": "Nightshield clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -14632,11 +14622,6 @@
                 "name": "Slicing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Rage clicky",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -16231,13 +16216,7 @@
         "url": "/page/Item:Boots_of_Nimbleness"
     },
     {
-        "affixes": [
-            {
-                "name": "Haste clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 7,
         "name": "Boots of Speed",
         "quests": [
@@ -20358,11 +20337,6 @@
             },
             {
                 "name": "Everbright",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Blinding Flash clicky",
                 "type": "Bool",
                 "value": 1
             }
@@ -25096,11 +25070,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Nightshield clicky",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -32927,11 +32896,6 @@
     {
         "affixes": [
             {
-                "name": "Blinding Flash clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -34011,11 +33975,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Nightshield clicky",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Constitution",
                 "type": "Enhancement",
@@ -45265,11 +45224,6 @@
     {
         "affixes": [
             {
-                "name": "Nightshield clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -54021,11 +53975,6 @@
     {
         "affixes": [
             {
-                "name": "Nightshield clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -57620,11 +57569,6 @@
     {
         "affixes": [
             {
-                "name": "Nightshield clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+11"
@@ -59381,11 +59325,6 @@
     {
         "affixes": [
             {
-                "name": "Nightshield clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+11"
@@ -60002,11 +59941,6 @@
     {
         "affixes": [
             {
-                "name": "Nightshield clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Negative Spell Power",
                 "type": "Equipment",
                 "value": "90"
@@ -60039,11 +59973,6 @@
     {
         "affixes": [
             {
-                "name": "Nightshield clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Negative Spell Power",
                 "type": "Equipment",
                 "value": "114"
@@ -60075,11 +60004,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Nightshield clicky",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Negative Spell Power",
                 "type": "Equipment",
@@ -61038,11 +60962,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Nightshield clicky",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -62363,11 +62282,6 @@
     {
         "affixes": [
             {
-                "name": "Invisibility clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Ghostly",
                 "type": "Bool",
                 "value": 1
@@ -63598,11 +63512,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Haste clicky",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Wisdom",
                 "type": "Insight",
@@ -65977,11 +65886,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Good Hope clicky",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Charisma",
                 "type": "Enhancement",
@@ -69778,11 +69682,6 @@
     {
         "affixes": [
             {
-                "name": "Nightshield clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+11"
@@ -70355,11 +70254,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Stoneskin clicky",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Acid Lore",
                 "type": "Equipment",
@@ -71752,11 +71646,6 @@
     {
         "affixes": [
             {
-                "name": "Death Ward, Mass clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Wisdom",
                 "type": "Enhancement",
                 "value": "9"
@@ -72735,11 +72624,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Stoneskin clicky",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -75087,11 +74971,6 @@
     {
         "affixes": [
             {
-                "name": "Blood Sacrifice clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Negative Lore",
                 "type": "Equipment",
                 "value": "16"
@@ -75824,11 +75703,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Blinding Flash clicky",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -76994,11 +76868,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Invisibility clicky",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Ethereal",
                 "type": "Bool",
@@ -80446,11 +80315,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Feather Fall clicky",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
@@ -88764,11 +88628,6 @@
                 "name": "Fortification",
                 "type": "Enhancement",
                 "value": "25"
-            },
-            {
-                "name": "Shield clicky",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 10,
@@ -88791,11 +88650,6 @@
                 "name": "Fortification",
                 "type": "Enhancement",
                 "value": "25"
-            },
-            {
-                "name": "Shield clicky",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 10,
@@ -88809,11 +88663,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Shield clicky",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -88836,11 +88685,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Shield clicky",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -91658,11 +91502,6 @@
     {
         "affixes": [
             {
-                "name": "Shield clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "5"
@@ -91683,11 +91522,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Haste clicky",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Wisdom",
                 "type": "Enhancement",
@@ -122294,11 +122128,6 @@
     {
         "affixes": [
             {
-                "name": "Nightshield clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Constitution",
                 "type": "Enhancement",
                 "value": "15"
@@ -127613,11 +127442,6 @@
     {
         "affixes": [
             {
-                "name": "Nightshield clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Negative Spell Power",
                 "type": "Equipment",
                 "value": "153"
@@ -127649,11 +127473,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Nightshield clicky",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Negative Spell Power",
                 "type": "Equipment",
@@ -132658,11 +132477,6 @@
     {
         "affixes": [
             {
-                "name": "Invisibility clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Speed",
                 "type": "Enhancement",
                 "value": "30"
@@ -134886,11 +134700,6 @@
             },
             {
                 "name": "Ghost Touch",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Feather Fall clicky",
                 "type": "Bool",
                 "value": 1
             }
@@ -139567,11 +139376,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Haste clicky",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Wisdom",
                 "type": "Insight",
@@ -151672,11 +151476,6 @@
     {
         "affixes": [
             {
-                "name": "Good Hope clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Charisma",
                 "type": "Enhancement",
                 "value": "13"
@@ -153498,11 +153297,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Good Hope clicky",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Charisma",
                 "type": "Enhancement",
@@ -160540,11 +160334,6 @@
     {
         "affixes": [
             {
-                "name": "Death Ward, Mass clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Intelligence",
                 "type": "Enhancement",
                 "value": "13"
@@ -162254,11 +162043,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Stoneskin clicky",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Acid Lore",
                 "type": "Equipment",
@@ -167118,11 +166902,6 @@
     {
         "affixes": [
             {
-                "name": "Death Ward, Mass clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Wisdom",
                 "type": "Enhancement",
                 "value": "13"
@@ -169277,11 +169056,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Stoneskin clicky",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -174657,11 +174431,6 @@
     {
         "affixes": [
             {
-                "name": "Blood Sacrifice clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Negative Lore",
                 "type": "Equipment",
                 "value": "21"
@@ -176389,11 +176158,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Death Ward clicky",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Illusion Save",
                 "type": "Resistance",
@@ -178783,11 +178547,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+2"
-            },
-            {
-                "name": "Feather Fall clicky",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 8,
@@ -186829,11 +186588,6 @@
     {
         "affixes": [
             {
-                "name": "Good Hope clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Charisma",
                 "type": "Enhancement",
                 "value": "3"
@@ -189912,11 +189666,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Haste clicky",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -194049,11 +193798,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Good Hope clicky",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Charisma",
                 "type": "Enhancement",
@@ -198481,11 +198225,6 @@
     {
         "affixes": [
             {
-                "name": "Invisibility clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Constitution",
                 "type": "Enhancement",
                 "value": "6"
@@ -199007,11 +198746,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Blinding Flash clicky",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -202475,11 +202209,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Haste clicky",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Wisdom",
                 "type": "Insight",
@@ -218560,11 +218289,6 @@
     {
         "affixes": [
             {
-                "name": "Nightshield clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -220415,11 +220139,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Stoneskin clicky",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Acid Lore",
                 "type": "Equipment",
@@ -224104,11 +223823,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Blinding Flash clicky",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -230439,11 +230153,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Death Ward clicky",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Wisdom",
                 "type": "Enhancement",
@@ -237921,11 +237630,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Stoneskin clicky",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -259867,11 +259571,6 @@
     {
         "affixes": [
             {
-                "name": "Death Ward clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Illusion Save",
                 "type": "Resistance",
                 "value": "5"
@@ -259907,13 +259606,7 @@
         "url": "/page/Item:Visor_of_Fraz-Urb%27luu"
     },
     {
-        "affixes": [
-            {
-                "name": "Death Ward clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 5,
         "name": "Visor of the Flesh Render Guards",
         "quests": [
@@ -263901,11 +263594,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Blinding Flash clicky",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",

@@ -232,7 +232,9 @@ def _fixed_item_effects(filename):
                 grant = {"name": row["effect"], "type": "Bool", "value": 1}
             elif (filename == "fixed_activated_effects.csv" and row["bonus_type"] == "Bool"
                   and row["effect"] == row["printed"] + " clicky"
-                  and int(row["uses_per_day"]) > 0 and int(row["item_revision"]) > 0):
+                  and int(row["item_revision"]) > 0
+                  and (int(row["uses_per_day"] or 0) > 0 or
+                       0 < int(row["recharge_per_day"] or 0) <= int(row["charge_capacity"] or 0))):
                 grant = {"name": row["effect"], "type": "Bool", "value": 1}
             elif (filename == "fixed_named_effect_families.csv" and row["bonus_type"] == "Bool"
                   and (row["effect"] == row["printed"] or
