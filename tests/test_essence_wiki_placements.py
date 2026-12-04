@@ -33,3 +33,12 @@ def test_receipts_reject_unknown_literal_recipe_group_or_revision():
             except source.EssenceSourceError:
                 continue
             raise AssertionError(f"Accepted invalid receipt {row}")
+
+def test_receipts_require_a_header_and_data():
+    for data in ("", "wrong,header\n", "group,menu,recipe,wiki_revisions\n"):
+        with patch("builtins.open", mock_open(read_data=data)):
+            try:
+                source.wiki_placement_receipts({"Perform"})
+            except source.EssenceSourceError:
+                continue
+            raise AssertionError("Accepted empty or malformed receipt table")

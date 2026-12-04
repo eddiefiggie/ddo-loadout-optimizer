@@ -357,7 +357,12 @@ def wiki_placement_receipts(recipe_names):
     known_groups = {group for groups in SLOT_GROUPS.values() for group in groups}
     allowed_revisions = {"684509", "730872"}
     with open(path, encoding="utf-8", newline="") as stream:
-        for row in csv.DictReader(stream):
+        reader = csv.DictReader(stream)
+        if reader.fieldnames != ["group", "menu", "recipe", "wiki_revisions"]:
+            raise EssenceSourceError("Invalid Wiki placement receipt header")
+        for row in reader:
+            if None in row or not all(row.values()):
+                raise EssenceSourceError(f"Incomplete Wiki placement receipt: {row}")
             revisions = set(row["wiki_revisions"].split("|"))
             if (row["recipe"] not in recipe_names or row["group"] not in known_groups
                     or not revisions <= allowed_revisions):
@@ -367,6 +372,8 @@ def wiki_placement_receipts(recipe_names):
             if pair in pairs or pair[1] not in MENUS.values():
                 raise EssenceSourceError(f"Invalid Wiki placement receipt: {row}")
             pairs.append(pair)
+    if not result:
+        raise EssenceSourceError("Empty Wiki placement receipt table")
     return result
 
 
