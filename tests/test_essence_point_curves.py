@@ -49,3 +49,27 @@ def test_deadly_receipt_scope_and_accuracy_maximum_hold():
     accuracy = next(row for row in groups["Trinkets"]["Suffix"] if row["effect"] == "Accuracy")
     assert accuracy["values_by_ml"][-1] == 24
     assert "magnitude_from" not in accuracy
+
+
+def test_spellpower_owns_only_receipted_first_components():
+    root = Path(__file__).resolve().parents[1]
+    data = json.loads((root / "web/data/items.json").read_text())
+    table = json.loads((root / "data/seed/compendium/essence_crafting.json").read_text())
+    curves = table["values_by_ml"]["effects"]
+    tagged = []
+    for menus in data["essence_placements"]["groups"].values():
+        for records in menus.values():
+            for recipe in records:
+                parts = recipe.get("parts", [])
+                if not parts or parts[0].get("magnitude_from") != "ddowiki":
+                    continue
+                power, implement = parts
+                name = recipe["effect"]
+                insight = name.startswith("Insightful ")
+                assert name.removeprefix("Insightful ") in {
+                    "Combustion", "Corrosion", "Devotion", "Glaciation", "Magnetism", "Resonance"}
+                assert power["values_by_ml"] == list(map(int, curves["Ins. Spellpower" if insight else "Spellpower"]))
+                assert implement["stat"] == "Spellcasting Implement"
+                assert "magnitude_from" not in implement
+                tagged.append(name)
+    assert len(tagged) == 66 and len(set(tagged)) == 12

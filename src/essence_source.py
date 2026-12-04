@@ -500,6 +500,35 @@ for skill in ("Balance", "Bluff", "Concentration", "Diplomacy", "Disable Device"
     WIKI_POINT_CURVES["Insightful " + skill] = (skill, skill, "Insight", 10, "Ins. Skill")
 
 
+# Spell Power rev 695517, recipe names in enchantments rev 684509, curves
+# in table 3b rev 704338. Only the six exact, single-channel families.
+WIKI_SPELLPOWER_CHANNELS = {
+    "Combustion": "Fire", "Corrosion": "Acid", "Devotion": "Positive",
+    "Glaciation": "Cold", "Magnetism": "Electric", "Resonance": "Sonic",
+}
+
+
+def wiki_spellpower_parts(name, parts, rows):
+    base = name.removeprefix("Insightful ")
+    channel = WIKI_SPELLPOWER_CHANNELS.get(base)
+    if not channel or len(parts) != 2:
+        return parts
+    power, implement = parts
+    insightful = name != base
+    bonus, floor, row = (("Insight", 10, "Ins. Spellpower") if insightful
+                         else ("Equipment", 1, "Spellpower"))
+    expected = (channel + " Spell Power", base, bonus, "flat", floor)
+    if (tuple(power.get(k) for k in ("source_stat", "stat", "bonus_type", "unit", "min_ml")) != expected
+            or implement.get("source_stat") != "Spellcasting Implement"
+            or implement.get("stat") != "Spellcasting Implement"):
+        return parts
+    values = [int(value) for value in rows[row]]
+    if len(values) != 36 or values != power.get("values_by_ml"):
+        raise EssenceSourceError(f"Conflicting Wiki spellpower magnitude for {name!r}")
+    # A placement can have its own source while sharing the pinned recipe.
+    return [dict(power, values_by_ml=values, magnitude_from="ddowiki"), implement]
+
+
 def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
                   catalog_types=None, wiki_groups=None, wiki_point_rows=None) -> dict:
     """The placement catalog, keyed `[group][menu] -> [options]`.
@@ -683,6 +712,8 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
                                     if v is not None})
                     else:
                         rec["parts"] = parts
+                        if wiki_point_rows is not None and (group, menu) in verified_placements.get(name, []):
+                            rec["parts"] = wiki_spellpower_parts(name, parts, wiki_point_rows)
                         rec["stat"] = parts[0]["stat"]
                     if (wiki_point_rows is not None and name in WIKI_POINT_CURVES
                             and (group, menu) in verified_placements.get(name, [])
