@@ -81,6 +81,18 @@ async function solve(model) {
 }
 
 (async () => {
+  await test("actual crafted tactics score the Wiki DC at ML1 and ML2", async () => {
+    const pool = require("../web/data/items.json").essence_crafting;
+    for (const effect of ["Shatter", "Stunning", "Vertigo"]) {
+      const option = pool.find(o => o.family === "Trinket" && o.menu === "Prefix" && o.effect === effect);
+      for (const ml of [1, 2]) {
+        const { result } = await solve(modelWith(gem("Gem", ml), [option], [effect]));
+        assert.strictEqual(result.status, "optimal");
+        assert.strictEqual(result.essPlaced[0].value, ml);
+      }
+    }
+  });
+
   await test("the solver crafts into all three menus of one Gem", async () => {
     const pool = [
       opt("Prefix", "Constitution", "Constitution", "Enhancement", ABILITY),

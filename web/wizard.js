@@ -4443,10 +4443,14 @@ ${(() => {
         // moved.
         if (row && row.unit === "dice") {
           const dv = M.sourcedRawValueAt ? M.sourcedRawValueAt(row, d.ml) : null;
+          const bane = row.effect.endsWith(" Bane");
+          const detail = bane
+            ? "additional untyped damage on a hit against the named creature type. "
+              + "The optimizer does not score these dice as damage."
+            : "on-hit proc — the crafting table's own value at ML " + wzEsc(d.ml || "?")
+              + ". It has no bonus type, and the optimizer cannot rank dice, so it will not count toward your priorities.";
           tail = `<span class="wz-custom-sourced wz-custom-notype">${wzEsc(dv == null ? "dice" : dv)}`
-            + ` <span class="wz-help">on-hit proc — the crafting table's own value at ML `
-            + `${wzEsc(d.ml || "?")}. It has no bonus type, and the optimizer cannot `
-            + `rank dice, so it will not count toward your priorities.</span></span>`;
+            + ` <span class="wz-help">${detail}</span></span>`;
         } else if (row && M.isFlagWithCurve && M.isFlagWithCurve(row, vocab, customItemCtx())) {
           // #838 — an on/off flag the crafting table nonetheless values. The
           // affix stays a flag for the solver; the row stops claiming there is

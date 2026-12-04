@@ -115,7 +115,7 @@ def test_verified_recipes_rebuild_without_any_pinned_recipe_records():
     pinned = source.load()
     baseline = source.build_catalog(**kwargs)
     remaining = [r for r in pinned if r["name"] not in source.WIKI_RECONSTRUCTED_RECIPES]
-    assert len(pinned) - len(remaining) == 124
+    assert len(pinned) - len(remaining) == 155
     with patch.object(source, "load", return_value=remaining):
         assert source.build_catalog(**kwargs) == baseline
     for name in source.WIKI_ENERGY_RESISTANCES:
@@ -149,3 +149,18 @@ def test_independent_strength_uses_both_trinket_menus_and_the_wiki_belt_suffix()
              if any(r["effect"] == "Strength" for r in options)}
     assert pairs == {("Trinkets", "Prefix"), ("Trinkets", "Suffix"), ("Bracers", "Prefix"),
                      ("Gloves", "Prefix"), ("Belts", "Suffix"), ("Boots", "Suffix")}
+
+
+def test_crafted_banes_display_d10_and_preserve_solver_presence():
+    from src import essence_source as source
+    root = Path(__file__).resolve().parents[1]
+    data = json.loads((root / "web/data/items.json").read_text())
+    groups = data["essence_placements"]["groups"]
+    curve = json.loads((root / "data/seed/compendium/essence_crafting.json").read_text())["values_by_ml"]["effects"]["Bane"]
+    for host in ("Melee weapons", "Ranged weapons"):
+        rows = [r for r in groups[host]["Suffix"] if r["effect"] in source.WIKI_BANE_RECIPES]
+        assert len(rows) == 24
+        assert all(r["unit"] == "dice" and r["values_by_ml"] == curve for r in rows)
+    options = [o for o in data["essence_crafting"] if o["effect"] in source.WIKI_BANE_RECIPES]
+    assert len(options) == 19
+    assert all(o["presence"] and set(map(int, o["affixes"][0]["values_by_ml"])) == {1} for o in options)

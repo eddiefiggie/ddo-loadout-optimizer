@@ -652,6 +652,9 @@ WIKI_DEFENSE_RECIPES = {
     "Vitality": (1, (("Hit Points", "Vitality", "Vitality"),)),
     "Striding": (1, (("Movement Speed", "Enhancement", "Striding"),)),
     "Shield Bashing": (1, (("Offhand Shield Bash Chance", "Enhancement", "Shield bashing"),)),
+    "Shatter": (1, (("Sunder DC", "Enhancement", "Vertigo/Stunning/Shatter"),)),
+    "Vertigo": (1, (("Trip DC", "Enhancement", "Vertigo/Stunning/Shatter"),)),
+    "Stunning": (1, (("Stunning DC", "Enhancement", "Vertigo/Stunning/Shatter"),)),
     "Dodge Bonus": (1, (("Dodge", "Enhancement", "Dodge"),)),
     "Protection": (1, (WIKI_PROTECTION,)),
     "Protected": (20, (WIKI_PROTECTION, *WIKI_SAVE_COMPONENTS)),
@@ -699,8 +702,16 @@ WIKI_PRESENCE_RECIPES = frozenset({
     "Aligned", "Blindness Immunity", "Deathblock", "Everbright", "Feather Fall",
     "Ghost Touch", "Metalline", "True Seeing", "Underwater Action",
     "Fearsome", "Unbalancing", "Vengeful",
+    "Invulnerability", "Lesser Arcane Spell Dexterity", "Persuasion", "Songblade",
 })
-WIKI_RECONSTRUCTED_RECIPES = WIKI_STANDALONE_RECIPES | WIKI_DEFENSE_RECIPES.keys() | WIKI_PRESENCE_RECIPES
+# Individual rows in table 2c, corroborated by both weapon menus in table 1b.
+WIKI_BANE_RECIPES = frozenset(f"{creature} Bane" for creature in (
+    "Aberration", "Animal", "Chaotic Outsider", "Construct", "Dragon", "Dwarf",
+    "Elemental", "Elf", "Evil Outsider", "Giant", "Gnoll", "Goblinoid", "Halfling",
+    "Human", "Incorporeal", "Lawful Outsider", "Monstrous Humanoid", "Ooze", "Orc",
+    "Plant", "Reptilian", "Undead", "Unnatural", "Vermin",
+))
+WIKI_RECONSTRUCTED_RECIPES = WIKI_BANE_RECIPES | WIKI_STANDALONE_RECIPES | WIKI_DEFENSE_RECIPES.keys() | WIKI_PRESENCE_RECIPES
 DEFENSE_RECIPES = {
     "Resistance": (None, SAVE_PARTS),
     "Sheltering": (None, SHELTERING_PARTS),
@@ -769,6 +780,8 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
         recipes = [r for r in recipes if r["name"] not in WIKI_RECONSTRUCTED_RECIPES]
         recipes.extend({"name": name, "minItemLevel": 1, "enchantments": []}
                        for name in sorted(WIKI_PRESENCE_RECIPES))
+        recipes.extend({"name": name, "minItemLevel": 1, "enchantments": [{"name": name}]}
+                       for name in sorted(WIKI_BANE_RECIPES))
         for name in sorted(WIKI_STANDALONE_RECIPES):
             component, _, bonus, floor, _ = WIKI_POINT_CURVES[name]
             recipes.append({"name": name, "minItemLevel": floor,
@@ -905,6 +918,10 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
             if curve is not None:
                 part["values_by_ml"] = curve
             parts.append(part)
+
+        if name in WIKI_BANE_RECIPES and wiki_point_rows is not None:
+            parts[0].update(values_by_ml=list(wiki_point_rows["Bane"]), unit="dice",
+                            magnitude_sourced=True, magnitude_from="ddowiki")
 
         # The three dice effects keep the wiki's richer magnitude.
         if name in WIKI_MAGNITUDE and name in wiki_curves:
