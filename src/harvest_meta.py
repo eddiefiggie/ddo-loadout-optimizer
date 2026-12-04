@@ -71,19 +71,26 @@ _ROSTER_MEMBERS = {name: (ml, membership) for ml, membership, names in _ROSTER_G
 def category_memberships():
     path = os.path.join(os.path.dirname(SHARD_PATH), "fixed_category_memberships.csv")
     with open(path, newline="", encoding="utf-8") as stream:
-        return {(r["item_path"], int(r["ml"]), r["category"], r["slot"]): r["membership"]
-                for r in csv.DictReader(stream)}
+        memberships = {}
+        for row in csv.DictReader(stream):
+            key = row["item_path"], int(row["ml"]), row["category"], row["slot"]
+            names = memberships.setdefault(key, [])
+            if row["membership"] in names:
+                raise ValueError(f"{key}: duplicate roster receipt")
+            names.append(row["membership"])
+        return memberships
 
 
 def apply_category_membership(item, memberships):
-    """Restore the fixed first membership using the exact catalog identity."""
+    """Restore the fixed memberships in their recorded item order."""
     key = item.get("url"), item.get("ml"), item.get("type"), item.get("slot")
-    membership = memberships.get(key)
-    if membership is None:
+    names = memberships.get(key)
+    if not names:
         return item
-    if membership in item.get("sets", []):
+    remaining = item.get("sets", [])
+    if any(name in remaining for name in names):
         raise ValueError(f"{item['name']}: duplicate fixed category membership")
-    return dict(item, sets=[membership, *item.get("sets", [])])
+    return dict(item, sets=[*names, *remaining])
 
 
 def load(path: str = SHARD_PATH) -> dict:
