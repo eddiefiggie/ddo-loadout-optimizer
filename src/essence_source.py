@@ -604,6 +604,9 @@ WIKI_FORTIFICATION = ("Fortification", "Enhancement", "Fortification")
 WIKI_FRACTION_RECIPES = frozenset({"Striding", "Shield Bashing", "Dodge Bonus", "Insightful Fortification"})
 WIKI_DEFENSE_RECIPES = {
     "Insightful Fortification": (1, (("Fortification", "Insight", "Ins. Fortification"),)),
+    # Keep the published source_bonus_type spelling. BONUS_TYPE_JOIN resolves
+    # it to the Wiki Natural stacking bucket (essence_bonus_type.json).
+    "Natural Armor": (1, (("Natural Armor", "Natural Armor", "Natural armor"),)),
     "False Life": (1, (("Hit Points", "Enhancement", "False life"),)),
     "Vitality": (1, (("Hit Points", "Vitality", "Vitality"),)),
     "Striding": (1, (("Movement Speed", "Enhancement", "Striding"),)),
