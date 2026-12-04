@@ -1,0 +1,21 @@
+effect,printed,bonus_type,ml,slot,category,catalog_name,item_path,item_revision,uses_per_day,position,copies
+Invisibility clicky,Invisibility,Bool,9,Cloak,Back items,Cloak of Invisibility,/page/Item:Cloak_of_Invisibility,731572,1,0,1
+Invisibility clicky,Invisibility,Bool,11,Cloak,Back items,Cloak of the Zephyr,/page/Item:Cloak_of_the_Zephyr,738702,3,0,1
+Invisibility clicky,Invisibility,Bool,20,Cloak,Back items,Epic Cloak of the Zephyr,/page/Item:Epic_Cloak_of_the_Zephyr,738711,5,0,1
+Invisibility clicky,Invisibility,Bool,30,Cloak,Back items,Legendary Cloak of the Zephyr,/page/Item:Legendary_Cloak_of_the_Zephyr,631959,5,0,1
+Nightshield clicky,Nightshield,Bool,16,Armor,Cloth armor,Cloth of the Faithful,/page/Item:Cloth_of_the_Faithful,708664,1,0,1
+Nightshield clicky,Nightshield,Bool,20,Armor,Cloth armor,Epic Robe of Shadow (level 20),/page/Item:Epic_Robe_of_Shadow_(level_20),722756,5,0,1
+Nightshield clicky,Nightshield,Bool,24,Armor,Cloth armor,Epic Robe of Shadow (level 24),/page/Item:Epic_Robe_of_Shadow_(level_24),722757,5,0,1
+Nightshield clicky,Nightshield,Bool,28,Armor,Cloth armor,Epic Robe of Shadow (level 28),/page/Item:Epic_Robe_of_Shadow_(level_28),722758,5,0,1
+Shield clicky,Shield,Bool,10,Armor,Cloth armor,Giantcrafted Robe,/page/Item:Giantcrafted_Robe,708659,3,0,1
+Nightshield clicky,Nightshield,Bool,32,Armor,Cloth armor,Legendary Robe of Shadow (level 32),/page/Item:Legendary_Robe_of_Shadow_(level_32),722759,5,0,1
+Nightshield clicky,Nightshield,Bool,36,Armor,Cloth armor,Legendary Robe of Shadow (level 36),/page/Item:Legendary_Robe_of_Shadow_(level_36),722760,5,0,1
+Nightshield clicky,Nightshield,Bool,16,Armor,Cloth armor,Raiment of the Fervent,/page/Item:Raiment_of_the_Fervent,708663,1,0,1
+Nightshield clicky,Nightshield,Bool,12,Armor,Cloth armor,Robe of Shadow (level 12),/page/Item:Robe_of_Shadow_(level_12),722207,2,0,1
+Nightshield clicky,Nightshield,Bool,16,Armor,Cloth armor,Robe of Shadow (level 16),/page/Item:Robe_of_Shadow_(level_16),722754,3,0,1
+Nightshield clicky,Nightshield,Bool,8,Armor,Cloth armor,Robe of Shadow (level 8),/page/Item:Robe_of_Shadow_(level_8),722206,1,0,1
+Blinding Flash clicky,Blinding Flash,Bool,25,Weapon,Clubs,Broccoli Bashers,/page/Item:Broccoli_Bashers,628795,3,5,1
+Nightshield clicky,Nightshield,Bool,12,Armor,Docents,Docent of Shadow (level 12),/page/Item:Docent_of_Shadow_(level_12),730310,2,0,1
+Nightshield clicky,Nightshield,Bool,16,Armor,Docents,Docent of Shadow (level 16),/page/Item:Docent_of_Shadow_(level_16),722711,3,0,1
+Nightshield clicky,Nightshield,Bool,8,Armor,Docents,Docent of Shadow (level 8),/page/Item:Docent_of_Shadow_(level_8),722709,1,0,1
+Nightshield clicky,Nightshield,Bool,16,Armor,Docents,Docent of the Claw,/page/Item:Docent_of_the_Claw,629571,1,0,1

@@ -19686,11 +19686,6 @@
                 "name": "Everbright",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Blinding Flash clicky",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -27910,11 +27905,6 @@
     {
         "affixes": [
             {
-                "name": "Invisibility clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Invisibility (Protection",
                 "type": "Deflection",
                 "value": "2"
@@ -29461,11 +29451,6 @@
     {
         "affixes": [
             {
-                "name": "Invisibility clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Blurry",
                 "type": "Bool",
                 "value": 1
@@ -29538,11 +29523,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Nightshield clicky",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Wizardry",
                 "type": "Enhancement",
@@ -44675,11 +44655,6 @@
     {
         "affixes": [
             {
-                "name": "Nightshield clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Negative Spell Power",
                 "type": "Equipment",
                 "value": "66"
@@ -44711,11 +44686,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Nightshield clicky",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Negative Spell Power",
                 "type": "Equipment",
@@ -44775,11 +44745,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Nightshield clicky",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Negative Spell Power",
                 "type": "Equipment",
@@ -45103,11 +45068,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Nightshield clicky",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -58217,11 +58177,6 @@
     {
         "affixes": [
             {
-                "name": "Invisibility clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Blurry",
                 "type": "Bool",
                 "value": 1
@@ -69126,11 +69081,6 @@
     {
         "affixes": [
             {
-                "name": "Nightshield clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Negative Spell Power",
                 "type": "Equipment",
                 "value": "90"
@@ -69163,11 +69113,6 @@
     {
         "affixes": [
             {
-                "name": "Nightshield clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Negative Spell Power",
                 "type": "Equipment",
                 "value": "114"
@@ -69199,11 +69144,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Nightshield clicky",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Negative Spell Power",
                 "type": "Equipment",
@@ -88923,11 +88863,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Shield clicky",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Fortification",
                 "type": "Enhancement",
@@ -120596,11 +120531,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Invisibility clicky",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Blurry",
                 "type": "Bool",
@@ -159985,11 +159915,6 @@
     {
         "affixes": [
             {
-                "name": "Nightshield clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Negative Spell Power",
                 "type": "Equipment",
                 "value": "153"
@@ -160021,11 +159946,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Nightshield clicky",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Negative Spell Power",
                 "type": "Equipment",
@@ -208512,11 +208432,6 @@
     {
         "affixes": [
             {
-                "name": "Nightshield clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Wizardry",
                 "type": "Enhancement",
                 "value": "6"
@@ -214758,11 +214673,6 @@
     {
         "affixes": [
             {
-                "name": "Nightshield clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Negative Spell Power",
                 "type": "Equipment",
                 "value": "66"
@@ -214794,11 +214704,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Nightshield clicky",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Negative Spell Power",
                 "type": "Equipment",
@@ -214858,11 +214763,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Nightshield clicky",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Negative Spell Power",
                 "type": "Equipment",
