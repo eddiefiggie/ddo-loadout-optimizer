@@ -130,7 +130,7 @@ def test_verified_recipes_rebuild_without_any_pinned_recipe_records():
     pinned = source.load()
     baseline = source.build_catalog(**kwargs)
     remaining = [r for r in pinned if r["name"] not in source.WIKI_RECONSTRUCTED_RECIPES]
-    assert len(pinned) - len(remaining) == 315
+    assert len(pinned) - len(remaining) == 322
     with patch.object(source, "load", return_value=remaining):
         assert source.build_catalog(**kwargs) == baseline
     for name in source.WIKI_ENERGY_RESISTANCES:
@@ -418,3 +418,17 @@ def test_crafted_speed_save_scope_and_shield_implement():
     for host,name in (("Trinkets","Illusory"),("Rings","Enchanting"),("Rings","Spellmaster's"),("Belts","Spellwarded")):
         p = prefix(host,name)["parts"][-1]
         assert p["quarantined"] and p["bonus_type"] == "Resistance" and p["stat"].startswith("Saves against")
+
+
+def test_lucky_stabilized_and_warded_scopes_remain_distinct():
+    from src import spell_focus
+    data = json.loads((Path(__file__).resolve().parents[1] / "web/data/items.json").read_text())
+    groups = data["essence_placements"]["groups"]
+    def prefix(host, name):
+        return next(row for row in groups[host]["Prefix"] if row["recipe"] == name)
+    parts = prefix("Belts","Lucky")["parts"]
+    assert {p["source_stat"] for p in parts if p["bonus_type"] == "Luck"} == set(spell_focus.GOOD_LUCK_TARGETS)
+    assert {p["source_stat"] for p in prefix("Belts","Stabilized")["parts"]} == {"Constitution","Negative Absorption","Deathblock"}
+    assert all(p["quarantined"] for p in prefix("Rings","Warded")["parts"])
+    wintry = prefix("Shields","Wintry")["parts"]
+    assert "amount unprinted" in wintry[-1]["values_by_ml"][-1]

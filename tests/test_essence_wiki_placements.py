@@ -46,7 +46,7 @@ def test_receipts_require_a_header_and_data():
 
 def test_host_specific_receipts_respect_functionality_and_identity_holds():
     receipts = source.wiki_placement_receipts({r["name"] for r in source.load()}, "essence_wiki_host_placements.csv")
-    assert sum(map(len, receipts.values())) == 246
+    assert sum(map(len, receipts.values())) == 253
     assert ("Melee weapons", "Extra") in receipts["Strength Damaging Effect"]
     assert ("Ranged weapons", "Extra") in receipts["Strength Damaging Effect"]
     for host in ("Melee weapons", "Ranged weapons", "Orbs"):

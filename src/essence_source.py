@@ -846,6 +846,9 @@ WIKI_WEAPON_PROC_PARTS = {
     "Rebellious": ("Anarchic", "Holy Blast"),
     "Soul Stealing": ("Trap the Soul", "Entropic"),
     "Tyrannical": ("Axiomatic", "Evil Blast"),
+    "Attuned Banishing": ("Axiomatic Blast", "Banishing"),
+    "Blasphemous": ("Unholy Burst", "Anarchic"),
+    "Wintry": ("Freezing Ice", "Icy Blast"),
 }
 # Each template formats the Wiki's legal ML20–36 row. These strings describe
 # the proc on the bench; they cannot feed a flat damage or save objective.
@@ -860,6 +863,8 @@ PROC_TEXT = {
     "Sirocco": "Reflex DC {dc} on a critical hit; blinds for 6 seconds on failure",
     "Weakening": "{ability} Strength damage",
     "Wounding": "{ability} Constitution damage",
+    "Icy Blast": "{d}d6 cold damage on hit; additional damage on a critical hit (amount unprinted)",
+    "Unholy Burst": "{d}d6 on hit against good enemies, plus {critical}d6 on critical hits. Evil-aligned; a good wielder suffers one negative level.",
     "Slay Living": "{hp} HP threshold; Fortitude DC {dc}",
     "Banishing": "{d}d6 on hit against outsiders; on vorpal, kills below {hp} HP or deals {d}d20 above it. Save DC unverified.",
     "Disruption": "{d}d6 on hit against undead; on vorpal, kills below {hp} HP or deals {d}d20 above it",
@@ -879,7 +884,8 @@ PROC_FLAT = (44, 46, 48, 50, 51, 53, 55, 57, 59, 61, 63, 65, 66, 68, 70, 72, 74)
 def weapon_proc_values(stat, rows):
     counts = [int(v.removesuffix("d6")) for v in rows["Effect (dmg)"][19:]]
     return [None] * 19 + [
-        PROC_TEXT[stat].format(d=d, dc=72+3*i, hp=2420+60*i, ability=ability, proc=proc, bonus=bonus)
+        PROC_TEXT[stat].format(d=d, dc=72+3*i, hp=2420+60*i, ability=ability, proc=proc, bonus=bonus,
+                               critical=(10,11,11,12,12,12,13,13,13,14,14,15,15,15,16,16,16)[i])
         for i, (d, ability, proc, bonus) in enumerate(zip(counts, WIKI_ABILITY_DAMAGE_ON_HIT,
                                                           PROC_D20, PROC_FLAT, strict=True))
     ]
@@ -1101,6 +1107,24 @@ WIKI_DEFENSE_RECIPES.update({
                      ("Physical Sheltering", "Enhancement", "Sheltering"))),
 })
 
+U81_PREFIX_CURVES.update({
+    "Good Luck": (3,3,4,4,4,4,4,4,4,4,5,5,5,5,5,5,5),
+    "Protection vs evil": (4,4,4,5,5,5,5,5,5,6,6,6,6,6,7,7,7),
+    "Curse saves": (8,8,8,9,9,9,9,10,10,10,11,11,11,12,12,12,12),
+    "Death immunity": (1,) * 17,
+})
+WIKI_DEFENSE_RECIPES.update({
+    "Lucky": (20, (*tuple((stat, "Luck", "Good Luck") for stat in spell_focus.GOOD_LUCK_TARGETS),
+                   ("Dodge", "Enhancement", "Dodge"))),
+    "Stabilized": (20, (("Constitution", "Enhancement", "Ability"), ("Deathblock", "Bool", "Death immunity"),
+                        ("Negative Absorption", "Enhancement", "Absorption"))),
+    "Poisonwarded": (20, (("Fortitude Save vs Poison", "Enhancement", "Poison/Disease ward"),
+                          ("Poison Resistance", "Enhancement", "Resistance"))),
+    "Warded": (20, (("Deflection AC", "Deflection", "Protection vs evil"),
+                    ("Fortitude Save", "Resistance", "Protection vs evil"),
+                    ("Curse Resistance", "Resistance", "Curse saves"))),
+})
+WIKI_FRACTION_COMPONENTS.update({("Lucky", "Dodge"), ("Stabilized", "Negative Absorption")})
 WIKI_RECONSTRUCTED_RECIPES = WIKI_DICE_ROWS.keys() | WIKI_STANDALONE_RECIPES | WIKI_DEFENSE_RECIPES.keys() | WIKI_PRESENCE_RECIPES | WIKI_CONDITIONAL_SAVES.keys() | WIKI_WEAPON_PROC_PARTS.keys()
 DEFENSE_RECIPES = {
     "Resistance": (None, SAVE_PARTS),
@@ -1356,16 +1380,21 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
             if reconstruct and name in {"Slaying", "Soul Capturing"} and raw_stat.endswith("Spell Power"):
                 part["effect_detail"] = ("Force, physical and untyped spell damage." if name == "Slaying"
                                          else "Negative and poison spell damage.")
+            if reconstruct and name == "Poisonwarded" and raw_stat == "Fortitude Save vs Poison":
+                part.update(stat="Saves against magical poison", source_stat="Saves against magical poison",
+                            quarantined=True, effect_detail="Natural poison immunity. A natural 1 does not automatically fail against magical poison.")
+            if reconstruct and name == "Warded":
+                scoped = {"Deflection AC": "Armor Class against evil monsters",
+                          "Fortitude Save": "Saves against evil monsters",
+                          "Curse Resistance": "Saves against curses"}[raw_stat]
+                part.update(stat=scoped, source_stat=scoped, quarantined=True,
+                            effect_detail="Applies only against the stated opponent or effect.")
             parts.append(part)
 
         if reconstruct and name.removesuffix(" Damaging Effect") in ABILITY_CRITICAL_EFFECTS and parts:
             parts[0]["effect_detail"] = "Ability damage on a critical hit; does not function on ranged attacks."
 
         proc_parts = WIKI_WEAPON_PROC_PARTS.get(name)
-        if name == "Attuned Banishing":
-            # The U81 receipt supports these lines but does not establish its DC.
-            # Keep the recipe out of the physically independent census.
-            proc_parts = ("Axiomatic Blast", "Banishing")
         if proc_parts and reconstruct:
             for part, stat in zip(parts, proc_parts, strict=True):
                 if part["source_stat"] != stat:
@@ -1373,6 +1402,9 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
                 part.update(min_ml=20, unit="proc", effect_detail="conditional effect", magnitude_sourced=True,
                             magnitude_from="ddowiki", values_by_ml=weapon_proc_values(stat, wiki_point_rows))
 
+        if reconstruct and name == "Blasphemous":
+            parts[1]["effect_detail"] = ("Chaos damage on hit. Chaotic-aligned; "
+                                         "a lawful wielder suffers one negative level.")
         if name in WIKI_DICE_ROWS and wiki_point_rows is not None:
             parts[0].update(values_by_ml=list(wiki_point_rows[WIKI_DICE_ROWS[name]]), unit="dice",
                             magnitude_sourced=True, magnitude_from="ddowiki")
