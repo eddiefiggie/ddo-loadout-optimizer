@@ -1018,7 +1018,12 @@
           + group.toLowerCase().replace(/s$/, "") + ".");
         continue;
       }
-      if (row.host_rule && !(_taxonomy() && _taxonomy().canHostEssence(row.host_rule, {type:type}))) {
+      // Previously saved armor has no subtype or ASF field. Preserve the two
+      // existing Boolean grants on load. Fresh blank recipes still require a known host.
+      var savedArmorFlag = c.loadingSavedEntry && group === "Armors" && menu === "Prefix"
+        && (effect === "Twilight" || effect === "Sacred")
+        && a.stat === effect && a.presence === true && a.sourced === false;
+      if (row.host_rule && !savedArmorFlag && !(_taxonomy() && _taxonomy().canHostEssence(row.host_rule, {type:type}))) {
         errors.push("This craft requires a verified host: " + row.host_rule + ".");
         continue;
       }
@@ -1275,7 +1280,7 @@
       // shape until the player opens and saves the item, so nothing is rewritten
       // under them by the act of solving.
       var mig = migrateLegacyEntry(raw, ctx || {});
-      var v = validateEntry(mig.entry || raw, Object.assign({}, ctx || {}, { otherNames: taken }));
+      var v = validateEntry(mig.entry || raw, Object.assign({}, ctx || {}, { otherNames: taken, loadingSavedEntry: true }));
       if (!v.ok) { rejected.push({ entry: raw, errors: v.errors }); continue; }
       if ((mig.dropped || []).length || (mig.revalued || []).length) {
         migrated.push({ entry: raw, dropped: mig.dropped, revalued: mig.revalued });

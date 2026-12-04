@@ -522,6 +522,22 @@ test("#774: a presence-only effect is ACCEPTED, and stored as a flag", () => {
     "a flag carries neither a bonus type nor a value");
 });
 
+test("legacy saved Sacred and Twilight armor retain their identity and Bool grant on reload", () => {
+  for (const effect of ["Sacred", "Twilight"]) {
+    const entry = {name: "Saved armor", slot: "Armor", type: "", ml: 20, augments: [],
+      affixes: [{menu: "Prefix", effect, stat: effect, presence: true, sourced: false}]};
+    const serialized = JSON.stringify(entry);
+    const loaded = C.customPool([JSON.parse(serialized)], ctx);
+    assert.deepStrictEqual(loaded.rejected, []);
+    const expected = C.toVariant(entry, ctx);
+    require("../web/dataset.js").normalizeItem(expected);
+    assert.deepStrictEqual(loaded.variants[0].affixes, expected.affixes);
+    assert.strictEqual(loaded.variants[0].variant_id, C.toVariant(entry, ctx).variant_id);
+    assert.strictEqual(JSON.stringify(entry), serialized);
+    assert.strictEqual(C.validateEntry(entry, ctx).ok, false);
+  }
+});
+
 test("#774: a flag mints as Bool 1, the shape the catalog uses", () => {
   const rec = C.toVariant(C.validateEntry(flagItem(), ctx).entry);
   assert.deepStrictEqual(rec.affixes, [
