@@ -6362,7 +6362,12 @@ test("#774/#795: the bench offers on/off effects, and still refuses untyped-only
   const offered = new Set();
   for (const group of Object.keys(placements.groups)) {
     for (const menu of ["Prefix", "Suffix", "Extra"]) {
-      for (const row of CI.effectsFor(group, menu, 36, ctx)) offered.add(row.stat);
+      const host = group === "Armors" ? { type: "Heavy armor", arcane_spell_failure: 35 } : null;
+      for (const row of CI.effectsFor(group, menu, 36, ctx, host)) offered.add(row.stat);
+      if (group === "Armors" && menu === "Prefix") {
+        assert.ok(!CI.effectsFor(group, menu, 36, ctx).some(row => row.stat === "Twilight"),
+          "an unspecified blank cannot establish Twilight eligibility");
+      }
     }
   }
   // Every presence-only stat that IS a placement must be offered. The qualifier is
