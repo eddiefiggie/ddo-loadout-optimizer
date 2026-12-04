@@ -118,6 +118,16 @@ async function solve(model) {
     assert.deepStrictEqual(result.essPlaced.map(p => p.value).sort((a,b) => a-b), [61, 122]);
   });
 
+  await test("ordinary trinket spellpower Prefix competes in Equipment and stacks with Insight Extra", async () => {
+    const options = require("../web/data/items.json").essence_crafting.filter(o =>
+      o.family === "Trinket" && ["Corrosion", "Insightful Corrosion"].includes(o.effect));
+    assert.deepStrictEqual(options.map(o => o.menu).sort(), ["Extra", "Prefix", "Suffix"]);
+    for (const o of options) assert.strictEqual(o.affixes.length, 1);
+    const { result } = await solve(modelWith(gem("Gem", 23), options, ["Corrosion"], 36));
+    assert.strictEqual(result.status, "optimal");
+    assert.strictEqual(result.perTarget.Corrosion, 183);
+  });
+
   await test("actual crafted tactics score the Wiki DC at ML1 and ML2", async () => {
     const pool = require("../web/data/items.json").essence_crafting;
     for (const effect of ["Shatter", "Stunning", "Vertigo"]) {

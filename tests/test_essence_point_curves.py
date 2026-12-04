@@ -65,7 +65,7 @@ def test_spellpower_primary_and_weapon_implement_receipts():
                 if not parts or parts[-1]["stat"] != "Spellcasting Implement":
                     continue
                 implement = parts[-1]
-                if group in {"Melee weapons", "Ranged weapons"} and recipe["effect"].removeprefix("Insightful ") in {
+                if group in {"Melee weapons", "Ranged weapons", "Shields"} and recipe["effect"].removeprefix("Insightful ") in {
                     "Combustion", "Corrosion", "Devotion", "Glaciation", "Impulse", "Magnetism",
                     "Nullification", "Radiance", "Reconstruction", "Resonance",
                 }:
@@ -87,8 +87,8 @@ def test_spellpower_primary_and_weapon_implement_receipts():
                 assert power["values_by_ml"] == list(map(int, curves["Ins. Spellpower" if insight else "Spellpower"]))
                 assert implement["stat"] == "Spellcasting Implement"
                 tagged.append(name)
-    assert len(set(weapons)) == 40
-    assert len(tagged) == 100 and len(set(tagged)) == 20
+    assert len(set(weapons)) == 50
+    assert len(tagged) == 70 and len(set(tagged)) == 20
 
 
 def test_receipted_host_component_values_survive_removing_pinned_modifiers():
@@ -131,7 +131,7 @@ def test_verified_recipes_rebuild_without_any_pinned_recipe_records():
     pinned = source.load()
     baseline = source.build_catalog(**kwargs)
     remaining = [r for r in pinned if r["name"] not in source.WIKI_RECONSTRUCTED_RECIPES]
-    assert len(pinned) - len(remaining) == 225
+    assert len(pinned) - len(remaining) == 232
     with patch.object(source, "load", return_value=remaining):
         assert source.build_catalog(**kwargs) == baseline
     for name in source.WIKI_ENERGY_RESISTANCES:
@@ -155,7 +155,7 @@ def test_combined_ability_receipts_keep_ml20_floor_and_sibling_ownership():
     for r in records:
         first, second = r["parts"]
         assert first["stat"] == names[r["effect"]] and first["values_by_ml"] == values
-        assert first["magnitude_from"] == "ddowiki" and second.get("magnitude_from") == ("ddowiki" if r["effect"] == "Fortifying" else "yourddo")
+        assert first["magnitude_from"] == "ddowiki" and second.get("magnitude_from") == ("ddowiki" if r["effect"] in {"Fortifying", "Limber"} else "yourddo")
 
 
 def test_independent_strength_uses_both_trinket_menus_and_the_wiki_belt_suffix():
@@ -260,10 +260,10 @@ def test_one_line_spellpower_tooltips_and_ml23_source_conflict():
         primary = record.get("parts", [record])[0]
         assert primary["values_by_ml"][22] == (61 if insight else 122)
         assert primary["magnitude_from"] == "ddowiki"
-        if (insight and menu == "Extra") or (not insight and menu == "Suffix"):
+        if (insight and menu == "Extra") or (not insight and (menu == "Suffix" or group in {"Armors", "Gloves", "Trinkets"})):
             assert "parts" not in record
             singles.append(record)
-    assert len(singles) == 80
+    assert len(singles) == 110
 
 
 def test_four_weapon_compounds_have_separate_receipted_units_and_shared_floor():

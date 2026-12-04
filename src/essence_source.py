@@ -591,15 +591,15 @@ def wiki_spellpower_primary(name, parts, rows):
                  magnitude_sourced=True), *parts[1:]]
 
 
-def wiki_weapon_implement(name, group, menu, parts, rows):
-    """Use the explicit second line on weapon Prefix and Insightful weapon Suffix.
+def wiki_weapon_or_shield_implement(name, group, menu, parts, rows):
+    """Crafting rev739382 applies the automatic +ML Implement to weapons and shields.
 
     Talk:Essence Crafting rev722515 supplies the recipe-specific lines.
     Table 1b rev730872 confirms the weapon menus, table 3b rev704338 supplies
     the curve, and Spellcasting Implement rev699463 confirms type and unit.
     The primary Spellpower curves disagree at ML23 and remain separately owned.
     """
-    if group not in {"Melee weapons", "Ranged weapons"}:
+    if group not in {"Melee weapons", "Ranged weapons", "Shields"}:
         return parts
     base = name.removeprefix("Insightful ")
     if base not in WIKI_WEAPON_SPELLPOWER or menu != ("Prefix" if name == base else "Suffix"):
@@ -862,7 +862,7 @@ def weapon_proc_values(stat, rows):
 # Table 2c rev684509 explicitly assigns these twenty single-stat recipes to
 # the shared Skill row. Competence bonus names Essence Crafting as a source.
 # Table 3b rev704338 supplies 35 levels. At ML31 use the +21 shown in
-# the U81 Listen row (rev722515) on this shared curve, preserving prior output.
+# all twenty individually inspected U81 rows (rev722515), preserving prior output.
 WIKI_ORDINARY_SKILLS = frozenset({
     "Balance", "Bluff", "Concentration", "Diplomacy", "Disable Device", "Haggle",
     "Heal", "Hide", "Intimidate", "Jump", "Listen", "Move Silently", "Open Lock",
@@ -871,6 +871,29 @@ WIKI_ORDINARY_SKILLS = frozenset({
 for skill in WIKI_ORDINARY_SKILLS:
     component = "Spellcraft" if skill == "Spellsight" else skill
     WIKI_DEFENSE_RECIPES[skill] = (1, ((component, "Competence", "Skill"),))
+
+# The combined Prefix table names both components. Table 3b explicitly
+# assigns combined shards the individual scaling. These seven pairs have
+# complete placement receipts and match the served component order.
+WIKI_SKILL_PREFIXES = {
+    "Explosive": ("Evocation Spell Focus", "Spellcraft"),
+    "Heart's Desire": ("Charisma", "Spellcraft"),
+    "Limber": ("Dexterity", "Tumble"),
+    "Sensory": ("Concentration", "Spot"),
+    "Sneaky": ("Hide", "Move Silently"),
+    "Stealthy": ("Hide", "Move Silently"),
+    "Tinkering": ("Disable Device", "Open Lock"),
+}
+for recipe, components in WIKI_SKILL_PREFIXES.items():
+    specs = []
+    for component in components:
+        if component in {"Charisma", "Dexterity"}:
+            specs.append((component, "Enhancement", "Ability"))
+        elif component == "Evocation Spell Focus":
+            specs.append((component, "Equipment", "Spell Focus (one type)"))
+        else:
+            specs.append((component, "Competence", "Skill"))
+    WIKI_DEFENSE_RECIPES[recipe] = (20, tuple(specs))
 
 WIKI_RECONSTRUCTED_RECIPES = WIKI_DICE_ROWS.keys() | WIKI_STANDALONE_RECIPES | WIKI_DEFENSE_RECIPES.keys() | WIKI_PRESENCE_RECIPES | WIKI_CONDITIONAL_SAVES.keys() | WIKI_WEAPON_PROC_PARTS.keys()
 DEFENSE_RECIPES = {
@@ -971,10 +994,11 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
                 fractional = name in WIKI_FRACTION_RECIPES or (name, stat) in WIKI_FRACTION_COMPONENTS
                 modifiers = [{"level": ml, "value": int(value) / 100 if fractional else int(value)}
                              for ml, value in enumerate(wiki_point_rows[row], 1) if ml >= floor]
-                if name in WIKI_ORDINARY_SKILLS:
-                    if modifiers[30] != {"level": 31, "value": 20}:
+                if row == "Skill":
+                    at_ml31 = modifiers[31 - floor]
+                    if at_ml31 != {"level": 31, "value": 20}:
                         raise EssenceSourceError("Recheck the main and U81 Skill receipts at ML31")
-                    modifiers[30]["value"] = 21
+                    at_ml31["value"] = 21
                 if name == "Diversion":
                     # The table gives the percent decrease. The bench stores signed threat.
                     for modifier in modifiers:
@@ -1193,7 +1217,7 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
                         if wiki_point_rows is not None and (old_receipt or host_receipt):
                             rec["parts"] = wiki_spellpower_parts(name, parts, wiki_point_rows,
                                                                   not ench[0].get("modifiers"))
-                            rec["parts"] = wiki_weapon_implement(name, group, menu, rec["parts"], wiki_point_rows)
+                            rec["parts"] = wiki_weapon_or_shield_implement(name, group, menu, rec["parts"], wiki_point_rows)
                         if name in combined and old_receipt:
                             rec["parts"] = wiki_combined_ability_parts(combined[name], group, menu, parts, wiki_point_rows)
                         if name in DEFENSE_RECIPES and old_receipt and wiki_point_rows is not None:
@@ -1205,7 +1229,8 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
                         # This removes a spurious recipe grant, independently of host automatic bonuses.
                         base = name.removeprefix("Insightful ")
                         if wiki_point_rows is not None and base in WIKI_WEAPON_SPELLPOWER and (
-                            (name == base and menu == "Suffix" and group in {"Necklaces", "Rings", "Trinkets", "Rune Arms"})
+                            (name == base and menu == "Prefix" and group in {"Armors", "Gloves", "Trinkets"})
+                            or (name == base and menu == "Suffix" and group in {"Necklaces", "Rings", "Trinkets", "Rune Arms"})
                             or (name != base and menu == "Extra" and group in {"Gloves", "Rings", "Trinkets", "Rune Arms"})
                         ):
                             primary = rec.pop("parts")[0]
