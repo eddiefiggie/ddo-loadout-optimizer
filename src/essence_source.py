@@ -609,6 +609,17 @@ WIKI_DEFENSE_RECIPES = {
     "Resistance": (1, WIKI_SAVE_COMPONENTS),
     "Sheltering": (1, tuple((stat, "Enhancement", "Sheltering") for stat in SHELTERING_PARTS)),
 }
+# Direct Enhancement percentage receipts: Crown of Ioun (707219) and
+# Scales of Demogorgon (699722). Keep the ward's flat resistance second.
+for ward, element, recipe in (
+    ("Airwarded", "Electric", "Electricity Absorption"),
+    ("Earthwarded", "Acid", "Acid Absorption"),
+    ("Firewarded", "Fire", "Fire Absorption"),
+    ("Icewarded", "Cold", "Cold Absorption"),
+):
+    absorption = (element + " Absorption", "Enhancement", "Absorption")
+    WIKI_DEFENSE_RECIPES[recipe] = (1, (absorption,))
+    WIKI_DEFENSE_RECIPES[ward] = (20, (absorption, (element + " Resistance", "Enhancement", "Resistance")))
 for prefix, element in (("Electric", "Electric"), ("Flame", "Fire"), ("Frost", "Cold")):
     resistance = (element + " Resistance", "Enhancement", "Resistance")
     WIKI_DEFENSE_RECIPES[prefix + " Resistant"] = (20, (resistance, *WIKI_SAVE_COMPONENTS))
@@ -630,6 +641,17 @@ DEFENSE_RECIPES = {
     "Bulwark": ({"Headgear"}, ("Deflection AC", *SHELTERING_PARTS)),
     "Slaying": ({"Armors", "Shields"}, ("Force Spell Power", "Physical Sheltering")),
 }
+# Direct Enhancement percentage receipts: Crown of Ioun (707219) and
+# Scales of Demogorgon (699722). Keep the ward's flat resistance second.
+for ward, element, recipe in (
+    ("Airwarded", "Electric", "Electricity Absorption"),
+    ("Earthwarded", "Acid", "Acid Absorption"),
+    ("Firewarded", "Fire", "Fire Absorption"),
+    ("Icewarded", "Cold", "Cold Absorption"),
+):
+    absorption = (element + " Absorption", "Enhancement", "Absorption")
+    WIKI_DEFENSE_RECIPES[recipe] = (1, (absorption,))
+    WIKI_DEFENSE_RECIPES[ward] = (20, (absorption, (element + " Resistance", "Enhancement", "Resistance")))
 for prefix, element in (("Electric", "Electric"), ("Flame", "Fire"), ("Frost", "Cold")):
     DEFENSE_RECIPES[prefix + " Resistant"] = ({"Bracers", "Cloaks"}, (element + " Resistance", *SAVE_PARTS))
 
