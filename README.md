@@ -4,7 +4,7 @@
 
 🎮 **Play it now:** https://eddiefiggie.github.io/ddo-loadout-optimizer/ · **Code:** https://github.com/eddiefiggie/ddo-loadout-optimizer
 
-Release 12032026.17 reconstructs 50 complete Essence recipes from Wiki evidence and sources the Healing and Repair Amplification rating curves.
+Release 12032026.17 reconstructs 59 complete Essence recipes from Wiki evidence and sources the Healing and Repair Amplification rating curves.
 
 Release 12032026.16 reconstructs eight Essence resistance recipes from Wiki data and sources 32 placements and 142 additional component magnitudes.
 

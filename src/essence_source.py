@@ -603,7 +603,13 @@ WIKI_DEFENSE_RECIPES = {
 for prefix, element in (("Electric", "Electric"), ("Flame", "Fire"), ("Frost", "Cold")):
     resistance = (element + " Resistance", "Enhancement", "Resistance")
     WIKI_DEFENSE_RECIPES[prefix + " Resistant"] = (20, (resistance, *WIKI_SAVE_COMPONENTS))
-WIKI_RECONSTRUCTED_RECIPES = WIKI_STANDALONE_RECIPES | WIKI_DEFENSE_RECIPES.keys()
+# Table 2b (682645) establishes non-scaling shards and their ML1 floor.
+# Each name has a complete host/menu roster and a direct effect receipt.
+WIKI_PRESENCE_RECIPES = frozenset({
+    "Aligned", "Blindness Immunity", "Deathblock", "Everbright", "Feather Fall",
+    "Ghost Touch", "Metalline", "True Seeing", "Underwater Action",
+})
+WIKI_RECONSTRUCTED_RECIPES = WIKI_STANDALONE_RECIPES | WIKI_DEFENSE_RECIPES.keys() | WIKI_PRESENCE_RECIPES
 DEFENSE_RECIPES = {
     "Resistance": (None, SAVE_PARTS),
     "Sheltering": (None, SHELTERING_PARTS),
@@ -670,6 +676,8 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
         # Reconstruct each standalone descriptor and derive menus exclusively
         # from the receipt tables. The point curve is resolved below.
         recipes = [r for r in recipes if r["name"] not in WIKI_RECONSTRUCTED_RECIPES]
+        recipes.extend({"name": name, "minItemLevel": 1, "enchantments": []}
+                       for name in sorted(WIKI_PRESENCE_RECIPES))
         for name in sorted(WIKI_STANDALONE_RECIPES):
             component, _, bonus, floor, _ = WIKI_POINT_CURVES[name]
             recipes.append({"name": name, "minItemLevel": floor,
