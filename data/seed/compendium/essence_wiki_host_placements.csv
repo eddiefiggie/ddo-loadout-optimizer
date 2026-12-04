@@ -1,4 +1,5 @@
 group,menu,recipe,wiki_revisions
+Goggles,Suffix,True Seeing,684509|730872
 Melee weapons,Extra,Charisma Damaging Effect,684509|730872
 Melee weapons,Extra,Constitution Damaging Effect,684509|730872
 Melee weapons,Extra,Dexterity Damaging Effect,684509|730872
@@ -29,15 +30,20 @@ Melee weapons,Prefix,Reconstruction,684509|730872
 Melee weapons,Prefix,Resonance,684509|730872
 Melee weapons,Prefix,Sonic Effect,684509|730872
 Melee weapons,Suffix,Aberration Bane,684509|730872
+Melee weapons,Suffix,Acid Lore,684509|730872
 Melee weapons,Suffix,Animal Bane,684509|730872
 Melee weapons,Suffix,Bludgeon Effect,684509|730872
 Melee weapons,Suffix,Chaotic Outsider Bane,684509|730872
+Melee weapons,Suffix,Cold Lore,684509|730872
 Melee weapons,Suffix,Construct Bane,684509|730872
 Melee weapons,Suffix,Dragon Bane,684509|730872
 Melee weapons,Suffix,Dwarf Bane,684509|730872
+Melee weapons,Suffix,Electricity Lore,684509|730872
 Melee weapons,Suffix,Elemental Bane,684509|730872
 Melee weapons,Suffix,Elf Bane,684509|730872
 Melee weapons,Suffix,Evil Outsider Bane,684509|730872
+Melee weapons,Suffix,Fire Lore,684509|730872
+Melee weapons,Suffix,Force Lore,684509|730872
 Melee weapons,Suffix,Giant Bane,684509|730872
 Melee weapons,Suffix,Gnoll Bane,684509|730872
 Melee weapons,Suffix,Goblinoid Bane,684509|730872
@@ -55,13 +61,18 @@ Melee weapons,Suffix,Insightful Radiance,684509|730872
 Melee weapons,Suffix,Insightful Reconstruction,684509|730872
 Melee weapons,Suffix,Insightful Resonance,684509|730872
 Melee weapons,Suffix,Lawful Outsider Bane,684509|730872
+Melee weapons,Suffix,Light Lore,684509|730872
 Melee weapons,Suffix,Monstrous Humanoid Bane,684509|730872
+Melee weapons,Suffix,Negative Lore,684509|730872
 Melee weapons,Suffix,Ooze Bane,684509|730872
 Melee weapons,Suffix,Orc Bane,684509|730872
 Melee weapons,Suffix,Piercing Effect,684509|730872
 Melee weapons,Suffix,Plant Bane,684509|730872
+Melee weapons,Suffix,Positive Lore,684509|730872
+Melee weapons,Suffix,Repair Lore,684509|730872
 Melee weapons,Suffix,Reptilian Bane,684509|730872
 Melee weapons,Suffix,Slashing Effect,684509|730872
+Melee weapons,Suffix,Sonic Lore,684509|730872
 Melee weapons,Suffix,Undead Bane,684509|730872
 Melee weapons,Suffix,Unnatural Bane,684509|730872
 Melee weapons,Suffix,Vermin Bane,684509|730872
@@ -146,15 +157,20 @@ Ranged weapons,Prefix,Reconstruction,684509|730872
 Ranged weapons,Prefix,Resonance,684509|730872
 Ranged weapons,Prefix,Sonic Effect,684509|730872
 Ranged weapons,Suffix,Aberration Bane,684509|730872
+Ranged weapons,Suffix,Acid Lore,684509|730872
 Ranged weapons,Suffix,Animal Bane,684509|730872
 Ranged weapons,Suffix,Bludgeon Effect,684509|730872
 Ranged weapons,Suffix,Chaotic Outsider Bane,684509|730872
+Ranged weapons,Suffix,Cold Lore,684509|730872
 Ranged weapons,Suffix,Construct Bane,684509|730872
 Ranged weapons,Suffix,Dragon Bane,684509|730872
 Ranged weapons,Suffix,Dwarf Bane,684509|730872
+Ranged weapons,Suffix,Electricity Lore,684509|730872
 Ranged weapons,Suffix,Elemental Bane,684509|730872
 Ranged weapons,Suffix,Elf Bane,684509|730872
 Ranged weapons,Suffix,Evil Outsider Bane,684509|730872
+Ranged weapons,Suffix,Fire Lore,684509|730872
+Ranged weapons,Suffix,Force Lore,684509|730872
 Ranged weapons,Suffix,Giant Bane,684509|730872
 Ranged weapons,Suffix,Gnoll Bane,684509|730872
 Ranged weapons,Suffix,Goblinoid Bane,684509|730872
@@ -172,13 +188,29 @@ Ranged weapons,Suffix,Insightful Radiance,684509|730872
 Ranged weapons,Suffix,Insightful Reconstruction,684509|730872
 Ranged weapons,Suffix,Insightful Resonance,684509|730872
 Ranged weapons,Suffix,Lawful Outsider Bane,684509|730872
+Ranged weapons,Suffix,Light Lore,684509|730872
 Ranged weapons,Suffix,Monstrous Humanoid Bane,684509|730872
+Ranged weapons,Suffix,Negative Lore,684509|730872
 Ranged weapons,Suffix,Ooze Bane,684509|730872
 Ranged weapons,Suffix,Orc Bane,684509|730872
 Ranged weapons,Suffix,Piercing Effect,684509|730872
 Ranged weapons,Suffix,Plant Bane,684509|730872
+Ranged weapons,Suffix,Positive Lore,684509|730872
+Ranged weapons,Suffix,Repair Lore,684509|730872
 Ranged weapons,Suffix,Reptilian Bane,684509|730872
 Ranged weapons,Suffix,Slashing Effect,684509|730872
+Ranged weapons,Suffix,Sonic Lore,684509|730872
 Ranged weapons,Suffix,Undead Bane,684509|730872
 Ranged weapons,Suffix,Unnatural Bane,684509|730872
 Ranged weapons,Suffix,Vermin Bane,684509|730872
+Rune Arms,Extra,Efficient Metamagic - Empower Healing,684509|730872
+Rune Arms,Extra,Efficient Metamagic - Empower,684509|730872
+Rune Arms,Extra,Efficient Metamagic - Enlarge,684509|730872
+Rune Arms,Extra,Efficient Metamagic - Extend,684509|730872
+Rune Arms,Extra,Efficient Metamagic - Maximize,684509|730872
+Trinkets,Extra,Efficient Metamagic - Empower Healing,684509|730872
+Trinkets,Extra,Efficient Metamagic - Empower,684509|730872
+Trinkets,Extra,Efficient Metamagic - Enlarge,684509|730872
+Trinkets,Extra,Efficient Metamagic - Extend,684509|730872
+Trinkets,Extra,Efficient Metamagic - Maximize,684509|730872
+Trinkets,Suffix,True Seeing,684509|730872

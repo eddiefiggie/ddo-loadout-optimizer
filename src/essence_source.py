@@ -515,7 +515,15 @@ WIKI_SPELLPOWER_CHANNELS = {
 }
 
 
-def wiki_spellpower_parts(name, parts, rows):
+def wiki_point_values(name, part, values, missing_modifiers):
+    values = [int(v) for v in values]
+    if len(values) != 36 or (not missing_modifiers and values != part.get("values_by_ml")):
+        raise EssenceSourceError(f"Conflicting Wiki magnitude for {name!r}")
+    return dict(part, values_by_ml=values, unit="flat", magnitude_sourced=True,
+                sourced=True, magnitude_from="ddowiki")
+
+
+def wiki_spellpower_parts(name, parts, rows, missing_modifiers):
     base = name.removeprefix("Insightful ")
     channel = WIKI_SPELLPOWER_CHANNELS.get(base)
     if not channel or len(parts) != 2:
@@ -524,16 +532,13 @@ def wiki_spellpower_parts(name, parts, rows):
     insightful = name != base
     bonus, floor, row = (("Insight", 10, "Ins. Spellpower") if insightful
                          else ("Equipment", 1, "Spellpower"))
-    expected = (channel + " Spell Power", base, bonus, "flat", floor)
-    if (tuple(power.get(k) for k in ("source_stat", "stat", "bonus_type", "unit", "min_ml")) != expected
+    expected = (channel + " Spell Power", base, bonus, floor)
+    if (tuple(power.get(k) for k in ("source_stat", "stat", "bonus_type", "min_ml")) != expected
+            or power.get("unit") not in (("flat", None) if missing_modifiers else ("flat",))
             or implement.get("source_stat") != "Spellcasting Implement"
             or implement.get("stat") != "Spellcasting Implement"):
         return parts
-    values = [int(value) for value in rows[row]]
-    if len(values) != 36 or values != power.get("values_by_ml"):
-        raise EssenceSourceError(f"Conflicting Wiki spellpower magnitude for {name!r}")
-    # A placement can have its own source while sharing the pinned recipe.
-    return [dict(power, values_by_ml=values, magnitude_from="ddowiki"), implement]
+    return [wiki_point_values(name, power, rows[row], missing_modifiers), implement]
 
 
 def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
@@ -577,8 +582,8 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
     no_bucket_types = set()
     recipe_names = {r["name"] for r in recipes}
     verified_placements = wiki_placement_receipts(recipe_names)
-    # These receipts establish host and menu only. Magnitude provenance below
-    # still requires the independently reviewed placement and curve evidence.
+    # These receipts establish host and menu. Magnitude provenance below
+    # additionally requires a reviewed recipe, component signature and Wiki curve.
     host_placements = wiki_placement_receipts(recipe_names, "essence_wiki_host_placements.csv")
     for r in recipes:
         name = r.get("name")
@@ -715,6 +720,8 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
                            "min_ml": max([r.get("minItemLevel") or 1]
                                          + [p["min_ml"] for p in parts]),
                            "rankable": rankable}
+                    old_receipt = (group, menu) in verified_placements.get(name, [])
+                    host_receipt = (group, menu) in host_placements.get(name, [])
                     if not parts:
                         rec["flag"] = True
                         rec["stat"] = name
@@ -723,21 +730,22 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
                                     if v is not None})
                     else:
                         rec["parts"] = parts
-                        if wiki_point_rows is not None and (group, menu) in verified_placements.get(name, []):
-                            rec["parts"] = wiki_spellpower_parts(name, parts, wiki_point_rows)
+                        if wiki_point_rows is not None and (old_receipt or host_receipt):
+                            rec["parts"] = wiki_spellpower_parts(name, parts, wiki_point_rows,
+                                                                  not ench[0].get("modifiers"))
                         rec["stat"] = parts[0]["stat"]
                     if (wiki_point_rows is not None and name in WIKI_POINT_CURVES
-                            and (group, menu) in verified_placements.get(name, [])
+                            and (old_receipt or (host_receipt and group == "Orbs"
+                                                 and WIKI_POINT_CURVES[name][-1] == "Resistance"))
                             # Deadly rev 682765 lists Weapon and Trinket for the Insightful extra.
                             and (name != "Insightful Deadly" or group in {"Melee weapons", "Ranged weapons", "Trinkets"})):
                         component, stat, bonus, floor, row = WIKI_POINT_CURVES[name]
                         signature = (rec.get("source_stat"), rec.get("stat"), rec.get("bonus_type"),
                                      rec.get("min_ml"), rec.get("unit"))
-                        if len(ench) == 1 and signature == (component, stat, bonus, floor, "flat"):
-                            values = [int(value) for value in wiki_point_rows[row]]
-                            if len(values) != 36 or values != rec.get("values_by_ml"):
-                                raise EssenceSourceError(f"Conflicting Wiki magnitude for {name!r}")
-                            rec.update(values_by_ml=values, magnitude_from="ddowiki")
+                        missing = not ench[0].get("modifiers")
+                        if (len(ench) == 1 and signature[:4] == (component, stat, bonus, floor)
+                                and (signature[4] == "flat" or (missing and signature[4] is None))):
+                            rec = wiki_point_values(name, rec, wiki_point_rows[row], missing)
                     groups.setdefault(group, {}).setdefault(menu, []).append(rec)
                     coverage["placements"] += 1
                     coverage["flags" if not parts else
