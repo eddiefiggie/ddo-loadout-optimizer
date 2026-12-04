@@ -81,6 +81,33 @@ async function solve(model) {
 }
 
 (async () => {
+  await test("Insightful Dodge Extra uses the crafted percentage at legal host levels", async () => {
+    const pool = require("../web/data/items.json").essence_crafting;
+    const option = pool.find(o => o.family === "Trinket" && o.effect === "Insightful Dodge Bonus");
+    assert.strictEqual(option.menu, "Extra");
+    assert.strictEqual(option.min_ml, 10);
+    assert.strictEqual(option.affixes[0].bonus_type, "Insight");
+    assert.strictEqual(option.affixes[0].unit, "pct");
+    for (const [ml, expected] of [[9, 0], [10, 2], [30, 6], [36, 7]]) {
+      const { result } = await solve(modelWith(gem("Gem", ml), [option], ["Dodge"], 36));
+      assert.strictEqual(result.status, "optimal");
+      assert.strictEqual(result.essPlaced.length, expected ? 1 : 0);
+      if (expected) assert.strictEqual(result.essPlaced[0].value, expected);
+    }
+  });
+
+  await test("actual crafted tactics score the Wiki DC at ML1 and ML2", async () => {
+    const pool = require("../web/data/items.json").essence_crafting;
+    for (const effect of ["Shatter", "Stunning", "Vertigo"]) {
+      const option = pool.find(o => o.family === "Trinket" && o.menu === "Prefix" && o.effect === effect);
+      for (const ml of [1, 2]) {
+        const { result } = await solve(modelWith(gem("Gem", ml), [option], [effect]));
+        assert.strictEqual(result.status, "optimal");
+        assert.strictEqual(result.essPlaced[0].value, ml);
+      }
+    }
+  });
+
   await test("the solver crafts into all three menus of one Gem", async () => {
     const pool = [
       opt("Prefix", "Constitution", "Constitution", "Enhancement", ABILITY),

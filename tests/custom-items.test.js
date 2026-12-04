@@ -77,17 +77,12 @@ function dagger(over) {
   }, over || {});
 }
 
-/** #810 — an item whose enchantment the wiki does NOT value, so the player still
- *  supplies the number. `Healing Amplification` has no resolvable ML curve
- *  (`essence_curve_join` quarantines it as unmapped), which is exactly what makes
- *  it the right fixture for the value rules: since #810 a magnitude the wiki
- *  publishes is filled and locked, so those rules are unreachable through an
- *  enchantment like `Assassinate`. Found by listing placements rather than
- *  assumed — 35 of 523 still take a player value. */
-// #837 — an item whose enchantment the source of truth does NOT value, so the
-// player still supplies the number. `Healing Amplification` used to be one and
-// is now fully sourced; `Insightful Dodge Bonus` on a Trinket's Mark of House
-// Cannith slot is the case that remains.
+// Exercise the manual-value validation branch with the pre-#1210 row shape.
+const manualTable = structuredClone(placements);
+const manualRow = manualTable.groups.Trinkets.Extra.find(r => r.effect === "Insightful Dodge Bonus");
+delete manualRow.values_by_ml;
+manualRow.magnitude_sourced = manualRow.sourced = false;
+const manualCtx = { ...ctx, placements: manualTable };
 function playerValued(over) {
   return Object.assign({
     uid: 5, name: "My trinket", slot: "Trinket", ml: 30, augments: [],
@@ -105,6 +100,39 @@ function sourcedRing(over) {
     affixes: [{ menu: "Prefix", effect: "Charisma" }],
   }, over || {});
 }
+
+// Exercise the actual menu rendering branch against the same vocabulary and
+// validator the wizard uses to save. Only DOM-independent helpers are supplied.
+test("fixed-effect descriptions leave numeric recipes editable and presence recipes saveable", () => {
+  const wizard = fs.readFileSync(path.join(__dirname, "..", "web", "wizard.js"), "utf8");
+  const start = wizard.indexOf('let tail = "";');
+  const end = wizard.indexOf("// A combined shard asks", start);
+  assert.ok(start >= 0 && end > start);
+  const render = new Function("row", "M", "vocab", "customItemCtx", "isPresenceOnly",
+    "wzEsc", "btypes", "opt", "menu", "chosen", "d", wizard.slice(start, end) + "\nreturn tail;");
+  const cases = ["Empower", "Empower Healing", "Enlarge", "Extend", "Maximize"].map(feat =>
+    ["Extra", "Efficient Metamagic - " + feat, feat === "Maximize" ? 2 : 1]);
+  cases.push(["Prefix", "Blindness Immunity", null]);
+  for (const [menu, effect, value] of cases) {
+    const row = C.placementFor("Trinkets", menu, effect, ctx);
+    assert.ok(row && row.flag, effect);
+    const html = render(row, C, vocab, () => ctx, (s, v) => C.isPresenceEffect(s, v, ctx),
+      String, [], String, menu, {}, {ml: 10});
+    if (row.effect_detail) assert.ok(html.includes(row.effect_detail), effect);
+    const affix = {menu, effect};
+    const entry = {name: "Bench test", slot: "Trinket", ml: 10, affixes: [affix]};
+    if (value !== null) {
+      assert.ok(!C.validateEntry(entry, ctx).ok, effect);
+      assert.ok(html.includes("data-custom-bt") && html.includes("data-custom-val"), effect);
+      Object.assign(affix, {value, bonus_type: "Enhancement"});
+    } else {
+      assert.ok(!html.includes("data-custom-bt") && !html.includes("data-custom-val"), effect);
+    }
+    const saved = C.validateEntry(entry, ctx);
+    assert.deepStrictEqual(saved.errors, [], effect);
+    assert.ok(C.validateEntry(JSON.parse(JSON.stringify(saved.entry)), ctx).ok, effect);
+  }
+});
 
 // ---------------------------------------------------------------------------
 // Acceptance
@@ -130,7 +158,7 @@ test("#773: a typed string ML and typed string values are accepted and coerced",
   // entry carries. `Healing Amplification` is sourced now.
   const v = C.validateEntry(playerValued({ ml: "30",
     affixes: [{ menu: "Extra", effect: "Insightful Dodge Bonus",
-                bonus_type: "Insight", value: "3" }] }), ctx);
+                bonus_type: "Insight", value: "3" }] }), manualCtx);
   assert.ok(v.ok, v.errors.join(" | "));
   assert.strictEqual(v.entry.ml, 30);
   assert.strictEqual(v.entry.affixes[0].value, 3);
@@ -186,11 +214,11 @@ const REFUSALS = [
   ["a bonus type outside the list",
    dagger({ affixes: [{ menu: "Suffix", effect: "Tendon Slice", bonus_type: "Shiny", value: 3 }] }), /bonus type/i],
   ["a zero value",
-   playerValued({ affixes: [{ menu: "Extra", effect: "Insightful Dodge Bonus", bonus_type: "Insight", value: 0 }] }), /above zero/i],
+   playerValued({ affixes: [{ menu: "Extra", effect: "Insightful Dodge Bonus", bonus_type: "Insight", value: 0 }] }), /above zero/i, manualCtx],
   ["a negative value",
-   playerValued({ affixes: [{ menu: "Extra", effect: "Insightful Dodge Bonus", bonus_type: "Insight", value: -4 }] }), /above zero/i],
+   playerValued({ affixes: [{ menu: "Extra", effect: "Insightful Dodge Bonus", bonus_type: "Insight", value: -4 }] }), /above zero/i, manualCtx],
   ["a value over the ceiling",
-   playerValued({ affixes: [{ menu: "Extra", effect: "Insightful Dodge Bonus", bonus_type: "Insight", value: 100000 }] }), /ceiling/i],
+   playerValued({ affixes: [{ menu: "Extra", effect: "Insightful Dodge Bonus", bonus_type: "Insight", value: 100000 }] }), /ceiling/i, manualCtx],
   // #795 — the placement rules themselves.
   ["an enchantment in the wrong menu",
    dagger({ affixes: [{ menu: "Prefix", effect: "Assassinate", bonus_type: "Quality", value: 3 }] }),
@@ -211,9 +239,9 @@ const REFUSALS = [
   ["an augment colour that is not one", dagger({ augments: ["Chartreuse"] }), /colour/i],
 ];
 
-for (const [label, entry, pattern] of REFUSALS) {
+for (const [label, entry, pattern, context = ctx] of REFUSALS) {
   test(`#773: ${label} is refused, and the sentence says which field`, () => {
-    const v = C.validateEntry(entry, ctx);
+    const v = C.validateEntry(entry, context);
     assert.ok(!v.ok, "must be refused");
     assert.ok(v.errors.some((e) => pattern.test(e)),
       `no error matched ${pattern}; got: ${v.errors.join(" | ")}`);
@@ -1055,7 +1083,7 @@ test("#837: what the source carries and what the table serves, re-ratified", () 
   // quiet regression to the 523 placements #837 was filed about.
   const cov = raw.essence_placements.source_coverage;
   assert.strictEqual(cov.recipes, 368);
-  assert.strictEqual(cov.placements, 1465);
+  assert.strictEqual(cov.placements, 1462);
   assert.strictEqual(cov.flags + cov.single + cov.compound, cov.placements,
     "every placement is a flag, a single or a compound — none is unclassified");
   assert.ok(cov.compound > 400, `${cov.compound} compound placements`);
@@ -1155,7 +1183,7 @@ test("#810: every placement with a 36-row curve carries its magnitude", () => {
 test("#810: a value is still asked for when the wiki does not publish one", () => {
   // The branch must stay reachable, or the value rules above are dead code. 35 of
   // 523 placements have no resolvable curve and are not on/off flags.
-  const v = C.validateEntry(playerValued(), ctx);
+  const v = C.validateEntry(playerValued(), manualCtx);
   assert.deepStrictEqual(v.errors, [], v.errors.join(" | "));
   const a = v.entry.affixes[0];
   assert.strictEqual(a.magnitude_sourced, false);
@@ -1287,7 +1315,7 @@ test("#815: every Insightful placement is typed Insight, and nothing else defaul
     }
   }
   assert.ok(insight > 100, `a real Insightful population: ${insight}`);
-  assert.ok(askedNonInsightful > 100,
+  assert.strictEqual(askedNonInsightful, 91,
     "the non-Insightful half still asks — no Enhancement-by-default");
 });
 
@@ -1375,8 +1403,8 @@ test("#817: what still asks is smaller, and is not a skill", () => {
       }
     }
   }
-  assert.strictEqual(n, 165);
-  assert.strictEqual(asking.size, 75);
+  assert.strictEqual(n, 91);
+  assert.strictEqual(asking.size, 40);
   assert.ok(n / total < 0.12,
     `${n} of ${total} placements still ask — worse than the 11.1% #837 landed at`);
   assert.ok(!asking.has("Dodge"), "Dodge is sourced from the `Dodge bonus` page");
@@ -1520,8 +1548,8 @@ test("#838: the population, measured with the app's OWN vocabulary on the built 
     }
   }
   assert.ok(placements > 100, `only ${placements} — the predicate or the vocabulary broke`);
-  assert.strictEqual(placements, 196);
-  assert.strictEqual(stats.size, 66);
+  assert.strictEqual(placements, 122);
+  assert.strictEqual(stats.size, 39);
   assert.ok(stats.has("Flaming Blast") && stats.has("Anarchic") && stats.has("Freezing Ice"));
   assert.ok(!stats.has("Gnoll Bane"), "Gnoll Bane is not a flag in the app's vocabulary");
   assert.ok(!stats.has("Vorpal"), "a constant curve is genuinely on/off");

@@ -601,7 +601,7 @@ WIKI_SAVE_COMPONENTS = tuple((stat, "Resistance", "Resistance (save)") for stat 
 WIKI_PROTECTION = ("Deflection AC", "Deflection", "Protection")
 WIKI_FORTIFICATION = ("Fortification", "Enhancement", "Fortification")
 # These standalone curves are percentages serialized as fractions.
-WIKI_FRACTION_RECIPES = frozenset({"Electric Absorbing", "Striding", "Shield Bashing", "Dodge Bonus", "Insightful Fortification", "Insightful Incite"})
+WIKI_FRACTION_RECIPES = frozenset({"Electric Absorbing", "Striding", "Shield Bashing", "Dodge Bonus", "Insightful Dodge Bonus", "Insightful Fortification", "Insightful Incite"})
 WIKI_FRACTION_COMPONENTS = {("Sapper's", "Melee Attack Speed"), ("Captain's", "Dodge"), ("Evasive", "Dodge"), ("Brigand's", "Doublestrike")}
 FOCUS_SCHOOLS = ("Abjuration", "Conjuration", "Enchantment", "Evocation", "Illusion", "Necromancy", "Transmutation")
 WIKI_COMBAT_MASTERY_COMPONENTS = tuple(
@@ -639,6 +639,7 @@ WIKI_DEFENSE_RECIPES = {
     "Evasive": (20, (("Dodge", "Enhancement", "Dodge"), ("Reflex Save", "Resistance", "Reflex/Fortitude/Will"))),
     "Wizardry": (1, (("Spell Points", "Enhancement", "Wizardry"),)),
     "Insightful Wizardry": (1, (("Spell Points", "Insight", "Ins. Wizardry"),)),
+    "Insightful Assassinate": (10, (("Assassinate DC", "Insight", "Ins. Assassinate"),)),
     "Assassinate": (1, (("Assassinate DC", "Enhancement", "Assassinate"),)),
     "Insightful Physical Sheltering": (1, (("Physical Sheltering", "Insight", "Ins. Sheltering"),)),
     "Insightful Magical Sheltering": (1, (("Magical Sheltering", "Insight", "Ins. Sheltering"),)),
@@ -652,6 +653,10 @@ WIKI_DEFENSE_RECIPES = {
     "Vitality": (1, (("Hit Points", "Vitality", "Vitality"),)),
     "Striding": (1, (("Movement Speed", "Enhancement", "Striding"),)),
     "Shield Bashing": (1, (("Offhand Shield Bash Chance", "Enhancement", "Shield bashing"),)),
+    "Shatter": (1, (("Sunder DC", "Enhancement", "Vertigo/Stunning/Shatter"),)),
+    "Vertigo": (1, (("Trip DC", "Enhancement", "Vertigo/Stunning/Shatter"),)),
+    "Stunning": (1, (("Stunning DC", "Enhancement", "Vertigo/Stunning/Shatter"),)),
+    "Insightful Dodge Bonus": (10, (("Dodge", "Insight", "Ins. Dodge"),)),
     "Dodge Bonus": (1, (("Dodge", "Enhancement", "Dodge"),)),
     "Protection": (1, (WIKI_PROTECTION,)),
     "Protected": (20, (WIKI_PROTECTION, *WIKI_SAVE_COMPONENTS)),
@@ -695,12 +700,44 @@ for prefix, element in (("Electric", "Electric"), ("Flame", "Fire"), ("Frost", "
     WIKI_DEFENSE_RECIPES[prefix + " Resistant"] = (20, (resistance, *WIKI_SAVE_COMPONENTS))
 # Table 2b (682645) establishes non-scaling shards and their ML1 floor.
 # Each name has a complete host/menu roster and a direct effect receipt.
-WIKI_PRESENCE_RECIPES = frozenset({
+WIKI_FIXED_EFFECT_DETAILS = {
+    "Invulnerability": "Grants damage reduction 5/magic.",
+    "Lesser Arcane Spell Dexterity": "Reduces arcane spell failure by 5 percentage points.",
+}
+for feat in ("Empower", "Empower Healing", "Enlarge", "Extend", "Maximize"):
+    reduction = 2 if feat == "Maximize" else 1
+    WIKI_FIXED_EFFECT_DETAILS["Efficient Metamagic - " + feat] = (
+        f"Reduces {feat}’s additional spell point cost by {reduction} SP. "
+        "Only the strongest item reduction for this feat applies."
+    )
+WIKI_PRESENCE_RECIPES = frozenset(WIKI_FIXED_EFFECT_DETAILS) | frozenset({
     "Aligned", "Blindness Immunity", "Deathblock", "Everbright", "Feather Fall",
     "Ghost Touch", "Metalline", "True Seeing", "Underwater Action",
     "Fearsome", "Unbalancing", "Vengeful",
+    "Persuasion", "Songblade",
 })
-WIKI_RECONSTRUCTED_RECIPES = WIKI_STANDALONE_RECIPES | WIKI_DEFENSE_RECIPES.keys() | WIKI_PRESENCE_RECIPES
+# Individual rows in table 2c, corroborated by both weapon menus in table 1b.
+WIKI_BANE_RECIPES = frozenset(f"{creature} Bane" for creature in (
+    "Aberration", "Animal", "Chaotic Outsider", "Construct", "Dragon", "Dwarf",
+    "Elemental", "Elf", "Evil Outsider", "Giant", "Gnoll", "Goblinoid", "Halfling",
+    "Human", "Incorporeal", "Lawful Outsider", "Monstrous Humanoid", "Ooze", "Orc",
+    "Plant", "Reptilian", "Undead", "Unnatural", "Vermin",
+))
+WIKI_HIT_EFFECTS = {
+    "Acid Effect": "Acidic", "Cold Effect": "Chilling", "Electric Effect": "Electrifying",
+    "Fire Effect": "Fiery", "Force Effect": "Impactful", "Light Effect": "Coruscating",
+    "Negative Effect": "Negativity", "Poison Effect": "Poisonous", "Sonic Effect": "Reverberating",
+    "Chaos Effect": "Anarchic", "Evil Effect": "Unholy", "Good Effect": "Holy",
+    "Law Effect": "Axiomatic", "Bludgeon Effect": "Bludgeoning", "Piercing Effect": "Piercing",
+    "Slashing Effect": "Slashing",
+}
+WIKI_ALIGNMENT_EFFECTS = {
+    "Chaos Effect": ("chaotic", "lawful"), "Evil Effect": ("evil", "good"),
+    "Good Effect": ("good", "evil"), "Law Effect": ("lawful", "chaotic"),
+}
+WIKI_DICE_ROWS = {**dict.fromkeys(WIKI_HIT_EFFECTS, "Effect (dmg)"),**dict.fromkeys(WIKI_BANE_RECIPES, "Bane"),
+                  "Bashing": "Bashing", "Shield Spikes": "Shield spikes", "Vampirism": "Vampirism"}
+WIKI_RECONSTRUCTED_RECIPES = WIKI_DICE_ROWS.keys() | WIKI_STANDALONE_RECIPES | WIKI_DEFENSE_RECIPES.keys() | WIKI_PRESENCE_RECIPES
 DEFENSE_RECIPES = {
     "Resistance": (None, SAVE_PARTS),
     "Sheltering": (None, SHELTERING_PARTS),
@@ -769,6 +806,9 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
         recipes = [r for r in recipes if r["name"] not in WIKI_RECONSTRUCTED_RECIPES]
         recipes.extend({"name": name, "minItemLevel": 1, "enchantments": []}
                        for name in sorted(WIKI_PRESENCE_RECIPES))
+        recipes.extend({"name": name, "minItemLevel": 1,
+                        "enchantments": [{"name": WIKI_HIT_EFFECTS.get(name, name)}]}
+                       for name in sorted(WIKI_DICE_ROWS))
         for name in sorted(WIKI_STANDALONE_RECIPES):
             component, _, bonus, floor, _ = WIKI_POINT_CURVES[name]
             recipes.append({"name": name, "minItemLevel": floor,
@@ -906,6 +946,20 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
                 part["values_by_ml"] = curve
             parts.append(part)
 
+        if name in WIKI_DICE_ROWS and wiki_point_rows is not None:
+            parts[0].update(values_by_ml=list(wiki_point_rows[WIKI_DICE_ROWS[name]]), unit="dice",
+                            magnitude_sourced=True, magnitude_from="ddowiki")
+
+        if name in WIKI_HIT_EFFECTS and wiki_point_rows is not None:
+            channel = name.removesuffix(" Effect").lower()
+            if channel == "bludgeon":
+                channel = "bludgeoning"
+            detail = f"Deals additional {channel} damage on hit."
+            if name in WIKI_ALIGNMENT_EFFECTS:
+                aligned, opposed = WIKI_ALIGNMENT_EFFECTS[name]
+                detail += f" The weapon is {aligned}. A {opposed} wielder suffers one negative level."
+            parts[0]["effect_detail"] = detail
+
         # The three dice effects keep the wiki's richer magnitude.
         if name in WIKI_MAGNITUDE and name in wiki_curves:
             for part in parts:
@@ -954,6 +1008,8 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
                     if not parts:
                         rec["flag"] = True
                         rec["stat"] = name
+                        if name in WIKI_FIXED_EFFECT_DETAILS:
+                            rec["effect_detail"] = WIKI_FIXED_EFFECT_DETAILS[name]
                     elif len(parts) == 1:
                         rec.update({k: v for k, v in parts[0].items()
                                     if v is not None})
