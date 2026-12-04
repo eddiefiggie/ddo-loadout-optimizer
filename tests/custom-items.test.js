@@ -101,6 +101,39 @@ function sourcedRing(over) {
   }, over || {});
 }
 
+// Exercise the actual menu rendering branch against the same vocabulary and
+// validator the wizard uses to save. Only DOM-independent helpers are supplied.
+test("fixed-effect descriptions leave numeric recipes editable and presence recipes saveable", () => {
+  const wizard = fs.readFileSync(path.join(__dirname, "..", "web", "wizard.js"), "utf8");
+  const start = wizard.indexOf('let tail = "";');
+  const end = wizard.indexOf("// A combined shard asks", start);
+  assert.ok(start >= 0 && end > start);
+  const render = new Function("row", "M", "vocab", "customItemCtx", "isPresenceOnly",
+    "wzEsc", "btypes", "opt", "menu", "chosen", "d", wizard.slice(start, end) + "\nreturn tail;");
+  const cases = ["Empower", "Empower Healing", "Enlarge", "Extend", "Maximize"].map(feat =>
+    ["Extra", "Efficient Metamagic - " + feat, feat === "Maximize" ? 2 : 1]);
+  cases.push(["Prefix", "Blindness Immunity", null]);
+  for (const [menu, effect, value] of cases) {
+    const row = C.placementFor("Trinkets", menu, effect, ctx);
+    assert.ok(row && row.flag, effect);
+    const html = render(row, C, vocab, () => ctx, (s, v) => C.isPresenceEffect(s, v, ctx),
+      String, [], String, menu, {}, {ml: 10});
+    if (row.effect_detail) assert.ok(html.includes(row.effect_detail), effect);
+    const affix = {menu, effect};
+    const entry = {name: "Bench test", slot: "Trinket", ml: 10, affixes: [affix]};
+    if (value !== null) {
+      assert.ok(!C.validateEntry(entry, ctx).ok, effect);
+      assert.ok(html.includes("data-custom-bt") && html.includes("data-custom-val"), effect);
+      Object.assign(affix, {value, bonus_type: "Enhancement"});
+    } else {
+      assert.ok(!html.includes("data-custom-bt") && !html.includes("data-custom-val"), effect);
+    }
+    const saved = C.validateEntry(entry, ctx);
+    assert.deepStrictEqual(saved.errors, [], effect);
+    assert.ok(C.validateEntry(JSON.parse(JSON.stringify(saved.entry)), ctx).ok, effect);
+  }
+});
+
 // ---------------------------------------------------------------------------
 // Acceptance
 
