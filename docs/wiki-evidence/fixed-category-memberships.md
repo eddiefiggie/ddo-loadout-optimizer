@@ -44,3 +44,18 @@ The following rendered rosters establish 123 distinct fixed memberships and 128 
 - [The Legendary Desert's Starless Nights](https://ddowiki.com/page/Category:The_Legendary_Desert%27s_Starless_Nights_set_items) ([revision 509180](https://ddowiki.com/index.php?oldid=509180))
 - [The Legendary Desert's Writhing Storm](https://ddowiki.com/page/Category:The_Legendary_Desert%27s_Writhing_Storm_set_items) ([revision 504891](https://ddowiki.com/index.php?oldid=504891))
 - [Windlasher's Ferocity](https://ddowiki.com/page/Category:Windlasher%27s_Ferocity_set_items) ([revision 500347](https://ddowiki.com/index.php?oldid=500347))
+
+These twelve rendered rosters establish 89 fixed item/set pairs across 90 catalog placements. Heroic Thornlord has two copies. Heroic Stinkpelt’s Hide is light armor. The three separately linked helm levels for each dragon color retain their own identities.
+
+- [Draconic Ferocity](https://ddowiki.com/page/Category:Draconic_Ferocity_set_items) ([revision 388758](https://ddowiki.com/index.php?oldid=388758))
+- [Draconic Mind](https://ddowiki.com/page/Category:Draconic_Mind_set_items) ([revision 388759](https://ddowiki.com/index.php?oldid=388759))
+- [Draconic Resilience](https://ddowiki.com/page/Category:Draconic_Resilience_set_items) ([revision 388760](https://ddowiki.com/index.php?oldid=388760))
+- [Legendary Part of the Family](https://ddowiki.com/page/Category:Legendary_Part_of_the_Family_set_items) ([revision 422902](https://ddowiki.com/index.php?oldid=422902))
+- [Menechtarun Scavenger](https://ddowiki.com/page/Category:Menechtarun_Scavenger_set_items) ([revision 499226](https://ddowiki.com/index.php?oldid=499226))
+- [Part of the Family](https://ddowiki.com/page/Category:Part_of_the_Family_set_items) ([revision 411805](https://ddowiki.com/index.php?oldid=411805))
+- [The Desert's Biting Sands](https://ddowiki.com/page/Category:The_Desert%27s_Biting_Sands_set_items) ([revision 500348](https://ddowiki.com/index.php?oldid=500348))
+- [The Desert's Burning Sun](https://ddowiki.com/page/Category:The_Desert%27s_Burning_Sun_set_items) ([revision 500344](https://ddowiki.com/index.php?oldid=500344))
+- [The Epic Desert's Biting Sands](https://ddowiki.com/page/Category:The_Epic_Desert%27s_Biting_Sands_set_items) ([revision 500349](https://ddowiki.com/index.php?oldid=500349))
+- [The Epic Desert's Burning Sun](https://ddowiki.com/page/Category:The_Epic_Desert%27s_Burning_Sun_set_items) ([revision 500345](https://ddowiki.com/index.php?oldid=500345))
+- [The Legendary Desert's Biting Sands](https://ddowiki.com/page/Category:The_Legendary_Desert%27s_Biting_Sands_set_items) ([revision 504900](https://ddowiki.com/index.php?oldid=504900))
+- [The Legendary Desert's Burning Sun](https://ddowiki.com/page/Category:The_Legendary_Desert%27s_Burning_Sun_set_items) ([revision 504904](https://ddowiki.com/index.php?oldid=504904))

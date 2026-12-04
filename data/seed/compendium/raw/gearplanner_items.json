@@ -17643,9 +17643,6 @@
         "quests": [
             "Sands of Menechtarun"
         ],
-        "sets": [
-            "The Desert's Burning Sun"
-        ],
         "slot": "Bracers",
         "type": "Wrist items",
         "url": "/page/Item:Bracers_of_the_Hunter"
@@ -40839,9 +40836,6 @@
         "quests": [
             "Zawabi's Revenge"
         ],
-        "sets": [
-            "Menechtarun Scavenger"
-        ],
         "slot": "Armor",
         "type": "Light armor",
         "url": "/page/Item:Demon_Scale_Armor"
@@ -51050,9 +51044,6 @@
         "quests": [
             "Sands of Menechtarun"
         ],
-        "sets": [
-            "Menechtarun Scavenger"
-        ],
         "slot": "Weapon",
         "type": "Khopeshes",
         "url": "/page/Item:Dynastic_Falcata"
@@ -53777,9 +53768,6 @@
         "quests": [
             "Thralls of the Fungus Lord"
         ],
-        "sets": [
-            "Part of the Family"
-        ],
         "slot": "Armor",
         "type": "Medium armor",
         "url": "/page/Item:Enforcer%27s_Coat"
@@ -53820,9 +53808,6 @@
         "pack": "Masterminds of Sharn",
         "quests": [
             "The Wraithcallers"
-        ],
-        "sets": [
-            "Part of the Family"
         ],
         "slot": "Armor",
         "type": "Heavy armor",
@@ -55921,9 +55906,6 @@
         "name": "Epic Bracers of the Hunter",
         "quests": [
             "Sands of Menechtarun"
-        ],
-        "sets": [
-            "The Epic Desert's Burning Sun"
         ],
         "slot": "Bracers",
         "type": "Wrist items",
@@ -62206,9 +62188,6 @@
         ],
         "ml": 20,
         "name": "Epic Firestorm Greaves",
-        "sets": [
-            "The Epic Desert's Burning Sun"
-        ],
         "slot": "Boots",
         "type": "Feet items",
         "url": "/page/Item:Epic_Firestorm_Greaves"
@@ -63104,9 +63083,6 @@
         "name": "Epic Green Blade",
         "quests": [
             "Epic Crafting"
-        ],
-        "sets": [
-            "The Epic Desert's Biting Sands"
         ],
         "slot": "Weapon",
         "type": "Kukris",
@@ -64838,9 +64814,6 @@
         ],
         "ml": 20,
         "name": "Epic Lion-headed Belt Buckle",
-        "sets": [
-            "The Epic Desert's Burning Sun"
-        ],
         "slot": "Belt",
         "type": "Waist items",
         "url": "/page/Item:Epic_Lion-headed_Belt_Buckle"
@@ -67624,9 +67597,6 @@
         ],
         "ml": 20,
         "name": "Epic Ring of Spell Storing",
-        "sets": [
-            "The Epic Desert's Biting Sands"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Epic_Ring_of_Spell_Storing"
@@ -68167,9 +68137,6 @@
         ],
         "ml": 20,
         "name": "Epic Robe of Fire",
-        "sets": [
-            "The Epic Desert's Burning Sun"
-        ],
         "slot": "Armor",
         "type": "Cloth armor",
         "url": "/page/Item:Epic_Robe_of_Fire"
@@ -69818,9 +69785,6 @@
         ],
         "ml": 20,
         "name": "Epic Shard of Vollun",
-        "sets": [
-            "The Epic Desert's Burning Sun"
-        ],
         "slot": "Trinket",
         "type": "Trinket items",
         "url": "/page/Item:Epic_Shard_of_Vollun"
@@ -70763,9 +70727,6 @@
         "quests": [
             "Epic Crafting"
         ],
-        "sets": [
-            "The Epic Desert's Biting Sands"
-        ],
         "slot": "Weapon",
         "type": "Long Swords",
         "url": "/page/Item:Epic_Sirocco"
@@ -71491,9 +71452,6 @@
         "quests": [
             "Epic Crafting"
         ],
-        "sets": [
-            "The Epic Desert's Biting Sands"
-        ],
         "slot": "Weapon",
         "type": "Quarterstaffs",
         "url": "/page/Item:Epic_Staff_of_Arcane_Power"
@@ -71549,9 +71507,6 @@
         "name": "Epic Staff of Inner Sight",
         "quests": [
             "Epic Crafting"
-        ],
-        "sets": [
-            "The Epic Desert's Biting Sands"
         ],
         "slot": "Weapon",
         "type": "Quarterstaffs",
@@ -73869,9 +73824,6 @@
         "quests": [
             "Epic Crafting"
         ],
-        "sets": [
-            "The Epic Desert's Burning Sun"
-        ],
         "slot": "Weapon",
         "type": "Quarterstaffs",
         "url": "/page/Item:Epic_Tinder"
@@ -73940,9 +73892,6 @@
         ],
         "ml": 20,
         "name": "Epic Torc of Prince Raiyum-de II",
-        "sets": [
-            "The Epic Desert's Biting Sands"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Epic_Torc_of_Prince_Raiyum-de_II"
@@ -74886,9 +74835,6 @@
         "name": "Epic Xuum",
         "quests": [
             "Epic Crafting"
-        ],
-        "sets": [
-            "The Epic Desert's Burning Sun"
         ],
         "slot": "Weapon",
         "type": "Falchions",
@@ -77258,9 +77204,6 @@
         "pack": "Masterminds of Sharn",
         "quests": [
             "House of Pain"
-        ],
-        "sets": [
-            "Part of the Family"
         ],
         "slot": "Necklace",
         "type": "Neck items",
@@ -80085,9 +80028,6 @@
         "name": "Firestorm Greaves",
         "quests": [
             "Sands of Menechtarun"
-        ],
-        "sets": [
-            "The Desert's Burning Sun"
         ],
         "slot": "Boots",
         "type": "Feet items",
@@ -82932,9 +82872,6 @@
         "quests": [
             "Black Dragonscale Armor"
         ],
-        "sets": [
-            "Draconic Ferocity"
-        ],
         "slot": "Armor",
         "type": "Light armor",
         "url": "/page/Item:Flawless_Black_Dragonhide_Armor"
@@ -82964,9 +82901,6 @@
         "name": "Flawless Black Dragonplate Armor",
         "quests": [
             "Black Dragonscale Armor"
-        ],
-        "sets": [
-            "Draconic Ferocity"
         ],
         "slot": "Armor",
         "type": "Heavy armor",
@@ -82998,9 +82932,6 @@
         "quests": [
             "Black Dragonscale Armor"
         ],
-        "sets": [
-            "Draconic Ferocity"
-        ],
         "slot": "Armor",
         "type": "Medium armor",
         "url": "/page/Item:Flawless_Black_Dragonscale_Armor"
@@ -83031,9 +82962,6 @@
         "quests": [
             "Black Dragonscale Armor"
         ],
-        "sets": [
-            "Draconic Ferocity"
-        ],
         "slot": "Armor",
         "type": "Docents",
         "url": "/page/Item:Flawless_Black_Dragonscale_Docent"
@@ -83058,9 +82986,6 @@
         "name": "Flawless Black Dragonscale Robe",
         "quests": [
             "Black Dragonscale Armor"
-        ],
-        "sets": [
-            "Draconic Ferocity"
         ],
         "slot": "Armor",
         "type": "Cloth armor",
@@ -83107,9 +83032,6 @@
         "quests": [
             "Blue Dragonscale Armor"
         ],
-        "sets": [
-            "Draconic Mind"
-        ],
         "slot": "Armor",
         "type": "Light armor",
         "url": "/page/Item:Flawless_Blue_Dragonhide_Armor"
@@ -83154,9 +83076,6 @@
         "name": "Flawless Blue Dragonplate Armor",
         "quests": [
             "Blue Dragonscale Armor"
-        ],
-        "sets": [
-            "Draconic Mind"
         ],
         "slot": "Armor",
         "type": "Heavy armor",
@@ -83203,9 +83122,6 @@
         "quests": [
             "Blue Dragonscale Armor"
         ],
-        "sets": [
-            "Draconic Mind"
-        ],
         "slot": "Armor",
         "type": "Medium armor",
         "url": "/page/Item:Flawless_Blue_Dragonscale_Armor"
@@ -83251,9 +83167,6 @@
         "quests": [
             "Black Dragonscale Armor"
         ],
-        "sets": [
-            "Draconic Mind"
-        ],
         "slot": "Armor",
         "type": "Docents",
         "url": "/page/Item:Flawless_Blue_Dragonscale_Docent"
@@ -83293,9 +83206,6 @@
         "name": "Flawless Blue Dragonscale Robe",
         "quests": [
             "Blue Dragonscale Armor"
-        ],
-        "sets": [
-            "Draconic Mind"
         ],
         "slot": "Armor",
         "type": "Cloth armor",
@@ -83337,9 +83247,6 @@
         "quests": [
             "White Dragonscale Armor"
         ],
-        "sets": [
-            "Draconic Resilience"
-        ],
         "slot": "Armor",
         "type": "Light armor",
         "url": "/page/Item:Flawless_White_Dragonhide_Armor"
@@ -83379,9 +83286,6 @@
         "name": "Flawless White Dragonplate Armor",
         "quests": [
             "White Dragonscale Armor"
-        ],
-        "sets": [
-            "Draconic Resilience"
         ],
         "slot": "Armor",
         "type": "Heavy armor",
@@ -83423,9 +83327,6 @@
         "quests": [
             "White Dragonscale Armor"
         ],
-        "sets": [
-            "Draconic Resilience"
-        ],
         "slot": "Armor",
         "type": "Medium armor",
         "url": "/page/Item:Flawless_White_Dragonscale_Armor"
@@ -83466,9 +83367,6 @@
         "quests": [
             "Black Dragonscale Armor"
         ],
-        "sets": [
-            "Draconic Resilience"
-        ],
         "slot": "Armor",
         "type": "Docents",
         "url": "/page/Item:Flawless_White_Dragonscale_Docent"
@@ -83503,9 +83401,6 @@
         "name": "Flawless White Dragonscale Robe",
         "quests": [
             "White Dragonscale Armor"
-        ],
-        "sets": [
-            "Draconic Resilience"
         ],
         "slot": "Armor",
         "type": "Cloth armor",
@@ -93639,9 +93534,6 @@
         "quests": [
             "Zawabi's Revenge"
         ],
-        "sets": [
-            "The Desert's Biting Sands"
-        ],
         "slot": "Weapon",
         "type": "Kukris",
         "url": "/page/Item:Green_Blade"
@@ -96188,9 +96080,6 @@
         "quests": [
             "Blown Deadline"
         ],
-        "sets": [
-            "Part of the Family"
-        ],
         "slot": "Gloves",
         "type": "Hand items",
         "url": "/page/Item:Hammerfist"
@@ -98240,9 +98129,6 @@
         "quests": [
             "Return to Gianthold Tor"
         ],
-        "sets": [
-            "Draconic Ferocity"
-        ],
         "slot": "Helm",
         "type": "Head items",
         "url": "/page/Item:Helm_of_the_Black_Dragon_(level_23)"
@@ -98259,9 +98145,6 @@
         "quests": [
             "Return to Gianthold Tor"
         ],
-        "sets": [
-            "Draconic Ferocity"
-        ],
         "slot": "Helm",
         "type": "Head items",
         "url": "/page/Item:Helm_of_the_Black_Dragon_(level_24)"
@@ -98277,9 +98160,6 @@
         "name": "Helm of the Black Dragon (level 25)",
         "quests": [
             "Return to Gianthold Tor"
-        ],
-        "sets": [
-            "Draconic Ferocity"
         ],
         "slot": "Helm",
         "type": "Head items",
@@ -98360,9 +98240,6 @@
         "quests": [
             "Return to Gianthold Tor"
         ],
-        "sets": [
-            "Draconic Mind"
-        ],
         "slot": "Helm",
         "type": "Head items",
         "url": "/page/Item:Helm_of_the_Blue_Dragon_(level_23)"
@@ -98379,9 +98256,6 @@
         "quests": [
             "Return to Gianthold Tor"
         ],
-        "sets": [
-            "Draconic Mind"
-        ],
         "slot": "Helm",
         "type": "Head items",
         "url": "/page/Item:Helm_of_the_Blue_Dragon_(level_24)"
@@ -98397,9 +98271,6 @@
         "name": "Helm of the Blue Dragon (level 25)",
         "quests": [
             "Return to Gianthold Tor"
-        ],
-        "sets": [
-            "Draconic Mind"
         ],
         "slot": "Helm",
         "type": "Head items",
@@ -98738,9 +98609,6 @@
         "quests": [
             "Return to Gianthold Tor"
         ],
-        "sets": [
-            "Draconic Resilience"
-        ],
         "slot": "Helm",
         "type": "Head items",
         "url": "/page/Item:Helm_of_the_White_Dragon_(level_23)"
@@ -98757,9 +98625,6 @@
         "quests": [
             "Return to Gianthold Tor"
         ],
-        "sets": [
-            "Draconic Resilience"
-        ],
         "slot": "Helm",
         "type": "Head items",
         "url": "/page/Item:Helm_of_the_White_Dragon_(level_24)"
@@ -98775,9 +98640,6 @@
         "name": "Helm of the White Dragon (level 25)",
         "quests": [
             "Return to Gianthold Tor"
-        ],
-        "sets": [
-            "Draconic Resilience"
         ],
         "slot": "Helm",
         "type": "Head items",
@@ -113563,9 +113425,6 @@
         ],
         "ml": 30,
         "name": "Legendary Bracers of the Hunter",
-        "sets": [
-            "The Legendary Desert's Burning Sun"
-        ],
         "slot": "Bracers",
         "type": "Wrist items",
         "url": "/page/Item:Legendary_Bracers_of_the_Hunter"
@@ -130836,9 +130695,6 @@
         "quests": [
             "Thralls of the Fungus Lord"
         ],
-        "sets": [
-            "Legendary Part of the Family"
-        ],
         "slot": "Armor",
         "type": "Medium armor",
         "url": "/page/Item:Legendary_Enforcer%27s_Coat"
@@ -130879,9 +130735,6 @@
         "pack": "Masterminds of Sharn",
         "quests": [
             "The Wraithcallers"
-        ],
-        "sets": [
-            "Legendary Part of the Family"
         ],
         "slot": "Armor",
         "type": "Heavy armor",
@@ -131810,9 +131663,6 @@
         "pack": "Masterminds of Sharn",
         "quests": [
             "House of Pain"
-        ],
-        "sets": [
-            "Legendary Part of the Family"
         ],
         "slot": "Necklace",
         "type": "Neck items",
@@ -133607,9 +133457,6 @@
         ],
         "ml": 30,
         "name": "Legendary Firestorm Greaves",
-        "sets": [
-            "The Legendary Desert's Burning Sun"
-        ],
         "slot": "Boots",
         "type": "Feet items",
         "url": "/page/Item:Legendary_Firestorm_Greaves"
@@ -139845,9 +139692,6 @@
         "quests": [
             "Legendary Crafting"
         ],
-        "sets": [
-            "The Legendary Desert's Biting Sands"
-        ],
         "slot": "Weapon",
         "type": "Kukris",
         "url": "/page/Item:Legendary_Green_Blade"
@@ -141330,9 +141174,6 @@
         "pack": "Masterminds of Sharn",
         "quests": [
             "Blown Deadline"
-        ],
-        "sets": [
-            "Legendary Part of the Family"
         ],
         "slot": "Gloves",
         "type": "Hand items",
@@ -147750,9 +147591,6 @@
         ],
         "ml": 30,
         "name": "Legendary Lion-headed Belt Buckle",
-        "sets": [
-            "The Legendary Desert's Burning Sun"
-        ],
         "slot": "Belt",
         "type": "Waist items",
         "url": "/page/Item:Legendary_Lion-headed_Belt_Buckle"
@@ -154966,9 +154804,6 @@
         "quests": [
             "Just Business"
         ],
-        "sets": [
-            "Legendary Part of the Family"
-        ],
         "slot": "Weapon",
         "type": "Handwraps",
         "url": "/page/Item:Legendary_Platinum_Knuckles"
@@ -157155,9 +156990,6 @@
         ],
         "ml": 30,
         "name": "Legendary Ring of Spell Storing",
-        "sets": [
-            "The Legendary Desert's Biting Sands"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Legendary_Ring_of_Spell_Storing"
@@ -157947,9 +157779,6 @@
         ],
         "ml": 30,
         "name": "Legendary Robe of Fire",
-        "sets": [
-            "The Legendary Desert's Burning Sun"
-        ],
         "slot": "Armor",
         "type": "Cloth armor",
         "url": "/page/Item:Legendary_Robe_of_Fire"
@@ -160947,9 +160776,6 @@
         ],
         "ml": 30,
         "name": "Legendary Shard of Vollun",
-        "sets": [
-            "The Legendary Desert's Burning Sun"
-        ],
         "slot": "Trinket",
         "type": "Trinket items",
         "url": "/page/Item:Legendary_Shard_of_Vollun"
@@ -164956,9 +164782,6 @@
         "quests": [
             "Legendary Crafting"
         ],
-        "sets": [
-            "The Legendary Desert's Biting Sands"
-        ],
         "slot": "Weapon",
         "type": "Long Swords",
         "url": "/page/Item:Legendary_Sirocco"
@@ -166511,9 +166334,6 @@
         "quests": [
             "Legendary Crafting"
         ],
-        "sets": [
-            "The Legendary Desert's Biting Sands"
-        ],
         "slot": "Weapon",
         "type": "Quarterstaffs",
         "url": "/page/Item:Legendary_Staff_of_Arcane_Power"
@@ -166574,9 +166394,6 @@
         "name": "Legendary Staff of Inner Sight",
         "quests": [
             "Legendary Crafting"
-        ],
-        "sets": [
-            "The Legendary Desert's Biting Sands"
         ],
         "slot": "Weapon",
         "type": "Quarterstaffs",
@@ -171761,9 +171578,6 @@
         "quests": [
             "Legendary Crafting"
         ],
-        "sets": [
-            "The Legendary Desert's Burning Sun"
-        ],
         "slot": "Weapon",
         "type": "Quarterstaffs",
         "url": "/page/Item:Legendary_Tinder"
@@ -171892,9 +171706,6 @@
         ],
         "ml": 30,
         "name": "Legendary Torc of Prince Raiyum-de II",
-        "sets": [
-            "The Legendary Desert's Biting Sands"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Legendary_Torc_of_Prince_Raiyum-de_II"
@@ -172446,9 +172257,6 @@
         "quests": [
             "A Sharn Welcome"
         ],
-        "sets": [
-            "Legendary Part of the Family"
-        ],
         "slot": "Armor",
         "type": "Cloth armor",
         "url": "/page/Item:Legendary_Turncoat"
@@ -172743,9 +172551,6 @@
         "pack": "Masterminds of Sharn",
         "quests": [
             "No Refunds"
-        ],
-        "sets": [
-            "Legendary Part of the Family"
         ],
         "slot": "Armor",
         "type": "Docents",
@@ -175399,9 +175204,6 @@
         "quests": [
             "Security Detail"
         ],
-        "sets": [
-            "Legendary Part of the Family"
-        ],
         "slot": "Armor",
         "type": "Light armor",
         "url": "/page/Item:Legendary_Wildcard"
@@ -176099,9 +175901,6 @@
         "name": "Legendary Xuum",
         "quests": [
             "Legendary Crafting"
-        ],
-        "sets": [
-            "The Legendary Desert's Burning Sun"
         ],
         "slot": "Weapon",
         "type": "Falchions",
@@ -178229,9 +178028,6 @@
         "pack": "Demon Sands",
         "quests": [
             "Zawabi's Revenge"
-        ],
-        "sets": [
-            "The Desert's Burning Sun"
         ],
         "slot": "Belt",
         "type": "Waist items",
@@ -200636,9 +200432,6 @@
         "quests": [
             "Lahar"
         ],
-        "sets": [
-            "The Legendary Desert's Biting Sands"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Perfected_Torc_of_Prince_Raiyum-de_II"
@@ -202760,9 +202553,6 @@
         "pack": "Masterminds of Sharn",
         "quests": [
             "Just Business"
-        ],
-        "sets": [
-            "Part of the Family"
         ],
         "slot": "Weapon",
         "type": "Handwraps",
@@ -209796,9 +209586,6 @@
         "quests": [
             "Sands of Menechtarun"
         ],
-        "sets": [
-            "The Desert's Biting Sands"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Ring_of_Spell_Storing"
@@ -211636,9 +211423,6 @@
         "name": "Robe of Fire",
         "quests": [
             "Sands of Menechtarun"
-        ],
-        "sets": [
-            "The Desert's Burning Sun"
         ],
         "slot": "Armor",
         "type": "Cloth armor",
@@ -215300,9 +215084,6 @@
         "quests": [
             "Zawabi's Revenge"
         ],
-        "sets": [
-            "Menechtarun Scavenger"
-        ],
         "slot": "Goggles",
         "type": "Eye items",
         "url": "/page/Item:Sandstorm_Glasses"
@@ -217847,9 +217628,6 @@
         "pack": "Demon Sands",
         "quests": [
             "Zawabi's Revenge"
-        ],
-        "sets": [
-            "Menechtarun Scavenger"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -220686,9 +220464,6 @@
         "name": "Shard of Vollun",
         "quests": [
             "Sands of Menechtarun"
-        ],
-        "sets": [
-            "The Desert's Burning Sun"
         ],
         "slot": "Trinket",
         "type": "Trinket items",
@@ -227109,9 +226884,6 @@
         "quests": [
             "The Chamber of Raiyum"
         ],
-        "sets": [
-            "The Desert's Biting Sands"
-        ],
         "slot": "Weapon",
         "type": "Long Swords",
         "url": "/page/Item:Sirocco"
@@ -233013,9 +232785,6 @@
         "quests": [
             "Zawabi's Revenge"
         ],
-        "sets": [
-            "The Desert's Biting Sands"
-        ],
         "slot": "Weapon",
         "type": "Quarterstaffs",
         "url": "/page/Item:Staff_of_Arcane_Power"
@@ -233105,9 +232874,6 @@
         "pack": "Demon Sands",
         "quests": [
             "Chains of Flame"
-        ],
-        "sets": [
-            "The Desert's Biting Sands"
         ],
         "slot": "Weapon",
         "type": "Quarterstaffs",
@@ -234582,9 +234348,6 @@
         "name": "Stinkpelt's Hide",
         "quests": [
             "Sands of Menechtarun"
-        ],
-        "sets": [
-            "Menechtarun Scavenger"
         ],
         "slot": "Armor",
         "type": "Light armor",
@@ -243973,9 +243736,6 @@
         "quests": [
             "Project Nemesis"
         ],
-        "sets": [
-            "Legendary Part of the Family"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:The_Family%27s_Blessing"
@@ -249707,9 +249467,6 @@
         "quests": [
             "Sands of Menechtarun"
         ],
-        "sets": [
-            "Menechtarun Scavenger"
-        ],
         "slot": "Weapon",
         "type": "Long Bows",
         "url": "/page/Item:Thornlord"
@@ -249739,9 +249496,6 @@
         "name": "Thornlord",
         "quests": [
             "Sands of Menechtarun"
-        ],
-        "sets": [
-            "Menechtarun Scavenger"
         ],
         "slot": "Weapon",
         "type": "Long Bows",
@@ -251975,9 +251729,6 @@
         "quests": [
             "Sands of Menechtarun"
         ],
-        "sets": [
-            "The Desert's Burning Sun"
-        ],
         "slot": "Weapon",
         "type": "Quarterstaffs",
         "url": "/page/Item:Tinder"
@@ -252335,9 +252086,6 @@
         "pack": "Demon Sands",
         "quests": [
             "Zawabi's Revenge"
-        ],
-        "sets": [
-            "The Desert's Biting Sands"
         ],
         "slot": "Necklace",
         "type": "Neck items",
@@ -252827,9 +252575,6 @@
         "name": "Tourney Armor",
         "quests": [
             "Sands of Menechtarun"
-        ],
-        "sets": [
-            "Menechtarun Scavenger"
         ],
         "slot": "Armor",
         "type": "Light armor",
@@ -254126,9 +253871,6 @@
         "quests": [
             "A Sharn Welcome"
         ],
-        "sets": [
-            "Part of the Family"
-        ],
         "slot": "Armor",
         "type": "Cloth armor",
         "url": "/page/Item:Turncoat"
@@ -254617,9 +254359,6 @@
         "pack": "Masterminds of Sharn",
         "quests": [
             "No Refunds"
-        ],
-        "sets": [
-            "Part of the Family"
         ],
         "slot": "Armor",
         "type": "Docents",
@@ -258637,9 +258376,6 @@
         "quests": [
             "Sands of Menechtarun"
         ],
-        "sets": [
-            "Menechtarun Scavenger"
-        ],
         "slot": "Offhand",
         "type": "Small shields",
         "url": "/page/Item:Weathered_Targe"
@@ -259563,9 +259299,6 @@
         "pack": "Masterminds of Sharn",
         "quests": [
             "Security Detail"
-        ],
-        "sets": [
-            "Part of the Family"
         ],
         "slot": "Armor",
         "type": "Light armor",
@@ -261289,9 +261022,6 @@
         "name": "Xuum",
         "quests": [
             "Sands of Menechtarun"
-        ],
-        "sets": [
-            "The Desert's Burning Sun"
         ],
         "slot": "Weapon",
         "type": "Falchions",

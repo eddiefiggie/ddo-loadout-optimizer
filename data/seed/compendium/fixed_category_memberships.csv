@@ -857,3 +857,92 @@ item_path,ml,category,slot,membership,category_revision,copies
 /page/Item:Whirlwind,10,Great Swords,Weapon,The Desert's Writhing Storm,500339,1
 /page/Item:Wolf_Whistle,11,Neck items,Necklace,Windlasher's Ferocity,500347,1
 /page/Item:Zephyr,10,Short Swords,Weapon,The Desert's Writhing Storm,500339,1
+/page/Item:Bracers_of_the_Hunter,11,Wrist items,Bracers,The Desert's Burning Sun,500344,1
+/page/Item:Demon_Scale_Armor,12,Light armor,Armor,Menechtarun Scavenger,499226,1
+/page/Item:Dynastic_Falcata,10,Khopeshes,Weapon,Menechtarun Scavenger,499226,1
+/page/Item:Enforcer%27s_Coat,15,Medium armor,Armor,Part of the Family,411805,1
+/page/Item:Enforcer%27s_Plate,15,Heavy armor,Armor,Part of the Family,411805,1
+/page/Item:Epic_Bracers_of_the_Hunter,20,Wrist items,Bracers,The Epic Desert's Burning Sun,500345,1
+/page/Item:Epic_Firestorm_Greaves,20,Feet items,Boots,The Epic Desert's Burning Sun,500345,1
+/page/Item:Epic_Green_Blade,20,Kukris,Weapon,The Epic Desert's Biting Sands,500349,1
+/page/Item:Epic_Lion-headed_Belt_Buckle,20,Waist items,Belt,The Epic Desert's Burning Sun,500345,1
+/page/Item:Epic_Ring_of_Spell_Storing,20,Finger items,Ring,The Epic Desert's Biting Sands,500349,1
+/page/Item:Epic_Robe_of_Fire,20,Cloth armor,Armor,The Epic Desert's Burning Sun,500345,1
+/page/Item:Epic_Shard_of_Vollun,20,Trinket items,Trinket,The Epic Desert's Burning Sun,500345,1
+/page/Item:Epic_Sirocco,20,Long Swords,Weapon,The Epic Desert's Biting Sands,500349,1
+/page/Item:Epic_Staff_of_Arcane_Power,20,Quarterstaffs,Weapon,The Epic Desert's Biting Sands,500349,1
+/page/Item:Epic_Staff_of_Inner_Sight,20,Quarterstaffs,Weapon,The Epic Desert's Biting Sands,500349,1
+/page/Item:Epic_Tinder,20,Quarterstaffs,Weapon,The Epic Desert's Burning Sun,500345,1
+/page/Item:Epic_Torc_of_Prince_Raiyum-de_II,20,Neck items,Necklace,The Epic Desert's Biting Sands,500349,1
+/page/Item:Epic_Xuum,20,Falchions,Weapon,The Epic Desert's Burning Sun,500345,1
+/page/Item:Family_Recruit_Sigil,15,Neck items,Necklace,Part of the Family,411805,1
+/page/Item:Firestorm_Greaves,11,Feet items,Boots,The Desert's Burning Sun,500344,1
+/page/Item:Flawless_Black_Dragonhide_Armor,25,Light armor,Armor,Draconic Ferocity,388758,1
+/page/Item:Flawless_Black_Dragonplate_Armor,25,Heavy armor,Armor,Draconic Ferocity,388758,1
+/page/Item:Flawless_Black_Dragonscale_Armor,25,Medium armor,Armor,Draconic Ferocity,388758,1
+/page/Item:Flawless_Black_Dragonscale_Docent,25,Docents,Armor,Draconic Ferocity,388758,1
+/page/Item:Flawless_Black_Dragonscale_Robe,25,Cloth armor,Armor,Draconic Ferocity,388758,1
+/page/Item:Flawless_Blue_Dragonhide_Armor,25,Light armor,Armor,Draconic Mind,388759,1
+/page/Item:Flawless_Blue_Dragonplate_Armor,25,Heavy armor,Armor,Draconic Mind,388759,1
+/page/Item:Flawless_Blue_Dragonscale_Armor,25,Medium armor,Armor,Draconic Mind,388759,1
+/page/Item:Flawless_Blue_Dragonscale_Docent,25,Docents,Armor,Draconic Mind,388759,1
+/page/Item:Flawless_Blue_Dragonscale_Robe,25,Cloth armor,Armor,Draconic Mind,388759,1
+/page/Item:Flawless_White_Dragonhide_Armor,25,Light armor,Armor,Draconic Resilience,388760,1
+/page/Item:Flawless_White_Dragonplate_Armor,25,Heavy armor,Armor,Draconic Resilience,388760,1
+/page/Item:Flawless_White_Dragonscale_Armor,25,Medium armor,Armor,Draconic Resilience,388760,1
+/page/Item:Flawless_White_Dragonscale_Docent,25,Docents,Armor,Draconic Resilience,388760,1
+/page/Item:Flawless_White_Dragonscale_Robe,25,Cloth armor,Armor,Draconic Resilience,388760,1
+/page/Item:Green_Blade,12,Kukris,Weapon,The Desert's Biting Sands,500348,1
+/page/Item:Hammerfist,15,Hand items,Gloves,Part of the Family,411805,1
+/page/Item:Helm_of_the_Black_Dragon_(level_23),23,Head items,Helm,Draconic Ferocity,388758,1
+/page/Item:Helm_of_the_Black_Dragon_(level_24),24,Head items,Helm,Draconic Ferocity,388758,1
+/page/Item:Helm_of_the_Black_Dragon_(level_25),25,Head items,Helm,Draconic Ferocity,388758,1
+/page/Item:Helm_of_the_Blue_Dragon_(level_23),23,Head items,Helm,Draconic Mind,388759,1
+/page/Item:Helm_of_the_Blue_Dragon_(level_24),24,Head items,Helm,Draconic Mind,388759,1
+/page/Item:Helm_of_the_Blue_Dragon_(level_25),25,Head items,Helm,Draconic Mind,388759,1
+/page/Item:Helm_of_the_White_Dragon_(level_23),23,Head items,Helm,Draconic Resilience,388760,1
+/page/Item:Helm_of_the_White_Dragon_(level_24),24,Head items,Helm,Draconic Resilience,388760,1
+/page/Item:Helm_of_the_White_Dragon_(level_25),25,Head items,Helm,Draconic Resilience,388760,1
+/page/Item:Legendary_Bracers_of_the_Hunter,30,Wrist items,Bracers,The Legendary Desert's Burning Sun,504904,1
+/page/Item:Legendary_Enforcer%27s_Coat,29,Medium armor,Armor,Legendary Part of the Family,422902,1
+/page/Item:Legendary_Enforcer%27s_Plate,29,Heavy armor,Armor,Legendary Part of the Family,422902,1
+/page/Item:Legendary_Family_Recruit_Sigil,29,Neck items,Necklace,Legendary Part of the Family,422902,1
+/page/Item:Legendary_Firestorm_Greaves,30,Feet items,Boots,The Legendary Desert's Burning Sun,504904,1
+/page/Item:Legendary_Green_Blade,30,Kukris,Weapon,The Legendary Desert's Biting Sands,504900,1
+/page/Item:Legendary_Hammerfist,29,Hand items,Gloves,Legendary Part of the Family,422902,1
+/page/Item:Legendary_Lion-headed_Belt_Buckle,30,Waist items,Belt,The Legendary Desert's Burning Sun,504904,1
+/page/Item:Legendary_Platinum_Knuckles,29,Handwraps,Weapon,Legendary Part of the Family,422902,1
+/page/Item:Legendary_Ring_of_Spell_Storing,30,Finger items,Ring,The Legendary Desert's Biting Sands,504900,1
+/page/Item:Legendary_Robe_of_Fire,30,Cloth armor,Armor,The Legendary Desert's Burning Sun,504904,1
+/page/Item:Legendary_Shard_of_Vollun,30,Trinket items,Trinket,The Legendary Desert's Burning Sun,504904,1
+/page/Item:Legendary_Sirocco,30,Long Swords,Weapon,The Legendary Desert's Biting Sands,504900,1
+/page/Item:Legendary_Staff_of_Arcane_Power,30,Quarterstaffs,Weapon,The Legendary Desert's Biting Sands,504900,1
+/page/Item:Legendary_Staff_of_Inner_Sight,30,Quarterstaffs,Weapon,The Legendary Desert's Biting Sands,504900,1
+/page/Item:Legendary_Tinder,30,Quarterstaffs,Weapon,The Legendary Desert's Burning Sun,504904,1
+/page/Item:Legendary_Torc_of_Prince_Raiyum-de_II,30,Neck items,Necklace,The Legendary Desert's Biting Sands,504900,1
+/page/Item:Legendary_Turncoat,29,Cloth armor,Armor,Legendary Part of the Family,422902,1
+/page/Item:Legendary_Umbral_Soul,29,Docents,Armor,Legendary Part of the Family,422902,1
+/page/Item:Legendary_Wildcard,29,Light armor,Armor,Legendary Part of the Family,422902,1
+/page/Item:Legendary_Xuum,30,Falchions,Weapon,The Legendary Desert's Burning Sun,504904,1
+/page/Item:Lion-headed_Belt_Buckle,11,Waist items,Belt,The Desert's Burning Sun,500344,1
+/page/Item:Perfected_Torc_of_Prince_Raiyum-de_II,30,Neck items,Necklace,The Legendary Desert's Biting Sands,504900,1
+/page/Item:Platinum_Knuckles,15,Handwraps,Weapon,Part of the Family,411805,1
+/page/Item:Ring_of_Spell_Storing,11,Finger items,Ring,The Desert's Biting Sands,500348,1
+/page/Item:Robe_of_Fire,10,Cloth armor,Armor,The Desert's Burning Sun,500344,1
+/page/Item:Sandstorm_Glasses,11,Eye items,Goggles,Menechtarun Scavenger,499226,1
+/page/Item:Seal_of_the_Earth,11,Finger items,Ring,Menechtarun Scavenger,499226,1
+/page/Item:Shard_of_Vollun,11,Trinket items,Trinket,The Desert's Burning Sun,500344,1
+/page/Item:Sirocco,10,Long Swords,Weapon,The Desert's Biting Sands,500348,1
+/page/Item:Staff_of_Arcane_Power,12,Quarterstaffs,Weapon,The Desert's Biting Sands,500348,1
+/page/Item:Staff_of_Inner_Sight,10,Quarterstaffs,Weapon,The Desert's Biting Sands,500348,1
+/page/Item:Stinkpelt%27s_Hide,10,Light armor,Armor,Menechtarun Scavenger,499226,1
+/page/Item:The_Family%27s_Blessing,29,Neck items,Necklace,Legendary Part of the Family,422902,1
+/page/Item:Thornlord,10,Long Bows,Weapon,Menechtarun Scavenger,499226,2
+/page/Item:Tinder,10,Quarterstaffs,Weapon,The Desert's Burning Sun,500344,1
+/page/Item:Torc_of_Prince_Raiyum-de_II,11,Neck items,Necklace,The Desert's Biting Sands,500348,1
+/page/Item:Tourney_Armor,10,Light armor,Armor,Menechtarun Scavenger,499226,1
+/page/Item:Turncoat,15,Cloth armor,Armor,Part of the Family,411805,1
+/page/Item:Umbral_Soul,15,Docents,Armor,Part of the Family,411805,1
+/page/Item:Weathered_Targe,10,Small shields,Offhand,Menechtarun Scavenger,499226,1
+/page/Item:Wildcard,15,Light armor,Armor,Part of the Family,411805,1
+/page/Item:Xuum,10,Falchions,Weapon,The Desert's Burning Sun,500344,1
