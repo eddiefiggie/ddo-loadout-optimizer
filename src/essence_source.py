@@ -723,7 +723,19 @@ WIKI_BANE_RECIPES = frozenset(f"{creature} Bane" for creature in (
     "Human", "Incorporeal", "Lawful Outsider", "Monstrous Humanoid", "Ooze", "Orc",
     "Plant", "Reptilian", "Undead", "Unnatural", "Vermin",
 ))
-WIKI_DICE_ROWS = {**dict.fromkeys(WIKI_BANE_RECIPES, "Bane"),
+WIKI_HIT_EFFECTS = {
+    "Acid Effect": "Acidic", "Cold Effect": "Chilling", "Electric Effect": "Electrifying",
+    "Fire Effect": "Fiery", "Force Effect": "Impactful", "Light Effect": "Coruscating",
+    "Negative Effect": "Negativity", "Poison Effect": "Poisonous", "Sonic Effect": "Reverberating",
+    "Chaos Effect": "Anarchic", "Evil Effect": "Unholy", "Good Effect": "Holy",
+    "Law Effect": "Axiomatic", "Bludgeon Effect": "Bludgeoning", "Piercing Effect": "Piercing",
+    "Slashing Effect": "Slashing",
+}
+WIKI_ALIGNMENT_EFFECTS = {
+    "Chaos Effect": ("chaotic", "lawful"), "Evil Effect": ("evil", "good"),
+    "Good Effect": ("good", "evil"), "Law Effect": ("lawful", "chaotic"),
+}
+WIKI_DICE_ROWS = {**dict.fromkeys(WIKI_HIT_EFFECTS, "Effect (dmg)"),**dict.fromkeys(WIKI_BANE_RECIPES, "Bane"),
                   "Bashing": "Bashing", "Shield Spikes": "Shield spikes", "Vampirism": "Vampirism"}
 WIKI_RECONSTRUCTED_RECIPES = WIKI_DICE_ROWS.keys() | WIKI_STANDALONE_RECIPES | WIKI_DEFENSE_RECIPES.keys() | WIKI_PRESENCE_RECIPES
 DEFENSE_RECIPES = {
@@ -794,7 +806,8 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
         recipes = [r for r in recipes if r["name"] not in WIKI_RECONSTRUCTED_RECIPES]
         recipes.extend({"name": name, "minItemLevel": 1, "enchantments": []}
                        for name in sorted(WIKI_PRESENCE_RECIPES))
-        recipes.extend({"name": name, "minItemLevel": 1, "enchantments": [{"name": name}]}
+        recipes.extend({"name": name, "minItemLevel": 1,
+                        "enchantments": [{"name": WIKI_HIT_EFFECTS.get(name, name)}]}
                        for name in sorted(WIKI_DICE_ROWS))
         for name in sorted(WIKI_STANDALONE_RECIPES):
             component, _, bonus, floor, _ = WIKI_POINT_CURVES[name]
@@ -936,6 +949,16 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
         if name in WIKI_DICE_ROWS and wiki_point_rows is not None:
             parts[0].update(values_by_ml=list(wiki_point_rows[WIKI_DICE_ROWS[name]]), unit="dice",
                             magnitude_sourced=True, magnitude_from="ddowiki")
+
+        if name in WIKI_HIT_EFFECTS and wiki_point_rows is not None:
+            channel = name.removesuffix(" Effect").lower()
+            if channel == "bludgeon":
+                channel = "bludgeoning"
+            detail = f"Deals additional {channel} damage on hit."
+            if name in WIKI_ALIGNMENT_EFFECTS:
+                aligned, opposed = WIKI_ALIGNMENT_EFFECTS[name]
+                detail += f" The weapon is {aligned}. A {opposed} wielder suffers one negative level."
+            parts[0]["effect_detail"] = detail
 
         # The three dice effects keep the wiki's richer magnitude.
         if name in WIKI_MAGNITUDE and name in wiki_curves:

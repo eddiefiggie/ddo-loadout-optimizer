@@ -1282,7 +1282,7 @@ test("#815: every Insightful placement is typed Insight, and nothing else defaul
     }
   }
   assert.ok(insight > 100, `a real Insightful population: ${insight}`);
-  assert.ok(askedNonInsightful > 100,
+  assert.strictEqual(askedNonInsightful, 91,
     "the non-Insightful half still asks — no Enhancement-by-default");
 });
 
@@ -1370,8 +1370,8 @@ test("#817: what still asks is smaller, and is not a skill", () => {
       }
     }
   }
-  assert.strictEqual(n, 127);
-  assert.strictEqual(asking.size, 56);
+  assert.strictEqual(n, 91);
+  assert.strictEqual(asking.size, 40);
   assert.ok(n / total < 0.12,
     `${n} of ${total} placements still ask — worse than the 11.1% #837 landed at`);
   assert.ok(!asking.has("Dodge"), "Dodge is sourced from the `Dodge bonus` page");
@@ -1515,8 +1515,8 @@ test("#838: the population, measured with the app's OWN vocabulary on the built 
     }
   }
   assert.ok(placements > 100, `only ${placements} — the predicate or the vocabulary broke`);
-  assert.strictEqual(placements, 158);
-  assert.strictEqual(stats.size, 47);
+  assert.strictEqual(placements, 122);
+  assert.strictEqual(stats.size, 39);
   assert.ok(stats.has("Flaming Blast") && stats.has("Anarchic") && stats.has("Freezing Ice"));
   assert.ok(!stats.has("Gnoll Bane"), "Gnoll Bane is not a flag in the app's vocabulary");
   assert.ok(!stats.has("Vorpal"), "a constant curve is genuinely on/off");

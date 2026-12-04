@@ -4444,7 +4444,7 @@ ${(() => {
         if (row && row.unit === "dice") {
           const dv = M.sourcedRawValueAt ? M.sourcedRawValueAt(row, d.ml) : null;
           const bane = row.effect.endsWith(" Bane");
-          const detail = bane
+          const detail = row.effect_detail ? wzEsc(row.effect_detail) : bane
             ? "additional untyped damage on a hit against the named creature type. "
               + "The optimizer does not score these dice as damage."
             : "on-hit proc — the crafting table's own value at ML " + wzEsc(d.ml || "?")
