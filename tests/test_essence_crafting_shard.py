@@ -132,7 +132,7 @@ JOIN_MODULE = os.path.join("src", "essence_curve_join.py")
 POOL_MODULE = os.path.join("src", "essence_pool.py")
 PLACEMENTS_MODULE = os.path.join("src", "essence_placements.py")
 COMBINED_MODULE = os.path.join("src", "essence_combined.py")
-SHARD_READERS = sorted([ROSTER_READER, JOIN_MODULE, PLACEMENTS_MODULE])
+SHARD_READERS = sorted([ROSTER_READER, JOIN_MODULE, PLACEMENTS_MODULE, "src/essence_source.py"])
 # Tests may name the shard freely: asserting ON the data is the opposite of
 # feeding it to the solver, and a test cannot ship a value into a loadout. The
 # allowance is by directory so a new guard file does not have to edit this list.

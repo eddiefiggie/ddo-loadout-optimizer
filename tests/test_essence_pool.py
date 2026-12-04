@@ -25,7 +25,7 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
-from src import essence_pool
+from src import essence_pool, essence_source
 
 DATASET = os.path.join(ROOT, "web", "data", "items.json")
 
@@ -141,7 +141,8 @@ def test_the_shipped_pool_is_a_rederivation_of_the_shipped_catalog():
     rebuilt = sorted(key(r) for r in _pool()["records"])
     assert shipped == rebuilt
     cov = ds["metadata"]["essence_crafting_coverage"]
-    assert cov["source"] == ds["essence_placements"]["source"] == "veteran-software/yourddo"
+    expected_source = "ddowiki"
+    assert cov["source"] == ds["essence_placements"]["source"] == expected_source
     assert cov["source_commit"] == ds["essence_placements"]["source_commit"]
 
 
@@ -158,14 +159,14 @@ def test_the_count_is_the_predicate_recounted_not_a_number():
     # records whose EVERY affix is on/off — a compound of flags (the Melee
     # `Aligned`-style shards) is one, a Sheltering is not.
     cov = pool["coverage"]
-    assert cov["offered_all"] == 436, cov["offered_all"]
-    assert cov["compound"] == 79, cov["compound"]
+    assert cov["offered_all"] == 513, cov["offered_all"]
+    assert cov["compound"] == 85, cov["compound"]
     assert cov["presence"] == 90, cov["presence"]
     assert cov["total_all"] == 639, cov["total_all"]
     assert {k: v["offered_all"] for k, v in cov["by_family"].items()} == {
-        "Trinket": 188, "Rune Arm": 70, "Ring": 82, "Melee": 96}, cov["by_family"]
+        "Trinket": 219, "Rune Arm": 91, "Ring": 104, "Melee": 99}, cov["by_family"]
     assert {k: v["compound"] for k, v in cov["by_family"].items()} == {
-        "Trinket": 20, "Rune Arm": 0, "Ring": 34, "Melee": 25}, cov["by_family"]
+        "Trinket": 20, "Rune Arm": 0, "Ring": 36, "Melee": 29}, cov["by_family"]
     assert len(recs) > 300, "the pool is too small for the rest of this file to be measuring anything"
 
 
@@ -299,7 +300,7 @@ def test_a_compound_shard_with_one_failing_part_is_withheld_whole_and_named():
     skipped = pool["coverage"]["skipped"]
     assert skipped.get("compound-stat-unmatched"), skipped.keys()
     withheld = {k: v for k, v in skipped.items() if k.startswith("compound-")}
-    assert pool["coverage"]["compound_withheld"] == sum(len(v) for v in withheld.values()) == 43
+    assert pool["coverage"]["compound_withheld"] == sum(len(v) for v in withheld.values()) == 38
     for reason, effects in withheld.items():
         for e in effects:
             for r in pool["records"]:

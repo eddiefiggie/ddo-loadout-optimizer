@@ -3,21 +3,11 @@ from src import essence_source as source
 
 
 def test_wiki_placement_receipts_survive_missing_pinned_menus():
-    receipts = source.wiki_placement_receipts({r["name"] for r in source.load()})
-    assert sum(map(len, receipts.values())) == 1178
+    receipts = source.wiki_placement_receipts(source.wiki_recipe_names())
+    assert sum(map(len, receipts.values())) == 1201
     for pairs in receipts.values():
         assert source.merge_recipe_placements([], pairs) == pairs
-    # Strip only Perform's placements, keeping its enchantment payload intact.
-    recipes = source.load()
-    perform = next(r for r in recipes if r["name"] == "Perform")
-    for key in source.MENUS:
-        perform[key] = []
-    # The retained Wiki group evidence still backs the six historical overrides.
-    wiki_groups = {}
-    for (effect, group), menu in source.WIKI_PLACEMENT_OVERRIDES.items():
-        wiki_groups.setdefault(group, {}).setdefault(menu, []).append({"effect": effect})
-    with patch.object(source, "load", return_value=recipes):
-        catalog = source.build_catalog(wiki_groups=wiki_groups)
+    catalog = source.build_catalog()
     actual = {(group, menu) for group, menus in catalog["groups"].items()
               for menu, rows in menus.items() if any(r["effect"] == "Perform" for r in rows)}
     assert actual == set(receipts["Perform"])
@@ -45,11 +35,12 @@ def test_receipts_require_a_header_and_data():
 
 
 def test_host_specific_receipts_respect_functionality_and_identity_holds():
-    receipts = source.wiki_placement_receipts({r["name"] for r in source.load()}, "essence_wiki_host_placements.csv")
-    assert sum(map(len, receipts.values())) == 215
+    receipts = source.wiki_placement_receipts(source.wiki_recipe_names(), "essence_wiki_host_placements.csv")
+    assert sum(map(len, receipts.values())) == 253
     assert ("Melee weapons", "Extra") in receipts["Strength Damaging Effect"]
-    assert ("Ranged weapons", "Extra") not in receipts["Strength Damaging Effect"]
+    assert ("Ranged weapons", "Extra") in receipts["Strength Damaging Effect"]
     for host in ("Melee weapons", "Ranged weapons", "Orbs"):
         assert (host, "Suffix") in receipts["Insightful Combustion"]
-        assert ((host, "Suffix") in receipts["Acid Lore"]) == (host != "Orbs")
+        assert (host, "Suffix") in receipts["Acid Lore"]
     assert ("Orbs", "Extra") in receipts["Insightful Acid Resistance"]
+    assert ("Orbs", "Extra") in receipts["Insightful Electric Resistance"]

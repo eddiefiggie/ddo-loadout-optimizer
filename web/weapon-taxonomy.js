@@ -119,7 +119,17 @@
     return (datasetTypes || []).filter((t) => STYLE_OF_TYPE[t] == null);
   }
 
-  const api = {
+  function canHostEssence(rule, host) {
+    if (!rule) return true;
+    if (!host) return false;
+    if (rule === "one-handed melee") return STYLE_OF_TYPE[host.type] === ONE
+      && !["Darts", "Shurikens", "Throwing Axes", "Throwing Daggers", "Throwing Hammers"].includes(host.type);
+    if (rule === "positive armor ASF") return Number(host.arcane_spell_failure) > 0;
+    if (rule === "non-docent") return ["Heavy armor", "Medium armor", "Light armor", "Cloth armor"].includes(host.type);
+    return false;
+  }
+
+  const api = { canHostEssence,
     STYLES, STYLE_OF_TYPE, OFF_HAND_TYPES, OFF_HAND_EMPTY,
     styleOfType, weaponTypesForStyle, offHandEnabledForStyle, offHandTypesForStyle,
     twfWeaponAllowedForStyle, offHandWeaponTypes, orphanWeaponTypes,

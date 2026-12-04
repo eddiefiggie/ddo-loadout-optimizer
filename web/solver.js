@@ -1379,6 +1379,10 @@ function buildProgram(model) {
         // THIRD join on the same pair — `essenceOfferKeys` and reachability's
         // `chan` are the others — and the only one the solver actually places
         // through, which is why the test that caught it drives a real solve.
+        if (opt.host_rule) {
+          const tax = typeof WeaponTaxonomy !== "undefined" ? WeaponTaxonomy : require("./weapon-taxonomy.js");
+          if (!tax.canHostEssence(opt.host_rule, xv.variant)) continue;
+        }
         if (opt.family !== slot.family) continue;
         if (opt.menu !== slot.menu) continue;
         if (hostMl < (opt.min_ml || 1)) continue;

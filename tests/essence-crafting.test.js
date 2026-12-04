@@ -96,6 +96,38 @@ async function solve(model) {
     }
   });
 
+  await test("Earth Absorbing grants both typed percentages with one Ring prefix", async () => {
+    const option = require("../web/data/items.json").essence_crafting.find(o => o.effect === "Earth Absorbing");
+    assert.deepStrictEqual(option.affixes.map(a => a.stat), ["Acid Absorption", "Poison Absorption"]);
+    for (const [ml, value] of [[19, 0], [20, 27], [36, 39]]) {
+      const host = item("Ring", "Ring", [], {ml, minimum_level: ml, essence_slots: [{menu: "Prefix", family: "Ring"}]});
+      const {result} = await solve(modelWith(host, [option], ["Poison Absorption"], 36));
+      assert.strictEqual(result.status, "optimal");
+      assert.strictEqual(result.essPlaced.length, value ? 1 : 0);
+      if (value) assert.strictEqual(result.essPlaced[0].value, value);
+    }
+  });
+
+  await test("single-line spellpower shards solve at the main table ML23", async () => {
+    const pool = require("../web/data/items.json").essence_crafting;
+    const opts = pool.filter(o => o.family === "Trinket" &&
+      ((o.menu === "Suffix" && o.effect === "Corrosion") || (o.menu === "Extra" && o.effect === "Insightful Corrosion")));
+    assert.strictEqual(opts.length, 2);
+    const {result} = await solve(modelWith(gem("Gem", 23), opts, ["Corrosion"], 36));
+    assert.strictEqual(result.status, "optimal");
+    assert.deepStrictEqual(result.essPlaced.map(p => p.value).sort((a,b) => a-b), [61, 122]);
+  });
+
+  await test("ordinary trinket spellpower Prefix competes in Equipment and stacks with Insight Extra", async () => {
+    const options = require("../web/data/items.json").essence_crafting.filter(o =>
+      o.family === "Trinket" && ["Corrosion", "Insightful Corrosion"].includes(o.effect));
+    assert.deepStrictEqual(options.map(o => o.menu).sort(), ["Extra", "Prefix", "Suffix"]);
+    for (const o of options) assert.strictEqual(o.affixes.length, 1);
+    const { result } = await solve(modelWith(gem("Gem", 23), options, ["Corrosion"], 36));
+    assert.strictEqual(result.status, "optimal");
+    assert.strictEqual(result.perTarget.Corrosion, 183);
+  });
+
   await test("actual crafted tactics score the Wiki DC at ML1 and ML2", async () => {
     const pool = require("../web/data/items.json").essence_crafting;
     for (const effect of ["Shatter", "Stunning", "Vertigo"]) {
@@ -404,6 +436,21 @@ async function solve(model) {
     const row = view.loadout.find((r) => r.item === "Gem");
     assert.strictEqual(row.ml, 30);
     assert.ok(!("craftedNote" in row), "nothing was crafted down, so nothing is explained");
+  });
+
+  await test("one-handed melee recipes score on a heavy mace and cannot occupy a two-handed host", async () => {
+    const options = require("../web/data/items.json").essence_crafting.filter(o => o.host_rule === "one-handed melee");
+    assert.equal(options.length, 2);
+    for (const option of options) {
+      for (const [type, eligible] of [["Heavy Maces", true], ["Great Axes", false], ["Handwraps", false]]) {
+        const host = item(type, "Weapon", [], { type, ml:36, minimum_level:36,
+          essence_slots:[{menu:option.menu,family:"Melee"}] });
+        const { result } = await solve({targets:[option.affixes[0].stat], mlCap:36,
+          worn:[slot("Weapon",[host])], essenceCrafting:[option]});
+        assert.equal(result.status, "optimal");
+        assert.equal((result.essPlaced || []).some(p => p.effect === option.effect), eligible);
+      }
+    }
   });
 
   // #764 — the correctness property of serving four families from one flat pool.

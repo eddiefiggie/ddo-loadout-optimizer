@@ -358,7 +358,7 @@
    *     entry, so offering it would be a picker that leads to a refusal.
    *   - `min_ml`: an Insight-typed effect needs ML 10, stated by the wiki for
    *     insight bonuses specifically. */
-  function effectsFor(group, menu, ml, ctx) {
+  function effectsFor(group, menu, ml, ctx, host) {
     var table = _placements(ctx);
     var groups = (table && table.groups) || {};
     var rows = (groups[group] && groups[group][menu]) || [];
@@ -366,8 +366,10 @@
     var vocab = c.vocab;
     var n = Number(ml);
     return rows.filter(function (r) {
-      if (!r.rankable) return false;
       if (isFinite(n) && n < (r.min_ml || 1)) return false;
+      if (r.host_rule && !(_taxonomy() && _taxonomy().canHostEssence(r.host_rule, host))) return false;
+      if (r.descriptive_craft || r.evidence_status === "descriptive") return true;
+      if (!r.rankable) return false;
       if (!vocab) return true;
       return _canDeclare(r.stat, vocab, c) || _isPresenceOnly(r.stat, vocab, c);
     });
@@ -419,7 +421,7 @@
    *  every level) is genuinely on/off and is not this.
    */
   function isFlagWithCurve(row, vocab, ctx) {
-    if (!row || !row.magnitude_sourced || row.unit === "dice") return false;
+    if (!row || !row.magnitude_sourced || row.unit === "dice" || row.unit === "proc") return false;
     var stat = (vocab && vocab.canonical) ? vocab.canonical(row.stat) : row.stat;
     if (!_isPresenceOnly(stat, vocab, ctx)) return false;
     var seen = {}, n = 0;
@@ -837,6 +839,18 @@
     return target;
   }
 
+  // Pre-subtype armor records recorded these grants as canonical Bool flags.
+  // Consult the saved item independently of the editable copy of its affixes.
+  function retainsArmorFlag(saved, item, affix) {
+    if (!saved || !affix || saved.uid !== item.uid || saved.slot !== "Armor"
+        || item.slot !== saved.slot || (item.type || "") !== (saved.type || "")
+        || Number(item.ml) !== Number(saved.ml) || affix.menu !== "Prefix"
+        || (affix.effect !== "Sacred" && affix.effect !== "Twilight")) return false;
+    const matches = a => a && a.menu === "Prefix" && a.effect === affix.effect
+      && a.stat === affix.effect && a.presence === true && a.sourced === false;
+    return matches(affix) && Array.isArray(saved.affixes) && saved.affixes.some(matches);
+  }
+
   function validateEntry(entry, ctx) {
     var e = entry || {};
     var c = ctx || {};
@@ -1016,7 +1030,11 @@
           + group.toLowerCase().replace(/s$/, "") + ".");
         continue;
       }
-      if (!row.rankable) {
+      if (row.host_rule && !retainsArmorFlag(c.savedEntry, e, a) && !(_taxonomy() && _taxonomy().canHostEssence(row.host_rule, {type:type}))) {
+        errors.push("This craft requires a verified host: " + row.host_rule + ".");
+        continue;
+      }
+      if (!row.rankable && row.evidence_status !== "descriptive") {
         errors.push("“" + effect + "” is not a stat this build can rank, so nothing could score it.");
         continue;
       }
@@ -1026,6 +1044,11 @@
         continue;
       }
 
+      if (row.evidence_status === "descriptive") {
+        affixes.push({ menu: menu, effect: effect, parts: [], sourced: false,
+                       descriptions: [row.effect_detail + " Duration: " + sourcedRawValueAt(row, ml) + "."] });
+        continue;
+      }
       // #837 — a recipe in the source of truth occupies ONE slot and may grant
       // SEVERAL enchantments. That is the same shape the retired combined
       // prefixes had, so it mints the same `parts` row — one menu entry, several
@@ -1059,6 +1082,18 @@
                         sourced: !!cp.sourced });
         }
         if (cbad) continue;
+        if (row.descriptive_craft) {
+          // Preserve the selected menu and verified conditional description on
+          // save. Only actual scored parts enter nativeAffixes and the solver.
+          affixes.push({ menu: menu, effect: effect, parts: cparts,
+                         descriptions: row.parts.filter(function (p) { return p.effect_detail; })
+                           .map(function (p) {
+                             var value = p.magnitude_sourced ? sourcedValueAt(p, ml) : null;
+                             return (value == null ? p.stat : p.stat + " +" + value + " " + p.bonus_type)
+                               + ". " + p.effect_detail;
+                           }), sourced: false });
+          continue;
+        }
         if (!cparts.length) {
           errors.push("“" + effect + "” grants nothing this build can rank.");
           continue;
@@ -1252,7 +1287,7 @@
       // shape until the player opens and saves the item, so nothing is rewritten
       // under them by the act of solving.
       var mig = migrateLegacyEntry(raw, ctx || {});
-      var v = validateEntry(mig.entry || raw, Object.assign({}, ctx || {}, { otherNames: taken }));
+      var v = validateEntry(mig.entry || raw, Object.assign({}, ctx || {}, { otherNames: taken, savedEntry: raw }));
       if (!v.ok) { rejected.push({ entry: raw, errors: v.errors }); continue; }
       if ((mig.dropped || []).length || (mig.revalued || []).length) {
         migrated.push({ entry: raw, dropped: mig.dropped, revalued: mig.revalued });
@@ -1310,7 +1345,7 @@
     combinedOptions: combinedOptions, combinedFor: combinedFor,
     placementFor: placementFor, sourcedValueAt: sourcedValueAt,
     migrateLegacyEntry: migrateLegacyEntry,
-    validateEntry: validateEntry, toVariant: toVariant, customPool: customPool,
+    retainsArmorFlag: retainsArmorFlag, validateEntry: validateEntry, toVariant: toVariant, customPool: customPool,
     playerAuthoredNotice: playerAuthoredNotice,
   };
   if (typeof module !== "undefined" && module.exports) module.exports = api;

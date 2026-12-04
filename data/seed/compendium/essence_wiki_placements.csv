@@ -663,10 +663,12 @@ Rings,Prefix,Brigand's,730872
 Rings,Prefix,Bullying,730872
 Rings,Prefix,Celebrated,730872
 Rings,Prefix,Changeling,730872
+Rings,Prefix,Bulwark,684509
 Rings,Prefix,Charisma,730872
 Rings,Prefix,Cold Absorption,684509
 Rings,Prefix,Cold Lore,684509
 Rings,Prefix,Constitution,730872
+Rings,Prefix,Convalescent,684509
 Rings,Prefix,Diplomacy,730872
 Rings,Prefix,Earth Absorbing,730872
 Rings,Prefix,Electric Absorbing,730872
@@ -1177,3 +1179,24 @@ Trinkets,Suffix,Tumble,730872
 Trinkets,Suffix,Vertigo,730872
 Trinkets,Suffix,Wisdom,730872
 Trinkets,Suffix,Wizardry,730872
+Orbs,Prefix,Spell Resistance,730872
+Bracers,Prefix,Acid Resistant,730872
+Cloaks,Prefix,Acid Resistant,730872
+Rings,Prefix,Aware,684509
+Belts,Prefix,Assassin's,684509
+Gloves,Prefix,Assassin's,730872
+Bracers,Prefix,Illusory,730872
+Trinkets,Prefix,Illusory,684509
+Gloves,Suffix,Potency,684509|730872
+Trinkets,Suffix,Potency,684509|730872
+Belts,Prefix,Watchful,730872
+Armors,Prefix,Silver Flame (New),730872
+Boots,Prefix,Silver Flame (New),730872
+Rings,Prefix,Silver Flame (New),730872
+Shields,Prefix,Riptide,684509
+Shields,Prefix,Dynamic,684509
+Melee weapons,Extra,Insightful Balance,730872
+Melee weapons,Suffix,Insightful Combat Mastery,730872
+Armors,Prefix,Twilight,682645
+Melee weapons,Suffix,Keen/Impact,682645
+Ranged weapons,Suffix,Keen/Impact,682645

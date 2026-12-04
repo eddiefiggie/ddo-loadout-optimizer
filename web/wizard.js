@@ -3694,6 +3694,7 @@ if (typeof window !== "undefined" && window.App) {
           <p class="wz-adv-note"><strong>Anything you supply is yours.</strong> The rest of this tool traces to the
             DDO Wiki, and that is what makes the answer provable \u2014 so a value or bonus type you pick is only
             as right as what you chose, and a build that uses one says so on the result and in every export.</p>
+          <p class="wz-adv-note">Special thanks to Ague and <a href="https://yourddo.com/">YourDDO</a> for the Essence Crafting dataset that helped bring the Optimizer to the DDO community sooner. Although the Optimizer now sources its crafting recipes independently from the DDO Wiki, we gratefully acknowledge YourDDO's contribution to its early development.</p>
           <div id="wz-custom-list" class="wz-pin-list"></div>
           <div id="wz-custom-form"></div>`)}
         ${poolFold("pin", "Pin specific items", poolStatus("pin"), `
@@ -4393,6 +4394,7 @@ ${(() => {
       // in it. Nothing here re-derives that: `essence_placements` is published by
       // the build and `custom-items.js` owns the join.
       const ctx = customItemCtx();
+      const saved = d.uid == null ? null : (state.customItems || []).find(x => x.uid === d.uid);
       const groupInfo = M.essenceGroupFor(d.slot, d.type, ctx);
       const group = groupInfo.group || null;
       const availMenus = group ? M.menusFor(group, d.ml, ctx) : [];
@@ -4413,7 +4415,7 @@ ${(() => {
 
       const menuRows = availMenus.map((menu) => {
         const chosen = affixFor(menu);
-        const rows = M.effectsFor(group, menu, d.ml, ctx);
+        const rows = M.effectsFor(group, menu, d.ml, ctx, {type: d.type});
         const combos = combinedOpts(menu);
         const sel = chosen ? (chosen.combined ? `combined:${chosen.combined}` : chosen.effect) : "";
         // #837 — a recipe in the source of truth occupies ONE slot and may grant
@@ -4422,6 +4424,7 @@ ${(() => {
         // combined prefixes had, so it renders through the SAME sub-rows rather
         // than a second mechanism — the alternative is two ways to say one thing.
         const picked = sel ? M.placementFor(group, menu, sel, ctx) : null;
+        if (picked && M.retainsArmorFlag(saved, d, chosen) && !rows.includes(picked)) rows.push(picked);
         const recipe = (chosen && chosen.combined)
           ? M.combinedFor(group, chosen.combined, ctx)
           : (picked && picked.parts
@@ -4441,7 +4444,9 @@ ${(() => {
         // on `value > 0`. The craft is inert, and the player is told so where
         // they choose it rather than discovering it from a result that never
         // moved.
-        if (row && row.unit === "dice") {
+        if (row && row.evidence_status === "descriptive") {
+          tail = `<span class="wz-help">${wzEsc(row.effect_detail)} Duration: ${wzEsc(M.sourcedRawValueAt(row, d.ml))}.</span>`;
+        } else if (row && row.unit === "dice") {
           const dv = M.sourcedRawValueAt ? M.sourcedRawValueAt(row, d.ml) : null;
           const bane = row.effect.endsWith(" Bane");
           const detail = row.effect_detail ? wzEsc(row.effect_detail) : bane
@@ -4490,6 +4495,12 @@ ${(() => {
             : `<input type="number" min="1" step="1" data-nodirty data-custom-val="${wzEsc(menu)}"`
               + ` value="${wzEsc((chosen && chosen.value) || "")}" placeholder="Value">`;
           tail = typePart + valPart;
+          if (row.quarantined && row.effect_detail) {
+            tail += ` <span class="wz-help">${wzEsc(row.stat)}. ${wzEsc(row.effect_detail)}</span>`;
+          }
+        }
+        if (row && row.unquantified_effect) {
+          tail += ` <span class="wz-help">${wzEsc(row.unquantified_effect)} is also listed. Its trigger and magnitude are unconfirmed.</span>`;
         }
         if (row && row.flag && row.effect_detail) {
           tail += ` <span class="wz-help">${wzEsc(row.effect_detail)}</span>`;
@@ -4498,6 +4509,16 @@ ${(() => {
         // own sub-rows. The pair is one choice — there is no control to remove
         // half of it, because the game has no such thing.
         const partRows = recipe ? recipe.effects.map((pe, pi) => {
+          if (picked && picked.descriptive_craft && pe.quarantined && pe.magnitude_sourced) {
+            const value = M.sourcedValueAt(pe, d.ml);
+            return `<div class="wz-custom-affix wz-custom-part"><span class="wz-label wz-custom-menu"></span>`
+              + `<span class="wz-custom-autoname">${wzEsc(pe.stat)} +${wzEsc(value)} ${wzEsc(pe.bonus_type)}</span>`
+              + `<span class="wz-help">${wzEsc(pe.effect_detail)}</span></div>`;
+          }
+          if (pe.evidence_status === "unknown") {
+            return `<div class="wz-custom-affix wz-custom-part"><span class="wz-label wz-custom-menu"></span>`
+              + `<span class="wz-custom-autoname">${wzEsc(pe.stat)}</span><span class="wz-help">${wzEsc(pe.effect_detail)}</span></div>`;
+          }
           const supplied = ((chosen && chosen.parts) || [])[pi] || {};
           const flag = isPresenceOnly(vocab.canonical ? vocab.canonical(pe.stat) : pe.stat, vocab);
           // #838 — same rule for a compound half, tested BEFORE the plain flag.
@@ -4518,7 +4539,10 @@ ${(() => {
             ? `<span class="wz-custom-sourced">${wzEsc(pe.bonus_type)}</span>`
             : `<select data-custom-part="${wzEsc(menu)}:${pi}"><option value="">Type on your item…</option>`
               + `${btypes.map((t) => opt(t, supplied.bonus_type)).join("")}</select>`;
-          const ctrls = flagValued
+          const procValue = pe.effect_detail && M.sourcedRawValueAt(pe, d.ml);
+          const ctrls = procValue != null && pe.effect_detail
+            ? `<span class="wz-custom-sourced">${wzEsc(procValue)}</span>`
+            : flagValued
             ? `<span class="wz-custom-flag">on/off in this build <span class="wz-help">the crafting table`
               + ` publishes +${wzEsc((M.sourcedRawValueAt && M.sourcedRawValueAt(pe, d.ml)) || "?")} at ML`
               + ` ${wzEsc(d.ml || "?")}, but this tool ranks the effect as present or absent.</span></span>`
@@ -4736,6 +4760,7 @@ ${(() => {
           .filter((x) => x.uid !== d.uid).map((x) => x.name));
         const v = M.validateEntry(candidate, {
           vocab, catalogNames: catalogNameSet(), otherNames,
+          savedEntry: d.uid == null ? null : (state.customItems || []).find(x => x.uid === d.uid),
           canDeclare: canDeclareCredit, isPresenceOnly,
           placements: (typeof dataset !== "undefined" && dataset) ? dataset.essence_placements : null });
         if (!v.ok) { d.errors = v.errors; renderCustomForm(); return; }

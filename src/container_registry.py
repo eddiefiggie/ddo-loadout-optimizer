@@ -224,7 +224,7 @@ REGISTRY = {
     "essence_crafting": _c(
         ATOMIC, (), VERIFIED_SAFE, True,
         "Essence Crafting menus — the Gem of Many Facets' three and the other three "
-        "host families (#193/#599/#764). ATOMIC since #844: the yourddo catalog "
+        "host families (#193/#599/#764). ATOMIC since #844: the Essence catalog "
         "carries multi-enchantment recipes (`Sheltering` grants Physical and Magical "
         "Sheltering from one shard), and one shard is one record carrying every part "
         "in its `affixes` list, so the solver takes the craft whole and can never "

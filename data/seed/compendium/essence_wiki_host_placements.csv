@@ -78,6 +78,7 @@ Melee weapons,Suffix,Unnatural Bane,684509|730872
 Melee weapons,Suffix,Vermin Bane,684509|730872
 Orbs,Extra,Insightful Acid Resistance,684509|730872
 Orbs,Extra,Insightful Cold Resistance,684509|730872
+Orbs,Extra,Insightful Electric Resistance,684509|730872
 Orbs,Extra,Insightful Fire Resistance,684509|730872
 Orbs,Extra,Insightful Light Resistance,684509|730872
 Orbs,Extra,Insightful Negative Resistance,684509|730872
@@ -214,3 +215,40 @@ Trinkets,Extra,Efficient Metamagic - Enlarge,684509|730872
 Trinkets,Extra,Efficient Metamagic - Extend,684509|730872
 Trinkets,Extra,Efficient Metamagic - Maximize,684509|730872
 Trinkets,Suffix,True Seeing,684509|730872
+Orbs,Suffix,Acid Lore,684509|730872
+Orbs,Suffix,Cold Lore,684509|730872
+Orbs,Suffix,Electricity Lore,684509|730872
+Orbs,Suffix,Fire Lore,684509|730872
+Orbs,Suffix,Force Lore,684509|730872
+Orbs,Suffix,Light Lore,684509|730872
+Orbs,Suffix,Negative Lore,684509|730872
+Orbs,Suffix,Positive Lore,684509|730872
+Orbs,Suffix,Repair Lore,684509|730872
+Orbs,Suffix,Sonic Lore,684509|730872
+Ranged weapons,Extra,Charisma Damaging Effect,684509|730872
+Ranged weapons,Extra,Constitution Damaging Effect,684509|730872
+Ranged weapons,Extra,Dexterity Damaging Effect,684509|730872
+Ranged weapons,Extra,Intelligence Damaging Effect,684509|730872
+Ranged weapons,Extra,Strength Damaging Effect,684509|730872
+Ranged weapons,Extra,Wisdom Damaging Effect,684509|730872
+Cloaks,Prefix,Willful,684509
+Trinkets,Prefix,Changeling,684509
+Rings,Extra,Insightful Combustion,730872
+Rings,Extra,Insightful Corrosion,730872
+Rings,Extra,Insightful Devotion,730872
+Rings,Extra,Insightful Glaciation,730872
+Rings,Extra,Insightful Impulse,730872
+Rings,Extra,Insightful Magnetism,730872
+Rings,Extra,Insightful Nullification,730872
+Rings,Extra,Insightful Radiance,730872
+Rings,Extra,Insightful Reconstruction,730872
+Rings,Extra,Insightful Resonance,730872
+Melee weapons,Prefix,Earth Attuned,730872
+Ranged weapons,Prefix,Earth Attuned,730872
+Melee weapons,Prefix,Blasphemous,730872
+Ranged weapons,Prefix,Blasphemous,730872
+Melee weapons,Prefix,Night's Grasp,730872
+Ranged weapons,Prefix,Night's Grasp,730872
+Melee weapons,Prefix,Wintry,730872
+Ranged weapons,Prefix,Wintry,730872
+Shields,Prefix,Wintry,730872
