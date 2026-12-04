@@ -605,6 +605,7 @@ WIKI_FRACTION_RECIPES = frozenset({"Striding", "Shield Bashing", "Dodge Bonus", 
 WIKI_FRACTION_COMPONENTS = {("Evasive", "Dodge"), ("Brigand's", "Doublestrike")}
 FOCUS_SCHOOLS = ("Abjuration", "Conjuration", "Enchantment", "Evocation", "Illusion", "Necromancy", "Transmutation")
 WIKI_DEFENSE_RECIPES = {
+    "Sonic Absorption": (1, (("Sonic Absorption", "Enhancement", "Absorption"),)),
     "Spell Focus Mastery": (1, tuple((school + " Spell Focus", "Equipment", "Spell focus Mastery")
                                      for school in FOCUS_SCHOOLS)),
     "Parrying": (1, tuple((stat, "Insight", "Parrying")
