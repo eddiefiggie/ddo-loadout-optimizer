@@ -475,7 +475,7 @@ def units_for_stat(catalog_units, stat):
 
 
 # Exact standalone recipe, source component, served stat, stacking type, floor
-# and Wiki table 3b row (revision 704338). All five use integer points.
+# and Wiki table 3b row (revision 704338). These recipes use integer points.
 WIKI_POINT_CURVES = {
     "Natural Armor": ("Natural Armor", "Natural Armor", "Natural", 1, "Natural armor"),
     "Seeker": ("Critical Confirmation", "Seeker", "Enhancement", 1, "Seeker"),
@@ -483,6 +483,19 @@ WIKI_POINT_CURVES = {
     "Spell Resistance": ("Spell Resistance", "Spell Resistance", "Enhancement", 1, "Spell Resistance (SR)"),
     "Insightful Spell Resistance": ("Spell Resistance", "Spell Resistance", "Insight", 10, "Ins. Spell Resistance"),
 }
+
+# Table 2c as rendered in Essence Crafting enchantments rev 684509 identifies
+# each of these standalone recipes by name and family. Table 3b rev 704338
+# supplies the vectors and the ML10 Insight floor. Only literal components
+# are listed; the Spellsight and Listen source-component aliases remain held.
+for ability in ("Charisma", "Constitution", "Dexterity", "Intelligence", "Strength", "Wisdom"):
+    WIKI_POINT_CURVES[ability] = (ability, ability, "Enhancement", 1, "Ability")
+    WIKI_POINT_CURVES["Insightful " + ability] = (ability, ability, "Insight", 10, "Ins. Ability")
+
+for skill in ("Balance", "Bluff", "Concentration", "Diplomacy", "Disable Device",
+              "Haggle", "Heal", "Hide", "Intimidate", "Jump", "Move Silently",
+              "Open Lock", "Perform", "Repair", "Search", "Spot", "Swim", "Tumble"):
+    WIKI_POINT_CURVES["Insightful " + skill] = (skill, skill, "Insight", 10, "Ins. Skill")
 
 
 def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
