@@ -600,9 +600,10 @@ WIKI_SAVE_COMPONENTS = tuple((stat, "Resistance", "Resistance (save)") for stat 
 # table 3b (704338) and ordered dual prefixes from tables 1b and 2c.
 WIKI_PROTECTION = ("Deflection AC", "Deflection", "Protection")
 WIKI_FORTIFICATION = ("Fortification", "Enhancement", "Fortification")
-# These three standalone curves are percentages serialized as fractions.
-WIKI_FRACTION_RECIPES = frozenset({"Striding", "Shield Bashing", "Dodge Bonus"})
+# These standalone curves are percentages serialized as fractions.
+WIKI_FRACTION_RECIPES = frozenset({"Striding", "Shield Bashing", "Dodge Bonus", "Insightful Fortification"})
 WIKI_DEFENSE_RECIPES = {
+    "Insightful Fortification": (1, (("Fortification", "Insight", "Ins. Fortification"),)),
     "False Life": (1, (("Hit Points", "Enhancement", "False life"),)),
     "Vitality": (1, (("Hit Points", "Vitality", "Vitality"),)),
     "Striding": (1, (("Movement Speed", "Enhancement", "Striding"),)),
