@@ -595,6 +595,11 @@ def wiki_combined_ability_parts(receipt, group, menu, parts, rows):
 # selected by defense_parts receive the direct magnitude.
 SAVE_PARTS = ("Fortitude Save", "Reflex Save", "Will Save")
 SHELTERING_PARTS = ("Magical Sheltering", "Physical Sheltering")
+WIKI_DEFENSE_RECIPES = {
+    "Resistance": (SAVE_PARTS, "Resistance", "Resistance (save)"),
+    "Sheltering": (SHELTERING_PARTS, "Enhancement", "Sheltering"),
+}
+WIKI_RECONSTRUCTED_RECIPES = WIKI_STANDALONE_RECIPES | WIKI_DEFENSE_RECIPES.keys()
 DEFENSE_RECIPES = {
     "Resistance": (None, SAVE_PARTS),
     "Sheltering": (None, SHELTERING_PARTS),
@@ -660,11 +665,17 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
     if wiki_groups is not None and wiki_point_rows is not None:
         # Reconstruct each standalone descriptor and derive menus exclusively
         # from the receipt tables. The point curve is resolved below.
-        recipes = [r for r in recipes if r["name"] not in WIKI_STANDALONE_RECIPES]
+        recipes = [r for r in recipes if r["name"] not in WIKI_RECONSTRUCTED_RECIPES]
         for name in sorted(WIKI_STANDALONE_RECIPES):
             component, _, bonus, floor, _ = WIKI_POINT_CURVES[name]
             recipes.append({"name": name, "minItemLevel": floor,
                             "enchantments": [{"name": component, "bonus": bonus}]})
+        for name, (components, bonus, row) in WIKI_DEFENSE_RECIPES.items():
+            modifiers = [{"level": ml, "value": int(value)}
+                         for ml, value in enumerate(wiki_point_rows[row], 1)]
+            recipes.append({"name": name, "minItemLevel": 1,
+                            "enchantments": [{"name": stat, "bonus": bonus, "modifiers": modifiers}
+                                             for stat in components]})
     assert_slot_vocabulary_is_total(recipes)
     stats = set(catalog_stats or ())
     join = stat_join()
