@@ -15,33 +15,14 @@ import re
 from src import essence_combined, spell_focus
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-# Named `..._recipes` and not `..._crafting`. The latter spelling would contain,
-# as a substring, the filename of the WIKI shard —
-# `tests/test_essence_crafting_shard.py` greps every file for that name to
-# enforce that exactly three modules read it, and this one reads no part of it.
-# A substring collision is not a reason to loosen a guard, and `recipes` is the
-# more accurate word regardless: a recipe table is what this is.
+# Project mapping from recipe effect names to optimizer stat names.
 STAT_JOIN = os.path.join(ROOT, "data", "seed", "compendium",
                          "essence_stat_join.json")
 
-#: Their menu keys -> ours.
+# Legacy slot vocabulary for the historical placement audit. The live catalog
+# reads canonical Wiki group/menu pairs from the receipt tables.
 MENUS = {"prefix": "Prefix", "suffix": "Suffix", "extra": "Extra"}
 
-#: Their slot vocabulary -> our 16 placement groups.
-#:
-#: EXPLICIT, and total by guard. Their table mixes two vocabularies — an
-#: anatomical one (`Neck`, `Wrists`, `Eyes`) and an item one (`Necklace`,
-#: `Bracers`, `Goggles`) — for the same 14 slots, so no rule derives this.
-#:
-#: `Fingers` and `Hand` appear exactly once each, in lists whose every other
-#: entry is an ordinary slot (`Hide` prefix: Fingers, Cloak, Trinket, Runearm;
-#: `Deadly` suffix: Hand, Eyes, Weapon, Trinket). They are singular slips of
-#: `Rings` and `Hands`, mapped deliberately and recorded here rather than
-#: silently folded.
-#:
-#: `Weapon` is undifferentiated on their side, so it serves BOTH weapon groups —
-#: the same reading `essence_combined.GROUP_OF_SLOT` already takes, and for the
-#: same reason: the source is not silent about the split, it is general.
 SLOT_GROUPS = {
     "Armor": ["Armors"],
     "Waist": ["Belts"],          "Belt": ["Belts"],
@@ -284,23 +265,8 @@ def assert_every_minted_type_has_a_bucket(groups, catalog_types) -> dict:
     return {"joined_types": len(BONUS_TYPE_JOIN)}
 
 
-#: (effect, group) -> menu, where yourddo contradicts a row of the wiki's table 1b
-#: read on 2026-09-20 (`Essence Crafting enchantments`, the Group/Name/.../Item
-#: slot table, whose last three columns are Prefix / Suffix / Extra):
-#:
-#:   Spell Resistance   Prefix: Belts, Cloaks, Rings, Trinkets, Armors, Shields; no Suffix; no Extra
-#:   Strength           Prefix: Bracers, Gloves, Trinkets; Suffix: Belts, Boots, Trinkets
-#:
-#: yourddo puts Spell Resistance in Suffix on three of those and Extra on two, and
-#: Strength in Belts' Prefix. #837's rule is that the wiki wins unless the owner
-#: rules otherwise, so these SIX pairs take the wiki's menu. PAIR-level, never
-#: effect-level: a group the wiki is silent on keeps yourddo's placement, and the
-#: recipe's enchantments and curves stay yourddo's throughout.
-#:
-#: Measured, not assumed: across every (effect, group) both sources place, 474
-#: agree on menu and exactly these 6 do not. `assert_wiki_overrides_are_live`
-#: fails when an entry goes stale, contradicts the harvest it cites, or stops
-#: changing anything.
+# Six historical corrections from the comparison of the original import with
+# Wiki placements. The current menus are built directly from the Wiki receipts.
 WIKI_PLACEMENT_OVERRIDES = {
     ("Spell Resistance", "Belts"): "Prefix",
     ("Spell Resistance", "Cloaks"): "Prefix",
@@ -347,7 +313,7 @@ def merge_recipe_placements(pinned, verified):
 
 
 def assert_wiki_overrides_are_live(recipes, wiki_groups, independent_placements=None) -> dict:
-    """Every override still earns its place (#840).
+    """Check the historical import comparison against caller-supplied fixtures (#840).
 
     Three ways one rots, each checked:
 
@@ -535,7 +501,7 @@ WIKI_WEAPON_SPELLPOWER = dict(WIKI_SPELLPOWER_CHANNELS, Impulse="Force",
 
 
 def spellpower_recipe_with_orb_fallback(recipe, rows):
-    """Build a Wiki spellpower recipe; only the unresolved Orb Implement reads the pin."""
+    """Build spellpower from its Wiki curve. Orb Implement has no sourced magnitude."""
     name = recipe["name"]
     base = name.removeprefix("Insightful ")
     if base not in WIKI_WEAPON_SPELLPOWER:
@@ -1371,7 +1337,7 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
             source_bonus = (e.get("bonus") or "").strip() or None
             # #837 audit — a BONUS TYPE is a stacking bucket, and a bucket the
             # catalog does not carry is worse than no type at all: it stacks with
-            # everything. yourddo spells the natural-armor bonus `Natural Armor`;
+            # everything. the historical import spelled the natural-armor bonus `Natural Armor`;
             # the catalog carries 149 affixes typed `Natural` and none typed
             # `Natural Armor`, and the wiki states `Natural`. Joined explicitly.
             # Any other spelling with no catalog bucket is left UNSOURCED and
