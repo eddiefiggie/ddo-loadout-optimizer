@@ -1083,12 +1083,12 @@ test("#837: what the source carries and what the table serves, re-ratified", () 
   // quiet regression to the 523 placements #837 was filed about.
   const cov = raw.essence_placements.source_coverage;
   assert.strictEqual(cov.recipes, 368);
-  assert.strictEqual(cov.placements, 1454);
+  assert.strictEqual(cov.placements, 1453);
   assert.strictEqual(cov.flags + cov.single + cov.compound, cov.placements,
     "every placement is a flag, a single or a compound — none is unclassified");
   assert.strictEqual(cov.compound, 377);
   // The umbrella withholding is deliberate and counted, not silent.
-  assert.deepStrictEqual(cov.umbrella_effects, ["Impulse", "Potency", "Slaying"]);
+  assert.deepStrictEqual(cov.umbrella_effects, ["Impulse", "Potency"]);
   // And the four recipes the retired combined pool uniquely carried are logged
   // rather than lost.
   assert.strictEqual(cov.retired_combined_only.length, 4, cov.retired_combined_only);

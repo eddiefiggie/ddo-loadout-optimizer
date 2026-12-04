@@ -1054,6 +1054,53 @@ WIKI_FRACTION_COMPONENTS.update({("Fortification", "Fortification"), ("Doublesho
                                 ("Doublestrike", "Doublestrike"), ("Melee Alacrity", "Melee Attack Speed"),
                                 ("Bullying", "Melee Threat")})
 
+# U81 rev722515 prints one generic attack-speed line. The established Speed
+# expansion uses the same percentage for either attack mode; they never sum.
+U81_PREFIX_CURVES.update({"Speed movement": (30,) * 17, "Speed attack": (15,) * 17})
+SPEED_COMPONENTS = (("Movement Speed", "Enhancement", "Speed movement"),
+                    ("Melee Alacrity", "Enhancement", "Speed attack"),
+                    ("Ranged Alacrity", "Enhancement", "Speed attack"))
+WIKI_DEFENSE_RECIPES.update({
+    "Champion's": (20, (*SPEED_COMPONENTS, *WIKI_COMBAT_MASTERY_COMPONENTS)),
+    "Flowing": (20, (*SPEED_COMPONENTS, ("Dodge", "Enhancement", "Dodge"))),
+    "Swift": (20, (*SPEED_COMPONENTS, ("Reflex Save", "Resistance", "Reflex/Fortitude/Will"))),
+    "Ranged Alacrity": (1, (("Ranged Alacrity", "Enhancement", "Alacrity Ranged/Melee"),)),
+    "Fletching": (20, (("Doubleshot", "Enhancement", "Doubleshot"), ("Ranged Alacrity", "Enhancement", "Alacrity Ranged/Melee"))),
+    "Aware": (20, (("Search", "Competence", "Skill"), ("Spot", "Competence", "Skill"))),
+    "Assassin's": (20, (("Doublestrike", "Enhancement", "Doublestrike"), DECEPTION_COMPONENT)),
+    "Acid Resistant": (20, (("Acid Resistance", "Enhancement", "Resistance"), *WIKI_SAVE_COMPONENTS)),
+})
+for recipe in ("Champion's", "Swift", "Flowing"):
+    WIKI_FRACTION_COMPONENTS.update((recipe, stat) for stat, _, _ in SPEED_COMPONENTS)
+WIKI_FRACTION_COMPONENTS.update({("Ranged Alacrity", "Ranged Alacrity"), ("Fletching", "Ranged Alacrity"),
+                                ("Fletching", "Doubleshot"), ("Assassin's", "Doublestrike"), ("Flowing", "Dodge")})
+WIKI_CONDITIONAL_SAVES["Insightful Disease Ward"] = (
+    "Saves against magical disease", "Insight", "Ins. Poi/Dis ward",
+    "Immunity to natural disease. A natural 1 does not automatically fail against magical disease.")
+
+# The save part is conditional on the source of the incoming effect. Keep it
+# visible on the bench and outside general character-save scoring.
+COMPOUND_SAVE_SCOPES = {
+    "Enchanting": ("Will Save vs Enchantment", "Saves against Enchantment spells"),
+    "Illusory": ("Illusion Resistance", "Saves against Illusion spells"),
+    "Spellmaster's": ("Will Save vs Magic", "Saves against spells"),
+    "Spellwarded": ("Will Save vs Magic", "Saves against spells"),
+}
+WIKI_DEFENSE_RECIPES.update({
+    "Enchanting": (20, (("Enchantment Spell Focus", "Equipment", "Spell Focus (one type)"),
+                        ("Will Save vs Enchantment", "Resistance", "Enchantment/Illusion resistance"))),
+    "Illusory": (20, (("Illusion Spell Focus", "Equipment", "Spell Focus (one type)"),
+                      ("Illusion Resistance", "Resistance", "Enchantment/Illusion resistance"))),
+    "Spellmaster's": (20, (*WIKI_DEFENSE_RECIPES["Spell Focus Mastery"][1],
+                           ("Will Save vs Magic", "Resistance", "Spell saves"))),
+    "Spellwarded": (20, (("Spell Resistance", "Enhancement", "Spell Resistance (SR)"),
+                        ("Will Save vs Magic", "Resistance", "Spell saves"))),
+    "Soul Capturing": (20, (("Negative Spell Power", "Equipment", "Spellpower"),
+                           ("Magical Sheltering", "Enhancement", "Sheltering"))),
+    "Slaying": (20, (("Force Spell Power", "Equipment", "Spellpower"),
+                     ("Physical Sheltering", "Enhancement", "Sheltering"))),
+})
+
 WIKI_RECONSTRUCTED_RECIPES = WIKI_DICE_ROWS.keys() | WIKI_STANDALONE_RECIPES | WIKI_DEFENSE_RECIPES.keys() | WIKI_PRESENCE_RECIPES | WIKI_CONDITIONAL_SAVES.keys() | WIKI_WEAPON_PROC_PARTS.keys()
 DEFENSE_RECIPES = {
     "Resistance": (None, SAVE_PARTS),
@@ -1302,6 +1349,13 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
             if reconstruct and raw_stat == "Sneak Attack Attack" and name in WIKI_DEFENSE_RECIPES:
                 part["effect_detail"] = ("Enhancement to hit and damage only on qualifying sneak attacks. "
                                          "Damage at ML20–36: " + ", ".join(map(str, U81_DECEPTION_DAMAGE)) + ".")
+            scoped_save = COMPOUND_SAVE_SCOPES.get(name) if reconstruct else None
+            if scoped_save and raw_stat == scoped_save[0]:
+                part.update(stat=scoped_save[1], source_stat=scoped_save[1], quarantined=True,
+                            effect_detail="Applies only against the stated spell or school.")
+            if reconstruct and name in {"Slaying", "Soul Capturing"} and raw_stat.endswith("Spell Power"):
+                part["effect_detail"] = ("Force, physical and untyped spell damage." if name == "Slaying"
+                                         else "Negative and poison spell damage.")
             parts.append(part)
 
         if reconstruct and name.removesuffix(" Damaging Effect") in ABILITY_CRITICAL_EFFECTS and parts:
@@ -1382,7 +1436,7 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
                     if wiki_point_rows is not None and name in WIKI_CONDITIONAL_SAVES:
                         stat, bonus, curve, detail = WIKI_CONDITIONAL_SAVES[name]
                         rec.update(stat=stat, source_stat=stat, bonus_type=bonus, source_bonus_type=bonus,
-                                   quarantined=True, rankable=False, min_ml=1, type_sourced=True,
+                                   quarantined=True, rankable=False, min_ml=10 if bonus == "Insight" else 1, type_sourced=True,
                                    sourced=True, magnitude_sourced=True, magnitude_from="ddowiki",
                                    unit="flat", values_by_ml=list(map(int, wiki_point_rows[curve])),
                                    effect_detail=detail)
@@ -1402,7 +1456,7 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
                             rec["parts"] = wiki_weapon_or_shield_implement(name, group, menu, rec["parts"], wiki_point_rows)
                         if name in combined and old_receipt:
                             rec["parts"] = wiki_combined_ability_parts(combined[name], group, menu, parts, wiki_point_rows)
-                        if name in DEFENSE_RECIPES and old_receipt and wiki_point_rows is not None:
+                        if name in DEFENSE_RECIPES and not (reconstruct and name in WIKI_DEFENSE_RECIPES) and old_receipt and wiki_point_rows is not None:
                             rec["parts"] = defense_parts(name, group, menu, parts, wiki_point_rows)
                         if wiki_point_rows is not None:
                             rec["parts"] = wiki_spellpower_primary(name, rec["parts"], wiki_point_rows)
@@ -1432,6 +1486,14 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
                         if (len(ench) == 1 and signature[:4] == (component, stat, bonus, floor)
                                 and (signature[4] == "flat" or (missing and signature[4] is None))):
                             rec = wiki_point_values(name, rec, wiki_point_rows[row], missing)
+                    if reconstruct and name in {"Slaying", "Soul Capturing"} and group == "Shields":
+                        # Crafting rev739382: the automatic bonus is based on item ML.
+                        rec["parts"] = [*rec["parts"], {
+                            "stat": "Spellcasting Implement", "source_stat": "Spellcasting Implement",
+                            "bonus_type": "Implement", "source_bonus_type": "Implement", "unit": "flat",
+                            "min_ml": 20, "values_by_ml": [None] * 19 + list(range(20, 37)),
+                            "magnitude_from": "ddowiki", "magnitude_sourced": True,
+                            "type_sourced": True, "sourced": True, "quarantined": False}]
                     groups.setdefault(group, {}).setdefault(menu, []).append(rec)
                     coverage["placements"] += 1
                     coverage["single" if name in WIKI_CONDITIONAL_SAVES and wiki_point_rows is not None else

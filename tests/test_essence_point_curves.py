@@ -130,7 +130,7 @@ def test_verified_recipes_rebuild_without_any_pinned_recipe_records():
     pinned = source.load()
     baseline = source.build_catalog(**kwargs)
     remaining = [r for r in pinned if r["name"] not in source.WIKI_RECONSTRUCTED_RECIPES]
-    assert len(pinned) - len(remaining) == 300
+    assert len(pinned) - len(remaining) == 315
     with patch.object(source, "load", return_value=remaining):
         assert source.build_catalog(**kwargs) == baseline
     for name in source.WIKI_ENERGY_RESISTANCES:
@@ -398,3 +398,23 @@ def test_spell_resistance_orb_and_attack_mode_recipes():
     bullying = next(r for r in groups["Bracers"]["Prefix"] if r["recipe"] == "Bullying")
     threat = next(p for p in bullying["parts"] if p["source_stat"] == "Melee Threat")
     assert threat["values_by_ml"][19] == 91 and threat["values_by_ml"][-1] == 143
+
+
+def test_crafted_speed_save_scope_and_shield_implement():
+    data = json.loads((Path(__file__).resolve().parents[1] / "web/data/items.json").read_text())
+    groups = data["essence_placements"]["groups"]
+    def prefix(host, name):
+        return next(r for r in groups[host]["Prefix"] if r["recipe"] == name)
+    for recipe, host in (("Swift","Rings"), ("Flowing","Boots"), ("Champion's","Boots")):
+        parts = prefix(host, recipe)["parts"]
+        assert [(p["stat"],p["values_by_ml"][19:]) for p in parts[:3]] == [
+            ("Movement Speed",[30]*17), ("Melee Alacrity",[15]*17), ("Ranged Alacrity",[15]*17)]
+    ranged = prefix("Trinkets", "Ranged Alacrity")
+    assert ranged["stat"] == "Ranged Alacrity" and ranged["bonus_type"] == "Enhancement"
+    for recipe in ("Slaying","Soul Capturing"):
+        parts = prefix("Shields",recipe)["parts"]
+        assert parts[-1]["bonus_type"] == "Implement" and parts[-1]["values_by_ml"][19:] == list(range(20,37))
+        assert all(p["bonus_type"] != "Implement" for p in prefix("Armors",recipe)["parts"])
+    for host,name in (("Trinkets","Illusory"),("Rings","Enchanting"),("Rings","Spellmaster's"),("Belts","Spellwarded")):
+        p = prefix(host,name)["parts"][-1]
+        assert p["quarantined"] and p["bonus_type"] == "Resistance" and p["stat"].startswith("Saves against")
