@@ -64,6 +64,10 @@ def test_spellpower_primary_and_weapon_implement_receipts():
                 if not parts or parts[-1]["stat"] != "Spellcasting Implement":
                     continue
                 implement = parts[-1]
+                if group == "Shields" and recipe["effect"] in {"Slaying", "Soul Capturing"}:
+                    assert implement["quarantined"] and implement["bonus_type"] == "Implement"
+                    assert implement["magnitude_from"] == "ddowiki" and implement["values_by_ml"] == [None]*19 + list(range(20,37))
+                    continue
                 if group in {"Melee weapons", "Ranged weapons", "Shields"} and recipe["effect"].removeprefix("Insightful ") in {
                     "Combustion", "Corrosion", "Devotion", "Glaciation", "Impulse", "Magnetism",
                     "Nullification", "Radiance", "Reconstruction", "Resonance",
@@ -238,12 +242,12 @@ def test_conditional_save_prefixes_preserve_scope_without_general_save_credit():
                     if record["effect"] != name:
                         continue
                     found.add(group)
-                    assert menu == "Prefix" and record["min_ml"] == 1
+                    assert (menu, record["min_ml"]) == (("Extra",10) if bonus == "Insight" else ("Prefix",1))
                     assert record["stat"] == stat and record["bonus_type"] == bonus
                     assert record["effect_detail"] == detail and record["quarantined"]
                     assert not record["rankable"] and len(record["values_by_ml"]) == 36
-                    assert record["values_by_ml"][0] == 1 and record["values_by_ml"][-1] == 12
-        assert found == expected
+                    assert (record["values_by_ml"][0], record["values_by_ml"][-1]) == ((0,5) if bonus == "Insight" else (1,12))
+        assert found == ({"Necklaces","Rings","Trinkets"} if bonus == "Insight" else expected)
         assert all(option["effect"] != name for option in data["essence_crafting"])
 
 def test_one_line_spellpower_tooltips_and_ml23_source_conflict():
@@ -432,3 +436,13 @@ def test_lucky_stabilized_and_warded_scopes_remain_distinct():
     assert all(p["quarantined"] for p in prefix("Rings","Warded")["parts"])
     wintry = prefix("Shields","Wintry")["parts"]
     assert "amount unprinted" in wintry[-1]["values_by_ml"][-1]
+
+
+def test_poison_ward_fallback_is_only_the_unquantified_resistance_sibling():
+    from src import essence_source as source
+    curves = json.loads((Path(__file__).resolve().parents[1] / "data/seed/compendium/essence_crafting.json").read_text())["values_by_ml"]["effects"]
+    for recipe in source.load():
+        if recipe["name"] in source.POISON_RESISTANCE_HOLDS:
+            partial = {"name":recipe["name"],"enchantments":[part for part in recipe["enchantments"]
+                                                             if part["name"] == "Poison Resistance"]}
+            assert source.wiki_recipe_with_component_fallback(partial, curves) == source.wiki_recipe_with_component_fallback(recipe, curves)

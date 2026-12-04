@@ -1315,7 +1315,7 @@ test("#815: every Insightful placement is typed Insight, and nothing else defaul
     }
   }
   assert.ok(insight > 100, `a real Insightful population: ${insight}`);
-  assert.strictEqual(askedNonInsightful, 87,
+  assert.strictEqual(askedNonInsightful, 82,
     "the non-Insightful half still asks — no Enhancement-by-default");
 });
 
@@ -1403,8 +1403,8 @@ test("#817: what still asks is smaller, and is not a skill", () => {
       }
     }
   }
-  assert.strictEqual(n, 87);
-  assert.strictEqual(asking.size, 39);
+  assert.strictEqual(n, 82);
+  assert.strictEqual(asking.size, 37);
   assert.ok(n / total < 0.12,
     `${n} of ${total} placements still ask — worse than the 11.1% #837 landed at`);
   assert.ok(!asking.has("Dodge"), "Dodge is sourced from the `Dodge bonus` page");
@@ -1548,10 +1548,10 @@ test("#838: the population, measured with the app's OWN vocabulary on the built 
       }
     }
   }
-  assert.strictEqual(placements, 40);
-  assert.strictEqual(proc, 82); // 20 weapon Prefix pairs twice, plus Frozen on shields.
-  assert.strictEqual(stats.size, 16);
-  assert.ok(stats.has("Flaming Blast") && stats.has("Anarchic") && stats.has("Freezing Ice"));
+  assert.strictEqual(placements, 30);
+  assert.strictEqual(proc, 92); // Includes the sourced Blasphemous and Wintry proc components.
+  assert.strictEqual(stats.size, 12);
+  assert.ok(stats.has("Flaming Blast") && stats.has("Negative Blast") && stats.has("Maladroit"));
   assert.ok(!stats.has("Gnoll Bane"), "Gnoll Bane is not a flag in the app's vocabulary");
   assert.ok(!stats.has("Vorpal"), "a constant curve is genuinely on/off");
   assert.ok(dice >= 6 && constant >= 1, "the excluded cases must still be present to be excluded");

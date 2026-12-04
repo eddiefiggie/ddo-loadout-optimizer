@@ -596,6 +596,34 @@ def spellpower_recipe_with_orb_fallback(recipe, rows):
     return {"name": name, "minItemLevel": 1, "enchantments": components}
 
 
+POISON_RESISTANCE_HOLDS = {"Poison Ward", "Insightful Poison Ward", "Plagued", "Poison-Proof"}
+
+
+def wiki_recipe_with_component_fallback(recipe, rows):
+    """Retain only the unquantified resistance sibling on the four Proof Against Poison recipes."""
+    name = recipe["name"]
+    if name not in POISON_RESISTANCE_HOLDS:
+        return spellpower_recipe_with_orb_fallback(recipe, rows)
+    resistance = [part for part in recipe["enchantments"] if part["name"] == "Poison Resistance"]
+    if len(resistance) != 1:
+        raise EssenceSourceError(f"Missing or ambiguous poison-resistance fallback for {name}")
+    floor = 20 if name in {"Plagued", "Poison-Proof"} else 1
+    insight = name == "Insightful Poison Ward"
+    ward = "Ins. Poi/Dis ward" if insight else "Poison/Disease ward"
+    parts = []
+    if name == "Plagued":
+        parts.append(("Fortitude Save vs Disease", ward))
+    if name == "Poison-Proof":
+        parts.append(("Poison Absorption", "Absorption"))
+    parts.append(("Fortitude Save vs Poison", ward))
+    enchantments = []
+    for stat, row in parts:
+        mods = [{"level": ml, "value": int(value) / 100 if stat == "Poison Absorption" else int(value)}
+                for ml, value in enumerate(rows[row], 1) if ml >= floor]
+        enchantments.append({"name": stat, "bonus": "Insight" if insight else "Enhancement", "modifiers": mods})
+    return {"name": name, "minItemLevel": floor, "enchantments": enchantments + resistance}
+
+
 def wiki_spellpower_primary(name, parts, rows):
     base = name.removeprefix("Insightful ")
     if base not in WIKI_WEAPON_SPELLPOWER:
@@ -1116,7 +1144,7 @@ U81_PREFIX_CURVES.update({
 WIKI_DEFENSE_RECIPES.update({
     "Lucky": (20, (*tuple((stat, "Luck", "Good Luck") for stat in spell_focus.GOOD_LUCK_TARGETS),
                    ("Dodge", "Enhancement", "Dodge"))),
-    "Stabilized": (20, (("Constitution", "Enhancement", "Ability"), ("Deathblock", "Bool", "Death immunity"),
+    "Stabilized": (20, (("Constitution", "Enhancement", "Ability"), ("Deathblock", None, "Death immunity"),
                         ("Negative Absorption", "Enhancement", "Absorption"))),
     "Poisonwarded": (20, (("Fortitude Save vs Poison", "Enhancement", "Poison/Disease ward"),
                           ("Poison Resistance", "Enhancement", "Resistance"))),
@@ -1202,7 +1230,7 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
     if reconstruct:
         # Reconstruct each standalone descriptor and derive menus exclusively
         # from the receipt tables. The point curve is resolved below.
-        recipes = [spellpower_recipe_with_orb_fallback(r, wiki_point_rows) for r in recipes
+        recipes = [wiki_recipe_with_component_fallback(r, wiki_point_rows) for r in recipes
                    if r["name"] not in WIKI_RECONSTRUCTED_RECIPES]
         recipes.extend({"name": name, "minItemLevel": 1, "enchantments": []}
                        for name in sorted(WIKI_PRESENCE_RECIPES | WIKI_CONDITIONAL_SAVES.keys()))
@@ -1380,9 +1408,15 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
             if reconstruct and name in {"Slaying", "Soul Capturing"} and raw_stat.endswith("Spell Power"):
                 part["effect_detail"] = ("Force, physical and untyped spell damage." if name == "Slaying"
                                          else "Negative and poison spell damage.")
-            if reconstruct and name == "Poisonwarded" and raw_stat == "Fortitude Save vs Poison":
-                part.update(stat="Saves against magical poison", source_stat="Saves against magical poison",
-                            quarantined=True, effect_detail="Natural poison immunity. A natural 1 does not automatically fail against magical poison.")
+            if reconstruct and name in POISON_RESISTANCE_HOLDS and raw_stat != "Poison Resistance":
+                part["magnitude_from"] = "ddowiki"
+            if reconstruct and (name in POISON_RESISTANCE_HOLDS or name == "Poisonwarded") and raw_stat in {
+                "Fortitude Save vs Poison", "Fortitude Save vs Disease",
+            }:
+                condition = "poison" if raw_stat.endswith("Poison") else "disease"
+                target = "Saves against magical " + condition
+                part.update(stat=target, source_stat=target, quarantined=True,
+                            effect_detail=f"Natural {condition} immunity. A natural 1 does not automatically fail against magical {condition}.")
             if reconstruct and name == "Warded":
                 scoped = {"Deflection AC": "Armor Class against evil monsters",
                           "Fortitude Save": "Saves against evil monsters",
@@ -1525,7 +1559,7 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
                             "bonus_type": "Implement", "source_bonus_type": "Implement", "unit": "flat",
                             "min_ml": 20, "values_by_ml": [None] * 19 + list(range(20, 37)),
                             "magnitude_from": "ddowiki", "magnitude_sourced": True,
-                            "type_sourced": True, "sourced": True, "quarantined": False}]
+                            "type_sourced": True, "sourced": True, "quarantined": True}]
                     groups.setdefault(group, {}).setdefault(menu, []).append(rec)
                     coverage["placements"] += 1
                     coverage["single" if name in WIKI_CONDITIONAL_SAVES and wiki_point_rows is not None else

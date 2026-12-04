@@ -300,7 +300,7 @@ def test_a_compound_shard_with_one_failing_part_is_withheld_whole_and_named():
     skipped = pool["coverage"]["skipped"]
     assert skipped.get("compound-stat-unmatched"), skipped.keys()
     withheld = {k: v for k, v in skipped.items() if k.startswith("compound-")}
-    assert pool["coverage"]["compound_withheld"] == sum(len(v) for v in withheld.values()) == 42
+    assert pool["coverage"]["compound_withheld"] == sum(len(v) for v in withheld.values()) == 40
     for reason, effects in withheld.items():
         for e in effects:
             for r in pool["records"]:
