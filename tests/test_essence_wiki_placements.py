@@ -46,10 +46,10 @@ def test_receipts_require_a_header_and_data():
 
 def test_host_specific_receipts_respect_functionality_and_identity_holds():
     receipts = source.wiki_placement_receipts({r["name"] for r in source.load()}, "essence_wiki_host_placements.csv")
-    assert sum(map(len, receipts.values())) == 183
+    assert sum(map(len, receipts.values())) == 215
     assert ("Melee weapons", "Extra") in receipts["Strength Damaging Effect"]
     assert ("Ranged weapons", "Extra") not in receipts["Strength Damaging Effect"]
     for host in ("Melee weapons", "Ranged weapons", "Orbs"):
         assert (host, "Suffix") in receipts["Insightful Combustion"]
-        assert (host, "Suffix") not in receipts.get("Acid Lore", [])
+        assert ((host, "Suffix") in receipts["Acid Lore"]) == (host != "Orbs")
     assert ("Orbs", "Extra") in receipts["Insightful Acid Resistance"]

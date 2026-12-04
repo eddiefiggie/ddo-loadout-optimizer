@@ -37,7 +37,7 @@ import json
 import os
 import re
 
-from src import spell_focus
+from src import essence_combined, spell_focus
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # Named `..._recipes` and not `..._crafting`. The latter spelling would contain,
@@ -489,14 +489,18 @@ WIKI_POINT_CURVES = {
 # Energy Resistance revision 636802 describes flat points of Enhancement
 # resistance. Table 2c revision 684509 names each recipe; the ordinary
 # table 3b row is Resistance, distinct from Resistance (save) and Absorption.
-for element in ("Acid", "Cold", "Electric", "Fire", "Light", "Negative", "Poison", "Sonic"):
-    recipe = element + " Resistance"
+WIKI_ENERGY_RESISTANCES = tuple(element + " Resistance" for element in
+                                ("Acid", "Cold", "Electric", "Fire", "Light", "Negative", "Poison", "Sonic"))
+for recipe in WIKI_ENERGY_RESISTANCES:
     WIKI_POINT_CURVES[recipe] = (recipe, recipe, "Enhancement", 1, "Resistance")
 
 # Table 2c as rendered in Essence Crafting enchantments rev 684509 identifies
 # each of these standalone recipes by name and family. Table 3b rev 704338
 # supplies the vectors and the ML10 Insight floor. Only literal components
 # are listed; the Spellsight and Listen source-component aliases remain held.
+for save in ("Fortitude", "Reflex", "Will"):
+    WIKI_POINT_CURVES[save] = (save + " Save", save + " Save", "Resistance", 1, "Reflex/Fortitude/Will")
+
 for ability in ("Charisma", "Constitution", "Dexterity", "Intelligence", "Strength", "Wisdom"):
     WIKI_POINT_CURVES[ability] = (ability, ability, "Enhancement", 1, "Ability")
     WIKI_POINT_CURVES["Insightful " + ability] = (ability, ability, "Insight", 10, "Ins. Ability")
@@ -515,7 +519,15 @@ WIKI_SPELLPOWER_CHANNELS = {
 }
 
 
-def wiki_spellpower_parts(name, parts, rows):
+def wiki_point_values(name, part, values, missing_modifiers):
+    values = [int(v) for v in values]
+    if len(values) != 36 or (not missing_modifiers and values != part.get("values_by_ml")):
+        raise EssenceSourceError(f"Conflicting Wiki magnitude for {name!r}")
+    return dict(part, values_by_ml=values, unit="flat", magnitude_sourced=True,
+                sourced=True, magnitude_from="ddowiki")
+
+
+def wiki_spellpower_parts(name, parts, rows, missing_modifiers):
     base = name.removeprefix("Insightful ")
     channel = WIKI_SPELLPOWER_CHANNELS.get(base)
     if not channel or len(parts) != 2:
@@ -524,16 +536,81 @@ def wiki_spellpower_parts(name, parts, rows):
     insightful = name != base
     bonus, floor, row = (("Insight", 10, "Ins. Spellpower") if insightful
                          else ("Equipment", 1, "Spellpower"))
-    expected = (channel + " Spell Power", base, bonus, "flat", floor)
-    if (tuple(power.get(k) for k in ("source_stat", "stat", "bonus_type", "unit", "min_ml")) != expected
+    expected = (channel + " Spell Power", base, bonus, floor)
+    if (tuple(power.get(k) for k in ("source_stat", "stat", "bonus_type", "min_ml")) != expected
+            or power.get("unit") not in (("flat", None) if missing_modifiers else ("flat",))
             or implement.get("source_stat") != "Spellcasting Implement"
             or implement.get("stat") != "Spellcasting Implement"):
         return parts
-    values = [int(value) for value in rows[row]]
-    if len(values) != 36 or values != power.get("values_by_ml"):
-        raise EssenceSourceError(f"Conflicting Wiki spellpower magnitude for {name!r}")
-    # A placement can have its own source while sharing the pinned recipe.
-    return [dict(power, values_by_ml=values, magnitude_from="ddowiki"), implement]
+    return [wiki_point_values(name, power, rows[row], missing_modifiers), implement]
+
+
+# Combined Prefix table: exact ordered two-effect recipes, with an ordinary
+# ability first. Table 3b specifies individual scaling and the option floor is 20.
+COMBINED_ABILITY_RECIPES = {"Arcanist's", "Artificing", "Fortifying", "Limber"}
+
+
+def wiki_combined_ability_parts(receipt, group, menu, parts, rows):
+    if menu != "Prefix" or not any(group in essence_combined.GROUP_OF_SLOT[slot]
+                                    for slot in receipt["slots"]):
+        return parts
+    if [p.get("source_stat") for p in parts] != [receipt["effect_1"], receipt["effect_2"]]:
+        raise EssenceSourceError(f"Conflicting combined component order for {receipt['name']!r}")
+    ability, sibling = parts
+    if (receipt["effect_1"] not in ("Charisma", "Constitution", "Dexterity", "Intelligence")
+            or ability.get("stat") != receipt["effect_1"] or ability.get("bonus_type") != "Enhancement"
+            or ability.get("unit") != "flat" or ability.get("min_ml") != 20):
+        raise EssenceSourceError(f"Conflicting combined ability signature for {receipt['name']!r}")
+    values = [None] * 19 + [int(v) for v in rows["Ability"][19:]]
+    if len(values) != 36 or values != ability.get("values_by_ml"):
+        raise EssenceSourceError(f"Conflicting combined ability curve for {receipt['name']!r}")
+    return [dict(ability, values_by_ml=values, magnitude_from="ddowiki"), sibling]
+
+
+# Exact persisted order, including independently scoped siblings. Only parts
+# selected by defense_parts receive the direct magnitude.
+SAVE_PARTS = ("Fortitude Save", "Reflex Save", "Will Save")
+SHELTERING_PARTS = ("Magical Sheltering", "Physical Sheltering")
+DEFENSE_RECIPES = {
+    "Resistance": (None, SAVE_PARTS),
+    "Sheltering": (None, SHELTERING_PARTS),
+    "Evasive": ({"Belts", "Rings"}, ("Dodge", "Reflex Save")),
+    "Swift": ({"Cloaks", "Rings"}, ("Melee Attack Speed", "Movement Speed", "Reflex Save")),
+    "Protected": ({"Bracers", "Rings", "Trinkets"}, ("Deflection AC", *SAVE_PARTS)),
+    "Reinforced": ({"Headgear", "Rings"}, ("Deflection AC", "Physical Sheltering")),
+    "Bulwark": ({"Headgear"}, ("Deflection AC", *SHELTERING_PARTS)),
+    "Slaying": ({"Armors", "Shields"}, ("Force Spell Power", "Physical Sheltering")),
+}
+for prefix, element in (("Electric", "Electric"), ("Flame", "Fire"), ("Frost", "Cold")):
+    DEFENSE_RECIPES[prefix + " Resistant"] = ({"Bracers", "Cloaks"}, (element + " Resistance", *SAVE_PARTS))
+
+
+def defense_parts(name, group, menu, parts, rows):
+    hosts, signature = DEFENSE_RECIPES[name]
+    if hosts is not None and (group not in hosts or menu != "Prefix"):
+        return parts
+    if tuple(p["source_stat"] for p in parts) != signature:
+        raise EssenceSourceError(f"Conflicting defense component order for {name!r}")
+    floor = 20 if hosts else 1
+    result = []
+    for p in parts:
+        stat = p["stat"]
+        if stat in SAVE_PARTS:
+            bonus = "Resistance"
+            row = "Reflex/Fortitude/Will" if name in {"Swift", "Evasive"} else "Resistance (save)"
+        elif stat in SHELTERING_PARTS:
+            bonus, row = "Enhancement", "Sheltering"
+        elif name.endswith(" Resistant") and stat == signature[0]:
+            bonus, row = "Enhancement", "Resistance"
+        else:
+            result.append(p)
+            continue
+        values = [None] * (floor - 1) + [int(v) for v in rows[row][floor - 1:]]
+        if (len(values) != 36 or values != p.get("values_by_ml") or p.get("unit") != "flat"
+                or p.get("bonus_type") != bonus or p.get("min_ml") != floor):
+            raise EssenceSourceError(f"Conflicting {stat} curve for {name!r}")
+        result.append(dict(p, values_by_ml=values, magnitude_from="ddowiki"))
+    return result
 
 
 def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
@@ -556,6 +633,13 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
       Physical Sheltering from one craft.
     """
     recipes = load()
+    if wiki_groups is not None and wiki_point_rows is not None:
+        # The ordinary resistance recipes have a single component and a complete
+        # host/menu roster. The two placement tables below supply those menus.
+        recipes = [r for r in recipes if r["name"] not in WIKI_ENERGY_RESISTANCES]
+        recipes.extend({"name": name, "minItemLevel": 1,
+                        "enchantments": [{"name": name, "bonus": "Enhancement"}]}
+                       for name in WIKI_ENERGY_RESISTANCES)
     assert_slot_vocabulary_is_total(recipes)
     stats = set(catalog_stats or ())
     join = stat_join()
@@ -577,9 +661,11 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
     no_bucket_types = set()
     recipe_names = {r["name"] for r in recipes}
     verified_placements = wiki_placement_receipts(recipe_names)
-    # These receipts establish host and menu only. Magnitude provenance below
-    # still requires the independently reviewed placement and curve evidence.
+    # These receipts establish host and menu. Magnitude provenance below
+    # additionally requires a reviewed recipe, component signature and Wiki curve.
     host_placements = wiki_placement_receipts(recipe_names, "essence_wiki_host_placements.csv")
+    combined = {row["name"]: row for row in essence_combined.load()["recipes"]
+                if row["name"] in COMBINED_ABILITY_RECIPES} if wiki_point_rows is not None else {}
     for r in recipes:
         name = r.get("name")
         ench = r.get("enchantments") or []
@@ -715,6 +801,8 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
                            "min_ml": max([r.get("minItemLevel") or 1]
                                          + [p["min_ml"] for p in parts]),
                            "rankable": rankable}
+                    old_receipt = (group, menu) in verified_placements.get(name, [])
+                    host_receipt = (group, menu) in host_placements.get(name, [])
                     if not parts:
                         rec["flag"] = True
                         rec["stat"] = name
@@ -723,21 +811,26 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
                                     if v is not None})
                     else:
                         rec["parts"] = parts
-                        if wiki_point_rows is not None and (group, menu) in verified_placements.get(name, []):
-                            rec["parts"] = wiki_spellpower_parts(name, parts, wiki_point_rows)
+                        if wiki_point_rows is not None and (old_receipt or host_receipt):
+                            rec["parts"] = wiki_spellpower_parts(name, parts, wiki_point_rows,
+                                                                  not ench[0].get("modifiers"))
+                        if name in combined and old_receipt:
+                            rec["parts"] = wiki_combined_ability_parts(combined[name], group, menu, parts, wiki_point_rows)
+                        if name in DEFENSE_RECIPES and old_receipt and wiki_point_rows is not None:
+                            rec["parts"] = defense_parts(name, group, menu, parts, wiki_point_rows)
                         rec["stat"] = parts[0]["stat"]
                     if (wiki_point_rows is not None and name in WIKI_POINT_CURVES
-                            and (group, menu) in verified_placements.get(name, [])
+                            and (old_receipt or (host_receipt and group == "Orbs"
+                                                 and WIKI_POINT_CURVES[name][-1] == "Resistance"))
                             # Deadly rev 682765 lists Weapon and Trinket for the Insightful extra.
                             and (name != "Insightful Deadly" or group in {"Melee weapons", "Ranged weapons", "Trinkets"})):
                         component, stat, bonus, floor, row = WIKI_POINT_CURVES[name]
                         signature = (rec.get("source_stat"), rec.get("stat"), rec.get("bonus_type"),
                                      rec.get("min_ml"), rec.get("unit"))
-                        if len(ench) == 1 and signature == (component, stat, bonus, floor, "flat"):
-                            values = [int(value) for value in wiki_point_rows[row]]
-                            if len(values) != 36 or values != rec.get("values_by_ml"):
-                                raise EssenceSourceError(f"Conflicting Wiki magnitude for {name!r}")
-                            rec.update(values_by_ml=values, magnitude_from="ddowiki")
+                        missing = not ench[0].get("modifiers")
+                        if (len(ench) == 1 and signature[:4] == (component, stat, bonus, floor)
+                                and (signature[4] == "flat" or (missing and signature[4] is None))):
+                            rec = wiki_point_values(name, rec, wiki_point_rows[row], missing)
                     groups.setdefault(group, {}).setdefault(menu, []).append(rec)
                     coverage["placements"] += 1
                     coverage["flags" if not parts else
