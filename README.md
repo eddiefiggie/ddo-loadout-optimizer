@@ -4,6 +4,8 @@
 
 🎮 **Play it now:** https://eddiefiggie.github.io/ddo-loadout-optimizer/ · **Code:** https://github.com/eddiefiggie/ddo-loadout-optimizer
 
+Build 12042026.4 sources 390 fixed set memberships, the Perfected Twisted Talisman activation and three Essence recipes from Wiki evidence. The complete ordered dataset matches the previous build.
+
 Build 12042026.3 sources 31 fixed set memberships from the Wiki and removes 181 redundant planner definitions. The ordered gear and Essence data are unchanged.
 
 Build 12042026.2 sources 68 fixed weapon placements, 82 manual activations and eight Captain’s and Griffon memberships from verified Wiki receipts. Four redundant raw set definitions are retired.
@@ -66,7 +68,7 @@ Release 12012026.4 sources 126 rune arm charge tiers from the Wiki.
 
 Release 12012026.3 extends raid exclusion to Dinosaur Bone Cloak and Helmet following an internal audit. Thanks to [Jeronimo, forum post #426](https://forums.ddo.com/index.php?threads/ddo-loadout-optimizer-your-best-in-slot-gear-proven-by-math.29709/post-465260), for the original Dinosaur Bone Runearm reproduction.
 
-**Current build:** 12042026.3 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
+**Current build:** 12042026.4 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
 
 
 ---

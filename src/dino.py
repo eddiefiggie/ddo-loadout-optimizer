@@ -22,7 +22,7 @@ in the solver model, so their blanks are disclosed-deferred rather than dropped.
 """
 from __future__ import annotations
 
-from src import dino_wiki_menus
+from src import dino_wiki_menus, harvest_meta
 
 import json
 
@@ -274,7 +274,9 @@ def _load_planner_items():
     if _PLANNER_ITEMS_CACHE is None:
         with open(_PLANNER_ITEMS_PATH, encoding="utf-8") as fh:
             raw = json.load(fh)
-        _PLANNER_ITEMS_CACHE = raw.get("items", raw) if isinstance(raw, dict) else raw
+        items = raw.get("items", raw) if isinstance(raw, dict) else raw
+        memberships = harvest_meta.category_memberships()
+        _PLANNER_ITEMS_CACHE = [harvest_meta.apply_category_membership(item, memberships) for item in items]
     return _PLANNER_ITEMS_CACHE
 
 

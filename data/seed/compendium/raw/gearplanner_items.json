@@ -790,9 +790,6 @@
         "quests": [
             "Taken in Hand"
         ],
-        "sets": [
-            "Forbidden Knowledge"
-        ],
         "slot": "Gloves",
         "type": "Hand items",
         "url": "/page/Item:Absorption_Gauntlet"
@@ -1477,9 +1474,6 @@
         "quests": [
             "The Trouble with Tar Pits"
         ],
-        "sets": [
-            "The Dread Isle's Curse"
-        ],
         "slot": "Belt",
         "type": "Waist items",
         "url": "/page/Item:Admiral%27s_Cummerbund"
@@ -1516,9 +1510,6 @@
         "quests": [
             "Isle of Dread (wilderness)"
         ],
-        "sets": [
-            "The Dread Isle's Curse"
-        ],
         "slot": "Gloves",
         "type": "Hand items",
         "url": "/page/Item:Admiral%27s_Gloves"
@@ -1554,9 +1545,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "Captive of the Hidden God"
-        ],
-        "sets": [
-            "The Dread Isle's Curse"
         ],
         "slot": "Boots",
         "type": "Feet items",
@@ -1610,9 +1598,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "Plundering Pirates' Point"
-        ],
-        "sets": [
-            "The Dread Isle's Curse"
         ],
         "slot": "Bracers",
         "type": "Wrist items",
@@ -2124,9 +2109,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "Skeletons in the Closet"
-        ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
         ],
         "slot": "Gloves",
         "type": "Hand items",
@@ -3389,9 +3371,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "Needle in a Fey Stack"
-        ],
-        "sets": [
-            "Seasons of the Feywild"
         ],
         "slot": "Necklace",
         "type": "Neck items",
@@ -6188,9 +6167,6 @@
         "quests": [
             "Skeletons in the Closet"
         ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
-        ],
         "slot": "Weapon",
         "type": "Bastard Swords",
         "url": "/page/Item:Attuned_Bone_Bastard_Sword"
@@ -6216,9 +6192,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "Skeletons in the Closet"
-        ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
         ],
         "slot": "Weapon",
         "type": "Battle Axes",
@@ -6246,9 +6219,6 @@
         "quests": [
             "Skeletons in the Closet"
         ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
-        ],
         "slot": "Weapon",
         "type": "Clubs",
         "url": "/page/Item:Attuned_Bone_Club"
@@ -6274,9 +6244,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "Skeletons in the Closet"
-        ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
         ],
         "slot": "Weapon",
         "type": "Daggers",
@@ -6309,9 +6276,6 @@
         "quests": [
             "Skeletons in the Closet"
         ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
-        ],
         "slot": "Weapon",
         "type": "Darts",
         "url": "/page/Item:Attuned_Bone_Dart"
@@ -6337,9 +6301,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "Skeletons in the Closet"
-        ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
         ],
         "slot": "Weapon",
         "type": "Dwarven War Axes",
@@ -6367,9 +6328,6 @@
         "quests": [
             "Skeletons in the Closet"
         ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
-        ],
         "slot": "Weapon",
         "type": "Falchions",
         "url": "/page/Item:Attuned_Bone_Falchion"
@@ -6395,9 +6353,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "Skeletons in the Closet"
-        ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
         ],
         "slot": "Weapon",
         "type": "Great Crossbows",
@@ -6425,9 +6380,6 @@
         "quests": [
             "Skeletons in the Closet"
         ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
-        ],
         "slot": "Weapon",
         "type": "Great Axes",
         "url": "/page/Item:Attuned_Bone_Greataxe"
@@ -6453,9 +6405,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "Skeletons in the Closet"
-        ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
         ],
         "slot": "Weapon",
         "type": "Great Clubs",
@@ -6483,9 +6432,6 @@
         "quests": [
             "Skeletons in the Closet"
         ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
-        ],
         "slot": "Weapon",
         "type": "Great Swords",
         "url": "/page/Item:Attuned_Bone_Greatsword"
@@ -6511,9 +6457,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "Skeletons in the Closet"
-        ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
         ],
         "slot": "Weapon",
         "type": "Hand Axes",
@@ -6541,9 +6484,6 @@
         "quests": [
             "Skeletons in the Closet"
         ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
-        ],
         "slot": "Weapon",
         "type": "Handwraps",
         "url": "/page/Item:Attuned_Bone_Handwraps"
@@ -6569,9 +6509,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "Skeletons in the Closet"
-        ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
         ],
         "slot": "Weapon",
         "type": "Heavy Crossbows",
@@ -6599,9 +6536,6 @@
         "quests": [
             "Skeletons in the Closet"
         ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
-        ],
         "slot": "Weapon",
         "type": "Heavy Maces",
         "url": "/page/Item:Attuned_Bone_Heavy_Mace"
@@ -6627,9 +6561,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "Skeletons in the Closet"
-        ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
         ],
         "slot": "Weapon",
         "type": "Heavy Picks",
@@ -6657,9 +6588,6 @@
         "quests": [
             "Skeletons in the Closet"
         ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
-        ],
         "slot": "Weapon",
         "type": "Kamas",
         "url": "/page/Item:Attuned_Bone_Kama"
@@ -6685,9 +6613,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "Skeletons in the Closet"
-        ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
         ],
         "slot": "Weapon",
         "type": "Khopeshes",
@@ -6715,9 +6640,6 @@
         "quests": [
             "Skeletons in the Closet"
         ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
-        ],
         "slot": "Weapon",
         "type": "Kukris",
         "url": "/page/Item:Attuned_Bone_Kukri"
@@ -6743,9 +6665,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "Skeletons in the Closet"
-        ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
         ],
         "slot": "Weapon",
         "type": "Light Crossbows",
@@ -6773,9 +6692,6 @@
         "quests": [
             "Skeletons in the Closet"
         ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
-        ],
         "slot": "Weapon",
         "type": "Light Hammers",
         "url": "/page/Item:Attuned_Bone_Light_Hammer"
@@ -6801,9 +6717,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "Skeletons in the Closet"
-        ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
         ],
         "slot": "Weapon",
         "type": "Light Maces",
@@ -6831,9 +6744,6 @@
         "quests": [
             "Skeletons in the Closet"
         ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
-        ],
         "slot": "Weapon",
         "type": "Light Picks",
         "url": "/page/Item:Attuned_Bone_Light_Pick"
@@ -6860,9 +6770,6 @@
         "quests": [
             "Skeletons in the Closet"
         ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
-        ],
         "slot": "Weapon",
         "type": "Long Bows",
         "url": "/page/Item:Attuned_Bone_Longbow"
@@ -6888,9 +6795,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "Skeletons in the Closet"
-        ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
         ],
         "slot": "Weapon",
         "type": "Long Bows",
@@ -6918,9 +6822,6 @@
         "quests": [
             "Skeletons in the Closet"
         ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
-        ],
         "slot": "Weapon",
         "type": "Long Swords",
         "url": "/page/Item:Attuned_Bone_Longsword"
@@ -6946,9 +6847,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "Skeletons in the Closet"
-        ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
         ],
         "slot": "Weapon",
         "type": "Mauls",
@@ -6976,9 +6874,6 @@
         "quests": [
             "Skeletons in the Closet"
         ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
-        ],
         "slot": "Weapon",
         "type": "Morningstars",
         "url": "/page/Item:Attuned_Bone_Morningstar"
@@ -7004,9 +6899,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "Skeletons in the Closet"
-        ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
         ],
         "slot": "Weapon",
         "type": "Quarterstaffs",
@@ -7034,9 +6926,6 @@
         "quests": [
             "Skeletons in the Closet"
         ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
-        ],
         "slot": "Weapon",
         "type": "Rapiers",
         "url": "/page/Item:Attuned_Bone_Rapier"
@@ -7062,9 +6951,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "Skeletons in the Closet"
-        ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
         ],
         "slot": "Weapon",
         "type": "Repeating Heavy Crossbows",
@@ -7092,9 +6978,6 @@
         "quests": [
             "Skeletons in the Closet"
         ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
-        ],
         "slot": "Weapon",
         "type": "Repeating Light Crossbows",
         "url": "/page/Item:Attuned_Bone_Repeating_Light_Crossbow"
@@ -7120,9 +7003,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "Skeletons in the Closet"
-        ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
         ],
         "slot": "Weapon",
         "type": "Scimitars",
@@ -7150,9 +7030,6 @@
         "quests": [
             "Skeletons in the Closet"
         ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
-        ],
         "slot": "Weapon",
         "type": "Short Bows",
         "url": "/page/Item:Attuned_Bone_Shortbow"
@@ -7178,9 +7055,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "Skeletons in the Closet"
-        ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
         ],
         "slot": "Weapon",
         "type": "Short Swords",
@@ -7213,9 +7087,6 @@
         "quests": [
             "Skeletons in the Closet"
         ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
-        ],
         "slot": "Weapon",
         "type": "Shurikens",
         "url": "/page/Item:Attuned_Bone_Shuriken"
@@ -7241,9 +7112,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "Skeletons in the Closet"
-        ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
         ],
         "slot": "Weapon",
         "type": "Sickles",
@@ -7276,9 +7144,6 @@
         "quests": [
             "Skeletons in the Closet"
         ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
-        ],
         "slot": "Weapon",
         "type": "Throwing Axes",
         "url": "/page/Item:Attuned_Bone_Throwing_Axe"
@@ -7309,9 +7174,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "Skeletons in the Closet"
-        ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
         ],
         "slot": "Weapon",
         "type": "Throwing Daggers",
@@ -7344,9 +7206,6 @@
         "quests": [
             "Skeletons in the Closet"
         ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
-        ],
         "slot": "Weapon",
         "type": "Throwing Hammers",
         "url": "/page/Item:Attuned_Bone_Throwing_Hammer"
@@ -7372,9 +7231,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "Skeletons in the Closet"
-        ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
         ],
         "slot": "Weapon",
         "type": "War Hammers",
@@ -7876,9 +7732,6 @@
         "quests": [
             "Party 101"
         ],
-        "sets": [
-            "Forbidden Knowledge"
-        ],
         "slot": "Offhand",
         "type": "Bucklers",
         "url": "/page/Item:Azure_Buckler"
@@ -7978,9 +7831,6 @@
         "quests": [
             "Paper Trail"
         ],
-        "sets": [
-            "Forbidden Knowledge"
-        ],
         "slot": "Offhand",
         "type": "Large shields",
         "url": "/page/Item:Azure_Rotella"
@@ -8012,9 +7862,6 @@
         "quests": [
             "The Devils to Pay"
         ],
-        "sets": [
-            "Forbidden Knowledge"
-        ],
         "slot": "Offhand",
         "type": "Small shields",
         "url": "/page/Item:Azure_Targe"
@@ -8045,9 +7892,6 @@
         "pack": "Vecna Unleashed",
         "quests": [
             "What Dreams May Come"
-        ],
-        "sets": [
-            "Forbidden Knowledge"
         ],
         "slot": "Offhand",
         "type": "Tower shields",
@@ -11586,9 +11430,6 @@
         "quests": [
             "Whispers of Return"
         ],
-        "sets": [
-            "The Dread Isle's Curse"
-        ],
         "slot": "Boots",
         "type": "Feet items",
         "url": "/page/Item:Beachcombers"
@@ -11925,9 +11766,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "The Curse of Strahd"
-        ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
         ],
         "slot": "Trinket",
         "type": "Trinket items",
@@ -12447,9 +12285,6 @@
         "quests": [
             "Isle of Dread (wilderness)"
         ],
-        "sets": [
-            "The Dread Isle's Curse"
-        ],
         "slot": "Belt",
         "type": "Waist items",
         "url": "/page/Item:Belt_of_the_Black_Sands"
@@ -12647,9 +12482,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "The Thornwright"
-        ],
-        "sets": [
-            "Seasons of the Feywild"
         ],
         "slot": "Belt",
         "type": "Waist items",
@@ -13011,9 +12843,6 @@
         "quests": [
             "Unholy Defiler of the Hidden Hand"
         ],
-        "sets": [
-            "Legendary Forbidden Knowledge"
-        ],
         "slot": "Belt",
         "type": "Waist items",
         "url": "/page/Item:Beltstrap_of_Forbidden_Tomes"
@@ -13204,9 +13033,6 @@
         "quests": [
             "Spiders and Flies"
         ],
-        "sets": [
-            "The Dread Isle's Curse"
-        ],
         "slot": "Gloves",
         "type": "Hand items",
         "url": "/page/Item:Birchlore_Gauntlets"
@@ -13248,9 +13074,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "Wake Me Up Inside"
-        ],
-        "sets": [
-            "Seasons of the Feywild"
         ],
         "slot": "Armor",
         "type": "Docents",
@@ -13382,9 +13205,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "Wake Me Up Inside"
-        ],
-        "sets": [
-            "Seasons of the Feywild"
         ],
         "slot": "Belt",
         "type": "Waist items",
@@ -13552,9 +13372,6 @@
         "pack": "Sinister Secret of Saltmarsh",
         "quests": [
             "Saltmarsh"
-        ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -13892,9 +13709,6 @@
         "quests": [
             "Unholy Defiler of the Hidden Hand"
         ],
-        "sets": [
-            "Legendary Forbidden Knowledge"
-        ],
         "slot": "Belt",
         "type": "Waist items",
         "url": "/page/Item:Blade-Barbed_Bandolier"
@@ -13987,9 +13801,6 @@
         "pack": "Vecna Unleashed",
         "quests": [
             "The Bark and the Blade"
-        ],
-        "sets": [
-            "Forbidden Knowledge"
         ],
         "slot": "Necklace",
         "type": "Neck items",
@@ -14092,9 +13903,6 @@
         "pack": "Vecna Unleashed",
         "quests": [
             "The Bark and the Blade"
-        ],
-        "sets": [
-            "Forbidden Knowledge"
         ],
         "slot": "Belt",
         "type": "Waist items",
@@ -15437,9 +15245,6 @@
         "quests": [
             "Trials of the Triceratops"
         ],
-        "sets": [
-            "The Dread Isle's Curse"
-        ],
         "slot": "Trinket",
         "type": "Trinket items",
         "url": "/page/Item:Blue_Raptor_Feather"
@@ -15890,9 +15695,6 @@
         "pack": "Vecna Unleashed",
         "quests": [
             "Vecna Unleashed (quest)"
-        ],
-        "sets": [
-            "Forbidden Knowledge"
         ],
         "slot": "Belt",
         "type": "Waist items",
@@ -16514,9 +16316,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "Captive of the Hidden God"
-        ],
-        "sets": [
-            "The Dread Isle's Curse"
         ],
         "slot": "Weapon",
         "type": "Daggers",
@@ -19412,9 +19211,6 @@
         "quests": [
             "The Thornwright"
         ],
-        "sets": [
-            "Seasons of the Feywild"
-        ],
         "slot": "Armor",
         "type": "Docents",
         "url": "/page/Item:Brightsun"
@@ -20269,9 +20065,6 @@
         "quests": [
             "Fall of the Forbidden Temple"
         ],
-        "sets": [
-            "The Dread Isle's Curse"
-        ],
         "slot": "Bracers",
         "type": "Wrist items",
         "url": "/page/Item:Bronzed_Bracers"
@@ -20478,9 +20271,6 @@
         "quests": [
             "Unholy Defiler of the Hidden Hand"
         ],
-        "sets": [
-            "Legendary Forbidden Knowledge"
-        ],
         "slot": "Belt",
         "type": "Waist items",
         "url": "/page/Item:Buckle_of_Assimilation"
@@ -20542,9 +20332,6 @@
         "pack": "Vecna Unleashed",
         "quests": [
             "Law and Order"
-        ],
-        "sets": [
-            "Forbidden Knowledge"
         ],
         "slot": "Belt",
         "type": "Waist items",
@@ -20891,9 +20678,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "Quid Pro Quo"
-        ],
-        "sets": [
-            "Seasons of the Feywild"
         ],
         "slot": "Offhand",
         "type": "Tower shields",
@@ -23359,9 +23143,6 @@
         "quests": [
             "Spiders and Flies"
         ],
-        "sets": [
-            "The Dread Isle's Curse"
-        ],
         "slot": "Weapon",
         "type": "Clubs",
         "url": "/page/Item:Captain%27s_Spyglass"
@@ -25599,9 +25380,6 @@
         "quests": [
             "Fire Over Morgrave"
         ],
-        "sets": [
-            "Legendary Forbidden Knowledge"
-        ],
         "slot": "Weapon",
         "type": "Hand Axes",
         "url": "/page/Item:Char,_the_Hellstorm%27s_Edge"
@@ -27551,9 +27329,6 @@
         "quests": [
             "The Knight Who Cried Windmill"
         ],
-        "sets": [
-            "Seasons of the Feywild"
-        ],
         "slot": "Armor",
         "type": "Docents",
         "url": "/page/Item:Clearwater"
@@ -27720,9 +27495,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "The Knight Who Cried Windmill"
-        ],
-        "sets": [
-            "Seasons of the Feywild"
         ],
         "slot": "Cloak",
         "type": "Back items",
@@ -28141,9 +27913,6 @@
         "quests": [
             "Witch Hunt"
         ],
-        "sets": [
-            "Seasons of the Feywild"
-        ],
         "slot": "Cloak",
         "type": "Back items",
         "url": "/page/Item:Cloak_of_Spring"
@@ -28179,9 +27948,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "Wake Me Up Inside"
-        ],
-        "sets": [
-            "Seasons of the Feywild"
         ],
         "slot": "Cloak",
         "type": "Back items",
@@ -28575,9 +28341,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "Combatting Corruption"
-        ],
-        "sets": [
-            "Seasons of the Feywild"
         ],
         "slot": "Cloak",
         "type": "Back items",
@@ -30480,9 +30243,6 @@
         "quests": [
             "Immortality Lessons"
         ],
-        "sets": [
-            "Seasons of the Feywild"
-        ],
         "slot": "Bracers",
         "type": "Wrist items",
         "url": "/page/Item:Cold_Iron_Bracers"
@@ -30608,9 +30368,6 @@
         "pack": "Vecna Unleashed",
         "quests": [
             "Fire Over Morgrave"
-        ],
-        "sets": [
-            "Legendary Forbidden Knowledge"
         ],
         "slot": "Weapon",
         "type": "Great Clubs",
@@ -30752,9 +30509,6 @@
         "pack": "Vecna Unleashed",
         "quests": [
             "Fire Over Morgrave"
-        ],
-        "sets": [
-            "Legendary Forbidden Knowledge"
         ],
         "slot": "Offhand",
         "type": "Large shields",
@@ -31161,9 +30915,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "Plundering Pirates' Point"
-        ],
-        "sets": [
-            "The Dread Isle's Curse"
         ],
         "slot": "Weapon",
         "type": "Scimitars",
@@ -31788,9 +31539,6 @@
         "quests": [
             "Taken in Hand"
         ],
-        "sets": [
-            "Forbidden Knowledge"
-        ],
         "slot": "Gloves",
         "type": "Hand items",
         "url": "/page/Item:Control_Gauntlet"
@@ -32201,9 +31949,6 @@
         "pack": "Vecna Unleashed",
         "quests": [
             "The Bark and the Blade"
-        ],
-        "sets": [
-            "Forbidden Knowledge"
         ],
         "slot": "Offhand",
         "type": "Orbs",
@@ -34975,9 +34720,6 @@
         "quests": [
             "Immortality Lessons"
         ],
-        "sets": [
-            "Seasons of the Feywild"
-        ],
         "slot": "Helm",
         "type": "Head items",
         "url": "/page/Item:Crown_of_Butterflies"
@@ -35040,9 +34782,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "The Endless Revels"
-        ],
-        "sets": [
-            "Seasons of the Feywild"
         ],
         "slot": "Helm",
         "type": "Head items",
@@ -35108,9 +34847,6 @@
         "quests": [
             "Make Believe"
         ],
-        "sets": [
-            "Seasons of the Feywild"
-        ],
         "slot": "Helm",
         "type": "Head items",
         "url": "/page/Item:Crown_of_Leaves"
@@ -35168,9 +34904,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "The Legend of the Lost Locket"
-        ],
-        "sets": [
-            "Seasons of the Feywild"
         ],
         "slot": "Helm",
         "type": "Head items",
@@ -35795,9 +35528,6 @@
         "pack": "Vecna Unleashed",
         "quests": [
             "Vecna Denied"
-        ],
-        "sets": [
-            "Forbidden Knowledge"
         ],
         "slot": "Bracers",
         "type": "Wrist items",
@@ -37666,9 +37396,6 @@
         "quests": [
             "Make Believe"
         ],
-        "sets": [
-            "Seasons of the Feywild"
-        ],
         "slot": "Armor",
         "type": "Docents",
         "url": "/page/Item:Darkmoss"
@@ -38220,9 +37947,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "Make Believe"
-        ],
-        "sets": [
-            "Seasons of the Feywild"
         ],
         "slot": "Gloves",
         "type": "Hand items",
@@ -39038,9 +38762,6 @@
         "quests": [
             "A Frosty Reception"
         ],
-        "sets": [
-            "Seasons of the Feywild"
-        ],
         "slot": "Boots",
         "type": "Feet items",
         "url": "/page/Item:Deepsnow_Boots"
@@ -39089,9 +38810,6 @@
         "quests": [
             "The Trouble with Tar Pits"
         ],
-        "sets": [
-            "The Dread Isle's Curse"
-        ],
         "slot": "Cloak",
         "type": "Back items",
         "url": "/page/Item:Defender%27s_Cloak"
@@ -39117,9 +38835,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "The Curse and the Captive Crustacean"
-        ],
-        "sets": [
-            "The Dread Isle's Curse"
         ],
         "slot": "Helm",
         "type": "Head items",
@@ -39168,9 +38883,6 @@
         "quests": [
             "Unholy Defiler of the Hidden Hand"
         ],
-        "sets": [
-            "Forbidden Knowledge"
-        ],
         "slot": "Offhand",
         "type": "Bucklers",
         "url": "/page/Item:Defiled_Azure_Buckler"
@@ -39200,9 +38912,6 @@
         "name": "Defiled Azure Rotella",
         "quests": [
             "Unholy Defiler of the Hidden Hand"
-        ],
-        "sets": [
-            "Forbidden Knowledge"
         ],
         "slot": "Offhand",
         "type": "Large shields",
@@ -39234,9 +38943,6 @@
         "quests": [
             "Unholy Defiler of the Hidden Hand"
         ],
-        "sets": [
-            "Forbidden Knowledge"
-        ],
         "slot": "Offhand",
         "type": "Small shields",
         "url": "/page/Item:Defiled_Azure_Targe"
@@ -39266,9 +38972,6 @@
         "name": "Defiled Azure Tower",
         "quests": [
             "Unholy Defiler of the Hidden Hand"
-        ],
-        "sets": [
-            "Forbidden Knowledge"
         ],
         "slot": "Offhand",
         "type": "Tower shields",
@@ -41101,9 +40804,6 @@
         "quests": [
             "Fire Over Morgrave"
         ],
-        "sets": [
-            "Legendary Forbidden Knowledge"
-        ],
         "slot": "Weapon",
         "type": "Dwarven War Axes",
         "url": "/page/Item:Demise,_the_Beginning_of_the_Fall"
@@ -41611,9 +41311,6 @@
         "name": "Desolation Spectacles",
         "quests": [
             "Unholy Defiler of the Hidden Hand"
-        ],
-        "sets": [
-            "Legendary Forbidden Knowledge"
         ],
         "slot": "Goggles",
         "type": "Eye items",
@@ -42352,9 +42049,6 @@
         "quests": [
             "The Isle of Dread"
         ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
-        ],
         "slot": "Belt",
         "type": "Waist items",
         "url": "/page/Item:Dinosaur_Bone_Belt"
@@ -42377,9 +42071,6 @@
         "quests": [
             "The Isle of Dread"
         ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
-        ],
         "slot": "Boots",
         "type": "Feet items",
         "url": "/page/Item:Dinosaur_Bone_Boots"
@@ -42401,9 +42092,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "The Isle of Dread"
-        ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
         ],
         "slot": "Bracers",
         "type": "Wrist items",
@@ -42430,9 +42118,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "Skeletons in the Closet"
-        ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
         ],
         "slot": "Offhand",
         "type": "Bucklers",
@@ -42638,9 +42323,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "The Isle of Dread"
-        ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
         ],
         "slot": "Gloves",
         "type": "Hand items",
@@ -43001,9 +42683,6 @@
         "quests": [
             "Skeletons in the Closet"
         ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
-        ],
         "slot": "Offhand",
         "type": "Large shields",
         "url": "/page/Item:Dinosaur_Bone_Large_Shield"
@@ -43287,9 +42966,6 @@
         "quests": [
             "The Isle of Dread"
         ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Dinosaur_Bone_Necklace"
@@ -43315,9 +42991,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "Skeletons in the Closet"
-        ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
         ],
         "slot": "Offhand",
         "type": "Orbs",
@@ -43472,9 +43145,6 @@
         "quests": [
             "The Isle of Dread"
         ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Dinosaur_Bone_Ring"
@@ -43521,9 +43191,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "Skeletons in the Closet"
-        ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
         ],
         "slot": "Offhand",
         "type": "Rune Arms",
@@ -43686,9 +43353,6 @@
         "quests": [
             "Skeletons in the Closet"
         ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
-        ],
         "slot": "Offhand",
         "type": "Small shields",
         "url": "/page/Item:Dinosaur_Bone_Small_Shield"
@@ -43808,9 +43472,6 @@
         "quests": [
             "Skeletons in the Closet"
         ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
-        ],
         "slot": "Offhand",
         "type": "Tower shields",
         "url": "/page/Item:Dinosaur_Bone_Tower_Shield"
@@ -43926,9 +43587,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "Quid Pro Quo"
-        ],
-        "sets": [
-            "Seasons of the Feywild"
         ],
         "slot": "Belt",
         "type": "Waist items",
@@ -45320,9 +44978,6 @@
         "quests": [
             "Fall of the Forbidden Temple"
         ],
-        "sets": [
-            "The Dread Isle's Curse"
-        ],
         "slot": "Armor",
         "type": "Docents",
         "url": "/page/Item:Docent_of_the_Locus"
@@ -45629,9 +45284,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "Skeletons in the Closet"
-        ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
         ],
         "slot": "Trinket",
         "type": "Trinket items",
@@ -47544,9 +47196,6 @@
         "quests": [
             "Captive of the Hidden God"
         ],
-        "sets": [
-            "The Dread Isle's Curse"
-        ],
         "slot": "Cloak",
         "type": "Back items",
         "url": "/page/Item:Dread_Stalker%27s_Cloak"
@@ -47577,9 +47226,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "Spiders and Flies"
-        ],
-        "sets": [
-            "The Dread Isle's Curse"
         ],
         "slot": "Helm",
         "type": "Head items",
@@ -51199,9 +50845,6 @@
         "quests": [
             "Combatting Corruption"
         ],
-        "sets": [
-            "Seasons of the Feywild"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Duskbone_Ring"
@@ -51758,9 +51401,6 @@
         "quests": [
             "Old Baba's Hut"
         ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
-        ],
         "slot": "Trinket",
         "type": "Trinket items",
         "url": "/page/Item:Echo_of_Ravenkind"
@@ -52035,9 +51675,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "Old Baba's Hut"
-        ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
         ],
         "slot": "Trinket",
         "type": "Trinket items",
@@ -77406,9 +77043,6 @@
         "quests": [
             "Saltmarsh"
         ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
-        ],
         "slot": "Helm",
         "type": "Head items",
         "url": "/page/Item:Explorer_of_the_Depths"
@@ -77512,9 +77146,6 @@
         "quests": [
             "Unholy Defiler of the Hidden Hand"
         ],
-        "sets": [
-            "Legendary Forbidden Knowledge"
-        ],
         "slot": "Goggles",
         "type": "Eye items",
         "url": "/page/Item:Eyes_of_Defilement"
@@ -77550,9 +77181,6 @@
         "pack": "Vecna Unleashed",
         "quests": [
             "Law and Order"
-        ],
-        "sets": [
-            "Forbidden Knowledge"
         ],
         "slot": "Goggles",
         "type": "Eye items",
@@ -79777,9 +79405,6 @@
         "quests": [
             "Combatting Corruption"
         ],
-        "sets": [
-            "Seasons of the Feywild"
-        ],
         "slot": "Offhand",
         "type": "Large shields",
         "url": "/page/Item:Ferrocrystal_Shield"
@@ -80313,9 +79938,6 @@
         "quests": [
             "Bullywugs and Booby Traps"
         ],
-        "sets": [
-            "The Dread Isle's Curse"
-        ],
         "slot": "Weapon",
         "type": "Long Swords",
         "url": "/page/Item:Fimbric,_Lost_Longsword"
@@ -80757,9 +80379,6 @@
         "quests": [
             "The Stone Crypt Chronicle"
         ],
-        "sets": [
-            "The Dread Isle's Curse"
-        ],
         "slot": "Armor",
         "type": "Heavy armor",
         "url": "/page/Item:Firemouth%27s_Bulwark"
@@ -80790,9 +80409,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "Isle of Dread (wilderness)"
-        ],
-        "sets": [
-            "The Dread Isle's Curse"
         ],
         "slot": "Cloak",
         "type": "Back items",
@@ -80825,9 +80441,6 @@
         "quests": [
             "Isle of Dread (wilderness)"
         ],
-        "sets": [
-            "The Dread Isle's Curse"
-        ],
         "slot": "Helm",
         "type": "Head items",
         "url": "/page/Item:Firemouth%27s_Diving_Helmet"
@@ -80858,9 +80471,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "The Trouble with Tar Pits"
-        ],
-        "sets": [
-            "The Dread Isle's Curse"
         ],
         "slot": "Weapon",
         "type": "Hand Axes",
@@ -80902,9 +80512,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "Isle of Dread (wilderness)"
-        ],
-        "sets": [
-            "The Dread Isle's Curse"
         ],
         "slot": "Armor",
         "type": "Docents",
@@ -84449,9 +84056,6 @@
         "quests": [
             "The Curse of Strahd"
         ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Fleetfoot_Necklace"
@@ -85610,9 +85214,6 @@
         "pack": "Vecna Unleashed",
         "quests": [
             "Turn the Page (quest)"
-        ],
-        "sets": [
-            "Forbidden Knowledge"
         ],
         "slot": "Offhand",
         "type": "Orbs",
@@ -87142,9 +86743,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "Witch Hunt"
-        ],
-        "sets": [
-            "Seasons of the Feywild"
         ],
         "slot": "Armor",
         "type": "Cloth armor",
@@ -90572,9 +90170,6 @@
         "quests": [
             "The Icemount Curse"
         ],
-        "sets": [
-            "Seasons of the Feywild"
-        ],
         "slot": "Gloves",
         "type": "Hand items",
         "url": "/page/Item:Gloves_of_Tranquility"
@@ -92047,9 +91642,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "Skeletons in the Closet"
-        ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
         ],
         "slot": "Gloves",
         "type": "Hand items",
@@ -94635,9 +94227,6 @@
         "quests": [
             "Needle in a Fey Stack"
         ],
-        "sets": [
-            "Seasons of the Feywild"
-        ],
         "slot": "Bracers",
         "type": "Wrist items",
         "url": "/page/Item:Green_Dragonscale_Bracers"
@@ -95456,9 +95045,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "The Curse and the Captive Crustacean"
-        ],
-        "sets": [
-            "The Dread Isle's Curse"
         ],
         "slot": "Gloves",
         "type": "Hand items",
@@ -96819,9 +96405,6 @@
         "quests": [
             "Immortality Lessons"
         ],
-        "sets": [
-            "Seasons of the Feywild"
-        ],
         "slot": "Offhand",
         "type": "Orbs",
         "url": "/page/Item:Hallowsphere"
@@ -97418,9 +97001,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "The Curse of Strahd"
-        ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
         ],
         "slot": "Trinket",
         "type": "Trinket items",
@@ -99947,9 +99527,6 @@
         "quests": [
             "Witch Hunt"
         ],
-        "sets": [
-            "Seasons of the Feywild"
-        ],
         "slot": "Offhand",
         "type": "Bucklers",
         "url": "/page/Item:Hexbreaker"
@@ -101757,9 +101334,6 @@
         "pack": "Vecna Unleashed",
         "quests": [
             "Fire Over Morgrave"
-        ],
-        "sets": [
-            "Legendary Forbidden Knowledge"
         ],
         "slot": "Weapon",
         "type": "Bastard Swords",
@@ -105539,9 +105113,6 @@
         "quests": [
             "Skeletons in the Closet"
         ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
-        ],
         "slot": "Offhand",
         "type": "Orbs",
         "url": "/page/Item:Kelas%27_Volatile_Mixture"
@@ -106800,9 +106371,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "Bullywugs and Booby Traps"
-        ],
-        "sets": [
-            "The Dread Isle's Curse"
         ],
         "slot": "Bracers",
         "type": "Wrist items",
@@ -108773,9 +108341,6 @@
         "quests": [
             "Taken in Hand"
         ],
-        "sets": [
-            "Legendary Forbidden Knowledge"
-        ],
         "slot": "Gloves",
         "type": "Hand items",
         "url": "/page/Item:Legendary_Absorption_Gauntlet"
@@ -108999,9 +108564,6 @@
         "quests": [
             "The Trouble with Tar Pits"
         ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
-        ],
         "slot": "Belt",
         "type": "Waist items",
         "url": "/page/Item:Legendary_Admiral%27s_Cummerbund"
@@ -109034,9 +108596,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "Isle of Dread (wilderness)"
-        ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
         ],
         "slot": "Gloves",
         "type": "Hand items",
@@ -109071,9 +108630,6 @@
         "quests": [
             "Captive of the Hidden God"
         ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
-        ],
         "slot": "Boots",
         "type": "Feet items",
         "url": "/page/Item:Legendary_Admiral%27s_Gumshoes"
@@ -109106,9 +108662,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "Plundering Pirates' Point"
-        ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
         ],
         "slot": "Bracers",
         "type": "Wrist items",
@@ -109145,9 +108698,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "Mad Tea Party"
-        ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -109883,9 +109433,6 @@
         "quests": [
             "The Haunting of Saltmarsh"
         ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
-        ],
         "slot": "Goggles",
         "type": "Eye items",
         "url": "/page/Item:Legendary_Amethyst_Loupe"
@@ -109957,9 +109504,6 @@
         "pack": "Sinister Secret of Saltmarsh",
         "quests": [
             "Rest for the Night"
-        ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
         ],
         "slot": "Necklace",
         "type": "Neck items",
@@ -110755,9 +110299,6 @@
         "quests": [
             "Party 101"
         ],
-        "sets": [
-            "Legendary Forbidden Knowledge"
-        ],
         "slot": "Offhand",
         "type": "Bucklers",
         "url": "/page/Item:Legendary_Azure_Buckler"
@@ -110825,9 +110366,6 @@
         "quests": [
             "Paper Trail"
         ],
-        "sets": [
-            "Legendary Forbidden Knowledge"
-        ],
         "slot": "Offhand",
         "type": "Large shields",
         "url": "/page/Item:Legendary_Azure_Rotella"
@@ -110860,9 +110398,6 @@
         "quests": [
             "The Devils to Pay"
         ],
-        "sets": [
-            "Legendary Forbidden Knowledge"
-        ],
         "slot": "Offhand",
         "type": "Small shields",
         "url": "/page/Item:Legendary_Azure_Targe"
@@ -110894,9 +110429,6 @@
         "pack": "Vecna Unleashed",
         "quests": [
             "What Dreams May Come"
-        ],
-        "sets": [
-            "Legendary Forbidden Knowledge"
         ],
         "slot": "Offhand",
         "type": "Tower shields",
@@ -111738,9 +111270,6 @@
         "quests": [
             "Whispers of Return"
         ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
-        ],
         "slot": "Boots",
         "type": "Feet items",
         "url": "/page/Item:Legendary_Beachcombers"
@@ -111975,9 +111504,6 @@
         "quests": [
             "Swim at Your Own Risk"
         ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
-        ],
         "slot": "Belt",
         "type": "Waist items",
         "url": "/page/Item:Legendary_Belt_of_Myriad_Pockets"
@@ -112115,9 +111641,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "Isle of Dread (wilderness)"
-        ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
         ],
         "slot": "Belt",
         "type": "Waist items",
@@ -112436,9 +111959,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "Spiders and Flies"
-        ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
         ],
         "slot": "Gloves",
         "type": "Hand items",
@@ -112805,9 +112325,6 @@
         "quests": [
             "The Bark and the Blade"
         ],
-        "sets": [
-            "Legendary Forbidden Knowledge"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Legendary_Blademark_Amulet"
@@ -112882,9 +112399,6 @@
         "pack": "Vecna Unleashed",
         "quests": [
             "The Bark and the Blade"
-        ],
-        "sets": [
-            "Legendary Forbidden Knowledge"
         ],
         "slot": "Belt",
         "type": "Waist items",
@@ -113132,9 +112646,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "Mad Tea Party"
-        ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
         ],
         "slot": "Offhand",
         "type": "Rune Arms",
@@ -113458,9 +112969,6 @@
         "quests": [
             "Trials of the Triceratops"
         ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
-        ],
         "slot": "Trinket",
         "type": "Trinket items",
         "url": "/page/Item:Legendary_Blue_Raptor_Feather"
@@ -113667,9 +113175,6 @@
         "pack": "Vecna Unleashed",
         "quests": [
             "Vecna Unleashed (quest)"
-        ],
-        "sets": [
-            "Legendary Forbidden Knowledge"
         ],
         "slot": "Belt",
         "type": "Waist items",
@@ -114039,9 +113544,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "Captive of the Hidden God"
-        ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
         ],
         "slot": "Weapon",
         "type": "Daggers",
@@ -114617,9 +114119,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "A Raven at the Door"
-        ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
         ],
         "slot": "Bracers",
         "type": "Wrist items",
@@ -115429,9 +114928,6 @@
         "quests": [
             "Fall of the Forbidden Temple"
         ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
-        ],
         "slot": "Bracers",
         "type": "Wrist items",
         "url": "/page/Item:Legendary_Bronzed_Bracers"
@@ -115532,9 +115028,6 @@
         "pack": "Vecna Unleashed",
         "quests": [
             "Law and Order"
-        ],
-        "sets": [
-            "Legendary Forbidden Knowledge"
         ],
         "slot": "Belt",
         "type": "Waist items",
@@ -117388,9 +116881,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "Spiders and Flies"
-        ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
         ],
         "slot": "Weapon",
         "type": "Clubs",
@@ -119523,9 +119013,6 @@
         "quests": [
             "What Sleeps Below"
         ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
-        ],
         "slot": "Gloves",
         "type": "Hand items",
         "url": "/page/Item:Legendary_Cinderfingers"
@@ -121071,9 +120558,6 @@
         "quests": [
             "Plundering Pirates' Point"
         ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
-        ],
         "slot": "Weapon",
         "type": "Scimitars",
         "url": "/page/Item:Legendary_Commodore_Alaina%27s_Cutlass"
@@ -121353,9 +120837,6 @@
         "quests": [
             "Taken in Hand"
         ],
-        "sets": [
-            "Legendary Forbidden Knowledge"
-        ],
         "slot": "Gloves",
         "type": "Hand items",
         "url": "/page/Item:Legendary_Control_Gauntlet"
@@ -121438,9 +120919,6 @@
         "pack": "Vecna Unleashed",
         "quests": [
             "The Bark and the Blade"
-        ],
-        "sets": [
-            "Legendary Forbidden Knowledge"
         ],
         "slot": "Offhand",
         "type": "Orbs",
@@ -121539,9 +121017,6 @@
         "pack": "Sinister Secret of Saltmarsh",
         "quests": [
             "Danger at Dunwater"
-        ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
         ],
         "slot": "Goggles",
         "type": "Eye items",
@@ -122510,9 +121985,6 @@
         "quests": [
             "Swim at Your Own Risk"
         ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
-        ],
         "slot": "Boots",
         "type": "Feet items",
         "url": "/page/Item:Legendary_Crocodile_Skin_Boots"
@@ -122549,9 +122021,6 @@
         "pack": "Sinister Secret of Saltmarsh",
         "quests": [
             "Swim at Your Own Risk"
-        ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
         ],
         "slot": "Trinket",
         "type": "Trinket items",
@@ -122891,9 +122360,6 @@
         "quests": [
             "Oath of Vengeance"
         ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
-        ],
         "slot": "Gloves",
         "type": "Hand items",
         "url": "/page/Item:Legendary_Crumbling_Gloves"
@@ -123012,9 +122478,6 @@
         "quests": [
             "Vecna Denied"
         ],
-        "sets": [
-            "Legendary Forbidden Knowledge"
-        ],
         "slot": "Bracers",
         "type": "Wrist items",
         "url": "/page/Item:Legendary_Crystalline_Wristlet"
@@ -123117,9 +122580,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "Oath of Vengeance"
-        ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -123884,9 +123344,6 @@
         "quests": [
             "Death House"
         ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Legendary_Dawn%27s_Herald-Charm"
@@ -124168,9 +123625,6 @@
         "quests": [
             "Sealed in Amber"
         ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Legendary_Deathwarden"
@@ -124431,9 +123885,6 @@
         "quests": [
             "Unholy Defiler of the Hidden Hand"
         ],
-        "sets": [
-            "Legendary Forbidden Knowledge"
-        ],
         "slot": "Offhand",
         "type": "Bucklers",
         "url": "/page/Item:Legendary_Defiled_Azure_Buckler"
@@ -124469,9 +123920,6 @@
         "name": "Legendary Defiled Azure Rotella",
         "quests": [
             "Unholy Defiler of the Hidden Hand"
-        ],
-        "sets": [
-            "Legendary Forbidden Knowledge"
         ],
         "slot": "Offhand",
         "type": "Large shields",
@@ -124509,9 +123957,6 @@
         "quests": [
             "Unholy Defiler of the Hidden Hand"
         ],
-        "sets": [
-            "Legendary Forbidden Knowledge"
-        ],
         "slot": "Offhand",
         "type": "Small shields",
         "url": "/page/Item:Legendary_Defiled_Azure_Targe"
@@ -124547,9 +123992,6 @@
         "name": "Legendary Defiled Azure Tower",
         "quests": [
             "Unholy Defiler of the Hidden Hand"
-        ],
-        "sets": [
-            "Legendary Forbidden Knowledge"
         ],
         "slot": "Offhand",
         "type": "Tower shields",
@@ -127866,9 +127308,6 @@
         "quests": [
             "Under the Cover of Darkness"
         ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
-        ],
         "slot": "Armor",
         "type": "Cloth armor",
         "url": "/page/Item:Legendary_Dockworker%27s_Outfit"
@@ -128776,9 +128215,6 @@
         "pack": "Sinister Secret of Saltmarsh",
         "quests": [
             "Rest for the Night"
-        ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
         ],
         "slot": "Bracers",
         "type": "Wrist items",
@@ -132456,9 +131892,6 @@
         "quests": [
             "The Final Enemy"
         ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Legendary_Ethereal_Ring"
@@ -132715,9 +132148,6 @@
         "pack": "Vecna Unleashed",
         "quests": [
             "Law and Order"
-        ],
-        "sets": [
-            "Legendary Forbidden Knowledge"
         ],
         "slot": "Goggles",
         "type": "Eye items",
@@ -134668,9 +134098,6 @@
         "quests": [
             "Bullywugs and Booby Traps"
         ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
-        ],
         "slot": "Weapon",
         "type": "Long Swords",
         "url": "/page/Item:Legendary_Fimbric,_Lost_Longsword"
@@ -134818,9 +134245,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "The Trouble with Tar Pits"
-        ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
         ],
         "slot": "Weapon",
         "type": "Hand Axes",
@@ -136662,9 +136086,6 @@
         "quests": [
             "Death House"
         ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
-        ],
         "slot": "Boots",
         "type": "Feet items",
         "url": "/page/Item:Legendary_Flightfoot_Greaves"
@@ -136923,9 +136344,6 @@
         "pack": "Vecna Unleashed",
         "quests": [
             "Turn the Page (quest)"
-        ],
-        "sets": [
-            "Legendary Forbidden Knowledge"
         ],
         "slot": "Offhand",
         "type": "Orbs",
@@ -138043,9 +137461,6 @@
         "quests": [
             "Wrath of the Earth"
         ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
-        ],
         "slot": "Goggles",
         "type": "Eye items",
         "url": "/page/Item:Legendary_Garstone%27s_Lenses"
@@ -138110,9 +137525,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "Sunrise"
-        ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
         ],
         "slot": "Gloves",
         "type": "Hand items",
@@ -139204,9 +138616,6 @@
         "pack": "Sinister Secret of Saltmarsh",
         "quests": [
             "Saltmarsh"
-        ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
         ],
         "slot": "Gloves",
         "type": "Hand items",
@@ -142354,9 +141763,6 @@
         "quests": [
             "The Curse and the Captive Crustacean"
         ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
-        ],
         "slot": "Gloves",
         "type": "Hand items",
         "url": "/page/Item:Legendary_Greenpine_Gauntlets"
@@ -145165,9 +144571,6 @@
         "quests": [
             "Down You Go"
         ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
-        ],
         "slot": "Offhand",
         "type": "Orbs",
         "url": "/page/Item:Legendary_Immaculate_Globe"
@@ -146560,9 +145963,6 @@
         "quests": [
             "Death House"
         ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Legendary_Keylock_Ring"
@@ -146709,9 +146109,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "Oath of Vengeance"
-        ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
         ],
         "slot": "Necklace",
         "type": "Neck items",
@@ -146944,9 +146341,6 @@
         "quests": [
             "The Final Vintage"
         ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
-        ],
         "slot": "Gloves",
         "type": "Hand items",
         "url": "/page/Item:Legendary_Knifepalm"
@@ -146979,9 +146373,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "Bullywugs and Booby Traps"
-        ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
         ],
         "slot": "Bracers",
         "type": "Wrist items",
@@ -148264,9 +147655,6 @@
         "quests": [
             "Vecna Unleashed (quest)"
         ],
-        "sets": [
-            "Legendary Forbidden Knowledge"
-        ],
         "slot": "Trinket",
         "type": "Trinket items",
         "url": "/page/Item:Legendary_Library_Card"
@@ -149102,9 +148490,6 @@
         "quests": [
             "Grand Theft Aureon"
         ],
-        "sets": [
-            "Legendary Forbidden Knowledge"
-        ],
         "slot": "Boots",
         "type": "Feet items",
         "url": "/page/Item:Legendary_Lightning_Railworker%27s_Boots"
@@ -149290,9 +148675,6 @@
         "quests": [
             "Vecna Unleashed (quest)"
         ],
-        "sets": [
-            "Legendary Forbidden Knowledge"
-        ],
         "slot": "Offhand",
         "type": "Orbs",
         "url": "/page/Item:Legendary_Liturgy_of_the_Dark_Six"
@@ -149355,9 +148737,6 @@
         "pack": "Sinister Secret of Saltmarsh",
         "quests": [
             "Danger at Dunwater"
-        ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
         ],
         "slot": "Necklace",
         "type": "Neck items",
@@ -149801,9 +149180,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "An Invitation to Dinner"
-        ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
         ],
         "slot": "Bracers",
         "type": "Wrist items",
@@ -150332,9 +149708,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "The Trouble with Tar Pits"
-        ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
         ],
         "slot": "Boots",
         "type": "Feet items",
@@ -151194,9 +150567,6 @@
         "quests": [
             "Into the Mists"
         ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
-        ],
         "slot": "Cloak",
         "type": "Back items",
         "url": "/page/Item:Legendary_Mantle_of_Fury"
@@ -151413,9 +150783,6 @@
         "pack": "Sinister Secret of Saltmarsh",
         "quests": [
             "The Hijacked Haul"
-        ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
         ],
         "slot": "Cloak",
         "type": "Back items",
@@ -151647,9 +151014,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "All Hail the King"
-        ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
         ],
         "slot": "Weapon",
         "type": "Great Crossbows",
@@ -152537,9 +151901,6 @@
         "quests": [
             "The Final Vintage"
         ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
-        ],
         "slot": "Offhand",
         "type": "Tower shields",
         "url": "/page/Item:Legendary_Mirrorplate_Tower"
@@ -152832,9 +152193,6 @@
         "pack": "Vecna Unleashed",
         "quests": [
             "Grand Theft Aureon"
-        ],
-        "sets": [
-            "Legendary Forbidden Knowledge"
         ],
         "slot": "Trinket",
         "type": "Trinket items",
@@ -153160,9 +152518,6 @@
         "quests": [
             "Paper Trail"
         ],
-        "sets": [
-            "Legendary Forbidden Knowledge"
-        ],
         "slot": "Goggles",
         "type": "Eye items",
         "url": "/page/Item:Legendary_Mystic_Monocle"
@@ -153235,9 +152590,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "Isle of Dread (wilderness)"
-        ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
         ],
         "slot": "Weapon",
         "type": "Heavy Picks",
@@ -153427,9 +152779,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "Death House"
-        ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
         ],
         "slot": "Goggles",
         "type": "Eye items",
@@ -153857,9 +153206,6 @@
         "quests": [
             "Trials of the Triceratops"
         ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
-        ],
         "slot": "Offhand",
         "type": "Rune Arms",
         "url": "/page/Item:Legendary_Ol%27_Ironsides"
@@ -153895,9 +153241,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "The Curse and the Captive Crustacean"
-        ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
         ],
         "slot": "Weapon",
         "type": "War Hammers",
@@ -154974,9 +154317,6 @@
         "quests": [
             "Wild Thing"
         ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Legendary_Pendant_of_the_Earth"
@@ -155083,9 +154423,6 @@
         "quests": [
             "All Hail the King"
         ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Legendary_Pendant_of_the_Sea"
@@ -155118,9 +154455,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "The Stone Crypt Chronicle"
-        ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
         ],
         "slot": "Necklace",
         "type": "Neck items",
@@ -155207,9 +154541,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "An Invitation to Dinner"
-        ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -156061,9 +155392,6 @@
         "quests": [
             "A Raven at the Door"
         ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
-        ],
         "slot": "Cloak",
         "type": "Back items",
         "url": "/page/Item:Legendary_Phasecloak"
@@ -156658,9 +155986,6 @@
         "quests": [
             "Isle of Dread (wilderness)"
         ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
-        ],
         "slot": "Offhand",
         "type": "Orbs",
         "url": "/page/Item:Legendary_Powder-Packed_Barrel"
@@ -156732,9 +156057,6 @@
         "quests": [
             "Rest for the Night"
         ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
-        ],
         "slot": "Armor",
         "type": "Medium armor",
         "url": "/page/Item:Legendary_Privateer%27s_Leathers"
@@ -156771,9 +156093,6 @@
         "pack": "Vecna Unleashed",
         "quests": [
             "Vecna Denied"
-        ],
-        "sets": [
-            "Legendary Forbidden Knowledge"
         ],
         "slot": "Offhand",
         "type": "Rune Arms",
@@ -156812,9 +156131,6 @@
         "quests": [
             "What Dreams May Come"
         ],
-        "sets": [
-            "Legendary Forbidden Knowledge"
-        ],
         "slot": "Offhand",
         "type": "Rune Arms",
         "url": "/page/Item:Legendary_Prototype_II:_Cooling_Mechanism"
@@ -156851,9 +156167,6 @@
         "pack": "Vecna Unleashed",
         "quests": [
             "Taken in Hand"
-        ],
-        "sets": [
-            "Legendary Forbidden Knowledge"
         ],
         "slot": "Offhand",
         "type": "Rune Arms",
@@ -156892,9 +156205,6 @@
         "quests": [
             "Vecna Denied"
         ],
-        "sets": [
-            "Legendary Forbidden Knowledge"
-        ],
         "slot": "Offhand",
         "type": "Rune Arms",
         "url": "/page/Item:Legendary_Prototype_IV:_Discharge_System"
@@ -156931,9 +156241,6 @@
         "pack": "Vecna Unleashed",
         "quests": [
             "Enemy of My Enemy"
-        ],
-        "sets": [
-            "Legendary Forbidden Knowledge"
         ],
         "slot": "Offhand",
         "type": "Rune Arms",
@@ -156972,9 +156279,6 @@
         "quests": [
             "Party 101"
         ],
-        "sets": [
-            "Legendary Forbidden Knowledge"
-        ],
         "slot": "Offhand",
         "type": "Rune Arms",
         "url": "/page/Item:Legendary_Prototype_VI:_Impact_Redistributor"
@@ -157011,9 +156315,6 @@
         "pack": "Vecna Unleashed",
         "quests": [
             "Law and Order"
-        ],
-        "sets": [
-            "Legendary Forbidden Knowledge"
         ],
         "slot": "Offhand",
         "type": "Rune Arms",
@@ -157849,9 +157150,6 @@
         "quests": [
             "Captive of the Hidden God"
         ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
-        ],
         "slot": "Trinket",
         "type": "Trinket items",
         "url": "/page/Item:Legendary_Red_Raptor_Feather"
@@ -157887,9 +157185,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "A Raven at the Door"
-        ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
         ],
         "slot": "Necklace",
         "type": "Neck items",
@@ -158704,9 +157999,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "Fresh-baked Dreams"
-        ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -160272,9 +159564,6 @@
         "quests": [
             "Whispers of Return"
         ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
-        ],
         "slot": "Weapon",
         "type": "Heavy Maces",
         "url": "/page/Item:Legendary_Rope_and_Pulley"
@@ -160808,9 +160097,6 @@
         "quests": [
             "Under the Cover of Darkness"
         ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
-        ],
         "slot": "Cloak",
         "type": "Back items",
         "url": "/page/Item:Legendary_Sailcloth_Cloak"
@@ -160848,9 +160134,6 @@
         "quests": [
             "Saltmarsh"
         ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Legendary_Salt-Pearl_Ring"
@@ -160887,9 +160170,6 @@
         "pack": "Sinister Secret of Saltmarsh",
         "quests": [
             "What Sleeps Below"
-        ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
         ],
         "slot": "Bracers",
         "type": "Wrist items",
@@ -160933,9 +160213,6 @@
         "quests": [
             "Back to Basics"
         ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
-        ],
         "slot": "Armor",
         "type": "Docents",
         "url": "/page/Item:Legendary_Saltiron_Docent"
@@ -160966,9 +160243,6 @@
         "pack": "Sinister Secret of Saltmarsh",
         "quests": [
             "The Hijacked Haul"
-        ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
         ],
         "slot": "Armor",
         "type": "Heavy armor",
@@ -161015,9 +160289,6 @@
         "pack": "Sinister Secret of Saltmarsh",
         "quests": [
             "The Hijacked Haul"
-        ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
         ],
         "slot": "Offhand",
         "type": "Large shields",
@@ -161497,9 +160768,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "The Final Vintage"
-        ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
         ],
         "slot": "Cloak",
         "type": "Back items",
@@ -162054,9 +161322,6 @@
         "quests": [
             "Whispers of Return"
         ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
-        ],
         "slot": "Belt",
         "type": "Waist items",
         "url": "/page/Item:Legendary_Seaweed-woven_Belt"
@@ -162382,9 +161647,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "Sealed in Amber"
-        ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
         ],
         "slot": "Boots",
         "type": "Feet items",
@@ -165121,9 +164383,6 @@
         "quests": [
             "The Final Enemy"
         ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
-        ],
         "slot": "Armor",
         "type": "Cloth armor",
         "url": "/page/Item:Legendary_Ship-Mage%27s_Attire"
@@ -165300,9 +164559,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "Fall of the Forbidden Temple"
-        ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
         ],
         "slot": "Weapon",
         "type": "Mauls",
@@ -165986,9 +165242,6 @@
         "quests": [
             "Spiders and Flies"
         ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Legendary_Signet_Ring_of_the_Earth"
@@ -166022,9 +165275,6 @@
         "quests": [
             "Plundering Pirates' Point"
         ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Legendary_Signet_Ring_of_the_Sea"
@@ -166057,9 +165307,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "The Curse and the Captive Crustacean"
-        ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -166433,9 +165680,6 @@
         "quests": [
             "Down You Go"
         ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
-        ],
         "slot": "Trinket",
         "type": "Trinket items",
         "url": "/page/Item:Legendary_Silver_Pocketwatch"
@@ -166545,9 +165789,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "Into the Mists"
-        ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
         ],
         "slot": "Cloak",
         "type": "Back items",
@@ -166840,9 +166081,6 @@
         "quests": [
             "Saltmarsh"
         ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
-        ],
         "slot": "Offhand",
         "type": "Tower shields",
         "url": "/page/Item:Legendary_Skull_of_the_Sea"
@@ -166874,9 +166112,6 @@
         "pack": "Sinister Secret of Saltmarsh",
         "quests": [
             "The Final Enemy"
-        ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
         ],
         "slot": "Helm",
         "type": "Head items",
@@ -166914,9 +166149,6 @@
         "quests": [
             "A Raven at the Door"
         ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Legendary_Skulled_Ring"
@@ -166953,9 +166185,6 @@
         "pack": "Vecna Unleashed",
         "quests": [
             "Grand Theft Aureon"
-        ],
-        "sets": [
-            "Legendary Forbidden Knowledge"
         ],
         "slot": "Boots",
         "type": "Feet items",
@@ -167275,9 +166504,6 @@
         "quests": [
             "What Sleeps Below"
         ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
-        ],
         "slot": "Offhand",
         "type": "Small shields",
         "url": "/page/Item:Legendary_Smash_%27n_Grabber"
@@ -167314,9 +166540,6 @@
         "pack": "Sinister Secret of Saltmarsh",
         "quests": [
             "The Haunting of Saltmarsh"
-        ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
         ],
         "slot": "Helm",
         "type": "Head items",
@@ -167359,9 +166582,6 @@
         "quests": [
             "The Haunting of Saltmarsh"
         ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
-        ],
         "slot": "Armor",
         "type": "Light armor",
         "url": "/page/Item:Legendary_Smuggler%27s_Gear"
@@ -167398,9 +166618,6 @@
         "pack": "Sinister Secret of Saltmarsh",
         "quests": [
             "Danger at Dunwater"
-        ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
         ],
         "slot": "Belt",
         "type": "Waist items",
@@ -167567,9 +166784,6 @@
         "quests": [
             "Wrath of the Earth"
         ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
-        ],
         "slot": "Boots",
         "type": "Feet items",
         "url": "/page/Item:Legendary_Softsole_Slippers"
@@ -167682,9 +166896,6 @@
         "pack": "Vecna Unleashed",
         "quests": [
             "Turn the Page (quest)"
-        ],
-        "sets": [
-            "Legendary Forbidden Knowledge"
         ],
         "slot": "Necklace",
         "type": "Neck items",
@@ -167799,9 +167010,6 @@
         "quests": [
             "Down You Go"
         ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
-        ],
         "slot": "Boots",
         "type": "Feet items",
         "url": "/page/Item:Legendary_Sparksoles"
@@ -167833,9 +167041,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "Wild Thing"
-        ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
         ],
         "slot": "Weapon",
         "type": "Quarterstaffs",
@@ -168697,9 +167902,6 @@
         "quests": [
             "Turn the Page (quest)"
         ],
-        "sets": [
-            "Legendary Forbidden Knowledge"
-        ],
         "slot": "Boots",
         "type": "Feet items",
         "url": "/page/Item:Legendary_Steel-Toed_Steps"
@@ -169447,9 +168649,6 @@
         "quests": [
             "The Devils to Pay"
         ],
-        "sets": [
-            "Legendary Forbidden Knowledge"
-        ],
         "slot": "Goggles",
         "type": "Eye items",
         "url": "/page/Item:Legendary_Study_Spectacles"
@@ -169558,9 +168757,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "Mad Tea Party"
-        ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
         ],
         "slot": "Goggles",
         "type": "Eye items",
@@ -169960,9 +169156,6 @@
         "quests": [
             "The Final Vintage"
         ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
-        ],
         "slot": "Offhand",
         "type": "Rune Arms",
         "url": "/page/Item:Legendary_Suppressive_Fire"
@@ -170219,9 +169412,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "An Invitation to Dinner"
-        ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
         ],
         "slot": "Goggles",
         "type": "Eye items",
@@ -172281,9 +171471,6 @@
         "quests": [
             "Enemy of My Enemy"
         ],
-        "sets": [
-            "Legendary Forbidden Knowledge"
-        ],
         "slot": "Offhand",
         "type": "Orbs",
         "url": "/page/Item:Legendary_The_Binding_of_the_Blood"
@@ -172426,9 +171613,6 @@
         "pack": "Vecna Unleashed",
         "quests": [
             "The Evil We Know"
-        ],
-        "sets": [
-            "Legendary Forbidden Knowledge"
         ],
         "slot": "Gloves",
         "type": "Hand items",
@@ -174326,9 +173510,6 @@
         "quests": [
             "Trials of the Triceratops"
         ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
-        ],
         "slot": "Weapon",
         "type": "Great Axes",
         "url": "/page/Item:Legendary_Twinchopper"
@@ -174519,9 +173700,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "Mad Tea Party"
-        ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
         ],
         "slot": "Cloak",
         "type": "Back items",
@@ -176161,9 +175339,6 @@
         "quests": [
             "Into the Mists"
         ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
-        ],
         "slot": "Belt",
         "type": "Waist items",
         "url": "/page/Item:Legendary_Vistani_Fighter%27s_Sash"
@@ -176536,9 +175711,6 @@
         "quests": [
             "Law and Order"
         ],
-        "sets": [
-            "Legendary Forbidden Knowledge"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Legendary_War-Rune_Pendant"
@@ -176843,9 +176015,6 @@
         "quests": [
             "Into the Mists"
         ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
-        ],
         "slot": "Offhand",
         "type": "Small shields",
         "url": "/page/Item:Legendary_Warsword_Shield"
@@ -177112,9 +176281,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "The Stone Crypt Chronicle"
-        ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
         ],
         "slot": "Offhand",
         "type": "Tower shields",
@@ -177544,9 +176710,6 @@
         "quests": [
             "Back to Basics"
         ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
-        ],
         "slot": "Offhand",
         "type": "Bucklers",
         "url": "/page/Item:Legendary_Wind-Swept_Buckler"
@@ -177781,9 +176944,6 @@
         "quests": [
             "The Evil We Know"
         ],
-        "sets": [
-            "Legendary Forbidden Knowledge"
-        ],
         "slot": "Bracers",
         "type": "Wrist items",
         "url": "/page/Item:Legendary_World-Weary_Wrappings"
@@ -177853,9 +177013,6 @@
         "quests": [
             "Wild Thing"
         ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
-        ],
         "slot": "Offhand",
         "type": "Large shields",
         "url": "/page/Item:Legendary_Wreckage_of_the_Beachcomber"
@@ -177896,9 +177053,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "Isle of Dread (wilderness)"
-        ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
         ],
         "slot": "Offhand",
         "type": "Small shields",
@@ -177941,9 +177095,6 @@
         "quests": [
             "Bullywugs and Booby Traps"
         ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
-        ],
         "slot": "Offhand",
         "type": "Bucklers",
         "url": "/page/Item:Legendary_Wreckage_of_the_Tabernack"
@@ -177975,9 +177126,6 @@
         "pack": "Vecna Unleashed",
         "quests": [
             "Vecna Unleashed (quest)"
-        ],
-        "sets": [
-            "Legendary Forbidden Knowledge"
         ],
         "slot": "Bracers",
         "type": "Wrist items",
@@ -178756,9 +177904,6 @@
         "pack": "Vecna Unleashed",
         "quests": [
             "Vecna Unleashed (quest)"
-        ],
-        "sets": [
-            "Forbidden Knowledge"
         ],
         "slot": "Trinket",
         "type": "Trinket items",
@@ -179913,9 +179058,6 @@
         "quests": [
             "Grand Theft Aureon"
         ],
-        "sets": [
-            "Forbidden Knowledge"
-        ],
         "slot": "Boots",
         "type": "Feet items",
         "url": "/page/Item:Lightning_Railworker%27s_Boots"
@@ -180081,9 +179223,6 @@
         "quests": [
             "Skeletons in the Closet"
         ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
-        ],
         "slot": "Belt",
         "type": "Waist items",
         "url": "/page/Item:Lindal%27s_Mighty_Belt"
@@ -180208,9 +179347,6 @@
         "quests": [
             "The Thornwright"
         ],
-        "sets": [
-            "Seasons of the Feywild"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Lionheart_Ring"
@@ -180313,9 +179449,6 @@
         "pack": "Vecna Unleashed",
         "quests": [
             "Vecna Unleashed (quest)"
-        ],
-        "sets": [
-            "Forbidden Knowledge"
         ],
         "slot": "Offhand",
         "type": "Orbs",
@@ -184420,9 +183553,6 @@
         "quests": [
             "The Trouble with Tar Pits"
         ],
-        "sets": [
-            "The Dread Isle's Curse"
-        ],
         "slot": "Boots",
         "type": "Feet items",
         "url": "/page/Item:Magma_Waders"
@@ -185774,9 +184904,6 @@
         "quests": [
             "Isle of Dread (wilderness)"
         ],
-        "sets": [
-            "The Dread Isle's Curse"
-        ],
         "slot": "Armor",
         "type": "Light armor",
         "url": "/page/Item:Manaweave_Armor"
@@ -186462,9 +185589,6 @@
         "quests": [
             "Fire Over Morgrave"
         ],
-        "sets": [
-            "Legendary Forbidden Knowledge"
-        ],
         "slot": "Weapon",
         "type": "Clubs",
         "url": "/page/Item:Marro,_the_Bone_of_Demons"
@@ -186910,9 +186034,6 @@
         "quests": [
             "Fire Over Morgrave"
         ],
-        "sets": [
-            "Legendary Forbidden Knowledge"
-        ],
         "slot": "Gloves",
         "type": "Hand items",
         "url": "/page/Item:Masterwork_Gauntlet"
@@ -186948,9 +186069,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "All Hail the King"
-        ],
-        "sets": [
-            "The Dread Isle's Curse"
         ],
         "slot": "Weapon",
         "type": "Great Crossbows",
@@ -189358,9 +188476,6 @@
         "quests": [
             "Unholy Defiler of the Hidden Hand"
         ],
-        "sets": [
-            "Legendary Forbidden Knowledge"
-        ],
         "slot": "Goggles",
         "type": "Eye items",
         "url": "/page/Item:Misery_Monocle"
@@ -189853,9 +188968,6 @@
         "quests": [
             "Old Baba's Hut"
         ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
-        ],
         "slot": "Gloves",
         "type": "Hand items",
         "url": "/page/Item:Molten_Silver_Gauntlets"
@@ -190280,9 +189392,6 @@
         "pack": "Vecna Unleashed",
         "quests": [
             "Grand Theft Aureon"
-        ],
-        "sets": [
-            "Forbidden Knowledge"
         ],
         "slot": "Trinket",
         "type": "Trinket items",
@@ -193469,9 +192578,6 @@
         "quests": [
             "Paper Trail"
         ],
-        "sets": [
-            "Forbidden Knowledge"
-        ],
         "slot": "Goggles",
         "type": "Eye items",
         "url": "/page/Item:Mystic_Monocle"
@@ -193671,9 +192777,6 @@
         "quests": [
             "Isle of Dread (wilderness)"
         ],
-        "sets": [
-            "The Dread Isle's Curse"
-        ],
         "slot": "Weapon",
         "type": "Heavy Picks",
         "url": "/page/Item:Naildriver"
@@ -193759,9 +192862,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "The Endless Revels"
-        ],
-        "sets": [
-            "Seasons of the Feywild"
         ],
         "slot": "Necklace",
         "type": "Neck items",
@@ -194228,9 +193328,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "The Feywild"
-        ],
-        "sets": [
-            "Seasons of the Feywild"
         ],
         "slot": "Offhand",
         "type": "Rune Arms",
@@ -197761,9 +196858,6 @@
         "quests": [
             "A Frosty Reception"
         ],
-        "sets": [
-            "Seasons of the Feywild"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Nocturne_Ring"
@@ -198508,9 +197602,6 @@
         "quests": [
             "Trials of the Triceratops"
         ],
-        "sets": [
-            "The Dread Isle's Curse"
-        ],
         "slot": "Offhand",
         "type": "Rune Arms",
         "url": "/page/Item:Ol%27_Ironsides"
@@ -198546,9 +197637,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "The Curse and the Captive Crustacean"
-        ],
-        "sets": [
-            "The Dread Isle's Curse"
         ],
         "slot": "Weapon",
         "type": "War Hammers",
@@ -199464,9 +198552,6 @@
         "quests": [
             "Skeletons in the Closet"
         ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
-        ],
         "slot": "Boots",
         "type": "Feet items",
         "url": "/page/Item:Osfield%27s_Lightning_Boots"
@@ -199493,9 +198578,6 @@
         "pack": "Vecna Unleashed",
         "quests": [
             "Fire Over Morgrave"
-        ],
-        "sets": [
-            "Legendary Forbidden Knowledge"
         ],
         "slot": "Weapon",
         "type": "Great Swords",
@@ -201505,9 +200587,6 @@
         "quests": [
             "Wild Thing"
         ],
-        "sets": [
-            "The Dread Isle's Curse"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Pendant_of_the_Earth"
@@ -201607,9 +200686,6 @@
         "quests": [
             "All Hail the King"
         ],
-        "sets": [
-            "The Dread Isle's Curse"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Pendant_of_the_Sea"
@@ -201645,9 +200721,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "The Stone Crypt Chronicle"
-        ],
-        "sets": [
-            "The Dread Isle's Curse"
         ],
         "slot": "Necklace",
         "type": "Neck items",
@@ -201985,9 +201058,6 @@
         "name": "Perfected Cinderfingers",
         "quests": [
             "Lahar"
-        ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
         ],
         "slot": "Gloves",
         "type": "Hand items",
@@ -202628,9 +201698,6 @@
         "quests": [
             "Lahar"
         ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Perfected_Salt-Pearl_Ring"
@@ -202740,11 +201807,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Blood Sacrifice clicky",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Constitution",
                 "type": "Enhancement",
@@ -203213,9 +202275,6 @@
         "pack": "Vecna Unleashed",
         "quests": [
             "Fire Over Morgrave"
-        ],
-        "sets": [
-            "Legendary Forbidden Knowledge"
         ],
         "slot": "Weapon",
         "type": "War Hammers",
@@ -204509,9 +203568,6 @@
         "quests": [
             "The Endless Revels"
         ],
-        "sets": [
-            "Seasons of the Feywild"
-        ],
         "slot": "Armor",
         "type": "Heavy armor",
         "url": "/page/Item:Plate_of_the_Summer_Solstice"
@@ -204552,9 +203608,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "A Frosty Reception"
-        ],
-        "sets": [
-            "Seasons of the Feywild"
         ],
         "slot": "Armor",
         "type": "Heavy armor",
@@ -205329,9 +204382,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "All Hail the King"
-        ],
-        "sets": [
-            "The Dread Isle's Curse"
         ],
         "slot": "Offhand",
         "type": "Orbs",
@@ -206475,9 +205525,6 @@
         "quests": [
             "Vecna Denied"
         ],
-        "sets": [
-            "Forbidden Knowledge"
-        ],
         "slot": "Offhand",
         "type": "Rune Arms",
         "url": "/page/Item:Prototype_I:_Siren_Test"
@@ -206513,9 +205560,6 @@
         "pack": "Vecna Unleashed",
         "quests": [
             "What Dreams May Come"
-        ],
-        "sets": [
-            "Forbidden Knowledge"
         ],
         "slot": "Offhand",
         "type": "Rune Arms",
@@ -206553,9 +205597,6 @@
         "quests": [
             "Taken in Hand"
         ],
-        "sets": [
-            "Forbidden Knowledge"
-        ],
         "slot": "Offhand",
         "type": "Rune Arms",
         "url": "/page/Item:Prototype_III:_Propulsion_Module"
@@ -206591,9 +205632,6 @@
         "pack": "Vecna Unleashed",
         "quests": [
             "Vecna Denied"
-        ],
-        "sets": [
-            "Forbidden Knowledge"
         ],
         "slot": "Offhand",
         "type": "Rune Arms",
@@ -206631,9 +205669,6 @@
         "quests": [
             "Enemy of My Enemy"
         ],
-        "sets": [
-            "Forbidden Knowledge"
-        ],
         "slot": "Offhand",
         "type": "Rune Arms",
         "url": "/page/Item:Prototype_V:_Byproduct_Disposal"
@@ -206670,9 +205705,6 @@
         "quests": [
             "Party 101"
         ],
-        "sets": [
-            "Forbidden Knowledge"
-        ],
         "slot": "Offhand",
         "type": "Rune Arms",
         "url": "/page/Item:Prototype_VI:_Impact_Redistributor"
@@ -206708,9 +205740,6 @@
         "pack": "Vecna Unleashed",
         "quests": [
             "Law and Order"
-        ],
-        "sets": [
-            "Forbidden Knowledge"
         ],
         "slot": "Offhand",
         "type": "Rune Arms",
@@ -208988,9 +208017,6 @@
         "quests": [
             "The Thornwright"
         ],
-        "sets": [
-            "Seasons of the Feywild"
-        ],
         "slot": "Boots",
         "type": "Feet items",
         "url": "/page/Item:Red_Dragonscale_Boots"
@@ -209021,9 +208047,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "Captive of the Hidden God"
-        ],
-        "sets": [
-            "The Dread Isle's Curse"
         ],
         "slot": "Trinket",
         "type": "Trinket items",
@@ -211204,9 +210227,6 @@
         "quests": [
             "Make Believe"
         ],
-        "sets": [
-            "Seasons of the Feywild"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Ring_of_Fall%27s_Decay"
@@ -212013,9 +211033,6 @@
         "quests": [
             "The Icemount Curse"
         ],
-        "sets": [
-            "Seasons of the Feywild"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Ring_of_Spring%27s_Storms"
@@ -212086,9 +211103,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "The Legend of the Lost Locket"
-        ],
-        "sets": [
-            "Seasons of the Feywild"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -212283,9 +211297,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "Quid Pro Quo"
-        ],
-        "sets": [
-            "Seasons of the Feywild"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -212806,9 +211817,6 @@
         "pack": "Sinister Secret of Saltmarsh",
         "quests": [
             "Saltmarsh"
-        ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -214641,9 +213649,6 @@
         "quests": [
             "Needle in a Fey Stack"
         ],
-        "sets": [
-            "Seasons of the Feywild"
-        ],
         "slot": "Armor",
         "type": "Cloth armor",
         "url": "/page/Item:Robe_of_the_Autumn_Winds"
@@ -214826,9 +213831,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "Trials of the Triceratops"
-        ],
-        "sets": [
-            "The Dread Isle's Curse"
         ],
         "slot": "Armor",
         "type": "Cloth armor",
@@ -215266,9 +214268,6 @@
         "quests": [
             "The Knight Who Cried Windmill"
         ],
-        "sets": [
-            "Seasons of the Feywild"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Rockslide_Ring"
@@ -215569,9 +214568,6 @@
         "quests": [
             "Whispers of Return"
         ],
-        "sets": [
-            "The Dread Isle's Curse"
-        ],
         "slot": "Weapon",
         "type": "Heavy Maces",
         "url": "/page/Item:Rope_and_Pulley"
@@ -215774,9 +214770,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "Wild Thing"
-        ],
-        "sets": [
-            "The Dread Isle's Curse"
         ],
         "slot": "Armor",
         "type": "Medium armor",
@@ -216560,9 +215553,6 @@
         "quests": [
             "Isle of Dread (wilderness)"
         ],
-        "sets": [
-            "The Dread Isle's Curse"
-        ],
         "slot": "Cloak",
         "type": "Back items",
         "url": "/page/Item:Sacrarium_Cloak"
@@ -216593,9 +215583,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "Bullywugs and Booby Traps"
-        ],
-        "sets": [
-            "The Dread Isle's Curse"
         ],
         "slot": "Helm",
         "type": "Head items",
@@ -217647,9 +216634,6 @@
         "pack": "Sinister Secret of Saltmarsh",
         "quests": [
             "Saltmarsh"
-        ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
         ],
         "slot": "Trinket",
         "type": "Trinket items",
@@ -220176,9 +219160,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "Whispers of Return"
-        ],
-        "sets": [
-            "The Dread Isle's Curse"
         ],
         "slot": "Belt",
         "type": "Waist items",
@@ -226351,9 +225332,6 @@
         "quests": [
             "Fall of the Forbidden Temple"
         ],
-        "sets": [
-            "The Dread Isle's Curse"
-        ],
         "slot": "Weapon",
         "type": "Mauls",
         "url": "/page/Item:Shipbreaker"
@@ -227798,9 +226776,6 @@
         "quests": [
             "Spiders and Flies"
         ],
-        "sets": [
-            "The Dread Isle's Curse"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Signet_Ring_of_the_Earth"
@@ -227837,9 +226812,6 @@
         "quests": [
             "Plundering Pirates' Point"
         ],
-        "sets": [
-            "The Dread Isle's Curse"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Signet_Ring_of_the_Sea"
@@ -227875,9 +226847,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "The Curse and the Captive Crustacean"
-        ],
-        "sets": [
-            "The Dread Isle's Curse"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -229298,9 +228267,6 @@
         "quests": [
             "Under the Cover of Darkness"
         ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
-        ],
         "slot": "Offhand",
         "type": "Rune Arms",
         "url": "/page/Item:Sir_Squilliam_V,_Esq."
@@ -230616,9 +229582,6 @@
         "quests": [
             "Grand Theft Aureon"
         ],
-        "sets": [
-            "Forbidden Knowledge"
-        ],
         "slot": "Boots",
         "type": "Feet items",
         "url": "/page/Item:Skymage%27s_Shoes"
@@ -231460,9 +230423,6 @@
         "quests": [
             "Fire Over Morgrave"
         ],
-        "sets": [
-            "Legendary Forbidden Knowledge"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Snare,_the_Chained_Band"
@@ -231514,9 +230474,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "Quid Pro Quo"
-        ],
-        "sets": [
-            "Seasons of the Feywild"
         ],
         "slot": "Armor",
         "type": "Medium armor",
@@ -231742,9 +230699,6 @@
         "pack": "Vecna Unleashed",
         "quests": [
             "Turn the Page (quest)"
-        ],
-        "sets": [
-            "Forbidden Knowledge"
         ],
         "slot": "Necklace",
         "type": "Neck items",
@@ -232206,9 +231160,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "Wild Thing"
-        ],
-        "sets": [
-            "The Dread Isle's Curse"
         ],
         "slot": "Weapon",
         "type": "Quarterstaffs",
@@ -235944,9 +234895,6 @@
         "quests": [
             "All Hail the King"
         ],
-        "sets": [
-            "The Dread Isle's Curse"
-        ],
         "slot": "Armor",
         "type": "Cloth armor",
         "url": "/page/Item:Stalker%27s_Outfit"
@@ -236799,9 +235747,6 @@
         "pack": "Vecna Unleashed",
         "quests": [
             "Turn the Page (quest)"
-        ],
-        "sets": [
-            "Forbidden Knowledge"
         ],
         "slot": "Boots",
         "type": "Feet items",
@@ -238423,9 +237368,6 @@
         "quests": [
             "The Devils to Pay"
         ],
-        "sets": [
-            "Forbidden Knowledge"
-        ],
         "slot": "Goggles",
         "type": "Eye items",
         "url": "/page/Item:Study_Spectacles"
@@ -238917,9 +237859,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "Immortality Lessons"
-        ],
-        "sets": [
-            "Seasons of the Feywild"
         ],
         "slot": "Armor",
         "type": "Medium armor",
@@ -242702,9 +241641,6 @@
         "quests": [
             "Fall of the Forbidden Temple"
         ],
-        "sets": [
-            "The Dread Isle's Curse"
-        ],
         "slot": "Armor",
         "type": "Light armor",
         "url": "/page/Item:Tanaroa_Sneaking_Suit"
@@ -243800,9 +242736,6 @@
         "quests": [
             "Fire Over Morgrave"
         ],
-        "sets": [
-            "Legendary Forbidden Knowledge"
-        ],
         "slot": "Weapon",
         "type": "Repeating Heavy Crossbows",
         "url": "/page/Item:The_Anarchist%27s_Crossbow"
@@ -243834,9 +242767,6 @@
         "pack": "Vecna Unleashed",
         "quests": [
             "Fire Over Morgrave"
-        ],
-        "sets": [
-            "Legendary Forbidden Knowledge"
         ],
         "slot": "Weapon",
         "type": "Heavy Crossbows",
@@ -244247,9 +243177,6 @@
         "quests": [
             "Enemy of My Enemy"
         ],
-        "sets": [
-            "Forbidden Knowledge"
-        ],
         "slot": "Offhand",
         "type": "Orbs",
         "url": "/page/Item:The_Binding_of_the_Blood"
@@ -244640,9 +243567,6 @@
         "quests": [
             "Saltmarsh"
         ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
-        ],
         "slot": "Helm",
         "type": "Head items",
         "url": "/page/Item:The_Brass_Admiral"
@@ -244848,9 +243772,6 @@
         "pack": "Vecna Unleashed",
         "quests": [
             "Fire Over Morgrave"
-        ],
-        "sets": [
-            "Legendary Forbidden Knowledge"
         ],
         "slot": "Weapon",
         "type": "Handwraps",
@@ -245188,9 +244109,6 @@
         "quests": [
             "The Stone Crypt Chronicle"
         ],
-        "sets": [
-            "The Dread Isle's Curse"
-        ],
         "slot": "Weapon",
         "type": "Shurikens",
         "url": "/page/Item:The_Compass_Rose"
@@ -245265,9 +244183,6 @@
         "pack": "Vecna Unleashed",
         "quests": [
             "The Evil We Know"
-        ],
-        "sets": [
-            "Forbidden Knowledge"
         ],
         "slot": "Gloves",
         "type": "Hand items",
@@ -245384,9 +244299,6 @@
         "quests": [
             "Fire Over Morgrave"
         ],
-        "sets": [
-            "Legendary Forbidden Knowledge"
-        ],
         "slot": "Offhand",
         "type": "Rune Arms",
         "url": "/page/Item:The_Demon_Engine"
@@ -245441,9 +244353,6 @@
         "pack": "Vecna Unleashed",
         "quests": [
             "Vecna Unleashed"
-        ],
-        "sets": [
-            "Legendary Forbidden Knowledge"
         ],
         "slot": "Boots",
         "type": "Feet items",
@@ -246707,9 +245616,6 @@
         "quests": [
             "Vecna Unleashed"
         ],
-        "sets": [
-            "Legendary Forbidden Knowledge"
-        ],
         "slot": "Boots",
         "type": "Feet items",
         "url": "/page/Item:The_Furious_Voyage"
@@ -247570,9 +246476,6 @@
         "quests": [
             "Vecna Unleashed"
         ],
-        "sets": [
-            "Legendary Forbidden Knowledge"
-        ],
         "slot": "Boots",
         "type": "Feet items",
         "url": "/page/Item:The_Kept_Descent"
@@ -247650,9 +246553,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "Wake Me Up Inside"
-        ],
-        "sets": [
-            "Seasons of the Feywild"
         ],
         "slot": "Armor",
         "type": "Light armor",
@@ -247755,9 +246655,6 @@
         "quests": [
             "Oath of Vengeance"
         ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
-        ],
         "slot": "Offhand",
         "type": "Large shields",
         "url": "/page/Item:The_Legendary_Best_Defense"
@@ -247832,9 +246729,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "The Stone Crypt Chronicle"
-        ],
-        "sets": [
-            "The Legendary Dread Isle's Curse"
         ],
         "slot": "Weapon",
         "type": "Shurikens",
@@ -248348,9 +247242,6 @@
         "quests": [
             "Fresh-baked Dreams"
         ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
-        ],
         "slot": "Offhand",
         "type": "Orbs",
         "url": "/page/Item:The_Legendary_Mistfallen"
@@ -248571,9 +247462,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "The Icemount Curse"
-        ],
-        "sets": [
-            "Seasons of the Feywild"
         ],
         "slot": "Armor",
         "type": "Light armor",
@@ -248974,9 +247862,6 @@
         "pack": "Vecna Unleashed",
         "quests": [
             "Vecna Unleashed"
-        ],
-        "sets": [
-            "Legendary Forbidden Knowledge"
         ],
         "slot": "Boots",
         "type": "Feet items",
@@ -250255,9 +249140,6 @@
         "quests": [
             "Vecna Unleashed"
         ],
-        "sets": [
-            "Legendary Forbidden Knowledge"
-        ],
         "slot": "Boots",
         "type": "Feet items",
         "url": "/page/Item:The_Shadow_Flight"
@@ -250977,9 +249859,6 @@
         "quests": [
             "Vecna Unleashed"
         ],
-        "sets": [
-            "Legendary Forbidden Knowledge"
-        ],
         "slot": "Boots",
         "type": "Feet items",
         "url": "/page/Item:The_Traveling_Flow"
@@ -251124,9 +250003,6 @@
         "pack": "Sinister Secret of Saltmarsh",
         "quests": [
             "Saltmarsh"
-        ],
-        "sets": [
-            "Legendary Saltmarsh Explorer"
         ],
         "slot": "Trinket",
         "type": "Trinket items",
@@ -252159,9 +251035,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "Witch Hunt"
-        ],
-        "sets": [
-            "Seasons of the Feywild"
         ],
         "slot": "Boots",
         "type": "Feet items",
@@ -256763,9 +255636,6 @@
         "quests": [
             "Trials of the Triceratops"
         ],
-        "sets": [
-            "The Dread Isle's Curse"
-        ],
         "slot": "Weapon",
         "type": "Great Axes",
         "url": "/page/Item:Twinchopper"
@@ -258379,9 +257249,6 @@
         "quests": [
             "The Endless Revels"
         ],
-        "sets": [
-            "Seasons of the Feywild"
-        ],
         "slot": "Bracers",
         "type": "Wrist items",
         "url": "/page/Item:Vambrace_of_the_Summer_Court"
@@ -258636,9 +257503,6 @@
         "quests": [
             "Ravens' Bane"
         ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
-        ],
         "slot": "Offhand",
         "type": "Bucklers",
         "url": "/page/Item:Van_Richten%27s_Legendary_Cane"
@@ -258670,9 +257534,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "Old Baba's Hut"
-        ],
-        "sets": [
-            "Adherent of the Mists Set (Legendary)"
         ],
         "slot": "Goggles",
         "type": "Eye items",
@@ -259338,9 +258199,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "The Icemount Curse"
-        ],
-        "sets": [
-            "Seasons of the Feywild"
         ],
         "slot": "Bracers",
         "type": "Wrist items",
@@ -260014,9 +258872,6 @@
         "quests": [
             "Plundering Pirates' Point"
         ],
-        "sets": [
-            "The Dread Isle's Curse"
-        ],
         "slot": "Helm",
         "type": "Head items",
         "url": "/page/Item:Walking_Ancestor%27s_Helmet"
@@ -260047,9 +258902,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "Whispers of Return"
-        ],
-        "sets": [
-            "The Dread Isle's Curse"
         ],
         "slot": "Cloak",
         "type": "Back items",
@@ -260477,9 +259329,6 @@
         "pack": "Vecna Unleashed",
         "quests": [
             "Law and Order"
-        ],
-        "sets": [
-            "Forbidden Knowledge"
         ],
         "slot": "Necklace",
         "type": "Neck items",
@@ -261312,9 +260161,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "The Stone Crypt Chronicle"
-        ],
-        "sets": [
-            "The Dread Isle's Curse"
         ],
         "slot": "Offhand",
         "type": "Tower shields",
@@ -262649,9 +261495,6 @@
         "quests": [
             "Needle in a Fey Stack"
         ],
-        "sets": [
-            "Seasons of the Feywild"
-        ],
         "slot": "Boots",
         "type": "Feet items",
         "url": "/page/Item:Windriders"
@@ -262734,9 +261577,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "A Frosty Reception"
-        ],
-        "sets": [
-            "Seasons of the Feywild"
         ],
         "slot": "Necklace",
         "type": "Neck items",
@@ -263239,9 +262079,6 @@
         "quests": [
             "The Evil We Know"
         ],
-        "sets": [
-            "Forbidden Knowledge"
-        ],
         "slot": "Bracers",
         "type": "Wrist items",
         "url": "/page/Item:World-Weary_Wrappings"
@@ -263565,9 +262402,6 @@
         "quests": [
             "Wild Thing"
         ],
-        "sets": [
-            "The Dread Isle's Curse"
-        ],
         "slot": "Offhand",
         "type": "Large shields",
         "url": "/page/Item:Wreckage_of_the_Beachcomber"
@@ -263609,9 +262443,6 @@
         "quests": [
             "Isle of Dread (wilderness)"
         ],
-        "sets": [
-            "The Dread Isle's Curse"
-        ],
         "slot": "Offhand",
         "type": "Small shields",
         "url": "/page/Item:Wreckage_of_the_Drowned_Rat"
@@ -263652,9 +262483,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "Bullywugs and Booby Traps"
-        ],
-        "sets": [
-            "The Dread Isle's Curse"
         ],
         "slot": "Offhand",
         "type": "Bucklers",
@@ -263749,9 +262577,6 @@
         "pack": "Vecna Unleashed",
         "quests": [
             "Vecna Unleashed (quest)"
-        ],
-        "sets": [
-            "Forbidden Knowledge"
         ],
         "slot": "Bracers",
         "type": "Wrist items",

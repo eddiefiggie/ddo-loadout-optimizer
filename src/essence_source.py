@@ -601,13 +601,19 @@ WIKI_SAVE_COMPONENTS = tuple((stat, "Resistance", "Resistance (save)") for stat 
 WIKI_PROTECTION = ("Deflection AC", "Deflection", "Protection")
 WIKI_FORTIFICATION = ("Fortification", "Enhancement", "Fortification")
 # These standalone curves are percentages serialized as fractions.
-WIKI_FRACTION_RECIPES = frozenset({"Striding", "Shield Bashing", "Dodge Bonus", "Insightful Fortification", "Insightful Incite"})
+WIKI_FRACTION_RECIPES = frozenset({"Electric Absorbing", "Striding", "Shield Bashing", "Dodge Bonus", "Insightful Fortification", "Insightful Incite"})
 WIKI_FRACTION_COMPONENTS = {("Sapper's", "Melee Attack Speed"), ("Captain's", "Dodge"), ("Evasive", "Dodge"), ("Brigand's", "Doublestrike")}
 FOCUS_SCHOOLS = ("Abjuration", "Conjuration", "Enchantment", "Evocation", "Illusion", "Necromancy", "Transmutation")
 WIKI_COMBAT_MASTERY_COMPONENTS = tuple(
     (stat, "Enhancement", "Combat mastery") for stat in ("Stunning DC", "Sunder DC", "Trip DC")
 )
 WIKI_DEFENSE_RECIPES = {
+    "Electric Absorbing": (20, (("Electric Absorption", "Enhancement", "Absorption"),
+                               ("Negative Absorption", "Enhancement", "Absorption"))),
+    # The slot tables and full main-table curves agree with the crafted
+    # tooltip transcription on Talk:Essence Crafting (U81), rev 722515.
+    "Insightful Listen": (1, (("Insightful Listen", "Insight", "Ins. Skill"),)),
+    "Negative Amplification": (1, (("Negative Healing Amplification", "Profane", "Amplification"),)),
     "Sapper's": (20, (("Melee Attack Speed", "Enhancement", "Alacrity Ranged/Melee"),
                       ("Sunder DC", "Enhancement", "Vertigo/Stunning/Shatter"))),
     "Combat Mastery": (1, WIKI_COMBAT_MASTERY_COMPONENTS),
