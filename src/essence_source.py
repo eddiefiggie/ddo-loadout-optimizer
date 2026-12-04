@@ -477,6 +477,8 @@ def units_for_stat(catalog_units, stat):
 # Exact standalone recipe, source component, served stat, stacking type, floor
 # and Wiki table 3b row (revision 704338). These recipes use integer points.
 WIKI_POINT_CURVES = {
+    "Healing Amplification": ("Positive Healing Amplification", "Healing Amplification", "Competence", 1, "Amplification"),
+    "Repair Amplification": ("Repair Amplification", "Repair Amplification", "Enhancement", 1, "Amplification"),
     "Deadly": ("Damage", "Deadly", "Competence", 1, "Deadly"),
     "Insightful Deadly": ("Damage", "Deadly", "Insight", 10, "Ins. Deadly"),
     "Natural Armor": ("Natural Armor", "Natural Armor", "Natural", 1, "Natural armor"),
@@ -509,6 +511,22 @@ for skill in ("Balance", "Bluff", "Concentration", "Diplomacy", "Disable Device"
               "Haggle", "Heal", "Hide", "Intimidate", "Jump", "Move Silently",
               "Open Lock", "Perform", "Repair", "Search", "Spot", "Swim", "Tumble"):
     WIKI_POINT_CURVES["Insightful " + skill] = (skill, skill, "Insight", 10, "Ins. Skill")
+
+
+# Complete served menus independently covered by table 1b / table 2c.
+# Keep this roster explicit: future curve receipts do not establish whole recipes.
+WIKI_STANDALONE_RECIPES = frozenset(WIKI_ENERGY_RESISTANCES) | {
+    "Deadly", "Seeker", "Insightful Accuracy", "Insightful Spell Resistance",
+    "Fortitude", "Reflex", "Will", "Healing Amplification", "Repair Amplification",
+    "Charisma", "Dexterity", "Intelligence", "Wisdom",
+    "Insightful Charisma", "Insightful Constitution", "Insightful Dexterity",
+    "Insightful Intelligence", "Insightful Strength", "Insightful Wisdom",
+    "Insightful Bluff", "Insightful Concentration", "Insightful Diplomacy",
+    "Insightful Disable Device", "Insightful Haggle", "Insightful Heal", "Insightful Hide",
+    "Insightful Intimidate", "Insightful Jump", "Insightful Move Silently", "Insightful Open Lock",
+    "Insightful Perform", "Insightful Repair", "Insightful Search", "Insightful Spot",
+    "Insightful Swim", "Insightful Tumble",
+}
 
 
 # Spell Power rev 695517, recipe names in enchantments rev 684509, curves
@@ -634,12 +652,13 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
     """
     recipes = load()
     if wiki_groups is not None and wiki_point_rows is not None:
-        # The ordinary resistance recipes have a single component and a complete
-        # host/menu roster. The two placement tables below supply those menus.
-        recipes = [r for r in recipes if r["name"] not in WIKI_ENERGY_RESISTANCES]
-        recipes.extend({"name": name, "minItemLevel": 1,
-                        "enchantments": [{"name": name, "bonus": "Enhancement"}]}
-                       for name in WIKI_ENERGY_RESISTANCES)
+        # Reconstruct each standalone descriptor and derive menus exclusively
+        # from the receipt tables. The point curve is resolved below.
+        recipes = [r for r in recipes if r["name"] not in WIKI_STANDALONE_RECIPES]
+        for name in sorted(WIKI_STANDALONE_RECIPES):
+            component, _, bonus, floor, _ = WIKI_POINT_CURVES[name]
+            recipes.append({"name": name, "minItemLevel": floor,
+                            "enchantments": [{"name": component, "bonus": bonus}]})
     assert_slot_vocabulary_is_total(recipes)
     stats = set(catalog_stats or ())
     join = stat_join()

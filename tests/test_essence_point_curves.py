@@ -13,14 +13,14 @@ def test_direct_point_curves_preserve_all_levels_and_solver_scope():
     rows = [row for menus in data["essence_placements"]["groups"].values()
             for records in menus.values() for row in records
             if row["effect"] in WIKI_POINT_CURVES and row.get("magnitude_from") == "ddowiki"]
-    assert len(rows) == 247
+    assert len(rows) == 253
     for row in rows:
         component, stat, bonus, floor, family = WIKI_POINT_CURVES[row["effect"]]
         assert (row["source_stat"], row["stat"], row["bonus_type"], row["min_ml"], row["unit"]) == (
             component, stat, bonus, floor, "flat")
         assert row["values_by_ml"] == [int(value) for value in raw[family]]
     offered = [opt for opt in data["essence_crafting"] if opt["effect"] in WIKI_POINT_CURVES]
-    assert len(offered) == 105
+    assert len(offered) == 107
     for opt in offered:
         assert len(opt["affixes"]) == 1
         grant = opt["affixes"][0]
@@ -103,7 +103,7 @@ def test_receipted_host_component_values_survive_removing_pinned_modifiers():
         assert selected(source.build_catalog(wiki_point_rows=rows)) == baseline
 
 
-def test_ordinary_resistance_recipes_rebuild_without_any_pinned_recipe_records():
+def test_verified_standalone_recipes_rebuild_without_any_pinned_recipe_records():
     from unittest.mock import patch
     from src import essence_source as source
     root = Path(__file__).resolve().parents[1]
@@ -114,8 +114,8 @@ def test_ordinary_resistance_recipes_rebuild_without_any_pinned_recipe_records()
     kwargs = dict(wiki_groups=groups, wiki_point_rows=shard["values_by_ml"]["effects"])
     pinned = source.load()
     baseline = source.build_catalog(**kwargs)
-    remaining = [r for r in pinned if r["name"] not in source.WIKI_ENERGY_RESISTANCES]
-    assert len(pinned) - len(remaining) == 8
+    remaining = [r for r in pinned if r["name"] not in source.WIKI_STANDALONE_RECIPES]
+    assert len(pinned) - len(remaining) == 44
     with patch.object(source, "load", return_value=remaining):
         assert source.build_catalog(**kwargs) == baseline
     for name in source.WIKI_ENERGY_RESISTANCES:
