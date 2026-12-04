@@ -466,18 +466,6 @@
             "threshold": 3
         }
     ],
-    "Captain's Set": [
-        {
-            "affixes": [
-                {
-                    "name": "Strength",
-                    "type": "Quality",
-                    "value": "1"
-                }
-            ],
-            "threshold": 2
-        }
-    ],
     "Chained Elementals": [
         {
             "affixes": [
@@ -1567,18 +1555,6 @@
             "threshold": 7
         }
     ],
-    "Epic Captain's Set": [
-        {
-            "affixes": [
-                {
-                    "name": "Strength",
-                    "type": "Quality",
-                    "value": "2"
-                }
-            ],
-            "threshold": 2
-        }
-    ],
     "Epic Deadly Diabolist": [
         {
             "affixes": [
@@ -1681,18 +1657,6 @@
                     "name": "Universal Spell Power",
                     "type": "Quality",
                     "value": "20"
-                }
-            ],
-            "threshold": 2
-        }
-    ],
-    "Epic Griffon Set": [
-        {
-            "affixes": [
-                {
-                    "name": "Constitution",
-                    "type": "Quality",
-                    "value": "2"
                 }
             ],
             "threshold": 2
@@ -2537,18 +2501,6 @@
                 }
             ],
             "threshold": 3
-        }
-    ],
-    "Griffon Set": [
-        {
-            "affixes": [
-                {
-                    "name": "Constitution",
-                    "type": "Quality",
-                    "value": "1"
-                }
-            ],
-            "threshold": 2
         }
     ],
     "Guardian of the Gates": [

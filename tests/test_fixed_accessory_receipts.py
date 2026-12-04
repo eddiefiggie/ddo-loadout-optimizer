@@ -15,7 +15,8 @@ def test_accessory_source_positions_copies_and_held_labels():
         hosts[key].append(item)
     for filename, expected in (("fixed_alchemical_attunements.csv", 19),
                                ("fixed_accessory_families.csv", 179),
-                               ("fixed_named_effect_families.csv", 208)):
+                               ("fixed_activated_effects.csv", 82),
+                               ("fixed_named_effect_families.csv", 276)):
         placements = harvest_affixes._fixed_item_effects(filename)
         with (seed / filename).open(newline="") as stream:
             rows = list(csv.DictReader(stream))

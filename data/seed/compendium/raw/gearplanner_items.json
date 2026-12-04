@@ -913,11 +913,6 @@
                 "value": 1
             },
             {
-                "name": "Legendary Acid Torrent",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acid Blast",
                 "type": "Bool",
                 "value": 1
@@ -4944,11 +4939,6 @@
                 "value": "+15"
             },
             {
-                "name": "Bitter Frostbite",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Spell Focus Mastery",
                 "type": "Quality",
                 "value": "2"
@@ -5502,11 +5492,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Rage clicky",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -8387,11 +8372,6 @@
                 "value": 1
             },
             {
-                "name": "Entangling Yarn",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Impactful",
                 "type": "Bool",
                 "value": 1
@@ -8940,7 +8920,6 @@
             "Tavern Brawl"
         ],
         "sets": [
-            "Captain's Set",
             "The Devil's Handiwork"
         ],
         "slot": "Bracers",
@@ -10938,11 +10917,6 @@
     {
         "affixes": [
             {
-                "name": "Nightshield clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -11560,11 +11534,6 @@
             },
             {
                 "name": "Keen",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Disease: Unholy Tear",
                 "type": "Bool",
                 "value": 1
             },
@@ -14653,11 +14622,6 @@
                 "name": "Slicing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Rage clicky",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -16252,13 +16216,7 @@
         "url": "/page/Item:Boots_of_Nimbleness"
     },
     {
-        "affixes": [
-            {
-                "name": "Haste clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 7,
         "name": "Boots of Speed",
         "quests": [
@@ -19707,11 +19665,6 @@
                 "name": "Everbright",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Blinding Flash clicky",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -20384,11 +20337,6 @@
             },
             {
                 "name": "Everbright",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Blinding Flash clicky",
                 "type": "Bool",
                 "value": 1
             }
@@ -25123,11 +25071,6 @@
     {
         "affixes": [
             {
-                "name": "Nightshield clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -26700,11 +26643,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+1"
-            },
-            {
-                "name": "Shocking Touch",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 5,
@@ -27935,11 +27873,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Invisibility clicky",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Invisibility (Protection",
                 "type": "Deflection",
@@ -29487,11 +29420,6 @@
     {
         "affixes": [
             {
-                "name": "Invisibility clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Blurry",
                 "type": "Bool",
                 "value": 1
@@ -29564,11 +29492,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Nightshield clicky",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Wizardry",
                 "type": "Enhancement",
@@ -30492,11 +30415,6 @@
             },
             {
                 "name": "Keen",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Improved Slowburst",
                 "type": "Bool",
                 "value": 1
             }
@@ -32978,11 +32896,6 @@
     {
         "affixes": [
             {
-                "name": "Blinding Flash clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -34063,11 +33976,6 @@
     {
         "affixes": [
             {
-                "name": "Nightshield clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Constitution",
                 "type": "Enhancement",
                 "value": "3"
@@ -34905,11 +34813,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+2"
-            },
-            {
-                "name": "Entangling Yarn",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Impactful",
@@ -44711,11 +44614,6 @@
     {
         "affixes": [
             {
-                "name": "Nightshield clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Negative Spell Power",
                 "type": "Equipment",
                 "value": "66"
@@ -44747,11 +44645,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Nightshield clicky",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Negative Spell Power",
                 "type": "Equipment",
@@ -44811,11 +44704,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Nightshield clicky",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Negative Spell Power",
                 "type": "Equipment",
@@ -45140,11 +45028,6 @@
     {
         "affixes": [
             {
-                "name": "Nightshield clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -45340,11 +45223,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Nightshield clicky",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -51742,7 +51620,6 @@
             "Subversion"
         ],
         "sets": [
-            "Griffon Set",
             "The Devil's Handiwork"
         ],
         "slot": "Trinket",
@@ -51815,11 +51692,6 @@
                 "value": "+3"
             },
             {
-                "name": "Stealer of Souls",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Keen",
                 "type": "Bool",
                 "value": 1
@@ -51852,11 +51724,6 @@
             },
             {
                 "name": "Legendary Dust",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Serrated",
                 "type": "Bool",
                 "value": 1
             },
@@ -52404,11 +52271,6 @@
             },
             {
                 "name": "Force Blast",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Constricting Nightmare",
                 "type": "Bool",
                 "value": 1
             }
@@ -54113,11 +53975,6 @@
     {
         "affixes": [
             {
-                "name": "Nightshield clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -55450,7 +55307,6 @@
             "Tavern Brawl"
         ],
         "sets": [
-            "Epic Captain's Set",
             "Epic The Devil's Handiwork"
         ],
         "slot": "Bracers",
@@ -57713,11 +57569,6 @@
     {
         "affixes": [
             {
-                "name": "Nightshield clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+11"
@@ -58269,11 +58120,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Invisibility clicky",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Blurry",
                 "type": "Bool",
@@ -59479,11 +59325,6 @@
     {
         "affixes": [
             {
-                "name": "Nightshield clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+11"
@@ -60100,11 +59941,6 @@
     {
         "affixes": [
             {
-                "name": "Nightshield clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Negative Spell Power",
                 "type": "Equipment",
                 "value": "90"
@@ -60137,11 +59973,6 @@
     {
         "affixes": [
             {
-                "name": "Nightshield clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Negative Spell Power",
                 "type": "Equipment",
                 "value": "114"
@@ -60173,11 +60004,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Nightshield clicky",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Negative Spell Power",
                 "type": "Equipment",
@@ -60789,7 +60615,6 @@
             "Subversion"
         ],
         "sets": [
-            "Epic Griffon Set",
             "Epic The Devil's Handiwork"
         ],
         "slot": "Trinket",
@@ -61055,11 +60880,6 @@
                 "value": 1
             },
             {
-                "name": "Inspiring Echoes",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Sonic Blast",
                 "type": "Bool",
                 "value": 1
@@ -61142,11 +60962,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Nightshield clicky",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -62467,11 +62282,6 @@
     {
         "affixes": [
             {
-                "name": "Invisibility clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Ghostly",
                 "type": "Bool",
                 "value": 1
@@ -63186,11 +62996,6 @@
                 "name": "Electric Spell Power",
                 "type": "Equipment",
                 "value": "111"
-            },
-            {
-                "name": "Lightning Storm Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -63708,11 +63513,6 @@
     {
         "affixes": [
             {
-                "name": "Haste clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Wisdom",
                 "type": "Insight",
                 "value": "4"
@@ -63789,11 +63589,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+6"
-            },
-            {
-                "name": "Epic Goldcurse",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Entropic",
@@ -65711,7 +65506,6 @@
             "Subversion"
         ],
         "sets": [
-            "Epic Griffon Set",
             "Epic The Devil's Handiwork"
         ],
         "slot": "Necklace",
@@ -66092,11 +65886,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Good Hope clicky",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Charisma",
                 "type": "Enhancement",
@@ -68464,11 +68253,6 @@
                 "name": "Melee Power",
                 "type": "Enhancement",
                 "value": "6"
-            },
-            {
-                "name": "Superior Force Burst",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -69201,11 +68985,6 @@
     {
         "affixes": [
             {
-                "name": "Nightshield clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Negative Spell Power",
                 "type": "Equipment",
                 "value": "90"
@@ -69238,11 +69017,6 @@
     {
         "affixes": [
             {
-                "name": "Nightshield clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Negative Spell Power",
                 "type": "Equipment",
                 "value": "114"
@@ -69274,11 +69048,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Nightshield clicky",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Negative Spell Power",
                 "type": "Equipment",
@@ -69913,11 +69682,6 @@
     {
         "affixes": [
             {
-                "name": "Nightshield clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+11"
@@ -70490,11 +70254,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Stoneskin clicky",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Acid Lore",
                 "type": "Equipment",
@@ -71155,7 +70914,6 @@
             "Tavern Brawl"
         ],
         "sets": [
-            "Epic Captain's Set",
             "Epic The Devil's Handiwork"
         ],
         "slot": "Boots",
@@ -71804,17 +71562,7 @@
                 "value": 1
             },
             {
-                "name": "Greater Sirocco",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Smoke Screen",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Air Guard",
                 "type": "Bool",
                 "value": 1
             }
@@ -71897,11 +71645,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Death Ward, Mass clicky",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Wisdom",
                 "type": "Enhancement",
@@ -72881,11 +72624,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Stoneskin clicky",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -74920,11 +74658,6 @@
                 "value": "11"
             },
             {
-                "name": "Improved Slowburst",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Freedom of Movement",
                 "type": "Bool",
                 "value": 1
@@ -75237,11 +74970,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Blood Sacrifice clicky",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Negative Lore",
                 "type": "Equipment",
@@ -75737,11 +75465,6 @@
                 "name": "Doublestrike",
                 "type": "Enhancement",
                 "value": "11"
-            },
-            {
-                "name": "Air Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -75980,11 +75703,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Blinding Flash clicky",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -77150,11 +76868,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Invisibility clicky",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Ethereal",
                 "type": "Bool",
@@ -78919,11 +78632,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Boreal",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -80607,11 +80315,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Feather Fall clicky",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
@@ -88925,11 +88628,6 @@
                 "name": "Fortification",
                 "type": "Enhancement",
                 "value": "25"
-            },
-            {
-                "name": "Shield clicky",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 10,
@@ -88952,11 +88650,6 @@
                 "name": "Fortification",
                 "type": "Enhancement",
                 "value": "25"
-            },
-            {
-                "name": "Shield clicky",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 10,
@@ -88970,11 +88663,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Shield clicky",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -88998,11 +88686,6 @@
     {
         "affixes": [
             {
-                "name": "Shield clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -89024,11 +88707,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Shield clicky",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Fortification",
                 "type": "Enhancement",
@@ -91824,11 +91502,6 @@
     {
         "affixes": [
             {
-                "name": "Shield clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "5"
@@ -91849,11 +91522,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Haste clicky",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Wisdom",
                 "type": "Enhancement",
@@ -92047,11 +91715,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+2"
-            },
-            {
-                "name": "Goldcurse",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Entropic",
@@ -92881,11 +92544,6 @@
             },
             {
                 "name": "Entropic",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Soul Eating",
                 "type": "Bool",
                 "value": 1
             },
@@ -97892,17 +97550,7 @@
                 "value": "+15"
             },
             {
-                "name": "Acid Vulnerability",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acid Blast",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Legendary Acid Torrent",
                 "type": "Bool",
                 "value": 1
             }
@@ -101617,11 +101265,6 @@
                 "value": "+15"
             },
             {
-                "name": "Bitter Frostbite",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Icy Blast",
                 "type": "Bool",
                 "value": 1
@@ -103577,11 +103220,6 @@
                 "value": "+5"
             },
             {
-                "name": "Wild Frenzy",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Bewildering",
                 "type": "Bool",
                 "value": 1
@@ -104428,11 +104066,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+4"
-            },
-            {
-                "name": "Force Burst",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 16,
@@ -104451,11 +104084,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Force Burst",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 17,
@@ -111371,11 +110999,6 @@
             },
             {
                 "name": "Legendary Slowburst",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Legendary Entangling Yarn",
                 "type": "Bool",
                 "value": 1
             },
@@ -120743,11 +120366,6 @@
     {
         "affixes": [
             {
-                "name": "Invisibility clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Blurry",
                 "type": "Bool",
                 "value": 1
@@ -122510,11 +122128,6 @@
     {
         "affixes": [
             {
-                "name": "Nightshield clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Constitution",
                 "type": "Enhancement",
                 "value": "15"
@@ -122849,11 +122462,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Legendary Entangling Yarn",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Impactful",
@@ -127834,11 +127442,6 @@
     {
         "affixes": [
             {
-                "name": "Nightshield clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Negative Spell Power",
                 "type": "Equipment",
                 "value": "153"
@@ -127870,11 +127473,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Nightshield clicky",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Negative Spell Power",
                 "type": "Equipment",
@@ -131913,11 +131511,6 @@
                 "value": "+15"
             },
             {
-                "name": "Legendary Stealer of Souls",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Keen",
                 "type": "Bool",
                 "value": 1
@@ -132376,11 +131969,6 @@
             },
             {
                 "name": "Cacophony",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Inspiring Echoes",
                 "type": "Bool",
                 "value": 1
             },
@@ -132888,11 +132476,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Invisibility clicky",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Speed",
                 "type": "Enhancement",
@@ -135119,11 +134702,6 @@
                 "name": "Ghost Touch",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Feather Fall clicky",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -137163,11 +136741,6 @@
                 "name": "Electric Spell Power",
                 "type": "Equipment",
                 "value": "146"
-            },
-            {
-                "name": "Legendary Lightningstorm Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -139804,11 +139377,6 @@
     {
         "affixes": [
             {
-                "name": "Haste clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Wisdom",
                 "type": "Insight",
                 "value": "6"
@@ -139966,11 +139534,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Legendary Goldcurse",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Entropic",
@@ -151913,11 +151476,6 @@
     {
         "affixes": [
             {
-                "name": "Good Hope clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Charisma",
                 "type": "Enhancement",
                 "value": "13"
@@ -153739,11 +153297,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Good Hope clicky",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Charisma",
                 "type": "Enhancement",
@@ -160156,11 +159709,6 @@
     {
         "affixes": [
             {
-                "name": "Nightshield clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Negative Spell Power",
                 "type": "Equipment",
                 "value": "153"
@@ -160192,11 +159740,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Nightshield clicky",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Negative Spell Power",
                 "type": "Equipment",
@@ -160790,11 +160333,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Death Ward, Mass clicky",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Intelligence",
                 "type": "Enhancement",
@@ -162505,11 +162043,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Stoneskin clicky",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Acid Lore",
                 "type": "Equipment",
@@ -167200,27 +166733,12 @@
                 "value": "+15"
             },
             {
-                "name": "Legendary Telekinetic",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Force Blast",
                 "type": "Bool",
                 "value": 1
             },
             {
-                "name": "Legendary Sirocco",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Smoke Screen",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Legendary Air Guard",
                 "type": "Bool",
                 "value": 1
             }
@@ -167383,11 +166901,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Death Ward, Mass clicky",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Wisdom",
                 "type": "Enhancement",
@@ -169543,11 +169056,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Stoneskin clicky",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -174923,11 +174431,6 @@
     {
         "affixes": [
             {
-                "name": "Blood Sacrifice clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Negative Lore",
                 "type": "Equipment",
                 "value": "21"
@@ -176656,11 +176159,6 @@
     {
         "affixes": [
             {
-                "name": "Death Ward clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Illusion Save",
                 "type": "Resistance",
                 "value": "13"
@@ -177685,11 +177183,6 @@
                 "value": "+15"
             },
             {
-                "name": "Legendary Telekinetic",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Shocking Blast",
                 "type": "Bool",
                 "value": 1
@@ -177703,11 +177196,6 @@
                 "name": "Doublestrike",
                 "type": "Enhancement",
                 "value": "15"
-            },
-            {
-                "name": "Legendary Air Guard",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -178563,11 +178051,6 @@
                 "value": "+15"
             },
             {
-                "name": "Legendary Magma Surge",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Flaming Blast",
                 "type": "Bool",
                 "value": 1
@@ -179064,11 +178547,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+2"
-            },
-            {
-                "name": "Feather Fall clicky",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 8,
@@ -180724,7 +180202,6 @@
             "Subversion"
         ],
         "sets": [
-            "Griffon Set",
             "The Devil's Handiwork"
         ],
         "slot": "Necklace",
@@ -187111,11 +186588,6 @@
     {
         "affixes": [
             {
-                "name": "Good Hope clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Charisma",
                 "type": "Enhancement",
                 "value": "3"
@@ -189860,11 +189332,6 @@
                 "name": "Flaming Blast",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Legendary Blinding Embers",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -190199,11 +189666,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Haste clicky",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -190895,11 +190357,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Acid Vulnerability",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Soul Tear",
@@ -193659,11 +193116,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+2"
-            },
-            {
-                "name": "Acid Touch",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -194346,11 +193798,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Good Hope clicky",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Charisma",
                 "type": "Enhancement",
@@ -198778,11 +198225,6 @@
     {
         "affixes": [
             {
-                "name": "Invisibility clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Constitution",
                 "type": "Enhancement",
                 "value": "6"
@@ -199304,11 +198746,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Blinding Flash clicky",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
@@ -202773,11 +202210,6 @@
     {
         "affixes": [
             {
-                "name": "Haste clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Wisdom",
                 "type": "Insight",
                 "value": "6"
@@ -205745,11 +205177,6 @@
                 "value": "3"
             },
             {
-                "name": "Curse Vector",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Corrosive Salt",
                 "type": "Bool",
                 "value": 1
@@ -208584,11 +208011,6 @@
                 "value": "+15"
             },
             {
-                "name": "Frostblade",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Chilling",
                 "type": "Bool",
                 "value": 1
@@ -208738,11 +208160,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Nightshield clicky",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Wizardry",
                 "type": "Enhancement",
@@ -209344,11 +208761,6 @@
                 "value": "+15"
             },
             {
-                "name": "Frostblade",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Chilling",
                 "type": "Bool",
                 "value": 1
@@ -209824,11 +209236,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Overwhelming Stealer of Souls",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Keen",
@@ -211443,11 +210850,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Force Burst",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Bloodletter",
@@ -215000,11 +214402,6 @@
     {
         "affixes": [
             {
-                "name": "Nightshield clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Negative Spell Power",
                 "type": "Equipment",
                 "value": "66"
@@ -215036,11 +214433,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Nightshield clicky",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Negative Spell Power",
                 "type": "Equipment",
@@ -215100,11 +214492,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Nightshield clicky",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Negative Spell Power",
                 "type": "Equipment",
@@ -218902,11 +218289,6 @@
     {
         "affixes": [
             {
-                "name": "Nightshield clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
@@ -219428,11 +218810,6 @@
                 "name": "Spell Penetration",
                 "type": "Equipment",
                 "value": "2"
-            },
-            {
-                "name": "Mind Turbulence",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 14,
@@ -220762,11 +220139,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Stoneskin clicky",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Acid Lore",
                 "type": "Equipment",
@@ -224451,11 +223823,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Blinding Flash clicky",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -226556,7 +225923,6 @@
             "Tavern Brawl"
         ],
         "sets": [
-            "Captain's Set",
             "The Devil's Handiwork"
         ],
         "slot": "Boots",
@@ -230095,11 +229461,6 @@
                 "value": 1
             },
             {
-                "name": "Sirocco",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Smoke Screen",
                 "type": "Bool",
                 "value": 1
@@ -230159,11 +229520,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+2"
-            },
-            {
-                "name": "Shocking Touch",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -230798,11 +230154,6 @@
     {
         "affixes": [
             {
-                "name": "Death Ward clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Wisdom",
                 "type": "Enhancement",
                 "value": "3"
@@ -231275,11 +230626,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+7"
-            },
-            {
-                "name": "Skybreaker",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "The Reaver's Resolve",
@@ -232511,11 +231857,6 @@
     {
         "affixes": [
             {
-                "name": "Acid Touch",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Starter",
                 "type": "Bool",
                 "value": 1
@@ -232620,11 +231961,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Overwhelming Stealer of Souls",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Keen",
@@ -238295,11 +237631,6 @@
     {
         "affixes": [
             {
-                "name": "Stoneskin clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+4"
@@ -239279,11 +238610,6 @@
             },
             {
                 "name": "Piercing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Constricting Nightmare",
                 "type": "Bool",
                 "value": 1
             }
@@ -244300,11 +243626,6 @@
                 "value": 1
             },
             {
-                "name": "Thaarak Corrosion",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Acid Resistance",
                 "type": "Insight",
                 "value": "10"
@@ -245017,11 +244338,6 @@
                 "value": "+15"
             },
             {
-                "name": "Royalty's Frigid Response",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Frostbite",
                 "type": "Bool",
                 "value": 1
@@ -245059,11 +244375,6 @@
                 "value": "+15"
             },
             {
-                "name": "Royalty's Frigid Response",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Frostbite",
                 "type": "Bool",
                 "value": 1
@@ -245099,11 +244410,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Royalty's Frigid Response",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Frostbite",
@@ -245498,11 +244804,6 @@
                 "name": "Legendary Vacuum",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Yeenoghu's Butchery",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -245530,11 +244831,6 @@
                 "name": "Legendary Vacuum",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Yeenoghu's Butchery",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -245560,11 +244856,6 @@
             },
             {
                 "name": "Legendary Vacuum",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Yeenoghu's Butchery",
                 "type": "Bool",
                 "value": 1
             }
@@ -246118,11 +245409,6 @@
             },
             {
                 "name": "Legendary Ash",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Serrated",
                 "type": "Bool",
                 "value": 1
             }
@@ -255732,16 +255018,6 @@
                 "name": "Reverberating",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Legendary Telekinetic",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Legendary Sirocco",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "crafting": [
@@ -258931,11 +258207,6 @@
                 "name": "Chaotic Outsider Bane",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Mind Turbulence",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 16,
@@ -260300,11 +259571,6 @@
     {
         "affixes": [
             {
-                "name": "Death Ward clicky",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Illusion Save",
                 "type": "Resistance",
                 "value": "5"
@@ -260340,13 +259606,7 @@
         "url": "/page/Item:Visor_of_Fraz-Urb%27luu"
     },
     {
-        "affixes": [
-            {
-                "name": "Death Ward clicky",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "ml": 5,
         "name": "Visor of the Flesh Render Guards",
         "quests": [
@@ -260396,11 +259656,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Sound and Silence",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Sonic Intensity",
@@ -260485,11 +259740,6 @@
                 "value": "+15"
             },
             {
-                "name": "Frozen Aether",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Chilling",
                 "type": "Bool",
                 "value": 1
@@ -260520,11 +259770,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Frozen Aether",
-                "type": "Bool",
-                "value": 1
             },
             {
                 "name": "Chilling",
@@ -264349,11 +263594,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Blinding Flash clicky",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
