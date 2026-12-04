@@ -63,8 +63,12 @@ def test_fixed_weapon_multi_effect_order_and_negative_controls():
         {"url": "/page/Item:Other"},
     ]]
     result, _ = harvest_affixes.apply([axe, *controls], {}, switched=())
-    expected = axe["affixes"].copy()
-    for pos, name in [(2, "Banishing"), (4, "Flametouched Iron")]:
-        expected.insert(pos, {"name": name, "type": "Bool", "value": 1})
+    expected = [
+        {"name": "Enhancement Bonus (Weapon)", "type": "Enhancement", "value": "+5"},
+        {"name": "Force Burst", "type": "Bool", "value": 1},
+        {"name": "Banishing", "type": "Bool", "value": 1},
+        {"name": "Bloodletter", "type": "Bool", "value": 1},
+        {"name": "Flametouched Iron", "type": "Bool", "value": 1},
+    ]
     assert result[0]["affixes"] == expected
     assert result[1:] == controls
