@@ -156,7 +156,7 @@ def test_ml36_menu_matches_complete_wiki_inventory_with_six_typed_fields_held():
     assert locations == ml36_stones.RANDALL | {"Topaz of Fire Resistance 50", "Topaz of Sonic Resistance 50"}
 
 
-def test_ml36_dodge_preserves_six_essence_choices_and_percentage_curves():
+def test_ml36_dodge_preserves_seven_essence_choices_and_percentage_curves():
     import json
     path = os.path.join(os.path.dirname(__file__), "..", "web", "data", "items.json")
     with open(path) as fh:
@@ -169,6 +169,7 @@ def test_ml36_dodge_preserves_six_essence_choices_and_percentage_curves():
                 found.add((row["family"], row["menu"], row["effect"]))
     assert found == {
         ("Trinket", "Prefix", "Captain's"), ("Trinket", "Prefix", "Dodge Bonus"),
+        ("Trinket", "Extra", "Insightful Dodge Bonus"),
         ("Trinket", "Suffix", "Dodge Bonus"), ("Ring", "Prefix", "Evasive"),
         ("Ring", "Prefix", "Keen-Eyed"), ("Ring", "Prefix", "Lucky"),
     }
