@@ -601,8 +601,15 @@ WIKI_SAVE_COMPONENTS = tuple((stat, "Resistance", "Resistance (save)") for stat 
 WIKI_PROTECTION = ("Deflection AC", "Deflection", "Protection")
 WIKI_FORTIFICATION = ("Fortification", "Enhancement", "Fortification")
 # These standalone curves are percentages serialized as fractions.
-WIKI_FRACTION_RECIPES = frozenset({"Striding", "Shield Bashing", "Dodge Bonus", "Insightful Fortification"})
+WIKI_FRACTION_RECIPES = frozenset({"Striding", "Shield Bashing", "Dodge Bonus", "Insightful Fortification", "Insightful Incite"})
 WIKI_DEFENSE_RECIPES = {
+    "Wizardry": (1, (("Spell Points", "Enhancement", "Wizardry"),)),
+    "Insightful Wizardry": (1, (("Spell Points", "Insight", "Ins. Wizardry"),)),
+    "Assassinate": (1, (("Assassinate DC", "Enhancement", "Assassinate"),)),
+    "Insightful Physical Sheltering": (1, (("Physical Sheltering", "Insight", "Ins. Sheltering"),)),
+    "Insightful Magical Sheltering": (1, (("Magical Sheltering", "Insight", "Ins. Sheltering"),)),
+    "Insightful Seeker": (1, (("Critical Confirmation", "Insight", "Ins. Seeker"),)),
+    "Insightful Incite": (1, (("Melee Threat", "Insight", "Ins. Incite"),)),
     "Insightful Fortification": (1, (("Fortification", "Insight", "Ins. Fortification"),)),
     # Keep the published source_bonus_type spelling. BONUS_TYPE_JOIN resolves
     # it to the Wiki Natural stacking bucket (essence_bonus_type.json).
