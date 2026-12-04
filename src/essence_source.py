@@ -992,6 +992,48 @@ WIKI_DEFENSE_RECIPES["Earth Attuned"] = (20, (("Acid Spell Power", "Equipment", 
                                               ("Acid Absorption", "Enhancement", "Absorption")))
 WIKI_FRACTION_COMPONENTS.add(("Earth Attuned", "Acid Absorption"))
 
+# Individual U81 ML20 prefix rows (722515). Entries below the craft floor are
+# intentionally absent from these receipt vectors.
+U81_PREFIX_CURVES = {
+    "UMD": (3,3,3,4,4,4,4,5,5,5,5,5,5,6,6,6,6),
+    "Light Absorption": (18,19,19,20,20,20,21,21,21,22,22,23,23,23,24,24,24),
+    "Force Absorption": (14,14,14,15,15,15,15,15,15,16,16,16,16,16,17,17,17),
+    "Command": (5,6,6,6,6,6,6,7,7,7,7,7,7,8,8,8,8),
+}
+WIKI_DEFENSE_RECIPES.update({
+    "Aiming": (20, (("Attack", "Competence", "Accuracy"), ("Doubleshot", "Enhancement", "Doubleshot"))),
+    "Arcanist's": (20, (("Charisma", "Enhancement", "Ability"), ("Use Magic Device", "Competence", "UMD"))),
+    "Artificing": (20, (("Intelligence", "Enhancement", "Ability"), ("Use Magic Device", "Competence", "UMD"))),
+    "Irksome": (20, (("Melee Threat", "Enhancement", "Incite"), ("Intimidate", "Competence", "Skill"))),
+    "Flame Absorbing": (20, (("Fire Absorption", "Enhancement", "Absorption"), ("Light Absorption", "Enhancement", "Light Absorption"))),
+    "Frost Absorbing": (20, (("Cold Absorption", "Enhancement", "Absorption"), ("Force Absorption", "Enhancement", "Force Absorption"))),
+    "Celebrated": (20, (("Charisma", "Enhancement", "Ability"),) + tuple(
+        (skill, "Insight", "Command") for skill in ("Bluff", "Diplomacy", "Haggle", "Intimidate", "Perform", "Use Magic Device"))),
+    "Constitution": (1, (("Constitution", "Enhancement", "Ability"),)),
+    "Incite": (1, (("Melee Threat", "Enhancement", "Incite"),)),
+    "Armor-Piercing": (1, (("Fortification Bypass", "Enhancement", "Armor-piercing"),)),
+})
+WIKI_FRACTION_COMPONENTS.update({("Aiming", "Doubleshot"), ("Irksome", "Melee Threat"),
+                                ("Incite", "Melee Threat"), ("Armor-Piercing", "Fortification Bypass"),
+                                ("Flame Absorbing", "Fire Absorption"), ("Flame Absorbing", "Light Absorption"),
+                                ("Frost Absorbing", "Cold Absorption"), ("Frost Absorbing", "Force Absorption")})
+
+# Deception is already a combined, conditional scoring target keyed to its
+# qualifying to-hit bonus. Preserve that target and disclose its damage curve.
+U81_PREFIX_CURVES["Deception hit"] = (7,8,8,8,9,9,9,10,10,10,11,11,11,12,12,12,13)
+U81_DECEPTION_DAMAGE = (11,12,12,13,13,14,14,15,15,16,16,17,17,18,18,19,19)
+DECEPTION_COMPONENT = ("Sneak Attack Attack", "Enhancement", "Deception hit")
+WIKI_DEFENSE_RECIPES.update({
+    "Outlander's": (20, (DECEPTION_COMPONENT, ("Doubleshot", "Enhancement", "Doubleshot"))),
+    "Relentless": (20, (("Damage", "Competence", "Deadly"), DECEPTION_COMPONENT)),
+    "Sabotaging": (20, (("Critical Confirmation", "Enhancement", "Seeker"), DECEPTION_COMPONENT)),
+    "Thieving": (20, (("Attack", "Competence", "Accuracy"), DECEPTION_COMPONENT)),
+})
+WIKI_FRACTION_COMPONENTS.add(("Outlander's", "Doubleshot"))
+for recipe, target in (("Insightful Shatter", "Sunder DC"), ("Insightful Stunning", "Stunning DC"),
+                       ("Insightful Vertigo", "Trip DC")):
+    WIKI_DEFENSE_RECIPES[recipe] = (1, ((target, "Insight", "Ins. Vertigo/Stunning/Shatter"),))
+
 WIKI_RECONSTRUCTED_RECIPES = WIKI_DICE_ROWS.keys() | WIKI_STANDALONE_RECIPES | WIKI_DEFENSE_RECIPES.keys() | WIKI_PRESENCE_RECIPES | WIKI_CONDITIONAL_SAVES.keys() | WIKI_WEAPON_PROC_PARTS.keys()
 DEFENSE_RECIPES = {
     "Resistance": (None, SAVE_PARTS),
@@ -1090,8 +1132,13 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
                     enchantments.append({"name": stat, "bonus": bonus})
                     continue
                 fractional = name in WIKI_FRACTION_RECIPES or (name, stat) in WIKI_FRACTION_COMPONENTS
+                if row in U81_PREFIX_CURVES:
+                    levels = enumerate(U81_PREFIX_CURVES[row], 20)
+                else:
+                    values = U81_RECIPE_CURVES[row] if row in U81_RECIPE_CURVES else wiki_point_rows[row]
+                    levels = enumerate(values, 1)
                 modifiers = [{"level": ml, "value": int(value) / 100 if fractional else int(value)}
-                             for ml, value in enumerate(U81_RECIPE_CURVES[row] if row in U81_RECIPE_CURVES else wiki_point_rows[row], 1) if ml >= floor]
+                             for ml, value in levels if ml >= floor]
                 if row == "Skill":
                     at_ml31 = modifiers[31 - floor]
                     if at_ml31 != {"level": 31, "value": 20}:
@@ -1232,6 +1279,9 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
             if curve is not None:
                 part["magnitude_from"] = "ddowiki" if reconstruct and name in WIKI_RECONSTRUCTED_RECIPES else "yourddo"
                 part["values_by_ml"] = curve
+            if reconstruct and raw_stat == "Sneak Attack Attack" and name in WIKI_DEFENSE_RECIPES:
+                part["effect_detail"] = ("Enhancement to hit and damage only on qualifying sneak attacks. "
+                                         "Damage at ML20–36: " + ", ".join(map(str, U81_DECEPTION_DAMAGE)) + ".")
             parts.append(part)
 
         if reconstruct and name.removesuffix(" Damaging Effect") in ABILITY_CRITICAL_EFFECTS and parts:

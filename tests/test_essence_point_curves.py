@@ -30,8 +30,7 @@ def test_direct_point_curves_preserve_all_levels_and_solver_scope():
 def test_family_receipts_exclude_unverified_placements_and_differing_curves():
     data = json.loads((Path(__file__).resolve().parents[1] / "web/data/items.json").read_text())
     groups = data["essence_placements"]["groups"]
-    shield_con = next(row for row in groups["Shields"]["Prefix"] if row["effect"] == "Constitution")
-    assert shield_con["magnitude_from"] == "yourddo"
+    assert not any(row["effect"] == "Constitution" for row in groups["Shields"]["Prefix"])
     for menus in groups.values():
         for rows in menus.values():
             for row in rows:
@@ -131,7 +130,7 @@ def test_verified_recipes_rebuild_without_any_pinned_recipe_records():
     pinned = source.load()
     baseline = source.build_catalog(**kwargs)
     remaining = [r for r in pinned if r["name"] not in source.WIKI_RECONSTRUCTED_RECIPES]
-    assert len(pinned) - len(remaining) == 271
+    assert len(pinned) - len(remaining) == 288
     with patch.object(source, "load", return_value=remaining):
         assert source.build_catalog(**kwargs) == baseline
     for name in source.WIKI_ENERGY_RESISTANCES:
@@ -155,7 +154,7 @@ def test_combined_ability_receipts_keep_ml20_floor_and_sibling_ownership():
     for r in records:
         first, second = r["parts"]
         assert first["stat"] == names[r["effect"]] and first["values_by_ml"] == values
-        assert first["magnitude_from"] == "ddowiki" and second.get("magnitude_from") == ("ddowiki" if r["effect"] in {"Fortifying", "Limber"} else "yourddo")
+        assert first["magnitude_from"] == "ddowiki" and second.get("magnitude_from") == "ddowiki"
 
 
 def test_independent_strength_uses_both_trinket_menus_and_the_wiki_belt_suffix():
@@ -364,3 +363,22 @@ def test_spellpower_partial_retirement_needs_only_the_orb_component():
     hosts = {group for group, menus in baseline["groups"].items()
              if any(row["recipe"] == "Earth Attuned" for row in menus.get("Prefix", []))}
     assert hosts == {"Melee weapons", "Ranged weapons"}
+
+
+def test_u81_compound_and_individual_host_reconciliation():
+    root = Path(__file__).resolve().parents[1]
+    data = json.loads((root / "web/data/items.json").read_text())
+    groups = data["essence_placements"]["groups"]
+    for name, menu in (("Incite", "Suffix"), ("Armor-Piercing", "Prefix"), ("Constitution", "Prefix")):
+        assert all(row["effect"] != name for row in groups["Shields"][menu])
+    for stat in ("Insightful Shatter", "Insightful Stunning", "Insightful Vertigo"):
+        assert any(row["effect"] == stat for row in groups["Melee weapons"]["Extra"])
+        assert all(row["effect"] != stat for row in groups["Ranged weapons"]["Extra"])
+    ring = {row["recipe"]:row for row in groups["Rings"]["Prefix"]}
+    assert ring["Celebrated"]["parts"][1]["values_by_ml"][19:] == [5,6,6,6,6,6,6,7,7,7,7,7,7,8,8,8,8]
+    assert ring["Flame Absorbing"]["parts"][1]["values_by_ml"][-1] == 24
+    assert ring["Frost Absorbing"]["parts"][1]["values_by_ml"][-1] == 17
+    for name in ("Outlander's", "Relentless", "Sabotaging", "Thieving"):
+        part = next(p for p in ring[name]["parts"] if p["stat"] == "Deception")
+        assert part["values_by_ml"][19] == 7 and part["values_by_ml"][-1] == 13
+        assert "qualifying sneak attacks" in part["effect_detail"]
