@@ -111,7 +111,7 @@ def test_receipted_host_component_values_survive_removing_pinned_modifiers():
                         result[group, menu, name] = record
         return result
     baseline = selected(source.build_catalog(wiki_point_rows=rows))
-    assert len(baseline) == 44
+    assert len(baseline) == 50
     for recipe in recipes:
         if recipe["name"] in names:
             del recipe["enchantments"][0]["modifiers"]
