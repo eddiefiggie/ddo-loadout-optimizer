@@ -641,6 +641,14 @@ WIKI_DEFENSE_RECIPES = {
 }
 # Table 2c names the school recipes; table 3b supplies the full vectors.
 # The bench applies its Insight ML10 eligibility after loading the curve.
+for recipe, element in (("Frost Attuned", "Cold"), ("Flame Attuned", "Fire"), ("Windswept", "Electric")):
+    absorption = element + " Absorption"
+    WIKI_FRACTION_COMPONENTS.add((recipe, absorption))
+    WIKI_DEFENSE_RECIPES[recipe] = (20, (
+        (absorption, "Enhancement", "Absorption"),
+        (element + " Spell Power", "Equipment", "Spellpower"),
+    ))
+
 for school in ("Abjuration", "Conjuration", "Enchantment", "Evocation",
                "Illusion", "Necromancy", "Transmutation"):
     component = school + " Spell Focus"
