@@ -6548,3 +6548,49 @@ test("#774: the load boundary coerces the on/off marker to a real boolean", () =
     assert.ok(/\.wz-share-report\s*\{/.test(css), "the block has a rule");
   });
 }
+
+test("editing legacy armor keeps its own saved grant through an augment change only", () => {
+  const vm = require("vm");
+  const M = require("../web/custom-items.js");
+  const handlers = ["edit", "save", "color", "effect"].reduce((out, key) => {
+    out["[data-custom-" + key + "]"] = {};
+    return out;
+  }, {});
+  const form = {querySelectorAll: selector => handlers[selector] ? [handlers[selector]] : []};
+  const edit = handlers["[data-custom-edit]"], save = handlers["[data-custom-save]"];
+  const color = handlers["[data-custom-color]"], select = handlers["[data-custom-effect]"];
+  const context = vm.createContext({
+    _customItemsModule: () => M, vocab: pickerVocabulary(realData), dataset: realData,
+    canDeclareCredit, isPresenceOnly, wzEsc: String, customDraft: null,
+    catalogNameSet: () => new Set(), renderCustomList() {}, markDirty() {},
+    document: {getElementById: id => id === "wz-custom-form" ? form : null},
+    state: {customUid: 8, customItems: []}
+  });
+  for (const func of ["customItemCtx", "wireCustomList", "renderCustomForm", "wireCustomForm"]) {
+    vm.runInContext(fnBody(WIZARD_SRC, "function " + func + "(", 4), context);
+  }
+  context.wireCustomList(form);
+  for (const [effect, other] of [["Sacred", "Twilight"], ["Twilight", "Sacred"]]) {
+    const grant = {menu:"Prefix", effect, stat:effect, presence:true, sourced:false};
+    context.state.customItems = [{uid:7, name:"Saved armor", slot:"Armor", type:"", ml:20,
+      affixes:[grant], augments:[]}];
+    edit.dataset = {customEdit:"7"};
+    edit.onclick();
+    assert.ok(form.innerHTML.includes('value="' + effect + '" selected'));
+    assert.ok(!form.innerHTML.includes('value="' + other + '"'));
+    color.onchange({target:{getAttribute:() => "Blue", checked:true}});
+    save.onclick();
+    const saved = JSON.parse(JSON.stringify(context.state.customItems[0]));
+    assert.deepStrictEqual(saved.augments, ["Blue"]);
+    assert.deepStrictEqual(saved.affixes, [grant]);
+    assert.strictEqual(saved.uid, 7);
+    edit.onclick();
+    select.onchange({target:{getAttribute:() => "Prefix", value:other}});
+    save.onclick();
+    assert.match(form.innerHTML, /requires a verified host/);
+    assert.deepStrictEqual(JSON.parse(JSON.stringify(context.state.customItems[0])), saved);
+    for (const changed of [{uid:8}, {ml:21}, {type:"Docent"}]) {
+      assert.strictEqual(M.retainsArmorFlag(saved, {...saved, ...changed}, grant), false);
+    }
+  }
+});

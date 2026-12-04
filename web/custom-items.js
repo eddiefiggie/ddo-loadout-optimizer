@@ -839,6 +839,18 @@
     return target;
   }
 
+  // Pre-subtype armor records recorded these grants as canonical Bool flags.
+  // Consult the saved item independently of the editable copy of its affixes.
+  function retainsArmorFlag(saved, item, affix) {
+    if (!saved || !affix || saved.uid !== item.uid || saved.slot !== "Armor"
+        || item.slot !== saved.slot || (item.type || "") !== (saved.type || "")
+        || Number(item.ml) !== Number(saved.ml) || affix.menu !== "Prefix"
+        || (affix.effect !== "Sacred" && affix.effect !== "Twilight")) return false;
+    const matches = a => a && a.menu === "Prefix" && a.effect === affix.effect
+      && a.stat === affix.effect && a.presence === true && a.sourced === false;
+    return matches(affix) && Array.isArray(saved.affixes) && saved.affixes.some(matches);
+  }
+
   function validateEntry(entry, ctx) {
     var e = entry || {};
     var c = ctx || {};
@@ -1018,12 +1030,7 @@
           + group.toLowerCase().replace(/s$/, "") + ".");
         continue;
       }
-      // Previously saved armor has no subtype or ASF field. Preserve the two
-      // existing Boolean grants on load. Fresh blank recipes still require a known host.
-      var savedArmorFlag = c.loadingSavedEntry && group === "Armors" && menu === "Prefix"
-        && (effect === "Twilight" || effect === "Sacred")
-        && a.stat === effect && a.presence === true && a.sourced === false;
-      if (row.host_rule && !savedArmorFlag && !(_taxonomy() && _taxonomy().canHostEssence(row.host_rule, {type:type}))) {
+      if (row.host_rule && !retainsArmorFlag(c.savedEntry, e, a) && !(_taxonomy() && _taxonomy().canHostEssence(row.host_rule, {type:type}))) {
         errors.push("This craft requires a verified host: " + row.host_rule + ".");
         continue;
       }
@@ -1280,7 +1287,7 @@
       // shape until the player opens and saves the item, so nothing is rewritten
       // under them by the act of solving.
       var mig = migrateLegacyEntry(raw, ctx || {});
-      var v = validateEntry(mig.entry || raw, Object.assign({}, ctx || {}, { otherNames: taken, loadingSavedEntry: true }));
+      var v = validateEntry(mig.entry || raw, Object.assign({}, ctx || {}, { otherNames: taken, savedEntry: raw }));
       if (!v.ok) { rejected.push({ entry: raw, errors: v.errors }); continue; }
       if ((mig.dropped || []).length || (mig.revalued || []).length) {
         migrated.push({ entry: raw, dropped: mig.dropped, revalued: mig.revalued });
@@ -1338,7 +1345,7 @@
     combinedOptions: combinedOptions, combinedFor: combinedFor,
     placementFor: placementFor, sourcedValueAt: sourcedValueAt,
     migrateLegacyEntry: migrateLegacyEntry,
-    validateEntry: validateEntry, toVariant: toVariant, customPool: customPool,
+    retainsArmorFlag: retainsArmorFlag, validateEntry: validateEntry, toVariant: toVariant, customPool: customPool,
     playerAuthoredNotice: playerAuthoredNotice,
   };
   if (typeof module !== "undefined" && module.exports) module.exports = api;

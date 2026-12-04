@@ -4394,6 +4394,7 @@ ${(() => {
       // in it. Nothing here re-derives that: `essence_placements` is published by
       // the build and `custom-items.js` owns the join.
       const ctx = customItemCtx();
+      const saved = d.uid == null ? null : (state.customItems || []).find(x => x.uid === d.uid);
       const groupInfo = M.essenceGroupFor(d.slot, d.type, ctx);
       const group = groupInfo.group || null;
       const availMenus = group ? M.menusFor(group, d.ml, ctx) : [];
@@ -4423,6 +4424,7 @@ ${(() => {
         // combined prefixes had, so it renders through the SAME sub-rows rather
         // than a second mechanism — the alternative is two ways to say one thing.
         const picked = sel ? M.placementFor(group, menu, sel, ctx) : null;
+        if (picked && M.retainsArmorFlag(saved, d, chosen) && !rows.includes(picked)) rows.push(picked);
         const recipe = (chosen && chosen.combined)
           ? M.combinedFor(group, chosen.combined, ctx)
           : (picked && picked.parts
@@ -4758,6 +4760,7 @@ ${(() => {
           .filter((x) => x.uid !== d.uid).map((x) => x.name));
         const v = M.validateEntry(candidate, {
           vocab, catalogNames: catalogNameSet(), otherNames,
+          savedEntry: d.uid == null ? null : (state.customItems || []).find(x => x.uid === d.uid),
           canDeclare: canDeclareCredit, isPresenceOnly,
           placements: (typeof dataset !== "undefined" && dataset) ? dataset.essence_placements : null });
         if (!v.ok) { d.errors = v.errors; renderCustomForm(); return; }
