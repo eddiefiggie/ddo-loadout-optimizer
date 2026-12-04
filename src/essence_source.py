@@ -486,6 +486,13 @@ WIKI_POINT_CURVES = {
     "Insightful Spell Resistance": ("Spell Resistance", "Spell Resistance", "Insight", 10, "Ins. Spell Resistance"),
 }
 
+# Energy Resistance revision 636802 describes flat points of Enhancement
+# resistance. Table 2c revision 684509 names each recipe; the ordinary
+# table 3b row is Resistance, distinct from Resistance (save) and Absorption.
+for element in ("Acid", "Cold", "Electric", "Fire", "Light", "Negative", "Poison", "Sonic"):
+    recipe = element + " Resistance"
+    WIKI_POINT_CURVES[recipe] = (recipe, recipe, "Enhancement", 1, "Resistance")
+
 # Table 2c as rendered in Essence Crafting enchantments rev 684509 identifies
 # each of these standalone recipes by name and family. Table 3b rev 704338
 # supplies the vectors and the ML10 Insight floor. Only literal components
@@ -498,6 +505,35 @@ for skill in ("Balance", "Bluff", "Concentration", "Diplomacy", "Disable Device"
               "Haggle", "Heal", "Hide", "Intimidate", "Jump", "Move Silently",
               "Open Lock", "Perform", "Repair", "Search", "Spot", "Swim", "Tumble"):
     WIKI_POINT_CURVES["Insightful " + skill] = (skill, skill, "Insight", 10, "Ins. Skill")
+
+
+# Spell Power rev 695517, recipe names in enchantments rev 684509, curves
+# in table 3b rev 704338. Only the six exact, single-channel families.
+WIKI_SPELLPOWER_CHANNELS = {
+    "Combustion": "Fire", "Corrosion": "Acid", "Devotion": "Positive",
+    "Glaciation": "Cold", "Magnetism": "Electric", "Resonance": "Sonic",
+}
+
+
+def wiki_spellpower_parts(name, parts, rows):
+    base = name.removeprefix("Insightful ")
+    channel = WIKI_SPELLPOWER_CHANNELS.get(base)
+    if not channel or len(parts) != 2:
+        return parts
+    power, implement = parts
+    insightful = name != base
+    bonus, floor, row = (("Insight", 10, "Ins. Spellpower") if insightful
+                         else ("Equipment", 1, "Spellpower"))
+    expected = (channel + " Spell Power", base, bonus, "flat", floor)
+    if (tuple(power.get(k) for k in ("source_stat", "stat", "bonus_type", "unit", "min_ml")) != expected
+            or implement.get("source_stat") != "Spellcasting Implement"
+            or implement.get("stat") != "Spellcasting Implement"):
+        return parts
+    values = [int(value) for value in rows[row]]
+    if len(values) != 36 or values != power.get("values_by_ml"):
+        raise EssenceSourceError(f"Conflicting Wiki spellpower magnitude for {name!r}")
+    # A placement can have its own source while sharing the pinned recipe.
+    return [dict(power, values_by_ml=values, magnitude_from="ddowiki"), implement]
 
 
 def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
@@ -683,6 +719,8 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
                                     if v is not None})
                     else:
                         rec["parts"] = parts
+                        if wiki_point_rows is not None and (group, menu) in verified_placements.get(name, []):
+                            rec["parts"] = wiki_spellpower_parts(name, parts, wiki_point_rows)
                         rec["stat"] = parts[0]["stat"]
                     if (wiki_point_rows is not None and name in WIKI_POINT_CURVES
                             and (group, menu) in verified_placements.get(name, [])
