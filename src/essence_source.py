@@ -1098,6 +1098,7 @@ WIKI_DEFENSE_RECIPES.update({
     "Champion's": (20, (*SPEED_COMPONENTS, *WIKI_COMBAT_MASTERY_COMPONENTS)),
     "Flowing": (20, (*SPEED_COMPONENTS, ("Dodge", "Enhancement", "Dodge"))),
     "Swift": (20, (*SPEED_COMPONENTS, ("Reflex Save", "Resistance", "Reflex/Fortitude/Will"))),
+    "Potency": (1, (("Potency", "Equipment", "Potency"),)),
     "Ranged Alacrity": (1, (("Ranged Alacrity", "Enhancement", "Alacrity Ranged/Melee"),)),
     "Fletching": (20, (("Doubleshot", "Enhancement", "Doubleshot"), ("Ranged Alacrity", "Enhancement", "Alacrity Ranged/Melee"))),
     "Aware": (20, (("Search", "Competence", "Skill"), ("Spot", "Competence", "Skill"))),
@@ -1606,7 +1607,12 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
     if catalog_types is not None:
         assert_every_minted_type_has_a_bucket(groups, catalog_types)
     if wiki_only:
-        if {r["effect"] for menus in groups.values() for rows in menus.values() for r in rows} != WIKI_RECONSTRUCTED_RECIPES:
+        # Potency has two documented menus but its sole universal component
+        # is deliberately withheld by the established applicability rule.
+        served = {r["effect"] for menus in groups.values() for rows in menus.values() for r in rows}
+        if (WIKI_RECONSTRUCTED_RECIPES - served != {"Potency"} or served - WIKI_RECONSTRUCTED_RECIPES
+                or coverage["umbrella_only_withheld"] != 1
+                or set(verified_placements["Potency"]) != {("Gloves", "Suffix"), ("Trinkets", "Suffix")}):
             raise EssenceSourceError("A reconstructed recipe has no evidenced menu")
         origin = {"source": "ddowiki", "upstream_commit": None}
     else:
