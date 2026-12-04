@@ -13,7 +13,7 @@ def test_direct_point_curves_preserve_all_levels_and_solver_scope():
     rows = [row for menus in data["essence_placements"]["groups"].values()
             for records in menus.values() for row in records
             if row["effect"] in WIKI_POINT_CURVES and row.get("magnitude_from") == "ddowiki"]
-    assert len(rows) == 253
+    assert len(rows) == 255
     for row in rows:
         component, stat, bonus, floor, family = WIKI_POINT_CURVES[row["effect"]]
         assert (row["source_stat"], row["stat"], row["bonus_type"], row["min_ml"], row["unit"]) == (
