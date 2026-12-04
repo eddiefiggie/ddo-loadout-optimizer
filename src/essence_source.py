@@ -602,7 +602,35 @@ WIKI_PROTECTION = ("Deflection AC", "Deflection", "Protection")
 WIKI_FORTIFICATION = ("Fortification", "Enhancement", "Fortification")
 # These standalone curves are percentages serialized as fractions.
 WIKI_FRACTION_RECIPES = frozenset({"Striding", "Shield Bashing", "Dodge Bonus", "Insightful Fortification", "Insightful Incite"})
+WIKI_FRACTION_COMPONENTS = {("Sapper's", "Melee Attack Speed"), ("Captain's", "Dodge"), ("Evasive", "Dodge"), ("Brigand's", "Doublestrike")}
+FOCUS_SCHOOLS = ("Abjuration", "Conjuration", "Enchantment", "Evocation", "Illusion", "Necromancy", "Transmutation")
+WIKI_COMBAT_MASTERY_COMPONENTS = tuple(
+    (stat, "Enhancement", "Combat mastery") for stat in ("Stunning DC", "Sunder DC", "Trip DC")
+)
 WIKI_DEFENSE_RECIPES = {
+    "Sapper's": (20, (("Melee Attack Speed", "Enhancement", "Alacrity Ranged/Melee"),
+                      ("Sunder DC", "Enhancement", "Vertigo/Stunning/Shatter"))),
+    "Combat Mastery": (1, WIKI_COMBAT_MASTERY_COMPONENTS),
+    "Captain's": (20, (("Dodge", "Enhancement", "Dodge"), *WIKI_COMBAT_MASTERY_COMPONENTS)),
+    "Commander's": (20, (("Spell Resistance", "Enhancement", "Spell Resistance (SR)"), *WIKI_COMBAT_MASTERY_COMPONENTS)),
+    "Insightful Spellsight": (1, (("Spellcraft", "Insight", "Ins. Skill"),)),
+    "Diversion": (1, (("Melee Threat", "Enhancement", "Diversion"),)),
+    "Sonic Absorption": (1, (("Sonic Absorption", "Enhancement", "Absorption"),)),
+    "Spell Focus Mastery": (1, tuple((school + " Spell Focus", "Equipment", "Spell focus Mastery")
+                                     for school in FOCUS_SCHOOLS)),
+    "Parrying": (1, tuple((stat, "Insight", "Parrying")
+                          for stat in ("Fortitude Save", "Insight AC", "Reflex Save", "Will Save"))),
+    # Both effects are simultaneous. Keep their published bench order;
+    # the combined-prefix table prints the ability first in each case.
+    "Anchored": (20, (("Conjuration Spell Focus", "Equipment", "Spell Focus (one type)"),
+                      ("Constitution", "Enhancement", "Ability"))),
+    "Soul's Focus": (20, (("Spell Points", "Enhancement", "Wizardry"),
+                          ("Wisdom", "Enhancement", "Ability"))),
+    "Brigand's": (20, (("Damage", "Competence", "Deadly"), ("Doublestrike", "Enhancement", "Doublestrike"))),
+    "Necromantic": (20, (("Necromancy Spell Focus", "Equipment", "Spell Focus (one type)"), ("Deathblock", None, None))),
+    "Healthy": (20, (("Constitution", "Enhancement", "Ability"), ("Hit Points", "Vitality", "Vitality"))),
+    "Killer's": (20, (("Assassinate DC", "Enhancement", "Assassinate"), ("Dexterity", "Enhancement", "Ability"))),
+    "Evasive": (20, (("Dodge", "Enhancement", "Dodge"), ("Reflex Save", "Resistance", "Reflex/Fortitude/Will"))),
     "Wizardry": (1, (("Spell Points", "Enhancement", "Wizardry"),)),
     "Insightful Wizardry": (1, (("Spell Points", "Insight", "Ins. Wizardry"),)),
     "Assassinate": (1, (("Assassinate DC", "Enhancement", "Assassinate"),)),
@@ -629,8 +657,15 @@ WIKI_DEFENSE_RECIPES = {
 }
 # Table 2c names the school recipes; table 3b supplies the full vectors.
 # The bench applies its Insight ML10 eligibility after loading the curve.
-for school in ("Abjuration", "Conjuration", "Enchantment", "Evocation",
-               "Illusion", "Necromancy", "Transmutation"):
+for recipe, element in (("Frost Attuned", "Cold"), ("Flame Attuned", "Fire"), ("Windswept", "Electric")):
+    absorption = element + " Absorption"
+    WIKI_FRACTION_COMPONENTS.add((recipe, absorption))
+    WIKI_DEFENSE_RECIPES[recipe] = (20, (
+        (absorption, "Enhancement", "Absorption"),
+        (element + " Spell Power", "Equipment", "Spellpower"),
+    ))
+
+for school in FOCUS_SCHOOLS:
     component = school + " Spell Focus"
     WIKI_DEFENSE_RECIPES[school + " Focus"] = (1, ((component, "Equipment", "Spell Focus (one type)"),))
     if school != "Enchantment":  # Orb suffix differs from the served roster.
@@ -670,17 +705,6 @@ DEFENSE_RECIPES = {
     "Bulwark": ({"Headgear"}, ("Deflection AC", *SHELTERING_PARTS)),
     "Slaying": ({"Armors", "Shields"}, ("Force Spell Power", "Physical Sheltering")),
 }
-# Direct Enhancement percentage receipts: Crown of Ioun (707219) and
-# Scales of Demogorgon (699722). Keep the ward's flat resistance second.
-for ward, element, recipe in (
-    ("Airwarded", "Electric", "Electricity Absorption"),
-    ("Earthwarded", "Acid", "Acid Absorption"),
-    ("Firewarded", "Fire", "Fire Absorption"),
-    ("Icewarded", "Cold", "Cold Absorption"),
-):
-    absorption = (element + " Absorption", "Enhancement", "Absorption")
-    WIKI_DEFENSE_RECIPES[recipe] = (1, (absorption,))
-    WIKI_DEFENSE_RECIPES[ward] = (20, (absorption, (element + " Resistance", "Enhancement", "Resistance")))
 for prefix, element in (("Electric", "Electric"), ("Flame", "Fire"), ("Frost", "Cold")):
     DEFENSE_RECIPES[prefix + " Resistant"] = ({"Bracers", "Cloaks"}, (element + " Resistance", *SAVE_PARTS))
 
@@ -746,8 +770,16 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
         for name, (floor, components) in WIKI_DEFENSE_RECIPES.items():
             enchantments = []
             for stat, bonus, row in components:
-                modifiers = [{"level": ml, "value": int(value) / 100 if name in WIKI_FRACTION_RECIPES else int(value)}
+                if row is None:
+                    enchantments.append({"name": stat, "bonus": bonus})
+                    continue
+                fractional = name in WIKI_FRACTION_RECIPES or (name, stat) in WIKI_FRACTION_COMPONENTS
+                modifiers = [{"level": ml, "value": int(value) / 100 if fractional else int(value)}
                              for ml, value in enumerate(wiki_point_rows[row], 1) if ml >= floor]
+                if name == "Diversion":
+                    # The table gives the percent decrease. The bench stores signed threat.
+                    for modifier in modifiers:
+                        modifier["value"] = -modifier["value"] / 100
                 enchantments.append({"name": stat, "bonus": bonus, "modifiers": modifiers})
             recipes.append({"name": name, "minItemLevel": floor, "enchantments": enchantments})
     assert_slot_vocabulary_is_total(recipes)

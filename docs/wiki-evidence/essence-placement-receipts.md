@@ -98,3 +98,27 @@ Insightful Dodge remains on fallback. Supplying its numerical curve would turn t
 Wizardry revision 617801 and item revisions 690512/628144 distinguish Enhancement and Insight spell points. Assassin’s Kiss 700648 grants Enhancement Assassinate DC. Blood-Stained Doctor’s Gloves 685039 verifies its Insight counterpart, but its crafting curve has two stored 1s versus two Wiki zeroes at ML1–2. The Insight floor is ML10; preserve all 36 serialized values by retaining its fallback. Aegis of Aosu’riel 628169 and Absorption Gauntlet 628140 separately verify Insight PRR/MRR. Seeker 682718 and Adamantine Cloak of the Wolf 628152 establish Insightful Seeker; Arm of the Aggressor 628310 specifies Insight melee threat. No new combat mechanics are introduced. Negative Amplification 612839 and item 685112 do not establish a crafting-specific type.
 
 The physical deletion control for this release removes 102 records, leaving 266 pinned recipes and the manifest. Exact source reconstruction includes 35 more complete recipes than .18. The ordered dataset retains SHA-256 de11994feb6cf6469cd2a761d6330b23f1593d23d6dc306f1860f583fd1ac1df.
+
+Frost Attuned, Flame Attuned and Windswept each have two explicit ML20 prefix components on Armor and Shields (combined-prefix table and table 1b revision 730872). Spell Power 695517 and the absorption tooltips 707219/699722 supply each channel, unit and stacking type. Table 3b revision 704338 gives all 17 legal values. Keep the published absorption-first order for these simultaneous grants. This transfers the two slot components only. The automatic Implement rule and its separate host applicability remain unchanged and outside this receipt. Earth Attuned lacks equivalent literal host receipts.
+
+Ordinary Spell Focus Mastery grants Equipment DC to all seven spell schools (Spell Focus Mastery and Increasing spell DCs 719694); Headgear and Trinket Suffix are both explicit. Parrying grants Insight AC and each of the three saves (Swashbuckler item receipts for #1184). Its eight exact placement receipts are retained in the Wiki placement table. Each component reproduces the entire named table 3b vector. The existing served target names and rankability are preserved.
+
+Sonic Absorption uses the Enhancement percentage applied after resistance (Cyran Guard ML26, item revision 649035). The crafting magnitude comes from table 3b revision 704338, all 36 levels, and the eight host/menu pairs from revisions 684509 and 730872. The existing bench encodes the percentage-point numbers as flat; this source transfer preserves its serialization and every solver option.
+
+Insightful Spellsight uses the Insight bonus to Spellcraft documented on Eyes of the Black Earth (630699), with the Spellsight/Spellcraft link (301717, 674282), five Extra placements (684509) and the Insight Skill curve (704338). Ordinary Diversion is an Enhancement percentage decrease in melee threat (617846). The six bench placements preserve their signed values and existing solver quarantine. Insightful Diversion has mixed stored units. Insightful Spell Focus Mastery has the verified school scope (690667), but its curve differs from table 3b, including at legal levels. Both remain held.
+
+[Combat Mastery](https://ddowiki.com/?oldid=618024) and [Legendary Bugkickers](https://ddowiki.com/?oldid=703079) specify an Enhancement bonus to Trip, Improved Trip, Sunder, Improved Sunder, Stunning Blow and Stunning Fist. The existing targets are Trip DC, Sunder DC and Stunning DC. Tables 1b (730872) and 2c (684509) establish six ordinary placements and two each for Captain's and Commander's. Table 3b (704338) supplies all 36 ordinary values and the 17 levels from ML20 for each dual prefix. The served compound order retains Dodge or Spell Resistance first.
+
+Sapper's is a Gloves or Trinkets prefix at ML20–36. Table 1b (730872) names Shatter and Melee Alacrity. [Shatter](https://ddowiki.com/?oldid=637837) grants Enhancement DC to Sunder and Improved Sunder. [Melee Alacrity](https://ddowiki.com/?oldid=612810) grants Enhancement melee attack speed and does not stack with Haste. Both use their respective table 3b curves (704338). The bench keeps its melee speed then Sunder DC order. The existing solver excludes both placements.
+
+Celebrated remains held. [Command](https://ddowiki.com/?oldid=554297) documents Competence bonuses to the six Charisma skills and a Hide penalty of 6, with Insight on some items. The source does not establish that the crafted component grants Insight on the Insightful Skill curve.
+
+### Cases requiring a separate behavior decision
+
+| Recipe family | Current output and Wiki difference | Scope |
+|---|---|---|
+| Ordinary skills | ML31 Competence 21; table 3b gives 20 | 20 recipes, 112 bench placements, 57 solver options |
+| Insightful Spell Focus Mastery | ML13–19 gives 2 versus 1; ML25–29 gives 3 versus 2, on seven schools | Two bench placements, one solver option |
+| Shatter, Stunning, Vertigo | ML1 gives 2 versus 1 | 19 bench placements, nine solver options |
+| Insightful Dodge | Mixed units withhold the curve; Wiki gives 2% at ML10 and 7% at ML34–36 | Three bench placements, one potential Trinket Extra option |
+| Creature Banes | Bench shows 1–7 as flat numbers; Wiki gives 1d10–7d10 against the named creature | 48 bench placements, 19 existing Boolean solver options |
