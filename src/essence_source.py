@@ -579,9 +579,6 @@ def spellpower_recipe_with_orb_fallback(recipe, rows):
     base = name.removeprefix("Insightful ")
     if base not in WIKI_WEAPON_SPELLPOWER:
         return recipe
-    implements = [part for part in recipe["enchantments"] if part["name"] == "Spellcasting Implement"]
-    if len(implements) != 1:
-        raise EssenceSourceError(f"Missing or ambiguous Orb Implement fallback for {name}")
     insightful = base != name
     curve = rows["Ins. Spellpower" if insightful else "Spellpower"]
     power = {"name": WIKI_WEAPON_SPELLPOWER[base] + " Spell Power",
@@ -592,7 +589,7 @@ def spellpower_recipe_with_orb_fallback(recipe, rows):
         # Existing umbrella audit records the additional physical/untyped scope.
         # It supplies no separately rankable Universal Spell Power.
         components.append({"name": "Potency", "bonus": "Equipment"})
-    components.append(implements[0])
+    components.append({"name": "Spellcasting Implement"})
     return {"name": name, "minItemLevel": 1, "enchantments": components}
 
 
@@ -604,9 +601,6 @@ def wiki_recipe_with_component_fallback(recipe, rows):
     name = recipe["name"]
     if name not in POISON_RESISTANCE_HOLDS:
         return spellpower_recipe_with_orb_fallback(recipe, rows)
-    resistance = [part for part in recipe["enchantments"] if part["name"] == "Poison Resistance"]
-    if len(resistance) != 1:
-        raise EssenceSourceError(f"Missing or ambiguous poison-resistance fallback for {name}")
     floor = 20 if name in {"Plagued", "Poison-Proof"} else 1
     insight = name == "Insightful Poison Ward"
     ward = "Ins. Poi/Dis ward" if insight else "Poison/Disease ward"
@@ -621,7 +615,7 @@ def wiki_recipe_with_component_fallback(recipe, rows):
         mods = [{"level": ml, "value": int(value) / 100 if stat == "Poison Absorption" else int(value)}
                 for ml, value in enumerate(rows[row], 1) if ml >= floor]
         enchantments.append({"name": stat, "bonus": "Insight" if insight else "Enhancement", "modifiers": mods})
-    return {"name": name, "minItemLevel": floor, "enchantments": enchantments + resistance}
+    return {"name": name, "minItemLevel": floor, "enchantments": enchantments + [{"name": "Poison Resistance", "bonus": "Insight" if insight else "Enhancement"}]}
 
 
 def wiki_spellpower_primary(name, parts, rows):
@@ -1231,8 +1225,11 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
     if reconstruct:
         # Reconstruct each standalone descriptor and derive menus exclusively
         # from the receipt tables. The point curve is resolved below.
-        recipes = [wiki_recipe_with_component_fallback(r, wiki_point_rows) for r in recipes
-                   if r["name"] not in WIKI_RECONSTRUCTED_RECIPES]
+        partial = POISON_RESISTANCE_HOLDS | set(WIKI_WEAPON_SPELLPOWER) | {
+            "Insightful " + name for name in WIKI_WEAPON_SPELLPOWER}
+        recipes = [r for r in recipes if r["name"] not in WIKI_RECONSTRUCTED_RECIPES | partial]
+        recipes.extend(wiki_recipe_with_component_fallback({"name": name}, wiki_point_rows)
+                       for name in sorted(partial))
         recipes.extend({"name": name, "minItemLevel": 1, "enchantments": []}
                        for name in sorted(WIKI_PRESENCE_RECIPES | WIKI_CONDITIONAL_SAVES.keys()))
         recipes.extend({"name": name, "minItemLevel": 1,
@@ -1527,6 +1524,17 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
                             rec["parts"] = defense_parts(name, group, menu, parts, wiki_point_rows)
                         if wiki_point_rows is not None:
                             rec["parts"] = wiki_spellpower_primary(name, rec["parts"], wiki_point_rows)
+                        for i, component in enumerate(rec["parts"]):
+                            orb = group == "Orbs" and name in partial and component["source_stat"] == "Spellcasting Implement"
+                            poison = name in POISON_RESISTANCE_HOLDS and component["source_stat"] == "Poison Resistance"
+                            if orb or poison:
+                                value = dict(component, quarantined=True, sourced=False, magnitude_sourced=False,
+                                             evidence_status="unknown", effect_detail=(
+                                                 "Automatic Implement eligibility on a crafted Orb is unconfirmed."
+                                                 if orb else "Additional poison resistance is documented; its value is unknown."))
+                                value.pop("values_by_ml", None)
+                                value.pop("magnitude_from", None)
+                                rec["parts"] = [*rec["parts"][:i], value, *rec["parts"][i+1:]]
                         rec["stat"] = parts[0]["stat"]
                         # U81 explicitly shows one line on ordinary Suffix and Insightful Extra.
                         # This removes a spurious recipe grant, independently of host automatic bonuses.
