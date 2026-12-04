@@ -19,6 +19,7 @@ Three rules:
 """
 from __future__ import annotations
 
+import csv
 import json
 import os
 
@@ -67,6 +68,13 @@ _ROSTER_GROUPS = (
 _ROSTER_MEMBERS = {name: (ml, membership) for ml, membership, names in _ROSTER_GROUPS for name in names}
 
 
+def category_memberships():
+    path = os.path.join(os.path.dirname(SHARD_PATH), "fixed_category_memberships.csv")
+    with open(path, newline="", encoding="utf-8") as stream:
+        return {(r["item_path"], int(r["ml"]), r["category"], r["slot"]): r["membership"]
+                for r in csv.DictReader(stream)}
+
+
 def load(path: str = SHARD_PATH) -> dict:
     with open(path, encoding="utf-8") as fh:
         shard = json.load(fh)
@@ -107,6 +115,7 @@ def apply(raw_items, shard: dict, rulings: dict | None = None):
     stats = {"records": 0, "problems": []}
     for f in FIELDS:
         stats[f] = {"wiki": 0, "changed": 0, "fallback": 0, "ruled_gp": 0}
+    memberships = category_memberships()
     out, uncovered = [], []
     for it in raw_items:
         name = it.get("name")
@@ -124,6 +133,12 @@ def apply(raw_items, shard: dict, rulings: dict | None = None):
             if name != "Sir Squilliam IV, Esq." or it["quests"] != ["Epic Crafting"]:
                 stats["problems"].append(f"{name}: upstream now records a quest; review the empty direct quest")
         fixed = dict(it)
+        identity = (it.get("url"), h.get("ml"), h.get("type"), h.get("slot"))
+        if identity in memberships:
+            membership = memberships[identity]
+            if membership in it.get("sets", []):
+                stats["problems"].append(f"{name}: duplicate fixed category membership")
+            fixed["sets"] = [membership, *it.get("sets", [])]
         if name in _MARSHWALKER_MEMBERS:
             revision, set_name = _MARSHWALKER_MEMBERS[name]
             if h.get("revid") != revision or it.get("sets"):
