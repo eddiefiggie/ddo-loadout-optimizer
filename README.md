@@ -4,6 +4,8 @@
 
 🎮 **Play it now:** https://eddiefiggie.github.io/ddo-loadout-optimizer/ · **Code:** https://github.com/eddiefiggie/ddo-loadout-optimizer
 
+Release 12032026.18 reconstructs eight additional Essence recipes from Wiki evidence. The bench and solver now rebuild 67 recipe identities after their pinned records are removed.
+
 Release 12032026.17 reconstructs 59 complete Essence recipes from Wiki evidence and sources the Healing and Repair Amplification rating curves.
 
 Release 12032026.16 reconstructs eight Essence resistance recipes from Wiki data and sources 32 placements and 142 additional component magnitudes.
@@ -56,7 +58,7 @@ Release 12012026.4 sources 126 rune arm charge tiers from the Wiki.
 
 Release 12012026.3 extends raid exclusion to Dinosaur Bone Cloak and Helmet following an internal audit. Thanks to [Jeronimo, forum post #426](https://forums.ddo.com/index.php?threads/ddo-loadout-optimizer-your-best-in-slot-gear-proven-by-math.29709/post-465260), for the original Dinosaur Bone Runearm reproduction.
 
-**Current build:** 12032026.17 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
+**Current build:** 12032026.18 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
 
 
 ---
