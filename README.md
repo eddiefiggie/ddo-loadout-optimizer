@@ -4,7 +4,7 @@
 
 🎮 **Play it now:** https://eddiefiggie.github.io/ddo-loadout-optimizer/ · **Code:** https://github.com/eddiefiggie/ddo-loadout-optimizer
 
-Release 12032026.19 reconstructs 35 more complete Essence recipes. Removing the 102 verified recipe records preserves the complete ordered dataset.
+Release 12032026.19 reconstructs 35 more complete Essence recipes. The complete ordered dataset rebuilds identically after removing all 102 verified Essence recipes from the pinned input.
 
 Release 12032026.18 reconstructs eight additional Essence recipes from Wiki evidence. The bench and solver now rebuild 67 recipe identities after their pinned records are removed.
 
