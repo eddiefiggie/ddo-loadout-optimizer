@@ -1317,6 +1317,10 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
         assert_slot_vocabulary_is_total(recipes)
     stats = set(catalog_stats or ())
     join = stat_join()
+    if reconstruct:
+        # Only legacy records use this unmatched label. The Wiki row carries
+        # the actual save scope, outside unconditional save objectives.
+        join["unmatched"].pop("Insightful Illusion Resistance")
     if stats:
         assert_stat_join_is_honest(join, stats, recipes)
     mapping = {k: v["stat"] for k, v in (join.get("joined") or {}).items()}

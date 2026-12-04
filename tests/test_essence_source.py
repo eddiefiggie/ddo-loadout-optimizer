@@ -78,13 +78,12 @@ def test_837_natural_armor_mints_the_catalogs_natural():
 def test_837_a_type_with_no_bucket_is_left_unsourced_not_minted():
     pl, types, _, _ = _built()
     cov = pl["source_coverage"]
-    assert cov["type_no_bucket"] == ["Unique"], cov["type_no_bucket"]
-    assert cov["type_no_bucket_withheld"] >= 1
-    honed = [p for r, p in _parts(pl["groups"]) if p.get("source_bonus_type") == "Unique"]
-    assert honed, "Honed is gone from the table"
-    for p in honed:
-        assert p.get("bonus_type") is None and p.get("type_sourced") is False, p
-        assert p.get("sourced") is False, "an unsourced type cannot be a fully sourced part"
+    assert cov["type_no_bucket"] == [] and cov["type_no_bucket_withheld"] == 0
+    honed = [p for r, p in _parts(pl["groups"]) if r["recipe"] == "Honed" and p["stat"] == "Vorpal"]
+    assert len(honed) == 2
+    for part in honed:
+        assert part["unit"] == "proc" and part["source_bonus_type"] is None
+        assert part["bonus_type"] is None and not part["type_sourced"]
 
 
 def test_837_no_minted_type_lacks_a_bucket_on_the_real_build():

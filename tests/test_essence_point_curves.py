@@ -78,7 +78,8 @@ def test_spellpower_primary_and_weapon_implement_receipts():
                     assert implement["values_by_ml"] == list(range(1, 37))
                     weapons.append((group, menu, recipe["effect"]))
                 else:
-                    assert implement["magnitude_from"] == "yourddo"
+                    assert group == "Orbs" and implement["evidence_status"] == "unknown"
+                    assert implement["quarantined"] and "values_by_ml" not in implement
                 if parts[0].get("magnitude_from") != "ddowiki":
                     continue
                 power, implement = parts
