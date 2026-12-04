@@ -447,3 +447,27 @@ def test_poison_ward_fallback_is_only_the_unquantified_resistance_sibling():
             partial = {"name":recipe["name"],"enchantments":[part for part in recipe["enchantments"]
                                                              if part["name"] == "Poison Resistance"]}
             assert source.wiki_recipe_with_component_fallback(partial, curves) == source.wiki_recipe_with_component_fallback(recipe, curves)
+
+
+def test_u81_scoped_saves_and_unprinted_proc_quantities():
+    root = Path(__file__).resolve().parents[1]
+    data = json.loads((root / "web/data/items.json").read_text())
+    groups = data["essence_placements"]["groups"]
+    def find(group, menu, name):
+        return next(r for r in groups[group][menu] if r["recipe"] == name)
+    for effect in ("Enchantment Resistance", "Illusion Resistance", "Spell Saves"):
+        row = find("Trinkets", "Extra", "Insightful " + effect)
+        assert row["quarantined"] and row["bonus_type"] == "Insight"
+        assert row["min_ml"] == 10 and row["values_by_ml"][9] == 2
+        assert "Will" not in row["stat"]
+    for effect in ("Desert Sand", "Resonant", "Honed"):
+        proc = find("Melee weapons", "Prefix", effect)["parts"][0]
+        assert proc["unit"] == "proc"
+        assert any(word in proc["values_by_ml"][-1] for word in ("unprinted", "unknown"))
+    parts = find("Melee weapons", "Prefix", "Night's Grasp")["parts"]
+    assert parts[1]["values_by_ml"][19] == "2 Dexterity damage per hit"
+    assert parts[1]["values_by_ml"][-1] == "4 Dexterity damage per hit"
+    assert find("Belts", "Prefix", "Watchful")["parts"][0]["values_by_ml"][-1] == 7
+    assert len([r for r in groups["Orbs"]["Prefix"] + groups["Orbs"]["Suffix"]
+                if any(p.get("evidence_status") == "unknown" for p in r.get("parts", []))]) == 20
+    assert find("Trinkets", "Prefix", "Poison Ward")["parts"][-1]["values_by_ml"][-1] == 12

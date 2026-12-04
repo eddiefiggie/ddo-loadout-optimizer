@@ -1086,7 +1086,7 @@ test("#837: what the source carries and what the table serves, re-ratified", () 
   assert.strictEqual(cov.placements, 1450);
   assert.strictEqual(cov.flags + cov.single + cov.compound, cov.placements,
     "every placement is a flag, a single or a compound — none is unclassified");
-  assert.strictEqual(cov.compound, 377);
+  assert.strictEqual(cov.compound, 374);
   // The umbrella withholding is deliberate and counted, not silent.
   assert.deepStrictEqual(cov.umbrella_effects, ["Impulse", "Potency"]);
   // And the four recipes the retired combined pool uniquely carried are logged
