@@ -569,6 +569,34 @@ def wiki_spellpower_parts(name, parts, rows, missing_modifiers):
     return [wiki_point_values(name, power, rows[row], missing_modifiers), implement]
 
 
+WIKI_WEAPON_SPELLPOWER = frozenset(WIKI_SPELLPOWER_CHANNELS) | {
+    "Impulse", "Nullification", "Radiance", "Reconstruction",
+}
+
+
+def wiki_weapon_implement(name, group, menu, parts, rows):
+    """Use the explicit second line on weapon Prefix and Insightful weapon Suffix.
+
+    Talk:Essence Crafting rev722515 supplies the recipe-specific lines.
+    Table 1b rev730872 confirms the weapon menus, table 3b rev704338 supplies
+    the curve, and Spellcasting Implement rev699463 confirms type and unit.
+    The primary Spellpower curves disagree at ML23 and remain separately owned.
+    """
+    if group not in {"Melee weapons", "Ranged weapons"}:
+        return parts
+    base = name.removeprefix("Insightful ")
+    if base not in WIKI_WEAPON_SPELLPOWER or menu != ("Prefix" if name == base else "Suffix"):
+        return parts
+    if len(parts) != 2 or parts[1]["source_stat"] != "Spellcasting Implement":
+        raise EssenceSourceError(f"Unexpected weapon spellpower component order for {name!r}")
+    values = [int(value) for value in rows["Spellcasting implement*"]]
+    if values != list(range(1, 37)):
+        raise EssenceSourceError("Recheck the published +ML Spellcasting Implement rule")
+    return [parts[0], dict(parts[1], source_bonus_type="Implement", bonus_type="Implement",
+                           type_sourced=True, magnitude_sourced=True, sourced=True,
+                           magnitude_from="ddowiki", unit="flat", min_ml=1, values_by_ml=values)]
+
+
 # Combined Prefix table: exact ordered two-effect recipes, with an ordinary
 # ability first. Table 3b specifies individual scaling and the option floor is 20.
 COMBINED_ABILITY_RECIPES = {"Arcanist's", "Artificing", "Fortifying", "Limber"}
@@ -1018,6 +1046,7 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
                         if wiki_point_rows is not None and (old_receipt or host_receipt):
                             rec["parts"] = wiki_spellpower_parts(name, parts, wiki_point_rows,
                                                                   not ench[0].get("modifiers"))
+                            rec["parts"] = wiki_weapon_implement(name, group, menu, rec["parts"], wiki_point_rows)
                         if name in combined and old_receipt:
                             rec["parts"] = wiki_combined_ability_parts(combined[name], group, menu, parts, wiki_point_rows)
                         if name in DEFENSE_RECIPES and old_receipt and wiki_point_rows is not None:

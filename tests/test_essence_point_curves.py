@@ -51,17 +51,32 @@ def test_deadly_receipt_scope_and_accuracy_maximum_hold():
     assert "magnitude_from" not in accuracy
 
 
-def test_spellpower_owns_only_receipted_first_components():
+def test_spellpower_primary_and_weapon_implement_receipts():
     root = Path(__file__).resolve().parents[1]
     data = json.loads((root / "web/data/items.json").read_text())
     table = json.loads((root / "data/seed/compendium/essence_crafting.json").read_text())
     curves = table["values_by_ml"]["effects"]
     tagged = []
-    for menus in data["essence_placements"]["groups"].values():
-        for records in menus.values():
+    weapons = []
+    for group, menus in data["essence_placements"]["groups"].items():
+        for menu, records in menus.items():
             for recipe in records:
                 parts = recipe.get("parts", [])
-                if not parts or parts[-1]["stat"] != "Spellcasting Implement" or parts[0].get("magnitude_from") != "ddowiki":
+                if not parts or parts[-1]["stat"] != "Spellcasting Implement":
+                    continue
+                implement = parts[-1]
+                if group in {"Melee weapons", "Ranged weapons"} and recipe["effect"].removeprefix("Insightful ") in {
+                    "Combustion", "Corrosion", "Devotion", "Glaciation", "Impulse", "Magnetism",
+                    "Nullification", "Radiance", "Reconstruction", "Resonance",
+                }:
+                    assert menu == ("Suffix" if recipe["effect"].startswith("Insightful ") else "Prefix")
+                    assert implement["quarantined"] and implement["source_bonus_type"] == "Implement"
+                    assert implement["magnitude_from"] == "ddowiki"
+                    assert implement["values_by_ml"] == list(range(1, 37))
+                    weapons.append((group, menu, recipe["effect"]))
+                else:
+                    assert "magnitude_from" not in implement
+                if parts[0].get("magnitude_from") != "ddowiki":
                     continue
                 power, implement = parts
                 name = recipe["effect"]
@@ -70,8 +85,8 @@ def test_spellpower_owns_only_receipted_first_components():
                     "Combustion", "Corrosion", "Devotion", "Glaciation", "Magnetism", "Resonance"}
                 assert power["values_by_ml"] == list(map(int, curves["Ins. Spellpower" if insight else "Spellpower"]))
                 assert implement["stat"] == "Spellcasting Implement"
-                assert "magnitude_from" not in implement
                 tagged.append(name)
+    assert len(set(weapons)) == 40
     assert len(tagged) == 102 and len(set(tagged)) == 12
 
 
