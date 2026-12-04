@@ -600,7 +600,25 @@ WIKI_SAVE_COMPONENTS = tuple((stat, "Resistance", "Resistance (save)") for stat 
 # table 3b (704338) and ordered dual prefixes from tables 1b and 2c.
 WIKI_PROTECTION = ("Deflection AC", "Deflection", "Protection")
 WIKI_FORTIFICATION = ("Fortification", "Enhancement", "Fortification")
+# These standalone curves are percentages serialized as fractions.
+WIKI_FRACTION_RECIPES = frozenset({"Striding", "Shield Bashing", "Dodge Bonus", "Insightful Fortification", "Insightful Incite"})
 WIKI_DEFENSE_RECIPES = {
+    "Wizardry": (1, (("Spell Points", "Enhancement", "Wizardry"),)),
+    "Insightful Wizardry": (1, (("Spell Points", "Insight", "Ins. Wizardry"),)),
+    "Assassinate": (1, (("Assassinate DC", "Enhancement", "Assassinate"),)),
+    "Insightful Physical Sheltering": (1, (("Physical Sheltering", "Insight", "Ins. Sheltering"),)),
+    "Insightful Magical Sheltering": (1, (("Magical Sheltering", "Insight", "Ins. Sheltering"),)),
+    "Insightful Seeker": (1, (("Critical Confirmation", "Insight", "Ins. Seeker"),)),
+    "Insightful Incite": (1, (("Melee Threat", "Insight", "Ins. Incite"),)),
+    "Insightful Fortification": (1, (("Fortification", "Insight", "Ins. Fortification"),)),
+    # Keep the published source_bonus_type spelling. BONUS_TYPE_JOIN resolves
+    # it to the Wiki Natural stacking bucket (essence_bonus_type.json).
+    "Natural Armor": (1, (("Natural Armor", "Natural Armor", "Natural armor"),)),
+    "False Life": (1, (("Hit Points", "Enhancement", "False life"),)),
+    "Vitality": (1, (("Hit Points", "Vitality", "Vitality"),)),
+    "Striding": (1, (("Movement Speed", "Enhancement", "Striding"),)),
+    "Shield Bashing": (1, (("Offhand Shield Bash Chance", "Enhancement", "Shield bashing"),)),
+    "Dodge Bonus": (1, (("Dodge", "Enhancement", "Dodge"),)),
     "Protection": (1, (WIKI_PROTECTION,)),
     "Protected": (20, (WIKI_PROTECTION, *WIKI_SAVE_COMPONENTS)),
     "Reinforced": (20, (WIKI_PROTECTION, ("Physical Sheltering", "Enhancement", "Sheltering"))),
@@ -609,6 +627,28 @@ WIKI_DEFENSE_RECIPES = {
     "Resistance": (1, WIKI_SAVE_COMPONENTS),
     "Sheltering": (1, tuple((stat, "Enhancement", "Sheltering") for stat in SHELTERING_PARTS)),
 }
+# Table 2c names the school recipes; table 3b supplies the full vectors.
+# The bench applies its Insight ML10 eligibility after loading the curve.
+for school in ("Abjuration", "Conjuration", "Enchantment", "Evocation",
+               "Illusion", "Necromancy", "Transmutation"):
+    component = school + " Spell Focus"
+    WIKI_DEFENSE_RECIPES[school + " Focus"] = (1, ((component, "Equipment", "Spell Focus (one type)"),))
+    if school != "Enchantment":  # Orb suffix differs from the served roster.
+        if school == "Abjuration":  # Preserve the existing served component identifier.
+            component = "Insightful Abjuration Focus"
+        WIKI_DEFENSE_RECIPES["Insightful " + school + " Focus"] = (
+            1, ((component, "Insight", "Ins. Spell focus (one)"),))
+# Direct Enhancement percentage receipts: Crown of Ioun (707219) and
+# Scales of Demogorgon (699722). Keep the ward's flat resistance second.
+for ward, element, recipe in (
+    ("Airwarded", "Electric", "Electricity Absorption"),
+    ("Earthwarded", "Acid", "Acid Absorption"),
+    ("Firewarded", "Fire", "Fire Absorption"),
+    ("Icewarded", "Cold", "Cold Absorption"),
+):
+    absorption = (element + " Absorption", "Enhancement", "Absorption")
+    WIKI_DEFENSE_RECIPES[recipe] = (1, (absorption,))
+    WIKI_DEFENSE_RECIPES[ward] = (20, (absorption, (element + " Resistance", "Enhancement", "Resistance")))
 for prefix, element in (("Electric", "Electric"), ("Flame", "Fire"), ("Frost", "Cold")):
     resistance = (element + " Resistance", "Enhancement", "Resistance")
     WIKI_DEFENSE_RECIPES[prefix + " Resistant"] = (20, (resistance, *WIKI_SAVE_COMPONENTS))
@@ -630,6 +670,17 @@ DEFENSE_RECIPES = {
     "Bulwark": ({"Headgear"}, ("Deflection AC", *SHELTERING_PARTS)),
     "Slaying": ({"Armors", "Shields"}, ("Force Spell Power", "Physical Sheltering")),
 }
+# Direct Enhancement percentage receipts: Crown of Ioun (707219) and
+# Scales of Demogorgon (699722). Keep the ward's flat resistance second.
+for ward, element, recipe in (
+    ("Airwarded", "Electric", "Electricity Absorption"),
+    ("Earthwarded", "Acid", "Acid Absorption"),
+    ("Firewarded", "Fire", "Fire Absorption"),
+    ("Icewarded", "Cold", "Cold Absorption"),
+):
+    absorption = (element + " Absorption", "Enhancement", "Absorption")
+    WIKI_DEFENSE_RECIPES[recipe] = (1, (absorption,))
+    WIKI_DEFENSE_RECIPES[ward] = (20, (absorption, (element + " Resistance", "Enhancement", "Resistance")))
 for prefix, element in (("Electric", "Electric"), ("Flame", "Fire"), ("Frost", "Cold")):
     DEFENSE_RECIPES[prefix + " Resistant"] = ({"Bracers", "Cloaks"}, (element + " Resistance", *SAVE_PARTS))
 
@@ -695,7 +746,7 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
         for name, (floor, components) in WIKI_DEFENSE_RECIPES.items():
             enchantments = []
             for stat, bonus, row in components:
-                modifiers = [{"level": ml, "value": int(value)}
+                modifiers = [{"level": ml, "value": int(value) / 100 if name in WIKI_FRACTION_RECIPES else int(value)}
                              for ml, value in enumerate(wiki_point_rows[row], 1) if ml >= floor]
                 enchantments.append({"name": stat, "bonus": bonus, "modifiers": modifiers})
             recipes.append({"name": name, "minItemLevel": floor, "enchantments": enchantments})
@@ -916,6 +967,21 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
         # This coverage field includes the historic corrections still reflected
         # in the served menus, including recipes reconstructed directly from Wiki.
         coverage["wiki_placement_overrides"] += sum(name in independent for name, _ in WIKI_PLACEMENT_OVERRIDES)
+
+    if wiki_groups is not None and wiki_point_rows is not None:
+        # Preserve the published bench display order independently of which
+        # recipe first introduces a host during reconstruction.
+        host_order = ("Necklaces", "Armors", "Rings", "Belts", "Shields", "Trinkets",
+                      "Rune Arms", "Orbs", "Headgear", "Gloves", "Bracers", "Cloaks",
+                      "Boots", "Goggles", "Melee weapons", "Ranged weapons")
+        suffix_first = {*host_order[:8], "Melee weapons", "Ranged weapons"}
+        ordered = {}
+        for group in dict.fromkeys((*host_order, *groups)):
+            if group in groups:
+                menus = groups[group]
+                order = ("Suffix", "Prefix", "Extra") if group in suffix_first else ("Prefix", "Suffix", "Extra")
+                ordered[group] = {m: menus[m] for m in dict.fromkeys((*order, *menus)) if m in menus}
+        groups = ordered
 
     if catalog_types is not None:
         assert_every_minted_type_has_a_bucket(groups, catalog_types)
