@@ -664,3 +664,73 @@ item_path,ml,category,slot,membership,category_revision,copies
 /page/Item:Legendary_Vulkoorim_Pendant,30,Neck items,Necklace,Legendary Vulkoor's Chosen,504895,1
 /page/Item:Perfected_Bloodstone,30,Trinket items,Trinket,Legendary Vulkoor's Chosen,504895,1
 /page/Item:Perfected_Vulkoorim_Pendant,30,Neck items,Necklace,Legendary Vulkoor's Chosen,504895,1
+/page/Item:Black_Earth_Guardian%27s_Lenses,8,Eye items,Goggles,Temple's Monolith,523789,1
+/page/Item:Blazing_Sniper%27s_Sights,8,Eye items,Goggles,Temple's Inferno,523788,1
+/page/Item:Bracelets_of_Subtle_Life,8,Wrist items,Bracers,Temple's Tide,523790,1
+/page/Item:Docent_of_the_Black_Earth,8,Docents,Armor,Temple's Monolith,523789,1
+/page/Item:Docent_of_the_Crushing_Wave,8,Docents,Armor,Temple's Tide,523790,1
+/page/Item:Docent_of_the_Eternal_Flame,8,Docents,Armor,Temple's Inferno,523788,1
+/page/Item:Docent_of_the_Howling_Hatred,8,Docents,Armor,Temple's Tempest,523791,1
+/page/Item:Eternal_Flameguard%27s_Lenses,8,Eye items,Goggles,Temple's Inferno,523788,1
+/page/Item:Eyes_of_the_Black_Earth,8,Eye items,Goggles,Temple's Monolith,523789,1
+/page/Item:Eyes_of_the_Crushing_Wave,8,Eye items,Goggles,Temple's Tide,523790,1
+/page/Item:Eyes_of_the_Eternal_Flame,8,Eye items,Goggles,Temple's Inferno,523788,1
+/page/Item:Eyes_of_the_Howling_Hatred,8,Eye items,Goggles,Temple's Tempest,523791,1
+/page/Item:Flame_Priest%27s_Focus,8,Head items,Helm,Temple's Inferno,523788,1
+/page/Item:Heavy_Armor_of_the_Black_Earth,8,Heavy armor,Armor,Temple's Monolith,523789,1
+/page/Item:Heavy_Armor_of_the_Crushing_Wave,8,Heavy armor,Armor,Temple's Tide,523790,1
+/page/Item:Heavy_Armor_of_the_Eternal_Flame,8,Heavy armor,Armor,Temple's Inferno,523788,1
+/page/Item:Heavy_Armor_of_the_Howling_Hatred,8,Heavy armor,Armor,Temple's Tempest,523791,1
+/page/Item:Hurricane_Insignia,8,Trinket items,Trinket,Temple's Tempest,523791,1
+/page/Item:Legendary_Black_Earth_Guardian%27s_Lenses,31,Eye items,Goggles,Legendary Temple's Monolith,523794,1
+/page/Item:Legendary_Blazing_Sniper%27s_Sights,31,Eye items,Goggles,Legendary Temple's Inferno,523793,1
+/page/Item:Legendary_Bracelets_of_Subtle_Life,31,Wrist items,Bracers,Legendary Temple's Tide,523796,1
+/page/Item:Legendary_Docent_of_the_Black_Earth,31,Docents,Armor,Legendary Temple's Monolith,523794,1
+/page/Item:Legendary_Docent_of_the_Crushing_Wave,31,Docents,Armor,Legendary Temple's Tide,523796,1
+/page/Item:Legendary_Docent_of_the_Eternal_Flame,31,Docents,Armor,Legendary Temple's Inferno,523793,1
+/page/Item:Legendary_Docent_of_the_Howling_Hatred,31,Docents,Armor,Legendary Temple's Tempest,523795,1
+/page/Item:Legendary_Eternal_Flameguard%27s_Lenses,31,Eye items,Goggles,Legendary Temple's Inferno,523793,1
+/page/Item:Legendary_Eyes_of_the_Black_Earth,31,Eye items,Goggles,Legendary Temple's Monolith,523794,1
+/page/Item:Legendary_Eyes_of_the_Crushing_Wave,31,Eye items,Goggles,Legendary Temple's Tide,523796,1
+/page/Item:Legendary_Eyes_of_the_Eternal_Flame,31,Eye items,Goggles,Legendary Temple's Inferno,523793,1
+/page/Item:Legendary_Eyes_of_the_Howling_Hatred,31,Eye items,Goggles,Legendary Temple's Tempest,523795,1
+/page/Item:Legendary_Flame_Priest%27s_Focus,31,Head items,Helm,Legendary Temple's Inferno,523793,1
+/page/Item:Legendary_Heavy_Armor_of_the_Black_Earth,31,Heavy armor,Armor,Legendary Temple's Monolith,523794,1
+/page/Item:Legendary_Heavy_Armor_of_the_Crushing_Wave,31,Heavy armor,Armor,Legendary Temple's Tide,523796,1
+/page/Item:Legendary_Heavy_Armor_of_the_Eternal_Flame,31,Heavy armor,Armor,Legendary Temple's Inferno,523793,1
+/page/Item:Legendary_Heavy_Armor_of_the_Howling_Hatred,31,Heavy armor,Armor,Legendary Temple's Tempest,523795,1
+/page/Item:Legendary_Hurricane_Insignia,31,Trinket items,Trinket,Legendary Temple's Tempest,523795,1
+/page/Item:Legendary_Light_Armor_of_the_Black_Earth,31,Light armor,Armor,Legendary Temple's Monolith,523794,1
+/page/Item:Legendary_Light_Armor_of_the_Crushing_Wave,31,Light armor,Armor,Legendary Temple's Tide,523796,1
+/page/Item:Legendary_Light_Armor_of_the_Eternal_Flame,31,Light armor,Armor,Legendary Temple's Inferno,523793,1
+/page/Item:Legendary_Light_Armor_of_the_Howling_Hatred,31,Light armor,Armor,Legendary Temple's Tempest,523795,1
+/page/Item:Legendary_Medium_Armor_of_the_Black_Earth,31,Medium armor,Armor,Legendary Temple's Monolith,523794,1
+/page/Item:Legendary_Medium_Armor_of_the_Crushing_Wave,31,Medium armor,Armor,Legendary Temple's Tide,523796,1
+/page/Item:Legendary_Medium_Armor_of_the_Eternal_Flame,31,Medium armor,Armor,Legendary Temple's Inferno,523793,1
+/page/Item:Legendary_Medium_Armor_of_the_Howling_Hatred,31,Medium armor,Armor,Legendary Temple's Tempest,523795,1
+/page/Item:Legendary_Pendant_of_Subtle_Pain,31,Neck items,Necklace,Legendary Temple's Monolith,523794,1
+/page/Item:Legendary_Robes_of_the_Black_Earth,31,Cloth armor,Armor,Legendary Temple's Monolith,523794,1
+/page/Item:Legendary_Robes_of_the_Crushing_Wave,31,Cloth armor,Armor,Legendary Temple's Tide,523796,1
+/page/Item:Legendary_Robes_of_the_Eternal_Flame,31,Cloth armor,Armor,Legendary Temple's Inferno,523793,1
+/page/Item:Legendary_Robes_of_the_Howling_Hatred,31,Cloth armor,Armor,Legendary Temple's Tempest,523795,1
+/page/Item:Legendary_The_Earth_and_the_Sky,31,Finger items,Ring,Legendary Temple's Monolith,523794,1
+/page/Item:Legendary_The_Earth_and_the_Sky,31,Finger items,Ring,Legendary Temple's Tempest,523795,1
+/page/Item:Legendary_The_Flame_and_the_Frost,31,Finger items,Ring,Legendary Temple's Inferno,523793,1
+/page/Item:Legendary_The_Flame_and_the_Frost,31,Finger items,Ring,Legendary Temple's Tide,523796,1
+/page/Item:Light_Armor_of_the_Black_Earth,8,Light armor,Armor,Temple's Monolith,523789,1
+/page/Item:Light_Armor_of_the_Crushing_Wave,8,Light armor,Armor,Temple's Tide,523790,1
+/page/Item:Light_Armor_of_the_Eternal_Flame,8,Light armor,Armor,Temple's Inferno,523788,1
+/page/Item:Light_Armor_of_the_Howling_Hatred,8,Light armor,Armor,Temple's Tempest,523791,1
+/page/Item:Medium_Armor_of_the_Black_Earth,8,Medium armor,Armor,Temple's Monolith,523789,1
+/page/Item:Medium_Armor_of_the_Crushing_Wave,8,Medium armor,Armor,Temple's Tide,523790,1
+/page/Item:Medium_Armor_of_the_Eternal_Flame,8,Medium armor,Armor,Temple's Inferno,523788,1
+/page/Item:Medium_Armor_of_the_Howling_Hatred,8,Medium armor,Armor,Temple's Tempest,523791,1
+/page/Item:Pendant_of_Subtle_Pain,8,Neck items,Necklace,Temple's Monolith,523789,1
+/page/Item:Robes_of_the_Black_Earth,8,Cloth armor,Armor,Temple's Monolith,523789,1
+/page/Item:Robes_of_the_Crushing_Wave,8,Cloth armor,Armor,Temple's Tide,523790,1
+/page/Item:Robes_of_the_Eternal_Flame,8,Cloth armor,Armor,Temple's Inferno,523788,1
+/page/Item:Robes_of_the_Howling_Hatred,8,Cloth armor,Armor,Temple's Tempest,523791,1
+/page/Item:The_Earth_and_the_Sky,8,Finger items,Ring,Temple's Monolith,523789,1
+/page/Item:The_Earth_and_the_Sky,8,Finger items,Ring,Temple's Tempest,523791,1
+/page/Item:The_Flame_and_the_Frost,8,Finger items,Ring,Temple's Inferno,523788,1
+/page/Item:The_Flame_and_the_Frost,8,Finger items,Ring,Temple's Tide,523790,1

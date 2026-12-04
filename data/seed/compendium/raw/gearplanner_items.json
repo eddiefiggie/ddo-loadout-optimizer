@@ -13234,9 +13234,6 @@
         "quests": [
             "ToEE: First Level and Earth Temple"
         ],
-        "sets": [
-            "Temple's Monolith"
-        ],
         "slot": "Goggles",
         "type": "Eye items",
         "url": "/page/Item:Black_Earth_Guardian%27s_Lenses"
@@ -13947,9 +13944,6 @@
         "name": "Blazing Sniper's Sights",
         "quests": [
             "ToEE: Lower Temple Complex"
-        ],
-        "sets": [
-            "Temple's Inferno"
         ],
         "slot": "Goggles",
         "type": "Eye items",
@@ -16939,9 +16933,6 @@
         "name": "Bracelets of Subtle Life",
         "quests": [
             "ToEE: Depths of the Temple"
-        ],
-        "sets": [
-            "Temple's Tide"
         ],
         "slot": "Bracers",
         "type": "Wrist items",
@@ -44434,9 +44425,6 @@
         "quests": [
             "ToEE: Earth Node"
         ],
-        "sets": [
-            "Temple's Monolith"
-        ],
         "slot": "Armor",
         "type": "Docents",
         "url": "/page/Item:Docent_of_the_Black_Earth"
@@ -44724,9 +44712,6 @@
         "quests": [
             "ToEE: Water Node"
         ],
-        "sets": [
-            "Temple's Tide"
-        ],
         "slot": "Armor",
         "type": "Docents",
         "url": "/page/Item:Docent_of_the_Crushing_Wave"
@@ -44763,9 +44748,6 @@
         "name": "Docent of the Eternal Flame",
         "quests": [
             "ToEE: Fire Node"
-        ],
-        "sets": [
-            "Temple's Inferno"
         ],
         "slot": "Armor",
         "type": "Docents",
@@ -44834,9 +44816,6 @@
         "name": "Docent of the Howling Hatred",
         "quests": [
             "ToEE: Air Node"
-        ],
-        "sets": [
-            "Temple's Tempest"
         ],
         "slot": "Armor",
         "type": "Docents",
@@ -75275,9 +75254,6 @@
         "quests": [
             "ToEE: First Level and Earth Temple"
         ],
-        "sets": [
-            "Temple's Inferno"
-        ],
         "slot": "Goggles",
         "type": "Eye items",
         "url": "/page/Item:Eternal_Flameguard%27s_Lenses"
@@ -76920,9 +76896,6 @@
         "quests": [
             "ToEE: Earth Node"
         ],
-        "sets": [
-            "Temple's Monolith"
-        ],
         "slot": "Goggles",
         "type": "Eye items",
         "url": "/page/Item:Eyes_of_the_Black_Earth"
@@ -76952,9 +76925,6 @@
         "name": "Eyes of the Crushing Wave",
         "quests": [
             "ToEE: Water Node"
-        ],
-        "sets": [
-            "Temple's Tide"
         ],
         "slot": "Goggles",
         "type": "Eye items",
@@ -76991,9 +76961,6 @@
         "quests": [
             "ToEE: Fire Node"
         ],
-        "sets": [
-            "Temple's Inferno"
-        ],
         "slot": "Goggles",
         "type": "Eye items",
         "url": "/page/Item:Eyes_of_the_Eternal_Flame"
@@ -77028,9 +76995,6 @@
         "name": "Eyes of the Howling Hatred",
         "quests": [
             "ToEE: Air Node"
-        ],
-        "sets": [
-            "Temple's Tempest"
         ],
         "slot": "Goggles",
         "type": "Eye items",
@@ -81279,9 +81243,6 @@
         "name": "Flame Priest's Focus",
         "quests": [
             "ToEE: Depths of the Temple"
-        ],
-        "sets": [
-            "Temple's Inferno"
         ],
         "slot": "Helm",
         "type": "Head items",
@@ -97231,9 +97192,6 @@
         "quests": [
             "ToEE: Earth Node"
         ],
-        "sets": [
-            "Temple's Monolith"
-        ],
         "slot": "Armor",
         "type": "Heavy armor",
         "url": "/page/Item:Heavy_Armor_of_the_Black_Earth"
@@ -97359,9 +97317,6 @@
         "quests": [
             "ToEE: Water Node"
         ],
-        "sets": [
-            "Temple's Tide"
-        ],
         "slot": "Armor",
         "type": "Heavy armor",
         "url": "/page/Item:Heavy_Armor_of_the_Crushing_Wave"
@@ -97402,9 +97357,6 @@
         "quests": [
             "ToEE: Fire Node"
         ],
-        "sets": [
-            "Temple's Inferno"
-        ],
         "slot": "Armor",
         "type": "Heavy armor",
         "url": "/page/Item:Heavy_Armor_of_the_Eternal_Flame"
@@ -97444,9 +97396,6 @@
         "name": "Heavy Armor of the Howling Hatred",
         "quests": [
             "ToEE: Air Node"
-        ],
-        "sets": [
-            "Temple's Tempest"
         ],
         "slot": "Armor",
         "type": "Heavy armor",
@@ -100291,9 +100240,6 @@
         "name": "Hurricane Insignia",
         "quests": [
             "ToEE: First Level and Earth Temple"
-        ],
-        "sets": [
-            "Temple's Tempest"
         ],
         "slot": "Trinket",
         "type": "Trinket items",
@@ -111721,9 +111667,6 @@
         "quests": [
             "ToEE: First Level and Earth Temple"
         ],
-        "sets": [
-            "Legendary Temple's Monolith"
-        ],
         "slot": "Goggles",
         "type": "Eye items",
         "url": "/page/Item:Legendary_Black_Earth_Guardian%27s_Lenses"
@@ -112051,9 +111994,6 @@
         "name": "Legendary Blazing Sniper's Sights",
         "quests": [
             "ToEE: Lower Temple Complex"
-        ],
-        "sets": [
-            "Legendary Temple's Inferno"
         ],
         "slot": "Goggles",
         "type": "Eye items",
@@ -113512,9 +113452,6 @@
         "name": "Legendary Bracelets of Subtle Life",
         "quests": [
             "ToEE: Depths of the Temple"
-        ],
-        "sets": [
-            "Legendary Temple's Tide"
         ],
         "slot": "Bracers",
         "type": "Wrist items",
@@ -126578,9 +126515,6 @@
         "quests": [
             "ToEE: Earth Node"
         ],
-        "sets": [
-            "Legendary Temple's Monolith"
-        ],
         "slot": "Armor",
         "type": "Docents",
         "url": "/page/Item:Legendary_Docent_of_the_Black_Earth"
@@ -126662,9 +126596,6 @@
         "quests": [
             "ToEE: Water Node"
         ],
-        "sets": [
-            "Legendary Temple's Tide"
-        ],
         "slot": "Armor",
         "type": "Docents",
         "url": "/page/Item:Legendary_Docent_of_the_Crushing_Wave"
@@ -126702,9 +126633,6 @@
         "quests": [
             "ToEE: Fire Node"
         ],
-        "sets": [
-            "Legendary Temple's Inferno"
-        ],
         "slot": "Armor",
         "type": "Docents",
         "url": "/page/Item:Legendary_Docent_of_the_Eternal_Flame"
@@ -126741,9 +126669,6 @@
         "name": "Legendary Docent of the Howling Hatred",
         "quests": [
             "ToEE: Air Node"
-        ],
-        "sets": [
-            "Legendary Temple's Tempest"
         ],
         "slot": "Armor",
         "type": "Docents",
@@ -131415,9 +131340,6 @@
         "quests": [
             "ToEE: First Level and Earth Temple"
         ],
-        "sets": [
-            "Legendary Temple's Inferno"
-        ],
         "slot": "Goggles",
         "type": "Eye items",
         "url": "/page/Item:Legendary_Eternal_Flameguard%27s_Lenses"
@@ -131742,9 +131664,6 @@
         "quests": [
             "ToEE: Earth Node"
         ],
-        "sets": [
-            "Legendary Temple's Monolith"
-        ],
         "slot": "Goggles",
         "type": "Eye items",
         "url": "/page/Item:Legendary_Eyes_of_the_Black_Earth"
@@ -131779,9 +131698,6 @@
         "name": "Legendary Eyes of the Crushing Wave",
         "quests": [
             "ToEE: Water Node"
-        ],
-        "sets": [
-            "Legendary Temple's Tide"
         ],
         "slot": "Goggles",
         "type": "Eye items",
@@ -131818,9 +131734,6 @@
         "quests": [
             "ToEE: Fire Node"
         ],
-        "sets": [
-            "Legendary Temple's Inferno"
-        ],
         "slot": "Goggles",
         "type": "Eye items",
         "url": "/page/Item:Legendary_Eyes_of_the_Eternal_Flame"
@@ -131855,9 +131768,6 @@
         "name": "Legendary Eyes of the Howling Hatred",
         "quests": [
             "ToEE: Air Node"
-        ],
-        "sets": [
-            "Legendary Temple's Tempest"
         ],
         "slot": "Goggles",
         "type": "Eye items",
@@ -134147,9 +134057,6 @@
         "name": "Legendary Flame Priest's Focus",
         "quests": [
             "ToEE: Depths of the Temple"
-        ],
-        "sets": [
-            "Legendary Temple's Inferno"
         ],
         "slot": "Helm",
         "type": "Head items",
@@ -142240,9 +142147,6 @@
         "quests": [
             "ToEE: Earth Node"
         ],
-        "sets": [
-            "Legendary Temple's Monolith"
-        ],
         "slot": "Armor",
         "type": "Heavy armor",
         "url": "/page/Item:Legendary_Heavy_Armor_of_the_Black_Earth"
@@ -142327,9 +142231,6 @@
         "quests": [
             "ToEE: Water Node"
         ],
-        "sets": [
-            "Legendary Temple's Tide"
-        ],
         "slot": "Armor",
         "type": "Heavy armor",
         "url": "/page/Item:Legendary_Heavy_Armor_of_the_Crushing_Wave"
@@ -142370,9 +142271,6 @@
         "quests": [
             "ToEE: Fire Node"
         ],
-        "sets": [
-            "Legendary Temple's Inferno"
-        ],
         "slot": "Armor",
         "type": "Heavy armor",
         "url": "/page/Item:Legendary_Heavy_Armor_of_the_Eternal_Flame"
@@ -142412,9 +142310,6 @@
         "name": "Legendary Heavy Armor of the Howling Hatred",
         "quests": [
             "ToEE: Air Node"
-        ],
-        "sets": [
-            "Legendary Temple's Tempest"
         ],
         "slot": "Armor",
         "type": "Heavy armor",
@@ -143792,9 +143687,6 @@
         "name": "Legendary Hurricane Insignia",
         "quests": [
             "ToEE: First Level and Earth Temple"
-        ],
-        "sets": [
-            "Legendary Temple's Tempest"
         ],
         "slot": "Trinket",
         "type": "Trinket items",
@@ -147276,9 +147168,6 @@
         "quests": [
             "ToEE: Earth Node"
         ],
-        "sets": [
-            "Legendary Temple's Monolith"
-        ],
         "slot": "Armor",
         "type": "Light armor",
         "url": "/page/Item:Legendary_Light_Armor_of_the_Black_Earth"
@@ -147363,9 +147252,6 @@
         "quests": [
             "ToEE: Water Node"
         ],
-        "sets": [
-            "Legendary Temple's Tide"
-        ],
         "slot": "Armor",
         "type": "Light armor",
         "url": "/page/Item:Legendary_Light_Armor_of_the_Crushing_Wave"
@@ -147406,9 +147292,6 @@
         "quests": [
             "ToEE: Fire Node"
         ],
-        "sets": [
-            "Legendary Temple's Inferno"
-        ],
         "slot": "Armor",
         "type": "Light armor",
         "url": "/page/Item:Legendary_Light_Armor_of_the_Eternal_Flame"
@@ -147448,9 +147331,6 @@
         "name": "Legendary Light Armor of the Howling Hatred",
         "quests": [
             "ToEE: Air Node"
-        ],
-        "sets": [
-            "Legendary Temple's Tempest"
         ],
         "slot": "Armor",
         "type": "Light armor",
@@ -150749,9 +150629,6 @@
         "quests": [
             "ToEE: Earth Node"
         ],
-        "sets": [
-            "Legendary Temple's Monolith"
-        ],
         "slot": "Armor",
         "type": "Medium armor",
         "url": "/page/Item:Legendary_Medium_Armor_of_the_Black_Earth"
@@ -150836,9 +150713,6 @@
         "quests": [
             "ToEE: Water Node"
         ],
-        "sets": [
-            "Legendary Temple's Tide"
-        ],
         "slot": "Armor",
         "type": "Medium armor",
         "url": "/page/Item:Legendary_Medium_Armor_of_the_Crushing_Wave"
@@ -150879,9 +150753,6 @@
         "quests": [
             "ToEE: Fire Node"
         ],
-        "sets": [
-            "Legendary Temple's Inferno"
-        ],
         "slot": "Armor",
         "type": "Medium armor",
         "url": "/page/Item:Legendary_Medium_Armor_of_the_Eternal_Flame"
@@ -150921,9 +150792,6 @@
         "name": "Legendary Medium Armor of the Howling Hatred",
         "quests": [
             "ToEE: Air Node"
-        ],
-        "sets": [
-            "Legendary Temple's Tempest"
         ],
         "slot": "Armor",
         "type": "Medium armor",
@@ -153679,9 +153547,6 @@
         "name": "Legendary Pendant of Subtle Pain",
         "quests": [
             "ToEE: Lower Temple Complex"
-        ],
-        "sets": [
-            "Legendary Temple's Monolith"
         ],
         "slot": "Necklace",
         "type": "Neck items",
@@ -158775,9 +158640,6 @@
         "quests": [
             "ToEE: Earth Node"
         ],
-        "sets": [
-            "Legendary Temple's Monolith"
-        ],
         "slot": "Armor",
         "type": "Cloth armor",
         "url": "/page/Item:Legendary_Robes_of_the_Black_Earth"
@@ -158817,9 +158679,6 @@
         "name": "Legendary Robes of the Crushing Wave",
         "quests": [
             "ToEE: Water Node"
-        ],
-        "sets": [
-            "Legendary Temple's Tide"
         ],
         "slot": "Armor",
         "type": "Cloth armor",
@@ -158899,9 +158758,6 @@
         "quests": [
             "ToEE: Fire Node"
         ],
-        "sets": [
-            "Legendary Temple's Inferno"
-        ],
         "slot": "Armor",
         "type": "Cloth armor",
         "url": "/page/Item:Legendary_Robes_of_the_Eternal_Flame"
@@ -158941,9 +158797,6 @@
         "name": "Legendary Robes of the Howling Hatred",
         "quests": [
             "ToEE: Air Node"
-        ],
-        "sets": [
-            "Legendary Temple's Tempest"
         ],
         "slot": "Armor",
         "type": "Cloth armor",
@@ -171218,10 +171071,6 @@
         "quests": [
             "ToEE: Depths of the Temple"
         ],
-        "sets": [
-            "Legendary Temple's Monolith",
-            "Legendary Temple's Tempest"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Legendary_The_Earth_and_the_Sky"
@@ -171256,10 +171105,6 @@
         "name": "Legendary The Flame and the Frost",
         "quests": [
             "ToEE: Depths of the Temple"
-        ],
-        "sets": [
-            "Legendary Temple's Inferno",
-            "Legendary Temple's Tide"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -177450,9 +177295,6 @@
         "quests": [
             "ToEE: Earth Node"
         ],
-        "sets": [
-            "Temple's Monolith"
-        ],
         "slot": "Armor",
         "type": "Light armor",
         "url": "/page/Item:Light_Armor_of_the_Black_Earth"
@@ -177578,9 +177420,6 @@
         "quests": [
             "ToEE: Water Node"
         ],
-        "sets": [
-            "Temple's Tide"
-        ],
         "slot": "Armor",
         "type": "Light armor",
         "url": "/page/Item:Light_Armor_of_the_Crushing_Wave"
@@ -177621,9 +177460,6 @@
         "quests": [
             "ToEE: Fire Node"
         ],
-        "sets": [
-            "Temple's Inferno"
-        ],
         "slot": "Armor",
         "type": "Light armor",
         "url": "/page/Item:Light_Armor_of_the_Eternal_Flame"
@@ -177663,9 +177499,6 @@
         "name": "Light Armor of the Howling Hatred",
         "quests": [
             "ToEE: Air Node"
-        ],
-        "sets": [
-            "Temple's Tempest"
         ],
         "slot": "Armor",
         "type": "Light armor",
@@ -185876,9 +185709,6 @@
         "quests": [
             "ToEE: Earth Node"
         ],
-        "sets": [
-            "Temple's Monolith"
-        ],
         "slot": "Armor",
         "type": "Medium armor",
         "url": "/page/Item:Medium_Armor_of_the_Black_Earth"
@@ -186004,9 +185834,6 @@
         "quests": [
             "ToEE: Water Node"
         ],
-        "sets": [
-            "Temple's Tide"
-        ],
         "slot": "Armor",
         "type": "Medium armor",
         "url": "/page/Item:Medium_Armor_of_the_Crushing_Wave"
@@ -186047,9 +185874,6 @@
         "quests": [
             "ToEE: Fire Node"
         ],
-        "sets": [
-            "Temple's Inferno"
-        ],
         "slot": "Armor",
         "type": "Medium armor",
         "url": "/page/Item:Medium_Armor_of_the_Eternal_Flame"
@@ -186089,9 +185913,6 @@
         "name": "Medium Armor of the Howling Hatred",
         "quests": [
             "ToEE: Air Node"
-        ],
-        "sets": [
-            "Temple's Tempest"
         ],
         "slot": "Armor",
         "type": "Medium armor",
@@ -199805,9 +199626,6 @@
         "quests": [
             "ToEE: Lower Temple Complex"
         ],
-        "sets": [
-            "Temple's Monolith"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Pendant_of_Subtle_Pain"
@@ -213320,9 +213138,6 @@
         "quests": [
             "ToEE: Earth Node"
         ],
-        "sets": [
-            "Temple's Monolith"
-        ],
         "slot": "Armor",
         "type": "Cloth armor",
         "url": "/page/Item:Robes_of_the_Black_Earth"
@@ -213362,9 +213177,6 @@
         "name": "Robes of the Crushing Wave",
         "quests": [
             "ToEE: Water Node"
-        ],
-        "sets": [
-            "Temple's Tide"
         ],
         "slot": "Armor",
         "type": "Cloth armor",
@@ -213444,9 +213256,6 @@
         "quests": [
             "ToEE: Fire Node"
         ],
-        "sets": [
-            "Temple's Inferno"
-        ],
         "slot": "Armor",
         "type": "Cloth armor",
         "url": "/page/Item:Robes_of_the_Eternal_Flame"
@@ -213486,9 +213295,6 @@
         "name": "Robes of the Howling Hatred",
         "quests": [
             "ToEE: Air Node"
-        ],
-        "sets": [
-            "Temple's Tempest"
         ],
         "slot": "Armor",
         "type": "Cloth armor",
@@ -244188,10 +243994,6 @@
         "quests": [
             "ToEE: Depths of the Temple"
         ],
-        "sets": [
-            "Temple's Monolith",
-            "Temple's Tempest"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:The_Earth_and_the_Sky"
@@ -244704,10 +244506,6 @@
         "name": "The Flame and the Frost",
         "quests": [
             "ToEE: Depths of the Temple"
-        ],
-        "sets": [
-            "Temple's Inferno",
-            "Temple's Tide"
         ],
         "slot": "Ring",
         "type": "Finger items",

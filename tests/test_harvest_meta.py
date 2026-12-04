@@ -158,8 +158,8 @@ def test_fixed_category_rosters_preserve_exact_hosts_and_copy_counts():
         raw = json.load(stream)
     members = HM.category_memberships()
     receipts = {(row["item_path"], int(row["ml"]), row["category"], row["slot"]): row for row in rows}
-    assert len(rows) == 665
-    assert len(receipts) == len(members) == 660
+    assert len(rows) == 735
+    assert len(receipts) == len(members) == 726
     copies = Counter()
     for item in raw:
         identity = item["url"], item["ml"], item["type"], item["slot"]
@@ -167,15 +167,21 @@ def test_fixed_category_rosters_preserve_exact_hosts_and_copy_counts():
             assert set(members[identity]).isdisjoint(item.get("sets", []))
             copies[identity] += 1
     assert copies == {key: int(row["copies"]) for key, row in receipts.items()}
-    assert sum(count * len(members[key]) for key, count in copies.items()) == 666
+    assert sum(count * len(members[key]) for key, count in copies.items()) == 736
     assert Counter(row["category_revision"] for row in rows) == {
         "518799": 97, "518599": 57, "548598": 39, "548597": 65, "460396": 49, "388750": 42, "495988": 40,
         "403418": 35, "495034": 32, "509430": 30,
         "460477": 22, "460475": 20, "460474": 19, "460476": 19,
         "388770": 20, "500096": 20, "500351": 21,
-        "495997": 12, "500086": 12, "504895": 14}
+        "495997": 12, "500086": 12, "504895": 14,
+        "523788": 10, "523793": 10, "523789": 9, "523794": 9,
+        "523791": 8, "523795": 8, "523790": 8, "523796": 8}
     ordered = {key[0]: names for key, names in members.items() if len(names) > 1}
     assert ordered == {
+        "/page/Item:Legendary_The_Earth_and_the_Sky": ["Legendary Temple's Monolith", "Legendary Temple's Tempest"],
+        "/page/Item:Legendary_The_Flame_and_the_Frost": ["Legendary Temple's Inferno", "Legendary Temple's Tide"],
+        "/page/Item:The_Earth_and_the_Sky": ["Temple's Monolith", "Temple's Tempest"],
+        "/page/Item:The_Flame_and_the_Frost": ["Temple's Inferno", "Temple's Tide"],
         "/page/Item:Hyrsam%27s_Fiddle": ["Eminence of Spring", "Eminence of Winter"],
         "/page/Item:Magmatic_Grasp": ["Eminence of Spring", "Eminence of Summer"],
         "/page/Item:Rosethorn_Necklace": ["Eminence of Spring", "Eminence of Autumn"],
