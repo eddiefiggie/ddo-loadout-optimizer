@@ -603,6 +603,9 @@ WIKI_FORTIFICATION = ("Fortification", "Enhancement", "Fortification")
 # These standalone curves are percentages serialized as fractions.
 WIKI_FRACTION_RECIPES = frozenset({"Striding", "Shield Bashing", "Dodge Bonus", "Insightful Fortification", "Insightful Incite"})
 WIKI_DEFENSE_RECIPES = {
+    "Healthy": (20, (("Constitution", "Enhancement", "Ability"), ("Hit Points", "Vitality", "Vitality"))),
+    "Killer's": (20, (("Assassinate DC", "Enhancement", "Assassinate"), ("Dexterity", "Enhancement", "Ability"))),
+    "Evasive": (20, (("Dodge", "Enhancement", "Dodge"), ("Reflex Save", "Resistance", "Reflex/Fortitude/Will"))),
     "Wizardry": (1, (("Spell Points", "Enhancement", "Wizardry"),)),
     "Insightful Wizardry": (1, (("Spell Points", "Insight", "Ins. Wizardry"),)),
     "Assassinate": (1, (("Assassinate DC", "Enhancement", "Assassinate"),)),
@@ -746,7 +749,8 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
         for name, (floor, components) in WIKI_DEFENSE_RECIPES.items():
             enchantments = []
             for stat, bonus, row in components:
-                modifiers = [{"level": ml, "value": int(value) / 100 if name in WIKI_FRACTION_RECIPES else int(value)}
+                fractional = name in WIKI_FRACTION_RECIPES or (name == "Evasive" and stat == "Dodge")
+                modifiers = [{"level": ml, "value": int(value) / 100 if fractional else int(value)}
                              for ml, value in enumerate(wiki_point_rows[row], 1) if ml >= floor]
                 enchantments.append({"name": stat, "bonus": bonus, "modifiers": modifiers})
             recipes.append({"name": name, "minItemLevel": floor, "enchantments": enchantments})
