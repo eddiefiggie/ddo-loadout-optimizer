@@ -1262,5 +1262,29 @@
     "piece_bonuses": {
       "2 Pieces": "+30 bonus to Speed; +3 Artifact bonus to Dexterity; +3 Artifact bonus to all Saving Throws; +7 Artifact bonus to Jump; +7 Artifact bonus to Tumble"
     }
+  },
+  "Deadly Diabolist": {
+    "source": "DDO Wiki: Named item sets, revision 739434",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=739434",
+    "companion_only": true,
+    "piece_bonuses": {
+      "2 Pieces": "Summons, charmed monsters and hirelings gain +4 to all ability scores."
+    }
+  },
+  "Epic Deadly Diabolist": {
+    "source": "DDO Wiki: Named item sets, revision 739434",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=739434",
+    "companion_only": true,
+    "piece_bonuses": {
+      "2 Pieces": "Summons, charmed monsters and hirelings gain +8 to all ability scores."
+    }
+  },
+  "Legendary Deadly Diabolist": {
+    "source": "DDO Wiki: Named item sets, revision 739434",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=739434",
+    "companion_only": true,
+    "piece_bonuses": {
+      "2 Pieces": "Summons, charmed monsters and hirelings gain +12 to all ability scores."
+    }
   }
 }

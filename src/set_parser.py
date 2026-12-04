@@ -143,7 +143,8 @@ def parse_set_bonuses(set_bonus_list) -> list:
         wiki_url = s.get("wiki_url")
         for label, text in (s.get("piece_bonuses") or {}).items():
             n = _pieces_required(label)
-            affixes, flagged = parse_piece_text(text)
+            companion_only = s.get("companion_only", False)
+            affixes, flagged = ([], []) if companion_only else parse_piece_text(text)
             if name == "DM's Vision" and n == 2 and text == "True Seeing":
                 affixes = [{"stat": "True Seeing", "bonus_type": "Bool", "value": 1, "unit": "flat", "raw": text}]
                 flagged = []
@@ -165,6 +166,7 @@ def parse_set_bonuses(set_bonus_list) -> list:
                 "flagged": flagged,
                 "wiki_url": wiki_url,
                 "raw": text,
+                **({"effect_detail": text} if companion_only else {}),
                 **({"effect_detail": "On vorpal: applies Vulkoorim Constitution Poison."}
                    if n == 2 and name in ("Vulkoor's Cunning", "Epic Vulkoor's Cunning", "Legendary Vulkoor's Cunning")
                    else {}),

@@ -158,8 +158,8 @@ def test_fixed_category_rosters_preserve_exact_hosts_and_copy_counts():
         raw = json.load(stream)
     members = HM.category_memberships()
     receipts = {(row["item_path"], int(row["ml"]), row["category"], row["slot"]): row for row in rows}
-    assert len(rows) == 947
-    assert len(receipts) == len(members) == 938
+    assert len(rows) == 956
+    assert len(receipts) == len(members) == 947
     copies = Counter()
     for item in raw:
         identity = item["url"], item["ml"], item["type"], item["slot"]
@@ -167,7 +167,7 @@ def test_fixed_category_rosters_preserve_exact_hosts_and_copy_counts():
             assert set(members[identity]).isdisjoint(item.get("sets", []))
             copies[identity] += 1
     assert copies == {key: int(row["copies"]) for key, row in receipts.items()}
-    assert sum(count * len(members[key]) for key, count in copies.items()) == 954
+    assert sum(count * len(members[key]) for key, count in copies.items()) == 963
     assert Counter(row["category_revision"] for row in rows) == {
         "518799": 97, "518599": 57, "548598": 39, "548597": 65, "460396": 49, "388750": 42, "495988": 40,
         "403418": 35, "495034": 32, "509430": 30,
@@ -183,6 +183,7 @@ def test_fixed_category_rosters_preserve_exact_hosts_and_copy_counts():
         "388758": 8, "388759": 8, "388760": 8, "411805": 8,
         "422902": 9, "499226": 8, "500344": 7, "500345": 7,
         "500348": 6, "500349": 6, "504900": 7, "504904": 7,
+        "560263": 3, "560282": 3, "560289": 3,
     }
     ordered = {key[0]: names for key, names in members.items() if len(names) > 1}
     assert ordered == {

@@ -41677,9 +41677,6 @@
         "quests": [
             "The Chronoscope"
         ],
-        "sets": [
-            "Deadly Diabolist"
-        ],
         "slot": "Armor",
         "type": "Docents",
         "url": "/page/Item:Diabolist%27s_Docent"
@@ -41715,9 +41712,6 @@
         "pack": "Devil Assault",
         "quests": [
             "The Chronoscope"
-        ],
-        "sets": [
-            "Deadly Diabolist"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -41759,9 +41753,6 @@
         "pack": "Devil Assault",
         "quests": [
             "The Chronoscope"
-        ],
-        "sets": [
-            "Deadly Diabolist"
         ],
         "slot": "Armor",
         "type": "Cloth armor",
@@ -59040,9 +59031,6 @@
         ],
         "ml": 20,
         "name": "Epic Diabolist's Docent",
-        "sets": [
-            "Epic Deadly Diabolist"
-        ],
         "slot": "Armor",
         "type": "Docents",
         "url": "/page/Item:Epic_Diabolist%27s_Docent"
@@ -59076,9 +59064,6 @@
         ],
         "ml": 20,
         "name": "Epic Diabolist's Ring",
-        "sets": [
-            "Epic Deadly Diabolist"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Epic_Diabolist%27s_Ring"
@@ -59122,9 +59107,6 @@
         ],
         "ml": 20,
         "name": "Epic Diabolist's Robe",
-        "sets": [
-            "Epic Deadly Diabolist"
-        ],
         "slot": "Armor",
         "type": "Cloth armor",
         "url": "/page/Item:Epic_Diabolist%27s_Robe"
@@ -125703,9 +125685,6 @@
         "quests": [
             "The Chronoscope (Legendary)"
         ],
-        "sets": [
-            "Legendary Deadly Diabolist"
-        ],
         "slot": "Armor",
         "type": "Docents",
         "url": "/page/Item:Legendary_Diabolist%27s_Docent"
@@ -125741,9 +125720,6 @@
         "name": "Legendary Diabolist's Ring",
         "quests": [
             "The Chronoscope (Legendary)"
-        ],
-        "sets": [
-            "Legendary Deadly Diabolist"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -125790,9 +125766,6 @@
         "name": "Legendary Diabolist's Robe",
         "quests": [
             "The Chronoscope (Legendary)"
-        ],
-        "sets": [
-            "Legendary Deadly Diabolist"
         ],
         "slot": "Armor",
         "type": "Cloth armor",
