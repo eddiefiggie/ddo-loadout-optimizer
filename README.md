@@ -4,7 +4,9 @@
 
 🎮 **Play it now:** https://eddiefiggie.github.io/ddo-loadout-optimizer/ · **Code:** https://github.com/eddiefiggie/ddo-loadout-optimizer
 
-Release 12032026.12 sources 208 fixed weapon and accessory effect placements from verified Wiki entries.
+Release 12032026.12 sources 1,178 Essence Crafting menu placements from DDO Wiki. Generated outputs and recipe values are unchanged.
+
+Release 12032026.11 sources 208 fixed weapon and accessory effect placements from verified Wiki entries.
 
 Release 12022026.14 sources 122 fixed Armor Class bonuses and three legacy Glass Cannon tier labels from individual DDO Wiki item pages.
 

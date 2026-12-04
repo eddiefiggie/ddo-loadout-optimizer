@@ -350,12 +350,18 @@ WIKI_PLACEMENT_OVERRIDES = {
 }
 
 
-def wiki_placement_receipts():
+def wiki_placement_receipts(recipe_names):
     """Exact positive recipe placements, independent of the pinned slot lists."""
     path = os.path.join(os.path.dirname(STAT_JOIN), "essence_wiki_placements.csv")
     result = {}
+    known_groups = {group for groups in SLOT_GROUPS.values() for group in groups}
+    allowed_revisions = {"684509", "730872"}
     with open(path, encoding="utf-8", newline="") as stream:
         for row in csv.DictReader(stream):
+            revisions = set(row["wiki_revisions"].split("|"))
+            if (row["recipe"] not in recipe_names or row["group"] not in known_groups
+                    or not revisions <= allowed_revisions):
+                raise EssenceSourceError(f"Invalid Wiki placement receipt: {row}")
             pair = (row["group"], row["menu"])
             pairs = result.setdefault(row["recipe"], [])
             if pair in pairs or pair[1] not in MENUS.values():
@@ -500,7 +506,7 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
                             "wiki_placement_overrides": 0}
     umbrella_effects = set()
     no_bucket_types = set()
-    verified_placements = wiki_placement_receipts()
+    verified_placements = wiki_placement_receipts({r["name"] for r in recipes})
     for r in recipes:
         name = r.get("name")
         ench = r.get("enchantments") or []

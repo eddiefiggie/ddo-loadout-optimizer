@@ -1,9 +1,9 @@
-from unittest.mock import patch
+from unittest.mock import mock_open, patch
 from src import essence_source as source
 
 
 def test_wiki_placement_receipts_survive_missing_pinned_menus():
-    receipts = source.wiki_placement_receipts()
+    receipts = source.wiki_placement_receipts({r["name"] for r in source.load()})
     assert sum(map(len, receipts.values())) == 1178
     for pairs in receipts.values():
         assert source.merge_recipe_placements([], pairs) == pairs
@@ -22,3 +22,14 @@ def test_wiki_placement_receipts_survive_missing_pinned_menus():
               for menu, rows in menus.items() if any(r["effect"] == "Perform" for r in rows)}
     assert actual == set(receipts["Perform"])
     assert ("Trinkets", "Extra") in actual
+
+def test_receipts_reject_unknown_literal_recipe_group_or_revision():
+    for row in ("Trinkets,Extra,Unknown,730872", "Unknown,Extra,Perform,684509",
+                "Trinkets,Extra,Perform,730872|999999"):
+        data = "group,menu,recipe,wiki_revisions\n" + row + "\n"
+        with patch("builtins.open", mock_open(read_data=data)):
+            try:
+                source.wiki_placement_receipts({"Perform"})
+            except source.EssenceSourceError:
+                continue
+            raise AssertionError(f"Accepted invalid receipt {row}")
