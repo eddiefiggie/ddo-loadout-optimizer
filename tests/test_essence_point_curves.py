@@ -137,7 +137,7 @@ def test_verified_recipes_rebuild_without_any_pinned_recipe_records():
     remaining = [r for r in pinned if r["name"] not in source.WIKI_RECONSTRUCTED_RECIPES
                  and r["name"].removeprefix("Insightful ") not in source.WIKI_WEAPON_SPELLPOWER
                  and r["name"] not in source.POISON_RESISTANCE_HOLDS]
-    assert len(pinned) - len(remaining) == 358
+    assert len(pinned) - len(remaining) == 359
     with patch.object(source, "load", return_value=remaining):
         assert source.build_catalog(**kwargs) == baseline
     for name in source.WIKI_ENERGY_RESISTANCES:

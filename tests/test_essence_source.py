@@ -155,6 +155,9 @@ def test_837_crafted_units_agree_with_the_catalog():
     compared = mismatched = 0
     for r, p in _parts(pl["groups"]):
         s, u = p.get("stat"), p.get("unit")
+        if p.get("evidence_status") == "descriptive":
+            assert p["quarantined"] and u == "proc" and not p["type_sourced"]
+            continue
         if not s or not u or u == "dice" or s not in units or len(units[s]) != 1:
             continue
         compared += 1

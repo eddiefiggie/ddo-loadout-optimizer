@@ -773,11 +773,14 @@ for recipe, element in (("Frost Attuned", "Cold"), ("Flame Attuned", "Fire"), ("
 for school in FOCUS_SCHOOLS:
     component = school + " Spell Focus"
     WIKI_DEFENSE_RECIPES[school + " Focus"] = (1, ((component, "Equipment", "Spell Focus (one type)"),))
-    if school != "Enchantment":  # Orb suffix differs from the served roster.
-        if school == "Abjuration":  # Preserve the existing served component identifier.
-            component = "Insightful Abjuration Focus"
-        WIKI_DEFENSE_RECIPES["Insightful " + school + " Focus"] = (
-            1, ((component, "Insight", "Ins. Spell focus (one)"),))
+    # For Insightful Enchantment use the individual table 2c rev684509 menus
+    # (Goggles/Rune Arms). Table 1b lists selectable school on Orb; its
+    # application to Enchantment remains unresolved. Table 3b matches all
+    # current legal values, including 4,4,5,5,6,6,7 at ML30–36.
+    if school == "Abjuration":
+        component = "Insightful Abjuration Focus"
+    WIKI_DEFENSE_RECIPES["Insightful " + school + " Focus"] = (
+        1, ((component, "Insight", "Ins. Spell focus (one)"),))
 # Direct Enhancement percentage receipts: Crown of Ioun (707219) and
 # Scales of Demogorgon (699722). Keep the ward's flat resistance second.
 for ward, element, recipe in (
