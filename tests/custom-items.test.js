@@ -1535,21 +1535,22 @@ test("#838: the population, measured with the app's OWN vocabulary on the built 
   // Three pipeline reproductions of this count gave 204, 198 and 33. The bench
   // renders from THIS vocabulary, so this is the number — pinned so it cannot
   // drift unnoticed the way it went from 6 to ~200 when the table tripled.
-  let placements = 0, dice = 0, constant = 0; const stats = new Set();
+  let placements = 0, dice = 0, proc = 0, constant = 0; const stats = new Set();
   for (const group of Object.keys(placements_groups())) {
     for (const menu of ["Prefix", "Suffix", "Extra"]) {
       for (const r of placements_groups()[group][menu] || []) {
         for (const p of (r.parts || [r])) {
           if (C.isFlagWithCurve(p, vocab, ctx)) { placements++; stats.add(p.stat); }
           else if (p.unit === "dice") dice++;
+          else if (p.unit === "proc") proc++;
           else if (p.stat === "Vorpal" && p.magnitude_sourced) constant++;
         }
       }
     }
   }
-  assert.ok(placements > 100, `only ${placements} — the predicate or the vocabulary broke`);
-  assert.strictEqual(placements, 112);
-  assert.strictEqual(stats.size, 37);
+  assert.strictEqual(placements, 40);
+  assert.strictEqual(proc, 82); // 20 weapon Prefix pairs twice, plus Frozen on shields.
+  assert.strictEqual(stats.size, 16);
   assert.ok(stats.has("Flaming Blast") && stats.has("Anarchic") && stats.has("Freezing Ice"));
   assert.ok(!stats.has("Gnoll Bane"), "Gnoll Bane is not a flag in the app's vocabulary");
   assert.ok(!stats.has("Vorpal"), "a constant curve is genuinely on/off");

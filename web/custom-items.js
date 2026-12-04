@@ -419,7 +419,7 @@
    *  every level) is genuinely on/off and is not this.
    */
   function isFlagWithCurve(row, vocab, ctx) {
-    if (!row || !row.magnitude_sourced || row.unit === "dice") return false;
+    if (!row || !row.magnitude_sourced || row.unit === "dice" || row.unit === "proc") return false;
     var stat = (vocab && vocab.canonical) ? vocab.canonical(row.stat) : row.stat;
     if (!_isPresenceOnly(stat, vocab, ctx)) return false;
     var seen = {}, n = 0;
