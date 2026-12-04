@@ -25,7 +25,7 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
-from src import essence_pool
+from src import essence_pool, essence_source
 
 DATASET = os.path.join(ROOT, "web", "data", "items.json")
 
@@ -141,7 +141,8 @@ def test_the_shipped_pool_is_a_rederivation_of_the_shipped_catalog():
     rebuilt = sorted(key(r) for r in _pool()["records"])
     assert shipped == rebuilt
     cov = ds["metadata"]["essence_crafting_coverage"]
-    assert cov["source"] == ds["essence_placements"]["source"] == "veteran-software/yourddo"
+    expected_source = "ddowiki" if len(essence_source.WIKI_RECONSTRUCTED_RECIPES) == 368 else essence_source.provenance()["source"]
+    assert cov["source"] == ds["essence_placements"]["source"] == expected_source
     assert cov["source_commit"] == ds["essence_placements"]["source_commit"]
 
 

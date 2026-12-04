@@ -264,3 +264,24 @@ def test_one_line_spellpower_tooltips_and_ml23_source_conflict():
             assert "parts" not in record
             singles.append(record)
     assert len(singles) == 80
+
+
+def test_four_weapon_compounds_have_separate_receipted_units_and_shared_floor():
+    from src.essence_source import WIKI_WEAPON_PROC_PARTS
+    data = json.loads((Path(__file__).resolve().parents[1] / "web/data/items.json").read_text())
+    for group in ("Melee weapons", "Ranged weapons"):
+        records = data["essence_placements"]["groups"][group]["Prefix"]
+        for name, expected in WIKI_WEAPON_PROC_PARTS.items():
+            recipe = next(r for r in records if r["effect"] == name)
+            assert recipe["min_ml"] == 20
+            assert [(p["source_stat"], p["effect_detail"]) for p in recipe["parts"]] == list(expected)
+            for part in recipe["parts"]:
+                values = part["values_by_ml"]
+                assert values[:19] == [None] * 19
+                endpoints = (values[19], values[-1])
+                if part["unit"] == "dice":
+                    assert endpoints == ("4d6", "7d6")
+                elif part["effect_detail"] == "Reflex DC":
+                    assert endpoints == (72, 120)
+                else:
+                    assert endpoints == (2, 4)
