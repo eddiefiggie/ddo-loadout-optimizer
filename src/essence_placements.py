@@ -858,16 +858,9 @@ def build_placement_catalog(catalog_stats=None, catalog_units=None,
     # `Night Grasp's`, `Silver Flame's` — are logged rather than lost.
 
 
-    # #837 — the GROUPS now come from `veteran-software/yourddo`, adopted as the
-    # source of truth for Essence Crafting. The ddowiki harvest above still runs
-    # and still feeds everything else on this record: the automatic Minimum
-    # Level bonuses (#799), the weapon split (#804), the slot-group join (#806)
-    # and the three dice curves the new source stores less precisely (#835).
-    #
-    # `combined` is RETIRED rather than kept alongside. 75 of its 78 recipes are
-    # in the new source already, as ordinary compound recipes — publishing both
-    # would offer each of those twice, once per path, and a player could take the
-    # same shard in two slots.
+    # All served recipes use the canonical Wiki groups and placement receipts.
+    # The original table harvest above also supplies the ML rows, automatic
+    # bonuses and the independent checks for named effects and slot eligibility.
     _src = essence_source.build_catalog(
         catalog_stats=catalog_stats, catalog_units=catalog_units,
         catalog_types=catalog_types, wiki_groups=groups,

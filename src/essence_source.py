@@ -1522,122 +1522,108 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
             umbrella_effects.add(name)
             continue
         rankable = (not parts) or any(p["stat"] in stats for p in parts)
-        # (group, menu) placements from yourddo, then the wiki's menu substituted
-        # for the pairs in WIKI_PLACEMENT_OVERRIDES. De-duplicated, because an
-        # override can fold two of yourddo's menus onto one of the wiki's.
-        pairs = []
-        for key, menu in MENUS.items():
-            for slot in (r.get(key) or []):
-                for group in SLOT_GROUPS[slot]:
-                    pairs.append((group, menu))
-        if wiki_groups is not None:
-            fixed = []
-            for group, menu in pairs:
-                ov = WIKI_PLACEMENT_OVERRIDES.get((name, group))
-                if ov is not None and ov != menu:
-                    coverage["wiki_placement_overrides"] += 1
-                    menu = ov
-                if (group, menu) not in fixed:
-                    fixed.append((group, menu))
-            pairs = merge_recipe_placements(fixed, verified_placements.get(name, []) + host_placements.get(name, []))
+        # Both receipt lists use canonical Wiki group/menu names. Preserve
+        # their order and refuse an accidental duplicate across ledgers.
+        pairs = verified_placements.get(name, []) + host_placements.get(name, [])
+        if len(pairs) != len(set(pairs)):
+            raise EssenceSourceError(f"Duplicate Wiki menu receipt for {name!r}")
         for group, menu in pairs:
-                if True:
-                    rec = {"effect": name, "recipe": name, "menu": menu,
-                           # The recipe cannot be crafted below the highest
-                           # floor any of its enchantments carries.
-                           "min_ml": max([r.get("minItemLevel") or 1]
-                                         + [p["min_ml"] for p in parts]),
-                           "rankable": rankable}
-                    if group == "Melee weapons" and name in {"Insightful Balance", "Insightful Combat Mastery"}:
-                        rec["host_rule"] = "one-handed melee"
-                    if group == "Armors" and name in {"Sacred", "Twilight"}:
-                        rec["host_rule"] = "non-docent" if name == "Sacred" else "positive armor ASF"
-                    old_receipt = (group, menu) in verified_placements.get(name, [])
-                    host_receipt = (group, menu) in host_placements.get(name, [])
+            rec = {"effect": name, "recipe": name, "menu": menu,
+                   # The recipe cannot be crafted below the highest
+                   # floor any of its enchantments carries.
+                   "min_ml": max([r.get("minItemLevel") or 1]
+                                 + [p["min_ml"] for p in parts]),
+                   "rankable": rankable}
+            if group == "Melee weapons" and name in {"Insightful Balance", "Insightful Combat Mastery"}:
+                rec["host_rule"] = "one-handed melee"
+            if group == "Armors" and name in {"Sacred", "Twilight"}:
+                rec["host_rule"] = "non-docent" if name == "Sacred" else "positive armor ASF"
+            old_receipt = (group, menu) in verified_placements.get(name, [])
+            host_receipt = (group, menu) in host_placements.get(name, [])
+            parts_for_count = len(parts)
+            if wiki_point_rows is not None and name in WIKI_CONDITIONAL_SAVES:
+                stat, bonus, curve, detail = WIKI_CONDITIONAL_SAVES[name]
+                rec.update(stat=stat, source_stat=stat, bonus_type=bonus, source_bonus_type=bonus,
+                           quarantined=True, rankable=False, min_ml=10 if bonus == "Insight" else 1, type_sourced=True,
+                           sourced=True, magnitude_sourced=True, magnitude_from="ddowiki",
+                           unit="flat", values_by_ml=list(map(int, wiki_point_rows[curve])),
+                           effect_detail=detail)
+            elif not parts:
+                rec["flag"] = True
+                rec["stat"] = name
+                if name in WIKI_FIXED_EFFECT_DETAILS:
+                    rec["effect_detail"] = WIKI_FIXED_EFFECT_DETAILS[name]
+            elif len(parts) == 1:
+                rec.update({k: v for k, v in parts[0].items()
+                            if v is not None})
+            else:
+                rec["parts"] = parts
+                if wiki_point_rows is not None and (old_receipt or host_receipt):
+                    rec["parts"] = wiki_spellpower_parts(name, parts, wiki_point_rows,
+                                                          not ench[0].get("modifiers"))
+                    rec["parts"] = wiki_weapon_or_shield_implement(name, group, menu, rec["parts"], wiki_point_rows)
+                if name in combined and old_receipt:
+                    rec["parts"] = wiki_combined_ability_parts(combined[name], group, menu, parts, wiki_point_rows)
+                if name in DEFENSE_RECIPES and not (reconstruct and name in WIKI_DEFENSE_RECIPES) and old_receipt and wiki_point_rows is not None:
+                    rec["parts"] = defense_parts(name, group, menu, parts, wiki_point_rows)
+                if wiki_point_rows is not None:
+                    rec["parts"] = wiki_spellpower_primary(name, rec["parts"], wiki_point_rows)
+                for i, component in enumerate(rec["parts"]):
+                    orb = reconstruct and group == "Orbs" and name in partial and component["source_stat"] == "Spellcasting Implement"
+                    poison = reconstruct and name in POISON_RESISTANCE_HOLDS and component["source_stat"] == "Poison Resistance"
+                    if poison:
+                        # Proof Against Poison rev474480 distinguishes the saving throw
+                        # from flat damage reduction. U81 gives no amount for the latter.
+                        rec["descriptive_craft"] = True
+                    if orb or poison:
+                        value = dict(component, quarantined=True, sourced=False, magnitude_sourced=False,
+                                     evidence_status="unknown", effect_detail=(
+                                         "Automatic Implement eligibility on a crafted Orb is unconfirmed." if orb else
+                                         "The tooltip lists additional poison resistance. Its amount is unknown and receives no credit." ))
+                        value.pop("values_by_ml", None)
+                        value.pop("magnitude_from", None)
+                        rec["parts"] = [*rec["parts"][:i], value, *rec["parts"][i+1:]]
+                rec["stat"] = parts[0]["stat"]
+                # U81 explicitly shows one line on ordinary Suffix and Insightful Extra.
+                # This removes a spurious recipe grant, independently of host automatic bonuses.
+                base = name.removeprefix("Insightful ")
+                if wiki_point_rows is not None and base in WIKI_WEAPON_SPELLPOWER and (
+                    (name == base and menu == "Prefix" and group in {"Armors", "Gloves", "Trinkets"})
+                    or (name == base and menu == "Suffix" and group in {"Necklaces", "Rings", "Trinkets", "Rune Arms"})
+                    or (name != base and menu == "Extra" and group in {"Gloves", "Rings", "Trinkets", "Rune Arms"})
+                ):
+                    primary = rec.pop("parts")[0]
+                    rec.update(primary)
+                    parts_for_count = 1
+                else:
                     parts_for_count = len(parts)
-                    if wiki_point_rows is not None and name in WIKI_CONDITIONAL_SAVES:
-                        stat, bonus, curve, detail = WIKI_CONDITIONAL_SAVES[name]
-                        rec.update(stat=stat, source_stat=stat, bonus_type=bonus, source_bonus_type=bonus,
-                                   quarantined=True, rankable=False, min_ml=10 if bonus == "Insight" else 1, type_sourced=True,
-                                   sourced=True, magnitude_sourced=True, magnitude_from="ddowiki",
-                                   unit="flat", values_by_ml=list(map(int, wiki_point_rows[curve])),
-                                   effect_detail=detail)
-                    elif not parts:
-                        rec["flag"] = True
-                        rec["stat"] = name
-                        if name in WIKI_FIXED_EFFECT_DETAILS:
-                            rec["effect_detail"] = WIKI_FIXED_EFFECT_DETAILS[name]
-                    elif len(parts) == 1:
-                        rec.update({k: v for k, v in parts[0].items()
-                                    if v is not None})
-                    else:
-                        rec["parts"] = parts
-                        if wiki_point_rows is not None and (old_receipt or host_receipt):
-                            rec["parts"] = wiki_spellpower_parts(name, parts, wiki_point_rows,
-                                                                  not ench[0].get("modifiers"))
-                            rec["parts"] = wiki_weapon_or_shield_implement(name, group, menu, rec["parts"], wiki_point_rows)
-                        if name in combined and old_receipt:
-                            rec["parts"] = wiki_combined_ability_parts(combined[name], group, menu, parts, wiki_point_rows)
-                        if name in DEFENSE_RECIPES and not (reconstruct and name in WIKI_DEFENSE_RECIPES) and old_receipt and wiki_point_rows is not None:
-                            rec["parts"] = defense_parts(name, group, menu, parts, wiki_point_rows)
-                        if wiki_point_rows is not None:
-                            rec["parts"] = wiki_spellpower_primary(name, rec["parts"], wiki_point_rows)
-                        for i, component in enumerate(rec["parts"]):
-                            orb = reconstruct and group == "Orbs" and name in partial and component["source_stat"] == "Spellcasting Implement"
-                            poison = reconstruct and name in POISON_RESISTANCE_HOLDS and component["source_stat"] == "Poison Resistance"
-                            if poison:
-                                # Proof Against Poison rev474480 distinguishes the saving throw
-                                # from flat damage reduction. U81 gives no amount for the latter.
-                                rec["descriptive_craft"] = True
-                            if orb or poison:
-                                value = dict(component, quarantined=True, sourced=False, magnitude_sourced=False,
-                                             evidence_status="unknown", effect_detail=(
-                                                 "Automatic Implement eligibility on a crafted Orb is unconfirmed." if orb else
-                                                 "The tooltip lists additional poison resistance. Its amount is unknown and receives no credit." ))
-                                value.pop("values_by_ml", None)
-                                value.pop("magnitude_from", None)
-                                rec["parts"] = [*rec["parts"][:i], value, *rec["parts"][i+1:]]
-                        rec["stat"] = parts[0]["stat"]
-                        # U81 explicitly shows one line on ordinary Suffix and Insightful Extra.
-                        # This removes a spurious recipe grant, independently of host automatic bonuses.
-                        base = name.removeprefix("Insightful ")
-                        if wiki_point_rows is not None and base in WIKI_WEAPON_SPELLPOWER and (
-                            (name == base and menu == "Prefix" and group in {"Armors", "Gloves", "Trinkets"})
-                            or (name == base and menu == "Suffix" and group in {"Necklaces", "Rings", "Trinkets", "Rune Arms"})
-                            or (name != base and menu == "Extra" and group in {"Gloves", "Rings", "Trinkets", "Rune Arms"})
-                        ):
-                            primary = rec.pop("parts")[0]
-                            rec.update(primary)
-                            parts_for_count = 1
-                        else:
-                            parts_for_count = len(parts)
-                    if (wiki_point_rows is not None and name in WIKI_POINT_CURVES
-                            and (old_receipt or (host_receipt and group == "Orbs"
-                                                 and WIKI_POINT_CURVES[name][-1] == "Resistance"))
-                            # Deadly rev 682765 lists Weapon and Trinket for the Insightful extra.
-                            and (name != "Insightful Deadly" or group in {"Melee weapons", "Ranged weapons", "Trinkets"})):
-                        component, stat, bonus, floor, row = WIKI_POINT_CURVES[name]
-                        signature = (rec.get("source_stat"), rec.get("stat"), rec.get("bonus_type"),
-                                     rec.get("min_ml"), rec.get("unit"))
-                        missing = not ench[0].get("modifiers")
-                        if (len(ench) == 1 and signature[:4] == (component, stat, bonus, floor)
-                                and (signature[4] == "flat" or (missing and signature[4] is None))):
-                            rec = wiki_point_values(name, rec, wiki_point_rows[row], missing)
-                    if reconstruct and name in {"Slaying", "Soul Capturing"} and group == "Shields":
-                        # Crafting rev739382: the automatic bonus is based on item ML.
-                        rec["parts"] = [*rec["parts"], {
-                            "stat": "Spellcasting Implement", "source_stat": "Spellcasting Implement",
-                            "bonus_type": "Implement", "source_bonus_type": "Implement", "unit": "flat",
-                            "min_ml": 20, "values_by_ml": [None] * 19 + list(range(20, 37)),
-                            "magnitude_from": "ddowiki", "magnitude_sourced": True,
-                            "type_sourced": True, "sourced": True, "quarantined": True}]
-                    groups.setdefault(group, {}).setdefault(menu, []).append(rec)
-                    coverage["placements"] += 1
-                    coverage["single" if name in WIKI_CONDITIONAL_SAVES and wiki_point_rows is not None else
-                             "flags" if not parts else
-                             "single" if parts_for_count == 1 else "compound"] += 1
-                    if not rankable:
-                        coverage["unrankable"] += 1
+            if (wiki_point_rows is not None and name in WIKI_POINT_CURVES
+                    and (old_receipt or (host_receipt and group == "Orbs"
+                                         and WIKI_POINT_CURVES[name][-1] == "Resistance"))
+                    # Deadly rev 682765 lists Weapon and Trinket for the Insightful extra.
+                    and (name != "Insightful Deadly" or group in {"Melee weapons", "Ranged weapons", "Trinkets"})):
+                component, stat, bonus, floor, row = WIKI_POINT_CURVES[name]
+                signature = (rec.get("source_stat"), rec.get("stat"), rec.get("bonus_type"),
+                             rec.get("min_ml"), rec.get("unit"))
+                missing = not ench[0].get("modifiers")
+                if (len(ench) == 1 and signature[:4] == (component, stat, bonus, floor)
+                        and (signature[4] == "flat" or (missing and signature[4] is None))):
+                    rec = wiki_point_values(name, rec, wiki_point_rows[row], missing)
+            if reconstruct and name in {"Slaying", "Soul Capturing"} and group == "Shields":
+                # Crafting rev739382: the automatic bonus is based on item ML.
+                rec["parts"] = [*rec["parts"], {
+                    "stat": "Spellcasting Implement", "source_stat": "Spellcasting Implement",
+                    "bonus_type": "Implement", "source_bonus_type": "Implement", "unit": "flat",
+                    "min_ml": 20, "values_by_ml": [None] * 19 + list(range(20, 37)),
+                    "magnitude_from": "ddowiki", "magnitude_sourced": True,
+                    "type_sourced": True, "sourced": True, "quarantined": True}]
+            groups.setdefault(group, {}).setdefault(menu, []).append(rec)
+            coverage["placements"] += 1
+            coverage["single" if name in WIKI_CONDITIONAL_SAVES and wiki_point_rows is not None else
+                     "flags" if not parts else
+                     "single" if parts_for_count == 1 else "compound"] += 1
+            if not rankable:
+                coverage["unrankable"] += 1
 
     for group in groups:
         for menu in MENUS.values():
