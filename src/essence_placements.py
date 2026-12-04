@@ -856,10 +856,7 @@ def build_placement_catalog(catalog_stats=None, catalog_units=None,
     #
     # The three it carried that the new source does not — `Blaphemous`,
     # `Night Grasp's`, `Silver Flame's` — are logged rather than lost.
-    _combined_only = sorted(
-        {r["name"] for r in essence_combined.load()["recipes"]}
-        - {r["name"] for r in essence_source.load()}
-        - essence_source.WIKI_RECONSTRUCTED_RECIPES)
+
 
     # #837 — the GROUPS now come from `veteran-software/yourddo`, adopted as the
     # source of truth for Essence Crafting. The ddowiki harvest above still runs
@@ -879,6 +876,9 @@ def build_placement_catalog(catalog_stats=None, catalog_units=None,
                      for menus in groups.values()
                      for rows in menus.values()
                      for r in rows if r.get("values_by_ml")})
+    _combined_only = sorted(
+        {r["name"] for r in essence_combined.load()["recipes"]}
+        - set(_src["recipe_names"]))
     return {
         "groups": _src["groups"],
         "wiki_groups": groups,

@@ -4490,6 +4490,9 @@ ${(() => {
             : `<input type="number" min="1" step="1" data-nodirty data-custom-val="${wzEsc(menu)}"`
               + ` value="${wzEsc((chosen && chosen.value) || "")}" placeholder="Value">`;
           tail = typePart + valPart;
+          if (row.quarantined && row.effect_detail) {
+            tail += ` <span class="wz-help">${wzEsc(row.stat)}. ${wzEsc(row.effect_detail)}</span>`;
+          }
         }
         if (row && row.flag && row.effect_detail) {
           tail += ` <span class="wz-help">${wzEsc(row.effect_detail)}</span>`;
@@ -4518,7 +4521,10 @@ ${(() => {
             ? `<span class="wz-custom-sourced">${wzEsc(pe.bonus_type)}</span>`
             : `<select data-custom-part="${wzEsc(menu)}:${pi}"><option value="">Type on your item…</option>`
               + `${btypes.map((t) => opt(t, supplied.bonus_type)).join("")}</select>`;
-          const ctrls = flagValued
+          const procValue = pe.effect_detail && M.sourcedRawValueAt(pe, d.ml);
+          const ctrls = procValue != null && pe.effect_detail
+            ? `<span class="wz-custom-sourced">${wzEsc(procValue)} ${wzEsc(pe.unit === "dice" ? "damage" : pe.effect_detail)}</span>`
+            : flagValued
             ? `<span class="wz-custom-flag">on/off in this build <span class="wz-help">the crafting table`
               + ` publishes +${wzEsc((M.sourcedRawValueAt && M.sourcedRawValueAt(pe, d.ml)) || "?")} at ML`
               + ` ${wzEsc(d.ml || "?")}, but this tool ranks the effect as present or absent.</span></span>`

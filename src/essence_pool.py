@@ -240,7 +240,7 @@ def _affix_of(part, kind):
     return {"stat": part["stat"], "bonus_type": part["bonus_type"],
             "unit": part.get("unit") or "flat",
             "values_by_ml": list(part["values_by_ml"]), "presence": False,
-            "magnitude_source": part.get("magnitude_from") or "yourddo"}
+            "magnitude_source": part["magnitude_from"]}
 
 
 def _classify(row, stats, presence, min_ml):

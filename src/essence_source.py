@@ -569,9 +569,26 @@ def wiki_spellpower_parts(name, parts, rows, missing_modifiers):
     return [wiki_point_values(name, power, rows[row], missing_modifiers), implement]
 
 
-WIKI_WEAPON_SPELLPOWER = frozenset(WIKI_SPELLPOWER_CHANNELS) | {
-    "Impulse", "Nullification", "Radiance", "Reconstruction",
-}
+WIKI_WEAPON_SPELLPOWER = dict(WIKI_SPELLPOWER_CHANNELS, Impulse="Force",
+                             Nullification="Negative", Radiance="Light", Reconstruction="Repair")
+
+
+def wiki_spellpower_primary(name, parts, rows):
+    base = name.removeprefix("Insightful ")
+    if base not in WIKI_WEAPON_SPELLPOWER:
+        return parts
+    power = parts[0]
+    expected = WIKI_WEAPON_SPELLPOWER[base] + " Spell Power"
+    bonus, row = ("Equipment", "Spellpower") if name == base else ("Insight", "Ins. Spellpower")
+    if power["source_stat"] != expected or power["source_bonus_type"] != bonus:
+        raise EssenceSourceError(f"Unexpected spellpower component for {name!r}")
+    # Main table 3b rev704338 is the previously served ML23. U81 supplemental
+    # rev722515 instead gives 121/60. Both give the same other 35 values.
+    values = list(map(int, rows[row]))
+    if values[22] != (122 if name == base else 61):
+        raise EssenceSourceError("Recheck the two spellpower ML23 receipts")
+    return [dict(power, values_by_ml=values, magnitude_from="ddowiki",
+                 magnitude_sourced=True), *parts[1:]]
 
 
 def wiki_weapon_implement(name, group, menu, parts, rows):
@@ -629,13 +646,17 @@ WIKI_SAVE_COMPONENTS = tuple((stat, "Resistance", "Resistance (save)") for stat 
 WIKI_PROTECTION = ("Deflection AC", "Deflection", "Protection")
 WIKI_FORTIFICATION = ("Fortification", "Enhancement", "Fortification")
 # These standalone curves are percentages serialized as fractions.
-WIKI_FRACTION_RECIPES = frozenset({"Electric Absorbing", "Striding", "Shield Bashing", "Dodge Bonus", "Insightful Dodge Bonus", "Insightful Fortification", "Insightful Incite"})
+WIKI_FRACTION_RECIPES = frozenset({"Earth Absorbing", "Electric Absorbing", "Striding", "Shield Bashing", "Dodge Bonus", "Insightful Dodge Bonus", "Insightful Fortification", "Insightful Incite"})
 WIKI_FRACTION_COMPONENTS = {("Sapper's", "Melee Attack Speed"), ("Captain's", "Dodge"), ("Evasive", "Dodge"), ("Brigand's", "Doublestrike")}
 FOCUS_SCHOOLS = ("Abjuration", "Conjuration", "Enchantment", "Evocation", "Illusion", "Necromancy", "Transmutation")
 WIKI_COMBAT_MASTERY_COMPONENTS = tuple(
     (stat, "Enhancement", "Combat mastery") for stat in ("Stunning DC", "Sunder DC", "Trip DC")
 )
 WIKI_DEFENSE_RECIPES = {
+    # Table 1b gives Acid first. U81 reverses display order but explicitly
+    # types both percentages as Enhancement. Preserve the served main-table order.
+    "Earth Absorbing": (20, (("Acid Absorption", "Enhancement", "Absorption"),
+                             ("Poison Absorption", "Enhancement", "Absorption"))),
     "Electric Absorbing": (20, (("Electric Absorption", "Enhancement", "Absorption"),
                                ("Negative Absorption", "Enhancement", "Absorption"))),
     # The slot tables and full main-table curves agree with the crafted
@@ -765,7 +786,28 @@ WIKI_ALIGNMENT_EFFECTS = {
 }
 WIKI_DICE_ROWS = {**dict.fromkeys(WIKI_HIT_EFFECTS, "Effect (dmg)"),**dict.fromkeys(WIKI_BANE_RECIPES, "Bane"),
                   "Bashing": "Bashing", "Shield Spikes": "Shield spikes", "Vampirism": "Vampirism"}
-WIKI_RECONSTRUCTED_RECIPES = WIKI_DICE_ROWS.keys() | WIKI_STANDALONE_RECIPES | WIKI_DEFENSE_RECIPES.keys() | WIKI_PRESENCE_RECIPES
+# Exact ordinary Prefix rows in 1b/2c. Resistance rev644609 and U81
+# rev722515 give the conditional scope. Table 3b rev704338 gives the curve.
+WIKI_CONDITIONAL_SAVES = {
+    "Disease Ward": ("Saves against magical disease", "Enhancement", "Poison/Disease ward",
+                     "Immunity to natural disease. A natural 1 does not automatically fail against magical disease."),
+    "Enchantment Resistance": ("Saves against Enchantment spells", "Resistance", "Enchantment/Illusion resistance",
+                               "Stacks with general Resistance to saves."),
+    "Illusion Resistance": ("Saves against Illusion spells", "Resistance", "Enchantment/Illusion resistance",
+                            "Stacks with general Resistance to saves."),
+    "Spell Saves": ("Saves against spells", "Resistance", "Spell saves",
+                    "Applies to saving throws against spells. Does not stack with school-specific Resistance."),
+}
+# Combined names/order and both weapon menus from 1b; the U81 tooltip
+# supplies the units and the legal-level rows for each distinct component.
+WIKI_WEAPON_PROC_PARTS = {
+    "Sun's Fury": (("Coruscating", "d6"), ("Fiery", "d6")),
+    "Desert Eclipse": (("Flaming Blast", "d6"), ("Sirocco", "Reflex DC")),
+    "Pandemonium": (("Sonic Blast", "d6"), ("Weakening", "Strength damage")),
+    "Virulently Poisoned": (("Poison Blast", "d6"), ("Wounding", "Constitution damage")),
+}
+WIKI_ABILITY_DAMAGE_ON_HIT = (2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4)
+WIKI_RECONSTRUCTED_RECIPES = WIKI_DICE_ROWS.keys() | WIKI_STANDALONE_RECIPES | WIKI_DEFENSE_RECIPES.keys() | WIKI_PRESENCE_RECIPES | WIKI_CONDITIONAL_SAVES.keys() | WIKI_WEAPON_PROC_PARTS.keys()
 DEFENSE_RECIPES = {
     "Resistance": (None, SAVE_PARTS),
     "Sheltering": (None, SHELTERING_PARTS),
@@ -827,16 +869,30 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
     * **compound** — several, in `parts`. `Sheltering` grants Magical AND
       Physical Sheltering from one craft.
     """
-    recipes = load()
-    if wiki_groups is not None and wiki_point_rows is not None:
+    reconstruct = wiki_groups is not None and wiki_point_rows is not None
+    wiki_only = reconstruct and len(WIKI_RECONSTRUCTED_RECIPES) == 368
+    if wiki_only:
+        recipes = []
+    else:
+        try:
+            recipes = load()
+        except FileNotFoundError as exc:
+            raise EssenceSourceError(
+                f"Cannot rebuild all 368 recipes without the pinned source: "
+                f"{368 - len(WIKI_RECONSTRUCTED_RECIPES)} still require reconstruction"
+            ) from exc
+    if reconstruct:
         # Reconstruct each standalone descriptor and derive menus exclusively
         # from the receipt tables. The point curve is resolved below.
         recipes = [r for r in recipes if r["name"] not in WIKI_RECONSTRUCTED_RECIPES]
         recipes.extend({"name": name, "minItemLevel": 1, "enchantments": []}
-                       for name in sorted(WIKI_PRESENCE_RECIPES))
+                       for name in sorted(WIKI_PRESENCE_RECIPES | WIKI_CONDITIONAL_SAVES.keys()))
         recipes.extend({"name": name, "minItemLevel": 1,
                         "enchantments": [{"name": WIKI_HIT_EFFECTS.get(name, name)}]}
                        for name in sorted(WIKI_DICE_ROWS))
+        recipes.extend({"name": name, "minItemLevel": 20,
+                        "enchantments": [{"name": stat} for stat, _ in components]}
+                       for name, components in WIKI_WEAPON_PROC_PARTS.items())
         for name in sorted(WIKI_STANDALONE_RECIPES):
             component, _, bonus, floor, _ = WIKI_POINT_CURVES[name]
             recipes.append({"name": name, "minItemLevel": floor,
@@ -856,7 +912,8 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
                         modifier["value"] = -modifier["value"] / 100
                 enchantments.append({"name": stat, "bonus": bonus, "modifiers": modifiers})
             recipes.append({"name": name, "minItemLevel": floor, "enchantments": enchantments})
-    assert_slot_vocabulary_is_total(recipes)
+    if not wiki_only:
+        assert_slot_vocabulary_is_total(recipes)
     stats = set(catalog_stats or ())
     join = stat_join()
     if stats:
@@ -971,8 +1028,23 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
                     "sourced": bonus is not None and curve is not None,
                     "unit": unit, "min_ml": floor}
             if curve is not None:
+                part["magnitude_from"] = "ddowiki" if reconstruct and name in WIKI_RECONSTRUCTED_RECIPES else "yourddo"
                 part["values_by_ml"] = curve
             parts.append(part)
+
+        if name in WIKI_WEAPON_PROC_PARTS and wiki_point_rows is not None:
+            for part, (stat, effect_unit) in zip(parts, WIKI_WEAPON_PROC_PARTS[name], strict=True):
+                if part["source_stat"] != stat:
+                    raise EssenceSourceError(f"Unexpected component order for {name!r}")
+                if effect_unit == "d6":
+                    values = wiki_point_rows["Effect (dmg)"][19:]
+                elif effect_unit == "Reflex DC":
+                    values = list(range(72, 121, 3))
+                else:
+                    values = list(WIKI_ABILITY_DAMAGE_ON_HIT)
+                part.update(min_ml=20, unit="dice" if effect_unit == "d6" else "flat",
+                            effect_detail=effect_unit, magnitude_sourced=True,
+                            magnitude_from="ddowiki", values_by_ml=[None] * 19 + list(values))
 
         if name in WIKI_DICE_ROWS and wiki_point_rows is not None:
             parts[0].update(values_by_ml=list(wiki_point_rows[WIKI_DICE_ROWS[name]]), unit="dice",
@@ -1033,7 +1105,15 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
                            "rankable": rankable}
                     old_receipt = (group, menu) in verified_placements.get(name, [])
                     host_receipt = (group, menu) in host_placements.get(name, [])
-                    if not parts:
+                    parts_for_count = len(parts)
+                    if wiki_point_rows is not None and name in WIKI_CONDITIONAL_SAVES:
+                        stat, bonus, curve, detail = WIKI_CONDITIONAL_SAVES[name]
+                        rec.update(stat=stat, source_stat=stat, bonus_type=bonus, source_bonus_type=bonus,
+                                   quarantined=True, rankable=False, min_ml=1, type_sourced=True,
+                                   sourced=True, magnitude_sourced=True, magnitude_from="ddowiki",
+                                   unit="flat", values_by_ml=list(map(int, wiki_point_rows[curve])),
+                                   effect_detail=detail)
+                    elif not parts:
                         rec["flag"] = True
                         rec["stat"] = name
                         if name in WIKI_FIXED_EFFECT_DETAILS:
@@ -1051,7 +1131,21 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
                             rec["parts"] = wiki_combined_ability_parts(combined[name], group, menu, parts, wiki_point_rows)
                         if name in DEFENSE_RECIPES and old_receipt and wiki_point_rows is not None:
                             rec["parts"] = defense_parts(name, group, menu, parts, wiki_point_rows)
+                        if wiki_point_rows is not None:
+                            rec["parts"] = wiki_spellpower_primary(name, rec["parts"], wiki_point_rows)
                         rec["stat"] = parts[0]["stat"]
+                        # U81 explicitly shows one line on ordinary Suffix and Insightful Extra.
+                        # This removes a spurious recipe grant, independently of host automatic bonuses.
+                        base = name.removeprefix("Insightful ")
+                        if wiki_point_rows is not None and base in WIKI_WEAPON_SPELLPOWER and (
+                            (name == base and menu == "Suffix" and group in {"Necklaces", "Rings", "Trinkets", "Rune Arms"})
+                            or (name != base and menu == "Extra" and group in {"Gloves", "Rings", "Trinkets", "Rune Arms"})
+                        ):
+                            primary = rec.pop("parts")[0]
+                            rec.update(primary)
+                            parts_for_count = 1
+                        else:
+                            parts_for_count = len(parts)
                     if (wiki_point_rows is not None and name in WIKI_POINT_CURVES
                             and (old_receipt or (host_receipt and group == "Orbs"
                                                  and WIKI_POINT_CURVES[name][-1] == "Resistance"))
@@ -1066,8 +1160,9 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
                             rec = wiki_point_values(name, rec, wiki_point_rows[row], missing)
                     groups.setdefault(group, {}).setdefault(menu, []).append(rec)
                     coverage["placements"] += 1
-                    coverage["flags" if not parts else
-                             "single" if len(parts) == 1 else "compound"] += 1
+                    coverage["single" if name in WIKI_CONDITIONAL_SAVES and wiki_point_rows is not None else
+                             "flags" if not parts else
+                             "single" if parts_for_count == 1 else "compound"] += 1
                     if not rankable:
                         coverage["unrankable"] += 1
 
@@ -1108,6 +1203,11 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
 
     if catalog_types is not None:
         assert_every_minted_type_has_a_bucket(groups, catalog_types)
-    return {"groups": groups, "coverage": coverage,
-            "source": provenance()["source"],
-            "source_commit": provenance()["upstream_commit"]}
+    if wiki_only:
+        if {r["effect"] for menus in groups.values() for rows in menus.values() for r in rows} != WIKI_RECONSTRUCTED_RECIPES:
+            raise EssenceSourceError("A reconstructed recipe has no evidenced menu")
+        origin = {"source": "ddowiki", "upstream_commit": None}
+    else:
+        origin = provenance()
+    return {"groups": groups, "coverage": coverage, "recipe_names": sorted(recipe_names),
+            "source": origin["source"], "source_commit": origin["upstream_commit"]}

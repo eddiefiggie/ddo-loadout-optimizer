@@ -31,12 +31,12 @@ def test_family_receipts_exclude_unverified_placements_and_differing_curves():
     data = json.loads((Path(__file__).resolve().parents[1] / "web/data/items.json").read_text())
     groups = data["essence_placements"]["groups"]
     shield_con = next(row for row in groups["Shields"]["Prefix"] if row["effect"] == "Constitution")
-    assert "magnitude_from" not in shield_con
+    assert shield_con["magnitude_from"] == "yourddo"
     for menus in groups.values():
         for rows in menus.values():
             for row in rows:
                 if row["effect"] in {"Insightful Listen", "Insightful Spellsight", "Perform"}:
-                    assert "magnitude_from" not in row
+                    assert row["magnitude_from"] == ("yourddo" if row["effect"] == "Perform" else "ddowiki")
                 if row["effect"] == "Perform":
                     assert row["values_by_ml"][30] == 21
 
@@ -45,10 +45,10 @@ def test_deadly_receipt_scope_and_accuracy_maximum_hold():
     root = Path(__file__).resolve().parents[1]
     groups = json.loads((root / "web/data/items.json").read_text())["essence_placements"]["groups"]
     shield = next(row for row in groups["Shields"]["Extra"] if row["effect"] == "Insightful Deadly")
-    assert "magnitude_from" not in shield
+    assert shield["magnitude_from"] == "yourddo"
     accuracy = next(row for row in groups["Trinkets"]["Suffix"] if row["effect"] == "Accuracy")
     assert accuracy["values_by_ml"][-1] == 24
-    assert "magnitude_from" not in accuracy
+    assert accuracy["magnitude_from"] == "yourddo"
 
 
 def test_spellpower_primary_and_weapon_implement_receipts():
@@ -75,19 +75,20 @@ def test_spellpower_primary_and_weapon_implement_receipts():
                     assert implement["values_by_ml"] == list(range(1, 37))
                     weapons.append((group, menu, recipe["effect"]))
                 else:
-                    assert "magnitude_from" not in implement
+                    assert implement["magnitude_from"] == "yourddo"
                 if parts[0].get("magnitude_from") != "ddowiki":
                     continue
                 power, implement = parts
                 name = recipe["effect"]
                 insight = name.startswith("Insightful ")
                 assert name.removeprefix("Insightful ") in {
-                    "Combustion", "Corrosion", "Devotion", "Glaciation", "Magnetism", "Resonance"}
+                    "Combustion", "Corrosion", "Devotion", "Glaciation", "Magnetism", "Resonance",
+                    "Impulse", "Nullification", "Radiance", "Reconstruction"}
                 assert power["values_by_ml"] == list(map(int, curves["Ins. Spellpower" if insight else "Spellpower"]))
                 assert implement["stat"] == "Spellcasting Implement"
                 tagged.append(name)
     assert len(set(weapons)) == 40
-    assert len(tagged) == 102 and len(set(tagged)) == 12
+    assert len(tagged) == 100 and len(set(tagged)) == 20
 
 
 def test_receipted_host_component_values_survive_removing_pinned_modifiers():
@@ -130,7 +131,7 @@ def test_verified_recipes_rebuild_without_any_pinned_recipe_records():
     pinned = source.load()
     baseline = source.build_catalog(**kwargs)
     remaining = [r for r in pinned if r["name"] not in source.WIKI_RECONSTRUCTED_RECIPES]
-    assert len(pinned) - len(remaining) == 181
+    assert len(pinned) - len(remaining) == 190
     with patch.object(source, "load", return_value=remaining):
         assert source.build_catalog(**kwargs) == baseline
     for name in source.WIKI_ENERGY_RESISTANCES:
@@ -154,7 +155,7 @@ def test_combined_ability_receipts_keep_ml20_floor_and_sibling_ownership():
     for r in records:
         first, second = r["parts"]
         assert first["stat"] == names[r["effect"]] and first["values_by_ml"] == values
-        assert first["magnitude_from"] == "ddowiki" and "magnitude_from" not in second
+        assert first["magnitude_from"] == "ddowiki" and second.get("magnitude_from") == ("ddowiki" if r["effect"] == "Fortifying" else "yourddo")
 
 
 def test_independent_strength_uses_both_trinket_menus_and_the_wiki_belt_suffix():
@@ -222,3 +223,44 @@ def test_on_hit_damage_shards_preserve_menus_dice_and_solver_presence():
         option, = [o for o in data["essence_crafting"] if o["effect"] == name]
         assert (option["family"], option["menu"], option["presence"]) == ("Melee", menu, True)
         assert set(map(int, option["affixes"][0]["values_by_ml"])) == {1}
+
+
+
+def test_conditional_save_prefixes_preserve_scope_without_general_save_credit():
+    root = Path(__file__).resolve().parents[1]
+    data = json.loads((root / "web/data/items.json").read_text())
+    from src.essence_source import WIKI_CONDITIONAL_SAVES
+    expected = {"Bracers", "Cloaks", "Necklaces", "Trinkets", "Rune Arms"}
+    for name, (stat, bonus, _, detail) in WIKI_CONDITIONAL_SAVES.items():
+        found = set()
+        for group, menus in data["essence_placements"]["groups"].items():
+            for menu, records in menus.items():
+                for record in records:
+                    if record["effect"] != name:
+                        continue
+                    found.add(group)
+                    assert menu == "Prefix" and record["min_ml"] == 1
+                    assert record["stat"] == stat and record["bonus_type"] == bonus
+                    assert record["effect_detail"] == detail and record["quarantined"]
+                    assert not record["rankable"] and len(record["values_by_ml"]) == 36
+                    assert record["values_by_ml"][0] == 1 and record["values_by_ml"][-1] == 12
+        assert found == expected
+        assert all(option["effect"] != name for option in data["essence_crafting"])
+
+def test_one_line_spellpower_tooltips_and_ml23_source_conflict():
+    from src.essence_source import WIKI_WEAPON_SPELLPOWER
+    data = json.loads((Path(__file__).resolve().parents[1] / "web/data/items.json").read_text())
+    rows = [(group, menu, r) for group, menus in data["essence_placements"]["groups"].items()
+            for menu, records in menus.items() for r in records
+            if r["effect"].removeprefix("Insightful ") in WIKI_WEAPON_SPELLPOWER]
+    assert len(rows) == 180
+    singles = []
+    for group, menu, record in rows:
+        insight = record["effect"].startswith("Insightful ")
+        primary = record.get("parts", [record])[0]
+        assert primary["values_by_ml"][22] == (61 if insight else 122)
+        assert primary["magnitude_from"] == "ddowiki"
+        if (insight and menu == "Extra") or (not insight and menu == "Suffix"):
+            assert "parts" not in record
+            singles.append(record)
+    assert len(singles) == 80
