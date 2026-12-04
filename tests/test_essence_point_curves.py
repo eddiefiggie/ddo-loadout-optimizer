@@ -61,7 +61,7 @@ def test_spellpower_owns_only_receipted_first_components():
         for records in menus.values():
             for recipe in records:
                 parts = recipe.get("parts", [])
-                if not parts or parts[0].get("magnitude_from") != "ddowiki":
+                if not parts or parts[-1]["stat"] != "Spellcasting Implement" or parts[0].get("magnitude_from") != "ddowiki":
                     continue
                 power, implement = parts
                 name = recipe["effect"]
@@ -101,3 +101,42 @@ def test_receipted_host_component_values_survive_removing_pinned_modifiers():
             del recipe["enchantments"][0]["modifiers"]
     with patch.object(source, "load", return_value=recipes):
         assert selected(source.build_catalog(wiki_point_rows=rows)) == baseline
+
+
+def test_ordinary_resistance_recipes_rebuild_without_any_pinned_recipe_records():
+    from unittest.mock import patch
+    from src import essence_source as source
+    root = Path(__file__).resolve().parents[1]
+    shard = json.loads((root / "data/seed/compendium/essence_crafting.json").read_text())
+    groups = {}
+    for (effect, group), menu in source.WIKI_PLACEMENT_OVERRIDES.items():
+        groups.setdefault(group, {}).setdefault(menu, []).append({"effect": effect})
+    kwargs = dict(wiki_groups=groups, wiki_point_rows=shard["values_by_ml"]["effects"])
+    pinned = source.load()
+    baseline = source.build_catalog(**kwargs)
+    remaining = [r for r in pinned if r["name"] not in source.WIKI_ENERGY_RESISTANCES]
+    assert len(pinned) - len(remaining) == 8
+    with patch.object(source, "load", return_value=remaining):
+        assert source.build_catalog(**kwargs) == baseline
+    for name in source.WIKI_ENERGY_RESISTANCES:
+        pairs = {(group, menu) for group, menus in baseline["groups"].items()
+                 for menu, options in menus.items() if any(o["effect"] == name for o in options)}
+        assert pairs == {("Cloaks", "Prefix"), ("Trinkets", "Prefix"), ("Trinkets", "Suffix"),
+                         ("Rings", "Suffix"), ("Armors", "Suffix"), ("Shields", "Suffix"),
+                         ("Orbs", "Suffix"), ("Headgear", "Extra")}
+
+
+def test_combined_ability_receipts_keep_ml20_floor_and_sibling_ownership():
+    root = Path(__file__).resolve().parents[1]
+    data = json.loads((root / "web/data/items.json").read_text())
+    raw = json.loads((root / "data/seed/compendium/essence_crafting.json").read_text())
+    values = [None] * 19 + list(map(int, raw["values_by_ml"]["effects"]["Ability"][19:]))
+    names = {"Arcanist's": "Charisma", "Artificing": "Intelligence",
+             "Fortifying": "Constitution", "Limber": "Dexterity"}
+    records = [r for ms in data["essence_placements"]["groups"].values()
+               for rs in ms.values() for r in rs if r["effect"] in names]
+    assert len(records) == 10
+    for r in records:
+        first, second = r["parts"]
+        assert first["stat"] == names[r["effect"]] and first["values_by_ml"] == values
+        assert first["magnitude_from"] == "ddowiki" and "magnitude_from" not in second

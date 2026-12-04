@@ -37,7 +37,7 @@ import json
 import os
 import re
 
-from src import spell_focus
+from src import essence_combined, spell_focus
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # Named `..._recipes` and not `..._crafting`. The latter spelling would contain,
@@ -489,8 +489,9 @@ WIKI_POINT_CURVES = {
 # Energy Resistance revision 636802 describes flat points of Enhancement
 # resistance. Table 2c revision 684509 names each recipe; the ordinary
 # table 3b row is Resistance, distinct from Resistance (save) and Absorption.
-for element in ("Acid", "Cold", "Electric", "Fire", "Light", "Negative", "Poison", "Sonic"):
-    recipe = element + " Resistance"
+WIKI_ENERGY_RESISTANCES = tuple(element + " Resistance" for element in
+                                ("Acid", "Cold", "Electric", "Fire", "Light", "Negative", "Poison", "Sonic"))
+for recipe in WIKI_ENERGY_RESISTANCES:
     WIKI_POINT_CURVES[recipe] = (recipe, recipe, "Enhancement", 1, "Resistance")
 
 # Table 2c as rendered in Essence Crafting enchantments rev 684509 identifies
@@ -541,6 +542,28 @@ def wiki_spellpower_parts(name, parts, rows, missing_modifiers):
     return [wiki_point_values(name, power, rows[row], missing_modifiers), implement]
 
 
+# Combined Prefix table: exact ordered two-effect recipes, with an ordinary
+# ability first. Table 3b specifies individual scaling and the option floor is 20.
+COMBINED_ABILITY_RECIPES = {"Arcanist's", "Artificing", "Fortifying", "Limber"}
+
+
+def wiki_combined_ability_parts(receipt, group, menu, parts, rows):
+    if menu != "Prefix" or not any(group in essence_combined.GROUP_OF_SLOT[slot]
+                                    for slot in receipt["slots"]):
+        return parts
+    if [p.get("source_stat") for p in parts] != [receipt["effect_1"], receipt["effect_2"]]:
+        raise EssenceSourceError(f"Conflicting combined component order for {receipt['name']!r}")
+    ability, sibling = parts
+    if (receipt["effect_1"] not in ("Charisma", "Constitution", "Dexterity", "Intelligence")
+            or ability.get("stat") != receipt["effect_1"] or ability.get("bonus_type") != "Enhancement"
+            or ability.get("unit") != "flat" or ability.get("min_ml") != 20):
+        raise EssenceSourceError(f"Conflicting combined ability signature for {receipt['name']!r}")
+    values = [None] * 19 + [int(v) for v in rows["Ability"][19:]]
+    if len(values) != 36 or values != ability.get("values_by_ml"):
+        raise EssenceSourceError(f"Conflicting combined ability curve for {receipt['name']!r}")
+    return [dict(ability, values_by_ml=values, magnitude_from="ddowiki"), sibling]
+
+
 def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
                   catalog_types=None, wiki_groups=None, wiki_point_rows=None) -> dict:
     """The placement catalog, keyed `[group][menu] -> [options]`.
@@ -561,6 +584,13 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
       Physical Sheltering from one craft.
     """
     recipes = load()
+    if wiki_groups is not None and wiki_point_rows is not None:
+        # The ordinary resistance recipes have a single component and a complete
+        # host/menu roster. The two placement tables below supply those menus.
+        recipes = [r for r in recipes if r["name"] not in WIKI_ENERGY_RESISTANCES]
+        recipes.extend({"name": name, "minItemLevel": 1,
+                        "enchantments": [{"name": name, "bonus": "Enhancement"}]}
+                       for name in WIKI_ENERGY_RESISTANCES)
     assert_slot_vocabulary_is_total(recipes)
     stats = set(catalog_stats or ())
     join = stat_join()
@@ -585,6 +615,8 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
     # These receipts establish host and menu. Magnitude provenance below
     # additionally requires a reviewed recipe, component signature and Wiki curve.
     host_placements = wiki_placement_receipts(recipe_names, "essence_wiki_host_placements.csv")
+    combined = {row["name"]: row for row in essence_combined.load()["recipes"]
+                if row["name"] in COMBINED_ABILITY_RECIPES} if wiki_point_rows is not None else {}
     for r in recipes:
         name = r.get("name")
         ench = r.get("enchantments") or []
@@ -733,6 +765,8 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
                         if wiki_point_rows is not None and (old_receipt or host_receipt):
                             rec["parts"] = wiki_spellpower_parts(name, parts, wiki_point_rows,
                                                                   not ench[0].get("modifiers"))
+                        if name in combined and old_receipt:
+                            rec["parts"] = wiki_combined_ability_parts(combined[name], group, menu, parts, wiki_point_rows)
                         rec["stat"] = parts[0]["stat"]
                     if (wiki_point_rows is not None and name in WIKI_POINT_CURVES
                             and (old_receipt or (host_receipt and group == "Orbs"
