@@ -106,8 +106,8 @@ test("the index covers every stamped option row and nothing else", () => {
   // rows collapsed 12 options onto 6 keys and blocking one would have blocked another.
   // #1000 adds six independently blockable Skull ability crafts.
   // #1210 adds the independently blockable Trinket Extra Insightful Dodge option.
-  assert.strictEqual(idx.length, 1459, "index size is the stamped population");
-  assert.strictEqual(new Set(idx.map((r) => r.id)).size, 1459, "ids stay unique through the index");
+  assert.strictEqual(idx.length, 1520, "index size is the stamped population");
+  assert.strictEqual(new Set(idx.map((r) => r.id)).size, 1520, "ids stay unique through the index");
   for (const r of idx) {
     assert.ok(r.id.startsWith("craft:"), r.id);
     assert.ok(r.name, `row with no display name: ${r.id}`);
