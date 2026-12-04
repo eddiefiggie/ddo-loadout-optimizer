@@ -595,10 +595,14 @@ def wiki_combined_ability_parts(receipt, group, menu, parts, rows):
 # selected by defense_parts receive the direct magnitude.
 SAVE_PARTS = ("Fortitude Save", "Reflex Save", "Will Save")
 SHELTERING_PARTS = ("Magical Sheltering", "Physical Sheltering")
+WIKI_SAVE_COMPONENTS = tuple((stat, "Resistance", "Resistance (save)") for stat in SAVE_PARTS)
 WIKI_DEFENSE_RECIPES = {
-    "Resistance": (SAVE_PARTS, "Resistance", "Resistance (save)"),
-    "Sheltering": (SHELTERING_PARTS, "Enhancement", "Sheltering"),
+    "Resistance": (1, WIKI_SAVE_COMPONENTS),
+    "Sheltering": (1, tuple((stat, "Enhancement", "Sheltering") for stat in SHELTERING_PARTS)),
 }
+for prefix, element in (("Electric", "Electric"), ("Flame", "Fire"), ("Frost", "Cold")):
+    resistance = (element + " Resistance", "Enhancement", "Resistance")
+    WIKI_DEFENSE_RECIPES[prefix + " Resistant"] = (20, (resistance, *WIKI_SAVE_COMPONENTS))
 WIKI_RECONSTRUCTED_RECIPES = WIKI_STANDALONE_RECIPES | WIKI_DEFENSE_RECIPES.keys()
 DEFENSE_RECIPES = {
     "Resistance": (None, SAVE_PARTS),
@@ -670,12 +674,13 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
             component, _, bonus, floor, _ = WIKI_POINT_CURVES[name]
             recipes.append({"name": name, "minItemLevel": floor,
                             "enchantments": [{"name": component, "bonus": bonus}]})
-        for name, (components, bonus, row) in WIKI_DEFENSE_RECIPES.items():
-            modifiers = [{"level": ml, "value": int(value)}
-                         for ml, value in enumerate(wiki_point_rows[row], 1)]
-            recipes.append({"name": name, "minItemLevel": 1,
-                            "enchantments": [{"name": stat, "bonus": bonus, "modifiers": modifiers}
-                                             for stat in components]})
+        for name, (floor, components) in WIKI_DEFENSE_RECIPES.items():
+            enchantments = []
+            for stat, bonus, row in components:
+                modifiers = [{"level": ml, "value": int(value)}
+                             for ml, value in enumerate(wiki_point_rows[row], 1) if ml >= floor]
+                enchantments.append({"name": stat, "bonus": bonus, "modifiers": modifiers})
+            recipes.append({"name": name, "minItemLevel": floor, "enchantments": enchantments})
     assert_slot_vocabulary_is_total(recipes)
     stats = set(catalog_stats or ())
     join = stat_join()
