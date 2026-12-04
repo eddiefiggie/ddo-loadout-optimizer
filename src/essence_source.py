@@ -573,6 +573,29 @@ WIKI_WEAPON_SPELLPOWER = dict(WIKI_SPELLPOWER_CHANNELS, Impulse="Force",
                              Nullification="Negative", Radiance="Light", Reconstruction="Repair")
 
 
+def spellpower_recipe_with_orb_fallback(recipe, rows):
+    """Build a Wiki spellpower recipe; only the unresolved Orb Implement reads the pin."""
+    name = recipe["name"]
+    base = name.removeprefix("Insightful ")
+    if base not in WIKI_WEAPON_SPELLPOWER:
+        return recipe
+    implements = [part for part in recipe["enchantments"] if part["name"] == "Spellcasting Implement"]
+    if len(implements) != 1:
+        raise EssenceSourceError(f"Missing or ambiguous Orb Implement fallback for {name}")
+    insightful = base != name
+    curve = rows["Ins. Spellpower" if insightful else "Spellpower"]
+    power = {"name": WIKI_WEAPON_SPELLPOWER[base] + " Spell Power",
+             "bonus": "Insight" if insightful else "Equipment",
+             "modifiers": [{"level": ml, "value": int(value)} for ml, value in enumerate(curve, 1)]}
+    components = [power]
+    if name == "Impulse":
+        # Existing umbrella audit records the additional physical/untyped scope.
+        # It supplies no separately rankable Universal Spell Power.
+        components.append({"name": "Potency", "bonus": "Equipment"})
+    components.append(implements[0])
+    return {"name": name, "minItemLevel": 1, "enchantments": components}
+
+
 def wiki_spellpower_primary(name, parts, rows):
     base = name.removeprefix("Insightful ")
     if base not in WIKI_WEAPON_SPELLPOWER:
@@ -952,6 +975,23 @@ WIKI_DEFENSE_RECIPES.update({
     "Willful": (20, (("Wisdom", "Enhancement", "Ability"), ("Will Save", "Resistance", "Reflex/Fortitude/Will"))),
 })
 
+# The ML20 prefix pairs in 1b use individual 3b curves. At ML31 the
+# named U81 skill rows corroborate the currently served +21.
+WIKI_DEFENSE_RECIPES.update({
+    "Initiate's": (20, (("Spell Penetration", "Equipment", "Penetration"), ("Spell Points", "Enhancement", "Wizardry"))),
+    "Keen-Eyed": (20, (("Attack", "Competence", "Accuracy"), ("Dodge", "Enhancement", "Dodge"))),
+    "Meditative": (20, (("Constitution", "Enhancement", "Ability"), ("Concentration", "Competence", "Skill"))),
+    "Mind's Eye": (20, (("Intelligence", "Enhancement", "Ability"), ("Concentration", "Competence", "Skill"))),
+    "Technical": (20, (("Search", "Competence", "Skill"), ("Disable Device", "Competence", "Skill"))),
+})
+WIKI_FRACTION_COMPONENTS.add(("Keen-Eyed", "Dodge"))
+
+# The combined-prefix source explicitly gives Weapon for this pair. Table 1b
+# names both weapon groups; U81 gives the order Corrosion then Acid Absorption.
+WIKI_DEFENSE_RECIPES["Earth Attuned"] = (20, (("Acid Spell Power", "Equipment", "Spellpower"),
+                                              ("Acid Absorption", "Enhancement", "Absorption")))
+WIKI_FRACTION_COMPONENTS.add(("Earth Attuned", "Acid Absorption"))
+
 WIKI_RECONSTRUCTED_RECIPES = WIKI_DICE_ROWS.keys() | WIKI_STANDALONE_RECIPES | WIKI_DEFENSE_RECIPES.keys() | WIKI_PRESENCE_RECIPES | WIKI_CONDITIONAL_SAVES.keys() | WIKI_WEAPON_PROC_PARTS.keys()
 DEFENSE_RECIPES = {
     "Resistance": (None, SAVE_PARTS),
@@ -1029,7 +1069,8 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
     if reconstruct:
         # Reconstruct each standalone descriptor and derive menus exclusively
         # from the receipt tables. The point curve is resolved below.
-        recipes = [r for r in recipes if r["name"] not in WIKI_RECONSTRUCTED_RECIPES]
+        recipes = [spellpower_recipe_with_orb_fallback(r, wiki_point_rows) for r in recipes
+                   if r["name"] not in WIKI_RECONSTRUCTED_RECIPES]
         recipes.extend({"name": name, "minItemLevel": 1, "enchantments": []}
                        for name in sorted(WIKI_PRESENCE_RECIPES | WIKI_CONDITIONAL_SAVES.keys()))
         recipes.extend({"name": name, "minItemLevel": 1,

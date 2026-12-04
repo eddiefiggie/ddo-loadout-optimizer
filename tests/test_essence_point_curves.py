@@ -131,7 +131,7 @@ def test_verified_recipes_rebuild_without_any_pinned_recipe_records():
     pinned = source.load()
     baseline = source.build_catalog(**kwargs)
     remaining = [r for r in pinned if r["name"] not in source.WIKI_RECONSTRUCTED_RECIPES]
-    assert len(pinned) - len(remaining) == 265
+    assert len(pinned) - len(remaining) == 271
     with patch.object(source, "load", return_value=remaining):
         assert source.build_catalog(**kwargs) == baseline
     for name in source.WIKI_ENERGY_RESISTANCES:
@@ -340,3 +340,27 @@ def test_u81_lore_penetration_and_critical_ability_receipts():
         "Transmutation Spell Focus", "Spell Resistance"]
     assert [part["source_stat"] for part in item("Cloaks", "Prefix", "Willful")["parts"]] == [
         "Wisdom", "Will Save"]
+
+
+def test_spellpower_partial_retirement_needs_only_the_orb_component():
+    from unittest.mock import patch
+    from src import essence_source as source
+    root = Path(__file__).resolve().parents[1]
+    curves = json.loads((root / "data/seed/compendium/essence_crafting.json").read_text())["values_by_ml"]["effects"]
+    groups = {}
+    for (effect, group), menu in source.WIKI_PLACEMENT_OVERRIDES.items():
+        groups.setdefault(group, {}).setdefault(menu, []).append({"effect": effect})
+    kwargs = dict(wiki_point_rows=curves, wiki_groups=groups)
+    baseline = source.build_catalog(**kwargs)
+    reduced = []
+    for recipe in source.load():
+        name = recipe["name"]
+        if name.removeprefix("Insightful ") in source.WIKI_WEAPON_SPELLPOWER:
+            recipe = {"name": name, "enchantments": [
+                part for part in recipe["enchantments"] if part["name"] == "Spellcasting Implement"]}
+        reduced.append(recipe)
+    with patch.object(source, "load", return_value=reduced):
+        assert source.build_catalog(**kwargs) == baseline
+    hosts = {group for group, menus in baseline["groups"].items()
+             if any(row["recipe"] == "Earth Attuned" for row in menus.get("Prefix", []))}
+    assert hosts == {"Melee weapons", "Ranged weapons"}
