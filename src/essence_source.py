@@ -609,6 +609,17 @@ WIKI_DEFENSE_RECIPES = {
     "Resistance": (1, WIKI_SAVE_COMPONENTS),
     "Sheltering": (1, tuple((stat, "Enhancement", "Sheltering") for stat in SHELTERING_PARTS)),
 }
+# Table 2c names the school recipes; table 3b supplies the full vectors.
+# The bench applies its Insight ML10 eligibility after loading the curve.
+for school in ("Abjuration", "Conjuration", "Enchantment", "Evocation",
+               "Illusion", "Necromancy", "Transmutation"):
+    component = school + " Spell Focus"
+    WIKI_DEFENSE_RECIPES[school + " Focus"] = (1, ((component, "Equipment", "Spell Focus (one type)"),))
+    if school != "Enchantment":  # Orb suffix differs from the served roster.
+        if school == "Abjuration":  # Preserve the existing served component identifier.
+            component = "Insightful Abjuration Focus"
+        WIKI_DEFENSE_RECIPES["Insightful " + school + " Focus"] = (
+            1, ((component, "Insight", "Ins. Spell focus (one)"),))
 # Direct Enhancement percentage receipts: Crown of Ioun (707219) and
 # Scales of Demogorgon (699722). Keep the ward's flat resistance second.
 for ward, element, recipe in (
