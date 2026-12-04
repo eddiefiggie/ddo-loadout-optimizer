@@ -639,6 +639,7 @@ WIKI_DEFENSE_RECIPES = {
     "Evasive": (20, (("Dodge", "Enhancement", "Dodge"), ("Reflex Save", "Resistance", "Reflex/Fortitude/Will"))),
     "Wizardry": (1, (("Spell Points", "Enhancement", "Wizardry"),)),
     "Insightful Wizardry": (1, (("Spell Points", "Insight", "Ins. Wizardry"),)),
+    "Insightful Assassinate": (10, (("Assassinate DC", "Insight", "Ins. Assassinate"),)),
     "Assassinate": (1, (("Assassinate DC", "Enhancement", "Assassinate"),)),
     "Insightful Physical Sheltering": (1, (("Physical Sheltering", "Insight", "Ins. Sheltering"),)),
     "Insightful Magical Sheltering": (1, (("Magical Sheltering", "Insight", "Ins. Sheltering"),)),
