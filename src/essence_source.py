@@ -477,6 +477,8 @@ def units_for_stat(catalog_units, stat):
 # Exact standalone recipe, source component, served stat, stacking type, floor
 # and Wiki table 3b row (revision 704338). These recipes use integer points.
 WIKI_POINT_CURVES = {
+    "Deadly": ("Damage", "Deadly", "Competence", 1, "Deadly"),
+    "Insightful Deadly": ("Damage", "Deadly", "Insight", 10, "Ins. Deadly"),
     "Natural Armor": ("Natural Armor", "Natural Armor", "Natural", 1, "Natural armor"),
     "Seeker": ("Critical Confirmation", "Seeker", "Enhancement", 1, "Seeker"),
     "Insightful Accuracy": ("Attack", "Accuracy", "Insight", 10, "Ins. Accuracy"),
@@ -683,7 +685,9 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
                         rec["parts"] = parts
                         rec["stat"] = parts[0]["stat"]
                     if (wiki_point_rows is not None and name in WIKI_POINT_CURVES
-                            and (group, menu) in verified_placements.get(name, [])):
+                            and (group, menu) in verified_placements.get(name, [])
+                            # Deadly rev 682765 lists Weapon and Trinket for the Insightful extra.
+                            and (name != "Insightful Deadly" or group in {"Melee weapons", "Ranged weapons", "Trinkets"})):
                         component, stat, bonus, floor, row = WIKI_POINT_CURVES[name]
                         signature = (rec.get("source_stat"), rec.get("stat"), rec.get("bonus_type"),
                                      rec.get("min_ml"), rec.get("unit"))
