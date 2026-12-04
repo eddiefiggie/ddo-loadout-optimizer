@@ -474,8 +474,19 @@ def units_for_stat(catalog_units, stat):
     return units
 
 
+# Exact standalone recipe, source component, served stat, stacking type, floor
+# and Wiki table 3b row (revision 704338). All five use integer points.
+WIKI_POINT_CURVES = {
+    "Natural Armor": ("Natural Armor", "Natural Armor", "Natural", 1, "Natural armor"),
+    "Seeker": ("Critical Confirmation", "Seeker", "Enhancement", 1, "Seeker"),
+    "Insightful Accuracy": ("Attack", "Accuracy", "Insight", 10, "Ins. Accuracy"),
+    "Spell Resistance": ("Spell Resistance", "Spell Resistance", "Enhancement", 1, "Spell Resistance (SR)"),
+    "Insightful Spell Resistance": ("Spell Resistance", "Spell Resistance", "Insight", 10, "Ins. Spell Resistance"),
+}
+
+
 def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
-                  catalog_types=None, wiki_groups=None) -> dict:
+                  catalog_types=None, wiki_groups=None, wiki_point_rows=None) -> dict:
     """The placement catalog, keyed `[group][menu] -> [options]`.
 
     One option per (recipe, group, menu). A recipe occupies ONE slot whatever it
@@ -658,6 +669,16 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
                     else:
                         rec["parts"] = parts
                         rec["stat"] = parts[0]["stat"]
+                    if (wiki_point_rows is not None and name in WIKI_POINT_CURVES
+                            and (group, menu) in verified_placements.get(name, [])):
+                        component, stat, bonus, floor, row = WIKI_POINT_CURVES[name]
+                        signature = (rec.get("source_stat"), rec.get("stat"), rec.get("bonus_type"),
+                                     rec.get("min_ml"), rec.get("unit"))
+                        if len(ench) == 1 and signature == (component, stat, bonus, floor, "flat"):
+                            values = [int(value) for value in wiki_point_rows[row]]
+                            if len(values) != 36 or values != rec.get("values_by_ml"):
+                                raise EssenceSourceError(f"Conflicting Wiki magnitude for {name!r}")
+                            rec.update(values_by_ml=values, magnitude_from="ddowiki")
                     groups.setdefault(group, {}).setdefault(menu, []).append(rec)
                     coverage["placements"] += 1
                     coverage["flags" if not parts else

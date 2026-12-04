@@ -873,6 +873,7 @@ def build_placement_catalog(catalog_stats=None, catalog_units=None,
     _src = essence_source.build_catalog(
         catalog_stats=catalog_stats, catalog_units=catalog_units,
         catalog_types=catalog_types, wiki_groups=groups,
+        wiki_point_rows=crafting["values_by_ml"]["effects"],
         wiki_curves={r["effect"]: r["values_by_ml"]
                      for menus in groups.values()
                      for rows in menus.values()
