@@ -602,7 +602,10 @@ WIKI_PROTECTION = ("Deflection AC", "Deflection", "Protection")
 WIKI_FORTIFICATION = ("Fortification", "Enhancement", "Fortification")
 # These standalone curves are percentages serialized as fractions.
 WIKI_FRACTION_RECIPES = frozenset({"Striding", "Shield Bashing", "Dodge Bonus", "Insightful Fortification", "Insightful Incite"})
+WIKI_FRACTION_COMPONENTS = {("Evasive", "Dodge"), ("Brigand's", "Doublestrike")}
 WIKI_DEFENSE_RECIPES = {
+    "Brigand's": (20, (("Damage", "Competence", "Deadly"), ("Doublestrike", "Enhancement", "Doublestrike"))),
+    "Necromantic": (20, (("Necromancy Spell Focus", "Equipment", "Spell Focus (one type)"), ("Deathblock", None, None))),
     "Healthy": (20, (("Constitution", "Enhancement", "Ability"), ("Hit Points", "Vitality", "Vitality"))),
     "Killer's": (20, (("Assassinate DC", "Enhancement", "Assassinate"), ("Dexterity", "Enhancement", "Ability"))),
     "Evasive": (20, (("Dodge", "Enhancement", "Dodge"), ("Reflex Save", "Resistance", "Reflex/Fortitude/Will"))),
@@ -749,7 +752,10 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
         for name, (floor, components) in WIKI_DEFENSE_RECIPES.items():
             enchantments = []
             for stat, bonus, row in components:
-                fractional = name in WIKI_FRACTION_RECIPES or (name == "Evasive" and stat == "Dodge")
+                if row is None:
+                    enchantments.append({"name": stat, "bonus": bonus})
+                    continue
+                fractional = name in WIKI_FRACTION_RECIPES or (name, stat) in WIKI_FRACTION_COMPONENTS
                 modifiers = [{"level": ml, "value": int(value) / 100 if fractional else int(value)}
                              for ml, value in enumerate(wiki_point_rows[row], 1) if ml >= floor]
                 enchantments.append({"name": stat, "bonus": bonus, "modifiers": modifiers})
