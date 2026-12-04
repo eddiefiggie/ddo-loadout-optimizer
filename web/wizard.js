@@ -3694,7 +3694,7 @@ if (typeof window !== "undefined" && window.App) {
           <p class="wz-adv-note"><strong>Anything you supply is yours.</strong> The rest of this tool traces to the
             DDO Wiki, and that is what makes the answer provable \u2014 so a value or bonus type you pick is only
             as right as what you chose, and a build that uses one says so on the result and in every export.</p>
-          <p class="wz-adv-note">Special thanks to Ague and <a href="https://yourddo.com/">YourDDO</a> for the Essence Crafting dataset that helped bring the Optimizer to the DDO community sooner. Although the Optimizer now sources its crafting recipes independently from the DDO Wiki, we gratefully acknowledge YourDDO's contribution to its early development.</p>
+          <p class="wz-adv-note">Ague’s <a href="https://yourddo.com/">YourDDO</a> supplied the early Essence Crafting dataset. The Optimizer now sources these recipes independently from the DDO Wiki.</p>
           <div id="wz-custom-list" class="wz-pin-list"></div>
           <div id="wz-custom-form"></div>`)}
         ${poolFold("pin", "Pin specific items", poolStatus("pin"), `

@@ -1139,9 +1139,6 @@
         "quests": [
             "The Feywild"
         ],
-        "sets": [
-            "Eminence of Winter"
-        ],
         "slot": "Bracers",
         "type": "Wrist items",
         "url": "/page/Item:Adamantine_Bracers"
@@ -1660,9 +1657,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "Mad Tea Party"
-        ],
-        "sets": [
-            "Adherent of the Mists Set (Heroic)"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -3398,9 +3392,6 @@
         "quests": [
             "The Haunting of Saltmarsh"
         ],
-        "sets": [
-            "Saltmarsh Explorer"
-        ],
         "slot": "Goggles",
         "type": "Eye items",
         "url": "/page/Item:Amethyst_Loupe"
@@ -3664,9 +3655,6 @@
         "quests": [
             "Rest for the Night"
         ],
-        "sets": [
-            "Saltmarsh Explorer"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Anchorchain"
@@ -3883,9 +3871,6 @@
         "pack": "Demon Sands",
         "quests": [
             "An Offering of Blood"
-        ],
-        "sets": [
-            "Vulkoor's Chosen"
         ],
         "slot": "Weapon",
         "type": "Daggers",
@@ -5965,9 +5950,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "The Dryad and the Demigod"
-        ],
-        "sets": [
-            "Eminence of Summer"
         ],
         "slot": "Helm",
         "type": "Head items",
@@ -12028,9 +12010,6 @@
         "quests": [
             "Swim at Your Own Risk"
         ],
-        "sets": [
-            "Saltmarsh Explorer"
-        ],
         "slot": "Belt",
         "type": "Waist items",
         "url": "/page/Item:Belt_of_Myriad_Pockets"
@@ -12251,9 +12230,6 @@
         "quests": [
             "The Chronoscope"
         ],
-        "sets": [
-            "Might of the Abishai"
-        ],
         "slot": "Belt",
         "type": "Waist items",
         "url": "/page/Item:Belt_of_the_Black_Abishai"
@@ -12320,9 +12296,6 @@
         "pack": "Devil Assault",
         "quests": [
             "The Chronoscope"
-        ],
-        "sets": [
-            "Might of the Abishai"
         ],
         "slot": "Belt",
         "type": "Waist items",
@@ -12412,9 +12385,6 @@
         "pack": "Devil Assault",
         "quests": [
             "The Chronoscope"
-        ],
-        "sets": [
-            "Might of the Abishai"
         ],
         "slot": "Belt",
         "type": "Waist items",
@@ -12518,9 +12488,6 @@
         "pack": "Devil Assault",
         "quests": [
             "The Chronoscope"
-        ],
-        "sets": [
-            "Might of the Abishai"
         ],
         "slot": "Belt",
         "type": "Waist items",
@@ -12784,9 +12751,6 @@
         "pack": "Devil Assault",
         "quests": [
             "The Chronoscope"
-        ],
-        "sets": [
-            "Might of the Abishai"
         ],
         "slot": "Belt",
         "type": "Waist items",
@@ -14335,9 +14299,6 @@
         "quests": [
             "Mad Tea Party"
         ],
-        "sets": [
-            "Adherent of the Mists Set (Heroic)"
-        ],
         "slot": "Offhand",
         "type": "Rune Arms",
         "url": "/page/Item:Blight_Inferno"
@@ -14475,9 +14436,6 @@
         "quests": [
             "The Dryad and the Demigod"
         ],
-        "sets": [
-            "Eminence of Spring"
-        ],
         "slot": "Trinket",
         "type": "Trinket items",
         "url": "/page/Item:Blood_of_Blossoms"
@@ -14587,9 +14545,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "The Feywild"
-        ],
-        "sets": [
-            "Eminence of Spring"
         ],
         "slot": "Bracers",
         "type": "Wrist items",
@@ -15916,9 +15871,6 @@
         "quests": [
             "The Chronoscope"
         ],
-        "sets": [
-            "Might of the Abishai"
-        ],
         "slot": "Boots",
         "type": "Feet items",
         "url": "/page/Item:Boots_of_Corrosion"
@@ -16413,9 +16365,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "The Dryad and the Demigod"
-        ],
-        "sets": [
-            "Eminence of Autumn"
         ],
         "slot": "Trinket",
         "type": "Trinket items",
@@ -17070,9 +17019,6 @@
         "quests": [
             "The Chamber of Raiyum"
         ],
-        "sets": [
-            "Vulkoor's Chosen"
-        ],
         "slot": "Bracers",
         "type": "Wrist items",
         "url": "/page/Item:Bracers_of_Deftness"
@@ -17598,9 +17544,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "A Raven at the Door"
-        ],
-        "sets": [
-            "Adherent of the Mists Set (Heroic)"
         ],
         "slot": "Bracers",
         "type": "Wrist items",
@@ -24200,9 +24143,6 @@
         "quests": [
             "The Feywild"
         ],
-        "sets": [
-            "Eminence of Autumn"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Celestial_Insignia"
@@ -24977,9 +24917,6 @@
         "quests": [
             "The Feywild"
         ],
-        "sets": [
-            "Eminence of Winter"
-        ],
         "slot": "Armor",
         "type": "Light armor",
         "url": "/page/Item:Chainmail_of_the_First_Snow"
@@ -25405,9 +25342,6 @@
         "pack": "Devil Assault",
         "quests": [
             "The Chronoscope"
-        ],
-        "sets": [
-            "Might of the Abishai"
         ],
         "slot": "Gloves",
         "type": "Hand items",
@@ -26594,9 +26528,6 @@
         "quests": [
             "What Sleeps Below"
         ],
-        "sets": [
-            "Saltmarsh Explorer"
-        ],
         "slot": "Gloves",
         "type": "Hand items",
         "url": "/page/Item:Cinderfingers"
@@ -26817,9 +26748,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "The Feywild"
-        ],
-        "sets": [
-            "Eminence of Autumn"
         ],
         "slot": "Armor",
         "type": "Medium armor",
@@ -30410,9 +30338,6 @@
         "quests": [
             "Sands of Menechtarun"
         ],
-        "sets": [
-            "Vulkoor's Chosen"
-        ],
         "slot": "Weapon",
         "type": "Short Bows",
         "url": "/page/Item:Collapsible_Shortbow"
@@ -32707,9 +32632,6 @@
         "quests": [
             "Danger at Dunwater"
         ],
-        "sets": [
-            "Saltmarsh Explorer"
-        ],
         "slot": "Goggles",
         "type": "Eye items",
         "url": "/page/Item:Corroded_Iron_Lenses"
@@ -34629,9 +34551,6 @@
         "quests": [
             "Swim at Your Own Risk"
         ],
-        "sets": [
-            "Saltmarsh Explorer"
-        ],
         "slot": "Boots",
         "type": "Feet items",
         "url": "/page/Item:Crocodile_Skin_Boots"
@@ -34657,9 +34576,6 @@
         "pack": "Sinister Secret of Saltmarsh",
         "quests": [
             "Swim at Your Own Risk"
-        ],
-        "sets": [
-            "Saltmarsh Explorer"
         ],
         "slot": "Trinket",
         "type": "Trinket items",
@@ -35019,9 +34935,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "Oath of Vengeance"
-        ],
-        "sets": [
-            "Adherent of the Mists Set (Heroic)"
         ],
         "slot": "Gloves",
         "type": "Hand items",
@@ -35987,9 +35900,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "Oath of Vengeance"
-        ],
-        "sets": [
-            "Adherent of the Mists Set (Heroic)"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -37780,9 +37690,6 @@
         "quests": [
             "Death House"
         ],
-        "sets": [
-            "Adherent of the Mists Set (Heroic)"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Dawn%27s_Herald-Charm"
@@ -38480,9 +38387,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "Sealed in Amber"
-        ],
-        "sets": [
-            "Adherent of the Mists Set (Heroic)"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -43614,9 +43518,6 @@
         "quests": [
             "The Feywild"
         ],
-        "sets": [
-            "Eminence of Winter"
-        ],
         "slot": "Belt",
         "type": "Waist items",
         "url": "/page/Item:Direwolf_Belt"
@@ -45129,9 +45030,6 @@
         "pack": "Sinister Secret of Saltmarsh",
         "quests": [
             "Under the Cover of Darkness"
-        ],
-        "sets": [
-            "Saltmarsh Explorer"
         ],
         "slot": "Armor",
         "type": "Cloth armor",
@@ -47682,9 +47580,6 @@
         "quests": [
             "The Dryad and the Demigod"
         ],
-        "sets": [
-            "Eminence of Autumn"
-        ],
         "slot": "Offhand",
         "type": "Rune Arms",
         "url": "/page/Item:Driftwood"
@@ -47715,9 +47610,6 @@
         "pack": "Sinister Secret of Saltmarsh",
         "quests": [
             "Rest for the Night"
-        ],
-        "sets": [
-            "Saltmarsh Explorer"
         ],
         "slot": "Bracers",
         "type": "Wrist items",
@@ -54396,9 +54288,6 @@
         "quests": [
             "The Chronoscope"
         ],
-        "sets": [
-            "Might of the Abishai"
-        ],
         "slot": "Cloak",
         "type": "Back items",
         "url": "/page/Item:Envenomed_Cloak"
@@ -54569,9 +54458,6 @@
         "quests": [
             "Epic Crafting"
         ],
-        "sets": [
-            "Epic Saltmarsh Explorer"
-        ],
         "slot": "Goggles",
         "type": "Eye items",
         "url": "/page/Item:Epic_Amethyst_Loupe"
@@ -54608,9 +54494,6 @@
         "quests": [
             "Epic Crafting"
         ],
-        "sets": [
-            "Epic Saltmarsh Explorer"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Epic_Anchorchain"
@@ -54646,9 +54529,6 @@
         "name": "Epic Ancient Vulkoorim Dagger",
         "quests": [
             "Epic Crafting"
-        ],
-        "sets": [
-            "Epic Vulkoor's Chosen"
         ],
         "slot": "Weapon",
         "type": "Daggers",
@@ -55010,9 +54890,6 @@
         "quests": [
             "Epic Crafting"
         ],
-        "sets": [
-            "Epic Saltmarsh Explorer"
-        ],
         "slot": "Belt",
         "type": "Waist items",
         "url": "/page/Item:Epic_Belt_of_Myriad_Pockets"
@@ -55104,9 +54981,6 @@
         "quests": [
             "Epic Crafting"
         ],
-        "sets": [
-            "Epic Might of the Abishai"
-        ],
         "slot": "Belt",
         "type": "Waist items",
         "url": "/page/Item:Epic_Belt_of_the_Black_Abishai"
@@ -55143,9 +55017,6 @@
         "quests": [
             "Epic Crafting"
         ],
-        "sets": [
-            "Epic Might of the Abishai"
-        ],
         "slot": "Belt",
         "type": "Waist items",
         "url": "/page/Item:Epic_Belt_of_the_Blue_Abishai"
@@ -55176,9 +55047,6 @@
         "name": "Epic Belt of the Green Abishai",
         "quests": [
             "Epic Crafting"
-        ],
-        "sets": [
-            "Epic Might of the Abishai"
         ],
         "slot": "Belt",
         "type": "Waist items",
@@ -55251,9 +55119,6 @@
         "quests": [
             "Epic Crafting"
         ],
-        "sets": [
-            "Epic Might of the Abishai"
-        ],
         "slot": "Belt",
         "type": "Waist items",
         "url": "/page/Item:Epic_Belt_of_the_Red_Abishai"
@@ -55284,9 +55149,6 @@
         "name": "Epic Belt of the White Abishai",
         "quests": [
             "Epic Crafting"
-        ],
-        "sets": [
-            "Epic Might of the Abishai"
         ],
         "slot": "Belt",
         "type": "Waist items",
@@ -55558,9 +55420,6 @@
         "quests": [
             "Sands of Menechtarun"
         ],
-        "sets": [
-            "Epic Vulkoor's Chosen"
-        ],
         "slot": "Trinket",
         "type": "Trinket items",
         "url": "/page/Item:Epic_Bloodstone"
@@ -55738,9 +55597,6 @@
         ],
         "ml": 20,
         "name": "Epic Boots of Corrosion",
-        "sets": [
-            "Epic Might of the Abishai"
-        ],
         "slot": "Boots",
         "type": "Feet items",
         "url": "/page/Item:Epic_Boots_of_Corrosion"
@@ -56029,9 +55885,6 @@
         ],
         "ml": 20,
         "name": "Epic Bracers of Deftness",
-        "sets": [
-            "Epic Vulkoor's Chosen"
-        ],
         "slot": "Bracers",
         "type": "Wrist items",
         "url": "/page/Item:Epic_Bracers_of_Deftness"
@@ -57333,9 +57186,6 @@
         ],
         "ml": 20,
         "name": "Epic Charged Gauntlets",
-        "sets": [
-            "Epic Might of the Abishai"
-        ],
         "slot": "Gloves",
         "type": "Hand items",
         "url": "/page/Item:Epic_Charged_Gauntlets"
@@ -57494,9 +57344,6 @@
         "name": "Epic Cinderfingers",
         "quests": [
             "Epic Crafting"
-        ],
-        "sets": [
-            "Epic Saltmarsh Explorer"
         ],
         "slot": "Gloves",
         "type": "Hand items",
@@ -57888,9 +57735,6 @@
         "quests": [
             "Epic Crafting"
         ],
-        "sets": [
-            "Epic Vulkoor's Chosen"
-        ],
         "slot": "Weapon",
         "type": "Short Bows",
         "url": "/page/Item:Epic_Collapsible_Shortbow"
@@ -58020,9 +57864,6 @@
         "name": "Epic Corroded Iron Lenses",
         "quests": [
             "Epic Crafting"
-        ],
-        "sets": [
-            "Epic Saltmarsh Explorer"
         ],
         "slot": "Goggles",
         "type": "Eye items",
@@ -58486,9 +58327,6 @@
         "quests": [
             "Epic Crafting"
         ],
-        "sets": [
-            "Epic Saltmarsh Explorer"
-        ],
         "slot": "Boots",
         "type": "Feet items",
         "url": "/page/Item:Epic_Crocodile_Skin_Boots"
@@ -58524,9 +58362,6 @@
         "name": "Epic Crocodile Tooth",
         "quests": [
             "Epic Crafting"
-        ],
-        "sets": [
-            "Epic Saltmarsh Explorer"
         ],
         "slot": "Trinket",
         "type": "Trinket items",
@@ -59731,9 +59566,6 @@
         "quests": [
             "Epic Crafting"
         ],
-        "sets": [
-            "Epic Saltmarsh Explorer"
-        ],
         "slot": "Armor",
         "type": "Cloth armor",
         "url": "/page/Item:Epic_Dockworker%27s_Outfit"
@@ -59839,9 +59671,6 @@
         "name": "Epic Driftwood Bracers",
         "quests": [
             "Epic Crafting"
-        ],
-        "sets": [
-            "Epic Saltmarsh Explorer"
         ],
         "slot": "Bracers",
         "type": "Wrist items",
@@ -60677,9 +60506,6 @@
         ],
         "ml": 20,
         "name": "Epic Envenomed Cloak",
-        "sets": [
-            "Epic Might of the Abishai"
-        ],
         "slot": "Cloak",
         "type": "Back items",
         "url": "/page/Item:Epic_Envenomed_Cloak"
@@ -61927,9 +61753,6 @@
         "quests": [
             "Epic Crafting"
         ],
-        "sets": [
-            "Epic Saltmarsh Explorer"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Epic_Ethereal_Ring"
@@ -63119,9 +62942,6 @@
         "quests": [
             "Epic Crafting"
         ],
-        "sets": [
-            "Epic Saltmarsh Explorer"
-        ],
         "slot": "Gloves",
         "type": "Hand items",
         "url": "/page/Item:Epic_Gloves_of_the_Tinkerer"
@@ -63720,9 +63540,6 @@
         "quests": [
             "Devil Assault"
         ],
-        "sets": [
-            "Epic Might of the Abishai"
-        ],
         "slot": "Helm",
         "type": "Head items",
         "url": "/page/Item:Epic_Helm_of_Frost"
@@ -64307,9 +64124,6 @@
         "name": "Epic Immaculate Globe",
         "quests": [
             "Epic Crafting"
-        ],
-        "sets": [
-            "Epic Saltmarsh Explorer"
         ],
         "slot": "Offhand",
         "type": "Orbs",
@@ -65222,9 +65036,6 @@
         "quests": [
             "Epic Crafting"
         ],
-        "sets": [
-            "Epic Saltmarsh Explorer"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Epic_Lizardfolk_Tooth_Necklace"
@@ -65487,9 +65298,6 @@
         "name": "Epic Marshreed Cloak",
         "quests": [
             "Epic Crafting"
-        ],
-        "sets": [
-            "Epic Saltmarsh Explorer"
         ],
         "slot": "Cloak",
         "type": "Back items",
@@ -66652,9 +66460,6 @@
         "quests": [
             "Epic Crafting"
         ],
-        "sets": [
-            "Epic Might of the Abishai"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Epic_Pendant_of_the_Black_Abishai"
@@ -66686,9 +66491,6 @@
         "quests": [
             "Epic Crafting"
         ],
-        "sets": [
-            "Epic Might of the Abishai"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Epic_Pendant_of_the_Blue_Abishai"
@@ -66719,9 +66521,6 @@
         "name": "Epic Pendant of the Green Abishai",
         "quests": [
             "Epic Crafting"
-        ],
-        "sets": [
-            "Epic Might of the Abishai"
         ],
         "slot": "Necklace",
         "type": "Neck items",
@@ -66759,9 +66558,6 @@
         "quests": [
             "Epic Crafting"
         ],
-        "sets": [
-            "Epic Might of the Abishai"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Epic_Pendant_of_the_Red_Abishai"
@@ -66792,9 +66588,6 @@
         "name": "Epic Pendant of the White Abishai",
         "quests": [
             "Epic Crafting"
-        ],
-        "sets": [
-            "Epic Might of the Abishai"
         ],
         "slot": "Necklace",
         "type": "Neck items",
@@ -67075,9 +66868,6 @@
         ],
         "ml": 20,
         "name": "Epic Pouch of Jerky",
-        "sets": [
-            "Epic Vulkoor's Chosen"
-        ],
         "slot": "Trinket",
         "type": "Trinket items",
         "url": "/page/Item:Epic_Pouch_of_Jerky"
@@ -67117,9 +66907,6 @@
         "name": "Epic Privateer's Leathers",
         "quests": [
             "Epic Crafting"
-        ],
-        "sets": [
-            "Epic Saltmarsh Explorer"
         ],
         "slot": "Armor",
         "type": "Medium armor",
@@ -68125,9 +67912,6 @@
         "quests": [
             "Epic Crafting"
         ],
-        "sets": [
-            "Epic Might of the Abishai"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Epic_Ring_of_the_Black_Abishai"
@@ -68163,9 +67947,6 @@
         "name": "Epic Ring of the Blue Abishai",
         "quests": [
             "Epic Crafting"
-        ],
-        "sets": [
-            "Epic Might of the Abishai"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -68278,9 +68059,6 @@
         "quests": [
             "Epic Crafting"
         ],
-        "sets": [
-            "Epic Might of the Abishai"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Epic_Ring_of_the_Green_Abishai"
@@ -68347,9 +68125,6 @@
         "name": "Epic Ring of the Red Abishai",
         "quests": [
             "Epic Crafting"
-        ],
-        "sets": [
-            "Epic Might of the Abishai"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -68436,9 +68211,6 @@
         "name": "Epic Ring of the White Abishai",
         "quests": [
             "Epic Crafting"
-        ],
-        "sets": [
-            "Epic Might of the Abishai"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -68885,9 +68657,6 @@
         "quests": [
             "Sinister Secret of Saltmarsh"
         ],
-        "sets": [
-            "Epic Saltmarsh Explorer"
-        ],
         "slot": "Cloak",
         "type": "Back items",
         "url": "/page/Item:Epic_Sailcloth_Cloak"
@@ -68924,9 +68693,6 @@
         "quests": [
             "Epic Crafting"
         ],
-        "sets": [
-            "Epic Saltmarsh Explorer"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Epic_Salt-Pearl_Ring"
@@ -68962,9 +68728,6 @@
         "name": "Epic Saltiron Bracer",
         "quests": [
             "Epic Crafting"
-        ],
-        "sets": [
-            "Epic Saltmarsh Explorer"
         ],
         "slot": "Bracers",
         "type": "Wrist items",
@@ -69007,9 +68770,6 @@
         "quests": [
             "Epic Crafting"
         ],
-        "sets": [
-            "Epic Saltmarsh Explorer"
-        ],
         "slot": "Armor",
         "type": "Docents",
         "url": "/page/Item:Epic_Saltiron_Docent"
@@ -69044,9 +68804,6 @@
         "name": "Epic Saltiron Plate",
         "quests": [
             "Epic Crafting"
-        ],
-        "sets": [
-            "Epic Saltmarsh Explorer"
         ],
         "slot": "Armor",
         "type": "Heavy armor",
@@ -69085,9 +68842,6 @@
         ],
         "ml": 20,
         "name": "Epic Saltiron Targe",
-        "sets": [
-            "Epic Saltmarsh Explorer"
-        ],
         "slot": "Offhand",
         "type": "Large shields",
         "url": "/page/Item:Epic_Saltiron_Targe"
@@ -69816,9 +69570,6 @@
         ],
         "ml": 20,
         "name": "Epic Scorched Bracers",
-        "sets": [
-            "Epic Might of the Abishai"
-        ],
         "slot": "Bracers",
         "type": "Wrist items",
         "url": "/page/Item:Epic_Scorched_Bracers"
@@ -70426,9 +70177,6 @@
         ],
         "ml": 20,
         "name": "Epic Shield of the Scorpion",
-        "sets": [
-            "Epic Vulkoor's Chosen"
-        ],
         "slot": "Offhand",
         "type": "Large shields",
         "url": "/page/Item:Epic_Shield_of_the_Scorpion"
@@ -70669,9 +70417,6 @@
         "name": "Epic Ship-Mage's Attire",
         "quests": [
             "Epic Crafting"
-        ],
-        "sets": [
-            "Epic Saltmarsh Explorer"
         ],
         "slot": "Armor",
         "type": "Cloth armor",
@@ -70947,9 +70692,6 @@
         ],
         "ml": 20,
         "name": "Epic Silken Mail",
-        "sets": [
-            "Epic Vulkoor's Chosen"
-        ],
         "slot": "Armor",
         "type": "Light armor",
         "url": "/page/Item:Epic_Silken_Mail"
@@ -71051,9 +70793,6 @@
         "name": "Epic Silver Pocketwatch",
         "quests": [
             "Epic Crafting"
-        ],
-        "sets": [
-            "Epic Saltmarsh Explorer"
         ],
         "slot": "Trinket",
         "type": "Trinket items",
@@ -71244,9 +70983,6 @@
         ],
         "ml": 20,
         "name": "Epic Skull of the Sea",
-        "sets": [
-            "Epic Saltmarsh Explorer"
-        ],
         "slot": "Offhand",
         "type": "Tower shields",
         "url": "/page/Item:Epic_Skull_of_the_Sea"
@@ -71344,9 +71080,6 @@
         ],
         "ml": 20,
         "name": "Epic Smash 'n Grabber",
-        "sets": [
-            "Epic Saltmarsh Explorer"
-        ],
         "slot": "Offhand",
         "type": "Small shields",
         "url": "/page/Item:Epic_Smash_%27n_Grabber"
@@ -71426,9 +71159,6 @@
         "quests": [
             "Epic Crafting"
         ],
-        "sets": [
-            "Epic Saltmarsh Explorer"
-        ],
         "slot": "Armor",
         "type": "Light armor",
         "url": "/page/Item:Epic_Smuggler%27s_Gear"
@@ -71462,9 +71192,6 @@
         ],
         "ml": 20,
         "name": "Epic Snakeskin Belt",
-        "sets": [
-            "Epic Saltmarsh Explorer"
-        ],
         "slot": "Belt",
         "type": "Waist items",
         "url": "/page/Item:Epic_Snakeskin_Belt"
@@ -71546,9 +71273,6 @@
         "name": "Epic Sparksoles",
         "quests": [
             "Epic Crafting"
-        ],
-        "sets": [
-            "Epic Saltmarsh Explorer"
         ],
         "slot": "Boots",
         "type": "Feet items",
@@ -71655,9 +71379,6 @@
         ],
         "ml": 20,
         "name": "Epic Spectral Gloves",
-        "sets": [
-            "Epic Vulkoor's Chosen"
-        ],
         "slot": "Gloves",
         "type": "Hand items",
         "url": "/page/Item:Epic_Spectral_Gloves"
@@ -72097,9 +71818,6 @@
         "name": "Epic Sting",
         "quests": [
             "Epic Crafting"
-        ],
-        "sets": [
-            "Epic Vulkoor's Chosen"
         ],
         "slot": "Weapon",
         "type": "Short Swords",
@@ -74848,9 +74566,6 @@
         "quests": [
             "Epic Crafting"
         ],
-        "sets": [
-            "Epic Vulkoor's Chosen"
-        ],
         "slot": "Armor",
         "type": "Cloth armor",
         "url": "/page/Item:Epic_Vulkoorim_Dervish_Robe"
@@ -74894,9 +74609,6 @@
         ],
         "ml": 20,
         "name": "Epic Vulkoorim Fighting Leathers",
-        "sets": [
-            "Epic Vulkoor's Chosen"
-        ],
         "slot": "Armor",
         "type": "Light armor",
         "url": "/page/Item:Epic_Vulkoorim_Fighting_Leathers"
@@ -74925,9 +74637,6 @@
         ],
         "ml": 20,
         "name": "Epic Vulkoorim Pendant",
-        "sets": [
-            "Epic Vulkoor's Chosen"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Epic_Vulkoorim_Pendant"
@@ -75131,9 +74840,6 @@
         ],
         "ml": 20,
         "name": "Epic Wind-Swept Buckler",
-        "sets": [
-            "Epic Saltmarsh Explorer"
-        ],
         "slot": "Offhand",
         "type": "Bucklers",
         "url": "/page/Item:Epic_Wind-Swept_Buckler"
@@ -76493,9 +76199,6 @@
         "quests": [
             "The Final Enemy"
         ],
-        "sets": [
-            "Saltmarsh Explorer"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Ethereal_Ring"
@@ -77570,9 +77273,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "The Feywild"
-        ],
-        "sets": [
-            "Eminence of Autumn"
         ],
         "slot": "Helm",
         "type": "Head items",
@@ -80334,9 +80034,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "The Feywild"
-        ],
-        "sets": [
-            "Eminence of Summer"
         ],
         "slot": "Armor",
         "type": "Cloth armor",
@@ -84239,9 +83936,6 @@
         "quests": [
             "Death House"
         ],
-        "sets": [
-            "Adherent of the Mists Set (Heroic)"
-        ],
         "slot": "Boots",
         "type": "Feet items",
         "url": "/page/Item:Flightfoot_Greaves"
@@ -84493,9 +84187,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "The Feywild"
-        ],
-        "sets": [
-            "Eminence of Spring"
         ],
         "slot": "Boots",
         "type": "Feet items",
@@ -86867,9 +86558,6 @@
         "quests": [
             "Wrath of the Earth"
         ],
-        "sets": [
-            "Adherent of the Mists Set (Heroic)"
-        ],
         "slot": "Goggles",
         "type": "Eye items",
         "url": "/page/Item:Garstone%27s_Lenses"
@@ -87102,9 +86790,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "Sunrise"
-        ],
-        "sets": [
-            "Adherent of the Mists Set (Heroic)"
         ],
         "slot": "Gloves",
         "type": "Hand items",
@@ -89883,9 +89568,6 @@
         "quests": [
             "The Feywild"
         ],
-        "sets": [
-            "Eminence of Autumn"
-        ],
         "slot": "Gloves",
         "type": "Hand items",
         "url": "/page/Item:Gloryborne_Gloves"
@@ -90646,9 +90328,6 @@
         "pack": "Sinister Secret of Saltmarsh",
         "quests": [
             "Saltmarsh"
-        ],
-        "sets": [
-            "Saltmarsh Explorer"
         ],
         "slot": "Gloves",
         "type": "Hand items",
@@ -98648,9 +98327,6 @@
         "quests": [
             "The Chronoscope"
         ],
-        "sets": [
-            "Might of the Abishai"
-        ],
         "slot": "Helm",
         "type": "Head items",
         "url": "/page/Item:Helm_of_Frost"
@@ -100734,10 +100410,6 @@
         "quests": [
             "The Dryad and the Demigod"
         ],
-        "sets": [
-            "Eminence of Spring",
-            "Eminence of Winter"
-        ],
         "slot": "Offhand",
         "type": "Orbs",
         "url": "/page/Item:Hyrsam%27s_Fiddle"
@@ -100901,9 +100573,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "The Dryad and the Demigod"
-        ],
-        "sets": [
-            "Eminence of Winter"
         ],
         "slot": "Trinket",
         "type": "Trinket items",
@@ -101516,9 +101185,6 @@
         "pack": "Sinister Secret of Saltmarsh",
         "quests": [
             "Down You Go"
-        ],
-        "sets": [
-            "Saltmarsh Explorer"
         ],
         "slot": "Offhand",
         "type": "Orbs",
@@ -105206,9 +104872,6 @@
         "quests": [
             "Death House"
         ],
-        "sets": [
-            "Adherent of the Mists Set (Heroic)"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Keylock_Ring"
@@ -105510,9 +105173,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "Oath of Vengeance"
-        ],
-        "sets": [
-            "Adherent of the Mists Set (Heroic)"
         ],
         "slot": "Necklace",
         "type": "Neck items",
@@ -105828,9 +105488,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "The Final Vintage"
-        ],
-        "sets": [
-            "Adherent of the Mists Set (Heroic)"
         ],
         "slot": "Gloves",
         "type": "Hand items",
@@ -109388,9 +109045,6 @@
         "quests": [
             "Needle in a Fey Stack"
         ],
-        "sets": [
-            "Eminence of Autumn"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Legendary_Amber_Pendant"
@@ -109540,9 +109194,6 @@
         "name": "Legendary Ancient Vulkoorim Dagger",
         "quests": [
             "Legendary Crafting"
-        ],
-        "sets": [
-            "Legendary Vulkoor's Chosen"
         ],
         "slot": "Weapon",
         "type": "Daggers",
@@ -111611,9 +111262,6 @@
         "quests": [
             "The Chronoscope (Legendary)"
         ],
-        "sets": [
-            "Legendary Might of the Abishai"
-        ],
         "slot": "Belt",
         "type": "Waist items",
         "url": "/page/Item:Legendary_Belt_of_the_Black_Abishai"
@@ -111678,9 +111326,6 @@
         "quests": [
             "The Chronoscope (Legendary)"
         ],
-        "sets": [
-            "Legendary Might of the Abishai"
-        ],
         "slot": "Belt",
         "type": "Waist items",
         "url": "/page/Item:Legendary_Belt_of_the_Blue_Abishai"
@@ -111744,9 +111389,6 @@
         "name": "Legendary Belt of the Green Abishai",
         "quests": [
             "The Chronoscope (Legendary)"
-        ],
-        "sets": [
-            "Legendary Might of the Abishai"
         ],
         "slot": "Belt",
         "type": "Waist items",
@@ -111814,9 +111456,6 @@
         "quests": [
             "The Thornwright"
         ],
-        "sets": [
-            "Eminence of Summer"
-        ],
         "slot": "Belt",
         "type": "Waist items",
         "url": "/page/Item:Legendary_Belt_of_the_Ram"
@@ -111853,9 +111492,6 @@
         "quests": [
             "The Chronoscope (Legendary)"
         ],
-        "sets": [
-            "Legendary Might of the Abishai"
-        ],
         "slot": "Belt",
         "type": "Waist items",
         "url": "/page/Item:Legendary_Belt_of_the_Red_Abishai"
@@ -111886,9 +111522,6 @@
         "name": "Legendary Belt of the White Abishai",
         "quests": [
             "The Chronoscope (Legendary)"
-        ],
-        "sets": [
-            "Legendary Might of the Abishai"
         ],
         "slot": "Belt",
         "type": "Waist items",
@@ -112002,9 +111635,6 @@
         "quests": [
             "Wake Me Up Inside"
         ],
-        "sets": [
-            "Eminence of Winter"
-        ],
         "slot": "Armor",
         "type": "Docents",
         "url": "/page/Item:Legendary_Bittersnow"
@@ -112025,9 +111655,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "Wake Me Up Inside"
-        ],
-        "sets": [
-            "Eminence of Spring"
         ],
         "slot": "Belt",
         "type": "Waist items",
@@ -112712,9 +112339,6 @@
         ],
         "ml": 30,
         "name": "Legendary Bloodstone",
-        "sets": [
-            "Legendary Vulkoor's Chosen"
-        ],
         "slot": "Trinket",
         "type": "Trinket items",
         "url": "/page/Item:Legendary_Bloodstone"
@@ -113301,9 +112925,6 @@
         "name": "Legendary Boots of Corrosion",
         "quests": [
             "The Chronoscope (Legendary)"
-        ],
-        "sets": [
-            "Legendary Might of the Abishai"
         ],
         "slot": "Boots",
         "type": "Feet items",
@@ -113952,9 +113573,6 @@
         ],
         "ml": 30,
         "name": "Legendary Bracers of Deftness",
-        "sets": [
-            "Legendary Vulkoor's Chosen"
-        ],
         "slot": "Bracers",
         "type": "Wrist items",
         "url": "/page/Item:Legendary_Bracers_of_Deftness"
@@ -114722,9 +114340,6 @@
         "quests": [
             "The Thornwright"
         ],
-        "sets": [
-            "Eminence of Summer"
-        ],
         "slot": "Armor",
         "type": "Docents",
         "url": "/page/Item:Legendary_Brightsun"
@@ -115292,9 +114907,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "Quid Pro Quo"
-        ],
-        "sets": [
-            "Eminence of Winter"
         ],
         "slot": "Offhand",
         "type": "Tower shields",
@@ -118761,9 +118373,6 @@
         "quests": [
             "The Chronoscope (Legendary)"
         ],
-        "sets": [
-            "Legendary Might of the Abishai"
-        ],
         "slot": "Gloves",
         "type": "Hand items",
         "url": "/page/Item:Legendary_Charged_Gauntlets"
@@ -119177,9 +118786,6 @@
         "quests": [
             "The Knight Who Cried Windmill"
         ],
-        "sets": [
-            "Eminence of Spring"
-        ],
         "slot": "Armor",
         "type": "Docents",
         "url": "/page/Item:Legendary_Clearwater"
@@ -119237,9 +118843,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "The Knight Who Cried Windmill"
-        ],
-        "sets": [
-            "Eminence of Autumn"
         ],
         "slot": "Cloak",
         "type": "Back items",
@@ -119380,9 +118983,6 @@
         "quests": [
             "Witch Hunt"
         ],
-        "sets": [
-            "Eminence of Spring"
-        ],
         "slot": "Cloak",
         "type": "Back items",
         "url": "/page/Item:Legendary_Cloak_of_Spring"
@@ -119418,9 +119018,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "Wake Me Up Inside"
-        ],
-        "sets": [
-            "Eminence of Summer"
         ],
         "slot": "Cloak",
         "type": "Back items",
@@ -119511,9 +119108,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "Combatting Corruption"
-        ],
-        "sets": [
-            "Eminence of Winter"
         ],
         "slot": "Cloak",
         "type": "Back items",
@@ -120057,9 +119651,6 @@
         "quests": [
             "Immortality Lessons"
         ],
-        "sets": [
-            "Eminence of Winter"
-        ],
         "slot": "Bracers",
         "type": "Wrist items",
         "url": "/page/Item:Legendary_Cold_Iron_Bracers"
@@ -120124,9 +119715,6 @@
         "name": "Legendary Collapsible Shortbow",
         "quests": [
             "Legendary Crafting"
-        ],
-        "sets": [
-            "Legendary Vulkoor's Chosen"
         ],
         "slot": "Weapon",
         "type": "Short Bows",
@@ -122048,9 +121636,6 @@
         "quests": [
             "Immortality Lessons"
         ],
-        "sets": [
-            "Eminence of Spring"
-        ],
         "slot": "Helm",
         "type": "Head items",
         "url": "/page/Item:Legendary_Crown_of_Butterflies"
@@ -122125,9 +121710,6 @@
         "quests": [
             "The Endless Revels"
         ],
-        "sets": [
-            "Eminence of Summer"
-        ],
         "slot": "Helm",
         "type": "Head items",
         "url": "/page/Item:Legendary_Crown_of_Fireflies"
@@ -122193,9 +121775,6 @@
         "quests": [
             "Make Believe"
         ],
-        "sets": [
-            "Eminence of Autumn"
-        ],
         "slot": "Helm",
         "type": "Head items",
         "url": "/page/Item:Legendary_Crown_of_Leaves"
@@ -122259,9 +121838,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "The Legend of the Lost Locket"
-        ],
-        "sets": [
-            "Eminence of Winter"
         ],
         "slot": "Helm",
         "type": "Head items",
@@ -123029,9 +122605,6 @@
         "quests": [
             "Make Believe"
         ],
-        "sets": [
-            "Eminence of Autumn"
-        ],
         "slot": "Armor",
         "type": "Docents",
         "url": "/page/Item:Legendary_Darkmoss"
@@ -123406,9 +122979,6 @@
         "quests": [
             "Make Believe"
         ],
-        "sets": [
-            "Eminence of Autumn"
-        ],
         "slot": "Gloves",
         "type": "Hand items",
         "url": "/page/Item:Legendary_Deadringers"
@@ -123775,9 +123345,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "A Frosty Reception"
-        ],
-        "sets": [
-            "Eminence of Winter"
         ],
         "slot": "Boots",
         "type": "Feet items",
@@ -126697,9 +126264,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "Quid Pro Quo"
-        ],
-        "sets": [
-            "Eminence of Winter"
         ],
         "slot": "Belt",
         "type": "Waist items",
@@ -130625,9 +130189,6 @@
         "quests": [
             "Combatting Corruption"
         ],
-        "sets": [
-            "Eminence of Autumn"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Legendary_Duskbone_Ring"
@@ -131785,9 +131346,6 @@
         "name": "Legendary Envenomed Cloak",
         "quests": [
             "The Chronoscope (Legendary)"
-        ],
-        "sets": [
-            "Legendary Might of the Abishai"
         ],
         "slot": "Cloak",
         "type": "Back items",
@@ -133691,9 +133249,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "Combatting Corruption"
-        ],
-        "sets": [
-            "Eminence of Summer"
         ],
         "slot": "Offhand",
         "type": "Large shields",
@@ -137364,9 +136919,6 @@
         "quests": [
             "Witch Hunt"
         ],
-        "sets": [
-            "Eminence of Spring"
-        ],
         "slot": "Armor",
         "type": "Cloth armor",
         "url": "/page/Item:Legendary_Garb_of_the_Spring_Winds"
@@ -138321,9 +137873,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "The Icemount Curse"
-        ],
-        "sets": [
-            "Eminence of Spring"
         ],
         "slot": "Gloves",
         "type": "Hand items",
@@ -140677,9 +140226,6 @@
         "quests": [
             "Needle in a Fey Stack"
         ],
-        "sets": [
-            "Eminence of Autumn"
-        ],
         "slot": "Bracers",
         "type": "Wrist items",
         "url": "/page/Item:Legendary_Green_Dragonscale_Bracers"
@@ -142055,9 +141601,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "Immortality Lessons"
-        ],
-        "sets": [
-            "Eminence of Autumn"
         ],
         "slot": "Offhand",
         "type": "Orbs",
@@ -143484,9 +143027,6 @@
         "quests": [
             "The Chronoscope (Legendary)"
         ],
-        "sets": [
-            "Legendary Might of the Abishai"
-        ],
         "slot": "Helm",
         "type": "Head items",
         "url": "/page/Item:Legendary_Helm_of_Frost"
@@ -143815,9 +143355,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "Witch Hunt"
-        ],
-        "sets": [
-            "Eminence of Spring"
         ],
         "slot": "Offhand",
         "type": "Bucklers",
@@ -148625,9 +148162,6 @@
         "quests": [
             "The Thornwright"
         ],
-        "sets": [
-            "Eminence of Summer"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Legendary_Lionheart_Ring"
@@ -152617,9 +152151,6 @@
         "quests": [
             "The Endless Revels"
         ],
-        "sets": [
-            "Eminence of Summer"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Legendary_Necklace_of_Bottled_Sunlight"
@@ -152709,9 +152240,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "The Feywild"
-        ],
-        "sets": [
-            "Eminence of Winter"
         ],
         "slot": "Offhand",
         "type": "Rune Arms",
@@ -152938,9 +152466,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "A Frosty Reception"
-        ],
-        "sets": [
-            "Eminence of Winter"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -154247,9 +153772,6 @@
         "quests": [
             "The Chronoscope (Legendary)"
         ],
-        "sets": [
-            "Legendary Might of the Abishai"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Legendary_Pendant_of_the_Black_Abishai"
@@ -154280,9 +153802,6 @@
         "name": "Legendary Pendant of the Blue Abishai",
         "quests": [
             "The Chronoscope (Legendary)"
-        ],
-        "sets": [
-            "Legendary Might of the Abishai"
         ],
         "slot": "Necklace",
         "type": "Neck items",
@@ -154348,9 +153867,6 @@
         "quests": [
             "The Chronoscope (Legendary)"
         ],
-        "sets": [
-            "Legendary Might of the Abishai"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Legendary_Pendant_of_the_Green_Abishai"
@@ -154386,9 +153902,6 @@
         "name": "Legendary Pendant of the Red Abishai",
         "quests": [
             "The Chronoscope (Legendary)"
-        ],
-        "sets": [
-            "Legendary Might of the Abishai"
         ],
         "slot": "Necklace",
         "type": "Neck items",
@@ -154517,9 +154030,6 @@
         "name": "Legendary Pendant of the White Abishai",
         "quests": [
             "The Chronoscope (Legendary)"
-        ],
-        "sets": [
-            "Legendary Might of the Abishai"
         ],
         "slot": "Necklace",
         "type": "Neck items",
@@ -155688,9 +155198,6 @@
         "quests": [
             "The Endless Revels"
         ],
-        "sets": [
-            "Eminence of Summer"
-        ],
         "slot": "Armor",
         "type": "Heavy armor",
         "url": "/page/Item:Legendary_Plate_of_the_Summer_Solstice"
@@ -155731,9 +155238,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "A Frosty Reception"
-        ],
-        "sets": [
-            "Eminence of Winter"
         ],
         "slot": "Armor",
         "type": "Heavy armor",
@@ -155932,9 +155436,6 @@
         ],
         "ml": 30,
         "name": "Legendary Pouch of Jerky",
-        "sets": [
-            "Legendary Vulkoor's Chosen"
-        ],
         "slot": "Trinket",
         "type": "Trinket items",
         "url": "/page/Item:Legendary_Pouch_of_Jerky"
@@ -157026,9 +156527,6 @@
         "quests": [
             "The Thornwright"
         ],
-        "sets": [
-            "Eminence of Summer"
-        ],
         "slot": "Boots",
         "type": "Feet items",
         "url": "/page/Item:Legendary_Red_Dragonscale_Boots"
@@ -157704,9 +157202,6 @@
         "quests": [
             "Make Believe"
         ],
-        "sets": [
-            "Eminence of Autumn"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Legendary_Ring_of_Fall%27s_Decay"
@@ -158119,9 +157614,6 @@
         "quests": [
             "The Icemount Curse"
         ],
-        "sets": [
-            "Eminence of Spring"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Legendary_Ring_of_Spring%27s_Storms"
@@ -158157,9 +157649,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "The Legend of the Lost Locket"
-        ],
-        "sets": [
-            "Eminence of Summer"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -158319,9 +157808,6 @@
         "quests": [
             "Quid Pro Quo"
         ],
-        "sets": [
-            "Eminence of Winter"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Legendary_Ring_of_Winter%27s_Chill"
@@ -158394,9 +157880,6 @@
         "quests": [
             "The Chronoscope (Legendary)"
         ],
-        "sets": [
-            "Legendary Might of the Abishai"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Legendary_Ring_of_the_Black_Abishai"
@@ -158432,9 +157915,6 @@
         "name": "Legendary Ring of the Blue Abishai",
         "quests": [
             "The Chronoscope (Legendary)"
-        ],
-        "sets": [
-            "Legendary Might of the Abishai"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -158552,9 +158032,6 @@
         "quests": [
             "The Chronoscope (Legendary)"
         ],
-        "sets": [
-            "Legendary Might of the Abishai"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Legendary_Ring_of_the_Green_Abishai"
@@ -158618,9 +158095,6 @@
         "name": "Legendary Ring of the Red Abishai",
         "quests": [
             "The Chronoscope (Legendary)"
-        ],
-        "sets": [
-            "Legendary Might of the Abishai"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -158764,9 +158238,6 @@
         "name": "Legendary Ring of the White Abishai",
         "quests": [
             "The Chronoscope (Legendary)"
-        ],
-        "sets": [
-            "Legendary Might of the Abishai"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -159135,9 +158606,6 @@
         "quests": [
             "Needle in a Fey Stack"
         ],
-        "sets": [
-            "Eminence of Autumn"
-        ],
         "slot": "Armor",
         "type": "Cloth armor",
         "url": "/page/Item:Legendary_Robe_of_the_Autumn_Winds"
@@ -159502,9 +158970,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "The Knight Who Cried Windmill"
-        ],
-        "sets": [
-            "Eminence of Spring"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -161220,9 +160685,6 @@
         "quests": [
             "The Chronoscope (Legendary)"
         ],
-        "sets": [
-            "Legendary Might of the Abishai"
-        ],
         "slot": "Bracers",
         "type": "Wrist items",
         "url": "/page/Item:Legendary_Scorched_Bracers"
@@ -162153,9 +161615,6 @@
         ],
         "ml": 30,
         "name": "Legendary Shield of the Scorpion",
-        "sets": [
-            "Legendary Vulkoor's Chosen"
-        ],
         "slot": "Offhand",
         "type": "Large shields",
         "url": "/page/Item:Legendary_Shield_of_the_Scorpion"
@@ -165575,9 +165034,6 @@
         ],
         "ml": 30,
         "name": "Legendary Silken Mail",
-        "sets": [
-            "Legendary Vulkoor's Chosen"
-        ],
         "slot": "Armor",
         "type": "Light armor",
         "url": "/page/Item:Legendary_Silken_Mail"
@@ -166691,9 +166147,6 @@
         "quests": [
             "Quid Pro Quo"
         ],
-        "sets": [
-            "Eminence of Winter"
-        ],
         "slot": "Armor",
         "type": "Medium armor",
         "url": "/page/Item:Legendary_Snowscale"
@@ -167111,9 +166564,6 @@
         ],
         "ml": 30,
         "name": "Legendary Spectral Gloves",
-        "sets": [
-            "Legendary Vulkoor's Chosen"
-        ],
         "slot": "Gloves",
         "type": "Hand items",
         "url": "/page/Item:Legendary_Spectral_Gloves"
@@ -167922,9 +167372,6 @@
         "name": "Legendary Sting",
         "quests": [
             "Legendary Crafting"
-        ],
-        "sets": [
-            "Legendary Vulkoor's Chosen"
         ],
         "slot": "Weapon",
         "type": "Short Swords",
@@ -169046,9 +168493,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "Immortality Lessons"
-        ],
-        "sets": [
-            "Eminence of Summer"
         ],
         "slot": "Armor",
         "type": "Medium armor",
@@ -172050,9 +171494,6 @@
         "quests": [
             "Witch Hunt"
         ],
-        "sets": [
-            "Eminence of Spring"
-        ],
         "slot": "Boots",
         "type": "Feet items",
         "url": "/page/Item:Legendary_Thorn_Boots"
@@ -174784,9 +174225,6 @@
         "quests": [
             "The Endless Revels"
         ],
-        "sets": [
-            "Eminence of Summer"
-        ],
         "slot": "Bracers",
         "type": "Wrist items",
         "url": "/page/Item:Legendary_Vambrace_of_the_Summer_Court"
@@ -175236,9 +174674,6 @@
         "quests": [
             "The Icemount Curse"
         ],
-        "sets": [
-            "Eminence of Spring"
-        ],
         "slot": "Bracers",
         "type": "Wrist items",
         "url": "/page/Item:Legendary_Vinelash_Bracers"
@@ -175442,9 +174877,6 @@
         ],
         "ml": 30,
         "name": "Legendary Vulkoorim Dervish Robe",
-        "sets": [
-            "Legendary Vulkoor's Chosen"
-        ],
         "slot": "Armor",
         "type": "Cloth armor",
         "url": "/page/Item:Legendary_Vulkoorim_Dervish_Robe"
@@ -175488,9 +174920,6 @@
         ],
         "ml": 30,
         "name": "Legendary Vulkoorim Fighting Leathers",
-        "sets": [
-            "Legendary Vulkoor's Chosen"
-        ],
         "slot": "Armor",
         "type": "Light armor",
         "url": "/page/Item:Legendary_Vulkoorim_Fighting_Leathers"
@@ -175529,9 +174958,6 @@
         ],
         "ml": 30,
         "name": "Legendary Vulkoorim Pendant",
-        "sets": [
-            "Legendary Vulkoor's Chosen"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Legendary_Vulkoorim_Pendant"
@@ -176741,9 +176167,6 @@
         "quests": [
             "Needle in a Fey Stack"
         ],
-        "sets": [
-            "Eminence of Autumn"
-        ],
         "slot": "Boots",
         "type": "Feet items",
         "url": "/page/Item:Legendary_Windriders"
@@ -176810,9 +176233,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "A Frosty Reception"
-        ],
-        "sets": [
-            "Eminence of Winter"
         ],
         "slot": "Necklace",
         "type": "Neck items",
@@ -179757,9 +179177,6 @@
         "quests": [
             "Danger at Dunwater"
         ],
-        "sets": [
-            "Saltmarsh Explorer"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Lizardfolk_Tooth_Necklace"
@@ -180453,9 +179870,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "An Invitation to Dinner"
-        ],
-        "sets": [
-            "Adherent of the Mists Set (Heroic)"
         ],
         "slot": "Bracers",
         "type": "Wrist items",
@@ -183587,10 +183001,6 @@
         "quests": [
             "Fables of the Feywild"
         ],
-        "sets": [
-            "Eminence of Spring",
-            "Eminence of Summer"
-        ],
         "slot": "Gloves",
         "type": "Hand items",
         "url": "/page/Item:Magmatic_Grasp"
@@ -185015,9 +184425,6 @@
         "quests": [
             "Into the Mists"
         ],
-        "sets": [
-            "Adherent of the Mists Set (Heroic)"
-        ],
         "slot": "Cloak",
         "type": "Back items",
         "url": "/page/Item:Mantle_of_Fury"
@@ -185619,9 +185026,6 @@
         "pack": "Sinister Secret of Saltmarsh",
         "quests": [
             "The Hijacked Haul"
-        ],
-        "sets": [
-            "Saltmarsh Explorer"
         ],
         "slot": "Cloak",
         "type": "Back items",
@@ -188434,9 +187838,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "The Final Vintage"
-        ],
-        "sets": [
-            "Adherent of the Mists Set (Heroic)"
         ],
         "slot": "Offhand",
         "type": "Tower shields",
@@ -193714,9 +193115,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "Death House"
-        ],
-        "sets": [
-            "Adherent of the Mists Set (Heroic)"
         ],
         "slot": "Goggles",
         "type": "Eye items",
@@ -200155,9 +199553,6 @@
         "quests": [
             "The Feywild"
         ],
-        "sets": [
-            "Eminence of Summer"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Pendant_of_Bottled_Moonlight"
@@ -200519,9 +199914,6 @@
         "quests": [
             "The Chronoscope"
         ],
-        "sets": [
-            "Might of the Abishai"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Pendant_of_the_Black_Abishai"
@@ -200547,9 +199939,6 @@
         "pack": "Devil Assault",
         "quests": [
             "The Chronoscope"
-        ],
-        "sets": [
-            "Might of the Abishai"
         ],
         "slot": "Necklace",
         "type": "Neck items",
@@ -200613,9 +200002,6 @@
         "quests": [
             "The Chronoscope"
         ],
-        "sets": [
-            "Might of the Abishai"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Pendant_of_the_Green_Abishai"
@@ -200646,9 +200032,6 @@
         "pack": "Devil Assault",
         "quests": [
             "The Chronoscope"
-        ],
-        "sets": [
-            "Might of the Abishai"
         ],
         "slot": "Necklace",
         "type": "Neck items",
@@ -200829,9 +200212,6 @@
         "quests": [
             "The Chronoscope"
         ],
-        "sets": [
-            "Might of the Abishai"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Pendant_of_the_White_Abishai"
@@ -200873,9 +200253,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "An Invitation to Dinner"
-        ],
-        "sets": [
-            "Adherent of the Mists Set (Heroic)"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -200946,9 +200323,6 @@
         "quests": [
             "Lahar"
         ],
-        "sets": [
-            "Legendary Vulkoor's Chosen"
-        ],
         "slot": "Trinket",
         "type": "Trinket items",
         "url": "/page/Item:Perfected_Bloodstone"
@@ -201017,9 +200391,6 @@
         "name": "Perfected Charged Gauntlets",
         "quests": [
             "Lahar"
-        ],
-        "sets": [
-            "Legendary Might of the Abishai"
         ],
         "slot": "Gloves",
         "type": "Hand items",
@@ -201892,9 +201263,6 @@
         "quests": [
             "Lahar"
         ],
-        "sets": [
-            "Legendary Vulkoor's Chosen"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Perfected_Vulkoorim_Pendant"
@@ -202517,9 +201885,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "A Raven at the Door"
-        ],
-        "sets": [
-            "Adherent of the Mists Set (Heroic)"
         ],
         "slot": "Cloak",
         "type": "Back items",
@@ -204329,9 +203694,6 @@
         "quests": [
             "Zawabi's Revenge"
         ],
-        "sets": [
-            "Vulkoor's Chosen"
-        ],
         "slot": "Trinket",
         "type": "Trinket items",
         "url": "/page/Item:Pouch_of_Jerky"
@@ -205418,9 +204780,6 @@
         "pack": "Sinister Secret of Saltmarsh",
         "quests": [
             "Rest for the Night"
-        ],
-        "sets": [
-            "Saltmarsh Explorer"
         ],
         "slot": "Armor",
         "type": "Medium armor",
@@ -208499,9 +207858,6 @@
         "quests": [
             "A Raven at the Door"
         ],
-        "sets": [
-            "Adherent of the Mists Set (Heroic)"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Reflective_Bloodstone"
@@ -210667,9 +210023,6 @@
         "quests": [
             "Fresh-baked Dreams"
         ],
-        "sets": [
-            "Adherent of the Mists Set (Heroic)"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Ring_of_Nightfall"
@@ -211382,9 +210735,6 @@
         "quests": [
             "The Chronoscope"
         ],
-        "sets": [
-            "Might of the Abishai"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Ring_of_the_Black_Abishai"
@@ -211420,9 +210770,6 @@
         "pack": "Devil Assault",
         "quests": [
             "The Chronoscope"
-        ],
-        "sets": [
-            "Might of the Abishai"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -211755,9 +211102,6 @@
         "quests": [
             "The Chronoscope"
         ],
-        "sets": [
-            "Might of the Abishai"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Ring_of_the_Green_Abishai"
@@ -211907,9 +211251,6 @@
         "pack": "Devil Assault",
         "quests": [
             "The Chronoscope"
-        ],
-        "sets": [
-            "Might of the Abishai"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -212210,9 +211551,6 @@
         "pack": "Devil Assault",
         "quests": [
             "The Chronoscope"
-        ],
-        "sets": [
-            "Might of the Abishai"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -214654,10 +213992,6 @@
         "quests": [
             "Fables of the Feywild"
         ],
-        "sets": [
-            "Eminence of Spring",
-            "Eminence of Autumn"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Rosethorn_Necklace"
@@ -215244,9 +214578,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "The Dryad and the Demigod"
-        ],
-        "sets": [
-            "Eminence of Winter"
         ],
         "slot": "Necklace",
         "type": "Neck items",
@@ -216158,9 +215489,6 @@
         "quests": [
             "Under the Cover of Darkness"
         ],
-        "sets": [
-            "Saltmarsh Explorer"
-        ],
         "slot": "Cloak",
         "type": "Back items",
         "url": "/page/Item:Sailcloth_Cloak"
@@ -216234,9 +215562,6 @@
         "quests": [
             "Saltmarsh"
         ],
-        "sets": [
-            "Saltmarsh Explorer"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Salt-Pearl_Ring"
@@ -216273,9 +215598,6 @@
         "quests": [
             "What Sleeps Below"
         ],
-        "sets": [
-            "Saltmarsh Explorer"
-        ],
         "slot": "Bracers",
         "type": "Wrist items",
         "url": "/page/Item:Saltiron_Bracer"
@@ -216307,9 +215629,6 @@
         "quests": [
             "Back to Basics"
         ],
-        "sets": [
-            "Saltmarsh Explorer"
-        ],
         "slot": "Armor",
         "type": "Docents",
         "url": "/page/Item:Saltiron_Docent"
@@ -216340,9 +215659,6 @@
         "pack": "Sinister Secret of Saltmarsh",
         "quests": [
             "The Hijacked Haul"
-        ],
-        "sets": [
-            "Saltmarsh Explorer"
         ],
         "slot": "Armor",
         "type": "Heavy armor",
@@ -216379,9 +215695,6 @@
         "pack": "Sinister Secret of Saltmarsh",
         "quests": [
             "The Hijacked Haul"
-        ],
-        "sets": [
-            "Saltmarsh Explorer"
         ],
         "slot": "Offhand",
         "type": "Large shields",
@@ -217446,9 +216759,6 @@
         "quests": [
             "The Final Vintage"
         ],
-        "sets": [
-            "Adherent of the Mists Set (Heroic)"
-        ],
         "slot": "Cloak",
         "type": "Back items",
         "url": "/page/Item:Scarlet_Scale_Cloak"
@@ -218445,9 +217755,6 @@
         "pack": "Devil Assault",
         "quests": [
             "The Chronoscope"
-        ],
-        "sets": [
-            "Might of the Abishai"
         ],
         "slot": "Bracers",
         "type": "Wrist items",
@@ -220485,9 +219792,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "Sealed in Amber"
-        ],
-        "sets": [
-            "Adherent of the Mists Set (Heroic)"
         ],
         "slot": "Boots",
         "type": "Feet items",
@@ -222559,9 +221863,6 @@
         "name": "Shield of the Scorpion",
         "quests": [
             "Sands of Menechtarun"
-        ],
-        "sets": [
-            "Vulkoor's Chosen"
         ],
         "slot": "Offhand",
         "type": "Large shields",
@@ -225013,9 +224314,6 @@
         "quests": [
             "The Final Enemy"
         ],
-        "sets": [
-            "Saltmarsh Explorer"
-        ],
         "slot": "Armor",
         "type": "Cloth armor",
         "url": "/page/Item:Ship-Mage%27s_Attire"
@@ -227248,9 +226546,6 @@
         "quests": [
             "The Chamber of Raiyum"
         ],
-        "sets": [
-            "Vulkoor's Chosen"
-        ],
         "slot": "Armor",
         "type": "Light armor",
         "url": "/page/Item:Silken_Mail"
@@ -227860,9 +227155,6 @@
         "quests": [
             "Down You Go"
         ],
-        "sets": [
-            "Saltmarsh Explorer"
-        ],
         "slot": "Trinket",
         "type": "Trinket items",
         "url": "/page/Item:Silver_Pocketwatch"
@@ -228032,9 +227324,6 @@
         "quests": [
             "Into the Mists"
         ],
-        "sets": [
-            "Adherent of the Mists Set (Heroic)"
-        ],
         "slot": "Cloak",
         "type": "Back items",
         "url": "/page/Item:Silverthread_Cloak"
@@ -228188,9 +227477,6 @@
         "quests": [
             "Under the Cover of Darkness"
         ],
-        "sets": [
-            "Saltmarsh Explorer"
-        ],
         "slot": "Offhand",
         "type": "Rune Arms",
         "url": "/page/Item:Sir_Squilliam_III,_Esq."
@@ -228226,9 +227512,6 @@
         "name": "Sir Squilliam IV, Esq.",
         "quests": [
             "Epic Crafting"
-        ],
-        "sets": [
-            "Epic Saltmarsh Explorer"
         ],
         "slot": "Offhand",
         "type": "Rune Arms",
@@ -229046,9 +228329,6 @@
         "quests": [
             "Saltmarsh"
         ],
-        "sets": [
-            "Saltmarsh Explorer"
-        ],
         "slot": "Offhand",
         "type": "Tower shields",
         "url": "/page/Item:Skull_of_the_Sea"
@@ -229074,9 +228354,6 @@
         "pack": "Sinister Secret of Saltmarsh",
         "quests": [
             "The Final Enemy"
-        ],
-        "sets": [
-            "Saltmarsh Explorer"
         ],
         "slot": "Helm",
         "type": "Head items",
@@ -229275,9 +228552,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "A Raven at the Door"
-        ],
-        "sets": [
-            "Adherent of the Mists Set (Heroic)"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -230181,9 +229455,6 @@
         "quests": [
             "What Sleeps Below"
         ],
-        "sets": [
-            "Saltmarsh Explorer"
-        ],
         "slot": "Offhand",
         "type": "Small shields",
         "url": "/page/Item:Smash_%27n_Grabber"
@@ -230295,9 +229566,6 @@
         "quests": [
             "The Haunting of Saltmarsh"
         ],
-        "sets": [
-            "Saltmarsh Explorer"
-        ],
         "slot": "Helm",
         "type": "Head items",
         "url": "/page/Item:Smuggler%27s_Cap"
@@ -230329,9 +229597,6 @@
         "quests": [
             "The Haunting of Saltmarsh"
         ],
-        "sets": [
-            "Saltmarsh Explorer"
-        ],
         "slot": "Armor",
         "type": "Light armor",
         "url": "/page/Item:Smuggler%27s_Gear"
@@ -230357,9 +229622,6 @@
         "pack": "Sinister Secret of Saltmarsh",
         "quests": [
             "Danger at Dunwater"
-        ],
-        "sets": [
-            "Saltmarsh Explorer"
         ],
         "slot": "Belt",
         "type": "Waist items",
@@ -230584,9 +229846,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "Wrath of the Earth"
-        ],
-        "sets": [
-            "Adherent of the Mists Set (Heroic)"
         ],
         "slot": "Boots",
         "type": "Feet items",
@@ -231008,9 +230267,6 @@
         "pack": "Sinister Secret of Saltmarsh",
         "quests": [
             "Down You Go"
-        ],
-        "sets": [
-            "Saltmarsh Explorer"
         ],
         "slot": "Boots",
         "type": "Feet items",
@@ -231540,9 +230796,6 @@
         "pack": "Demon Sands",
         "quests": [
             "An Offering of Blood"
-        ],
-        "sets": [
-            "Vulkoor's Chosen"
         ],
         "slot": "Gloves",
         "type": "Hand items",
@@ -235846,9 +235099,6 @@
         "quests": [
             "Sands of Menechtarun"
         ],
-        "sets": [
-            "Vulkoor's Chosen"
-        ],
         "slot": "Weapon",
         "type": "Short Swords",
         "url": "/page/Item:Sting"
@@ -237013,9 +236263,6 @@
         "quests": [
             "The Feywild"
         ],
-        "sets": [
-            "Eminence of Spring"
-        ],
         "slot": "Armor",
         "type": "Heavy armor",
         "url": "/page/Item:Stormscale"
@@ -237190,10 +236437,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "Fables of the Feywild"
-        ],
-        "sets": [
-            "Eminence of Autumn",
-            "Eminence of Winter"
         ],
         "slot": "Belt",
         "type": "Waist items",
@@ -237528,9 +236771,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "Mad Tea Party"
-        ],
-        "sets": [
-            "Adherent of the Mists Set (Heroic)"
         ],
         "slot": "Goggles",
         "type": "Eye items",
@@ -237965,9 +237205,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "The Final Vintage"
-        ],
-        "sets": [
-            "Adherent of the Mists Set (Heroic)"
         ],
         "slot": "Offhand",
         "type": "Rune Arms",
@@ -239882,9 +239119,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "An Invitation to Dinner"
-        ],
-        "sets": [
-            "Adherent of the Mists Set (Heroic)"
         ],
         "slot": "Goggles",
         "type": "Eye items",
@@ -243100,9 +242334,6 @@
         "quests": [
             "Oath of Vengeance"
         ],
-        "sets": [
-            "Adherent of the Mists Set (Heroic)"
-        ],
         "slot": "Offhand",
         "type": "Large shields",
         "url": "/page/Item:The_Best_Defense"
@@ -243365,9 +242596,6 @@
         "name": "The Blood Stone",
         "quests": [
             "Sands of Menechtarun"
-        ],
-        "sets": [
-            "Vulkoor's Chosen"
         ],
         "slot": "Trinket",
         "type": "Trinket items",
@@ -243737,9 +242965,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "The Dryad and the Demigod"
-        ],
-        "sets": [
-            "Eminence of Summer"
         ],
         "slot": "Trinket",
         "type": "Trinket items",
@@ -245924,9 +245149,6 @@
         "quests": [
             "The Feywild"
         ],
-        "sets": [
-            "Eminence of Winter"
-        ],
         "slot": "Offhand",
         "type": "Orbs",
         "url": "/page/Item:The_Heart_of_the_Prince"
@@ -247071,9 +246293,6 @@
         "quests": [
             "Wake Me Up Inside"
         ],
-        "sets": [
-            "Eminence of Autumn"
-        ],
         "slot": "Armor",
         "type": "Light armor",
         "url": "/page/Item:The_Legendary_Leaf_Mail"
@@ -247114,9 +246333,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "The Icemount Curse"
-        ],
-        "sets": [
-            "Eminence of Spring"
         ],
         "slot": "Armor",
         "type": "Light armor",
@@ -247820,9 +247036,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "Fresh-baked Dreams"
-        ],
-        "sets": [
-            "Adherent of the Mists Set (Heroic)"
         ],
         "slot": "Offhand",
         "type": "Orbs",
@@ -248796,10 +248009,6 @@
         "pack": "Fables of the Feywild",
         "quests": [
             "Fables of the Feywild"
-        ],
-        "sets": [
-            "Eminence of Summer",
-            "Eminence of Winter"
         ],
         "slot": "Gloves",
         "type": "Hand items",
@@ -253531,9 +252740,6 @@
         "quests": [
             "The Feywild"
         ],
-        "sets": [
-            "Eminence of Summer"
-        ],
         "slot": "Helm",
         "type": "Head items",
         "url": "/page/Item:Titania%27s_Glory"
@@ -255847,9 +255053,6 @@
         "quests": [
             "Mad Tea Party"
         ],
-        "sets": [
-            "Adherent of the Mists Set (Heroic)"
-        ],
         "slot": "Cloak",
         "type": "Back items",
         "url": "/page/Item:Twisthallow_Cloak"
@@ -257474,9 +256677,6 @@
         "quests": [
             "Ravens' Bane"
         ],
-        "sets": [
-            "Adherent of the Mists Set (Heroic)"
-        ],
         "slot": "Offhand",
         "type": "Bucklers",
         "url": "/page/Item:Van_Richten%27s_Cane"
@@ -258411,9 +257611,6 @@
         "quests": [
             "Into the Mists"
         ],
-        "sets": [
-            "Adherent of the Mists Set (Heroic)"
-        ],
         "slot": "Belt",
         "type": "Waist items",
         "url": "/page/Item:Vistani_Fighter%27s_Sash"
@@ -258692,9 +257889,6 @@
         "quests": [
             "Sands of Menechtarun"
         ],
-        "sets": [
-            "Vulkoor's Chosen"
-        ],
         "slot": "Armor",
         "type": "Cloth armor",
         "url": "/page/Item:Vulkoorim_Dervish_Robe"
@@ -258736,9 +257930,6 @@
         "quests": [
             "An Offering of Blood"
         ],
-        "sets": [
-            "Vulkoor's Chosen"
-        ],
         "slot": "Armor",
         "type": "Light armor",
         "url": "/page/Item:Vulkoorim_Fighting_Leathers"
@@ -258778,9 +257969,6 @@
         "name": "Vulkoorim Pendant",
         "quests": [
             "Sands of Menechtarun"
-        ],
-        "sets": [
-            "Vulkoor's Chosen"
         ],
         "slot": "Necklace",
         "type": "Neck items",
@@ -259721,9 +258909,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "Into the Mists"
-        ],
-        "sets": [
-            "Adherent of the Mists Set (Heroic)"
         ],
         "slot": "Offhand",
         "type": "Small shields",
@@ -261264,9 +260449,6 @@
         "pack": "Sinister Secret of Saltmarsh",
         "quests": [
             "Back to Basics"
-        ],
-        "sets": [
-            "Saltmarsh Explorer"
         ],
         "slot": "Offhand",
         "type": "Bucklers",

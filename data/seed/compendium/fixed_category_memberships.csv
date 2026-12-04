@@ -388,3 +388,279 @@ item_path,ml,category,slot,membership,category_revision,copies
 /page/Item:Perfected_Cinderfingers,30,Hand items,Gloves,Legendary Saltmarsh Explorer,495988,1
 /page/Item:Perfected_Salt-Pearl_Ring,30,Finger items,Ring,Legendary Saltmarsh Explorer,495988,1
 "/page/Item:Sir_Squilliam_V,_Esq.",30,Rune Arms,Offhand,Legendary Saltmarsh Explorer,495988,1
+/page/Item:Adversion,10,Finger items,Ring,Adherent of the Mists Set (Heroic),403418,1
+/page/Item:Blight_Inferno,10,Rune Arms,Offhand,Adherent of the Mists Set (Heroic),403418,1
+/page/Item:Bracers_of_the_Fallen_Hero,10,Wrist items,Bracers,Adherent of the Mists Set (Heroic),403418,1
+/page/Item:Crumbling_Gloves,10,Hand items,Gloves,Adherent of the Mists Set (Heroic),403418,1
+/page/Item:Cursebane_Ring,10,Finger items,Ring,Adherent of the Mists Set (Heroic),403418,1
+/page/Item:Dawn%27s_Herald-Charm,10,Neck items,Necklace,Adherent of the Mists Set (Heroic),403418,1
+/page/Item:Deathwarden,10,Finger items,Ring,Adherent of the Mists Set (Heroic),403418,1
+/page/Item:Flightfoot_Greaves,10,Feet items,Boots,Adherent of the Mists Set (Heroic),403418,1
+/page/Item:Garstone%27s_Lenses,10,Eye items,Goggles,Adherent of the Mists Set (Heroic),403418,1
+/page/Item:Gauntlets_of_Innate_Arcanum,10,Hand items,Gloves,Adherent of the Mists Set (Heroic),403418,1
+/page/Item:Keylock_Ring,10,Finger items,Ring,Adherent of the Mists Set (Heroic),403418,1
+/page/Item:Kindred_Pendant,10,Neck items,Necklace,Adherent of the Mists Set (Heroic),403418,1
+/page/Item:Knifepalm,10,Hand items,Gloves,Adherent of the Mists Set (Heroic),403418,1
+/page/Item:Lore-Fueled_Packbanner,10,Wrist items,Bracers,Adherent of the Mists Set (Heroic),403418,1
+/page/Item:Mantle_of_Fury,10,Back items,Cloak,Adherent of the Mists Set (Heroic),403418,1
+/page/Item:Mirrorplate_Tower,10,Tower shields,Offhand,Adherent of the Mists Set (Heroic),403418,1
+/page/Item:Negotiator%27s_Spectacles,10,Eye items,Goggles,Adherent of the Mists Set (Heroic),403418,1
+/page/Item:Perfect_Pinnacle,10,Finger items,Ring,Adherent of the Mists Set (Heroic),403418,1
+/page/Item:Phasecloak,10,Back items,Cloak,Adherent of the Mists Set (Heroic),403418,1
+/page/Item:Reflective_Bloodstone,10,Neck items,Necklace,Adherent of the Mists Set (Heroic),403418,1
+/page/Item:Ring_of_Nightfall,10,Finger items,Ring,Adherent of the Mists Set (Heroic),403418,1
+/page/Item:Scarlet_Scale_Cloak,10,Back items,Cloak,Adherent of the Mists Set (Heroic),403418,1
+/page/Item:Shadow%27s_Footsteps,10,Feet items,Boots,Adherent of the Mists Set (Heroic),403418,1
+/page/Item:Silverthread_Cloak,10,Back items,Cloak,Adherent of the Mists Set (Heroic),403418,1
+/page/Item:Skulled_Ring,10,Finger items,Ring,Adherent of the Mists Set (Heroic),403418,1
+/page/Item:Softsole_Slippers,10,Feet items,Boots,Adherent of the Mists Set (Heroic),403418,1
+/page/Item:Summoner%27s_Spectacles,10,Eye items,Goggles,Adherent of the Mists Set (Heroic),403418,1
+/page/Item:Suppressive_Fire,10,Rune Arms,Offhand,Adherent of the Mists Set (Heroic),403418,1
+/page/Item:Symphonic_Lenses,10,Eye items,Goggles,Adherent of the Mists Set (Heroic),403418,1
+/page/Item:The_Best_Defense,10,Large shields,Offhand,Adherent of the Mists Set (Heroic),403418,1
+/page/Item:The_Mistfallen,10,Orbs,Offhand,Adherent of the Mists Set (Heroic),403418,1
+/page/Item:Twisthallow_Cloak,10,Back items,Cloak,Adherent of the Mists Set (Heroic),403418,1
+/page/Item:Van_Richten%27s_Cane,10,Bucklers,Offhand,Adherent of the Mists Set (Heroic),403418,1
+/page/Item:Vistani_Fighter%27s_Sash,10,Waist items,Belt,Adherent of the Mists Set (Heroic),403418,1
+/page/Item:Warsword_Shield,10,Small shields,Offhand,Adherent of the Mists Set (Heroic),403418,1
+/page/Item:Amethyst_Loupe,3,Eye items,Goggles,Saltmarsh Explorer,495034,1
+/page/Item:Anchorchain,3,Neck items,Necklace,Saltmarsh Explorer,495034,1
+/page/Item:Belt_of_Myriad_Pockets,3,Waist items,Belt,Saltmarsh Explorer,495034,1
+/page/Item:Cinderfingers,3,Hand items,Gloves,Saltmarsh Explorer,495034,1
+/page/Item:Corroded_Iron_Lenses,3,Eye items,Goggles,Saltmarsh Explorer,495034,1
+/page/Item:Crocodile_Skin_Boots,3,Feet items,Boots,Saltmarsh Explorer,495034,1
+/page/Item:Crocodile_Tooth,3,Trinket items,Trinket,Saltmarsh Explorer,495034,1
+/page/Item:Dockworker%27s_Outfit,3,Cloth armor,Armor,Saltmarsh Explorer,495034,1
+/page/Item:Driftwood_Bracers,3,Wrist items,Bracers,Saltmarsh Explorer,495034,1
+/page/Item:Ethereal_Ring,3,Finger items,Ring,Saltmarsh Explorer,495034,1
+/page/Item:Gloves_of_the_Tinkerer,3,Hand items,Gloves,Saltmarsh Explorer,495034,1
+/page/Item:Immaculate_Globe,3,Orbs,Offhand,Saltmarsh Explorer,495034,1
+/page/Item:Lizardfolk_Tooth_Necklace,3,Neck items,Necklace,Saltmarsh Explorer,495034,1
+/page/Item:Marshreed_Cloak,3,Back items,Cloak,Saltmarsh Explorer,495034,1
+/page/Item:Privateer%27s_Leathers,3,Medium armor,Armor,Saltmarsh Explorer,495034,1
+/page/Item:Sailcloth_Cloak,3,Back items,Cloak,Saltmarsh Explorer,495034,1
+/page/Item:Salt-Pearl_Ring,3,Finger items,Ring,Saltmarsh Explorer,495034,1
+/page/Item:Saltiron_Bracer,3,Wrist items,Bracers,Saltmarsh Explorer,495034,1
+/page/Item:Saltiron_Docent,3,Docents,Armor,Saltmarsh Explorer,495034,1
+/page/Item:Saltiron_Plate,3,Heavy armor,Armor,Saltmarsh Explorer,495034,1
+/page/Item:Saltiron_Targe,3,Large shields,Offhand,Saltmarsh Explorer,495034,1
+/page/Item:Ship-Mage%27s_Attire,3,Cloth armor,Armor,Saltmarsh Explorer,495034,1
+/page/Item:Silver_Pocketwatch,3,Trinket items,Trinket,Saltmarsh Explorer,495034,1
+"/page/Item:Sir_Squilliam_III,_Esq.",3,Rune Arms,Offhand,Saltmarsh Explorer,495034,1
+/page/Item:Skull_of_the_Sea,3,Tower shields,Offhand,Saltmarsh Explorer,495034,1
+/page/Item:Skullduggery_Cap,3,Head items,Helm,Saltmarsh Explorer,495034,1
+/page/Item:Smash_%27n_Grabber,3,Small shields,Offhand,Saltmarsh Explorer,495034,1
+/page/Item:Smuggler%27s_Cap,3,Head items,Helm,Saltmarsh Explorer,495034,1
+/page/Item:Smuggler%27s_Gear,3,Light armor,Armor,Saltmarsh Explorer,495034,1
+/page/Item:Snakeskin_Belt,3,Waist items,Belt,Saltmarsh Explorer,495034,1
+/page/Item:Sparksoles,3,Feet items,Boots,Saltmarsh Explorer,495034,1
+/page/Item:Wind-Swept_Buckler,3,Bucklers,Offhand,Saltmarsh Explorer,495034,1
+/page/Item:Epic_Amethyst_Loupe,20,Eye items,Goggles,Epic Saltmarsh Explorer,509430,1
+/page/Item:Epic_Anchorchain,20,Neck items,Necklace,Epic Saltmarsh Explorer,509430,1
+/page/Item:Epic_Belt_of_Myriad_Pockets,20,Waist items,Belt,Epic Saltmarsh Explorer,509430,1
+/page/Item:Epic_Cinderfingers,20,Hand items,Gloves,Epic Saltmarsh Explorer,509430,1
+/page/Item:Epic_Corroded_Iron_Lenses,20,Eye items,Goggles,Epic Saltmarsh Explorer,509430,1
+/page/Item:Epic_Crocodile_Skin_Boots,20,Feet items,Boots,Epic Saltmarsh Explorer,509430,1
+/page/Item:Epic_Crocodile_Tooth,20,Trinket items,Trinket,Epic Saltmarsh Explorer,509430,1
+/page/Item:Epic_Dockworker%27s_Outfit,20,Cloth armor,Armor,Epic Saltmarsh Explorer,509430,1
+/page/Item:Epic_Driftwood_Bracers,20,Wrist items,Bracers,Epic Saltmarsh Explorer,509430,1
+/page/Item:Epic_Ethereal_Ring,20,Finger items,Ring,Epic Saltmarsh Explorer,509430,1
+/page/Item:Epic_Gloves_of_the_Tinkerer,20,Hand items,Gloves,Epic Saltmarsh Explorer,509430,1
+/page/Item:Epic_Immaculate_Globe,20,Orbs,Offhand,Epic Saltmarsh Explorer,509430,1
+/page/Item:Epic_Lizardfolk_Tooth_Necklace,20,Neck items,Necklace,Epic Saltmarsh Explorer,509430,1
+/page/Item:Epic_Marshreed_Cloak,20,Back items,Cloak,Epic Saltmarsh Explorer,509430,1
+/page/Item:Epic_Privateer%27s_Leathers,20,Medium armor,Armor,Epic Saltmarsh Explorer,509430,1
+/page/Item:Epic_Sailcloth_Cloak,20,Back items,Cloak,Epic Saltmarsh Explorer,509430,1
+/page/Item:Epic_Salt-Pearl_Ring,20,Finger items,Ring,Epic Saltmarsh Explorer,509430,1
+/page/Item:Epic_Saltiron_Bracer,20,Wrist items,Bracers,Epic Saltmarsh Explorer,509430,1
+/page/Item:Epic_Saltiron_Docent,20,Docents,Armor,Epic Saltmarsh Explorer,509430,1
+/page/Item:Epic_Saltiron_Plate,20,Heavy armor,Armor,Epic Saltmarsh Explorer,509430,1
+/page/Item:Epic_Saltiron_Targe,20,Large shields,Offhand,Epic Saltmarsh Explorer,509430,1
+/page/Item:Epic_Ship-Mage%27s_Attire,20,Cloth armor,Armor,Epic Saltmarsh Explorer,509430,1
+/page/Item:Epic_Silver_Pocketwatch,20,Trinket items,Trinket,Epic Saltmarsh Explorer,509430,1
+/page/Item:Epic_Skull_of_the_Sea,20,Tower shields,Offhand,Epic Saltmarsh Explorer,509430,1
+/page/Item:Epic_Smash_%27n_Grabber,20,Small shields,Offhand,Epic Saltmarsh Explorer,509430,1
+/page/Item:Epic_Smuggler%27s_Gear,20,Light armor,Armor,Epic Saltmarsh Explorer,509430,1
+/page/Item:Epic_Snakeskin_Belt,20,Waist items,Belt,Epic Saltmarsh Explorer,509430,1
+/page/Item:Epic_Sparksoles,20,Feet items,Boots,Epic Saltmarsh Explorer,509430,1
+/page/Item:Epic_Wind-Swept_Buckler,20,Bucklers,Offhand,Epic Saltmarsh Explorer,509430,1
+"/page/Item:Sir_Squilliam_IV,_Esq.",20,Rune Arms,Offhand,Epic Saltmarsh Explorer,509430,1
+/page/Item:Adamantine_Bracers,29,Wrist items,Bracers,Eminence of Winter,460477,1
+/page/Item:Aspect_of_the_Wild_Hunt,29,Head items,Helm,Eminence of Summer,460474,1
+/page/Item:Belt_of_the_Black_Abishai,5,Waist items,Belt,Might of the Abishai,388770,1
+/page/Item:Belt_of_the_Blue_Abishai,5,Waist items,Belt,Might of the Abishai,388770,1
+/page/Item:Belt_of_the_Green_Abishai,5,Waist items,Belt,Might of the Abishai,388770,1
+/page/Item:Belt_of_the_Red_Abishai,5,Waist items,Belt,Might of the Abishai,388770,1
+/page/Item:Belt_of_the_White_Abishai,5,Waist items,Belt,Might of the Abishai,388770,1
+/page/Item:Blood_of_Blossoms,29,Trinket items,Trinket,Eminence of Spring,460476,1
+/page/Item:Bloodbark_Bracers,29,Wrist items,Bracers,Eminence of Spring,460476,1
+/page/Item:Boots_of_Corrosion,5,Feet items,Boots,Might of the Abishai,388770,1
+/page/Item:Bottled_Rainstorm,29,Trinket items,Trinket,Eminence of Autumn,460475,1
+/page/Item:Celestial_Insignia,29,Neck items,Necklace,Eminence of Autumn,460475,1
+/page/Item:Chainmail_of_the_First_Snow,29,Light armor,Armor,Eminence of Winter,460477,1
+/page/Item:Charged_Gauntlets,5,Hand items,Gloves,Might of the Abishai,388770,1
+/page/Item:Cladding_of_Dead_Leaves,29,Medium armor,Armor,Eminence of Autumn,460475,1
+/page/Item:Direwolf_Belt,29,Waist items,Belt,Eminence of Winter,460477,1
+/page/Item:Driftwood,29,Rune Arms,Offhand,Eminence of Autumn,460475,1
+/page/Item:Envenomed_Cloak,5,Back items,Cloak,Might of the Abishai,388770,1
+/page/Item:Epic_Belt_of_the_Black_Abishai,20,Waist items,Belt,Epic Might of the Abishai,500096,1
+/page/Item:Epic_Belt_of_the_Blue_Abishai,20,Waist items,Belt,Epic Might of the Abishai,500096,1
+/page/Item:Epic_Belt_of_the_Green_Abishai,20,Waist items,Belt,Epic Might of the Abishai,500096,1
+/page/Item:Epic_Belt_of_the_Red_Abishai,20,Waist items,Belt,Epic Might of the Abishai,500096,1
+/page/Item:Epic_Belt_of_the_White_Abishai,20,Waist items,Belt,Epic Might of the Abishai,500096,1
+/page/Item:Epic_Boots_of_Corrosion,20,Feet items,Boots,Epic Might of the Abishai,500096,1
+/page/Item:Epic_Charged_Gauntlets,20,Hand items,Gloves,Epic Might of the Abishai,500096,1
+/page/Item:Epic_Envenomed_Cloak,20,Back items,Cloak,Epic Might of the Abishai,500096,1
+/page/Item:Epic_Helm_of_Frost,20,Head items,Helm,Epic Might of the Abishai,500096,1
+/page/Item:Epic_Pendant_of_the_Black_Abishai,20,Neck items,Necklace,Epic Might of the Abishai,500096,1
+/page/Item:Epic_Pendant_of_the_Blue_Abishai,20,Neck items,Necklace,Epic Might of the Abishai,500096,1
+/page/Item:Epic_Pendant_of_the_Green_Abishai,20,Neck items,Necklace,Epic Might of the Abishai,500096,1
+/page/Item:Epic_Pendant_of_the_Red_Abishai,20,Neck items,Necklace,Epic Might of the Abishai,500096,1
+/page/Item:Epic_Pendant_of_the_White_Abishai,20,Neck items,Necklace,Epic Might of the Abishai,500096,1
+/page/Item:Epic_Ring_of_the_Black_Abishai,20,Finger items,Ring,Epic Might of the Abishai,500096,1
+/page/Item:Epic_Ring_of_the_Blue_Abishai,20,Finger items,Ring,Epic Might of the Abishai,500096,1
+/page/Item:Epic_Ring_of_the_Green_Abishai,20,Finger items,Ring,Epic Might of the Abishai,500096,1
+/page/Item:Epic_Ring_of_the_Red_Abishai,20,Finger items,Ring,Epic Might of the Abishai,500096,1
+/page/Item:Epic_Ring_of_the_White_Abishai,20,Finger items,Ring,Epic Might of the Abishai,500096,1
+/page/Item:Epic_Scorched_Bracers,20,Wrist items,Bracers,Epic Might of the Abishai,500096,1
+/page/Item:Faedark_Faerielights,29,Head items,Helm,Eminence of Autumn,460475,1
+/page/Item:Firefly_Garb,29,Cloth armor,Armor,Eminence of Summer,460474,1
+/page/Item:Flower_Boots,29,Feet items,Boots,Eminence of Spring,460476,1
+/page/Item:Gloryborne_Gloves,29,Hand items,Gloves,Eminence of Autumn,460475,1
+/page/Item:Helm_of_Frost,5,Head items,Helm,Might of the Abishai,388770,1
+/page/Item:Hyrsam%27s_Fiddle,29,Orbs,Offhand,Eminence of Spring,460476,1
+/page/Item:Hyrsam%27s_Fiddle,29,Orbs,Offhand,Eminence of Winter,460477,1
+/page/Item:Icon_of_the_Bitterwind,29,Trinket items,Trinket,Eminence of Winter,460477,1
+/page/Item:Legendary_Amber_Pendant,29,Neck items,Necklace,Eminence of Autumn,460475,1
+/page/Item:Legendary_Belt_of_the_Black_Abishai,30,Waist items,Belt,Legendary Might of the Abishai,500351,1
+/page/Item:Legendary_Belt_of_the_Blue_Abishai,30,Waist items,Belt,Legendary Might of the Abishai,500351,1
+/page/Item:Legendary_Belt_of_the_Green_Abishai,30,Waist items,Belt,Legendary Might of the Abishai,500351,1
+/page/Item:Legendary_Belt_of_the_Ram,29,Waist items,Belt,Eminence of Summer,460474,1
+/page/Item:Legendary_Belt_of_the_Red_Abishai,30,Waist items,Belt,Legendary Might of the Abishai,500351,1
+/page/Item:Legendary_Belt_of_the_White_Abishai,30,Waist items,Belt,Legendary Might of the Abishai,500351,1
+/page/Item:Legendary_Bittersnow,29,Docents,Armor,Eminence of Winter,460477,1
+/page/Item:Legendary_Black_Dragonscale_Tasset,29,Waist items,Belt,Eminence of Spring,460476,1
+/page/Item:Legendary_Boots_of_Corrosion,30,Feet items,Boots,Legendary Might of the Abishai,500351,1
+/page/Item:Legendary_Brightsun,29,Docents,Armor,Eminence of Summer,460474,1
+/page/Item:Legendary_Bulwark_of_Snow,29,Tower shields,Offhand,Eminence of Winter,460477,1
+/page/Item:Legendary_Charged_Gauntlets,30,Hand items,Gloves,Legendary Might of the Abishai,500351,1
+/page/Item:Legendary_Clearwater,29,Docents,Armor,Eminence of Spring,460476,1
+/page/Item:Legendary_Cloak_of_Autumn,29,Back items,Cloak,Eminence of Autumn,460475,1
+/page/Item:Legendary_Cloak_of_Spring,29,Back items,Cloak,Eminence of Spring,460476,1
+/page/Item:Legendary_Cloak_of_Summer,29,Back items,Cloak,Eminence of Summer,460474,1
+/page/Item:Legendary_Cloak_of_Winter,29,Back items,Cloak,Eminence of Winter,460477,1
+/page/Item:Legendary_Cold_Iron_Bracers,29,Wrist items,Bracers,Eminence of Winter,460477,1
+/page/Item:Legendary_Crown_of_Butterflies,29,Head items,Helm,Eminence of Spring,460476,1
+/page/Item:Legendary_Crown_of_Fireflies,29,Head items,Helm,Eminence of Summer,460474,1
+/page/Item:Legendary_Crown_of_Leaves,29,Head items,Helm,Eminence of Autumn,460475,1
+/page/Item:Legendary_Crown_of_Snow,29,Head items,Helm,Eminence of Winter,460477,1
+/page/Item:Legendary_Darkmoss,29,Docents,Armor,Eminence of Autumn,460475,1
+/page/Item:Legendary_Deadringers,29,Hand items,Gloves,Eminence of Autumn,460475,1
+/page/Item:Legendary_Deepsnow_Boots,29,Feet items,Boots,Eminence of Winter,460477,1
+/page/Item:Legendary_Direbear_Belt,29,Waist items,Belt,Eminence of Winter,460477,1
+/page/Item:Legendary_Duskbone_Ring,29,Finger items,Ring,Eminence of Autumn,460475,1
+/page/Item:Legendary_Envenomed_Cloak,30,Back items,Cloak,Legendary Might of the Abishai,500351,1
+/page/Item:Legendary_Ferrocrystal_Shield,29,Large shields,Offhand,Eminence of Summer,460474,1
+/page/Item:Legendary_Garb_of_the_Spring_Winds,29,Cloth armor,Armor,Eminence of Spring,460476,1
+/page/Item:Legendary_Gloves_of_Tranquility,29,Hand items,Gloves,Eminence of Spring,460476,1
+/page/Item:Legendary_Green_Dragonscale_Bracers,29,Wrist items,Bracers,Eminence of Autumn,460475,1
+/page/Item:Legendary_Hallowsphere,29,Orbs,Offhand,Eminence of Autumn,460475,1
+/page/Item:Legendary_Helm_of_Frost,30,Head items,Helm,Legendary Might of the Abishai,500351,1
+/page/Item:Legendary_Hexbreaker,29,Bucklers,Offhand,Eminence of Spring,460476,1
+/page/Item:Legendary_Lionheart_Ring,29,Finger items,Ring,Eminence of Summer,460474,1
+/page/Item:Legendary_Necklace_of_Bottled_Sunlight,29,Neck items,Necklace,Eminence of Summer,460474,1
+/page/Item:Legendary_Necronomicannon,29,Rune Arms,Offhand,Eminence of Winter,460477,1
+/page/Item:Legendary_Nocturne_Ring,29,Finger items,Ring,Eminence of Winter,460477,1
+/page/Item:Legendary_Pendant_of_the_Black_Abishai,30,Neck items,Necklace,Legendary Might of the Abishai,500351,1
+/page/Item:Legendary_Pendant_of_the_Blue_Abishai,30,Neck items,Necklace,Legendary Might of the Abishai,500351,1
+/page/Item:Legendary_Pendant_of_the_Green_Abishai,30,Neck items,Necklace,Legendary Might of the Abishai,500351,1
+/page/Item:Legendary_Pendant_of_the_Red_Abishai,30,Neck items,Necklace,Legendary Might of the Abishai,500351,1
+/page/Item:Legendary_Pendant_of_the_White_Abishai,30,Neck items,Necklace,Legendary Might of the Abishai,500351,1
+/page/Item:Legendary_Plate_of_the_Summer_Solstice,29,Heavy armor,Armor,Eminence of Summer,460474,1
+/page/Item:Legendary_Plate_of_the_Winter_Solstice,29,Heavy armor,Armor,Eminence of Winter,460477,1
+/page/Item:Legendary_Red_Dragonscale_Boots,29,Feet items,Boots,Eminence of Summer,460474,1
+/page/Item:Legendary_Ring_of_Fall%27s_Decay,29,Finger items,Ring,Eminence of Autumn,460475,1
+/page/Item:Legendary_Ring_of_Spring%27s_Storms,29,Finger items,Ring,Eminence of Spring,460476,1
+/page/Item:Legendary_Ring_of_Summer%27s_Heat,29,Finger items,Ring,Eminence of Summer,460474,1
+/page/Item:Legendary_Ring_of_Winter%27s_Chill,29,Finger items,Ring,Eminence of Winter,460477,1
+/page/Item:Legendary_Ring_of_the_Black_Abishai,30,Finger items,Ring,Legendary Might of the Abishai,500351,1
+/page/Item:Legendary_Ring_of_the_Blue_Abishai,30,Finger items,Ring,Legendary Might of the Abishai,500351,1
+/page/Item:Legendary_Ring_of_the_Green_Abishai,30,Finger items,Ring,Legendary Might of the Abishai,500351,1
+/page/Item:Legendary_Ring_of_the_Red_Abishai,30,Finger items,Ring,Legendary Might of the Abishai,500351,1
+/page/Item:Legendary_Ring_of_the_White_Abishai,30,Finger items,Ring,Legendary Might of the Abishai,500351,1
+/page/Item:Legendary_Robe_of_the_Autumn_Winds,29,Cloth armor,Armor,Eminence of Autumn,460475,1
+/page/Item:Legendary_Rockslide_Ring,29,Finger items,Ring,Eminence of Spring,460476,1
+/page/Item:Legendary_Scorched_Bracers,30,Wrist items,Bracers,Legendary Might of the Abishai,500351,1
+/page/Item:Legendary_Snowscale,29,Medium armor,Armor,Eminence of Winter,460477,1
+/page/Item:Legendary_Sunscale,29,Medium armor,Armor,Eminence of Summer,460474,1
+/page/Item:Legendary_Thorn_Boots,29,Feet items,Boots,Eminence of Spring,460476,1
+/page/Item:Legendary_Vambrace_of_the_Summer_Court,29,Wrist items,Bracers,Eminence of Summer,460474,1
+/page/Item:Legendary_Vinelash_Bracers,29,Wrist items,Bracers,Eminence of Spring,460476,1
+/page/Item:Legendary_Windriders,29,Feet items,Boots,Eminence of Autumn,460475,1
+/page/Item:Legendary_Winter_Court_Necklace,29,Neck items,Necklace,Eminence of Winter,460477,1
+/page/Item:Magmatic_Grasp,29,Hand items,Gloves,Eminence of Spring,460476,1
+/page/Item:Magmatic_Grasp,29,Hand items,Gloves,Eminence of Summer,460474,1
+/page/Item:Pendant_of_Bottled_Moonlight,29,Neck items,Necklace,Eminence of Summer,460474,1
+/page/Item:Pendant_of_the_Black_Abishai,5,Neck items,Necklace,Might of the Abishai,388770,1
+/page/Item:Pendant_of_the_Blue_Abishai,5,Neck items,Necklace,Might of the Abishai,388770,1
+/page/Item:Pendant_of_the_Green_Abishai,5,Neck items,Necklace,Might of the Abishai,388770,1
+/page/Item:Pendant_of_the_Red_Abishai,5,Neck items,Necklace,Might of the Abishai,388770,1
+/page/Item:Pendant_of_the_White_Abishai,5,Neck items,Necklace,Might of the Abishai,388770,1
+/page/Item:Perfected_Charged_Gauntlets,30,Hand items,Gloves,Legendary Might of the Abishai,500351,1
+/page/Item:Ring_of_the_Black_Abishai,5,Finger items,Ring,Might of the Abishai,388770,1
+/page/Item:Ring_of_the_Blue_Abishai,5,Finger items,Ring,Might of the Abishai,388770,1
+/page/Item:Ring_of_the_Green_Abishai,5,Finger items,Ring,Might of the Abishai,388770,1
+/page/Item:Ring_of_the_Red_Abishai,5,Finger items,Ring,Might of the Abishai,388770,1
+/page/Item:Ring_of_the_White_Abishai,5,Finger items,Ring,Might of the Abishai,388770,1
+/page/Item:Rosethorn_Necklace,29,Neck items,Necklace,Eminence of Spring,460476,1
+/page/Item:Rosethorn_Necklace,29,Neck items,Necklace,Eminence of Autumn,460475,1
+/page/Item:Rune_Lodestone,29,Neck items,Necklace,Eminence of Winter,460477,1
+/page/Item:Scorched_Bracers,5,Wrist items,Bracers,Might of the Abishai,388770,1
+/page/Item:Stormscale,29,Heavy armor,Armor,Eminence of Spring,460476,1
+/page/Item:Strap_of_Autumn_Leaves,29,Waist items,Belt,Eminence of Autumn,460475,1
+/page/Item:Strap_of_Autumn_Leaves,29,Waist items,Belt,Eminence of Winter,460477,1
+/page/Item:The_Changestone,29,Trinket items,Trinket,Eminence of Summer,460474,1
+/page/Item:The_Heart_of_the_Prince,29,Orbs,Offhand,Eminence of Winter,460477,1
+/page/Item:The_Legendary_Leaf_Mail,29,Light armor,Armor,Eminence of Autumn,460475,1
+/page/Item:The_Legendary_Lotus_Mail,29,Light armor,Armor,Eminence of Spring,460476,1
+/page/Item:The_Prince%27s_Gauntlet,29,Hand items,Gloves,Eminence of Summer,460474,1
+/page/Item:The_Prince%27s_Gauntlet,29,Hand items,Gloves,Eminence of Winter,460477,1
+/page/Item:Titania%27s_Glory,29,Head items,Helm,Eminence of Summer,460474,1
+/page/Item:Ancient_Vulkoorim_Dagger,10,Daggers,Weapon,Vulkoor's Chosen,495997,1
+/page/Item:Bracers_of_Deftness,11,Wrist items,Bracers,Vulkoor's Chosen,495997,1
+/page/Item:Collapsible_Shortbow,10,Short Bows,Weapon,Vulkoor's Chosen,495997,1
+/page/Item:Pouch_of_Jerky,11,Trinket items,Trinket,Vulkoor's Chosen,495997,1
+/page/Item:Shield_of_the_Scorpion,10,Large shields,Offhand,Vulkoor's Chosen,495997,1
+/page/Item:Silken_Mail,10,Light armor,Armor,Vulkoor's Chosen,495997,1
+/page/Item:Spectral_Gloves,11,Hand items,Gloves,Vulkoor's Chosen,495997,1
+/page/Item:Sting,10,Short Swords,Weapon,Vulkoor's Chosen,495997,1
+/page/Item:The_Blood_Stone,11,Trinket items,Trinket,Vulkoor's Chosen,495997,1
+/page/Item:Vulkoorim_Dervish_Robe,10,Cloth armor,Armor,Vulkoor's Chosen,495997,1
+/page/Item:Vulkoorim_Fighting_Leathers,10,Light armor,Armor,Vulkoor's Chosen,495997,1
+/page/Item:Vulkoorim_Pendant,11,Neck items,Necklace,Vulkoor's Chosen,495997,1
+/page/Item:Epic_Ancient_Vulkoorim_Dagger,20,Daggers,Weapon,Epic Vulkoor's Chosen,500086,1
+/page/Item:Epic_Bloodstone,20,Trinket items,Trinket,Epic Vulkoor's Chosen,500086,1
+/page/Item:Epic_Bracers_of_Deftness,20,Wrist items,Bracers,Epic Vulkoor's Chosen,500086,1
+/page/Item:Epic_Collapsible_Shortbow,20,Short Bows,Weapon,Epic Vulkoor's Chosen,500086,1
+/page/Item:Epic_Pouch_of_Jerky,20,Trinket items,Trinket,Epic Vulkoor's Chosen,500086,1
+/page/Item:Epic_Shield_of_the_Scorpion,20,Large shields,Offhand,Epic Vulkoor's Chosen,500086,1
+/page/Item:Epic_Silken_Mail,20,Light armor,Armor,Epic Vulkoor's Chosen,500086,1
+/page/Item:Epic_Spectral_Gloves,20,Hand items,Gloves,Epic Vulkoor's Chosen,500086,1
+/page/Item:Epic_Sting,20,Short Swords,Weapon,Epic Vulkoor's Chosen,500086,1
+/page/Item:Epic_Vulkoorim_Dervish_Robe,20,Cloth armor,Armor,Epic Vulkoor's Chosen,500086,1
+/page/Item:Epic_Vulkoorim_Fighting_Leathers,20,Light armor,Armor,Epic Vulkoor's Chosen,500086,1
+/page/Item:Epic_Vulkoorim_Pendant,20,Neck items,Necklace,Epic Vulkoor's Chosen,500086,1
+/page/Item:Legendary_Ancient_Vulkoorim_Dagger,30,Daggers,Weapon,Legendary Vulkoor's Chosen,504895,1
+/page/Item:Legendary_Bloodstone,30,Trinket items,Trinket,Legendary Vulkoor's Chosen,504895,1
+/page/Item:Legendary_Bracers_of_Deftness,30,Wrist items,Bracers,Legendary Vulkoor's Chosen,504895,1
+/page/Item:Legendary_Collapsible_Shortbow,30,Short Bows,Weapon,Legendary Vulkoor's Chosen,504895,1
+/page/Item:Legendary_Pouch_of_Jerky,30,Trinket items,Trinket,Legendary Vulkoor's Chosen,504895,1
+/page/Item:Legendary_Shield_of_the_Scorpion,30,Large shields,Offhand,Legendary Vulkoor's Chosen,504895,1
+/page/Item:Legendary_Silken_Mail,30,Light armor,Armor,Legendary Vulkoor's Chosen,504895,1
+/page/Item:Legendary_Spectral_Gloves,30,Hand items,Gloves,Legendary Vulkoor's Chosen,504895,1
+/page/Item:Legendary_Sting,30,Short Swords,Weapon,Legendary Vulkoor's Chosen,504895,1
+/page/Item:Legendary_Vulkoorim_Dervish_Robe,30,Cloth armor,Armor,Legendary Vulkoor's Chosen,504895,1
+/page/Item:Legendary_Vulkoorim_Fighting_Leathers,30,Light armor,Armor,Legendary Vulkoor's Chosen,504895,1
+/page/Item:Legendary_Vulkoorim_Pendant,30,Neck items,Necklace,Legendary Vulkoor's Chosen,504895,1
+/page/Item:Perfected_Bloodstone,30,Trinket items,Trinket,Legendary Vulkoor's Chosen,504895,1
+/page/Item:Perfected_Vulkoorim_Pendant,30,Neck items,Necklace,Legendary Vulkoor's Chosen,504895,1
