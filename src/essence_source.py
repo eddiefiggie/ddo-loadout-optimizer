@@ -895,6 +895,16 @@ for recipe, components in WIKI_SKILL_PREFIXES.items():
             specs.append((component, "Competence", "Skill"))
     WIKI_DEFENSE_RECIPES[recipe] = (20, tuple(specs))
 
+# Rev 636802 identifies the energy channels and flat reduction. The U81
+# individual recipes (722515) specify Insight; table 1b/2c establish the hosts.
+for element in ("Acid", "Cold", "Electric", "Fire", "Light", "Negative", "Poison", "Sonic"):
+    recipe = "Insightful " + element + " Resistance"
+    component = recipe if element in {"Sonic", "Light"} else element + " Resistance"
+    WIKI_DEFENSE_RECIPES[recipe] = (1, ((component, "Insight", "Ins. Resistance"),))
+WIKI_DEFENSE_RECIPES["Insightful Spell Focus Mastery"] = (
+    1, tuple((school + " Spell Focus", "Insight", "Ins. Spell focus Mastery") for school in FOCUS_SCHOOLS)
+)
+
 WIKI_RECONSTRUCTED_RECIPES = WIKI_DICE_ROWS.keys() | WIKI_STANDALONE_RECIPES | WIKI_DEFENSE_RECIPES.keys() | WIKI_PRESENCE_RECIPES | WIKI_CONDITIONAL_SAVES.keys() | WIKI_WEAPON_PROC_PARTS.keys()
 DEFENSE_RECIPES = {
     "Resistance": (None, SAVE_PARTS),
@@ -999,6 +1009,17 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
                     if at_ml31 != {"level": 31, "value": 20}:
                         raise EssenceSourceError("Recheck the main and U81 Skill receipts at ML31")
                     at_ml31["value"] = 21
+                # Use the main row except where a directly read U81 value
+                # preserves the legal-level value. Insight/Extra require ML10.
+                if row == "Ins. Resistance":
+                    if modifiers[31]["value"] != 27:
+                        raise EssenceSourceError("Recheck both ML32 resistance readings")
+                    modifiers[31]["value"] = 26
+                if row == "Ins. Spell focus Mastery":
+                    for modifier in modifiers:
+                        ml = modifier["level"]
+                        if ml >= 13:
+                            modifier["value"] = 4 if ml >= 33 else 3 if ml >= 25 else 2
                 if name == "Diversion":
                     # The table gives the percent decrease. The bench stores signed threat.
                     for modifier in modifiers:

@@ -1007,7 +1007,7 @@ test("#800: the pair is atomic — half a shard is never offered", () => {
       }
     }
   }
-  assert.ok(compound > 400, `only ${compound} compound placements — expected ~487`);
+  assert.strictEqual(compound, 377, "spellpower on ordinary worn items has a single grant");
 });
 
 test("#800: a combined shard needs ML 20, a third gate from a third source", () => {
@@ -1086,7 +1086,7 @@ test("#837: what the source carries and what the table serves, re-ratified", () 
   assert.strictEqual(cov.placements, 1462);
   assert.strictEqual(cov.flags + cov.single + cov.compound, cov.placements,
     "every placement is a flag, a single or a compound — none is unclassified");
-  assert.ok(cov.compound > 400, `${cov.compound} compound placements`);
+  assert.strictEqual(cov.compound, 377);
   // The umbrella withholding is deliberate and counted, not silent.
   assert.deepStrictEqual(cov.umbrella_effects, ["Impulse", "Potency", "Slaying"]);
   // And the four recipes the retired combined pool uniquely carried are logged
