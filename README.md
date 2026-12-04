@@ -4,6 +4,8 @@
 
 🎮 **Play it now:** https://eddiefiggie.github.io/ddo-loadout-optimizer/ · **Code:** https://github.com/eddiefiggie/ddo-loadout-optimizer
 
+Build 12042026.3 sources 31 fixed set memberships from the Wiki and removes 181 redundant planner definitions. The ordered gear and Essence data are unchanged.
+
 Build 12042026.2 sources 68 fixed weapon placements, 82 manual activations and eight Captain’s and Griffon memberships from verified Wiki receipts. Four redundant raw set definitions are retired.
 
 Build 12042026.1 reconstructs 19 more complete Essence recipes. Removing all 121 verified recipes from the pinned input preserves the complete ordered dataset.
