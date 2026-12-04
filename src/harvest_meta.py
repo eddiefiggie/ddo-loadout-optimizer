@@ -39,6 +39,18 @@ _MARSHWALKER_MEMBERS = {
 }
 
 
+_PAIRED_SET_MEMBERS = {
+    "Barbette's Bracers": (628427, "Captain's Set"),
+    "Eagle's Eye": (629695, 'Griffon Set'),
+    "Epic Barbette's Bracer": (629828, "Epic Captain's Set"),
+    "Epic Eagle's Eye": (630014, 'Epic Griffon Set'),
+    "Epic Lion's Mane": (630208, 'Epic Griffon Set'),
+    'Epic Ship Kickers': (630415, "Epic Captain's Set"),
+    "Lion's Mane": (633261, 'Griffon Set'),
+    'Ship Kickers': (634705, "Captain's Set"),
+}
+
+
 def load(path: str = SHARD_PATH) -> dict:
     with open(path, encoding="utf-8") as fh:
         shard = json.load(fh)
@@ -101,6 +113,11 @@ def apply(raw_items, shard: dict, rulings: dict | None = None):
             if h.get("revid") != revision or it.get("sets"):
                 stats["problems"].append(f"{name}: recheck fixed membership and item revision")
             fixed["sets"] = [set_name]
+        if name in _PAIRED_SET_MEMBERS:
+            revision, pair = _PAIRED_SET_MEMBERS[name]
+            if h.get("revid") != revision or pair in it.get("sets", []):
+                stats["problems"].append(f"{name}: recheck paired membership and item revision")
+            fixed["sets"] = [pair, *it.get("sets", [])]
         for f in FIELDS:
             if rulings.get((name, f)) == "gp":
                 stats[f]["ruled_gp"] += 1
