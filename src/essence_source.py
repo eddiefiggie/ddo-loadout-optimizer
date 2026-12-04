@@ -522,7 +522,7 @@ for skill in ("Balance", "Bluff", "Concentration", "Diplomacy", "Disable Device"
 # Complete served menus independently covered by table 1b / table 2c.
 # Keep this roster explicit: future curve receipts do not establish whole recipes.
 WIKI_STANDALONE_RECIPES = frozenset(WIKI_ENERGY_RESISTANCES) | {
-    "Deadly", "Seeker", "Insightful Accuracy", "Insightful Spell Resistance",
+    "Deadly", "Seeker", "Insightful Accuracy", "Spell Resistance", "Insightful Spell Resistance",
     "Fortitude", "Reflex", "Will", "Healing Amplification", "Repair Amplification",
     "Charisma", "Dexterity", "Intelligence", "Strength", "Wisdom",
     "Insightful Charisma", "Insightful Constitution", "Insightful Dexterity",
@@ -773,6 +773,9 @@ for prefix, element in (("Electric", "Electric"), ("Flame", "Fire"), ("Frost", "
 # Table 2b (682645) establishes non-scaling shards and their ML1 floor.
 # Each name has a complete host/menu roster and a direct effect receipt.
 WIKI_FIXED_EFFECT_DETAILS = {
+    "Eternal Faith": "For Turn Undead users: +2 effective turning level, +2 maximum HD, and +4 total HD turned.",
+    "Silver Flame": "For Turn Undead users: increases total undead Hit Dice affected by 6.",
+    "Regeneration": "Restores hit points over time. Only the strongest item regeneration applies.",
     "Invulnerability": "Grants damage reduction 5/magic.",
     "Lesser Arcane Spell Dexterity": "Reduces arcane spell failure by 5 percentage points.",
 }
@@ -1034,6 +1037,23 @@ for recipe, target in (("Insightful Shatter", "Sunder DC"), ("Insightful Stunnin
                        ("Insightful Vertigo", "Trip DC")):
     WIKI_DEFENSE_RECIPES[recipe] = (1, ((target, "Insight", "Ins. Vertigo/Stunning/Shatter"),))
 
+# The 1b weapon columns distinguish attack mode. Table 3b supplies scaling;
+# the U81 individual constituents also apply to ML20 combined prefixes.
+WIKI_DEFENSE_RECIPES.update({
+    "Insightful Deadly": (1, (("Damage", "Insight", "Ins. Deadly"),)),
+    "Fortification": (1, (WIKI_FORTIFICATION,)),
+    "Doubleshot": (1, (("Doubleshot", "Enhancement", "Doubleshot"),)),
+    "Doublestrike": (1, (("Doublestrike", "Enhancement", "Doublestrike"),)),
+    "Melee Alacrity": (1, (("Melee Attack Speed", "Enhancement", "Alacrity Ranged/Melee"),)),
+    "Insightful Diversion": (1, (("Melee Threat", "Insight", "Ins. Diversion"),)),
+    "Bullying": (20, (("Strength", "Enhancement", "Ability"), ("Melee Threat", "Enhancement", "Incite"))),
+    "Equilibrium": (20, (("Positive Healing Amplification", "Competence", "Amplification"),
+                         ("Negative Healing Amplification", "Profane", "Amplification"))),
+})
+WIKI_FRACTION_COMPONENTS.update({("Fortification", "Fortification"), ("Doubleshot", "Doubleshot"),
+                                ("Doublestrike", "Doublestrike"), ("Melee Alacrity", "Melee Attack Speed"),
+                                ("Bullying", "Melee Threat")})
+
 WIKI_RECONSTRUCTED_RECIPES = WIKI_DICE_ROWS.keys() | WIKI_STANDALONE_RECIPES | WIKI_DEFENSE_RECIPES.keys() | WIKI_PRESENCE_RECIPES | WIKI_CONDITIONAL_SAVES.keys() | WIKI_WEAPON_PROC_PARTS.keys()
 DEFENSE_RECIPES = {
     "Resistance": (None, SAVE_PARTS),
@@ -1155,7 +1175,7 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
                         ml = modifier["level"]
                         if ml >= 13:
                             modifier["value"] = 4 if ml >= 33 else 3 if ml >= 25 else 2
-                if name == "Diversion":
+                if name in ("Diversion", "Insightful Diversion"):
                     # The table gives the percent decrease. The bench stores signed threat.
                     for modifier in modifiers:
                         modifier["value"] = -modifier["value"] / 100

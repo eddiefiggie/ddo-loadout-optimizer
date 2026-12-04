@@ -159,12 +159,12 @@ def test_the_count_is_the_predicate_recounted_not_a_number():
     # records whose EVERY affix is on/off — a compound of flags (the Melee
     # `Aligned`-style shards) is one, a Sheltering is not.
     cov = pool["coverage"]
-    assert cov["offered_all"] == 508, cov["offered_all"]
+    assert cov["offered_all"] == 507, cov["offered_all"]
     assert cov["compound"] == 81, cov["compound"]
     assert cov["presence"] == 90, cov["presence"]
-    assert cov["total_all"] == 640, cov["total_all"]
+    assert cov["total_all"] == 639, cov["total_all"]
     assert {k: v["offered_all"] for k, v in cov["by_family"].items()} == {
-        "Trinket": 218, "Rune Arm": 90, "Ring": 103, "Melee": 97}, cov["by_family"]
+        "Trinket": 218, "Rune Arm": 90, "Ring": 103, "Melee": 96}, cov["by_family"]
     assert {k: v["compound"] for k, v in cov["by_family"].items()} == {
         "Trinket": 20, "Rune Arm": 0, "Ring": 35, "Melee": 26}, cov["by_family"]
     assert len(recs) > 300, "the pool is too small for the rest of this file to be measuring anything"

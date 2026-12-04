@@ -1083,7 +1083,7 @@ test("#837: what the source carries and what the table serves, re-ratified", () 
   // quiet regression to the 523 placements #837 was filed about.
   const cov = raw.essence_placements.source_coverage;
   assert.strictEqual(cov.recipes, 368);
-  assert.strictEqual(cov.placements, 1457);
+  assert.strictEqual(cov.placements, 1454);
   assert.strictEqual(cov.flags + cov.single + cov.compound, cov.placements,
     "every placement is a flag, a single or a compound — none is unclassified");
   assert.strictEqual(cov.compound, 377);

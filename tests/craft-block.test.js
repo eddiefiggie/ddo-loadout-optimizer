@@ -106,9 +106,9 @@ test("the index covers every stamped option row and nothing else", () => {
   // rows collapsed 12 options onto 6 keys and blocking one would have blocked another.
   // #1000 adds six independently blockable Skull ability crafts.
   // #1210 adds the independently blockable Trinket Extra Insightful Dodge option.
-  // Earth Attuned adds one independently blockable Melee Prefix.
-  assert.strictEqual(idx.length, 1531, "index size is the stamped population");
-  assert.strictEqual(new Set(idx.map((r) => r.id)).size, 1531, "ids stay unique through the index");
+  // Earth Attuned adds a Melee Prefix; ranged-only Doubleshot leaves Melee Suffix.
+  assert.strictEqual(idx.length, 1530, "index size is the stamped population");
+  assert.strictEqual(new Set(idx.map((r) => r.id)).size, 1530, "ids stay unique through the index");
   for (const r of idx) {
     assert.ok(r.id.startsWith("craft:"), r.id);
     assert.ok(r.name, `row with no display name: ${r.id}`);

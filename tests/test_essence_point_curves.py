@@ -44,7 +44,7 @@ def test_deadly_receipt_scope_and_accuracy_main_table_maximum():
     root = Path(__file__).resolve().parents[1]
     groups = json.loads((root / "web/data/items.json").read_text())["essence_placements"]["groups"]
     shield = next(row for row in groups["Shields"]["Extra"] if row["effect"] == "Insightful Deadly")
-    assert shield["magnitude_from"] == "yourddo"
+    assert shield["magnitude_from"] == "ddowiki"
     accuracy = next(row for row in groups["Trinkets"]["Suffix"] if row["effect"] == "Accuracy")
     assert accuracy["values_by_ml"][-1] == 24
     assert accuracy["magnitude_from"] == "ddowiki"
@@ -130,7 +130,7 @@ def test_verified_recipes_rebuild_without_any_pinned_recipe_records():
     pinned = source.load()
     baseline = source.build_catalog(**kwargs)
     remaining = [r for r in pinned if r["name"] not in source.WIKI_RECONSTRUCTED_RECIPES]
-    assert len(pinned) - len(remaining) == 288
+    assert len(pinned) - len(remaining) == 300
     with patch.object(source, "load", return_value=remaining):
         assert source.build_catalog(**kwargs) == baseline
     for name in source.WIKI_ENERGY_RESISTANCES:
@@ -382,3 +382,19 @@ def test_u81_compound_and_individual_host_reconciliation():
         part = next(p for p in ring[name]["parts"] if p["stat"] == "Deception")
         assert part["values_by_ml"][19] == 7 and part["values_by_ml"][-1] == 13
         assert "qualifying sneak attacks" in part["effect_detail"]
+
+
+def test_spell_resistance_orb_and_attack_mode_recipes():
+    root = Path(__file__).resolve().parents[1]
+    data = json.loads((root / "web/data/items.json").read_text())
+    groups = data["essence_placements"]["groups"]
+    def names(group, menu):
+        return {row["recipe"] for row in groups[group][menu]}
+    assert "Spell Resistance" in names("Orbs", "Prefix")
+    assert "Doubleshot" in names("Ranged weapons", "Suffix") - names("Melee weapons", "Suffix")
+    assert "Doublestrike" in names("Melee weapons", "Suffix") - names("Ranged weapons", "Suffix")
+    assert "Doublestrike" not in names("Shields", "Suffix")
+    assert "Melee Alacrity" in names("Melee weapons", "Prefix") - names("Ranged weapons", "Prefix")
+    bullying = next(r for r in groups["Bracers"]["Prefix"] if r["recipe"] == "Bullying")
+    threat = next(p for p in bullying["parts"] if p["source_stat"] == "Melee Threat")
+    assert threat["values_by_ml"][19] == 91 and threat["values_by_ml"][-1] == 143
