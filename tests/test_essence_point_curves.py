@@ -115,7 +115,7 @@ def test_verified_recipes_rebuild_without_any_pinned_recipe_records():
     pinned = source.load()
     baseline = source.build_catalog(**kwargs)
     remaining = [r for r in pinned if r["name"] not in source.WIKI_RECONSTRUCTED_RECIPES]
-    assert len(pinned) - len(remaining) == 159
+    assert len(pinned) - len(remaining) == 164
     with patch.object(source, "load", return_value=remaining):
         assert source.build_catalog(**kwargs) == baseline
     for name in source.WIKI_ENERGY_RESISTANCES:
@@ -164,3 +164,20 @@ def test_crafted_banes_display_d10_and_preserve_solver_presence():
     options = [o for o in data["essence_crafting"] if o["effect"] in source.WIKI_BANE_RECIPES]
     assert len(options) == 19
     assert all(o["presence"] and set(map(int, o["affixes"][0]["values_by_ml"])) == {1} for o in options)
+
+
+def test_crafted_metamagics_have_named_fixed_costs_only_on_extra_hosts():
+    root = Path(__file__).resolve().parents[1]
+    data = json.loads((root / "web/data/items.json").read_text())
+    recipes = {f"Efficient Metamagic - {feat}": 2 if feat == "Maximize" else 1
+               for feat in ("Empower", "Empower Healing", "Enlarge", "Extend", "Maximize")}
+    placements = data["essence_placements"]
+    found = [(host, menu, row) for host, menus in placements["groups"].items()
+             for menu, rows in menus.items() for row in rows if row["effect"] in recipes]
+    assert len(found) == 10
+    for name, cost in recipes.items():
+        matches = [(h, m, r) for h, m, r in found if r["effect"] == name]
+        assert {(h, m) for h, m, _ in matches} == {("Rune Arms", "Extra"), ("Trinkets", "Extra")}
+        assert all(r["flag"] and f"by {cost} SP" in r["effect_detail"] for _, _, r in matches)
+    assert data["metadata"]["essence_crafting_coverage"]["extra_slot_min_ml"] == 10
+    assert not any(option["effect"] in recipes for option in data["essence_crafting"])

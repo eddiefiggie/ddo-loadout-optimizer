@@ -699,11 +699,21 @@ for prefix, element in (("Electric", "Electric"), ("Flame", "Fire"), ("Frost", "
     WIKI_DEFENSE_RECIPES[prefix + " Resistant"] = (20, (resistance, *WIKI_SAVE_COMPONENTS))
 # Table 2b (682645) establishes non-scaling shards and their ML1 floor.
 # Each name has a complete host/menu roster and a direct effect receipt.
-WIKI_PRESENCE_RECIPES = frozenset({
+WIKI_FIXED_EFFECT_DETAILS = {
+    "Invulnerability": "Grants damage reduction 5/magic.",
+    "Lesser Arcane Spell Dexterity": "Reduces arcane spell failure by 5 percentage points.",
+}
+for feat in ("Empower", "Empower Healing", "Enlarge", "Extend", "Maximize"):
+    reduction = 2 if feat == "Maximize" else 1
+    WIKI_FIXED_EFFECT_DETAILS["Efficient Metamagic - " + feat] = (
+        f"Reduces {feat}’s additional spell point cost by {reduction} SP. "
+        "Only the strongest item reduction for this feat applies."
+    )
+WIKI_PRESENCE_RECIPES = frozenset(WIKI_FIXED_EFFECT_DETAILS) | frozenset({
     "Aligned", "Blindness Immunity", "Deathblock", "Everbright", "Feather Fall",
     "Ghost Touch", "Metalline", "True Seeing", "Underwater Action",
     "Fearsome", "Unbalancing", "Vengeful",
-    "Invulnerability", "Lesser Arcane Spell Dexterity", "Persuasion", "Songblade",
+    "Persuasion", "Songblade",
 })
 # Individual rows in table 2c, corroborated by both weapon menus in table 1b.
 WIKI_BANE_RECIPES = frozenset(f"{creature} Bane" for creature in (
@@ -974,6 +984,8 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
                     if not parts:
                         rec["flag"] = True
                         rec["stat"] = name
+                        if name in WIKI_FIXED_EFFECT_DETAILS:
+                            rec["effect_detail"] = WIKI_FIXED_EFFECT_DETAILS[name]
                     elif len(parts) == 1:
                         rec.update({k: v for k, v in parts[0].items()
                                     if v is not None})
