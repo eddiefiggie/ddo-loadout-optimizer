@@ -4496,6 +4496,9 @@ ${(() => {
             tail += ` <span class="wz-help">${wzEsc(row.stat)}. ${wzEsc(row.effect_detail)}</span>`;
           }
         }
+        if (row && row.unquantified_effect) {
+          tail += ` <span class="wz-help">${wzEsc(row.unquantified_effect)} is also listed. Its trigger and magnitude are unconfirmed.</span>`;
+        }
         if (row && row.flag && row.effect_detail) {
           tail += ` <span class="wz-help">${wzEsc(row.effect_detail)}</span>`;
         }

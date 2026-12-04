@@ -1186,6 +1186,11 @@ MIXED_PROC_ROWS = {"Desert Sand":"Desert Sand blast", "Resonant":"Resonant blast
 TENDON_RECIPES = {"Tendon Slice": "Tendon slice", "Insightful Tendon Slice": "Ins. Tendon slice"}
 for recipe, curve in TENDON_RECIPES.items():
     WIKI_DEFENSE_RECIPES[recipe] = (10 if recipe.startswith("Insightful") else 1, ((recipe, None, curve),))
+# Combined prefix table names Destruction after Armor-Piercing. The U81
+# row prints only the latter. Do not invent a numerical Destruction grant.
+U81_PREFIX_CURVES["Armor Destroying bypass"] = (15,15,16,17,17,18,18,19,20,20,21,21,22,23,23,24,24)
+WIKI_DEFENSE_RECIPES["Armor Destroying"] = (20, (("Fortification Bypass", "Enhancement", "Armor Destroying bypass"),))
+WIKI_FRACTION_COMPONENTS.add(("Armor Destroying", "Fortification Bypass"))
 WIKI_RECONSTRUCTED_RECIPES = WIKI_DICE_ROWS.keys() | WIKI_STANDALONE_RECIPES | WIKI_DEFENSE_RECIPES.keys() | WIKI_PRESENCE_RECIPES | WIKI_CONDITIONAL_SAVES.keys() | WIKI_WEAPON_PROC_PARTS.keys()
 DEFENSE_RECIPES = {
     "Resistance": (None, SAVE_PARTS),
@@ -1477,6 +1482,8 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
                             evidence_status="descriptive", effect_detail="On hit: 6% chance to slow target movement by 50%.",
                             values_by_ml=[str(value) + " seconds" if ml >= floor else None
                                           for ml, value in enumerate(durations, 1)])
+            if reconstruct and name == "Armor Destroying":
+                part["unquantified_effect"] = "Destruction"
             parts.append(part)
 
         if reconstruct and name.endswith(" Damaging Effect") and name.removesuffix(" Damaging Effect") in ABILITY_CRITICAL_EFFECTS and parts:
