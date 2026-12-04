@@ -596,7 +596,16 @@ def wiki_combined_ability_parts(receipt, group, menu, parts, rows):
 SAVE_PARTS = ("Fortitude Save", "Reflex Save", "Will Save")
 SHELTERING_PARTS = ("Magical Sheltering", "Physical Sheltering")
 WIKI_SAVE_COMPONENTS = tuple((stat, "Resistance", "Resistance (save)") for stat in SAVE_PARTS)
+# Protection (682708) and Fortification (723727), with typed curves from
+# table 3b (704338) and ordered dual prefixes from tables 1b and 2c.
+WIKI_PROTECTION = ("Deflection AC", "Deflection", "Protection")
+WIKI_FORTIFICATION = ("Fortification", "Enhancement", "Fortification")
 WIKI_DEFENSE_RECIPES = {
+    "Protection": (1, (WIKI_PROTECTION,)),
+    "Protected": (20, (WIKI_PROTECTION, *WIKI_SAVE_COMPONENTS)),
+    "Reinforced": (20, (WIKI_PROTECTION, ("Physical Sheltering", "Enhancement", "Sheltering"))),
+    "Riveted": (20, (WIKI_PROTECTION, WIKI_FORTIFICATION)),
+    "Fortifying": (20, (("Constitution", "Enhancement", "Ability"), WIKI_FORTIFICATION)),
     "Resistance": (1, WIKI_SAVE_COMPONENTS),
     "Sheltering": (1, tuple((stat, "Enhancement", "Sheltering") for stat in SHELTERING_PARTS)),
 }
