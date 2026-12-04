@@ -13,14 +13,14 @@ def test_direct_point_curves_preserve_all_levels_and_solver_scope():
     rows = [row for menus in data["essence_placements"]["groups"].values()
             for records in menus.values() for row in records
             if row["effect"] in WIKI_POINT_CURVES and row.get("magnitude_from") == "ddowiki"]
-    assert len(rows) == 171
+    assert len(rows) == 227
     for row in rows:
         component, stat, bonus, floor, family = WIKI_POINT_CURVES[row["effect"]]
         assert (row["source_stat"], row["stat"], row["bonus_type"], row["min_ml"], row["unit"]) == (
             component, stat, bonus, floor, "flat")
         assert row["values_by_ml"] == [int(value) for value in raw[family]]
     offered = [opt for opt in data["essence_crafting"] if opt["effect"] in WIKI_POINT_CURVES]
-    assert len(offered) == 75
+    assert len(offered) == 99
     for opt in offered:
         assert len(opt["affixes"]) == 1
         grant = opt["affixes"][0]

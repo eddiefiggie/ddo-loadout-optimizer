@@ -486,6 +486,13 @@ WIKI_POINT_CURVES = {
     "Insightful Spell Resistance": ("Spell Resistance", "Spell Resistance", "Insight", 10, "Ins. Spell Resistance"),
 }
 
+# Energy Resistance revision 636802 describes flat points of Enhancement
+# resistance. Table 2c revision 684509 names each recipe; the ordinary
+# table 3b row is Resistance, distinct from Resistance (save) and Absorption.
+for element in ("Acid", "Cold", "Electric", "Fire", "Light", "Negative", "Poison", "Sonic"):
+    recipe = element + " Resistance"
+    WIKI_POINT_CURVES[recipe] = (recipe, recipe, "Enhancement", 1, "Resistance")
+
 # Table 2c as rendered in Essence Crafting enchantments rev 684509 identifies
 # each of these standalone recipes by name and family. Table 3b rev 704338
 # supplies the vectors and the ML10 Insight floor. Only literal components
