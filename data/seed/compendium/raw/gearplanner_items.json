@@ -3872,9 +3872,6 @@
         "quests": [
             "An Offering of Blood"
         ],
-        "sets": [
-            "Vulkoor's Chosen"
-        ],
         "slot": "Weapon",
         "type": "Daggers",
         "url": "/page/Item:Ancient_Vulkoorim_Dagger"
@@ -17021,9 +17018,6 @@
         "pack": "Demon Sands",
         "quests": [
             "The Chamber of Raiyum"
-        ],
-        "sets": [
-            "Vulkoor's Chosen"
         ],
         "slot": "Bracers",
         "type": "Wrist items",
@@ -30343,9 +30337,6 @@
         "name": "Collapsible Shortbow",
         "quests": [
             "Sands of Menechtarun"
-        ],
-        "sets": [
-            "Vulkoor's Chosen"
         ],
         "slot": "Weapon",
         "type": "Short Bows",
@@ -54539,9 +54530,6 @@
         "quests": [
             "Epic Crafting"
         ],
-        "sets": [
-            "Epic Vulkoor's Chosen"
-        ],
         "slot": "Weapon",
         "type": "Daggers",
         "url": "/page/Item:Epic_Ancient_Vulkoorim_Dagger"
@@ -55432,9 +55420,6 @@
         "quests": [
             "Sands of Menechtarun"
         ],
-        "sets": [
-            "Epic Vulkoor's Chosen"
-        ],
         "slot": "Trinket",
         "type": "Trinket items",
         "url": "/page/Item:Epic_Bloodstone"
@@ -55900,9 +55885,6 @@
         ],
         "ml": 20,
         "name": "Epic Bracers of Deftness",
-        "sets": [
-            "Epic Vulkoor's Chosen"
-        ],
         "slot": "Bracers",
         "type": "Wrist items",
         "url": "/page/Item:Epic_Bracers_of_Deftness"
@@ -57752,9 +57734,6 @@
         "name": "Epic Collapsible Shortbow",
         "quests": [
             "Epic Crafting"
-        ],
-        "sets": [
-            "Epic Vulkoor's Chosen"
         ],
         "slot": "Weapon",
         "type": "Short Bows",
@@ -66889,9 +66868,6 @@
         ],
         "ml": 20,
         "name": "Epic Pouch of Jerky",
-        "sets": [
-            "Epic Vulkoor's Chosen"
-        ],
         "slot": "Trinket",
         "type": "Trinket items",
         "url": "/page/Item:Epic_Pouch_of_Jerky"
@@ -70201,9 +70177,6 @@
         ],
         "ml": 20,
         "name": "Epic Shield of the Scorpion",
-        "sets": [
-            "Epic Vulkoor's Chosen"
-        ],
         "slot": "Offhand",
         "type": "Large shields",
         "url": "/page/Item:Epic_Shield_of_the_Scorpion"
@@ -70719,9 +70692,6 @@
         ],
         "ml": 20,
         "name": "Epic Silken Mail",
-        "sets": [
-            "Epic Vulkoor's Chosen"
-        ],
         "slot": "Armor",
         "type": "Light armor",
         "url": "/page/Item:Epic_Silken_Mail"
@@ -71409,9 +71379,6 @@
         ],
         "ml": 20,
         "name": "Epic Spectral Gloves",
-        "sets": [
-            "Epic Vulkoor's Chosen"
-        ],
         "slot": "Gloves",
         "type": "Hand items",
         "url": "/page/Item:Epic_Spectral_Gloves"
@@ -71851,9 +71818,6 @@
         "name": "Epic Sting",
         "quests": [
             "Epic Crafting"
-        ],
-        "sets": [
-            "Epic Vulkoor's Chosen"
         ],
         "slot": "Weapon",
         "type": "Short Swords",
@@ -74602,9 +74566,6 @@
         "quests": [
             "Epic Crafting"
         ],
-        "sets": [
-            "Epic Vulkoor's Chosen"
-        ],
         "slot": "Armor",
         "type": "Cloth armor",
         "url": "/page/Item:Epic_Vulkoorim_Dervish_Robe"
@@ -74648,9 +74609,6 @@
         ],
         "ml": 20,
         "name": "Epic Vulkoorim Fighting Leathers",
-        "sets": [
-            "Epic Vulkoor's Chosen"
-        ],
         "slot": "Armor",
         "type": "Light armor",
         "url": "/page/Item:Epic_Vulkoorim_Fighting_Leathers"
@@ -74679,9 +74637,6 @@
         ],
         "ml": 20,
         "name": "Epic Vulkoorim Pendant",
-        "sets": [
-            "Epic Vulkoor's Chosen"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Epic_Vulkoorim_Pendant"
@@ -109240,9 +109195,6 @@
         "quests": [
             "Legendary Crafting"
         ],
-        "sets": [
-            "Legendary Vulkoor's Chosen"
-        ],
         "slot": "Weapon",
         "type": "Daggers",
         "url": "/page/Item:Legendary_Ancient_Vulkoorim_Dagger"
@@ -112387,9 +112339,6 @@
         ],
         "ml": 30,
         "name": "Legendary Bloodstone",
-        "sets": [
-            "Legendary Vulkoor's Chosen"
-        ],
         "slot": "Trinket",
         "type": "Trinket items",
         "url": "/page/Item:Legendary_Bloodstone"
@@ -113624,9 +113573,6 @@
         ],
         "ml": 30,
         "name": "Legendary Bracers of Deftness",
-        "sets": [
-            "Legendary Vulkoor's Chosen"
-        ],
         "slot": "Bracers",
         "type": "Wrist items",
         "url": "/page/Item:Legendary_Bracers_of_Deftness"
@@ -119769,9 +119715,6 @@
         "name": "Legendary Collapsible Shortbow",
         "quests": [
             "Legendary Crafting"
-        ],
-        "sets": [
-            "Legendary Vulkoor's Chosen"
         ],
         "slot": "Weapon",
         "type": "Short Bows",
@@ -155493,9 +155436,6 @@
         ],
         "ml": 30,
         "name": "Legendary Pouch of Jerky",
-        "sets": [
-            "Legendary Vulkoor's Chosen"
-        ],
         "slot": "Trinket",
         "type": "Trinket items",
         "url": "/page/Item:Legendary_Pouch_of_Jerky"
@@ -161675,9 +161615,6 @@
         ],
         "ml": 30,
         "name": "Legendary Shield of the Scorpion",
-        "sets": [
-            "Legendary Vulkoor's Chosen"
-        ],
         "slot": "Offhand",
         "type": "Large shields",
         "url": "/page/Item:Legendary_Shield_of_the_Scorpion"
@@ -165097,9 +165034,6 @@
         ],
         "ml": 30,
         "name": "Legendary Silken Mail",
-        "sets": [
-            "Legendary Vulkoor's Chosen"
-        ],
         "slot": "Armor",
         "type": "Light armor",
         "url": "/page/Item:Legendary_Silken_Mail"
@@ -166630,9 +166564,6 @@
         ],
         "ml": 30,
         "name": "Legendary Spectral Gloves",
-        "sets": [
-            "Legendary Vulkoor's Chosen"
-        ],
         "slot": "Gloves",
         "type": "Hand items",
         "url": "/page/Item:Legendary_Spectral_Gloves"
@@ -167441,9 +167372,6 @@
         "name": "Legendary Sting",
         "quests": [
             "Legendary Crafting"
-        ],
-        "sets": [
-            "Legendary Vulkoor's Chosen"
         ],
         "slot": "Weapon",
         "type": "Short Swords",
@@ -174949,9 +174877,6 @@
         ],
         "ml": 30,
         "name": "Legendary Vulkoorim Dervish Robe",
-        "sets": [
-            "Legendary Vulkoor's Chosen"
-        ],
         "slot": "Armor",
         "type": "Cloth armor",
         "url": "/page/Item:Legendary_Vulkoorim_Dervish_Robe"
@@ -174995,9 +174920,6 @@
         ],
         "ml": 30,
         "name": "Legendary Vulkoorim Fighting Leathers",
-        "sets": [
-            "Legendary Vulkoor's Chosen"
-        ],
         "slot": "Armor",
         "type": "Light armor",
         "url": "/page/Item:Legendary_Vulkoorim_Fighting_Leathers"
@@ -175036,9 +174958,6 @@
         ],
         "ml": 30,
         "name": "Legendary Vulkoorim Pendant",
-        "sets": [
-            "Legendary Vulkoor's Chosen"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Legendary_Vulkoorim_Pendant"
@@ -200404,9 +200323,6 @@
         "quests": [
             "Lahar"
         ],
-        "sets": [
-            "Legendary Vulkoor's Chosen"
-        ],
         "slot": "Trinket",
         "type": "Trinket items",
         "url": "/page/Item:Perfected_Bloodstone"
@@ -201346,9 +201262,6 @@
         "name": "Perfected Vulkoorim Pendant",
         "quests": [
             "Lahar"
-        ],
-        "sets": [
-            "Legendary Vulkoor's Chosen"
         ],
         "slot": "Necklace",
         "type": "Neck items",
@@ -203780,9 +203693,6 @@
         "pack": "Demon Sands",
         "quests": [
             "Zawabi's Revenge"
-        ],
-        "sets": [
-            "Vulkoor's Chosen"
         ],
         "slot": "Trinket",
         "type": "Trinket items",
@@ -221954,9 +221864,6 @@
         "quests": [
             "Sands of Menechtarun"
         ],
-        "sets": [
-            "Vulkoor's Chosen"
-        ],
         "slot": "Offhand",
         "type": "Large shields",
         "url": "/page/Item:Shield_of_the_Scorpion"
@@ -226639,9 +226546,6 @@
         "quests": [
             "The Chamber of Raiyum"
         ],
-        "sets": [
-            "Vulkoor's Chosen"
-        ],
         "slot": "Armor",
         "type": "Light armor",
         "url": "/page/Item:Silken_Mail"
@@ -230892,9 +230796,6 @@
         "pack": "Demon Sands",
         "quests": [
             "An Offering of Blood"
-        ],
-        "sets": [
-            "Vulkoor's Chosen"
         ],
         "slot": "Gloves",
         "type": "Hand items",
@@ -235197,9 +235098,6 @@
         "name": "Sting",
         "quests": [
             "Sands of Menechtarun"
-        ],
-        "sets": [
-            "Vulkoor's Chosen"
         ],
         "slot": "Weapon",
         "type": "Short Swords",
@@ -242698,9 +242596,6 @@
         "name": "The Blood Stone",
         "quests": [
             "Sands of Menechtarun"
-        ],
-        "sets": [
-            "Vulkoor's Chosen"
         ],
         "slot": "Trinket",
         "type": "Trinket items",
@@ -257994,9 +257889,6 @@
         "quests": [
             "Sands of Menechtarun"
         ],
-        "sets": [
-            "Vulkoor's Chosen"
-        ],
         "slot": "Armor",
         "type": "Cloth armor",
         "url": "/page/Item:Vulkoorim_Dervish_Robe"
@@ -258038,9 +257930,6 @@
         "quests": [
             "An Offering of Blood"
         ],
-        "sets": [
-            "Vulkoor's Chosen"
-        ],
         "slot": "Armor",
         "type": "Light armor",
         "url": "/page/Item:Vulkoorim_Fighting_Leathers"
@@ -258080,9 +257969,6 @@
         "name": "Vulkoorim Pendant",
         "quests": [
             "Sands of Menechtarun"
-        ],
-        "sets": [
-            "Vulkoor's Chosen"
         ],
         "slot": "Necklace",
         "type": "Neck items",
