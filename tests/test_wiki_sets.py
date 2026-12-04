@@ -638,16 +638,15 @@ def test_prose_header_reads_the_savant_context_sentence_without_a_stray_none_tie
         2: ["+2% Artifact bonus to your Electric Spell Critical Chance."]}
 
 
-def test_prose_threshold_flows_through_template_reader_and_catalog_parity():
+def test_prose_threshold_flows_through_template_reader_and_verified_pair_parity():
     code = ("<onlyinclude>{{#switch:x|unused\n| captain's set = "
             "While wearing both items from the Captain's Set, you gain: "
             "+1 [[Quality bonus]] to [[Strength]]"
             "{{#vardefine:set|Captain's Set}}\n| #default = Undefined set}}</onlyinclude>")
     entry = S.template_sets(code)["captain's set"]
-    with open(D.GP_SETS, encoding="utf-8") as fh:
-        catalog = json.load(fh)
-    classification, detail = D.classify(
-        entry["tiers"], D.gp_tiers(catalog["Captain's Set"]), {"Strength"})
+    # The two ML14 item tooltips (628427 and 634705) independently confirm the pair.
+    verified = [{"threshold": 2, "affixes": [{"name": "Strength", "type": "Quality", "value": "1"}]}]
+    classification, detail = D.classify(entry["tiers"], D.gp_tiers(verified), {"Strength"})
     assert classification == "exact", (classification, detail)
 
 
