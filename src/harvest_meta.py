@@ -40,15 +40,31 @@ _MARSHWALKER_MEMBERS = {
 
 
 _PAIRED_SET_MEMBERS = {
-    "Barbette's Bracers": (628427, "Captain's Set"),
-    "Eagle's Eye": (629695, 'Griffon Set'),
-    "Epic Barbette's Bracer": (629828, "Epic Captain's Set"),
-    "Epic Eagle's Eye": (630014, 'Epic Griffon Set'),
-    "Epic Lion's Mane": (630208, 'Epic Griffon Set'),
-    'Epic Ship Kickers': (630415, "Epic Captain's Set"),
-    "Lion's Mane": (633261, 'Griffon Set'),
-    'Ship Kickers': (634705, "Captain's Set"),
+    "Barbette's Bracers": (628427, "Captain's Set", "The Devil's Handiwork"),
+    "Eagle's Eye": (629695, 'Griffon Set', "The Devil's Handiwork"),
+    "Epic Barbette's Bracer": (629828, "Epic Captain's Set", "Epic The Devil's Handiwork"),
+    "Epic Eagle's Eye": (630014, 'Epic Griffon Set', "Epic The Devil's Handiwork"),
+    "Epic Lion's Mane": (630208, 'Epic Griffon Set', "Epic The Devil's Handiwork"),
+    'Epic Ship Kickers': (630415, "Epic Captain's Set", "Epic The Devil's Handiwork"),
+    "Lion's Mane": (633261, 'Griffon Set', "The Devil's Handiwork"),
+    'Ship Kickers': (634705, "Captain's Set", "The Devil's Handiwork"),
 }
+
+
+# Complete rosters in eight-fixed-set-definitions.md. The paired members above
+# have individual receipts for both memberships. These rows add one membership.
+_ROSTER_GROUPS = (
+    (14, "The Devil's Handiwork", ("Dice", "Slice", "Ivy Helix", "Laurel Helix")),
+    (28, "Epic The Devil's Handiwork", ("Epic Dice", "Epic Slice", "Epic Ivy Helix", "Epic Laurel Helix")),
+    (29, "Astute Alchemist", ("Legendary Alchemist's Crown", "Legendary Alchemist's Pendant")),
+    (29, "Conduit of the Titans", ("Legendary Toven's Hammer", "Titan Control Matrix")),
+    (29, "The Labyrinthian Inferno", ("The Inferno's Demands", "The Inferno's Desire")),
+    (14, "Renegade Champion", ("Construct Champion's Bands", "Quarantine", "Stormreach Guardian's Axe",
+                              "Stormreach Guardian's Crossbow", "Stormreach Guardian's Hammer")),
+    (18, "Fried & Frozen Frenzy", ("Fried Sword Fish", "Frozen Sword Fish")),
+    (32, "Legendary Fried & Frozen Frenzy", ("Legendary Fried Sword Fish", "Legendary Frozen Sword Fish")),
+)
+_ROSTER_MEMBERS = {name: (ml, membership) for ml, membership, names in _ROSTER_GROUPS for name in names}
 
 
 def load(path: str = SHARD_PATH) -> dict:
@@ -114,10 +130,15 @@ def apply(raw_items, shard: dict, rulings: dict | None = None):
                 stats["problems"].append(f"{name}: recheck fixed membership and item revision")
             fixed["sets"] = [set_name]
         if name in _PAIRED_SET_MEMBERS:
-            revision, pair = _PAIRED_SET_MEMBERS[name]
-            if h.get("revid") != revision or pair in it.get("sets", []):
+            revision, pair, handiwork = _PAIRED_SET_MEMBERS[name]
+            if h.get("revid") != revision or it.get("sets"):
                 stats["problems"].append(f"{name}: recheck paired membership and item revision")
-            fixed["sets"] = [pair, *it.get("sets", [])]
+            fixed["sets"] = [pair, handiwork]
+        if name in _ROSTER_MEMBERS:
+            ml, membership = _ROSTER_MEMBERS[name]
+            if h.get("ml") != ml or membership in it.get("sets", []):
+                stats["problems"].append(f"{name}: recheck Wiki roster identity and membership")
+            fixed["sets"] = [*it.get("sets", []), membership]
         for f in FIELDS:
             if rulings.get((name, f)) == "gp":
                 stats[f]["ruled_gp"] += 1

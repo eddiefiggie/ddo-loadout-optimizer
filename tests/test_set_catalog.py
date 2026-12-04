@@ -190,3 +190,10 @@ def test_captain_and_griffon_tiers_are_independent_of_planner():
         assert entry == SC.catalog_from_raw({})[name]
         assert entry["set_bonus"]["piece_bonuses"] == {"2 Pieces": f"+{value} Quality bonus to {stat}"}
         assert "723530" in entry["set_bonus"]["wiki_url"]
+
+
+def test_physical_planner_remainder_has_no_wiki_or_augment_owned_definitions():
+    with open(SC.CATALOG_PATH, encoding="utf-8") as fh:
+        physical = json.load(fh)
+    assert physical
+    assert physical == SC.load_raw()

@@ -445,9 +445,8 @@ def test_spell_critical_damage_is_read_as_a_percentage():
 
 
 def test_every_crit_chance_target_is_a_lore_the_set_catalog_carries_as_a_percentage():
-    path = os.path.join(ROOT, "data", "seed", "compendium", "raw", "gearplanner_sets.json")
-    with open(path, encoding="utf-8") as fh:
-        catalog = {a["name"] for tiers in json.load(fh).values() for t in tiers for a in t["affixes"]}
+    catalog = {a["name"] for tiers in _comparison_catalog().values()
+               for tier in tiers for a in tier["affixes"]}
     targets = {t for p, t in S.STAT_PHRASES.items() if "Crit" in p}
     assert len(targets) >= 10, targets          # refuses to inspect an empty table
     assert targets <= catalog, targets - catalog
@@ -552,8 +551,7 @@ def test_assassinate_dcs_reads_the_flat_stat_and_preserves_value_and_bonus_type(
 
 
 def test_subtle_blade_stated_bonus_reaches_exact_catalog_parity():
-    with open(D.GP_SETS, encoding="utf-8") as fh:
-        catalog = json.load(fh)
+    catalog = _comparison_catalog()
     names = {a["name"] for tiers in catalog.values() for tier in tiers for a in tier["affixes"]}
     # Named item sets rev 720202 and its template rev 723530 state this same line.
     classification, detail = D.classify(
@@ -586,8 +584,7 @@ def test_maximum_hit_points_preserves_flat_and_percent_stats():
 
 
 def test_legendary_bulwark_maximum_hit_points_reaches_exact_catalog_parity():
-    with open(D.GP_SETS, encoding="utf-8") as fh:
-        catalog = json.load(fh)
+    catalog = _comparison_catalog()
     names = {a["name"] for tiers in catalog.values() for tier in tiers for a in tier["affixes"]}
     classification, detail = D.classify(
         {3: ["+10% Legendary bonus to Maximum Hit Points"]},
@@ -721,8 +718,7 @@ def test_numeric_thresholds_reach_parity_without_inventing_affix_meanings():
     template = ("<onlyinclude>{{#switch:x|unused\n| glacial assault = " + raw +
                 "{{#vardefine:set|Glacial Assault}}\n| #default = Undefined}}</onlyinclude>")
     tiers = S.template_sets(template)["glacial assault"]["tiers"]
-    with open(D.GP_SETS, encoding="utf-8") as fh:
-        catalog = json.load(fh)
+    catalog = _comparison_catalog()
     classification, detail = D.classify(
         tiers, D.gp_tiers(catalog["Glacial Assault"]), {"Cold Spell Power"})
     assert classification == "partial", (classification, detail)
@@ -788,8 +784,7 @@ def test_adamancy_exact_preface_and_count_reach_parity_without_bypassing_type_ch
     entry = _worded_count_entry("unbreakable adamancy")
     assert entry["raw"] == raw  # The stored source still includes its preface.
     assert entry["tiers"] == {2: ["+5 [[Luck bonus]] to PRR and MRR."]}
-    with open(D.GP_SETS, encoding="utf-8") as fh:
-        catalog = json.load(fh)
+    catalog = _comparison_catalog()
     classification, detail = D.classify(entry["tiers"], D.gp_tiers(catalog["Unbreakable Adamancy"]),
                                         {"Physical Sheltering", "Magical Sheltering"})
     assert classification == "exact", (classification, detail)
@@ -888,8 +883,7 @@ def test_conditional_count_does_not_make_readable_following_bonuses_unconditiona
     assert len(bonus_lines) == 3
     assert all("affixes" in S.read_clause(line, BONUS_TYPES, names) for line in bonus_lines)
     entry = _worded_count_entry("epic elemental evil set", raw)
-    with open(D.GP_SETS, encoding="utf-8") as fh:
-        catalog = json.load(fh)
+    catalog = _comparison_catalog()
     classification, detail = D.classify(entry["tiers"], D.gp_tiers(catalog["Epic Elemental Evil Set"]), names)
     assert classification == "partial", (classification, detail)
     assert len(detail["quarantined"]) == 1
@@ -960,8 +954,7 @@ def test_archmage_rowspan_keeps_the_note_and_recovers_its_following_bonus_cell()
 
 def test_archmage_recovered_bonus_does_not_establish_an_activation_count():
     entry = next(r for r in S.page_sets(ARCHMAGE_ROWSPAN_PAGE) if r["anchors"] == ["Archmage"])
-    with open(D.GP_SETS, encoding="utf-8") as fh:
-        catalog = json.load(fh)
+    catalog = _comparison_catalog()
     classification, detail = D.classify(entry["tiers"], D.gp_tiers(catalog["Archmage"]), NAMES)
     assert classification == "threshold-unstated", (classification, detail)
     assert "+1% Artifact bonus to Spell Critical Chance" in detail["lines"]
@@ -1000,7 +993,10 @@ COMPARISON_NAMES = SHELTER | {'Sheltering'}
 
 def _comparison_catalog():
     with open(D.GP_SETS, encoding='utf-8') as fh:
-        return json.load(fh)
+        catalog = json.load(fh)
+    with open(os.path.join(ROOT, "tests", "fixtures", "historical-set-comparisons.json"), encoding="utf-8") as fh:
+        catalog.update(json.load(fh))
+    return catalog
 
 
 def test_double_helix_compares_exactly_using_the_wikis_stated_equivalences():

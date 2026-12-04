@@ -3,7 +3,7 @@ import copy
 import json
 from pathlib import Path
 
-from src import planner_items as PI, set_catalog as SC, set_parser as SP, membership
+from src import planner_items as PI, set_catalog as SC, set_parser as SP, membership, harvest_meta
 
 ROOT = Path(__file__).resolve().parents[1]
 PAIRS = {"Slice 'n Dice": (['Slice', 'Dice'], 1), "Epic Slice 'n Dice": (['Epic Slice', 'Epic Dice'], 2)}
@@ -45,7 +45,8 @@ def test_shared_catalog_only_admits_the_verified_seeker_line():
 
 
 def test_reader_restores_only_four_memberships_and_preserves_other_item_fields():
-    items = raw_items()
+    items, stats = harvest_meta.apply(raw_items(), harvest_meta.load(), harvest_meta.load_rulings())
+    assert not stats["problems"]
     actual = []
     for item in items:
         before = copy.deepcopy(item)
@@ -103,7 +104,7 @@ def test_item_source_drift_and_upstream_repair_require_review():
         if mutation == 'duplicate': changed['affixes'].append(copy.deepcopy(flag))
         if mutation == 'wrong type': flag['type'] = 'Quality'
         if mutation == 'wrong value': flag['value'] = 2
-        if mutation == 'already fixed': changed['sets'].append("Slice 'n Dice Set")
+        if mutation == 'already fixed': changed.setdefault('sets', []).append("Slice 'n Dice Set")
         rejects(lambda: PI._record(changed, set()), 'membership source changed')
     assert "Slice 'n Dice Set" in PI._record(item, set())['sets']
     unrelated = {'name': 'Unreviewed', 'affixes': [{'name': "Slice 'n Dice Set", 'type': 'Bool', 'value': 1}], 'sets': []}

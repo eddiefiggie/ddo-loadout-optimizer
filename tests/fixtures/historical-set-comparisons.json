@@ -1,0 +1,400 @@
+{
+  "Subtle Blade": [
+    {
+      "affixes": [
+        {
+          "name": "Assassinate",
+          "type": "Artifact",
+          "value": "3"
+        }
+      ],
+      "threshold": 3
+    }
+  ],
+  "Legendary Bulwark": [
+    {
+      "affixes": [
+        {
+          "name": "False Life (%)",
+          "type": "Legendary",
+          "value": "10"
+        }
+      ],
+      "threshold": 3
+    }
+  ],
+  "Glacial Assault": [
+    {
+      "affixes": [
+        {
+          "name": "Cold Spell Power",
+          "type": "Equipment",
+          "value": "72"
+        }
+      ],
+      "threshold": 2
+    },
+    {
+      "affixes": [
+        {
+          "name": "Cold Spell Power",
+          "type": "Equipment",
+          "value": "78"
+        }
+      ],
+      "threshold": 3
+    }
+  ],
+  "Unbreakable Adamancy": [
+    {
+      "affixes": [
+        {
+          "name": "Sheltering",
+          "type": "Luck",
+          "value": "5"
+        }
+      ],
+      "threshold": 2
+    }
+  ],
+  "Double Helix Set": [
+    {
+      "affixes": [
+        {
+          "name": "Sheltering",
+          "type": "Insight",
+          "value": "2"
+        }
+      ],
+      "threshold": 2
+    }
+  ],
+  "Arcane Guardian": [
+    {
+      "affixes": [
+        {
+          "name": "Magical Sheltering",
+          "type": "Artifact",
+          "value": "30"
+        }
+      ],
+      "threshold": 3
+    }
+  ],
+  "Arcsteel Battlemage": [
+    {
+      "affixes": [
+        {
+          "name": "Electric Spell Power",
+          "type": "Artifact",
+          "value": "25"
+        },
+        {
+          "name": "Fire Spell Power",
+          "type": "Artifact",
+          "value": "25"
+        },
+        {
+          "name": "Force Spell Power",
+          "type": "Artifact",
+          "value": "25"
+        },
+        {
+          "name": "Reconstruction",
+          "type": "Artifact",
+          "value": "25"
+        },
+        {
+          "name": "Lightning Lore",
+          "type": "Artifact",
+          "value": "5"
+        },
+        {
+          "name": "Fire Lore",
+          "type": "Artifact",
+          "value": "5"
+        },
+        {
+          "name": "Kinetic Lore",
+          "type": "Artifact",
+          "value": "5"
+        },
+        {
+          "name": "Repair Lore",
+          "type": "Artifact",
+          "value": "5"
+        },
+        {
+          "name": "Intelligence",
+          "type": "Artifact",
+          "value": "1"
+        },
+        {
+          "name": "Spell Focus Mastery",
+          "type": "Artifact",
+          "value": "1"
+        }
+      ],
+      "threshold": 3
+    }
+  ],
+  "Anger of the Avalanche": [
+    {
+      "affixes": [
+        {
+          "name": "Cold Lore",
+          "type": "Artifact",
+          "value": "6"
+        },
+        {
+          "name": "Sonic Lore",
+          "type": "Artifact",
+          "value": "6"
+        },
+        {
+          "name": "Lightning Lore",
+          "type": "Artifact",
+          "value": "6"
+        },
+        {
+          "name": "Cold Spell Power",
+          "type": "Artifact",
+          "value": "30"
+        },
+        {
+          "name": "Sonic Spell Power",
+          "type": "Artifact",
+          "value": "30"
+        },
+        {
+          "name": "Electric Spell Power",
+          "type": "Artifact",
+          "value": "30"
+        }
+      ],
+      "threshold": 2
+    }
+  ],
+  "Air Savant": [
+    {
+      "affixes": [
+        {
+          "name": "Lightning Lore",
+          "type": "Artifact",
+          "value": "2"
+        }
+      ],
+      "threshold": 2
+    }
+  ],
+  "Might of the Abishai": [
+    {
+      "affixes": [
+        {
+          "name": "Armor Class",
+          "type": "Profane Natural",
+          "value": "3"
+        },
+        {
+          "name": "Well Rounded",
+          "type": "Profane",
+          "value": "1"
+        },
+        {
+          "name": "Spell Focus Mastery",
+          "type": "Profane",
+          "value": "1"
+        }
+      ],
+      "threshold": 3
+    },
+    {
+      "affixes": [
+        {
+          "name": "Armor Class",
+          "type": "Profane Natural",
+          "value": "5"
+        },
+        {
+          "name": "Well Rounded",
+          "type": "Profane",
+          "value": "2"
+        },
+        {
+          "name": "Spell Focus Mastery",
+          "type": "Profane",
+          "value": "2"
+        }
+      ],
+      "threshold": 5
+    }
+  ],
+  "Epic Might of the Abishai": [
+    {
+      "affixes": [
+        {
+          "name": "Sheltering",
+          "type": "Profane",
+          "value": "10"
+        },
+        {
+          "name": "Armor Class",
+          "type": "Profane Natural",
+          "value": "5"
+        },
+        {
+          "name": "Well Rounded",
+          "type": "Profane",
+          "value": "2"
+        },
+        {
+          "name": "Spell Focus Mastery",
+          "type": "Profane",
+          "value": "2"
+        }
+      ],
+      "threshold": 3
+    },
+    {
+      "affixes": [
+        {
+          "name": "Sheltering",
+          "type": "Profane",
+          "value": "15"
+        },
+        {
+          "name": "Armor Class",
+          "type": "Profane Natural",
+          "value": "8"
+        },
+        {
+          "name": "Well Rounded",
+          "type": "Profane",
+          "value": "2"
+        },
+        {
+          "name": "Spell Focus Mastery",
+          "type": "Profane",
+          "value": "2"
+        }
+      ],
+      "threshold": 5
+    }
+  ],
+  "Legendary Might of the Abishai": [
+    {
+      "affixes": [
+        {
+          "name": "Sheltering",
+          "type": "Profane",
+          "value": "20"
+        },
+        {
+          "name": "Armor Class",
+          "type": "Profane Natural",
+          "value": "10"
+        },
+        {
+          "name": "Well Rounded",
+          "type": "Profane",
+          "value": "2"
+        },
+        {
+          "name": "Spell Focus Mastery",
+          "type": "Profane",
+          "value": "2"
+        },
+        {
+          "name": "Healing Amplification",
+          "type": "Profane",
+          "value": "10"
+        },
+        {
+          "name": "Negative Amplification",
+          "type": "Profane",
+          "value": "10"
+        },
+        {
+          "name": "Repair Amplification",
+          "type": "Profane",
+          "value": "10"
+        }
+      ],
+      "threshold": 3
+    },
+    {
+      "affixes": [
+        {
+          "name": "Sheltering",
+          "type": "Profane",
+          "value": "30"
+        },
+        {
+          "name": "Armor Class",
+          "type": "Profane Natural",
+          "value": "10"
+        },
+        {
+          "name": "Well Rounded",
+          "type": "Profane",
+          "value": "3"
+        },
+        {
+          "name": "Spell Focus Mastery",
+          "type": "Profane",
+          "value": "3"
+        },
+        {
+          "name": "Healing Amplification",
+          "type": "Profane",
+          "value": "30"
+        },
+        {
+          "name": "Negative Amplification",
+          "type": "Profane",
+          "value": "30"
+        },
+        {
+          "name": "Repair Amplification",
+          "type": "Profane",
+          "value": "30"
+        }
+      ],
+      "threshold": 5
+    }
+  ],
+  "Wayward Warrior": [
+    {
+      "affixes": [
+        {
+          "name": "Armor Class",
+          "type": "Artifact Natural",
+          "value": "2"
+        },
+        {
+          "name": "Constitution",
+          "type": "Artifact",
+          "value": "1"
+        }
+      ],
+      "threshold": 2
+    }
+  ],
+  "Wayward Warrior (Legendary)": [
+    {
+      "affixes": [
+        {
+          "name": "Armor Class",
+          "type": "Artifact Natural",
+          "value": "5"
+        },
+        {
+          "name": "Constitution",
+          "type": "Artifact",
+          "value": "3"
+        }
+      ],
+      "threshold": 2
+    }
+  ]
+}

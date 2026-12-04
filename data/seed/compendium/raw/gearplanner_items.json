@@ -8919,9 +8919,6 @@
         "quests": [
             "Tavern Brawl"
         ],
-        "sets": [
-            "The Devil's Handiwork"
-        ],
         "slot": "Bracers",
         "type": "Wrist items",
         "url": "/page/Item:Barbette%27s_Bracers"
@@ -31538,9 +31535,6 @@
         "quests": [
             "Night Falls on Stormreach"
         ],
-        "sets": [
-            "Renegade Champion"
-        ],
         "slot": "Bracers",
         "type": "Wrist items",
         "url": "/page/Item:Construct_Champion%27s_Bands"
@@ -42264,9 +42258,6 @@
         "quests": [
             "Multitude of Menace"
         ],
-        "sets": [
-            "The Devil's Handiwork"
-        ],
         "slot": "Weapon",
         "type": "Daggers",
         "url": "/page/Item:Dice"
@@ -51619,9 +51610,6 @@
         "quests": [
             "Subversion"
         ],
-        "sets": [
-            "The Devil's Handiwork"
-        ],
         "slot": "Trinket",
         "type": "Trinket items",
         "url": "/page/Item:Eagle%27s_Eye"
@@ -55305,9 +55293,6 @@
         "pack": "The Devil's Gambit",
         "quests": [
             "Tavern Brawl"
-        ],
-        "sets": [
-            "Epic The Devil's Handiwork"
         ],
         "slot": "Bracers",
         "type": "Wrist items",
@@ -59813,9 +59798,6 @@
         "quests": [
             "Multitude of Menace"
         ],
-        "sets": [
-            "Epic The Devil's Handiwork"
-        ],
         "slot": "Weapon",
         "type": "Daggers",
         "url": "/page/Item:Epic_Dice"
@@ -60613,9 +60595,6 @@
         "pack": "The Devil's Gambit",
         "quests": [
             "Subversion"
-        ],
-        "sets": [
-            "Epic The Devil's Handiwork"
         ],
         "slot": "Trinket",
         "type": "Trinket items",
@@ -65008,8 +64987,7 @@
             "Grim and Barett"
         ],
         "sets": [
-            "Epic Double Helix Set",
-            "Epic The Devil's Handiwork"
+            "Epic Double Helix Set"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -65305,8 +65283,7 @@
             "Grim and Barett"
         ],
         "sets": [
-            "Epic Double Helix Set",
-            "Epic The Devil's Handiwork"
+            "Epic Double Helix Set"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -65504,9 +65481,6 @@
         "pack": "The Devil's Gambit",
         "quests": [
             "Subversion"
-        ],
-        "sets": [
-            "Epic The Devil's Handiwork"
         ],
         "slot": "Necklace",
         "type": "Neck items",
@@ -70913,9 +70887,6 @@
         "quests": [
             "Tavern Brawl"
         ],
-        "sets": [
-            "Epic The Devil's Handiwork"
-        ],
         "slot": "Boots",
         "type": "Feet items",
         "url": "/page/Item:Epic_Ship_Kickers"
@@ -71708,9 +71679,6 @@
         "pack": "The Devil's Gambit",
         "quests": [
             "Multitude of Menace"
-        ],
-        "sets": [
-            "Epic The Devil's Handiwork"
         ],
         "slot": "Weapon",
         "type": "Daggers",
@@ -86040,9 +86008,6 @@
         "quests": [
             "Too Many Cooks"
         ],
-        "sets": [
-            "Fried & Frozen Frenzy"
-        ],
         "slot": "Weapon",
         "type": "Long Swords",
         "url": "/page/Item:Fried_Sword_Fish"
@@ -86678,9 +86643,6 @@
         "name": "Frozen Sword Fish",
         "quests": [
             "Too Many Cooks"
-        ],
-        "sets": [
-            "Fried & Frozen Frenzy"
         ],
         "slot": "Weapon",
         "type": "Long Swords",
@@ -104218,8 +104180,7 @@
             "Grim and Barett"
         ],
         "sets": [
-            "Double Helix Set",
-            "The Devil's Handiwork"
+            "Double Helix Set"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -108220,8 +108181,7 @@
             "Grim and Barett"
         ],
         "sets": [
-            "Double Helix Set",
-            "The Devil's Handiwork"
+            "Double Helix Set"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -109769,9 +109729,6 @@
         "quests": [
             "Legendary Lord of Blades"
         ],
-        "sets": [
-            "Astute Alchemist"
-        ],
         "slot": "Helm",
         "type": "Head items",
         "url": "/page/Item:Legendary_Alchemist%27s_Crown"
@@ -109803,9 +109760,6 @@
         "name": "Legendary Alchemist's Pendant",
         "quests": [
             "Legendary Master Artificer"
-        ],
-        "sets": [
-            "Astute Alchemist"
         ],
         "slot": "Necklace",
         "type": "Neck items",
@@ -137225,9 +137179,6 @@
         "quests": [
             "Too Many Cooks"
         ],
-        "sets": [
-            "Legendary Fried & Frozen Frenzy"
-        ],
         "slot": "Weapon",
         "type": "Long Swords",
         "url": "/page/Item:Legendary_Fried_Sword_Fish"
@@ -137655,9 +137606,6 @@
         "name": "Legendary Frozen Sword Fish",
         "quests": [
             "Too Many Cooks"
-        ],
-        "sets": [
-            "Legendary Fried & Frozen Frenzy"
         ],
         "slot": "Weapon",
         "type": "Long Swords",
@@ -173903,9 +173851,6 @@
         "quests": [
             "Legendary Master Artificer"
         ],
-        "sets": [
-            "Conduit of the Titans"
-        ],
         "slot": "Offhand",
         "type": "Rune Arms",
         "url": "/page/Item:Legendary_Toven%27s_Hammer"
@@ -180200,9 +180145,6 @@
         "pack": "The Devil's Gambit",
         "quests": [
             "Subversion"
-        ],
-        "sets": [
-            "The Devil's Handiwork"
         ],
         "slot": "Necklace",
         "type": "Neck items",
@@ -207130,9 +207072,6 @@
         "quests": [
             "Quarantine"
         ],
-        "sets": [
-            "Renegade Champion"
-        ],
         "slot": "Offhand",
         "type": "Rune Arms",
         "url": "/page/Item:Quarantine"
@@ -225922,9 +225861,6 @@
         "quests": [
             "Tavern Brawl"
         ],
-        "sets": [
-            "The Devil's Handiwork"
-        ],
         "slot": "Boots",
         "type": "Feet items",
         "url": "/page/Item:Ship_Kickers"
@@ -231088,9 +231024,6 @@
         "pack": "The Devil's Gambit",
         "quests": [
             "Multitude of Menace"
-        ],
-        "sets": [
-            "The Devil's Handiwork"
         ],
         "slot": "Weapon",
         "type": "Daggers",
@@ -237931,9 +237864,6 @@
         "quests": [
             "Night Falls on Stormreach"
         ],
-        "sets": [
-            "Renegade Champion"
-        ],
         "slot": "Weapon",
         "type": "Dwarven War Axes",
         "url": "/page/Item:Stormreach_Guardian%27s_Axe"
@@ -237969,9 +237899,6 @@
         "quests": [
             "Night Falls on Stormreach"
         ],
-        "sets": [
-            "Renegade Champion"
-        ],
         "slot": "Weapon",
         "type": "Repeating Light Crossbows",
         "url": "/page/Item:Stormreach_Guardian%27s_Crossbow"
@@ -238006,9 +237933,6 @@
         "name": "Stormreach Guardian's Hammer",
         "quests": [
             "Quarantine"
-        ],
-        "sets": [
-            "Renegade Champion"
         ],
         "slot": "Weapon",
         "type": "War Hammers",
@@ -247496,9 +247420,6 @@
         "quests": [
             "Hunt or Be Hunted"
         ],
-        "sets": [
-            "The Labyrinthian Inferno"
-        ],
         "slot": "Weapon",
         "type": "Kamas",
         "url": "/page/Item:The_Inferno%27s_Demands"
@@ -247539,9 +247460,6 @@
         "name": "The Inferno's Desire",
         "quests": [
             "Hunt or Be Hunted"
-        ],
-        "sets": [
-            "The Labyrinthian Inferno"
         ],
         "slot": "Weapon",
         "type": "Kamas",
@@ -254701,9 +254619,6 @@
         "name": "Titan Control Matrix",
         "quests": [
             "Legendary Master Artificer"
-        ],
-        "sets": [
-            "Conduit of the Titans"
         ],
         "slot": "Bracers",
         "type": "Wrist items",
