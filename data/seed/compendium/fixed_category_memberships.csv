@@ -734,3 +734,126 @@ item_path,ml,category,slot,membership,category_revision,copies
 /page/Item:The_Earth_and_the_Sky,8,Finger items,Ring,Temple's Tempest,523791,1
 /page/Item:The_Flame_and_the_Frost,8,Finger items,Ring,Temple's Inferno,523788,1
 /page/Item:The_Flame_and_the_Frost,8,Finger items,Ring,Temple's Tide,523790,1
+/page/Item:Adherent%27s_Pendant,11,Neck items,Necklace,Oasis of Morality,499650,1
+/page/Item:Bejeweled_Letter_Opener,10,Daggers,Weapon,Oasis of Morality,499650,1
+/page/Item:Bow_of_the_Elements_(Air),10,Long Bows,Weapon,The Desert's Writhing Storm,500339,2
+/page/Item:Bracers_of_the_Demon%27s_Consort,11,Wrist items,Bracers,The Desert's Starless Nights,499651,1
+/page/Item:Bramble-Casters,11,Hand items,Gloves,The Desert's Starless Nights,499651,1
+/page/Item:Cape_of_the_Roc,11,Back items,Cloak,Windlasher's Ferocity,500347,1
+/page/Item:Chainmail_Coif,11,Head items,Helm,Oasis of Morality,499650,1
+/page/Item:Chaosblade,12,Khopeshes,Weapon,Windlasher's Ferocity,500347,1
+/page/Item:Cloak_of_the_Zephyr,11,Back items,Cloak,The Desert's Writhing Storm,500339,1
+/page/Item:Coronation_Shield,10,Large shields,Offhand,Oasis of Morality,499650,1
+/page/Item:Dusk_Heart,11,Trinket items,Trinket,The Desert's Starless Nights,499651,1
+/page/Item:Dustless_Boots,11,Feet items,Boots,Windlasher's Ferocity,500347,1
+/page/Item:Epic_Adherent%27s_Pendant,20,Neck items,Necklace,Epic Oasis of Morality,500343,1
+/page/Item:Epic_Bejeweled_Letter_Opener,20,Daggers,Weapon,Epic Oasis of Morality,500343,1
+/page/Item:Epic_Bow_of_the_Elements_(Air),20,Long Bows,Weapon,The Epic Desert's Writhing Storm,500342,2
+/page/Item:Epic_Bracers_of_the_Demon%27s_Consort,20,Wrist items,Bracers,The Epic Desert's Starless Nights,500346,1
+/page/Item:Epic_Bramble-Casters,20,Hand items,Gloves,The Epic Desert's Starless Nights,500346,1
+/page/Item:Epic_Cape_of_the_Roc,20,Back items,Cloak,Epic Windlasher's Ferocity,500341,1
+/page/Item:Epic_Chainmail_Coif,20,Head items,Helm,Epic Oasis of Morality,500343,1
+/page/Item:Epic_Chaosblade,20,Khopeshes,Weapon,Epic Windlasher's Ferocity,500341,1
+/page/Item:Epic_Cloak_of_the_Zephyr,20,Back items,Cloak,The Epic Desert's Writhing Storm,500342,1
+/page/Item:Epic_Coronation_Shield,20,Large shields,Offhand,Epic Oasis of Morality,500343,1
+/page/Item:Epic_Demon_Scale_Armor,20,Light armor,Armor,Epic Menechtarun Scavenger,500092,1
+/page/Item:Epic_Dusk_Heart,20,Trinket items,Trinket,The Epic Desert's Starless Nights,500346,1
+/page/Item:Epic_Dustless_Boots,20,Feet items,Boots,Epic Windlasher's Ferocity,500341,1
+/page/Item:Epic_Dynastic_Falcata,20,Khopeshes,Weapon,Epic Menechtarun Scavenger,500092,1
+/page/Item:Epic_Flint,20,Daggers,Weapon,The Epic Desert's Writhing Storm,500342,1
+/page/Item:Epic_Gloves_of_the_Falcon,20,Hand items,Gloves,The Epic Desert's Writhing Storm,500342,1
+/page/Item:Epic_Golden_Greaves,20,Feet items,Boots,The Epic Desert's Writhing Storm,500342,1
+/page/Item:Epic_Helm_of_the_Red_Dragon,20,Head items,Helm,Epic Soul of the Red Dragon,500355,1
+/page/Item:Epic_Hruvayah%27s_Medallion,20,Neck items,Necklace,The Epic Desert's Starless Nights,500346,1
+/page/Item:Epic_Hyena_Claw_Necklace,20,Neck items,Necklace,Epic Windlasher's Ferocity,500341,1
+/page/Item:Epic_Marilith_Chain,20,Light armor,Armor,Epic Windlasher's Ferocity,500341,1
+/page/Item:Epic_Mirage,20,Scimitars,Weapon,Epic Windlasher's Ferocity,500341,1
+/page/Item:Epic_Mummy_Wrappings,20,Light armor,Armor,The Epic Desert's Starless Nights,500346,1
+/page/Item:Epic_Red_Dragonhide_Armor,20,Light armor,Armor,Epic Soul of the Red Dragon,500355,1
+/page/Item:Epic_Red_Dragonplate_Armor,20,Heavy armor,Armor,Epic Soul of the Red Dragon,500355,1
+/page/Item:Epic_Red_Dragonscale_Armor,20,Medium armor,Armor,Epic Soul of the Red Dragon,500355,1
+/page/Item:Epic_Red_Dragonscale_Docent,20,Docents,Armor,Epic Soul of the Red Dragon,500355,1
+/page/Item:Epic_Red_Dragonscale_Robe,20,Cloth armor,Armor,Epic Soul of the Red Dragon,500355,1
+/page/Item:Epic_Ring_of_Baphomet,20,Finger items,Ring,The Epic Desert's Starless Nights,500346,1
+/page/Item:Epic_Sandstorm_Glasses,20,Eye items,Goggles,Epic Menechtarun Scavenger,500092,1
+/page/Item:Epic_Seal_of_the_Earth,20,Finger items,Ring,Epic Menechtarun Scavenger,500092,1
+/page/Item:Epic_Shining_Crest_of_St._Markus,20,Head items,Helm,Epic Oasis of Morality,500343,1
+/page/Item:Epic_Spectacles_of_Spirit_Sight,20,Eye items,Goggles,The Epic Desert's Starless Nights,500346,1
+/page/Item:Epic_Spiked_Turban,20,Head items,Helm,The Epic Desert's Writhing Storm,500342,1
+/page/Item:Epic_Stinkpelt%27s_Hide,20,Medium armor,Armor,Epic Menechtarun Scavenger,500092,1
+/page/Item:Epic_Storm,20,Heavy Crossbows,Weapon,The Epic Desert's Writhing Storm,500342,1
+/page/Item:Epic_Thornlord,20,Long Bows,Weapon,Epic Menechtarun Scavenger,500092,2
+/page/Item:Epic_Tourney_Armor,20,Light armor,Armor,Epic Menechtarun Scavenger,500092,1
+/page/Item:Epic_Unkor%27s_Cleaver,20,Battle Axes,Weapon,Epic Windlasher's Ferocity,500341,1
+/page/Item:Epic_Vambraces_of_Inner_Light,20,Heavy armor,Armor,Epic Oasis of Morality,500343,1
+/page/Item:Epic_Ward_of_Undeath,20,Large shields,Offhand,Epic Oasis of Morality,500343,1
+/page/Item:Epic_Weathered_Targe,20,Small shields,Offhand,Epic Menechtarun Scavenger,500092,1
+/page/Item:Epic_Whirlwind,20,Great Swords,Weapon,The Epic Desert's Writhing Storm,500342,1
+/page/Item:Epic_Wolf_Whistle,20,Neck items,Necklace,Epic Windlasher's Ferocity,500341,1
+/page/Item:Epic_Zephyr,20,Short Swords,Weapon,The Epic Desert's Writhing Storm,500342,1
+/page/Item:Flint,10,Daggers,Weapon,The Desert's Writhing Storm,500339,1
+/page/Item:Gloves_of_the_Falcon,11,Hand items,Gloves,The Desert's Writhing Storm,500339,1
+/page/Item:Golden_Greaves,11,Feet items,Boots,The Desert's Writhing Storm,500339,1
+/page/Item:Hruvayah%27s_Medallion,11,Neck items,Necklace,The Desert's Starless Nights,499651,1
+/page/Item:Hyena_Claw_Necklace,11,Neck items,Necklace,Windlasher's Ferocity,500347,1
+/page/Item:Legendary_Adherent%27s_Pendant,30,Neck items,Necklace,Legendary Oasis of Morality,504908,1
+/page/Item:Legendary_Bejeweled_Letter_Opener,30,Daggers,Weapon,Legendary Oasis of Morality,504908,1
+/page/Item:Legendary_Bow_of_the_Elements_(Air),30,Long Bows,Weapon,The Legendary Desert's Writhing Storm,504891,2
+/page/Item:Legendary_Bracers_of_the_Demon%27s_Consort,30,Wrist items,Bracers,The Legendary Desert's Starless Nights,509180,1
+/page/Item:Legendary_Bramble-Casters,30,Hand items,Gloves,The Legendary Desert's Starless Nights,509180,1
+/page/Item:Legendary_Cape_of_the_Roc,30,Back items,Cloak,Legendary Windlasher's Ferocity,504897,1
+/page/Item:Legendary_Chainmail_Coif,30,Head items,Helm,Legendary Oasis of Morality,504908,1
+/page/Item:Legendary_Chaosblade,30,Khopeshes,Weapon,Legendary Windlasher's Ferocity,504897,1
+/page/Item:Legendary_Cloak_of_the_Zephyr,30,Back items,Cloak,The Legendary Desert's Writhing Storm,504891,1
+/page/Item:Legendary_Coronation_Shield,30,Large shields,Offhand,Legendary Oasis of Morality,504908,1
+/page/Item:Legendary_Demon_Scale_Armor,30,Light armor,Armor,Legendary Menechtarun Scavenger,504903,1
+/page/Item:Legendary_Dusk_Heart,30,Trinket items,Trinket,The Legendary Desert's Starless Nights,509180,1
+/page/Item:Legendary_Dustless_Boots,30,Feet items,Boots,Legendary Windlasher's Ferocity,504897,1
+/page/Item:Legendary_Dynastic_Falcata,30,Khopeshes,Weapon,Legendary Menechtarun Scavenger,504903,1
+/page/Item:Legendary_Flint,30,Daggers,Weapon,The Legendary Desert's Writhing Storm,504891,1
+/page/Item:Legendary_Gloves_of_the_Falcon,30,Hand items,Gloves,The Legendary Desert's Writhing Storm,504891,1
+/page/Item:Legendary_Golden_Greaves,30,Feet items,Boots,The Legendary Desert's Writhing Storm,504891,1
+/page/Item:Legendary_Helm_of_the_Red_Dragon,30,Head items,Helm,Legendary Soul of the Red Dragon,500363,1
+/page/Item:Legendary_Hruvayah%27s_Medallion,30,Neck items,Necklace,The Legendary Desert's Starless Nights,509180,1
+/page/Item:Legendary_Hyena_Claw_Necklace,30,Neck items,Necklace,Legendary Windlasher's Ferocity,504897,1
+/page/Item:Legendary_Marilith_Chain,30,Light armor,Armor,Legendary Windlasher's Ferocity,504897,1
+/page/Item:Legendary_Mirage,30,Scimitars,Weapon,Legendary Windlasher's Ferocity,504897,1
+/page/Item:Legendary_Mummy_Wrappings,30,Light armor,Armor,The Legendary Desert's Starless Nights,509180,1
+/page/Item:Legendary_Red_Dragonhide_Armor,30,Light armor,Armor,Legendary Soul of the Red Dragon,500363,1
+/page/Item:Legendary_Red_Dragonplate_Armor,30,Heavy armor,Armor,Legendary Soul of the Red Dragon,500363,1
+/page/Item:Legendary_Red_Dragonscale_Armor,30,Medium armor,Armor,Legendary Soul of the Red Dragon,500363,1
+/page/Item:Legendary_Red_Dragonscale_Docent,30,Docents,Armor,Legendary Soul of the Red Dragon,500363,1
+/page/Item:Legendary_Red_Dragonscale_Robe,30,Cloth armor,Armor,Legendary Soul of the Red Dragon,500363,1
+/page/Item:Legendary_Ring_of_Baphomet,30,Finger items,Ring,The Legendary Desert's Starless Nights,509180,1
+/page/Item:Legendary_Sandstorm_Glasses,30,Eye items,Goggles,Legendary Menechtarun Scavenger,504903,1
+/page/Item:Legendary_Seal_of_the_Earth,30,Finger items,Ring,Legendary Menechtarun Scavenger,504903,1
+/page/Item:Legendary_Shining_Crest_of_St._Markus,30,Head items,Helm,Legendary Oasis of Morality,504908,1
+/page/Item:Legendary_Spectacles_of_Spirit_Sight,30,Eye items,Goggles,The Legendary Desert's Starless Nights,509180,1
+/page/Item:Legendary_Spiked_Turban,30,Head items,Helm,The Legendary Desert's Writhing Storm,504891,1
+/page/Item:Legendary_Stinkpelt%27s_Hide,30,Medium armor,Armor,Legendary Menechtarun Scavenger,504903,1
+/page/Item:Legendary_Storm,30,Heavy Crossbows,Weapon,The Legendary Desert's Writhing Storm,504891,1
+/page/Item:Legendary_Thornlord,30,Long Bows,Weapon,Legendary Menechtarun Scavenger,504903,2
+/page/Item:Legendary_Tourney_Armor,30,Light armor,Armor,Legendary Menechtarun Scavenger,504903,1
+/page/Item:Legendary_Unkor%27s_Cleaver,30,Battle Axes,Weapon,Legendary Windlasher's Ferocity,504897,1
+/page/Item:Legendary_Vambraces_of_Inner_Light,30,Heavy armor,Armor,Legendary Oasis of Morality,504908,1
+/page/Item:Legendary_Ward_of_Undeath,30,Large shields,Offhand,Legendary Oasis of Morality,504908,1
+/page/Item:Legendary_Weathered_Targe,30,Small shields,Offhand,Legendary Menechtarun Scavenger,504903,1
+/page/Item:Legendary_Whirlwind,30,Great Swords,Weapon,The Legendary Desert's Writhing Storm,504891,1
+/page/Item:Legendary_Wolf_Whistle,30,Neck items,Necklace,Legendary Windlasher's Ferocity,504897,1
+/page/Item:Legendary_Zephyr,30,Short Swords,Weapon,The Legendary Desert's Writhing Storm,504891,1
+/page/Item:Marilith_Chain,12,Light armor,Armor,Windlasher's Ferocity,500347,1
+/page/Item:Mirage,10,Scimitars,Weapon,Windlasher's Ferocity,500347,1
+/page/Item:Mummy_Wrappings,10,Light armor,Armor,The Desert's Starless Nights,499651,1
+/page/Item:Perfected_Bracers_of_the_Demon%27s_Consort,30,Wrist items,Bracers,The Legendary Desert's Starless Nights,509180,1
+/page/Item:Perfected_Helm_of_the_Red_Dragon,30,Head items,Helm,Legendary Soul of the Red Dragon,500363,1
+/page/Item:Ring_of_Baphomet,11,Finger items,Ring,The Desert's Starless Nights,499651,1
+/page/Item:Shining_Crest_of_St._Markus,11,Head items,Helm,Oasis of Morality,499650,1
+/page/Item:Spectacles_of_Spirit_Sight,11,Eye items,Goggles,The Desert's Starless Nights,499651,1
+/page/Item:Spiked_Turban,11,Head items,Helm,The Desert's Writhing Storm,500339,1
+/page/Item:Storm,12,Heavy Crossbows,Weapon,The Desert's Writhing Storm,500339,1
+/page/Item:Unkor%27s_Cleaver,10,Battle Axes,Weapon,Windlasher's Ferocity,500347,1
+/page/Item:Vambraces_of_Inner_Light,10,Heavy armor,Armor,Oasis of Morality,499650,1
+/page/Item:Ward_of_Undeath,10,Large shields,Offhand,Oasis of Morality,499650,1
+/page/Item:Whirlwind,10,Great Swords,Weapon,The Desert's Writhing Storm,500339,1
+/page/Item:Wolf_Whistle,11,Neck items,Necklace,Windlasher's Ferocity,500347,1
+/page/Item:Zephyr,10,Short Swords,Weapon,The Desert's Writhing Storm,500339,1

@@ -1432,9 +1432,6 @@
         "quests": [
             "The Chamber of Raiyum"
         ],
-        "sets": [
-            "Oasis of Morality"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Adherent%27s_Pendant"
@@ -11678,9 +11675,6 @@
         "quests": [
             "The Chamber of Raiyum"
         ],
-        "sets": [
-            "Oasis of Morality"
-        ],
         "slot": "Weapon",
         "type": "Daggers",
         "url": "/page/Item:Bejeweled_Letter_Opener"
@@ -16665,9 +16659,6 @@
         "quests": [
             "Sands of Menechtarun"
         ],
-        "sets": [
-            "The Desert's Writhing Storm"
-        ],
         "slot": "Weapon",
         "type": "Long Bows",
         "url": "/page/Item:Bow_of_the_Elements_(Air)"
@@ -16707,9 +16698,6 @@
         "name": "Bow of the Elements (Air)",
         "quests": [
             "Sands of Menechtarun"
-        ],
-        "sets": [
-            "The Desert's Writhing Storm"
         ],
         "slot": "Weapon",
         "type": "Long Bows",
@@ -17472,9 +17460,6 @@
         "quests": [
             "Zawabi's Revenge"
         ],
-        "sets": [
-            "The Desert's Starless Nights"
-        ],
         "slot": "Bracers",
         "type": "Wrist items",
         "url": "/page/Item:Bracers_of_the_Demon%27s_Consort"
@@ -17955,9 +17940,6 @@
         "pack": "Demon Sands",
         "quests": [
             "Zawabi's Revenge"
-        ],
-        "sets": [
-            "The Desert's Starless Nights"
         ],
         "slot": "Gloves",
         "type": "Hand items",
@@ -22841,9 +22823,6 @@
         "quests": [
             "Chains of Flame"
         ],
-        "sets": [
-            "Windlasher's Ferocity"
-        ],
         "slot": "Cloak",
         "type": "Back items",
         "url": "/page/Item:Cape_of_the_Roc"
@@ -24864,9 +24843,6 @@
         "quests": [
             "Sands of Menechtarun"
         ],
-        "sets": [
-            "Oasis of Morality"
-        ],
         "slot": "Helm",
         "type": "Head items",
         "url": "/page/Item:Chainmail_Coif"
@@ -25152,9 +25128,6 @@
         "pack": "Demon Sands",
         "quests": [
             "Zawabi's Revenge"
-        ],
-        "sets": [
-            "Windlasher's Ferocity"
         ],
         "slot": "Weapon",
         "type": "Khopeshes",
@@ -29120,9 +29093,6 @@
         "quests": [
             "Zawabi's Revenge"
         ],
-        "sets": [
-            "The Desert's Writhing Storm"
-        ],
         "slot": "Cloak",
         "type": "Back items",
         "url": "/page/Item:Cloak_of_the_Zephyr"
@@ -32573,9 +32543,6 @@
         "name": "Coronation Shield",
         "quests": [
             "Sands of Menechtarun"
-        ],
-        "sets": [
-            "Oasis of Morality"
         ],
         "slot": "Offhand",
         "type": "Large shields",
@@ -50601,9 +50568,6 @@
         "quests": [
             "Sands of Menechtarun"
         ],
-        "sets": [
-            "The Desert's Starless Nights"
-        ],
         "slot": "Trinket",
         "type": "Trinket items",
         "url": "/page/Item:Dusk_Heart"
@@ -50763,9 +50727,6 @@
         "pack": "Demon Sands",
         "quests": [
             "Zawabi's Revenge"
-        ],
-        "sets": [
-            "Windlasher's Ferocity"
         ],
         "slot": "Boots",
         "type": "Feet items",
@@ -54398,9 +54359,6 @@
         ],
         "ml": 20,
         "name": "Epic Adherent's Pendant",
-        "sets": [
-            "Epic Oasis of Morality"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Epic_Adherent%27s_Pendant"
@@ -54839,9 +54797,6 @@
         "name": "Epic Bejeweled Letter Opener",
         "quests": [
             "Epic Crafting"
-        ],
-        "sets": [
-            "Epic Oasis of Morality"
         ],
         "slot": "Weapon",
         "type": "Daggers",
@@ -55719,9 +55674,6 @@
         "quests": [
             "Epic Crafting"
         ],
-        "sets": [
-            "The Epic Desert's Writhing Storm"
-        ],
         "slot": "Weapon",
         "type": "Long Bows",
         "url": "/page/Item:Epic_Bow_of_the_Elements_(Air)"
@@ -55767,9 +55719,6 @@
         "name": "Epic Bow of the Elements (Air)",
         "quests": [
             "Epic Crafting"
-        ],
-        "sets": [
-            "The Epic Desert's Writhing Storm"
         ],
         "slot": "Weapon",
         "type": "Long Bows",
@@ -55937,9 +55886,6 @@
         ],
         "ml": 20,
         "name": "Epic Bracers of the Demon's Consort",
-        "sets": [
-            "The Epic Desert's Starless Nights"
-        ],
         "slot": "Bracers",
         "type": "Wrist items",
         "url": "/page/Item:Epic_Bracers_of_the_Demon%27s_Consort"
@@ -56007,9 +55953,6 @@
         ],
         "ml": 20,
         "name": "Epic Bramble-Casters",
-        "sets": [
-            "The Epic Desert's Starless Nights"
-        ],
         "slot": "Gloves",
         "type": "Hand items",
         "url": "/page/Item:Epic_Bramble-Casters"
@@ -56672,9 +56615,6 @@
         "quests": [
             "Sands of Menechtarun"
         ],
-        "sets": [
-            "Epic Windlasher's Ferocity"
-        ],
         "slot": "Cloak",
         "type": "Back items",
         "url": "/page/Item:Epic_Cape_of_the_Roc"
@@ -57102,9 +57042,6 @@
         ],
         "ml": 20,
         "name": "Epic Chainmail Coif",
-        "sets": [
-            "Epic Oasis of Morality"
-        ],
         "slot": "Helm",
         "type": "Head items",
         "url": "/page/Item:Epic_Chainmail_Coif"
@@ -57134,9 +57071,6 @@
         "name": "Epic Chaosblade",
         "quests": [
             "Epic Crafting"
-        ],
-        "sets": [
-            "Epic Windlasher's Ferocity"
         ],
         "slot": "Weapon",
         "type": "Khopeshes",
@@ -57590,9 +57524,6 @@
         ],
         "ml": 20,
         "name": "Epic Cloak of the Zephyr",
-        "sets": [
-            "The Epic Desert's Writhing Storm"
-        ],
         "slot": "Cloak",
         "type": "Back items",
         "url": "/page/Item:Epic_Cloak_of_the_Zephyr"
@@ -57805,9 +57736,6 @@
         ],
         "ml": 20,
         "name": "Epic Coronation Shield",
-        "sets": [
-            "Epic Oasis of Morality"
-        ],
         "slot": "Offhand",
         "type": "Large shields",
         "url": "/page/Item:Epic_Coronation_Shield"
@@ -58936,9 +58864,6 @@
         ],
         "ml": 20,
         "name": "Epic Demon Scale Armor",
-        "sets": [
-            "Epic Menechtarun Scavenger"
-        ],
         "slot": "Armor",
         "type": "Light armor",
         "url": "/page/Item:Epic_Demon_Scale_Armor"
@@ -59914,9 +59839,6 @@
         ],
         "ml": 20,
         "name": "Epic Dusk Heart",
-        "sets": [
-            "The Epic Desert's Starless Nights"
-        ],
         "slot": "Trinket",
         "type": "Trinket items",
         "url": "/page/Item:Epic_Dusk_Heart"
@@ -59945,9 +59867,6 @@
         ],
         "ml": 20,
         "name": "Epic Dustless Boots",
-        "sets": [
-            "Epic Windlasher's Ferocity"
-        ],
         "slot": "Boots",
         "type": "Feet items",
         "url": "/page/Item:Epic_Dustless_Boots"
@@ -60005,9 +59924,6 @@
         "name": "Epic Dynastic Falcata",
         "quests": [
             "Epic Crafting"
-        ],
-        "sets": [
-            "Epic Menechtarun Scavenger"
         ],
         "slot": "Weapon",
         "type": "Khopeshes",
@@ -62424,9 +62340,6 @@
         "quests": [
             "Epic Crafting"
         ],
-        "sets": [
-            "The Epic Desert's Writhing Storm"
-        ],
         "slot": "Weapon",
         "type": "Daggers",
         "url": "/page/Item:Epic_Flint"
@@ -62877,9 +62790,6 @@
         ],
         "ml": 20,
         "name": "Epic Gloves of the Falcon",
-        "sets": [
-            "The Epic Desert's Writhing Storm"
-        ],
         "slot": "Gloves",
         "type": "Hand items",
         "url": "/page/Item:Epic_Gloves_of_the_Falcon"
@@ -63079,9 +62989,6 @@
         ],
         "ml": 20,
         "name": "Epic Golden Greaves",
-        "sets": [
-            "The Epic Desert's Writhing Storm"
-        ],
         "slot": "Boots",
         "type": "Feet items",
         "url": "/page/Item:Epic_Golden_Greaves"
@@ -63590,9 +63497,6 @@
         "quests": [
             "Plane of Night"
         ],
-        "sets": [
-            "Epic Soul of the Red Dragon"
-        ],
         "slot": "Helm",
         "type": "Head items",
         "url": "/page/Item:Epic_Helm_of_the_Red_Dragon"
@@ -63693,9 +63597,6 @@
         ],
         "ml": 20,
         "name": "Epic Hruvayah's Medallion",
-        "sets": [
-            "The Epic Desert's Starless Nights"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Epic_Hruvayah%27s_Medallion"
@@ -63954,9 +63855,6 @@
         ],
         "ml": 20,
         "name": "Epic Hyena Claw Necklace",
-        "sets": [
-            "Epic Windlasher's Ferocity"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Epic_Hyena_Claw_Necklace"
@@ -65239,9 +65137,6 @@
         ],
         "ml": 20,
         "name": "Epic Marilith Chain",
-        "sets": [
-            "Epic Windlasher's Ferocity"
-        ],
         "slot": "Armor",
         "type": "Light armor",
         "url": "/page/Item:Epic_Marilith_Chain"
@@ -65735,9 +65630,6 @@
         "quests": [
             "Epic Crafting"
         ],
-        "sets": [
-            "Epic Windlasher's Ferocity"
-        ],
         "slot": "Weapon",
         "type": "Scimitars",
         "url": "/page/Item:Epic_Mirage"
@@ -65956,9 +65848,6 @@
         ],
         "ml": 20,
         "name": "Epic Mummy Wrappings",
-        "sets": [
-            "The Epic Desert's Starless Nights"
-        ],
         "slot": "Armor",
         "type": "Light armor",
         "url": "/page/Item:Epic_Mummy_Wrappings"
@@ -67315,9 +67204,6 @@
         "quests": [
             "Plane of Night"
         ],
-        "sets": [
-            "Epic Soul of the Red Dragon"
-        ],
         "slot": "Armor",
         "type": "Light armor",
         "url": "/page/Item:Epic_Red_Dragonhide_Armor"
@@ -67360,9 +67246,6 @@
         "quests": [
             "Vault of Night"
         ],
-        "sets": [
-            "Epic Soul of the Red Dragon"
-        ],
         "slot": "Armor",
         "type": "Heavy armor",
         "url": "/page/Item:Epic_Red_Dragonplate_Armor"
@@ -67404,9 +67287,6 @@
         "pack": "The Vault of Night",
         "quests": [
             "Plane of Night"
-        ],
-        "sets": [
-            "Epic Soul of the Red Dragon"
         ],
         "slot": "Armor",
         "type": "Medium armor",
@@ -67455,9 +67335,6 @@
         "quests": [
             "Vault of Night"
         ],
-        "sets": [
-            "Epic Soul of the Red Dragon"
-        ],
         "slot": "Armor",
         "type": "Docents",
         "url": "/page/Item:Epic_Red_Dragonscale_Docent"
@@ -67499,9 +67376,6 @@
         "pack": "The Vault of Night",
         "quests": [
             "Plane of Night"
-        ],
-        "sets": [
-            "Epic Soul of the Red Dragon"
         ],
         "slot": "Armor",
         "type": "Cloth armor",
@@ -67684,9 +67558,6 @@
         ],
         "ml": 20,
         "name": "Epic Ring of Baphomet",
-        "sets": [
-            "The Epic Desert's Starless Nights"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Epic_Ring_of_Baphomet"
@@ -68890,9 +68761,6 @@
         ],
         "ml": 20,
         "name": "Epic Sandstorm Glasses",
-        "sets": [
-            "Epic Menechtarun Scavenger"
-        ],
         "slot": "Goggles",
         "type": "Eye items",
         "url": "/page/Item:Epic_Sandstorm_Glasses"
@@ -69622,9 +69490,6 @@
         ],
         "ml": 20,
         "name": "Epic Seal of the Earth",
-        "sets": [
-            "Epic Menechtarun Scavenger"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Epic_Seal_of_the_Earth"
@@ -70221,9 +70086,6 @@
         ],
         "ml": 20,
         "name": "Epic Shining Crest of St. Markus",
-        "sets": [
-            "Epic Oasis of Morality"
-        ],
         "slot": "Helm",
         "type": "Head items",
         "url": "/page/Item:Epic_Shining_Crest_of_St._Markus"
@@ -71322,9 +71184,6 @@
         ],
         "ml": 20,
         "name": "Epic Spectacles of Spirit Sight",
-        "sets": [
-            "The Epic Desert's Starless Nights"
-        ],
         "slot": "Goggles",
         "type": "Eye items",
         "url": "/page/Item:Epic_Spectacles_of_Spirit_Sight"
@@ -71491,9 +71350,6 @@
         ],
         "ml": 20,
         "name": "Epic Spiked Turban",
-        "sets": [
-            "The Epic Desert's Writhing Storm"
-        ],
         "slot": "Helm",
         "type": "Head items",
         "url": "/page/Item:Epic_Spiked_Turban"
@@ -71840,9 +71696,6 @@
         ],
         "ml": 20,
         "name": "Epic Stinkpelt's Hide",
-        "sets": [
-            "Epic Menechtarun Scavenger"
-        ],
         "slot": "Armor",
         "type": "Medium armor",
         "url": "/page/Item:Epic_Stinkpelt%27s_Hide"
@@ -71998,9 +71851,6 @@
         "name": "Epic Storm",
         "quests": [
             "Epic Crafting"
-        ],
-        "sets": [
-            "The Epic Desert's Writhing Storm"
         ],
         "slot": "Weapon",
         "type": "Heavy Crossbows",
@@ -73901,9 +73751,6 @@
         "quests": [
             "Epic Crafting"
         ],
-        "sets": [
-            "Epic Menechtarun Scavenger"
-        ],
         "slot": "Weapon",
         "type": "Long Bows",
         "url": "/page/Item:Epic_Thornlord"
@@ -73939,9 +73786,6 @@
         "name": "Epic Thornlord",
         "quests": [
             "Epic Crafting"
-        ],
-        "sets": [
-            "Epic Menechtarun Scavenger"
         ],
         "slot": "Weapon",
         "type": "Long Bows",
@@ -74137,9 +73981,6 @@
         ],
         "ml": 20,
         "name": "Epic Tourney Armor",
-        "sets": [
-            "Epic Menechtarun Scavenger"
-        ],
         "slot": "Armor",
         "type": "Light armor",
         "url": "/page/Item:Epic_Tourney_Armor"
@@ -74379,9 +74220,6 @@
         "quests": [
             "Epic Crafting"
         ],
-        "sets": [
-            "Epic Windlasher's Ferocity"
-        ],
         "slot": "Weapon",
         "type": "Battle Axes",
         "url": "/page/Item:Epic_Unkor%27s_Cleaver"
@@ -74457,9 +74295,6 @@
         ],
         "ml": 20,
         "name": "Epic Vambraces of Inner Light",
-        "sets": [
-            "Epic Oasis of Morality"
-        ],
         "slot": "Armor",
         "type": "Heavy armor",
         "url": "/page/Item:Epic_Vambraces_of_Inner_Light"
@@ -74649,9 +74484,6 @@
         ],
         "ml": 20,
         "name": "Epic Ward of Undeath",
-        "sets": [
-            "Epic Oasis of Morality"
-        ],
         "slot": "Offhand",
         "type": "Large shields",
         "url": "/page/Item:Epic_Ward_of_Undeath"
@@ -74695,9 +74527,6 @@
         ],
         "ml": 20,
         "name": "Epic Weathered Targe",
-        "sets": [
-            "Epic Menechtarun Scavenger"
-        ],
         "slot": "Offhand",
         "type": "Small shields",
         "url": "/page/Item:Epic_Weathered_Targe"
@@ -74768,9 +74597,6 @@
         "name": "Epic Whirlwind",
         "quests": [
             "Epic Crafting"
-        ],
-        "sets": [
-            "The Epic Desert's Writhing Storm"
         ],
         "slot": "Weapon",
         "type": "Great Swords",
@@ -74847,9 +74673,6 @@
         ],
         "ml": 20,
         "name": "Epic Wolf Whistle",
-        "sets": [
-            "Epic Windlasher's Ferocity"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Epic_Wolf_Whistle"
@@ -75101,9 +74924,6 @@
         "name": "Epic Zephyr",
         "quests": [
             "Epic Crafting"
-        ],
-        "sets": [
-            "The Epic Desert's Writhing Storm"
         ],
         "slot": "Weapon",
         "type": "Short Swords",
@@ -83938,9 +83758,6 @@
         "quests": [
             "Sands of Menechtarun"
         ],
-        "sets": [
-            "The Desert's Writhing Storm"
-        ],
         "slot": "Weapon",
         "type": "Daggers",
         "url": "/page/Item:Flint"
@@ -89864,9 +89681,6 @@
         "quests": [
             "Sands of Menechtarun"
         ],
-        "sets": [
-            "The Desert's Writhing Storm"
-        ],
         "slot": "Gloves",
         "type": "Hand items",
         "url": "/page/Item:Gloves_of_the_Falcon"
@@ -91014,9 +90828,6 @@
         "pack": "Demon Sands",
         "quests": [
             "Chains of Flame"
-        ],
-        "sets": [
-            "The Desert's Writhing Storm"
         ],
         "slot": "Boots",
         "type": "Feet items",
@@ -99674,9 +99485,6 @@
         "quests": [
             "Chains of Flame"
         ],
-        "sets": [
-            "The Desert's Starless Nights"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Hruvayah%27s_Medallion"
@@ -100275,9 +100083,6 @@
         "name": "Hyena Claw Necklace",
         "quests": [
             "Sands of Menechtarun"
-        ],
-        "sets": [
-            "Windlasher's Ferocity"
         ],
         "slot": "Necklace",
         "type": "Neck items",
@@ -108131,9 +107936,6 @@
         "quests": [
             "Legendary Crafting"
         ],
-        "sets": [
-            "Legendary Oasis of Morality"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Legendary_Adherent%27s_Pendant"
@@ -111028,9 +110830,6 @@
         "quests": [
             "Legendary Crafting"
         ],
-        "sets": [
-            "Legendary Oasis of Morality"
-        ],
         "slot": "Weapon",
         "type": "Daggers",
         "url": "/page/Item:Legendary_Bejeweled_Letter_Opener"
@@ -113258,9 +113057,6 @@
         "quests": [
             "Legendary Crafting"
         ],
-        "sets": [
-            "The Legendary Desert's Writhing Storm"
-        ],
         "slot": "Weapon",
         "type": "Long Bows",
         "url": "/page/Item:Legendary_Bow_of_the_Elements_(Air)"
@@ -113306,9 +113102,6 @@
         "name": "Legendary Bow of the Elements (Air)",
         "quests": [
             "Legendary Crafting"
-        ],
-        "sets": [
-            "The Legendary Desert's Writhing Storm"
         ],
         "slot": "Weapon",
         "type": "Long Bows",
@@ -113641,9 +113434,6 @@
         ],
         "ml": 30,
         "name": "Legendary Bracers of the Demon's Consort",
-        "sets": [
-            "The Legendary Desert's Starless Nights"
-        ],
         "slot": "Bracers",
         "type": "Wrist items",
         "url": "/page/Item:Legendary_Bracers_of_the_Demon%27s_Consort"
@@ -113919,9 +113709,6 @@
         ],
         "ml": 30,
         "name": "Legendary Bramble-Casters",
-        "sets": [
-            "The Legendary Desert's Starless Nights"
-        ],
         "slot": "Gloves",
         "type": "Hand items",
         "url": "/page/Item:Legendary_Bramble-Casters"
@@ -116280,9 +116067,6 @@
         ],
         "ml": 30,
         "name": "Legendary Cape of the Roc",
-        "sets": [
-            "Legendary Windlasher's Ferocity"
-        ],
         "slot": "Cloak",
         "type": "Back items",
         "url": "/page/Item:Legendary_Cape_of_the_Roc"
@@ -118094,9 +117878,6 @@
         ],
         "ml": 30,
         "name": "Legendary Chainmail Coif",
-        "sets": [
-            "Legendary Oasis of Morality"
-        ],
         "slot": "Helm",
         "type": "Head items",
         "url": "/page/Item:Legendary_Chainmail_Coif"
@@ -118275,9 +118056,6 @@
         "name": "Legendary Chaosblade",
         "quests": [
             "Legendary Crafting"
-        ],
-        "sets": [
-            "Legendary Windlasher's Ferocity"
         ],
         "slot": "Weapon",
         "type": "Khopeshes",
@@ -119359,9 +119137,6 @@
         ],
         "ml": 30,
         "name": "Legendary Cloak of the Zephyr",
-        "sets": [
-            "The Legendary Desert's Writhing Storm"
-        ],
         "slot": "Cloak",
         "type": "Back items",
         "url": "/page/Item:Legendary_Cloak_of_the_Zephyr"
@@ -120473,9 +120248,6 @@
         ],
         "ml": 30,
         "name": "Legendary Coronation Shield",
-        "sets": [
-            "Legendary Oasis of Morality"
-        ],
         "slot": "Offhand",
         "type": "Large shields",
         "url": "/page/Item:Legendary_Coronation_Shield"
@@ -125637,9 +125409,6 @@
         ],
         "ml": 30,
         "name": "Legendary Demon Scale Armor",
-        "sets": [
-            "Legendary Menechtarun Scavenger"
-        ],
         "slot": "Armor",
         "type": "Light armor",
         "url": "/page/Item:Legendary_Demon_Scale_Armor"
@@ -130041,9 +129810,6 @@
         ],
         "ml": 30,
         "name": "Legendary Dusk Heart",
-        "sets": [
-            "The Legendary Desert's Starless Nights"
-        ],
         "slot": "Trinket",
         "type": "Trinket items",
         "url": "/page/Item:Legendary_Dusk_Heart"
@@ -130142,9 +129908,6 @@
         ],
         "ml": 30,
         "name": "Legendary Dustless Boots",
-        "sets": [
-            "Legendary Windlasher's Ferocity"
-        ],
         "slot": "Boots",
         "type": "Feet items",
         "url": "/page/Item:Legendary_Dustless_Boots"
@@ -130336,9 +130099,6 @@
         "name": "Legendary Dynastic Falcata",
         "quests": [
             "Legendary Crafting"
-        ],
-        "sets": [
-            "Legendary Menechtarun Scavenger"
         ],
         "slot": "Weapon",
         "type": "Khopeshes",
@@ -135588,9 +135348,6 @@
         "quests": [
             "Legendary Crafting"
         ],
-        "sets": [
-            "The Legendary Desert's Writhing Storm"
-        ],
         "slot": "Weapon",
         "type": "Daggers",
         "url": "/page/Item:Legendary_Flint"
@@ -137845,9 +137602,6 @@
         ],
         "ml": 30,
         "name": "Legendary Gloves of the Falcon",
-        "sets": [
-            "The Legendary Desert's Writhing Storm"
-        ],
         "slot": "Gloves",
         "type": "Hand items",
         "url": "/page/Item:Legendary_Gloves_of_the_Falcon"
@@ -138392,9 +138146,6 @@
         ],
         "ml": 30,
         "name": "Legendary Golden Greaves",
-        "sets": [
-            "The Legendary Desert's Writhing Storm"
-        ],
         "slot": "Boots",
         "type": "Feet items",
         "url": "/page/Item:Legendary_Golden_Greaves"
@@ -143099,9 +142850,6 @@
         ],
         "ml": 30,
         "name": "Legendary Helm of the Red Dragon",
-        "sets": [
-            "Legendary Soul of the Red Dragon"
-        ],
         "slot": "Helm",
         "type": "Head items",
         "url": "/page/Item:Legendary_Helm_of_the_Red_Dragon"
@@ -143460,9 +143208,6 @@
         ],
         "ml": 30,
         "name": "Legendary Hruvayah's Medallion",
-        "sets": [
-            "The Legendary Desert's Starless Nights"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Legendary_Hruvayah%27s_Medallion"
@@ -143721,9 +143466,6 @@
         ],
         "ml": 30,
         "name": "Legendary Hyena Claw Necklace",
-        "sets": [
-            "Legendary Windlasher's Ferocity"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Legendary_Hyena_Claw_Necklace"
@@ -150095,9 +149837,6 @@
         ],
         "ml": 30,
         "name": "Legendary Marilith Chain",
-        "sets": [
-            "Legendary Windlasher's Ferocity"
-        ],
         "slot": "Armor",
         "type": "Light armor",
         "url": "/page/Item:Legendary_Marilith_Chain"
@@ -151269,9 +151008,6 @@
         "quests": [
             "Legendary Crafting"
         ],
-        "sets": [
-            "Legendary Windlasher's Ferocity"
-        ],
         "slot": "Weapon",
         "type": "Scimitars",
         "url": "/page/Item:Legendary_Mirage"
@@ -151792,9 +151528,6 @@
         ],
         "ml": 30,
         "name": "Legendary Mummy Wrappings",
-        "sets": [
-            "The Legendary Desert's Starless Nights"
-        ],
         "slot": "Armor",
         "type": "Light armor",
         "url": "/page/Item:Legendary_Mummy_Wrappings"
@@ -156270,9 +156003,6 @@
         "quests": [
             "Legendary Crafting"
         ],
-        "sets": [
-            "Legendary Soul of the Red Dragon"
-        ],
         "slot": "Armor",
         "type": "Light armor",
         "url": "/page/Item:Legendary_Red_Dragonhide_Armor"
@@ -156314,9 +156044,6 @@
         "quests": [
             "Legendary Crafting"
         ],
-        "sets": [
-            "Legendary Soul of the Red Dragon"
-        ],
         "slot": "Armor",
         "type": "Heavy armor",
         "url": "/page/Item:Legendary_Red_Dragonplate_Armor"
@@ -156357,9 +156084,6 @@
         "name": "Legendary Red Dragonscale Armor",
         "quests": [
             "Legendary Crafting"
-        ],
-        "sets": [
-            "Legendary Soul of the Red Dragon"
         ],
         "slot": "Armor",
         "type": "Medium armor",
@@ -156438,9 +156162,6 @@
         "quests": [
             "Legendary Crafting"
         ],
-        "sets": [
-            "Legendary Soul of the Red Dragon"
-        ],
         "slot": "Armor",
         "type": "Docents",
         "url": "/page/Item:Legendary_Red_Dragonscale_Docent"
@@ -156481,9 +156202,6 @@
         "name": "Legendary Red Dragonscale Robe",
         "quests": [
             "Legendary Crafting"
-        ],
-        "sets": [
-            "Legendary Soul of the Red Dragon"
         ],
         "slot": "Armor",
         "type": "Cloth armor",
@@ -156953,9 +156671,6 @@
         ],
         "ml": 30,
         "name": "Legendary Ring of Baphomet",
-        "sets": [
-            "The Legendary Desert's Starless Nights"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Legendary_Ring_of_Baphomet"
@@ -159641,9 +159356,6 @@
         ],
         "ml": 30,
         "name": "Legendary Sandstorm Glasses",
-        "sets": [
-            "Legendary Menechtarun Scavenger"
-        ],
         "slot": "Goggles",
         "type": "Eye items",
         "url": "/page/Item:Legendary_Sandstorm_Glasses"
@@ -160601,9 +160313,6 @@
         ],
         "ml": 30,
         "name": "Legendary Seal of the Earth",
-        "sets": [
-            "Legendary Menechtarun Scavenger"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Legendary_Seal_of_the_Earth"
@@ -161568,9 +161277,6 @@
         ],
         "ml": 30,
         "name": "Legendary Shining Crest of St. Markus",
-        "sets": [
-            "Legendary Oasis of Morality"
-        ],
         "slot": "Helm",
         "type": "Head items",
         "url": "/page/Item:Legendary_Shining_Crest_of_St._Markus"
@@ -166381,9 +166087,6 @@
         ],
         "ml": 30,
         "name": "Legendary Spectacles of Spirit Sight",
-        "sets": [
-            "The Legendary Desert's Starless Nights"
-        ],
         "slot": "Goggles",
         "type": "Eye items",
         "url": "/page/Item:Legendary_Spectacles_of_Spirit_Sight"
@@ -166630,9 +166333,6 @@
         ],
         "ml": 30,
         "name": "Legendary Spiked Turban",
-        "sets": [
-            "The Legendary Desert's Writhing Storm"
-        ],
         "slot": "Helm",
         "type": "Head items",
         "url": "/page/Item:Legendary_Spiked_Turban"
@@ -167269,9 +166969,6 @@
         ],
         "ml": 30,
         "name": "Legendary Stinkpelt's Hide",
-        "sets": [
-            "Legendary Menechtarun Scavenger"
-        ],
         "slot": "Armor",
         "type": "Medium armor",
         "url": "/page/Item:Legendary_Stinkpelt%27s_Hide"
@@ -167611,9 +167308,6 @@
         "name": "Legendary Storm",
         "quests": [
             "Legendary Crafting"
-        ],
-        "sets": [
-            "The Legendary Desert's Writhing Storm"
         ],
         "slot": "Weapon",
         "type": "Heavy Crossbows",
@@ -171375,9 +171069,6 @@
         "quests": [
             "Legendary Crafting"
         ],
-        "sets": [
-            "Legendary Menechtarun Scavenger"
-        ],
         "slot": "Weapon",
         "type": "Long Bows",
         "url": "/page/Item:Legendary_Thornlord"
@@ -171413,9 +171104,6 @@
         "name": "Legendary Thornlord",
         "quests": [
             "Legendary Crafting"
-        ],
-        "sets": [
-            "Legendary Menechtarun Scavenger"
         ],
         "slot": "Weapon",
         "type": "Long Bows",
@@ -172283,9 +171971,6 @@
         ],
         "ml": 30,
         "name": "Legendary Tourney Armor",
-        "sets": [
-            "Legendary Menechtarun Scavenger"
-        ],
         "slot": "Armor",
         "type": "Light armor",
         "url": "/page/Item:Legendary_Tourney_Armor"
@@ -173961,9 +173646,6 @@
         "quests": [
             "Legendary Crafting"
         ],
-        "sets": [
-            "Legendary Windlasher's Ferocity"
-        ],
         "slot": "Weapon",
         "type": "Battle Axes",
         "url": "/page/Item:Legendary_Unkor%27s_Cleaver"
@@ -174108,9 +173790,6 @@
         ],
         "ml": 30,
         "name": "Legendary Vambraces of Inner Light",
-        "sets": [
-            "Legendary Oasis of Morality"
-        ],
         "slot": "Armor",
         "type": "Heavy armor",
         "url": "/page/Item:Legendary_Vambraces_of_Inner_Light"
@@ -175020,9 +174699,6 @@
         ],
         "ml": 30,
         "name": "Legendary Ward of Undeath",
-        "sets": [
-            "Legendary Oasis of Morality"
-        ],
         "slot": "Offhand",
         "type": "Large shields",
         "url": "/page/Item:Legendary_Ward_of_Undeath"
@@ -175470,9 +175146,6 @@
         ],
         "ml": 30,
         "name": "Legendary Weathered Targe",
-        "sets": [
-            "Legendary Menechtarun Scavenger"
-        ],
         "slot": "Offhand",
         "type": "Small shields",
         "url": "/page/Item:Legendary_Weathered_Targe"
@@ -175588,9 +175261,6 @@
         "name": "Legendary Whirlwind",
         "quests": [
             "Legendary Crafting"
-        ],
-        "sets": [
-            "The Legendary Desert's Writhing Storm"
         ],
         "slot": "Weapon",
         "type": "Great Swords",
@@ -176139,9 +175809,6 @@
         ],
         "ml": 30,
         "name": "Legendary Wolf Whistle",
-        "sets": [
-            "Legendary Windlasher's Ferocity"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Legendary_Wolf_Whistle"
@@ -176471,9 +176138,6 @@
         "name": "Legendary Zephyr",
         "quests": [
             "Legendary Crafting"
-        ],
-        "sets": [
-            "The Legendary Desert's Writhing Storm"
         ],
         "slot": "Weapon",
         "type": "Short Swords",
@@ -184713,9 +184377,6 @@
         "quests": [
             "Zawabi's Revenge"
         ],
-        "sets": [
-            "Windlasher's Ferocity"
-        ],
         "slot": "Armor",
         "type": "Light armor",
         "url": "/page/Item:Marilith_Chain"
@@ -187583,9 +187244,6 @@
         "name": "Mirage",
         "quests": [
             "Sands of Menechtarun"
-        ],
-        "sets": [
-            "Windlasher's Ferocity"
         ],
         "slot": "Weapon",
         "type": "Scimitars",
@@ -191244,9 +190902,6 @@
         "name": "Mummy Wrappings",
         "quests": [
             "Sands of Menechtarun"
-        ],
-        "sets": [
-            "The Desert's Starless Nights"
         ],
         "slot": "Armor",
         "type": "Light armor",
@@ -200174,9 +199829,6 @@
         "quests": [
             "Lahar"
         ],
-        "sets": [
-            "The Legendary Desert's Starless Nights"
-        ],
         "slot": "Bracers",
         "type": "Wrist items",
         "url": "/page/Item:Perfected_Bracers_of_the_Demon%27s_Consort"
@@ -200563,9 +200215,6 @@
         "name": "Perfected Helm of the Red Dragon",
         "quests": [
             "Lahar"
-        ],
-        "sets": [
-            "Legendary Soul of the Red Dragon"
         ],
         "slot": "Helm",
         "type": "Head items",
@@ -209122,9 +208771,6 @@
         "pack": "Demon Sands",
         "quests": [
             "Chains of Flame"
-        ],
-        "sets": [
-            "The Desert's Starless Nights"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -221837,9 +221483,6 @@
         "quests": [
             "Zawabi's Revenge"
         ],
-        "sets": [
-            "Oasis of Morality"
-        ],
         "slot": "Helm",
         "type": "Head items",
         "url": "/page/Item:Shining_Crest_of_St._Markus"
@@ -230259,9 +229902,6 @@
         "quests": [
             "The Chamber of Raiyum"
         ],
-        "sets": [
-            "The Desert's Starless Nights"
-        ],
         "slot": "Goggles",
         "type": "Eye items",
         "url": "/page/Item:Spectacles_of_Spirit_Sight"
@@ -232891,9 +232531,6 @@
         "name": "Spiked Turban",
         "quests": [
             "Sands of Menechtarun"
-        ],
-        "sets": [
-            "The Desert's Writhing Storm"
         ],
         "slot": "Helm",
         "type": "Head items",
@@ -235710,9 +235347,6 @@
         "pack": "Demon Sands",
         "quests": [
             "Zawabi's Revenge"
-        ],
-        "sets": [
-            "The Desert's Writhing Storm"
         ],
         "slot": "Weapon",
         "type": "Heavy Crossbows",
@@ -255970,9 +255604,6 @@
         "quests": [
             "Chains of Flame"
         ],
-        "sets": [
-            "Windlasher's Ferocity"
-        ],
         "slot": "Weapon",
         "type": "Battle Axes",
         "url": "/page/Item:Unkor%27s_Cleaver"
@@ -256290,9 +255921,6 @@
         "pack": "Demon Sands",
         "quests": [
             "The Chamber of Raiyum"
-        ],
-        "sets": [
-            "Oasis of Morality"
         ],
         "slot": "Armor",
         "type": "Heavy armor",
@@ -258410,9 +258038,6 @@
         "quests": [
             "An Offering of Blood"
         ],
-        "sets": [
-            "Oasis of Morality"
-        ],
         "slot": "Offhand",
         "type": "Large shields",
         "url": "/page/Item:Ward_of_Undeath"
@@ -259214,9 +258839,6 @@
         "name": "Whirlwind",
         "quests": [
             "Sands of Menechtarun"
-        ],
-        "sets": [
-            "The Desert's Writhing Storm"
         ],
         "slot": "Weapon",
         "type": "Great Swords",
@@ -260931,9 +260553,6 @@
         "quests": [
             "Sands of Menechtarun"
         ],
-        "sets": [
-            "Windlasher's Ferocity"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Wolf_Whistle"
@@ -261905,9 +261524,6 @@
         "name": "Zephyr",
         "quests": [
             "Sands of Menechtarun"
-        ],
-        "sets": [
-            "The Desert's Writhing Storm"
         ],
         "slot": "Weapon",
         "type": "Short Swords",

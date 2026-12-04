@@ -158,8 +158,8 @@ def test_fixed_category_rosters_preserve_exact_hosts_and_copy_counts():
         raw = json.load(stream)
     members = HM.category_memberships()
     receipts = {(row["item_path"], int(row["ml"]), row["category"], row["slot"]): row for row in rows}
-    assert len(rows) == 735
-    assert len(receipts) == len(members) == 726
+    assert len(rows) == 858
+    assert len(receipts) == len(members) == 849
     copies = Counter()
     for item in raw:
         identity = item["url"], item["ml"], item["type"], item["slot"]
@@ -167,7 +167,7 @@ def test_fixed_category_rosters_preserve_exact_hosts_and_copy_counts():
             assert set(members[identity]).isdisjoint(item.get("sets", []))
             copies[identity] += 1
     assert copies == {key: int(row["copies"]) for key, row in receipts.items()}
-    assert sum(count * len(members[key]) for key, count in copies.items()) == 736
+    assert sum(count * len(members[key]) for key, count in copies.items()) == 864
     assert Counter(row["category_revision"] for row in rows) == {
         "518799": 97, "518599": 57, "548598": 39, "548597": 65, "460396": 49, "388750": 42, "495988": 40,
         "403418": 35, "495034": 32, "509430": 30,
@@ -175,7 +175,12 @@ def test_fixed_category_rosters_preserve_exact_hosts_and_copy_counts():
         "388770": 20, "500096": 20, "500351": 21,
         "495997": 12, "500086": 12, "504895": 14,
         "523788": 10, "523793": 10, "523789": 9, "523794": 9,
-        "523791": 8, "523795": 8, "523790": 8, "523796": 8}
+        "523791": 8, "523795": 8, "523790": 8, "523796": 8,
+        "499650": 7, "499651": 7, "500092": 8, "500339": 9,
+        "500341": 8, "500342": 9, "500343": 7, "500346": 7,
+        "500347": 8, "500355": 6, "500363": 7, "504891": 9,
+        "504897": 8, "504903": 8, "504908": 7, "509180": 8,
+    }
     ordered = {key[0]: names for key, names in members.items() if len(names) > 1}
     assert ordered == {
         "/page/Item:Legendary_The_Earth_and_the_Sky": ["Legendary Temple's Monolith", "Legendary Temple's Tempest"],
