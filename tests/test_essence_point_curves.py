@@ -309,3 +309,34 @@ def test_all_ordinary_skill_curves_and_exact_placements():
                         assert r["magnitude_from"] == "ddowiki"
                         found.add((group, menu))
         assert found == set(menus.get(name, []) + extra.get(name, []))
+
+
+def test_u81_lore_penetration_and_critical_ability_receipts():
+    root = Path(__file__).resolve().parents[1]
+    data = json.loads((root / "web/data/items.json").read_text())
+    groups = data["essence_placements"]["groups"]
+
+    def item(group, menu, recipe):
+        return next(row for row in groups[group][menu] if row["recipe"] == recipe)
+
+    for element in ("Acid", "Cold", "Electricity", "Fire", "Force", "Light", "Negative", "Positive", "Repair", "Sonic"):
+        row = item("Orbs", "Suffix", element + " Lore")
+        assert row["bonus_type"] == "Equipment" and row["unit"] == "pct"
+        assert row["values_by_ml"][0] == 6 and row["values_by_ml"][-1] == 24
+    for part in item("Trinkets", "Suffix", "Spell Lore")["parts"]:
+        assert part["values_by_ml"][0] == 1 and part["values_by_ml"][-1] == 14
+    penetration = item("Trinkets", "Extra", "Insightful Spell Penetration")
+    assert penetration["min_ml"] == 10
+    assert penetration["values_by_ml"][12:16] == [2, 3, 3, 3]
+    assert penetration["values_by_ml"][21] == 4
+    for ability in ("Charisma", "Constitution", "Dexterity", "Intelligence", "Strength", "Wisdom"):
+        name = ability + " Damaging Effect"
+        for group in ("Melee weapons", "Ranged weapons"):
+            row = item(group, "Extra", name)
+            assert row["values_by_ml"][0] == 1 and row["values_by_ml"][-1] == 4
+            assert "critical hit" in row["effect_detail"]
+        assert all(option["family"] != "Ranged" for option in data["essence_crafting"] if option["effect"] == name)
+    assert [part["source_stat"] for part in item("Trinkets", "Prefix", "Changeling")["parts"]] == [
+        "Transmutation Spell Focus", "Spell Resistance"]
+    assert [part["source_stat"] for part in item("Cloaks", "Prefix", "Willful")["parts"]] == [
+        "Wisdom", "Will Save"]
