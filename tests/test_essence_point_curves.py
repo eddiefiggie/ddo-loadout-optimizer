@@ -131,7 +131,7 @@ def test_verified_recipes_rebuild_without_any_pinned_recipe_records():
     pinned = source.load()
     baseline = source.build_catalog(**kwargs)
     remaining = [r for r in pinned if r["name"] not in source.WIKI_RECONSTRUCTED_RECIPES]
-    assert len(pinned) - len(remaining) == 210
+    assert len(pinned) - len(remaining) == 225
     with patch.object(source, "load", return_value=remaining):
         assert source.build_catalog(**kwargs) == baseline
     for name in source.WIKI_ENERGY_RESISTANCES:
@@ -274,17 +274,19 @@ def test_four_weapon_compounds_have_separate_receipted_units_and_shared_floor():
         for name, expected in WIKI_WEAPON_PROC_PARTS.items():
             recipe = next(r for r in records if r["effect"] == name)
             assert recipe["min_ml"] == 20
-            assert [(p["source_stat"], p["effect_detail"]) for p in recipe["parts"]] == list(expected)
+            assert [p["source_stat"] for p in recipe["parts"]] == list(expected)
             for part in recipe["parts"]:
                 values = part["values_by_ml"]
-                assert values[:19] == [None] * 19
-                endpoints = (values[19], values[-1])
-                if part["unit"] == "dice":
-                    assert endpoints == ("4d6", "7d6")
-                elif part["effect_detail"] == "Reflex DC":
-                    assert endpoints == (72, 120)
-                else:
-                    assert endpoints == (2, 4)
+                assert values[:19] == [None] * 19 and all(isinstance(v, str) for v in values[19:])
+                assert part["unit"] == "proc" and part["magnitude_from"] == "ddowiki"
+            if name == "Electrifying":
+                values = recipe["parts"][0]["values_by_ml"]
+                assert values[19] == "4d20 + 44 lightning damage" and values[-1] == "7d20 + 74 lightning damage"
+            if name == "Annihilating":
+                assert recipe["parts"][0]["values_by_ml"][19] == "2420 HP threshold; Fortitude DC 72"
+            if name == "Mauling":
+                assert recipe["parts"][0]["values_by_ml"][-1] == "7d8 on a critical hit"
+
 
 def test_all_ordinary_skill_curves_and_exact_placements():
     from src import essence_source as source

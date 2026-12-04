@@ -801,12 +801,64 @@ WIKI_CONDITIONAL_SAVES = {
 # Combined names/order and both weapon menus from 1b; the U81 tooltip
 # supplies the units and the legal-level rows for each distinct component.
 WIKI_WEAPON_PROC_PARTS = {
-    "Sun's Fury": (("Coruscating", "d6"), ("Fiery", "d6")),
-    "Desert Eclipse": (("Flaming Blast", "d6"), ("Sirocco", "Reflex DC")),
-    "Pandemonium": (("Sonic Blast", "d6"), ("Weakening", "Strength damage")),
-    "Virulently Poisoned": (("Poison Blast", "d6"), ("Wounding", "Constitution damage")),
+    "Sun's Fury": ("Coruscating", "Fiery"),
+    "Desert Eclipse": ("Flaming Blast", "Sirocco"),
+    "Pandemonium": ("Sonic Blast", "Weakening"),
+    "Virulently Poisoned": ("Poison Blast", "Wounding"),
+    "Annihilating": ("Slay Living", "Entropic"),
+    "Attuned Disruption": ("Disruption", "Holy Blast"),
+    "Attuned Smiting": ("Smiting", "Anarchic Blast"),
+    "Crusading": ("Holy Blast", "Axiomatic"),
+    "Cursed": ("Cursespewing", "Evil Blast"),
+    "Destroying": ("Entropic", "Anarchic"),
+    "Divine Light": ("Holy", "Coruscating"),
+    "Electrifying": ("Lightning Strike", "Electrifying"),
+    "Frozen": ("Freezing Ice", "Chilling"),
+    "Magmatic": ("Magma Surge", "Flaming Blast"),
+    "Mauling": ("Maiming", "Bleeding"),
+    "Nightmarish": ("Nightmares", "Impactful"),
+    "Rebellious": ("Anarchic", "Holy Blast"),
+    "Soul Stealing": ("Trap the Soul", "Entropic"),
+    "Tyrannical": ("Axiomatic", "Evil Blast"),
+}
+# Each template formats the Wiki's legal ML20–36 row. These strings describe
+# the proc on the bench; they cannot feed a flat damage or save objective.
+PROC_TEXT = {
+    **dict.fromkeys(("Coruscating", "Fiery", "Holy", "Anarchic", "Axiomatic", "Entropic",
+                     "Electrifying", "Chilling", "Impactful"), "{d}d6 on hit"),
+    **dict.fromkeys(("Flaming Blast", "Holy Blast", "Anarchic Blast", "Axiomatic Blast"),
+                    "{d}d6 on hit or critical hit"),
+    **dict.fromkeys(("Sonic Blast", "Poison Blast", "Evil Blast"), "{d}d6 damage"),
+    "Bleeding": "{d}d8 against vulnerable flesh",
+    "Maiming": "{d}d8 on a critical hit",
+    "Sirocco": "Reflex DC {dc} on a critical hit; blinds for 6 seconds on failure",
+    "Weakening": "{ability} Strength damage",
+    "Wounding": "{ability} Constitution damage",
+    "Slay Living": "{hp} HP threshold; Fortitude DC {dc}",
+    "Banishing": "{d}d6 on hit against outsiders; on vorpal, kills below {hp} HP or deals {d}d20 above it. Save DC unverified.",
+    "Disruption": "{d}d6 on hit against undead; on vorpal, kills below {hp} HP or deals {d}d20 above it",
+    "Smiting": "{d}d6 on hit against constructs; on vorpal, kills below {hp} HP or deals {d}d20 above it",
+    "Cursespewing": "{d}d6 untyped on hit; on vorpal, −4 Morale to attack rolls, saves, and skills",
+    "Lightning Strike": "{proc}d20 + {bonus} lightning damage",
+    "Magma Surge": "{proc}d20 + {bonus} damage",
+    "Freezing Ice": "Small chance to freeze; Fortitude DC {dc}",
+    "Nightmares": "On vorpal: {hp} HP threshold, Will DC {dc}; force damage {d}d6 / {d}d20",
+    "Trap the Soul": "{hp} HP threshold; Will DC {dc}",
 }
 WIKI_ABILITY_DAMAGE_ON_HIT = (2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4)
+PROC_D20 = (4, 4, 4, 5, 5, 5, 5, 5, 5, 6, 6, 6, 6, 6, 7, 7, 7)
+PROC_FLAT = (44, 46, 48, 50, 51, 53, 55, 57, 59, 61, 63, 65, 66, 68, 70, 72, 74)
+
+
+def weapon_proc_values(stat, rows):
+    counts = [int(v.removesuffix("d6")) for v in rows["Effect (dmg)"][19:]]
+    return [None] * 19 + [
+        PROC_TEXT[stat].format(d=d, dc=72+3*i, hp=2420+60*i, ability=ability, proc=proc, bonus=bonus)
+        for i, (d, ability, proc, bonus) in enumerate(zip(counts, WIKI_ABILITY_DAMAGE_ON_HIT,
+                                                          PROC_D20, PROC_FLAT, strict=True))
+    ]
+
+
 # Table 2c rev684509 explicitly assigns these twenty single-stat recipes to
 # the shared Skill row. Competence bonus names Essence Crafting as a source.
 # Table 3b rev704338 supplies 35 levels. At ML31 use the +21 shown in
@@ -904,7 +956,7 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
                         "enchantments": [{"name": WIKI_HIT_EFFECTS.get(name, name)}]}
                        for name in sorted(WIKI_DICE_ROWS))
         recipes.extend({"name": name, "minItemLevel": 20,
-                        "enchantments": [{"name": stat} for stat, _ in components]}
+                        "enchantments": [{"name": stat} for stat in components]}
                        for name, components in WIKI_WEAPON_PROC_PARTS.items())
         for name in sorted(WIKI_STANDALONE_RECIPES):
             component, _, bonus, floor, _ = WIKI_POINT_CURVES[name]
@@ -1049,19 +1101,17 @@ def build_catalog(catalog_stats=None, wiki_curves=None, catalog_units=None,
                 part["values_by_ml"] = curve
             parts.append(part)
 
-        if name in WIKI_WEAPON_PROC_PARTS and wiki_point_rows is not None:
-            for part, (stat, effect_unit) in zip(parts, WIKI_WEAPON_PROC_PARTS[name], strict=True):
+        proc_parts = WIKI_WEAPON_PROC_PARTS.get(name)
+        if name == "Attuned Banishing":
+            # The U81 receipt supports these lines but does not establish its DC.
+            # Keep the recipe out of the physically independent census.
+            proc_parts = ("Axiomatic Blast", "Banishing")
+        if proc_parts and reconstruct:
+            for part, stat in zip(parts, proc_parts, strict=True):
                 if part["source_stat"] != stat:
                     raise EssenceSourceError(f"Unexpected component order for {name!r}")
-                if effect_unit == "d6":
-                    values = wiki_point_rows["Effect (dmg)"][19:]
-                elif effect_unit == "Reflex DC":
-                    values = list(range(72, 121, 3))
-                else:
-                    values = list(WIKI_ABILITY_DAMAGE_ON_HIT)
-                part.update(min_ml=20, unit="dice" if effect_unit == "d6" else "flat",
-                            effect_detail=effect_unit, magnitude_sourced=True,
-                            magnitude_from="ddowiki", values_by_ml=[None] * 19 + list(values))
+                part.update(min_ml=20, unit="proc", effect_detail="conditional effect", magnitude_sourced=True,
+                            magnitude_from="ddowiki", values_by_ml=weapon_proc_values(stat, wiki_point_rows))
 
         if name in WIKI_DICE_ROWS and wiki_point_rows is not None:
             parts[0].update(values_by_ml=list(wiki_point_rows[WIKI_DICE_ROWS[name]]), unit="dice",

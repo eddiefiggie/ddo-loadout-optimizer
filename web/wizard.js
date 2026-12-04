@@ -4523,7 +4523,7 @@ ${(() => {
               + `${btypes.map((t) => opt(t, supplied.bonus_type)).join("")}</select>`;
           const procValue = pe.effect_detail && M.sourcedRawValueAt(pe, d.ml);
           const ctrls = procValue != null && pe.effect_detail
-            ? `<span class="wz-custom-sourced">${wzEsc(procValue)} ${wzEsc(pe.unit === "dice" ? "damage" : pe.effect_detail)}</span>`
+            ? `<span class="wz-custom-sourced">${wzEsc(procValue)}</span>`
             : flagValued
             ? `<span class="wz-custom-flag">on/off in this build <span class="wz-help">the crafting table`
               + ` publishes +${wzEsc((M.sourcedRawValueAt && M.sourcedRawValueAt(pe, d.ml)) || "?")} at ML`
