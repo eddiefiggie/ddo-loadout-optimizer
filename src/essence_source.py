@@ -608,6 +608,7 @@ for prefix, element in (("Electric", "Electric"), ("Flame", "Fire"), ("Frost", "
 WIKI_PRESENCE_RECIPES = frozenset({
     "Aligned", "Blindness Immunity", "Deathblock", "Everbright", "Feather Fall",
     "Ghost Touch", "Metalline", "True Seeing", "Underwater Action",
+    "Fearsome", "Unbalancing", "Vengeful",
 })
 WIKI_RECONSTRUCTED_RECIPES = WIKI_STANDALONE_RECIPES | WIKI_DEFENSE_RECIPES.keys() | WIKI_PRESENCE_RECIPES
 DEFENSE_RECIPES = {
