@@ -1,4 +1,5 @@
 // Reproduce the observed visible header, one explicit empty chest and ambiguous variants.
+const { test } = require("./_harness");
 const assert = require("node:assert/strict");
 const {readFileSync} = require("node:fs");
 const {runInNewContext} = require("node:vm");
@@ -14,7 +15,7 @@ const window = {mw: {config: {get: key => key === "wgPageName" ? "Category:Back_
 const source = readFileSync(require.resolve("../scripts/browser/capture_equipment_table.js"), "utf8");
 runInNewContext(source, {window, mw: window.mw, document: {querySelectorAll: () => [table]},
   location: new URL("https://ddowiki.com/page/Category:Back_items"), TextEncoder, TextDecoder, crypto: webcrypto});
-(async () => {
+test("capture preserves the literal collapsible header and rejects ambiguous chest cells", async () => {
   const {captureJSON} = await window.captureEquipmentTable();
   const capture = JSON.parse(captureJSON);
   assert.equal(capture.headers[5], "Collapse\nChest");
@@ -29,5 +30,4 @@ runInNewContext(source, {window, mw: window.mw, document: {querySelectorAll: () 
   cells.push(chest);
   header[5].querySelector = () => null;
   await assert.rejects(window.captureEquipmentTable(), /headers/);
-  console.log("PASS literal collapsible header and empty, missing and spanning chest fixtures");
-})().catch(error => { console.error(error); process.exitCode = 1; });
+});
