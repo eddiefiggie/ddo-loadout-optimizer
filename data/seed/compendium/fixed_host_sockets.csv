@@ -5941,3 +5941,42 @@ item_path,ml,category,slot,ordered_colors,source_kind,revision,status
 /page/Item:Legendary_Cataclysmic_Light_Hammer,34,Light Hammers,Weapon,Orange|Purple,category,670922,owned socket tail
 /page/Item:Legendary_Duergarcraft_Light_Hammer,35,Light Hammers,Weapon,Orange|Purple,category,670922,owned
 /page/Item:Legendary_Light_Hammer_of_the_Oozing_Hunger,35,Light Hammers,Weapon,Orange|Purple,category,670922,owned
+/page/Item:Ethereal_Shortbow,2,Short Bows,Weapon,Red,category,670926,owned
+/page/Item:Sworn_Silver_Shortbow,2,Short Bows,Weapon,Red,category,670926,owned
+/page/Item:Scorpion_Tail_Shortbow,4,Short Bows,Weapon,Red,category,670926,owned
+/page/Item:Ferrocrystal_Shortbow,5,Short Bows,Weapon,Red,category,670926,owned
+/page/Item:Flamesalt_Shortbow,5,Short Bows,Weapon,Red,category,670926,owned
+/page/Item:Calamitous_Shortbow,8,Short Bows,Weapon,Red,category,670926,owned socket tail
+/page/Item:Collapsible_Shortbow,10,Short Bows,Weapon,Purple|Red,category,670926,owned
+/page/Item:Barovian%27s_Shortbow,10,Short Bows,Weapon,Red,category,670926,owned
+/page/Item:Macabre_Shortbow,10,Short Bows,Weapon,Orange,category,670926,owned
+/page/Item:Duergarcraft_Shortbow,11,Short Bows,Weapon,Red,category,670926,owned
+/page/Item:Shortbow_of_the_Oozing_Hunger,11,Short Bows,Weapon,Red,category,670926,owned
+/page/Item:Shortbow_of_the_Fallen_Age,13,Short Bows,Weapon,Red,category,670926,owned
+/page/Item:Shortbow_of_the_Golden_Age,13,Short Bows,Weapon,Red,category,670926,owned
+/page/Item:Hunter_of_Wilds,14,Short Bows,Weapon,Red,category,670926,owned
+/page/Item:Syranian_Shortbow,15,Short Bows,Weapon,Red,category,670926,owned
+/page/Item:Shining_Reliquary_Shortbow,18,Short Bows,Weapon,Red,category,670926,owned
+/page/Item:Defiled_Reliquary_Shortbow,18,Short Bows,Weapon,Red,category,670926,owned
+/page/Item:Epic_Collapsible_Shortbow,20,Short Bows,Weapon,Colorless|Red,category,670926,owned export
+/page/Item:Epic_Sworn_Silver_Shortbow,20,Short Bows,Weapon,Red,category,670926,owned
+/page/Item:Epic_Ethereal_Shortbow,20,Short Bows,Weapon,Red,category,670926,owned
+/page/Item:Thunder-Forged_Alloy_Shortbow,22,Short Bows,Weapon,Orange,category,670926,owned
+/page/Item:Legendary_Hunter_of_Wilds,29,Short Bows,Weapon,Red,category,670926,owned
+/page/Item:Morninglord%27s_Shortbow,29,Short Bows,Weapon,Red,category,670926,owned
+/page/Item:Nightmother%27s_Shortbow,29,Short Bows,Weapon,Orange,category,670926,owned
+/page/Item:Legendary_Syranian_Shortbow,29,Short Bows,Weapon,Red,category,670926,owned
+/page/Item:Legendary_Ferrocrystal_Shortbow,29,Short Bows,Weapon,Red,category,670926,owned
+/page/Item:Legendary_Flamesalt_Shortbow,29,Short Bows,Weapon,Red,category,670926,owned
+/page/Item:Legendary_Collapsible_Shortbow,30,Short Bows,Weapon,Purple|Red,category,670926,owned
+/page/Item:Dinosaur_Bone_Shortbow,31,Short Bows,Weapon,Orange|Purple,category,670926,owned socket tail
+/page/Item:Attuned_Bone_Shortbow,31,Short Bows,Weapon,Orange|Purple,category,670926,owned socket tail
+/page/Item:Legendary_Shining_Reliquary_Shortbow,32,Short Bows,Weapon,Orange|Purple,category,670926,owned
+/page/Item:Legendary_Defiled_Reliquary_Shortbow,32,Short Bows,Weapon,Orange|Purple,category,670926,owned
+/page/Item:Legendary_Shortbow_of_the_Fallen_Age,33,Short Bows,Weapon,Orange|Purple,category,670926,owned
+/page/Item:Legendary_Shortbow_of_the_Golden_Age,33,Short Bows,Weapon,Orange|Purple,category,670926,owned
+/page/Item:Shortbow_of_the_Undying_Age,33,Short Bows,Weapon,Orange|Purple,category,670926,owned socket tail
+/page/Item:Legendary_Calamitous_Shortbow,34,Short Bows,Weapon,Orange|Purple,category,670926,owned socket tail
+/page/Item:Legendary_Cataclysmic_Shortbow,34,Short Bows,Weapon,Orange|Purple,category,670926,owned socket tail
+/page/Item:Legendary_Duergarcraft_Shortbow,35,Short Bows,Weapon,Orange|Purple,category,670926,owned
+/page/Item:Legendary_Shortbow_of_the_Oozing_Hunger,35,Short Bows,Weapon,Orange|Purple,category,670926,owned
