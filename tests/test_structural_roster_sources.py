@@ -101,3 +101,55 @@ def test_item_link_and_pack_require_both_independent_sources():
             assert "pack" in str(exc)
         else:
             raise AssertionError("unverified pack owner was accepted")
+
+
+def test_fixed_socket_hosts_require_exact_complete_evidence():
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    owned = [r for r in raw if r.get("socket_source") == "wiki"]
+    assert len(owned) == 824 and all("crafting" not in r for r in owned)
+    lists = HM.fixed_host_sockets()
+    assert len(lists) == 824
+    assert all(key[1] != "Black Wolfskin Cloak" for key in lists)
+    host = next(r for r in owned if r["name"] == "Cloak of Ice")
+    assert next(HM.resolve_structure([host]))["crafting"] == ["Yellow Augment Slot", "Colorless Augment Slot"]
+    for row, receipts in [(host, {}), (dict(host, crafting=[]), lists),
+                          (dict(host, augmentUpgrades={}), lists)]:
+        try:
+            next(HM.resolve_structure([row], socket_lists=receipts))
+        except ValueError as exc:
+            assert "fixed socket ownership" in str(exc)
+        else:
+            raise AssertionError("missing or duplicate socket evidence accepted")
+
+def test_mixed_socket_sources_preserve_prefix_and_reject_duplicate_socket():
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    mixed = [r for r in raw if r.get("socket_source") == "wiki_tail"]
+    assert len(mixed) == len(HM.fixed_host_sockets("owned socket tail")) == 248
+    for item in mixed:
+        assert all(not marker.endswith(" Augment Slot") for marker in item["crafting"])
+    host = next(r for r in mixed if r["name"] == "Downcast Stoic Cloak")
+    assert next(HM.resolve_structure([host]))["crafting"] == host["crafting"] + [
+        "Sun Augment Slot", "Blue Augment Slot"]
+    for prefix in ([], host["crafting"] + ["Blue Augment Slot"]):
+        try:
+            next(HM.resolve_structure([dict(host, crafting=prefix)]))
+        except ValueError as exc:
+            assert "socket tail ownership" in str(exc)
+        else:
+            raise AssertionError("invalid split socket ownership accepted")
+
+def test_moon_order_requires_unique_terminal_receipt():
+    from tempfile import TemporaryDirectory
+    from unittest.mock import patch
+
+    header = "item_path,ml,category,slot,ordered_colors,source_kind,revision,status"
+    with TemporaryDirectory() as tmp, patch.object(HM, "SHARD_PATH", str(Path(tmp) / "fixture")):
+        for colors in ("Moon|Blue", "Moon|Moon", "Blue", "Moon"):
+            receipt = f"/page/Item:Test,4,Neck items,Necklace,{colors},category,206376,owned moon-first"
+            (Path(tmp) / "fixed_host_sockets.csv").write_text(f"{header}\n{receipt}\n")
+            try:
+                HM.fixed_host_sockets()
+            except ValueError as error:
+                assert "invalid Moon ordering receipt" in str(error)
+            else:
+                raise AssertionError("invalid Moon order accepted")
