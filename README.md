@@ -4,7 +4,7 @@
 
 🎮 **Play it now:** https://eddiefiggie.github.io/ddo-loadout-optimizer/ · **Code:** https://github.com/eddiefiggie/ddo-loadout-optimizer
 
-Build 12052026.6 sources 1,044 sockets on 652 Hand, Waist, Feet, and Eye items and reconstructs 60 Slave Lords menu markers on 12 catalog records.
+Build 12052026.6 sources 1,044 sockets on 652 Hand, Waist, Feet, and Eye items and reconstructs 60 Slave Lords menu markers on six dual-slot Slave Lords items.
 
 Build 12052026.5 sources 904 fixed augment sockets on 630 Clubs, Long Bows, Trinkets, and Wrist items from DDO Wiki receipts.
 
