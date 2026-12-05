@@ -4,7 +4,7 @@
 
 🎮 **Play it now:** https://eddiefiggie.github.io/ddo-loadout-optimizer/ · **Code:** https://github.com/eddiefiggie/ddo-loadout-optimizer
 
-Build 12052026.1 retires 132 raw crafting choices and 14 host declarations. Epic Fell Shiv now allows both independent rolls on its ML25–27 variants. The Blackstone Liturgy now grants its documented Poison spell power alongside Negative spell power.
+Build 12052026.1 retires 132 raw crafting choices and 14 host declarations. Epic Fell Shiv now allows both independent rolls at minimum levels 25, 26 and 27. The Blackstone Liturgy now grants its documented Poison spell power alongside Negative spell power.
 
 Build 12042026.12 sources the final six fixed item memberships, seven set definitions, 16 fixed Intensity grants and five fixed Deathblock grants from the DDO Wiki.
 
