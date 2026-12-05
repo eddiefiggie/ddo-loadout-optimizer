@@ -1447,12 +1447,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Purple Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Aegis of Flame",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -2710,12 +2707,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Alveo",
         "pack": "The Necropolis Part 1",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Alveo"
     },
@@ -4625,11 +4620,9 @@
                 "value": "20"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Arrondi",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -4661,11 +4654,9 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Artemist's Aegis (level 10)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Artemist%27s_Aegis_(level_10)"
     },
@@ -4697,11 +4688,9 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Artemist's Aegis (level 15)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Artemist%27s_Aegis_(level_15)"
     },
@@ -4733,11 +4722,9 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Artemist's Aegis (level 20)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Artemist%27s_Aegis_(level_20)"
     },
@@ -4769,11 +4756,9 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Artemist's Aegis (level 25)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Artemist%27s_Aegis_(level_25)"
     },
@@ -4805,11 +4790,9 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Artemist's Aegis (level 30)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Artemist%27s_Aegis_(level_30)"
     },
@@ -4836,11 +4819,9 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Artemist's Aegis (level 5)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Artemist%27s_Aegis_(level_5)"
     },
@@ -6444,12 +6425,10 @@
                 "value": "35"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Azure Rotella",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -10799,11 +10778,9 @@
                 "value": "72"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Bijio",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Bijio"
     },
@@ -12031,12 +12008,9 @@
                 "value": "+5"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Blood's Bellows",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -15321,12 +15295,12 @@
             }
         ],
         "crafting": [
-            "Slaver's Set Bonus",
-            "Purple Augment Slot"
+            "Slaver's Set Bonus"
         ],
         "name": "Breaker of Bodies",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -17226,12 +17200,10 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Bulwark of the Storm's Fist (level 12)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Bulwark_of_the_Storm%27s_Fist_(level_12)"
     },
@@ -17248,12 +17220,10 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Bulwark of the Storm's Fist (level 13)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Bulwark_of_the_Storm%27s_Fist_(level_13)"
     },
@@ -17270,12 +17240,10 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Bulwark of the Storm's Fist (level 14)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Bulwark_of_the_Storm%27s_Fist_(level_14)"
     },
@@ -17297,12 +17265,9 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Bulwark of the Storm's Fist (level 23)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Bulwark_of_the_Storm%27s_Fist_(level_23)"
     },
@@ -17324,12 +17289,9 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Bulwark of the Storm's Fist (level 24)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Bulwark_of_the_Storm%27s_Fist_(level_24)"
     },
@@ -17351,12 +17313,9 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Bulwark of the Storm's Fist (level 25)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Bulwark_of_the_Storm%27s_Fist_(level_25)"
     },
@@ -19238,12 +19197,10 @@
                 "value": "20"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Carved Bone Shield",
         "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -19279,11 +19236,11 @@
             "Dolorous (Weapon)",
             "Melancholic (Weapon)",
             "Miserable (Weapon)",
-            "Woeful (Weapon)",
-            "Red Augment Slot"
+            "Woeful (Weapon)"
         ],
         "name": "Cataclysmic Large Shield",
         "pack": "Lamordia",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Cataclysmic_Large_Shield"
     },
@@ -20834,12 +20791,9 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Champion of the Twins",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -27042,11 +26996,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Coronation Shield",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -29412,12 +29364,10 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Crystalline Ward",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Crystalline_Ward"
     },
@@ -30652,11 +30602,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Dalorent's Seal",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Dalorent%27s_Seal"
     },
@@ -31571,11 +31519,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Death's Door",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -32283,11 +32229,9 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Defiled Azure Rotella",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -34119,12 +34063,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Demon's Door",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -34493,12 +34435,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Dethek Runestone",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Dethek_Runestone"
     },
@@ -34670,12 +34610,10 @@
                 "value": "+2"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Dhakaani Shield",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Dhakaani_Shield"
     },
@@ -35436,13 +35374,12 @@
             "Fang (Armor)",
             "Fang (Weapon)",
             "Scale (Armor)",
-            "Scale (Weapon)",
-            "Orange Augment Slot",
-            "Purple Augment Slot"
+            "Scale (Weapon)"
         ],
         "name": "Dinosaur Bone Large Shield",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -41197,12 +41134,10 @@
                 "value": "11"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Duergarcraft Large Shield",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Duergarcraft_Large_Shield"
     },
@@ -57488,10 +57423,8 @@
                 "value": "38"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Epic Saltiron Targe",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -57523,12 +57456,10 @@
                 "value": "9"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Epic Sanctuary",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Sanctuary"
     },
@@ -58555,12 +58486,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Epic Shield of Tireless Aid",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -62451,11 +62380,8 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Epic Ward of Undeath",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -62771,12 +62697,10 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Epic Wrath of Siberys",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -65005,11 +64929,9 @@
                 "value": "30"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Fanion",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -66125,12 +66047,10 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Ferrocrystal Shield",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -70461,11 +70381,9 @@
                 "value": "8"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Focal Point",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Focal_Point"
     },
@@ -71699,12 +71617,12 @@
         ],
         "crafting": [
             "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Red Augment Slot"
+            "Melancholic (Weapon)"
         ],
         "name": "Frostforged Large Shield",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Frostforged_Large_Shield"
     },
@@ -73307,11 +73225,9 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Giant's Platter",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -74909,11 +74825,9 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Glory's Guard",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -85574,11 +85488,9 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Interogator's Shield",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Interogator%27s_Shield"
     },
@@ -89459,12 +89371,10 @@
                 "value": "15"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Large Shield of the Fallen Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Large_Shield_of_the_Fallen_Age"
     },
@@ -89491,13 +89401,11 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Large Shield of the Golden Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Large_Shield_of_the_Golden_Age"
     },
@@ -89524,11 +89432,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Large Shield of the Oozing Hunger",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Large_Shield_of_the_Oozing_Hunger"
     },
@@ -90670,11 +90576,9 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Legendary Alchemical Large Shield",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -95183,12 +95087,12 @@
             }
         ],
         "crafting": [
-            "Legendary Slaver's Set Bonus",
-            "Purple Augment Slot"
+            "Legendary Slaver's Set Bonus"
         ],
         "name": "Legendary Breaker of Bodies",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -101799,12 +101703,10 @@
                 "value": "8"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Legendary Crystalline Ward",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Crystalline_Ward"
     },
@@ -105029,13 +104931,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Demon's Door",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -111255,12 +111154,10 @@
                 "value": "8"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Ferrocrystal Shield",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -114568,11 +114465,9 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Giant's Platter",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -133441,12 +133336,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Legendary Saltiron Targe",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -146537,11 +146430,8 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Legendary Ward of Undeath",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -147593,12 +147483,10 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Legendary Wreckage of the Beachcomber",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -162350,12 +162238,9 @@
                 "value": "+5"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Nightforge Aegis",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -165043,11 +164928,9 @@
                 "value": "+2"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Ooze Guard",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -180346,12 +180229,10 @@
                 "value": "53"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Saltiron Targe",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -180458,12 +180339,10 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Sanctuary",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Sanctuary"
     },
@@ -185401,12 +185280,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Shield of Tireless Aid",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Shield_of_Tireless_Aid"
     },
@@ -185507,11 +185384,9 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Shield of the Scorpion",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -192450,11 +192325,9 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Sorrel",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Sorrel"
     },
@@ -201561,11 +201434,9 @@
                 "value": "+5"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Talon",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -202787,12 +202658,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "The Best Defense",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -205762,12 +205631,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "The Legendary Best Defense",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -214907,12 +214774,9 @@
                 "value": "27"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Vengeful Calamity",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -216448,12 +216312,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Ward of Undeath",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -217029,12 +216891,9 @@
                 "value": "11"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Wharfrat's Plank",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Wharfrat%27s_Plank"
     },
@@ -218931,12 +218790,10 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Wrath of Siberys",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -218963,12 +218820,10 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Wreckage of the Beachcomber",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },

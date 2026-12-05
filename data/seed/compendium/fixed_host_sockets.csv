@@ -3985,3 +3985,93 @@ item_path,ml,category,slot,ordered_colors,source_kind,revision,status
 /page/Item:Legendary_Duergarcraft_Handwraps,35,Handwraps,Weapon,Orange|Purple,category,670930,owned
 /page/Item:Legendary_Shards_of_the_Deep,35,Handwraps,Weapon,Orange|Purple,category,670930,owned
 /page/Item:Legendary_Handwraps_of_the_Oozing_Hunger,35,Handwraps,Weapon,Orange|Purple,category,670930,owned
+/page/Item:Aegis_of_Flame,16,Large shields,Offhand,Purple|Colorless,category,326875,owned
+/page/Item:Alveo,8,Large shields,Offhand,Purple,category,326875,owned
+/page/Item:Arrondi,14,Large shields,Offhand,Purple,category,326875,owned
+/page/Item:Artemist%27s_Aegis_(level_10),10,Large shields,Offhand,Purple,category,326875,owned
+/page/Item:Artemist%27s_Aegis_(level_15),15,Large shields,Offhand,Purple,category,326875,owned
+/page/Item:Artemist%27s_Aegis_(level_20),20,Large shields,Offhand,Purple,category,326875,owned
+/page/Item:Artemist%27s_Aegis_(level_25),25,Large shields,Offhand,Purple,category,326875,owned
+/page/Item:Artemist%27s_Aegis_(level_30),30,Large shields,Offhand,Purple,category,326875,owned
+/page/Item:Artemist%27s_Aegis_(level_5),5,Large shields,Offhand,Purple,category,326875,owned
+/page/Item:Azure_Rotella,18,Large shields,Offhand,Red,category,326875,owned
+/page/Item:Bijio,14,Large shields,Offhand,Purple,category,326875,owned
+/page/Item:Blood%27s_Bellows,16,Large shields,Offhand,Purple|Colorless,category,326875,owned
+/page/Item:Breaker_of_Bodies,8,Large shields,Offhand,Purple,category,326875,owned socket tail
+/page/Item:Bulwark_of_the_Storm%27s_Fist_(level_12),12,Large shields,Offhand,Colorless,category,326875,owned
+/page/Item:Bulwark_of_the_Storm%27s_Fist_(level_13),13,Large shields,Offhand,Colorless,category,326875,owned
+/page/Item:Bulwark_of_the_Storm%27s_Fist_(level_14),14,Large shields,Offhand,Purple,category,326875,owned
+/page/Item:Bulwark_of_the_Storm%27s_Fist_(level_23),23,Large shields,Offhand,Purple|Colorless,category,326875,owned
+/page/Item:Bulwark_of_the_Storm%27s_Fist_(level_24),24,Large shields,Offhand,Purple|Colorless,category,326875,owned
+/page/Item:Bulwark_of_the_Storm%27s_Fist_(level_25),25,Large shields,Offhand,Purple|Blue,category,326875,owned
+/page/Item:Carved_Bone_Shield,12,Large shields,Offhand,Purple,category,326875,owned
+/page/Item:Cataclysmic_Large_Shield,8,Large shields,Offhand,Red,category,326875,owned socket tail
+/page/Item:Champion_of_the_Twins,29,Large shields,Offhand,Purple|Blue,category,326875,owned
+"/page/Item:Colossus,_the_Breaking_Wall",32,Large shields,Offhand,Purple|Orange,category,326875,socket list hold
+/page/Item:Coronation_Shield,10,Large shields,Offhand,Blue,category,326875,owned
+/page/Item:Crystalline_Ward,15,Large shields,Offhand,Blue,category,326875,owned
+/page/Item:Dalorent%27s_Seal,10,Large shields,Offhand,Purple,category,326875,owned
+/page/Item:Death%27s_Door,14,Large shields,Offhand,Purple,category,326875,owned
+/page/Item:Defiled_Azure_Rotella,18,Large shields,Offhand,Red,category,326875,owned
+/page/Item:Demon%27s_Door,11,Large shields,Offhand,Red,category,326875,owned
+/page/Item:Dethek_Runestone,26,Large shields,Offhand,Purple,category,326875,owned
+/page/Item:Devil%27s_Defense,27,Large shields,Offhand,Red|Purple,category,326875,socket list hold
+/page/Item:Dhakaani_Shield,2,Large shields,Offhand,Blue,category,326875,owned
+/page/Item:Dinosaur_Bone_Large_Shield,31,Large shields,Offhand,Orange|Purple,category,326875,owned socket tail
+/page/Item:Duergarcraft_Large_Shield,11,Large shields,Offhand,Red,category,326875,owned
+/page/Item:Epic_Coronation_Shield,20,Large shields,Offhand,Blue|Purple,category,326875,socket list hold
+/page/Item:Epic_Kundarak_Warding_Shield,20,Large shields,Offhand,Blue|Purple,category,326875,socket list hold
+/page/Item:Epic_Saltiron_Targe,20,Large shields,Offhand,Red,category,326875,owned
+/page/Item:Epic_Sanctuary,23,Large shields,Offhand,Purple,category,326875,owned
+/page/Item:Epic_Shield_of_Tireless_Aid,28,Large shields,Offhand,Green,category,326875,owned
+/page/Item:Epic_Shield_of_the_Scorpion,20,Large shields,Offhand,Blue|Purple,category,326875,socket list hold
+/page/Item:Epic_Ward_of_Undeath,20,Large shields,Offhand,Red|Blue,category,326875,owned
+/page/Item:Epic_Wrath_of_Siberys,25,Large shields,Offhand,Purple,category,326875,owned
+/page/Item:Fanion,14,Large shields,Offhand,Purple,category,326875,owned
+/page/Item:Ferrocrystal_Shield,5,Large shields,Offhand,Red,category,326875,owned
+/page/Item:Focal_Point,21,Large shields,Offhand,Blue,category,326875,owned
+/page/Item:Frostforged_Large_Shield,8,Large shields,Offhand,Red,category,326875,owned socket tail
+/page/Item:Giant%27s_Platter,14,Large shields,Offhand,Purple,category,326875,owned
+/page/Item:Glory%27s_Guard,1,Large shields,Offhand,Blue,category,326875,owned
+/page/Item:Interogator%27s_Shield,2,Large shields,Offhand,Colorless,category,326875,owned
+/page/Item:Large_Shield_of_the_Fallen_Age,13,Large shields,Offhand,Red,category,326875,owned
+/page/Item:Large_Shield_of_the_Golden_Age,13,Large shields,Offhand,Red,category,326875,owned
+/page/Item:Large_Shield_of_the_Oozing_Hunger,11,Large shields,Offhand,Red,category,326875,owned
+/page/Item:Legendary_Alchemical_Large_Shield,29,Large shields,Offhand,Red,category,326875,owned
+/page/Item:Legendary_Azure_Rotella,32,Large shields,Offhand,Purple|Orange,category,326875,socket list hold
+/page/Item:Legendary_Breaker_of_Bodies,28,Large shields,Offhand,Purple,category,326875,owned socket tail
+/page/Item:Legendary_Cataclysmic_Large_Shield,34,Large shields,Offhand,Purple|Orange,category,326875,socket list hold
+/page/Item:Legendary_Coronation_Shield,30,Large shields,Offhand,Blue|Purple,category,326875,socket list hold
+/page/Item:Legendary_Crystalline_Ward,29,Large shields,Offhand,Blue,category,326875,owned
+/page/Item:Legendary_Defiled_Azure_Rotella,32,Large shields,Offhand,Purple|Orange,category,326875,socket list hold
+/page/Item:Legendary_Demon%27s_Door,35,Large shields,Offhand,Orange|Purple,category,326875,owned
+/page/Item:Legendary_Duergarcraft_Large_Shield,35,Large shields,Offhand,Purple|Orange,category,326875,socket list hold
+/page/Item:Legendary_Ferrocrystal_Shield,29,Large shields,Offhand,Purple,category,326875,owned
+/page/Item:Legendary_Frostforged_Large_Shield,34,Large shields,Offhand,Purple|Orange,category,326875,socket list hold
+/page/Item:Legendary_Giant%27s_Platter,29,Large shields,Offhand,Purple,category,326875,owned
+/page/Item:Legendary_Kundarak_Warding_Shield,30,Large shields,Offhand,Blue|Purple,category,326875,socket list hold
+/page/Item:Legendary_Large_Shield_of_the_Fallen_Age,33,Large shields,Offhand,Purple|Orange,category,326875,socket list hold
+/page/Item:Legendary_Large_Shield_of_the_Golden_Age,33,Large shields,Offhand,Purple|Orange,category,326875,socket list hold
+/page/Item:Legendary_Large_Shield_of_the_Oozing_Hunger,35,Large shields,Offhand,Purple|Orange,category,326875,socket list hold
+/page/Item:Legendary_Saltiron_Targe,30,Large shields,Offhand,Red,category,326875,owned
+/page/Item:Legendary_Shield_of_Reflecting,31,Large shields,Offhand,Blue|Purple,category,326875,socket list hold
+/page/Item:Legendary_Shield_of_the_Scorpion,30,Large shields,Offhand,Blue|Purple,category,326875,socket list hold
+/page/Item:Legendary_Ward_of_Undeath,30,Large shields,Offhand,Red|Blue,category,326875,owned
+/page/Item:Legendary_Wreckage_of_the_Beachcomber,31,Large shields,Offhand,Red,category,326875,owned
+/page/Item:Nightforge_Aegis,8,Large shields,Offhand,Purple|Colorless,category,326875,owned
+/page/Item:Ooze_Guard,2,Large shields,Offhand,Blue,category,326875,owned
+"/page/Item:Palisade,_the_Ward_of_Karliath",33,Large shields,Offhand,Purple|Orange,category,326875,socket list hold
+/page/Item:Saltiron_Targe,3,Large shields,Offhand,Red,category,326875,owned
+/page/Item:Sanctuary,2,Large shields,Offhand,Purple,category,326875,owned
+/page/Item:Shield_of_Tireless_Aid,13,Large shields,Offhand,Yellow,category,326875,owned
+/page/Item:Shield_of_the_Scorpion,10,Large shields,Offhand,Blue,category,326875,owned
+/page/Item:Sorrel,14,Large shields,Offhand,Purple,category,326875,owned
+/page/Item:Talon,14,Large shields,Offhand,Purple,category,326875,owned
+/page/Item:The_Best_Defense,10,Large shields,Offhand,Purple,category,326875,owned
+/page/Item:The_Legendary_Best_Defense,29,Large shields,Offhand,Purple,category,326875,owned
+/page/Item:The_Vengeance_Manifest,34,Large shields,Offhand,Purple|Orange,category,326875,socket list hold
+/page/Item:Vengeful_Calamity,29,Large shields,Offhand,Purple|Blue,category,326875,owned
+/page/Item:Ward_of_Undeath,10,Large shields,Offhand,Red,category,326875,owned
+/page/Item:Wharfrat%27s_Plank,8,Large shields,Offhand,Purple|Colorless,category,326875,owned
+/page/Item:Wrath_of_Siberys,6,Large shields,Offhand,Purple,category,326875,owned
+/page/Item:Wreckage_of_the_Beachcomber,7,Large shields,Offhand,Red,category,326875,owned
