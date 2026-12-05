@@ -158,8 +158,8 @@ def test_fixed_category_rosters_preserve_exact_hosts_and_copy_counts():
         raw = json.load(stream)
     members = HM.category_memberships()
     receipts = {(row["item_path"], int(row["ml"]), row["category"], row["slot"]): row for row in rows}
-    assert len(rows) == 1289
-    assert len(receipts) == len(members) == 1267
+    assert len(rows) == 1404
+    assert len(receipts) == len(members) == 1381
     copies = Counter()
     for item in raw:
         identity = item["url"], item["ml"], item["type"], item["slot"]
@@ -167,7 +167,7 @@ def test_fixed_category_rosters_preserve_exact_hosts_and_copy_counts():
             assert set(members[identity]).isdisjoint(item.get("sets", []))
             copies[identity] += 1
     assert copies == {key: int(row["copies"]) for key, row in receipts.items()}
-    assert sum(count * len(members[key]) for key, count in copies.items()) == 1296
+    assert sum(count * len(members[key]) for key, count in copies.items()) == 1411
     assert Counter(row["source_revision"] for row in rows) == {
         "518799": 97, "518599": 57, "548598": 39, "548597": 65, "460396": 49, "388750": 42, "495988": 40,
         "403418": 35, "495034": 32, "509430": 30,
@@ -209,9 +209,20 @@ def test_fixed_category_rosters_preserve_exact_hosts_and_copy_counts():
         "509091": 2, "509092": 2, "509165": 3, "624084": 2,
         "624088": 2, "624091": 3, "629171": 1, "629173": 1,
         "629174": 1,
+        "388747": 2, "388752": 2, "388753": 2, "388757": 2, "388762": 2, "388771": 2,
+        "389190": 2, "389191": 2, "389192": 2, "389193": 2, "389195": 2, "389196": 2,
+        "389197": 2, "389200": 2, "389201": 2, "389203": 2, "389204": 2, "389205": 2,
+        "389209": 2, "389210": 2, "389217": 2, "389219": 2, "389220": 2, "389221": 2,
+        "389222": 2, "389224": 2, "389225": 2, "389232": 2, "389235": 2, "389238": 2,
+        "389239": 2, "389240": 2, "389242": 2, "389243": 2, "389244": 2, "389245": 2,
+        "389247": 2, "389249": 2, "389253": 2, "389254": 2, "389256": 2, "389262": 2,
+        "389264": 2, "413670": 1, "462996": 2, "463001": 2, "463003": 2, "463013": 2,
+        "483157": 2, "500368": 2, "500369": 2, "500370": 2, "500373": 2, "500377": 2,
+        "509081": 1, "509082": 1, "509083": 1, "512573": 2, "512574": 2, "601148": 1,
     }
     ordered = {key[0]: names for key, names in members.items() if len(names) > 1}
     assert ordered == {
+        "/page/Item:Champion_of_the_Twins": ["Legacy of Lorikk", "Legacy of Levikk"],
         "/page/Item:Giant%27s_Platter": ["Wayward Warrior", "Seasons of Change"],
         "/page/Item:Legendary_Giant%27s_Platter": ["Wayward Warrior (Legendary)", "Seasons of Change (Legendary)"],
         "/page/Item:Legendary_Docent_of_the_Locus": ["Echoes of the Walking Ancestors", "Deacon of the Auricular Sacrarium"],
