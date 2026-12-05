@@ -147,3 +147,12 @@ def test_915_the_diff_classifies_the_other_slots_record_as_dual_slot():
     rows, counts = D.diff(raw, {"Item:Chains": _page(DUAL, "Item:Chains")}, "2026-10-13T23:59:59Z", {}, {})
     assert counts["slot:dual-slot"] == 1 and counts["type:dual-slot"] == 1 and counts["slot:equal"] == 1
     assert not any(r["class"] == "review" for r in rows)
+
+
+def test_a_changed_or_missing_quest_is_reported_against_the_prior_wiki_receipt():
+    row = {"name": "A", "url": "/page/Item:A", "quest_source": "wiki"}
+    page = _page("{{Named item|Weapon\n|type=Dagger\n|minlevel=5\n}}", "Item:A")
+    shard = {"records": {"A": {"quests": ["Old Quest"], "revid": 1}}}
+    changes, counts = D.diff([row], {"Item:A": page}, "2026-01-01", {}, owned_shard=shard)
+    assert counts["quests:owned-wiki-review"] == 1
+    assert [r["previous_wiki"] for r in changes if r["field"] == "quests"] == [["Old Quest"]]

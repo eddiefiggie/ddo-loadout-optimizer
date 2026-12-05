@@ -21,22 +21,17 @@ import collections
 import json
 import os
 import sys
-from urllib.parse import unquote
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 sys.path.insert(0, os.path.join(ROOT, "scripts"))
 
-from src import wiki_item_meta as W  # noqa: E402
+from src import harvest_meta, wiki_item_meta as W  # noqa: E402
 import load_harvest as LH  # noqa: E402
 
 FIELDS = ("ml", "slot", "type", "quests")
 #: `rare` is not compared: gear-planner reads rarity from the wiki's rare-loot page,
 #: not the item page, so item-page parity cannot speak to it (#916).
-
-
-def _title(url):
-    return unquote(str(url).split("/page/", 1)[1]).replace("_", " ") if "/page/" in str(url or "") else None
 
 
 def corrected_names():
@@ -60,11 +55,11 @@ def rulings():
         return {(r["name"], r["field"]): r["ruling"] for r in json.load(fh)["rulings"]}
 
 
-def diff(raw_items, pages_by_title, pin_date, corrected, ruled=None):
+def diff(raw_items, pages_by_title, pin_date, corrected, ruled=None, owned_shard=None):
     ruled = ruled or {}
     rows, counts = [], collections.Counter()
     for r in raw_items:
-        t = _title(r.get("url"))
+        t = LH.item_title(r)
         page = pages_by_title.get(t)
         if not page or page.get("missing"):
             counts["page-missing"] += 1
@@ -72,6 +67,19 @@ def diff(raw_items, pages_by_title, pin_date, corrected, ruled=None):
             continue
         m = W.meta(page)
         for f in FIELDS:
+            if ((f == "quests" and r.get("quest_source") == "wiki") or
+                    (f in ("ml", "slot", "type") and r.get("structure_source") == "wiki")):
+                if owned_shard is None:
+                    owned_shard = harvest_meta.load()
+                prior = owned_shard["records"][r["name"]][f]
+                current = m.get(f)
+                if current == prior:
+                    counts[f + ":owned-wiki"] += 1
+                else:
+                    counts[f + ":owned-wiki-review"] += 1
+                    rows.append({"name": r["name"], "field": f, "class": "owned-wiki-review",
+                                 "previous_wiki": prior, "ours": current, "ts": page.get("ts")})
+                continue
             gp = r.get(f)
             ours = m.get(f)
             if gp == ours:

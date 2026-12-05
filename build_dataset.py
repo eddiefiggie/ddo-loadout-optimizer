@@ -253,8 +253,7 @@ def assert_crafting_vocab() -> int:
     augment stone in the `<Color> Augment Slot` pools to the augment registry — an
     unknown reference fails the build (new-slot/new-augment event). Non-mutating;
     returns the count of references validated."""
-    with open(GEARPLANNER_ITEMS_PATH, encoding="utf-8") as fh:
-        items = json.load(fh)
+    items = harvest_meta_mod.load_structural_roster(GEARPLANNER_ITEMS_PATH)
     for item in items:
         item["crafting"] = slavers_mod.crafting_labels(item)
     crafting = crafting_catalog_mod.load_catalog()
@@ -266,9 +265,7 @@ def assert_crafting_vocab() -> int:
 def _raw_planner_items():
     """#364 — the raw gear-planner item dump, for carrying native item-quality
     fields onto synthetic bodies that replace a same-named record."""
-    with open(GEARPLANNER_ITEMS_PATH, encoding="utf-8") as fh:
-        raw = json.load(fh)
-    return raw.get("items", raw) if isinstance(raw, dict) else raw
+    return harvest_meta_mod.load_structural_roster(GEARPLANNER_ITEMS_PATH)
 
 
 def assert_affix_synonyms() -> int:

@@ -5,13 +5,14 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 from src import harvest_affixes as harvest
+from src.harvest_meta import load_structural_roster
 
 SEED = Path(harvest.SHARD_PATH).parent
 
 
 def test_ranked_weapon_families_and_typed_quarterstaffs():
     meta = json.loads((SEED / "wiki_item_meta.json").read_text())["records"]
-    raw = json.loads((SEED / "raw/gearplanner_items.json").read_text())
+    raw = load_structural_roster(SEED / "raw/gearplanner_items.json")
     by_key = defaultdict(list)
     for i in raw:
         by_key[i["url"], i["name"], i["ml"], i["type"], i["slot"]].append(i)
@@ -44,7 +45,7 @@ def test_ranked_weapon_families_and_typed_quarterstaffs():
 
 
 def test_typed_grant_requires_exact_staff_identity():
-    raw = json.loads((SEED / "raw/gearplanner_items.json").read_text())
+    raw = load_structural_roster(SEED / "raw/gearplanner_items.json")
     staff = next(i for i in raw if i["name"] == "Legendary Combustible Devoted Quarterstaff")
     controls = [dict(staff, ml=12), dict(staff, type="Clubs"), dict(staff, name="Other variant"),
                 dict(staff, url="/page/Item:Other"), dict(staff, slot="Offhand")]

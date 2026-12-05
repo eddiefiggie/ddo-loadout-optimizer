@@ -1,16 +1,16 @@
 import csv
-import json
 from collections import Counter
 from pathlib import Path
 
 from src import harvest_affixes
+from src.harvest_meta import load_structural_roster
 
 
 def test_guard_and_weapon_receipts_restore_exactly_one_fixed_presence():
     seed = Path(harvest_affixes.SHARD_PATH).parent
     keys = Counter()
     raw_grants = set()
-    for host in json.loads((seed / "raw/gearplanner_items.json").read_text()):
+    for host in load_structural_roster(seed / "raw/gearplanner_items.json"):
         key = host["url"], host["ml"], host["type"], host["name"], host["slot"]
         keys[key] += 1
         raw_grants.update((key, a["name"], a.get("type")) for a in host["affixes"])

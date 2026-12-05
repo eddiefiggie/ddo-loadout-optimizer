@@ -5,13 +5,14 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 from src import harvest_affixes as harvest
+from src.harvest_meta import load_structural_roster
 
 
 def test_fixed_fear_metalline_receipts():
     seed = Path(harvest.SHARD_PATH).parent
     metadata = json.loads((seed / "wiki_item_meta.json").read_text())["records"]
     hosts = defaultdict(list)
-    for item in json.loads((seed / "raw/gearplanner_items.json").read_text()):
+    for item in load_structural_roster(seed / "raw/gearplanner_items.json"):
         hosts[item["url"], item["name"], item["ml"], item["slot"], item["type"]].append(item)
     counts = Counter()
     with (seed / "fear_metalline.csv").open(newline="") as stream:
@@ -34,7 +35,7 @@ def test_fixed_fear_metalline_receipts():
 
 def test_ranked_bleeding_excludes_parent_paths_and_preserves_boolean_grants():
     seed = Path(harvest.SHARD_PATH).parent
-    raw = json.loads((seed / "raw/gearplanner_items.json").read_text())
+    raw = load_structural_roster(seed / "raw/gearplanner_items.json")
     metadata = json.loads((seed / "wiki_item_meta.json").read_text())["records"]
     placements = harvest._fixed_item_effects("ranked_bleeding.csv")
     with (seed / "ranked_bleeding.csv").open(newline="") as stream:
@@ -56,7 +57,7 @@ def test_ranked_bleeding_excludes_parent_paths_and_preserves_boolean_grants():
 
 def test_doubleshot_typed_placements_and_copy_counts():
     seed = Path(harvest.SHARD_PATH).parent
-    raw = json.loads((seed / "raw/gearplanner_items.json").read_text())
+    raw = load_structural_roster(seed / "raw/gearplanner_items.json")
     meta = json.loads((seed / "wiki_item_meta.json").read_text())["records"]
     groups = defaultdict(list)
     for i in raw:

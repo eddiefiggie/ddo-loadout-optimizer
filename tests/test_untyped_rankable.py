@@ -47,9 +47,10 @@ def _raises(exc, fn, *args, **kwargs):
 
 
 def _real_records():
+    from src.harvest_meta import load_structural_roster
     # As the build does: our own harvested enchantments (#907) lie over the dump
     # before anything adjudicates it, so a type the harvest supplies is not untyped.
-    recs, _ = harvest_affixes.apply(vocabulary._load(vocabulary.ITEMS_PATH), harvest_affixes.load())
+    recs, _ = harvest_affixes.apply(load_structural_roster(vocabulary.ITEMS_PATH), harvest_affixes.load())
     name_corrections.apply(recs, name_corrections.load(NAME_SHARD))
     return recs
 

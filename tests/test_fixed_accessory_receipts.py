@@ -1,15 +1,15 @@
 import csv
-import json
 from collections import defaultdict
 from pathlib import Path
 
 from src import harvest_affixes
+from src.harvest_meta import load_structural_roster
 
 
 def test_accessory_source_positions_copies_and_held_labels():
     seed = Path(harvest_affixes.SHARD_PATH).parent
     hosts = defaultdict(list)
-    items = json.loads((seed / "raw/gearplanner_items.json").read_text())
+    items = load_structural_roster(seed / "raw/gearplanner_items.json")
     for item in items:
         key = item["url"], item["ml"], item["type"], item["name"], item["slot"]
         hosts[key].append(item)
@@ -39,7 +39,7 @@ def test_accessory_source_positions_copies_and_held_labels():
 
 def test_fixed_intensity_receipts_preserve_typed_siblings_and_legacy_positions():
     seed = Path(harvest_affixes.SHARD_PATH).parent
-    raw = json.loads((seed / "raw/gearplanner_items.json").read_text())
+    raw = load_structural_roster(seed / "raw/gearplanner_items.json")
     receipts = harvest_affixes._fixed_item_effects("fixed_intensity.csv")
     targets = [item for item in raw if (item["url"], item["ml"], item["type"],
                item["name"], item["slot"]) in receipts]

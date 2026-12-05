@@ -1,14 +1,14 @@
 import csv
-import json
 from collections import Counter
 from pathlib import Path
 
 from src import harvest_affixes
+from src.harvest_meta import load_structural_roster
 
 
 def test_ranked_wounding_and_fixed_guards():
     seed = Path(harvest_affixes.SHARD_PATH).parent
-    raw = json.loads((seed / "raw/gearplanner_items.json").read_text())
+    raw = load_structural_roster(seed / "raw/gearplanner_items.json")
     placements = harvest_affixes._fixed_item_effects("fixed_guard_procs.csv")
     counts = Counter()
     with (seed / "fixed_guard_procs.csv").open(newline="") as stream:
@@ -26,7 +26,7 @@ def test_ranked_wounding_and_fixed_guards():
 
 def test_reactive_guards_match_fixed_placement_and_named_rank():
     seed = Path(harvest_affixes.SHARD_PATH).parent
-    raw = json.loads((seed / "raw/gearplanner_items.json").read_text())
+    raw = load_structural_roster(seed / "raw/gearplanner_items.json")
     placements = harvest_affixes._fixed_item_effects("fixed_reactive_guards.csv")
     counts = Counter()
     with (seed / "fixed_reactive_guards.csv").open(newline="") as stream:

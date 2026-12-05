@@ -138,6 +138,9 @@ def generate_registries(items=None, crafting=None, sets=None):
                 names.add(a["name"])
             if isinstance(a.get("type"), str):
                 types.add(a["type"])
+    if use_shipped_menus:
+        from src import lgs_active_vocabulary
+        names.update(lgs_active_vocabulary.affix_names())
     # Keep the raw affix drift registry separate from served menu identities.
     if use_shipped_menus:
         from src import dino_wiki_menus, mixed_augments, solar_lunar, colorless_stones, standard_stones

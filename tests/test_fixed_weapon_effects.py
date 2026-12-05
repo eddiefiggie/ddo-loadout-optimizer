@@ -1,11 +1,11 @@
 """Independent table fingerprints, physical copy counts and placement compatibility."""
 import csv
 import hashlib
-import json
 from collections import Counter, defaultdict
 from pathlib import Path
 
 from src import harvest_affixes
+from src.harvest_meta import load_structural_roster
 
 SEED = Path(harvest_affixes.SHARD_PATH).parent
 LABELS = {"Maiming", "Vampirism", "Silver", "Adamantine", "Sovereign Vorpal",
@@ -18,7 +18,7 @@ def read_csv(name):
 
 
 def test_fixed_weapon_rendered_tables_and_exact_catalog_copy_counts():
-    raw = json.loads((SEED / "raw/gearplanner_items.json").read_text())
+    raw = load_structural_roster(SEED / "raw/gearplanner_items.json")
     items = defaultdict(list)
     for item in raw:
         if item["slot"] == "Weapon":
@@ -56,7 +56,7 @@ def test_fixed_weapon_rendered_tables_and_exact_catalog_copy_counts():
 
 
 def test_fixed_weapon_multi_effect_order_and_negative_controls():
-    raw = json.loads((SEED / "raw/gearplanner_items.json").read_text())
+    raw = load_structural_roster(SEED / "raw/gearplanner_items.json")
     axe = next(i for i in raw if i["name"] == "Riftmaker")
     controls = [dict(axe, **change) for change in [
         {"slot": "Offhand"}, {"type": "Hand Axes"}, {"ml": 1}, {"name": "Other variant"},

@@ -205,3 +205,11 @@ type disputes and tier-three Negative resistance type dispute remain open.
 [Current Tier 1 table and linked item pages](https://ddowiki.com/page/Legendary_Green_Steel_items/Tier_1) ·
 [Current Tier 2 table](https://ddowiki.com/page/Legendary_Green_Steel_items/Tier_2) ·
 [Current Tier 3 table](https://ddowiki.com/page/Legendary_Green_Steel_items/Tier_3)
+
+## Inactive Active-slot vocabulary
+
+The [Active table, revision 696751](https://ddowiki.com/?oldid=696751) confirms all 40 names and charge counts. Thirty-eight rows can be retired while preserving their historical registry spellings. The registry reconstructs these strings only. It supplies no active slot, cast, acquisition, rank priority or solver option. The Battering Spellcraft and Lifeshielding Sigils each have three charges in both sources. Their existing registry labels separately say Rank 2. Three charges and a recharge of three do not establish the rank. Both raw rows remain pending an explicit rank receipt.
+
+A native pinned Legendary Green Steel Belt at ML34 scores Positive Autoheal 8 at tier two and 4 at tier three. Undying supplies +64 Insight and +32 Quality unconsciousness range, respectively. The [tier two](https://ddowiki.com/?oldid=698095) and [tier three](https://ddowiki.com/?oldid=697644) tables label the healing Insightful and Quality, but the expanded individual tooltips cited above say Enhancement. The current solver puts the three periodic healing grants into the same bucket. [Prior investigation #1073](https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/1073)
+
+The tier-three Deathblock choice currently grants Deathblock presence and +25 Enhancement Negative Resistance. On the same pinned belt with an independent +30 Enhancement Negative Resistance, the native result is 30. The tier table calls the +25 Competence, which would yield 55 under different-type stacking. The existing evidence ledger flags a source dispute. A direct expanded tooltip for the named equipment augment is needed to adjudicate it. All three equipment choices remain under their existing owner.

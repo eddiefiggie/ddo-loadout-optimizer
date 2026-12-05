@@ -2336,7 +2336,7 @@ test("#345: web scripts compile together in one shared global scope", () => {
 // solver equip it alongside a real one. Reported by a player.
 // ---------------------------------------------------------------------------
 
-test("#364: no Artifact is lost between the gear-planner dump and the built catalog", () => {
+test("#364: every Wiki-owned Minor Artifact reaches its built identity", () => {
   if (!realData || !(realData.items || []).length) return console.log("  (skipped — dataset not built)");
   const fs = require("fs");
   const path = require("path");
@@ -2344,12 +2344,11 @@ test("#364: no Artifact is lost between the gear-planner dump and the built cata
   if (!fs.existsSync(rawPath)) return console.log("  (skipped — raw dump absent)");
   const raw = JSON.parse(fs.readFileSync(rawPath, "utf8"));
   const rawItems = raw.items || raw;
-  const rawCount = rawItems.filter((it) => it.artifact).length;
-  const builtCount = (realData.items || []).filter((it) => it.artifact === true).length;
-  assert.ok(rawCount > 0, "the dump must flag some Artifacts, or this test proves nothing");
-  assert.strictEqual(builtCount, rawCount,
-    `the built catalog must carry every Artifact the dump flags (${builtCount} vs ${rawCount}) — ` +
-    "a synthesized body that replaces a native record has to inherit its item-quality fields");
+  assert(!rawItems.some(it => Object.hasOwn(it, "artifact")));
+  const owners = rawItems.filter(it => it.artifact_source === "wiki").map(it => it.name).sort();
+  assert.strictEqual(owners.length, 101, "revision 704408 lists 101 artifact identities");
+  const built = realData.items.filter(it => it.artifact === true).map(it => it.source_item).sort();
+  assert.deepStrictEqual(built, owners, "including synthesized bodies that replace native records");
 });
 
 test("#364: the six Dinosaur Bone accessory blanks are flagged Artifacts", () => {

@@ -4,11 +4,12 @@ from collections import Counter
 from pathlib import Path
 
 from src import harvest_affixes
+from src.harvest_meta import load_structural_roster
 
 
 def test_fixed_ward_lore_receipts_and_catalog_multiplicity():
     seed = Path(harvest_affixes.SHARD_PATH).parent
-    items = json.loads((seed / "raw/gearplanner_items.json").read_text())
+    items = load_structural_roster(seed / "raw/gearplanner_items.json")
     metadata = json.loads((seed / "wiki_item_meta.json").read_text())["records"]
     hosts = Counter((i["url"], i["ml"], i["type"], i["name"], i["slot"]) for i in items)
     for filename, expected_rows, expected_copies in (

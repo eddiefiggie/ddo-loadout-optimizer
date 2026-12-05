@@ -5,12 +5,13 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 from src import harvest_affixes as harvest
+from src.harvest_meta import load_structural_roster
 
 SEED = Path(harvest.SHARD_PATH).parent
 
 
 def test_weapon_blank_sources_and_physical_copies():
-    raw = json.loads((SEED / "raw/gearplanner_items.json").read_text())
+    raw = load_structural_roster(SEED / "raw/gearplanner_items.json")
     meta = json.loads((SEED / "wiki_item_meta.json").read_text())["records"]
     hosts = defaultdict(list)
     for item in raw:

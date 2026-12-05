@@ -394,12 +394,11 @@ def load_planner_items(path: str = RAW_PATH, verified_seal_types=None,
     seal_types = set(verified_seal_types or ())
     excluded = set(exclude_names or ())
     nc_hosts = nc_per_item_hosts or {}
-    with open(path, encoding="utf-8") as fh:
-        raw = json.load(fh)
+    from src import harvest_meta as harvest_meta_mod
+    raw = harvest_meta_mod.load_structural_roster(path, harvest_meta[0] if harvest_meta else None)
     # Read BEFORE the overlay, which rewrites both records of a pair to the wiki slot.
     gp_dual = _gp_dual_slot_pairs(raw)
     harvest_stats = None
-    from src import harvest_meta as harvest_meta_mod
     if harvest_meta is not None:
         raw, harvest_stats = harvest_meta_mod.apply(raw, harvest_meta[0], harvest_meta[1])
         if harvest_stats["problems"]:
@@ -407,7 +406,8 @@ def load_planner_items(path: str = RAW_PATH, verified_seal_types=None,
                              + "\n  ".join(harvest_stats["problems"]))
     else:
         memberships = harvest_meta_mod.category_memberships()
-        raw = [harvest_meta_mod.apply_category_membership(item, memberships) for item in raw]
+        raw = [harvest_meta_mod.apply_category_membership(item, memberships)
+               for item in harvest_meta_mod.resolve_quest_sources(raw)]
     affix_stats = None
     if harvest_affixes is not None:
         from src import harvest_affixes as harvest_affixes_mod

@@ -1,9 +1,9 @@
 import csv
-import json
 from collections import defaultdict
 from pathlib import Path
 
 from src import harvest_affixes
+from src.harvest_meta import load_structural_roster
 
 
 def test_fixed_proc_receipts_preserve_named_presence_and_copy_positions():
@@ -11,7 +11,7 @@ def test_fixed_proc_receipts_preserve_named_presence_and_copy_positions():
     filename = "fixed_category_procs.csv"
     placements = harvest_affixes._fixed_item_effects(filename)
     hosts = defaultdict(list)
-    for item in json.loads((seed / "raw/gearplanner_items.json").read_text()):
+    for item in load_structural_roster(seed / "raw/gearplanner_items.json"):
         key = item["url"], item["ml"], item["type"], item["name"], item["slot"]
         hosts[key].append(item)
     with (seed / filename).open(newline="") as stream:

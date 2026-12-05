@@ -22,7 +22,6 @@ sys.path.insert(0, os.path.join(ROOT, "scripts"))
 from src import harvest_meta as HM  # noqa: E402
 from src import wiki_item_meta as W  # noqa: E402
 import load_harvest as LH  # noqa: E402
-from diff_harvest_meta import _title  # noqa: E402
 
 #: Pages whose record the build drops anyway: not an item.
 NOT_ITEMS = {"Leaves of the Forest": "a family index page (a DPL listing); build_dataset drops the record"}
@@ -35,7 +34,7 @@ def build(raw_items, pages_by_title, hid, harvested):
         if name in NOT_ITEMS:
             excluded[name] = NOT_ITEMS[name]
             continue
-        page = pages_by_title.get(_title(r.get("url")))
+        page = pages_by_title.get(LH.item_title(r))
         if not page or page.get("missing"):
             continue
         m = W.meta(page)

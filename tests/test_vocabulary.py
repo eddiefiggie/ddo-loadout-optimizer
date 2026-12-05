@@ -285,7 +285,8 @@ def test_detector_finds_cooccurring_pairs_and_is_deterministic():
     # Fixed weapon receipts now own part of the evidence (including Freezing Ice).
     from src.harvest_affixes import _fixed_item_effects
     weapon_grants = _fixed_item_effects("fixed_weapon_effect_labels.csv")
-    items = V._load(V.ITEMS_PATH)
+    from src.harvest_meta import load_structural_roster
+    items = load_structural_roster(V.ITEMS_PATH)
     for item in items:
         key = item["url"], item["ml"], item["type"], item["name"], item["slot"]
         for _, grant in weapon_grants.get(key, ()):
@@ -1211,3 +1212,18 @@ def test_eye_of_lamannia_canonical_depends_on_actual_source():
     missing_eye = [row for row in choices if row[1]["name"] != "The Eye of Lamannia"]
     with patch.object(named_socket_stones, "named_hub_choices", return_value=missing_eye):
         assert V.armed_canon_variants()[alias] == canonical
+
+
+def test_retired_lgs_active_rows_only_supply_their_historical_registry_names():
+    from src import lgs_active_vocabulary
+
+    names = lgs_active_vocabulary.affix_names()
+    assert len(names) == 38
+    rows = V._load(V.CRAFTING_PATH)["Active"]["*"]
+    assert [r["name"] for r in rows] == [
+        "Green Steel Augment: Sigil of Battering Spellcraft",
+        "Green Steel Augment: Sigil of Lifeshielding",
+    ]
+    assert not names.intersection(a["name"] for a in V.iter_affixes(rows))
+    assert names <= set(V.generate_registries()["affix_names"])
+    assert not names.intersection(V.generate_registries([], {}, {})["affix_names"])

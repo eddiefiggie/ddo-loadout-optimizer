@@ -1,17 +1,17 @@
 """Rendered top-level Shield Bashing receipts and catalog placement."""
 import csv
-import json
 import re
 from collections import Counter
 from pathlib import Path
 
 from src import harvest_affixes as harvest
+from src.harvest_meta import load_structural_roster
 
 SEED = Path(harvest.SHARD_PATH).parent
 
 
 def test_fixed_bash_receipts_and_unique_physical_carriers():
-    raw = json.loads((SEED / "raw/gearplanner_items.json").read_text())
+    raw = load_structural_roster(SEED / "raw/gearplanner_items.json")
     carriers = Counter((i["url"], i["ml"], i["type"], i["name"]) for i in raw if i["slot"] == "Offhand")
     with (SEED / "shield_bashing.csv").open(newline="") as stream:
         rows = list(csv.DictReader(stream))
@@ -27,7 +27,7 @@ def test_fixed_bash_receipts_and_unique_physical_carriers():
 
 
 def test_distinct_bonuses_and_wrong_host_controls():
-    raw = json.loads((SEED / "raw/gearplanner_items.json").read_text())
+    raw = load_structural_roster(SEED / "raw/gearplanner_items.json")
     shield = next(i for i in raw if i["name"] == "Defiled Azure Rotella")
     controls = [dict(shield, **change) for change in (
         {"name": "other copy"}, {"ml": 1}, {"type": "Orbs"}, {"slot": "Weapon"}, {"url": "/page/Item:Other"})]

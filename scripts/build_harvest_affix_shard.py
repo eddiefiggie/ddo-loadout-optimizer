@@ -23,7 +23,6 @@ from src import harvest_affixes as HA  # noqa: E402
 from src import wiki_enchantments as E  # noqa: E402
 from src import wiki_item_meta as W  # noqa: E402
 import load_harvest as LH  # noqa: E402
-from diff_harvest_meta import _title  # noqa: E402
 
 
 def build(raw_items, pages_by_title):
@@ -31,7 +30,7 @@ def build(raw_items, pages_by_title):
     for r in raw_items:
         if r["name"] in records:
             continue
-        page = pages_by_title.get(_title(r.get("url")))
+        page = pages_by_title.get(LH.item_title(r))
         box = W.infobox((page or {}).get("wikitext") or "")
         if not box:
             continue

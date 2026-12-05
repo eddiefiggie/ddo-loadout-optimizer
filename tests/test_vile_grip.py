@@ -6,13 +6,14 @@ from collections import defaultdict
 from pathlib import Path
 
 from src import harvest_affixes as harvest
+from src.harvest_meta import load_structural_roster
 
 SEED = Path(harvest.SHARD_PATH).parent
 
 
 def test_vile_grip_rosters_and_typed_carriers():
     meta = json.loads((SEED / "wiki_item_meta.json").read_text())["records"]
-    raw = json.loads((SEED / "raw/gearplanner_items.json").read_text())
+    raw = load_structural_roster(SEED / "raw/gearplanner_items.json")
     by_host = defaultdict(list)
     for item in raw:
         by_host[item["url"], item["name"], item["ml"], item["type"], item["slot"]].append(item)
@@ -41,7 +42,7 @@ def test_vile_grip_rosters_and_typed_carriers():
 
 
 def test_longbow_fixed_effect_order_and_legendary_dart_boundary():
-    raw = json.loads((SEED / "raw/gearplanner_items.json").read_text())
+    raw = load_structural_roster(SEED / "raw/gearplanner_items.json")
     for prefix in ("", "Legendary "):
         bows = [i for i in raw if i["name"] == prefix + "Defiled Reliquary Longbow"]
         result, _ = harvest.apply(bows, {}, switched=())
