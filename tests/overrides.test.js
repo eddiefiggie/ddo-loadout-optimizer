@@ -441,7 +441,8 @@ test("the classified affix population matches the reviewed dataset census", () =
   // #1181 adds 76 worn grant rows, including three Boolean spell presences.
   // #1184/#1185 restore 23 typed magnitudes and 13 named proc presences.
   // #1190 derives twelve Poison Lore components from fixed Equipment Void Lore.
-  assert.strictEqual(total, 46362, "post-normalize pool size");
+  // #1123 adds nine fixed Boolean grants across three Fell Shivs; #1225 adds one Poison component.
+  assert.strictEqual(total, 46372, "post-normalize pool size");
   // 20,578 not 20,774: the earlier figure was derived with a `via`-only test,
   // which counts the unstamped composite components (161 then, 565 now) as engraved. Applying all
   // five classes through the real predicate is what produces this number.
@@ -559,7 +560,8 @@ test("the classified affix population matches the reviewed dataset census", () =
   // all 144 components carry via and are ineligible under existing rule 5.
   // These are generated components, so none becomes individually overridable.
   // 19 Wiki-matched retained names now share provenance with their component grants.
-  assert.strictEqual(eligible, 20549, "engraved, eligible affixes");
+  // Only Blackstone’s engraved Equipment spell power is eligible for a bonus-type override.
+  assert.strictEqual(eligible, 20550, "engraved, eligible affixes");
   // item 13,611 not 13,548 since #313: +63, and the independent cross-check on the
   // line above. The overlay covers 33 WORN Cannith variants and no weapon or augment,
   // so the whole eligible delta must land in `item` and the other two must not move at
@@ -643,7 +645,7 @@ test("the classified affix population matches the reviewed dataset census", () =
   // of the Crownblade are worn, so the whole +2 above must land in `item`, and it does.
   // #928 — item -41, weapon -30, augment unchanged: the 71 old compound
   // affixes counted by carrier category through the actual isEligible predicate.
-  assert.deepStrictEqual(byCat, { item: 13653, weapon: 5988, augment: 908 });
+  assert.deepStrictEqual(byCat, { item: 13653, weapon: 5988, augment: 909 });
 });
 
 test("chained overrides do not clobber the catalog type", () => {
