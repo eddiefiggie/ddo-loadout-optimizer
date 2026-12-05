@@ -12,7 +12,7 @@ def test_structural_owners_reproduce_the_entire_reviewed_roster():
     owned = [item for item in raw if "structure_source" in item]
     linked = [item for item in raw if "url_source" in item]
     assert len(owned) == 8205 and all(not {"ml", "slot", "type"}.intersection(r) for r in owned)
-    assert len(linked) == 1393 and all("url" not in r for r in linked)
+    assert len(linked) == 1393 + 2251 and all("url" not in r for r in linked)
     restored = list(HM.resolve_quest_sources(HM.resolve_structure(raw)))
     assert len(restored) == 8222
     assert LH.seed_titles(raw) == LH.seed_titles(restored)
@@ -55,3 +55,49 @@ def test_minor_artifact_requires_its_own_listed_path_and_ml():
             assert "Minor Artifact" in str(exc)
         else:
             raise AssertionError("an unverified artifact flag was accepted")
+
+
+def test_item_link_and_pack_require_both_independent_sources():
+    from src import adventure_packs
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    links = [r for r in raw if r.get("url_source") == "wiki_item_revision"]
+    packs = [r for r in raw if "pack_source" in r]
+    assert len(links) == 2251 and all("url" not in r for r in links)
+    assert len(packs) == 3525 and all("pack" not in r for r in packs)
+    assert sum("url" in r for r in raw) == 4578
+    assert sum("pack" in r for r in raw) == 325
+    item = next(r for r in links if r["name"] == "Adamantine Knuckles (level 12)")
+    shard = HM.load()
+    receipt = shard["records"][item["name"]]
+    paths = HM.revision_item_paths()
+    real = next(HM.resolve_structure([item], shard, revision_paths=paths))
+    key = (real["name"], 12, "Handwraps", "Weapon", 672318)
+    assert real["url"] == paths.pop(key)
+    for changed, evidence, index in [
+        (item, receipt, paths),
+        (item, dict(receipt, revid=1), {key: real["url"]}),
+        (dict(item, url=real["url"]), receipt, {key: real["url"]}),
+    ]:
+        try:
+            next(HM.resolve_structure([changed], {"records": {item["name"]: evidence}}, revision_paths=index))
+        except ValueError as exc:
+            assert "revisioned item URL" in str(exc)
+        else:
+            raise AssertionError("unverified item URL was accepted")
+
+    quest = "A Cabal for One"
+    mapping = adventure_packs.load()
+    assert next(HM.resolve_quest_sources([real], shard, pack_mapping=mapping))["pack"] == "Ruins of Gianthold"
+    for changed, quests, lookup in [
+        (real, [quest], {}),
+        (real, [quest], {quest: {"pack": "Ruins of Gianthold"}}),
+        (real, [quest, "Other"], {quest: mapping[quest], "Other": dict(mapping[quest], pack="Different")}),
+        (dict(real, pack="Ruins of Gianthold"), [quest], mapping),
+    ]:
+        try:
+            next(HM.resolve_quest_sources([changed], {"records": {real["name"]: dict(receipt, quests=quests)}},
+                                         pack_mapping=lookup))
+        except ValueError as exc:
+            assert "pack" in str(exc)
+        else:
+            raise AssertionError("unverified pack owner was accepted")

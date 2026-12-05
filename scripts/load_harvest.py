@@ -44,7 +44,7 @@ class HarvestError(ValueError):
 
 def item_title(row):
     """Wiki-owned category URLs were matched to this exact decoded item title."""
-    if row.get("url_source") == "wiki":
+    if row.get("url_source") in ("wiki", "wiki_item_revision"):
         return "Item:" + row["name"]
     url = str(row.get("url") or "")
     if "/page/" in url:

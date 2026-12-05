@@ -4,6 +4,8 @@
 
 🎮 **Play it now:** https://eddiefiggie.github.io/ddo-loadout-optimizer/ · **Code:** https://github.com/eddiefiggie/ddo-loadout-optimizer
 
+Build 12052026.3 sources 2,251 more item URLs from revision-matched Wiki receipts and derives 3,525 pack fields from verified quest mappings. The published roster and solver data are unchanged.
+
 Build 12052026.2 uses the DDO Wiki to supply 8,205 item structures, 1,393 item links, 101 Minor Artifact flags and 7,986 acquisition lists. It also preserves 38 inactive Green Steel labels from the Wiki. The ordered item dataset matches the previous release.
 
 Build 12052026.1 retires 132 raw crafting choices and 14 host declarations. Epic Fell Shiv now allows both independent rolls at minimum levels 25, 26 and 27. The Blackstone Liturgy now grants its documented Poison spell power alongside Negative spell power.
@@ -88,7 +90,7 @@ Release 12012026.4 sources 126 rune arm charge tiers from the Wiki.
 
 Release 12012026.3 extends raid exclusion to Dinosaur Bone Cloak and Helmet following an internal audit. Thanks to [Jeronimo, forum post #426](https://forums.ddo.com/index.php?threads/ddo-loadout-optimizer-your-best-in-slot-gear-proven-by-math.29709/post-465260), for the original Dinosaur Bone Runearm reproduction.
 
-**Current build:** 12052026.2 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
+**Current build:** 12052026.3 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
 
 
 ---
