@@ -1420,12 +1420,10 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Adversion",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -3040,13 +3038,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Anathema",
         "pack": "The Necropolis Part 3",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -3128,12 +3123,10 @@
                 "value": "100"
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Ancient Band (level 14)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Ancient_Band_(level_14)"
     },
@@ -3150,11 +3143,9 @@
                 "value": "100"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Ancient Band (level 23)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Ancient_Band_(level_23)"
     },
@@ -3171,11 +3162,9 @@
                 "value": "100"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Ancient Band (level 24)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Ancient_Band_(level_24)"
     },
@@ -3192,11 +3181,9 @@
                 "value": "100"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Ancient Band (level 25)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Ancient_Band_(level_25)"
     },
@@ -4287,11 +4274,9 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Arlyn's Ring",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Arlyn%27s_Ring"
     },
@@ -4690,12 +4675,10 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Arraetrikos' Bane (level 15)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Arraetrikos%27_Bane_(level_15)"
     },
@@ -4722,12 +4705,10 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Arraetrikos' Bane (level 29)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Arraetrikos%27_Bane_(level_29)"
     },
@@ -7114,12 +7095,10 @@
                 "value": "12"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Band of Insightful Commands",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Band_of_Insightful_Commands"
     },
@@ -15519,11 +15498,9 @@
                 "value": "7"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Brass Beaver",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Brass_Beaver"
     },
@@ -15758,12 +15735,10 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Brazenband",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Brazenband"
     },
@@ -21497,11 +21472,9 @@
                 "value": "-2"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Chaos Band",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Chaos_Band"
     },
@@ -22286,11 +22259,9 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Chieftain",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Chieftain"
     },
@@ -26702,12 +26673,10 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Consuming Darkness (level 17)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Consuming_Darkness_(level_17)"
     },
@@ -26724,12 +26693,10 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Consuming Darkness (level 18)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Consuming_Darkness_(level_18)"
     },
@@ -26746,12 +26713,10 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Consuming Darkness (level 19)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Consuming_Darkness_(level_19)"
     },
@@ -26768,12 +26733,10 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Consuming Darkness (level 26)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Consuming_Darkness_(level_26)"
     },
@@ -26790,12 +26753,10 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Consuming Darkness (level 27)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Consuming_Darkness_(level_27)"
     },
@@ -26812,12 +26773,10 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Consuming Darkness (level 28)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Consuming_Darkness_(level_28)"
     },
@@ -30728,12 +30687,10 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Cursebane Ring",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -32901,12 +32858,10 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Deathwarden",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -55470,12 +55425,10 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Epic Ivy Helix",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -55722,12 +55675,10 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Epic Laurel Helix",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -58352,10 +58303,8 @@
                 "value": "195"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Epic Ring of Elemental Essence",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Ring_of_Elemental_Essence"
     },
@@ -58425,12 +58374,9 @@
                 "value": "36"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Epic Ring of Venom",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -58543,11 +58489,9 @@
                 "value": "8"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Epic Ring of the Buccaneer (level 20)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -58564,11 +58508,9 @@
                 "value": "9"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Epic Ring of the Buccaneer (level 24)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -58585,11 +58527,9 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Epic Ring of the Buccaneer (level 28)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -58643,12 +58583,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Epic Ring of the Mire",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -58707,12 +58644,10 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Epic Ring of the Silver Concord",
         "pack": "The Vault of Night",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -59079,12 +59014,9 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Epic Sacred Band",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -60241,12 +60173,9 @@
                 "value": "9"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Epic Shaman's Band",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -77087,12 +77016,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Glorious Dawn (level 14)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -77108,13 +77035,11 @@
                 "type": "Bool",
                 "value": 1
             }
-        ],
-        "crafting": [
-            "Green Augment Slot"
         ],
         "name": "Glorious Dawn (level 15)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -77131,12 +77056,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Glorious Dawn (level 16)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -77152,13 +77075,11 @@
                 "type": "Bool",
                 "value": 1
             }
-        ],
-        "crafting": [
-            "Green Augment Slot"
         ],
         "name": "Glorious Dawn (level 25)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -77174,13 +77095,11 @@
                 "type": "Bool",
                 "value": 1
             }
-        ],
-        "crafting": [
-            "Green Augment Slot"
         ],
         "name": "Glorious Dawn (level 26)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -77197,12 +77116,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Glorious Dawn (level 27)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -82310,12 +82227,10 @@
                 "value": "24"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Guardian's Ring (level 19)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Guardian%27s_Ring_(level_19)"
     },
@@ -82332,12 +82247,10 @@
                 "value": "8"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Guardian's Ring (level 27)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Guardian%27s_Ring_(level_27)"
     },
@@ -89075,12 +88988,10 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Ivy Helix",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -90114,11 +90025,9 @@
                 "value": "7"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Katra's Razor Wit",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -90300,12 +90209,10 @@
                 "value": "12"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Keylock Ring",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -92274,12 +92181,10 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Lantern Ring",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -92461,12 +92366,10 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Laurel Helix",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -93310,12 +93213,10 @@
                 "value": "8"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Adversion",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -94983,12 +94884,10 @@
                 "value": "20"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Band of Insightful Commands",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Band_of_Insightful_Commands"
     },
@@ -98351,12 +98250,10 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Brazenband",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Brazenband"
     },
@@ -102095,11 +101992,9 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Legendary Chieftain",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Chieftain"
     },
@@ -105311,12 +105206,10 @@
                 "value": "8"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Cursebane Ring",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -106237,12 +106130,10 @@
                 "value": "15"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Legendary Deathwarden",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -125749,12 +125640,10 @@
                 "value": "20"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Legendary Keylock Ring",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -133245,12 +133134,10 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Perfect Pinnacle",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -136273,12 +136160,10 @@
                 "value": "33"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Ring of Nightfall",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -136296,12 +136181,12 @@
             }
         ],
         "crafting": [
-            "Legendary Slaver's Set Bonus",
-            "Green Augment Slot"
+            "Legendary Slaver's Set Bonus"
         ],
         "name": "Legendary Ring of Power",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -136328,11 +136213,9 @@
                 "value": "8"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Ring of Prowess",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Ring_of_Prowess"
     },
@@ -143413,12 +143296,10 @@
                 "value": "15"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Skulled Ring",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -144488,12 +144369,12 @@
             }
         ],
         "crafting": [
-            "Legendary Slaver's Set Bonus",
-            "Green Augment Slot"
+            "Legendary Slaver's Set Bonus"
         ],
         "name": "Legendary Spinneret",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Spinneret"
     },
@@ -166236,12 +166117,12 @@
             "Essence Crafting: Ring - Extra",
             "Essence Crafting: Ring - Prefix",
             "Essence Crafting: Ring - Suffix",
-            "One of the following sets, at random",
-            "Yellow Augment Slot"
+            "One of the following sets, at random"
         ],
         "name": "Mysterious Ring",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Mysterious_Ring"
     },
@@ -173500,12 +173381,10 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Perfect Pinnacle",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -175033,11 +174912,9 @@
                 "value": "7"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Phiarlan's Ring",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Phiarlan%27s_Ring"
     },
@@ -176264,11 +176141,9 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Poison Ring",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Poison_Ring"
     },
@@ -179515,11 +179390,9 @@
                 "value": "-2"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Reaver's Ring",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -181212,11 +181085,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Ring of Balance",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Ring_of_Balance"
     },
@@ -181253,13 +181124,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Ring of Baphomet",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -181870,12 +181738,10 @@
                 "value": "14"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Ring of Nightfall",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -181893,12 +181759,12 @@
             }
         ],
         "crafting": [
-            "Slaver's Set Bonus",
-            "Green Augment Slot"
+            "Slaver's Set Bonus"
         ],
         "name": "Ring of Power",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -181925,11 +181791,9 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Ring of Prowess",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Ring_of_Prowess"
     },
@@ -181954,12 +181818,10 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Ring of Resonance",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -182029,12 +181891,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Ring of Shadows (level 14)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Ring_of_Shadows_(level_14)"
     },
@@ -182061,11 +181921,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Ring of Shadows (level 23)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Ring_of_Shadows_(level_23)"
     },
@@ -182092,11 +181950,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Ring of Shadows (level 24)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Ring_of_Shadows_(level_24)"
     },
@@ -182123,11 +181979,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Ring of Shadows (level 25)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Ring_of_Shadows_(level_25)"
     },
@@ -182289,11 +182143,9 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Ring of Troll's Regeneration",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -182310,12 +182162,10 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Ring of Unknown Origins",
         "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -182440,12 +182290,10 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Ring of the Archbishop",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Ring_of_the_Archbishop"
     },
@@ -182526,11 +182374,9 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Ring of the Buccaneer (level 12)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -182568,11 +182414,9 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Ring of the Buccaneer (level 4)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -182589,11 +182433,9 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Ring of the Buccaneer (level 8)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -182809,12 +182651,10 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Ring of the High Priest",
         "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Ring_of_the_High_Priest"
     },
@@ -183073,12 +182913,10 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Ring of the Stormreaver Prophecy (level 14)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Ring_of_the_Stormreaver_Prophecy_(level_14)"
     },
@@ -183090,11 +182928,9 @@
                 "value": "7"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Ring of the Stormreaver Prophecy (level 23)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Ring_of_the_Stormreaver_Prophecy_(level_23)"
     },
@@ -183106,12 +182942,9 @@
                 "value": "8"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Ring of the Stormreaver Prophecy (level 24)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Ring_of_the_Stormreaver_Prophecy_(level_24)"
     },
@@ -183123,12 +182956,9 @@
                 "value": "8"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Ring of the Stormreaver Prophecy (level 25)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Ring_of_the_Stormreaver_Prophecy_(level_25)"
     },
@@ -186276,12 +186106,10 @@
                 "value": "8"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Sage's Ring (level 19)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Sage%27s_Ring_(level_19)"
     },
@@ -186303,12 +186131,10 @@
                 "value": "8"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Sage's Ring (level 27)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Sage%27s_Ring_(level_27)"
     },
@@ -195665,12 +195491,10 @@
                 "value": "9"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Sigil of Stormreach",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Sigil_of_Stormreach"
     },
@@ -197584,12 +197408,10 @@
                 "value": "8"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Skirmisher's Ring (level 19)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Skirmisher%27s_Ring_(level_19)"
     },
@@ -197601,12 +197423,10 @@
                 "value": "8"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Skirmisher's Ring (level 27)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -197878,12 +197698,10 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Skulled Ring",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -201862,12 +201680,12 @@
             }
         ],
         "crafting": [
-            "Slaver's Set Bonus",
-            "Green Augment Slot"
+            "Slaver's Set Bonus"
         ],
         "name": "Spinneret",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Spinneret"
     },
@@ -201997,11 +201815,9 @@
                 "value": "42"
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Splinterskull Acolyte Ring",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Splinterskull_Acolyte_Ring"
     },
@@ -211446,12 +211262,10 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "The Epic Band Immaterial",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:The_Epic_Band_Immaterial"
     },
@@ -223772,13 +223586,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Ward Token",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -226643,11 +226454,9 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Yaaryar's Magnificent Band",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Yaaryar%27s_Magnificent_Band"
     },

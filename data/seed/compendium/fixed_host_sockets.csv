@@ -302,3 +302,105 @@ item_path,ml,category,slot,ordered_colors,source_kind,revision,status
 /page/Item:Piwafwi_of_the_Drow_Assassin,11,Back items,Cloak,Blue|Sun,category,206371,owned sun-first
 /page/Item:Legendary_Piwafwi_of_the_Drow_Assassin,35,Back items,Cloak,Green|Colorless|Sun,category,206371,owned sun-first
 /page/Item:The_Queen_of_Rot,35,Back items,Cloak,Green|Yellow|Sun,category,206371,owned sun-first tail
+/page/Item:Sigil_of_Stormreach,7,Finger items,Ring,Green,category,650636,owned
+/page/Item:Splinterskull_Acolyte_Ring,5,Finger items,Ring,Colorless,category,650636,owned
+/page/Item:Ring_of_the_Archbishop,3,Finger items,Ring,Colorless,category,650636,owned
+/page/Item:Poison_Ring,9,Finger items,Ring,Yellow,category,650636,owned
+/page/Item:Ring_of_Balance,11,Finger items,Ring,Green,category,650636,owned
+/page/Item:Ring_of_Resonance,9,Finger items,Ring,Yellow,category,650636,owned
+/page/Item:Ring_of_Troll%27s_Regeneration,5,Finger items,Ring,Green,category,650636,owned
+/page/Item:Epic_Ring_of_Baphomet,20,Finger items,Ring,Colorless|Green,category,650636,socket list hold
+/page/Item:Epic_Ring_of_Spell_Storing,20,Finger items,Ring,Colorless|Green,category,650636,socket list hold
+/page/Item:Brass_Beaver,9,Finger items,Ring,Yellow,category,650636,owned
+/page/Item:Arlyn%27s_Ring,5,Finger items,Ring,Green,category,650636,owned
+/page/Item:Phiarlan%27s_Ring,5,Finger items,Ring,Yellow,category,650636,owned
+/page/Item:Anathema,11,Finger items,Ring,Yellow|Colorless,category,650636,owned
+/page/Item:Chaos_Band,9,Finger items,Ring,Yellow,category,650636,owned
+/page/Item:Mysterious_Ring,11,Finger items,Ring,Yellow,category,650636,owned socket tail
+/page/Item:Reaver%27s_Ring,9,Finger items,Ring,Green,category,650636,owned
+/page/Item:Ring_of_Baphomet,11,Finger items,Ring,Green|Yellow,category,650636,owned
+/page/Item:Ring_of_the_High_Priest,13,Finger items,Ring,Green,category,650636,owned
+/page/Item:Ring_of_Unknown_Origins,13,Finger items,Ring,Yellow,category,650636,owned
+/page/Item:Signet_of_Caustic_Persuasion,11,Finger items,Ring,Yellow|Green,category,650636,socket list hold
+/page/Item:Yaaryar%27s_Magnificent_Band,3,Finger items,Ring,Green,category,650636,owned
+/page/Item:Epic_Ring_of_the_Silver_Concord,20,Finger items,Ring,Yellow,category,650636,owned
+/page/Item:Epic_Seal_of_the_Earth,20,Finger items,Ring,Yellow|Green,category,650636,socket list hold
+/page/Item:Katra%27s_Razor_Wit,13,Finger items,Ring,Green,category,650636,owned
+/page/Item:Epic_Ring_of_the_Mire,20,Finger items,Ring,Green|Colorless,category,650636,owned
+/page/Item:Epic_Ring_of_Elemental_Essence,20,Finger items,Ring,Yellow,category,650636,owned
+/page/Item:Epic_Sacred_Band,20,Finger items,Ring,Yellow|Colorless,category,650636,owned
+/page/Item:Epic_Shaman%27s_Band,20,Finger items,Ring,Yellow|Colorless,category,650636,owned
+/page/Item:Ring_of_the_Stormreaver_Prophecy_(level_25),25,Finger items,Ring,Green|Yellow,category,650636,owned
+/page/Item:Ancient_Band_(level_25),25,Finger items,Ring,Green,category,650636,owned
+/page/Item:Ring_of_Shadows_(level_25),25,Finger items,Ring,Yellow,category,650636,owned
+/page/Item:Ring_of_Shadows_(level_24),24,Finger items,Ring,Yellow,category,650636,owned
+/page/Item:Ancient_Band_(level_24),24,Finger items,Ring,Yellow,category,650636,owned
+/page/Item:Ancient_Band_(level_23),23,Finger items,Ring,Yellow,category,650636,owned
+/page/Item:Ancient_Band_(level_14),14,Finger items,Ring,Colorless,category,650636,owned
+/page/Item:Ring_of_Shadows_(level_23),23,Finger items,Ring,Colorless,category,650636,owned
+/page/Item:Ring_of_the_Stormreaver_Prophecy_(level_23),23,Finger items,Ring,Green,category,650636,owned
+/page/Item:Ring_of_the_Stormreaver_Prophecy_(level_24),24,Finger items,Ring,Green|Colorless,category,650636,owned
+/page/Item:Ring_of_Shadows_(level_14),14,Finger items,Ring,Colorless,category,650636,owned
+/page/Item:Ring_of_the_Stormreaver_Prophecy_(level_14),14,Finger items,Ring,Green,category,650636,owned
+/page/Item:Glorious_Dawn_(level_25),25,Finger items,Ring,Green,category,650636,owned
+/page/Item:Glorious_Dawn_(level_14),14,Finger items,Ring,Green,category,650636,owned
+/page/Item:Glorious_Dawn_(level_16),16,Finger items,Ring,Green,category,650636,owned
+/page/Item:Glorious_Dawn_(level_26),26,Finger items,Ring,Green,category,650636,owned
+/page/Item:Glorious_Dawn_(level_15),15,Finger items,Ring,Green,category,650636,owned
+/page/Item:Guardian%27s_Ring_(level_27),27,Finger items,Ring,Yellow,category,650636,owned
+/page/Item:Sage%27s_Ring_(level_27),27,Finger items,Ring,Yellow,category,650636,owned
+/page/Item:Skirmisher%27s_Ring_(level_27),27,Finger items,Ring,Yellow,category,650636,owned
+/page/Item:Guardian%27s_Ring_(level_19),19,Finger items,Ring,Yellow,category,650636,owned
+/page/Item:Sage%27s_Ring_(level_19),19,Finger items,Ring,Yellow,category,650636,owned
+/page/Item:Consuming_Darkness_(level_26),26,Finger items,Ring,Yellow,category,650636,owned
+/page/Item:Consuming_Darkness_(level_27),27,Finger items,Ring,Yellow,category,650636,owned
+/page/Item:Consuming_Darkness_(level_28),28,Finger items,Ring,Green,category,650636,owned
+/page/Item:Glorious_Dawn_(level_27),27,Finger items,Ring,Green,category,650636,owned
+/page/Item:Skirmisher%27s_Ring_(level_19),19,Finger items,Ring,Yellow,category,650636,owned
+/page/Item:Consuming_Darkness_(level_19),19,Finger items,Ring,Yellow,category,650636,owned
+/page/Item:Lantern_Ring,26,Finger items,Ring,Colorless,category,650636,owned
+/page/Item:Ward_Token,26,Finger items,Ring,Yellow|Blue,category,650636,owned
+/page/Item:Consuming_Darkness_(level_17),17,Finger items,Ring,Yellow,category,650636,owned
+/page/Item:Consuming_Darkness_(level_18),18,Finger items,Ring,Yellow,category,650636,owned
+/page/Item:The_Band_Immaterial,13,Finger items,Ring,Blue|Green,category,650636,socket list hold
+/page/Item:The_Epic_Band_Immaterial,28,Finger items,Ring,Green,category,650636,owned
+/page/Item:Strange_Tidings,26,Finger items,Ring,Blue|Green,category,650636,socket list hold
+/page/Item:Epic_Laurel_Helix,28,Finger items,Ring,Green,category,650636,owned
+/page/Item:Ivy_Helix,14,Finger items,Ring,Green,category,650636,owned
+/page/Item:Laurel_Helix,14,Finger items,Ring,Green,category,650636,owned
+/page/Item:Epic_Ivy_Helix,28,Finger items,Ring,Green,category,650636,owned
+/page/Item:Arraetrikos%27_Bane_(level_15),15,Finger items,Ring,Yellow,category,650636,owned
+/page/Item:Legendary_Brazenband,29,Finger items,Ring,Yellow,category,650636,owned
+/page/Item:Arraetrikos%27_Bane_(level_29),29,Finger items,Ring,Yellow,category,650636,owned
+/page/Item:Brazenband,15,Finger items,Ring,Yellow,category,650636,owned
+/page/Item:Legendary_Ring_of_Prowess,28,Finger items,Ring,Green,category,650636,owned
+/page/Item:Ring_of_Prowess,17,Finger items,Ring,Green,category,650636,owned
+/page/Item:Ring_of_Power,8,Finger items,Ring,Green,category,650636,owned socket tail
+/page/Item:Legendary_Ring_of_Power,28,Finger items,Ring,Green,category,650636,owned socket tail
+/page/Item:Spinneret,8,Finger items,Ring,Green,category,650636,owned socket tail
+/page/Item:Legendary_Spinneret,28,Finger items,Ring,Green,category,650636,owned socket tail
+/page/Item:Band_of_Insightful_Commands,10,Finger items,Ring,Yellow,category,650636,owned
+/page/Item:Legendary_Band_of_Insightful_Commands,28,Finger items,Ring,Yellow,category,650636,owned
+/page/Item:Legendary_Chieftain,28,Finger items,Ring,Blue,category,650636,owned
+/page/Item:Chieftain,15,Finger items,Ring,Blue,category,650636,owned
+/page/Item:Keylock_Ring,10,Finger items,Ring,Blue,category,650636,owned
+/page/Item:Legendary_Keylock_Ring,29,Finger items,Ring,Blue,category,650636,owned
+/page/Item:Legendary_Skulled_Ring,29,Finger items,Ring,Green,category,650636,owned
+/page/Item:Legendary_Cursebane_Ring,29,Finger items,Ring,Green,category,650636,owned
+/page/Item:Legendary_Perfect_Pinnacle,29,Finger items,Ring,Yellow,category,650636,owned
+/page/Item:Legendary_Ring_of_Nightfall,29,Finger items,Ring,Green,category,650636,owned
+/page/Item:Ring_of_Nightfall,10,Finger items,Ring,Green,category,650636,owned
+/page/Item:Legendary_Adversion,29,Finger items,Ring,Yellow,category,650636,owned
+/page/Item:Perfect_Pinnacle,10,Finger items,Ring,Yellow,category,650636,owned
+/page/Item:Cursebane_Ring,10,Finger items,Ring,Green,category,650636,owned
+/page/Item:Deathwarden,10,Finger items,Ring,Blue,category,650636,owned
+/page/Item:Legendary_Deathwarden,29,Finger items,Ring,Blue,category,650636,owned
+/page/Item:Adversion,10,Finger items,Ring,Yellow,category,650636,owned
+/page/Item:Skulled_Ring,10,Finger items,Ring,Green,category,650636,owned
+/page/Item:Epic_Ring_of_Venom,20,Finger items,Ring,Yellow|Colorless,category,650636,owned
+/page/Item:Ring_of_the_Buccaneer_(level_4),4,Finger items,Ring,Green,category,650636,owned
+/page/Item:Ring_of_the_Buccaneer_(level_8),8,Finger items,Ring,Green,category,650636,owned
+/page/Item:Ring_of_the_Buccaneer_(level_12),12,Finger items,Ring,Green,category,650636,owned
+/page/Item:Epic_Ring_of_the_Buccaneer_(level_20),20,Finger items,Ring,Green,category,650636,owned
+/page/Item:Epic_Ring_of_the_Buccaneer_(level_24),24,Finger items,Ring,Green,category,650636,owned
+/page/Item:Epic_Ring_of_the_Buccaneer_(level_28),28,Finger items,Ring,Green,category,650636,owned
