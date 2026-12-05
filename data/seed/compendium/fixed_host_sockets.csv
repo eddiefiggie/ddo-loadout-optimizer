@@ -4468,3 +4468,65 @@ item_path,ml,category,slot,ordered_colors,source_kind,revision,status
 /page/Item:Legendary_Spider%27s_Bite,35,Great Axes,Weapon,Orange|Purple,category,670965,owned
 /page/Item:Legendary_Perfected_Greataxe_of_the_Weapon_Master,35,Great Axes,Weapon,Orange|Purple,category,670965,owned
 /page/Item:Legendary_Greataxe_of_the_Oozing_Hunger,35,Great Axes,Weapon,Orange|Purple,category,670965,owned
+/page/Item:Ethereal_Dwarven_Waraxe,2,Dwarven War Axes,Weapon,Red,category,671067,owned
+/page/Item:Sworn_Silver_Dwarven_Waraxe,2,Dwarven War Axes,Weapon,Red,category,671067,owned
+/page/Item:Copper_Dwarven_War_Axe,4,Dwarven War Axes,Weapon,Orange|Purple,category,671067,owned
+/page/Item:Ferrocrystal_Dwarven_Waraxe,5,Dwarven War Axes,Weapon,Red,category,671067,owned
+/page/Item:Flamesalt_Dwarven_Waraxe,5,Dwarven War Axes,Weapon,Red,category,671067,owned
+/page/Item:Calamitous_Dwarven_Waraxe,8,Dwarven War Axes,Weapon,Red,category,671067,owned socket tail
+/page/Item:Barovian%27s_Dwarven_Waraxe,10,Dwarven War Axes,Weapon,Red,category,671067,owned
+/page/Item:Macabre_Dwarven_Waraxe,10,Dwarven War Axes,Weapon,Orange,category,671067,owned
+/page/Item:Claws_of_Phinorae,10,Dwarven War Axes,Weapon,Red,category,671067,owned
+/page/Item:The_Heart_of_Gauntlgrym,11,Dwarven War Axes,Weapon,Red,category,671067,owned
+/page/Item:The_Iron_Tabernacle,11,Dwarven War Axes,Weapon,Red,category,671067,owned
+/page/Item:Perfected_Dwarven_Waraxe_of_the_Weapon_Master,11,Dwarven War Axes,Weapon,Red,category,671067,owned
+/page/Item:Duergarcraft_Dwarven_Waraxe,11,Dwarven War Axes,Weapon,Red,category,671067,owned
+/page/Item:Dwarven_Waraxe_of_the_Oozing_Hunger,11,Dwarven War Axes,Weapon,Red,category,671067,owned
+/page/Item:The_Mountain%27s_Fist_(level_12),12,Dwarven War Axes,Weapon,Red|Orange,category,671067,socket list hold
+/page/Item:The_Mountain%27s_Fist_(level_13),13,Dwarven War Axes,Weapon,Red|Orange,category,671067,socket list hold
+/page/Item:Dwarven_Waraxe_of_the_Fallen_Age,13,Dwarven War Axes,Weapon,Red,category,671067,owned
+/page/Item:Dwarven_Waraxe_of_the_Golden_Age,13,Dwarven War Axes,Weapon,Red,category,671067,owned
+/page/Item:Sever,14,Dwarven War Axes,Weapon,Red,category,671067,owned
+/page/Item:The_Mountain%27s_Fist_(level_14),14,Dwarven War Axes,Weapon,Red|Orange,category,671067,socket list hold
+/page/Item:Stormreach_Guardian%27s_Axe,14,Dwarven War Axes,Weapon,Red,category,671067,owned
+/page/Item:Drowhunter,15,Dwarven War Axes,Weapon,Red,category,671067,owned
+/page/Item:Syranian_Dwarven_Waraxe,15,Dwarven War Axes,Weapon,Red,category,671067,owned
+/page/Item:Shining_Reliquary_Dwarven_Waraxe,18,Dwarven War Axes,Weapon,Red,category,671067,owned
+/page/Item:Defiled_Reliquary_Dwarven_Waraxe,18,Dwarven War Axes,Weapon,Red,category,671067,owned
+/page/Item:Epic_Templar%27s_Justice,20,Dwarven War Axes,Weapon,Red,category,671067,owned
+/page/Item:Epic_Sworn_Silver_Dwarven_Waraxe,20,Dwarven War Axes,Weapon,Red,category,671067,owned
+/page/Item:Epic_Ethereal_Dwarven_Waraxe,20,Dwarven War Axes,Weapon,Red,category,671067,owned
+/page/Item:Thunder-Forged_Alloy_Dwarven_Waraxe,22,Dwarven War Axes,Weapon,Orange,category,671067,owned
+/page/Item:The_Mountain%27s_Fist_(level_23),23,Dwarven War Axes,Weapon,Red|Orange|Purple,category,671067,socket list hold
+/page/Item:The_Mountain%27s_Fist_(level_24),24,Dwarven War Axes,Weapon,Red|Orange|Purple,category,671067,socket list hold
+/page/Item:The_Mountain%27s_Fist_(level_25),25,Dwarven War Axes,Weapon,Red|Orange|Purple,category,671067,socket list hold
+/page/Item:Prison_Break_(level_27),27,Dwarven War Axes,Weapon,Red,category,671067,owned socket tail
+/page/Item:Legendary_Drowhunter,28,Dwarven War Axes,Weapon,Red,category,671067,owned
+/page/Item:Legendary_Stormreach_Guardian%27s_Axe,29,Dwarven War Axes,Weapon,Red,category,671067,owned
+"/page/Item:Hoarfrost,_Herald_of_the_Bitter_Ice",29,Dwarven War Axes,Weapon,Red,category,671067,owned socket tail
+/page/Item:The_Obsidian_Reaver,29,Dwarven War Axes,Weapon,Red|Orange,category,671067,socket list hold
+/page/Item:Morninglord%27s_Dwarven_Waraxe,29,Dwarven War Axes,Weapon,Red,category,671067,owned
+/page/Item:Nightmother%27s_Dwarven_Waraxe,29,Dwarven War Axes,Weapon,Orange,category,671067,owned
+/page/Item:Legendary_Syranian_Dwarven_Waraxe,29,Dwarven War Axes,Weapon,Red,category,671067,owned
+/page/Item:Legendary_Ferrocrystal_Dwarven_Waraxe,29,Dwarven War Axes,Weapon,Red,category,671067,owned
+/page/Item:The_Hunter%27s_Axe,29,Dwarven War Axes,Weapon,Red|Orange,category,671067,socket list hold
+/page/Item:Legendary_Flamesalt_Dwarven_Waraxe,29,Dwarven War Axes,Weapon,Red,category,671067,owned
+/page/Item:Legendary_Alchemical_Dwarven_Waraxe,29,Dwarven War Axes,Weapon,Red,category,671067,owned
+/page/Item:Legendary_Templar%27s_Justice,30,Dwarven War Axes,Weapon,Red,category,671067,owned
+/page/Item:Dinosaur_Bone_Dwarven_Waraxe,31,Dwarven War Axes,Weapon,Orange|Purple,category,671067,owned socket tail
+/page/Item:Attuned_Bone_Dwarven_Waraxe,31,Dwarven War Axes,Weapon,Orange|Purple,category,671067,owned socket tail
+/page/Item:Legendary_Shining_Reliquary_Dwarven_Waraxe,32,Dwarven War Axes,Weapon,Orange|Purple,category,671067,owned
+"/page/Item:Demise,_the_Beginning_of_the_Fall",32,Dwarven War Axes,Weapon,Orange|Purple,category,671067,owned
+/page/Item:Legendary_Defiled_Reliquary_Dwarven_Waraxe,32,Dwarven War Axes,Weapon,Orange|Purple,category,671067,owned
+/page/Item:Legendary_Dwarven_Waraxe_of_the_Fallen_Age,33,Dwarven War Axes,Weapon,Orange|Purple,category,671067,owned
+/page/Item:Legendary_Dwarven_Waraxe_of_the_Golden_Age,33,Dwarven War Axes,Weapon,Orange|Purple,category,671067,owned
+/page/Item:Dwarven_Waraxe_of_the_Undying_Age,33,Dwarven War Axes,Weapon,Orange|Purple,category,671067,owned socket tail
+/page/Item:Legendary_Calamitous_Dwarven_Waraxe,34,Dwarven War Axes,Weapon,Orange|Purple,category,671067,owned socket tail
+/page/Item:Legendary_Cataclysmic_Dwarven_Waraxe,34,Dwarven War Axes,Weapon,Orange|Purple,category,671067,owned socket tail
+/page/Item:Legendary_Claws_of_Phinorae,34,Dwarven War Axes,Weapon,Orange|Purple,category,671067,owned
+/page/Item:Legendary_Duergarcraft_Dwarven_Waraxe,35,Dwarven War Axes,Weapon,Orange|Purple,category,671067,owned
+/page/Item:The_Legendary_Heart_of_Gauntlgrym,35,Dwarven War Axes,Weapon,Orange|Purple,category,671067,owned
+/page/Item:The_Legendary_Iron_Tabernacle,35,Dwarven War Axes,Weapon,Orange|Purple,category,671067,owned
+/page/Item:Legendary_Perfected_Dwarven_Waraxe_of_the_Weapon_Master,35,Dwarven War Axes,Weapon,Orange|Purple,category,671067,owned
+/page/Item:Legendary_Dwarven_Waraxe_of_the_Oozing_Hunger,35,Dwarven War Axes,Weapon,Orange|Purple,category,671067,owned
+/page/Item:Echo_of_Heartcleaver,35,Dwarven War Axes,Weapon,Orange|Purple,category,671067,owned
