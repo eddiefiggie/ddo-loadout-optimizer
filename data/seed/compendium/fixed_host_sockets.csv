@@ -3116,3 +3116,150 @@ item_path,ml,category,slot,ordered_colors,source_kind,revision,status
 /page/Item:Wildcard,15,Light armor,Armor,Blue,category,412487,owned
 /page/Item:Wildwood_Vest,15,Light armor,Armor,Blue,category,412487,owned
 /page/Item:Wraith%27s_Skin,6,Light armor,Armor,Colorless,category,412487,owned
+/page/Item:Bittersnow,5,Docents,Armor,Blue|Yellow,category,412496,socket list hold
+/page/Item:Blademark%27s_Docent,5,Docents,Armor,Blue,category,412496,owned
+/page/Item:Brightsun,5,Docents,Armor,Blue|Yellow,category,412496,socket list hold
+/page/Item:Brilliant_Docent_of_the_Dawn,8,Docents,Armor,Blue,category,412496,owned
+/page/Item:Clearwater,5,Docents,Armor,Blue|Yellow,category,412496,socket list hold
+/page/Item:Crisis_Core,13,Docents,Armor,Blue|Sun,category,412496,owned sun-first
+/page/Item:Crystalline_Cacophony,6,Docents,Armor,Blue,category,412496,owned
+/page/Item:Cyran_Guard_(level_26),26,Docents,Armor,Green|Colorless,category,412496,owned
+/page/Item:Cyran_Guard_(level_27),27,Docents,Armor,Green|Colorless,category,412496,owned
+/page/Item:Cyran_Guard_(level_28),28,Docents,Armor,Green|Colorless,category,412496,owned
+/page/Item:Darkmoss,5,Docents,Armor,Blue|Yellow,category,412496,socket list hold
+/page/Item:Diabolist%27s_Docent,4,Docents,Armor,Blue,category,412496,owned
+/page/Item:Dinosaur_Bone_Docent,31,Docents,Armor,Green|Blue,category,412496,owned socket tail
+/page/Item:Disc_of_Acid_Warding,4,Docents,Armor,Blue,category,412496,owned
+/page/Item:Disc_of_Enhancement,6,Docents,Armor,Blue|Colorless,category,412496,owned
+/page/Item:Docent_of_Acid,6,Docents,Armor,Green,category,412496,owned
+/page/Item:Docent_of_Blood,4,Docents,Armor,Blue,category,412496,owned
+/page/Item:Docent_of_Corpsecraft,12,Docents,Armor,Green,category,412496,owned
+/page/Item:Docent_of_Defense,10,Docents,Armor,Blue,category,412496,owned
+/page/Item:Docent_of_Insight,14,Docents,Armor,Green,category,412496,owned
+/page/Item:Docent_of_Moonlight,13,Docents,Armor,Blue|Sun,category,412496,owned sun-first
+/page/Item:Docent_of_Quickening,12,Docents,Armor,Blue,category,412496,owned
+/page/Item:Docent_of_Sunlight,13,Docents,Armor,Blue|Sun,category,412496,owned sun-first
+/page/Item:Docent_of_the_Artblade,13,Docents,Armor,Blue|Sun,category,412496,owned sun-first
+/page/Item:Docent_of_the_Artblade%27s_Reflection,33,Docents,Armor,Green|Colorless|Sun,category,412496,owned sun-first
+/page/Item:Docent_of_the_Celestial_Avenger,27,Docents,Armor,Yellow|Green,category,412496,socket list hold
+/page/Item:Docent_of_the_Celestial_Sage,27,Docents,Armor,Green|Yellow,category,412496,owned
+/page/Item:Docent_of_the_Claw,16,Docents,Armor,Green|Colorless,category,412496,owned
+/page/Item:Docent_of_the_Crownblade,13,Docents,Armor,Blue|Sun,category,412496,owned sun-first
+/page/Item:Docent_of_the_Crownblade%27s_Reflection,33,Docents,Armor,Green|Colorless|Sun,category,412496,owned sun-first
+/page/Item:Docent_of_the_Flames,16,Docents,Armor,Green|Colorless,category,412496,owned
+/page/Item:Docent_of_the_Locus,7,Docents,Armor,Blue,category,412496,owned
+/page/Item:Docent_of_the_Tomb,6,Docents,Armor,Colorless,category,412496,owned
+/page/Item:Docent_of_the_Warblade,13,Docents,Armor,Blue|Sun,category,412496,owned sun-first
+/page/Item:Docent_of_the_Warblade%27s_Reflection,33,Docents,Armor,Green|Colorless|Sun,category,412496,owned sun-first
+/page/Item:Downcast_Docent,8,Docents,Armor,Blue|Sun,category,412496,owned sun-first tail
+/page/Item:Dreadcursed_Defender,10,Docents,Armor,Blue,category,412496,owned
+/page/Item:Duergarcraft_Docent,11,Docents,Armor,Blue|Sun,category,412496,owned sun-first tail
+/page/Item:Dusk,8,Docents,Armor,Blue,category,412496,owned
+/page/Item:Emissary%27s_Stone,10,Docents,Armor,Green,category,412496,owned
+/page/Item:Enigma_Core,15,Docents,Armor,Blue,category,412496,owned
+/page/Item:Entropic_Heartstone,15,Docents,Armor,Green,category,412496,owned
+/page/Item:Epic_Blademark%27s_Docent,20,Docents,Armor,Colorless|Blue,category,412496,socket list hold
+/page/Item:Epic_Crisis_Core,27,Docents,Armor,Green|Colorless|Sun,category,412496,owned sun-first
+/page/Item:Epic_Crystalline_Cacophony,25,Docents,Armor,Blue,category,412496,owned
+/page/Item:Epic_Diabolist%27s_Docent,20,Docents,Armor,Blue|Colorless,category,412496,owned
+/page/Item:Epic_Docent_of_Grace,20,Docents,Armor,Colorless|Blue,category,412496,socket list hold
+/page/Item:Epic_Docent_of_Insight,28,Docents,Armor,Green,category,412496,owned
+/page/Item:Epic_Docent_of_the_Tomb,25,Docents,Armor,Colorless,category,412496,owned
+/page/Item:Epic_Flamekeep_Docent,23,Docents,Armor,Blue,category,412496,owned
+/page/Item:Epic_Red_Dragonscale_Docent,20,Docents,Armor,Colorless|Blue,category,412496,socket list hold
+/page/Item:Epic_Saltiron_Docent,20,Docents,Armor,Blue|Yellow,category,412496,socket list hold
+/page/Item:Epic_Stone_Exoskeleton,26,Docents,Armor,Green,category,412496,owned
+/page/Item:Epic_Templar%27s_Docent,20,Docents,Armor,Blue,category,412496,owned
+/page/Item:Essence_of_the_Scout,6,Docents,Armor,Blue,category,412496,owned
+/page/Item:Executioner%27s_Docent,8,Docents,Armor,Green,category,412496,owned socket tail
+/page/Item:Filtration_Module,8,Docents,Armor,Blue,category,412496,owned
+/page/Item:Firestalker_Docent,7,Docents,Armor,Blue,category,412496,owned
+/page/Item:Flamekeep_Docent,2,Docents,Armor,Blue,category,412496,owned
+/page/Item:Flawless_Black_Dragonscale_Docent,25,Docents,Armor,Blue,category,412496,owned
+/page/Item:Flawless_Blue_Dragonscale_Docent,25,Docents,Armor,Blue,category,412496,owned
+/page/Item:Flawless_White_Dragonscale_Docent,25,Docents,Armor,Blue,category,412496,owned
+/page/Item:Frostflame_Docent,12,Docents,Armor,Blue,category,412496,owned
+/page/Item:Glass_Heart,17,Docents,Armor,Blue,category,412496,owned
+/page/Item:Gorgon_Docent,8,Docents,Armor,Blue,category,412496,owned
+/page/Item:Gravekeeper%27s_Docent,8,Docents,Armor,Blue|Sun,category,412496,owned sun-first tail
+/page/Item:Great_Forge_Docent,11,Docents,Armor,Blue|Sun,category,412496,owned sun-first tail
+/page/Item:Heartwood,15,Docents,Armor,Green,category,412496,owned
+/page/Item:Ironheart,15,Docents,Armor,Blue,category,412496,owned
+/page/Item:Lamordian_Docent,8,Docents,Armor,Blue|Sun,category,412496,owned sun-first tail
+/page/Item:Legendary_Bittersnow,29,Docents,Armor,Blue|Green,category,412496,socket list hold
+/page/Item:Legendary_Blademark%27s_Docent,30,Docents,Armor,Colorless|Blue,category,412496,socket list hold
+/page/Item:Legendary_Brightsun,29,Docents,Armor,Blue|Green,category,412496,socket list hold
+/page/Item:Legendary_Clearwater,29,Docents,Armor,Blue|Green,category,412496,socket list hold
+/page/Item:Legendary_Darkmoss,29,Docents,Armor,Blue|Green,category,412496,socket list hold
+/page/Item:Legendary_Diabolist%27s_Docent,30,Docents,Armor,Blue|Colorless,category,412496,owned
+/page/Item:Legendary_Docent_of_Grace,30,Docents,Armor,Colorless|Blue,category,412496,socket list hold
+/page/Item:Legendary_Docent_of_Moonlight,33,Docents,Armor,Green|Colorless|Sun,category,412496,owned sun-first
+/page/Item:Legendary_Docent_of_Sunlight,33,Docents,Armor,Green|Colorless|Sun,category,412496,owned sun-first
+/page/Item:Legendary_Docent_of_the_Artblade,33,Docents,Armor,Green|Colorless|Sun,category,412496,owned sun-first
+/page/Item:Legendary_Docent_of_the_Crownblade,33,Docents,Armor,Green|Colorless|Sun,category,412496,owned sun-first
+/page/Item:Legendary_Docent_of_the_Locus,31,Docents,Armor,Blue|Yellow,category,412496,socket list hold
+/page/Item:Legendary_Docent_of_the_Warblade,33,Docents,Armor,Green|Colorless|Sun,category,412496,owned sun-first
+/page/Item:Legendary_Downcast_Docent,34,Docents,Armor,Green|Colorless|Sun,category,412496,owned sun-first tail
+/page/Item:Legendary_Dreadcursed_Defender,29,Docents,Armor,Blue,category,412496,owned
+/page/Item:Legendary_Duergarcraft_Docent,35,Docents,Armor,Green|Colorless|Sun,category,412496,owned sun-first tail
+/page/Item:Legendary_Emissary%27s_Stone,28,Docents,Armor,Green,category,412496,owned
+/page/Item:Legendary_Enigma_Core,29,Docents,Armor,Green,category,412496,owned
+/page/Item:Legendary_Entropic_Heartstone,28,Docents,Armor,Green,category,412496,owned
+/page/Item:Legendary_Executioner%27s_Docent,28,Docents,Armor,Green,category,412496,owned socket tail
+/page/Item:Legendary_Firestalker_Docent,31,Docents,Armor,Blue|Yellow,category,412496,socket list hold
+/page/Item:Legendary_Frostflame_Docent,31,Docents,Armor,Blue,category,412496,owned
+/page/Item:Legendary_Glass_Heart,29,Docents,Armor,Green,category,412496,owned
+/page/Item:Legendary_Gorgon_Docent,31,Docents,Armor,Blue,category,412496,owned
+/page/Item:Legendary_Gravekeeper%27s_Docent,34,Docents,Armor,Green|Colorless|Sun,category,412496,owned sun-first tail
+/page/Item:Legendary_Great_Forge_Docent,35,Docents,Armor,Green|Colorless|Sun,category,412496,owned sun-first tail
+/page/Item:Legendary_Heartwood,28,Docents,Armor,Green,category,412496,owned
+/page/Item:Legendary_Ironheart,29,Docents,Armor,Green,category,412496,owned
+/page/Item:Legendary_Lamordian_Docent,34,Docents,Armor,Green|Colorless|Sun,category,412496,owned sun-first tail
+/page/Item:Legendary_Memory_of_Fine_Regalia,29,Docents,Armor,Green,category,412496,owned
+/page/Item:Legendary_Memory_of_Hiding_in_Darkness,29,Docents,Armor,Green,category,412496,owned
+/page/Item:Legendary_Plasma_Core,29,Docents,Armor,Green,category,412496,owned
+/page/Item:Legendary_Red_Dragonscale_Docent,30,Docents,Armor,Colorless|Blue,category,412496,socket list hold
+/page/Item:Legendary_Saltiron_Docent,30,Docents,Armor,Blue|Yellow,category,412496,socket list hold
+/page/Item:Legendary_Scale-Stone_of_Avarice,28,Docents,Armor,Blue,category,412496,owned
+/page/Item:Legendary_Scale-Stone_of_Malice,28,Docents,Armor,Green,category,412496,owned
+/page/Item:Legendary_Sinsoul,29,Docents,Armor,Green,category,412496,owned
+/page/Item:Legendary_Templar%27s_Docent,30,Docents,Armor,Blue,category,412496,owned
+/page/Item:Legendary_Umbral_Soul,29,Docents,Armor,Green,category,412496,owned
+/page/Item:Legendary_University_Bulwark%27s_Docent,32,Docents,Armor,Green|Colorless,category,412496,owned socket tail
+/page/Item:Legendary_University_Spellshield%27s_Docent,32,Docents,Armor,Green|Colorless,category,412496,owned socket tail
+/page/Item:Legendary_Wildheart,29,Docents,Armor,Green,category,412496,owned
+/page/Item:Lost_Docent_of_the_Mastermind,2,Docents,Armor,Blue,category,412496,owned
+/page/Item:Memory_of_Fine_Regalia,10,Docents,Armor,Green,category,412496,owned
+/page/Item:Memory_of_Hiding_in_Darkness,10,Docents,Armor,Green,category,412496,owned
+/page/Item:Memory_of_a_Tailor%27s_Duress,28,Docents,Armor,Blue|Green,category,412496,socket list hold
+/page/Item:Nightforge_Docent,8,Docents,Armor,Blue|Colorless,category,412496,owned
+/page/Item:Plasma_Core,15,Docents,Armor,Blue,category,412496,owned
+/page/Item:Quorforged_Docent_of_Victory_(level_12),12,Docents,Armor,Blue|Sun,category,412496,owned sun-first
+/page/Item:Quorforged_Docent_of_Victory_(level_16),16,Docents,Armor,Blue|Sun,category,412496,owned sun-first
+/page/Item:Quorforged_Docent_of_Victory_(level_20),20,Docents,Armor,Green|Colorless|Sun,category,412496,owned sun-first
+/page/Item:Quorforged_Docent_of_Victory_(level_24),24,Docents,Armor,Green|Colorless|Sun,category,412496,owned sun-first
+/page/Item:Quorforged_Docent_of_Victory_(level_28),28,Docents,Armor,Green|Colorless|Sun,category,412496,owned sun-first
+/page/Item:Quorforged_Docent_of_Victory_(level_32),32,Docents,Armor,Green|Colorless|Sun,category,412496,owned sun-first
+/page/Item:Quorforged_Docent_of_Victory_(level_36),36,Docents,Armor,Green|Colorless|Sun,category,412496,owned sun-first
+/page/Item:Quorforged_Docent_of_Victory_(level_4),4,Docents,Armor,Blue|Sun,category,412496,owned sun-first
+/page/Item:Quorforged_Docent_of_Victory_(level_8),8,Docents,Armor,Blue|Sun,category,412496,owned sun-first
+/page/Item:Rough_Docent,1,Docents,Armor,Blue,category,412496,owned
+/page/Item:Saltiron_Docent,3,Docents,Armor,Blue,category,412496,owned
+/page/Item:Scale-Stone_of_Avarice,10,Docents,Armor,Blue,category,412496,owned
+/page/Item:Scale-Stone_of_Malice,10,Docents,Armor,Green,category,412496,owned
+/page/Item:Shadowscale_Docent,26,Docents,Armor,Blue,category,412496,owned
+/page/Item:Sinsoul,17,Docents,Armor,Blue,category,412496,owned
+/page/Item:Spellshield_Docent,2,Docents,Armor,Blue,category,412496,owned
+/page/Item:Sphere_of_Souls,29,Docents,Armor,Blue|Green,category,412496,socket list hold
+/page/Item:Splinterskull_Docent,6,Docents,Armor,Green,category,412496,owned
+/page/Item:Stone_Exoskeleton,18,Docents,Armor,Green,category,412496,owned
+/page/Item:Thick_Skin_(level_10),10,Docents,Armor,Green,category,412496,owned
+/page/Item:Thick_Skin_(level_15),15,Docents,Armor,Green,category,412496,owned
+/page/Item:Thick_Skin_(level_20),20,Docents,Armor,Green,category,412496,owned
+/page/Item:Thick_Skin_(level_25),25,Docents,Armor,Green,category,412496,owned
+/page/Item:Thick_Skin_(level_30),30,Docents,Armor,Green,category,412496,owned
+/page/Item:Thick_Skin_(level_5),5,Docents,Armor,Green,category,412496,owned
+/page/Item:Umbral_Soul,15,Docents,Armor,Blue,category,412496,owned
+/page/Item:University_Bulwark%27s_Docent,18,Docents,Armor,Blue,category,412496,owned socket tail
+/page/Item:University_Spellshield%27s_Docent,18,Docents,Armor,Blue,category,412496,owned socket tail
+/page/Item:Wildheart,15,Docents,Armor,Blue,category,412496,owned

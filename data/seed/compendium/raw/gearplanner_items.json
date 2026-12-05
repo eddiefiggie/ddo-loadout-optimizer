@@ -11521,12 +11521,10 @@
                 "value": "9"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Blademark's Docent",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -16041,11 +16039,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Brilliant Docent of the Dawn",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Brilliant_Docent_of_the_Dawn"
     },
@@ -28578,12 +28574,9 @@
                 "value": "23"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Crisis Core",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Crisis_Core"
     },
@@ -29269,11 +29262,9 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Crystalline Cacophony",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Crystalline_Cacophony"
     },
@@ -30406,12 +30397,9 @@
                 "value": "18"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Cyran Guard (level 26)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Cyran_Guard_(level_26)"
     },
@@ -30428,12 +30416,9 @@
                 "value": "19"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Cyran Guard (level 27)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Cyran_Guard_(level_27)"
     },
@@ -30450,12 +30435,9 @@
                 "value": "20"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Cyran Guard (level 28)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Cyran_Guard_(level_28)"
     },
@@ -34941,12 +34923,10 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Diabolist's Docent",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -35288,13 +35268,12 @@
             "Fang (Armor)",
             "Horn (Accessory)",
             "Isle of Dread: Set Bonus Slot: Empty",
-            "Scale (Armor)",
-            "Green Augment Slot",
-            "Blue Augment Slot"
+            "Scale (Armor)"
         ],
         "name": "Dinosaur Bone Docent",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Dinosaur_Bone_Docent"
     },
@@ -36475,11 +36454,9 @@
                 "value": "15"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Disc of Acid Warding",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Disc_of_Acid_Warding"
     },
@@ -36491,12 +36468,9 @@
                 "value": "+4"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Disc of Enhancement",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Disc_of_Enhancement"
     },
@@ -36757,11 +36731,9 @@
                 "value": "48"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Docent of Acid",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Docent_of_Acid"
     },
@@ -36778,12 +36750,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Docent of Blood",
         "pack": "The Necropolis Part 1",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Docent_of_Blood"
     },
@@ -36805,12 +36775,10 @@
                 "value": "60"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Docent of Corpsecraft",
         "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Docent_of_Corpsecraft"
     },
@@ -36827,11 +36795,9 @@
                 "value": "100"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Docent of Defense",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Docent_of_Defense"
     },
@@ -36926,12 +36892,10 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Docent of Insight",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Docent_of_Insight"
     },
@@ -36963,13 +36927,10 @@
                 "value": "15"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Docent of Moonlight",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Docent_of_Moonlight"
     },
@@ -36981,12 +36942,10 @@
                 "value": "+5"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Docent of Quickening",
         "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -37115,13 +37074,10 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Docent of Sunlight",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -37153,14 +37109,11 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Docent of the Artblade",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Docent_of_the_Artblade"
     },
@@ -37192,13 +37145,9 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Docent of the Artblade's Reflection",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Docent_of_the_Artblade%27s_Reflection"
     },
@@ -37351,13 +37300,10 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Docent of the Celestial Sage",
         "pack": "The Vale of Twilight",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Docent_of_the_Celestial_Sage"
     },
@@ -37379,12 +37325,9 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Docent of the Claw",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -37416,14 +37359,11 @@
                 "value": "15"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Docent of the Crownblade",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Docent_of_the_Crownblade"
     },
@@ -37455,13 +37395,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Docent of the Crownblade's Reflection",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Docent_of_the_Crownblade%27s_Reflection"
     },
@@ -37549,12 +37485,9 @@
                 "value": "30"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Docent of the Flames",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -37619,12 +37552,10 @@
                 "value": "33"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Docent of the Locus",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -37656,12 +37587,10 @@
                 "value": "8"
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Docent of the Tomb",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Docent_of_the_Tomb"
     },
@@ -37688,14 +37617,11 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Docent of the Warblade",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -37727,13 +37653,9 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Docent of the Warblade's Reflection",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Docent_of_the_Warblade%27s_Reflection"
     },
@@ -38107,14 +38029,13 @@
             "Dolorous (Armor)",
             "Melancholic (Armor)",
             "Miserable (Accessory)",
-            "Woeful (Accessory)",
-            "Sun Augment Slot",
-            "Blue Augment Slot"
+            "Woeful (Accessory)"
         ],
         "name": "Downcast Docent",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Downcast_Docent"
     },
@@ -39487,12 +39408,10 @@
                 "value": "+5"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Dreadcursed Defender",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -41047,13 +40966,12 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Ability Score",
-            "Sun Augment Slot",
-            "Blue Augment Slot"
+            "Nearly Complete: Ability Score"
         ],
         "name": "Duergarcraft Docent",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Duergarcraft_Docent"
     },
@@ -42418,12 +42336,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Dusk",
         "pack": "The Necropolis Part 2",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Dusk"
     },
@@ -44970,12 +44886,10 @@
                 "value": "77"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Emissary's Stone",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Emissary%27s_Stone"
     },
@@ -45373,12 +45287,10 @@
                 "value": "8"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Enigma Core",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -45475,11 +45387,9 @@
                 "value": "30"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Entropic Heartstone",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Entropic_Heartstone"
     },
@@ -48670,13 +48580,9 @@
                 "value": "41"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Epic Crisis Core",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Crisis_Core"
     },
@@ -49051,11 +48957,9 @@
                 "value": "15"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Epic Crystalline Cacophony",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Crystalline_Cacophony"
     },
@@ -49665,11 +49569,8 @@
                 "value": "28"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Epic Diabolist's Docent",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -49865,12 +49766,10 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Epic Docent of Insight",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Docent_of_Insight"
     },
@@ -49986,12 +49885,10 @@
                 "value": "19"
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Epic Docent of the Tomb",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Docent_of_the_Tomb"
     },
@@ -52437,12 +52334,10 @@
                 "value": "122"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Epic Flamekeep Docent",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Flamekeep_Docent"
     },
@@ -60525,12 +60420,10 @@
                 "value": "40"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Epic Stone Exoskeleton",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Stone_Exoskeleton"
     },
@@ -62006,10 +61899,8 @@
                 "value": "24"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Epic Templar's Docent",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -63411,11 +63302,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Essence of the Scout",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Essence_of_the_Scout"
     },
@@ -64476,12 +64365,12 @@
             }
         ],
         "crafting": [
-            "Slaver's Set Bonus",
-            "Green Augment Slot"
+            "Slaver's Set Bonus"
         ],
         "name": "Executioner's Docent",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Executioner%27s_Docent"
     },
@@ -67033,11 +66922,9 @@
                 "value": "7"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Filtration Module",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Filtration_Module"
     },
@@ -67556,12 +67443,10 @@
                 "value": "33"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Firestalker Docent",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -68648,12 +68533,10 @@
                 "value": "7"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Flamekeep Docent",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Flamekeep_Docent"
     },
@@ -70179,11 +70062,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Flawless Black Dragonscale Docent",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -70360,11 +70241,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Flawless Blue Dragonscale Docent",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -70536,11 +70415,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Flawless White Dragonscale Docent",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -72161,12 +72038,10 @@
                 "value": "24"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Frostflame Docent",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Frostflame_Docent"
     },
@@ -74947,11 +74822,9 @@
                 "value": "8"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Glass Heart",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -76843,11 +76716,9 @@
                 "value": "12"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Gorgon Docent",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -77448,13 +77319,12 @@
         "crafting": [
             "Dolorous (Armor)",
             "Melancholic (Armor)",
-            "Miserable (Accessory)",
-            "Sun Augment Slot",
-            "Blue Augment Slot"
+            "Miserable (Accessory)"
         ],
         "name": "Gravekeeper's Docent",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -78220,12 +78090,11 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Ability Score",
-            "Sun Augment Slot",
-            "Blue Augment Slot"
+            "Nearly Complete: Ability Score"
         ],
         "name": "Great Forge Docent",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Great_Forge_Docent"
     },
@@ -81705,11 +81574,9 @@
                 "value": "21"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Heartwood",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Heartwood"
     },
@@ -86793,12 +86660,10 @@
                 "value": "29"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Ironheart",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -89792,13 +89657,12 @@
         ],
         "crafting": [
             "Dolorous (Armor)",
-            "Melancholic (Armor)",
-            "Sun Augment Slot",
-            "Blue Augment Slot"
+            "Melancholic (Armor)"
         ],
         "name": "Lamordian Docent",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Lamordian_Docent"
     },
@@ -106149,12 +106013,9 @@
                 "value": "41"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Diabolist's Docent",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -106360,14 +106221,10 @@
                 "value": "21"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Docent of Moonlight",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Docent_of_Moonlight"
     },
@@ -106450,14 +106307,10 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Docent of Sunlight",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -106489,15 +106342,11 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Docent of the Artblade",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Docent_of_the_Artblade"
     },
@@ -106562,15 +106411,11 @@
                 "value": "15"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Docent of the Crownblade",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Docent_of_the_Crownblade"
     },
@@ -106734,15 +106579,11 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Docent of the Warblade",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -107013,15 +106854,13 @@
             "Dolorous (Armor)",
             "Melancholic (Armor)",
             "Miserable (Accessory)",
-            "Woeful (Accessory)",
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Woeful (Accessory)"
         ],
         "name": "Legendary Downcast Docent",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Downcast_Docent"
     },
@@ -107407,12 +107246,10 @@
                 "value": "+14"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Legendary Dreadcursed Defender",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -108179,14 +108016,12 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Ability Score",
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Nearly Complete: Ability Score"
         ],
         "name": "Legendary Duergarcraft Docent",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Duergarcraft_Docent"
     },
@@ -110320,12 +110155,10 @@
                 "value": "142"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Emissary's Stone",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Emissary%27s_Stone"
     },
@@ -110490,12 +110323,10 @@
                 "value": "15"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Enigma Core",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -110531,11 +110362,9 @@
                 "value": "53"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Entropic Heartstone",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Entropic_Heartstone"
     },
@@ -110706,12 +110535,12 @@
             }
         ],
         "crafting": [
-            "Legendary Slaver's Set Bonus",
-            "Green Augment Slot"
+            "Legendary Slaver's Set Bonus"
         ],
         "name": "Legendary Executioner's Docent",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Executioner%27s_Docent"
     },
@@ -114688,12 +114517,10 @@
                 "value": "36"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Legendary Frostflame Docent",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Frostflame_Docent"
     },
@@ -115913,11 +115740,9 @@
                 "value": "15"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Glass Heart",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -116744,11 +116569,9 @@
                 "value": "35"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Legendary Gorgon Docent",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -116949,14 +116772,12 @@
         "crafting": [
             "Dolorous (Armor)",
             "Melancholic (Armor)",
-            "Miserable (Accessory)",
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Miserable (Accessory)"
         ],
         "name": "Legendary Gravekeeper's Docent",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -117513,13 +117334,11 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Ability Score",
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Nearly Complete: Ability Score"
         ],
         "name": "Legendary Great Forge Docent",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Great_Forge_Docent"
     },
@@ -119716,11 +119535,9 @@
                 "value": "33"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Heartwood",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Heartwood"
     },
@@ -122108,12 +121925,10 @@
                 "value": "50"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Ironheart",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -123418,14 +123233,12 @@
         ],
         "crafting": [
             "Dolorous (Armor)",
-            "Melancholic (Armor)",
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Melancholic (Armor)"
         ],
         "name": "Legendary Lamordian Docent",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -127267,12 +127080,10 @@
                 "value": "+14"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Memory of Fine Regalia",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -127304,12 +127115,10 @@
                 "value": "+14"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Memory of Hiding in Darkness",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -130696,12 +130505,10 @@
                 "value": "50"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Plasma Core",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -134671,12 +134478,10 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Legendary Scale-Stone of Avarice",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Scale-Stone_of_Avarice"
     },
@@ -134708,12 +134513,10 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Scale-Stone of Malice",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Scale-Stone_of_Malice"
     },
@@ -139325,11 +139128,9 @@
                 "value": "15"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Sinsoul",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -143866,11 +143667,9 @@
                 "value": "34"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Legendary Templar's Docent",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -146043,12 +145842,10 @@
                 "value": "50"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Umbral Soul",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -146202,13 +145999,12 @@
             }
         ],
         "crafting": [
-            "Legendary Lost Purpose",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Legendary Lost Purpose"
         ],
         "name": "Legendary University Bulwark's Docent",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_University_Bulwark%27s_Docent"
     },
@@ -146644,13 +146440,12 @@
             }
         ],
         "crafting": [
-            "Legendary Lost Purpose",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Legendary Lost Purpose"
         ],
         "name": "Legendary University Spellshield's Docent",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_University_Spellshield%27s_Docent"
     },
@@ -148363,12 +148158,10 @@
                 "value": "50"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Wildheart",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -151764,11 +151557,9 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Lost Docent of the Mastermind",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Lost_Docent_of_the_Mastermind"
     },
@@ -157317,12 +157108,10 @@
                 "value": "+5"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Memory of Fine Regalia",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -157354,12 +157143,10 @@
                 "value": "+5"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Memory of Hiding in Darkness",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -163715,12 +163502,9 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Nightforge Docent",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Nightforge_Docent"
     },
@@ -171076,12 +170860,10 @@
                 "value": "29"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Plasma Core",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -173580,12 +173362,9 @@
                 "value": "15"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Quorforged Docent of Victory (level 12)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Quorforged_Docent_of_Victory_(level_12)"
     },
@@ -173617,12 +173396,9 @@
                 "value": "15"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Quorforged Docent of Victory (level 16)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Quorforged_Docent_of_Victory_(level_16)"
     },
@@ -173654,13 +173430,9 @@
                 "value": "18"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Quorforged Docent of Victory (level 20)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Quorforged_Docent_of_Victory_(level_20)"
     },
@@ -173692,13 +173464,9 @@
                 "value": "20"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Quorforged Docent of Victory (level 24)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Quorforged_Docent_of_Victory_(level_24)"
     },
@@ -173730,13 +173498,9 @@
                 "value": "21"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Quorforged Docent of Victory (level 28)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Quorforged_Docent_of_Victory_(level_28)"
     },
@@ -173768,13 +173532,9 @@
                 "value": "23"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Quorforged Docent of Victory (level 32)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Quorforged_Docent_of_Victory_(level_32)"
     },
@@ -173806,13 +173566,9 @@
                 "value": "24"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Quorforged Docent of Victory (level 36)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Quorforged_Docent_of_Victory_(level_36)"
     },
@@ -173844,12 +173600,9 @@
                 "value": "12"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Quorforged Docent of Victory (level 4)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Quorforged_Docent_of_Victory_(level_4)"
     },
@@ -173881,12 +173634,9 @@
                 "value": "14"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Quorforged Docent of Victory (level 8)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Quorforged_Docent_of_Victory_(level_8)"
     },
@@ -180359,11 +180109,9 @@
                 "value": "38"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Rough Docent",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Rough_Docent"
     },
@@ -181687,12 +181435,10 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Saltiron Docent",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -182173,12 +181919,10 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Scale-Stone of Avarice",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Scale-Stone_of_Avarice"
     },
@@ -182210,12 +181954,10 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Scale-Stone of Malice",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Scale-Stone_of_Malice"
     },
@@ -185657,11 +185399,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Shadowscale Docent",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -191745,11 +191485,9 @@
                 "value": "8"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Sinsoul",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -196126,12 +195864,10 @@
                 "value": "13"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Spellshield Docent",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Spellshield_Docent"
     },
@@ -196750,11 +196486,9 @@
                 "value": "+4"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Splinterskull Docent",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Splinterskull_Docent"
     },
@@ -198542,12 +198276,10 @@
                 "value": "35"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Stone Exoskeleton",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Stone_Exoskeleton"
     },
@@ -210593,11 +210325,9 @@
                 "value": "38"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Thick Skin (level 10)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Thick_Skin_(level_10)"
     },
@@ -210619,11 +210349,9 @@
                 "value": "47"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Thick Skin (level 15)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Thick_Skin_(level_15)"
     },
@@ -210645,11 +210373,9 @@
                 "value": "55"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Thick Skin (level 20)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Thick_Skin_(level_20)"
     },
@@ -210671,11 +210397,9 @@
                 "value": "64"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Thick Skin (level 25)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Thick_Skin_(level_25)"
     },
@@ -210697,11 +210421,9 @@
                 "value": "73"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Thick Skin (level 30)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Thick_Skin_(level_30)"
     },
@@ -210723,11 +210445,9 @@
                 "value": "29"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Thick Skin (level 5)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Thick_Skin_(level_5)"
     },
@@ -215135,12 +214855,10 @@
                 "value": "29"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Umbral Soul",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -215385,12 +215103,12 @@
             }
         ],
         "crafting": [
-            "Lost Purpose",
-            "Blue Augment Slot"
+            "Lost Purpose"
         ],
         "name": "University Bulwark's Docent",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:University_Bulwark%27s_Docent"
     },
@@ -215824,12 +215542,12 @@
             }
         ],
         "crafting": [
-            "Lost Purpose",
-            "Blue Augment Slot"
+            "Lost Purpose"
         ],
         "name": "University Spellshield's Docent",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:University_Spellshield%27s_Docent"
     },
@@ -219394,12 +219112,10 @@
                 "value": "29"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Wildheart",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
