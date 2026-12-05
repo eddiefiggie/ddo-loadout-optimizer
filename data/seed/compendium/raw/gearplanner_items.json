@@ -3921,12 +3921,9 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Arcing Sky (level 23)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Arcing_Sky_(level_23)"
     },
@@ -3943,12 +3940,9 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Arcing Sky (level 24)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Arcing_Sky_(level_24)"
     },
@@ -3970,12 +3964,9 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Arcing Sky (level 25)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Arcing_Sky_(level_25)"
     },
@@ -4261,11 +4252,9 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Arm of the Archons",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Arm_of_the_Archons"
     },
@@ -11865,12 +11854,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Blight Inferno",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -15351,12 +15338,10 @@
                 "value": "94"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Breaking the Bank",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -21655,12 +21640,9 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Chill of Winter (level 23)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -21672,12 +21654,9 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Chill of Winter (level 24)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -21694,12 +21673,9 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Chill of Winter (level 25)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -35794,13 +35770,12 @@
             "Fang (Armor)",
             "Fang (Weapon)",
             "Scale (Armor)",
-            "Scale (Weapon)",
-            "Green Augment Slot",
-            "Yellow Augment Slot"
+            "Scale (Weapon)"
         ],
         "name": "Dinosaur Bone Runearm",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -39478,13 +39453,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Driftwood",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -43028,11 +43000,9 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Echoes of Night",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Echoes_of_Night"
     },
@@ -45163,12 +45133,12 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Skill",
-            "Green Augment Slot"
+            "Nearly Complete: Skill"
         ],
         "name": "Envenomed Craft",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -45462,11 +45432,9 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Epic Arm of the Archons",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -56360,12 +56328,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Epic Resplendence",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -62449,11 +62415,9 @@
                 "value": "9"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Epic Whirling Words",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Whirling_Words"
     },
@@ -70646,12 +70610,12 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Skill",
-            "Green Augment Slot"
+            "Nearly Complete: Skill"
         ],
         "name": "Forge's Flame",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Forge%27s_Flame"
     },
@@ -71729,13 +71693,13 @@
         "crafting": [
             "Dolorous (Weapon)",
             "Melancholic (Armor)",
-            "Melancholic (Weapon)",
-            "Green Augment Slot"
+            "Melancholic (Weapon)"
         ],
         "name": "Frozen Contraption",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Frozen_Contraption"
     },
@@ -74220,11 +74184,9 @@
                 "value": "-25"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Glass Cannon",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Glass_Cannon"
     },
@@ -74272,11 +74234,9 @@
                 "value": "-25"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Glass Cannon (legacy) (tier 3)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -93539,12 +93499,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Blight Inferno",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -95143,12 +95101,10 @@
                 "value": "142"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Breaking the Bank",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -109104,12 +109060,9 @@
                 "value": "30"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Echoes of Night",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Echoes_of_Night"
     },
@@ -109619,13 +109572,12 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Skill",
-            "Green Augment Slot",
-            "Yellow Augment Slot"
+            "Nearly Complete: Skill"
         ],
         "name": "Legendary Envenomed Craft",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Envenomed_Craft"
     },
@@ -113329,13 +113281,12 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Skill",
-            "Green Augment Slot",
-            "Yellow Augment Slot"
+            "Nearly Complete: Skill"
         ],
         "name": "Legendary Forge's Flame",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Forge%27s_Flame"
     },
@@ -113868,14 +113819,13 @@
         "crafting": [
             "Dolorous (Weapon)",
             "Melancholic (Armor)",
-            "Melancholic (Weapon)",
-            "Green Augment Slot",
-            "Yellow Augment Slot"
+            "Melancholic (Weapon)"
         ],
         "name": "Legendary Frozen Contraption",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Frozen_Contraption"
     },
@@ -124247,11 +124197,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Lucid Dreams",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -127124,12 +127072,10 @@
                 "value": "44"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Necronomicannon",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -127534,13 +127480,10 @@
                 "value": "35"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Ol' Ironsides",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -129886,13 +129829,10 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Prototype I: Siren Test",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -129919,13 +129859,10 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Prototype II: Cooling Mechanism",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -129952,13 +129889,10 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Prototype III: Propulsion Module",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -129985,13 +129919,10 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Prototype IV: Discharge System",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -130018,13 +129949,10 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Prototype V: Byproduct Disposal",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -130051,13 +129979,10 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Prototype VI: Impact Redistributor",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -130084,13 +130009,10 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Prototype VII: Flash Transferal",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -130177,11 +130099,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Quarantine",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -132946,14 +132866,11 @@
                 "value": "30"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Rune Arm of Nature's Wrath",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Rune_Arm_of_Nature%27s_Wrath"
     },
@@ -132980,13 +132897,10 @@
                 "value": "30"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Rune Arm of the Great Decay",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Rune_Arm_of_the_Great_Decay"
     },
@@ -140844,12 +140758,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Suppressive Fire",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -144144,11 +144056,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Toven's Hammer",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Toven%27s_Hammer"
     },
@@ -144415,13 +144325,10 @@
                 "value": "149"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Trial by Fire",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Trial_by_Fire"
     },
@@ -144814,13 +144721,12 @@
         ],
         "crafting": [
             "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Green Augment Slot",
-            "Yellow Augment Slot"
+            "Melancholic (Weapon)"
         ],
         "name": "Legendary Unbridled Power",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Unbridled_Power"
     },
@@ -161134,12 +161040,10 @@
                 "value": "12"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Necronomicannon",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -164773,12 +164677,12 @@
         "crafting": [
             "Essence Crafting: Rune Arm - Extra",
             "Essence Crafting: Rune Arm - Prefix",
-            "Essence Crafting: Rune Arm - Suffix",
-            "Green Augment Slot"
+            "Essence Crafting: Rune Arm - Suffix"
         ],
         "name": "Ol' Ironsides",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -171295,12 +171199,10 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Prototype I: Siren Test",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -171327,12 +171229,10 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Prototype II: Cooling Mechanism",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -171359,12 +171259,10 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Prototype III: Propulsion Module",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -171391,12 +171289,10 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Prototype IV: Discharge System",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -171423,12 +171319,10 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Prototype V: Byproduct Disposal",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -171455,12 +171349,10 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Prototype VI: Impact Redistributor",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -171487,12 +171379,10 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Prototype VII: Flash Transferal",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -171793,11 +171683,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Quarantine",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Quarantine"
     },
@@ -174362,12 +174250,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Resplendence",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -179259,13 +179145,11 @@
                 "value": "20"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Rune Arm of Nature's Wrath",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Rune_Arm_of_Nature%27s_Wrath"
     },
@@ -179292,12 +179176,10 @@
                 "value": "20"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Rune Arm of the Great Decay",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Rune_Arm_of_the_Great_Decay"
     },
@@ -190195,12 +190077,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Sir Squilliam III, Esq.",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -190227,14 +190107,11 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Sir Squilliam IV, Esq.",
         "quests": [
             "Epic Crafting"
         ],
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -190261,13 +190138,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Sir Squilliam V, Esq.",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -195304,12 +195178,10 @@
                 "value": "7"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "St. Mu'Ray's Fire",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:St._Mu%27Ray%27s_Fire"
     },
@@ -198398,12 +198270,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Suppressive Fire",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -202434,11 +202304,9 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "The Arc Welder (close range)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:The_Arc_Welder_(close_range)"
     },
@@ -202465,11 +202333,9 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "The Arc Welder (long range)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:The_Arc_Welder_(long_range)"
     },
@@ -203621,13 +203487,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "The Demon Engine",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -203939,11 +203802,9 @@
                 "value": "30"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "The Dragon Keeper",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:The_Dragon_Keeper"
     },
@@ -204145,12 +204006,10 @@
                 "value": "8"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "The Dumpster Fire",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:The_Dumpster_Fire"
     },
@@ -205574,11 +205433,9 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "The Legendary Arc Welder (close range)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:The_Legendary_Arc_Welder_(close_range)"
     },
@@ -205605,11 +205462,9 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "The Legendary Arc Welder (long range)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:The_Legendary_Arc_Welder_(long_range)"
     },
@@ -205718,12 +205573,10 @@
                 "value": "13"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "The Legendary Dumpster Fire",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:The_Legendary_Dumpster_Fire"
     },
@@ -208380,12 +208233,9 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "The Turmoil Within (level 23)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:The_Turmoil_Within_(level_23)"
     },
@@ -208402,12 +208252,9 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "The Turmoil Within (level 24)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:The_Turmoil_Within_(level_24)"
     },
@@ -208429,12 +208276,9 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "The Turmoil Within (level 25)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:The_Turmoil_Within_(level_25)"
     },
@@ -208544,13 +208388,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "The Unspeakable Maw",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:The_Unspeakable_Maw"
     },
@@ -211953,11 +211794,9 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Toven's Prototype",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -213459,12 +213298,12 @@
         ],
         "crafting": [
             "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Green Augment Slot"
+            "Melancholic (Weapon)"
         ],
         "name": "Unbridled Power",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Unbridled_Power"
     },
@@ -216957,11 +216796,9 @@
                 "value": "7"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Whirling Words",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Whirling_Words"
     },

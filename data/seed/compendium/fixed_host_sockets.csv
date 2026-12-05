@@ -4075,3 +4075,82 @@ item_path,ml,category,slot,ordered_colors,source_kind,revision,status
 /page/Item:Wharfrat%27s_Plank,8,Large shields,Offhand,Purple|Colorless,category,326875,owned
 /page/Item:Wrath_of_Siberys,6,Large shields,Offhand,Purple,category,326875,owned
 /page/Item:Wreckage_of_the_Beachcomber,7,Large shields,Offhand,Red,category,326875,owned
+/page/Item:Arcing_Sky_(level_23),23,Rune Arms,Offhand,Yellow|Colorless,category,622595,owned
+/page/Item:Arcing_Sky_(level_24),24,Rune Arms,Offhand,Green|Colorless,category,622595,owned
+/page/Item:Arcing_Sky_(level_25),25,Rune Arms,Offhand,Green|Yellow,category,622595,owned
+/page/Item:Arm_of_the_Archons,13,Rune Arms,Offhand,Green,category,622595,owned
+/page/Item:Blight_Inferno,10,Rune Arms,Offhand,Green,category,622595,owned
+/page/Item:Breaking_the_Bank,15,Rune Arms,Offhand,Green,category,622595,owned
+/page/Item:Chill_of_Winter_(level_23),23,Rune Arms,Offhand,Yellow|Colorless,category,622595,owned
+/page/Item:Chill_of_Winter_(level_24),24,Rune Arms,Offhand,Green|Colorless,category,622595,owned
+/page/Item:Chill_of_Winter_(level_25),25,Rune Arms,Offhand,Green|Yellow,category,622595,owned
+/page/Item:Dinosaur_Bone_Runearm,31,Rune Arms,Offhand,Green|Yellow,category,622595,owned socket tail
+/page/Item:Driftwood,29,Rune Arms,Offhand,Green|Yellow,category,622595,owned
+/page/Item:Echoes_of_Night,4,Rune Arms,Offhand,Green,category,622595,owned
+/page/Item:Envenomed_Craft,11,Rune Arms,Offhand,Green,category,622595,owned socket tail
+/page/Item:Epic_Arm_of_the_Archons,28,Rune Arms,Offhand,Green,category,622595,owned
+/page/Item:Epic_Resplendence,26,Rune Arms,Offhand,Yellow,category,622595,owned
+/page/Item:Epic_Whirling_Words,27,Rune Arms,Offhand,Green,category,622595,owned
+/page/Item:Forge%27s_Flame,11,Rune Arms,Offhand,Green,category,622595,owned socket tail
+/page/Item:Frozen_Contraption,8,Rune Arms,Offhand,Green,category,622595,owned socket tail
+/page/Item:Glass_Cannon,24,Rune Arms,Offhand,Green,category,622595,owned
+/page/Item:Glass_Cannon_(legacy)_(tier_3),24,Rune Arms,Offhand,Yellow,category,622595,owned
+/page/Item:Legendary_Blight_Inferno,29,Rune Arms,Offhand,Green,category,622595,owned
+/page/Item:Legendary_Breaking_the_Bank,29,Rune Arms,Offhand,Green,category,622595,owned
+/page/Item:Legendary_Echoes_of_Night,33,Rune Arms,Offhand,Green|Yellow,category,622595,owned
+/page/Item:Legendary_Envenomed_Craft,35,Rune Arms,Offhand,Green|Yellow,category,622595,owned socket tail
+/page/Item:Legendary_Forge%27s_Flame,35,Rune Arms,Offhand,Green|Yellow,category,622595,owned socket tail
+/page/Item:Legendary_Frozen_Contraption,34,Rune Arms,Offhand,Green|Yellow,category,622595,owned socket tail
+/page/Item:Legendary_Lucid_Dreams,29,Rune Arms,Offhand,Green,category,622595,owned
+/page/Item:Legendary_Necronomicannon,29,Rune Arms,Offhand,Green,category,622595,owned
+/page/Item:Legendary_Ol%27_Ironsides,31,Rune Arms,Offhand,Green|Yellow,category,622595,owned
+/page/Item:Legendary_Prototype_I:_Siren_Test,32,Rune Arms,Offhand,Green|Yellow,category,622595,owned
+/page/Item:Legendary_Prototype_II:_Cooling_Mechanism,32,Rune Arms,Offhand,Green|Yellow,category,622595,owned
+/page/Item:Legendary_Prototype_III:_Propulsion_Module,32,Rune Arms,Offhand,Green|Yellow,category,622595,owned
+/page/Item:Legendary_Prototype_IV:_Discharge_System,32,Rune Arms,Offhand,Green|Yellow,category,622595,owned
+/page/Item:Legendary_Prototype_V:_Byproduct_Disposal,32,Rune Arms,Offhand,Green|Yellow,category,622595,owned
+/page/Item:Legendary_Prototype_VI:_Impact_Redistributor,32,Rune Arms,Offhand,Green|Yellow,category,622595,owned
+/page/Item:Legendary_Prototype_VII:_Flash_Transferal,32,Rune Arms,Offhand,Green|Yellow,category,622595,owned
+/page/Item:Legendary_Quarantine,29,Rune Arms,Offhand,Green,category,622595,owned
+/page/Item:Legendary_Rune_Arm_of_Nature%27s_Wrath,33,Rune Arms,Offhand,Green|Yellow,category,622595,owned
+/page/Item:Legendary_Rune_Arm_of_the_Great_Decay,33,Rune Arms,Offhand,Green|Yellow,category,622595,owned
+/page/Item:Legendary_Suppressive_Fire,29,Rune Arms,Offhand,Green,category,622595,owned
+/page/Item:Legendary_Toven%27s_Hammer,29,Rune Arms,Offhand,Green,category,622595,owned
+/page/Item:Legendary_Trial_by_Fire,31,Rune Arms,Offhand,Green|Yellow,category,622595,owned
+/page/Item:Legendary_Unbridled_Power,34,Rune Arms,Offhand,Green|Yellow,category,622595,owned socket tail
+/page/Item:Machination_of_Madness,27,Rune Arms,Offhand,Yellow|Green,category,622595,socket list hold
+/page/Item:Necronomicannon,5,Rune Arms,Offhand,Green,category,622595,owned
+/page/Item:Ol%27_Ironsides,7,Rune Arms,Offhand,Green,category,622595,owned socket tail
+/page/Item:Prototype_I:_Siren_Test,18,Rune Arms,Offhand,Green,category,622595,owned
+/page/Item:Prototype_II:_Cooling_Mechanism,18,Rune Arms,Offhand,Green,category,622595,owned
+/page/Item:Prototype_III:_Propulsion_Module,18,Rune Arms,Offhand,Green,category,622595,owned
+/page/Item:Prototype_IV:_Discharge_System,18,Rune Arms,Offhand,Green,category,622595,owned
+/page/Item:Prototype_V:_Byproduct_Disposal,18,Rune Arms,Offhand,Green,category,622595,owned
+/page/Item:Prototype_VI:_Impact_Redistributor,18,Rune Arms,Offhand,Green,category,622595,owned
+/page/Item:Prototype_VII:_Flash_Transferal,18,Rune Arms,Offhand,Green,category,622595,owned
+/page/Item:Quarantine,14,Rune Arms,Offhand,Green,category,622595,owned
+/page/Item:Resplendence,18,Rune Arms,Offhand,Yellow,category,622595,owned
+/page/Item:Rune_Arm_of_Nature%27s_Wrath,13,Rune Arms,Offhand,Green,category,622595,owned
+/page/Item:Rune_Arm_of_the_Great_Decay,13,Rune Arms,Offhand,Green,category,622595,owned
+"/page/Item:Sir_Squilliam_III,_Esq.",3,Rune Arms,Offhand,Green,category,622595,owned
+"/page/Item:Sir_Squilliam_IV,_Esq.",20,Rune Arms,Offhand,Green|Yellow,category,622595,owned
+"/page/Item:Sir_Squilliam_V,_Esq.",30,Rune Arms,Offhand,Green|Yellow,category,622595,owned
+/page/Item:St._Mu%27Ray%27s_Fire,24,Rune Arms,Offhand,Blue,category,622595,owned
+/page/Item:Suppressive_Fire,10,Rune Arms,Offhand,Green,category,622595,owned
+/page/Item:The_Arc_Welder_(close_range),15,Rune Arms,Offhand,Green,category,622595,owned
+/page/Item:The_Arc_Welder_(long_range),15,Rune Arms,Offhand,Green,category,622595,owned
+/page/Item:The_Astral_Projector,???,Rune Arms,Offhand,Green,category,622595,unknown ML hold
+/page/Item:The_Demon_Engine,32,Rune Arms,Offhand,Green|Yellow,category,622595,owned
+/page/Item:The_Dragon_Keeper,1,Rune Arms,Offhand,Green,category,622595,owned
+/page/Item:The_Dumpster_Fire,15,Rune Arms,Offhand,Green,category,622595,owned
+/page/Item:The_Epic_Astral_Projector,???,Rune Arms,Offhand,Green,category,622595,unknown ML hold
+/page/Item:The_Legendary_Arc_Welder_(close_range),28,Rune Arms,Offhand,Green,category,622595,owned
+/page/Item:The_Legendary_Arc_Welder_(long_range),28,Rune Arms,Offhand,Green,category,622595,owned
+/page/Item:The_Legendary_Dumpster_Fire,29,Rune Arms,Offhand,Green,category,622595,owned
+/page/Item:The_Turmoil_Within_(level_23),23,Rune Arms,Offhand,Yellow|Colorless,category,622595,owned
+/page/Item:The_Turmoil_Within_(level_24),24,Rune Arms,Offhand,Green|Colorless,category,622595,owned
+/page/Item:The_Turmoil_Within_(level_25),25,Rune Arms,Offhand,Green|Yellow,category,622595,owned
+/page/Item:The_Unspeakable_Maw,35,Rune Arms,Offhand,Green|Yellow,category,622595,owned
+/page/Item:Toven%27s_Prototype,29,Rune Arms,Offhand,Green,category,622595,owned
+/page/Item:Unbridled_Power,8,Rune Arms,Offhand,Green,category,622595,owned socket tail
+/page/Item:Whirling_Words,14,Rune Arms,Offhand,Green,category,622595,owned
