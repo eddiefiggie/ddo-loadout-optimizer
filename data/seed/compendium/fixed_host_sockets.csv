@@ -4395,3 +4395,76 @@ item_path,ml,category,slot,ordered_colors,source_kind,revision,status
 /page/Item:Legendary_Perfected_Scimitar_of_the_Weapon_Master,35,Scimitars,Weapon,Orange|Purple,category,671063,owned
 /page/Item:Legendary_Scimitar_of_the_Oozing_Hunger,35,Scimitars,Weapon,Orange|Purple,category,671063,owned
 /page/Item:Legendary_Brigand%27s_Cutlass_(level_36),36,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Ethereal_Greataxe,2,Great Axes,Weapon,Red,category,670965,owned
+/page/Item:Sworn_Silver_Greataxe,2,Great Axes,Weapon,Red,category,670965,owned
+/page/Item:Carnifex,4,Great Axes,Weapon,Orange,category,670965,owned
+/page/Item:Antique_Greataxe,4,Great Axes,Weapon,Red,category,670965,owned
+/page/Item:Hellstroke_Great_Axe,4,Great Axes,Weapon,Red,category,670965,owned
+/page/Item:Ferrocrystal_Greataxe,5,Great Axes,Weapon,Red,category,670965,owned
+/page/Item:Flamesalt_Greataxe,5,Great Axes,Weapon,Red,category,670965,owned
+/page/Item:Twinchopper,7,Great Axes,Weapon,Red,category,670965,owned
+/page/Item:Maelstrom,8,Great Axes,Weapon,Red|Purple,category,670965,socket list hold
+/page/Item:Calamitous_Greataxe,8,Great Axes,Weapon,Red,category,670965,owned socket tail
+/page/Item:Garzuul%27s_Bane,10,Great Axes,Weapon,Red,category,670965,owned
+/page/Item:Barovian%27s_Greataxe,10,Great Axes,Weapon,Red,category,670965,owned
+/page/Item:Macabre_Greataxe,10,Great Axes,Weapon,Orange,category,670965,owned
+/page/Item:Drysvayla%27s_Axe,10,Great Axes,Weapon,Red,category,670965,owned
+/page/Item:Spider%27s_Bite,11,Great Axes,Weapon,Red,category,670965,owned
+/page/Item:Perfected_Greataxe_of_the_Weapon_Master,11,Great Axes,Weapon,Red,category,670965,owned
+/page/Item:Duergarcraft_Greataxe,11,Great Axes,Weapon,Red,category,670965,owned
+/page/Item:Greataxe_of_the_Oozing_Hunger,11,Great Axes,Weapon,Red,category,670965,owned
+/page/Item:Insurrection,12,Great Axes,Weapon,Red,category,670965,owned
+/page/Item:Petrifying_War_Axe,12,Great Axes,Weapon,Red,category,670965,owned
+/page/Item:Bloody_War_Axe,12,Great Axes,Weapon,Red,category,670965,owned
+/page/Item:Infectious_War_Axe,12,Great Axes,Weapon,Red,category,670965,owned
+/page/Item:Destructive_War_Axe,12,Great Axes,Weapon,Red,category,670965,owned
+/page/Item:Great_Axe_of_the_Chained_Soldier_(level_13),13,Great Axes,Weapon,Red,category,670965,owned
+/page/Item:Riftmaker,13,Great Axes,Weapon,Orange,category,670965,owned
+/page/Item:Greataxe_of_the_Fallen_Age,13,Great Axes,Weapon,Red,category,670965,owned
+/page/Item:Greataxe_of_the_Golden_Age,13,Great Axes,Weapon,Red,category,670965,owned
+/page/Item:Great_Axe_of_the_Chained_Soldier_(level_14),14,Great Axes,Weapon,Red,category,670965,owned
+/page/Item:Syranian_Greataxe,15,Great Axes,Weapon,Red,category,670965,owned
+/page/Item:Shining_Reliquary_Greataxe,18,Great Axes,Weapon,Red,category,670965,owned
+/page/Item:Defiled_Reliquary_Greataxe,18,Great Axes,Weapon,Red,category,670965,owned
+/page/Item:Epic_Antique_Greataxe,20,Great Axes,Weapon,Red|Colorless,category,670965,owned
+/page/Item:Epic_Hellstroke_Great_Axe,20,Great Axes,Weapon,Red|Colorless,category,670965,owned
+/page/Item:Epic_Sworn_Silver_Greataxe,20,Great Axes,Weapon,Red,category,670965,owned
+/page/Item:Epic_Ethereal_Greataxe,20,Great Axes,Weapon,Red,category,670965,owned
+/page/Item:Thunder-Forged_Alloy_Greataxe,22,Great Axes,Weapon,Orange,category,670965,owned
+/page/Item:Great_Axe_of_the_Chained_Soldier_(level_23),23,Great Axes,Weapon,Red,category,670965,owned
+/page/Item:Great_Axe_of_the_Chained_Soldier_(level_24),24,Great Axes,Weapon,Red|Orange,category,670965,socket list hold
+/page/Item:Great_Axe_of_the_Chained_Soldier_(level_25),25,Great Axes,Weapon,Red|Orange,category,670965,socket list hold
+/page/Item:Epic_Carnifex,25,Great Axes,Weapon,Orange,category,670965,owned
+/page/Item:Epic_Riftmaker,28,Great Axes,Weapon,Orange,category,670965,owned
+"/page/Item:Torn,_That_Which_Renders_Despair",28,Great Axes,Weapon,Orange|Red,category,670965,owned
+"/page/Item:Baz%27Morath,_the_Curator_of_Decay",29,Great Axes,Weapon,Red,category,670965,owned socket tail
+/page/Item:The_Magmatic_Cleaver,29,Great Axes,Weapon,Red|Orange,category,670965,socket list hold
+/page/Item:Morninglord%27s_Greataxe,29,Great Axes,Weapon,Red,category,670965,owned
+/page/Item:Nightmother%27s_Greataxe,29,Great Axes,Weapon,Orange,category,670965,owned
+/page/Item:Legendary_Syranian_Greataxe,29,Great Axes,Weapon,Red,category,670965,owned
+/page/Item:Legendary_Ferrocrystal_Greataxe,29,Great Axes,Weapon,Red,category,670965,owned
+/page/Item:Legendary_Flamesalt_Greataxe,29,Great Axes,Weapon,Red,category,670965,owned
+/page/Item:Legendary_Antique_Greataxe,30,Great Axes,Weapon,Red|Orange,category,670965,socket list hold
+/page/Item:Legendary_Hellstroke_Great_Axe,30,Great Axes,Weapon,Red|Purple,category,670965,socket list hold
+/page/Item:Legendary_Twinchopper,31,Great Axes,Weapon,Red,category,670965,owned socket tail
+/page/Item:Dinosaur_Bone_Greataxe,31,Great Axes,Weapon,Orange|Purple,category,670965,owned socket tail
+/page/Item:Attuned_Bone_Greataxe,31,Great Axes,Weapon,Orange|Purple,category,670965,owned socket tail
+/page/Item:Legendary_Ogrish_War_Axe,31,Great Axes,Weapon,Red|Purple,category,670965,socket list hold
+/page/Item:Legendary_Infectious_War_Axe,31,Great Axes,Weapon,Red|Purple,category,670965,socket list hold
+/page/Item:Legendary_Bloody_War_Axe,31,Great Axes,Weapon,Red|Purple,category,670965,socket list hold
+/page/Item:Legendary_Destructive_War_Axe,31,Great Axes,Weapon,Red|Purple,category,670965,socket list hold
+/page/Item:Legendary_Petrifying_War_Axe,31,Great Axes,Weapon,Red|Purple,category,670965,socket list hold
+/page/Item:Legendary_Shining_Reliquary_Greataxe,32,Great Axes,Weapon,Orange|Purple,category,670965,owned
+/page/Item:Legendary_Defiled_Reliquary_Greataxe,32,Great Axes,Weapon,Orange|Purple,category,670965,owned
+/page/Item:Legendary_Greataxe_of_the_Fallen_Age,33,Great Axes,Weapon,Orange|Purple,category,670965,owned
+/page/Item:Legendary_Greataxe_of_the_Golden_Age,33,Great Axes,Weapon,Orange|Purple,category,670965,owned
+/page/Item:Greataxe_of_the_Undying_Age,33,Great Axes,Weapon,Orange|Purple,category,670965,owned socket tail
+"/page/Item:Arctica,_the_Mystic_Cold",33,Great Axes,Weapon,Orange|Purple,category,670965,owned socket tail
+"/page/Item:Iceshard,_the_Bitter_Bite",33,Great Axes,Weapon,Orange|Purple,category,670965,owned socket tail
+/page/Item:Legendary_Calamitous_Greataxe,34,Great Axes,Weapon,Orange|Purple,category,670965,owned socket tail
+/page/Item:Legendary_Cataclysmic_Greataxe,34,Great Axes,Weapon,Orange|Purple,category,670965,owned socket tail
+/page/Item:Legendary_Drysvayla%27s_Axe,34,Great Axes,Weapon,Orange|Purple,category,670965,owned
+/page/Item:Legendary_Duergarcraft_Greataxe,35,Great Axes,Weapon,Orange|Purple,category,670965,owned
+/page/Item:Legendary_Spider%27s_Bite,35,Great Axes,Weapon,Orange|Purple,category,670965,owned
+/page/Item:Legendary_Perfected_Greataxe_of_the_Weapon_Master,35,Great Axes,Weapon,Orange|Purple,category,670965,owned
+/page/Item:Legendary_Greataxe_of_the_Oozing_Hunger,35,Great Axes,Weapon,Orange|Purple,category,670965,owned
