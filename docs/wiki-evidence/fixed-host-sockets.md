@@ -2,7 +2,7 @@
 
 The [receipt ledger](../../data/seed/compendium/fixed_host_sockets.csv) preserves the 297 supplied rows from the rendered [Back items equipment table](https://ddowiki.com/page/Category:Back_items) observed 2026-12-05 10:45 UTC. Revision 206371 belongs to the category page; its dynamic contents are dated by observation. Only the signed-off subset of rows is represented. Original literal links and ordered colors are retained even on holds. Six individual item revisions in the ledger come from the retained [bottles](chaos-in-a-bottle.md), [Dissonance robes](dissonance-robes.md), [Ironweave robe](ironweave-and-phoenix-robes.md) and [Golden Guile](epic-golden-guile.md) receipts.
 
-The Wiki supplies 9,129 sockets across 6,078 distinct hosts. Of these, 5,143 have only sockets and 935 retain a catalog-owned prefix of other crafting choices. Counting both copies of each migrated Long Bow, these receipts replace 9,264 raw socket declarations across 6,180 catalog records (5,238 socket-only and 942 mixed).
+The Wiki supplies 9,177 sockets across 6,114 distinct hosts. Of these, 5,172 have only sockets and 942 retain a catalog-owned prefix of other crafting choices. Counting both copies of each migrated Long Bow, these receipts replace 9,312 raw socket declarations across 6,216 catalog records (5,267 socket-only and 949 mixed).
 
 Build 12052026.5 adds 703 receipts to the ledger. They transfer ownership for 630 distinct hosts, leave 71 on the catalog, and corroborate two existing item receipts. The Hand, Waist, Feet and Eye cohorts add 711 receipts, bringing the ledger to 2,565.
 
@@ -131,3 +131,5 @@ The [Heavy Crossbows table](https://ddowiki.com/index.php?title=Category:Heavy_C
 The [Repeating Light Crossbows table](https://ddowiki.com/index.php?title=Category:Repeating_Light_Crossbows&oldid=670933) rendered 50 item rows on 2026-12-05 at 23:53 UTC. All 40 supplied fixed lists matched exact identity, minimum level, colors, multiplicity and published order. They supply 51 sockets across 34 socket-only and six mixed hosts.
 
 The [Throwing Axes table](https://ddowiki.com/index.php?title=Category:Throwing_Axes&oldid=670935) rendered 42 item rows on 2026-12-05 at 23:55 UTC. All 37 supplied fixed lists matched item identity, minimum level, socket colors, multiplicity and published order. They supply 50 sockets across 31 socket-only items and six items with other crafting choices.
+
+The [Light Picks table](https://ddowiki.com/index.php?title=Category:Light_Picks&oldid=670921) rendered 48 rows on 2026-12-05 at 23:56 UTC. All 36 supplied fixed lists matched item identity, minimum level, socket colors, multiplicity and published order. They supply 48 sockets across 29 socket-only items and seven items with other crafting choices.
