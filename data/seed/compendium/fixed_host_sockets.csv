@@ -5153,3 +5153,61 @@ item_path,ml,category,slot,ordered_colors,source_kind,revision,status
 /page/Item:Legendary_Duergarcraft_Repeating_Heavy_Crossbow,35,Repeating Heavy Crossbows,Weapon,Orange|Purple,category,670932,owned
 /page/Item:Legendary_Abyssal_Arbalest,35,Repeating Heavy Crossbows,Weapon,Orange|Purple,category,670932,owned
 /page/Item:Legendary_Repeating_Heavy_Crossbow_of_the_Oozing_Hunger,35,Repeating Heavy Crossbows,Weapon,Orange|Purple,category,670932,owned
+/page/Item:Sworn_Silver_Heavy_Mace,2,Heavy Maces,Weapon,Red,category,671054,owned
+/page/Item:Ethereal_Heavy_Mace,2,Heavy Maces,Weapon,Red,category,671054,owned
+/page/Item:Crochet_Crusher,4,Heavy Maces,Weapon,Red,category,671054,owned
+/page/Item:Selune%27s_Favor,4,Heavy Maces,Weapon,Red,category,671054,owned
+/page/Item:Ferrocrystal_Heavy_Mace,5,Heavy Maces,Weapon,Red,category,671054,owned
+/page/Item:Flamesalt_Heavy_Mace,5,Heavy Maces,Weapon,Red,category,671054,owned
+/page/Item:Mace_of_Smiting,6,Heavy Maces,Weapon,Red,category,671054,owned
+/page/Item:Mace_of_the_Wraith,6,Heavy Maces,Weapon,Red,category,671054,owned
+/page/Item:Rope_and_Pulley,7,Heavy Maces,Weapon,Red,category,671054,owned
+/page/Item:Calamitous_Heavy_Mace,8,Heavy Maces,Weapon,Red,category,671054,owned socket tail
+/page/Item:Scepter_of_Healing,10,Heavy Maces,Weapon,Red,category,671054,owned
+/page/Item:Barovian%27s_Heavy_Mace,10,Heavy Maces,Weapon,Red,category,671054,owned
+/page/Item:Macabre_Heavy_Mace,10,Heavy Maces,Weapon,Orange,category,671054,owned
+/page/Item:Duergarcraft_Heavy_Mace,11,Heavy Maces,Weapon,Red,category,671054,owned
+/page/Item:Heavy_Mace_of_the_Oozing_Hunger,11,Heavy Maces,Weapon,Red,category,671054,owned
+/page/Item:Heavy_Mace_of_the_Fallen_Age,13,Heavy Maces,Weapon,Red,category,671054,owned
+/page/Item:Heavy_Mace_of_the_Golden_Age,13,Heavy Maces,Weapon,Red,category,671054,owned
+/page/Item:Phosphor,14,Heavy Maces,Weapon,Red,category,671054,owned
+/page/Item:Beacon_of_Night,14,Heavy Maces,Weapon,Red,category,671054,owned
+/page/Item:Beacon_of_Day,14,Heavy Maces,Weapon,Red,category,671054,owned
+/page/Item:Syranian_Heavy_Mace,15,Heavy Maces,Weapon,Red,category,671054,owned
+/page/Item:The_Gavel_of_Daanvi,16,Heavy Maces,Weapon,Red,category,671054,owned
+/page/Item:Magistrate%27s_Scepter_(level_17),17,Heavy Maces,Weapon,Red,category,671054,owned socket tail
+/page/Item:Magistrate%27s_Scepter_(level_18),18,Heavy Maces,Weapon,Red,category,671054,owned socket tail
+/page/Item:Shining_Reliquary_Heavy_Mace,18,Heavy Maces,Weapon,Red,category,671054,owned
+/page/Item:Defiled_Reliquary_Heavy_Mace,18,Heavy Maces,Weapon,Red,category,671054,owned
+/page/Item:Magistrate%27s_Scepter_(level_19),19,Heavy Maces,Weapon,Red,category,671054,owned socket tail
+/page/Item:Epic_Sworn_Silver_Heavy_Mace,20,Heavy Maces,Weapon,Red,category,671054,owned
+/page/Item:Epic_Ethereal_Heavy_Mace,20,Heavy Maces,Weapon,Red,category,671054,owned
+/page/Item:Thunder-Forged_Alloy_Heavy_Mace,22,Heavy Maces,Weapon,Orange,category,671054,owned
+/page/Item:Magistrate%27s_Scepter_(level_26),26,Heavy Maces,Weapon,Red,category,671054,owned socket tail
+/page/Item:Magistrate%27s_Scepter_(level_27),27,Heavy Maces,Weapon,Red,category,671054,owned socket tail
+/page/Item:Magistrate%27s_Scepter_(level_28),28,Heavy Maces,Weapon,Red,category,671054,owned socket tail
+/page/Item:Hellstroke_Heavy_Mace,28,Heavy Maces,Weapon,Red|Orange,category,671054,owned export
+/page/Item:Legendary_Beacon_of_Day,29,Heavy Maces,Weapon,Red,category,671054,owned
+/page/Item:Legendary_Beacon_of_Night,29,Heavy Maces,Weapon,Red,category,671054,owned
+"/page/Item:The_Everstorm,_Maelstrom_Courser",29,Heavy Maces,Weapon,Red,category,671054,owned socket tail
+/page/Item:Nightmother%27s_Heavy_Mace,29,Heavy Maces,Weapon,Orange,category,671054,owned
+/page/Item:Morninglord%27s_Heavy_Mace,29,Heavy Maces,Weapon,Red,category,671054,owned
+/page/Item:Legendary_Syranian_Heavy_Mace,29,Heavy Maces,Weapon,Red,category,671054,owned
+/page/Item:Legendary_Ferrocrystal_Heavy_Mace,29,Heavy Maces,Weapon,Red,category,671054,owned
+/page/Item:Legendary_Flamesalt_Heavy_Mace,29,Heavy Maces,Weapon,Red,category,671054,owned
+/page/Item:Legendary_Rope_and_Pulley,31,Heavy Maces,Weapon,Red,category,671054,owned socket tail
+/page/Item:The_Legendary_Gavel_of_Daanvi,31,Heavy Maces,Weapon,Orange|Red,category,671054,owned
+/page/Item:Dinosaur_Bone_Heavy_Mace,31,Heavy Maces,Weapon,Orange|Purple,category,671054,owned socket tail
+/page/Item:Attuned_Bone_Heavy_Mace,31,Heavy Maces,Weapon,Orange|Purple,category,671054,owned socket tail
+/page/Item:Legendary_Shining_Reliquary_Heavy_Mace,32,Heavy Maces,Weapon,Orange|Purple,category,671054,owned
+/page/Item:Legendary_Defiled_Reliquary_Heavy_Mace,32,Heavy Maces,Weapon,Orange|Purple,category,671054,owned
+/page/Item:Legendary_Crochet_Crusher,32,Heavy Maces,Weapon,Orange|Purple,category,671054,owned
+/page/Item:Legendary_Heavy_Mace_of_the_Fallen_Age,33,Heavy Maces,Weapon,Orange|Purple,category,671054,owned
+/page/Item:Legendary_Heavy_Mace_of_the_Golden_Age,33,Heavy Maces,Weapon,Orange|Purple,category,671054,owned
+/page/Item:Heavy_Mace_of_the_Undying_Age,33,Heavy Maces,Weapon,Orange|Purple,category,671054,owned socket tail
+/page/Item:Legendary_Selune%27s_Favor,33,Heavy Maces,Weapon,Orange|Purple,category,671054,owned
+/page/Item:Legendary_Calamitous_Heavy_Mace,34,Heavy Maces,Weapon,Orange|Purple,category,671054,owned socket tail
+/page/Item:Legendary_Cataclysmic_Heavy_Mace,34,Heavy Maces,Weapon,Orange|Purple,category,671054,owned socket tail
+/page/Item:Legendary_Duergarcraft_Heavy_Mace,35,Heavy Maces,Weapon,Orange|Purple,category,671054,owned
+/page/Item:Legendary_Heavy_Mace_of_the_Oozing_Hunger,35,Heavy Maces,Weapon,Orange|Purple,category,671054,owned
+/page/Item:The_Butcher%27s_Teeth,35,Heavy Maces,Weapon,Orange|Purple,category,671054,owned
