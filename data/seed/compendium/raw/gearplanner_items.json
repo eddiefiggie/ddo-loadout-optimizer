@@ -1242,12 +1242,10 @@
                 "value": "14"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Admiral's Cummerbund",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -1655,12 +1653,9 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Moon Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Agarta's Belt",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Agarta%27s_Belt"
     },
@@ -3276,11 +3271,9 @@
                 "value": "7"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Animated Rope",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Animated_Rope"
     },
@@ -7401,13 +7394,12 @@
         ],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Moon Augment Slot",
-            "Blue Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Baron Aubrecker's Monogrammed Belt",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Baron_Aubrecker%27s_Monogrammed_Belt"
     },
@@ -9415,13 +9407,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Battlerager's Harness",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -9964,11 +9953,9 @@
                 "value": "38"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Belt of Blind Devotion",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Belt_of_Blind_Devotion"
     },
@@ -9995,13 +9982,10 @@
                 "value": "7"
             }
         ],
-        "crafting": [
-            "Moon Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Belt of Bold Brilliance",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Belt_of_Bold_Brilliance"
     },
@@ -10071,11 +10055,9 @@
                 "value": "38"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Belt of Brutal Force",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Belt_of_Brutal_Force"
     },
@@ -10121,11 +10103,9 @@
                 "value": "38"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Belt of Crystalline Vanity",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Belt_of_Crystalline_Vanity"
     },
@@ -10137,12 +10117,10 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Belt of Myriad Pockets",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -10169,11 +10147,9 @@
                 "value": "38"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Belt of Subtle Villainy",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Belt_of_Subtle_Villainy"
     },
@@ -10190,11 +10166,9 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Belt of Sure Strikes",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Belt_of_Sure_Strikes"
     },
@@ -10216,12 +10190,10 @@
                 "value": "20"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Belt of Thoughtful Rememberance",
         "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Belt_of_Thoughtful_Rememberance"
     },
@@ -10267,11 +10239,9 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Belt of Whirling Blades",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Belt_of_Whirling_Blades"
     },
@@ -10298,11 +10268,9 @@
                 "value": "38"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Belt of Wicked Insanity",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Belt_of_Wicked_Insanity"
     },
@@ -10329,12 +10297,10 @@
                 "value": "12"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Belt of the Black Abishai",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -10356,12 +10322,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Belt of the Black Sands",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -10388,12 +10352,10 @@
                 "value": "12"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Belt of the Blue Abishai",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -10416,12 +10378,11 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Quality Ability Score",
-            "Moon Augment Slot",
-            "Blue Augment Slot"
+            "Nearly Complete: Quality Ability Score"
         ],
         "name": "Belt of the Burrower",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Belt_of_the_Burrower"
     },
@@ -10462,12 +10423,10 @@
                 "value": "12"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Belt of the Green Abishai",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -10518,12 +10477,10 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Belt of the Ram",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -10550,12 +10507,10 @@
                 "value": "12"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Belt of the Red Abishai",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -10608,12 +10563,10 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Belt of the Seven Ideals (level 12)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Belt_of_the_Seven_Ideals_(level_12)"
     },
@@ -10630,12 +10583,10 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Belt of the Seven Ideals (level 13)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Belt_of_the_Seven_Ideals_(level_13)"
     },
@@ -10652,12 +10603,10 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Belt of the Seven Ideals (level 14)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Belt_of_the_Seven_Ideals_(level_14)"
     },
@@ -10674,11 +10623,9 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Belt of the Seven Ideals (level 23)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Belt_of_the_Seven_Ideals_(level_23)"
     },
@@ -10695,12 +10642,9 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Belt of the Seven Ideals (level 24)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Belt_of_the_Seven_Ideals_(level_24)"
     },
@@ -10717,12 +10661,9 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Belt of the Seven Ideals (level 25)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Belt_of_the_Seven_Ideals_(level_25)"
     },
@@ -10773,12 +10714,10 @@
                 "value": "12"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Belt of the White Abishai",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -10819,13 +10758,9 @@
             }
         ],
         "artifact_source": "wiki",
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Beltstrap of Forbidden Tomes",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -11127,12 +11062,10 @@
                 "value": "14"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Black Dragonscale Tasset",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -11296,12 +11229,12 @@
             }
         ],
         "crafting": [
-            "Nearly Finished",
-            "Green Augment Slot"
+            "Nearly Finished"
         ],
         "name": "Black Satin Waist",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Black_Satin_Waist"
     },
@@ -11346,11 +11279,9 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Black Wolfskin Belt",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Black_Wolfskin_Belt"
     },
@@ -11549,13 +11480,9 @@
             }
         ],
         "artifact_source": "wiki",
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Blade-Barbed Bandolier",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -11711,12 +11638,10 @@
                 "value": "29"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Bladesworn Bandolier",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -13216,12 +13141,10 @@
                 "value": "28"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Book-Cover Beltstrap",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -15051,12 +14974,10 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Braided Cutcord",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -16555,12 +16476,10 @@
                 "value": "14"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Bronze Dragonscale Belt",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -17036,11 +16955,9 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Bubble Belt",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -17068,13 +16985,9 @@
             }
         ],
         "artifact_source": "wiki",
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Buckle of Assimilation",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -17089,14 +17002,13 @@
         "crafting": [
             "Dolorous (Accessory)",
             "Melancholic (Accessory)",
-            "Miserable (Accessory)",
-            "Moon Augment Slot",
-            "Blue Augment Slot"
+            "Miserable (Accessory)"
         ],
         "name": "Buckle of Secrets",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Buckle_of_Secrets"
     },
@@ -17123,12 +17035,10 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Buckle of Transformation",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -17874,12 +17784,10 @@
                 "value": "11"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Burnscar Sash",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -20245,13 +20153,12 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Spell Focus",
-            "Moon Augment Slot",
-            "Blue Augment Slot"
+            "Nearly Complete: Spell Focus"
         ],
         "name": "Cavernous Chill",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -21006,11 +20913,9 @@
                 "value": "16"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Chain of Manacles",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Chain_of_Manacles"
     },
@@ -22301,13 +22206,10 @@
                 "value": "20"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Chord of Reprisals",
         "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -25337,11 +25239,9 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Coin Belt",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Coin_Belt"
     },
@@ -31014,12 +30914,10 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Daggertooth's Belt (level 13)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Daggertooth%27s_Belt_(level_13)"
     },
@@ -31031,12 +30929,10 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Daggertooth's Belt (level 14)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Daggertooth%27s_Belt_(level_14)"
     },
@@ -31048,13 +30944,10 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Daggertooth's Belt (level 23)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Daggertooth%27s_Belt_(level_23)"
     },
@@ -36741,12 +36634,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Direbear Belt",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -36763,12 +36654,10 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Direwolf Belt",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -43993,12 +43882,10 @@
                 "value": "30"
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Electric Haze",
         "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Electric_Haze"
     },
@@ -46469,12 +46356,9 @@
                 "value": "24"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Epic Belt of Myriad Pockets",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -46552,12 +46436,9 @@
                 "value": "32"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Epic Belt of the Black Abishai",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -46584,12 +46465,9 @@
                 "value": "32"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Epic Belt of the Blue Abishai",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -46611,12 +46489,9 @@
                 "value": "32"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Epic Belt of the Green Abishai",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -46643,10 +46518,8 @@
                 "value": "8"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Epic Belt of the Mroranon",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -46673,12 +46546,9 @@
                 "value": "32"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Epic Belt of the Red Abishai",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -46700,12 +46570,9 @@
                 "value": "32"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Epic Belt of the White Abishai",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -53324,13 +53191,9 @@
                 "value": "18"
             }
         ],
-        "crafting": [
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Epic Gertrude's Waistwrap",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Gertrude%27s_Waistwrap"
     },
@@ -58608,11 +58471,9 @@
                 "value": "12"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Epic Sapphire Studded Buckles",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Sapphire_Studded_Buckles"
     },
@@ -60195,12 +60056,9 @@
                 "value": "8"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Epic Siren's Belt",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -60478,11 +60336,8 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Epic Snakeskin Belt",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -63105,12 +62960,10 @@
                 "value": "128"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Epic Trapsmith's Toolbelt",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Trapsmith%27s_Toolbelt"
     },
@@ -67467,11 +67320,9 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Festering Mummy Wrappings",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -70485,12 +70336,11 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Spell Focus",
-            "Moon Augment Slot",
-            "Blue Augment Slot"
+            "Nearly Complete: Spell Focus"
         ],
         "name": "Flamewhip Belt",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -74051,12 +73901,9 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Moon Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Gertrude's Waistwrap",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Gertrude%27s_Waistwrap"
     },
@@ -74979,12 +74826,10 @@
                 "value": "-3"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Girdle of Giants' Brawn (level 12)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Girdle_of_Giants%27_Brawn_(level_12)"
     },
@@ -75001,12 +74846,10 @@
                 "value": "-2"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Girdle of Giants' Brawn (level 13)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Girdle_of_Giants%27_Brawn_(level_13)"
     },
@@ -75023,12 +74866,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Girdle of Giants' Brawn (level 14)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Girdle_of_Giants%27_Brawn_(level_14)"
     },
@@ -75040,11 +74881,9 @@
                 "value": "8"
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Girdle of Giants' Brawn (level 23)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Girdle_of_Giants%27_Brawn_(level_23)"
     },
@@ -75056,11 +74895,9 @@
                 "value": "8"
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Girdle of Giants' Brawn (level 24)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Girdle_of_Giants%27_Brawn_(level_24)"
     },
@@ -75963,12 +75800,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Glittering Waistwrap",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Glittering_Waistwrap"
     },
@@ -86374,11 +86209,9 @@
                 "value": "25"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Indomitable Wrappings (level 12)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Indomitable_Wrappings_(level_12)"
     },
@@ -86405,11 +86238,9 @@
                 "value": "32"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Indomitable Wrappings (level 16)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Indomitable_Wrappings_(level_16)"
     },
@@ -86436,11 +86267,9 @@
                 "value": "38"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Indomitable Wrappings (level 20)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Indomitable_Wrappings_(level_20)"
     },
@@ -86467,11 +86296,9 @@
                 "value": "45"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Indomitable Wrappings (level 24)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Indomitable_Wrappings_(level_24)"
     },
@@ -86498,11 +86325,9 @@
                 "value": "51"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Indomitable Wrappings (level 28)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Indomitable_Wrappings_(level_28)"
     },
@@ -86529,11 +86354,9 @@
                 "value": "12"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Indomitable Wrappings (level 4)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Indomitable_Wrappings_(level_4)"
     },
@@ -86560,11 +86383,9 @@
                 "value": "19"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Indomitable Wrappings (level 8)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Indomitable_Wrappings_(level_8)"
     },
@@ -88114,12 +87935,9 @@
                 "value": "21"
             }
         ],
-        "crafting": [
-            "Moon Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Jetscale Belt",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Jetscale_Belt"
     },
@@ -88480,15 +88298,10 @@
             }
         ],
         "artifact_source": "wiki",
-        "crafting": [
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Yellow Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Juiblex's Reign",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -91835,13 +91648,12 @@
             }
         ],
         "crafting": [
-            "Claw (Accessory)",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Claw (Accessory)"
         ],
         "name": "Legendary Admiral's Cummerbund",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -92039,13 +91851,9 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Agarta's Belt",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Agarta%27s_Belt"
     },
@@ -92677,11 +92485,9 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Animated Rope",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Animated_Rope"
     },
@@ -93805,14 +93611,12 @@
         ],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Legendary Baron Aubrecker's Monogrammed Belt",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Baron_Aubrecker%27s_Monogrammed_Belt"
     },
@@ -94288,14 +94092,10 @@
                 "value": "15"
             }
         ],
-        "crafting": [
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Belt of Bold Brilliance",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Belt_of_Bold_Brilliance"
     },
@@ -94317,13 +94117,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Belt of Myriad Pockets",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -94350,11 +94147,9 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Belt of Sure Strikes",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Belt_of_Sure_Strikes"
     },
@@ -94381,12 +94176,9 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Belt of Whirling Blades",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Belt_of_Whirling_Blades"
     },
@@ -94413,12 +94205,9 @@
                 "value": "48"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Belt of the Black Abishai",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -94436,13 +94225,12 @@
             }
         ],
         "crafting": [
-            "Claw (Accessory)",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Claw (Accessory)"
         ],
         "name": "Legendary Belt of the Black Sands",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -94469,12 +94257,9 @@
                 "value": "48"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Belt of the Blue Abishai",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -94497,13 +94282,11 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Quality Ability Score",
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Nearly Complete: Quality Ability Score"
         ],
         "name": "Legendary Belt of the Burrower",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Belt_of_the_Burrower"
     },
@@ -94525,12 +94308,9 @@
                 "value": "48"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Belt of the Green Abishai",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -94552,10 +94332,8 @@
                 "value": "48"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Belt of the Mroranon",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -94582,12 +94360,10 @@
                 "value": "13"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Belt of the Ram",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -94614,12 +94390,9 @@
                 "value": "48"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Belt of the Red Abishai",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -94641,12 +94414,9 @@
                 "value": "48"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Belt of the White Abishai",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -94757,12 +94527,10 @@
                 "value": "50"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Black Dragonscale Tasset",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -94864,12 +94632,12 @@
             }
         ],
         "crafting": [
-            "Nearly Finished",
-            "Green Augment Slot"
+            "Nearly Finished"
         ],
         "name": "Legendary Black Satin Waist",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Black_Satin_Waist"
     },
@@ -95073,13 +94841,10 @@
                 "value": "48"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Bladesworn Bandolier",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -95736,13 +95501,10 @@
                 "value": "30"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Book-Cover Beltstrap",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -96697,12 +96459,10 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Braided Cutcord",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -97117,12 +96877,10 @@
                 "value": "24"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Legendary Bronze Dragonscale Belt",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -97254,15 +97012,13 @@
         "crafting": [
             "Dolorous (Accessory)",
             "Melancholic (Accessory)",
-            "Miserable (Accessory)",
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Miserable (Accessory)"
         ],
         "name": "Legendary Buckle of Secrets",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Buckle_of_Secrets"
     },
@@ -97289,13 +97045,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Buckle of Transformation",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -97742,12 +97495,10 @@
                 "value": "21"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Burnscar Sash",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -100084,14 +99835,12 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Spell Focus",
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Nearly Complete: Spell Focus"
         ],
         "name": "Legendary Cavernous Chill",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -100277,11 +100026,9 @@
                 "value": "33"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Chain of Manacles",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Chain_of_Manacles"
     },
@@ -107247,12 +106994,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Direbear Belt",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -113449,11 +113194,9 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Festering Mummy Wrappings",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -115175,13 +114918,11 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Spell Focus",
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Nearly Complete: Spell Focus"
         ],
         "name": "Legendary Flamewhip Belt",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -117219,12 +116960,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Glittering Waistwrap",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Glittering_Waistwrap"
     },
@@ -123460,13 +123199,9 @@
                 "value": "57"
             }
         ],
-        "crafting": [
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Jetscale Belt",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Jetscale_Belt"
     },
@@ -127769,12 +127504,10 @@
                 "value": "30"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Legendary Many-Pouched Belt of the Healer",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Many-Pouched_Belt_of_the_Healer"
     },
@@ -128748,14 +128481,12 @@
         ],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Legendary Miner's Reinforced Belt",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Miner%27s_Reinforced_Belt"
     },
@@ -129900,13 +129631,9 @@
                 "value": "15"
             }
         ],
-        "crafting": [
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Official Kobold Union Buckle",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Official_Kobold_Union_Buckle"
     },
@@ -130352,11 +130079,9 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Outpost Sniper's Belt",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -131918,14 +131643,12 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Ability Score",
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Nearly Complete: Ability Score"
         ],
         "name": "Legendary Planar Lariat",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -132136,12 +131859,10 @@
                 "value": "52"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Plateshard Belt",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -135562,12 +135283,10 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Legendary Rune-Sigiled Belt",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -136788,13 +136507,12 @@
             }
         ],
         "crafting": [
-            "Claw (Accessory)",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Claw (Accessory)"
         ],
         "name": "Legendary Seaweed-woven Belt",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -137036,11 +136754,9 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Shadow's Embrace",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Shadow%27s_Embrace"
     },
@@ -140615,12 +140331,10 @@
                 "value": "21"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Legendary Silverthread Belt",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -140714,11 +140428,8 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Yellow Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Siren's Belt",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -140796,13 +140507,11 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Quality Ability Score",
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Nearly Complete: Quality Ability Score"
         ],
         "name": "Legendary Six-Blade Belt",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Six-Blade_Belt"
     },
@@ -141355,13 +141064,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Snakeskin Belt",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -143022,14 +142728,10 @@
                 "value": "15"
             }
         ],
-        "crafting": [
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Strap of Savviness",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Strap_of_Savviness"
     },
@@ -145172,14 +144874,12 @@
         ],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Legendary Tangle of Wires",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Tangle_of_Wires"
     },
@@ -145500,14 +145200,12 @@
         ],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Legendary The Baron's Bandolier",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_The_Baron%27s_Bandolier"
     },
@@ -146509,12 +146207,10 @@
                 "value": "21"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Thrummingspark Cord",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -147216,13 +146912,9 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Tunneler's Toolkit",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Tunneler%27s_Toolkit"
     },
@@ -148866,12 +148558,10 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Vistani Fighter's Sash",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -149061,14 +148751,10 @@
                 "value": "15"
             }
         ],
-        "crafting": [
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Waistwrap of Wild Wisdom",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Waistwrap_of_Wild_Wisdom"
     },
@@ -152181,13 +151867,10 @@
                 "value": "19"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Lindal's Mighty Belt",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -157469,12 +157152,10 @@
                 "value": "20"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Many-Pouched Belt of the Healer",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Many-Pouched_Belt_of_the_Healer"
     },
@@ -159566,13 +159247,12 @@
         ],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Moon Augment Slot",
-            "Blue Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Miner's Reinforced Belt",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Miner%27s_Reinforced_Belt"
     },
@@ -159920,11 +159600,9 @@
                 "value": "7"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Minotaur Hair Belt",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Minotaur_Hair_Belt"
     },
@@ -163428,12 +163106,10 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Mystic Belt",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Mystic_Belt"
     },
@@ -167714,12 +167390,9 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Moon Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Official Kobold Union Buckle",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Official_Kobold_Union_Buckle"
     },
@@ -167992,14 +167665,12 @@
             }
         ],
         "crafting": [
-            "Sealed in Undeath",
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Yellow Augment Slot"
+            "Sealed in Undeath"
         ],
         "name": "Ophael's Cincture",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Ophael%27s_Cincture"
     },
@@ -168239,15 +167910,10 @@
             }
         ],
         "artifact_source": "wiki",
-        "crafting": [
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Yellow Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Orcus' Reign",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -169102,11 +168768,9 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Outpost Sniper's Belt",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -172690,13 +172354,12 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Ability Score",
-            "Moon Augment Slot",
-            "Blue Augment Slot"
+            "Nearly Complete: Ability Score"
         ],
         "name": "Planar Lariat",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -173092,12 +172755,10 @@
                 "value": "22"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Plateshard Belt",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -174915,11 +174576,9 @@
                 "value": "17"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Pyrefang's Collar",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Pyrefang%27s_Collar"
     },
@@ -182672,12 +182331,10 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Rune-Sigiled Belt",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -183841,11 +183498,9 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Sapphire Studded Buckles",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Sapphire_Studded_Buckles"
     },
@@ -185916,12 +185571,10 @@
                 "value": "38"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Seaweed-woven Belt",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -187009,11 +186662,9 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Shadow's Embrace",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Shadow%27s_Embrace"
     },
@@ -193501,12 +193152,10 @@
                 "value": "11"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Silverthread Belt",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -193841,12 +193490,11 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Quality Ability Score",
-            "Moon Augment Slot",
-            "Blue Augment Slot"
+            "Nearly Complete: Quality Ability Score"
         ],
         "name": "Six-Blade Belt",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Six-Blade_Belt"
     },
@@ -194397,12 +194045,12 @@
             }
         ],
         "crafting": [
-            "One of the following bonuses",
-            "Colorless Augment Slot"
+            "One of the following bonuses"
         ],
         "name": "Skullduggery Kit (level 14)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Skullduggery_Kit_(level_14)"
     },
@@ -194420,12 +194068,12 @@
             }
         ],
         "crafting": [
-            "One of the following bonuses",
-            "Colorless Augment Slot"
+            "One of the following bonuses"
         ],
         "name": "Skullduggery Kit (level 15)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Skullduggery_Kit_(level_15)"
     },
@@ -194443,12 +194091,12 @@
             }
         ],
         "crafting": [
-            "One of the following bonuses",
-            "Colorless Augment Slot"
+            "One of the following bonuses"
         ],
         "name": "Skullduggery Kit (level 16)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Skullduggery_Kit_(level_16)"
     },
@@ -194466,12 +194114,12 @@
             }
         ],
         "crafting": [
-            "One of the following bonuses",
-            "Colorless Augment Slot"
+            "One of the following bonuses"
         ],
         "name": "Skullduggery Kit (level 25)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Skullduggery_Kit_(level_25)"
     },
@@ -194489,12 +194137,12 @@
             }
         ],
         "crafting": [
-            "One of the following bonuses",
-            "Yellow Augment Slot"
+            "One of the following bonuses"
         ],
         "name": "Skullduggery Kit (level 26)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Skullduggery_Kit_(level_26)"
     },
@@ -194512,12 +194160,12 @@
             }
         ],
         "crafting": [
-            "One of the following bonuses",
-            "Green Augment Slot"
+            "One of the following bonuses"
         ],
         "name": "Skullduggery Kit (level 27)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Skullduggery_Kit_(level_27)"
     },
@@ -195458,12 +195106,10 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Snakeskin Belt",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -201340,13 +200986,10 @@
                 "value": "7"
             }
         ],
-        "crafting": [
-            "Moon Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Strap of Savviness",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Strap_of_Savviness"
     },
@@ -201373,13 +201016,10 @@
                 "value": "24"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Strap of Scale",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Strap_of_Scale"
     },
@@ -205110,13 +204750,12 @@
         ],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Moon Augment Slot",
-            "Blue Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Tangle of Wires",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Tangle_of_Wires"
     },
@@ -206267,13 +205906,12 @@
         ],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Moon Augment Slot",
-            "Blue Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "The Baron's Bandolier",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:The_Baron%27s_Bandolier"
     },
@@ -207137,13 +206775,12 @@
             }
         ],
         "crafting": [
-            "Nearly Finished",
-            "Yellow Augment Slot",
-            "Blue Augment Slot"
+            "Nearly Finished"
         ],
         "name": "The Cornerstone Champion",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -207624,11 +207261,9 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "The Dreadward",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -212211,14 +211846,12 @@
             "Dolorous (Accessory)",
             "Melancholic (Accessory)",
             "Miserable (Accessory)",
-            "Woeful (Accessory)",
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Blue Augment Slot"
+            "Woeful (Accessory)"
         ],
         "name": "The Unbreakable Cord",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:The_Unbreakable_Cord"
     },
@@ -213688,12 +213321,10 @@
                 "value": "11"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Thrummingspark Cord",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -216211,12 +215842,10 @@
                 "value": "9"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Trapsmith's Toolbelt",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Trapsmith%27s_Toolbelt"
     },
@@ -216709,23 +216338,17 @@
                 "value": "7"
             }
         ],
-        "crafting": [
-            "Moon Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Tunneler's Toolkit",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Tunneler%27s_Toolkit"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Yellow Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Tunnelworm Champion's Belt",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Tunnelworm_Champion%27s_Belt"
     },
@@ -219294,12 +218917,10 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Vistani Fighter's Sash",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -219640,13 +219261,10 @@
                 "value": "7"
             }
         ],
-        "crafting": [
-            "Moon Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Waistwrap of Wild Wisdom",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Waistwrap_of_Wild_Wisdom"
     },

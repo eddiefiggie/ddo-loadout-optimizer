@@ -2042,3 +2042,187 @@ item_path,ml,category,slot,ordered_colors,source_kind,revision,status
 /page/Item:The_Prince%27s_Gauntlet,29,Hand items,Gloves,Blue|Green|Yellow,category,206372,socket list hold
 /page/Item:The_Volley%27s_Aria,35,Hand items,Gloves,Green|Yellow|Moon,category,206372,owned moon-first tail
 /page/Item:Legendary_Brawling_Gloves_(level_36),36,Hand items,Gloves,Green,category,206372,owned
+/page/Item:Tunnelworm_Champion%27s_Belt,3,Waist items,Belt,Yellow|Colorless,category,206367,owned
+/page/Item:Trapsmith%27s_Toolbelt,7,Waist items,Belt,Yellow,category,206367,owned
+/page/Item:Black_Wolfskin_Belt,5,Waist items,Belt,Yellow,category,206367,owned
+/page/Item:Bubble_Belt,9,Waist items,Belt,Yellow,category,206367,owned
+/page/Item:Mystic_Belt,9,Waist items,Belt,Yellow,category,206367,owned
+/page/Item:Coin_Belt,9,Waist items,Belt,Yellow,category,206367,owned
+/page/Item:Minotaur_Hair_Belt,5,Waist items,Belt,Yellow,category,206367,owned
+/page/Item:Belt_of_Thoughtful_Rememberance,13,Waist items,Belt,Yellow,category,206367,owned
+/page/Item:Chord_of_Reprisals,13,Waist items,Belt,Green|Yellow,category,206367,owned
+/page/Item:Electric_Haze,13,Waist items,Belt,Colorless,category,206367,owned
+/page/Item:Girdle_of_Giants%27_Brawn_(level_12),12,Waist items,Belt,Yellow,category,206367,owned
+/page/Item:Epic_Belt_of_the_Mroranon,20,Waist items,Belt,Yellow,category,206367,owned
+/page/Item:Epic_Lion-headed_Belt_Buckle,20,Waist items,Belt,Colorless|Green,category,206367,socket list hold
+/page/Item:Epic_Siren%27s_Belt,20,Waist items,Belt,Yellow|Colorless,category,206367,owned
+/page/Item:Belt_of_the_Seven_Ideals_(level_25),25,Waist items,Belt,Green|Colorless,category,206367,owned
+/page/Item:Girdle_of_Giants%27_Brawn_(level_25),25,Waist items,Belt,Yellow|Green,category,206367,socket list hold
+/page/Item:Arkat%27s_Cord_(level_25),25,Waist items,Belt,Yellow|Green,category,206367,socket list hold
+/page/Item:Belt_of_the_Seven_Ideals_(level_12),12,Waist items,Belt,Colorless,category,206367,owned
+/page/Item:Girdle_of_Giants%27_Brawn_(level_23),23,Waist items,Belt,Colorless,category,206367,owned
+/page/Item:Girdle_of_Giants%27_Brawn_(level_24),24,Waist items,Belt,Colorless,category,206367,owned
+/page/Item:Girdle_of_Giants%27_Brawn_(level_14),14,Waist items,Belt,Yellow,category,206367,owned
+/page/Item:Girdle_of_Giants%27_Brawn_(level_13),13,Waist items,Belt,Yellow,category,206367,owned
+/page/Item:Daggertooth%27s_Belt_(level_23),23,Waist items,Belt,Yellow|Colorless,category,206367,owned
+/page/Item:Belt_of_the_Seven_Ideals_(level_24),24,Waist items,Belt,Yellow|Colorless,category,206367,owned
+/page/Item:Daggertooth%27s_Belt_(level_14),14,Waist items,Belt,Green,category,206367,owned
+/page/Item:Arkat%27s_Cord_(level_24),24,Waist items,Belt,Colorless|Green,category,206367,socket list hold
+/page/Item:Belt_of_the_Seven_Ideals_(level_23),23,Waist items,Belt,Colorless,category,206367,owned
+/page/Item:Belt_of_the_Seven_Ideals_(level_13),13,Waist items,Belt,Colorless,category,206367,owned
+/page/Item:Arkat%27s_Cord_(level_23),23,Waist items,Belt,Colorless|Yellow,category,206367,socket list hold
+/page/Item:Belt_of_the_Seven_Ideals_(level_14),14,Waist items,Belt,Colorless,category,206367,owned
+/page/Item:Daggertooth%27s_Belt_(level_13),13,Waist items,Belt,Yellow,category,206367,owned
+/page/Item:Skullduggery_Kit_(level_25),25,Waist items,Belt,Colorless,category,206367,owned socket tail
+/page/Item:Skullduggery_Kit_(level_27),27,Waist items,Belt,Green,category,206367,owned socket tail
+/page/Item:Skullduggery_Kit_(level_26),26,Waist items,Belt,Yellow,category,206367,owned socket tail
+/page/Item:Skullduggery_Kit_(level_16),16,Waist items,Belt,Colorless,category,206367,owned socket tail
+/page/Item:Battlerager%27s_Harness,26,Waist items,Belt,Green|Blue,category,206367,owned
+/page/Item:Skullduggery_Kit_(level_14),14,Waist items,Belt,Colorless,category,206367,owned socket tail
+/page/Item:Skullduggery_Kit_(level_15),15,Waist items,Belt,Colorless,category,206367,owned socket tail
+/page/Item:Belt_of_Braided_Beards,26,Waist items,Belt,Blue|Green,category,206367,socket list hold
+/page/Item:Festering_Mummy_Wrappings,15,Waist items,Belt,Green,category,206367,owned
+/page/Item:Animated_Rope,17,Waist items,Belt,Green,category,206367,owned
+/page/Item:Legendary_Animated_Rope,28,Waist items,Belt,Green,category,206367,owned
+/page/Item:Legendary_Festering_Mummy_Wrappings,28,Waist items,Belt,Green,category,206367,owned
+/page/Item:Many-Pouched_Belt_of_the_Healer,10,Waist items,Belt,Blue,category,206367,owned
+/page/Item:Legendary_Many-Pouched_Belt_of_the_Healer,28,Waist items,Belt,Blue,category,206367,owned
+/page/Item:Strap_of_Scale,27,Waist items,Belt,Green|Yellow,category,206367,owned
+/page/Item:Legendary_Shadow%27s_Embrace,28,Waist items,Belt,Yellow,category,206367,owned
+/page/Item:Shadow%27s_Embrace,15,Waist items,Belt,Yellow,category,206367,owned
+/page/Item:Legendary_Outpost_Sniper%27s_Belt,28,Waist items,Belt,Yellow,category,206367,owned
+/page/Item:Outpost_Sniper%27s_Belt,15,Waist items,Belt,Yellow,category,206367,owned
+/page/Item:Indomitable_Wrappings_(level_12),12,Waist items,Belt,Yellow,category,206367,owned
+/page/Item:Indomitable_Wrappings_(level_16),16,Waist items,Belt,Yellow,category,206367,owned
+/page/Item:Plateshard_Belt,10,Waist items,Belt,Yellow,category,206367,owned
+/page/Item:Legendary_Vistani_Fighter%27s_Sash,29,Waist items,Belt,Yellow,category,206367,owned
+/page/Item:Legendary_Braided_Cutcord,29,Waist items,Belt,Green,category,206367,owned
+/page/Item:Legendary_Rune-Sigiled_Belt,29,Waist items,Belt,Blue,category,206367,owned
+/page/Item:Legendary_Plateshard_Belt,29,Waist items,Belt,Yellow,category,206367,owned
+/page/Item:Rune-Sigiled_Belt,10,Waist items,Belt,Blue,category,206367,owned
+/page/Item:Braided_Cutcord,10,Waist items,Belt,Green,category,206367,owned
+/page/Item:Vistani_Fighter%27s_Sash,10,Waist items,Belt,Yellow,category,206367,owned
+/page/Item:Legendary_Burnscar_Sash,29,Waist items,Belt,Green,category,206367,owned
+/page/Item:Legendary_Silverthread_Belt,29,Waist items,Belt,Blue,category,206367,owned
+/page/Item:Burnscar_Sash,10,Waist items,Belt,Green,category,206367,owned
+/page/Item:Legendary_Thrummingspark_Cord,29,Waist items,Belt,Yellow,category,206367,owned
+/page/Item:Thrummingspark_Cord,10,Waist items,Belt,Yellow,category,206367,owned
+/page/Item:Silverthread_Belt,10,Waist items,Belt,Blue,category,206367,owned
+/page/Item:Indomitable_Wrappings_(level_4),4,Waist items,Belt,Yellow,category,206367,owned
+/page/Item:Indomitable_Wrappings_(level_8),8,Waist items,Belt,Yellow,category,206367,owned
+/page/Item:Sapphire_Studded_Buckles,6,Waist items,Belt,Yellow,category,206367,owned
+/page/Item:Epic_Sapphire_Studded_Buckles,21,Waist items,Belt,Yellow,category,206367,owned
+/page/Item:Indomitable_Wrappings_(level_20),20,Waist items,Belt,Yellow,category,206367,owned
+/page/Item:Indomitable_Wrappings_(level_24),24,Waist items,Belt,Yellow,category,206367,owned
+/page/Item:Indomitable_Wrappings_(level_28),28,Waist items,Belt,Yellow,category,206367,owned
+/page/Item:Bronze_Dragonscale_Belt,15,Waist items,Belt,Blue,category,206367,owned
+/page/Item:Legendary_Glittering_Waistwrap,29,Waist items,Belt,Yellow,category,206367,owned
+/page/Item:Legendary_Bronze_Dragonscale_Belt,29,Waist items,Belt,Blue,category,206367,owned
+/page/Item:Glittering_Waistwrap,15,Waist items,Belt,Yellow,category,206367,owned
+/page/Item:Black_Satin_Waist,15,Waist items,Belt,Green,category,206367,owned socket tail
+/page/Item:Legendary_Black_Satin_Waist,29,Waist items,Belt,Green,category,206367,owned socket tail
+/page/Item:The_Cornerstone_Champion,29,Waist items,Belt,Yellow|Blue,category,206367,owned socket tail
+/page/Item:The_Dreadward,21,Waist items,Belt,Green,category,206367,owned
+/page/Item:Belt_of_Crystalline_Vanity,21,Waist items,Belt,Yellow,category,206367,owned
+/page/Item:Belt_of_Subtle_Villainy,21,Waist items,Belt,Yellow,category,206367,owned
+/page/Item:Belt_of_Blind_Devotion,21,Waist items,Belt,Blue,category,206367,owned
+/page/Item:Belt_of_Wicked_Insanity,21,Waist items,Belt,Green,category,206367,owned
+/page/Item:Belt_of_Brutal_Force,21,Waist items,Belt,Blue,category,206367,owned
+/page/Item:Epic_Trapsmith%27s_Toolbelt,25,Waist items,Belt,Yellow,category,206367,owned
+/page/Item:Belt_of_Sure_Strikes,3,Waist items,Belt,Green,category,206367,owned
+/page/Item:Legendary_Belt_of_Sure_Strikes,29,Waist items,Belt,Green,category,206367,owned
+/page/Item:Legendary_Belt_of_the_Ram,29,Waist items,Belt,Green,category,206367,owned
+/page/Item:Black_Dragonscale_Tasset,5,Waist items,Belt,Yellow,category,206367,owned
+/page/Item:Belt_of_the_Ram,5,Waist items,Belt,Yellow,category,206367,owned
+/page/Item:Direbear_Belt,5,Waist items,Belt,Yellow,category,206367,owned
+/page/Item:Strap_of_Autumn_Leaves,29,Waist items,Belt,Blue|Green|Yellow,category,206367,socket list hold
+/page/Item:Direwolf_Belt,29,Waist items,Belt,Green,category,206367,owned
+/page/Item:Legendary_Black_Dragonscale_Tasset,29,Waist items,Belt,Green,category,206367,owned
+/page/Item:Legendary_Direbear_Belt,29,Waist items,Belt,Green,category,206367,owned
+/page/Item:Chain_of_Manacles,12,Waist items,Belt,Yellow,category,206367,owned
+/page/Item:Legendary_Chain_of_Manacles,29,Waist items,Belt,Green,category,206367,owned
+/page/Item:Epic_Belt_of_Myriad_Pockets,20,Waist items,Belt,Green|Colorless,category,206367,owned
+/page/Item:Epic_Snakeskin_Belt,20,Waist items,Belt,Green|Colorless,category,206367,owned
+/page/Item:Belt_of_Myriad_Pockets,3,Waist items,Belt,Blue,category,206367,owned
+/page/Item:Legendary_Belt_of_Myriad_Pockets,30,Waist items,Belt,Green|Yellow,category,206367,owned
+/page/Item:Legendary_Belt_of_the_Mroranon,30,Waist items,Belt,Yellow,category,206367,owned
+/page/Item:Legendary_Siren%27s_Belt,30,Waist items,Belt,Yellow|Colorless,category,206367,owned
+/page/Item:Legendary_Snakeskin_Belt,30,Waist items,Belt,Green|Yellow,category,206367,owned
+/page/Item:Legendary_Lion-headed_Belt_Buckle,30,Waist items,Belt,Yellow|Green,category,206367,socket list hold
+/page/Item:Snakeskin_Belt,3,Waist items,Belt,Blue,category,206367,owned
+/page/Item:Legendary_Pyrefang%27s_Collar,29,Waist items,Belt,Blue|Yellow,category,206367,socket list hold
+/page/Item:Pyrefang%27s_Collar,7,Waist items,Belt,Blue,category,206367,owned
+/page/Item:Dinosaur_Bone_Belt,31,Waist items,Belt,Blue|Green|Yellow,category,206367,socket list hold
+/page/Item:Legendary_Belt_of_the_Black_Sands,31,Waist items,Belt,Green|Colorless,category,206367,owned socket tail
+/page/Item:Admiral%27s_Cummerbund,7,Waist items,Belt,Blue,category,206367,owned
+/page/Item:Belt_of_the_Black_Sands,7,Waist items,Belt,Blue,category,206367,owned
+/page/Item:Seaweed-woven_Belt,7,Waist items,Belt,Blue,category,206367,owned
+/page/Item:Legendary_Seaweed-woven_Belt,31,Waist items,Belt,Green|Colorless,category,206367,owned socket tail
+/page/Item:Legendary_Admiral%27s_Cummerbund,31,Waist items,Belt,Green|Colorless,category,206367,owned socket tail
+/page/Item:Belt_of_Whirling_Blades,16,Waist items,Belt,Blue,category,206367,owned
+/page/Item:Legendary_Belt_of_Whirling_Blades,31,Waist items,Belt,Green|Colorless,category,206367,owned
+/page/Item:Lindal%27s_Mighty_Belt,31,Waist items,Belt,Green|Blue,category,206367,owned
+/page/Item:Buckle_of_Transformation,18,Waist items,Belt,Blue,category,206367,owned
+/page/Item:Legendary_Buckle_of_Transformation,32,Waist items,Belt,Green|Colorless,category,206367,owned
+/page/Item:Bladesworn_Bandolier,18,Waist items,Belt,Blue,category,206367,owned
+/page/Item:Legendary_Bladesworn_Bandolier,32,Waist items,Belt,Green|Colorless,category,206367,owned
+/page/Item:Book-Cover_Beltstrap,18,Waist items,Belt,Blue,category,206367,owned
+/page/Item:Legendary_Book-Cover_Beltstrap,32,Waist items,Belt,Green|Colorless,category,206367,owned
+/page/Item:Beltstrap_of_Forbidden_Tomes,32,Waist items,Belt,Green|Yellow|Blue,category,206367,owned
+/page/Item:Blade-Barbed_Bandolier,32,Waist items,Belt,Green|Yellow|Blue,category,206367,owned
+/page/Item:Buckle_of_Assimilation,32,Waist items,Belt,Green|Yellow|Blue,category,206367,owned
+/page/Item:Belt_of_the_Black_Abishai,5,Waist items,Belt,Blue,category,206367,owned
+/page/Item:Belt_of_the_Blue_Abishai,5,Waist items,Belt,Blue,category,206367,owned
+/page/Item:Belt_of_the_Green_Abishai,5,Waist items,Belt,Blue,category,206367,owned
+/page/Item:Belt_of_the_Red_Abishai,5,Waist items,Belt,Blue,category,206367,owned
+/page/Item:Belt_of_the_White_Abishai,5,Waist items,Belt,Blue,category,206367,owned
+/page/Item:Epic_Belt_of_the_Black_Abishai,20,Waist items,Belt,Green|Colorless,category,206367,owned
+/page/Item:Epic_Belt_of_the_Blue_Abishai,20,Waist items,Belt,Green|Colorless,category,206367,owned
+/page/Item:Epic_Belt_of_the_Green_Abishai,20,Waist items,Belt,Green|Colorless,category,206367,owned
+/page/Item:Epic_Belt_of_the_Red_Abishai,20,Waist items,Belt,Green|Colorless,category,206367,owned
+/page/Item:Epic_Belt_of_the_White_Abishai,20,Waist items,Belt,Green|Colorless,category,206367,owned
+/page/Item:Legendary_Belt_of_the_Black_Abishai,30,Waist items,Belt,Green|Yellow,category,206367,owned
+/page/Item:Legendary_Belt_of_the_Blue_Abishai,30,Waist items,Belt,Green|Yellow,category,206367,owned
+/page/Item:Legendary_Belt_of_the_Green_Abishai,30,Waist items,Belt,Green|Yellow,category,206367,owned
+/page/Item:Legendary_Belt_of_the_Red_Abishai,30,Waist items,Belt,Green|Yellow,category,206367,owned
+/page/Item:Legendary_Belt_of_the_White_Abishai,30,Waist items,Belt,Green|Yellow,category,206367,owned
+/page/Item:Waistwrap_of_Wild_Wisdom,13,Waist items,Belt,Blue|Moon,category,206367,owned moon-first
+/page/Item:Legendary_Waistwrap_of_Wild_Wisdom,33,Waist items,Belt,Green|Colorless|Moon,category,206367,owned moon-first
+/page/Item:Strap_of_Savviness,13,Waist items,Belt,Blue|Moon,category,206367,owned moon-first
+/page/Item:Legendary_Strap_of_Savviness,33,Waist items,Belt,Green|Colorless|Moon,category,206367,owned moon-first
+/page/Item:Belt_of_Bold_Brilliance,13,Waist items,Belt,Blue|Moon,category,206367,owned moon-first
+/page/Item:Legendary_Belt_of_Bold_Brilliance,33,Waist items,Belt,Green|Colorless|Moon,category,206367,owned moon-first
+/page/Item:Ophael%27s_Cincture,33,Waist items,Belt,Green|Yellow|Moon,category,206367,owned moon-first tail
+/page/Item:Tunneler%27s_Toolkit,4,Waist items,Belt,Blue|Moon,category,206367,owned moon-first
+/page/Item:Agarta%27s_Belt,4,Waist items,Belt,Blue|Moon,category,206367,owned moon-first
+/page/Item:Legendary_Tunneler%27s_Toolkit,33,Waist items,Belt,Green|Colorless|Moon,category,206367,owned moon-first
+/page/Item:Legendary_Agarta%27s_Belt,33,Waist items,Belt,Green|Colorless|Moon,category,206367,owned moon-first
+/page/Item:Gertrude%27s_Waistwrap,5,Waist items,Belt,Blue|Moon,category,206367,owned moon-first
+/page/Item:Epic_Gertrude%27s_Waistwrap,27,Waist items,Belt,Green|Colorless|Moon,category,206367,owned moon-first
+/page/Item:Legendary_Official_Kobold_Union_Buckle,33,Waist items,Belt,Green|Colorless|Moon,category,206367,owned moon-first
+/page/Item:Official_Kobold_Union_Buckle,3,Waist items,Belt,Blue|Moon,category,206367,owned moon-first
+/page/Item:Tangle_of_Wires,8,Waist items,Belt,Blue|Moon,category,206367,owned moon-first tail
+/page/Item:Legendary_Miner%27s_Reinforced_Belt,34,Waist items,Belt,Green|Colorless|Moon,category,206367,owned moon-first tail
+/page/Item:Baron_Aubrecker%27s_Monogrammed_Belt,8,Waist items,Belt,Blue|Moon,category,206367,owned moon-first tail
+/page/Item:Legendary_Baron_Aubrecker%27s_Monogrammed_Belt,34,Waist items,Belt,Green|Colorless|Moon,category,206367,owned moon-first tail
+/page/Item:Buckle_of_Secrets,8,Waist items,Belt,Blue|Moon,category,206367,owned moon-first tail
+/page/Item:Legendary_Buckle_of_Secrets,34,Waist items,Belt,Green|Colorless|Moon,category,206367,owned moon-first tail
+/page/Item:Miner%27s_Reinforced_Belt,8,Waist items,Belt,Blue|Moon,category,206367,owned moon-first tail
+/page/Item:The_Baron%27s_Bandolier,8,Waist items,Belt,Blue|Moon,category,206367,owned moon-first tail
+/page/Item:Legendary_The_Baron%27s_Bandolier,34,Waist items,Belt,Green|Colorless|Moon,category,206367,owned moon-first tail
+/page/Item:Legendary_Tangle_of_Wires,34,Waist items,Belt,Green|Colorless|Moon,category,206367,owned moon-first tail
+/page/Item:The_Unbreakable_Cord,34,Waist items,Belt,Green|Blue|Moon,category,206367,owned moon-first tail
+/page/Item:Jetscale_Belt,10,Waist items,Belt,Yellow|Moon,category,206367,owned moon-first
+/page/Item:Legendary_Jetscale_Belt,34,Waist items,Belt,Green|Colorless|Moon,category,206367,owned moon-first
+/page/Item:Legendary_Cavernous_Chill,35,Waist items,Belt,Green|Colorless|Moon,category,206367,owned moon-first tail
+/page/Item:Legendary_Flamewhip_Belt,35,Waist items,Belt,Green|Colorless|Moon,category,206367,owned moon-first tail
+/page/Item:Belt_of_the_Burrower,11,Waist items,Belt,Blue|Moon,category,206367,owned moon-first tail
+/page/Item:Cavernous_Chill,11,Waist items,Belt,Blue|Moon,category,206367,owned moon-first tail
+/page/Item:Flamewhip_Belt,11,Waist items,Belt,Blue|Moon,category,206367,owned moon-first tail
+/page/Item:Six-Blade_Belt,11,Waist items,Belt,Blue|Moon,category,206367,owned moon-first tail
+/page/Item:Juiblex%27s_Reign,35,Waist items,Belt,Green|Yellow|Blue|Moon,category,206367,owned moon-first
+/page/Item:Planar_Lariat,11,Waist items,Belt,Blue|Moon,category,206367,owned moon-first tail
+/page/Item:Legendary_Planar_Lariat,35,Waist items,Belt,Green|Colorless|Moon,category,206367,owned moon-first tail
+/page/Item:Legendary_Belt_of_the_Burrower,35,Waist items,Belt,Green|Colorless|Moon,category,206367,owned moon-first tail
+/page/Item:Legendary_Six-Blade_Belt,35,Waist items,Belt,Green|Colorless|Moon,category,206367,owned moon-first tail
+/page/Item:Orcus%27_Reign,35,Waist items,Belt,Green|Yellow|Blue|Moon,category,206367,owned moon-first
