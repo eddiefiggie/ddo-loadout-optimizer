@@ -2,6 +2,7 @@
 import csv
 import hashlib
 import json
+from src.harvest_meta import load_structural_roster
 from collections import Counter, defaultdict
 from pathlib import Path
 
@@ -17,7 +18,7 @@ def test_weapon_proc_roster_receipts_and_catalog_copies():
                     for r in rows)
     assert hashlib.sha256("\n".join(tuples).encode()).hexdigest() == (
         "388c531fd9fbb5560840498b8f7d1af445e0e36ac165ab25fef86028d1e471b3")
-    raw = json.loads((SEED / "raw/gearplanner_items.json").read_text())
+    raw = load_structural_roster(SEED / "raw/gearplanner_items.json")
     meta = json.loads((SEED / "wiki_item_meta.json").read_text())["records"]
     items = defaultdict(list)
     for item in raw:

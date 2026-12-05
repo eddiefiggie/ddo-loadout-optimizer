@@ -1,5 +1,5 @@
 import csv
-import json
+from src.harvest_meta import load_structural_roster
 from collections import Counter
 from pathlib import Path
 
@@ -10,7 +10,7 @@ def test_exact_upgrade_hosts_positions_and_duplicate_copies():
     seed = Path(harvest_affixes.SHARD_PATH).parent
     filename = "fixed_upgrade_properties.csv"
     placements = harvest_affixes._fixed_item_effects(filename)
-    raw = json.loads((seed / "raw/gearplanner_items.json").read_text())
+    raw = load_structural_roster(seed / "raw/gearplanner_items.json")
     with (seed / filename).open(newline="") as stream:
         rows = list(csv.DictReader(stream))
     assert len({row["item_path"] for row in rows}) == len(rows) == 182

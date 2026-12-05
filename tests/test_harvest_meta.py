@@ -154,8 +154,7 @@ def test_fixed_category_rosters_preserve_exact_hosts_and_copy_counts():
     seed = os.path.dirname(HM.SHARD_PATH)
     with open(os.path.join(seed, "fixed_category_memberships.csv"), newline="") as stream:
         rows = list(csv.DictReader(stream))
-    with open(os.path.join(seed, "raw", "gearplanner_items.json")) as stream:
-        raw = json.load(stream)
+    raw = HM.load_structural_roster(os.path.join(seed, "raw", "gearplanner_items.json"))
     members = HM.category_memberships()
     receipts = {(row["item_path"], int(row["ml"]), row["category"], row["slot"]): row for row in rows}
     assert len(rows) == 1410

@@ -1,6 +1,6 @@
 import csv
 import hashlib
-import json
+from src.harvest_meta import load_structural_roster
 from collections import Counter, defaultdict
 from pathlib import Path
 
@@ -33,7 +33,7 @@ def test_fixed_rows_match_all_direct_table_fingerprints_and_variant_counts():
         assert hashlib.sha256("\n".join(lines).encode()).hexdigest() == r["sha256"]
     assert not groups
 
-    raw = json.loads((SEED / "raw/gearplanner_items.json").read_text())
+    raw = load_structural_roster(SEED / "raw/gearplanner_items.json")
     actual = Counter()
     held = Counter()
     for item in raw:
@@ -55,7 +55,7 @@ def test_fixed_rows_match_all_direct_table_fingerprints_and_variant_counts():
 
 
 def test_fixed_effect_requires_exact_weapon_identity_and_keeps_its_position():
-    raw = json.loads((SEED / "raw/gearplanner_items.json").read_text())
+    raw = load_structural_roster(SEED / "raw/gearplanner_items.json")
     bow = next(i for i in raw if i["name"] == "Ferrocrystal Longbow")
     controls = [dict(bow, **change) for change in [
         {"ml": 6}, {"url": "/page/Item:Other"}, {"type": "Short Bows"},

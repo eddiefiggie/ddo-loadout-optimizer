@@ -1,5 +1,6 @@
 import csv
 import json
+from src.harvest_meta import load_structural_roster
 from collections import Counter, defaultdict
 from pathlib import Path
 
@@ -10,7 +11,7 @@ def test_ranked_equipment_receipts_match_catalog_identity_and_copy_counts():
     seed = Path(harvest_affixes.SHARD_PATH).parent
     metadata = json.loads((seed / "wiki_item_meta.json").read_text())["records"]
     hosts = defaultdict(list)
-    for item in json.loads((seed / "raw/gearplanner_items.json").read_text()):
+    for item in load_structural_roster(seed / "raw/gearplanner_items.json"):
         hosts[item["url"], item["ml"], item["type"], item["name"], item["slot"]].append(item)
     placements = harvest_affixes._fixed_item_effects("fixed_ranked_equipment.csv")
     counts = Counter()

@@ -22,6 +22,7 @@ from __future__ import annotations
 import csv
 import json
 import os
+from urllib.parse import unquote
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SHARD_PATH = os.path.join(ROOT, "data", "seed", "compendium", "wiki_item_meta.json")
@@ -123,6 +124,57 @@ def load_rulings(path: str = RULINGS_PATH) -> dict:
         return {(r["name"], r["field"]): r["ruling"] for r in json.load(fh)["rulings"]}
 
 
+def category_item_paths():
+    """Index actual revisioned item links by their decoded title and roster identity."""
+    paths = {}
+    with open(os.path.join(os.path.dirname(SHARD_PATH), "fixed_category_memberships.csv"),
+              newline="", encoding="utf-8") as stream:
+        for row in csv.DictReader(stream):
+            path = row["item_path"]
+            if not path.startswith("/page/Item:") or int(row["source_revision"]) <= 0:
+                raise ValueError(f"Invalid item path receipt: {path}")
+            name = unquote(path[len("/page/Item:"):]).replace("_", " ")
+            key = (name, int(row["ml"]), row["category"], row["slot"])
+            if paths.setdefault(key, path) != path:
+                raise ValueError(f"Ambiguous item path for {key}")
+    return paths
+
+
+def resolve_structure(items, shard=None, paths=None):
+    """Resolve only explicitly owned fields, preserving row order and duplicate hosts."""
+    for item in items:
+        if "structure_source" not in item and "url_source" not in item:
+            yield item
+            continue
+        if "structure_source" in item:
+            if shard is None:
+                shard = load()
+            receipt = shard["records"].get(item["name"], {})
+            fields = ("ml", "slot", "type")
+            if (item["structure_source"] != "wiki" or any(k in item for k in fields)
+                    or not receipt.get("revid") or type(receipt.get("ml")) is not int
+                    or not all(isinstance(receipt.get(k), str) and receipt[k] for k in ("slot", "type"))):
+                raise ValueError(f"{item['name']}: invalid or duplicate structural source")
+            item = dict(item, **{k: receipt[k] for k in fields})
+            del item["structure_source"]
+        if "url_source" in item:
+            if paths is None:
+                paths = category_item_paths()
+            key = (item["name"], item["ml"], item["type"], item["slot"])
+            if item["url_source"] != "wiki" or "url" in item or key not in paths:
+                raise ValueError(f"{key}: missing or duplicate category URL source")
+            item = dict(item, url=paths[key])
+            del item["url_source"]
+        yield dict(sorted(item.items()))
+
+
+def load_structural_roster(path, shard=None):
+    with open(path, encoding="utf-8") as stream:
+        raw = json.load(stream)
+    items = raw["items"] if isinstance(raw, dict) else raw
+    return list(resolve_structure(items, shard))
+
+
 def resolve_quest_sources(items, shard=None, rulings=None):
     """Materialize explicitly Wiki-owned acquisition lists for catalog readers."""
     records = None if shard is None else shard["records"]
@@ -141,7 +193,7 @@ def resolve_quest_sources(items, shard=None, rulings=None):
             raise ValueError(f"{item['name']}: invalid or duplicate Wiki quest source")
         resolved = dict(item, quests=list(quests))
         del resolved["quest_source"]
-        yield resolved
+        yield dict(sorted(resolved.items()))
 
 
 def apply(raw_items, shard: dict, rulings: dict | None = None):
@@ -156,7 +208,7 @@ def apply(raw_items, shard: dict, rulings: dict | None = None):
         stats[f] = {"wiki": 0, "changed": 0, "fallback": 0, "ruled_gp": 0}
     memberships = category_memberships()
     out, uncovered = [], []
-    for it in resolve_quest_sources(raw_items, shard, rulings):
+    for it in resolve_quest_sources(resolve_structure(raw_items, shard), shard, rulings):
         name = it.get("name")
         if name in excluded:
             out.append(it)

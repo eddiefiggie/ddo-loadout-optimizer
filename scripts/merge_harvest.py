@@ -48,7 +48,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, ROOT)
 
-from src import harvest  # noqa: E402
+from src import harvest, harvest_meta  # noqa: E402
 from src import speed_split  # noqa: E402
 
 RAW_ITEMS = os.path.join(ROOT, "data", "seed", "compendium", "raw", "gearplanner_items.json")
@@ -129,8 +129,7 @@ def _title(url: str) -> str:
 
 def roster(field: str, slot: str = "") -> set:
     """The set of wiki titles this field must cover, from the pinned raw snapshot."""
-    with open(RAW_ITEMS, encoding="utf-8") as fh:
-        items = json.load(fh)
+    items = harvest_meta.load_structural_roster(RAW_ITEMS)
 
     if field == "speed":
         return {_title(i["url"]) for i in items

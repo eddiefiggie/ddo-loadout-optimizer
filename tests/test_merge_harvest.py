@@ -304,10 +304,9 @@ def _shard(field):
 
 
 def _raw_items():
-    import json
-    with open(os.path.join(ROOT, "data", "seed", "compendium", "raw",
-                           "gearplanner_items.json")) as fh:
-        return json.load(fh)
+    from src.harvest_meta import load_structural_roster
+    return load_structural_roster(os.path.join(ROOT, "data", "seed", "compendium", "raw",
+                                              "gearplanner_items.json"))
 
 
 def test_version_only_difference_is_a_contradiction_not_a_merge():

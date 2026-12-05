@@ -1,6 +1,7 @@
 """Preserve the physical placement and independently typed rank of each fixed grant."""
 import csv
 import json
+from src.harvest_meta import load_structural_roster
 from collections import Counter
 from pathlib import Path
 
@@ -9,7 +10,7 @@ from src import harvest_affixes as harvest
 
 def test_fixed_combat_rank_receipts():
     seed = Path(harvest.SHARD_PATH).parent
-    raw = json.loads((seed / "raw/gearplanner_items.json").read_text())
+    raw = load_structural_roster(seed / "raw/gearplanner_items.json")
     metadata = json.loads((seed / "wiki_item_meta.json").read_text())["records"]
     placements = harvest._fixed_item_effects("fixed_combat_ranks.csv")
     totals = Counter()
@@ -30,7 +31,7 @@ def test_fixed_combat_rank_receipts():
 
 def test_ranked_enhancement_category_receipts():
     seed = Path(harvest.SHARD_PATH).parent
-    raw = json.loads((seed / "raw/gearplanner_items.json").read_text())
+    raw = load_structural_roster(seed / "raw/gearplanner_items.json")
     meta = json.loads((seed / "wiki_item_meta.json").read_text())["records"]
     counts = Counter()
     placements = harvest._fixed_item_effects("fixed_enhancement_combat.csv")
@@ -50,7 +51,7 @@ def test_ranked_enhancement_category_receipts():
 
 def test_vorpal_ranks_and_insightful_assassinate():
     seed = Path(harvest.SHARD_PATH).parent
-    raw = json.loads((seed / "raw/gearplanner_items.json").read_text())
+    raw = load_structural_roster(seed / "raw/gearplanner_items.json")
     meta = json.loads((seed / "wiki_item_meta.json").read_text())["records"]
     placements = harvest._fixed_item_effects("fixed_vorpal_insight.csv")
     counts = Counter()

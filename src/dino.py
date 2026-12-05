@@ -272,9 +272,7 @@ def _load_planner_items():
     """The raw gear-planner dump, parsed once per process (it is ~8 MB)."""
     global _PLANNER_ITEMS_CACHE
     if _PLANNER_ITEMS_CACHE is None:
-        with open(_PLANNER_ITEMS_PATH, encoding="utf-8") as fh:
-            raw = json.load(fh)
-        items = raw.get("items", raw) if isinstance(raw, dict) else raw
+        items = harvest_meta.load_structural_roster(_PLANNER_ITEMS_PATH)
         memberships = harvest_meta.category_memberships()
         _PLANNER_ITEMS_CACHE = [harvest_meta.apply_category_membership(item, memberships) for item in items]
     return _PLANNER_ITEMS_CACHE

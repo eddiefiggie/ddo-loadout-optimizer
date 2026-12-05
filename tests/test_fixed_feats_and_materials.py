@@ -1,5 +1,5 @@
 import csv
-import json
+from src.harvest_meta import load_structural_roster
 from collections import defaultdict
 from pathlib import Path
 
@@ -9,7 +9,7 @@ from src import harvest_affixes
 def test_fixed_feats_and_material_labels_match_exact_catalog_copies():
     seed = Path(harvest_affixes.SHARD_PATH).parent
     hosts = defaultdict(list)
-    for item in json.loads((seed / "raw/gearplanner_items.json").read_text()):
+    for item in load_structural_roster(seed / "raw/gearplanner_items.json"):
         key = item["url"], item["ml"], item["type"], item["name"], item["slot"]
         hosts[key].append(item)
     for filename, tuples, copies in (("fixed_item_feats.csv", 32, 38),

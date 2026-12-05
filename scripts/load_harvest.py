@@ -42,17 +42,18 @@ class HarvestError(ValueError):
     pass
 
 
+def item_title(row):
+    """Wiki-owned category URLs were matched to this exact decoded item title."""
+    if row.get("url_source") == "wiki":
+        return "Item:" + row["name"]
+    url = str(row.get("url") or "")
+    if "/page/" in url:
+        return unquote(url.split("/page/", 1)[1]).replace("_", " ")
+    return None
+
+
 def seed_titles(raw_items) -> list:
-    """Every distinct page the seed records point at, exactly as the snippet derives
-    it: the url's path after /page/, percent-decoded, `_` -> space, sorted by code
-    point."""
-    titles = set()
-    for r in raw_items or []:
-        url = str(r.get("url") or "")
-        i = url.find("/page/")
-        if i >= 0:
-            titles.add(unquote(url[i + len("/page/"):]).replace("_", " "))
-    return sorted(titles)
+    return sorted({title for row in raw_items or [] if (title := item_title(row))})
 
 
 def explicit_titles(raw) -> list:

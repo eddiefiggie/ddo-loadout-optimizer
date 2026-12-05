@@ -1,6 +1,7 @@
 """Exact fixed Imbue and Blast placements in the observed Rune Arms table."""
 import csv
 import json
+from src.harvest_meta import load_structural_roster
 from pathlib import Path
 
 from src import harvest_affixes
@@ -8,7 +9,7 @@ from src import harvest_affixes
 
 def test_rune_arm_receipts_preserve_rank_order_and_separate_blast():
     seed = Path(harvest_affixes.SHARD_PATH).parent
-    hosts = json.loads((seed / "raw/gearplanner_items.json").read_text())
+    hosts = load_structural_roster(seed / "raw/gearplanner_items.json")
     meta = json.loads((seed / "wiki_item_meta.json").read_text())["records"]
     placements = harvest_affixes._fixed_rune_arm_grants()
     assert len(placements) == 127
@@ -36,7 +37,7 @@ def test_historic_and_current_grants_and_held_projectors():
     assert rows["/page/Item:Glass_Cannon"]["imbue"] == "Bludgeon V, Fire V"
     for tier in (1, 2, 3):
         assert rows[f"/page/Item:Glass_Cannon_(legacy)_(tier_{tier})"]["imbue"] == "Fire V, Bludgeon V"
-    raw = json.loads((seed / "raw/gearplanner_items.json").read_text())
+    raw = load_structural_roster(seed / "raw/gearplanner_items.json")
     projectors = [item for item in raw if "Astral_Projector" in item["url"]]
     assert len(projectors) == 2
     for item in projectors:

@@ -1,6 +1,7 @@
 """Direct defensive-effect receipts are scoped to individual identities."""
 import csv
 import json
+from src.harvest_meta import load_structural_roster
 from collections import Counter, defaultdict
 from pathlib import Path
 
@@ -12,7 +13,7 @@ SEED = Path(harvest.SHARD_PATH).parent
 def test_defensive_effect_copy_counts_and_source_ranks():
     with (SEED / "defensive_effects.csv").open(newline="") as stream:
         rows = list(csv.DictReader(stream))
-    raw = json.loads((SEED / "raw/gearplanner_items.json").read_text())
+    raw = load_structural_roster(SEED / "raw/gearplanner_items.json")
     metadata = json.loads((SEED / "wiki_item_meta.json").read_text())["records"]
     hosts = defaultdict(list)
     normalized, _ = harvest_meta.apply(raw, harvest_meta.load(), harvest_meta.load_rulings())
@@ -41,7 +42,7 @@ def test_defensive_effect_copy_counts_and_source_ranks():
 
 
 def test_defensive_grants_require_exact_identity_and_reject_duplicates():
-    raw = json.loads((SEED / "raw/gearplanner_items.json").read_text())
+    raw = load_structural_roster(SEED / "raw/gearplanner_items.json")
     for name, grant in [("Thanatos Weave", {"name": "Deathblock", "type": "Bool", "value": 1}),
                         ("Memoriam", {"name": "Good Luck", "type": "Luck", "value": "4"})]:
         item = next(i for i in raw if i["name"] == name)
