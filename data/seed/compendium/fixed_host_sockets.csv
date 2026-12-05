@@ -5430,3 +5430,53 @@ item_path,ml,category,slot,ordered_colors,source_kind,revision,status
 /page/Item:Van_Richten%27s_Legendary_Cane,29,Bucklers,Offhand,Orange,category,326874,owned
 /page/Item:Wind-Swept_Buckler,3,Bucklers,Offhand,Red,category,326874,owned
 /page/Item:Wreckage_of_the_Tabernack,7,Bucklers,Offhand,Red,category,326874,owned
+/page/Item:Ethereal_Shuriken,2,Shurikens,Weapon,Red,category,671070,owned
+/page/Item:Sworn_Silver_Shuriken,2,Shurikens,Weapon,Red,category,671070,owned
+/page/Item:Ferrocrystal_Shuriken,5,Shurikens,Weapon,Red,category,671070,owned
+/page/Item:Flamesalt_Shuriken,5,Shurikens,Weapon,Red,category,671070,owned
+/page/Item:The_Compass_Rose,7,Shurikens,Weapon,Red,category,671070,owned
+/page/Item:Calamitous_Shuriken,8,Shurikens,Weapon,Red,category,671070,owned socket tail
+/page/Item:Macabre_Shuriken,10,Shurikens,Weapon,Orange,category,671070,owned
+/page/Item:Barovian%27s_Shuriken,10,Shurikens,Weapon,Red,category,671070,owned
+/page/Item:Dark_Star_of_the_Deep,11,Shurikens,Weapon,Red,category,671070,owned
+/page/Item:Duergarcraft_Shuriken,11,Shurikens,Weapon,Red,category,671070,owned
+/page/Item:Shuriken_of_the_Oozing_Hunger,11,Shurikens,Weapon,Red,category,671070,owned
+/page/Item:Dawnbringer_(level_13),13,Shurikens,Weapon,Orange,category,671070,owned
+/page/Item:Shuriken_of_the_Fallen_Age,13,Shurikens,Weapon,Red,category,671070,owned
+/page/Item:Shuriken_of_the_Golden_Age,13,Shurikens,Weapon,Red,category,671070,owned
+/page/Item:The_Morning_Star_(level_14),14,Shurikens,Weapon,Red,category,671070,owned
+/page/Item:The_Morning_Star_(level_15),15,Shurikens,Weapon,Red,category,671070,owned
+/page/Item:Arc_Ricochet,15,Shurikens,Weapon,Red,category,671070,owned
+/page/Item:Syranian_Shuriken,15,Shurikens,Weapon,Red,category,671070,owned
+/page/Item:The_Morning_Star_(level_16),16,Shurikens,Weapon,Red,category,671070,owned
+/page/Item:Shining_Reliquary_Shuriken,18,Shurikens,Weapon,Red,category,671070,owned
+/page/Item:Defiled_Reliquary_Shuriken,18,Shurikens,Weapon,Red,category,671070,owned
+/page/Item:Epic_Sworn_Silver_Shuriken,20,Shurikens,Weapon,Red,category,671070,owned
+/page/Item:Epic_Ethereal_Shuriken,20,Shurikens,Weapon,Red,category,671070,owned
+/page/Item:Thunder-Forged_Alloy_Shuriken,22,Shurikens,Weapon,Orange,category,671070,owned
+/page/Item:The_Morning_Star_(level_25),25,Shurikens,Weapon,Red,category,671070,owned
+/page/Item:The_Morning_Star_(level_26),26,Shurikens,Weapon,Red,category,671070,owned
+/page/Item:The_Morning_Star_(level_27),27,Shurikens,Weapon,Red,category,671070,owned
+/page/Item:Dawnbringer_(level_28),28,Shurikens,Weapon,Orange,category,671070,owned
+"/page/Item:Spite,_the_Fractured_Shards",28,Shurikens,Weapon,Purple|Red,category,671070,owned
+/page/Item:Legendary_Arc_Ricochet,29,Shurikens,Weapon,Red,category,671070,owned
+/page/Item:Legendary_Syranian_Shuriken,29,Shurikens,Weapon,Red,category,671070,owned
+"/page/Item:Salazar,_Borne_of_Hemlock",29,Shurikens,Weapon,Red|Purple,category,671070,owned export
+/page/Item:Morninglord%27s_Shuriken,29,Shurikens,Weapon,Red,category,671070,owned
+/page/Item:Nightmother%27s_Shuriken,29,Shurikens,Weapon,Orange,category,671070,owned
+/page/Item:Legendary_Ferrocrystal_Shuriken,29,Shurikens,Weapon,Red,category,671070,owned
+/page/Item:Legendary_Flamesalt_Shuriken,29,Shurikens,Weapon,Red,category,671070,owned
+/page/Item:The_Legendary_Compass_Rose,31,Shurikens,Weapon,Red,category,671070,owned socket tail
+/page/Item:Dinosaur_Bone_Shuriken,31,Shurikens,Weapon,Orange|Purple,category,671070,owned socket tail
+/page/Item:Attuned_Bone_Shuriken,31,Shurikens,Weapon,Orange|Purple,category,671070,owned socket tail
+/page/Item:Legendary_Shining_Reliquary_Shuriken,32,Shurikens,Weapon,Orange|Purple,category,671070,owned
+/page/Item:Legendary_Defiled_Reliquary_Shuriken,32,Shurikens,Weapon,Orange|Purple,category,671070,owned
+/page/Item:Legendary_Shuriken_of_the_Fallen_Age,33,Shurikens,Weapon,Orange|Purple,category,671070,owned
+/page/Item:Legendary_Shuriken_of_the_Golden_Age,33,Shurikens,Weapon,Orange|Purple,category,671070,owned
+"/page/Item:Nova,_the_Wild_Star",33,Shurikens,Weapon,Orange|Purple,category,671070,owned socket tail
+/page/Item:Shuriken_of_the_Undying_Age,33,Shurikens,Weapon,Orange|Purple,category,671070,owned socket tail
+/page/Item:Legendary_Calamitous_Shuriken,34,Shurikens,Weapon,Orange|Purple,category,671070,owned socket tail
+/page/Item:Legendary_Cataclysmic_Shuriken,34,Shurikens,Weapon,Orange|Purple,category,671070,owned socket tail
+/page/Item:Legendary_Duergarcraft_Shuriken,35,Shurikens,Weapon,Orange|Purple,category,671070,owned
+/page/Item:Legendary_Dark_Star_of_the_Deep,35,Shurikens,Weapon,Orange|Purple,category,671070,owned
+/page/Item:Legendary_Shuriken_of_the_Oozing_Hunger,35,Shurikens,Weapon,Orange|Purple,category,671070,owned
