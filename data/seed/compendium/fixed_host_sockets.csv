@@ -5627,3 +5627,47 @@ item_path,ml,category,slot,ordered_colors,source_kind,revision,status
 /page/Item:Legendary_Duergarcraft_Light_Crossbow,35,Light Crossbows,Weapon,Orange|Purple,category,671057,owned
 /page/Item:Legendary_Darkfire_Sidearm,35,Light Crossbows,Weapon,Orange|Purple,category,671057,owned
 /page/Item:Legendary_Light_Crossbow_of_the_Oozing_Hunger,35,Light Crossbows,Weapon,Orange|Purple,category,671057,owned
+/page/Item:A_Garbage_Can_Lid%3F,15,Small shields,Offhand,Blue,category,326877,owned
+/page/Item:Aegis_of_the_First_Watch,1,Small shields,Offhand,Blue,category,326877,owned
+/page/Item:An_Inexplicably_Legendary_Garbage_Can_Lid%3F,29,Small shields,Offhand,Blue,category,326877,owned
+/page/Item:Azure_Targe,18,Small shields,Offhand,Red,category,326877,owned
+/page/Item:Cataclysmic_Small_Shield,8,Small shields,Offhand,Red,category,326877,owned socket tail
+/page/Item:Celestial_Oak,27,Small shields,Offhand,Red|Purple,category,326877,owned export
+/page/Item:Chitin_Shield,1,Small shields,Offhand,Blue,category,326877,owned
+/page/Item:Defiled_Azure_Targe,18,Small shields,Offhand,Red,category,326877,owned
+/page/Item:Dinosaur_Bone_Small_Shield,31,Small shields,Offhand,Orange|Purple,category,326877,owned socket tail
+/page/Item:Duergarcraft_Small_Shield,11,Small shields,Offhand,Red,category,326877,owned
+/page/Item:Epic_Shield_of_the_Demonic_Soldier,28,Small shields,Offhand,Purple,category,326877,owned
+/page/Item:Epic_Smash_%27n_Grabber,20,Small shields,Offhand,Red,category,326877,owned
+/page/Item:Epic_Weathered_Targe,20,Small shields,Offhand,Purple|Red,category,326877,owned
+/page/Item:Frostforged_Small_Shield,8,Small shields,Offhand,Red,category,326877,owned socket tail
+/page/Item:Horseshoe_Crab_Shield_(level_26),26,Small shields,Offhand,Purple,category,326877,owned
+/page/Item:Horseshoe_Crab_Shield_(level_7),7,Small shields,Offhand,Purple,category,326877,owned
+/page/Item:Legendary_Alchemical_Small_Shield,29,Small shields,Offhand,Red,category,326877,owned
+/page/Item:Legendary_Azure_Targe,32,Small shields,Offhand,Purple|Orange,category,326877,owned export
+/page/Item:Legendary_Cataclysmic_Small_Shield,34,Small shields,Offhand,Purple|Orange,category,326877,owned export tail
+/page/Item:Legendary_Defiled_Azure_Targe,32,Small shields,Offhand,Purple|Orange,category,326877,owned export
+/page/Item:Legendary_Duergarcraft_Small_Shield,35,Small shields,Offhand,Purple|Orange,category,326877,owned export
+/page/Item:Legendary_Frostforged_Small_Shield,34,Small shields,Offhand,Purple|Orange,category,326877,owned export tail
+/page/Item:Legendary_Small_Shield_of_the_Fallen_Age,33,Small shields,Offhand,Purple|Orange,category,326877,owned export
+/page/Item:Legendary_Small_Shield_of_the_Golden_Age,33,Small shields,Offhand,Purple|Orange,category,326877,owned export
+/page/Item:Legendary_Small_Shield_of_the_Oozing_Hunger,35,Small shields,Offhand,Purple|Orange,category,326877,owned export
+/page/Item:Legendary_Smash_%27n_Grabber,30,Small shields,Offhand,Red,category,326877,owned
+/page/Item:Legendary_Warsword_Shield,29,Small shields,Offhand,Orange,category,326877,owned
+/page/Item:Legendary_Weathered_Targe,30,Small shields,Offhand,Purple|Red,category,326877,owned
+/page/Item:Legendary_Wreckage_of_the_Drowned_Rat,31,Small shields,Offhand,Red,category,326877,owned
+/page/Item:Shield_of_Morning_(level_17),17,Small shields,Offhand,Blue|Red,category,326877,owned export tail
+/page/Item:Shield_of_Morning_(level_18),18,Small shields,Offhand,Blue|Red,category,326877,owned export tail
+/page/Item:Shield_of_Morning_(level_19),19,Small shields,Offhand,Blue|Red,category,326877,owned export tail
+/page/Item:Shield_of_Morning_(level_26),26,Small shields,Offhand,Blue|Red,category,326877,owned export tail
+/page/Item:Shield_of_Morning_(level_27),27,Small shields,Offhand,Blue|Red,category,326877,owned export tail
+/page/Item:Shield_of_Morning_(level_28),28,Small shields,Offhand,Purple|Red,category,326877,owned socket tail
+/page/Item:Shield_of_the_Demonic_Soldier,13,Small shields,Offhand,Purple,category,326877,owned
+/page/Item:Small_Shield_of_the_Fallen_Age,13,Small shields,Offhand,Red,category,326877,owned
+/page/Item:Small_Shield_of_the_Golden_Age,13,Small shields,Offhand,Red,category,326877,owned
+/page/Item:Small_Shield_of_the_Oozing_Hunger,11,Small shields,Offhand,Red,category,326877,owned
+/page/Item:Smash_%27n_Grabber,3,Small shields,Offhand,Red,category,326877,owned
+/page/Item:Twisted_Metal,21,Small shields,Offhand,Blue,category,326877,owned
+/page/Item:Warsword_Shield,10,Small shields,Offhand,Orange,category,326877,owned
+/page/Item:Weathered_Targe,10,Small shields,Offhand,Purple,category,326877,owned
+/page/Item:Wreckage_of_the_Drowned_Rat,7,Small shields,Offhand,Red,category,326877,owned

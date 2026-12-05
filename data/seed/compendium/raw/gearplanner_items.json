@@ -552,12 +552,10 @@
                 "value": "8"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "A Garbage Can Lid?",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:A_Garbage_Can_Lid%3F"
     },
@@ -1447,11 +1445,9 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Aegis of the First Watch",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Aegis_of_the_First_Watch"
     },
@@ -2916,12 +2912,10 @@
                 "value": "15"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "An Inexplicably Legendary Garbage Can Lid?",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:An_Inexplicably_Legendary_Garbage_Can_Lid%3F"
     },
@@ -6329,12 +6323,10 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Azure Targe",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -18943,11 +18935,11 @@
             "Dolorous (Weapon)",
             "Melancholic (Weapon)",
             "Miserable (Weapon)",
-            "Woeful (Weapon)",
-            "Red Augment Slot"
+            "Woeful (Weapon)"
         ],
         "name": "Cataclysmic Small Shield",
         "pack": "Lamordia",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Cataclysmic_Small_Shield"
     },
@@ -19759,13 +19751,10 @@
                 "value": "66"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot",
-            "Red Augment Slot"
-        ],
         "name": "Celestial Oak",
         "pack": "The Vale of Twilight",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Celestial_Oak"
     },
@@ -21517,11 +21506,9 @@
                 "value": "+1"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Chitin Shield",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Chitin_Shield"
     },
@@ -31792,11 +31779,9 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Defiled Azure Targe",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -35373,13 +35358,12 @@
             "Fang (Armor)",
             "Fang (Weapon)",
             "Scale (Armor)",
-            "Scale (Weapon)",
-            "Orange Augment Slot",
-            "Purple Augment Slot"
+            "Scale (Weapon)"
         ],
         "name": "Dinosaur Bone Small Shield",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -41178,12 +41162,10 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Duergarcraft Small Shield",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Duergarcraft_Small_Shield"
     },
@@ -57541,12 +57523,10 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Epic Shield of the Demonic Soldier",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Shield_of_the_Demonic_Soldier"
     },
@@ -58305,10 +58285,8 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Epic Smash 'n Grabber",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -61304,11 +61282,8 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Purple Augment Slot",
-            "Red Augment Slot"
-        ],
         "name": "Epic Weathered Targe",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -70314,12 +70289,12 @@
         ],
         "crafting": [
             "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Red Augment Slot"
+            "Melancholic (Weapon)"
         ],
         "name": "Frostforged Small Shield",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Frostforged_Small_Shield"
     },
@@ -81552,11 +81527,9 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Horseshoe Crab Shield (level 26)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -81583,11 +81556,9 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Horseshoe Crab Shield (level 7)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -89085,11 +89056,9 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Legendary Alchemical Small Shield",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -90046,13 +90015,10 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Azure Targe",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -96167,13 +96133,12 @@
             "Dolorous (Weapon)",
             "Melancholic (Weapon)",
             "Miserable (Weapon)",
-            "Woeful (Weapon)",
-            "Orange Augment Slot",
-            "Purple Augment Slot"
+            "Woeful (Weapon)"
         ],
         "name": "Legendary Cataclysmic Small Shield",
         "pack": "Lamordia",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Cataclysmic_Small_Shield"
     },
@@ -101071,12 +101036,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Defiled Azure Targe",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -106290,13 +106252,10 @@
                 "value": "11"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Duergarcraft Small Shield",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Duergarcraft_Small_Shield"
     },
@@ -111546,13 +111505,12 @@
         ],
         "crafting": [
             "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Orange Augment Slot",
-            "Purple Augment Slot"
+            "Melancholic (Weapon)"
         ],
         "name": "Legendary Frostforged Small Shield",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Frostforged_Small_Shield"
     },
@@ -135671,13 +135629,10 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Small Shield of the Fallen Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Small_Shield_of_the_Fallen_Age"
     },
@@ -135704,14 +135659,11 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Small Shield of the Golden Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Small_Shield_of_the_Golden_Age"
     },
@@ -135738,12 +135690,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Small Shield of the Oozing Hunger",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Small_Shield_of_the_Oozing_Hunger"
     },
@@ -135765,12 +135714,10 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Legendary Smash 'n Grabber",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -143586,12 +143533,10 @@
                 "value": "120"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot"
-        ],
         "name": "Legendary Warsword Shield",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -143741,11 +143686,8 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Purple Augment Slot",
-            "Red Augment Slot"
-        ],
         "name": "Legendary Weathered Targe",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -144427,12 +144369,10 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Legendary Wreckage of the Drowned Rat",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -181384,13 +181324,12 @@
             }
         ],
         "crafting": [
-            "One of the following",
-            "Red Augment Slot",
-            "Blue Augment Slot"
+            "One of the following"
         ],
         "name": "Shield of Morning (level 17)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -181408,13 +181347,12 @@
             }
         ],
         "crafting": [
-            "One of the following",
-            "Red Augment Slot",
-            "Blue Augment Slot"
+            "One of the following"
         ],
         "name": "Shield of Morning (level 18)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -181432,13 +181370,12 @@
             }
         ],
         "crafting": [
-            "One of the following",
-            "Red Augment Slot",
-            "Blue Augment Slot"
+            "One of the following"
         ],
         "name": "Shield of Morning (level 19)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -181456,13 +181393,12 @@
             }
         ],
         "crafting": [
-            "One of the following",
-            "Red Augment Slot",
-            "Blue Augment Slot"
+            "One of the following"
         ],
         "name": "Shield of Morning (level 26)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -181480,13 +181416,12 @@
             }
         ],
         "crafting": [
-            "One of the following",
-            "Red Augment Slot",
-            "Blue Augment Slot"
+            "One of the following"
         ],
         "name": "Shield of Morning (level 27)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -181504,13 +181439,12 @@
             }
         ],
         "crafting": [
-            "One of the following",
-            "Purple Augment Slot",
-            "Red Augment Slot"
+            "One of the following"
         ],
         "name": "Shield of Morning (level 28)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -181605,12 +181539,10 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Shield of the Demonic Soldier",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Shield_of_the_Demonic_Soldier"
     },
@@ -187911,12 +187843,10 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Small Shield of the Fallen Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Small_Shield_of_the_Fallen_Age"
     },
@@ -187943,13 +187873,11 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Small Shield of the Golden Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Small_Shield_of_the_Golden_Age"
     },
@@ -187976,11 +187904,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Small Shield of the Oozing Hunger",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Small_Shield_of_the_Oozing_Hunger"
     },
@@ -187997,12 +187923,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Smash 'n Grabber",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -208729,11 +208653,9 @@
                 "value": "30"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Twisted Metal",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -212099,12 +212021,10 @@
                 "value": "59"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot"
-        ],
         "name": "Warsword Shield",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -212350,11 +212270,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Weathered Targe",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -214355,12 +214273,10 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Wreckage of the Drowned Rat",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
