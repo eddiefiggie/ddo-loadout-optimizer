@@ -5810,3 +5810,49 @@ item_path,ml,category,slot,ordered_colors,source_kind,revision,status
 /page/Item:Legendary_Duergarcraft_Greatclub,35,Great Clubs,Weapon,Orange|Purple,category,670925,owned
 /page/Item:Legendary_The_Wicked_Pull,35,Great Clubs,Weapon,Orange|Purple,category,670925,owned
 /page/Item:Legendary_Greatclub_of_the_Oozing_Hunger,35,Great Clubs,Weapon,Orange|Purple,category,670925,owned
+/page/Item:Ethereal_Hand_Axe,2,Hand Axes,Weapon,Red,category,671058,owned
+/page/Item:Sworn_Silver_Hand_Axe,2,Hand Axes,Weapon,Red,category,671058,owned
+/page/Item:Crystalline_Frostaxe,4,Hand Axes,Weapon,Red,category,671058,owned
+/page/Item:Ferrocrystal_Hand_Axe,5,Hand Axes,Weapon,Red,category,671058,owned
+/page/Item:Flamesalt_Hand_Axe,5,Hand Axes,Weapon,Red,category,671058,owned
+/page/Item:Firesplitter,7,Hand Axes,Weapon,Red,category,671058,owned
+/page/Item:Calamitous_Hand_Axe,8,Hand Axes,Weapon,Red,category,671058,owned socket tail
+/page/Item:Forgotten_Axe,10,Hand Axes,Weapon,Orange,category,671058,owned
+/page/Item:Sinister_Handaxe,10,Hand Axes,Weapon,Orange,category,671058,owned
+/page/Item:Barovian%27s_Hand_Axe,10,Hand Axes,Weapon,Red,category,671058,owned
+/page/Item:Macabre_Hand_Axe,10,Hand Axes,Weapon,Orange,category,671058,owned
+/page/Item:Duergarcraft_Hand_Axe,11,Hand Axes,Weapon,Red,category,671058,owned
+/page/Item:Hand_Axe_of_the_Oozing_Hunger,11,Hand Axes,Weapon,Red,category,671058,owned
+/page/Item:Hand_Axe_of_the_Fallen_Age,13,Hand Axes,Weapon,Red,category,671058,owned
+/page/Item:Hand_Axe_of_the_Golden_Age,13,Hand Axes,Weapon,Red,category,671058,owned
+/page/Item:Axe_of_the_Unseen_Blow,14,Hand Axes,Weapon,Red,category,671058,owned
+/page/Item:Syranian_Hand_Axe,15,Hand Axes,Weapon,Red,category,671058,owned
+/page/Item:Shining_Reliquary_Hand_Axe,18,Hand Axes,Weapon,Red,category,671058,owned
+/page/Item:Defiled_Reliquary_Hand_Axe,18,Hand Axes,Weapon,Red,category,671058,owned
+/page/Item:Epic_Sworn_Silver_Hand_Axe,20,Hand Axes,Weapon,Red,category,671058,owned
+/page/Item:Epic_Ethereal_Hand_Axe,20,Hand Axes,Weapon,Red,category,671058,owned
+/page/Item:Thunder-Forged_Alloy_Hand_Axe,22,Hand Axes,Weapon,Orange,category,671058,owned
+/page/Item:Legendary_Forgotten_Axe,28,Hand Axes,Weapon,Orange,category,671058,owned
+/page/Item:Tornado,28,Hand Axes,Weapon,Red|Orange,category,671058,owned export
+/page/Item:Legendary_Sinister_Handaxe,29,Hand Axes,Weapon,Orange,category,671058,owned
+/page/Item:Legendary_Ferrocrystal_Hand_Axe,29,Hand Axes,Weapon,Red,category,671058,owned
+/page/Item:The_Magmatic_Reaver,29,Hand Axes,Weapon,Red|Purple,category,671058,owned export
+/page/Item:Morninglord%27s_Hand_Axe,29,Hand Axes,Weapon,Red,category,671058,owned
+/page/Item:Nightmother%27s_Hand_Axe,29,Hand Axes,Weapon,Orange,category,671058,owned
+/page/Item:Legendary_Syranian_Hand_Axe,29,Hand Axes,Weapon,Red,category,671058,owned
+/page/Item:The_Hunter%27s_Handaxe,29,Hand Axes,Weapon,Red|Purple,category,671058,owned export
+/page/Item:Legendary_Alchemical_Handaxe,29,Hand Axes,Weapon,Red,category,671058,owned
+/page/Item:Legendary_Flamesalt_Hand_Axe,29,Hand Axes,Weapon,Red,category,671058,owned
+/page/Item:Legendary_Firesplitter,31,Hand Axes,Weapon,Red,category,671058,owned socket tail
+/page/Item:Dinosaur_Bone_Hand_Axe,31,Hand Axes,Weapon,Orange|Purple,category,671058,owned socket tail
+/page/Item:Attuned_Bone_Hand_Axe,31,Hand Axes,Weapon,Orange|Purple,category,671058,owned socket tail
+/page/Item:Legendary_Shining_Reliquary_Hand_Axe,32,Hand Axes,Weapon,Orange|Purple,category,671058,owned
+"/page/Item:Char,_the_Hellstorm%27s_Edge",32,Hand Axes,Weapon,Orange|Purple,category,671058,owned
+/page/Item:Legendary_Defiled_Reliquary_Hand_Axe,32,Hand Axes,Weapon,Orange|Purple,category,671058,owned
+/page/Item:Legendary_Hand_Axe_of_the_Fallen_Age,33,Hand Axes,Weapon,Orange|Purple,category,671058,owned
+/page/Item:Legendary_Hand_Axe_of_the_Golden_Age,33,Hand Axes,Weapon,Orange|Purple,category,671058,owned
+/page/Item:Hand_Axe_of_the_Undying_Age,33,Hand Axes,Weapon,Orange|Purple,category,671058,owned socket tail
+/page/Item:Legendary_Calamitous_Hand_Axe,34,Hand Axes,Weapon,Orange|Purple,category,671058,owned socket tail
+/page/Item:Legendary_Cataclysmic_Hand_Axe,34,Hand Axes,Weapon,Orange|Purple,category,671058,owned socket tail
+/page/Item:Legendary_Duergarcraft_Hand_Axe,35,Hand Axes,Weapon,Orange|Purple,category,671058,owned
+/page/Item:Legendary_Hand_Axe_of_the_Oozing_Hunger,35,Hand Axes,Weapon,Orange|Purple,category,671058,owned
