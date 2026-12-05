@@ -346,6 +346,8 @@ def _fixed_item_effects(filename):
                   and row["printed"] in {"1", "2", "3"}):
                 # Preserve the catalog label for display. The scorer already excludes it.
                 grant = {"name": row["effect"], "type": row["bonus_type"], "value": row["printed"]}
+            elif filename == "fixed_intensity.csv" and row["effect"].endswith(" Intensity") and row["bonus_type"] in {"Enhancement", "Insight", "Quality"}:
+                grant = {"name": row["effect"], "type": row["bonus_type"], "value": row["printed"]}
             elif row["effect"] == "Void Lore" and filename == "fixed_equipment_lore.csv" and row["bonus_type"] == "Equipment":
                 grant = {"name": "Negative Lore", "type": "Equipment", "value": row["printed"]}
             elif row["effect"] == "Insightful Void Lore" and row["bonus_type"] == "Insight":
@@ -384,7 +386,8 @@ def apply(raw_items, shard: dict, switched=SWITCHED):
     recipe_headings = _fixed_item_effects("cannith_recipe_headings.csv")
     recipe_headings.update(_fixed_item_effects("cove_tier_labels.csv"))
     equipment_lore = _fixed_item_effects("fixed_equipment_lore.csv")
-    fixed_item_layers = (_fixed_item_effects("fixed_activated_effects.csv"),
+    intensity = _fixed_item_effects("fixed_intensity.csv")
+    fixed_item_layers = (intensity, _fixed_item_effects("fixed_activated_effects.csv"),
                          _fixed_item_effects("fixed_named_effect_families.csv"),
                          _fixed_item_effects("fixed_accessory_families.csv"),
                          _fixed_item_effects("fixed_alchemical_attunements.csv"),
@@ -437,7 +440,7 @@ def apply(raw_items, shard: dict, switched=SWITCHED):
             for pos, grant in sorted(placements, key=lambda pair: pair[0]):
                 if not 0 <= pos <= len(affixes) or any(
                         a["name"] == grant["name"] and (layer is not recipe_headings or a["value"] == grant["value"])
-                        and (grant["name"] not in {"Armor Class", "Doubleshot", "Armor-Piercing", "Assassinate", "Stunning", "Vertigo", "Deception"} or a["type"] == grant["type"])
+                        and ((layer is not intensity and grant["name"] not in {"Armor Class", "Doubleshot", "Armor-Piercing", "Assassinate", "Stunning", "Vertigo", "Deception"}) or a["type"] == grant["type"])
                         for a in affixes):
                     raise ValueError(f"Recheck {grant['name']} placement on {it['name']}")
                 affixes.insert(pos, grant.copy())
