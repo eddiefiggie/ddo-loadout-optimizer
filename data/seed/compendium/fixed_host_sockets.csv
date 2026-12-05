@@ -3790,3 +3790,108 @@ item_path,ml,category,slot,ordered_colors,source_kind,revision,status
 /page/Item:The_Deep_Father%27s_Fang,35,Daggers,Weapon,Orange|Purple,category,671053,owned
 /page/Item:Legendary_Flotsam_(level_36),36,Daggers,Weapon,Red,category,671053,owned
 /page/Item:Legendary_Ornamented_Dagger_(level_36),36,Daggers,Weapon,Orange,category,671053,owned
+/page/Item:Acidic_Sphere,10,Orbs,Offhand,Orange,category,383631,owned
+/page/Item:Arcane_Contraption,8,Orbs,Offhand,Purple,category,383631,owned socket tail
+/page/Item:Blazing_Sun,18,Orbs,Offhand,Orange,category,383631,owned
+/page/Item:Bolt_Sphere,10,Orbs,Offhand,Orange,category,383631,owned
+"/page/Item:Brimstone,_the_Heart_of_the_Dracolich",33,Orbs,Offhand,Purple|Orange,category,383631,socket list hold
+/page/Item:Coalesced_Coinage,6,Orbs,Offhand,Purple,category,383631,owned
+/page/Item:Concentrated_Chaos,17,Orbs,Offhand,Purple,category,383631,owned socket tail
+/page/Item:Core_of_a_War_Machine,18,Orbs,Offhand,Purple,category,383631,owned
+/page/Item:Cursed_Skull,14,Orbs,Offhand,Purple,category,383631,owned
+/page/Item:Darksphere,21,Orbs,Offhand,Purple,category,383631,owned
+/page/Item:Death%27s_Anchor,8,Orbs,Offhand,Purple,category,383631,owned socket tail
+/page/Item:Death%27s_Handiwork,15,Orbs,Offhand,Orange,category,383631,owned
+/page/Item:Dinosaur_Bone_Orb,31,Orbs,Offhand,Orange|Purple,category,383631,owned socket tail
+/page/Item:Echo_of_The_Tome_of_Strahd,28,Orbs,Offhand,Orange|Purple,category,383631,owned
+/page/Item:Epic_Blazing_Sun,26,Orbs,Offhand,Orange,category,383631,owned
+/page/Item:Epic_Coalesced_Coinage,21,Orbs,Offhand,Purple,category,383631,owned
+/page/Item:Epic_Immaculate_Globe,20,Orbs,Offhand,Purple,category,383631,owned
+/page/Item:Epic_Increased_Potential,28,Orbs,Offhand,Orange,category,383631,owned
+/page/Item:Epic_The_Drowned_(level_20),20,Orbs,Offhand,Blue,category,383631,owned
+/page/Item:Epic_The_Drowned_(level_24),24,Orbs,Offhand,Blue,category,383631,owned
+/page/Item:Epic_The_Drowned_(level_28),28,Orbs,Offhand,Blue,category,383631,owned
+/page/Item:Feast_of_the_Four_Fighters_Commemorative_Cookbook,18,Orbs,Offhand,Purple,category,383631,owned
+/page/Item:Flame_Sphere,10,Orbs,Offhand,Orange,category,383631,owned
+/page/Item:Flickering_Divinity,8,Orbs,Offhand,Purple,category,383631,owned socket tail
+/page/Item:Forgotten_Tome,18,Orbs,Offhand,Purple,category,383631,owned
+/page/Item:Frostwell,8,Orbs,Offhand,Purple,category,383631,owned socket tail
+/page/Item:Glacial_Sphere,10,Orbs,Offhand,Orange,category,383631,owned
+/page/Item:Globe_of_Incandescence,21,Orbs,Offhand,Purple,category,383631,owned
+/page/Item:Golden_Orb_of_Death_(level_26),26,Orbs,Offhand,Purple|Orange,category,383631,socket list hold
+/page/Item:Golden_Orb_of_Death_(level_7),7,Orbs,Offhand,Purple|Orange,category,383631,socket list hold
+/page/Item:Hallowsphere,5,Orbs,Offhand,Purple,category,383631,owned
+/page/Item:High_Priestess%27_Focus,11,Orbs,Offhand,Purple,category,383631,owned socket tail
+/page/Item:Hyrsam%27s_Fiddle,29,Orbs,Offhand,Purple|Red,category,383631,owned
+/page/Item:Immaculate_Globe,3,Orbs,Offhand,Purple,category,383631,owned
+/page/Item:Increased_Potential,14,Orbs,Offhand,Orange,category,383631,owned
+/page/Item:Kelas%27_Volatile_Mixture,31,Orbs,Offhand,Orange|Purple,category,383631,owned
+/page/Item:Kinetic_Sphere,3,Orbs,Offhand,Purple,category,383631,owned
+/page/Item:Legendary_Acidic_Sphere,28,Orbs,Offhand,Orange,category,383631,owned
+/page/Item:Legendary_Alchemical_Orb,29,Orbs,Offhand,Red,category,383631,owned
+/page/Item:Legendary_Arcane_Contraption,34,Orbs,Offhand,Purple|Orange,category,383631,socket list hold
+/page/Item:Legendary_Bolt_Sphere,28,Orbs,Offhand,Orange,category,383631,owned
+/page/Item:Legendary_Concentrated_Chaos,29,Orbs,Offhand,Purple,category,383631,owned socket tail
+/page/Item:Legendary_Core_of_a_War_Machine,32,Orbs,Offhand,Purple|Orange,category,383631,socket list hold
+/page/Item:Legendary_Cursed_Skull,29,Orbs,Offhand,Purple,category,383631,owned
+/page/Item:Legendary_Death%27s_Anchor,34,Orbs,Offhand,Purple|Orange,category,383631,socket list hold
+/page/Item:Legendary_Death%27s_Handiwork,29,Orbs,Offhand,Orange,category,383631,owned
+/page/Item:Legendary_Feast_of_the_Four_Fighters_Commemorative_Cookbook,32,Orbs,Offhand,Purple|Orange,category,383631,socket list hold
+/page/Item:Legendary_Flame_Sphere,28,Orbs,Offhand,Orange,category,383631,owned
+/page/Item:Legendary_Flickering_Divinity,34,Orbs,Offhand,Purple|Orange,category,383631,socket list hold
+/page/Item:Legendary_Forgotten_Tome,32,Orbs,Offhand,Purple|Orange,category,383631,socket list hold
+/page/Item:Legendary_Frostwell,34,Orbs,Offhand,Purple|Orange,category,383631,socket list hold
+/page/Item:Legendary_Glacial_Sphere,28,Orbs,Offhand,Orange,category,383631,owned
+/page/Item:Legendary_Hallowsphere,29,Orbs,Offhand,Purple,category,383631,owned
+/page/Item:Legendary_High_Priestess%27_Focus,35,Orbs,Offhand,Purple|Orange,category,383631,socket list hold
+/page/Item:Legendary_Immaculate_Globe,30,Orbs,Offhand,Purple,category,383631,owned
+/page/Item:Legendary_Kinetic_Sphere,29,Orbs,Offhand,Purple,category,383631,owned
+/page/Item:Legendary_Liturgy_of_the_Dark_Six,32,Orbs,Offhand,Purple|Orange,category,383631,socket list hold
+/page/Item:Legendary_Mutilator_of_Minds,28,Orbs,Offhand,Orange,category,383631,owned socket tail
+/page/Item:Legendary_Powder-Packed_Barrel,31,Orbs,Offhand,Purple,category,383631,owned
+/page/Item:Legendary_Resplendant_Fury,29,Orbs,Offhand,Purple,category,383631,owned socket tail
+/page/Item:Legendary_Solid_Sound,29,Orbs,Offhand,Purple,category,383631,owned socket tail
+/page/Item:Legendary_Sporesphere,35,Orbs,Offhand,Purple|Orange,category,383631,socket list hold
+/page/Item:Legendary_Stygian_Wrath,29,Orbs,Offhand,Purple,category,383631,owned socket tail
+/page/Item:Legendary_The_Binding_of_the_Blood,32,Orbs,Offhand,Purple|Orange,category,383631,socket list hold
+/page/Item:Legendary_The_Cold_of_Night,33,Orbs,Offhand,Purple|Orange,category,383631,socket list hold
+/page/Item:Legendary_The_Drowned_(level_32),32,Orbs,Offhand,Blue,category,383631,owned
+/page/Item:Legendary_The_Drowned_(level_36),36,Orbs,Offhand,Blue,category,383631,owned
+/page/Item:Liturgy_of_the_Dark_Six,18,Orbs,Offhand,Purple,category,383631,owned
+/page/Item:Madstone_Skull_(level_12),12,Orbs,Offhand,Blue|Colorless,category,383631,owned
+/page/Item:Madstone_Skull_(level_13),13,Orbs,Offhand,Blue|Yellow,category,383631,socket list hold
+/page/Item:Madstone_Skull_(level_14),14,Orbs,Offhand,Purple|Yellow,category,383631,owned
+/page/Item:Madstone_Skull_(level_23),23,Orbs,Offhand,Purple|Yellow,category,383631,owned
+/page/Item:Madstone_Skull_(level_24),24,Orbs,Offhand,Purple|Orange,category,383631,socket list hold
+/page/Item:Madstone_Skull_(level_25),25,Orbs,Offhand,Purple|Orange,category,383631,socket list hold
+/page/Item:Mutilator_of_Minds,8,Orbs,Offhand,Orange,category,383631,owned socket tail
+/page/Item:Mythic_Blazing_Sun,26,Orbs,Offhand,Orange,category,383631,owned
+/page/Item:Nether_Orb_(level_17),17,Orbs,Offhand,Red,category,383631,owned socket tail
+/page/Item:Nether_Orb_(level_18),18,Orbs,Offhand,Red,category,383631,owned socket tail
+/page/Item:Nether_Orb_(level_19),19,Orbs,Offhand,Red,category,383631,owned socket tail
+/page/Item:Nether_Orb_(level_26),26,Orbs,Offhand,Red,category,383631,owned socket tail
+/page/Item:Nether_Orb_(level_27),27,Orbs,Offhand,Red,category,383631,owned socket tail
+/page/Item:Nether_Orb_(level_28),28,Orbs,Offhand,Red,category,383631,owned socket tail
+/page/Item:Orb_of_Acid,21,Orbs,Offhand,Purple,category,383631,owned
+/page/Item:Orb_of_Electricity,21,Orbs,Offhand,Purple,category,383631,owned
+/page/Item:Orb_of_Flame,21,Orbs,Offhand,Purple,category,383631,owned
+/page/Item:Orb_of_Frost,21,Orbs,Offhand,Purple,category,383631,owned
+/page/Item:Orb_of_Many_Charts,4,Orbs,Offhand,Orange,category,383631,owned
+/page/Item:Powder-Packed_Barrel,7,Orbs,Offhand,Purple,category,383631,owned
+/page/Item:Resplendant_Fury,15,Orbs,Offhand,Purple,category,383631,owned socket tail
+/page/Item:Solid_Sound,17,Orbs,Offhand,Purple,category,383631,owned socket tail
+/page/Item:Sphere_of_Waves,28,Orbs,Offhand,Purple|Orange,category,383631,socket list hold
+/page/Item:Sporesphere,11,Orbs,Offhand,Purple,category,383631,owned socket tail
+/page/Item:Stygian_Wrath,15,Orbs,Offhand,Purple,category,383631,owned socket tail
+/page/Item:The_Binding_of_the_Blood,18,Orbs,Offhand,Purple,category,383631,owned
+/page/Item:The_Butcher%27s_Mind,35,Orbs,Offhand,Orange|Purple,category,383631,owned socket tail
+/page/Item:The_Cold_of_Night,4,Orbs,Offhand,Purple,category,383631,owned
+/page/Item:The_Drowned_(level_12),12,Orbs,Offhand,Blue,category,383631,owned
+/page/Item:The_Drowned_(level_16),16,Orbs,Offhand,Blue,category,383631,owned
+/page/Item:The_Drowned_(level_4),4,Orbs,Offhand,Blue,category,383631,owned
+/page/Item:The_Drowned_(level_8),8,Orbs,Offhand,Blue,category,383631,owned
+/page/Item:The_Heart_of_the_Prince,29,Orbs,Offhand,Purple,category,383631,owned
+/page/Item:The_Legendary_Mistfallen,29,Orbs,Offhand,Purple,category,383631,owned
+/page/Item:The_Mistfallen,10,Orbs,Offhand,Purple,category,383631,owned
+/page/Item:The_Unspeakable_Power,35,Orbs,Offhand,Orange|Purple,category,383631,owned socket tail
+/page/Item:Thunder-Forged_Orb,22,Orbs,Offhand,Orange,category,383631,owned

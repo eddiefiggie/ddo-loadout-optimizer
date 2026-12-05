@@ -864,12 +864,10 @@
                 "value": "38"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot"
-        ],
         "name": "Acidic Sphere",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Acidic_Sphere"
     },
@@ -3727,12 +3725,12 @@
         ],
         "crafting": [
             "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Purple Augment Slot"
+            "Melancholic (Weapon)"
         ],
         "name": "Arcane Contraption",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Arcane_Contraption"
     },
@@ -11637,11 +11635,9 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot"
-        ],
         "name": "Blazing Sun",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Blazing_Sun"
     },
@@ -12859,12 +12855,10 @@
                 "value": "38"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot"
-        ],
         "name": "Bolt Sphere",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Bolt_Sphere"
     },
@@ -24473,11 +24467,9 @@
                 "value": "31"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Coalesced Coinage",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -25652,11 +25644,11 @@
             }
         ],
         "crafting": [
-            "Nearly Finished",
-            "Purple Augment Slot"
+            "Nearly Finished"
         ],
         "name": "Concentrated Chaos",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Concentrated_Chaos"
     },
@@ -26443,12 +26435,10 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Core of a War Machine",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -29939,11 +29929,9 @@
                 "value": "29"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Cursed Skull",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -31075,11 +31063,9 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Darksphere",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Darksphere"
     },
@@ -31545,12 +31531,12 @@
         ],
         "crafting": [
             "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Purple Augment Slot"
+            "Melancholic (Weapon)"
         ],
         "name": "Death's Anchor",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Death%27s_Anchor"
     },
@@ -31641,12 +31627,10 @@
                 "value": "29"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot"
-        ],
         "name": "Death's Handiwork",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Death%27s_Handiwork"
     },
@@ -35726,13 +35710,12 @@
             "Fang (Armor)",
             "Fang (Weapon)",
             "Scale (Armor)",
-            "Scale (Weapon)",
-            "Orange Augment Slot",
-            "Purple Augment Slot"
+            "Scale (Weapon)"
         ],
         "name": "Dinosaur Bone Orb",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -42791,13 +42774,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Echo of The Tome of Strahd",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Echo_of_The_Tome_of_Strahd"
     },
@@ -46129,11 +46109,9 @@
                 "value": "11"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot"
-        ],
         "name": "Epic Blazing Sun",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Blazing_Sun"
     },
@@ -48067,11 +48045,9 @@
                 "value": "57"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Epic Coalesced Coinage",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -53599,11 +53575,9 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Epic Immaculate Globe",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -53635,12 +53609,10 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot"
-        ],
         "name": "Epic Increased Potential",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Increased_Potential"
     },
@@ -61778,11 +61750,9 @@
                 "value": "55"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Epic The Drowned (level 20)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_The_Drowned_(level_20)"
     },
@@ -61819,11 +61789,9 @@
                 "value": "62"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Epic The Drowned (level 24)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_The_Drowned_(level_24)"
     },
@@ -61860,11 +61828,9 @@
                 "value": "69"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Epic The Drowned (level 28)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_The_Drowned_(level_28)"
     },
@@ -65189,11 +65155,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Feast of the Four Fighters Commemorative Cookbook",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Feast_of_the_Four_Fighters_Commemorative_Cookbook"
     },
@@ -68119,12 +68083,10 @@
                 "value": "38"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot"
-        ],
         "name": "Flame Sphere",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Flame_Sphere"
     },
@@ -70271,12 +70233,12 @@
         ],
         "crafting": [
             "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Purple Augment Slot"
+            "Melancholic (Weapon)"
         ],
         "name": "Flickering Divinity",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Flickering_Divinity"
     },
@@ -71128,12 +71090,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Forgotten Tome",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -71878,12 +71838,12 @@
         ],
         "crafting": [
             "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Purple Augment Slot"
+            "Melancholic (Weapon)"
         ],
         "name": "Frostwell",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Frostwell"
     },
@@ -74051,12 +74011,10 @@
                 "value": "38"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot"
-        ],
         "name": "Glacial Sphere",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Glacial_Sphere"
     },
@@ -74835,11 +74793,9 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Globe of Incandescence",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -80290,12 +80246,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Hallowsphere",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -82967,12 +82921,12 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Skill",
-            "Purple Augment Slot"
+            "Nearly Complete: Skill"
         ],
         "name": "High Priestess' Focus",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:High_Priestess%27_Focus"
     },
@@ -83860,13 +83814,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Purple Augment Slot",
-            "Red Augment Slot"
-        ],
         "name": "Hyrsam's Fiddle",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -84518,12 +84469,10 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Immaculate Globe",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -84996,12 +84945,10 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot"
-        ],
         "name": "Increased Potential",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Increased_Potential"
     },
@@ -87491,13 +87438,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Kelas' Volatile Mixture",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -88032,11 +87976,9 @@
                 "value": "47"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Kinetic Sphere",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -90325,12 +90267,10 @@
                 "value": "71"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot"
-        ],
         "name": "Legendary Acidic Sphere",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Acidic_Sphere"
     },
@@ -90849,11 +90789,9 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Legendary Alchemical Orb",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -94122,12 +94060,10 @@
                 "value": "71"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot"
-        ],
         "name": "Legendary Bolt Sphere",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Bolt_Sphere"
     },
@@ -100390,11 +100326,11 @@
             }
         ],
         "crafting": [
-            "Nearly Finished",
-            "Purple Augment Slot"
+            "Nearly Finished"
         ],
         "name": "Legendary Concentrated Chaos",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Concentrated_Chaos"
     },
@@ -102076,11 +102012,9 @@
                 "value": "53"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Cursed Skull",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -102815,12 +102749,10 @@
                 "value": "50"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot"
-        ],
         "name": "Legendary Death's Handiwork",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Death%27s_Handiwork"
     },
@@ -112177,12 +112109,10 @@
                 "value": "71"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot"
-        ],
         "name": "Legendary Flame Sphere",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Flame_Sphere"
     },
@@ -114780,12 +114710,10 @@
                 "value": "71"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot"
-        ],
         "name": "Legendary Glacial Sphere",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Glacial_Sphere"
     },
@@ -118419,12 +118347,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Hallowsphere",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -120532,12 +120458,10 @@
                 "value": "9"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Immaculate Globe",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -122012,11 +121936,9 @@
                 "value": "16"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Kinetic Sphere",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -127170,12 +127092,12 @@
             }
         ],
         "crafting": [
-            "Legendary Slaver's Set Bonus",
-            "Orange Augment Slot"
+            "Legendary Slaver's Set Bonus"
         ],
         "name": "Legendary Mutilator of Minds",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Mutilator_of_Minds"
     },
@@ -130064,12 +129986,10 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Powder-Packed Barrel",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -131397,12 +131317,12 @@
             }
         ],
         "crafting": [
-            "Nearly Finished",
-            "Purple Augment Slot"
+            "Nearly Finished"
         ],
         "name": "Legendary Resplendant Fury",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -139196,11 +139116,11 @@
             }
         ],
         "crafting": [
-            "Nearly Finished",
-            "Purple Augment Slot"
+            "Nearly Finished"
         ],
         "name": "Legendary Solid Sound",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Solid_Sound"
     },
@@ -140724,12 +140644,12 @@
             }
         ],
         "crafting": [
-            "Nearly Finished",
-            "Purple Augment Slot"
+            "Nearly Finished"
         ],
         "name": "Legendary Stygian Wrath",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Stygian_Wrath"
     },
@@ -143303,11 +143223,9 @@
                 "value": "76"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Legendary The Drowned (level 32)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_The_Drowned_(level_32)"
     },
@@ -143344,11 +143262,9 @@
                 "value": "83"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Legendary The Drowned (level 36)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_The_Drowned_(level_36)"
     },
@@ -149818,12 +149734,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Liturgy of the Dark Six",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -152851,13 +152765,10 @@
                 "value": "66"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Madstone Skull (level 12)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Madstone_Skull_(level_12)"
     },
@@ -152897,13 +152808,10 @@
                 "value": "72"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Madstone Skull (level 14)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Madstone_Skull_(level_14)"
     },
@@ -152920,12 +152828,9 @@
                 "value": "108"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Madstone Skull (level 23)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Madstone_Skull_(level_23)"
     },
@@ -160455,12 +160360,12 @@
             }
         ],
         "crafting": [
-            "Slaver's Set Bonus",
-            "Orange Augment Slot"
+            "Slaver's Set Bonus"
         ],
         "name": "Mutilator of Minds",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Mutilator_of_Minds"
     },
@@ -160932,11 +160837,9 @@
                 "value": "11"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot"
-        ],
         "name": "Mythic Blazing Sun",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Mythic_Blazing_Sun"
     },
@@ -161980,12 +161883,12 @@
             }
         ],
         "crafting": [
-            "One of the following",
-            "Red Augment Slot"
+            "One of the following"
         ],
         "name": "Nether Orb (level 17)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Nether_Orb_(level_17)"
     },
@@ -162008,12 +161911,12 @@
             }
         ],
         "crafting": [
-            "One of the following",
-            "Red Augment Slot"
+            "One of the following"
         ],
         "name": "Nether Orb (level 18)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Nether_Orb_(level_18)"
     },
@@ -162036,12 +161939,12 @@
             }
         ],
         "crafting": [
-            "One of the following",
-            "Red Augment Slot"
+            "One of the following"
         ],
         "name": "Nether Orb (level 19)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Nether_Orb_(level_19)"
     },
@@ -162064,12 +161967,12 @@
             }
         ],
         "crafting": [
-            "One of the following",
-            "Red Augment Slot"
+            "One of the following"
         ],
         "name": "Nether Orb (level 26)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Nether_Orb_(level_26)"
     },
@@ -162092,12 +161995,12 @@
             }
         ],
         "crafting": [
-            "One of the following",
-            "Red Augment Slot"
+            "One of the following"
         ],
         "name": "Nether Orb (level 27)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Nether_Orb_(level_27)"
     },
@@ -162120,12 +162023,12 @@
             }
         ],
         "crafting": [
-            "One of the following",
-            "Red Augment Slot"
+            "One of the following"
         ],
         "name": "Nether Orb (level 28)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Nether_Orb_(level_28)"
     },
@@ -165311,11 +165214,9 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Orb of Acid",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -165346,12 +165247,10 @@
                 "type": "Quality",
                 "value": "6"
             }
-        ],
-        "crafting": [
-            "Purple Augment Slot"
         ],
         "name": "Orb of Electricity",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -165382,12 +165281,10 @@
                 "type": "Quality",
                 "value": "6"
             }
-        ],
-        "crafting": [
-            "Purple Augment Slot"
         ],
         "name": "Orb of Flame",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -165419,11 +165316,9 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Orb of Frost",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -165440,11 +165335,9 @@
                 "value": "63"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot"
-        ],
         "name": "Orb of Many Charts",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -170698,12 +170591,10 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Powder-Packed Barrel",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -174670,12 +174561,12 @@
             }
         ],
         "crafting": [
-            "Nearly Finished",
-            "Purple Augment Slot"
+            "Nearly Finished"
         ],
         "name": "Resplendant Fury",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -192572,11 +192463,11 @@
             }
         ],
         "crafting": [
-            "Nearly Finished",
-            "Purple Augment Slot"
+            "Nearly Finished"
         ],
         "name": "Solid Sound",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Solid_Sound"
     },
@@ -195562,12 +195453,12 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Healing Amplification",
-            "Purple Augment Slot"
+            "Nearly Complete: Healing Amplification"
         ],
         "name": "Sporesphere",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -198281,12 +198172,12 @@
             }
         ],
         "crafting": [
-            "Nearly Finished",
-            "Purple Augment Slot"
+            "Nearly Finished"
         ],
         "name": "Stygian Wrath",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Stygian_Wrath"
     },
@@ -203085,12 +202976,10 @@
                 "value": "29"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "The Binding of the Blood",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -203471,13 +203360,12 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Spell Focus",
-            "Orange Augment Slot",
-            "Purple Augment Slot"
+            "Nearly Complete: Spell Focus"
         ],
         "name": "The Butcher's Mind",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -203644,11 +203532,9 @@
                 "value": "8"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "The Cold of Night",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -204375,11 +204261,9 @@
                 "value": "42"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "The Drowned (level 12)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:The_Drowned_(level_12)"
     },
@@ -204416,11 +204300,9 @@
                 "value": "48"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "The Drowned (level 16)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:The_Drowned_(level_16)"
     },
@@ -204457,11 +204339,9 @@
                 "value": "27"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "The Drowned (level 4)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:The_Drowned_(level_4)"
     },
@@ -204498,11 +204378,9 @@
                 "value": "35"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "The Drowned (level 8)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:The_Drowned_(level_8)"
     },
@@ -205376,12 +205254,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "The Heart of the Prince",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -206512,12 +206388,10 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "The Legendary Mistfallen",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -207009,12 +206883,10 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "The Mistfallen",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -208965,13 +208837,12 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Spell Focus",
-            "Orange Augment Slot",
-            "Purple Augment Slot"
+            "Nearly Complete: Spell Focus"
         ],
         "name": "The Unspeakable Power",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -211212,11 +211083,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot"
-        ],
         "name": "Thunder-Forged Orb",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Thunder-Forged_Orb"
     },
