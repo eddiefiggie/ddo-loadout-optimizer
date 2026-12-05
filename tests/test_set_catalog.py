@@ -197,3 +197,11 @@ def test_physical_planner_remainder_has_no_wiki_or_augment_owned_definitions():
         physical = json.load(fh)
     assert physical
     assert physical == SC.load_raw()
+
+
+def test_companion_only_tiers_are_defined_without_player_affix_credit():
+    names = ["Deadly Diabolist", "Epic Deadly Diabolist", "Legendary Deadly Diabolist"]
+    coverage = SC.parse_rate(SC.catalog_from_raw({}), names)
+    assert coverage["sets_total"] == 3
+    assert coverage["sets_with_applied_affixes"] == coverage["affixes_applied"] == 0
+    assert coverage["membership_only_sets"] == []

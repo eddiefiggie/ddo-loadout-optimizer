@@ -4696,9 +4696,6 @@
         "quests": [
             "This Old Haunt"
         ],
-        "sets": [
-            "Remodeling Renegade"
-        ],
         "slot": "Cloak",
         "type": "Back items",
         "url": "/page/Item:Architect%27s_Cloak"
@@ -4879,9 +4876,6 @@
         "pack": "Masterminds of Sharn",
         "quests": [
             "No Refunds"
-        ],
-        "sets": [
-            "Arcsteel Battlemage"
         ],
         "slot": "Helm",
         "type": "Head items",
@@ -7237,9 +7231,6 @@
         "quests": [
             "The Same Old Song"
         ],
-        "sets": [
-            "Arcsteel Battlemage"
-        ],
         "slot": "Gloves",
         "type": "Hand items",
         "url": "/page/Item:Attunement_Gauntlets"
@@ -8953,9 +8944,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "An Invitation to Dinner"
-        ],
-        "sets": [
-            "Beacon of Magic Set (Heroic)"
         ],
         "slot": "Armor",
         "type": "Cloth armor",
@@ -14641,9 +14629,6 @@
         "quests": [
             "Old Baba's Hut"
         ],
-        "sets": [
-            "Crypt Raider Set (Legendary)"
-        ],
         "slot": "Trinket",
         "type": "Trinket items",
         "url": "/page/Item:Bloodrage_Chrism"
@@ -15276,9 +15261,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "Into the Mists"
-        ],
-        "sets": [
-            "Beacon of Magic Set (Heroic)"
         ],
         "slot": "Gloves",
         "type": "Hand items",
@@ -17643,9 +17625,6 @@
         "quests": [
             "Sands of Menechtarun"
         ],
-        "sets": [
-            "The Desert's Burning Sun"
-        ],
         "slot": "Bracers",
         "type": "Wrist items",
         "url": "/page/Item:Bracers_of_the_Hunter"
@@ -17853,9 +17832,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "The Final Vintage"
-        ],
-        "sets": [
-            "Silent Avenger Set (Heroic)"
         ],
         "slot": "Belt",
         "type": "Waist items",
@@ -21102,9 +21078,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "Sunrise"
-        ],
-        "sets": [
-            "Beacon of Magic Set (Heroic)"
         ],
         "slot": "Belt",
         "type": "Waist items",
@@ -29560,9 +29533,6 @@
         "quests": [
             "The Curse of Strahd"
         ],
-        "sets": [
-            "Crypt Raider Set (Legendary)"
-        ],
         "slot": "Armor",
         "type": "Medium armor",
         "url": "/page/Item:Coat_of_Van_Richten"
@@ -29603,9 +29573,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "Sealed in Amber"
-        ],
-        "sets": [
-            "Crypt Raider Set (Heroic)"
         ],
         "slot": "Armor",
         "type": "Medium armor",
@@ -35825,9 +35792,6 @@
         "quests": [
             "An Invitation to Dinner"
         ],
-        "sets": [
-            "Crypt Raider Set (Heroic)"
-        ],
         "slot": "Trinket",
         "type": "Trinket items",
         "url": "/page/Item:Cursebane_Focus"
@@ -40582,9 +40546,6 @@
         "quests": [
             "Soul Survivor"
         ],
-        "sets": [
-            "Feywild Dreamer"
-        ],
         "slot": "Gloves",
         "type": "Hand items",
         "url": "/page/Item:Delicate_Thimbletips"
@@ -40803,9 +40764,6 @@
         "quests": [
             "This Old Haunt"
         ],
-        "sets": [
-            "Remodeling Renegade"
-        ],
         "slot": "Weapon",
         "type": "Mauls",
         "url": "/page/Item:Demolition_Maul"
@@ -40838,9 +40796,6 @@
         "pack": "Demon Sands",
         "quests": [
             "Zawabi's Revenge"
-        ],
-        "sets": [
-            "Menechtarun Scavenger"
         ],
         "slot": "Armor",
         "type": "Light armor",
@@ -41683,9 +41638,6 @@
         "quests": [
             "The Chronoscope"
         ],
-        "sets": [
-            "Deadly Diabolist"
-        ],
         "slot": "Armor",
         "type": "Docents",
         "url": "/page/Item:Diabolist%27s_Docent"
@@ -41721,9 +41673,6 @@
         "pack": "Devil Assault",
         "quests": [
             "The Chronoscope"
-        ],
-        "sets": [
-            "Deadly Diabolist"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -41765,9 +41714,6 @@
         "pack": "Devil Assault",
         "quests": [
             "The Chronoscope"
-        ],
-        "sets": [
-            "Deadly Diabolist"
         ],
         "slot": "Armor",
         "type": "Cloth armor",
@@ -43639,9 +43585,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "Sunrise"
-        ],
-        "sets": [
-            "Silent Avenger Set (Heroic)"
         ],
         "slot": "Armor",
         "type": "Cloth armor",
@@ -51050,9 +50993,6 @@
         "quests": [
             "Sands of Menechtarun"
         ],
-        "sets": [
-            "Menechtarun Scavenger"
-        ],
         "slot": "Weapon",
         "type": "Khopeshes",
         "url": "/page/Item:Dynastic_Falcata"
@@ -53777,9 +53717,6 @@
         "quests": [
             "Thralls of the Fungus Lord"
         ],
-        "sets": [
-            "Part of the Family"
-        ],
         "slot": "Armor",
         "type": "Medium armor",
         "url": "/page/Item:Enforcer%27s_Coat"
@@ -53820,9 +53757,6 @@
         "pack": "Masterminds of Sharn",
         "quests": [
             "The Wraithcallers"
-        ],
-        "sets": [
-            "Part of the Family"
         ],
         "slot": "Armor",
         "type": "Heavy armor",
@@ -55921,9 +55855,6 @@
         "name": "Epic Bracers of the Hunter",
         "quests": [
             "Sands of Menechtarun"
-        ],
-        "sets": [
-            "The Epic Desert's Burning Sun"
         ],
         "slot": "Bracers",
         "type": "Wrist items",
@@ -59058,9 +58989,6 @@
         ],
         "ml": 20,
         "name": "Epic Diabolist's Docent",
-        "sets": [
-            "Epic Deadly Diabolist"
-        ],
         "slot": "Armor",
         "type": "Docents",
         "url": "/page/Item:Epic_Diabolist%27s_Docent"
@@ -59094,9 +59022,6 @@
         ],
         "ml": 20,
         "name": "Epic Diabolist's Ring",
-        "sets": [
-            "Epic Deadly Diabolist"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Epic_Diabolist%27s_Ring"
@@ -59140,9 +59065,6 @@
         ],
         "ml": 20,
         "name": "Epic Diabolist's Robe",
-        "sets": [
-            "Epic Deadly Diabolist"
-        ],
         "slot": "Armor",
         "type": "Cloth armor",
         "url": "/page/Item:Epic_Diabolist%27s_Robe"
@@ -62206,9 +62128,6 @@
         ],
         "ml": 20,
         "name": "Epic Firestorm Greaves",
-        "sets": [
-            "The Epic Desert's Burning Sun"
-        ],
         "slot": "Boots",
         "type": "Feet items",
         "url": "/page/Item:Epic_Firestorm_Greaves"
@@ -63104,9 +63023,6 @@
         "name": "Epic Green Blade",
         "quests": [
             "Epic Crafting"
-        ],
-        "sets": [
-            "The Epic Desert's Biting Sands"
         ],
         "slot": "Weapon",
         "type": "Kukris",
@@ -64838,9 +64754,6 @@
         ],
         "ml": 20,
         "name": "Epic Lion-headed Belt Buckle",
-        "sets": [
-            "The Epic Desert's Burning Sun"
-        ],
         "slot": "Belt",
         "type": "Waist items",
         "url": "/page/Item:Epic_Lion-headed_Belt_Buckle"
@@ -67624,9 +67537,6 @@
         ],
         "ml": 20,
         "name": "Epic Ring of Spell Storing",
-        "sets": [
-            "The Epic Desert's Biting Sands"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Epic_Ring_of_Spell_Storing"
@@ -68167,9 +68077,6 @@
         ],
         "ml": 20,
         "name": "Epic Robe of Fire",
-        "sets": [
-            "The Epic Desert's Burning Sun"
-        ],
         "slot": "Armor",
         "type": "Cloth armor",
         "url": "/page/Item:Epic_Robe_of_Fire"
@@ -69818,9 +69725,6 @@
         ],
         "ml": 20,
         "name": "Epic Shard of Vollun",
-        "sets": [
-            "The Epic Desert's Burning Sun"
-        ],
         "slot": "Trinket",
         "type": "Trinket items",
         "url": "/page/Item:Epic_Shard_of_Vollun"
@@ -70763,9 +70667,6 @@
         "quests": [
             "Epic Crafting"
         ],
-        "sets": [
-            "The Epic Desert's Biting Sands"
-        ],
         "slot": "Weapon",
         "type": "Long Swords",
         "url": "/page/Item:Epic_Sirocco"
@@ -71491,9 +71392,6 @@
         "quests": [
             "Epic Crafting"
         ],
-        "sets": [
-            "The Epic Desert's Biting Sands"
-        ],
         "slot": "Weapon",
         "type": "Quarterstaffs",
         "url": "/page/Item:Epic_Staff_of_Arcane_Power"
@@ -71549,9 +71447,6 @@
         "name": "Epic Staff of Inner Sight",
         "quests": [
             "Epic Crafting"
-        ],
-        "sets": [
-            "The Epic Desert's Biting Sands"
         ],
         "slot": "Weapon",
         "type": "Quarterstaffs",
@@ -73869,9 +73764,6 @@
         "quests": [
             "Epic Crafting"
         ],
-        "sets": [
-            "The Epic Desert's Burning Sun"
-        ],
         "slot": "Weapon",
         "type": "Quarterstaffs",
         "url": "/page/Item:Epic_Tinder"
@@ -73940,9 +73832,6 @@
         ],
         "ml": 20,
         "name": "Epic Torc of Prince Raiyum-de II",
-        "sets": [
-            "The Epic Desert's Biting Sands"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Epic_Torc_of_Prince_Raiyum-de_II"
@@ -74886,9 +74775,6 @@
         "name": "Epic Xuum",
         "quests": [
             "Epic Crafting"
-        ],
-        "sets": [
-            "The Epic Desert's Burning Sun"
         ],
         "slot": "Weapon",
         "type": "Falchions",
@@ -76438,9 +76324,6 @@
         "quests": [
             "The Offshore Account"
         ],
-        "sets": [
-            "Profane Experiment"
-        ],
         "slot": "Armor",
         "type": "Cloth armor",
         "url": "/page/Item:Experiment_Garb"
@@ -76504,9 +76387,6 @@
         "name": "Experimenter's Goggles",
         "quests": [
             "The Underlane Assignment"
-        ],
-        "sets": [
-            "Profane Experiment"
         ],
         "slot": "Goggles",
         "type": "Eye items",
@@ -77259,9 +77139,6 @@
         "quests": [
             "House of Pain"
         ],
-        "sets": [
-            "Part of the Family"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Family_Recruit_Sigil"
@@ -77609,9 +77486,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "Ravens' Bane"
-        ],
-        "sets": [
-            "Knight of the Shadows Set (Heroic)"
         ],
         "slot": "Goggles",
         "type": "Eye items",
@@ -79231,9 +79105,6 @@
         "quests": [
             "Safety in Numbers"
         ],
-        "sets": [
-            "Feywild Dreamer"
-        ],
         "slot": "Armor",
         "type": "Light armor",
         "url": "/page/Item:Feycraft_Mail"
@@ -79268,9 +79139,6 @@
         "name": "Feyweave Robe",
         "quests": [
             "The Underlane Assignment"
-        ],
-        "sets": [
-            "Feywild Dreamer"
         ],
         "slot": "Armor",
         "type": "Cloth armor",
@@ -80085,9 +79953,6 @@
         "name": "Firestorm Greaves",
         "quests": [
             "Sands of Menechtarun"
-        ],
-        "sets": [
-            "The Desert's Burning Sun"
         ],
         "slot": "Boots",
         "type": "Feet items",
@@ -82932,9 +82797,6 @@
         "quests": [
             "Black Dragonscale Armor"
         ],
-        "sets": [
-            "Draconic Ferocity"
-        ],
         "slot": "Armor",
         "type": "Light armor",
         "url": "/page/Item:Flawless_Black_Dragonhide_Armor"
@@ -82964,9 +82826,6 @@
         "name": "Flawless Black Dragonplate Armor",
         "quests": [
             "Black Dragonscale Armor"
-        ],
-        "sets": [
-            "Draconic Ferocity"
         ],
         "slot": "Armor",
         "type": "Heavy armor",
@@ -82998,9 +82857,6 @@
         "quests": [
             "Black Dragonscale Armor"
         ],
-        "sets": [
-            "Draconic Ferocity"
-        ],
         "slot": "Armor",
         "type": "Medium armor",
         "url": "/page/Item:Flawless_Black_Dragonscale_Armor"
@@ -83031,9 +82887,6 @@
         "quests": [
             "Black Dragonscale Armor"
         ],
-        "sets": [
-            "Draconic Ferocity"
-        ],
         "slot": "Armor",
         "type": "Docents",
         "url": "/page/Item:Flawless_Black_Dragonscale_Docent"
@@ -83058,9 +82911,6 @@
         "name": "Flawless Black Dragonscale Robe",
         "quests": [
             "Black Dragonscale Armor"
-        ],
-        "sets": [
-            "Draconic Ferocity"
         ],
         "slot": "Armor",
         "type": "Cloth armor",
@@ -83107,9 +82957,6 @@
         "quests": [
             "Blue Dragonscale Armor"
         ],
-        "sets": [
-            "Draconic Mind"
-        ],
         "slot": "Armor",
         "type": "Light armor",
         "url": "/page/Item:Flawless_Blue_Dragonhide_Armor"
@@ -83154,9 +83001,6 @@
         "name": "Flawless Blue Dragonplate Armor",
         "quests": [
             "Blue Dragonscale Armor"
-        ],
-        "sets": [
-            "Draconic Mind"
         ],
         "slot": "Armor",
         "type": "Heavy armor",
@@ -83203,9 +83047,6 @@
         "quests": [
             "Blue Dragonscale Armor"
         ],
-        "sets": [
-            "Draconic Mind"
-        ],
         "slot": "Armor",
         "type": "Medium armor",
         "url": "/page/Item:Flawless_Blue_Dragonscale_Armor"
@@ -83251,9 +83092,6 @@
         "quests": [
             "Black Dragonscale Armor"
         ],
-        "sets": [
-            "Draconic Mind"
-        ],
         "slot": "Armor",
         "type": "Docents",
         "url": "/page/Item:Flawless_Blue_Dragonscale_Docent"
@@ -83293,9 +83131,6 @@
         "name": "Flawless Blue Dragonscale Robe",
         "quests": [
             "Blue Dragonscale Armor"
-        ],
-        "sets": [
-            "Draconic Mind"
         ],
         "slot": "Armor",
         "type": "Cloth armor",
@@ -83337,9 +83172,6 @@
         "quests": [
             "White Dragonscale Armor"
         ],
-        "sets": [
-            "Draconic Resilience"
-        ],
         "slot": "Armor",
         "type": "Light armor",
         "url": "/page/Item:Flawless_White_Dragonhide_Armor"
@@ -83379,9 +83211,6 @@
         "name": "Flawless White Dragonplate Armor",
         "quests": [
             "White Dragonscale Armor"
-        ],
-        "sets": [
-            "Draconic Resilience"
         ],
         "slot": "Armor",
         "type": "Heavy armor",
@@ -83423,9 +83252,6 @@
         "quests": [
             "White Dragonscale Armor"
         ],
-        "sets": [
-            "Draconic Resilience"
-        ],
         "slot": "Armor",
         "type": "Medium armor",
         "url": "/page/Item:Flawless_White_Dragonscale_Armor"
@@ -83466,9 +83292,6 @@
         "quests": [
             "Black Dragonscale Armor"
         ],
-        "sets": [
-            "Draconic Resilience"
-        ],
         "slot": "Armor",
         "type": "Docents",
         "url": "/page/Item:Flawless_White_Dragonscale_Docent"
@@ -83503,9 +83326,6 @@
         "name": "Flawless White Dragonscale Robe",
         "quests": [
             "White Dragonscale Armor"
-        ],
-        "sets": [
-            "Draconic Resilience"
         ],
         "slot": "Armor",
         "type": "Cloth armor",
@@ -88665,9 +88485,6 @@
         "quests": [
             "Finding Dorris"
         ],
-        "sets": [
-            "Feywild Dreamer"
-        ],
         "slot": "Armor",
         "type": "Docents",
         "url": "/page/Item:Glass_Heart"
@@ -91164,9 +90981,6 @@
         "quests": [
             "The Offshore Account"
         ],
-        "sets": [
-            "Feywild Dreamer"
-        ],
         "slot": "Cloak",
         "type": "Back items",
         "url": "/page/Item:Gossamer_Weave"
@@ -93638,9 +93452,6 @@
         "pack": "Demon Sands",
         "quests": [
             "Zawabi's Revenge"
-        ],
-        "sets": [
-            "The Desert's Biting Sands"
         ],
         "slot": "Weapon",
         "type": "Kukris",
@@ -96188,9 +95999,6 @@
         "quests": [
             "Blown Deadline"
         ],
-        "sets": [
-            "Part of the Family"
-        ],
         "slot": "Gloves",
         "type": "Hand items",
         "url": "/page/Item:Hammerfist"
@@ -98240,9 +98048,6 @@
         "quests": [
             "Return to Gianthold Tor"
         ],
-        "sets": [
-            "Draconic Ferocity"
-        ],
         "slot": "Helm",
         "type": "Head items",
         "url": "/page/Item:Helm_of_the_Black_Dragon_(level_23)"
@@ -98259,9 +98064,6 @@
         "quests": [
             "Return to Gianthold Tor"
         ],
-        "sets": [
-            "Draconic Ferocity"
-        ],
         "slot": "Helm",
         "type": "Head items",
         "url": "/page/Item:Helm_of_the_Black_Dragon_(level_24)"
@@ -98277,9 +98079,6 @@
         "name": "Helm of the Black Dragon (level 25)",
         "quests": [
             "Return to Gianthold Tor"
-        ],
-        "sets": [
-            "Draconic Ferocity"
         ],
         "slot": "Helm",
         "type": "Head items",
@@ -98360,9 +98159,6 @@
         "quests": [
             "Return to Gianthold Tor"
         ],
-        "sets": [
-            "Draconic Mind"
-        ],
         "slot": "Helm",
         "type": "Head items",
         "url": "/page/Item:Helm_of_the_Blue_Dragon_(level_23)"
@@ -98379,9 +98175,6 @@
         "quests": [
             "Return to Gianthold Tor"
         ],
-        "sets": [
-            "Draconic Mind"
-        ],
         "slot": "Helm",
         "type": "Head items",
         "url": "/page/Item:Helm_of_the_Blue_Dragon_(level_24)"
@@ -98397,9 +98190,6 @@
         "name": "Helm of the Blue Dragon (level 25)",
         "quests": [
             "Return to Gianthold Tor"
-        ],
-        "sets": [
-            "Draconic Mind"
         ],
         "slot": "Helm",
         "type": "Head items",
@@ -98500,9 +98290,6 @@
         "pack": "Masterminds of Sharn",
         "quests": [
             "Project Nemesis"
-        ],
-        "sets": [
-            "Legendary Wallwatch"
         ],
         "slot": "Helm",
         "type": "Head items",
@@ -98738,9 +98525,6 @@
         "quests": [
             "Return to Gianthold Tor"
         ],
-        "sets": [
-            "Draconic Resilience"
-        ],
         "slot": "Helm",
         "type": "Head items",
         "url": "/page/Item:Helm_of_the_White_Dragon_(level_23)"
@@ -98757,9 +98541,6 @@
         "quests": [
             "Return to Gianthold Tor"
         ],
-        "sets": [
-            "Draconic Resilience"
-        ],
         "slot": "Helm",
         "type": "Head items",
         "url": "/page/Item:Helm_of_the_White_Dragon_(level_24)"
@@ -98775,9 +98556,6 @@
         "name": "Helm of the White Dragon (level 25)",
         "quests": [
             "Return to Gianthold Tor"
-        ],
-        "sets": [
-            "Draconic Resilience"
         ],
         "slot": "Helm",
         "type": "Head items",
@@ -99263,9 +99041,6 @@
         "name": "Home Renovation Hat",
         "quests": [
             "This Old Haunt"
-        ],
-        "sets": [
-            "Remodeling Renegade"
         ],
         "slot": "Helm",
         "type": "Head items",
@@ -104408,9 +104183,6 @@
         "quests": [
             "Cauldron of Sora Katra"
         ],
-        "sets": [
-            "Wrath of Sora Kell"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Katra%27s_Razor_Wit"
@@ -104442,9 +104214,6 @@
         "name": "Katra's Wit",
         "quests": [
             "Diplomatic Impunity"
-        ],
-        "sets": [
-            "Wrath of Sora Kell"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -109196,9 +108965,6 @@
         "quests": [
             "This Old Haunt"
         ],
-        "sets": [
-            "Legendary Remodeling Renegade"
-        ],
         "slot": "Cloak",
         "type": "Back items",
         "url": "/page/Item:Legendary_Architect%27s_Cloak"
@@ -109234,9 +109000,6 @@
         "pack": "Masterminds of Sharn",
         "quests": [
             "No Refunds"
-        ],
-        "sets": [
-            "Legendary Arcsteel Battlemage"
         ],
         "slot": "Helm",
         "type": "Head items",
@@ -109586,9 +109349,6 @@
         "pack": "Masterminds of Sharn",
         "quests": [
             "The Same Old Song"
-        ],
-        "sets": [
-            "Legendary Arcsteel Battlemage"
         ],
         "slot": "Gloves",
         "type": "Hand items",
@@ -110370,9 +110130,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "An Invitation to Dinner"
-        ],
-        "sets": [
-            "Beacon of Magic Set (Legendary)"
         ],
         "slot": "Armor",
         "type": "Cloth armor",
@@ -112363,9 +112120,6 @@
         "quests": [
             "Into the Mists"
         ],
-        "sets": [
-            "Beacon of Magic Set (Legendary)"
-        ],
         "slot": "Gloves",
         "type": "Hand items",
         "url": "/page/Item:Legendary_Blurfingered_Gloves"
@@ -113563,9 +113317,6 @@
         ],
         "ml": 30,
         "name": "Legendary Bracers of the Hunter",
-        "sets": [
-            "The Legendary Desert's Burning Sun"
-        ],
         "slot": "Bracers",
         "type": "Wrist items",
         "url": "/page/Item:Legendary_Bracers_of_the_Hunter"
@@ -113677,9 +113428,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "The Final Vintage"
-        ],
-        "sets": [
-            "Silent Avenger Set (Legendary)"
         ],
         "slot": "Belt",
         "type": "Waist items",
@@ -114875,9 +114623,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "Sunrise"
-        ],
-        "sets": [
-            "Beacon of Magic Set (Legendary)"
         ],
         "slot": "Belt",
         "type": "Waist items",
@@ -119324,9 +119069,6 @@
         "quests": [
             "Sealed in Amber"
         ],
-        "sets": [
-            "Crypt Raider Set (Legendary)"
-        ],
         "slot": "Armor",
         "type": "Medium armor",
         "url": "/page/Item:Legendary_Coat_of_the_Traveler"
@@ -121831,9 +121573,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "An Invitation to Dinner"
-        ],
-        "sets": [
-            "Crypt Raider Set (Legendary)"
         ],
         "slot": "Trinket",
         "type": "Trinket items",
@@ -125265,9 +125004,6 @@
         "quests": [
             "Soul Survivor"
         ],
-        "sets": [
-            "Legendary Feywild Dreamer"
-        ],
         "slot": "Gloves",
         "type": "Hand items",
         "url": "/page/Item:Legendary_Delicate_Thimbletips"
@@ -125372,9 +125108,6 @@
         "name": "Legendary Demolition Maul",
         "quests": [
             "This Old Haunt"
-        ],
-        "sets": [
-            "Legendary Remodeling Renegade"
         ],
         "slot": "Weapon",
         "type": "Mauls",
@@ -125844,9 +125577,6 @@
         "quests": [
             "The Chronoscope (Legendary)"
         ],
-        "sets": [
-            "Legendary Deadly Diabolist"
-        ],
         "slot": "Armor",
         "type": "Docents",
         "url": "/page/Item:Legendary_Diabolist%27s_Docent"
@@ -125882,9 +125612,6 @@
         "name": "Legendary Diabolist's Ring",
         "quests": [
             "The Chronoscope (Legendary)"
-        ],
-        "sets": [
-            "Legendary Deadly Diabolist"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -125931,9 +125658,6 @@
         "name": "Legendary Diabolist's Robe",
         "quests": [
             "The Chronoscope (Legendary)"
-        ],
-        "sets": [
-            "Legendary Deadly Diabolist"
         ],
         "slot": "Armor",
         "type": "Cloth armor",
@@ -126011,9 +125735,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "Sunrise"
-        ],
-        "sets": [
-            "Silent Avenger Set (Legendary)"
         ],
         "slot": "Armor",
         "type": "Cloth armor",
@@ -130836,9 +130557,6 @@
         "quests": [
             "Thralls of the Fungus Lord"
         ],
-        "sets": [
-            "Legendary Part of the Family"
-        ],
         "slot": "Armor",
         "type": "Medium armor",
         "url": "/page/Item:Legendary_Enforcer%27s_Coat"
@@ -130879,9 +130597,6 @@
         "pack": "Masterminds of Sharn",
         "quests": [
             "The Wraithcallers"
-        ],
-        "sets": [
-            "Legendary Part of the Family"
         ],
         "slot": "Armor",
         "type": "Heavy armor",
@@ -131283,9 +130998,6 @@
         "quests": [
             "The Offshore Account"
         ],
-        "sets": [
-            "Legendary Profane Experiment"
-        ],
         "slot": "Armor",
         "type": "Cloth armor",
         "url": "/page/Item:Legendary_Experiment_Garb"
@@ -131348,9 +131060,6 @@
         "name": "Legendary Experimenter's Goggles",
         "quests": [
             "The Underlane Assignment"
-        ],
-        "sets": [
-            "Legendary Profane Experiment"
         ],
         "slot": "Goggles",
         "type": "Eye items",
@@ -131811,9 +131520,6 @@
         "quests": [
             "House of Pain"
         ],
-        "sets": [
-            "Legendary Part of the Family"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Legendary_Family_Recruit_Sigil"
@@ -131971,9 +131677,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "Ravens' Bane"
-        ],
-        "sets": [
-            "Knight of the Shadows Set (Legendary)"
         ],
         "slot": "Goggles",
         "type": "Eye items",
@@ -133213,9 +132916,6 @@
         "quests": [
             "Safety in Numbers"
         ],
-        "sets": [
-            "Legendary Feywild Dreamer"
-        ],
         "slot": "Armor",
         "type": "Light armor",
         "url": "/page/Item:Legendary_Feycraft_Mail"
@@ -133250,9 +132950,6 @@
         "name": "Legendary Feyweave Robe",
         "quests": [
             "The Underlane Assignment"
-        ],
-        "sets": [
-            "Legendary Feywild Dreamer"
         ],
         "slot": "Armor",
         "type": "Cloth armor",
@@ -133607,9 +133304,6 @@
         ],
         "ml": 30,
         "name": "Legendary Firestorm Greaves",
-        "sets": [
-            "The Legendary Desert's Burning Sun"
-        ],
         "slot": "Boots",
         "type": "Feet items",
         "url": "/page/Item:Legendary_Firestorm_Greaves"
@@ -137270,9 +136964,6 @@
         "quests": [
             "Finding Dorris"
         ],
-        "sets": [
-            "Legendary Feywild Dreamer"
-        ],
         "slot": "Armor",
         "type": "Docents",
         "url": "/page/Item:Legendary_Glass_Heart"
@@ -138344,9 +138035,6 @@
         "name": "Legendary Gossamer Weave",
         "quests": [
             "The Offshore Account"
-        ],
-        "sets": [
-            "Legendary Feywild Dreamer"
         ],
         "slot": "Cloak",
         "type": "Back items",
@@ -139845,9 +139533,6 @@
         "quests": [
             "Legendary Crafting"
         ],
-        "sets": [
-            "The Legendary Desert's Biting Sands"
-        ],
         "slot": "Weapon",
         "type": "Kukris",
         "url": "/page/Item:Legendary_Green_Blade"
@@ -141330,9 +141015,6 @@
         "pack": "Masterminds of Sharn",
         "quests": [
             "Blown Deadline"
-        ],
-        "sets": [
-            "Legendary Part of the Family"
         ],
         "slot": "Gloves",
         "type": "Hand items",
@@ -143072,9 +142754,6 @@
         "name": "Legendary Home Renovation Hat",
         "quests": [
             "This Old Haunt"
-        ],
-        "sets": [
-            "Legendary Remodeling Renegade"
         ],
         "slot": "Helm",
         "type": "Head items",
@@ -145056,7 +144735,6 @@
             "Cauldron of Sora Katra"
         ],
         "sets": [
-            "Legendary Wrath of Sora Kell",
             "Legendary Perfected Wrath"
         ],
         "slot": "Ring",
@@ -145094,9 +144772,6 @@
         "name": "Legendary Katra's Wit",
         "quests": [
             "Diplomatic Impunity"
-        ],
-        "sets": [
-            "Legendary Wrath of Sora Kell"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -146623,9 +146298,6 @@
         "quests": [
             "Safety in Numbers"
         ],
-        "sets": [
-            "Legendary Profane Experiment"
-        ],
         "slot": "Goggles",
         "type": "Eye items",
         "url": "/page/Item:Legendary_Lenses_of_the_Dark_Depths"
@@ -147750,9 +147422,6 @@
         ],
         "ml": 30,
         "name": "Legendary Lion-headed Belt Buckle",
-        "sets": [
-            "The Legendary Desert's Burning Sun"
-        ],
         "slot": "Belt",
         "type": "Waist items",
         "url": "/page/Item:Legendary_Lion-headed_Belt_Buckle"
@@ -148684,9 +148353,6 @@
         "quests": [
             "Eyes of Stone"
         ],
-        "sets": [
-            "Legendary Wrath of Sora Kell"
-        ],
         "slot": "Gloves",
         "type": "Hand items",
         "url": "/page/Item:Legendary_Maenya%27s_Fists"
@@ -148724,7 +148390,6 @@
             "Cauldron of Sora Katra"
         ],
         "sets": [
-            "Legendary Wrath of Sora Kell",
             "Legendary Perfected Wrath"
         ],
         "slot": "Gloves",
@@ -150128,9 +149793,6 @@
         "quests": [
             "Just Business"
         ],
-        "sets": [
-            "Legendary Arcsteel Battlemage"
-        ],
         "slot": "Gloves",
         "type": "Hand items",
         "url": "/page/Item:Legendary_Mastermaker%27s_Fingers"
@@ -150639,9 +150301,6 @@
         "quests": [
             "Death House"
         ],
-        "sets": [
-            "Beacon of Magic Set (Legendary)"
-        ],
         "slot": "Armor",
         "type": "Docents",
         "url": "/page/Item:Legendary_Memory_of_Fine_Regalia"
@@ -150682,9 +150341,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "A Raven at the Door"
-        ],
-        "sets": [
-            "Silent Avenger Set (Legendary)"
         ],
         "slot": "Armor",
         "type": "Docents",
@@ -151079,9 +150735,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "Fresh-baked Dreams"
-        ],
-        "sets": [
-            "Silent Avenger Set (Legendary)"
         ],
         "slot": "Armor",
         "type": "Light armor",
@@ -151803,9 +151456,6 @@
         "quests": [
             "Members Only"
         ],
-        "sets": [
-            "Legendary Dreadkeeper"
-        ],
         "slot": "Bracers",
         "type": "Wrist items",
         "url": "/page/Item:Legendary_Necromancer%27s_Bracers"
@@ -151966,7 +151616,6 @@
             "Siegebreaker"
         ],
         "sets": [
-            "Legendary Wrath of Sora Kell",
             "Legendary Perfected Wrath"
         ],
         "slot": "Trinket",
@@ -154752,9 +154401,6 @@
         "quests": [
             "House of Pain"
         ],
-        "sets": [
-            "Legendary Arcsteel Battlemage"
-        ],
         "slot": "Armor",
         "type": "Docents",
         "url": "/page/Item:Legendary_Plasma_Core"
@@ -154878,9 +154524,6 @@
         "quests": [
             "Wrath of the Earth"
         ],
-        "sets": [
-            "Knight of the Shadows Set (Legendary)"
-        ],
         "slot": "Armor",
         "type": "Heavy armor",
         "url": "/page/Item:Legendary_Platemail_of_the_Barovian_Lord"
@@ -154916,9 +154559,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "Sunrise"
-        ],
-        "sets": [
-            "Knight of the Shadows Set (Legendary)"
         ],
         "slot": "Belt",
         "type": "Waist items",
@@ -154965,9 +154605,6 @@
         "pack": "Masterminds of Sharn",
         "quests": [
             "Just Business"
-        ],
-        "sets": [
-            "Legendary Part of the Family"
         ],
         "slot": "Weapon",
         "type": "Handwraps",
@@ -156308,9 +155945,6 @@
         "quests": [
             "This Old Haunt"
         ],
-        "sets": [
-            "Legendary Remodeling Renegade"
-        ],
         "slot": "Armor",
         "type": "Medium armor",
         "url": "/page/Item:Legendary_Renovation_Regalia"
@@ -156587,9 +156221,6 @@
         "name": "Legendary Researcher's Leathers",
         "quests": [
             "Members Only"
-        ],
-        "sets": [
-            "Legendary Profane Experiment"
         ],
         "slot": "Armor",
         "type": "Light armor",
@@ -157155,9 +156786,6 @@
         ],
         "ml": 30,
         "name": "Legendary Ring of Spell Storing",
-        "sets": [
-            "The Legendary Desert's Biting Sands"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Legendary_Ring_of_Spell_Storing"
@@ -157947,9 +157575,6 @@
         ],
         "ml": 30,
         "name": "Legendary Robe of Fire",
-        "sets": [
-            "The Legendary Desert's Burning Sun"
-        ],
         "slot": "Armor",
         "type": "Cloth armor",
         "url": "/page/Item:Legendary_Robe_of_Fire"
@@ -158429,9 +158054,6 @@
         "name": "Legendary Robes of the Dreadkeeper",
         "quests": [
             "The Underlane Assignment"
-        ],
-        "sets": [
-            "Legendary Dreadkeeper"
         ],
         "slot": "Armor",
         "type": "Cloth armor",
@@ -158916,9 +158538,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "Fresh-baked Dreams"
-        ],
-        "sets": [
-            "Knight of the Shadows Set (Legendary)"
         ],
         "slot": "Belt",
         "type": "Waist items",
@@ -160708,9 +160327,6 @@
         "quests": [
             "Sealed in Amber"
         ],
-        "sets": [
-            "Silent Avenger Set (Legendary)"
-        ],
         "slot": "Cloak",
         "type": "Back items",
         "url": "/page/Item:Legendary_Shadowhail_Cloak"
@@ -160947,9 +160563,6 @@
         ],
         "ml": 30,
         "name": "Legendary Shard of Vollun",
-        "sets": [
-            "The Legendary Desert's Burning Sun"
-        ],
         "slot": "Trinket",
         "type": "Trinket items",
         "url": "/page/Item:Legendary_Shard_of_Vollun"
@@ -164766,9 +164379,6 @@
         "quests": [
             "Ravens' Bane"
         ],
-        "sets": [
-            "Beacon of Magic Set (Legendary)"
-        ],
         "slot": "Belt",
         "type": "Waist items",
         "url": "/page/Item:Legendary_Silverthread_Belt"
@@ -164871,9 +164481,6 @@
         "quests": [
             "Soul Survivor"
         ],
-        "sets": [
-            "Legendary Dreadkeeper"
-        ],
         "slot": "Armor",
         "type": "Docents",
         "url": "/page/Item:Legendary_Sinsoul"
@@ -164955,9 +164562,6 @@
         "name": "Legendary Sirocco",
         "quests": [
             "Legendary Crafting"
-        ],
-        "sets": [
-            "The Legendary Desert's Biting Sands"
         ],
         "slot": "Weapon",
         "type": "Long Swords",
@@ -165066,9 +164670,6 @@
         "name": "Legendary Skin-tight Gloves",
         "quests": [
             "The Offshore Account"
-        ],
-        "sets": [
-            "Legendary Dreadkeeper"
         ],
         "slot": "Gloves",
         "type": "Hand items",
@@ -166150,9 +165751,6 @@
         "quests": [
             "Finding Dorris"
         ],
-        "sets": [
-            "Legendary Profane Experiment"
-        ],
         "slot": "Boots",
         "type": "Feet items",
         "url": "/page/Item:Legendary_Spectre_Boots"
@@ -166511,9 +166109,6 @@
         "quests": [
             "Legendary Crafting"
         ],
-        "sets": [
-            "The Legendary Desert's Biting Sands"
-        ],
         "slot": "Weapon",
         "type": "Quarterstaffs",
         "url": "/page/Item:Legendary_Staff_of_Arcane_Power"
@@ -166574,9 +166169,6 @@
         "name": "Legendary Staff of Inner Sight",
         "quests": [
             "Legendary Crafting"
-        ],
-        "sets": [
-            "The Legendary Desert's Biting Sands"
         ],
         "slot": "Weapon",
         "type": "Quarterstaffs",
@@ -170280,7 +169872,6 @@
             "Cauldron of Sora Katra"
         ],
         "sets": [
-            "Legendary Wrath of Sora Kell",
             "Legendary Perfected Wrath"
         ],
         "slot": "Helm",
@@ -170318,9 +169909,6 @@
         "name": "Legendary Teraza's Sight",
         "quests": [
             "Frame Work"
-        ],
-        "sets": [
-            "Legendary Wrath of Sora Kell"
         ],
         "slot": "Helm",
         "type": "Head items",
@@ -170840,9 +170428,6 @@
         "name": "Legendary The Renovator",
         "quests": [
             "This Old Haunt"
-        ],
-        "sets": [
-            "Legendary Remodeling Renegade"
         ],
         "slot": "Weapon",
         "type": "Repeating Heavy Crossbows",
@@ -171565,9 +171150,6 @@
         "quests": [
             "Wrath of the Earth"
         ],
-        "sets": [
-            "Beacon of Magic Set (Legendary)"
-        ],
         "slot": "Belt",
         "type": "Waist items",
         "url": "/page/Item:Legendary_Thrummingspark_Cord"
@@ -171761,9 +171343,6 @@
         "quests": [
             "Legendary Crafting"
         ],
-        "sets": [
-            "The Legendary Desert's Burning Sun"
-        ],
         "slot": "Weapon",
         "type": "Quarterstaffs",
         "url": "/page/Item:Legendary_Tinder"
@@ -171892,9 +171471,6 @@
         ],
         "ml": 30,
         "name": "Legendary Torc of Prince Raiyum-de II",
-        "sets": [
-            "The Legendary Desert's Biting Sands"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Legendary_Torc_of_Prince_Raiyum-de_II"
@@ -172446,9 +172022,6 @@
         "quests": [
             "A Sharn Welcome"
         ],
-        "sets": [
-            "Legendary Part of the Family"
-        ],
         "slot": "Armor",
         "type": "Cloth armor",
         "url": "/page/Item:Legendary_Turncoat"
@@ -172743,9 +172316,6 @@
         "pack": "Masterminds of Sharn",
         "quests": [
             "No Refunds"
-        ],
-        "sets": [
-            "Legendary Part of the Family"
         ],
         "slot": "Armor",
         "type": "Docents",
@@ -174626,9 +174196,6 @@
         "quests": [
             "Ruinous Schemes"
         ],
-        "sets": [
-            "Legendary Wallwatch"
-        ],
         "slot": "Helm",
         "type": "Head items",
         "url": "/page/Item:Legendary_Wallwatch_Circlet"
@@ -174734,9 +174301,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "Ravens' Bane"
-        ],
-        "sets": [
-            "Crypt Raider Set (Legendary)"
         ],
         "slot": "Necklace",
         "type": "Neck items",
@@ -175399,9 +174963,6 @@
         "quests": [
             "Security Detail"
         ],
-        "sets": [
-            "Legendary Part of the Family"
-        ],
         "slot": "Armor",
         "type": "Light armor",
         "url": "/page/Item:Legendary_Wildcard"
@@ -175443,9 +175004,6 @@
         "quests": [
             "Blown Deadline"
         ],
-        "sets": [
-            "Legendary Wallwatch"
-        ],
         "slot": "Armor",
         "type": "Docents",
         "url": "/page/Item:Legendary_Wildheart"
@@ -175481,9 +175039,6 @@
         "pack": "Masterminds of Sharn",
         "quests": [
             "Reach for the Sky"
-        ],
-        "sets": [
-            "Legendary Wallwatch"
         ],
         "slot": "Gloves",
         "type": "Hand items",
@@ -175526,9 +175081,6 @@
         "quests": [
             "Red Rain"
         ],
-        "sets": [
-            "Legendary Wallwatch"
-        ],
         "slot": "Armor",
         "type": "Cloth armor",
         "url": "/page/Item:Legendary_Wildwood_Outfit"
@@ -175569,9 +175121,6 @@
         "pack": "Masterminds of Sharn",
         "quests": [
             "Scavenger Hunt"
-        ],
-        "sets": [
-            "Legendary Wallwatch"
         ],
         "slot": "Armor",
         "type": "Light armor",
@@ -176100,9 +175649,6 @@
         "quests": [
             "Legendary Crafting"
         ],
-        "sets": [
-            "The Legendary Desert's Burning Sun"
-        ],
         "slot": "Weapon",
         "type": "Falchions",
         "url": "/page/Item:Legendary_Xuum"
@@ -176281,9 +175827,6 @@
         "name": "Lenses of the Dark Depths",
         "quests": [
             "Safety in Numbers"
-        ],
-        "sets": [
-            "Profane Experiment"
         ],
         "slot": "Goggles",
         "type": "Eye items",
@@ -178229,9 +177772,6 @@
         "pack": "Demon Sands",
         "quests": [
             "Zawabi's Revenge"
-        ],
-        "sets": [
-            "The Desert's Burning Sun"
         ],
         "slot": "Belt",
         "type": "Waist items",
@@ -182101,9 +181641,6 @@
         "quests": [
             "Eyes of Stone"
         ],
-        "sets": [
-            "Wrath of Sora Kell"
-        ],
         "slot": "Gloves",
         "type": "Hand items",
         "url": "/page/Item:Maenya%27s_Fists"
@@ -182138,9 +181675,6 @@
         "name": "Maenya's Iron Fists",
         "quests": [
             "Cauldron of Sora Katra"
-        ],
-        "sets": [
-            "Wrath of Sora Kell"
         ],
         "slot": "Gloves",
         "type": "Hand items",
@@ -183888,9 +183422,6 @@
         "quests": [
             "The Curse of Strahd"
         ],
-        "sets": [
-            "Beacon of Magic Set (Legendary)"
-        ],
         "slot": "Armor",
         "type": "Cloth armor",
         "url": "/page/Item:Mantle_of_Escher"
@@ -184901,9 +184432,6 @@
         "pack": "Masterminds of Sharn",
         "quests": [
             "Just Business"
-        ],
-        "sets": [
-            "Arcsteel Battlemage"
         ],
         "slot": "Gloves",
         "type": "Hand items",
@@ -185999,9 +185527,6 @@
         "quests": [
             "Death House"
         ],
-        "sets": [
-            "Beacon of Magic Set (Heroic)"
-        ],
         "slot": "Armor",
         "type": "Docents",
         "url": "/page/Item:Memory_of_Fine_Regalia"
@@ -186043,9 +185568,6 @@
         "quests": [
             "A Raven at the Door"
         ],
-        "sets": [
-            "Silent Avenger Set (Heroic)"
-        ],
         "slot": "Armor",
         "type": "Docents",
         "url": "/page/Item:Memory_of_Hiding_in_Darkness"
@@ -186082,9 +185604,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "Old Baba's Hut"
-        ],
-        "sets": [
-            "Crypt Raider Set (Legendary)"
         ],
         "slot": "Armor",
         "type": "Docents",
@@ -187443,9 +186962,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "Fresh-baked Dreams"
-        ],
-        "sets": [
-            "Silent Avenger Set (Heroic)"
         ],
         "slot": "Armor",
         "type": "Light armor",
@@ -192140,9 +191656,6 @@
         "name": "Necromancer's Bracers",
         "quests": [
             "Members Only"
-        ],
-        "sets": [
-            "Dreadkeeper"
         ],
         "slot": "Bracers",
         "type": "Wrist items",
@@ -198773,9 +198286,6 @@
         "quests": [
             "Old Baba's Hut"
         ],
-        "sets": [
-            "Silent Avenger Set (Legendary)"
-        ],
         "slot": "Armor",
         "type": "Cloth armor",
         "url": "/page/Item:Patience_Through_Peril"
@@ -200636,9 +200146,6 @@
         "quests": [
             "Lahar"
         ],
-        "sets": [
-            "The Legendary Desert's Biting Sands"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Perfected_Torc_of_Prince_Raiyum-de_II"
@@ -202334,9 +201841,6 @@
         "quests": [
             "House of Pain"
         ],
-        "sets": [
-            "Arcsteel Battlemage"
-        ],
         "slot": "Armor",
         "type": "Docents",
         "url": "/page/Item:Plasma_Core"
@@ -202500,9 +202004,6 @@
         "quests": [
             "The Curse of Strahd"
         ],
-        "sets": [
-            "Knight of the Shadows Set (Legendary)"
-        ],
         "slot": "Armor",
         "type": "Heavy armor",
         "url": "/page/Item:Platemail_of_Strahd"
@@ -202543,9 +202044,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "Wrath of the Earth"
-        ],
-        "sets": [
-            "Knight of the Shadows Set (Heroic)"
         ],
         "slot": "Armor",
         "type": "Heavy armor",
@@ -202712,9 +202210,6 @@
         "quests": [
             "Sunrise"
         ],
-        "sets": [
-            "Knight of the Shadows Set (Heroic)"
-        ],
         "slot": "Belt",
         "type": "Waist items",
         "url": "/page/Item:Plateshard_Belt"
@@ -202760,9 +202255,6 @@
         "pack": "Masterminds of Sharn",
         "quests": [
             "Just Business"
-        ],
-        "sets": [
-            "Part of the Family"
         ],
         "slot": "Weapon",
         "type": "Handwraps",
@@ -207496,9 +206988,6 @@
         "quests": [
             "This Old Haunt"
         ],
-        "sets": [
-            "Remodeling Renegade"
-        ],
         "slot": "Armor",
         "type": "Medium armor",
         "url": "/page/Item:Renovation_Regalia"
@@ -207823,9 +207312,6 @@
         "name": "Researcher's Leathers",
         "quests": [
             "Members Only"
-        ],
-        "sets": [
-            "Profane Experiment"
         ],
         "slot": "Armor",
         "type": "Light armor",
@@ -209796,9 +209282,6 @@
         "quests": [
             "Sands of Menechtarun"
         ],
-        "sets": [
-            "The Desert's Biting Sands"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Ring_of_Spell_Storing"
@@ -211637,9 +211120,6 @@
         "quests": [
             "Sands of Menechtarun"
         ],
-        "sets": [
-            "The Desert's Burning Sun"
-        ],
         "slot": "Armor",
         "type": "Cloth armor",
         "url": "/page/Item:Robe_of_Fire"
@@ -212859,9 +212339,6 @@
         "quests": [
             "The Underlane Assignment"
         ],
-        "sets": [
-            "Dreadkeeper"
-        ],
         "slot": "Armor",
         "type": "Cloth armor",
         "url": "/page/Item:Robes_of_the_Dreadkeeper"
@@ -214066,9 +213543,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "Fresh-baked Dreams"
-        ],
-        "sets": [
-            "Knight of the Shadows Set (Heroic)"
         ],
         "slot": "Belt",
         "type": "Waist items",
@@ -215299,9 +214773,6 @@
         "pack": "Demon Sands",
         "quests": [
             "Zawabi's Revenge"
-        ],
-        "sets": [
-            "Menechtarun Scavenger"
         ],
         "slot": "Goggles",
         "type": "Eye items",
@@ -217848,9 +217319,6 @@
         "quests": [
             "Zawabi's Revenge"
         ],
-        "sets": [
-            "Menechtarun Scavenger"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Seal_of_the_Earth"
@@ -219504,9 +218972,6 @@
         "quests": [
             "Sealed in Amber"
         ],
-        "sets": [
-            "Silent Avenger Set (Heroic)"
-        ],
         "slot": "Cloak",
         "type": "Back items",
         "url": "/page/Item:Shadowhail_Cloak"
@@ -220686,9 +220151,6 @@
         "name": "Shard of Vollun",
         "quests": [
             "Sands of Menechtarun"
-        ],
-        "sets": [
-            "The Desert's Burning Sun"
         ],
         "slot": "Trinket",
         "type": "Trinket items",
@@ -226734,9 +226196,6 @@
         "quests": [
             "Ravens' Bane"
         ],
-        "sets": [
-            "Beacon of Magic Set (Heroic)"
-        ],
         "slot": "Belt",
         "type": "Waist items",
         "url": "/page/Item:Silverthread_Belt"
@@ -226886,9 +226345,6 @@
         "name": "Sinsoul",
         "quests": [
             "Soul Survivor"
-        ],
-        "sets": [
-            "Dreadkeeper"
         ],
         "slot": "Armor",
         "type": "Docents",
@@ -227109,9 +226565,6 @@
         "quests": [
             "The Chamber of Raiyum"
         ],
-        "sets": [
-            "The Desert's Biting Sands"
-        ],
         "slot": "Weapon",
         "type": "Long Swords",
         "url": "/page/Item:Sirocco"
@@ -227290,9 +226743,6 @@
         "name": "Skin-tight Gloves",
         "quests": [
             "The Offshore Account"
-        ],
-        "sets": [
-            "Dreadkeeper"
         ],
         "slot": "Gloves",
         "type": "Hand items",
@@ -231854,9 +231304,6 @@
         "quests": [
             "Finding Dorris"
         ],
-        "sets": [
-            "Profane Experiment"
-        ],
         "slot": "Boots",
         "type": "Feet items",
         "url": "/page/Item:Spectre_Boots"
@@ -233013,9 +232460,6 @@
         "quests": [
             "Zawabi's Revenge"
         ],
-        "sets": [
-            "The Desert's Biting Sands"
-        ],
         "slot": "Weapon",
         "type": "Quarterstaffs",
         "url": "/page/Item:Staff_of_Arcane_Power"
@@ -233105,9 +232549,6 @@
         "pack": "Demon Sands",
         "quests": [
             "Chains of Flame"
-        ],
-        "sets": [
-            "The Desert's Biting Sands"
         ],
         "slot": "Weapon",
         "type": "Quarterstaffs",
@@ -233546,9 +232987,6 @@
         "pack": "Masterminds of Sharn",
         "quests": [
             "Project Nemesis"
-        ],
-        "sets": [
-            "Legendary Arcsteel Battlemage"
         ],
         "slot": "Gloves",
         "type": "Hand items",
@@ -234583,9 +234021,6 @@
         "quests": [
             "Sands of Menechtarun"
         ],
-        "sets": [
-            "Menechtarun Scavenger"
-        ],
         "slot": "Armor",
         "type": "Light armor",
         "url": "/page/Item:Stinkpelt%27s_Hide"
@@ -235419,9 +234854,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "The Curse of Strahd"
-        ],
-        "sets": [
-            "Crypt Raider Set (Legendary)"
         ],
         "slot": "Trinket",
         "type": "Trinket items",
@@ -240931,9 +240363,6 @@
         "quests": [
             "Cauldron of Sora Katra"
         ],
-        "sets": [
-            "Wrath of Sora Kell"
-        ],
         "slot": "Helm",
         "type": "Head items",
         "url": "/page/Item:Teraza%27s_Perfect_Sight"
@@ -240965,9 +240394,6 @@
         "name": "Teraza's Sight",
         "quests": [
             "Frame Work"
-        ],
-        "sets": [
-            "Wrath of Sora Kell"
         ],
         "slot": "Helm",
         "type": "Head items",
@@ -241998,9 +241424,6 @@
         "name": "The Blackmail",
         "quests": [
             "Safety in Numbers"
-        ],
-        "sets": [
-            "Dreadkeeper"
         ],
         "slot": "Armor",
         "type": "Medium armor",
@@ -243973,9 +243396,6 @@
         "quests": [
             "Project Nemesis"
         ],
-        "sets": [
-            "Legendary Part of the Family"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:The_Family%27s_Blessing"
@@ -244390,9 +243810,6 @@
         "name": "The Grey Leathers",
         "quests": [
             "Finding Dorris"
-        ],
-        "sets": [
-            "Dreadkeeper"
         ],
         "slot": "Armor",
         "type": "Light armor",
@@ -245048,9 +244465,6 @@
         "quests": [
             "Old Baba's Hut"
         ],
-        "sets": [
-            "Silent Avenger Set (Legendary)"
-        ],
         "slot": "Cloak",
         "type": "Back items",
         "url": "/page/Item:The_Invisible_Cloak_of_Strahd"
@@ -245349,9 +244763,6 @@
         "quests": [
             "Safety in Numbers"
         ],
-        "sets": [
-            "Legendary Dreadkeeper"
-        ],
         "slot": "Armor",
         "type": "Medium armor",
         "url": "/page/Item:The_Legendary_Blackmail"
@@ -245537,9 +244948,6 @@
         "name": "The Legendary Grey Leathers",
         "quests": [
             "Finding Dorris"
-        ],
-        "sets": [
-            "Legendary Dreadkeeper"
         ],
         "slot": "Armor",
         "type": "Light armor",
@@ -245846,9 +245254,6 @@
         "pack": "Masterminds of Sharn",
         "quests": [
             "Smash and Burn"
-        ],
-        "sets": [
-            "Legendary Arcsteel Battlemage"
         ],
         "slot": "Armor",
         "type": "Medium armor",
@@ -246364,9 +245769,6 @@
         "quests": [
             "Smash and Burn"
         ],
-        "sets": [
-            "Arcsteel Battlemage"
-        ],
         "slot": "Armor",
         "type": "Medium armor",
         "url": "/page/Item:The_Mark_IV"
@@ -246425,9 +245827,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "The Curse of Strahd"
-        ],
-        "sets": [
-            "Knight of the Shadows Set (Legendary)"
         ],
         "slot": "Goggles",
         "type": "Eye items",
@@ -247638,9 +247037,6 @@
         "name": "The Renovator",
         "quests": [
             "This Old Haunt"
-        ],
-        "sets": [
-            "Remodeling Renegade"
         ],
         "slot": "Weapon",
         "type": "Repeating Heavy Crossbows",
@@ -249707,9 +249103,6 @@
         "quests": [
             "Sands of Menechtarun"
         ],
-        "sets": [
-            "Menechtarun Scavenger"
-        ],
         "slot": "Weapon",
         "type": "Long Bows",
         "url": "/page/Item:Thornlord"
@@ -249739,9 +249132,6 @@
         "name": "Thornlord",
         "quests": [
             "Sands of Menechtarun"
-        ],
-        "sets": [
-            "Menechtarun Scavenger"
         ],
         "slot": "Weapon",
         "type": "Long Bows",
@@ -250359,9 +249749,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "Wrath of the Earth"
-        ],
-        "sets": [
-            "Beacon of Magic Set (Heroic)"
         ],
         "slot": "Belt",
         "type": "Waist items",
@@ -251975,9 +251362,6 @@
         "quests": [
             "Sands of Menechtarun"
         ],
-        "sets": [
-            "The Desert's Burning Sun"
-        ],
         "slot": "Weapon",
         "type": "Quarterstaffs",
         "url": "/page/Item:Tinder"
@@ -252335,9 +251719,6 @@
         "pack": "Demon Sands",
         "quests": [
             "Zawabi's Revenge"
-        ],
-        "sets": [
-            "The Desert's Biting Sands"
         ],
         "slot": "Necklace",
         "type": "Neck items",
@@ -252827,9 +252208,6 @@
         "name": "Tourney Armor",
         "quests": [
             "Sands of Menechtarun"
-        ],
-        "sets": [
-            "Menechtarun Scavenger"
         ],
         "slot": "Armor",
         "type": "Light armor",
@@ -254126,9 +253504,6 @@
         "quests": [
             "A Sharn Welcome"
         ],
-        "sets": [
-            "Part of the Family"
-        ],
         "slot": "Armor",
         "type": "Cloth armor",
         "url": "/page/Item:Turncoat"
@@ -254617,9 +253992,6 @@
         "pack": "Masterminds of Sharn",
         "quests": [
             "No Refunds"
-        ],
-        "sets": [
-            "Part of the Family"
         ],
         "slot": "Armor",
         "type": "Docents",
@@ -256604,9 +255976,6 @@
         "quests": [
             "Old Baba's Hut"
         ],
-        "sets": [
-            "Silent Avenger Set (Legendary)"
-        ],
         "slot": "Armor",
         "type": "Light armor",
         "url": "/page/Item:Vestments_of_Ravenloft"
@@ -257806,9 +257175,6 @@
         "quests": [
             "Ruinous Schemes"
         ],
-        "sets": [
-            "Wallwatch"
-        ],
         "slot": "Helm",
         "type": "Head items",
         "url": "/page/Item:Wallwatch_Circlet"
@@ -258073,9 +257439,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "Ravens' Bane"
-        ],
-        "sets": [
-            "Crypt Raider Set (Heroic)"
         ],
         "slot": "Necklace",
         "type": "Neck items",
@@ -258636,9 +257999,6 @@
         "name": "Weathered Targe",
         "quests": [
             "Sands of Menechtarun"
-        ],
-        "sets": [
-            "Menechtarun Scavenger"
         ],
         "slot": "Offhand",
         "type": "Small shields",
@@ -259564,9 +258924,6 @@
         "quests": [
             "Security Detail"
         ],
-        "sets": [
-            "Part of the Family"
-        ],
         "slot": "Armor",
         "type": "Light armor",
         "url": "/page/Item:Wildcard"
@@ -259608,9 +258965,6 @@
         "quests": [
             "Blown Deadline"
         ],
-        "sets": [
-            "Wallwatch"
-        ],
         "slot": "Armor",
         "type": "Docents",
         "url": "/page/Item:Wildheart"
@@ -259646,9 +259000,6 @@
         "pack": "Masterminds of Sharn",
         "quests": [
             "Reach for the Sky"
-        ],
-        "sets": [
-            "Wallwatch"
         ],
         "slot": "Gloves",
         "type": "Hand items",
@@ -259691,9 +259042,6 @@
         "quests": [
             "Red Rain"
         ],
-        "sets": [
-            "Wallwatch"
-        ],
         "slot": "Armor",
         "type": "Cloth armor",
         "url": "/page/Item:Wildwood_Outfit"
@@ -259734,9 +259082,6 @@
         "pack": "Masterminds of Sharn",
         "quests": [
             "Scavenger Hunt"
-        ],
-        "sets": [
-            "Wallwatch"
         ],
         "slot": "Armor",
         "type": "Light armor",
@@ -261289,9 +260634,6 @@
         "name": "Xuum",
         "quests": [
             "Sands of Menechtarun"
-        ],
-        "sets": [
-            "The Desert's Burning Sun"
         ],
         "slot": "Weapon",
         "type": "Falchions",

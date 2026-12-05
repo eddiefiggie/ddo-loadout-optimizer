@@ -304,12 +304,14 @@ def parse_rate(catalog: dict, canonical_names) -> dict:
         if entry is None:
             continue
         sets_total += 1
-        applied = sum(len(v.split(";")) for v in (entry["set_bonus"] or {}).get("piece_bonuses", {}).values())
+        definition = entry["set_bonus"] or {}
+        applied = 0 if definition.get("companion_only") else sum(
+            len(v.split(";")) for v in definition.get("piece_bonuses", {}).values())
         affixes_applied += applied
         affixes_flagged += len(entry["flagged"])
-        if entry["set_bonus"]:
+        if applied:
             sets_applied += 1
-        else:
+        elif not definition:
             membership_only.append(ckey)
     return {
         "sets_total": sets_total,

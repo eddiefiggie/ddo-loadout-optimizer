@@ -27,12 +27,8 @@ SHARD_PATH = os.path.join(ROOT, "data", "seed", "compendium", "ring_exclusivity.
 CORROBORATION_PATH = os.path.join(ROOT, "data", "seed", "compendium", "duplicable_rings.json")
 DATASET_PATH = os.path.join(ROOT, "web", "data", "items.json")
 
-#: What the shipped build stamps. NOT the 100 set-member rings the raw seed's
-#: `sets` field suggests: three Deadly Diabolist rings (heroic/Epic/Legendary)
-#: are duplicable and carry a set upstream, but that set's only affix buffs
-#: summons and hirelings, which the optimizer does not model — so the built
-#: records carry no `set_bonus` and a second copy could never pay for itself.
-#: The two numbers describe different populations; this is the one that ships.
+# Only rings that can contribute to a player set bonus need solver twins.
+# The three Deadly Diabolist rings have a display-only companion bonus.
 SHIPPED_STAMPED = 98
 
 
@@ -324,10 +320,7 @@ def test_the_stamp_reaches_only_set_carrying_rings():
 def test_the_diabolist_rings_are_duplicable_but_unstamped():
     """The 100-vs-97 case, pinned so the distinction cannot quietly drift.
 
-    These three are duplicable — nothing disqualifies them — and gear-planner
-    lists a set for each. But Deadly Diabolist's only affix buffs summons and
-    hirelings, which the optimizer does not model, so the built record carries no
-    `set_bonus` and a second copy could never pay for itself.
+    Wiki membership remains visible; a second solver copy grants no player stats.
     """
     shard = ring_exclusivity.load(SHARD_PATH)
     dup = ring_exclusivity.duplicable_names(shard)
@@ -339,7 +332,9 @@ def test_the_diabolist_rings_are_duplicable_but_unstamped():
             continue
         for i in data["items"]:
             if i.get("source_item") == name:
-                assert not i.get("set_bonus"), name
+                tier, = i["parsed_set_bonuses"]
+                assert tier["pieces_required"] == 2 and tier["affixes"] == [], name
+                assert "hirelings" in tier["effect_detail"], name
                 assert not i.get("duplicable_ring"), name
                 seen += 1
     if data is not None:

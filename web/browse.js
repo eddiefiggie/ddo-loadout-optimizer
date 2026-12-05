@@ -499,6 +499,7 @@ function resolveSetGranted(v, defs) {
       set,
       pieces_label: (tier && (tier.pieces_label || (tier.pieces_required != null ? `${tier.pieces_required} pieces` : ""))) || "",
       stats: _tierAffixNames(tier),
+      ...(tier && tier.effect_detail && !tier.affixes?.length ? { detail: tier.effect_detail } : {}),
       kind,
       choiceOf: choiceOf || 0,
     });
@@ -529,7 +530,7 @@ function setChipText(e) {
     return `Wildcard set: 1 of ${e.choiceOf}${e.stats.length ? ` — ${e.stats.slice(0, 3).join(", ")}${e.stats.length > 3 ? "…" : ""}` : ""}`;
   }
   const cond = e.pieces_label ? ` (with ${e.pieces_label.toLowerCase().replace(/\s*equipped$/, "")})` : "";
-  return `Set: ${e.set}${cond}${e.stats.length ? ` — ${e.stats.join(", ")}` : ""}`;
+  return `Set: ${e.set}${cond}${e.detail ? ` — ${e.detail}` : e.stats.length ? ` — ${e.stats.join(", ")}` : ""}`;
 }
 
 /** Stat names a variant gains only through a set. Kept separate from variantStats

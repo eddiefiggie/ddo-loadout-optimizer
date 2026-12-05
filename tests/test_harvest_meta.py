@@ -158,8 +158,8 @@ def test_fixed_category_rosters_preserve_exact_hosts_and_copy_counts():
         raw = json.load(stream)
     members = HM.category_memberships()
     receipts = {(row["item_path"], int(row["ml"]), row["category"], row["slot"]): row for row in rows}
-    assert len(rows) == 858
-    assert len(receipts) == len(members) == 849
+    assert len(rows) == 1079
+    assert len(receipts) == len(members) == 1070
     copies = Counter()
     for item in raw:
         identity = item["url"], item["ml"], item["type"], item["slot"]
@@ -167,7 +167,7 @@ def test_fixed_category_rosters_preserve_exact_hosts_and_copy_counts():
             assert set(members[identity]).isdisjoint(item.get("sets", []))
             copies[identity] += 1
     assert copies == {key: int(row["copies"]) for key, row in receipts.items()}
-    assert sum(count * len(members[key]) for key, count in copies.items()) == 864
+    assert sum(count * len(members[key]) for key, count in copies.items()) == 1086
     assert Counter(row["category_revision"] for row in rows) == {
         "518799": 97, "518599": 57, "548598": 39, "548597": 65, "460396": 49, "388750": 42, "495988": 40,
         "403418": 35, "495034": 32, "509430": 30,
@@ -180,6 +180,16 @@ def test_fixed_category_rosters_preserve_exact_hosts_and_copy_counts():
         "500341": 8, "500342": 9, "500343": 7, "500346": 7,
         "500347": 8, "500355": 6, "500363": 7, "504891": 9,
         "504897": 8, "504903": 8, "504908": 7, "509180": 8,
+        "388758": 8, "388759": 8, "388760": 8, "411805": 8,
+        "422902": 9, "499226": 8, "500344": 7, "500345": 7,
+        "500348": 6, "500349": 6, "504900": 7, "504904": 7,
+        "560263": 3, "560282": 3, "560289": 3,
+        "388780": 6, "389189": 7, "389212": 8, "389213": 5,
+        "389214": 6, "389215": 6, "389263": 4, "389310": 3,
+        "405441": 7, "422903": 6, "422908": 5, "422910": 5,
+        "422916": 6, "422917": 5, "422918": 5, "422919": 5,
+        "422920": 6, "422921": 6, "422922": 5, "541566": 7,
+        "569852": 5, "569993": 5,
     }
     ordered = {key[0]: names for key, names in members.items() if len(names) > 1}
     assert ordered == {
@@ -192,3 +202,22 @@ def test_fixed_category_rosters_preserve_exact_hosts_and_copy_counts():
         "/page/Item:Rosethorn_Necklace": ["Eminence of Spring", "Eminence of Autumn"],
         "/page/Item:Strap_of_Autumn_Leaves": ["Eminence of Autumn", "Eminence of Winter"],
         "/page/Item:The_Prince%27s_Gauntlet": ["Eminence of Summer", "Eminence of Winter"]}
+
+
+def test_legendary_sora_kell_precedes_the_remaining_perfected_membership():
+    import json
+    with open(os.path.join(os.path.dirname(HM.SHARD_PATH), "raw", "gearplanner_items.json")) as stream:
+        raw = json.load(stream)
+    paths = {
+        "/page/Item:Legendary_Katra%27s_Razor_Wit",
+        "/page/Item:Legendary_Maenya%27s_Iron_Fists",
+        "/page/Item:Legendary_Night_Hag%27s_Heartstone",
+        "/page/Item:Legendary_Teraza%27s_Perfect_Sight",
+    }
+    items = [item for item in raw if item["url"] in paths]
+    assert {item["url"] for item in items} == paths
+    memberships = HM.category_memberships()
+    for item in items:
+        assert item["sets"] == ["Legendary Perfected Wrath"]
+        assert HM.apply_category_membership(item, memberships)["sets"] == [
+            "Legendary Wrath of Sora Kell", "Legendary Perfected Wrath"]
