@@ -6,6 +6,8 @@
 
 Build 12052026.8 sources 1,139 fixed augment sockets across 893 weapons, large shields, orbs, and rune arms from eleven DDO Wiki equipment tables.
 
+Build 12052026.7 sources 1,271 fixed augment sockets across 813 quarterstaffs, docents, and suits of cloth, light, medium, and heavy armor from the DDO Wiki.
+
 Build 12052026.6 sources 1,044 sockets on 652 Hand, Waist, Feet, and Eye items and reconstructs 60 Slave Lords menu markers on six dual-slot Slave Lords items.
 
 Build 12052026.5 sources 904 fixed augment sockets on 630 Clubs, Long Bows, Trinkets, and Wrist items from DDO Wiki receipts.
