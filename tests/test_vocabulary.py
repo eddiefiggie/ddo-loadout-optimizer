@@ -193,12 +193,12 @@ def test_augment_registry_generates_and_matches_frozen():
 
 
 def test_crafting_integrity_gate_passes_and_fails_loudly():
-    items = V._load(V.ITEMS_PATH)
-    crafting = V._load(V.CRAFTING_PATH)
+    from build_dataset import assert_crafting_vocab
+
     slot_reg = V._load(V.CRAFTING_SLOT_REGISTRY_PATH)
     aug_reg = V._load(V.AUGMENT_REGISTRY_PATH)
-    # the frozen registries resolve every real crafting[] marker + augment stone
-    n = V.check_crafting_integrity(items, crafting, slot_reg, aug_reg)
+    # Count all effective host markers and stones, including Wiki-owned records.
+    n = assert_crafting_vocab()
     assert n > 10000
     # an item marker absent from the frozen slot registry fails the build
     bad_item = [{"name": "Fake Item", "crafting": ["No Such Slot Zzz"]}]

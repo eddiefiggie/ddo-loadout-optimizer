@@ -5199,13 +5199,12 @@
             "Claw (Weapon)",
             "Fang (Weapon)",
             "Horn (Weapon)",
-            "Scale (Weapon)",
-            "Orange Augment Slot",
-            "Purple Augment Slot"
+            "Scale (Weapon)"
         ],
         "name": "Attuned Bone Club",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -8549,12 +8548,10 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Barovian's Sceptre",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Barovian%27s_Sceptre"
     },
@@ -13229,12 +13226,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot"
-        ],
         "name": "Boneshard Flute",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Boneshard_Flute"
     },
@@ -16542,11 +16537,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Broccoli Bashers",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -18141,12 +18134,12 @@
         "crafting": [
             "Dolorous (Weapon)",
             "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Red Augment Slot"
+            "Miserable (Weapon)"
         ],
         "name": "Calamitous Club",
         "pack": "Lamordia",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Calamitous_Club"
     },
@@ -18751,12 +18744,12 @@
         "crafting": [
             "Dolorous (Weapon)",
             "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Red Augment Slot"
+            "Miserable (Weapon)"
         ],
         "name": "Calamitous Sceptre",
         "pack": "Lamordia",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Calamitous_Sceptre"
     },
@@ -19649,12 +19642,10 @@
                 "value": "9"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Captain's Spyglass",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -19837,11 +19828,9 @@
                 "value": "112"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Caustic Forum Post (level 10)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Caustic_Forum_Post_(level_10)"
     },
@@ -19878,11 +19867,9 @@
                 "value": "154"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Caustic Forum Post (level 15)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Caustic_Forum_Post_(level_15)"
     },
@@ -19919,11 +19906,9 @@
                 "value": "195"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Caustic Forum Post (level 20)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Caustic_Forum_Post_(level_20)"
     },
@@ -19960,11 +19945,9 @@
                 "value": "236"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Caustic Forum Post (level 25)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Caustic_Forum_Post_(level_25)"
     },
@@ -20001,11 +19984,9 @@
                 "value": "277"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Caustic Forum Post (level 30)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Caustic_Forum_Post_(level_30)"
     },
@@ -20042,11 +20023,9 @@
                 "value": "71"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Caustic Forum Post (level 5)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Caustic_Forum_Post_(level_5)"
     },
@@ -20526,11 +20505,9 @@
                 "value": "11"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Celestial Beacon",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -22843,11 +22820,9 @@
                 "value": "112"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Clamorous Forum Post (level 10)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Clamorous_Forum_Post_(level_10)"
     },
@@ -22884,11 +22859,9 @@
                 "value": "154"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Clamorous Forum Post (level 15)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Clamorous_Forum_Post_(level_15)"
     },
@@ -22925,11 +22898,9 @@
                 "value": "195"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Clamorous Forum Post (level 20)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Clamorous_Forum_Post_(level_20)"
     },
@@ -22966,11 +22937,9 @@
                 "value": "236"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Clamorous Forum Post (level 25)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Clamorous_Forum_Post_(level_25)"
     },
@@ -23007,11 +22976,9 @@
                 "value": "277"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Clamorous Forum Post (level 30)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Clamorous_Forum_Post_(level_30)"
     },
@@ -23048,11 +23015,9 @@
                 "value": "71"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Clamorous Forum Post (level 5)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Clamorous_Forum_Post_(level_5)"
     },
@@ -24926,12 +24891,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Club of the Fallen Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Club_of_the_Fallen_Age"
     },
@@ -24958,13 +24921,11 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Club of the Golden Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Club_of_the_Golden_Age"
     },
@@ -25032,11 +24993,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Club of the Oozing Hunger",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Club_of_the_Oozing_Hunger"
     },
@@ -25054,12 +25013,11 @@
             }
         ],
         "crafting": [
-            "Sealed in Fire",
-            "Orange Augment Slot",
-            "Purple Augment Slot"
+            "Sealed in Fire"
         ],
         "name": "Club of the Undying Age",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Club_of_the_Undying_Age"
     },
@@ -28630,11 +28588,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Cranium Cracker",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Cranium_Cracker"
     },
@@ -29699,11 +29655,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Cruel Baton",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -30038,11 +29992,9 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot"
-        ],
         "name": "Crystalline Scepter (level 23)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Crystalline_Scepter_(level_23)"
     },
@@ -30074,11 +30026,9 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot"
-        ],
         "name": "Crystalline Scepter (level 24)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Crystalline_Scepter_(level_24)"
     },
@@ -30110,11 +30060,9 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot"
-        ],
         "name": "Crystalline Scepter (level 25)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Crystalline_Scepter_(level_25)"
     },
@@ -32119,11 +32067,9 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Date Night Bouquet",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Date_Night_Bouquet"
     },
@@ -33241,11 +33187,9 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Defiled Reliquary Blessed Sceptre",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Defiled_Reliquary_Blessed_Sceptre"
     },
@@ -33277,11 +33221,9 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Defiled Reliquary Booming Sceptre",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Defiled_Reliquary_Booming_Sceptre"
     },
@@ -33313,11 +33255,9 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Defiled Reliquary Burning Sceptre",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Defiled_Reliquary_Burning_Sceptre"
     },
@@ -33349,11 +33289,9 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Defiled Reliquary Caustic Sceptre",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Defiled_Reliquary_Caustic_Sceptre"
     },
@@ -33375,11 +33313,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Defiled Reliquary Club",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Defiled_Reliquary_Club"
     },
@@ -33468,11 +33404,9 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Defiled Reliquary Deathly Sceptre",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Defiled_Reliquary_Deathly_Sceptre"
     },
@@ -33556,11 +33490,9 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Defiled Reliquary Freezing Sceptre",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Defiled_Reliquary_Freezing_Sceptre"
     },
@@ -33592,11 +33524,9 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Defiled Reliquary Gleaming Sceptre",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Defiled_Reliquary_Gleaming_Sceptre"
     },
@@ -33914,11 +33844,9 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Defiled Reliquary Kinetic Sceptre",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Defiled_Reliquary_Kinetic_Sceptre"
     },
@@ -34184,11 +34112,9 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Defiled Reliquary Mending Sceptre",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Defiled_Reliquary_Mending_Sceptre"
     },
@@ -34376,11 +34302,9 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Defiled Reliquary Shocking Sceptre",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Defiled_Reliquary_Shocking_Sceptre"
     },
@@ -35910,13 +35834,12 @@
             "Claw (Weapon)",
             "Fang (Weapon)",
             "Horn (Weapon)",
-            "Scale (Weapon)",
-            "Orange Augment Slot",
-            "Purple Augment Slot"
+            "Scale (Weapon)"
         ],
         "name": "Dinosaur Bone Club",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Dinosaur_Bone_Club"
     },
@@ -41719,12 +41642,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Duergarcraft Club",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Duergarcraft_Club"
     },
@@ -42773,12 +42694,10 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Duergarcraft Sceptre",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Duergarcraft_Sceptre"
     },
@@ -44134,13 +44053,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Echo of the Wand of Orcus",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -46669,12 +46585,10 @@
                 "value": "82"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Epic Arcanum Stave",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -47479,12 +47393,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot"
-        ],
         "name": "Epic Boneshard Flute",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Boneshard_Flute"
     },
@@ -49494,11 +49406,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Epic Cranium Cracker",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Cranium_Cracker"
     },
@@ -51943,11 +51853,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Epic Ethereal Club",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Ethereal_Club"
     },
@@ -53455,11 +53363,9 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Epic Flameward",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Flameward"
     },
@@ -54550,12 +54456,10 @@
                 "value": "22"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Epic Holistic Stave",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -58686,12 +58590,10 @@
                 "value": "11"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot"
-        ],
         "name": "Epic Rod of Mythant",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Rod_of_Mythant"
     },
@@ -59220,11 +59122,9 @@
                 "value": "97"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Epic Sceptre of Combustion",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Sceptre_of_Combustion"
     },
@@ -59261,11 +59161,9 @@
                 "value": "97"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Epic Sceptre of Corrosion",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Sceptre_of_Corrosion"
     },
@@ -59302,11 +59200,9 @@
                 "value": "97"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Epic Sceptre of Devotion",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Sceptre_of_Devotion"
     },
@@ -59343,11 +59239,9 @@
                 "value": "97"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Epic Sceptre of Glaciation",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Sceptre_of_Glaciation"
     },
@@ -59384,11 +59278,9 @@
                 "value": "97"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Epic Sceptre of Impulse",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Sceptre_of_Impulse"
     },
@@ -59425,11 +59317,9 @@
                 "value": "97"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Epic Sceptre of Magnetism",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Sceptre_of_Magnetism"
     },
@@ -59466,11 +59356,9 @@
                 "value": "97"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Epic Sceptre of Nullification",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Sceptre_of_Nullification"
     },
@@ -59507,11 +59395,9 @@
                 "value": "97"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Epic Sceptre of Radiance",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Sceptre_of_Radiance"
     },
@@ -59548,11 +59434,9 @@
                 "value": "97"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Epic Sceptre of Reconstruction",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Sceptre_of_Reconstruction"
     },
@@ -59589,11 +59473,9 @@
                 "value": "97"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Epic Sceptre of Resonation",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Sceptre_of_Resonation"
     },
@@ -61999,11 +61881,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Epic Sworn Silver Club",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Sworn_Silver_Club"
     },
@@ -64705,11 +64585,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Ethereal Club",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Ethereal_Club"
     },
@@ -67129,12 +67007,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Ferrocrystal Club",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Ferrocrystal_Club"
     },
@@ -69366,11 +69242,9 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Fish Stick",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -69392,11 +69266,9 @@
                 "value": "7"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Fist of Daarguul",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Fist_of_Daarguul"
     },
@@ -69986,11 +69858,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Flamesalt Club",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Flamesalt_Club"
     },
@@ -71131,11 +71001,9 @@
                 "value": "112"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Flaming Forum Post (level 10)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Flaming_Forum_Post_(level_10)"
     },
@@ -71172,11 +71040,9 @@
                 "value": "154"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Flaming Forum Post (level 15)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Flaming_Forum_Post_(level_15)"
     },
@@ -71213,11 +71079,9 @@
                 "value": "195"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Flaming Forum Post (level 20)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Flaming_Forum_Post_(level_20)"
     },
@@ -71254,11 +71118,9 @@
                 "value": "236"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Flaming Forum Post (level 25)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Flaming_Forum_Post_(level_25)"
     },
@@ -71295,11 +71157,9 @@
                 "value": "277"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Flaming Forum Post (level 30)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Flaming_Forum_Post_(level_30)"
     },
@@ -71336,11 +71196,9 @@
                 "value": "71"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Flaming Forum Post (level 5)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Flaming_Forum_Post_(level_5)"
     },
@@ -73162,12 +73020,10 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Fried Fish Stick",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -73690,12 +73546,10 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Frozen Fish Stick",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -73997,11 +73851,9 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Fusible Sceptre of Combustion",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -74038,11 +73890,9 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Fusible Sceptre of Corrosion",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -74079,11 +73929,9 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Fusible Sceptre of Glaciation",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -74120,11 +73968,9 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Fusible Sceptre of Impulse",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -74161,11 +74007,9 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Fusible Sceptre of Magnetism",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -86190,11 +86034,9 @@
                 "value": "112"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Icy Forum Post (level 10)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Icy_Forum_Post_(level_10)"
     },
@@ -86231,11 +86073,9 @@
                 "value": "154"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Icy Forum Post (level 15)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Icy_Forum_Post_(level_15)"
     },
@@ -86272,11 +86112,9 @@
                 "value": "195"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Icy Forum Post (level 20)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Icy_Forum_Post_(level_20)"
     },
@@ -86313,11 +86151,9 @@
                 "value": "236"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Icy Forum Post (level 25)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Icy_Forum_Post_(level_25)"
     },
@@ -86354,11 +86190,9 @@
                 "value": "277"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Icy Forum Post (level 30)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Icy_Forum_Post_(level_30)"
     },
@@ -86395,11 +86229,9 @@
                 "value": "71"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Icy Forum Post (level 5)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Icy_Forum_Post_(level_5)"
     },
@@ -98753,13 +98585,12 @@
             "Dolorous (Weapon)",
             "Melancholic (Weapon)",
             "Miserable (Weapon)",
-            "Woeful (Weapon)",
-            "Orange Augment Slot",
-            "Purple Augment Slot"
+            "Woeful (Weapon)"
         ],
         "name": "Legendary Calamitous Club",
         "pack": "Lamordia",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Calamitous_Club"
     },
@@ -99418,13 +99249,12 @@
             "Dolorous (Weapon)",
             "Melancholic (Weapon)",
             "Miserable (Weapon)",
-            "Woeful (Weapon)",
-            "Orange Augment Slot",
-            "Purple Augment Slot"
+            "Woeful (Weapon)"
         ],
         "name": "Legendary Calamitous Sceptre",
         "pack": "Lamordia",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Calamitous_Sceptre"
     },
@@ -99802,12 +99632,12 @@
             }
         ],
         "crafting": [
-            "Scale (Weapon)",
-            "Red Augment Slot"
+            "Scale (Weapon)"
         ],
         "name": "Legendary Captain's Spyglass",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -99889,13 +99719,12 @@
             "Dolorous (Weapon)",
             "Melancholic (Weapon)",
             "Miserable (Weapon)",
-            "Woeful (Weapon)",
-            "Orange Augment Slot",
-            "Purple Augment Slot"
+            "Woeful (Weapon)"
         ],
         "name": "Legendary Cataclysmic Burning Sceptre",
         "pack": "Lamordia",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Cataclysmic_Burning_Sceptre"
     },
@@ -99911,13 +99740,12 @@
             "Dolorous (Weapon)",
             "Melancholic (Weapon)",
             "Miserable (Weapon)",
-            "Woeful (Weapon)",
-            "Orange Augment Slot",
-            "Purple Augment Slot"
+            "Woeful (Weapon)"
         ],
         "name": "Legendary Cataclysmic Club",
         "pack": "Lamordia",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Cataclysmic_Club"
     },
@@ -101068,11 +100896,9 @@
                 "value": "21"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Legendary Celestial Beacon",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -102331,13 +102157,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Club of the Fallen Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Club_of_the_Fallen_Age"
     },
@@ -102364,14 +102187,11 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Club of the Golden Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Club_of_the_Golden_Age"
     },
@@ -102398,12 +102218,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Club of the Oozing Hunger",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Club_of_the_Oozing_Hunger"
     },
@@ -104428,12 +104245,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Cruel Baton",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Cruel_Baton"
     },
@@ -105315,12 +105129,9 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Date Night Bouquet",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Date_Night_Bouquet"
     },
@@ -106006,12 +105817,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Defiled Reliquary Blessed Sceptre",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Defiled_Reliquary_Blessed_Sceptre"
     },
@@ -106048,12 +105856,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Defiled Reliquary Booming Sceptre",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Defiled_Reliquary_Booming_Sceptre"
     },
@@ -106090,12 +105895,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Defiled Reliquary Burning Sceptre",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Defiled_Reliquary_Burning_Sceptre"
     },
@@ -106132,12 +105934,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Defiled Reliquary Caustic Sceptre",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Defiled_Reliquary_Caustic_Sceptre"
     },
@@ -106164,12 +105963,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Defiled Reliquary Club",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Defiled_Reliquary_Club"
     },
@@ -106280,12 +106076,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Defiled Reliquary Deathly Sceptre",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Defiled_Reliquary_Deathly_Sceptre"
     },
@@ -106386,12 +106179,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Defiled Reliquary Freezing Sceptre",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Defiled_Reliquary_Freezing_Sceptre"
     },
@@ -106428,12 +106218,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Defiled Reliquary Gleaming Sceptre",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Defiled_Reliquary_Gleaming_Sceptre"
     },
@@ -106822,12 +106609,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Defiled Reliquary Kinetic Sceptre",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Defiled_Reliquary_Kinetic_Sceptre"
     },
@@ -107152,12 +106936,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Defiled Reliquary Mending Sceptre",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Defiled_Reliquary_Mending_Sceptre"
     },
@@ -107386,12 +107167,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Defiled Reliquary Shocking Sceptre",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Defiled_Reliquary_Shocking_Sceptre"
     },
@@ -110156,13 +109934,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Duergarcraft Club",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Duergarcraft_Club"
     },
@@ -111240,13 +111015,10 @@
                 "value": "12"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Duergarcraft Sceptre",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Duergarcraft_Sceptre"
     },
@@ -113630,12 +113402,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Legendary Ferrocrystal Club",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Ferrocrystal_Club"
     },
@@ -115026,12 +114796,9 @@
                 "value": "11"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Fish Stick",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -115210,11 +114977,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Legendary Flamesalt Club",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Flamesalt_Club"
     },
@@ -116269,11 +116034,9 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Flameward",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Flameward"
     },
@@ -116800,13 +116563,10 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Fried Fish Stick",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -117151,13 +116911,10 @@
                 "value": "11"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Frozen Fish Stick",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -117332,11 +117089,9 @@
                 "value": "7"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Legendary Fusible Sceptre of Combustion",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -117373,11 +117128,9 @@
                 "value": "7"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Legendary Fusible Sceptre of Corrosion",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -117414,11 +117167,9 @@
                 "value": "7"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Legendary Fusible Sceptre of Glaciation",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -117455,11 +117206,9 @@
                 "value": "7"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Legendary Fusible Sceptre of Impulse",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -117496,11 +117245,9 @@
                 "value": "7"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Legendary Fusible Sceptre of Magnetism",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -126330,13 +126077,10 @@
                 "value": "21"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Lesser Oblivion",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Lesser_Oblivion"
     },
@@ -127233,11 +126977,9 @@
                 "value": "7"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Legendary Lilting Song",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -128700,11 +128442,9 @@
                 "value": "33"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Legendary Malleable Sceptre of Devotion",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -128741,11 +128481,9 @@
                 "value": "7"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Legendary Malleable Sceptre of Nullification",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -128782,11 +128520,9 @@
                 "value": "134"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Legendary Malleable Sceptre of Radiance",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -128823,11 +128559,9 @@
                 "value": "50"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Legendary Malleable Sceptre of Reconstruction",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -128864,11 +128598,9 @@
                 "value": "33"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Legendary Malleable Sceptre of Resonation",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -130541,13 +130273,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Muck's Ascension",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Muck%27s_Ascension"
     },
@@ -137898,12 +137627,9 @@
                 "value": "25"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Sceptre of the Oozing Hunger",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -139059,13 +138785,10 @@
                 "value": "73"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Shining Reliquary Blessed Sceptre",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Shining_Reliquary_Blessed_Sceptre"
     },
@@ -139102,13 +138825,10 @@
                 "value": "73"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Shining Reliquary Booming Sceptre",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Shining_Reliquary_Booming_Sceptre"
     },
@@ -139145,13 +138865,10 @@
                 "value": "73"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Shining Reliquary Burning Sceptre",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Shining_Reliquary_Burning_Sceptre"
     },
@@ -139188,13 +138905,10 @@
                 "value": "73"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Shining Reliquary Caustic Sceptre",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Shining_Reliquary_Caustic_Sceptre"
     },
@@ -139221,13 +138935,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Shining Reliquary Club",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Shining_Reliquary_Club"
     },
@@ -139335,13 +139046,10 @@
                 "value": "73"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Shining Reliquary Deathly Sceptre",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Shining_Reliquary_Deathly_Sceptre"
     },
@@ -139444,13 +139152,10 @@
                 "value": "73"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Shining Reliquary Freezing Sceptre",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Shining_Reliquary_Freezing_Sceptre"
     },
@@ -139487,13 +139192,10 @@
                 "value": "73"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Shining Reliquary Gleaming Sceptre",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Shining_Reliquary_Gleaming_Sceptre"
     },
@@ -139893,13 +139595,10 @@
                 "value": "73"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Shining Reliquary Kinetic Sceptre",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Shining_Reliquary_Kinetic_Sceptre"
     },
@@ -140233,13 +139932,10 @@
                 "value": "73"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Shining Reliquary Mending Sceptre",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Shining_Reliquary_Mending_Sceptre"
     },
@@ -140474,13 +140170,10 @@
                 "value": "73"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Shining Reliquary Shocking Sceptre",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Shining_Reliquary_Shocking_Sceptre"
     },
@@ -145293,11 +144986,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Legendary Syranian Club",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Syranian_Club"
     },
@@ -152262,12 +151953,10 @@
                 "value": "7"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Lesser Oblivion",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Lesser_Oblivion"
     },
@@ -153665,11 +153354,9 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Lilting Song",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -156381,12 +156068,10 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot"
-        ],
         "name": "Macabre Sceptre",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Macabre_Sceptre"
     },
@@ -158255,11 +157940,9 @@
                 "value": "16"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Malleable Sceptre of Devotion",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -158296,11 +157979,9 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Malleable Sceptre of Nullification",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -158337,11 +158018,9 @@
                 "value": "64"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Malleable Sceptre of Radiance",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -158378,11 +158057,9 @@
                 "value": "24"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Malleable Sceptre of Reconstruction",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -158419,11 +158096,9 @@
                 "value": "16"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Malleable Sceptre of Resonation",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -159188,13 +158863,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Marro, the Bone of Demons",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -163569,12 +163241,10 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Morninglord's Sceptre",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Morninglord%27s_Sceptre"
     },
@@ -164450,12 +164120,10 @@
                 "value": "43"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Muck's Ascension",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -164508,11 +164176,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Muck's Doom",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Muck%27s_Doom"
     },
@@ -164565,11 +164231,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Muckbane",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Muckbane"
     },
@@ -165776,11 +165440,9 @@
                 "value": "112"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Necrotic Forum Post (level 10)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Necrotic_Forum_Post_(level_10)"
     },
@@ -165817,11 +165479,9 @@
                 "value": "154"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Necrotic Forum Post (level 15)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Necrotic_Forum_Post_(level_15)"
     },
@@ -165858,11 +165518,9 @@
                 "value": "195"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Necrotic Forum Post (level 20)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Necrotic_Forum_Post_(level_20)"
     },
@@ -165899,11 +165557,9 @@
                 "value": "236"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Necrotic Forum Post (level 25)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Necrotic_Forum_Post_(level_25)"
     },
@@ -165940,11 +165596,9 @@
                 "value": "277"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Necrotic Forum Post (level 30)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Necrotic_Forum_Post_(level_30)"
     },
@@ -165981,11 +165635,9 @@
                 "value": "71"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Necrotic Forum Post (level 5)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Necrotic_Forum_Post_(level_5)"
     },
@@ -168137,12 +167789,10 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot"
-        ],
         "name": "Nightmother's Sceptre",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Nightmother%27s_Sceptre"
     },
@@ -183677,12 +183327,10 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot"
-        ],
         "name": "Rod of Mythant",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Rod_of_Mythant"
     },
@@ -184379,12 +184027,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Runed Ogre Femur",
         "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Runed_Ogre_Femur"
     },
@@ -186513,12 +186159,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Scepter of the Ogre Magi",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -186545,11 +186189,9 @@
                 "value": "43"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Sceptre of Combustion",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Sceptre_of_Combustion"
     },
@@ -186576,11 +186218,9 @@
                 "value": "43"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Sceptre of Corrosion",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Sceptre_of_Corrosion"
     },
@@ -186607,11 +186247,9 @@
                 "value": "43"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Sceptre of Devotion",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Sceptre_of_Devotion"
     },
@@ -186638,11 +186276,9 @@
                 "value": "43"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Sceptre of Glaciation",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Sceptre_of_Glaciation"
     },
@@ -186669,11 +186305,9 @@
                 "value": "43"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Sceptre of Impulse",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Sceptre_of_Impulse"
     },
@@ -186700,11 +186334,9 @@
                 "value": "43"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Sceptre of Magnetism",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Sceptre_of_Magnetism"
     },
@@ -186731,11 +186363,9 @@
                 "value": "43"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Sceptre of Nullification",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Sceptre_of_Nullification"
     },
@@ -186762,11 +186392,9 @@
                 "value": "43"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Sceptre of Radiance",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Sceptre_of_Radiance"
     },
@@ -186793,11 +186421,9 @@
                 "value": "43"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Sceptre of Reconstruction",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Sceptre_of_Reconstruction"
     },
@@ -186824,11 +186450,9 @@
                 "value": "43"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Sceptre of Resonation",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Sceptre_of_Resonation"
     },
@@ -186860,11 +186484,9 @@
                 "value": "12"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Sceptre of the Oozing Hunger",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -190841,12 +190463,10 @@
                 "value": "44"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Shining Reliquary Blessed Sceptre",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Shining_Reliquary_Blessed_Sceptre"
     },
@@ -190883,12 +190503,10 @@
                 "value": "44"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Shining Reliquary Booming Sceptre",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Shining_Reliquary_Booming_Sceptre"
     },
@@ -190925,12 +190543,10 @@
                 "value": "44"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Shining Reliquary Burning Sceptre",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Shining_Reliquary_Burning_Sceptre"
     },
@@ -190967,12 +190583,10 @@
                 "value": "44"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Shining Reliquary Caustic Sceptre",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Shining_Reliquary_Caustic_Sceptre"
     },
@@ -190999,12 +190613,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Shining Reliquary Club",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Shining_Reliquary_Club"
     },
@@ -191110,12 +190722,10 @@
                 "value": "44"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Shining Reliquary Deathly Sceptre",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Shining_Reliquary_Deathly_Sceptre"
     },
@@ -191216,12 +190826,10 @@
                 "value": "44"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Shining Reliquary Freezing Sceptre",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Shining_Reliquary_Freezing_Sceptre"
     },
@@ -191258,12 +190866,10 @@
                 "value": "44"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Shining Reliquary Gleaming Sceptre",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Shining_Reliquary_Gleaming_Sceptre"
     },
@@ -191652,12 +191258,10 @@
                 "value": "44"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Shining Reliquary Kinetic Sceptre",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Shining_Reliquary_Kinetic_Sceptre"
     },
@@ -191982,12 +191586,10 @@
                 "value": "44"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Shining Reliquary Mending Sceptre",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Shining_Reliquary_Mending_Sceptre"
     },
@@ -192216,12 +191818,10 @@
                 "value": "44"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Shining Reliquary Shocking Sceptre",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Shining_Reliquary_Shocking_Sceptre"
     },
@@ -193063,11 +192663,9 @@
                 "value": "112"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Shocking Forum Post (level 10)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Shocking_Forum_Post_(level_10)"
     },
@@ -193104,11 +192702,9 @@
                 "value": "154"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Shocking Forum Post (level 15)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Shocking_Forum_Post_(level_15)"
     },
@@ -193145,11 +192741,9 @@
                 "value": "195"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Shocking Forum Post (level 20)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Shocking_Forum_Post_(level_20)"
     },
@@ -193186,11 +192780,9 @@
                 "value": "236"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Shocking Forum Post (level 25)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Shocking_Forum_Post_(level_25)"
     },
@@ -193227,11 +192819,9 @@
                 "value": "277"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Shocking Forum Post (level 30)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Shocking_Forum_Post_(level_30)"
     },
@@ -193268,11 +192858,9 @@
                 "value": "71"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Shocking Forum Post (level 5)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Shocking_Forum_Post_(level_5)"
     },
@@ -200392,13 +199980,10 @@
                 "value": "145"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Red Augment Slot"
-        ],
         "name": "Spiral, the Voice of the Elements",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Spiral,_the_Voice_of_the_Elements"
     },
@@ -204664,11 +204249,9 @@
                 "value": "+1"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Sworn Silver Club",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Sworn_Silver_Club"
     },
@@ -205555,11 +205138,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Syranian Club",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Syranian_Club"
     },
@@ -208043,11 +207624,9 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "The Balance Bat",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:The_Balance_Bat"
     },
@@ -211756,12 +211335,10 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "The Legendary Prince's Sceptre",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:The_Legendary_Prince%27s_Sceptre"
     },
@@ -211798,12 +211375,10 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "The Legendary Queen's Sceptre",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:The_Legendary_Queen%27s_Sceptre"
     },
@@ -213119,12 +212694,10 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "The Prince's Sceptre",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:The_Prince%27s_Sceptre"
     },
@@ -213194,12 +212767,10 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "The Queen's Sceptre",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:The_Queen%27s_Sceptre"
     },
@@ -213457,13 +213028,12 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Spell Focus",
-            "Orange Augment Slot",
-            "Purple Augment Slot"
+            "Nearly Complete: Spell Focus"
         ],
         "name": "The Shadow Lord's Arcana",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:The_Shadow_Lord%27s_Arcana"
     },
@@ -213681,13 +213251,12 @@
             "Dolorous (Weapon)",
             "Melancholic (Weapon)",
             "Miserable (Weapon)",
-            "Woeful (Weapon)",
-            "Orange Augment Slot",
-            "Purple Augment Slot"
+            "Woeful (Weapon)"
         ],
         "name": "The Slayer of the Living",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:The_Slayer_of_the_Living"
     },
@@ -215850,11 +215419,9 @@
                 "value": "+9"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot"
-        ],
         "name": "Thunder-Forged Alloy Club",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Thunder-Forged_Alloy_Club"
     },
@@ -216319,11 +215886,9 @@
                 "value": "+9"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot"
-        ],
         "name": "Thunder-Forged Alloy Scepter",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Thunder-Forged_Alloy_Scepter"
     },
