@@ -70458,9 +70458,6 @@
         "quests": [
             "Epic Crafting"
         ],
-        "sets": [
-            "Epic Saltmarsh Explorer"
-        ],
         "slot": "Helm",
         "type": "Head items",
         "url": "/page/Item:Epic_Skullduggery_Cap"
@@ -70559,9 +70556,6 @@
         "name": "Epic Smuggler's Cap",
         "quests": [
             "Epic Crafting"
-        ],
-        "sets": [
-            "Epic Saltmarsh Explorer"
         ],
         "slot": "Helm",
         "type": "Head items",
@@ -202992,9 +202986,6 @@
         "quests": [
             "The Salvation of Korthos"
         ],
-        "sets": [
-            "Protector's Heart"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Protector%27s_Brooch"
@@ -203016,9 +203007,6 @@
         "name": "Protector's Gloves",
         "quests": [
             "Sacrifices"
-        ],
-        "sets": [
-            "Protector's Heart"
         ],
         "slot": "Gloves",
         "type": "Hand items",
@@ -233048,10 +233036,6 @@
         "name": "Steps' Lenses of Seein' Hidden Hand Secrets",
         "quests": [
             "Steps Obliss"
-        ],
-        "sets": [
-            "Forbidden Knowledge",
-            "Legendary Forbidden Knowledge"
         ],
         "slot": "Goggles",
         "type": "Eye items",

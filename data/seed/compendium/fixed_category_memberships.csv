@@ -1403,3 +1403,9 @@ item_path,ml,category,slot,membership,source_revision,copies
 /page/Item:Vorne%27s_Belt,18,Waist items,Belt,Occult Slayer,389217,1
 /page/Item:Warchanter%27s_Band,18,Finger items,Ring,Warchanter,389235,1
 /page/Item:Whisper_Ring,18,Finger items,Ring,Assassin,389191,1
+/page/Item:Epic_Skullduggery_Cap,20,Head items,Helm,Epic Saltmarsh Explorer,689541,1
+/page/Item:Epic_Smuggler%27s_Cap,20,Head items,Helm,Epic Saltmarsh Explorer,630448,1
+/page/Item:Protector%27s_Brooch,1,Neck items,Necklace,Protector's Heart,634056,1
+/page/Item:Protector%27s_Gloves,1,Hand items,Gloves,Protector's Heart,634057,1
+/page/Item:Steps%27_Lenses_of_Seein%27_Hidden_Hand_Secrets,1,Eye items,Goggles,Forbidden Knowledge,635051,1
+/page/Item:Steps%27_Lenses_of_Seein%27_Hidden_Hand_Secrets,1,Eye items,Goggles,Legendary Forbidden Knowledge,635051,1
