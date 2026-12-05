@@ -158,8 +158,8 @@ def test_fixed_category_rosters_preserve_exact_hosts_and_copy_counts():
         raw = json.load(stream)
     members = HM.category_memberships()
     receipts = {(row["item_path"], int(row["ml"]), row["category"], row["slot"]): row for row in rows}
-    assert len(rows) == 1196
-    assert len(receipts) == len(members) == 1176
+    assert len(rows) == 1289
+    assert len(receipts) == len(members) == 1267
     copies = Counter()
     for item in raw:
         identity = item["url"], item["ml"], item["type"], item["slot"]
@@ -167,7 +167,7 @@ def test_fixed_category_rosters_preserve_exact_hosts_and_copy_counts():
             assert set(members[identity]).isdisjoint(item.get("sets", []))
             copies[identity] += 1
     assert copies == {key: int(row["copies"]) for key, row in receipts.items()}
-    assert sum(count * len(members[key]) for key, count in copies.items()) == 1203
+    assert sum(count * len(members[key]) for key, count in copies.items()) == 1296
     assert Counter(row["source_revision"] for row in rows) == {
         "518799": 97, "518599": 57, "548598": 39, "548597": 65, "460396": 49, "388750": 42, "495988": 40,
         "403418": 35, "495034": 32, "509430": 30,
@@ -197,9 +197,23 @@ def test_fixed_category_rosters_preserve_exact_hosts_and_copy_counts():
         "519613": 5, "519614": 5, "519615": 5, "519616": 5,
         "542368": 4, "570054": 5, "570057": 5, "624090": 4,
         "628803": 1, "633900": 1, "633901": 1, "635117": 1,
+        "389199": 2, "389207": 2, "389218": 2, "389226": 2,
+        "389237": 2, "389250": 2, "389251": 2, "389252": 3,
+        "389258": 2, "389261": 2, "389283": 2, "389304": 2,
+        "463009": 3, "500088": 2, "500095": 2, "500258": 2,
+        "500352": 3, "500353": 2, "500354": 2, "500356": 2,
+        "500357": 2, "500358": 2, "500360": 3, "500361": 2,
+        "500366": 2, "500367": 2, "500371": 2, "500372": 2,
+        "500374": 2, "500375": 2, "500376": 2, "500378": 2,
+        "509085": 2, "509087": 2, "509088": 2, "509090": 2,
+        "509091": 2, "509092": 2, "509165": 3, "624084": 2,
+        "624088": 2, "624091": 3, "629171": 1, "629173": 1,
+        "629174": 1,
     }
     ordered = {key[0]: names for key, names in members.items() if len(names) > 1}
     assert ordered == {
+        "/page/Item:Giant%27s_Platter": ["Wayward Warrior", "Seasons of Change"],
+        "/page/Item:Legendary_Giant%27s_Platter": ["Wayward Warrior (Legendary)", "Seasons of Change (Legendary)"],
         "/page/Item:Legendary_Docent_of_the_Locus": ["Echoes of the Walking Ancestors", "Deacon of the Auricular Sacrarium"],
         "/page/Item:Legendary_Firemouth%27s_Bulwark": ["Devotion of the Firemouth", "Defender of Tanaroa"],
         "/page/Item:Legendary_Firestalker_Docent": ["Dread Stalker", "Devotion of the Firemouth"],
@@ -222,18 +236,10 @@ def test_fixed_category_rosters_preserve_exact_hosts_and_copy_counts():
         "/page/Item:The_Prince%27s_Gauntlet": ["Eminence of Summer", "Eminence of Winter"]}
 
 
-def test_wayward_warrior_precedes_the_remaining_seasons_membership():
-    import json
-    with open(os.path.join(os.path.dirname(HM.SHARD_PATH), "raw", "gearplanner_items.json")) as stream:
-        raw = json.load(stream)
-    expected = {
-        "/page/Item:Giant%27s_Platter": ["Wayward Warrior", "Seasons of Change"],
-        "/page/Item:Legendary_Giant%27s_Platter": ["Wayward Warrior (Legendary)", "Seasons of Change (Legendary)"],
-    }
-    items = [item for item in raw if item["url"] in expected]
-    assert {item["url"] for item in items} == set(expected)
-    memberships = HM.category_memberships()
-    for item in items:
-        names = expected[item["url"]]
-        assert item["sets"] == names[1:]
-        assert HM.apply_category_membership(item, memberships)["sets"] == names
+def test_built_helix_rings_retain_both_sets_in_wiki_order():
+    with open(DATASET) as stream:
+        dataset = json.load(stream)
+    for prefix in ("", "Epic "):
+        for name in ("Ivy Helix", "Laurel Helix"):
+            item, = [row for row in dataset["items"] if row["source_item"] == prefix + name]
+            assert item["sets"] == [prefix + "Double Helix Set", prefix + "The Devil's Handiwork"]

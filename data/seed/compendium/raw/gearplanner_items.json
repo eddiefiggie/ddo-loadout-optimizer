@@ -11423,9 +11423,6 @@
         "quests": [
             "The Age of Rage"
         ],
-        "sets": [
-            "Heavy Warfare"
-        ],
         "slot": "Weapon",
         "type": "Heavy Maces",
         "url": "/page/Item:Beacon_of_Day"
@@ -11460,9 +11457,6 @@
         "name": "Beacon of Night",
         "quests": [
             "Night Falls on Stormreach"
-        ],
-        "sets": [
-            "Heavy Warfare"
         ],
         "slot": "Weapon",
         "type": "Heavy Maces",
@@ -12391,9 +12385,6 @@
         "pack": "The Vault of Night",
         "quests": [
             "Plane of Night"
-        ],
-        "sets": [
-            "Mroranon's Might"
         ],
         "slot": "Belt",
         "type": "Waist items",
@@ -17388,9 +17379,6 @@
         "pack": "The Red Fens",
         "quests": [
             "Into the Deep"
-        ],
-        "sets": [
-            "Vulkoor's Might"
         ],
         "slot": "Bracers",
         "type": "Wrist items",
@@ -28958,9 +28946,6 @@
         "quests": [
             "Plane of Night"
         ],
-        "sets": [
-            "Silver Concord's Subtlety"
-        ],
         "slot": "Cloak",
         "type": "Back items",
         "url": "/page/Item:Cloak_of_the_Silver_Concord"
@@ -33086,9 +33071,6 @@
         "quests": [
             "Three-Barrel Cove (heroic)"
         ],
-        "sets": [
-            "Corsair's Cunning"
-        ],
         "slot": "Helm",
         "type": "Head items",
         "url": "/page/Item:Corsair%27s_Bandana"
@@ -33139,9 +33121,6 @@
         "quests": [
             "Three-Barrel Cove (heroic)"
         ],
-        "sets": [
-            "Corsair's Cunning"
-        ],
         "slot": "Bracers",
         "type": "Wrist items",
         "url": "/page/Item:Corsair%27s_Cufflinks"
@@ -33163,9 +33142,6 @@
         "name": "Corsair's Galoshes",
         "quests": [
             "Three-Barrel Cove (heroic)"
-        ],
-        "sets": [
-            "Corsair's Cunning"
         ],
         "slot": "Boots",
         "type": "Feet items",
@@ -35883,9 +35859,6 @@
         "quests": [
             "Quarantine"
         ],
-        "sets": [
-            "Curse Necromancer"
-        ],
         "slot": "Offhand",
         "type": "Orbs",
         "url": "/page/Item:Cursed_Skull"
@@ -35915,9 +35888,6 @@
         "name": "Cursekeeper",
         "quests": [
             "The Age of Rage"
-        ],
-        "sets": [
-            "Curse Necromancer"
         ],
         "slot": "Trinket",
         "type": "Trinket items",
@@ -51681,9 +51651,6 @@
         "quests": [
             "Into the Deep"
         ],
-        "sets": [
-            "Elder's Knowledge"
-        ],
         "slot": "Helm",
         "type": "Head items",
         "url": "/page/Item:Elder%27s_Cap"
@@ -51711,9 +51678,6 @@
         "pack": "The Red Fens",
         "quests": [
             "The Last Stand"
-        ],
-        "sets": [
-            "Elder's Knowledge"
         ],
         "slot": "Necklace",
         "type": "Neck items",
@@ -54891,9 +54855,6 @@
         ],
         "ml": 20,
         "name": "Epic Belt of the Mroranon",
-        "sets": [
-            "Epic Mroranon's Might"
-        ],
         "slot": "Belt",
         "type": "Waist items",
         "url": "/page/Item:Epic_Belt_of_the_Mroranon"
@@ -55736,9 +55697,6 @@
         "name": "Epic Bracers of the Claw",
         "quests": [
             "Altar of Epic Rituals"
-        ],
-        "sets": [
-            "Epic Vulkoor's Might"
         ],
         "slot": "Bracers",
         "type": "Wrist items",
@@ -57363,9 +57321,6 @@
         "pack": "The Vault of Night",
         "quests": [
             "The Vault of Night"
-        ],
-        "sets": [
-            "Epic Silver Concord's Subtlety"
         ],
         "slot": "Cloak",
         "type": "Back items",
@@ -59846,9 +59801,6 @@
         "quests": [
             "Altar of Epic Rituals"
         ],
-        "sets": [
-            "Epic Elder's Knowledge"
-        ],
         "slot": "Helm",
         "type": "Head items",
         "url": "/page/Item:Epic_Elder%27s_Cap"
@@ -59884,9 +59836,6 @@
         "name": "Epic Elder's Focus",
         "quests": [
             "Altar of Epic Rituals"
-        ],
-        "sets": [
-            "Epic Elder's Knowledge"
         ],
         "slot": "Necklace",
         "type": "Neck items",
@@ -62603,9 +62552,6 @@
         "quests": [
             "Altar of Epic Rituals"
         ],
-        "sets": [
-            "Epic Vulkoor's Might"
-        ],
         "slot": "Gloves",
         "type": "Hand items",
         "url": "/page/Item:Epic_Gloves_of_the_Claw"
@@ -63299,9 +63245,6 @@
         ],
         "ml": 20,
         "name": "Epic Helm of the Mroranon",
-        "sets": [
-            "Epic Mroranon's Might"
-        ],
         "slot": "Helm",
         "type": "Head items",
         "url": "/page/Item:Epic_Helm_of_the_Mroranon"
@@ -64155,9 +64098,6 @@
         "quests": [
             "Grim and Barett"
         ],
-        "sets": [
-            "Epic Double Helix Set"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Epic_Ivy_Helix"
@@ -64257,9 +64197,6 @@
         ],
         "ml": 20,
         "name": "Epic Kundarak Delving Boots",
-        "sets": [
-            "Epic Kundarak Delving Equipment"
-        ],
         "slot": "Boots",
         "type": "Feet items",
         "url": "/page/Item:Epic_Kundarak_Delving_Boots"
@@ -64292,9 +64229,6 @@
         ],
         "ml": 20,
         "name": "Epic Kundarak Delving Goggles",
-        "sets": [
-            "Epic Kundarak Delving Equipment"
-        ],
         "slot": "Goggles",
         "type": "Eye items",
         "url": "/page/Item:Epic_Kundarak_Delving_Goggles"
@@ -64337,9 +64271,6 @@
         "quests": [
             "The Vault of Night"
         ],
-        "sets": [
-            "Epic Kundarak Delving Equipment"
-        ],
         "slot": "Armor",
         "type": "Light armor",
         "url": "/page/Item:Epic_Kundarak_Delving_Suit"
@@ -64372,9 +64303,6 @@
         ],
         "ml": 20,
         "name": "Epic Kundarak Warding Bracers",
-        "sets": [
-            "Epic Wards of House Kundarak"
-        ],
         "slot": "Bracers",
         "type": "Wrist items",
         "url": "/page/Item:Epic_Kundarak_Warding_Bracers"
@@ -64417,9 +64345,6 @@
         "quests": [
             "The Vault of Night"
         ],
-        "sets": [
-            "Epic Wards of House Kundarak"
-        ],
         "slot": "Offhand",
         "type": "Large shields",
         "url": "/page/Item:Epic_Kundarak_Warding_Shield"
@@ -64450,9 +64375,6 @@
         "pack": "The Devil's Gambit",
         "quests": [
             "Grim and Barett"
-        ],
-        "sets": [
-            "Epic Double Helix Set"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -65736,9 +65658,6 @@
         "quests": [
             "Altar of Epic Rituals"
         ],
-        "sets": [
-            "Epic Vulkoor's Cunning"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Epic_Necklace_of_Venom"
@@ -66955,9 +66874,6 @@
         "quests": [
             "Altar of Epic Rituals"
         ],
-        "sets": [
-            "Epic Raven's Eye"
-        ],
         "slot": "Goggles",
         "type": "Eye items",
         "url": "/page/Item:Epic_Raven%27s_Sight"
@@ -66993,9 +66909,6 @@
         "name": "Epic Raven's Talons",
         "quests": [
             "Altar of Epic Rituals"
-        ],
-        "sets": [
-            "Epic Raven's Eye"
         ],
         "slot": "Gloves",
         "type": "Hand items",
@@ -67519,9 +67432,6 @@
         "quests": [
             "Altar of Epic Rituals"
         ],
-        "sets": [
-            "Epic Vulkoor's Cunning"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Epic_Ring_of_Venom"
@@ -67843,9 +67753,6 @@
         "pack": "The Vault of Night",
         "quests": [
             "The Vault of Night"
-        ],
-        "sets": [
-            "Epic Silver Concord's Subtlety"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -68267,9 +68174,6 @@
         "quests": [
             "Altar of Epic Rituals"
         ],
-        "sets": [
-            "Epic Divine Blessing"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Epic_Sacred_Band"
@@ -68295,9 +68199,6 @@
         "name": "Epic Sacred Helm",
         "quests": [
             "Altar of Epic Rituals"
-        ],
-        "sets": [
-            "Epic Divine Blessing"
         ],
         "slot": "Helm",
         "type": "Head items",
@@ -69566,9 +69467,6 @@
         "quests": [
             "Altar of Epic Rituals"
         ],
-        "sets": [
-            "Epic Shaman's Fury"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Epic_Shaman%27s_Band"
@@ -69599,9 +69497,6 @@
         "name": "Epic Shaman's Beads",
         "quests": [
             "Altar of Epic Rituals"
-        ],
-        "sets": [
-            "Epic Shaman's Fury"
         ],
         "slot": "Necklace",
         "type": "Neck items",
@@ -70508,9 +70403,6 @@
         "quests": [
             "Altar of Epic Rituals"
         ],
-        "sets": [
-            "Epic Siren's Ward"
-        ],
         "slot": "Belt",
         "type": "Waist items",
         "url": "/page/Item:Epic_Siren%27s_Belt"
@@ -70546,9 +70438,6 @@
         "name": "Epic Siren's Charm",
         "quests": [
             "Altar of Epic Rituals"
-        ],
-        "sets": [
-            "Epic Siren's Ward"
         ],
         "slot": "Necklace",
         "type": "Neck items",
@@ -87083,9 +86972,6 @@
         "quests": [
             "The Madness of Crowds"
         ],
-        "sets": [
-            "Seasons of Change"
-        ],
         "slot": "Offhand",
         "type": "Large shields",
         "url": "/page/Item:Giant%27s_Platter"
@@ -89372,9 +89258,6 @@
         "pack": "The Red Fens",
         "quests": [
             "The Claw of Vulkoor"
-        ],
-        "sets": [
-            "Vulkoor's Might"
         ],
         "slot": "Gloves",
         "type": "Hand items",
@@ -98272,9 +98155,6 @@
         "quests": [
             "Plane of Night"
         ],
-        "sets": [
-            "Mroranon's Might"
-        ],
         "slot": "Helm",
         "type": "Head items",
         "url": "/page/Item:Helm_of_the_Mroranon"
@@ -102833,9 +102713,6 @@
         "quests": [
             "Grim and Barett"
         ],
-        "sets": [
-            "Double Helix Set"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Ivy_Helix"
@@ -105697,9 +105574,6 @@
         "quests": [
             "Plane of Night"
         ],
-        "sets": [
-            "Kundarak Delving Equipment"
-        ],
         "slot": "Boots",
         "type": "Feet items",
         "url": "/page/Item:Kundarak_Delving_Boots"
@@ -105732,9 +105606,6 @@
         "pack": "The Vault of Night",
         "quests": [
             "Plane of Night"
-        ],
-        "sets": [
-            "Kundarak Delving Equipment"
         ],
         "slot": "Goggles",
         "type": "Eye items",
@@ -105773,9 +105644,6 @@
         "pack": "The Vault of Night",
         "quests": [
             "Plane of Night"
-        ],
-        "sets": [
-            "Kundarak Delving Equipment"
         ],
         "slot": "Armor",
         "type": "Light armor",
@@ -105830,9 +105698,6 @@
         "quests": [
             "Plane of Night"
         ],
-        "sets": [
-            "Wards of House Kundarak"
-        ],
         "slot": "Bracers",
         "type": "Wrist items",
         "url": "/page/Item:Kundarak_Warding_Bracers"
@@ -105870,9 +105735,6 @@
         "pack": "The Vault of Night",
         "quests": [
             "Plane of Night"
-        ],
-        "sets": [
-            "Wards of House Kundarak"
         ],
         "slot": "Offhand",
         "type": "Large shields",
@@ -106812,9 +106674,6 @@
         "pack": "The Devil's Gambit",
         "quests": [
             "Grim and Barett"
-        ],
-        "sets": [
-            "Double Helix Set"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -110343,9 +110202,6 @@
         "quests": [
             "The Age of Rage"
         ],
-        "sets": [
-            "Heavy Warfare (Legendary)"
-        ],
         "slot": "Weapon",
         "type": "Heavy Maces",
         "url": "/page/Item:Legendary_Beacon_of_Day"
@@ -110385,9 +110241,6 @@
         "name": "Legendary Beacon of Night",
         "quests": [
             "Night Falls on Stormreach"
-        ],
-        "sets": [
-            "Heavy Warfare (Legendary)"
         ],
         "slot": "Weapon",
         "type": "Heavy Maces",
@@ -110801,9 +110654,6 @@
         ],
         "ml": 30,
         "name": "Legendary Belt of the Mroranon",
-        "sets": [
-            "Legendary Mroranon's Might"
-        ],
         "slot": "Belt",
         "type": "Waist items",
         "url": "/page/Item:Legendary_Belt_of_the_Mroranon"
@@ -113038,9 +112888,6 @@
         ],
         "ml": 30,
         "name": "Legendary Bracers of the Claw",
-        "sets": [
-            "Legendary Vulkoor's Might"
-        ],
         "slot": "Bracers",
         "type": "Wrist items",
         "url": "/page/Item:Legendary_Bracers_of_the_Claw"
@@ -118682,9 +118529,6 @@
         ],
         "ml": 30,
         "name": "Legendary Cloak of the Silver Concord",
-        "sets": [
-            "Legendary Silver Concord's Subtlety"
-        ],
         "slot": "Cloak",
         "type": "Back items",
         "url": "/page/Item:Legendary_Cloak_of_the_Silver_Concord"
@@ -121514,9 +121358,6 @@
         "quests": [
             "Quarantine"
         ],
-        "sets": [
-            "Curse Necromancer (Legendary)"
-        ],
         "slot": "Offhand",
         "type": "Orbs",
         "url": "/page/Item:Legendary_Cursed_Skull"
@@ -121546,9 +121387,6 @@
         "name": "Legendary Cursekeeper",
         "quests": [
             "The Age of Rage"
-        ],
-        "sets": [
-            "Curse Necromancer (Legendary)"
         ],
         "slot": "Trinket",
         "type": "Trinket items",
@@ -130039,9 +129877,6 @@
         ],
         "ml": 30,
         "name": "Legendary Elder's Cap",
-        "sets": [
-            "Legendary Elder's Knowledge"
-        ],
         "slot": "Helm",
         "type": "Head items",
         "url": "/page/Item:Legendary_Elder%27s_Cap"
@@ -130080,9 +129915,6 @@
         ],
         "ml": 30,
         "name": "Legendary Elder's Focus",
-        "sets": [
-            "Legendary Elder's Knowledge"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Legendary_Elder%27s_Focus"
@@ -136331,9 +136163,6 @@
         "quests": [
             "The Madness of Crowds"
         ],
-        "sets": [
-            "Seasons of Change (Legendary)"
-        ],
         "slot": "Offhand",
         "type": "Large shields",
         "url": "/page/Item:Legendary_Giant%27s_Platter"
@@ -137077,9 +136906,6 @@
         ],
         "ml": 30,
         "name": "Legendary Gloves of the Claw",
-        "sets": [
-            "Legendary Vulkoor's Might"
-        ],
         "slot": "Gloves",
         "type": "Hand items",
         "url": "/page/Item:Legendary_Gloves_of_the_Claw"
@@ -142306,9 +142132,6 @@
         ],
         "ml": 30,
         "name": "Legendary Helm of the Mroranon",
-        "sets": [
-            "Legendary Mroranon's Might"
-        ],
         "slot": "Helm",
         "type": "Head items",
         "url": "/page/Item:Legendary_Helm_of_the_Mroranon"
@@ -145202,9 +145025,6 @@
         ],
         "ml": 30,
         "name": "Legendary Kundarak Delving Boots",
-        "sets": [
-            "Legendary Kundarak Delving Equipment"
-        ],
         "slot": "Boots",
         "type": "Feet items",
         "url": "/page/Item:Legendary_Kundarak_Delving_Boots"
@@ -145242,9 +145062,6 @@
         ],
         "ml": 30,
         "name": "Legendary Kundarak Delving Goggles",
-        "sets": [
-            "Legendary Kundarak Delving Equipment"
-        ],
         "slot": "Goggles",
         "type": "Eye items",
         "url": "/page/Item:Legendary_Kundarak_Delving_Goggles"
@@ -145286,9 +145103,6 @@
         "quests": [
             "Legendary Crafting"
         ],
-        "sets": [
-            "Legendary Kundarak Delving Equipment"
-        ],
         "slot": "Armor",
         "type": "Light armor",
         "url": "/page/Item:Legendary_Kundarak_Delving_Suit"
@@ -145316,9 +145130,6 @@
         ],
         "ml": 30,
         "name": "Legendary Kundarak Warding Bracers",
-        "sets": [
-            "Legendary Wards of House Kundarak"
-        ],
         "slot": "Bracers",
         "type": "Wrist items",
         "url": "/page/Item:Legendary_Kundarak_Warding_Bracers"
@@ -145357,9 +145168,6 @@
         ],
         "ml": 30,
         "name": "Legendary Kundarak Warding Shield",
-        "sets": [
-            "Legendary Wards of House Kundarak"
-        ],
         "slot": "Offhand",
         "type": "Large shields",
         "url": "/page/Item:Legendary_Kundarak_Warding_Shield"
@@ -151219,9 +151027,6 @@
         ],
         "ml": 30,
         "name": "Legendary Necklace of Venom",
-        "sets": [
-            "Legendary Vulkoor's Cunning"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Legendary_Necklace_of_Venom"
@@ -151835,9 +151640,6 @@
         "name": "Legendary Omniscience",
         "quests": [
             "Legendary Vision of Destruction"
-        ],
-        "sets": [
-            "Mind and Matter"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -155338,9 +155140,6 @@
         ],
         "ml": 30,
         "name": "Legendary Raven's Sight",
-        "sets": [
-            "Legendary Raven's Eye"
-        ],
         "slot": "Goggles",
         "type": "Eye items",
         "url": "/page/Item:Legendary_Raven%27s_Sight"
@@ -155374,9 +155173,6 @@
         ],
         "ml": 30,
         "name": "Legendary Raven's Talons",
-        "sets": [
-            "Legendary Raven's Eye"
-        ],
         "slot": "Gloves",
         "type": "Hand items",
         "url": "/page/Item:Legendary_Raven%27s_Talons"
@@ -156667,9 +156463,6 @@
         "quests": [
             "Legendary Vision of Destruction"
         ],
-        "sets": [
-            "Mind and Matter"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Legendary_Ring_of_Thelis"
@@ -156765,9 +156558,6 @@
         ],
         "ml": 30,
         "name": "Legendary Ring of Venom",
-        "sets": [
-            "Legendary Vulkoor's Cunning"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Legendary_Ring_of_Venom"
@@ -157114,9 +156904,6 @@
         ],
         "ml": 30,
         "name": "Legendary Ring of the Silver Concord",
-        "sets": [
-            "Legendary Silver Concord's Subtlety"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Legendary_Ring_of_the_Silver_Concord"
@@ -158447,9 +158234,6 @@
         ],
         "ml": 30,
         "name": "Legendary Sacred Band",
-        "sets": [
-            "Legendary Divine Blessing"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Legendary_Sacred_Band"
@@ -158473,9 +158257,6 @@
         ],
         "ml": 30,
         "name": "Legendary Sacred Helm",
-        "sets": [
-            "Legendary Divine Blessing"
-        ],
         "slot": "Helm",
         "type": "Head items",
         "url": "/page/Item:Legendary_Sacred_Helm"
@@ -160116,9 +159897,6 @@
         ],
         "ml": 30,
         "name": "Legendary Shaman's Band",
-        "sets": [
-            "Legendary Shaman's Fury"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Legendary_Shaman%27s_Band"
@@ -160152,9 +159930,6 @@
         ],
         "ml": 30,
         "name": "Legendary Shaman's Beads",
-        "sets": [
-            "Legendary Shaman's Fury"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Legendary_Shaman%27s_Beads"
@@ -164251,9 +164026,6 @@
         ],
         "ml": 30,
         "name": "Legendary Siren's Belt",
-        "sets": [
-            "Legendary Siren's Ward"
-        ],
         "slot": "Belt",
         "type": "Waist items",
         "url": "/page/Item:Legendary_Siren%27s_Belt"
@@ -164287,9 +164059,6 @@
         ],
         "ml": 30,
         "name": "Legendary Siren's Charm",
-        "sets": [
-            "Legendary Siren's Ward"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Legendary_Siren%27s_Charm"
@@ -171668,9 +171437,6 @@
         "quests": [
             "Legendary Vision of Destruction"
         ],
-        "sets": [
-            "Mind and Matter"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Legendary_Tumbleweed"
@@ -174586,9 +174352,6 @@
         "quests": [
             "The Madness of Crowds"
         ],
-        "sets": [
-            "Seasons of Change (Legendary)"
-        ],
         "slot": "Weapon",
         "type": "Sickles",
         "url": "/page/Item:Legendary_Wild_Flame"
@@ -174633,9 +174396,6 @@
         "name": "Legendary Wild Frost",
         "quests": [
             "The Madness of Crowds"
-        ],
-        "sets": [
-            "Seasons of Change (Legendary)"
         ],
         "slot": "Weapon",
         "type": "Sickles",
@@ -191339,9 +191099,6 @@
         "quests": [
             "The Claw of Vulkoor"
         ],
-        "sets": [
-            "Vulkoor's Cunning"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Necklace_of_Venom"
@@ -205790,9 +205547,6 @@
         "quests": [
             "The Last Stand"
         ],
-        "sets": [
-            "Raven's Eye"
-        ],
         "slot": "Goggles",
         "type": "Eye items",
         "url": "/page/Item:Raven%27s_Sight"
@@ -205815,9 +205569,6 @@
         "pack": "The Red Fens",
         "quests": [
             "Into the Deep"
-        ],
-        "sets": [
-            "Raven's Eye"
         ],
         "slot": "Gloves",
         "type": "Hand items",
@@ -209212,9 +208963,6 @@
         "quests": [
             "Into the Deep"
         ],
-        "sets": [
-            "Vulkoor's Cunning"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Ring_of_Venom"
@@ -209948,9 +209696,6 @@
         "pack": "The Vault of Night",
         "quests": [
             "Plane of Night"
-        ],
-        "sets": [
-            "Silver Concord's Subtlety"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -213564,9 +213309,6 @@
         "quests": [
             "The Claw of Vulkoor"
         ],
-        "sets": [
-            "Divine Blessing"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Sacred_Band"
@@ -213584,9 +213326,6 @@
         "pack": "The Red Fens",
         "quests": [
             "Into the Deep"
-        ],
-        "sets": [
-            "Divine Blessing"
         ],
         "slot": "Helm",
         "type": "Head items",
@@ -219370,9 +219109,6 @@
         "quests": [
             "Into the Deep"
         ],
-        "sets": [
-            "Shaman's Fury"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Shaman%27s_Band"
@@ -219395,9 +219131,6 @@
         "pack": "The Red Fens",
         "quests": [
             "Fathom the Depths"
-        ],
-        "sets": [
-            "Shaman's Fury"
         ],
         "slot": "Necklace",
         "type": "Neck items",
@@ -226158,9 +225891,6 @@
         "quests": [
             "Into the Deep"
         ],
-        "sets": [
-            "Siren's Ward"
-        ],
         "slot": "Belt",
         "type": "Waist items",
         "url": "/page/Item:Siren%27s_Belt"
@@ -226183,9 +225913,6 @@
         "pack": "The Red Fens",
         "quests": [
             "Fathom the Depths"
-        ],
-        "sets": [
-            "Siren's Ward"
         ],
         "slot": "Necklace",
         "type": "Neck items",
@@ -258499,9 +258226,6 @@
         "quests": [
             "The Madness of Crowds"
         ],
-        "sets": [
-            "Seasons of Change"
-        ],
         "slot": "Weapon",
         "type": "Sickles",
         "url": "/page/Item:Wild_Flame"
@@ -258546,9 +258270,6 @@
         "name": "Wild Frost",
         "quests": [
             "The Madness of Crowds"
-        ],
-        "sets": [
-            "Seasons of Change"
         ],
         "slot": "Weapon",
         "type": "Sickles",

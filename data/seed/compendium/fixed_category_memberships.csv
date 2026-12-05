@@ -1195,3 +1195,96 @@ item_path,ml,category,slot,membership,source_revision,copies
 /page/Item:Tattered_Scrolls_of_the_Broken_One,29,Wrist items,Bracers,Legendary Flamecleansed Fury,422905,1
 /page/Item:Vulkoor%27s_Edge,14,Scimitars,Weapon,Wayward Warrior,624090,1
 /page/Item:Watch_Captain%27s_Platemail,15,Heavy armor,Armor,Guardian of the Gates,422911,1
+/page/Item:Beacon_of_Day,14,Heavy Maces,Weapon,Heavy Warfare,624088,1
+/page/Item:Beacon_of_Night,14,Heavy Maces,Weapon,Heavy Warfare,624088,1
+/page/Item:Belt_of_the_Mroranon,9,Waist items,Belt,Mroranon's Might,500376,1
+/page/Item:Bracers_of_the_Claw,7,Wrist items,Bracers,Vulkoor's Might,389258,1
+/page/Item:Cloak_of_the_Silver_Concord,9,Back items,Cloak,Silver Concord's Subtlety,500375,1
+/page/Item:Corsair%27s_Bandana,5,Head items,Helm,Corsair's Cunning,629171,1
+/page/Item:Corsair%27s_Cufflinks,5,Wrist items,Bracers,Corsair's Cunning,629173,1
+/page/Item:Corsair%27s_Galoshes,5,Feet items,Boots,Corsair's Cunning,629174,1
+/page/Item:Cursed_Skull,14,Orbs,Offhand,Curse Necromancer,624084,1
+/page/Item:Cursekeeper,14,Trinket items,Trinket,Curse Necromancer,624084,1
+/page/Item:Elder%27s_Cap,7,Head items,Helm,Elder's Knowledge,389250,1
+/page/Item:Elder%27s_Focus,7,Neck items,Necklace,Elder's Knowledge,389250,1
+/page/Item:Epic_Belt_of_the_Mroranon,20,Waist items,Belt,Epic Mroranon's Might,500358,1
+/page/Item:Epic_Bracers_of_the_Claw,20,Wrist items,Bracers,Epic Vulkoor's Might,500353,1
+/page/Item:Epic_Cloak_of_the_Silver_Concord,20,Back items,Cloak,Epic Silver Concord's Subtlety,500372,1
+/page/Item:Epic_Elder%27s_Cap,20,Head items,Helm,Epic Elder's Knowledge,500361,1
+/page/Item:Epic_Elder%27s_Focus,20,Neck items,Necklace,Epic Elder's Knowledge,500361,1
+/page/Item:Epic_Gloves_of_the_Claw,20,Hand items,Gloves,Epic Vulkoor's Might,500353,1
+/page/Item:Epic_Helm_of_the_Mroranon,20,Head items,Helm,Epic Mroranon's Might,500358,1
+/page/Item:Epic_Ivy_Helix,28,Finger items,Ring,Epic Double Helix Set,389218,1
+/page/Item:Epic_Kundarak_Delving_Boots,20,Feet items,Boots,Epic Kundarak Delving Equipment,500360,1
+/page/Item:Epic_Kundarak_Delving_Goggles,20,Eye items,Goggles,Epic Kundarak Delving Equipment,500360,1
+/page/Item:Epic_Kundarak_Delving_Suit,20,Light armor,Armor,Epic Kundarak Delving Equipment,500360,1
+/page/Item:Epic_Kundarak_Warding_Bracers,20,Wrist items,Bracers,Epic Wards of House Kundarak,500371,1
+/page/Item:Epic_Kundarak_Warding_Shield,20,Large shields,Offhand,Epic Wards of House Kundarak,500371,1
+/page/Item:Epic_Laurel_Helix,28,Finger items,Ring,Epic Double Helix Set,389218,1
+/page/Item:Epic_Necklace_of_Venom,20,Neck items,Necklace,Epic Vulkoor's Cunning,500354,1
+/page/Item:Epic_Raven%27s_Sight,20,Eye items,Goggles,Epic Raven's Eye,500095,1
+/page/Item:Epic_Raven%27s_Talons,20,Hand items,Gloves,Epic Raven's Eye,500095,1
+/page/Item:Epic_Ring_of_Venom,20,Finger items,Ring,Epic Vulkoor's Cunning,500354,1
+/page/Item:Epic_Ring_of_the_Silver_Concord,20,Finger items,Ring,Epic Silver Concord's Subtlety,500372,1
+/page/Item:Epic_Sacred_Band,20,Finger items,Ring,Epic Divine Blessing,500088,1
+/page/Item:Epic_Sacred_Helm,20,Head items,Helm,Epic Divine Blessing,500088,1
+/page/Item:Epic_Shaman%27s_Band,20,Finger items,Ring,Epic Shaman's Fury,500357,1
+/page/Item:Epic_Shaman%27s_Beads,20,Neck items,Necklace,Epic Shaman's Fury,500357,1
+/page/Item:Epic_Siren%27s_Belt,20,Waist items,Belt,Epic Siren's Ward,500356,1
+/page/Item:Epic_Siren%27s_Charm,20,Neck items,Necklace,Epic Siren's Ward,500356,1
+/page/Item:Giant%27s_Platter,14,Large shields,Offhand,Seasons of Change,624091,1
+/page/Item:Gloves_of_the_Claw,7,Hand items,Gloves,Vulkoor's Might,389258,1
+/page/Item:Helm_of_the_Mroranon,9,Head items,Helm,Mroranon's Might,500376,1
+/page/Item:Ivy_Helix,14,Finger items,Ring,Double Helix Set,389226,1
+/page/Item:Kundarak_Delving_Boots,9,Feet items,Boots,Kundarak Delving Equipment,500352,1
+/page/Item:Kundarak_Delving_Goggles,9,Eye items,Goggles,Kundarak Delving Equipment,500352,1
+/page/Item:Kundarak_Delving_Suit,10,Light armor,Armor,Kundarak Delving Equipment,500352,1
+/page/Item:Kundarak_Warding_Bracers,9,Wrist items,Bracers,Wards of House Kundarak,500374,1
+/page/Item:Kundarak_Warding_Shield,10,Large shields,Offhand,Wards of House Kundarak,500374,1
+/page/Item:Laurel_Helix,14,Finger items,Ring,Double Helix Set,389226,1
+/page/Item:Legendary_Beacon_of_Day,29,Heavy Maces,Weapon,Heavy Warfare (Legendary),389283,1
+/page/Item:Legendary_Beacon_of_Night,29,Heavy Maces,Weapon,Heavy Warfare (Legendary),389283,1
+/page/Item:Legendary_Belt_of_the_Mroranon,30,Waist items,Belt,Legendary Mroranon's Might,509090,1
+/page/Item:Legendary_Bracers_of_the_Claw,30,Wrist items,Bracers,Legendary Vulkoor's Might,500258,1
+/page/Item:Legendary_Cloak_of_the_Silver_Concord,30,Back items,Cloak,Legendary Silver Concord's Subtlety,509088,1
+/page/Item:Legendary_Cursed_Skull,29,Orbs,Offhand,Curse Necromancer (Legendary),389304,1
+/page/Item:Legendary_Cursekeeper,29,Trinket items,Trinket,Curse Necromancer (Legendary),389304,1
+/page/Item:Legendary_Elder%27s_Cap,30,Head items,Helm,Legendary Elder's Knowledge,500366,1
+/page/Item:Legendary_Elder%27s_Focus,30,Neck items,Necklace,Legendary Elder's Knowledge,500366,1
+/page/Item:Legendary_Giant%27s_Platter,29,Large shields,Offhand,Seasons of Change (Legendary),389252,1
+/page/Item:Legendary_Gloves_of_the_Claw,30,Hand items,Gloves,Legendary Vulkoor's Might,500258,1
+/page/Item:Legendary_Helm_of_the_Mroranon,30,Head items,Helm,Legendary Mroranon's Might,509090,1
+/page/Item:Legendary_Kundarak_Delving_Boots,30,Feet items,Boots,Legendary Kundarak Delving Equipment,509165,1
+/page/Item:Legendary_Kundarak_Delving_Goggles,30,Eye items,Goggles,Legendary Kundarak Delving Equipment,509165,1
+/page/Item:Legendary_Kundarak_Delving_Suit,30,Light armor,Armor,Legendary Kundarak Delving Equipment,509165,1
+/page/Item:Legendary_Kundarak_Warding_Bracers,30,Wrist items,Bracers,Legendary Wards of House Kundarak,509085,1
+/page/Item:Legendary_Kundarak_Warding_Shield,30,Large shields,Offhand,Legendary Wards of House Kundarak,509085,1
+/page/Item:Legendary_Necklace_of_Venom,30,Neck items,Necklace,Legendary Vulkoor's Cunning,500378,1
+/page/Item:Legendary_Omniscience,29,Finger items,Ring,Mind and Matter,463009,1
+/page/Item:Legendary_Raven%27s_Sight,30,Eye items,Goggles,Legendary Raven's Eye,509091,1
+/page/Item:Legendary_Raven%27s_Talons,30,Hand items,Gloves,Legendary Raven's Eye,509091,1
+/page/Item:Legendary_Ring_of_Thelis,29,Finger items,Ring,Mind and Matter,463009,1
+/page/Item:Legendary_Ring_of_Venom,30,Finger items,Ring,Legendary Vulkoor's Cunning,500378,1
+/page/Item:Legendary_Ring_of_the_Silver_Concord,30,Finger items,Ring,Legendary Silver Concord's Subtlety,509088,1
+/page/Item:Legendary_Sacred_Band,30,Finger items,Ring,Legendary Divine Blessing,500367,1
+/page/Item:Legendary_Sacred_Helm,30,Head items,Helm,Legendary Divine Blessing,500367,1
+/page/Item:Legendary_Shaman%27s_Band,30,Finger items,Ring,Legendary Shaman's Fury,509092,1
+/page/Item:Legendary_Shaman%27s_Beads,30,Neck items,Necklace,Legendary Shaman's Fury,509092,1
+/page/Item:Legendary_Siren%27s_Belt,30,Waist items,Belt,Legendary Siren's Ward,509087,1
+/page/Item:Legendary_Siren%27s_Charm,30,Neck items,Necklace,Legendary Siren's Ward,509087,1
+/page/Item:Legendary_Tumbleweed,29,Finger items,Ring,Mind and Matter,463009,1
+/page/Item:Legendary_Wild_Flame,29,Sickles,Weapon,Seasons of Change (Legendary),389252,1
+/page/Item:Legendary_Wild_Frost,29,Sickles,Weapon,Seasons of Change (Legendary),389252,1
+/page/Item:Necklace_of_Venom,7,Neck items,Necklace,Vulkoor's Cunning,389237,1
+/page/Item:Raven%27s_Sight,7,Eye items,Goggles,Raven's Eye,389261,1
+/page/Item:Raven%27s_Talons,7,Hand items,Gloves,Raven's Eye,389261,1
+/page/Item:Ring_of_Venom,7,Finger items,Ring,Vulkoor's Cunning,389237,1
+/page/Item:Ring_of_the_Silver_Concord,9,Finger items,Ring,Silver Concord's Subtlety,500375,1
+/page/Item:Sacred_Band,7,Finger items,Ring,Divine Blessing,389199,1
+/page/Item:Sacred_Helm,7,Head items,Helm,Divine Blessing,389199,1
+/page/Item:Shaman%27s_Band,7,Finger items,Ring,Shaman's Fury,389251,1
+/page/Item:Shaman%27s_Beads,7,Neck items,Necklace,Shaman's Fury,389251,1
+/page/Item:Siren%27s_Belt,7,Waist items,Belt,Siren's Ward,389207,1
+/page/Item:Siren%27s_Charm,7,Neck items,Necklace,Siren's Ward,389207,1
+/page/Item:Wild_Flame,14,Sickles,Weapon,Seasons of Change,624091,1
+/page/Item:Wild_Frost,14,Sickles,Weapon,Seasons of Change,624091,1
