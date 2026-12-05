@@ -4791,3 +4791,68 @@ item_path,ml,category,slot,ordered_colors,source_kind,revision,status
 /page/Item:Legendary_Duergarcraft_Bastard_Sword,35,Bastard Swords,Weapon,Orange|Purple,category,670917,owned
 /page/Item:Legendary_Perfected_Bastard_Sword_of_the_Weapon_Master,35,Bastard Swords,Weapon,Orange|Purple,category,670917,owned
 /page/Item:Legendary_Bastard_Sword_of_the_Oozing_Hunger,35,Bastard Swords,Weapon,Orange|Purple,category,670917,owned
+/page/Item:Gnashtooth_Sickle,2,Sickles,Weapon,Red,category,670592,owned
+/page/Item:Sworn_Silver_Sickle,2,Sickles,Weapon,Red,category,670592,owned
+/page/Item:Ethereal_Sickle,2,Sickles,Weapon,Red,category,670592,owned
+/page/Item:Sickle_of_Vile_Attunement,3,Sickles,Weapon,Red,category,670592,owned
+/page/Item:Kookie_Kutter_(level_5),5,Sickles,Weapon,Purple,category,670592,owned
+/page/Item:Ferrocrystal_Sickle,5,Sickles,Weapon,Red,category,670592,owned
+/page/Item:Flamesalt_Sickle,5,Sickles,Weapon,Red,category,670592,owned
+/page/Item:Sickle_of_Sypheros,6,Sickles,Weapon,Red,category,670592,owned
+/page/Item:The_Hedge_Trimmer,7,Sickles,Weapon,Red,category,670592,owned
+/page/Item:Calamitous_Sickle,8,Sickles,Weapon,Red,category,670592,owned socket tail
+/page/Item:Tharkuul%27s_Bane,10,Sickles,Weapon,Red,category,670592,owned
+/page/Item:Widowblight,10,Sickles,Weapon,Red,category,670592,owned
+/page/Item:Kookie_Kutter_(level_10),10,Sickles,Weapon,Purple,category,670592,owned
+/page/Item:Macabre_Sickle,10,Sickles,Weapon,Orange,category,670592,owned
+/page/Item:Barovian%27s_Sickle,10,Sickles,Weapon,Red,category,670592,owned
+/page/Item:Duergarcraft_Sickle,11,Sickles,Weapon,Red,category,670592,owned
+/page/Item:Sickle_of_the_Oozing_Hunger,11,Sickles,Weapon,Red,category,670592,owned
+/page/Item:Sickle_of_the_Fallen_Age,13,Sickles,Weapon,Red,category,670592,owned
+/page/Item:Sickle_of_the_Golden_Age,13,Sickles,Weapon,Red,category,670592,owned
+/page/Item:Wild_Flame,14,Sickles,Weapon,Red,category,670592,owned
+/page/Item:Wild_Frost,14,Sickles,Weapon,Red,category,670592,owned
+/page/Item:Kookie_Kutter_(level_15),15,Sickles,Weapon,Purple,category,670592,owned
+/page/Item:Flicker_of_the_Crescent_Moon,15,Sickles,Weapon,Red,category,670592,owned
+/page/Item:Syranian_Sickle,15,Sickles,Weapon,Red,category,670592,owned
+/page/Item:Shadow%27s_Curve,16,Sickles,Weapon,Red,category,670592,owned
+/page/Item:The_Hook,17,Sickles,Weapon,Red,category,670592,owned
+/page/Item:Shining_Reliquary_Sickle,18,Sickles,Weapon,Red,category,670592,owned
+/page/Item:Defiled_Reliquary_Sickle,18,Sickles,Weapon,Red,category,670592,owned
+/page/Item:Kookie_Kutter_(level_20),20,Sickles,Weapon,Purple,category,670592,owned
+/page/Item:Epic_Sworn_Silver_Sickle,20,Sickles,Weapon,Red,category,670592,owned
+/page/Item:Epic_Ethereal_Sickle,20,Sickles,Weapon,Red,category,670592,owned
+/page/Item:Thunder-Forged_Alloy_Sickle,22,Sickles,Weapon,Orange,category,670592,owned
+/page/Item:Devourer%27s_Reaping,24,Sickles,Weapon,Red|Colorless,category,670592,owned
+/page/Item:Kookie_Kutter_(level_25),25,Sickles,Weapon,Purple,category,670592,owned
+"/page/Item:Null,_the_Darkness_Without",28,Sickles,Weapon,Orange|Red,category,670592,owned
+/page/Item:Brilliant_Crescent,28,Sickles,Weapon,Red|Orange,category,670592,socket list hold
+/page/Item:Legendary_Wild_Flame,29,Sickles,Weapon,Red,category,670592,owned
+/page/Item:Legendary_Wild_Frost,29,Sickles,Weapon,Red,category,670592,owned
+/page/Item:Legendary_Flicker_of_the_Crescent_Moon,29,Sickles,Weapon,Red,category,670592,owned
+/page/Item:The_Legendary_Hook,29,Sickles,Weapon,Red,category,670592,owned
+/page/Item:Legendary_Sickle_of_Vile_Attunement,29,Sickles,Weapon,Red,category,670592,owned
+/page/Item:Morninglord%27s_Sickle,29,Sickles,Weapon,Red,category,670592,owned
+/page/Item:Nightmother%27s_Sickle,29,Sickles,Weapon,Orange,category,670592,owned
+/page/Item:Legendary_Syranian_Sickle,29,Sickles,Weapon,Red,category,670592,owned
+/page/Item:Legendary_Ferrocrystal_Sickle,29,Sickles,Weapon,Red,category,670592,owned
+/page/Item:Shadowscythe,29,Sickles,Weapon,Red|Purple,category,670592,socket list hold
+/page/Item:The_Legendary_Hedge_Trimmer,29,Sickles,Weapon,Red,category,670592,owned
+/page/Item:Legendary_Alchemical_Sickle,29,Sickles,Weapon,Red,category,670592,owned
+/page/Item:Legendary_Flamesalt_Sickle,29,Sickles,Weapon,Red,category,670592,owned
+/page/Item:Kookie_Kutter_(level_30),30,Sickles,Weapon,Purple,category,670592,owned
+/page/Item:Legendary_Shadow%27s_Curve,31,Sickles,Weapon,Purple|Red,category,670592,owned
+/page/Item:Dinosaur_Bone_Sickle,31,Sickles,Weapon,Orange|Purple,category,670592,owned socket tail
+/page/Item:Attuned_Bone_Sickle,31,Sickles,Weapon,Orange|Purple,category,670592,owned socket tail
+/page/Item:Legendary_Shining_Reliquary_Sickle,32,Sickles,Weapon,Orange|Purple,category,670592,owned
+/page/Item:Legendary_Defiled_Reliquary_Sickle,32,Sickles,Weapon,Orange|Purple,category,670592,owned
+/page/Item:Legendary_Sickle_of_the_Fallen_Age,33,Sickles,Weapon,Orange|Purple,category,670592,owned
+/page/Item:Legendary_Sickle_of_the_Golden_Age,33,Sickles,Weapon,Orange|Purple,category,670592,owned
+/page/Item:Sickle_of_the_Undying_Age,33,Sickles,Weapon,Orange|Purple,category,670592,owned socket tail
+"/page/Item:Wither,_the_Venomous_Voice",33,Sickles,Weapon,Orange|Purple,category,670592,owned socket tail
+"/page/Item:Waste,_the_Weak%27s_End",33,Sickles,Weapon,Orange|Purple,category,670592,owned socket tail
+/page/Item:Legendary_Calamitous_Sickle,34,Sickles,Weapon,Orange|Purple,category,670592,owned socket tail
+/page/Item:The_Reaper_of_Lives,34,Sickles,Weapon,Orange|Purple,category,670592,owned socket tail
+/page/Item:Legendary_Cataclysmic_Sickle,34,Sickles,Weapon,Orange|Purple,category,670592,owned socket tail
+/page/Item:Legendary_Duergarcraft_Sickle,35,Sickles,Weapon,Orange|Purple,category,670592,owned
+/page/Item:Legendary_Sickle_of_the_Oozing_Hunger,35,Sickles,Weapon,Orange|Purple,category,670592,owned
