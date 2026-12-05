@@ -5040,3 +5040,61 @@ item_path,ml,category,slot,ordered_colors,source_kind,revision,status
 /page/Item:Tower_Shield_of_the_Oozing_Hunger,11,Tower shields,Offhand,Red,category,326878,owned
 /page/Item:Ultimatum,26,Tower shields,Offhand,Purple|Blue,category,326878,owned
 /page/Item:Wheel_of_the_St._Marie,7,Tower shields,Offhand,Red,category,326878,owned
+/page/Item:Spider_Spike,2,Rapiers,Weapon,Red,category,670919,owned
+/page/Item:Sworn_Silver_Rapier,2,Rapiers,Weapon,Red,category,670919,owned
+/page/Item:Ethereal_Rapier,2,Rapiers,Weapon,Red,category,670919,owned
+/page/Item:Duelist%27s_Epee,3,Rapiers,Weapon,Red,category,670919,owned
+/page/Item:The_Frozen_Skull,4,Rapiers,Weapon,Red,category,670919,owned
+/page/Item:Elyd_Edge,5,Rapiers,Weapon,Red,category,670919,owned
+/page/Item:Ferrocrystal_Rapier,5,Rapiers,Weapon,Red,category,670919,owned
+/page/Item:Flamesalt_Rapier,5,Rapiers,Weapon,Red,category,670919,owned
+/page/Item:Dueling_Schlager,6,Rapiers,Weapon,Red,category,670919,owned
+/page/Item:Nuushmaar%27s_Adamantine_Tooth,6,Rapiers,Weapon,Red,category,670919,owned
+/page/Item:Sheridan%27s_Ruin,8,Rapiers,Weapon,Red,category,670919,owned
+/page/Item:Calamitous_Rapier,8,Rapiers,Weapon,Red,category,670919,owned socket tail
+/page/Item:Tyrzza%27s_Bane,10,Rapiers,Weapon,Red,category,670919,owned
+/page/Item:Macabre_Rapier,10,Rapiers,Weapon,Orange,category,670919,owned
+/page/Item:Barovian%27s_Rapier,10,Rapiers,Weapon,Red,category,670919,owned
+/page/Item:Savaran%27s_Tooth,10,Rapiers,Weapon,Red,category,670919,owned
+/page/Item:Perfected_Rapier_of_the_Weapon_Master,11,Rapiers,Weapon,Red,category,670919,owned
+/page/Item:Duergarcraft_Rapier,11,Rapiers,Weapon,Red,category,670919,owned
+/page/Item:Rapier_of_the_Oozing_Hunger,11,Rapiers,Weapon,Red,category,670919,owned
+/page/Item:Fell_Rapier_of_Ice,12,Rapiers,Weapon,Red,category,670919,owned
+/page/Item:Rapier_of_the_Fallen_Age,13,Rapiers,Weapon,Red,category,670919,owned
+/page/Item:Rapier_of_the_Golden_Age,13,Rapiers,Weapon,Red,category,670919,owned
+/page/Item:Thunderstrike,15,Rapiers,Weapon,Red,category,670919,owned
+/page/Item:Syranian_Rapier,15,Rapiers,Weapon,Red,category,670919,owned
+/page/Item:Shining_Reliquary_Rapier,18,Rapiers,Weapon,Red,category,670919,owned
+/page/Item:Defiled_Reliquary_Rapier,18,Rapiers,Weapon,Red,category,670919,owned
+/page/Item:Epic_Elyd_Edge,20,Rapiers,Weapon,Red,category,670919,owned
+/page/Item:Epic_Ethereal_Rapier,20,Rapiers,Weapon,Red,category,670919,owned
+/page/Item:Epic_Sworn_Silver_Rapier,20,Rapiers,Weapon,Red,category,670919,owned
+/page/Item:Epic_Duelist%27s_Epee,20,Rapiers,Weapon,Red|Colorless,category,670919,owned
+/page/Item:Thunder-Forged_Alloy_Rapier,22,Rapiers,Weapon,Orange,category,670919,owned
+/page/Item:Mutineer%27s_Blade,24,Rapiers,Weapon,Red,category,670919,owned
+/page/Item:Legendary_Thunderstrike,28,Rapiers,Weapon,Red,category,670919,owned
+"/page/Item:Flow,_the_Piercer_of_Hearts",28,Rapiers,Weapon,Purple|Red,category,670919,owned
+"/page/Item:Vivace,_the_Dreamcarver",29,Rapiers,Weapon,Red|Purple,category,670919,socket list hold
+/page/Item:Morninglord%27s_Rapier,29,Rapiers,Weapon,Red,category,670919,owned
+/page/Item:Nightmother%27s_Rapier,29,Rapiers,Weapon,Orange,category,670919,owned
+/page/Item:Legendary_Syranian_Rapier,29,Rapiers,Weapon,Red,category,670919,owned
+/page/Item:Legendary_Ferrocrystal_Rapier,29,Rapiers,Weapon,Red,category,670919,owned
+/page/Item:Pomura%27s_Impaler,29,Rapiers,Weapon,Red|Orange,category,670919,socket list hold
+/page/Item:Legendary_Alchemical_Rapier,29,Rapiers,Weapon,Red,category,670919,owned
+/page/Item:Legendary_Flamesalt_Rapier,29,Rapiers,Weapon,Red,category,670919,owned
+/page/Item:Legendary_Duelist%27s_Epee,30,Rapiers,Weapon,Red|Purple,category,670919,socket list hold
+/page/Item:Legendary_Elyd_Edge,30,Rapiers,Weapon,Red|Orange,category,670919,socket list hold
+/page/Item:Dinosaur_Bone_Rapier,31,Rapiers,Weapon,Orange|Purple,category,670919,owned socket tail
+/page/Item:Attuned_Bone_Rapier,31,Rapiers,Weapon,Orange|Purple,category,670919,owned socket tail
+/page/Item:Legendary_Shining_Reliquary_Rapier,32,Rapiers,Weapon,Orange|Purple,category,670919,owned
+/page/Item:Legendary_Defiled_Reliquary_Rapier,32,Rapiers,Weapon,Orange|Purple,category,670919,owned
+/page/Item:Legendary_Rapier_of_the_Fallen_Age,33,Rapiers,Weapon,Orange|Purple,category,670919,owned
+/page/Item:Legendary_Rapier_of_the_Golden_Age,33,Rapiers,Weapon,Orange|Purple,category,670919,owned
+"/page/Item:Folly,_the_Thorn_of_Cormanthyr",33,Rapiers,Weapon,Orange|Purple,category,670919,owned socket tail
+/page/Item:Rapier_of_the_Undying_Age,33,Rapiers,Weapon,Orange|Purple,category,670919,owned socket tail
+/page/Item:Legendary_Calamitous_Rapier,34,Rapiers,Weapon,Orange|Purple,category,670919,owned socket tail
+/page/Item:Legendary_Cataclysmic_Rapier,34,Rapiers,Weapon,Orange|Purple,category,670919,owned socket tail
+/page/Item:Legendary_Savaran%27s_Tooth,34,Rapiers,Weapon,Orange|Purple,category,670919,owned
+/page/Item:Legendary_Duergarcraft_Rapier,35,Rapiers,Weapon,Orange|Purple,category,670919,owned
+/page/Item:Legendary_Perfected_Rapier_of_the_Weapon_Master,35,Rapiers,Weapon,Orange|Purple,category,670919,owned
+/page/Item:Legendary_Rapier_of_the_Oozing_Hunger,35,Rapiers,Weapon,Orange|Purple,category,670919,owned
