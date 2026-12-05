@@ -197,20 +197,27 @@ def revision_item_paths():
     return paths
 
 
-def fixed_host_sockets():
+def fixed_host_sockets(status="owned"):
     """Only complete, checked lists may supply a host's ordered crafting markers."""
     from src.colors import CANONICAL
     sockets = {}
     with open(os.path.join(os.path.dirname(SHARD_PATH), "fixed_host_sockets.csv"),
               newline="", encoding="utf-8") as stream:
         for row in csv.DictReader(stream):
-            if row["status"] != "owned":
+            sun_status = {"owned": "owned sun-first", "owned socket tail": "owned sun-first tail"}[status]
+            if row["status"] not in (status, sun_status):
                 continue
             path = row["item_path"]
             colors = row["ordered_colors"].split("|")
             if (not path.startswith("/page/Item:") or not set(colors) <= CANONICAL
                     or row["source_kind"] not in ("item", "category") or int(row["revision"]) <= 0):
                 raise ValueError(f"{path}: invalid fixed socket receipt")
+            if row["status"] == sun_status:
+                # The published catalog puts Sun first. Preserve the relative
+                # order of the other sockets only on separately checked hosts.
+                if colors[-1] != "Sun" or colors.count("Sun") != 1 or len(colors) < 2:
+                    raise ValueError(f"{path}: invalid Sun ordering receipt")
+                colors = colors[-1:] + colors[:-1]
             title = unquote(path[len("/page/Item:"):]).replace("_", " ")
             key = (path, title, int(row["ml"]), row["category"], row["slot"])
             if key in sockets:
@@ -221,6 +228,7 @@ def fixed_host_sockets():
 
 def resolve_structure(items, shard=None, paths=None, artifact_roster=None, revision_paths=None, socket_lists=None):
     """Resolve only explicitly owned fields, preserving row order and duplicate hosts."""
+    socket_tails = None
     for item in items:
         if not any(k in item for k in ("structure_source", "url_source", "artifact_source", "socket_source")):
             yield item
@@ -266,13 +274,23 @@ def resolve_structure(items, shard=None, paths=None, artifact_roster=None, revis
             item = dict(item, artifact=True)
             del item["artifact_source"]
         if "socket_source" in item:
-            if socket_lists is None:
-                socket_lists = fixed_host_sockets()
             key = (item["url"], item["name"], item["ml"], item["type"], item["slot"])
-            if (item["socket_source"] != "wiki" or key not in socket_lists or
-                    "crafting" in item or "augmentUpgrades" in item):
-                raise ValueError(f"{key}: missing or duplicate fixed socket ownership")
-            item = dict(item, crafting=list(socket_lists[key]))
+            if item["socket_source"] == "wiki_tail":
+                if socket_tails is None:
+                    socket_tails = fixed_host_sockets("owned socket tail")
+                prefix = item.get("crafting")
+                if (key not in socket_tails or "augmentUpgrades" in item or
+                        not isinstance(prefix, list) or not prefix or
+                        any(not isinstance(v, str) or v.endswith(" Augment Slot") for v in prefix)):
+                    raise ValueError(f"{key}: invalid fixed socket tail ownership")
+                item = dict(item, crafting=prefix + socket_tails[key])
+            else:
+                if socket_lists is None:
+                    socket_lists = fixed_host_sockets()
+                if (item["socket_source"] != "wiki" or key not in socket_lists or
+                        "crafting" in item or "augmentUpgrades" in item):
+                    raise ValueError(f"{key}: missing or duplicate fixed socket ownership")
+                item = dict(item, crafting=list(socket_lists[key]))
             del item["socket_source"]
         yield dict(sorted(item.items()))
 

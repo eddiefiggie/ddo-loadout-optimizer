@@ -22451,13 +22451,10 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Chilling Sash of Tailara",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Chilling_Sash_of_Tailara"
     },
@@ -23522,11 +23519,11 @@
             }
         ],
         "crafting": [
-            "Nearly Finished",
-            "Green Augment Slot"
+            "Nearly Finished"
         ],
         "name": "Cloak of Balance",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Cloak_of_Balance"
     },
@@ -23638,13 +23635,10 @@
                 "value": "137"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Cloak of Moonlight",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -23883,12 +23877,9 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Cloak of Summer's End (level 12)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -23910,12 +23901,9 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Cloak of Summer's End (level 16)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -23937,13 +23925,9 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Cloak of Summer's End (level 20)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -23965,13 +23949,9 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Cloak of Summer's End (level 24)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -23993,13 +23973,9 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Cloak of Summer's End (level 28)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -24021,13 +23997,9 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Cloak of Summer's End (level 32)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -24049,13 +24021,9 @@
                 "value": "7"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Cloak of Summer's End (level 36)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -24077,12 +24045,9 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Cloak of Summer's End (level 4)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -24104,12 +24069,9 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Cloak of Summer's End (level 8)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -24131,13 +24093,10 @@
                 "value": "7"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Cloak of Sunlight",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -24215,12 +24174,9 @@
                 "value": "21"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Cloak of Winter's End (level 12)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -24237,12 +24193,9 @@
                 "value": "27"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Cloak of Winter's End (level 16)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -24259,13 +24212,9 @@
                 "value": "32"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Cloak of Winter's End (level 20)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -24282,13 +24231,9 @@
                 "value": "37"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Cloak of Winter's End (level 24)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -24305,13 +24250,9 @@
                 "value": "43"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Cloak of Winter's End (level 28)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -24328,13 +24269,9 @@
                 "value": "48"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Cloak of Winter's End (level 32)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -24351,13 +24288,9 @@
                 "value": "53"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Cloak of Winter's End (level 36)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -24374,12 +24307,9 @@
                 "value": "11"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Cloak of Winter's End (level 4)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -24396,12 +24326,9 @@
                 "value": "16"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Cloak of Winter's End (level 8)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -24428,12 +24355,9 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Cloak of the Ambassador",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Cloak_of_the_Ambassador"
     },
@@ -24460,14 +24384,11 @@
                 "value": "137"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Cloak of the Artblade",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Cloak_of_the_Artblade"
     },
@@ -24543,14 +24464,11 @@
                 "value": "15"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Cloak of the Crownblade",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Cloak_of_the_Crownblade"
     },
@@ -24580,13 +24498,10 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Cloak of the Forest's Arrow",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -24608,13 +24523,10 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Cloak of the Forest's Blade",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -24883,14 +24795,11 @@
                 "value": "11"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Cloak of the Warblade",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Cloak_of_the_Warblade"
     },
@@ -28817,13 +28726,10 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Crackling Sash of Savaran",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Crackling_Sash_of_Savaran"
     },
@@ -36143,13 +36049,12 @@
             "Fang (Accessory)",
             "Horn (Accessory)",
             "Isle of Dread: Set Bonus Slot: Empty",
-            "Scale (Accessory)",
-            "Green Augment Slot",
-            "Yellow Augment Slot"
+            "Scale (Accessory)"
         ],
         "name": "Dinosaur Bone Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Dinosaur_Bone_Cloak"
     },
@@ -39117,13 +39022,12 @@
         ],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Sun Augment Slot",
-            "Blue Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Downcast Elegant Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Downcast_Elegant_Cloak"
     },
@@ -39170,13 +39074,12 @@
         ],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Sun Augment Slot",
-            "Blue Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Downcast Heavy Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Downcast_Heavy_Cloak"
     },
@@ -39220,13 +39123,12 @@
         ],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Sun Augment Slot",
-            "Blue Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Downcast Mystic Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Downcast_Mystic_Cloak"
     },
@@ -39245,13 +39147,12 @@
         ],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Sun Augment Slot",
-            "Blue Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Downcast Nimble Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Downcast_Nimble_Cloak"
     },
@@ -39298,13 +39199,12 @@
         ],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Sun Augment Slot",
-            "Blue Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Downcast Stoic Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Downcast_Stoic_Cloak"
     },
@@ -40213,12 +40113,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Dread Pirate's Cloak (level 12)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Dread_Pirate%27s_Cloak_(level_12)"
     },
@@ -40245,12 +40142,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Dread Pirate's Cloak (level 16)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Dread_Pirate%27s_Cloak_(level_16)"
     },
@@ -40277,13 +40171,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Dread Pirate's Cloak (level 20)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Dread_Pirate%27s_Cloak_(level_20)"
     },
@@ -40310,13 +40200,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Dread Pirate's Cloak (level 24)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Dread_Pirate%27s_Cloak_(level_24)"
     },
@@ -40343,13 +40229,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Dread Pirate's Cloak (level 28)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Dread_Pirate%27s_Cloak_(level_28)"
     },
@@ -40371,13 +40253,9 @@
                 "value": "153"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Dread Pirate's Cloak (level 32)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -40399,13 +40277,9 @@
                 "value": "166"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Dread Pirate's Cloak (level 36)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -40432,12 +40306,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Dread Pirate's Cloak (level 4)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Dread_Pirate%27s_Cloak_(level_4)"
     },
@@ -40464,12 +40335,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Dread Pirate's Cloak (level 8)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Dread_Pirate%27s_Cloak_(level_8)"
     },
@@ -40787,13 +40655,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Dream of the Worldshaper",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -42011,13 +41876,12 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Insightful Ability Score",
-            "Sun Augment Slot",
-            "Blue Augment Slot"
+            "Nearly Complete: Insightful Ability Score"
         ],
         "name": "Duergarcraft Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Duergarcraft_Cloak"
     },
@@ -43204,13 +43068,12 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Insightful Ability Score",
-            "Sun Augment Slot",
-            "Blue Augment Slot"
+            "Nearly Complete: Insightful Ability Score"
         ],
         "name": "Duergarcraft Shroud",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Duergarcraft_Shroud"
     },
@@ -64289,13 +64152,9 @@
                 "value": "41"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Epic Unicorn's Remembrance",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Unicorn%27s_Remembrance"
     },
@@ -73481,13 +73340,10 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Fraying Sash of Phinorae",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Fraying_Sash_of_Phinorae"
     },
@@ -79483,13 +79339,12 @@
         ],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Sun Augment Slot",
-            "Blue Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Gravekeeper's Elegant Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Gravekeeper%27s_Elegant_Cloak"
     },
@@ -79559,13 +79414,12 @@
         ],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Sun Augment Slot",
-            "Blue Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Gravekeeper's Heavy Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Gravekeeper%27s_Heavy_Cloak"
     },
@@ -79609,13 +79463,12 @@
         ],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Sun Augment Slot",
-            "Blue Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Gravekeeper's Mystic Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Gravekeeper%27s_Mystic_Cloak"
     },
@@ -79634,13 +79487,12 @@
         ],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Sun Augment Slot",
-            "Blue Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Gravekeeper's Nimble Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Gravekeeper%27s_Nimble_Cloak"
     },
@@ -79685,13 +79537,12 @@
         ],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Sun Augment Slot",
-            "Blue Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Gravekeeper's Stoic Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Gravekeeper%27s_Stoic_Cloak"
     },
@@ -80187,13 +80038,12 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Insightful Ability Score",
-            "Sun Augment Slot",
-            "Blue Augment Slot"
+            "Nearly Complete: Insightful Ability Score"
         ],
         "name": "Great Forge Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Great_Forge_Cloak"
     },
@@ -80401,13 +80251,12 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Insightful Ability Score",
-            "Sun Augment Slot",
-            "Blue Augment Slot"
+            "Nearly Complete: Insightful Ability Score"
         ],
         "name": "Great Forge Shroud",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -92136,13 +91985,12 @@
         ],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Sun Augment Slot",
-            "Blue Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Lamordian Elegant Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Lamordian_Elegant_Cloak"
     },
@@ -92191,13 +92039,12 @@
         ],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Sun Augment Slot",
-            "Blue Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Lamordian Heavy Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Lamordian_Heavy_Cloak"
     },
@@ -92241,13 +92088,12 @@
         ],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Sun Augment Slot",
-            "Blue Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Lamordian Mystic Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Lamordian_Mystic_Cloak"
     },
@@ -92261,13 +92107,12 @@
         ],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Sun Augment Slot",
-            "Blue Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Lamordian Nimble Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -92316,13 +92161,12 @@
         ],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Sun Augment Slot",
-            "Blue Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Lamordian Stoic Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Lamordian_Stoic_Cloak"
     },
@@ -102282,14 +102126,10 @@
                 "value": "15"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Chilling Sash of Tailara",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Chilling_Sash_of_Tailara"
     },
@@ -102600,11 +102440,11 @@
             }
         ],
         "crafting": [
-            "Nearly Finished",
-            "Green Augment Slot"
+            "Nearly Finished"
         ],
         "name": "Legendary Cloak of Balance",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Cloak_of_Balance"
     },
@@ -102621,14 +102461,10 @@
                 "value": "302"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Cloak of Moonlight",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -102746,14 +102582,10 @@
                 "value": "14"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Cloak of Sunlight",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -102824,13 +102656,9 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Cloak of the Ambassador",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Cloak_of_the_Ambassador"
     },
@@ -102857,15 +102685,11 @@
                 "value": "302"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Cloak of the Artblade",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Cloak_of_the_Artblade"
     },
@@ -102926,15 +102750,11 @@
                 "value": "15"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Cloak of the Crownblade",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Cloak_of_the_Crownblade"
     },
@@ -102946,14 +102766,10 @@
                 "value": "12"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Cloak of the Forest's Arrow",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -102975,14 +102791,10 @@
                 "value": "12"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Cloak of the Forest's Blade",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -103037,15 +102849,11 @@
                 "value": "23"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Cloak of the Warblade",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Cloak_of_the_Warblade"
     },
@@ -104606,14 +104414,10 @@
                 "value": "15"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Crackling Sash of Savaran",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Crackling_Sash_of_Savaran"
     },
@@ -109967,14 +109771,12 @@
         ],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Legendary Downcast Elegant Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Downcast_Elegant_Cloak"
     },
@@ -110022,14 +109824,12 @@
         ],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Legendary Downcast Heavy Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Downcast_Heavy_Cloak"
     },
@@ -110074,14 +109874,12 @@
         ],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Legendary Downcast Mystic Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Downcast_Mystic_Cloak"
     },
@@ -110100,14 +109898,12 @@
         ],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Legendary Downcast Nimble Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Downcast_Nimble_Cloak"
     },
@@ -110155,14 +109951,12 @@
         ],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Legendary Downcast Stoic Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Downcast_Stoic_Cloak"
     },
@@ -110412,14 +110206,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Dream of the Worldshaper",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -111016,14 +110806,12 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Insightful Ability Score",
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Nearly Complete: Insightful Ability Score"
         ],
         "name": "Legendary Duergarcraft Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Duergarcraft_Cloak"
     },
@@ -112246,14 +112034,12 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Insightful Ability Score",
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Nearly Complete: Insightful Ability Score"
         ],
         "name": "Legendary Duergarcraft Shroud",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Duergarcraft_Shroud"
     },
@@ -117594,14 +117380,10 @@
                 "value": "15"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Fraying Sash of Phinorae",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Fraying_Sash_of_Phinorae"
     },
@@ -120206,14 +119988,12 @@
         ],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Legendary Gravekeeper's Elegant Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Gravekeeper%27s_Elegant_Cloak"
     },
@@ -120285,14 +120065,12 @@
         ],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Legendary Gravekeeper's Heavy Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Gravekeeper%27s_Heavy_Cloak"
     },
@@ -120337,14 +120115,12 @@
         ],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Legendary Gravekeeper's Mystic Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Gravekeeper%27s_Mystic_Cloak"
     },
@@ -120363,14 +120139,12 @@
         ],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Legendary Gravekeeper's Nimble Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Gravekeeper%27s_Nimble_Cloak"
     },
@@ -120416,14 +120190,12 @@
         ],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Legendary Gravekeeper's Stoic Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Gravekeeper%27s_Stoic_Cloak"
     },
@@ -120707,14 +120479,12 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Insightful Ability Score",
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Nearly Complete: Insightful Ability Score"
         ],
         "name": "Legendary Great Forge Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Great_Forge_Cloak"
     },
@@ -120927,14 +120697,12 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Insightful Ability Score",
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Nearly Complete: Insightful Ability Score"
         ],
         "name": "Legendary Great Forge Shroud",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -126869,14 +126637,12 @@
         ],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Legendary Lamordian Elegant Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Lamordian_Elegant_Cloak"
     },
@@ -126921,14 +126687,12 @@
         ],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Legendary Lamordian Heavy Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Lamordian_Heavy_Cloak"
     },
@@ -126973,14 +126737,12 @@
         ],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Legendary Lamordian Mystic Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Lamordian_Mystic_Cloak"
     },
@@ -126994,14 +126756,12 @@
         ],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Legendary Lamordian Nimble Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -127046,14 +126806,12 @@
         ],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Legendary Lamordian Stoic Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Lamordian_Stoic_Cloak"
     },
@@ -132765,13 +132523,9 @@
                 "value": "15"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Packrat's Rat Pack",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Packrat%27s_Rat_Pack"
     },
@@ -134326,14 +134080,10 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Piwafwi of the Drow Assassin",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -138541,14 +138291,10 @@
                 "value": "15"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Sanguine Sash of Estelar",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Sanguine_Sash_of_Estelar"
     },
@@ -143762,12 +143508,12 @@
             }
         ],
         "crafting": [
-            "Legendary Slaver's Set Bonus",
-            "Green Augment Slot"
+            "Legendary Slaver's Set Bonus"
         ],
         "name": "Legendary Slave Master's Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Slave_Master%27s_Cloak"
     },
@@ -145295,14 +145041,12 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Quality Ability Score",
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Nearly Complete: Quality Ability Score"
         ],
         "name": "Legendary Stitched Duergarcraft Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Stitched_Duergarcraft_Cloak"
     },
@@ -145325,14 +145069,12 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Quality Ability Score",
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Nearly Complete: Quality Ability Score"
         ],
         "name": "Legendary Stitched Duergarcraft Shroud",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Stitched_Duergarcraft_Shroud"
     },
@@ -145355,14 +145097,12 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Quality Ability Score",
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Nearly Complete: Quality Ability Score"
         ],
         "name": "Legendary Stitched Great Forge Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Stitched_Great_Forge_Cloak"
     },
@@ -145380,14 +145120,12 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Quality Ability Score",
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Nearly Complete: Quality Ability Score"
         ],
         "name": "Legendary Stitched Great Forge Shroud",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -149846,14 +149584,10 @@
                 "value": "15"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Toxic Sash of Drysvayla",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Toxic_Sash_of_Drysvayla"
     },
@@ -150441,13 +150175,12 @@
             }
         ],
         "crafting": [
-            "Legendary Lost Purpose",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Legendary Lost Purpose"
         ],
         "name": "Legendary University Archer's Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -150738,13 +150471,12 @@
             }
         ],
         "crafting": [
-            "Legendary Lost Purpose",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Legendary Lost Purpose"
         ],
         "name": "Legendary University Defender's Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -150772,13 +150504,12 @@
             }
         ],
         "crafting": [
-            "Legendary Lost Purpose",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Legendary Lost Purpose"
         ],
         "name": "Legendary University Duelist's Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_University_Duelist%27s_Cloak"
     },
@@ -150864,13 +150595,12 @@
             }
         ],
         "crafting": [
-            "Legendary Lost Purpose",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Legendary Lost Purpose"
         ],
         "name": "Legendary University Researcher's Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -172379,12 +172109,9 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Packrat's Rat Pack",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Packrat%27s_Rat_Pack"
     },
@@ -172443,13 +172170,12 @@
             }
         ],
         "crafting": [
-            "Legendary Lost Purpose",
-            "Green Augment Slot",
-            "Yellow Augment Slot"
+            "Legendary Lost Purpose"
         ],
         "name": "Page Regalia: Blasphemer's Manuscript",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -172477,13 +172203,12 @@
             }
         ],
         "crafting": [
-            "Legendary Lost Purpose",
-            "Green Augment Slot",
-            "Yellow Augment Slot"
+            "Legendary Lost Purpose"
         ],
         "name": "Page Regalia: Divinity's Hand",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Page_Regalia:_Divinity%27s_Hand"
     },
@@ -172506,13 +172231,12 @@
             }
         ],
         "crafting": [
-            "Legendary Lost Purpose",
-            "Green Augment Slot",
-            "Yellow Augment Slot"
+            "Legendary Lost Purpose"
         ],
         "name": "Page Regalia: Exiled Tactica",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -172535,13 +172259,12 @@
             }
         ],
         "crafting": [
-            "Legendary Lost Purpose",
-            "Green Augment Slot",
-            "Yellow Augment Slot"
+            "Legendary Lost Purpose"
         ],
         "name": "Page Regalia: Unsanctioned Arcana",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -175855,13 +175578,10 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Piwafwi of the Drow Assassin",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -176863,12 +176583,12 @@
             }
         ],
         "crafting": [
-            "One of the following",
-            "Green Augment Slot"
+            "One of the following"
         ],
         "name": "Prismatic Cloak, Blue (level 17)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Prismatic_Cloak,_Blue_(level_17)"
     },
@@ -176881,12 +176601,12 @@
             }
         ],
         "crafting": [
-            "One of the following",
-            "Green Augment Slot"
+            "One of the following"
         ],
         "name": "Prismatic Cloak, Blue (level 18)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Prismatic_Cloak,_Blue_(level_18)"
     },
@@ -176899,12 +176619,12 @@
             }
         ],
         "crafting": [
-            "One of the following",
-            "Green Augment Slot"
+            "One of the following"
         ],
         "name": "Prismatic Cloak, Blue (level 19)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Prismatic_Cloak,_Blue_(level_19)"
     },
@@ -176917,12 +176637,12 @@
             }
         ],
         "crafting": [
-            "One of the following",
-            "Green Augment Slot"
+            "One of the following"
         ],
         "name": "Prismatic Cloak, Blue (level 26)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Prismatic_Cloak,_Blue_(level_26)"
     },
@@ -176935,12 +176655,12 @@
             }
         ],
         "crafting": [
-            "One of the following",
-            "Green Augment Slot"
+            "One of the following"
         ],
         "name": "Prismatic Cloak, Blue (level 27)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Prismatic_Cloak,_Blue_(level_27)"
     },
@@ -176953,12 +176673,12 @@
             }
         ],
         "crafting": [
-            "One of the following",
-            "Green Augment Slot"
+            "One of the following"
         ],
         "name": "Prismatic Cloak, Blue (level 28)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Prismatic_Cloak,_Blue_(level_28)"
     },
@@ -176971,12 +176691,12 @@
             }
         ],
         "crafting": [
-            "One of the following",
-            "Green Augment Slot"
+            "One of the following"
         ],
         "name": "Prismatic Cloak, Green (level 17)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Prismatic_Cloak,_Green_(level_17)"
     },
@@ -176989,12 +176709,12 @@
             }
         ],
         "crafting": [
-            "One of the following",
-            "Green Augment Slot"
+            "One of the following"
         ],
         "name": "Prismatic Cloak, Green (level 18)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Prismatic_Cloak,_Green_(level_18)"
     },
@@ -177007,12 +176727,12 @@
             }
         ],
         "crafting": [
-            "One of the following",
-            "Green Augment Slot"
+            "One of the following"
         ],
         "name": "Prismatic Cloak, Green (level 19)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Prismatic_Cloak,_Green_(level_19)"
     },
@@ -177025,12 +176745,12 @@
             }
         ],
         "crafting": [
-            "One of the following",
-            "Green Augment Slot"
+            "One of the following"
         ],
         "name": "Prismatic Cloak, Green (level 26)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Prismatic_Cloak,_Green_(level_26)"
     },
@@ -177043,12 +176763,12 @@
             }
         ],
         "crafting": [
-            "One of the following",
-            "Green Augment Slot"
+            "One of the following"
         ],
         "name": "Prismatic Cloak, Green (level 27)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Prismatic_Cloak,_Green_(level_27)"
     },
@@ -177061,12 +176781,12 @@
             }
         ],
         "crafting": [
-            "One of the following",
-            "Green Augment Slot"
+            "One of the following"
         ],
         "name": "Prismatic Cloak, Green (level 28)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Prismatic_Cloak,_Green_(level_28)"
     },
@@ -177079,12 +176799,12 @@
             }
         ],
         "crafting": [
-            "One of the following",
-            "Green Augment Slot"
+            "One of the following"
         ],
         "name": "Prismatic Cloak, Grey (level 17)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Prismatic_Cloak,_Grey_(level_17)"
     },
@@ -177097,12 +176817,12 @@
             }
         ],
         "crafting": [
-            "One of the following",
-            "Green Augment Slot"
+            "One of the following"
         ],
         "name": "Prismatic Cloak, Grey (level 18)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Prismatic_Cloak,_Grey_(level_18)"
     },
@@ -177115,12 +176835,12 @@
             }
         ],
         "crafting": [
-            "One of the following",
-            "Green Augment Slot"
+            "One of the following"
         ],
         "name": "Prismatic Cloak, Grey (level 19)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Prismatic_Cloak,_Grey_(level_19)"
     },
@@ -177133,12 +176853,12 @@
             }
         ],
         "crafting": [
-            "One of the following",
-            "Green Augment Slot"
+            "One of the following"
         ],
         "name": "Prismatic Cloak, Grey (level 26)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Prismatic_Cloak,_Grey_(level_26)"
     },
@@ -177151,12 +176871,12 @@
             }
         ],
         "crafting": [
-            "One of the following",
-            "Green Augment Slot"
+            "One of the following"
         ],
         "name": "Prismatic Cloak, Grey (level 27)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Prismatic_Cloak,_Grey_(level_27)"
     },
@@ -177169,12 +176889,12 @@
             }
         ],
         "crafting": [
-            "One of the following",
-            "Green Augment Slot"
+            "One of the following"
         ],
         "name": "Prismatic Cloak, Grey (level 28)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Prismatic_Cloak,_Grey_(level_28)"
     },
@@ -177187,12 +176907,12 @@
             }
         ],
         "crafting": [
-            "One of the following",
-            "Green Augment Slot"
+            "One of the following"
         ],
         "name": "Prismatic Cloak, Red (level 17)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Prismatic_Cloak,_Red_(level_17)"
     },
@@ -177205,12 +176925,12 @@
             }
         ],
         "crafting": [
-            "One of the following",
-            "Green Augment Slot"
+            "One of the following"
         ],
         "name": "Prismatic Cloak, Red (level 18)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Prismatic_Cloak,_Red_(level_18)"
     },
@@ -177223,12 +176943,12 @@
             }
         ],
         "crafting": [
-            "One of the following",
-            "Green Augment Slot"
+            "One of the following"
         ],
         "name": "Prismatic Cloak, Red (level 19)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Prismatic_Cloak,_Red_(level_19)"
     },
@@ -177241,12 +176961,12 @@
             }
         ],
         "crafting": [
-            "One of the following",
-            "Green Augment Slot"
+            "One of the following"
         ],
         "name": "Prismatic Cloak, Red (level 26)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Prismatic_Cloak,_Red_(level_26)"
     },
@@ -177259,12 +176979,12 @@
             }
         ],
         "crafting": [
-            "One of the following",
-            "Green Augment Slot"
+            "One of the following"
         ],
         "name": "Prismatic Cloak, Red (level 27)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Prismatic_Cloak,_Red_(level_27)"
     },
@@ -177277,12 +176997,12 @@
             }
         ],
         "crafting": [
-            "One of the following",
-            "Green Augment Slot"
+            "One of the following"
         ],
         "name": "Prismatic Cloak, Red (level 28)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Prismatic_Cloak,_Red_(level_28)"
     },
@@ -177295,12 +177015,12 @@
             }
         ],
         "crafting": [
-            "One of the following",
-            "Green Augment Slot"
+            "One of the following"
         ],
         "name": "Prismatic Cloak, Violet (level 17)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Prismatic_Cloak,_Violet_(level_17)"
     },
@@ -177313,12 +177033,12 @@
             }
         ],
         "crafting": [
-            "One of the following",
-            "Green Augment Slot"
+            "One of the following"
         ],
         "name": "Prismatic Cloak, Violet (level 18)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Prismatic_Cloak,_Violet_(level_18)"
     },
@@ -177331,12 +177051,12 @@
             }
         ],
         "crafting": [
-            "One of the following",
-            "Green Augment Slot"
+            "One of the following"
         ],
         "name": "Prismatic Cloak, Violet (level 19)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Prismatic_Cloak,_Violet_(level_19)"
     },
@@ -177349,12 +177069,12 @@
             }
         ],
         "crafting": [
-            "One of the following",
-            "Green Augment Slot"
+            "One of the following"
         ],
         "name": "Prismatic Cloak, Violet (level 26)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Prismatic_Cloak,_Violet_(level_26)"
     },
@@ -177367,12 +177087,12 @@
             }
         ],
         "crafting": [
-            "One of the following",
-            "Green Augment Slot"
+            "One of the following"
         ],
         "name": "Prismatic Cloak, Violet (level 27)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Prismatic_Cloak,_Violet_(level_27)"
     },
@@ -177385,12 +177105,12 @@
             }
         ],
         "crafting": [
-            "One of the following",
-            "Green Augment Slot"
+            "One of the following"
         ],
         "name": "Prismatic Cloak, Violet (level 28)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Prismatic_Cloak,_Violet_(level_28)"
     },
@@ -187143,13 +186863,10 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Sanguine Sash of Estelar",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Sanguine_Sash_of_Estelar"
     },
@@ -196512,13 +196229,12 @@
             }
         ],
         "crafting": [
-            "Nearly Finished",
-            "Green Augment Slot",
-            "Yellow Augment Slot"
+            "Nearly Finished"
         ],
         "name": "Silver Dragonscale Capelet",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Silver_Dragonscale_Capelet"
     },
@@ -198605,12 +198321,12 @@
             }
         ],
         "crafting": [
-            "Slaver's Set Bonus",
-            "Green Augment Slot"
+            "Slaver's Set Bonus"
         ],
         "name": "Slave Master's Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Slave_Master%27s_Cloak"
     },
@@ -203890,13 +203606,12 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Quality Ability Score",
-            "Sun Augment Slot",
-            "Blue Augment Slot"
+            "Nearly Complete: Quality Ability Score"
         ],
         "name": "Stitched Duergarcraft Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Stitched_Duergarcraft_Cloak"
     },
@@ -203919,13 +203634,12 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Quality Ability Score",
-            "Sun Augment Slot",
-            "Blue Augment Slot"
+            "Nearly Complete: Quality Ability Score"
         ],
         "name": "Stitched Duergarcraft Shroud",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Stitched_Duergarcraft_Shroud"
     },
@@ -203948,13 +203662,12 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Quality Ability Score",
-            "Sun Augment Slot",
-            "Blue Augment Slot"
+            "Nearly Complete: Quality Ability Score"
         ],
         "name": "Stitched Great Forge Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Stitched_Great_Forge_Cloak"
     },
@@ -203972,13 +203685,12 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Quality Ability Score",
-            "Sun Augment Slot",
-            "Blue Augment Slot"
+            "Nearly Complete: Quality Ability Score"
         ],
         "name": "Stitched Great Forge Shroud",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -210978,14 +210690,12 @@
             "Dolorous (Accessory)",
             "Melancholic (Accessory)",
             "Miserable (Accessory)",
-            "Woeful (Accessory)",
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Blue Augment Slot"
+            "Woeful (Accessory)"
         ],
         "name": "The Deathly Shroud",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:The_Deathly_Shroud"
     },
@@ -215050,14 +214760,12 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Insightful Ability Score",
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Yellow Augment Slot"
+            "Nearly Complete: Insightful Ability Score"
         ],
         "name": "The Queen of Rot",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:The_Queen_of_Rot"
     },
@@ -219773,13 +219481,10 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Toxic Sash of Drysvayla",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Toxic_Sash_of_Drysvayla"
     },
@@ -221282,12 +220987,9 @@
                 "value": "12"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Unicorn's Remembrance",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Unicorn%27s_Remembrance"
     },
@@ -221310,12 +221012,12 @@
             }
         ],
         "crafting": [
-            "Lost Purpose",
-            "Blue Augment Slot"
+            "Lost Purpose"
         ],
         "name": "University Archer's Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -221599,12 +221301,12 @@
             }
         ],
         "crafting": [
-            "Lost Purpose",
-            "Blue Augment Slot"
+            "Lost Purpose"
         ],
         "name": "University Defender's Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -221632,12 +221334,12 @@
             }
         ],
         "crafting": [
-            "Lost Purpose",
-            "Blue Augment Slot"
+            "Lost Purpose"
         ],
         "name": "University Duelist's Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:University_Duelist%27s_Cloak"
     },
@@ -221721,12 +221423,12 @@
             }
         ],
         "crafting": [
-            "Lost Purpose",
-            "Blue Augment Slot"
+            "Lost Purpose"
         ],
         "name": "University Researcher's Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },

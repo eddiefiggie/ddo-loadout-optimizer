@@ -106,9 +106,9 @@ def test_item_link_and_pack_require_both_independent_sources():
 def test_fixed_socket_hosts_require_exact_complete_evidence():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owned = [r for r in raw if r.get("socket_source") == "wiki"]
-    assert len(owned) == 132 and all("crafting" not in r for r in owned)
+    assert len(owned) == 193 and all("crafting" not in r for r in owned)
     lists = HM.fixed_host_sockets()
-    assert len(lists) == 132
+    assert len(lists) == 193
     assert all(key[1] != "Black Wolfskin Cloak" for key in lists)
     host = next(r for r in owned if r["name"] == "Cloak of Ice")
     assert next(HM.resolve_structure([host]))["crafting"] == ["Yellow Augment Slot", "Colorless Augment Slot"]
@@ -120,3 +120,20 @@ def test_fixed_socket_hosts_require_exact_complete_evidence():
             assert "fixed socket ownership" in str(exc)
         else:
             raise AssertionError("missing or duplicate socket evidence accepted")
+
+def test_mixed_socket_sources_preserve_prefix_and_reject_duplicate_socket():
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    mixed = [r for r in raw if r.get("socket_source") == "wiki_tail"]
+    assert len(mixed) == len(HM.fixed_host_sockets("owned socket tail")) == 96
+    for item in mixed:
+        assert all(not marker.endswith(" Augment Slot") for marker in item["crafting"])
+    host = next(r for r in mixed if r["name"] == "Downcast Stoic Cloak")
+    assert next(HM.resolve_structure([host]))["crafting"] == host["crafting"] + [
+        "Sun Augment Slot", "Blue Augment Slot"]
+    for prefix in ([], host["crafting"] + ["Blue Augment Slot"]):
+        try:
+            next(HM.resolve_structure([dict(host, crafting=prefix)]))
+        except ValueError as exc:
+            assert "socket tail ownership" in str(exc)
+        else:
+            raise AssertionError("invalid split socket ownership accepted")
