@@ -110,7 +110,7 @@ def test_native_mixed_color_augment_membership_and_ownership():
     catalog = CC.load_catalog()
     for color, total, held in [
         ("Purple", 5, {"The Blackstone Liturgy"}),
-        ("Orange", 8, {"Facet of Psionic Intrusion"}),
+        ("Orange", 8, set()),
         ("Green", 16, set()),
     ]:
         key = color + " Augment Slot"
