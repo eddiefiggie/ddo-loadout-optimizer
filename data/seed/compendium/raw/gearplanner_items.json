@@ -1222,12 +1222,10 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Adherent's Pendant",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -2955,11 +2953,9 @@
                 "value": "38"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Amulet of the Makers",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Amulet_of_the_Makers"
     },
@@ -12974,12 +12970,10 @@
                 "value": "30"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Bluefire Necklace",
         "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Bluefire_Necklace"
     },
@@ -22547,11 +22541,9 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Choker of the Silver Tongue",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Choker_of_the_Silver_Tongue"
     },
@@ -29822,11 +29814,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Crystal Prism",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Crystal_Prism"
     },
@@ -32183,12 +32173,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Dawn's Herald-Charm",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -32505,12 +32493,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Death's Locket (level 14)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -32545,11 +32531,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Death's Locket (level 24)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -32566,11 +32550,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Death's Locket (level 25)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -46847,10 +46829,8 @@
                 "value": "36"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Epic Azure Necklace of Prophecy",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -49584,10 +49564,8 @@
                 "value": "36"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Epic Crimson Necklace of Prophecy",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -51529,12 +51507,9 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Epic Elder's Focus",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -54266,10 +54241,8 @@
                 "value": "15"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Epic Grim's Bracelet",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Grim%27s_Bracelet"
     },
@@ -55724,12 +55697,10 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Epic Lion's Mane",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Lion%27s_Mane"
     },
@@ -56650,12 +56621,9 @@
                 "value": "8"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Epic Necklace of Venom",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -57007,12 +56975,10 @@
                 "value": "12"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Epic Pendant of Quiet Movements",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Pendant_of_Quiet_Movements"
     },
@@ -57359,11 +57325,9 @@
                 "value": "9"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Epic Platinum Prayer Beads",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Platinum_Prayer_Beads"
     },
@@ -60034,12 +59998,9 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Epic Shaman's Beads",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -60289,10 +60250,8 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Epic Shimmering Pendant",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Shimmering_Pendant"
     },
@@ -60772,10 +60731,8 @@
                 "value": "36"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Epic Silver Necklace of Prophecy",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -60877,12 +60834,9 @@
                 "value": "111"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Epic Siren's Charm",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -63878,12 +63832,9 @@
                 "value": "32"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Epic Twisted Talisman",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -64041,12 +63992,10 @@
                 "value": "9"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Epic Vim and Vigor",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -66573,12 +66522,10 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Family Recruit Sigil",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -68461,12 +68408,10 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Finger Necklace",
         "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -78197,12 +78142,10 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Golden Cartouche",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Golden_Cartouche"
     },
@@ -85498,13 +85441,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Hruvayah's Medallion",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -86027,11 +85967,9 @@
                 "value": "62"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Hyena Claw Necklace",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -86058,11 +85996,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Hypnotic Pendant",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Hypnotic_Pendant"
     },
@@ -88201,12 +88137,10 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Iron Beads (level 12)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Iron_Beads_(level_12)"
     },
@@ -88223,12 +88157,10 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Iron Beads (level 13)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Iron_Beads_(level_13)"
     },
@@ -88245,12 +88177,10 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Iron Beads (level 14)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Iron_Beads_(level_14)"
     },
@@ -88267,11 +88197,9 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Iron Beads (level 23)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Iron_Beads_(level_23)"
     },
@@ -88288,11 +88216,9 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Iron Beads (level 24)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Iron_Beads_(level_24)"
     },
@@ -89367,55 +89293,43 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Jorgundal's Collar (level 13)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Jorgundal's Collar (level 14)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Jorgundal's Collar (level 23)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Yellow Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Jorgundal's Collar (level 24)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Jorgundal's Collar (level 25)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -90189,12 +90103,10 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Kindred Pendant",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -93572,11 +93484,9 @@
                 "value": "67"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Legendary Amulet of the Makers",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Amulet_of_the_Makers"
     },
@@ -103233,12 +103143,10 @@
                 "value": "35"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Conduit of the Soul",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Conduit_of_the_Soul"
     },
@@ -105539,12 +105447,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Dawn's Herald-Charm",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -113596,12 +113502,10 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Family Recruit Sigil",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -123736,11 +123640,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Hypnotic Pendant",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Hypnotic_Pendant"
     },
@@ -125316,12 +125218,10 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Kindred Pendant",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -132155,12 +132055,10 @@
                 "value": "53"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Pendant of Apparition",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Pendant_of_Apparition"
     },
@@ -132255,11 +132153,9 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Pendant of Hidden Tools",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Pendant_of_Hidden_Tools"
     },
@@ -132346,12 +132242,10 @@
                 "value": "21"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Pendant of the Azure Sea",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -132368,12 +132262,10 @@
                 "value": "21"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Pendant of the Azure Sky",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -132595,12 +132487,10 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Legendary Pendant of the Warrior's Focus",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -134945,12 +134835,10 @@
                 "value": "33"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Legendary Reflective Bloodstone",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -136943,11 +136831,9 @@
                 "value": "8"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Rose Quartz Sigil Stone",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -144167,12 +144053,10 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Standard Issue Sigil",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -150142,11 +150026,9 @@
                 "value": "7"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Utilitarian Necklace",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Utilitarian_Necklace"
     },
@@ -151057,12 +150939,10 @@
                 "value": "13"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Ward-Inscribed Pendant",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -154084,12 +153964,10 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Lion's Mane",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Lion%27s_Mane"
     },
@@ -154595,13 +154473,10 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Locus of Vol",
         "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Locus_of_Vol"
     },
@@ -159398,12 +159273,10 @@
                 "value": "7"
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Marguerite's Necklace",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -165769,11 +165642,9 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Necklace of Glib Tongue (level 12)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Necklace_of_Glib_Tongue_(level_12)"
     },
@@ -165800,11 +165671,9 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Necklace of Glib Tongue (level 16)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Necklace_of_Glib_Tongue_(level_16)"
     },
@@ -165831,11 +165700,9 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Necklace of Glib Tongue (level 20)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Necklace_of_Glib_Tongue_(level_20)"
     },
@@ -165862,11 +165729,9 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Necklace of Glib Tongue (level 24)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Necklace_of_Glib_Tongue_(level_24)"
     },
@@ -165893,11 +165758,9 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Necklace of Glib Tongue (level 28)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Necklace_of_Glib_Tongue_(level_28)"
     },
@@ -165924,11 +165787,9 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Necklace of Glib Tongue (level 4)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Necklace_of_Glib_Tongue_(level_4)"
     },
@@ -165955,11 +165816,9 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Necklace of Glib Tongue (level 8)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Necklace_of_Glib_Tongue_(level_8)"
     },
@@ -165981,12 +165840,10 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Necklace of Mystic Eidolons",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -167339,11 +167196,9 @@
                 "value": "100"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Nightforge Gorget",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Nightforge_Gorget"
     },
@@ -171975,12 +171830,10 @@
                 "value": "30"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Pendant of Apparition",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Pendant_of_Apparition"
     },
@@ -172125,11 +171978,9 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Pendant of Hidden Tools",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Pendant_of_Hidden_Tools"
     },
@@ -172156,12 +172007,10 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Pendant of Quiet Movements",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Pendant_of_Quiet_Movements"
     },
@@ -172287,12 +172136,10 @@
                 "value": "14"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Pendant of the Azure Sky",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -172545,12 +172392,10 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Pendant of the Warrior's Focus",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -175277,11 +175122,9 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Platinum Prayer Beads",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Platinum_Prayer_Beads"
     },
@@ -179099,12 +178942,10 @@
                 "value": "14"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Reflective Bloodstone",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -179618,13 +179459,10 @@
                 "value": "15"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Resonation",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -184227,11 +184065,9 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Rose Quartz Sigil Stone",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Rose_Quartz_Sigil_Stone"
     },
@@ -186540,11 +186376,9 @@
                 "value": "20"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Scarf of Warmth",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Scarf_of_Warmth"
     },
@@ -194196,11 +194030,9 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Shrunken Head",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Shrunken_Head"
     },
@@ -194694,11 +194526,9 @@
                 "value": "-2"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Sign of Xoriat",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Sign_of_Xoriat"
     },
@@ -201753,12 +201583,10 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Standard Issue Sigil",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -202623,12 +202451,10 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Stolen Necklace (level 14)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Stolen_Necklace_(level_14)"
     },
@@ -202640,12 +202466,10 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Stolen Necklace (level 15)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Stolen_Necklace_(level_15)"
     },
@@ -202657,12 +202481,10 @@
                 "value": "7"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Stolen Necklace (level 16)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Stolen_Necklace_(level_16)"
     },
@@ -202674,12 +202496,10 @@
                 "value": "8"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Stolen Necklace (level 25)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Stolen_Necklace_(level_25)"
     },
@@ -202691,12 +202511,10 @@
                 "value": "9"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Stolen Necklace (level 26)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Stolen_Necklace_(level_26)"
     },
@@ -202708,12 +202526,10 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Stolen Necklace (level 27)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Stolen_Necklace_(level_27)"
     },
@@ -220653,11 +220469,9 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Utilitarian Necklace",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Utilitarian_Necklace"
     },
@@ -221228,11 +221042,9 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Venn's Necklace",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Venn%27s_Necklace"
     },
@@ -221548,12 +221360,10 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Vim and Vigor",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -222061,11 +221871,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Vulkoorim Pendant",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -222647,12 +222455,10 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Ward-Inscribed Pendant",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -224788,11 +224594,9 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Wolf Whistle",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -225691,11 +225495,9 @@
                 "value": "42"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Zulkash's Bone Necklace",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Zulkash%27s_Bone_Necklace"
     }

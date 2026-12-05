@@ -106,9 +106,9 @@ def test_item_link_and_pack_require_both_independent_sources():
 def test_fixed_socket_hosts_require_exact_complete_evidence():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owned = [r for r in raw if r.get("socket_source") == "wiki"]
-    assert len(owned) == 631 and all("crafting" not in r for r in owned)
+    assert len(owned) == 725 and all("crafting" not in r for r in owned)
     lists = HM.fixed_host_sockets()
-    assert len(lists) == 631
+    assert len(lists) == 725
     assert all(key[1] != "Black Wolfskin Cloak" for key in lists)
     host = next(r for r in owned if r["name"] == "Cloak of Ice")
     assert next(HM.resolve_structure([host]))["crafting"] == ["Yellow Augment Slot", "Colorless Augment Slot"]

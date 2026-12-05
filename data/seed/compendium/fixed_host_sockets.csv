@@ -903,3 +903,107 @@ item_path,ml,category,slot,ordered_colors,source_kind,revision,status
 /page/Item:Legendary_Lolth%27s_Protection,35,Head items,Helm,Green|Colorless|Sun,category,206374,owned sun-first
 /page/Item:The_Skull_of_the_Horned_King,35,Head items,Helm,Green|Yellow|Sun,category,206374,owned sun-first tail
 /page/Item:The_Diadem_of_Rot,35,Head items,Helm,Green|Yellow|Sun,category,206374,owned sun-first tail
+/page/Item:Venn%27s_Necklace,3,Neck items,Necklace,Colorless,category,206376,owned
+/page/Item:Shrunken_Head,9,Neck items,Necklace,Yellow,category,206376,owned
+/page/Item:Golden_Cartouche,7,Neck items,Necklace,Yellow,category,206376,owned
+/page/Item:Zulkash%27s_Bone_Necklace,5,Neck items,Necklace,Yellow,category,206376,owned
+/page/Item:Marguerite%27s_Necklace,3,Neck items,Necklace,Colorless,category,206376,owned
+/page/Item:Epic_Adherent%27s_Pendant,20,Neck items,Necklace,Yellow|Green,category,206376,socket list hold
+/page/Item:Epic_Hruvayah%27s_Medallion,20,Neck items,Necklace,Yellow|Green,category,206376,socket list hold
+/page/Item:Epic_Hyena_Claw_Necklace,20,Neck items,Necklace,Yellow|Green,category,206376,socket list hold
+/page/Item:Epic_Vulkoorim_Pendant,20,Neck items,Necklace,Colorless|Green,category,206376,socket list hold
+/page/Item:Epic_Wolf_Whistle,20,Neck items,Necklace,Colorless|Green,category,206376,socket list hold
+/page/Item:Adherent%27s_Pendant,11,Neck items,Necklace,Yellow,category,206376,owned
+/page/Item:Bluefire_Necklace,13,Neck items,Necklace,Green,category,206376,owned
+/page/Item:Choker_of_the_Silver_Tongue,9,Neck items,Necklace,Yellow,category,206376,owned
+/page/Item:Finger_Necklace,13,Neck items,Necklace,Colorless,category,206376,owned
+/page/Item:Hyena_Claw_Necklace,11,Neck items,Necklace,Yellow,category,206376,owned
+/page/Item:Hruvayah%27s_Medallion,11,Neck items,Necklace,Yellow|Colorless,category,206376,owned
+/page/Item:Locus_of_Vol,13,Neck items,Necklace,Yellow|Colorless,category,206376,owned
+/page/Item:Sign_of_Xoriat,9,Neck items,Necklace,Yellow,category,206376,owned
+/page/Item:Vulkoorim_Pendant,11,Neck items,Necklace,Colorless,category,206376,owned
+/page/Item:Wolf_Whistle,11,Neck items,Necklace,Yellow,category,206376,owned
+/page/Item:Epic_Azure_Necklace_of_Prophecy,20,Neck items,Necklace,Green,category,206376,owned
+/page/Item:Epic_Crimson_Necklace_of_Prophecy,20,Neck items,Necklace,Green,category,206376,owned
+/page/Item:Epic_Silver_Necklace_of_Prophecy,20,Neck items,Necklace,Green,category,206376,owned
+/page/Item:Epic_Torc_of_Prince_Raiyum-de_II,20,Neck items,Necklace,Colorless|Green,category,206376,socket list hold
+/page/Item:Scarf_of_Warmth,7,Neck items,Necklace,Yellow,category,206376,owned
+/page/Item:Epic_Shimmering_Pendant,20,Neck items,Necklace,Yellow,category,206376,owned
+/page/Item:Epic_Elder%27s_Focus,20,Neck items,Necklace,Green|Colorless,category,206376,owned
+/page/Item:Epic_Twisted_Talisman,20,Neck items,Necklace,Green|Colorless,category,206376,owned
+/page/Item:Epic_Necklace_of_Venom,20,Neck items,Necklace,Green|Colorless,category,206376,owned
+/page/Item:Epic_Shaman%27s_Beads,20,Neck items,Necklace,Yellow|Colorless,category,206376,owned
+/page/Item:Epic_Siren%27s_Charm,20,Neck items,Necklace,Yellow|Colorless,category,206376,owned
+/page/Item:Nightforge_Gorget,9,Neck items,Necklace,Yellow,category,206376,owned
+/page/Item:Crystal_Prism,9,Neck items,Necklace,Green,category,206376,owned
+/page/Item:Jorgundal%27s_Collar_(level_25),25,Neck items,Necklace,Green|Colorless,category,206376,owned
+/page/Item:Iron_Beads_(level_25),25,Neck items,Necklace,Colorless|Yellow,category,206376,socket list hold
+/page/Item:Death%27s_Locket_(level_25),25,Neck items,Necklace,Yellow,category,206376,owned
+/page/Item:Jorgundal%27s_Collar_(level_24),24,Neck items,Necklace,Yellow|Colorless,category,206376,owned
+/page/Item:Iron_Beads_(level_24),24,Neck items,Necklace,Yellow,category,206376,owned
+/page/Item:Iron_Beads_(level_23),23,Neck items,Necklace,Colorless,category,206376,owned
+/page/Item:Iron_Beads_(level_14),14,Neck items,Necklace,Colorless,category,206376,owned
+/page/Item:Iron_Beads_(level_13),13,Neck items,Necklace,Colorless,category,206376,owned
+/page/Item:Iron_Beads_(level_12),12,Neck items,Necklace,Colorless,category,206376,owned
+/page/Item:Death%27s_Locket_(level_14),14,Neck items,Necklace,Yellow,category,206376,owned
+/page/Item:Jorgundal%27s_Collar_(level_23),23,Neck items,Necklace,Yellow,category,206376,owned
+/page/Item:Death%27s_Locket_(level_24),24,Neck items,Necklace,Colorless,category,206376,owned
+/page/Item:Jorgundal%27s_Collar_(level_14),14,Neck items,Necklace,Colorless,category,206376,owned
+/page/Item:Jorgundal%27s_Collar_(level_13),13,Neck items,Necklace,Colorless,category,206376,owned
+/page/Item:Stolen_Necklace_(level_25),25,Neck items,Necklace,Yellow,category,206376,owned
+/page/Item:Stolen_Necklace_(level_14),14,Neck items,Necklace,Colorless,category,206376,owned
+/page/Item:Stolen_Necklace_(level_16),16,Neck items,Necklace,Yellow,category,206376,owned
+/page/Item:Stolen_Necklace_(level_27),27,Neck items,Necklace,Yellow,category,206376,owned
+/page/Item:Stolen_Necklace_(level_26),26,Neck items,Necklace,Yellow,category,206376,owned
+/page/Item:Necklace_of_Mystic_Eidolons,26,Neck items,Necklace,Green,category,206376,owned
+/page/Item:Dark_Diversion,26,Neck items,Necklace,Colorless|Green,category,206376,socket list hold
+/page/Item:Stolen_Necklace_(level_15),15,Neck items,Necklace,Yellow,category,206376,owned
+/page/Item:Vim_and_Vigor,18,Neck items,Necklace,Green,category,206376,owned
+/page/Item:Epic_Vim_and_Vigor,26,Neck items,Necklace,Green,category,206376,owned
+/page/Item:Epic_Grim%27s_Bracelet,20,Neck items,Necklace,Green,category,206376,owned
+/page/Item:Pendant_of_Quiet_Movements,13,Neck items,Necklace,Yellow,category,206376,owned
+/page/Item:Epic_Pendant_of_Quiet_Movements,28,Neck items,Necklace,Yellow,category,206376,owned
+/page/Item:Resonation,26,Neck items,Necklace,Green|Blue,category,206376,owned
+/page/Item:Epic_Lion%27s_Mane,28,Neck items,Necklace,Green,category,206376,owned
+/page/Item:Lion%27s_Mane,14,Neck items,Necklace,Green,category,206376,owned
+/page/Item:Pendant_of_Apparition,15,Neck items,Necklace,Green,category,206376,owned
+/page/Item:Legendary_Pendant_of_the_Warrior%27s_Focus,29,Neck items,Necklace,Blue,category,206376,owned
+/page/Item:Legendary_Pendant_of_Apparition,29,Neck items,Necklace,Green,category,206376,owned
+/page/Item:Legendary_Hypnotic_Pendant,28,Neck items,Necklace,Green,category,206376,owned
+/page/Item:Hypnotic_Pendant,13,Neck items,Necklace,Green,category,206376,owned
+/page/Item:Pendant_of_the_Warrior%27s_Focus,15,Neck items,Necklace,Blue,category,206376,owned
+/page/Item:Legendary_Utilitarian_Necklace,27,Neck items,Necklace,Green,category,206376,owned
+/page/Item:Utilitarian_Necklace,14,Neck items,Necklace,Green,category,206376,owned
+/page/Item:Legendary_Pendant_of_Hidden_Tools,28,Neck items,Necklace,Green,category,206376,owned
+/page/Item:Pendant_of_Hidden_Tools,15,Neck items,Necklace,Green,category,206376,owned
+/page/Item:Legendary_Amulet_of_the_Makers,28,Neck items,Necklace,Blue,category,206376,owned
+/page/Item:Amulet_of_the_Makers,15,Neck items,Necklace,Blue,category,206376,owned
+/page/Item:Legendary_Ward-Inscribed_Pendant,29,Neck items,Necklace,Yellow,category,206376,owned
+/page/Item:Legendary_Dawn%27s_Herald-Charm,29,Neck items,Necklace,Yellow,category,206376,owned
+/page/Item:Legendary_Reflective_Bloodstone,29,Neck items,Necklace,Blue,category,206376,owned
+/page/Item:Legendary_Kindred_Pendant,29,Neck items,Necklace,Yellow,category,206376,owned
+/page/Item:Dawn%27s_Herald-Charm,10,Neck items,Necklace,Yellow,category,206376,owned
+/page/Item:Reflective_Bloodstone,10,Neck items,Necklace,Blue,category,206376,owned
+/page/Item:Fleetfoot_Necklace,28,Neck items,Necklace,Yellow|Green,category,206376,socket list hold
+/page/Item:Ward-Inscribed_Pendant,10,Neck items,Necklace,Yellow,category,206376,owned
+/page/Item:Kindred_Pendant,10,Neck items,Necklace,Yellow,category,206376,owned
+/page/Item:Epic_Platinum_Prayer_Beads,21,Neck items,Necklace,Yellow,category,206376,owned
+/page/Item:Legendary_Rose_Quartz_Sigil_Stone,29,Neck items,Necklace,Yellow,category,206376,owned
+/page/Item:Rose_Quartz_Sigil_Stone,9,Neck items,Necklace,Yellow,category,206376,owned
+/page/Item:Platinum_Prayer_Beads,6,Neck items,Necklace,Yellow,category,206376,owned
+/page/Item:Elyd_Charm,28,Neck items,Necklace,Yellow|Green,category,206376,socket list hold
+/page/Item:Necklace_of_Glib_Tongue_(level_28),28,Neck items,Necklace,Yellow,category,206376,owned
+/page/Item:Necklace_of_Glib_Tongue_(level_4),4,Neck items,Necklace,Yellow,category,206376,owned
+/page/Item:Necklace_of_Glib_Tongue_(level_8),8,Neck items,Necklace,Yellow,category,206376,owned
+/page/Item:Necklace_of_Glib_Tongue_(level_12),12,Neck items,Necklace,Yellow,category,206376,owned
+/page/Item:Necklace_of_Glib_Tongue_(level_16),16,Neck items,Necklace,Yellow,category,206376,owned
+/page/Item:Necklace_of_Glib_Tongue_(level_20),20,Neck items,Necklace,Yellow,category,206376,owned
+/page/Item:Necklace_of_Glib_Tongue_(level_24),24,Neck items,Necklace,Yellow,category,206376,owned
+/page/Item:Legendary_Family_Recruit_Sigil,29,Neck items,Necklace,Yellow,category,206376,owned
+/page/Item:Legendary_Pendant_of_the_Azure_Sky,29,Neck items,Necklace,Green,category,206376,owned
+/page/Item:Legendary_Pendant_of_the_Azure_Sea,29,Neck items,Necklace,Yellow,category,206376,owned
+/page/Item:Family_Recruit_Sigil,15,Neck items,Necklace,Yellow,category,206376,owned
+/page/Item:Legendary_Standard_Issue_Sigil,29,Neck items,Necklace,Green,category,206376,owned
+/page/Item:Pendant_of_the_Azure_Sky,15,Neck items,Necklace,Green,category,206376,owned
+/page/Item:Legendary_Conduit_of_the_Soul,29,Neck items,Necklace,Yellow,category,206376,owned
+/page/Item:Standard_Issue_Sigil,15,Neck items,Necklace,Green,category,206376,owned
