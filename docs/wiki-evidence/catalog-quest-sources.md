@@ -24,3 +24,15 @@ The twelve original acquisition lists retained are Band of Diani ir'Wynarn, Bran
 The structural overlay previously used Wiki values for the merged dataset. This change also supplies those fields from the Wiki for consumers that formerly read the raw structure, including the dual-slot prepass. The 1,393 URL fields had an active Gear Planner source in the served catalog. The raw roster still supplies its row identities, order, copies, 6,829 other URLs and residual payloads.
 
 The revisioned [List of artifacts](https://ddowiki.com/?oldid=704408) matches all 101 catalog flags by exact item path and ML, including the six synthetic Dinosaur Bone accessory identities. The existing [artifact evidence](minor-artifact-capacity.md) records the actual roster. A catalog row marked for this owner must be listed; a filigree slot count by itself does not establish artifact status.
+
+## Item revision links and quest pack ownership
+
+A further 2,251 roster rows resolve their literal href from existing receipt CSVs by decoded title, native ML, type, slot and the same item revision as the metadata harvest. The independent item URL now supplies the served link. Another 3,525 rows resolve their raw catalog pack metadata from their Wiki-owned ordered quest list and the existing quest-to-pack mapping. Every listed quest must identify the same nonempty pack and carry a source explanation. The farming display already resolved packs separately. Neither migration establishes independent catalog ordering.
+
+4,578 URLs remain, including 14 different-revision matches and ten lacking a matching item revision. The remaining 325 pack fields comprise ten matching through a held quest list, 285 differing labels, 26 incomplete mappings and four items without a direct quest. The structural and acquisition exceptions above remain intact.
+
+### Independent roster refresh design
+
+Capture a dated, paginated Wiki index by equipment category without seeding it from the local roster. Retain the category page, revision, continuation coverage, rendered item link, canonical page ID/title, redirect chain and item revision. Resolve identity from the item infobox with native ML, slot and type. Store observed equipment variants and alternate slots explicitly. Record exclusions such as family index pages and selectable variants separately.
+
+Compare the discovered item population with the published catalog only after harvesting. Report both differences and hold unresolved identities. A single Wiki item can correspond to several published rows. Preserve established row order and repeat positions in a separately identified compatibility layer until there is independent support for changing them. Smoke-test discovery with the raw roster inaccessible and with a Wiki-only fixture absent from the old catalog. Require an incomplete paginated capture or ambiguous identity to fail before replacing a snapshot. Gate any cutover on stable IDs, links, saved selections, and complete ordered output parity.

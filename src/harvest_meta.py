@@ -140,7 +140,64 @@ def category_item_paths():
     return paths
 
 
-def resolve_structure(items, shard=None, paths=None, artifact_roster=None):
+# Item-level tooltips and item links retained with these specific published receipts.
+ITEM_LINK_RECEIPTS = (
+    "cannith_recipe_headings.csv",
+    "cove_tier_labels.csv",
+    "defensive_effects.csv",
+    "fear_metalline.csv",
+    "fell_shiv_fixed.csv",
+    "fixed_ac_and_tier_labels.csv",
+    "fixed_accessory_families.csv",
+    "fixed_activated_effects.csv",
+    "fixed_alchemical_attunements.csv",
+    "fixed_armor_shield_labels.csv",
+    "fixed_category_procs.csv",
+    "fixed_combat_ranks.csv",
+    "fixed_doubleshot.csv",
+    "fixed_enhancement_combat.csv",
+    "fixed_equipment_lore.csv",
+    "fixed_ghostly_void.csv",
+    "fixed_guard_immunities.csv",
+    "fixed_guard_procs.csv",
+    "fixed_intensity.csv",
+    "fixed_longsword_proficiency.csv",
+    "fixed_material_labels.csv",
+    "fixed_named_effect_families.csv",
+    "fixed_ranked_equipment.csv",
+    "fixed_reactive_guards.csv",
+    "fixed_sensory_defense.csv",
+    "fixed_speed_riposte.csv",
+    "fixed_upgrade_properties.csv",
+    "fixed_vorpal_insight.csv",
+    "fixed_wards_lore.csv",
+    "fixed_weapon_effect_labels.csv",
+    "ranked_bleeding.csv",
+)
+
+
+def revision_item_paths():
+    paths = {}
+    for filename in ITEM_LINK_RECEIPTS:
+        with open(os.path.join(os.path.dirname(SHARD_PATH), filename),
+                  newline="", encoding="utf-8") as stream:
+            for row in csv.DictReader(stream):
+                revision = row["item_revision"]
+                path = row["item_path"]
+                if not revision.isdigit() or int(revision) <= 0:
+                    continue
+                if not path.startswith("/page/Item:"):
+                    raise ValueError(f"{filename}: invalid item URL {path}")
+                title = unquote(path[len("/page/Item:"):]).replace("_", " ")
+                if title != row["catalog_name"]:
+                    continue
+                key = (title, int(row["ml"]), row["category"], row["slot"], int(revision))
+                if paths.setdefault(key, path) != path:
+                    raise ValueError(f"{key}: ambiguous revisioned item URL")
+    return paths
+
+
+def resolve_structure(items, shard=None, paths=None, artifact_roster=None, revision_paths=None):
     """Resolve only explicitly owned fields, preserving row order and duplicate hosts."""
     for item in items:
         if not any(k in item for k in ("structure_source", "url_source", "artifact_source")):
@@ -157,7 +214,19 @@ def resolve_structure(items, shard=None, paths=None, artifact_roster=None):
                 raise ValueError(f"{item['name']}: invalid or duplicate structural source")
             item = dict(item, **{k: receipt[k] for k in fields})
             del item["structure_source"]
-        if "url_source" in item:
+        if item.get("url_source") == "wiki_item_revision":
+            if shard is None:
+                shard = load()
+            metadata = shard["records"].get(item["name"], {})
+            if revision_paths is None:
+                revision_paths = revision_item_paths()
+            key = (item["name"], item["ml"], item["type"], item["slot"], metadata.get("revid"))
+            if ("url" in item or key not in revision_paths or
+                    any(item[f] != metadata.get(f) for f in ("ml", "type", "slot"))):
+                raise ValueError(f"{key}: missing or duplicate revisioned item URL")
+            item = dict(item, url=revision_paths[key])
+            del item["url_source"]
+        elif "url_source" in item:
             if paths is None:
                 paths = category_item_paths()
             key = (item["name"], item["ml"], item["type"], item["slot"])
@@ -184,10 +253,13 @@ def load_structural_roster(path, shard=None):
     return list(resolve_structure(items, shard))
 
 
-def resolve_quest_sources(items, shard=None, rulings=None):
+def resolve_quest_sources(items, shard=None, rulings=None, pack_mapping=None):
     """Materialize explicitly Wiki-owned acquisition lists for catalog readers."""
     records = None if shard is None else shard["records"]
     for item in items:
+        if "pack_source" in item and (item.get("quest_source") != "wiki" or
+                                      item["pack_source"] != "wiki_quests" or "pack" in item):
+            raise ValueError(f"{item['name']}: missing or duplicate Wiki pack owner")
         if "quest_source" not in item:
             yield item
             continue
@@ -201,6 +273,16 @@ def resolve_quest_sources(items, shard=None, rulings=None):
                 or not all(isinstance(q, str) and q.strip() for q in quests)):
             raise ValueError(f"{item['name']}: invalid or duplicate Wiki quest source")
         resolved = dict(item, quests=list(quests))
+        if "pack_source" in resolved:
+            if pack_mapping is None:
+                from src import adventure_packs
+                pack_mapping = adventure_packs.load()
+            entries = [pack_mapping.get(quest, {}) for quest in quests]
+            packs = {entry.get("pack") for entry in entries}
+            if len(packs) != 1 or not all(entry.get("via") and entry.get("pack") for entry in entries):
+                raise ValueError(f"{item['name']}: incomplete or conflicting quest-to-pack evidence")
+            resolved["pack"] = packs.pop()
+            del resolved["pack_source"]
         del resolved["quest_source"]
         yield dict(sorted(resolved.items()))
 

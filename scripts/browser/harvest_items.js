@@ -67,7 +67,7 @@
       for (const t of raw) set.add(String(t));
     } else {
       for (const r of raw) {
-        if (r.url_source === "wiki") { set.add("Item:" + r.name); continue; }
+        if (["wiki", "wiki_item_revision"].includes(r.url_source)) { set.add("Item:" + r.name); continue; }
         const m = String(r.url || "").match(/\/page\/(.+)$/);
         if (m) set.add(decodeURIComponent(m[1]).replace(/_/g, " "));
       }
