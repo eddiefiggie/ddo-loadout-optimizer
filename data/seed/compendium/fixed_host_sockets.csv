@@ -5529,3 +5529,51 @@ item_path,ml,category,slot,ordered_colors,source_kind,revision,status
 /page/Item:Legendary_Cataclysmic_Throwing_Dagger,34,Throwing Daggers,Weapon,Orange|Purple,category,670936,owned socket tail
 /page/Item:Legendary_Duergarcraft_Throwing_Dagger,35,Throwing Daggers,Weapon,Orange|Purple,category,670936,owned
 /page/Item:Legendary_Throwing_Dagger_of_the_Oozing_Hunger,35,Throwing Daggers,Weapon,Orange|Purple,category,670936,owned
+/page/Item:Ethereal_Kama,2,Kamas,Weapon,Red,category,670928,owned
+/page/Item:Sworn_Silver_Kama,2,Kamas,Weapon,Red,category,670928,owned
+/page/Item:Ferrocrystal_Kama,5,Kamas,Weapon,Red,category,670928,owned
+/page/Item:Flamesalt_Kama,5,Kamas,Weapon,Red,category,670928,owned
+/page/Item:Rahl%27s_Wrath,8,Kamas,Weapon,Red,category,670928,owned
+/page/Item:Calamitous_Kama,8,Kamas,Weapon,Red,category,670928,owned socket tail
+/page/Item:Macabre_Kama,10,Kamas,Weapon,Orange,category,670928,owned
+/page/Item:Barovian%27s_Kama,10,Kamas,Weapon,Red,category,670928,owned
+/page/Item:Duergarcraft_Kama,11,Kamas,Weapon,Red,category,670928,owned
+/page/Item:Kama_of_the_Oozing_Hunger,11,Kamas,Weapon,Red,category,670928,owned
+/page/Item:Redemption,12,Kamas,Weapon,Red,category,670928,owned
+/page/Item:Kama_of_the_Fallen_Age,13,Kamas,Weapon,Red,category,670928,owned
+/page/Item:Kama_of_the_Golden_Age,13,Kamas,Weapon,Red,category,670928,owned
+/page/Item:Sunken_Obscurity,15,Kamas,Weapon,Red,category,670928,owned
+/page/Item:Sunken_Blasphemy,15,Kamas,Weapon,Red,category,670928,owned
+/page/Item:Sunken_Virtue,15,Kamas,Weapon,Red,category,670928,owned
+/page/Item:Sunken_Radiance,15,Kamas,Weapon,Red,category,670928,owned
+/page/Item:Syranian_Kama,15,Kamas,Weapon,Red,category,670928,owned
+/page/Item:Shining_Reliquary_Kama,18,Kamas,Weapon,Red,category,670928,owned
+/page/Item:Defiled_Reliquary_Kama,18,Kamas,Weapon,Red,category,670928,owned
+/page/Item:Epic_Sworn_Silver_Kama,20,Kamas,Weapon,Red,category,670928,owned
+/page/Item:Epic_Ethereal_Kama,20,Kamas,Weapon,Red,category,670928,owned
+/page/Item:Thunder-Forged_Alloy_Kama,22,Kamas,Weapon,Orange,category,670928,owned
+/page/Item:Legendary_Sunken_Obscurity,29,Kamas,Weapon,Red,category,670928,owned
+/page/Item:Legendary_Sunken_Blasphemy,29,Kamas,Weapon,Red,category,670928,owned
+/page/Item:Legendary_Sunken_Radiance,29,Kamas,Weapon,Red,category,670928,owned
+/page/Item:Legendary_Sunken_Virtue,29,Kamas,Weapon,Red,category,670928,owned
+/page/Item:Morninglord%27s_Kama,29,Kamas,Weapon,Red,category,670928,owned
+/page/Item:Nightmother%27s_Kama,29,Kamas,Weapon,Orange,category,670928,owned
+/page/Item:Legendary_Syranian_Kama,29,Kamas,Weapon,Red,category,670928,owned
+/page/Item:Legendary_Ferrocrystal_Kama,29,Kamas,Weapon,Red,category,670928,owned
+/page/Item:The_Inferno%27s_Demands,29,Kamas,Weapon,Red|Purple,category,670928,owned export
+/page/Item:The_Inferno%27s_Desire,29,Kamas,Weapon,Red|Orange,category,670928,owned export
+/page/Item:Legendary_Alchemical_Kama,29,Kamas,Weapon,Red,category,670928,owned
+/page/Item:Legendary_Flamesalt_Kama,29,Kamas,Weapon,Red,category,670928,owned
+/page/Item:Dinosaur_Bone_Kama,31,Kamas,Weapon,Orange|Purple,category,670928,owned socket tail
+/page/Item:Attuned_Bone_Kama,31,Kamas,Weapon,Orange|Purple,category,670928,owned socket tail
+/page/Item:Legendary_Shining_Reliquary_Kama,32,Kamas,Weapon,Orange|Purple,category,670928,owned
+/page/Item:Legendary_Defiled_Reliquary_Kama,32,Kamas,Weapon,Orange|Purple,category,670928,owned
+/page/Item:Legendary_Kama_of_the_Fallen_Age,33,Kamas,Weapon,Orange|Purple,category,670928,owned
+/page/Item:Legendary_Kama_of_the_Golden_Age,33,Kamas,Weapon,Orange|Purple,category,670928,owned
+"/page/Item:Spur,_the_Claw_of_Death",33,Kamas,Weapon,Orange|Purple,category,670928,owned socket tail
+/page/Item:Kama_of_the_Undying_Age,33,Kamas,Weapon,Orange|Purple,category,670928,owned socket tail
+/page/Item:Legendary_Calamitous_Kama,34,Kamas,Weapon,Orange|Purple,category,670928,owned socket tail
+/page/Item:The_Cleaving_Claw,34,Kamas,Weapon,Orange|Purple,category,670928,owned socket tail
+/page/Item:Legendary_Cataclysmic_Kama,34,Kamas,Weapon,Orange|Purple,category,670928,owned socket tail
+/page/Item:Legendary_Duergarcraft_Kama,35,Kamas,Weapon,Orange|Purple,category,670928,owned
+/page/Item:Legendary_Kama_of_the_Oozing_Hunger,35,Kamas,Weapon,Orange|Purple,category,670928,owned
