@@ -1,0 +1,195 @@
+item_path,ml,category,slot,ordered_colors,source_kind,revision,status
+/page/Item:Moss_Weave_Cloak,3,Back items,Cloak,Yellow,category,206371,owned
+/page/Item:Hellfire_Cloak,7,Back items,Cloak,Green,category,206371,owned
+/page/Item:Black_Wolfskin_Cloak,5,Back items,Cloak,Yellow|Green,category,206371,socket list hold
+/page/Item:Cloak_of_the_Asylum,3,Back items,Cloak,Colorless,category,206371,owned
+/page/Item:Quilted_Cape,9,Back items,Cloak,Green,category,206371,owned
+/page/Item:Accomplice,9,Back items,Cloak,Green,category,206371,owned
+/page/Item:Banner_Cloak,13,Back items,Cloak,Green,category,206371,owned
+/page/Item:Cape_of_the_Roc,11,Back items,Cloak,Green,category,206371,owned
+/page/Item:Cloak_of_Curses,11,Back items,Cloak,Yellow,category,206371,owned
+/page/Item:Cloak_of_Ice,13,Back items,Cloak,Yellow|Colorless,category,206371,owned
+/page/Item:Cloak_of_Invisibility,9,Back items,Cloak,Green,category,206371,owned
+/page/Item:Cloak_of_Protection,7,Back items,Cloak,Green,category,206371,owned
+/page/Item:Cloak_of_Shadows,7,Back items,Cloak,Green,category,206371,owned
+/page/Item:Cloak_of_Silence,5,Back items,Cloak,Yellow,category,206371,owned
+/page/Item:Dream_Cloak,11,Back items,Cloak,Yellow,category,206371,owned
+/page/Item:Mantle_of_Stria,5,Back items,Cloak,Yellow,category,206371,owned
+/page/Item:Widow_Weave_Cloak,9,Back items,Cloak,Yellow,category,206371,owned
+/page/Item:Epic_Cape_of_the_Roc,20,Back items,Cloak,Colorless|Green,category,206371,socket list hold
+/page/Item:Epic_Cloak_of_the_Silver_Concord,20,Back items,Cloak,Yellow,category,206371,owned
+/page/Item:Epic_Cloak_of_the_Zephyr,20,Back items,Cloak,Yellow|Green,category,206371,socket list hold
+/page/Item:Envenomed_Cloak,5,Back items,Cloak,Green,category,206371,owned
+/page/Item:Epic_Envenomed_Cloak,20,Back items,Cloak,Green,category,206371,owned
+/page/Item:Stormsinger_Cloak,12,Back items,Cloak,Yellow,category,206371,owned
+/page/Item:Epic_Phiarlan_Mirror_Cloak,20,Back items,Cloak,Colorless,category,206371,owned
+/page/Item:Mantle_of_the_Dragonfriend_(level_25),25,Back items,Cloak,Green|Colorless,category,206371,owned
+/page/Item:Jeweled_Cloak_(level_25),25,Back items,Cloak,Yellow|Green,category,206371,socket list hold
+/page/Item:Jeweled_Cloak_(level_24),24,Back items,Cloak,Green,category,206371,owned
+/page/Item:Mantle_of_the_Dragonfriend_(level_12),12,Back items,Cloak,Colorless,category,206371,owned
+/page/Item:Mantle_of_the_Dragonfriend_(level_24),24,Back items,Cloak,Yellow|Colorless,category,206371,owned
+/page/Item:Mantle_of_the_Dragonfriend_(level_23),23,Back items,Cloak,Yellow,category,206371,owned
+/page/Item:Mantle_of_the_Dragonfriend_(level_13),13,Back items,Cloak,Colorless,category,206371,owned
+/page/Item:Mantle_of_the_Dragonfriend_(level_14),14,Back items,Cloak,Yellow,category,206371,owned
+/page/Item:Jeweled_Cloak_(level_14),14,Back items,Cloak,Yellow,category,206371,owned
+/page/Item:Ghost-Waking_Cloak_(level_14),14,Back items,Cloak,Colorless,category,206371,owned
+/page/Item:Nightsinger%27s_Mantle_(level_13),13,Back items,Cloak,Yellow|Colorless,category,206371,owned
+/page/Item:Nightsinger%27s_Mantle_(level_15),15,Back items,Cloak,Yellow|Colorless,category,206371,owned
+/page/Item:Nightsinger%27s_Mantle_(level_14),14,Back items,Cloak,Yellow|Colorless,category,206371,owned
+"/page/Item:Prismatic_Cloak,_Violet_(level_19)",19,Back items,Cloak,Green,category,206371,mixed host hold
+"/page/Item:Prismatic_Cloak,_Blue_(level_18)",18,Back items,Cloak,Green,category,206371,mixed host hold
+"/page/Item:Prismatic_Cloak,_Green_(level_19)",19,Back items,Cloak,Green,category,206371,mixed host hold
+"/page/Item:Prismatic_Cloak,_Green_(level_28)",28,Back items,Cloak,Green,category,206371,mixed host hold
+"/page/Item:Prismatic_Cloak,_Grey_(level_28)",28,Back items,Cloak,Green,category,206371,mixed host hold
+"/page/Item:Prismatic_Cloak,_Grey_(level_19)",19,Back items,Cloak,Green,category,206371,mixed host hold
+"/page/Item:Prismatic_Cloak,_Red_(level_28)",28,Back items,Cloak,Green,category,206371,mixed host hold
+"/page/Item:Prismatic_Cloak,_Red_(level_27)",27,Back items,Cloak,Green,category,206371,mixed host hold
+"/page/Item:Prismatic_Cloak,_Violet_(level_26)",26,Back items,Cloak,Green,category,206371,mixed host hold
+"/page/Item:Prismatic_Cloak,_Blue_(level_28)",28,Back items,Cloak,Green,category,206371,mixed host hold
+"/page/Item:Prismatic_Cloak,_Violet_(level_28)",28,Back items,Cloak,Green,category,206371,mixed host hold
+"/page/Item:Prismatic_Cloak,_Blue_(level_27)",27,Back items,Cloak,Green,category,206371,mixed host hold
+"/page/Item:Prismatic_Cloak,_Green_(level_27)",27,Back items,Cloak,Green,category,206371,mixed host hold
+"/page/Item:Prismatic_Cloak,_Grey_(level_27)",27,Back items,Cloak,Green,category,206371,mixed host hold
+"/page/Item:Prismatic_Cloak,_Violet_(level_27)",27,Back items,Cloak,Green,category,206371,mixed host hold
+"/page/Item:Prismatic_Cloak,_Blue_(level_26)",26,Back items,Cloak,Green,category,206371,mixed host hold
+"/page/Item:Prismatic_Cloak,_Green_(level_26)",26,Back items,Cloak,Green,category,206371,mixed host hold
+"/page/Item:Prismatic_Cloak,_Grey_(level_26)",26,Back items,Cloak,Green,category,206371,mixed host hold
+"/page/Item:Prismatic_Cloak,_Red_(level_26)",26,Back items,Cloak,Green,category,206371,mixed host hold
+"/page/Item:Prismatic_Cloak,_Blue_(level_19)",19,Back items,Cloak,Green,category,206371,mixed host hold
+"/page/Item:Prismatic_Cloak,_Red_(level_19)",19,Back items,Cloak,Green,category,206371,mixed host hold
+"/page/Item:Prismatic_Cloak,_Green_(level_18)",18,Back items,Cloak,Green,category,206371,mixed host hold
+"/page/Item:Prismatic_Cloak,_Grey_(level_18)",18,Back items,Cloak,Green,category,206371,mixed host hold
+"/page/Item:Prismatic_Cloak,_Red_(level_18)",18,Back items,Cloak,Green,category,206371,mixed host hold
+"/page/Item:Prismatic_Cloak,_Violet_(level_18)",18,Back items,Cloak,Green,category,206371,mixed host hold
+"/page/Item:Prismatic_Cloak,_Green_(level_17)",17,Back items,Cloak,Green,category,206371,mixed host hold
+/page/Item:Deathwyrm_Cloak,27,Back items,Cloak,Green,category,206371,owned
+"/page/Item:Prismatic_Cloak,_Grey_(level_17)",17,Back items,Cloak,Green,category,206371,mixed host hold
+"/page/Item:Prismatic_Cloak,_Blue_(level_17)",17,Back items,Cloak,Green,category,206371,mixed host hold
+/page/Item:Mysterious_Cloak_(level_7),7,Back items,Cloak,Green|Colorless,category,206371,owned
+/page/Item:Mysterious_Cloak_(level_14),14,Back items,Cloak,Green|Colorless,category,206371,owned
+/page/Item:Mysterious_Cloak_(level_21),21,Back items,Cloak,Green|Colorless,category,206371,owned
+/page/Item:Hide_of_the_Fallen,13,Back items,Cloak,Blue,category,206371,owned
+/page/Item:Epic_Hide_of_the_Fallen,28,Back items,Cloak,Blue,category,206371,owned
+/page/Item:Countenance,26,Back items,Cloak,Yellow|Green,category,206371,socket list hold
+/page/Item:Construct%27s_Mantle,15,Back items,Cloak,Green,category,206371,owned
+/page/Item:Legendary_Construct%27s_Mantle,29,Back items,Cloak,Green,category,206371,owned
+/page/Item:Legendary_Earthen_Mantle,28,Back items,Cloak,Green,category,206371,owned
+/page/Item:Earthen_Mantle,15,Back items,Cloak,Green,category,206371,owned
+/page/Item:Slave_Master%27s_Cloak,8,Back items,Cloak,Green,category,206371,mixed host hold
+/page/Item:Legendary_Slave_Master%27s_Cloak,28,Back items,Cloak,Green,category,206371,mixed host hold
+/page/Item:Cowl_of_the_Giant_Warriors,10,Back items,Cloak,Green,category,206371,owned
+/page/Item:Legendary_Cowl_of_the_Giant_Warriors,28,Back items,Cloak,Green,category,206371,owned
+/page/Item:Symphony,27,Back items,Cloak,Green|Yellow,category,206371,owned
+/page/Item:Shimmer,15,Back items,Cloak,Yellow,category,206371,owned
+/page/Item:Legendary_Shimmer,28,Back items,Cloak,Yellow,category,206371,owned
+/page/Item:Legendary_Mantle_of_the_Dwarven_Commander,28,Back items,Cloak,Green,category,206371,owned
+/page/Item:Mantle_of_the_Dwarven_Commander,15,Back items,Cloak,Green,category,206371,owned
+/page/Item:Cloak_of_the_Mimic_(level_28),28,Back items,Cloak,Green,category,206371,owned
+/page/Item:Cloak_of_the_Mimic_(level_4),4,Back items,Cloak,Green,category,206371,owned
+/page/Item:Legendary_Phasecloak,29,Back items,Cloak,Yellow,category,206371,owned
+/page/Item:Phasecloak,10,Back items,Cloak,Yellow,category,206371,owned
+/page/Item:Legendary_Scarlet_Scale_Cloak,29,Back items,Cloak,Blue,category,206371,owned
+/page/Item:Legendary_Mantle_of_Fury,29,Back items,Cloak,Green,category,206371,owned
+/page/Item:Legendary_Shadowhail_Cloak,29,Back items,Cloak,Green,category,206371,owned
+/page/Item:Legendary_Twisthallow_Cloak,29,Back items,Cloak,Blue,category,206371,owned
+/page/Item:Mantle_of_Fury,10,Back items,Cloak,Green,category,206371,owned
+/page/Item:Legendary_Silverthread_Cloak,29,Back items,Cloak,Yellow,category,206371,owned
+/page/Item:Silverthread_Cloak,10,Back items,Cloak,Yellow,category,206371,owned
+/page/Item:The_Invisible_Cloak_of_Strahd,28,Back items,Cloak,Blue|Green,category,206371,socket list hold
+/page/Item:Shadowhail_Cloak,10,Back items,Cloak,Green,category,206371,owned
+/page/Item:Twisthallow_Cloak,10,Back items,Cloak,Blue,category,206371,owned
+/page/Item:Slate-Scale_Capelet,15,Back items,Cloak,Blue,category,206371,owned
+/page/Item:Legendary_Slate-Scale_Capelet,28,Back items,Cloak,Blue,category,206371,owned
+/page/Item:Scarlet_Scale_Cloak,10,Back items,Cloak,Blue,category,206371,owned
+/page/Item:Cloak_of_the_Mimic_(level_8),8,Back items,Cloak,Green,category,206371,owned
+/page/Item:Epic_Platinum_Mirror_Cape,21,Back items,Cloak,Green,category,206371,owned
+/page/Item:Platinum_Mirror_Cape,6,Back items,Cloak,Green,category,206371,owned
+"/page/Item:Prismatic_Cloak,_Red_(level_17)",17,Back items,Cloak,Green,category,206371,mixed host hold
+"/page/Item:Prismatic_Cloak,_Violet_(level_17)",17,Back items,Cloak,Green,category,206371,mixed host hold
+/page/Item:Cloak_of_the_Mountain,28,Back items,Cloak,Yellow|Green,category,206371,socket list hold
+/page/Item:Cloak_of_the_Mimic_(level_12),12,Back items,Cloak,Green,category,206371,owned
+/page/Item:Cloak_of_the_Mimic_(level_16),16,Back items,Cloak,Green,category,206371,owned
+/page/Item:Cloak_of_the_Mimic_(level_20),20,Back items,Cloak,Green,category,206371,owned
+/page/Item:Cloak_of_the_Mimic_(level_24),24,Back items,Cloak,Green,category,206371,owned
+/page/Item:Black_Velvet_Capelet,15,Back items,Cloak,Blue,category,206371,owned
+/page/Item:Legendary_Black_Velvet_Capelet,29,Back items,Cloak,Blue,category,206371,owned
+/page/Item:Legendary_Hallowed_Trail,29,Back items,Cloak,Blue,category,206371,owned
+/page/Item:Cloak_of_the_City%27s_Champion,15,Back items,Cloak,Green,category,206371,owned
+/page/Item:Hallowed_Trail,15,Back items,Cloak,Blue,category,206371,owned
+/page/Item:Legendary_Cloak_of_the_City%27s_Champion,29,Back items,Cloak,Green,category,206371,owned
+/page/Item:Silver_Dragonscale_Capelet,29,Back items,Cloak,Green|Yellow,category,206371,mixed host hold
+/page/Item:Legendary_Cloak_of_Balance,29,Back items,Cloak,Green,category,206371,mixed host hold
+/page/Item:Cloak_of_Balance,17,Back items,Cloak,Green,category,206371,mixed host hold
+/page/Item:Legendary_Gossamer_Weave,29,Back items,Cloak,Blue,category,206371,owned
+/page/Item:Gossamer_Weave,17,Back items,Cloak,Blue,category,206371,owned
+/page/Item:Resonant_Cloth,21,Back items,Cloak,Yellow,category,206371,owned
+/page/Item:Blackfeather_Cloak,21,Back items,Cloak,Blue,category,206371,owned
+"/page/Item:Charune,_Grand_Burden_of_Fury",29,Back items,Cloak,Blue|Green|Yellow,category,206371,socket list hold
+/page/Item:Epic_Hellfire_Cloak,25,Back items,Cloak,Green,category,206371,owned
+/page/Item:Epic_Cloak_of_the_Asylum,23,Back items,Cloak,Colorless,category,206371,owned
+/page/Item:Legendary_Cloak_of_Summer,29,Back items,Cloak,Green,category,206371,owned
+/page/Item:Cloak_of_Autumn,5,Back items,Cloak,Blue,category,206371,owned
+/page/Item:Cloak_of_Spring,5,Back items,Cloak,Blue,category,206371,owned
+/page/Item:Legendary_Cloak_of_Winter,29,Back items,Cloak,Green,category,206371,owned
+/page/Item:Legendary_Cloak_of_Autumn,29,Back items,Cloak,Green,category,206371,owned
+/page/Item:Cloak_of_Winter,5,Back items,Cloak,Blue,category,206371,owned
+/page/Item:Legendary_Cloak_of_Spring,29,Back items,Cloak,Green,category,206371,owned
+/page/Item:Legendary_Magewright%27s_Cloak,29,Back items,Cloak,Blue|Yellow,category,206371,mixed host hold
+/page/Item:Cloak_of_Summer,5,Back items,Cloak,Blue,category,206371,owned
+/page/Item:Mantle_of_Aosu%27riel,12,Back items,Cloak,Blue,category,206371,owned
+/page/Item:Legendary_Mantle_of_Aosu%27riel,29,Back items,Cloak,Green,category,206371,owned
+/page/Item:Epic_Sailcloth_Cloak,20,Back items,Cloak,Green|Colorless,category,206371,owned
+/page/Item:Epic_Marshreed_Cloak,20,Back items,Cloak,Green|Colorless,category,206371,owned
+/page/Item:Marshreed_Cloak,3,Back items,Cloak,Blue,category,206371,owned
+/page/Item:Legendary_Cloak_of_the_Silver_Concord,30,Back items,Cloak,Yellow,category,206371,owned
+/page/Item:Legendary_Envenomed_Cloak,30,Back items,Cloak,Green|Colorless,category,206371,owned
+/page/Item:Legendary_Marshreed_Cloak,30,Back items,Cloak,Green|Yellow,category,206371,owned
+/page/Item:Legendary_Phiarlan_Mirror_Cloak,30,Back items,Cloak,Colorless,category,206371,owned
+/page/Item:Legendary_Sailcloth_Cloak,30,Back items,Cloak,Green|Yellow,category,206371,owned
+/page/Item:Sailcloth_Cloak,3,Back items,Cloak,Blue,category,206371,owned
+/page/Item:Legendary_Cloak_of_the_Zephyr,30,Back items,Cloak,Blue|Green,category,206371,socket list hold
+/page/Item:Legendary_Cape_of_the_Roc,30,Back items,Cloak,Blue|Green,category,206371,socket list hold
+/page/Item:Aral%27Aul%27Nevae%27s_Hide,7,Back items,Cloak,Blue,category,206371,owned
+/page/Item:Cloak_of_the_Hunter,29,Back items,Cloak,Blue|Yellow,category,206371,socket list hold
+/page/Item:Hermia%27s_Owlfeather_Cloak,7,Back items,Cloak,Blue,category,206371,owned
+/page/Item:Legendary_Aral%27Aul%27Nevae%27s_Hide,29,Back items,Cloak,Blue|Yellow,category,206371,socket list hold
+/page/Item:Legendary_Hermia%27s_Owlfeather_Cloak,29,Back items,Cloak,Blue|Yellow,category,206371,socket list hold
+/page/Item:Legendary_Dread_Stalker%27s_Cloak,31,Back items,Cloak,Green|Colorless,category,206371,owned
+/page/Item:Defender%27s_Cloak,7,Back items,Cloak,Blue,category,206371,owned
+/page/Item:Legendary_Sacrarium_Cloak,31,Back items,Cloak,Green|Colorless,category,206371,owned
+/page/Item:Dread_Stalker%27s_Cloak,7,Back items,Cloak,Blue,category,206371,owned
+/page/Item:Firemouth%27s_Cloak,7,Back items,Cloak,Blue,category,206371,owned
+/page/Item:Sacrarium_Cloak,7,Back items,Cloak,Blue,category,206371,owned
+/page/Item:Walking_Ancestor%27s_Shroud,7,Back items,Cloak,Blue,category,206371,owned
+/page/Item:Legendary_Defender%27s_Cloak,31,Back items,Cloak,Green|Colorless,category,206371,owned
+/page/Item:Legendary_Firemouth%27s_Cloak,31,Back items,Cloak,Green|Colorless,category,206371,owned
+/page/Item:Legendary_Walking_Ancestor%27s_Shroud,31,Back items,Cloak,Green|Colorless,category,206371,owned
+/page/Item:Dinosaur_Bone_Cloak,31,Back items,Cloak,Green|Yellow,category,206371,mixed host hold
+/page/Item:Cloak_of_Victory,16,Back items,Cloak,Blue,category,206371,owned
+/page/Item:Legendary_Cloak_of_Victory,31,Back items,Cloak,Green|Colorless,category,206371,owned
+/page/Item:Ruined_Glory,18,Back items,Cloak,Blue,category,206371,owned
+/page/Item:Legendary_Ruined_Glory,31,Back items,Cloak,Green|Colorless,category,206371,owned
+/page/Item:Legendary_Stormsinger_Cloak,31,Back items,Cloak,Yellow|Colorless,category,206371,owned
+/page/Item:Legendary_University_Defender%27s_Cloak,32,Back items,Cloak,Green|Colorless,category,206371,mixed host hold
+/page/Item:University_Defender%27s_Cloak,18,Back items,Cloak,Blue,category,206371,mixed host hold
+/page/Item:Legendary_University_Duelist%27s_Cloak,32,Back items,Cloak,Green|Colorless,category,206371,mixed host hold
+/page/Item:University_Duelist%27s_Cloak,18,Back items,Cloak,Blue,category,206371,mixed host hold
+/page/Item:Legendary_University_Archer%27s_Cloak,32,Back items,Cloak,Green|Colorless,category,206371,mixed host hold
+/page/Item:University_Archer%27s_Cloak,18,Back items,Cloak,Blue,category,206371,mixed host hold
+/page/Item:University_Researcher%27s_Cloak,18,Back items,Cloak,Blue,category,206371,mixed host hold
+/page/Item:Legendary_University_Researcher%27s_Cloak,32,Back items,Cloak,Green|Colorless,category,206371,mixed host hold
+/page/Item:Page_Regalia:_Blasphemer%27s_Manuscript,32,Back items,Cloak,Green|Yellow,category,206371,mixed host hold
+/page/Item:Page_Regalia:_Divinity%27s_Hand,32,Back items,Cloak,Green|Yellow,category,206371,mixed host hold
+/page/Item:Page_Regalia:_Exiled_Tactica,32,Back items,Cloak,Green|Yellow,category,206371,mixed host hold
+/page/Item:Capelet_of_Cuisine,18,Back items,Cloak,Blue,category,206371,owned
+/page/Item:Fancy_Flayer%27s_Cape,18,Back items,Cloak,Blue,category,206371,owned
+/page/Item:Legendary_Architect%27s_Cloak,32,Back items,Cloak,Green|Colorless,category,206371,owned
+/page/Item:Legendary_Capelet_of_Cuisine,32,Back items,Cloak,Green|Colorless,category,206371,owned
+/page/Item:Legendary_Fancy_Flayer%27s_Cape,32,Back items,Cloak,Green|Colorless,category,206371,owned
+/page/Item:Page_Regalia:_Unsanctioned_Arcana,32,Back items,Cloak,Green|Yellow,category,206371,mixed host hold
+/page/Item:Chaos_in_a_Bottle,12,Trinket items,Trinket,Green,item,628937,owned
+/page/Item:Legendary_Chaos_in_a_Bottle,29,Trinket items,Trinket,Blue,item,631928,owned
+/page/Item:Epic_Golden_Guile,20,Neck items,Necklace,Yellow,item,630146,owned
+/page/Item:Epic_Ironweave_Robe,20,Cloth armor,Armor,Blue,item,686723,owned
+/page/Item:Epic_Robe_of_Dissonance,20,Cloth armor,Armor,Blue,item,630342,owned
+/page/Item:Legendary_Robe_of_Dissonance,30,Cloth armor,Armor,Blue,item,632780,owned

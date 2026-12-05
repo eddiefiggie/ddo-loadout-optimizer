@@ -765,11 +765,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Accomplice",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Accomplice"
     },
@@ -3708,11 +3706,9 @@
                 "value": "7"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Aral'Aul'Nevae's Hide",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -7318,12 +7314,10 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Banner Cloak",
         "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Banner_Cloak"
     },
@@ -11463,12 +11457,10 @@
                 "value": "8"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Black Velvet Capelet",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -11558,11 +11550,9 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Blackfeather Cloak",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Blackfeather_Cloak"
     },
@@ -19535,12 +19525,10 @@
                 "value": "21"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Cape of the Roc",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -19567,11 +19555,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Capelet of Cuisine",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -21547,11 +21533,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Chaos in a Bottle",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Chaos_in_a_Bottle"
     },
@@ -23512,12 +23496,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Cloak of Autumn",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -23556,12 +23538,10 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Cloak of Curses",
         "pack": "The Necropolis Part 3",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -23619,13 +23599,10 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Yellow Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Cloak of Ice",
         "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -23642,11 +23619,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Cloak of Invisibility",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Cloak_of_Invisibility"
     },
@@ -23767,12 +23742,10 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Cloak of Protection",
         "pack": "The Necropolis Part 2",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Cloak_of_Protection"
     },
@@ -23812,11 +23785,9 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Cloak of Shadows",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Cloak_of_Shadows"
     },
@@ -23828,11 +23799,9 @@
                 "value": "7"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Cloak of Silence",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Cloak_of_Silence"
     },
@@ -23859,12 +23828,10 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Cloak of Spring",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -23891,12 +23858,10 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Cloak of Summer",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -24211,11 +24176,9 @@
                 "value": "32"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Cloak of Victory",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -24232,12 +24195,10 @@
                 "value": "14"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Cloak of Winter",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -24523,12 +24484,10 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Cloak of the Asylum",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Cloak_of_the_Asylum"
     },
@@ -24550,12 +24509,10 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Cloak of the City's Champion",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -24706,11 +24663,9 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Cloak of the Mimic (level 12)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -24732,11 +24687,9 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Cloak of the Mimic (level 16)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -24758,11 +24711,9 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Cloak of the Mimic (level 20)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -24784,11 +24735,9 @@
                 "value": "15"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Cloak of the Mimic (level 24)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -24810,11 +24759,9 @@
                 "value": "15"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Cloak of the Mimic (level 28)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -24831,11 +24778,9 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Cloak of the Mimic (level 4)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -24852,11 +24797,9 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Cloak of the Mimic (level 8)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -26830,12 +26773,10 @@
                 "value": "23"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Construct's Mantle",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Construct%27s_Mantle"
     },
@@ -28779,12 +28720,10 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Cowl of the Giant Warriors",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Cowl_of_the_Giant_Warriors"
     },
@@ -33078,11 +33017,9 @@
                 "value": "20"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Deathwyrm Cloak",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -33330,12 +33267,10 @@
                 "value": "9"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Defender's Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -40561,12 +40496,10 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Dread Stalker's Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -40647,12 +40580,10 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Dream Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Dream_Cloak"
     },
@@ -44108,11 +44039,9 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Earthen Mantle",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Earthen_Mantle"
     },
@@ -46758,12 +46687,10 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Envenomed Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -49598,12 +49525,10 @@
                 "value": "18"
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Epic Cloak of the Asylum",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Cloak_of_the_Asylum"
     },
@@ -49630,12 +49555,10 @@
                 "value": "8"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Epic Cloak of the Silver Concord",
         "pack": "The Vault of Night",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -52205,10 +52128,8 @@
                 "value": "8"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Epic Envenomed Cloak",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -54539,10 +54460,8 @@
                 "value": "8"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Epic Golden Guile",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Golden_Guile"
     },
@@ -54792,12 +54711,10 @@
                 "value": "44"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Epic Hellfire Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Hellfire_Cloak"
     },
@@ -54972,12 +54889,10 @@
                 "value": "11"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Epic Hide of the Fallen",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -55669,10 +55584,8 @@
                 "value": "8"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Epic Ironweave Robe",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Ironweave_Robe"
     },
@@ -56447,12 +56360,9 @@
                 "value": "17"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Epic Marshreed Cloak",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -57626,10 +57536,8 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Epic Phiarlan Mirror Cloak",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Phiarlan_Mirror_Cloak"
     },
@@ -57748,11 +57656,9 @@
                 "value": "38"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Epic Platinum Mirror Cape",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -59024,10 +58930,8 @@
                 "value": "36"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Epic Robe of Dissonance",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Robe_of_Dissonance"
     },
@@ -59366,13 +59270,10 @@
                 "value": "8"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Epic Sailcloth Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -67108,11 +67009,9 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Fancy Flayer's Cape",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -69304,12 +69203,10 @@
                 "value": "17"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Firemouth's Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -75433,12 +75330,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Ghost-Waking Cloak (level 14)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Ghost-Waking_Cloak_(level_14)"
     },
@@ -79065,11 +78960,9 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Gossamer Weave",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -82966,12 +82859,10 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Hallowed Trail",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -84753,12 +84644,10 @@
                 "value": "17"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Hellfire Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Hellfire_Cloak"
     },
@@ -85558,11 +85447,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Hermia's Owlfeather Cloak",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Hermia%27s_Owlfeather_Cloak"
     },
@@ -85708,12 +85595,10 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Hide of the Fallen",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -89791,12 +89676,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Jeweled Cloak (level 14)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Jeweled_Cloak_(level_14)"
     },
@@ -89846,12 +89729,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Jeweled Cloak (level 24)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Jeweled_Cloak_(level_24)"
     },
@@ -94514,12 +94395,9 @@
                 "value": "17"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Architect's Cloak",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -96591,12 +96469,10 @@
                 "value": "13"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Legendary Black Velvet Capelet",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -100576,12 +100452,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Capelet of Cuisine",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -102236,11 +102109,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Legendary Chaos in a Bottle",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Chaos_in_a_Bottle"
     },
@@ -102703,12 +102574,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Cloak of Autumn",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -102822,12 +102691,10 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Cloak of Spring",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -102854,12 +102721,10 @@
                 "value": "15"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Cloak of Summer",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -102910,12 +102775,9 @@
                 "value": "56"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Cloak of Victory",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -102932,12 +102794,10 @@
                 "value": "50"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Cloak of Winter",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -103032,12 +102892,10 @@
                 "value": "8"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Cloak of the City's Champion",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Cloak_of_the_City%27s_Champion"
     },
@@ -103151,10 +103009,8 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Cloak of the Silver Concord",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -104053,12 +103909,10 @@
                 "value": "35"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Construct's Mantle",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Construct%27s_Mantle"
     },
@@ -104671,12 +104525,10 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Cowl of the Giant Warriors",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Cowl_of_the_Giant_Warriors"
     },
@@ -106743,13 +106595,10 @@
                 "value": "28"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Defender's Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -110452,13 +110301,10 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Dread Stalker's Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -112981,11 +112827,9 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Earthen Mantle",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Earthen_Mantle"
     },
@@ -113778,12 +113622,9 @@
                 "value": "11"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Envenomed Cloak",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -114489,12 +114330,9 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Fancy Flayer's Cape",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -115805,13 +115643,10 @@
                 "value": "30"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Firemouth's Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -120191,11 +120026,9 @@
                 "value": "8"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Legendary Gossamer Weave",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -122641,12 +122474,10 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Legendary Hallowed Trail",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -130181,11 +130012,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Mantle of Aosu'riel",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Mantle_of_Aosu%27riel"
     },
@@ -130207,12 +130036,10 @@
                 "value": "13"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Mantle of Fury",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -130239,11 +130066,9 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Mantle of the Dwarven Commander",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Mantle_of_the_Dwarven_Commander"
     },
@@ -130398,13 +130223,10 @@
                 "value": "20"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Marshreed Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -134419,12 +134241,10 @@
                 "value": "269"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Phasecloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -134456,10 +134276,8 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Phiarlan Mirror Cloak",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Phiarlan_Mirror_Cloak"
     },
@@ -137437,11 +137255,9 @@
                 "value": "51"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Legendary Robe of Dissonance",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Robe_of_Dissonance"
     },
@@ -138175,12 +137991,9 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Ruined Glory",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Ruined_Glory"
     },
@@ -138384,13 +138197,10 @@
                 "value": "51"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Sacrarium Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -138497,13 +138307,10 @@
                 "value": "11"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Sailcloth Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -139098,12 +138905,10 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Legendary Scarlet Scale Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -139906,12 +139711,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Shadowhail Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -140351,11 +140154,9 @@
                 "value": "13"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Shimmer",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Shimmer"
     },
@@ -143564,12 +143365,10 @@
                 "value": "33"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Silverthread Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -143933,11 +143732,9 @@
                 "value": "35"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Legendary Slate-Scale Capelet",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Slate-Scale_Capelet"
     },
@@ -145927,13 +145724,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Stormsinger Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Stormsinger_Cloak"
     },
@@ -150501,12 +150295,10 @@
                 "value": "13"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Legendary Twisthallow Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -152207,13 +151999,10 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Walking Ancestor's Shroud",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -160316,11 +160105,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Mantle of Aosu'riel",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Mantle_of_Aosu%27riel"
     },
@@ -160375,12 +160162,10 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Mantle of Fury",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -160408,12 +160193,10 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Mantle of Stria",
         "pack": "The Necropolis Part 1",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Mantle_of_Stria"
     },
@@ -160453,12 +160236,10 @@
                 "value": "13"
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Mantle of the Dragonfriend (level 12)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Mantle_of_the_Dragonfriend_(level_12)"
     },
@@ -160475,12 +160256,10 @@
                 "value": "15"
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Mantle of the Dragonfriend (level 13)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Mantle_of_the_Dragonfriend_(level_13)"
     },
@@ -160497,12 +160276,10 @@
                 "value": "15"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Mantle of the Dragonfriend (level 14)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Mantle_of_the_Dragonfriend_(level_14)"
     },
@@ -160519,11 +160296,9 @@
                 "value": "17"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Mantle of the Dragonfriend (level 23)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Mantle_of_the_Dragonfriend_(level_23)"
     },
@@ -160540,12 +160315,9 @@
                 "value": "20"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Mantle of the Dragonfriend (level 24)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Mantle_of_the_Dragonfriend_(level_24)"
     },
@@ -160562,12 +160334,9 @@
                 "value": "20"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Mantle of the Dragonfriend (level 25)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Mantle_of_the_Dragonfriend_(level_25)"
     },
@@ -160594,11 +160363,9 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Mantle of the Dwarven Commander",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Mantle_of_the_Dwarven_Commander"
     },
@@ -160894,12 +160661,10 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Marshreed Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -165775,11 +165540,9 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Moss Weave Cloak",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Moss_Weave_Cloak"
     },
@@ -166670,12 +166433,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Mysterious Cloak (level 14)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Mysterious_Cloak_(level_14)"
     },
@@ -166697,12 +166457,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Mysterious Cloak (level 21)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Mysterious_Cloak_(level_21)"
     },
@@ -166724,12 +166481,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Mysterious Cloak (level 7)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Mysterious_Cloak_(level_7)"
     },
@@ -170302,13 +170056,10 @@
                 "value": "13"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Nightsinger's Mantle (level 13)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -170319,14 +170070,11 @@
                 "type": "Competence",
                 "value": "15"
             }
-        ],
-        "crafting": [
-            "Yellow Augment Slot",
-            "Colorless Augment Slot"
         ],
         "name": "Nightsinger's Mantle (level 14)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -170338,13 +170086,10 @@
                 "value": "15"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Nightsinger's Mantle (level 15)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -175460,12 +175205,10 @@
                 "value": "112"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Phasecloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -176690,11 +176433,9 @@
                 "value": "15"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Platinum Mirror Cape",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -178648,11 +178389,9 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Quilted Cape",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Quilted_Cape"
     },
@@ -181025,11 +180764,9 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Resonant Cloth",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Resonant_Cloth"
     },
@@ -186134,11 +185871,9 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Ruined Glory",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Ruined_Glory"
     },
@@ -186562,12 +186297,10 @@
                 "value": "19"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Sacrarium Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -187061,12 +186794,10 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Sailcloth Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -188174,12 +187905,10 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Scarlet Scale Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -191035,12 +190764,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Shadowhail Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -192628,11 +192355,9 @@
                 "value": "8"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Shimmer",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Shimmer"
     },
@@ -197414,12 +197139,10 @@
                 "value": "14"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Silverthread Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -198852,11 +198575,9 @@
                 "value": "23"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Slate-Scale Capelet",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Slate-Scale_Capelet"
     },
@@ -205132,12 +204853,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Stormsinger Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -207550,13 +207269,10 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Symphony",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Symphony"
     },
@@ -221298,12 +221014,10 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Twisthallow Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -223932,12 +223646,10 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Walking Ancestor's Shroud",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -225537,11 +225249,9 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Widow Weave Cloak",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },

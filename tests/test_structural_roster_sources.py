@@ -101,3 +101,22 @@ def test_item_link_and_pack_require_both_independent_sources():
             assert "pack" in str(exc)
         else:
             raise AssertionError("unverified pack owner was accepted")
+
+
+def test_fixed_socket_hosts_require_exact_complete_evidence():
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    owned = [r for r in raw if r.get("socket_source") == "wiki"]
+    assert len(owned) == 132 and all("crafting" not in r for r in owned)
+    lists = HM.fixed_host_sockets()
+    assert len(lists) == 132
+    assert all(key[1] != "Black Wolfskin Cloak" for key in lists)
+    host = next(r for r in owned if r["name"] == "Cloak of Ice")
+    assert next(HM.resolve_structure([host]))["crafting"] == ["Yellow Augment Slot", "Colorless Augment Slot"]
+    for row, receipts in [(host, {}), (dict(host, crafting=[]), lists),
+                          (dict(host, augmentUpgrades={}), lists)]:
+        try:
+            next(HM.resolve_structure([row], socket_lists=receipts))
+        except ValueError as exc:
+            assert "fixed socket ownership" in str(exc)
+        else:
+            raise AssertionError("missing or duplicate socket evidence accepted")
