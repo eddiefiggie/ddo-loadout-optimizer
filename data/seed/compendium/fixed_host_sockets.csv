@@ -5098,3 +5098,58 @@ item_path,ml,category,slot,ordered_colors,source_kind,revision,status
 /page/Item:Legendary_Duergarcraft_Rapier,35,Rapiers,Weapon,Orange|Purple,category,670919,owned
 /page/Item:Legendary_Perfected_Rapier_of_the_Weapon_Master,35,Rapiers,Weapon,Orange|Purple,category,670919,owned
 /page/Item:Legendary_Rapier_of_the_Oozing_Hunger,35,Rapiers,Weapon,Orange|Purple,category,670919,owned
+/page/Item:Hobble%27s_Crossbow,2,Repeating Heavy Crossbows,Weapon,Red,category,670932,owned
+/page/Item:Ethereal_Repeating_Heavy_Crossbow,2,Repeating Heavy Crossbows,Weapon,Red,category,670932,owned
+/page/Item:Sworn_Silver_Repeating_Heavy_Crossbow,2,Repeating Heavy Crossbows,Weapon,Red,category,670932,owned
+/page/Item:Moonlight_Slinger,4,Repeating Heavy Crossbows,Weapon,Red,category,670932,owned
+/page/Item:Ferrocrystal_Repeating_Heavy_Crossbow,5,Repeating Heavy Crossbows,Weapon,Red,category,670932,owned
+/page/Item:Flamesalt_Repeating_Heavy_Crossbow,5,Repeating Heavy Crossbows,Weapon,Red,category,670932,owned
+/page/Item:Scoundrel%27s_Repeating_Heavy_Crossbow,6,Repeating Heavy Crossbows,Weapon,Red,category,670932,owned
+/page/Item:Calamitous_Repeating_Heavy_Crossbow,8,Repeating Heavy Crossbows,Weapon,Red,category,670932,owned socket tail
+/page/Item:Barovian%27s_Repeating_Heavy_Crossbow,10,Repeating Heavy Crossbows,Weapon,Red,category,670932,owned
+/page/Item:Macabre_Repeating_Heavy_Crossbow,10,Repeating Heavy Crossbows,Weapon,Orange,category,670932,owned
+/page/Item:Abyssal_Arbalest,11,Repeating Heavy Crossbows,Weapon,Red,category,670932,owned
+/page/Item:Duergarcraft_Repeating_Heavy_Crossbow,11,Repeating Heavy Crossbows,Weapon,Red,category,670932,owned
+/page/Item:Repeating_Heavy_Crossbow_of_the_Oozing_Hunger,11,Repeating Heavy Crossbows,Weapon,Red,category,670932,owned
+/page/Item:Repeating_Heavy_Crossbow_of_the_Fallen_Age,13,Repeating Heavy Crossbows,Weapon,Red,category,670932,owned
+/page/Item:Repeating_Heavy_Crossbow_of_the_Golden_Age,13,Repeating Heavy Crossbows,Weapon,Red,category,670932,owned
+/page/Item:The_Fatal_Flaw,14,Repeating Heavy Crossbows,Weapon,Orange,category,670932,owned
+/page/Item:Heavy_Boltslinger,15,Repeating Heavy Crossbows,Weapon,Red,category,670932,owned
+/page/Item:Thundershot,15,Repeating Heavy Crossbows,Weapon,Red,category,670932,owned
+/page/Item:Syranian_Repeating_Heavy_Crossbow,15,Repeating Heavy Crossbows,Weapon,Red,category,670932,owned
+/page/Item:Shining_Reliquary_Repeating_Heavy_Crossbow,18,Repeating Heavy Crossbows,Weapon,Red,category,670932,owned
+/page/Item:Defiled_Reliquary_Repeating_Heavy_Crossbow,18,Repeating Heavy Crossbows,Weapon,Red,category,670932,owned
+/page/Item:The_Renovator,18,Repeating Heavy Crossbows,Weapon,Red,category,670932,owned
+/page/Item:Epic_Hellfire_Crossbow,20,Repeating Heavy Crossbows,Weapon,Red|Colorless,category,670932,owned
+/page/Item:Epic_Silver_Slinger,20,Repeating Heavy Crossbows,Weapon,Red,category,670932,owned
+/page/Item:Epic_Sworn_Silver_Repeating_Heavy_Crossbow,20,Repeating Heavy Crossbows,Weapon,Red,category,670932,owned
+/page/Item:Epic_Ethereal_Repeating_Heavy_Crossbow,20,Repeating Heavy Crossbows,Weapon,Red,category,670932,owned
+/page/Item:Thunder-Forged_Alloy_Repeating_Heavy_Crossbow,22,Repeating Heavy Crossbows,Weapon,Orange,category,670932,owned
+/page/Item:The_Epic_Fatal_Flaw,28,Repeating Heavy Crossbows,Weapon,Orange,category,670932,owned
+/page/Item:Legendary_Heavy_Boltslinger,28,Repeating Heavy Crossbows,Weapon,Red,category,670932,owned
+/page/Item:Legendary_Thundershot,29,Repeating Heavy Crossbows,Weapon,Red,category,670932,owned
+"/page/Item:Stickerclick,_the_Bitter_Hail_of_Bolts",29,Repeating Heavy Crossbows,Weapon,Red,category,670932,owned socket tail
+/page/Item:Nightmother%27s_Repeating_Heavy_Crossbow,29,Repeating Heavy Crossbows,Weapon,Orange,category,670932,owned
+/page/Item:Morninglord%27s_Repeating_Heavy_Crossbow,29,Repeating Heavy Crossbows,Weapon,Red,category,670932,owned
+/page/Item:Legendary_Syranian_Repeating_Heavy_Crossbow,29,Repeating Heavy Crossbows,Weapon,Red,category,670932,owned
+/page/Item:Legendary_Ferrocrystal_Repeating_Heavy_Crossbow,29,Repeating Heavy Crossbows,Weapon,Red,category,670932,owned
+/page/Item:Legendary_Flamesalt_Repeating_Heavy_Crossbow,29,Repeating Heavy Crossbows,Weapon,Red,category,670932,owned
+/page/Item:Legendary_Silver_Slinger,30,Repeating Heavy Crossbows,Weapon,Red,category,670932,owned
+/page/Item:Legendary_Hellfire_Crossbow,30,Repeating Heavy Crossbows,Weapon,Red|Purple,category,670932,owned export
+/page/Item:Dinosaur_Bone_Repeating_Heavy_Crossbow,31,Repeating Heavy Crossbows,Weapon,Orange|Purple,category,670932,owned socket tail
+/page/Item:Attuned_Bone_Repeating_Heavy_Crossbow,31,Repeating Heavy Crossbows,Weapon,Orange|Purple,category,670932,owned socket tail
+/page/Item:Legendary_Shining_Reliquary_Repeating_Heavy_Crossbow,32,Repeating Heavy Crossbows,Weapon,Orange|Purple,category,670932,owned
+/page/Item:The_Anarchist%27s_Crossbow,32,Repeating Heavy Crossbows,Weapon,Orange|Purple,category,670932,owned
+/page/Item:Legendary_Defiled_Reliquary_Repeating_Heavy_Crossbow,32,Repeating Heavy Crossbows,Weapon,Orange|Purple,category,670932,owned
+/page/Item:Legendary_The_Renovator,32,Repeating Heavy Crossbows,Weapon,Orange|Purple,category,670932,owned
+/page/Item:Legendary_Repeating_Heavy_Crossbow_of_the_Fallen_Age,33,Repeating Heavy Crossbows,Weapon,Orange|Purple,category,670932,owned
+/page/Item:Legendary_Repeating_Heavy_Crossbow_of_the_Golden_Age,33,Repeating Heavy Crossbows,Weapon,Orange|Purple,category,670932,owned
+/page/Item:Repeating_Heavy_Crossbow_of_the_Undying_Age,33,Repeating Heavy Crossbows,Weapon,Orange|Purple,category,670932,owned socket tail
+/page/Item:Legendary_Moonlight_Slinger,33,Repeating Heavy Crossbows,Weapon,Orange|Purple,category,670932,owned
+"/page/Item:Statica,_the_Concentrated_Charge",33,Repeating Heavy Crossbows,Weapon,Orange|Purple,category,670932,owned socket tail
+"/page/Item:Lash,_the_Arbalest_of_Arcs",33,Repeating Heavy Crossbows,Weapon,Orange|Purple,category,670932,owned socket tail
+/page/Item:Legendary_Calamitous_Repeating_Heavy_Crossbow,34,Repeating Heavy Crossbows,Weapon,Orange|Purple,category,670932,owned socket tail
+/page/Item:Legendary_Cataclysmic_Repeating_Heavy_Crossbow,34,Repeating Heavy Crossbows,Weapon,Orange|Purple,category,670932,owned socket tail
+/page/Item:Legendary_Duergarcraft_Repeating_Heavy_Crossbow,35,Repeating Heavy Crossbows,Weapon,Orange|Purple,category,670932,owned
+/page/Item:Legendary_Abyssal_Arbalest,35,Repeating Heavy Crossbows,Weapon,Orange|Purple,category,670932,owned
+/page/Item:Legendary_Repeating_Heavy_Crossbow_of_the_Oozing_Hunger,35,Repeating Heavy Crossbows,Weapon,Orange|Purple,category,670932,owned
