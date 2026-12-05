@@ -1040,18 +1040,6 @@
         ]
     },
     "One of the following": {
-        "Drow Dagger of the Weapon Master": [],
-        "Drow Greataxe of the Weapon Master": [],
-        "Drow Khopesh of the Weapon Master": [],
-        "Drow Light Mace of the Weapon Master": [],
-        "Drow Longsword of the Weapon Master": [],
-        "Drow Maul of the Weapon Master": [],
-        "Drow Quarterstaff of the Weapon Master": [],
-        "Drow Rapier of the Weapon Master": [],
-        "Drow Scimitar of the Weapon Master": [],
-        "Drow Shortsword of the Weapon Master": [],
-        "Drow Warhammer of the Weapon Master": [],
-        "Duergar Waraxe of the Weapon Master": [],
         "Fell Shiv (level 25)": [
             {
                 "affixes": [
@@ -1519,7 +1507,6 @@
                 ]
             }
         ],
-        "Seal of House Dun'Robar": [],
         "Shield of Morning (level 17)": [
             {
                 "affixes": [
@@ -1770,9 +1757,6 @@
                 ]
             }
         ]
-    },
-    "One of the following tactics bonuses": {
-        "Hide of the Goristro": []
     },
     "Purple Augment Slot": {
         "*": [

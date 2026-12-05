@@ -157,10 +157,10 @@ def generate_registries(items=None, crafting=None, sets=None):
     crafting_slots = sorted(set(crafting) | set(recipe_menus()) | nc_labels | {f"Sealed in {t}" for t in VERIFIED_SEAL_TYPES}
                             | {"Nearly Finished", "Almost There", "Dolorous (Accessory)", "Melancholic (Accessory)", "Miserable (Weapon)", LEGENDARY_GREEN_STEEL_KEYS["accessory", 1]})
     if use_shipped_menus:
-        from src import slavers, spell_rolls, upgraded_items, shadowfell_gianthold_rolls
+        from src import ability_defense_tactics_rolls, slavers, spell_rolls, upgraded_items, shadowfell_gianthold_rolls
         bonus_slots = {slavers.pool_key("Bonus", tier) for tier in slavers.TIERS}
         crafting_slots = sorted(set(crafting_slots) | bonus_slots | {spell_rolls.SPELL_POWER, upgraded_items.POOL_KEY,
-            shadowfell_gianthold_rolls.ABILITY, shadowfell_gianthold_rolls.KIT})
+            ability_defense_tactics_rolls.TACTICS, shadowfell_gianthold_rolls.ABILITY, shadowfell_gianthold_rolls.KIT})
     # Augment names live in the "<Color> Augment Slot" crafting pools.
     augments = set()
     if isinstance(crafting, dict):
