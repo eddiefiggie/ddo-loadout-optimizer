@@ -257,3 +257,28 @@ def test_export_policy_keeps_magewright_prefix_and_thirteen_positions():
         assert next(HM.resolve_structure([hosts[name]]))["crafting"] == [
             color + " Augment Slot" for color in
             ("Green", "Orange", "Purple", "Red", "Yellow", "Blue", "Colorless")]
+
+
+def test_socket_export_policy_rejects_malformed_data_rows():
+    from tempfile import TemporaryDirectory
+
+    header = "item_path,receipt_sha256,positions\n"
+    path = '"/page/Item:Example,_Test"'
+    digest = "ab" * 32
+    valid = f"{path},{digest},2|1"
+    with TemporaryDirectory() as directory:
+        table = Path(directory) / "socket_export_order.csv"
+        table.write_text(header + valid + "\n")
+        assert HM._socket_export_orders(directory)["/page/Item:Example,_Test"]["positions"] == "2|1"
+        for row in (
+            valid + ",", valid + ",Red", f"{path},{digest}", "", f",{digest},2|1",
+            f"{path},,2|1", f"{path},{digest},", f"{path},{digest},  ",
+            valid.replace(digest, digest[:-1]), valid.replace(digest, digest + "0"),
+            valid.replace(digest, "g" + digest[1:]),
+        ):
+            table.write_text(header + row + "\n")
+            try:
+                HM._socket_export_orders(directory)
+            except ValueError:
+                continue
+            raise AssertionError(f"Accepted malformed socket export row: {row!r}")

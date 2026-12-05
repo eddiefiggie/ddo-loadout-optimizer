@@ -23,6 +23,7 @@ import csv
 import hashlib
 import json
 import os
+import re
 from urllib.parse import unquote
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -201,11 +202,17 @@ def revision_item_paths():
 def _socket_export_orders(directory):
     orders = {}
     with open(os.path.join(directory, "socket_export_order.csv"), newline="", encoding="utf-8") as stream:
-        reader = csv.DictReader(stream)
-        if reader.fieldnames != ["item_path", "receipt_sha256", "positions"]:
+        reader = csv.reader(stream, strict=True)
+        fields = ["item_path", "receipt_sha256", "positions"]
+        if next(reader, None) != fields:
             raise ValueError("invalid socket export policy columns")
-        for row in reader:
+        for cells in reader:
+            if len(cells) != len(fields) or not all(cell.strip() for cell in cells):
+                raise ValueError(f"invalid socket export policy cells at line {reader.line_num}")
+            row = dict(zip(fields, cells, strict=True))
             path = row["item_path"]
+            if not re.fullmatch(r"[0-9a-f]{64}", row["receipt_sha256"]):
+                raise ValueError(f"{path}: invalid socket export receipt digest")
             if path in orders:
                 raise ValueError(f"{path}: duplicate socket export order")
             orders[path] = row
