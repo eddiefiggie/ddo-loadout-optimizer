@@ -2,7 +2,7 @@
 
 The [receipt ledger](../../data/seed/compendium/fixed_host_sockets.csv) preserves the 297 supplied rows from the rendered [Back items equipment table](https://ddowiki.com/page/Category:Back_items) observed 2026-12-05 10:45 UTC. Revision 206371 belongs to the category page; its dynamic contents are dated by observation. Only the signed-off subset of rows is represented. Original literal links and ordered colors are retained even on holds. Six individual item revisions in the ledger come from the retained [bottles](chaos-in-a-bottle.md), [Dissonance robes](dissonance-robes.md), [Ironweave robe](ironweave-and-phoenix-robes.md) and [Golden Guile](epic-golden-guile.md) receipts.
 
-The Wiki supplies 8,441 sockets across 5,560 distinct hosts. Of these, 4,710 have only sockets and 850 retain a catalog-owned prefix of other crafting choices. Counting both copies of each migrated Long Bow, these receipts replace 8,576 raw socket declarations across 5,662 catalog records (4,805 socket-only and 857 mixed).
+The Wiki supplies 8,504 sockets across 5,610 distinct hosts. Of these, 4,753 have only sockets and 857 retain a catalog-owned prefix of other crafting choices. Counting both copies of each migrated Long Bow, these receipts replace 8,639 raw socket declarations across 5,712 catalog records (4,848 socket-only and 864 mixed).
 
 Build 12052026.5 adds 703 receipts to the ledger. They transfer ownership for 630 distinct hosts, leave 71 on the catalog, and corroborate two existing item receipts. The Hand, Waist, Feet and Eye cohorts add 711 receipts, bringing the ledger to 2,565.
 
@@ -107,3 +107,5 @@ The [Shurikens table](https://ddowiki.com/index.php?title=Category:Shurikens&old
 The [Throwing Daggers table](https://ddowiki.com/index.php?title=Category:Throwing_Daggers&oldid=670936) rendered 61 item rows on 2026-12-05 at 23:22 UTC. All 49 supplied fixed lists matched exact identity, minimum level, colors and multiplicity. They supply 65 sockets across 41 socket-only and eight mixed hosts. Epic and Legendary Noxious Fang print Red then Purple. Autumn’s Veil prints Red then Orange. Each uses a receipt-bound 2|1 vector to preserve published order.
 
 The [Kamas table](https://ddowiki.com/index.php?title=Category:Kamas&oldid=670928) rendered 60 item rows on 2026-12-05 at 23:23 UTC. All 48 supplied fixed lists matched exact identity, minimum level, colors and multiplicity. They supply 63 sockets across 40 socket-only and eight mixed hosts. The Inferno’s Demands prints Red then Purple. The Inferno’s Desire prints Red then Orange. Each uses a receipt-bound 2|1 vector to preserve published order.
+
+The [Light Crossbows table](https://ddowiki.com/index.php?title=Category:Light_Crossbows&oldid=671057) rendered 55 item rows on 2026-12-05 at 23:25 UTC. All 50 supplied fixed lists matched exact identity, minimum level, colors, multiplicity and published order. They supply 63 sockets across 43 socket-only and seven mixed hosts.

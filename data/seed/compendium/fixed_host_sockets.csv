@@ -5577,3 +5577,53 @@ item_path,ml,category,slot,ordered_colors,source_kind,revision,status
 /page/Item:Legendary_Cataclysmic_Kama,34,Kamas,Weapon,Orange|Purple,category,670928,owned socket tail
 /page/Item:Legendary_Duergarcraft_Kama,35,Kamas,Weapon,Orange|Purple,category,670928,owned
 /page/Item:Legendary_Kama_of_the_Oozing_Hunger,35,Kamas,Weapon,Orange|Purple,category,670928,owned
+/page/Item:Guidance,2,Light Crossbows,Weapon,Purple,category,671057,owned
+/page/Item:Ethereal_Light_Crossbow,2,Light Crossbows,Weapon,Red,category,671057,owned
+/page/Item:Sworn_Silver_Light_Crossbow,2,Light Crossbows,Weapon,Red,category,671057,owned
+/page/Item:Poison-Tipped_Crossbow,4,Light Crossbows,Weapon,Red,category,671057,owned
+/page/Item:The_Diplomancer_(level_5),5,Light Crossbows,Weapon,Orange,category,671057,owned
+/page/Item:Ferrocrystal_Light_Crossbow,5,Light Crossbows,Weapon,Red,category,671057,owned
+/page/Item:Flamesalt_Light_Crossbow,5,Light Crossbows,Weapon,Red,category,671057,owned
+/page/Item:Ratcatcher,8,Light Crossbows,Weapon,Red,category,671057,owned
+/page/Item:Calamitous_Light_Crossbow,8,Light Crossbows,Weapon,Red,category,671057,owned socket tail
+/page/Item:The_Diplomancer_(level_10),10,Light Crossbows,Weapon,Orange,category,671057,owned
+/page/Item:Barovian%27s_Light_Crossbow,10,Light Crossbows,Weapon,Red,category,671057,owned
+/page/Item:Macabre_Light_Crossbow,10,Light Crossbows,Weapon,Orange,category,671057,owned
+/page/Item:Darkfire_Sidearm,11,Light Crossbows,Weapon,Red,category,671057,owned
+/page/Item:Duergarcraft_Light_Crossbow,11,Light Crossbows,Weapon,Red,category,671057,owned
+/page/Item:Light_Crossbow_of_the_Oozing_Hunger,11,Light Crossbows,Weapon,Red,category,671057,owned
+/page/Item:Light_Crossbow_of_the_Fallen_Age,13,Light Crossbows,Weapon,Red,category,671057,owned
+/page/Item:Light_Crossbow_of_the_Golden_Age,13,Light Crossbows,Weapon,Red,category,671057,owned
+/page/Item:Nightshade_Shooter,15,Light Crossbows,Weapon,Red,category,671057,owned
+/page/Item:The_Diplomancer_(level_15),15,Light Crossbows,Weapon,Orange,category,671057,owned
+/page/Item:Syranian_Light_Crossbow,15,Light Crossbows,Weapon,Red,category,671057,owned
+/page/Item:Screamshatter,17,Light Crossbows,Weapon,Red,category,671057,owned
+/page/Item:Shining_Reliquary_Light_Crossbow,18,Light Crossbows,Weapon,Red,category,671057,owned
+/page/Item:Defiled_Reliquary_Light_Crossbow,18,Light Crossbows,Weapon,Red,category,671057,owned
+/page/Item:The_Diplomancer_(level_20),20,Light Crossbows,Weapon,Orange,category,671057,owned
+/page/Item:Epic_Sworn_Silver_Light_Crossbow,20,Light Crossbows,Weapon,Red,category,671057,owned
+/page/Item:Epic_Ethereal_Light_Crossbow,20,Light Crossbows,Weapon,Red,category,671057,owned
+/page/Item:Thunder-Forged_Alloy_Light_Crossbow,22,Light Crossbows,Weapon,Orange,category,671057,owned
+/page/Item:Epic_Guidance,23,Light Crossbows,Weapon,Purple,category,671057,owned
+/page/Item:The_Diplomancer_(level_25),25,Light Crossbows,Weapon,Orange,category,671057,owned
+/page/Item:Legendary_Screamshatter,29,Light Crossbows,Weapon,Red,category,671057,owned
+/page/Item:Legendary_Nightshade_Shooter,29,Light Crossbows,Weapon,Red,category,671057,owned
+/page/Item:Nightmother%27s_Light_Crossbow,29,Light Crossbows,Weapon,Orange,category,671057,owned
+/page/Item:Morninglord%27s_Light_Crossbow,29,Light Crossbows,Weapon,Red,category,671057,owned
+/page/Item:Legendary_Syranian_Light_Crossbow,29,Light Crossbows,Weapon,Red,category,671057,owned
+/page/Item:Legendary_Ferrocrystal_Light_Crossbow,29,Light Crossbows,Weapon,Red,category,671057,owned
+/page/Item:Legendary_Flamesalt_Light_Crossbow,29,Light Crossbows,Weapon,Red,category,671057,owned
+/page/Item:The_Diplomancer_(level_30),30,Light Crossbows,Weapon,Orange,category,671057,owned
+/page/Item:Dinosaur_Bone_Light_Crossbow,31,Light Crossbows,Weapon,Orange|Purple,category,671057,owned socket tail
+/page/Item:Attuned_Bone_Light_Crossbow,31,Light Crossbows,Weapon,Orange|Purple,category,671057,owned socket tail
+/page/Item:Legendary_Shining_Reliquary_Light_Crossbow,32,Light Crossbows,Weapon,Orange|Purple,category,671057,owned
+/page/Item:Legendary_Defiled_Reliquary_Light_Crossbow,32,Light Crossbows,Weapon,Orange|Purple,category,671057,owned
+/page/Item:Legendary_Light_Crossbow_of_the_Fallen_Age,33,Light Crossbows,Weapon,Orange|Purple,category,671057,owned
+/page/Item:Legendary_Light_Crossbow_of_the_Golden_Age,33,Light Crossbows,Weapon,Orange|Purple,category,671057,owned
+/page/Item:Light_Crossbow_of_the_Undying_Age,33,Light Crossbows,Weapon,Orange|Purple,category,671057,owned socket tail
+/page/Item:Legendary_Calamitous_Light_Crossbow,34,Light Crossbows,Weapon,Orange|Purple,category,671057,owned socket tail
+/page/Item:The_Slaughtering_Shot,34,Light Crossbows,Weapon,Orange|Purple,category,671057,owned socket tail
+/page/Item:Legendary_Cataclysmic_Light_Crossbow,34,Light Crossbows,Weapon,Orange|Purple,category,671057,owned socket tail
+/page/Item:Legendary_Duergarcraft_Light_Crossbow,35,Light Crossbows,Weapon,Orange|Purple,category,671057,owned
+/page/Item:Legendary_Darkfire_Sidearm,35,Light Crossbows,Weapon,Orange|Purple,category,671057,owned
+/page/Item:Legendary_Light_Crossbow_of_the_Oozing_Hunger,35,Light Crossbows,Weapon,Orange|Purple,category,671057,owned
