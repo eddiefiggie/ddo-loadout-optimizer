@@ -1,4 +1,4 @@
-item_path,ml,category,slot,membership,category_revision,copies
+item_path,ml,category,slot,membership,source_revision,copies
 /page/Item:Alaric%27s_Grim_Gauntlets,31,Hand items,Gloves,The Legendary Dread Isle's Curse,518799,1
 /page/Item:Attuned_Bone_Bastard_Sword,31,Bastard Swords,Weapon,The Legendary Dread Isle's Curse,518799,1
 /page/Item:Attuned_Bone_Battle_Axe,31,Battle Axes,Weapon,The Legendary Dread Isle's Curse,518799,1
@@ -1078,3 +1078,120 @@ item_path,ml,category,slot,membership,category_revision,copies
 /page/Item:Wildwood_Gauntlets,15,Hand items,Gloves,Wallwatch,422918,1
 /page/Item:Wildwood_Outfit,15,Cloth armor,Armor,Wallwatch,422918,1
 /page/Item:Wildwood_Vest,15,Light armor,Armor,Wallwatch,422918,1
+/page/Item:Aetherband,15,Wrist items,Bracers,Esoteric Initiate,422912,1
+/page/Item:Attunement%27s_Gaze,29,Eye items,Goggles,Legendary Esoteric Initiate,422904,1
+/page/Item:Azure_Necklace_of_Prophecy,9,Neck items,Necklace,Draconic Prophecy,500362,1
+/page/Item:Blessed_Bulwark,15,Heavy armor,Armor,Flamecleansed Fury,422913,1
+/page/Item:Blessed_Vestments,15,Medium armor,Armor,Flamecleansed Fury,422913,1
+/page/Item:Bound_Elemental_Ring_of_Acid,29,Finger items,Ring,Chained Elementals,462995,1
+/page/Item:Bound_Elemental_Ring_of_Flames,29,Finger items,Ring,Chained Elementals,462995,1
+/page/Item:Bound_Elemental_Ring_of_Frost,29,Finger items,Ring,Chained Elementals,462995,1
+/page/Item:Bound_Elemental_Ring_of_Lightning,29,Finger items,Ring,Chained Elementals,462995,1
+/page/Item:Bronze_Dragonscale_Plate,15,Heavy armor,Armor,Hruit's Influence,628803,1
+/page/Item:Charm_Bracelet,18,Wrist items,Bracers,Date With a Mind Flayer,570054,1
+/page/Item:Citadel%27s_Gaze,29,Head items,Helm,Legendary Guardian of the Gates,422906,1
+/page/Item:Cloak_of_the_Hunter,29,Back items,Cloak,Huntmaster's Favor,511173,1
+/page/Item:Crimson_Necklace_of_Prophecy,9,Neck items,Necklace,Draconic Prophecy,500362,1
+/page/Item:Crystalline_Gauntlets,29,Hand items,Gloves,Legendary Hruit's Influence,512572,1
+/page/Item:Dragon%27s_Eye,9,Trinket items,Trinket,Draconic Prophecy,500362,1
+/page/Item:Dusk_Lenses,15,Eye items,Goggles,Esoteric Initiate,422912,1
+/page/Item:Enigma_Core,15,Docents,Armor,Esoteric Initiate,422912,1
+/page/Item:Epic_Azure_Necklace_of_Prophecy,20,Neck items,Necklace,Epic Draconic Prophecy,500350,1
+/page/Item:Epic_Chain_of_Conviction,27,Medium armor,Armor,Unbreakable Adamancy,388776,1
+/page/Item:Epic_Crimson_Necklace_of_Prophecy,20,Neck items,Necklace,Epic Draconic Prophecy,500350,1
+/page/Item:Epic_Death%27s_Rampart,27,Heavy armor,Armor,Unbreakable Adamancy,388776,1
+/page/Item:Epic_Dragon%27s_Eye,20,Trinket items,Trinket,Epic Draconic Prophecy,500350,1
+/page/Item:Epic_Emerald_Gaze,27,Head items,Helm,Unbreakable Adamancy,388776,1
+/page/Item:Epic_Emerald_Guard,27,Heavy armor,Armor,Unbreakable Adamancy,388776,1
+/page/Item:Epic_Minos_Legens,27,Head items,Helm,Unbreakable Adamancy,388776,1
+/page/Item:Epic_Scales_of_Surety,27,Medium armor,Armor,Unbreakable Adamancy,388776,1
+/page/Item:Epic_Seraphim,27,Head items,Helm,Unbreakable Adamancy,388776,1
+/page/Item:Epic_Silver_Necklace_of_Prophecy,20,Neck items,Necklace,Epic Draconic Prophecy,500350,1
+/page/Item:Fancy_Flayer%27s_Cape,18,Back items,Cloak,Date With a Mind Flayer,570054,1
+/page/Item:Fancy_Flayer%27s_Date_Night_Duds,18,Cloth armor,Armor,Date With a Mind Flayer,570054,1
+/page/Item:Fancy_Flayer%27s_Headpiece,18,Head items,Helm,Date With a Mind Flayer,570054,1
+/page/Item:Giant%27s_Platter,14,Large shields,Offhand,Wayward Warrior,624090,1
+/page/Item:Hallowed_Castigators,15,Wrist items,Bracers,Flamecleansed Fury,422913,1
+/page/Item:Hallowed_Trail,15,Back items,Cloak,Flamecleansed Fury,422913,1
+/page/Item:Helm_of_the_Hunter,29,Head items,Helm,Huntmaster's Favor,511173,1
+/page/Item:Hide_of_the_Hunter,29,Light armor,Armor,Huntmaster's Favor,511173,1
+/page/Item:Ironheart,15,Docents,Armor,Guardian of the Gates,422911,1
+/page/Item:Legendary_Aetherband,29,Wrist items,Bracers,Legendary Esoteric Initiate,422904,1
+/page/Item:Legendary_Azure_Necklace_of_Prophecy,30,Neck items,Necklace,Legendary Draconic Prophecy,500364,1
+/page/Item:Legendary_Blessed_Bulwark,29,Heavy armor,Armor,Legendary Flamecleansed Fury,422905,1
+/page/Item:Legendary_Blessed_Vestments,29,Medium armor,Armor,Legendary Flamecleansed Fury,422905,1
+/page/Item:Legendary_Bronze_Dragonscale_Plate,29,Heavy armor,Armor,Legendary Hruit's Influence,512572,1
+/page/Item:Legendary_Charm_Bracelet,32,Wrist items,Bracers,Legendary Date With a Mind Flayer,570057,1
+/page/Item:Legendary_Construct_Champion%27s_Bands,29,Wrist items,Bracers,Renegade Champion (Legendary),389255,1
+/page/Item:Legendary_Crimson_Necklace_of_Prophecy,30,Neck items,Necklace,Legendary Draconic Prophecy,500364,1
+/page/Item:Legendary_Defender%27s_Cloak,31,Back items,Cloak,Defender of Tanaroa,519612,1
+/page/Item:Legendary_Defender%27s_Masque,31,Head items,Helm,Defender of Tanaroa,519612,1
+/page/Item:Legendary_Docent_of_the_Locus,31,Docents,Armor,Echoes of the Walking Ancestors,519616,1
+/page/Item:Legendary_Docent_of_the_Locus,31,Docents,Armor,Deacon of the Auricular Sacrarium,519615,1
+/page/Item:Legendary_Dragon%27s_Eye,30,Trinket items,Trinket,Legendary Draconic Prophecy,500364,1
+/page/Item:Legendary_Dread_Stalker%27s_Cloak,31,Back items,Cloak,Dread Stalker,519614,1
+/page/Item:Legendary_Dread_Stalker%27s_Skullcap,31,Head items,Helm,Dread Stalker,519614,1
+/page/Item:Legendary_Dusk_Lenses,29,Eye items,Goggles,Legendary Esoteric Initiate,422904,1
+/page/Item:Legendary_Enigma_Core,29,Docents,Armor,Legendary Esoteric Initiate,422904,1
+/page/Item:Legendary_Fancy_Flayer%27s_Cape,32,Back items,Cloak,Legendary Date With a Mind Flayer,570057,1
+/page/Item:Legendary_Fancy_Flayer%27s_Date_Night_Duds,32,Cloth armor,Armor,Legendary Date With a Mind Flayer,570057,1
+/page/Item:Legendary_Fancy_Flayer%27s_Headpiece,32,Head items,Helm,Legendary Date With a Mind Flayer,570057,1
+/page/Item:Legendary_Firemouth%27s_Bulwark,31,Heavy armor,Armor,Devotion of the Firemouth,519613,1
+/page/Item:Legendary_Firemouth%27s_Bulwark,31,Heavy armor,Armor,Defender of Tanaroa,519612,1
+/page/Item:Legendary_Firemouth%27s_Cloak,31,Back items,Cloak,Devotion of the Firemouth,519613,1
+/page/Item:Legendary_Firemouth%27s_Diving_Helmet,31,Head items,Helm,Devotion of the Firemouth,519613,1
+/page/Item:Legendary_Firestalker_Docent,31,Docents,Armor,Dread Stalker,519614,1
+/page/Item:Legendary_Firestalker_Docent,31,Docents,Armor,Devotion of the Firemouth,519613,1
+/page/Item:Legendary_Giant%27s_Platter,29,Large shields,Offhand,Wayward Warrior (Legendary),388778,1
+/page/Item:Legendary_Hallowed_Castigators,29,Wrist items,Bracers,Legendary Flamecleansed Fury,422905,1
+/page/Item:Legendary_Hallowed_Trail,29,Back items,Cloak,Legendary Flamecleansed Fury,422905,1
+/page/Item:Legendary_Ironheart,29,Docents,Armor,Legendary Guardian of the Gates,422906,1
+/page/Item:Legendary_Katra%27s_Razor_Wit,31,Finger items,Ring,Legendary Perfected Wrath,542368,1
+/page/Item:Legendary_Maenya%27s_Iron_Fists,31,Hand items,Gloves,Legendary Perfected Wrath,542368,1
+/page/Item:Legendary_Manaweave_Armor,31,Light armor,Armor,Echoes of the Walking Ancestors,519616,1
+/page/Item:Legendary_Manaweave_Armor,31,Light armor,Armor,Deacon of the Auricular Sacrarium,519615,1
+/page/Item:Legendary_Night_Hag%27s_Heartstone,31,Trinket items,Trinket,Legendary Perfected Wrath,542368,1
+/page/Item:Legendary_Order%27s_Garb,29,Cloth armor,Armor,Legendary Esoteric Initiate,422904,1
+/page/Item:Legendary_Pair_of_Mind_Flayer_Nickels,32,Trinket items,Trinket,Legendary Date With a Mind Flayer,570057,1
+/page/Item:Legendary_Pendant_of_the_Azure_Sea,29,Neck items,Necklace,Legendary Hruit's Influence,512572,1
+/page/Item:Legendary_Pendant_of_the_Azure_Sky,29,Neck items,Necklace,Legendary Hruit's Influence,512572,1
+/page/Item:Legendary_Quarantine,29,Rune Arms,Offhand,Renegade Champion (Legendary),389255,1
+/page/Item:Legendary_Robe_of_the_Locus,31,Cloth armor,Armor,Echoes of the Walking Ancestors,519616,1
+/page/Item:Legendary_Robe_of_the_Locus,31,Cloth armor,Armor,Deacon of the Auricular Sacrarium,519615,1
+/page/Item:Legendary_Roughcut_Armor,31,Medium armor,Armor,Devotion of the Firemouth,519613,1
+/page/Item:Legendary_Roughcut_Armor,31,Medium armor,Armor,Defender of Tanaroa,519612,1
+/page/Item:Legendary_Sacrarium_Cloak,31,Back items,Cloak,Deacon of the Auricular Sacrarium,519615,1
+/page/Item:Legendary_Sacrarium_Suncatcher,31,Head items,Helm,Deacon of the Auricular Sacrarium,519615,1
+/page/Item:Legendary_Scales_of_the_Exile,29,Heavy armor,Armor,Wayward Warrior (Legendary),388778,1
+/page/Item:Legendary_Silver_Necklace_of_Prophecy,30,Neck items,Necklace,Legendary Draconic Prophecy,500364,1
+/page/Item:Legendary_Stalker%27s_Outfit,31,Cloth armor,Armor,Dread Stalker,519614,1
+/page/Item:Legendary_Standard_Issue_Faceplate,29,Head items,Helm,Legendary Guardian of the Gates,422906,1
+/page/Item:Legendary_Standard_Issue_Sigil,29,Neck items,Necklace,Legendary Guardian of the Gates,422906,1
+/page/Item:Legendary_Stormreach_Guardian%27s_Axe,29,Dwarven War Axes,Weapon,Renegade Champion (Legendary),389255,1
+/page/Item:Legendary_Stormreach_Guardian%27s_Crossbow,29,Repeating Light Crossbows,Weapon,Renegade Champion (Legendary),389255,1
+/page/Item:Legendary_Stormreach_Guardian%27s_Hammer,29,War Hammers,Weapon,Renegade Champion (Legendary),389255,1
+/page/Item:Legendary_Sunstone_Gauntlets,29,Hand items,Gloves,Legendary Hruit's Influence,512572,1
+/page/Item:Legendary_Tail_of_the_Scorpion,29,Falchions,Weapon,Wayward Warrior (Legendary),388778,1
+/page/Item:Legendary_Tanaroa_Sneaking_Suit,31,Light armor,Armor,Dread Stalker,519614,1
+/page/Item:Legendary_Tanaroa_Sneaking_Suit,31,Light armor,Armor,Defender of Tanaroa,519612,1
+/page/Item:Legendary_Teraza%27s_Perfect_Sight,31,Head items,Helm,Legendary Perfected Wrath,542368,1
+/page/Item:Legendary_Vulkoor%27s_Edge,29,Scimitars,Weapon,Wayward Warrior (Legendary),388778,1
+/page/Item:Legendary_Walking_Ancestor%27s_Helmet,31,Head items,Helm,Echoes of the Walking Ancestors,519616,1
+/page/Item:Legendary_Walking_Ancestor%27s_Shroud,31,Back items,Cloak,Echoes of the Walking Ancestors,519616,1
+/page/Item:Legendary_Watch_Captain%27s_Platemail,29,Heavy armor,Armor,Legendary Guardian of the Gates,422906,1
+/page/Item:Order%27s_Garb,15,Cloth armor,Armor,Esoteric Initiate,422912,1
+/page/Item:Pair_of_Mind_Flayer_Nickels,18,Trinket items,Trinket,Date With a Mind Flayer,570054,1
+/page/Item:Pendant_of_the_Azure_Sea,15,Neck items,Necklace,Hruit's Influence,633900,1
+/page/Item:Pendant_of_the_Azure_Sky,15,Neck items,Necklace,Hruit's Influence,633901,1
+/page/Item:Perfected_Dragon%27s_Eye,30,Trinket items,Trinket,Legendary Draconic Prophecy,500364,1
+/page/Item:Scales_of_the_Exile,14,Heavy armor,Armor,Wayward Warrior,624090,1
+/page/Item:Shield_of_the_Hunter,29,Bucklers,Offhand,Huntmaster's Favor,511173,1
+/page/Item:Silver_Necklace_of_Prophecy,9,Neck items,Necklace,Draconic Prophecy,500362,1
+/page/Item:Spear_of_the_Hunter,29,Quarterstaffs,Weapon,Huntmaster's Favor,511173,1
+/page/Item:Standard_Issue_Faceplate,15,Head items,Helm,Guardian of the Gates,422911,1
+/page/Item:Standard_Issue_Sigil,15,Neck items,Necklace,Guardian of the Gates,422911,1
+/page/Item:Sunstone_Gauntlets,15,Hand items,Gloves,Hruit's Influence,635117,1
+/page/Item:Tail_of_the_Scorpion,14,Falchions,Weapon,Wayward Warrior,624090,1
+/page/Item:Tattered_Scrolls_of_the_Broken_One,29,Wrist items,Bracers,Legendary Flamecleansed Fury,422905,1
+/page/Item:Vulkoor%27s_Edge,14,Scimitars,Weapon,Wayward Warrior,624090,1
+/page/Item:Watch_Captain%27s_Platemail,15,Heavy armor,Armor,Guardian of the Gates,422911,1

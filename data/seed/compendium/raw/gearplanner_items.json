@@ -1919,9 +1919,6 @@
         "quests": [
             "Roll Call"
         ],
-        "sets": [
-            "Esoteric Initiate"
-        ],
         "slot": "Bracers",
         "type": "Wrist items",
         "url": "/page/Item:Aetherband"
@@ -7268,9 +7265,6 @@
         "quests": [
             "Project Nemesis"
         ],
-        "sets": [
-            "Legendary Esoteric Initiate"
-        ],
         "slot": "Goggles",
         "type": "Eye items",
         "url": "/page/Item:Attunement%27s_Gaze"
@@ -7766,9 +7760,6 @@
         "pack": "The Vault of Night",
         "quests": [
             "Plane of Night"
-        ],
-        "sets": [
-            "Draconic Prophecy"
         ],
         "slot": "Necklace",
         "type": "Neck items",
@@ -14040,9 +14031,6 @@
         "quests": [
             "Ruinous Schemes"
         ],
-        "sets": [
-            "Flamecleansed Fury"
-        ],
         "slot": "Armor",
         "type": "Heavy armor",
         "url": "/page/Item:Blessed_Bulwark"
@@ -14235,9 +14223,6 @@
         "pack": "Masterminds of Sharn",
         "quests": [
             "Roll Call"
-        ],
-        "sets": [
-            "Flamecleansed Fury"
         ],
         "slot": "Armor",
         "type": "Medium armor",
@@ -16367,9 +16352,6 @@
         "quests": [
             "Legendary Master Artificer"
         ],
-        "sets": [
-            "Chained Elementals"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Bound_Elemental_Ring_of_Acid"
@@ -16400,9 +16382,6 @@
         "name": "Bound Elemental Ring of Flames",
         "quests": [
             "Legendary Lord of Blades"
-        ],
-        "sets": [
-            "Chained Elementals"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -16435,9 +16414,6 @@
         "quests": [
             "Legendary Lord of Blades"
         ],
-        "sets": [
-            "Chained Elementals"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Bound_Elemental_Ring_of_Frost"
@@ -16468,9 +16444,6 @@
         "name": "Bound Elemental Ring of Lightning",
         "quests": [
             "Legendary Master Artificer"
-        ],
-        "sets": [
-            "Chained Elementals"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -19614,9 +19587,6 @@
         "pack": "Masterminds of Sharn",
         "quests": [
             "The Magma Must Flow"
-        ],
-        "sets": [
-            "Hruit's Influence"
         ],
         "slot": "Armor",
         "type": "Heavy armor",
@@ -25310,9 +25280,6 @@
         "quests": [
             "Fred's First Date"
         ],
-        "sets": [
-            "Date With a Mind Flayer"
-        ],
         "slot": "Bracers",
         "type": "Wrist items",
         "url": "/page/Item:Charm_Bracelet"
@@ -26641,9 +26608,6 @@
         "pack": "Masterminds of Sharn",
         "quests": [
             "Too Hot to Handle"
-        ],
-        "sets": [
-            "Legendary Guardian of the Gates"
         ],
         "slot": "Helm",
         "type": "Head items",
@@ -28725,9 +28689,6 @@
         "name": "Cloak of the Hunter",
         "quests": [
             "Hunt or Be Hunted"
-        ],
-        "sets": [
-            "Huntmaster's Favor"
         ],
         "slot": "Cloak",
         "type": "Back items",
@@ -33903,9 +33864,6 @@
         "quests": [
             "Plane of Night"
         ],
-        "sets": [
-            "Draconic Prophecy"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Crimson_Necklace_of_Prophecy"
@@ -35042,9 +35000,6 @@
         "pack": "Masterminds of Sharn",
         "quests": [
             "Too Hot to Handle"
-        ],
-        "sets": [
-            "Legendary Hruit's Influence"
         ],
         "slot": "Gloves",
         "type": "Hand items",
@@ -45832,9 +45787,6 @@
         "quests": [
             "Plane of Night"
         ],
-        "sets": [
-            "Draconic Prophecy"
-        ],
         "slot": "Trinket",
         "type": "Trinket items",
         "url": "/page/Item:Dragon%27s_Eye"
@@ -50547,9 +50499,6 @@
         "quests": [
             "Thralls of the Fungus Lord"
         ],
-        "sets": [
-            "Esoteric Initiate"
-        ],
         "slot": "Goggles",
         "type": "Eye items",
         "url": "/page/Item:Dusk_Lenses"
@@ -53970,9 +53919,6 @@
         "quests": [
             "Reach for the Sky"
         ],
-        "sets": [
-            "Esoteric Initiate"
-        ],
         "slot": "Armor",
         "type": "Docents",
         "url": "/page/Item:Enigma_Core"
@@ -54652,9 +54598,6 @@
         ],
         "ml": 20,
         "name": "Epic Azure Necklace of Prophecy",
-        "sets": [
-            "Epic Draconic Prophecy"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Epic_Azure_Necklace_of_Prophecy"
@@ -56942,9 +56885,6 @@
         "quests": [
             "Flesh Maker's Laboratory (epic)"
         ],
-        "sets": [
-            "Unbreakable Adamancy"
-        ],
         "slot": "Armor",
         "type": "Medium armor",
         "url": "/page/Item:Epic_Chain_of_Conviction"
@@ -57765,9 +57705,6 @@
         ],
         "ml": 20,
         "name": "Epic Crimson Necklace of Prophecy",
-        "sets": [
-            "Epic Draconic Prophecy"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Epic_Crimson_Necklace_of_Prophecy"
@@ -58668,9 +58605,6 @@
         "quests": [
             "Desecrated Temple of Vol (epic)"
         ],
-        "sets": [
-            "Unbreakable Adamancy"
-        ],
         "slot": "Armor",
         "type": "Heavy armor",
         "url": "/page/Item:Epic_Death%27s_Rampart"
@@ -59459,9 +59393,6 @@
         ],
         "ml": 20,
         "name": "Epic Dragon's Eye",
-        "sets": [
-            "Epic Draconic Prophecy"
-        ],
         "slot": "Trinket",
         "type": "Trinket items",
         "url": "/page/Item:Epic_Dragon%27s_Eye"
@@ -60215,9 +60146,6 @@
         "quests": [
             "Desecrated Temple of Vol (epic)"
         ],
-        "sets": [
-            "Unbreakable Adamancy"
-        ],
         "slot": "Helm",
         "type": "Head items",
         "url": "/page/Item:Epic_Emerald_Gaze"
@@ -60262,9 +60190,6 @@
         "name": "Epic Emerald Guard",
         "quests": [
             "Inferno of the Damned (epic)"
-        ],
-        "sets": [
-            "Unbreakable Adamancy"
         ],
         "slot": "Armor",
         "type": "Heavy armor",
@@ -65500,9 +65425,6 @@
         "quests": [
             "Flesh Maker's Laboratory (epic)"
         ],
-        "sets": [
-            "Unbreakable Adamancy"
-        ],
         "slot": "Helm",
         "type": "Head items",
         "url": "/page/Item:Epic_Minos_Legens"
@@ -68839,9 +68761,6 @@
         "quests": [
             "Ghosts of Perdition (epic)"
         ],
-        "sets": [
-            "Unbreakable Adamancy"
-        ],
         "slot": "Armor",
         "type": "Medium armor",
         "url": "/page/Item:Epic_Scales_of_Surety"
@@ -69446,9 +69365,6 @@
         "name": "Epic Seraphim",
         "quests": [
             "Inferno of the Damned (epic)"
-        ],
-        "sets": [
-            "Unbreakable Adamancy"
         ],
         "slot": "Helm",
         "type": "Head items",
@@ -70505,9 +70421,6 @@
         ],
         "ml": 20,
         "name": "Epic Silver Necklace of Prophecy",
-        "sets": [
-            "Epic Draconic Prophecy"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Epic_Silver_Necklace_of_Prophecy"
@@ -77191,9 +77104,6 @@
         "quests": [
             "Fred's First Date"
         ],
-        "sets": [
-            "Date With a Mind Flayer"
-        ],
         "slot": "Cloak",
         "type": "Back items",
         "url": "/page/Item:Fancy_Flayer%27s_Cape"
@@ -77234,9 +77144,6 @@
         "quests": [
             "Fred's First Date"
         ],
-        "sets": [
-            "Date With a Mind Flayer"
-        ],
         "slot": "Armor",
         "type": "Cloth armor",
         "url": "/page/Item:Fancy_Flayer%27s_Date_Night_Duds"
@@ -77271,9 +77178,6 @@
         "name": "Fancy Flayer's Headpiece",
         "quests": [
             "Fred's First Date"
-        ],
-        "sets": [
-            "Date With a Mind Flayer"
         ],
         "slot": "Helm",
         "type": "Head items",
@@ -87180,7 +87084,6 @@
             "The Madness of Crowds"
         ],
         "sets": [
-            "Wayward Warrior",
             "Seasons of Change"
         ],
         "slot": "Offhand",
@@ -95545,9 +95448,6 @@
         "quests": [
             "Blown Deadline"
         ],
-        "sets": [
-            "Flamecleansed Fury"
-        ],
         "slot": "Bracers",
         "type": "Wrist items",
         "url": "/page/Item:Hallowed_Castigators"
@@ -95613,9 +95513,6 @@
         "pack": "Masterminds of Sharn",
         "quests": [
             "House of Pain"
-        ],
-        "sets": [
-            "Flamecleansed Fury"
         ],
         "slot": "Cloak",
         "type": "Back items",
@@ -98342,9 +98239,6 @@
         "quests": [
             "Hunt or Be Hunted"
         ],
-        "sets": [
-            "Huntmaster's Favor"
-        ],
         "slot": "Helm",
         "type": "Head items",
         "url": "/page/Item:Helm_of_the_Hunter"
@@ -98856,9 +98750,6 @@
         "name": "Hide of the Hunter",
         "quests": [
             "Hunt or Be Hunted"
-        ],
-        "sets": [
-            "Huntmaster's Favor"
         ],
         "slot": "Armor",
         "type": "Light armor",
@@ -102717,9 +102608,6 @@
         "pack": "Masterminds of Sharn",
         "quests": [
             "Just Business"
-        ],
-        "sets": [
-            "Guardian of the Gates"
         ],
         "slot": "Armor",
         "type": "Docents",
@@ -107939,9 +107827,6 @@
         "quests": [
             "Roll Call"
         ],
-        "sets": [
-            "Legendary Esoteric Initiate"
-        ],
         "slot": "Bracers",
         "type": "Wrist items",
         "url": "/page/Item:Legendary_Aetherband"
@@ -109490,9 +109375,6 @@
         ],
         "ml": 30,
         "name": "Legendary Azure Necklace of Prophecy",
-        "sets": [
-            "Legendary Draconic Prophecy"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Legendary_Azure_Necklace_of_Prophecy"
@@ -111592,9 +111474,6 @@
         "quests": [
             "Ruinous Schemes"
         ],
-        "sets": [
-            "Legendary Flamecleansed Fury"
-        ],
         "slot": "Armor",
         "type": "Heavy armor",
         "url": "/page/Item:Legendary_Blessed_Bulwark"
@@ -111730,9 +111609,6 @@
         "pack": "Masterminds of Sharn",
         "quests": [
             "Roll Call"
-        ],
-        "sets": [
-            "Legendary Flamecleansed Fury"
         ],
         "slot": "Armor",
         "type": "Medium armor",
@@ -113953,9 +113829,6 @@
         "pack": "Masterminds of Sharn",
         "quests": [
             "The Magma Must Flow"
-        ],
-        "sets": [
-            "Legendary Hruit's Influence"
         ],
         "slot": "Armor",
         "type": "Heavy armor",
@@ -117864,9 +117737,6 @@
         "quests": [
             "Fred's First Date"
         ],
-        "sets": [
-            "Legendary Date With a Mind Flayer"
-        ],
         "slot": "Bracers",
         "type": "Wrist items",
         "url": "/page/Item:Legendary_Charm_Bracelet"
@@ -119777,9 +119647,6 @@
         "quests": [
             "Night Falls on Stormreach"
         ],
-        "sets": [
-            "Renegade Champion (Legendary)"
-        ],
         "slot": "Bracers",
         "type": "Wrist items",
         "url": "/page/Item:Legendary_Construct_Champion%27s_Bands"
@@ -120747,9 +120614,6 @@
         ],
         "ml": 30,
         "name": "Legendary Crimson Necklace of Prophecy",
-        "sets": [
-            "Legendary Draconic Prophecy"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Legendary_Crimson_Necklace_of_Prophecy"
@@ -122826,9 +122690,6 @@
         "quests": [
             "The Trouble with Tar Pits"
         ],
-        "sets": [
-            "Defender of Tanaroa"
-        ],
         "slot": "Cloak",
         "type": "Back items",
         "url": "/page/Item:Legendary_Defender%27s_Cloak"
@@ -122860,9 +122721,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "The Curse and the Captive Crustacean"
-        ],
-        "sets": [
-            "Defender of Tanaroa"
         ],
         "slot": "Helm",
         "type": "Head items",
@@ -126202,10 +126060,6 @@
         "quests": [
             "Fall of the Forbidden Temple"
         ],
-        "sets": [
-            "Echoes of the Walking Ancestors",
-            "Deacon of the Auricular Sacrarium"
-        ],
         "slot": "Armor",
         "type": "Docents",
         "url": "/page/Item:Legendary_Docent_of_the_Locus"
@@ -126952,9 +126806,6 @@
         ],
         "ml": 30,
         "name": "Legendary Dragon's Eye",
-        "sets": [
-            "Legendary Draconic Prophecy"
-        ],
         "slot": "Trinket",
         "type": "Trinket items",
         "url": "/page/Item:Legendary_Dragon%27s_Eye"
@@ -126992,9 +126843,6 @@
         "quests": [
             "Captive of the Hidden God"
         ],
-        "sets": [
-            "Dread Stalker"
-        ],
         "slot": "Cloak",
         "type": "Back items",
         "url": "/page/Item:Legendary_Dread_Stalker%27s_Cloak"
@@ -127026,9 +126874,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "Spiders and Flies"
-        ],
-        "sets": [
-            "Dread Stalker"
         ],
         "slot": "Helm",
         "type": "Head items",
@@ -129567,9 +129412,6 @@
         "quests": [
             "Thralls of the Fungus Lord"
         ],
-        "sets": [
-            "Legendary Esoteric Initiate"
-        ],
         "slot": "Goggles",
         "type": "Eye items",
         "url": "/page/Item:Legendary_Dusk_Lenses"
@@ -130634,9 +130476,6 @@
         "quests": [
             "Reach for the Sky"
         ],
-        "sets": [
-            "Legendary Esoteric Initiate"
-        ],
         "slot": "Armor",
         "type": "Docents",
         "url": "/page/Item:Legendary_Enigma_Core"
@@ -131556,9 +131395,6 @@
         "quests": [
             "Fred's First Date"
         ],
-        "sets": [
-            "Legendary Date With a Mind Flayer"
-        ],
         "slot": "Cloak",
         "type": "Back items",
         "url": "/page/Item:Legendary_Fancy_Flayer%27s_Cape"
@@ -131600,9 +131436,6 @@
         "quests": [
             "Fred's First Date"
         ],
-        "sets": [
-            "Legendary Date With a Mind Flayer"
-        ],
         "slot": "Armor",
         "type": "Cloth armor",
         "url": "/page/Item:Legendary_Fancy_Flayer%27s_Date_Night_Duds"
@@ -131638,9 +131471,6 @@
         "name": "Legendary Fancy Flayer's Headpiece",
         "quests": [
             "Fred's First Date"
-        ],
-        "sets": [
-            "Legendary Date With a Mind Flayer"
         ],
         "slot": "Helm",
         "type": "Head items",
@@ -133062,10 +132892,6 @@
         "quests": [
             "The Stone Crypt Chronicle"
         ],
-        "sets": [
-            "Devotion of the Firemouth",
-            "Defender of Tanaroa"
-        ],
         "slot": "Armor",
         "type": "Heavy armor",
         "url": "/page/Item:Legendary_Firemouth%27s_Bulwark"
@@ -133098,9 +132924,6 @@
         "quests": [
             "Isle of Dread (wilderness)"
         ],
-        "sets": [
-            "Devotion of the Firemouth"
-        ],
         "slot": "Cloak",
         "type": "Back items",
         "url": "/page/Item:Legendary_Firemouth%27s_Cloak"
@@ -133132,9 +132955,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "Isle of Dread (wilderness)"
-        ],
-        "sets": [
-            "Devotion of the Firemouth"
         ],
         "slot": "Helm",
         "type": "Head items",
@@ -133209,10 +133029,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "Isle of Dread (wilderness)"
-        ],
-        "sets": [
-            "Dread Stalker",
-            "Devotion of the Firemouth"
         ],
         "slot": "Armor",
         "type": "Docents",
@@ -136516,7 +136332,6 @@
             "The Madness of Crowds"
         ],
         "sets": [
-            "Wayward Warrior (Legendary)",
             "Seasons of Change (Legendary)"
         ],
         "slot": "Offhand",
@@ -140853,9 +140668,6 @@
         "quests": [
             "Blown Deadline"
         ],
-        "sets": [
-            "Legendary Flamecleansed Fury"
-        ],
         "slot": "Bracers",
         "type": "Wrist items",
         "url": "/page/Item:Legendary_Hallowed_Castigators"
@@ -140891,9 +140703,6 @@
         "pack": "Masterminds of Sharn",
         "quests": [
             "House of Pain"
-        ],
-        "sets": [
-            "Legendary Flamecleansed Fury"
         ],
         "slot": "Cloak",
         "type": "Back items",
@@ -144235,9 +144044,6 @@
         "quests": [
             "Just Business"
         ],
-        "sets": [
-            "Legendary Guardian of the Gates"
-        ],
         "slot": "Armor",
         "type": "Docents",
         "url": "/page/Item:Legendary_Ironheart"
@@ -144733,9 +144539,6 @@
         "name": "Legendary Katra's Razor Wit",
         "quests": [
             "Cauldron of Sora Katra"
-        ],
-        "sets": [
-            "Legendary Perfected Wrath"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -148389,9 +148192,6 @@
         "quests": [
             "Cauldron of Sora Katra"
         ],
-        "sets": [
-            "Legendary Perfected Wrath"
-        ],
         "slot": "Gloves",
         "type": "Hand items",
         "url": "/page/Item:Legendary_Maenya%27s_Iron_Fists"
@@ -149312,10 +149112,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "Isle of Dread (wilderness)"
-        ],
-        "sets": [
-            "Echoes of the Walking Ancestors",
-            "Deacon of the Auricular Sacrarium"
         ],
         "slot": "Armor",
         "type": "Light armor",
@@ -151615,9 +151411,6 @@
         "quests": [
             "Siegebreaker"
         ],
-        "sets": [
-            "Legendary Perfected Wrath"
-        ],
         "slot": "Trinket",
         "type": "Trinket items",
         "url": "/page/Item:Legendary_Night_Hag%27s_Heartstone"
@@ -152087,9 +151880,6 @@
         "quests": [
             "Best Laid Plans"
         ],
-        "sets": [
-            "Legendary Esoteric Initiate"
-        ],
         "slot": "Armor",
         "type": "Cloth armor",
         "url": "/page/Item:Legendary_Order%27s_Garb"
@@ -152495,9 +152285,6 @@
         "name": "Legendary Pair of Mind Flayer Nickels",
         "quests": [
             "Fred's First Date"
-        ],
-        "sets": [
-            "Legendary Date With a Mind Flayer"
         ],
         "slot": "Trinket",
         "type": "Trinket items",
@@ -152956,9 +152743,6 @@
         "quests": [
             "Red Rain"
         ],
-        "sets": [
-            "Legendary Hruit's Influence"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Legendary_Pendant_of_the_Azure_Sea"
@@ -152984,9 +152768,6 @@
         "pack": "Masterminds of Sharn",
         "quests": [
             "A Sharn Welcome"
-        ],
-        "sets": [
-            "Legendary Hruit's Influence"
         ],
         "slot": "Necklace",
         "type": "Neck items",
@@ -155156,9 +154937,6 @@
         "name": "Legendary Quarantine",
         "quests": [
             "Quarantine"
-        ],
-        "sets": [
-            "Renegade Champion (Legendary)"
         ],
         "slot": "Offhand",
         "type": "Rune Arms",
@@ -157897,10 +157675,6 @@
         "quests": [
             "Trials of the Triceratops"
         ],
-        "sets": [
-            "Echoes of the Walking Ancestors",
-            "Deacon of the Auricular Sacrarium"
-        ],
         "slot": "Armor",
         "type": "Cloth armor",
         "url": "/page/Item:Legendary_Robe_of_the_Locus"
@@ -158291,10 +158065,6 @@
         "quests": [
             "Wild Thing"
         ],
-        "sets": [
-            "Devotion of the Firemouth",
-            "Defender of Tanaroa"
-        ],
         "slot": "Armor",
         "type": "Medium armor",
         "url": "/page/Item:Legendary_Roughcut_Armor"
@@ -158612,9 +158382,6 @@
         "quests": [
             "Isle of Dread (wilderness)"
         ],
-        "sets": [
-            "Deacon of the Auricular Sacrarium"
-        ],
         "slot": "Cloak",
         "type": "Back items",
         "url": "/page/Item:Legendary_Sacrarium_Cloak"
@@ -158646,9 +158413,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "Bullywugs and Booby Traps"
-        ],
-        "sets": [
-            "Deacon of the Auricular Sacrarium"
         ],
         "slot": "Helm",
         "type": "Head items",
@@ -159342,9 +159106,6 @@
         "name": "Legendary Scales of the Exile",
         "quests": [
             "The Madness of Crowds"
-        ],
-        "sets": [
-            "Wayward Warrior (Legendary)"
         ],
         "slot": "Armor",
         "type": "Heavy armor",
@@ -164273,9 +164034,6 @@
         ],
         "ml": 30,
         "name": "Legendary Silver Necklace of Prophecy",
-        "sets": [
-            "Legendary Draconic Prophecy"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Legendary_Silver_Necklace_of_Prophecy"
@@ -166379,9 +166137,6 @@
         "quests": [
             "All Hail the King"
         ],
-        "sets": [
-            "Dread Stalker"
-        ],
         "slot": "Armor",
         "type": "Cloth armor",
         "url": "/page/Item:Legendary_Stalker%27s_Outfit"
@@ -166418,9 +166173,6 @@
         "quests": [
             "Just Business"
         ],
-        "sets": [
-            "Legendary Guardian of the Gates"
-        ],
         "slot": "Helm",
         "type": "Head items",
         "url": "/page/Item:Legendary_Standard_Issue_Faceplate"
@@ -166456,9 +166208,6 @@
         "pack": "Masterminds of Sharn",
         "quests": [
             "No Refunds"
-        ],
-        "sets": [
-            "Legendary Guardian of the Gates"
         ],
         "slot": "Necklace",
         "type": "Neck items",
@@ -166967,9 +166716,6 @@
         "quests": [
             "Night Falls on Stormreach"
         ],
-        "sets": [
-            "Renegade Champion (Legendary)"
-        ],
         "slot": "Weapon",
         "type": "Dwarven War Axes",
         "url": "/page/Item:Legendary_Stormreach_Guardian%27s_Axe"
@@ -167005,9 +166751,6 @@
         "quests": [
             "Night Falls on Stormreach"
         ],
-        "sets": [
-            "Renegade Champion (Legendary)"
-        ],
         "slot": "Weapon",
         "type": "Repeating Light Crossbows",
         "url": "/page/Item:Legendary_Stormreach_Guardian%27s_Crossbow"
@@ -167042,9 +166785,6 @@
         "name": "Legendary Stormreach Guardian's Hammer",
         "quests": [
             "Quarantine"
-        ],
-        "sets": [
-            "Renegade Champion (Legendary)"
         ],
         "slot": "Weapon",
         "type": "War Hammers",
@@ -167704,9 +167444,6 @@
         "pack": "Masterminds of Sharn",
         "quests": [
             "Best Laid Plans"
-        ],
-        "sets": [
-            "Legendary Hruit's Influence"
         ],
         "slot": "Gloves",
         "type": "Hand items",
@@ -169503,9 +169240,6 @@
         "quests": [
             "Toxic Treatment"
         ],
-        "sets": [
-            "Wayward Warrior (Legendary)"
-        ],
         "slot": "Weapon",
         "type": "Falchions",
         "url": "/page/Item:Legendary_Tail_of_the_Scorpion"
@@ -169583,10 +169317,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "Fall of the Forbidden Temple"
-        ],
-        "sets": [
-            "Dread Stalker",
-            "Defender of Tanaroa"
         ],
         "slot": "Armor",
         "type": "Light armor",
@@ -169870,9 +169600,6 @@
         "name": "Legendary Teraza's Perfect Sight",
         "quests": [
             "Cauldron of Sora Katra"
-        ],
-        "sets": [
-            "Legendary Perfected Wrath"
         ],
         "slot": "Helm",
         "type": "Head items",
@@ -173931,9 +173658,6 @@
         "quests": [
             "Toxic Treatment"
         ],
-        "sets": [
-            "Wayward Warrior (Legendary)"
-        ],
         "slot": "Weapon",
         "type": "Scimitars",
         "url": "/page/Item:Legendary_Vulkoor%27s_Edge"
@@ -174127,9 +173851,6 @@
         "quests": [
             "Plundering Pirates' Point"
         ],
-        "sets": [
-            "Echoes of the Walking Ancestors"
-        ],
         "slot": "Helm",
         "type": "Head items",
         "url": "/page/Item:Legendary_Walking_Ancestor%27s_Helmet"
@@ -174161,9 +173882,6 @@
         "pack": "The Isle of Dread",
         "quests": [
             "Whispers of Return"
-        ],
-        "sets": [
-            "Echoes of the Walking Ancestors"
         ],
         "slot": "Cloak",
         "type": "Back items",
@@ -174566,9 +174284,6 @@
         "pack": "Masterminds of Sharn",
         "quests": [
             "The Same Old Song"
-        ],
-        "sets": [
-            "Legendary Guardian of the Gates"
         ],
         "slot": "Armor",
         "type": "Heavy armor",
@@ -196532,9 +196247,6 @@
         "quests": [
             "Best Laid Plans"
         ],
-        "sets": [
-            "Esoteric Initiate"
-        ],
         "slot": "Armor",
         "type": "Cloth armor",
         "url": "/page/Item:Order%27s_Garb"
@@ -197823,9 +197535,6 @@
         "quests": [
             "Fred's First Date"
         ],
-        "sets": [
-            "Date With a Mind Flayer"
-        ],
         "slot": "Trinket",
         "type": "Trinket items",
         "url": "/page/Item:Pair_of_Mind_Flayer_Nickels"
@@ -198839,9 +198548,6 @@
         "quests": [
             "Red Rain"
         ],
-        "sets": [
-            "Hruit's Influence"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Pendant_of_the_Azure_Sea"
@@ -198867,9 +198573,6 @@
         "pack": "Masterminds of Sharn",
         "quests": [
             "A Sharn Welcome"
-        ],
-        "sets": [
-            "Hruit's Influence"
         ],
         "slot": "Necklace",
         "type": "Neck items",
@@ -199531,9 +199234,6 @@
         "name": "Perfected Dragon's Eye",
         "quests": [
             "Lahar"
-        ],
-        "sets": [
-            "Legendary Draconic Prophecy"
         ],
         "slot": "Trinket",
         "type": "Trinket items",
@@ -215532,9 +215232,6 @@
         "quests": [
             "The Madness of Crowds"
         ],
-        "sets": [
-            "Wayward Warrior"
-        ],
         "slot": "Armor",
         "type": "Heavy armor",
         "url": "/page/Item:Scales_of_the_Exile"
@@ -220734,9 +220431,6 @@
         "name": "Shield of the Hunter",
         "quests": [
             "Hunt or Be Hunted"
-        ],
-        "sets": [
-            "Huntmaster's Favor"
         ],
         "slot": "Offhand",
         "type": "Bucklers",
@@ -226042,9 +225736,6 @@
         "quests": [
             "Plane of Night"
         ],
-        "sets": [
-            "Draconic Prophecy"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Silver_Necklace_of_Prophecy"
@@ -229240,9 +228931,6 @@
         "name": "Spear of the Hunter",
         "quests": [
             "Hunt or Be Hunted"
-        ],
-        "sets": [
-            "Huntmaster's Favor"
         ],
         "slot": "Weapon",
         "type": "Quarterstaffs",
@@ -233113,9 +232801,6 @@
         "quests": [
             "Just Business"
         ],
-        "sets": [
-            "Guardian of the Gates"
-        ],
         "slot": "Helm",
         "type": "Head items",
         "url": "/page/Item:Standard_Issue_Faceplate"
@@ -233151,9 +232836,6 @@
         "pack": "Masterminds of Sharn",
         "quests": [
             "No Refunds"
-        ],
-        "sets": [
-            "Guardian of the Gates"
         ],
         "slot": "Necklace",
         "type": "Neck items",
@@ -236043,9 +235725,6 @@
         "pack": "Masterminds of Sharn",
         "quests": [
             "Best Laid Plans"
-        ],
-        "sets": [
-            "Hruit's Influence"
         ],
         "slot": "Gloves",
         "type": "Hand items",
@@ -239626,9 +239305,6 @@
         "quests": [
             "Toxic Treatment"
         ],
-        "sets": [
-            "Wayward Warrior"
-        ],
         "slot": "Weapon",
         "type": "Falchions",
         "url": "/page/Item:Tail_of_the_Scorpion"
@@ -239927,9 +239603,6 @@
         "pack": "Masterminds of Sharn",
         "quests": [
             "Too Hot to Handle"
-        ],
-        "sets": [
-            "Legendary Flamecleansed Fury"
         ],
         "slot": "Bracers",
         "type": "Wrist items",
@@ -256650,9 +256323,6 @@
         "quests": [
             "Toxic Treatment"
         ],
-        "sets": [
-            "Wayward Warrior"
-        ],
         "slot": "Weapon",
         "type": "Scimitars",
         "url": "/page/Item:Vulkoor%27s_Edge"
@@ -257773,9 +257443,6 @@
         "pack": "Masterminds of Sharn",
         "quests": [
             "The Same Old Song"
-        ],
-        "sets": [
-            "Guardian of the Gates"
         ],
         "slot": "Armor",
         "type": "Heavy armor",

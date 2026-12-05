@@ -158,8 +158,8 @@ def test_fixed_category_rosters_preserve_exact_hosts_and_copy_counts():
         raw = json.load(stream)
     members = HM.category_memberships()
     receipts = {(row["item_path"], int(row["ml"]), row["category"], row["slot"]): row for row in rows}
-    assert len(rows) == 1079
-    assert len(receipts) == len(members) == 1070
+    assert len(rows) == 1196
+    assert len(receipts) == len(members) == 1176
     copies = Counter()
     for item in raw:
         identity = item["url"], item["ml"], item["type"], item["slot"]
@@ -167,8 +167,8 @@ def test_fixed_category_rosters_preserve_exact_hosts_and_copy_counts():
             assert set(members[identity]).isdisjoint(item.get("sets", []))
             copies[identity] += 1
     assert copies == {key: int(row["copies"]) for key, row in receipts.items()}
-    assert sum(count * len(members[key]) for key, count in copies.items()) == 1086
-    assert Counter(row["category_revision"] for row in rows) == {
+    assert sum(count * len(members[key]) for key, count in copies.items()) == 1203
+    assert Counter(row["source_revision"] for row in rows) == {
         "518799": 97, "518599": 57, "548598": 39, "548597": 65, "460396": 49, "388750": 42, "495988": 40,
         "403418": 35, "495034": 32, "509430": 30,
         "460477": 22, "460475": 20, "460474": 19, "460476": 19,
@@ -190,9 +190,27 @@ def test_fixed_category_rosters_preserve_exact_hosts_and_copy_counts():
         "422916": 6, "422917": 5, "422918": 5, "422919": 5,
         "422920": 6, "422921": 6, "422922": 5, "541566": 7,
         "569852": 5, "569993": 5,
+        "388776": 7, "388778": 4, "389255": 5, "422904": 5,
+        "422905": 5, "422906": 5, "422911": 4, "422912": 4,
+        "422913": 4, "462995": 4, "500350": 4, "500362": 4,
+        "500364": 5, "511173": 5, "512572": 5, "519612": 5,
+        "519613": 5, "519614": 5, "519615": 5, "519616": 5,
+        "542368": 4, "570054": 5, "570057": 5, "624090": 4,
+        "628803": 1, "633900": 1, "633901": 1, "635117": 1,
     }
     ordered = {key[0]: names for key, names in members.items() if len(names) > 1}
     assert ordered == {
+        "/page/Item:Legendary_Docent_of_the_Locus": ["Echoes of the Walking Ancestors", "Deacon of the Auricular Sacrarium"],
+        "/page/Item:Legendary_Firemouth%27s_Bulwark": ["Devotion of the Firemouth", "Defender of Tanaroa"],
+        "/page/Item:Legendary_Firestalker_Docent": ["Dread Stalker", "Devotion of the Firemouth"],
+        "/page/Item:Legendary_Katra%27s_Razor_Wit": ["Legendary Wrath of Sora Kell", "Legendary Perfected Wrath"],
+        "/page/Item:Legendary_Maenya%27s_Iron_Fists": ["Legendary Wrath of Sora Kell", "Legendary Perfected Wrath"],
+        "/page/Item:Legendary_Manaweave_Armor": ["Echoes of the Walking Ancestors", "Deacon of the Auricular Sacrarium"],
+        "/page/Item:Legendary_Night_Hag%27s_Heartstone": ["Legendary Wrath of Sora Kell", "Legendary Perfected Wrath"],
+        "/page/Item:Legendary_Robe_of_the_Locus": ["Echoes of the Walking Ancestors", "Deacon of the Auricular Sacrarium"],
+        "/page/Item:Legendary_Roughcut_Armor": ["Devotion of the Firemouth", "Defender of Tanaroa"],
+        "/page/Item:Legendary_Tanaroa_Sneaking_Suit": ["Dread Stalker", "Defender of Tanaroa"],
+        "/page/Item:Legendary_Teraza%27s_Perfect_Sight": ["Legendary Wrath of Sora Kell", "Legendary Perfected Wrath"],
         "/page/Item:Legendary_The_Earth_and_the_Sky": ["Legendary Temple's Monolith", "Legendary Temple's Tempest"],
         "/page/Item:Legendary_The_Flame_and_the_Frost": ["Legendary Temple's Inferno", "Legendary Temple's Tide"],
         "/page/Item:The_Earth_and_the_Sky": ["Temple's Monolith", "Temple's Tempest"],
@@ -204,20 +222,18 @@ def test_fixed_category_rosters_preserve_exact_hosts_and_copy_counts():
         "/page/Item:The_Prince%27s_Gauntlet": ["Eminence of Summer", "Eminence of Winter"]}
 
 
-def test_legendary_sora_kell_precedes_the_remaining_perfected_membership():
+def test_wayward_warrior_precedes_the_remaining_seasons_membership():
     import json
     with open(os.path.join(os.path.dirname(HM.SHARD_PATH), "raw", "gearplanner_items.json")) as stream:
         raw = json.load(stream)
-    paths = {
-        "/page/Item:Legendary_Katra%27s_Razor_Wit",
-        "/page/Item:Legendary_Maenya%27s_Iron_Fists",
-        "/page/Item:Legendary_Night_Hag%27s_Heartstone",
-        "/page/Item:Legendary_Teraza%27s_Perfect_Sight",
+    expected = {
+        "/page/Item:Giant%27s_Platter": ["Wayward Warrior", "Seasons of Change"],
+        "/page/Item:Legendary_Giant%27s_Platter": ["Wayward Warrior (Legendary)", "Seasons of Change (Legendary)"],
     }
-    items = [item for item in raw if item["url"] in paths]
-    assert {item["url"] for item in items} == paths
+    items = [item for item in raw if item["url"] in expected]
+    assert {item["url"] for item in items} == set(expected)
     memberships = HM.category_memberships()
     for item in items:
-        assert item["sets"] == ["Legendary Perfected Wrath"]
-        assert HM.apply_category_membership(item, memberships)["sets"] == [
-            "Legendary Wrath of Sora Kell", "Legendary Perfected Wrath"]
+        names = expected[item["url"]]
+        assert item["sets"] == names[1:]
+        assert HM.apply_category_membership(item, memberships)["sets"] == names
