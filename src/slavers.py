@@ -46,6 +46,39 @@ PREFIX_HOSTS = {prefix + name: tier for prefix, tier in (("", "heroic"), ("Legen
                 for name in ("Chains", "Five Rings", "Shackles")}
 
 
+# The six item receipts identify both wearable slots for each station blank.
+BLANK_REVISIONS = {
+    "Chains": 628933, "Legendary Chains": 631926,
+    "Five Rings": 630873, "Legendary Five Rings": 632250,
+    "Shackles": 634571, "Legendary Shackles": 632838,
+}
+
+
+BLANK_CATEGORIES = {
+    "Necklace": "Neck items", "Belt": "Waist items", "Ring": "Finger items",
+    "Trinket": "Trinket items", "Bracers": "Wrist items", "Boots": "Feet items",
+}
+
+
+def blank_crafting_labels(item, metadata):
+    name = item["name"]
+    tier = PREFIX_HOSTS.get(name)
+    if (tier is None or metadata.get("revid") != BLANK_REVISIONS[name]
+            or item.get("url") != "/page/Item:" + name.replace(" ", "_")
+            or item.get("slot") not in metadata.get("worn_slots", ())
+            or item.get("type") != BLANK_CATEGORIES.get(item["slot"])
+            or item.get("ml") != metadata.get("ml")
+            or item["ml"] != (8 if tier == "heroic" else 28)):
+        raise ValueError(f"{name}: missing Slave Lords blank identity")
+    sockets = item.get("crafting")
+    if not isinstance(sockets, list) or not sockets or any(
+            not isinstance(slot, str) or not slot.endswith(" Augment Slot") for slot in sockets):
+        raise ValueError(f"{name}: invalid residual Slave Lords crafting list")
+    # The picker historically displays these five labels alphabetically before sockets.
+    labels = [pool_key(slot, tier) for slot in SLOTS] + [SET_BONUS_KEYS[tier]]
+    return sorted(labels) + sockets
+
+
 def prefix_options(tier):
     index = TIERS.index(tier)
     return [{"affixes": [{"name": stat, "type": "Enhancement", "value": values[index]}]}

@@ -173,3 +173,5 @@ and +5 for ML28. Both menus now build their twenty non-UMD skill choices from
 the skill roster. The Extra slot remains separate. Its +10/+20 skill amounts
 and +1/+5 Use Magic Device amounts do not establish their stacking type.
 [Station](https://ddowiki.com/?oldid=715666) · [Skill roster](https://ddowiki.com/?oldid=701579)
+
+The six item revisions above establish the identity, level and both wear locations of each blank. The station table at revision 715666 lists Prefix, Suffix, Extra, Bonus, augment and set. The catalog now reconstructs the four ordinary choice labels and the set choice on both wear locations, retaining the historical alphabetical menu order. Twelve raw records lose 60 repeated markers. The station confirms an augment choice but does not establish a fixed Green socket on these blanks, so the twelve Green markers still come from the catalog. The earlier Prefix ownership already supplied Prefix to the picker.

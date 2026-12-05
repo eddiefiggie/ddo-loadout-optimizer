@@ -21123,17 +21123,13 @@
     {
         "affixes": [],
         "crafting": [
-            "Slaver's Bonus Slot",
-            "Slaver's Extra Slot",
-            "Slaver's Prefix Slot",
-            "Slaver's Set Bonus",
-            "Slaver's Suffix Slot",
             "Green Augment Slot"
         ],
         "ml": 8,
         "name": "Chains",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "slavers_blank_source": "wiki",
         "slot": "Belt",
         "type": "Waist items",
         "url": "/page/Item:Chains"
@@ -21141,16 +21137,12 @@
     {
         "affixes": [],
         "crafting": [
-            "Slaver's Bonus Slot",
-            "Slaver's Extra Slot",
-            "Slaver's Prefix Slot",
-            "Slaver's Set Bonus",
-            "Slaver's Suffix Slot",
             "Green Augment Slot"
         ],
         "name": "Chains",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "slavers_blank_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Chains"
     },
@@ -68948,33 +68940,25 @@
     {
         "affixes": [],
         "crafting": [
-            "Slaver's Bonus Slot",
-            "Slaver's Extra Slot",
-            "Slaver's Prefix Slot",
-            "Slaver's Set Bonus",
-            "Slaver's Suffix Slot",
             "Green Augment Slot"
         ],
         "name": "Five Rings",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "slavers_blank_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Five_Rings"
     },
     {
         "affixes": [],
         "crafting": [
-            "Slaver's Bonus Slot",
-            "Slaver's Extra Slot",
-            "Slaver's Prefix Slot",
-            "Slaver's Set Bonus",
-            "Slaver's Suffix Slot",
             "Green Augment Slot"
         ],
         "ml": 8,
         "name": "Five Rings",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "slavers_blank_source": "wiki",
         "slot": "Trinket",
         "type": "Trinket items",
         "url": "/page/Item:Five_Rings"
@@ -100549,17 +100533,13 @@
     {
         "affixes": [],
         "crafting": [
-            "Legendary Slaver's Bonus Slot",
-            "Legendary Slaver's Extra Slot",
-            "Legendary Slaver's Prefix Slot",
-            "Legendary Slaver's Set Bonus",
-            "Legendary Slaver's Suffix Slot",
             "Green Augment Slot"
         ],
         "ml": 28,
         "name": "Legendary Chains",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "slavers_blank_source": "wiki",
         "slot": "Belt",
         "type": "Waist items",
         "url": "/page/Item:Legendary_Chains"
@@ -100567,16 +100547,12 @@
     {
         "affixes": [],
         "crafting": [
-            "Legendary Slaver's Bonus Slot",
-            "Legendary Slaver's Extra Slot",
-            "Legendary Slaver's Prefix Slot",
-            "Legendary Slaver's Set Bonus",
-            "Legendary Slaver's Suffix Slot",
             "Green Augment Slot"
         ],
         "name": "Legendary Chains",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "slavers_blank_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Chains"
     },
@@ -114210,33 +114186,25 @@
     {
         "affixes": [],
         "crafting": [
-            "Legendary Slaver's Bonus Slot",
-            "Legendary Slaver's Extra Slot",
-            "Legendary Slaver's Prefix Slot",
-            "Legendary Slaver's Set Bonus",
-            "Legendary Slaver's Suffix Slot",
             "Green Augment Slot"
         ],
         "name": "Legendary Five Rings",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "slavers_blank_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Five_Rings"
     },
     {
         "affixes": [],
         "crafting": [
-            "Legendary Slaver's Bonus Slot",
-            "Legendary Slaver's Extra Slot",
-            "Legendary Slaver's Prefix Slot",
-            "Legendary Slaver's Set Bonus",
-            "Legendary Slaver's Suffix Slot",
             "Green Augment Slot"
         ],
         "ml": 28,
         "name": "Legendary Five Rings",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "slavers_blank_source": "wiki",
         "slot": "Trinket",
         "type": "Trinket items",
         "url": "/page/Item:Legendary_Five_Rings"
@@ -137267,17 +137235,13 @@
     {
         "affixes": [],
         "crafting": [
-            "Legendary Slaver's Bonus Slot",
-            "Legendary Slaver's Extra Slot",
-            "Legendary Slaver's Prefix Slot",
-            "Legendary Slaver's Set Bonus",
-            "Legendary Slaver's Suffix Slot",
             "Green Augment Slot"
         ],
         "ml": 28,
         "name": "Legendary Shackles",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "slavers_blank_source": "wiki",
         "slot": "Boots",
         "type": "Feet items",
         "url": "/page/Item:Legendary_Shackles"
@@ -137285,16 +137249,12 @@
     {
         "affixes": [],
         "crafting": [
-            "Legendary Slaver's Bonus Slot",
-            "Legendary Slaver's Extra Slot",
-            "Legendary Slaver's Prefix Slot",
-            "Legendary Slaver's Set Bonus",
-            "Legendary Slaver's Suffix Slot",
             "Green Augment Slot"
         ],
         "name": "Legendary Shackles",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "slavers_blank_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Shackles"
     },
@@ -186951,17 +186911,13 @@
     {
         "affixes": [],
         "crafting": [
-            "Slaver's Bonus Slot",
-            "Slaver's Extra Slot",
-            "Slaver's Prefix Slot",
-            "Slaver's Set Bonus",
-            "Slaver's Suffix Slot",
             "Green Augment Slot"
         ],
         "ml": 8,
         "name": "Shackles",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "slavers_blank_source": "wiki",
         "slot": "Boots",
         "type": "Feet items",
         "url": "/page/Item:Shackles"
@@ -186969,16 +186925,12 @@
     {
         "affixes": [],
         "crafting": [
-            "Slaver's Bonus Slot",
-            "Slaver's Extra Slot",
-            "Slaver's Prefix Slot",
-            "Slaver's Set Bonus",
-            "Slaver's Suffix Slot",
             "Green Augment Slot"
         ],
         "name": "Shackles",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "slavers_blank_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Shackles"
     },

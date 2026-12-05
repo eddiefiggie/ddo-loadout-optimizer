@@ -233,7 +233,7 @@ def resolve_structure(items, shard=None, paths=None, artifact_roster=None, revis
     """Resolve only explicitly owned fields, preserving row order and duplicate hosts."""
     socket_tails = None
     for item in items:
-        if not any(k in item for k in ("structure_source", "url_source", "artifact_source", "socket_source")):
+        if not any(k in item for k in ("structure_source", "url_source", "artifact_source", "socket_source", "slavers_blank_source")):
             yield item
             continue
         if "structure_source" in item:
@@ -295,6 +295,14 @@ def resolve_structure(items, shard=None, paths=None, artifact_roster=None, revis
                     raise ValueError(f"{key}: missing or duplicate fixed socket ownership")
                 item = dict(item, crafting=list(socket_lists[key]))
             del item["socket_source"]
+        if "slavers_blank_source" in item:
+            from src.slavers import blank_crafting_labels
+            if item["slavers_blank_source"] != "wiki":
+                raise ValueError(f"{item['name']}: invalid Slave Lords blank source")
+            if shard is None:
+                shard = load()
+            item = dict(item, crafting=blank_crafting_labels(item, shard["records"].get(item["name"], {})))
+            del item["slavers_blank_source"]
         yield dict(sorted(item.items()))
 
 

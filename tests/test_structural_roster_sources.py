@@ -173,3 +173,27 @@ def test_long_bow_socket_receipts_preserve_both_catalog_copies_and_positions():
     assert hashlib.sha256(json.dumps(positions).encode()).hexdigest() == (
         "de7e2744c02e944d5ba315ec2efff69c3d52a1277fc222928879d43ecc7254be"
     )
+
+
+def test_slave_lords_blank_menus_require_exact_dual_slot_receipts():
+    from src.slavers import BLANK_REVISIONS
+
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    blanks = [x for x in raw if "slavers_blank_source" in x]
+    assert len(blanks) == 12
+    assert all(x["crafting"] == ["Green Augment Slot"] for x in blanks)
+    records = HM.load()["records"]
+    restored = list(HM.resolve_structure(blanks))
+    for name in BLANK_REVISIONS:
+        pair = [x for x in restored if x["name"] == name]
+        assert len(pair) == 2 and {x["slot"] for x in pair} == set(records[name]["worn_slots"])
+        assert pair[0]["crafting"] == pair[1]["crafting"] and len(pair[0]["crafting"]) == 6
+
+    host = next(x for x in blanks if x.get("slot") == "Belt")
+    for changes in ({"ml": 9}, {"url": "/page/Item:Shackles"}, {"slot": "Boots"},
+                    {"type": "Feet items"}, {"crafting": ["Slaver's Extra Slot"]}):
+        try:
+            list(HM.resolve_structure([dict(host, **changes)]))
+        except ValueError:
+            continue
+        raise AssertionError(f"Invalid blank accepted: {changes}")
