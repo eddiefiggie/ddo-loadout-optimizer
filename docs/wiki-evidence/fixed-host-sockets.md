@@ -2,7 +2,7 @@
 
 The [receipt ledger](../../data/seed/compendium/fixed_host_sockets.csv) preserves the 297 supplied rows from the rendered [Back items equipment table](https://ddowiki.com/page/Category:Back_items) observed 2026-12-05 10:45 UTC. Revision 206371 belongs to the category page; its dynamic contents are dated by observation. Only the signed-off subset of rows is represented. Original literal links and ordered colors are retained even on holds. Six individual item revisions in the ledger come from the retained [bottles](chaos-in-a-bottle.md), [Dissonance robes](dissonance-robes.md), [Ironweave robe](ironweave-and-phoenix-robes.md) and [Golden Guile](epic-golden-guile.md) receipts.
 
-The Wiki supplies 8,870 sockets across 5,883 distinct hosts. Of these, 4,979 have only sockets and 904 retain a catalog-owned prefix of other crafting choices. Counting both copies of each migrated Long Bow, these receipts replace 9,005 raw socket declarations across 5,985 catalog records (5,074 socket-only and 911 mixed).
+The Wiki supplies 8,923 sockets across 5,924 distinct hosts. Of these, 5,014 have only sockets and 910 retain a catalog-owned prefix of other crafting choices. Counting both copies of each migrated Long Bow, these receipts replace 9,058 raw socket declarations across 6,026 catalog records (5,109 socket-only and 917 mixed).
 
 Build 12052026.5 adds 703 receipts to the ledger. They transfer ownership for 630 distinct hosts, leave 71 on the catalog, and corroborate two existing item receipts. The Hand, Waist, Feet and Eye cohorts add 711 receipts, bringing the ledger to 2,565.
 
@@ -121,3 +121,5 @@ The [Great Clubs table](https://ddowiki.com/index.php?title=Category:Great_Clubs
 The [Hand Axes table](https://ddowiki.com/index.php?title=Category:Hand_Axes&oldid=671058) rendered 50 item rows on 2026-12-05 at 23:47 UTC. All 46 supplied fixed lists matched exact identity, minimum level, colors and multiplicity. They supply 61 sockets across 39 socket-only and seven mixed hosts. Tornado prints Red then Orange. The Magmatic Reaver and The Hunter’s Handaxe print Red then Purple. Each uses a receipt-bound 2|1 vector to preserve published order.
 
 The [Kukris table](https://ddowiki.com/index.php?title=Category:Kukris&oldid=671060) rendered 50 item rows on 2026-12-05 at 23:48 UTC. All 44 supplied fixed lists matched exact identity, minimum level, colors and multiplicity. They supply 59 sockets across 36 socket-only and eight mixed hosts. The Hunter’s Darkblade and Legendary Midnight Greetings print Red then Orange. Their receipt-bound 2|1 vectors preserve the published Orange then Red order.
+
+The [Light Hammers table](https://ddowiki.com/index.php?title=Category:Light_Hammers&oldid=670922) rendered 50 item rows on 2026-12-05 at 23:49 UTC. All 41 supplied fixed lists matched exact identity, minimum level, colors, multiplicity and published order. They supply 53 sockets across 35 socket-only and six mixed hosts.
