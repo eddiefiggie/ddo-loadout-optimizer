@@ -6,13 +6,15 @@ def test_standard_menus_rebuild_independently_and_only_for_released_tiers():
     catalog = {}
     standard_stones.apply(catalog)
     shipped = crafting_catalog.load_catalog()
-    assert Counter(color for color, _ in standard_stones.choices()) == {"Red": 126, "Blue": 116, "Yellow": 49}
+    assert Counter(color for color, _ in standard_stones.choices()) == {"Red": 126, "Blue": 116, "Yellow": 99}
+    resistance_cap = {f"Topaz of {e} Resistance 50" for e in ("Acid", "Cold", "Electric", "Fire", "Sonic")}
     for key, group in catalog.items():
         reconstructed = group["*"]
         names = {row["name"] for row in reconstructed}
         assert len(names) == len(reconstructed)
         assert reconstructed == [row for row in shipped[key]["*"] if row["name"] in names]
-        assert all(row["ml"] < 36 and row["wiki_url"] for row in reconstructed)
+        assert all(row["wiki_url"] for row in reconstructed)
+        assert all(row["ml"] < 36 or row["name"] in resistance_cap for row in reconstructed)
     yellow = {row["name"] for row in catalog["Yellow Augment Slot"]["*"]}
     assert "Topaz of Spell Penetration +8" not in yellow
     assert "Topaz of Spell Penetration +9" in yellow
@@ -51,3 +53,24 @@ def test_named_socket_effects_and_quarantined_benefits():
     assert {a["name"] for a in by_id["Crystallized Drop of Tea"]["affixes"]} == {"Efficient Metamagic - Empower"}
     assert {a["name"] for a in by_id["Draconic Soul Gem"]["affixes"]} == {
         element + " Resistance" for element in ("Fire", "Cold", "Acid", "Electric")}
+
+
+def test_elemental_resistance_topazes_rebuild_after_raw_removal():
+    import json
+
+    with open(crafting_catalog.CRAFTING_PATH, encoding="utf-8") as source:
+        raw = json.load(source)
+    raw_names = {row["name"] for row in raw["Yellow Augment Slot"]["*"]}
+    rebuilt = {}
+    standard_stones.apply(rebuilt)
+    menu = rebuilt["Yellow Augment Slot"]["*"]
+    names = [row["name"] for row in menu]
+    assert names == sorted(names)
+    by_name = {row["name"]: row for row in menu}
+    for element in ("Fire", "Cold", "Acid", "Electric", "Sonic"):
+        stat = element + " Resistance"
+        for ml, value in zip((1, 4, 8, 12, 16, 20, 24, 28, 32, 36), range(5, 51, 5), strict=True):
+            name = f"Topaz of {stat} {value}"
+            assert name not in raw_names
+            assert by_name[name]["ml"] == ml
+            assert by_name[name]["affixes"] == [{"name": stat, "type": "Enhancement", "value": str(value)}]

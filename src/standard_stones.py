@@ -80,6 +80,20 @@ def choices():
             stone["affixes"].append({"name": "Melee Alacrity", "type": "Enhancement", "value": f"{value}%"})
         yield color, stone
 
+    yield from elemental_resistance_choices()
+
+
+def elemental_resistance_choices():
+    """Augment Slot 717357 and Elemental Resistance 705153, flat Enhancement points."""
+    for element in ("Acid", "Cold", "Electric", "Fire", "Sonic"):
+        stat = element + " Resistance"
+        for ml, value in zip((*LEVELS, 36), range(5, 51, 5), strict=True):
+            yield "Yellow", {
+                "name": f"Topaz of {stat} {value}", "ml": ml,
+                "wiki_url": "https://ddowiki.com/page/Augment_Slot",
+                "affixes": [{"name": stat, "type": "Enhancement", "value": str(value)}],
+            }
+
 
 def apply(catalog, records=None):
     groups = {}
