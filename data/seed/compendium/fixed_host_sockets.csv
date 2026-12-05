@@ -4602,3 +4602,67 @@ item_path,ml,category,slot,ordered_colors,source_kind,revision,status
 /page/Item:Legendary_Maul_of_the_Oozing_Hunger,35,Mauls,Weapon,Orange|Purple,category,670924,owned
 /page/Item:The_Fetid_Prince%27s_Fury,35,Mauls,Weapon,Orange|Purple,category,670924,owned
 /page/Item:Legendary_Ratkiller_(level_36),36,Mauls,Weapon,Red,category,670924,owned
+/page/Item:Ethereal_Khopesh,2,Khopeshes,Weapon,Red,category,670929,owned
+/page/Item:Sworn_Silver_Khopesh,2,Khopeshes,Weapon,Red,category,670929,owned
+/page/Item:Ferrocrystal_Khopesh,5,Khopeshes,Weapon,Red,category,670929,owned
+/page/Item:Flamesalt_Khopesh,5,Khopeshes,Weapon,Red,category,670929,owned
+/page/Item:Eviscerating_Expenses,6,Khopeshes,Weapon,Red,category,670929,owned
+/page/Item:Calamitous_Khopesh,8,Khopeshes,Weapon,Red,category,670929,owned socket tail
+/page/Item:Dynastic_Falcata,10,Khopeshes,Weapon,Purple|Red,category,670929,owned
+/page/Item:Barovian%27s_Khopesh,10,Khopeshes,Weapon,Red,category,670929,owned
+/page/Item:Macabre_Khopesh,10,Khopeshes,Weapon,Orange,category,670929,owned
+/page/Item:Wing_of_Tailara,10,Khopeshes,Weapon,Red,category,670929,owned
+/page/Item:Perfected_Khopesh_of_the_Weapon_Master,11,Khopeshes,Weapon,Red,category,670929,owned
+/page/Item:Duergarcraft_Khopesh,11,Khopeshes,Weapon,Red,category,670929,owned
+/page/Item:Khopesh_of_the_Oozing_Hunger,11,Khopeshes,Weapon,Red,category,670929,owned
+/page/Item:Bloody_Hooked_Blade,12,Khopeshes,Weapon,Red,category,670929,owned
+/page/Item:Infectious_Hooked_Blade,12,Khopeshes,Weapon,Red,category,670929,owned
+/page/Item:Destructive_Hooked_Blade,12,Khopeshes,Weapon,Red,category,670929,owned
+/page/Item:Petrifying_Hooked_Blade,12,Khopeshes,Weapon,Red,category,670929,owned
+/page/Item:Bleeding_Edge,13,Khopeshes,Weapon,Red|Yellow,category,670929,owned
+/page/Item:Khopesh_of_the_Fallen_Age,13,Khopeshes,Weapon,Red,category,670929,owned
+/page/Item:Khopesh_of_the_Golden_Age,13,Khopeshes,Weapon,Red,category,670929,owned
+/page/Item:Allegiance_(level_14),14,Khopeshes,Weapon,Red,category,670929,owned
+/page/Item:Lunar_Crescent,15,Khopeshes,Weapon,Red,category,670929,owned
+/page/Item:Syranian_Khopesh,15,Khopeshes,Weapon,Red,category,670929,owned
+/page/Item:Shining_Reliquary_Khopesh,18,Khopeshes,Weapon,Red,category,670929,owned
+/page/Item:Defiled_Reliquary_Khopesh,18,Khopeshes,Weapon,Red,category,670929,owned
+/page/Item:Epic_Chaosblade,20,Khopeshes,Weapon,Red,category,670929,owned
+/page/Item:Epic_Dynastic_Falcata,20,Khopeshes,Weapon,Red,category,670929,owned
+/page/Item:Epic_Sworn_Silver_Khopesh,20,Khopeshes,Weapon,Red,category,670929,owned
+/page/Item:Epic_Ethereal_Khopesh,20,Khopeshes,Weapon,Red,category,670929,owned
+/page/Item:Epic_Eviscerating_Expenses,21,Khopeshes,Weapon,Red,category,670929,owned
+/page/Item:Thunder-Forged_Alloy_Khopesh,22,Khopeshes,Weapon,Orange,category,670929,owned
+/page/Item:Allegiance_(level_23),23,Khopeshes,Weapon,Red,category,670929,owned
+/page/Item:Allegiance_(level_24),24,Khopeshes,Weapon,Red,category,670929,owned
+/page/Item:Allegiance_(level_25),25,Khopeshes,Weapon,Red,category,670929,owned
+/page/Item:Epic_Bleeding_Edge,28,Khopeshes,Weapon,Red|Orange,category,670929,socket list hold
+"/page/Item:Calamity,_a_Brush_with_Death",28,Khopeshes,Weapon,Purple|Red,category,670929,owned
+/page/Item:Legendary_Lunar_Crescent,29,Khopeshes,Weapon,Red,category,670929,owned
+/page/Item:The_Wicked_Blade,29,Khopeshes,Weapon,Red|Orange,category,670929,socket list hold
+/page/Item:Morninglord%27s_Khopesh,29,Khopeshes,Weapon,Red,category,670929,owned
+/page/Item:Nightmother%27s_Khopesh,29,Khopeshes,Weapon,Orange,category,670929,owned
+/page/Item:Legendary_Syranian_Khopesh,29,Khopeshes,Weapon,Red,category,670929,owned
+/page/Item:Legendary_Ferrocrystal_Khopesh,29,Khopeshes,Weapon,Red,category,670929,owned
+/page/Item:Legendary_Alchemical_Khopesh,29,Khopeshes,Weapon,Red,category,670929,owned
+/page/Item:Legendary_Flamesalt_Khopesh,29,Khopeshes,Weapon,Red,category,670929,owned
+/page/Item:Legendary_Chaosblade,30,Khopeshes,Weapon,Red|Purple,category,670929,socket list hold
+/page/Item:Legendary_Dynastic_Falcata,30,Khopeshes,Weapon,Purple|Red,category,670929,owned
+/page/Item:Dinosaur_Bone_Khopesh,31,Khopeshes,Weapon,Orange|Purple,category,670929,owned socket tail
+/page/Item:Attuned_Bone_Khopesh,31,Khopeshes,Weapon,Orange|Purple,category,670929,owned socket tail
+/page/Item:Legendary_Hooked_Blade,31,Khopeshes,Weapon,Red|Purple,category,670929,socket list hold
+/page/Item:Legendary_Bloody_Hooked_Blade,31,Khopeshes,Weapon,Red|Purple,category,670929,socket list hold
+/page/Item:Legendary_Infectious_Hooked_Blade,31,Khopeshes,Weapon,Red|Purple,category,670929,socket list hold
+/page/Item:Legendary_Destructive_Hooked_Blade,31,Khopeshes,Weapon,Red|Purple,category,670929,socket list hold
+/page/Item:Legendary_Petrifying_Hooked_Blade,31,Khopeshes,Weapon,Red|Purple,category,670929,socket list hold
+/page/Item:Legendary_Shining_Reliquary_Khopesh,32,Khopeshes,Weapon,Orange|Purple,category,670929,owned
+/page/Item:Legendary_Defiled_Reliquary_Khopesh,32,Khopeshes,Weapon,Orange|Purple,category,670929,owned
+/page/Item:Legendary_Khopesh_of_the_Fallen_Age,33,Khopeshes,Weapon,Orange|Purple,category,670929,owned
+/page/Item:Legendary_Khopesh_of_the_Golden_Age,33,Khopeshes,Weapon,Orange|Purple,category,670929,owned
+/page/Item:Khopesh_of_the_Undying_Age,33,Khopeshes,Weapon,Orange|Purple,category,670929,owned socket tail
+/page/Item:Legendary_Calamitous_Khopesh,34,Khopeshes,Weapon,Orange|Purple,category,670929,owned socket tail
+/page/Item:Legendary_Cataclysmic_Khopesh,34,Khopeshes,Weapon,Orange|Purple,category,670929,owned socket tail
+/page/Item:Legendary_Wing_of_Tailara,34,Khopeshes,Weapon,Orange|Purple,category,670929,owned
+/page/Item:Legendary_Duergarcraft_Khopesh,35,Khopeshes,Weapon,Orange|Purple,category,670929,owned
+/page/Item:Legendary_Perfected_Khopesh_of_the_Weapon_Master,35,Khopeshes,Weapon,Orange|Purple,category,670929,owned
+/page/Item:Legendary_Khopesh_of_the_Oozing_Hunger,35,Khopeshes,Weapon,Orange|Purple,category,670929,owned
