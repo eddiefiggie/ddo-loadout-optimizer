@@ -3263,3 +3263,142 @@ item_path,ml,category,slot,ordered_colors,source_kind,revision,status
 /page/Item:University_Bulwark%27s_Docent,18,Docents,Armor,Blue,category,412496,owned socket tail
 /page/Item:University_Spellshield%27s_Docent,18,Docents,Armor,Blue,category,412496,owned socket tail
 /page/Item:Wildheart,15,Docents,Armor,Blue,category,412496,owned
+/page/Item:Argenti%27s_Armor,12,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Armor_of_Sunset,13,Heavy armor,Armor,Blue|Sun,category,535846,owned sun-first
+/page/Item:Armor_of_the_New_Moon,13,Heavy armor,Armor,Blue|Sun,category,535846,owned sun-first
+/page/Item:Armor_of_the_Unknown_Hero,2,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Blessed_Bulwark,15,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Bloodplate_Armor,8,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Bronze_Dragonscale_Plate,15,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Brutish_Cuirass,12,Heavy armor,Armor,Green,category,535846,owned
+/page/Item:Bulwark_of_True_Law,16,Heavy armor,Armor,Green,category,535846,owned
+/page/Item:Cavalry_Plate_(level_12),12,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Cavalry_Plate_(level_16),16,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Cavalry_Plate_(level_4),4,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Cavalry_Plate_(level_8),8,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Confiscated_Heavy_Mail,6,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Crisis_Plate,13,Heavy armor,Armor,Blue|Sun,category,535846,owned sun-first
+/page/Item:Dinosaur_Plate_Armor,31,Heavy armor,Armor,Green|Blue,category,535846,owned socket tail
+/page/Item:Downcast_Armor,8,Heavy armor,Armor,Blue|Sun,category,535846,owned sun-first tail
+/page/Item:Duergarcraft_Plate,11,Heavy armor,Armor,Blue|Sun,category,535846,owned sun-first tail
+/page/Item:Enforcer%27s_Plate,15,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Epic_Cavalry_Plate_(level_20),20,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Epic_Cavalry_Plate_(level_24),24,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Epic_Cavalry_Plate_(level_28),28,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Epic_Confiscated_Heavy_Mail,25,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Epic_Crisis_Plate,27,Heavy armor,Armor,Green|Colorless|Sun,category,535846,owned sun-first
+/page/Item:Epic_Frozen_Plate,20,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Epic_Full_Plate_of_the_Ringleader,20,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Epic_Infested_Armor,20,Heavy armor,Armor,Blue|Colorless,category,535846,owned
+/page/Item:Epic_Red_Dragonplate_Armor,20,Heavy armor,Armor,Colorless|Blue,category,535846,socket list hold
+/page/Item:Epic_Saltiron_Plate,20,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Epic_Stonemeld_Plate_Armor,20,Heavy armor,Armor,Colorless|Blue,category,535846,socket list hold
+/page/Item:Epic_Templar%27s_Mail,23,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Epic_Vambraces_of_Inner_Light,20,Heavy armor,Armor,Colorless|Blue,category,535846,socket list hold
+/page/Item:Executioner%27s_Platemail,8,Heavy armor,Armor,Green,category,535846,owned socket tail
+/page/Item:Firemouth%27s_Bulwark,7,Heavy armor,Armor,Green,category,535846,owned
+/page/Item:Flawless_Black_Dragonplate_Armor,25,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Flawless_Blue_Dragonplate_Armor,25,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Flawless_White_Dragonplate_Armor,25,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Full_Plate_of_Giants,8,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Full_Plate_of_the_Ringleader,4,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Gargoyle_Granite_Plate,4,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Gleaming_Adamantine_Plate,8,Heavy armor,Armor,Green,category,535846,owned
+/page/Item:Gorgon_Armor,8,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Grand_Ringmaster%27s_Plate_(level_12),12,Heavy armor,Armor,Blue|Sun,category,535846,owned sun-first
+/page/Item:Grand_Ringmaster%27s_Plate_(level_16),16,Heavy armor,Armor,Blue|Sun,category,535846,owned sun-first
+/page/Item:Grand_Ringmaster%27s_Plate_(level_20),20,Heavy armor,Armor,Green|Colorless|Sun,category,535846,owned sun-first
+/page/Item:Grand_Ringmaster%27s_Plate_(level_24),24,Heavy armor,Armor,Green|Colorless|Sun,category,535846,owned sun-first
+/page/Item:Grand_Ringmaster%27s_Plate_(level_28),28,Heavy armor,Armor,Green|Colorless|Sun,category,535846,owned sun-first
+/page/Item:Grand_Ringmaster%27s_Plate_(level_32),32,Heavy armor,Armor,Green|Colorless|Sun,category,535846,owned sun-first
+/page/Item:Grand_Ringmaster%27s_Plate_(level_36),36,Heavy armor,Armor,Green|Colorless|Sun,category,535846,owned sun-first
+/page/Item:Grand_Ringmaster%27s_Plate_(level_4),4,Heavy armor,Armor,Blue|Sun,category,535846,owned sun-first
+/page/Item:Grand_Ringmaster%27s_Plate_(level_8),8,Heavy armor,Armor,Blue|Sun,category,535846,owned sun-first
+/page/Item:Gravekeeper%27s_Armor,8,Heavy armor,Armor,Blue|Sun,category,535846,owned sun-first tail
+/page/Item:Great_Forge_Plate,11,Heavy armor,Armor,Blue|Sun,category,535846,owned sun-first tail
+/page/Item:Grudgebearer%27s_Plate,6,Heavy armor,Armor,Green,category,535846,owned
+/page/Item:Guard_of_the_Shogun,8,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Heavy_Armor_of_the_Artblade,13,Heavy armor,Armor,Blue|Sun,category,535846,owned sun-first
+/page/Item:Heavy_Armor_of_the_Artblade%27s_Reflection,33,Heavy armor,Armor,Green|Colorless|Sun,category,535846,owned sun-first
+/page/Item:Heavy_Armor_of_the_Black_Earth,8,Heavy armor,Armor,Green,category,535846,owned
+/page/Item:Heavy_Armor_of_the_Crownblade,13,Heavy armor,Armor,Blue|Sun,category,535846,owned sun-first
+/page/Item:Heavy_Armor_of_the_Crownblade%27s_Reflection,33,Heavy armor,Armor,Green|Colorless|Sun,category,535846,owned sun-first
+/page/Item:Heavy_Armor_of_the_Crushing_Wave,8,Heavy armor,Armor,Green,category,535846,owned
+/page/Item:Heavy_Armor_of_the_Eternal_Flame,8,Heavy armor,Armor,Green,category,535846,owned
+/page/Item:Heavy_Armor_of_the_Howling_Hatred,8,Heavy armor,Armor,Green,category,535846,owned
+/page/Item:Heavy_Armor_of_the_Warblade,13,Heavy armor,Armor,Blue|Sun,category,535846,owned sun-first
+/page/Item:Heavy_Armor_of_the_Warblade%27s_Reflection,33,Heavy armor,Armor,Green|Colorless|Sun,category,535846,owned sun-first
+/page/Item:Infested_Armor,4,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Lamordian_Armor,8,Heavy armor,Armor,Blue|Sun,category,535846,owned sun-first tail
+/page/Item:Legendary_Armor_of_Sunset,33,Heavy armor,Armor,Green|Colorless|Sun,category,535846,owned sun-first
+/page/Item:Legendary_Armor_of_the_New_Moon,33,Heavy armor,Armor,Green|Colorless|Sun,category,535846,owned sun-first
+/page/Item:Legendary_Blessed_Bulwark,29,Heavy armor,Armor,Green,category,535846,owned
+/page/Item:Legendary_Bronze_Dragonscale_Plate,29,Heavy armor,Armor,Green,category,535846,owned
+/page/Item:Legendary_Brutish_Cuirass,31,Heavy armor,Armor,Green|Colorless,category,535846,owned
+/page/Item:Legendary_Bulwark_of_True_Law,31,Heavy armor,Armor,Green,category,535846,owned
+/page/Item:Legendary_Cavalry_Plate_(level_32),32,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Legendary_Cavalry_Plate_(level_36),36,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Legendary_Downcast_Armor,34,Heavy armor,Armor,Green|Colorless|Sun,category,535846,owned sun-first tail
+/page/Item:Legendary_Duergarcraft_Plate,35,Heavy armor,Armor,Green|Colorless|Sun,category,535846,owned sun-first tail
+/page/Item:Legendary_Enforcer%27s_Plate,29,Heavy armor,Armor,Green,category,535846,owned
+/page/Item:Legendary_Executioner%27s_Platemail,28,Heavy armor,Armor,Green,category,535846,owned socket tail
+/page/Item:Legendary_Firemouth%27s_Bulwark,31,Heavy armor,Armor,Green|Colorless,category,535846,owned
+/page/Item:Legendary_Frozen_Plate,30,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Legendary_Full_Plate_of_the_Ringleader,30,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Legendary_Gorgon_Armor,31,Heavy armor,Armor,Blue|Colorless,category,535846,owned
+/page/Item:Legendary_Gravekeeper%27s_Armor,34,Heavy armor,Armor,Green|Colorless|Sun,category,535846,owned sun-first tail
+/page/Item:Legendary_Great_Forge_Plate,35,Heavy armor,Armor,Green|Colorless|Sun,category,535846,owned sun-first tail
+/page/Item:Legendary_Heavy_Armor_of_the_Artblade,33,Heavy armor,Armor,Green|Colorless|Sun,category,535846,owned sun-first
+/page/Item:Legendary_Heavy_Armor_of_the_Black_Earth,31,Heavy armor,Armor,Green,category,535846,owned
+/page/Item:Legendary_Heavy_Armor_of_the_Crownblade,33,Heavy armor,Armor,Green|Colorless|Sun,category,535846,owned sun-first
+/page/Item:Legendary_Heavy_Armor_of_the_Crushing_Wave,31,Heavy armor,Armor,Green,category,535846,owned
+/page/Item:Legendary_Heavy_Armor_of_the_Eternal_Flame,31,Heavy armor,Armor,Green,category,535846,owned
+/page/Item:Legendary_Heavy_Armor_of_the_Howling_Hatred,31,Heavy armor,Armor,Green,category,535846,owned
+/page/Item:Legendary_Heavy_Armor_of_the_Warblade,33,Heavy armor,Armor,Green|Colorless|Sun,category,535846,owned sun-first
+/page/Item:Legendary_Infested_Armor,30,Heavy armor,Armor,Blue|Green,category,535846,socket list hold
+/page/Item:Legendary_Lamordian_Armor,34,Heavy armor,Armor,Green|Colorless|Sun,category,535846,owned sun-first tail
+/page/Item:Legendary_Plate_of_the_Summer_Solstice,29,Heavy armor,Armor,Green,category,535846,owned
+/page/Item:Legendary_Plate_of_the_Winter_Solstice,29,Heavy armor,Armor,Green,category,535846,owned
+/page/Item:Legendary_Platemail_of_the_Barovian_Lord,29,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Legendary_Red_Dragonplate_Armor,30,Heavy armor,Armor,Colorless|Blue,category,535846,socket list hold
+/page/Item:Legendary_Saltiron_Plate,30,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Legendary_Scales_of_Avarice,28,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Legendary_Scales_of_Demogorgon,35,Heavy armor,Armor,Green|Colorless|Sun,category,535846,owned sun-first
+/page/Item:Legendary_Scales_of_the_Exile,29,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Legendary_Stonemeld_Plate_Armor,30,Heavy armor,Armor,Colorless|Blue,category,535846,socket list hold
+/page/Item:Legendary_University_Bulwark%27s_Platemail,32,Heavy armor,Armor,Green|Colorless,category,535846,owned socket tail
+/page/Item:Legendary_University_Spellshield%27s_Platemail,32,Heavy armor,Armor,Green|Colorless,category,535846,owned socket tail
+/page/Item:Legendary_Vambraces_of_Inner_Light,30,Heavy armor,Armor,Colorless|Blue,category,535846,socket list hold
+/page/Item:Legendary_Watch_Captain%27s_Platemail,29,Heavy armor,Armor,Green,category,535846,owned
+/page/Item:Nightforge_Plate,8,Heavy armor,Armor,Blue|Colorless,category,535846,owned
+/page/Item:No_Worries_(level_10),10,Heavy armor,Armor,Green,category,535846,owned
+/page/Item:No_Worries_(level_15),15,Heavy armor,Armor,Green,category,535846,owned
+/page/Item:No_Worries_(level_20),20,Heavy armor,Armor,Green,category,535846,owned
+/page/Item:No_Worries_(level_25),25,Heavy armor,Armor,Green,category,535846,owned
+/page/Item:No_Worries_(level_30),30,Heavy armor,Armor,Green,category,535846,owned
+/page/Item:No_Worries_(level_5),5,Heavy armor,Armor,Green,category,535846,owned
+/page/Item:Nullscale_Armor,28,Heavy armor,Armor,Blue|Green,category,535846,socket list hold
+/page/Item:Plate_of_the_Summer_Solstice,5,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Plate_of_the_Winter_Solstice,5,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Platemail_of_Strahd,28,Heavy armor,Armor,Blue|Green,category,535846,socket list hold
+/page/Item:Platemail_of_the_Barovian_Lord,10,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Platemail_of_the_Celestial_Avenger,27,Heavy armor,Armor,Blue|Green,category,535846,socket list hold
+/page/Item:Platemail_of_the_Celestial_Sage,27,Heavy armor,Armor,Blue|Green,category,535846,socket list hold
+/page/Item:Rough_Plate,1,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Saltiron_Plate,3,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Scales_of_Avarice,10,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Scales_of_Demogorgon,11,Heavy armor,Armor,Blue|Sun,category,535846,owned sun-first
+/page/Item:Scales_of_the_Exile,14,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Scavenged_Warplate,8,Heavy armor,Armor,Blue|Colorless,category,535846,owned
+/page/Item:Shadow_Dragonplate_Armor,26,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Shining_Adamantine_Plate,8,Heavy armor,Armor,Green,category,535846,owned
+/page/Item:Silverflame_Hauberk,6,Heavy armor,Armor,Blue|Colorless,category,535846,owned
+/page/Item:Stormscale,29,Heavy armor,Armor,Green,category,535846,owned
+/page/Item:Templar%27s_Mail,2,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Unfinished_Elemental_Platemail,2,Heavy armor,Armor,Green,category,535846,owned
+/page/Item:University_Bulwark%27s_Platemail,18,Heavy armor,Armor,Blue,category,535846,owned socket tail
+/page/Item:University_Spellshield%27s_Platemail,18,Heavy armor,Armor,Blue,category,535846,owned socket tail
+/page/Item:Vambraces_of_Inner_Light,10,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Warmaster_Halfplate,6,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Watch_Captain%27s_Platemail,15,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Yogg-Ratha_Plate,6,Heavy armor,Armor,Green,category,535846,owned
