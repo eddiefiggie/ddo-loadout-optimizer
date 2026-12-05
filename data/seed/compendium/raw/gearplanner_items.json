@@ -734,13 +734,10 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Abyssal Compass",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -831,13 +828,10 @@
                 "value": "34"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Acidic Insignia",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Acidic_Insignia"
     },
@@ -9539,11 +9533,9 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Battleworn Medal",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -9621,14 +9613,12 @@
             }
         ],
         "crafting": [
-            "Sealed in Undeath",
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Yellow Augment Slot"
+            "Sealed in Undeath"
         ],
         "name": "Bauble of Draconic Resistance",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Bauble_of_Draconic_Resistance"
     },
@@ -12923,12 +12913,10 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Blue Raptor Feather",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -13091,13 +13079,10 @@
                 "value": "34"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Bolt Insignia",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Bolt_Insignia"
     },
@@ -13188,11 +13173,9 @@
                 "value": "11"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Bone Figurine",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Bone_Figurine"
     },
@@ -13281,11 +13264,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Book of Spirits",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Book_of_Spirits"
     },
@@ -13861,11 +13842,9 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Bottle of Shadows",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Bottle_of_Shadows"
     },
@@ -13877,11 +13856,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Bottle of Smoke",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Bottle_of_Smoke"
     },
@@ -15738,12 +15715,9 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Breaker's Bauble",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Breaker%27s_Bauble"
     },
@@ -16759,11 +16733,9 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Bronze Figurine",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Bronze_Figurine"
     },
@@ -26270,11 +26242,9 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Conduit of the Arcane",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Conduit_of_the_Arcane"
     },
@@ -27659,11 +27629,9 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Corroded Iron Figurine",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -28802,11 +28770,9 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Crimson Gemstone",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Crimson_Gemstone"
     },
@@ -29355,12 +29321,10 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Crocodile Tooth",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -30362,11 +30326,9 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Crystallized Widow's Eye",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Crystallized_Widow%27s_Eye"
     },
@@ -30457,12 +30419,10 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Cursebane Focus",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -30514,11 +30474,9 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Cursed Mirror",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Cursed_Mirror"
     },
@@ -30602,11 +30560,9 @@
                 "value": "24"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Cursekeeper",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -32823,11 +32779,9 @@
                 "value": "8"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Deep Promise Onyx",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Deep_Promise_Onyx"
     },
@@ -34652,15 +34606,10 @@
             }
         ],
         "artifact_source": "wiki",
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Yellow Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Demogorgon's Reign",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -38452,13 +38401,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Doctor Lifestone's Hunting Horn",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -43091,11 +43037,9 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Dusk Heart",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -45414,11 +45358,9 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Emblem of Elemental Evil",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Emblem_of_Elemental_Evil"
     },
@@ -45707,11 +45649,9 @@
                 "value": "32"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Empowered Dragonscale",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Empowered_Dragonscale"
     },
@@ -47847,10 +47787,8 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Epic Brawn's Spirits",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Brawn%27s_Spirits"
     },
@@ -49736,12 +49674,9 @@
                 "value": "7"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Epic Crocodile Tooth",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -50866,10 +50801,8 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Epic Dragon's Eye",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -53573,11 +53506,11 @@
             "Essence Crafting: Trinket - Prefix",
             "Essence Crafting: Trinket - Suffix",
             "Random set 1 (from Epic Vault of Night or Epic Red Fens)",
-            "Random set 2 (from Epic Chronoscope or Epic Sands of Menechtarun)",
-            "Yellow Augment Slot"
+            "Random set 2 (from Epic Chronoscope or Epic Sands of Menechtarun)"
         ],
         "name": "Epic Gem of Many Facets",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Gem_of_Many_Facets"
     },
@@ -56974,13 +56907,9 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Epic Piece of Shattered Horn",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -60461,12 +60390,9 @@
                 "value": "15"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Epic Silver Pocketwatch",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -60596,12 +60522,10 @@
                 "value": "19"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Epic Skeleton Key",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Skeleton_Key"
     },
@@ -63325,11 +63249,9 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Epic Token of the Proven",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -63450,11 +63372,9 @@
                 "value": "8"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Epic Treasure Hunter's Spyglass (level 20)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -63475,12 +63395,10 @@
                 "type": "Exceptional",
                 "value": "9"
             }
-        ],
-        "crafting": [
-            "Green Augment Slot"
         ],
         "name": "Epic Treasure Hunter's Spyglass (level 24)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -63502,11 +63420,9 @@
                 "value": "9"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Epic Treasure Hunter's Spyglass (level 28)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -64042,12 +63958,10 @@
                 "value": "27"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Epic Wooden Prayer Beads",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Wooden_Prayer_Beads"
     },
@@ -69452,13 +69366,10 @@
                 "value": "34"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Flame Insignia",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Flame_Insignia"
     },
@@ -72659,11 +72570,9 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Fragment of the Silver Flame",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -74342,12 +74251,12 @@
             "Essence Crafting: Trinket - Prefix",
             "Essence Crafting: Trinket - Suffix",
             "Random set 1 (from Red Fens or Vault of Night)",
-            "Random set 2 (from Chronoscope or Sands of Menechtarun)",
-            "Yellow Augment Slot"
+            "Random set 2 (from Chronoscope or Sands of Menechtarun)"
         ],
         "name": "Gem of Many Facets",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Gem_of_Many_Facets"
     },
@@ -75071,12 +74980,10 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Giantcraft Siberys Compass (level 14)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Giantcraft_Siberys_Compass_(level_14)"
     },
@@ -75088,11 +74995,9 @@
                 "value": "17"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Giantcraft Siberys Compass (level 23)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -75103,13 +75008,10 @@
                 "type": "Competence",
                 "value": "20"
             }
-        ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
         ],
         "name": "Giantcraft Siberys Compass (level 24)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -75121,12 +75023,9 @@
                 "value": "20"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Giantcraft Siberys Compass (level 25)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -75542,13 +75441,10 @@
                 "value": "34"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Glacial Insignia",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Glacial_Insignia"
     },
@@ -77943,14 +77839,13 @@
         "crafting": [
             "Dolorous (Accessory)",
             "Melancholic (Accessory)",
-            "Miserable (Accessory)",
-            "Sun Augment Slot",
-            "Blue Augment Slot"
+            "Miserable (Accessory)"
         ],
         "name": "Golden Souvenir Coin",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Golden_Souvenir_Coin"
     },
@@ -81706,12 +81601,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Guidance of Shar (level 13)",
         "pack": "Disciples of Shadow",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -81728,12 +81621,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Guidance of Shar (level 14)",
         "pack": "Disciples of Shadow",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -81750,12 +81641,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Guidance of Shar (level 15)",
         "pack": "Disciples of Shadow",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -81777,13 +81666,10 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Guided Sight",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -82888,14 +82774,13 @@
         "crafting": [
             "Dolorous (Accessory)",
             "Melancholic (Accessory)",
-            "Miserable (Accessory)",
-            "Sun Augment Slot",
-            "Blue Augment Slot"
+            "Miserable (Accessory)"
         ],
         "name": "Heartshard",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Heartshard"
     },
@@ -85566,11 +85451,9 @@
                 "value": "18"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Hurricane Insignia",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -85830,12 +85713,9 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Icon of the High Tide",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Icon_of_the_High_Tide"
     },
@@ -89130,13 +89010,12 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Ability Score",
-            "Sun Augment Slot",
-            "Blue Augment Slot"
+            "Nearly Complete: Ability Score"
         ],
         "name": "Karazikar's Cube",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -89190,11 +89069,9 @@
                 "value": "7"
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Kardin's Eye (level 23)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -89206,11 +89083,9 @@
                 "value": "7"
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Kardin's Eye (level 24)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -89222,11 +89097,9 @@
                 "value": "8"
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Kardin's Eye (level 25)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -92199,14 +92072,10 @@
                 "value": "7"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Abyssal Compass",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -94606,11 +94475,9 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Legendary Battleworn Medal",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -95866,11 +95733,8 @@
                 "value": "11"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Legendary Bloodstone",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -96090,13 +95954,12 @@
             }
         ],
         "crafting": [
-            "Fang (Accessory)",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Fang (Accessory)"
         ],
         "name": "Legendary Blue Raptor Feather",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -96218,11 +96081,9 @@
                 "value": "22"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Legendary Bone Figurine",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Bone_Figurine"
     },
@@ -96244,11 +96105,9 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Book of Spirits",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -96631,11 +96490,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Bottle of Shadows",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Bottle_of_Shadows"
     },
@@ -96662,11 +96519,9 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Legendary Bottle of Smoke",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Bottle_of_Smoke"
     },
@@ -97402,10 +97257,8 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Brawn's Spirits",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Brawn%27s_Spirits"
     },
@@ -97480,13 +97333,9 @@
                 "value": "23"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Breaker's Bauble",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Breaker%27s_Bauble"
     },
@@ -97766,11 +97615,9 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Bronze Figurine",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Bronze_Figurine"
     },
@@ -102666,11 +102513,9 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Conduit of the Arcane",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Conduit_of_the_Arcane"
     },
@@ -102938,11 +102783,9 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Legendary Corroded Iron Figurine",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -103858,13 +103701,10 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Crocodile Tooth",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -104291,12 +104131,10 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Cursebane Focus",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -104384,11 +104222,9 @@
                 "value": "44"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Cursekeeper",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -105336,11 +105172,9 @@
                 "value": "50"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Legendary Deep Promise Onyx",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Deep_Promise_Onyx"
     },
@@ -108993,10 +108827,8 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Dragon's Eye",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -111226,11 +111058,8 @@
                 "value": "13"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Legendary Dusk Heart",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -111993,11 +111822,9 @@
                 "value": "14"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Emblem of Elemental Evil",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Emblem_of_Elemental_Evil"
     },
@@ -112098,11 +111925,9 @@
                 "value": "50"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Empowered Dragonscale",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Empowered_Dragonscale"
     },
@@ -116205,12 +116030,9 @@
                 "value": "21"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Fragment of a Flayed Mind",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -118516,15 +118338,13 @@
         "crafting": [
             "Dolorous (Accessory)",
             "Melancholic (Accessory)",
-            "Miserable (Accessory)",
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Miserable (Accessory)"
         ],
         "name": "Legendary Golden Souvenir Coin",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Golden_Souvenir_Coin"
     },
@@ -121556,15 +121376,13 @@
         "crafting": [
             "Dolorous (Accessory)",
             "Melancholic (Accessory)",
-            "Miserable (Accessory)",
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Miserable (Accessory)"
         ],
         "name": "Legendary Heartshard",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Heartshard"
     },
@@ -123005,11 +122823,9 @@
                 "value": "30"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Hurricane Insignia",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -123118,13 +122934,9 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Icon of the High Tide",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Icon_of_the_High_Tide"
     },
@@ -123170,12 +122982,9 @@
                 "value": "8"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Illithid Charms",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -124110,12 +123919,9 @@
                 "value": "8"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Jar of Brain Essence",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -124397,14 +124203,12 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Ability Score",
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Nearly Complete: Ability Score"
         ],
         "name": "Legendary Karazikar's Cube",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -125968,13 +125772,10 @@
                 "value": "30"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Library Card",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -126964,12 +126765,9 @@
                 "value": "9"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Long-Lost Charm",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -128648,14 +128446,12 @@
         ],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Legendary Mark of the Dark Powers",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Mark_of_the_Dark_Powers"
     },
@@ -129577,14 +129373,12 @@
     {
         "affixes": [],
         "crafting": [
-            "Nearly Complete: Spell Focus",
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Nearly Complete: Spell Focus"
         ],
         "name": "Legendary Minotaur Calling Horn",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -129900,13 +129694,10 @@
                 "value": "21"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Morgrave Skeleton Key",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -131212,12 +131003,9 @@
                 "value": "21"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Pair of Mind Flayer Nickels",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -131365,12 +131153,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Pearl of Telepathic Seeking",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Pearl_of_Telepathic_Seeking"
     },
@@ -131392,12 +131177,9 @@
                 "value": "14"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Pearl of Uncanny Prediction",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -132260,14 +132042,10 @@
                 "value": "13"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Periapt of Charisma",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Periapt_of_Charisma"
     },
@@ -132294,14 +132072,10 @@
                 "value": "13"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Periapt of Constitution",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Periapt_of_Constitution"
     },
@@ -132328,14 +132102,10 @@
                 "value": "13"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Periapt of Dexterity",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Periapt_of_Dexterity"
     },
@@ -132362,14 +132132,10 @@
                 "value": "13"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Periapt of Intelligence",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Periapt_of_Intelligence"
     },
@@ -132396,14 +132162,10 @@
                 "value": "13"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Periapt of Strength",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Periapt_of_Strength"
     },
@@ -132430,14 +132192,10 @@
                 "value": "13"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Periapt of Wisdom",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Periapt_of_Wisdom"
     },
@@ -132729,12 +132487,10 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Planar Compass",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Planar_Compass"
     },
@@ -133445,14 +133201,12 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Insightful Ability Score",
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Nearly Complete: Insightful Ability Score"
         ],
         "name": "Legendary Purple Chiton Pouch",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Purple_Chiton_Pouch"
     },
@@ -134137,13 +133891,12 @@
             }
         ],
         "crafting": [
-            "Fang (Accessory)",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Fang (Accessory)"
         ],
         "name": "Legendary Red Raptor Feather",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -137716,14 +137469,10 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Selune's Light",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Selune%27s_Light"
     },
@@ -137750,12 +137499,9 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Severed Tentacle",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Severed_Tentacle"
     },
@@ -138159,11 +137905,8 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Legendary Shard of Vollun",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -138186,14 +137929,12 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Ability Score",
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Nearly Complete: Ability Score"
         ],
         "name": "Legendary Shard of the Mad Gem",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Shard_of_the_Mad_Gem"
     },
@@ -141431,13 +141172,10 @@
                 "value": "21"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Silver Pocketwatch",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -142539,14 +142277,12 @@
         ],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Legendary Souvenir Coin",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Souvenir_Coin"
     },
@@ -144037,12 +143773,10 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Subtle Sound",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -144618,13 +144352,12 @@
             }
         ],
         "crafting": [
-            "Legendary Slaver's Set Bonus",
-            "Green Augment Slot",
-            "Blue Augment Slot"
+            "Legendary Slaver's Set Bonus"
         ],
         "name": "Legendary Symbol of the Slave Lords",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -145947,14 +145680,10 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Tail of the Demogorgon",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -146499,14 +146228,10 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary The Bloody Boulder",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_The_Bloody_Boulder"
     },
@@ -147659,14 +147384,12 @@
         ],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Legendary Tiny Brain in a Tiny Jar",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Tiny_Brain_in_a_Tiny_Jar"
     },
@@ -147955,12 +147678,9 @@
                 "value": "294"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Transmutation Talisman",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -148011,11 +147731,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Treasure Hunter's Spyglass (level 32)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Treasure_Hunter%27s_Spyglass_(level_32)"
     },
@@ -148042,11 +147760,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Treasure Hunter's Spyglass (level 36)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Treasure_Hunter%27s_Spyglass_(level_36)"
     },
@@ -151963,12 +151679,10 @@
                 "value": "20"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Library Card",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -153786,11 +153500,9 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Long-Lost Charm",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -158533,13 +158245,12 @@
         ],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Sun Augment Slot",
-            "Blue Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Mark of the Dark Powers",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Mark_of_the_Dark_Powers"
     },
@@ -159693,13 +159404,10 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Memoriam",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -160875,13 +160583,12 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Spell Focus",
-            "Sun Augment Slot",
-            "Blue Augment Slot"
+            "Nearly Complete: Spell Focus"
         ],
         "name": "Minotaur Calling Horn",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -161044,11 +160751,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Misery's Web",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Misery%27s_Web"
     },
@@ -161797,12 +161502,10 @@
                 "value": "17"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Morgrave Skeleton Key",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -170405,11 +170108,9 @@
                 "value": "17"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Pair of Mind Flayer Nickels",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -171529,12 +171230,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Penny Whistle",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Penny_Whistle"
     },
@@ -172492,13 +172190,10 @@
                 "value": "7"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Periapt of Charisma",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Periapt_of_Charisma"
     },
@@ -172525,13 +172220,10 @@
                 "value": "7"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Periapt of Constitution",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Periapt_of_Constitution"
     },
@@ -172558,13 +172250,10 @@
                 "value": "7"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Periapt of Dexterity",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Periapt_of_Dexterity"
     },
@@ -172598,13 +172287,10 @@
                 "value": "7"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Periapt of Intelligence",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Periapt_of_Intelligence"
     },
@@ -172638,13 +172324,10 @@
                 "value": "7"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Periapt of Strength",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Periapt_of_Strength"
     },
@@ -172684,13 +172367,10 @@
                 "value": "7"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Periapt of Wisdom (Myth Drannor)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Periapt_of_Wisdom_(Myth_Drannor)"
     },
@@ -173353,12 +173033,9 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Piece of Shattered Horn",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -173644,12 +173321,10 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Planar Compass",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Planar_Compass"
     },
@@ -175765,13 +175440,12 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Insightful Ability Score",
-            "Sun Augment Slot",
-            "Blue Augment Slot"
+            "Nearly Complete: Insightful Ability Score"
         ],
         "name": "Purple Chiton Pouch",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Purple_Chiton_Pouch"
     },
@@ -177635,12 +177309,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Red Raptor Feather",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -187058,13 +186730,10 @@
                 "value": "11"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Selune's Light",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Selune%27s_Light"
     },
@@ -187160,11 +186829,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Serrated Arrowhead",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Serrated_Arrowhead"
     },
@@ -189021,12 +188688,10 @@
                 "value": "66"
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Shamanic Fetish (level 13)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Shamanic_Fetish_(level_13)"
     },
@@ -189043,12 +188708,10 @@
                 "value": "72"
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Shamanic Fetish (level 14)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Shamanic_Fetish_(level_14)"
     },
@@ -189065,11 +188728,9 @@
                 "value": "108"
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Shamanic Fetish (level 23)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Shamanic_Fetish_(level_23)"
     },
@@ -189086,11 +188747,9 @@
                 "value": "114"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Shamanic Fetish (level 24)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Shamanic_Fetish_(level_24)"
     },
@@ -189107,11 +188766,9 @@
                 "value": "120"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Shamanic Fetish (level 25)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Shamanic_Fetish_(level_25)"
     },
@@ -189355,11 +189012,9 @@
                 "value": "121"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Shard of Vollun",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -189406,13 +189061,12 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Ability Score",
-            "Sun Augment Slot",
-            "Blue Augment Slot"
+            "Nearly Complete: Ability Score"
         ],
         "name": "Shard of the Mad Gem",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Shard_of_the_Mad_Gem"
     },
@@ -194476,12 +194130,10 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Silver Pocketwatch",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -195004,12 +194656,10 @@
                 "value": "9"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Skeleton Key",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Skeleton_Key"
     },
@@ -197004,13 +196654,12 @@
         ],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Sun Augment Slot",
-            "Blue Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Souvenir Coin",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Souvenir_Coin"
     },
@@ -201650,11 +201299,9 @@
                 "value": "8"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Stone Heart Trinket",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Stone_Heart_Trinket"
     },
@@ -202640,12 +202287,10 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Subtle Sound",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -204630,13 +204275,12 @@
             }
         ],
         "crafting": [
-            "Slaver's Set Bonus",
-            "Green Augment Slot",
-            "Blue Augment Slot"
+            "Slaver's Set Bonus"
         ],
         "name": "Symbol of the Slave Lords",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -206068,13 +205712,10 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Sun Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Tail of the Demogorgon",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -206896,11 +206537,9 @@
                 "value": "-2"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Thaarak Fang",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Thaarak_Fang"
     },
@@ -207646,11 +207285,9 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "The Blood Stone",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -207753,13 +207390,10 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "The Bloody Boulder",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:The_Bloody_Boulder"
     },
@@ -210049,14 +209683,11 @@
         ],
         "artifact_source": "wiki",
         "crafting": [
-            "Sealed in Gloom",
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Yellow Augment Slot",
-            "Blue Augment Slot"
+            "Sealed in Gloom"
         ],
         "name": "The Hydra's Heart",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:The_Hydra%27s_Heart"
     },
@@ -210886,11 +210517,9 @@
                 "value": "50"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "The Legendary Magic Conch",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:The_Legendary_Magic_Conch"
     },
@@ -211268,11 +210897,9 @@
                 "value": "15"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "The Magic Conch",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -212823,14 +212450,12 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Insightful Ability Score",
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Yellow Augment Slot"
+            "Nearly Complete: Insightful Ability Score"
         ],
         "name": "The Sixth Toe of the Shadow King",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -212998,12 +212623,9 @@
                 "value": "22"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "The Stablestone",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -216262,13 +215884,12 @@
         ],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Sun Augment Slot",
-            "Blue Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Tiny Brain in a Tiny Jar",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Tiny_Brain_in_a_Tiny_Jar"
     },
@@ -216417,11 +216038,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Token of the Proven",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -217189,11 +216808,9 @@
                 "value": "63"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Transmutation Talisman",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -217581,11 +217198,9 @@
                 "value": "7"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Treasure Hunter's Spyglass (level 12)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -217607,11 +217222,9 @@
                 "value": "8"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Treasure Hunter's Spyglass (level 16)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -217638,11 +217251,9 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Treasure Hunter's Spyglass (level 4)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Treasure_Hunter%27s_Spyglass_(level_4)"
     },
@@ -217669,11 +217280,9 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Treasure Hunter's Spyglass (level 8)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Treasure_Hunter%27s_Spyglass_(level_8)"
     },
@@ -223560,12 +223169,10 @@
                 "value": "8"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Wooden Prayer Beads",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Wooden_Prayer_Beads"
     },

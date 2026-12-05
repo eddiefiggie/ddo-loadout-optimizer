@@ -1461,3 +1461,204 @@ item_path,ml,category,slot,ordered_colors,source_kind,revision,status
 /page/Item:Legendary_Longbow_of_the_Oozing_Hunger,35,Long Bows,Weapon,Orange|Purple,category,671066,owned
 /page/Item:The_Faceless_Lord%27s_Reach,35,Long Bows,Weapon,Orange|Purple,category,671066,owned
 /page/Item:Legendary_Ship-Siege_Bow_(level_36),36,Long Bows,Weapon,Red,category,671066,owned
+/page/Item:Misery%27s_Web,3,Trinket items,Trinket,Yellow,category,353097,owned
+/page/Item:Crimson_Gemstone,5,Trinket items,Trinket,Colorless,category,353097,owned
+/page/Item:Skeleton_Key,7,Trinket items,Trinket,Yellow,category,353097,owned
+/page/Item:Wooden_Prayer_Beads,3,Trinket items,Trinket,Yellow,category,353097,owned
+/page/Item:Dusk_Heart,11,Trinket items,Trinket,Colorless,category,353097,owned
+/page/Item:Fragment_of_the_Silver_Flame,7,Trinket items,Trinket,Colorless,category,353097,owned
+/page/Item:Thaarak_Fang,9,Trinket items,Trinket,Yellow,category,353097,owned
+/page/Item:Epic_Bloodstone,20,Trinket items,Trinket,Yellow|Green,category,353097,socket list hold
+/page/Item:Epic_Dusk_Heart,20,Trinket items,Trinket,Colorless|Green,category,353097,socket list hold
+/page/Item:Epic_Shard_of_Vollun,20,Trinket items,Trinket,Yellow|Green,category,353097,socket list hold
+/page/Item:Penny_Whistle,9,Trinket items,Trinket,Yellow|Colorless,category,353097,owned
+/page/Item:Crystallized_Widow%27s_Eye,9,Trinket items,Trinket,Yellow,category,353097,owned
+/page/Item:Shard_of_Vollun,11,Trinket items,Trinket,Yellow,category,353097,owned
+/page/Item:Epic_Dragon%27s_Eye,20,Trinket items,Trinket,Yellow,category,353097,owned
+/page/Item:Epic_Pouch_of_Jerky,20,Trinket items,Trinket,Yellow|Green,category,353097,socket list hold
+/page/Item:Epic_Brawn%27s_Spirits,20,Trinket items,Trinket,Green,category,353097,owned
+/page/Item:Gem_of_Many_Facets,5,Trinket items,Trinket,Yellow,category,353097,owned socket tail
+/page/Item:Epic_Gem_of_Many_Facets,20,Trinket items,Trinket,Yellow,category,353097,owned socket tail
+/page/Item:The_Blood_Stone,11,Trinket items,Trinket,Green,category,353097,owned
+/page/Item:Giantcraft_Siberys_Compass_(level_25),25,Trinket items,Trinket,Green|Yellow,category,353097,owned
+/page/Item:Kardin%27s_Eye_(level_25),25,Trinket items,Trinket,Colorless,category,353097,owned
+/page/Item:Shamanic_Fetish_(level_25),25,Trinket items,Trinket,Green,category,353097,owned
+/page/Item:Shamanic_Fetish_(level_24),24,Trinket items,Trinket,Yellow,category,353097,owned
+/page/Item:Giantcraft_Siberys_Compass_(level_24),24,Trinket items,Trinket,Green|Colorless,category,353097,owned
+/page/Item:Kardin%27s_Eye_(level_23),23,Trinket items,Trinket,Colorless,category,353097,owned
+/page/Item:Shamanic_Fetish_(level_23),23,Trinket items,Trinket,Colorless,category,353097,owned
+/page/Item:Giantcraft_Siberys_Compass_(level_14),14,Trinket items,Trinket,Green,category,353097,owned
+/page/Item:Kardin%27s_Eye_(level_24),24,Trinket items,Trinket,Colorless,category,353097,owned
+/page/Item:Shamanic_Fetish_(level_14),14,Trinket items,Trinket,Colorless,category,353097,owned
+/page/Item:Giantcraft_Siberys_Compass_(level_23),23,Trinket items,Trinket,Green,category,353097,owned
+/page/Item:Shamanic_Fetish_(level_13),13,Trinket items,Trinket,Colorless,category,353097,owned
+/page/Item:Guidance_of_Shar_(level_13),13,Trinket items,Trinket,Green,category,353097,owned
+/page/Item:Guidance_of_Shar_(level_15),15,Trinket items,Trinket,Green,category,353097,owned
+/page/Item:Guidance_of_Shar_(level_14),14,Trinket items,Trinket,Green,category,353097,owned
+/page/Item:Broken_Music_Box,24,Trinket items,Trinket,Blue|Yellow|Colorless,category,353097,socket list hold
+/page/Item:Token_of_the_Proven,13,Trinket items,Trinket,Blue,category,353097,owned
+/page/Item:Epic_Token_of_the_Proven,28,Trinket items,Trinket,Green,category,353097,owned
+/page/Item:Memoriam,26,Trinket items,Trinket,Green|Yellow,category,353097,owned
+/page/Item:Eagle%27s_Eye,14,Trinket items,Trinket,Colorless|Green,category,353097,socket list hold
+/page/Item:Epic_Eagle%27s_Eye,28,Trinket items,Trinket,Colorless|Green,category,353097,socket list hold
+/page/Item:Subtle_Sound,15,Trinket items,Trinket,Green,category,353097,owned
+/page/Item:Legendary_Subtle_Sound,29,Trinket items,Trinket,Green,category,353097,owned
+/page/Item:Legendary_Planar_Compass,29,Trinket items,Trinket,Green,category,353097,owned
+/page/Item:Planar_Compass,15,Trinket items,Trinket,Green,category,353097,owned
+/page/Item:Empowered_Dragonscale,15,Trinket items,Trinket,Green,category,353097,owned
+/page/Item:Legendary_Empowered_Dragonscale,28,Trinket items,Trinket,Green,category,353097,owned
+/page/Item:Symbol_of_the_Slave_Lords,8,Trinket items,Trinket,Green|Blue,category,353097,owned socket tail
+/page/Item:Legendary_Symbol_of_the_Slave_Lords,28,Trinket items,Trinket,Green|Blue,category,353097,owned socket tail
+/page/Item:Flame_Insignia,27,Trinket items,Trinket,Green|Yellow,category,353097,owned
+/page/Item:Glacial_Insignia,27,Trinket items,Trinket,Green|Yellow,category,353097,owned
+/page/Item:Bolt_Insignia,27,Trinket items,Trinket,Green|Yellow,category,353097,owned
+/page/Item:Acidic_Insignia,27,Trinket items,Trinket,Green|Yellow,category,353097,owned
+/page/Item:Guided_Sight,27,Trinket items,Trinket,Green|Yellow,category,353097,owned
+/page/Item:Legendary_Cursebane_Focus,29,Trinket items,Trinket,Green,category,353097,owned
+/page/Item:Bell_of_Warding,28,Trinket items,Trinket,Yellow|Green,category,353097,socket list hold
+/page/Item:Hands_of_the_Dawn_Healer,28,Trinket items,Trinket,Blue|Green,category,353097,socket list hold
+/page/Item:Storm_in_a_Bottle,28,Trinket items,Trinket,Yellow|Green,category,353097,socket list hold
+/page/Item:Bloodrage_Chrism,28,Trinket items,Trinket,Blue|Green,category,353097,socket list hold
+/page/Item:Echo_of_Ravenkind,28,Trinket items,Trinket,Yellow|Green,category,353097,socket list hold
+/page/Item:Echo_of_the_Icon,28,Trinket items,Trinket,Blue|Green,category,353097,socket list hold
+/page/Item:Cursebane_Focus,10,Trinket items,Trinket,Green,category,353097,owned
+/page/Item:Cursekeeper,14,Trinket items,Trinket,Green,category,353097,owned
+/page/Item:Legendary_Cursekeeper,29,Trinket items,Trinket,Green,category,353097,owned
+/page/Item:Treasure_Hunter%27s_Spyglass_(level_4),4,Trinket items,Trinket,Green,category,353097,owned
+/page/Item:Treasure_Hunter%27s_Spyglass_(level_8),8,Trinket items,Trinket,Green,category,353097,owned
+/page/Item:Treasure_Hunter%27s_Spyglass_(level_12),12,Trinket items,Trinket,Green,category,353097,owned
+/page/Item:Treasure_Hunter%27s_Spyglass_(level_16),16,Trinket items,Trinket,Green,category,353097,owned
+/page/Item:Epic_Treasure_Hunter%27s_Spyglass_(level_20),20,Trinket items,Trinket,Green,category,353097,owned
+/page/Item:Epic_Treasure_Hunter%27s_Spyglass_(level_24),24,Trinket items,Trinket,Green,category,353097,owned
+/page/Item:Epic_Treasure_Hunter%27s_Spyglass_(level_28),28,Trinket items,Trinket,Green,category,353097,owned
+/page/Item:Trinket_of_Freewill,28,Trinket items,Trinket,Blue|Green,category,353097,socket list hold
+/page/Item:Stone_Heart_Trinket,21,Trinket items,Trinket,Green,category,353097,owned
+/page/Item:Cursed_Mirror,21,Trinket items,Trinket,Yellow,category,353097,owned
+/page/Item:Serrated_Arrowhead,21,Trinket items,Trinket,Blue,category,353097,owned
+/page/Item:Epic_Voice_of_the_Master,20,Trinket items,Trinket,Yellow|Green|Blue,category,353097,socket list hold
+/page/Item:Epic_Skeleton_Key,25,Trinket items,Trinket,Yellow,category,353097,owned
+/page/Item:Epic_Wooden_Prayer_Beads,23,Trinket items,Trinket,Yellow,category,353097,owned
+/page/Item:Bottle_of_Shadows,3,Trinket items,Trinket,Green,category,353097,owned
+/page/Item:Legendary_Bottle_of_Smoke,29,Trinket items,Trinket,Blue,category,353097,owned
+/page/Item:Battleworn_Medal,3,Trinket items,Trinket,Blue,category,353097,owned
+/page/Item:Bottle_of_Smoke,3,Trinket items,Trinket,Blue,category,353097,owned
+/page/Item:Legendary_Bronze_Figurine,29,Trinket items,Trinket,Green,category,353097,owned
+/page/Item:Bone_Figurine,3,Trinket items,Trinket,Blue,category,353097,owned
+/page/Item:Legendary_Conduit_of_the_Arcane,29,Trinket items,Trinket,Green,category,353097,owned
+/page/Item:Corroded_Iron_Figurine,3,Trinket items,Trinket,Blue,category,353097,owned
+/page/Item:Legendary_Bone_Figurine,29,Trinket items,Trinket,Blue,category,353097,owned
+/page/Item:Legendary_Book_of_Spirits,29,Trinket items,Trinket,Green,category,353097,owned
+/page/Item:Legendary_Battleworn_Medal,29,Trinket items,Trinket,Blue,category,353097,owned
+/page/Item:Book_of_Spirits,3,Trinket items,Trinket,Green,category,353097,owned
+/page/Item:Legendary_Bottle_of_Shadows,29,Trinket items,Trinket,Green,category,353097,owned
+/page/Item:Legendary_Corroded_Iron_Figurine,29,Trinket items,Trinket,Blue,category,353097,owned
+/page/Item:Legendary_Deep_Promise_Onyx,29,Trinket items,Trinket,Blue,category,353097,owned
+/page/Item:Bronze_Figurine,3,Trinket items,Trinket,Green,category,353097,owned
+/page/Item:Conduit_of_the_Arcane,3,Trinket items,Trinket,Green,category,353097,owned
+/page/Item:Deep_Promise_Onyx,3,Trinket items,Trinket,Blue,category,353097,owned
+/page/Item:The_Fang_of_Xyzzy,29,Trinket items,Trinket,Blue|Green|Yellow,category,353097,socket list hold
+/page/Item:The_Heart_of_Suulomades,29,Trinket items,Trinket,Blue|Green|Yellow,category,353097,socket list hold
+/page/Item:Quori-Infused_Core,29,Trinket items,Trinket,Blue|Green|Yellow,category,353097,socket list hold
+/page/Item:Blood_of_Blossoms,29,Trinket items,Trinket,Blue|Green,category,353097,socket list hold
+/page/Item:The_Changestone,29,Trinket items,Trinket,Yellow|Green,category,353097,socket list hold
+/page/Item:Icon_of_the_Bitterwind,29,Trinket items,Trinket,Yellow|Green,category,353097,socket list hold
+/page/Item:Bottled_Rainstorm,29,Trinket items,Trinket,Blue|Green,category,353097,socket list hold
+/page/Item:Chaos_in_a_Bottle,12,Trinket items,Trinket,Green,category,353097,corroborates item receipt
+/page/Item:Legendary_Chaos_in_a_Bottle,29,Trinket items,Trinket,Blue,category,353097,corroborates item receipt
+/page/Item:Silver_Pocketwatch,3,Trinket items,Trinket,Blue,category,353097,owned
+/page/Item:Perfected_Dragon%27s_Eye,30,Trinket items,Trinket,Yellow|Green|Blue,category,353097,socket list hold
+/page/Item:Epic_Silver_Pocketwatch,20,Trinket items,Trinket,Green|Colorless,category,353097,owned
+/page/Item:Epic_Crocodile_Tooth,20,Trinket items,Trinket,Green|Colorless,category,353097,owned
+/page/Item:Crocodile_Tooth,3,Trinket items,Trinket,Blue,category,353097,owned
+/page/Item:Legendary_Crocodile_Tooth,30,Trinket items,Trinket,Green|Yellow,category,353097,owned
+/page/Item:Legendary_Silver_Pocketwatch,30,Trinket items,Trinket,Green|Yellow,category,353097,owned
+/page/Item:The_Two-Headed_Platinum_Piece,29,Trinket items,Trinket,Yellow|Green|Blue,category,353097,socket list hold
+/page/Item:Sapphire_Spyglass,29,Trinket items,Trinket,Yellow|Green|Blue,category,353097,socket list hold
+/page/Item:Legendary_Brawn%27s_Spirits,30,Trinket items,Trinket,Green,category,353097,owned
+/page/Item:Legendary_Dragon%27s_Eye,30,Trinket items,Trinket,Yellow,category,353097,owned
+/page/Item:Legendary_Gem_of_Many_Facets,30,Trinket items,Trinket,Yellow|Green,category,353097,socket list hold
+/page/Item:Legendary_Bloodstone,30,Trinket items,Trinket,Yellow|Blue,category,353097,owned
+/page/Item:Legendary_Dusk_Heart,30,Trinket items,Trinket,Yellow|Blue,category,353097,owned
+/page/Item:Legendary_Pouch_of_Jerky,30,Trinket items,Trinket,Yellow|Green,category,353097,socket list hold
+/page/Item:Legendary_Shard_of_Vollun,30,Trinket items,Trinket,Yellow|Blue,category,353097,owned
+/page/Item:The_Magic_Conch,6,Trinket items,Trinket,Blue,category,353097,owned
+/page/Item:The_Legendary_Magic_Conch,29,Trinket items,Trinket,Green,category,353097,owned
+/page/Item:Perfected_Bloodstone,30,Trinket items,Trinket,Yellow|Green|Blue,category,353097,socket list hold
+/page/Item:The_Stablestone,29,Trinket items,Trinket,Green|Yellow,category,353097,owned
+/page/Item:Red_Raptor_Feather,7,Trinket items,Trinket,Blue,category,353097,owned
+/page/Item:Legendary_Red_Raptor_Feather,31,Trinket items,Trinket,Green|Colorless,category,353097,owned socket tail
+/page/Item:Blue_Raptor_Feather,7,Trinket items,Trinket,Blue,category,353097,owned
+/page/Item:Legendary_Blue_Raptor_Feather,31,Trinket items,Trinket,Green|Colorless,category,353097,owned socket tail
+/page/Item:Emblem_of_Elemental_Evil,8,Trinket items,Trinket,Green,category,353097,owned
+/page/Item:Hurricane_Insignia,8,Trinket items,Trinket,Yellow,category,353097,owned
+/page/Item:Legendary_Emblem_of_Elemental_Evil,31,Trinket items,Trinket,Green,category,353097,owned
+/page/Item:Legendary_Hurricane_Insignia,31,Trinket items,Trinket,Yellow,category,353097,owned
+/page/Item:Legendary_Treasure_Hunter%27s_Spyglass_(level_32),32,Trinket items,Trinket,Green,category,353097,owned
+/page/Item:Doctor_Lifestone%27s_Hunting_Horn,31,Trinket items,Trinket,Green|Yellow,category,353097,owned
+/page/Item:Long-Lost_Charm,18,Trinket items,Trinket,Blue,category,353097,owned
+/page/Item:Legendary_Long-Lost_Charm,31,Trinket items,Trinket,Green|Colorless,category,353097,owned
+/page/Item:Legendary_Night_Hag%27s_Heartstone,31,Trinket items,Trinket,Blue|Green|Yellow,category,353097,socket list hold
+/page/Item:Morgrave_Skeleton_Key,18,Trinket items,Trinket,Blue,category,353097,owned
+/page/Item:Legendary_Morgrave_Skeleton_Key,32,Trinket items,Trinket,Green|Colorless,category,353097,owned
+/page/Item:Legendary_Library_Card,32,Trinket items,Trinket,Green|Colorless,category,353097,owned
+/page/Item:Library_Card,18,Trinket items,Trinket,Blue,category,353097,owned
+/page/Item:Legendary_Fragment_of_a_Flayed_Mind,32,Trinket items,Trinket,Green|Colorless,category,353097,owned
+/page/Item:Legendary_Illithid_Charms,32,Trinket items,Trinket,Green|Colorless,category,353097,owned
+/page/Item:Legendary_Severed_Tentacle,32,Trinket items,Trinket,Green|Colorless,category,353097,owned
+/page/Item:Legendary_Jar_of_Brain_Essence,32,Trinket items,Trinket,Green|Colorless,category,353097,owned
+/page/Item:Legendary_Pearl_of_Telepathic_Seeking,32,Trinket items,Trinket,Green|Colorless,category,353097,owned
+/page/Item:Transmutation_Talisman,4,Trinket items,Trinket,Blue,category,353097,owned
+/page/Item:Legendary_Transmutation_Talisman,32,Trinket items,Trinket,Green|Colorless,category,353097,owned
+/page/Item:Legendary_Pearl_of_Uncanny_Prediction,32,Trinket items,Trinket,Green|Colorless,category,353097,owned
+/page/Item:Periapt_of_Charisma,13,Trinket items,Trinket,Blue|Sun,category,353097,owned sun-first
+/page/Item:Periapt_of_Dexterity,13,Trinket items,Trinket,Blue|Sun,category,353097,owned sun-first
+/page/Item:Legendary_Periapt_of_Dexterity,33,Trinket items,Trinket,Green|Colorless|Sun,category,353097,owned sun-first
+/page/Item:Periapt_of_Intelligence,13,Trinket items,Trinket,Blue|Sun,category,353097,owned sun-first
+/page/Item:Legendary_Periapt_of_Intelligence,33,Trinket items,Trinket,Green|Colorless|Sun,category,353097,owned sun-first
+/page/Item:Periapt_of_Strength,13,Trinket items,Trinket,Blue|Sun,category,353097,owned sun-first
+/page/Item:Legendary_Periapt_of_Strength,33,Trinket items,Trinket,Green|Colorless|Sun,category,353097,owned sun-first
+/page/Item:Periapt_of_Constitution,13,Trinket items,Trinket,Blue|Sun,category,353097,owned sun-first
+/page/Item:Legendary_Periapt_of_Constitution,33,Trinket items,Trinket,Green|Colorless|Sun,category,353097,owned sun-first
+/page/Item:Periapt_of_Wisdom_(Myth_Drannor),13,Trinket items,Trinket,Blue|Sun,category,353097,owned sun-first
+/page/Item:Legendary_Periapt_of_Wisdom,33,Trinket items,Trinket,Green|Colorless|Sun,category,353097,owned sun-first
+/page/Item:Legendary_Periapt_of_Charisma,33,Trinket items,Trinket,Green|Colorless|Sun,category,353097,owned sun-first
+/page/Item:Bauble_of_Draconic_Resistance,33,Trinket items,Trinket,Green|Yellow|Sun,category,353097,owned sun-first tail
+/page/Item:Breaker%27s_Bauble,4,Trinket items,Trinket,Blue|Sun,category,353097,owned sun-first
+/page/Item:Selune%27s_Light,4,Trinket items,Trinket,Blue|Sun,category,353097,owned sun-first
+/page/Item:Legendary_Breaker%27s_Bauble,33,Trinket items,Trinket,Green|Colorless|Sun,category,353097,owned sun-first
+/page/Item:Legendary_Selune%27s_Light,33,Trinket items,Trinket,Green|Colorless|Sun,category,353097,owned sun-first
+/page/Item:The_Hydra%27s_Heart,33,Trinket items,Trinket,Green|Yellow|Blue|Sun,category,353097,owned sun-first tail
+/page/Item:Epic_Piece_of_Shattered_Horn,27,Trinket items,Trinket,Green|Colorless|Sun,category,353097,owned sun-first
+/page/Item:Piece_of_Shattered_Horn,5,Trinket items,Trinket,Blue|Sun,category,353097,owned sun-first
+/page/Item:Icon_of_the_High_Tide,3,Trinket items,Trinket,Blue|Sun,category,353097,owned sun-first
+/page/Item:Legendary_Icon_of_the_High_Tide,33,Trinket items,Trinket,Green|Colorless|Sun,category,353097,owned sun-first
+/page/Item:Heartshard,8,Trinket items,Trinket,Blue|Sun,category,353097,owned sun-first tail
+/page/Item:Legendary_Heartshard,34,Trinket items,Trinket,Green|Colorless|Sun,category,353097,owned sun-first tail
+/page/Item:Mark_of_the_Dark_Powers,8,Trinket items,Trinket,Blue|Sun,category,353097,owned sun-first tail
+/page/Item:Legendary_Mark_of_the_Dark_Powers,34,Trinket items,Trinket,Green|Colorless|Sun,category,353097,owned sun-first tail
+/page/Item:Souvenir_Coin,8,Trinket items,Trinket,Blue|Sun,category,353097,owned sun-first tail
+/page/Item:Legendary_Souvenir_Coin,34,Trinket items,Trinket,Green|Colorless|Sun,category,353097,owned sun-first tail
+/page/Item:Tiny_Brain_in_a_Tiny_Jar,8,Trinket items,Trinket,Blue|Sun,category,353097,owned sun-first tail
+/page/Item:Legendary_Tiny_Brain_in_a_Tiny_Jar,34,Trinket items,Trinket,Green|Colorless|Sun,category,353097,owned sun-first tail
+/page/Item:Legendary_Golden_Souvenir_Coin,34,Trinket items,Trinket,Green|Colorless|Sun,category,353097,owned sun-first tail
+/page/Item:Golden_Souvenir_Coin,8,Trinket items,Trinket,Blue|Sun,category,353097,owned sun-first tail
+/page/Item:The_Bloodstained_Letter,34,Trinket items,Trinket,Blue|Green|Sun,category,353097,socket list hold
+/page/Item:Pair_of_Mind_Flayer_Nickels,18,Trinket items,Trinket,Blue,category,353097,owned
+/page/Item:Legendary_Pair_of_Mind_Flayer_Nickels,32,Trinket items,Trinket,Green|Colorless,category,353097,owned
+/page/Item:Legendary_Tail_of_the_Demogorgon,35,Trinket items,Trinket,Green|Colorless|Sun,category,353097,owned sun-first
+/page/Item:Karazikar%27s_Cube,11,Trinket items,Trinket,Blue|Sun,category,353097,owned sun-first tail
+/page/Item:Minotaur_Calling_Horn,11,Trinket items,Trinket,Blue|Sun,category,353097,owned sun-first tail
+/page/Item:Purple_Chiton_Pouch,11,Trinket items,Trinket,Blue|Sun,category,353097,owned sun-first tail
+/page/Item:Shard_of_the_Mad_Gem,11,Trinket items,Trinket,Blue|Sun,category,353097,owned sun-first tail
+/page/Item:Tail_of_the_Demogorgon,11,Trinket items,Trinket,Blue|Sun,category,353097,owned sun-first
+/page/Item:Abyssal_Compass,11,Trinket items,Trinket,Blue|Sun,category,353097,owned sun-first
+/page/Item:Legendary_Abyssal_Compass,35,Trinket items,Trinket,Green|Colorless|Sun,category,353097,owned sun-first
+/page/Item:The_Bloody_Boulder,11,Trinket items,Trinket,Blue|Sun,category,353097,owned sun-first
+/page/Item:Legendary_The_Bloody_Boulder,35,Trinket items,Trinket,Green|Colorless|Sun,category,353097,owned sun-first
+/page/Item:Legendary_Karazikar%27s_Cube,35,Trinket items,Trinket,Green|Colorless|Sun,category,353097,owned sun-first tail
+/page/Item:Legendary_Minotaur_Calling_Horn,35,Trinket items,Trinket,Green|Colorless|Sun,category,353097,owned sun-first tail
+/page/Item:Legendary_Purple_Chiton_Pouch,35,Trinket items,Trinket,Green|Colorless|Sun,category,353097,owned sun-first tail
+/page/Item:Legendary_Shard_of_the_Mad_Gem,35,Trinket items,Trinket,Green|Colorless|Sun,category,353097,owned sun-first tail
+/page/Item:Demogorgon%27s_Reign,35,Trinket items,Trinket,Green|Yellow|Blue|Sun,category,353097,owned sun-first
+/page/Item:The_Sixth_Toe_of_the_Shadow_King,35,Trinket items,Trinket,Green|Yellow|Sun,category,353097,owned sun-first tail
+/page/Item:Legendary_Treasure_Hunter%27s_Spyglass_(level_36),36,Trinket items,Trinket,Green,category,353097,owned
