@@ -3663,3 +3663,130 @@ item_path,ml,category,slot,ordered_colors,source_kind,revision,status
 /page/Item:Legendary_Sword_of_Spiders,35,Long Swords,Weapon,Orange|Purple,category,671061,owned
 /page/Item:Legendary_Perfected_Longsword_of_the_Weapon_Master,35,Long Swords,Weapon,Orange|Purple,category,671061,owned
 /page/Item:Legendary_Longsword_of_the_Oozing_Hunger,35,Long Swords,Weapon,Orange|Purple,category,671061,owned
+/page/Item:Miasma%27s_Fang,2,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Dagger_of_Inquisition,2,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Bloodletter%27s_Knife,2,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Rhakmel%27s_Dagger,2,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Mutiny%27s_Tooth,2,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Sworn_Silver_Dagger,2,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Ethereal_Dagger,2,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Dagger_of_the_Liturgist,3,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Goldcursed_Dagger,3,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Sky_Pirate%27s_Dagger,4,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Phiarlan_Spy_Dagger,4,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Poniard_of_Pain,4,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Flotsam_(level_4),4,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Ornamented_Dagger_(level_4),4,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Ferrocrystal_Dagger,5,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Flamesalt_Dagger,5,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Whisperdoom%27s_Fang,6,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Grievous_Blade,6,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Onyxhorn,6,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Cursed_Shard,6,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Obsidian_Dagger,6,Daggers,Weapon,Purple,category,671053,owned
+/page/Item:Dagger_of_the_Deep_Ones,6,Daggers,Weapon,Purple,category,671053,owned
+/page/Item:Assassin%27s_Kiss,7,Daggers,Weapon,Purple,category,671053,owned
+/page/Item:Greenstone_Dagger,7,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Bottle_o%27_Rum,7,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Threnalian_War_Dagger,8,Daggers,Weapon,Red|Orange,category,671053,socket list hold
+/page/Item:Tenebrous_Stiletto,8,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Sheridan%27s_Wrack,8,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Nightforge_Stiletto,8,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Calamitous_Dagger,8,Daggers,Weapon,Red,category,671053,owned socket tail
+/page/Item:Flotsam_(level_8),8,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Ornamented_Dagger_(level_8),8,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Flint,10,Daggers,Weapon,Orange|Red,category,671053,owned
+/page/Item:Ancient_Vulkoorim_Dagger,10,Daggers,Weapon,Purple|Red,category,671053,owned
+/page/Item:Bejeweled_Letter_Opener,10,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Barovian%27s_Dagger,10,Daggers,Weapon,Red,category,671053,owned
+/page/Item:The_Dragon_Dagger,10,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Macabre_Dagger,10,Daggers,Weapon,Orange,category,671053,owned
+/page/Item:Perfected_Dagger_of_the_Weapon_Master,11,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Duergarcraft_Dagger,11,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Dagger_of_the_Oozing_Hunger,11,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Guardian_of_the_Liturgy,12,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Flotsam_(level_12),12,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Ornamented_Dagger_(level_12),12,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Dagger_of_the_Fallen_Age,13,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Dagger_of_the_Golden_Age,13,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Skiver,14,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Slice,14,Daggers,Weapon,Purple,category,671053,owned
+/page/Item:Dice,14,Daggers,Weapon,Purple,category,671053,owned
+/page/Item:Fell_Shiv_(level_14),14,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Deep_Demise,15,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Moonslice,15,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Sunslice,15,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Syranian_Dagger,15,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Fell_Shiv_(level_15),15,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Lamannian_Hunting_Dagger,16,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Fell_Shiv_(level_16),16,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Flotsam_(level_16),16,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Ornamented_Dagger_(level_16),16,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Shining_Reliquary_Dagger,18,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Defiled_Reliquary_Dagger,18,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Epic_Flint,20,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Epic_Bejeweled_Letter_Opener,20,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Epic_Sworn_Silver_Dagger,20,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Epic_Ethereal_Dagger,20,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Epic_Ancient_Vulkoorim_Dagger,20,Daggers,Weapon,Purple|Red,category,671053,owned
+/page/Item:Epic_Phiarlan_Spy_Dagger,20,Daggers,Weapon,Purple|Red,category,671053,owned
+/page/Item:Epic_Goldcursed_Dagger,20,Daggers,Weapon,Red|Colorless,category,671053,owned
+/page/Item:Epic_Flotsam_(level_20),20,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Epic_Ornamented_Dagger_(level_20),20,Daggers,Weapon,Orange,category,671053,owned
+/page/Item:Epic_Cursed_Shard,21,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Thunder-Forged_Alloy_Dagger,22,Daggers,Weapon,Orange,category,671053,owned
+/page/Item:Epic_Dagger_of_Inquisition,23,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Epic_Flotsam_(level_24),24,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Epic_Ornamented_Dagger_(level_24),24,Daggers,Weapon,Orange,category,671053,owned
+/page/Item:Epic_Obsidian_Dagger,25,Daggers,Weapon,Purple,category,671053,owned
+/page/Item:Fell_Shiv_(level_25),25,Daggers,Weapon,Red,category,671053,owned socket tail
+/page/Item:Epic_Assassin%27s_Kiss,26,Daggers,Weapon,Purple,category,671053,owned
+/page/Item:Fell_Shiv_(level_26),26,Daggers,Weapon,Red,category,671053,owned socket tail
+/page/Item:Legendary_Dagger_of_the_Deep_Ones,27,Daggers,Weapon,Purple,category,671053,owned
+/page/Item:Fell_Shiv_(level_27),27,Daggers,Weapon,Red,category,671053,owned socket tail
+/page/Item:Epic_Dice,28,Daggers,Weapon,Purple,category,671053,owned
+/page/Item:Epic_Slice,28,Daggers,Weapon,Purple,category,671053,owned
+/page/Item:Legendary_Deep_Demise,28,Daggers,Weapon,Red,category,671053,owned
+"/page/Item:Pain,_the_Half_of_Whole",28,Daggers,Weapon,Purple|Red,category,671053,owned
+"/page/Item:Suffering,_the_Half_of_Whole",28,Daggers,Weapon,Orange|Red,category,671053,owned
+/page/Item:Epic_Flotsam_(level_28),28,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Epic_Ornamented_Dagger_(level_28),28,Daggers,Weapon,Orange,category,671053,owned
+/page/Item:Legendary_Moonslice,29,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Legendary_Sunslice,29,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Legendary_Dagger_of_the_Liturgist,29,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Morninglord%27s_Dagger,29,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Legendary_Syranian_Dagger,29,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Legendary_Ferrocrystal_Dagger,29,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Legendary_Flamesalt_Dagger,29,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Legendary_Greenstone_Dagger,29,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Legendary_Alchemical_Dagger,29,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Dull_Dagger,29,Daggers,Weapon,Red|Orange,category,671053,socket list hold
+/page/Item:Keeper_of_the_Crimson_Covenant,29,Daggers,Weapon,Red|Orange,category,671053,socket list hold
+"/page/Item:Raellia,_the_Frostblade",29,Daggers,Weapon,Red|Orange,category,671053,socket list hold
+/page/Item:Nightmother%27s_Dagger,29,Daggers,Weapon,Orange,category,671053,owned
+/page/Item:Legendary_Phiarlan_Spy_Dagger,30,Daggers,Weapon,Purple|Orange,category,671053,socket list hold
+/page/Item:Legendary_Goldcursed_Dagger,30,Daggers,Weapon,Red|Orange,category,671053,socket list hold
+/page/Item:Legendary_Ancient_Vulkoorim_Dagger,30,Daggers,Weapon,Purple|Red,category,671053,owned
+/page/Item:Legendary_Bejeweled_Letter_Opener,30,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Legendary_Flint,30,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Legendary_Bottle_o%27_Rum,31,Daggers,Weapon,Red,category,671053,owned socket tail
+/page/Item:Dinosaur_Bone_Dagger,31,Daggers,Weapon,Orange|Purple,category,671053,owned socket tail
+/page/Item:Attuned_Bone_Dagger,31,Daggers,Weapon,Orange|Purple,category,671053,owned socket tail
+/page/Item:Legendary_Lamannian_Hunting_Dagger,31,Daggers,Weapon,Orange|Red,category,671053,owned
+/page/Item:Legendary_Shining_Reliquary_Dagger,32,Daggers,Weapon,Orange|Purple,category,671053,owned
+/page/Item:Legendary_Defiled_Reliquary_Dagger,32,Daggers,Weapon,Orange|Purple,category,671053,owned
+/page/Item:Legendary_Flotsam_(level_32),32,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Legendary_Ornamented_Dagger_(level_32),32,Daggers,Weapon,Orange,category,671053,owned
+/page/Item:Legendary_Dagger_of_the_Fallen_Age,33,Daggers,Weapon,Orange|Purple,category,671053,owned
+/page/Item:Legendary_Dagger_of_the_Golden_Age,33,Daggers,Weapon,Orange|Purple,category,671053,owned
+/page/Item:Dagger_of_the_Undying_Age,33,Daggers,Weapon,Orange|Purple,category,671053,owned socket tail
+/page/Item:Legendary_Poniard_of_Pain,33,Daggers,Weapon,Orange|Purple,category,671053,owned
+/page/Item:Legendary_Calamitous_Dagger,34,Daggers,Weapon,Orange|Purple,category,671053,owned socket tail
+/page/Item:Legendary_Cataclysmic_Dagger,34,Daggers,Weapon,Orange|Purple,category,671053,owned socket tail
+/page/Item:Legendary_The_Dragon_Dagger,34,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Legendary_Duergarcraft_Dagger,35,Daggers,Weapon,Orange|Purple,category,671053,owned
+/page/Item:Legendary_Perfected_Dagger_of_the_Weapon_Master,35,Daggers,Weapon,Orange|Purple,category,671053,owned
+/page/Item:Legendary_Dagger_of_the_Oozing_Hunger,35,Daggers,Weapon,Orange|Purple,category,671053,owned
+/page/Item:The_Deep_Father%27s_Fang,35,Daggers,Weapon,Orange|Purple,category,671053,owned
+/page/Item:Legendary_Flotsam_(level_36),36,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Legendary_Ornamented_Dagger_(level_36),36,Daggers,Weapon,Orange,category,671053,owned
