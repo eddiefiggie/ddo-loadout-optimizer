@@ -106,9 +106,9 @@ def test_item_link_and_pack_require_both_independent_sources():
 def test_fixed_socket_hosts_require_exact_complete_evidence():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owned = [r for r in raw if r.get("socket_source") == "wiki"]
-    assert len(owned) == 4922 and all("crafting" not in r for r in owned)
+    assert len(owned) == 4959 and all("crafting" not in r for r in owned)
     lists = HM.fixed_host_sockets()
-    assert len(lists) == 4827
+    assert len(lists) == 4864
     assert next(v for k, v in lists.items() if k[1] == "Black Wolfskin Cloak") == [
         "Green Augment Slot", "Yellow Augment Slot"]
     host = next(r for r in owned if r["name"] == "Cloak of Ice")
@@ -125,8 +125,8 @@ def test_fixed_socket_hosts_require_exact_complete_evidence():
 def test_mixed_socket_sources_preserve_prefix_and_reject_duplicate_socket():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     mixed = [r for r in raw if r.get("socket_source") == "wiki_tail"]
-    assert len(mixed) == 881
-    assert len(HM.fixed_host_sockets("owned socket tail")) == 874
+    assert len(mixed) == 890
+    assert len(HM.fixed_host_sockets("owned socket tail")) == 883
     for item in mixed:
         assert all(not marker.endswith(" Augment Slot") for marker in item["crafting"])
     host = next(r for r in mixed if r["name"] == "Downcast Stoic Cloak")

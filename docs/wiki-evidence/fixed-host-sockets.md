@@ -2,7 +2,7 @@
 
 The [receipt ledger](../../data/seed/compendium/fixed_host_sockets.csv) preserves the 297 supplied rows from the rendered [Back items equipment table](https://ddowiki.com/page/Category:Back_items) observed 2026-12-05 10:45 UTC. Revision 206371 belongs to the category page; its dynamic contents are dated by observation. Only the signed-off subset of rows is represented. Original literal links and ordered colors are retained even on holds. Six individual item revisions in the ledger come from the retained [bottles](chaos-in-a-bottle.md), [Dissonance robes](dissonance-robes.md), [Ironweave robe](ironweave-and-phoenix-robes.md) and [Golden Guile](epic-golden-guile.md) receipts.
 
-The Wiki supplies 8,628 sockets across 5,701 distinct hosts. Of these, 4,827 have only sockets and 874 retain a catalog-owned prefix of other crafting choices. Counting both copies of each migrated Long Bow, these receipts replace 8,763 raw socket declarations across 5,803 catalog records (4,922 socket-only and 881 mixed).
+The Wiki supplies 8,689 sockets across 5,747 distinct hosts. Of these, 4,864 have only sockets and 883 retain a catalog-owned prefix of other crafting choices. Counting both copies of each migrated Long Bow, these receipts replace 8,824 raw socket declarations across 5,849 catalog records (4,959 socket-only and 890 mixed).
 
 Build 12052026.5 adds 703 receipts to the ledger. They transfer ownership for 630 distinct hosts, leave 71 on the catalog, and corroborate two existing item receipts. The Hand, Waist, Feet and Eye cohorts add 711 receipts, bringing the ledger to 2,565.
 
@@ -113,3 +113,5 @@ The [Light Crossbows table](https://ddowiki.com/index.php?title=Category:Light_C
 The [Small shields table](https://ddowiki.com/index.php?title=Category:Small_shields&oldid=326877) rendered 48 item rows on 2026-12-05 at 23:26 UTC. All 44 supplied fixed lists matched exact identity, minimum level, colors and multiplicity. They supply 62 sockets across 33 socket-only and 11 mixed hosts. Fourteen receipt-bound 2|1 vectors preserve published order.
 
 The [Darts table](https://ddowiki.com/index.php?title=Category:Darts&oldid=671069) rendered 62 item rows on 2026-12-05 at 23:28 UTC. All 47 supplied fixed lists matched exact identity, minimum level, colors and multiplicity. They supply 62 sockets across 41 socket-only and six mixed hosts. Legendary Splintermast and The Immortal Sun Flask print Red then Purple. Their receipt-bound 2|1 vectors preserve the published Purple then Red order.
+
+The [Great Crossbows table](https://ddowiki.com/index.php?title=Category:Great_Crossbows&oldid=670931) rendered 59 item rows on 2026-12-05 at 23:30 UTC. All 46 supplied fixed lists matched exact identity, minimum level, colors, multiplicity and published order. They supply 61 sockets across 37 socket-only and nine mixed hosts.
