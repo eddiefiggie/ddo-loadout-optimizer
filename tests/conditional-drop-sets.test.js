@@ -11,10 +11,16 @@ atest("conditional roll identities and descriptions survive one physical selecti
   const {dataset, highs, vocab} = await solveEnv();
   const hosts = dataset.items.filter(h => h.roll_groups?.some(g => g.options.some(o => o.choice_name)));
   let count = 0;
+  const shivHosts = [];
   for (const h of hosts) {
     const group = h.roll_groups.find(g => g.options.some(o => o.choice_name));
     for (const opt of group.options.filter(o => o.choice_name)) {
-      count++;
+      if ([25, 26, 27].some(ml => h.variant_id === `Fell Shiv (level ${ml})`)) {
+        assert.equal(opt.stat, "Tendon Slice (on hit)");
+        shivHosts.push(h.variant_id);
+      } else {
+        count++;
+      }
       assert(vocab.suggestions.includes(opt.stat));
       assert(vocab.presence.has(opt.stat));
       assert(!vocab.magnitude.has(opt.stat));
@@ -33,6 +39,7 @@ atest("conditional roll identities and descriptions survive one physical selecti
     }
   }
   assert.equal(count, 32);
+  assert.deepStrictEqual(shivHosts.sort(), [25, 26, 27].map(ml => `Fell Shiv (level ${ml})`));
   const proc = "Tendon Slice (on hit)";
   const two = ["Drow Dagger of the Weapon Master", "Seal of House Dun'Robar"].map(id => dataset.items.find(h => h.variant_id === id));
   const targets = [proc, "Tendon Slice", "Tendon Slice Proc Chance"];
