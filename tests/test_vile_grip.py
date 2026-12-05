@@ -2,11 +2,11 @@
 import csv
 import hashlib
 import json
-from src.harvest_meta import load_structural_roster
 from collections import defaultdict
 from pathlib import Path
 
 from src import harvest_affixes as harvest
+from src.harvest_meta import load_structural_roster
 
 SEED = Path(harvest.SHARD_PATH).parent
 

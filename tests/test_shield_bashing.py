@@ -1,11 +1,11 @@
 """Rendered top-level Shield Bashing receipts and catalog placement."""
 import csv
-from src.harvest_meta import load_structural_roster
 import re
 from collections import Counter
 from pathlib import Path
 
 from src import harvest_affixes as harvest
+from src.harvest_meta import load_structural_roster
 
 SEED = Path(harvest.SHARD_PATH).parent
 

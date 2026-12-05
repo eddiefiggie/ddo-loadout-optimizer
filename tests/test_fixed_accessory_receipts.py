@@ -1,9 +1,9 @@
 import csv
-from src.harvest_meta import load_structural_roster
 from collections import defaultdict
 from pathlib import Path
 
 from src import harvest_affixes
+from src.harvest_meta import load_structural_roster
 
 
 def test_accessory_source_positions_copies_and_held_labels():

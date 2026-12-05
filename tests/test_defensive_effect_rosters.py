@@ -1,11 +1,11 @@
 """Direct defensive-effect receipts are scoped to individual identities."""
 import csv
 import json
-from src.harvest_meta import load_structural_roster
 from collections import Counter, defaultdict
 from pathlib import Path
 
 from src import harvest_affixes as harvest, harvest_meta
+from src.harvest_meta import load_structural_roster
 
 SEED = Path(harvest.SHARD_PATH).parent
 

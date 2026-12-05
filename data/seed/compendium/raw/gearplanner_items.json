@@ -7053,7 +7053,7 @@
                 "value": "23"
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Green Augment Slot",
             "Yellow Augment Slot",
@@ -7379,7 +7379,7 @@
                 "value": 1
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Green Augment Slot",
             "Yellow Augment Slot",
@@ -10951,7 +10951,7 @@
                 "value": 1
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Green Augment Slot",
             "Yellow Augment Slot",
@@ -11405,7 +11405,7 @@
                 "value": 1
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Green Augment Slot",
             "Yellow Augment Slot",
@@ -11694,7 +11694,7 @@
                 "value": 1
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Green Augment Slot",
             "Yellow Augment Slot",
@@ -15501,7 +15501,7 @@
                 "value": "37"
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Green Augment Slot",
             "Yellow Augment Slot",
@@ -16097,7 +16097,7 @@
                 "value": "9"
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Sealed in Undeath",
             "Moon Augment Slot",
@@ -16333,7 +16333,7 @@
                 "value": "2"
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Green Augment Slot",
             "Yellow Augment Slot",
@@ -16362,7 +16362,7 @@
                 "value": "3"
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Green Augment Slot",
             "Yellow Augment Slot",
@@ -17330,7 +17330,7 @@
                 "value": 1
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Green Augment Slot",
             "Yellow Augment Slot",
@@ -21901,7 +21901,7 @@
                 "value": "3"
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Green Augment Slot",
             "Yellow Augment Slot",
@@ -25799,7 +25799,7 @@
                 "value": "14"
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Green Augment Slot",
             "Yellow Augment Slot",
@@ -29756,7 +29756,7 @@
                 "value": "12"
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Green Augment Slot",
             "Yellow Augment Slot",
@@ -35096,7 +35096,7 @@
                 "value": "30"
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Sun Augment Slot",
             "Green Augment Slot",
@@ -35509,7 +35509,7 @@
                 "value": 1
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Green Augment Slot",
             "Yellow Augment Slot",
@@ -36127,7 +36127,7 @@
     },
     {
         "affixes": [],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Claw (Accessory) (artifact)",
             "Fang (Accessory) (artifact)",
@@ -36145,7 +36145,7 @@
     },
     {
         "affixes": [],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Claw (Accessory) (artifact)",
             "Fang (Accessory) (artifact)",
@@ -36163,7 +36163,7 @@
     },
     {
         "affixes": [],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Claw (Accessory) (artifact)",
             "Fang (Accessory) (artifact)",
@@ -36358,7 +36358,7 @@
     },
     {
         "affixes": [],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Claw (Accessory) (artifact)",
             "Fang (Accessory) (artifact)",
@@ -36900,7 +36900,7 @@
     },
     {
         "affixes": [],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Claw (Accessory) (artifact)",
             "Fang (Accessory) (artifact)",
@@ -37051,7 +37051,7 @@
     },
     {
         "affixes": [],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Claw (Accessory) (artifact)",
             "Fang (Accessory) (artifact)",
@@ -38876,7 +38876,7 @@
                 "value": "8"
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Green Augment Slot",
             "Yellow Augment Slot",
@@ -38953,7 +38953,7 @@
                 "value": "11"
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Green Augment Slot",
             "Yellow Augment Slot",
@@ -64540,7 +64540,7 @@
                 "value": 1
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Green Augment Slot",
             "Yellow Augment Slot",
@@ -66439,7 +66439,7 @@
                 "value": "37"
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Green Augment Slot",
             "Yellow Augment Slot",
@@ -66527,7 +66527,7 @@
                 "value": 1
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Green Augment Slot",
             "Yellow Augment Slot",
@@ -72944,7 +72944,7 @@
                 "value": 1
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Sealed in Undeath",
             "Moon Augment Slot",
@@ -73612,7 +73612,7 @@
                 "value": "16"
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Moon Augment Slot",
             "Green Augment Slot",
@@ -75017,7 +75017,7 @@
                 "value": "37"
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Green Augment Slot",
             "Yellow Augment Slot",
@@ -76177,7 +76177,7 @@
                 "value": "2"
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Green Augment Slot",
             "Yellow Augment Slot",
@@ -79925,7 +79925,7 @@
                 "value": "16"
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Sun Augment Slot",
             "Green Augment Slot",
@@ -82162,7 +82162,7 @@
                 "value": "48"
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Green Augment Slot",
             "Yellow Augment Slot",
@@ -88779,7 +88779,7 @@
                 "value": "37"
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Green Augment Slot",
             "Yellow Augment Slot",
@@ -90067,7 +90067,7 @@
                 "value": "15"
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Moon Augment Slot",
             "Green Augment Slot",
@@ -90532,7 +90532,7 @@
                 "value": "23"
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Green Augment Slot",
             "Yellow Augment Slot",
@@ -93687,7 +93687,7 @@
     },
     {
         "affixes": [],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Dolorous (Accessory)",
             "Melancholic (Accessory)",
@@ -114018,7 +114018,7 @@
                 "value": 1
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Dolorous (Accessory)",
             "Melancholic (Accessory)",
@@ -132188,7 +132188,7 @@
                 "value": "2"
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Green Augment Slot",
             "Yellow Augment Slot",
@@ -155928,7 +155928,7 @@
                 "value": "21"
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Moon Augment Slot",
             "Green Augment Slot",
@@ -159103,7 +159103,7 @@
                 "value": "11"
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Green Augment Slot",
             "Yellow Augment Slot",
@@ -163370,7 +163370,7 @@
                 "value": 1
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Green Augment Slot",
             "Yellow Augment Slot",
@@ -164211,7 +164211,7 @@
                 "value": "3"
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Green Augment Slot",
             "Yellow Augment Slot",
@@ -171669,7 +171669,7 @@
                 "value": "4"
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Moon Augment Slot",
             "Green Augment Slot",
@@ -174091,7 +174091,7 @@
                 "value": "12"
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Green Augment Slot",
             "Yellow Augment Slot",
@@ -174120,7 +174120,7 @@
                 "value": "50"
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Green Augment Slot",
             "Yellow Augment Slot",
@@ -174149,7 +174149,7 @@
                 "value": "56"
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Green Augment Slot",
             "Yellow Augment Slot",
@@ -174183,7 +174183,7 @@
                 "value": "12"
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Green Augment Slot",
             "Yellow Augment Slot",
@@ -174249,7 +174249,7 @@
                 "value": "157"
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Green Augment Slot",
             "Yellow Augment Slot",
@@ -174293,7 +174293,7 @@
                 "value": "5"
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Green Augment Slot",
             "Yellow Augment Slot",
@@ -174359,7 +174359,7 @@
                 "value": 1
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Green Augment Slot",
             "Yellow Augment Slot",
@@ -174393,7 +174393,7 @@
                 "value": "10"
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Green Augment Slot",
             "Yellow Augment Slot",
@@ -174464,7 +174464,7 @@
                 "value": "11"
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Green Augment Slot",
             "Yellow Augment Slot",
@@ -174503,7 +174503,7 @@
                 "value": 1
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Green Augment Slot",
             "Yellow Augment Slot",
@@ -174709,7 +174709,7 @@
                 "value": "305"
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Green Augment Slot",
             "Yellow Augment Slot",
@@ -174748,7 +174748,7 @@
                 "value": 1
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Green Augment Slot",
             "Yellow Augment Slot",
@@ -174836,7 +174836,7 @@
                 "value": "305"
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Green Augment Slot",
             "Yellow Augment Slot",
@@ -174880,7 +174880,7 @@
                 "value": "2"
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Green Augment Slot",
             "Yellow Augment Slot",
@@ -174919,7 +174919,7 @@
                 "value": 1
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Green Augment Slot",
             "Yellow Augment Slot",
@@ -179155,7 +179155,7 @@
                 "value": 1
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Green Augment Slot",
             "Yellow Augment Slot",
@@ -179218,7 +179218,7 @@
                 "value": "23"
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Green Augment Slot",
             "Yellow Augment Slot",
@@ -183379,7 +183379,7 @@
                 "value": 1
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Green Augment Slot",
             "Yellow Augment Slot",
@@ -185418,7 +185418,7 @@
                 "value": "7"
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Sealed in Gloom",
             "Moon Augment Slot",
@@ -185806,7 +185806,7 @@
                 "value": "21"
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Green Augment Slot",
             "Yellow Augment Slot",
@@ -187459,7 +187459,7 @@
                 "value": "11"
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Green Augment Slot",
             "Yellow Augment Slot",
@@ -196195,7 +196195,7 @@
                 "value": "37"
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Green Augment Slot",
             "Yellow Augment Slot",
@@ -196255,7 +196255,7 @@
                 "value": "37"
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Green Augment Slot",
             "Yellow Augment Slot",
@@ -204386,7 +204386,7 @@
                 "value": "37"
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Green Augment Slot",
             "Yellow Augment Slot",
@@ -205257,7 +205257,7 @@
                 "value": "14"
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Green Augment Slot",
             "Yellow Augment Slot",
@@ -207573,7 +207573,7 @@
                 "value": 1
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Sealed in Gloom",
             "Sun Augment Slot",
@@ -210152,7 +210152,7 @@
                 "value": "8"
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Green Augment Slot",
             "Yellow Augment Slot",
@@ -210210,7 +210210,7 @@
     },
     {
         "affixes": [],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Dolorous (Accessory)",
             "Melancholic (Accessory)",
@@ -210586,7 +210586,7 @@
                 "value": "3"
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Green Augment Slot",
             "Yellow Augment Slot",
@@ -210697,7 +210697,7 @@
                 "value": "11"
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Green Augment Slot",
             "Yellow Augment Slot",
@@ -211364,7 +211364,7 @@
                 "value": "5"
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Green Augment Slot",
             "Yellow Augment Slot",
@@ -212240,7 +212240,7 @@
                 "value": "23"
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Green Augment Slot",
             "Yellow Augment Slot",
@@ -212468,7 +212468,7 @@
                 "value": "3"
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Green Augment Slot",
             "Yellow Augment Slot",
@@ -212539,7 +212539,7 @@
                 "value": "17"
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Green Augment Slot",
             "Yellow Augment Slot",
@@ -212621,7 +212621,7 @@
     },
     {
         "affixes": [],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Dolorous (Accessory)",
             "Melancholic (Accessory)",
@@ -212687,7 +212687,7 @@
                 "value": "23"
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Green Augment Slot",
             "Yellow Augment Slot",
@@ -212987,7 +212987,7 @@
                 "value": "39"
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Sealed in Gloom",
             "Sun Augment Slot",
@@ -213224,7 +213224,7 @@
                 "value": "11"
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Green Augment Slot",
             "Yellow Augment Slot",
@@ -214051,7 +214051,7 @@
     },
     {
         "affixes": [],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Dolorous (Accessory)",
             "Melancholic (Accessory)",
@@ -214335,7 +214335,7 @@
     },
     {
         "affixes": [],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Dolorous (Accessory)",
             "Melancholic (Accessory)",
@@ -214443,7 +214443,7 @@
                 "value": "9"
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Green Augment Slot",
             "Yellow Augment Slot",
@@ -215261,7 +215261,7 @@
                 "value": "9"
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Green Augment Slot",
             "Yellow Augment Slot",
@@ -215561,7 +215561,7 @@
                 "value": "11"
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Green Augment Slot",
             "Yellow Augment Slot",
@@ -215752,7 +215752,7 @@
                 "value": "3"
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Green Augment Slot",
             "Yellow Augment Slot",
@@ -215928,7 +215928,7 @@
                 "value": "8"
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Green Augment Slot",
             "Yellow Augment Slot",
@@ -215995,7 +215995,7 @@
                 "value": "6"
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Green Augment Slot",
             "Yellow Augment Slot",
@@ -216047,7 +216047,7 @@
                 "value": "6"
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Green Augment Slot",
             "Yellow Augment Slot",
@@ -216078,7 +216078,7 @@
                 "value": "6"
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Green Augment Slot",
             "Yellow Augment Slot",
@@ -216109,7 +216109,7 @@
                 "value": "6"
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Green Augment Slot",
             "Yellow Augment Slot",
@@ -216140,7 +216140,7 @@
                 "value": "6"
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Green Augment Slot",
             "Yellow Augment Slot",
@@ -216192,7 +216192,7 @@
                 "value": "22"
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Green Augment Slot",
             "Yellow Augment Slot",
@@ -216317,7 +216317,7 @@
                 "value": 1
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Green Augment Slot",
             "Yellow Augment Slot",
@@ -216672,7 +216672,7 @@
                 "value": "22"
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Green Augment Slot",
             "Yellow Augment Slot",
@@ -216708,7 +216708,7 @@
                 "value": "16"
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Green Augment Slot",
             "Yellow Augment Slot",
@@ -219321,7 +219321,7 @@
                 "value": "8"
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Nearly Finished",
             "Green Augment Slot",
@@ -220762,7 +220762,7 @@
     },
     {
         "affixes": [],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Sealed in Gloom",
             "Moon Augment Slot",
@@ -227306,7 +227306,7 @@
                 "value": "4"
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Moon Augment Slot",
             "Green Augment Slot",
@@ -227454,7 +227454,7 @@
                 "value": "8"
             }
         ],
-        "artifact": true,
+        "artifact_source": "wiki",
         "crafting": [
             "Moon Augment Slot",
             "Green Augment Slot",

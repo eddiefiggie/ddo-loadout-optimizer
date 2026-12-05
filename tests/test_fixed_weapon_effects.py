@@ -1,11 +1,11 @@
 """Independent table fingerprints, physical copy counts and placement compatibility."""
 import csv
 import hashlib
-from src.harvest_meta import load_structural_roster
 from collections import Counter, defaultdict
 from pathlib import Path
 
 from src import harvest_affixes
+from src.harvest_meta import load_structural_roster
 
 SEED = Path(harvest_affixes.SHARD_PATH).parent
 LABELS = {"Maiming", "Vampirism", "Silver", "Adamantine", "Sovereign Vorpal",

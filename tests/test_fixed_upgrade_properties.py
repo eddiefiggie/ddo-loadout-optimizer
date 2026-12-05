@@ -1,9 +1,9 @@
 import csv
-from src.harvest_meta import load_structural_roster
 from collections import Counter
 from pathlib import Path
 
 from src import harvest_affixes
+from src.harvest_meta import load_structural_roster
 
 
 def test_exact_upgrade_hosts_positions_and_duplicate_copies():

@@ -1,10 +1,10 @@
 import csv
 import json
-from src.harvest_meta import load_structural_roster
 from collections import Counter
 from pathlib import Path
 
 from src import harvest_affixes
+from src.harvest_meta import load_structural_roster
 
 
 def test_item_receipts_have_unique_typed_positions_and_no_raw_duplicate():

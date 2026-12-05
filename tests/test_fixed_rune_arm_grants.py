@@ -1,10 +1,10 @@
 """Exact fixed Imbue and Blast placements in the observed Rune Arms table."""
 import csv
 import json
-from src.harvest_meta import load_structural_roster
 from pathlib import Path
 
 from src import harvest_affixes
+from src.harvest_meta import load_structural_roster
 
 
 def test_rune_arm_receipts_preserve_rank_order_and_separate_blast():

@@ -1,11 +1,11 @@
 """Fixed roster entries preserve printed level, physical identity and multiplicity."""
 import csv
 import json
-from src.harvest_meta import load_structural_roster
 from collections import Counter, defaultdict
 from pathlib import Path
 
 from src import harvest_affixes as harvest
+from src.harvest_meta import load_structural_roster
 
 
 def test_fixed_fear_metalline_receipts():

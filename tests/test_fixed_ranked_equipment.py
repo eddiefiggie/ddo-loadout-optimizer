@@ -1,10 +1,10 @@
 import csv
 import json
-from src.harvest_meta import load_structural_roster
 from collections import Counter, defaultdict
 from pathlib import Path
 
 from src import harvest_affixes
+from src.harvest_meta import load_structural_roster
 
 
 def test_ranked_equipment_receipts_match_catalog_identity_and_copy_counts():

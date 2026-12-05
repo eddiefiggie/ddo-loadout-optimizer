@@ -1,11 +1,11 @@
 """Preserve the physical placement and independently typed rank of each fixed grant."""
 import csv
 import json
-from src.harvest_meta import load_structural_roster
 from collections import Counter
 from pathlib import Path
 
 from src import harvest_affixes as harvest
+from src.harvest_meta import load_structural_roster
 
 
 def test_fixed_combat_rank_receipts():

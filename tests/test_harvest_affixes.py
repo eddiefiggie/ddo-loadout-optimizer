@@ -10,6 +10,7 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
+from src.harvest_meta import load_structural_roster
 from src import harvest_affixes as HA  # noqa: E402
 from src import planner_items  # noqa: E402
 
@@ -75,8 +76,7 @@ def test_values_use_gear_planners_spelling():
 
 
 def test_the_committed_shard_covers_the_vendored_dump():
-    with open(planner_items.RAW_PATH, encoding="utf-8") as fh:
-        raw = json.load(fh)
+    raw = load_structural_roster(planner_items.RAW_PATH)
     _, st = HA.apply(raw, HA.load())
     assert st["problems"] == [] and st["records"] > 3000
 
@@ -288,8 +288,7 @@ def test_rune_arm_table_reconstructs_all_owned_fields_and_keeps_three_holds():
     from collections import Counter
     tiers = HA._charge_tiers()
     assert Counter(tier for _, tier in tiers.values()) == {"2": 11, "3": 18, "4": 18, "5": 79}
-    with open(planner_items.RAW_PATH, encoding="utf-8") as stream:
-        raw = json.load(stream)
+    raw = load_structural_roster(planner_items.RAW_PATH)
     def charge(item):
         return [a for a in item['affixes'] if a['name'] == 'Maximum Charge Tier']
     assert {i['url'] for i in raw if charge(i)} == {
@@ -309,8 +308,7 @@ def test_minor_artifact_capacity_matches_each_printed_item_and_level():
     from collections import Counter
     capacities = HA._artifact_capacities()
     assert Counter(capacities.values()) == {"1": 1, "3": 37, "4": 34, "5": 29}
-    with open(planner_items.RAW_PATH, encoding="utf-8") as stream:
-        raw = json.load(stream)
+    raw = load_structural_roster(planner_items.RAW_PATH)
     name = "Max Filigree Slots"
     assert [i["name"] for i in raw if any(a["name"] == name for a in i["affixes"])] == ["The Brass Admiral"]
     result, _ = HA.apply(raw, HA.load())
@@ -337,8 +335,7 @@ def test_shield_bonus_table_replaces_only_exact_shield_fields():
     assert Counter(kind for _, _, kind in bonuses) == {
         "Large shields": 119, "Small shields": 48, "Bucklers": 56, "Tower shields": 72,
     }
-    with open(planner_items.RAW_PATH, encoding="utf-8") as stream:
-        raw = json.load(stream)
+    raw = load_structural_roster(planner_items.RAW_PATH)
 
     def key(item):
         return item.get("url"), item.get("ml"), item.get("type")
@@ -389,8 +386,7 @@ def test_rendered_armor_table_fingerprints_and_affix_placement():
         assert (len(lines), digest) == expected[key]
 
     bonuses = HA._armor_bonuses()
-    with open(planner_items.RAW_PATH, encoding="utf-8") as stream:
-        raw = json.load(stream)
+    raw = load_structural_roster(planner_items.RAW_PATH)
     def identity(item):
         return item.get("url"), item.get("ml")
     def armor_affixes(item):
@@ -422,8 +418,7 @@ def test_cloth_armor_receipt_and_order():
     assert len(set(lines)) == len(rows) == 251
     assert hashlib.sha256("\n".join(sorted(lines)).encode()).hexdigest() == (
         "256817f38a8bdd74f6937801e0cd173a78d21dc49e82adea7ce977d8ded92f0b")
-    with open(planner_items.RAW_PATH) as stream:
-        raw = [i for i in json.load(stream) if i["type"] == "Cloth armor"]
+    raw = [i for i in load_structural_roster(planner_items.RAW_PATH) if i["type"] == "Cloth armor"]
     receipt = {(r["item_path"], int(r["minimum_level"])): r for r in rows}
     grants = HA._cloth_armor_grants()
     assert len(grants) == 219 and sum(map(len, grants.values())) == 273

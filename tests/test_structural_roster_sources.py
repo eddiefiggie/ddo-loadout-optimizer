@@ -42,3 +42,16 @@ def test_structural_owner_requires_revision_values_and_an_exact_url_identity():
         except ValueError:
             continue
         raise AssertionError("unverified, duplicate or mismatched source was accepted")
+
+
+def test_minor_artifact_requires_its_own_listed_path_and_ml():
+    item = {"name": "A", "ml": 32, "url": "/page/Item:A", "artifact_source": "wiki"}
+    key = (item["url"], item["ml"])
+    assert list(HM.resolve_structure([item], artifact_roster={key}))[0]["artifact"] is True
+    for row, keys in [(item, set()), (dict(item, ml=31), {key}), (dict(item, artifact=True), {key})]:
+        try:
+            list(HM.resolve_structure([row], artifact_roster=keys))
+        except ValueError as exc:
+            assert "Minor Artifact" in str(exc)
+        else:
+            raise AssertionError("an unverified artifact flag was accepted")

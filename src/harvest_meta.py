@@ -140,10 +140,10 @@ def category_item_paths():
     return paths
 
 
-def resolve_structure(items, shard=None, paths=None):
+def resolve_structure(items, shard=None, paths=None, artifact_roster=None):
     """Resolve only explicitly owned fields, preserving row order and duplicate hosts."""
     for item in items:
-        if "structure_source" not in item and "url_source" not in item:
+        if not any(k in item for k in ("structure_source", "url_source", "artifact_source")):
             yield item
             continue
         if "structure_source" in item:
@@ -165,6 +165,15 @@ def resolve_structure(items, shard=None, paths=None):
                 raise ValueError(f"{key}: missing or duplicate category URL source")
             item = dict(item, url=paths[key])
             del item["url_source"]
+        if "artifact_source" in item:
+            if artifact_roster is None:
+                from src.harvest_affixes import _artifact_capacities
+                artifact_roster = _artifact_capacities()
+            identity = (item["url"], item["ml"])
+            if item["artifact_source"] != "wiki" or "artifact" in item or identity not in artifact_roster:
+                raise ValueError(f"{identity}: missing or duplicate Minor Artifact listing")
+            item = dict(item, artifact=True)
+            del item["artifact_source"]
         yield dict(sorted(item.items()))
 
 

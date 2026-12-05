@@ -159,12 +159,8 @@ def test_the_overlay_refuses_a_slot_label_outside_the_frozen_registry():
 
 def _planner():
     """The pinned gear-planner snapshot, read the same way by every test here."""
-    recs = B.load_planner_records() if hasattr(B, "load_planner_records") else None
-    if recs is None:  # loader name differs; read the raw seed directly
-        with open(os.path.join(ROOT, "data", "seed", "compendium", "raw",
-                               "gearplanner_items.json"), encoding="utf-8") as fh:
-            recs = json.load(fh)
-    return recs
+    from src import harvest_meta, planner_items
+    return harvest_meta.load_structural_roster(planner_items.RAW_PATH)
 
 
 def test_every_final_is_rederived_from_its_own_raw():

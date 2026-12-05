@@ -11,6 +11,7 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
+from src.harvest_meta import load_structural_roster
 from src import crafting_catalog, harvest_affixes, planner_items  # noqa: E402
 from src import upgraded_items  # noqa: E402
 
@@ -148,8 +149,7 @@ def test_a_no_stat_ruling_fails_once_upstream_carries_a_pool():
 # ---- the real shard against the real upstream dump ----------------------------------
 
 def test_wiki_upgrade_inputs_expand_all_marked_hosts_without_the_raw_menu():
-    with open(planner_items.RAW_PATH, encoding="utf-8") as fh:
-        raw = json.load(fh)
+    raw = load_structural_roster(planner_items.RAW_PATH)
     with open(crafting_catalog.CRAFTING_PATH, encoding="utf-8") as fh:
         assert upgraded_items.POOL_KEY not in json.load(fh)
     shard = upgraded_items.load_shard()
