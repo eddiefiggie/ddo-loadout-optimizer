@@ -99,11 +99,15 @@ def elemental_resistance_choices():
     for element in ("Acid", "Cold", "Electric", "Fire", "Sonic"):
         stat = element + " Resistance"
         for ml, value in zip((*LEVELS, 36), range(5, 51, 5), strict=True):
-            yield "Yellow", {
+            stone = {
                 "name": f"Topaz of {stat} {value}", "ml": ml,
                 "wiki_url": "https://ddowiki.com/page/Augment_Slot",
                 "affixes": [{"name": stat, "type": "Enhancement", "value": str(value)}],
             }
+            # Both ML36 infoboxes name this vendor (ml36-augment-tier.md).
+            if ml == 36 and element in ("Fire", "Sonic"):
+                stone["quests"] = ["Randall Lyric (Gravenhollow)"]
+            yield "Yellow", stone
 
 
 def apply(catalog, records=None):

@@ -18,7 +18,8 @@ def _raises(exc, fn, *args, **kwargs):
 def test_remaining_upstream_pool_inventory():
     cat = CC.load_catalog()
     assert isinstance(cat, dict)
-    assert len(cat) == 33
+    assert len(cat) == 31
+    assert {"Slaver's Bonus Slot", "Legendary Slaver's Bonus Slot"}.isdisjoint(cat)
     assert {k for k in cat if k.endswith("(Accessory) (artifact)")} == {
         "Horn (Accessory) (artifact)",
     }
@@ -123,7 +124,7 @@ def test_native_mixed_color_augment_membership_and_ownership():
                 "https://ddowiki.com/?oldid=" + str(rev), ml, [quest])
 
 
-def test_ml36_menu_matches_complete_wiki_inventory_with_six_typed_fields_held():
+def test_ml36_menu_matches_complete_wiki_inventory_with_six_standard_table_receipts():
     import json
     from src import ml36_stones
     root = os.path.join(os.path.dirname(__file__), "..")
@@ -133,10 +134,10 @@ def test_ml36_menu_matches_complete_wiki_inventory_with_six_typed_fields_held():
         raw = json.load(fh)
     cat = CC.load_catalog()
     owned = {name: rev for _, name, rev, *_ in ml36_stones.rows()}
-    held = {"Sapphire of Protection +12"} | {
+    standard = {"Sapphire of Protection +12"} | {
         f"Topaz of {element} Resistance 50" for element in ("Acid", "Cold", "Electric", "Fire", "Sonic")}
     assert len(owned) == len(set(owned.values())) == 57
-    assert set(owned) == set(harvest) - held
+    assert set(owned) == set(harvest) - standard
     locations = set()
     for color in ("Colorless", "Red", "Blue", "Yellow"):
         key = color + " Augment Slot"
@@ -144,12 +145,14 @@ def test_ml36_menu_matches_complete_wiki_inventory_with_six_typed_fields_held():
         assert [o["name"] for o in menu] == sorted(o["name"] for o in menu)
         actual = [o for o in menu if o.get("ml") == 36 and o["name"] in harvest]
         assert len(actual) == sum(x["color"] == color for x in harvest.values())
-        assert {o["name"] for o in raw[key]["*"]}.isdisjoint(owned)
+        assert {o["name"] for o in raw[key]["*"]}.isdisjoint(set(owned) | standard)
         for opt in actual:
             name = opt["name"]
             assert harvest[name]["color"] == color
             if name in owned:
                 assert opt["wiki_url"] == f"https://ddowiki.com/?oldid={owned[name]}"
+            if name in standard:
+                assert opt["wiki_url"] == "https://ddowiki.com/page/Augment_Slot"
             if opt.get("quests"):
                 assert opt["quests"] == ["Randall Lyric (Gravenhollow)"]
                 locations.add(name)
