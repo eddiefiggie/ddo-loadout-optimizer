@@ -91,3 +91,5 @@ def named_hub_choices():
                 presence("You also gain immunity to Mind-Altering Enchantments as if you were under the effects of the Protection from Evil spell"))
     yield stone("Red", "Deconstructor", 28, "Brothers of the Forge", presence("Adamantine"), presence("Destruction"),
                 presence("6 to 36 bonus Rust damage on hit vs Constructs"))
+    yield stone("Purple", "The Blackstone Liturgy", 32, "Fire Over Morgrave", implement,
+                ("Negative Spell Power", "Equipment", "153"), ("Poison Spell Power", "Equipment", "153"))

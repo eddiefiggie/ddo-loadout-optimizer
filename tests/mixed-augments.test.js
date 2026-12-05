@@ -46,3 +46,20 @@ atest("each Wiki Weapon Claw serves its original pinned weapon and same-type max
     }
   }
 });
+
+atest("Blackstone Liturgy grants both spell powers, taking the Equipment maximum per channel", async () => {
+  const { dataset, highs } = await solveEnv();
+  const stone = dataset.items.find(row => row.variant_id === "The Blackstone Liturgy");
+  const base = dataset.items.find(row => row.category !== "augment" && row.augment_slots_norm?.colors.includes("Purple"));
+  const targets = ["Nullification", "Poison Spell Power"];
+  for (const [negative, poison] of [[0, 0], [170, 0], [0, 170]]) {
+    const host = { ...base, affixes: targets.map((name, i) => ({
+      name, type: "Equipment", value: [negative, poison][i], unit: "flat", eligible: true,
+    })) };
+    const model = buildModel([host, stone], { mlCap: 36, targets, pinnedAugments: [stone.variant_id] });
+    const result = await solveLexicographic(model, highs);
+    assert.strictEqual(result.status, "optimal");
+    assert.ok(result.augmentsPlaced.some(row => row.variant_id === stone.variant_id));
+    assert.deepStrictEqual(targets.map(stat => result.perTarget[stat]), [Math.max(153, negative), Math.max(153, poison)]);
+  }
+});

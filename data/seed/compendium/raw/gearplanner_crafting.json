@@ -1758,29 +1758,6 @@
             }
         ]
     },
-    "Purple Augment Slot": {
-        "*": [
-            {
-                "affixes": [
-                    {
-                        "name": "item becomes a Spellcasting Implement",
-                        "type": "Bool",
-                        "value": 1
-                    },
-                    {
-                        "name": "Negative Spell Power",
-                        "type": "Equipment",
-                        "value": "153"
-                    }
-                ],
-                "ml": 32,
-                "name": "The Blackstone Liturgy",
-                "quests": [
-                    "Fire Over Morgrave"
-                ]
-            }
-        ]
-    },
     "Random effect": {
         "Dream Edge": [
             {

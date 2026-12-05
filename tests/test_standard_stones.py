@@ -105,7 +105,7 @@ def test_named_hub_stones_keep_ordered_payloads_locations_and_physical_removal()
         raw = json.load(source)
     catalog = crafting_catalog.load_catalog()
     choices = list(named_socket_stones.named_hub_choices())
-    assert Counter(color for color, _ in choices) == {"Red": 11, "Sun": 2, "Orange": 1}
+    assert Counter(color for color, _ in choices) == {"Red": 11, "Sun": 2, "Orange": 1, "Purple": 1}
     for color, option in choices:
         key = color + " Augment Slot"
         assert option["name"] not in {r["name"] for r in raw.get(key, {}).get("*", [])}
