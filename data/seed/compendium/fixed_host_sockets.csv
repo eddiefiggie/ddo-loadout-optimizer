@@ -5671,3 +5671,50 @@ item_path,ml,category,slot,ordered_colors,source_kind,revision,status
 /page/Item:Warsword_Shield,10,Small shields,Offhand,Orange,category,326877,owned
 /page/Item:Weathered_Targe,10,Small shields,Offhand,Purple,category,326877,owned
 /page/Item:Wreckage_of_the_Drowned_Rat,7,Small shields,Offhand,Red,category,326877,owned
+/page/Item:Sworn_Silver_Dart,2,Darts,Weapon,Red,category,671069,owned
+/page/Item:Ethereal_Dart,2,Darts,Weapon,Red,category,671069,owned
+/page/Item:Spectre_Striker,3,Darts,Weapon,Red,category,671069,owned
+/page/Item:Splintermast,3,Darts,Weapon,Red,category,671069,owned
+/page/Item:Ball_o%27_Yarn,4,Darts,Weapon,Red,category,671069,owned
+/page/Item:Ferrocrystal_Dart,5,Darts,Weapon,Red,category,671069,owned
+/page/Item:Flamesalt_Dart,5,Darts,Weapon,Red,category,671069,owned
+/page/Item:Nightforge_Spike,8,Darts,Weapon,Red,category,671069,owned
+/page/Item:Calamitous_Dart,8,Darts,Weapon,Red,category,671069,owned socket tail
+/page/Item:Barovian%27s_Dart,10,Darts,Weapon,Red,category,671069,owned
+/page/Item:Macabre_Dart,10,Darts,Weapon,Orange,category,671069,owned
+/page/Item:Duergarcraft_Dart,11,Darts,Weapon,Red,category,671069,owned
+/page/Item:Dart_of_the_Oozing_Hunger,11,Darts,Weapon,Red,category,671069,owned
+/page/Item:Dart_of_the_Fallen_Age,13,Darts,Weapon,Red,category,671069,owned
+/page/Item:Dart_of_the_Golden_Age,13,Darts,Weapon,Red,category,671069,owned
+/page/Item:Returning_Snowball,14,Darts,Weapon,Orange,category,671069,owned
+/page/Item:Syranian_Dart,15,Darts,Weapon,Red,category,671069,owned
+/page/Item:Twisted_Missile,17,Darts,Weapon,Red,category,671069,owned
+/page/Item:Shining_Reliquary_Dart,18,Darts,Weapon,Red,category,671069,owned
+/page/Item:Defiled_Reliquary_Dart,18,Darts,Weapon,Red,category,671069,owned
+/page/Item:Epic_Sworn_Silver_Dart,20,Darts,Weapon,Red,category,671069,owned
+/page/Item:Epic_Ethereal_Dart,20,Darts,Weapon,Red,category,671069,owned
+/page/Item:Epic_Splintermast,20,Darts,Weapon,Red|Colorless,category,671069,owned
+/page/Item:Thunder-Forged_Alloy_Dart,22,Darts,Weapon,Orange,category,671069,owned
+/page/Item:Coffin_Nail,24,Darts,Weapon,Red,category,671069,owned
+/page/Item:Epic_Returning_Snowball,27,Darts,Weapon,Orange,category,671069,owned
+/page/Item:Legendary_Spectre_Striker,29,Darts,Weapon,Red,category,671069,owned
+/page/Item:Legendary_Twisted_Missile,29,Darts,Weapon,Red,category,671069,owned
+/page/Item:Morninglord%27s_Dart,29,Darts,Weapon,Red,category,671069,owned
+/page/Item:Nightmother%27s_Dart,29,Darts,Weapon,Orange,category,671069,owned
+/page/Item:Legendary_Syranian_Dart,29,Darts,Weapon,Red,category,671069,owned
+/page/Item:Legendary_Ferrocrystal_Dart,29,Darts,Weapon,Red,category,671069,owned
+/page/Item:Legendary_Flamesalt_Dart,29,Darts,Weapon,Red,category,671069,owned
+/page/Item:Legendary_Splintermast,30,Darts,Weapon,Red|Purple,category,671069,owned export
+/page/Item:The_Immortal_Sun_Flask,30,Darts,Weapon,Red|Purple,category,671069,owned export
+/page/Item:Dinosaur_Bone_Dart,31,Darts,Weapon,Orange|Purple,category,671069,owned socket tail
+/page/Item:Attuned_Bone_Dart,31,Darts,Weapon,Orange|Purple,category,671069,owned socket tail
+/page/Item:Legendary_Shining_Reliquary_Dart,32,Darts,Weapon,Orange|Purple,category,671069,owned
+/page/Item:Legendary_Defiled_Reliquary_Dart,32,Darts,Weapon,Orange|Purple,category,671069,owned
+/page/Item:Legendary_Ball_o%27_Yarn,32,Darts,Weapon,Orange|Purple,category,671069,owned
+/page/Item:Legendary_Dart_of_the_Fallen_Age,33,Darts,Weapon,Orange|Purple,category,671069,owned
+/page/Item:Legendary_Dart_of_the_Golden_Age,33,Darts,Weapon,Orange|Purple,category,671069,owned
+/page/Item:Dart_of_the_Undying_Age,33,Darts,Weapon,Orange|Purple,category,671069,owned socket tail
+/page/Item:Legendary_Calamitous_Dart,34,Darts,Weapon,Orange|Purple,category,671069,owned socket tail
+/page/Item:Legendary_Cataclysmic_Dart,34,Darts,Weapon,Orange|Purple,category,671069,owned socket tail
+/page/Item:Legendary_Duergarcraft_Dart,35,Darts,Weapon,Orange|Purple,category,671069,owned
+/page/Item:Legendary_Dart_of_the_Oozing_Hunger,35,Darts,Weapon,Orange|Purple,category,671069,owned
