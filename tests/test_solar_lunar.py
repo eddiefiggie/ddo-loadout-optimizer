@@ -1,10 +1,11 @@
 from collections import Counter
-from src import crafting_catalog, solar_lunar
+from src import crafting_catalog, named_socket_stones, solar_lunar, standard_stones
 
 
 def test_verified_gem_menus_are_independent_and_release_only():
     restored = {}
     solar_lunar.apply(restored)
+    standard_stones.apply(restored, named_socket_stones.named_hub_choices())
     live = crafting_catalog.load_catalog()
     for socket, family, expected in (("Sun", "Solar", {1: 67, 20: 14, 30: 67}),
                                      ("Moon", "Lunar", {1: 37, 20: 3, 30: 37})):

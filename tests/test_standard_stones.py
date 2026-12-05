@@ -108,7 +108,7 @@ def test_named_hub_stones_keep_ordered_payloads_locations_and_physical_removal()
     assert Counter(color for color, _ in choices) == {"Red": 11, "Sun": 2, "Orange": 1}
     for color, option in choices:
         key = color + " Augment Slot"
-        assert option["name"] not in {r["name"] for r in raw[key]["*"]}
+        assert option["name"] not in {r["name"] for r in raw.get(key, {}).get("*", [])}
         assert [r for r in catalog[key]["*"] if r["name"] == option["name"]] == [option]
     for ml in (17, 18, 19, 26, 27, 28):
         host = f"Magistrate's Scepter (level {ml})"
