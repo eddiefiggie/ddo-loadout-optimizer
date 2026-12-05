@@ -23806,11 +23806,6 @@
     {
         "affixes": [
             {
-                "name": "Ice Intensity",
-                "type": "Enhancement",
-                "value": "12"
-            },
-            {
                 "name": "Wizardry",
                 "type": "Enhancement",
                 "value": "121"
@@ -27459,11 +27454,6 @@
                 "name": "Dusk",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 1,
@@ -27481,11 +27471,6 @@
             },
             {
                 "name": "Ghostly",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Deathblock",
                 "type": "Bool",
                 "value": 1
             },
@@ -33334,13 +33319,7 @@
         "url": "/page/Item:Cracked_Core"
     },
     {
-        "affixes": [
-            {
-                "name": "Void Intensity",
-                "type": "Enhancement",
-                "value": "12"
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "Nearly Complete: Spell Focus",
             "Moon Augment Slot",
@@ -53979,11 +53958,6 @@
     {
         "affixes": [
             {
-                "name": "Acid Intensity",
-                "type": "Enhancement",
-                "value": "12"
-            },
-            {
                 "name": "Spell Lore",
                 "type": "Insight",
                 "value": "2"
@@ -57050,11 +57024,6 @@
                 "value": 1
             },
             {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Nightmare Guard",
                 "type": "Bool",
                 "value": 1
@@ -57089,11 +57058,6 @@
                 "value": 1
             },
             {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Nightmare Guard",
                 "type": "Bool",
                 "value": 1
@@ -57124,11 +57088,6 @@
             },
             {
                 "name": "Ghostly",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Deathblock",
                 "type": "Bool",
                 "value": 1
             },
@@ -70458,9 +70417,6 @@
         "quests": [
             "Epic Crafting"
         ],
-        "sets": [
-            "Epic Saltmarsh Explorer"
-        ],
         "slot": "Helm",
         "type": "Head items",
         "url": "/page/Item:Epic_Skullduggery_Cap"
@@ -70559,9 +70515,6 @@
         "name": "Epic Smuggler's Cap",
         "quests": [
             "Epic Crafting"
-        ],
-        "sets": [
-            "Epic Saltmarsh Explorer"
         ],
         "slot": "Helm",
         "type": "Head items",
@@ -82169,11 +82122,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Fire Intensity",
-                "type": "Enhancement",
-                "value": "12"
-            },
             {
                 "name": "Wizardry",
                 "type": "Quality",
@@ -103636,11 +103584,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Repair Intensity",
-                "type": "Enhancement",
-                "value": "12"
-            },
             {
                 "name": "Rune Arm Focus",
                 "type": "Equipment",
@@ -146785,11 +146728,6 @@
     {
         "affixes": [
             {
-                "name": "Lightning Intensity",
-                "type": "Enhancement",
-                "value": "24"
-            },
-            {
                 "name": "Speed",
                 "type": "Enhancement",
                 "value": "30"
@@ -147683,11 +147621,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Radiance Intensity",
-                "type": "Enhancement",
-                "value": "24"
-            },
             {
                 "name": "Magical Sheltering",
                 "type": "Quality",
@@ -150045,13 +149978,7 @@
         "url": "/page/Item:Legendary_Mining_Lenses"
     },
     {
-        "affixes": [
-            {
-                "name": "Sonic Intensity",
-                "type": "Enhancement",
-                "value": "24"
-            }
-        ],
+        "affixes": [],
         "crafting": [
             "Nearly Complete: Spell Focus",
             "Sun Augment Slot",
@@ -157770,11 +157697,6 @@
     {
         "affixes": [
             {
-                "name": "Kinetic Intensity",
-                "type": "Enhancement",
-                "value": "24"
-            },
-            {
                 "name": "Force Absorption",
                 "type": "Enhancement",
                 "value": "17"
@@ -159045,11 +158967,6 @@
                 "name": "Blighted Lore",
                 "type": "Equipment",
                 "value": "25"
-            },
-            {
-                "name": "Acid Intensity",
-                "type": "Insight",
-                "value": "14"
             },
             {
                 "name": "Acid Intensity",
@@ -163520,11 +163437,6 @@
     {
         "affixes": [
             {
-                "name": "Healing Intensity",
-                "type": "Enhancement",
-                "value": "24"
-            },
-            {
                 "name": "Efficient Metamagic - Empower Healing",
                 "type": "Enhancement",
                 "value": "2"
@@ -165389,11 +165301,6 @@
                 "name": "Orb Bonus",
                 "type": "Orb",
                 "value": "+16"
-            },
-            {
-                "name": "Void Intensity",
-                "type": "Insight",
-                "value": "13"
             },
             {
                 "name": "Wizardry",
@@ -202992,9 +202899,6 @@
         "quests": [
             "The Salvation of Korthos"
         ],
-        "sets": [
-            "Protector's Heart"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Protector%27s_Brooch"
@@ -203016,9 +202920,6 @@
         "name": "Protector's Gloves",
         "quests": [
             "Sacrifices"
-        ],
-        "sets": [
-            "Protector's Heart"
         ],
         "slot": "Gloves",
         "type": "Hand items",
@@ -215622,11 +215523,6 @@
                 "name": "Blighted Lore",
                 "type": "Equipment",
                 "value": "12"
-            },
-            {
-                "name": "Acid Intensity",
-                "type": "Insight",
-                "value": "7"
             },
             {
                 "name": "Acid Intensity",
@@ -231426,11 +231322,6 @@
                 "value": "+4"
             },
             {
-                "name": "Void Intensity",
-                "type": "Insight",
-                "value": "7"
-            },
-            {
                 "name": "Wizardry",
                 "type": "Insight",
                 "value": "60"
@@ -233048,10 +232939,6 @@
         "name": "Steps' Lenses of Seein' Hidden Hand Secrets",
         "quests": [
             "Steps Obliss"
-        ],
-        "sets": [
-            "Forbidden Knowledge",
-            "Legendary Forbidden Knowledge"
         ],
         "slot": "Goggles",
         "type": "Eye items",
@@ -240800,11 +240687,6 @@
                 "name": "Legendary Ash",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Kinetic Intensity",
-                "type": "Quality",
-                "value": "7"
             }
         ],
         "crafting": [
@@ -247252,11 +247134,6 @@
                 "name": "Legendary Ash",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Void Intensity",
-                "type": "Quality",
-                "value": "7"
             }
         ],
         "crafting": [

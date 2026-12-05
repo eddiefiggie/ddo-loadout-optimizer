@@ -9,3 +9,7 @@ The placement fields restore 69 fixed Deathblock occurrences and 63 Good Luck oc
 The coordinator also inspected the rendered Enchantments cells of 33 weapon category tables in internal Chrome. Each of the 132 rows in `weapon_blank_properties.csv` records the containing category revision, linked item path, printed minimum level and exact fixed label. The retained item revision corroborates catalog identity. Thunder-Forged (Tier 0) uses the existing Boolean Thunder-Forged key. No rank or crafting selections are derived from the label.
 
 The 132 occurrences comprise 33 Alchemical prototypes, 32 Green Steel, 34 Thunder-Forged and 33 Legendary Green Steel. The club table prints distinct Thunder-Forged Alloy Scepter and Club paths. The dart table supplies three paths. Great clubs, war hammers, bows, repeating crossbows and shields await direct receipts. The combined transfer restores 264 affixes in their original positions.
+
+## December 4 follow-up
+
+The rendered unranked Deathblock table at revision 695513 confirms five additional Cloak of Night rows. The existing item metadata pass restores their Wiki levels before the affix pass: 12 and 16 for the heroic cloaks, and 20, 24 and 28 for the epic cloaks. Each is a fixed Boolean grant in the same position. The other 25 residual placements have no exact identity match in this roster; Incandescent Band differs from Incandescent Bead. Ranked random-loot Deathblock and its negative-damage reduction remain outside these receipts.

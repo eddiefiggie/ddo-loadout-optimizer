@@ -4,7 +4,7 @@ import sys
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 
-from src import vocabulary as V  # noqa: E402
+from src import name_corrections, vocabulary as V  # noqa: E402
 
 
 def _raises(exc, fn, *args, **kwargs):
@@ -927,20 +927,11 @@ def test_374_armed_canon_variants_NOW_SEES_an_untyped_variant():
 
 
 def test_374_armed_canon_variants_is_exactly_the_canon_defence_after_the_refresh():
-    """Was `…_is_empty_before_the_refresh_is_vendored` — the deliberate pre-refresh
-    pin U2/U3 wrote knowing U4 would invert it. It guarded ONE direction of a
-    two-directional property: on the pre-refresh snapshot nothing was armed, so
-    every canon-defence correction had to be `pending_upstream`.
-
-    The refresh arms all thirteen, so the same property now reads from the other
-    side: the armed set, derived from the raw snapshot, must equal the live
-    canon-defence set, derived from the shard. Still never hand-listed — a shard
-    edit and a data change each move one side and this fails.
-    """
+    """Active spelling corrections match the raw data in both directions."""
     armed = V.armed_canon_variants()
-    declared = {c["source_name"]: c["canonical_name"]
-                for c in V._load(V.AFFIX_NAME_CORRECTIONS_PATH)["corrections"]
-                if c.get("canon_defense")}
+    shard = V._load(V.AFFIX_NAME_CORRECTIONS_PATH)["corrections"]
+    declared = {c["source_name"]: c["canonical_name"] for c in shard
+                if c.get("canon_defense") and not name_corrections.is_pending(c)}
     assert armed, "the refresh is vendored — an empty armed set would mean it is not"
     assert armed == declared, {"armed_only": set(armed) - set(declared),
                                "declared_only": set(declared) - set(armed)}
@@ -1025,29 +1016,20 @@ def test_374_local_affix_names_are_minted_by_a_rename_or_a_local_fold():
 
 
 def test_374_pending_corrections_count_as_a_minting_source():
-    """Deliberate: a `pending_upstream` correction still mints its canonical.
-
-    U3 wrote this against the shipped shard, where all eleven canon-defence
-    corrections carried the marker by construction. U4 vendored the data that arms
-    them, so `assert_canon_defense` required every marker to be stripped and the
-    shard now has none — reading the property off the shipped file is no longer
-    possible without re-introducing the exact staleness that guard exists to catch.
-
-    The property itself is unchanged and still load-bearing: it is what makes the
-    section survivable ACROSS refreshes, since the next upstream flip re-introduces
-    pending markers for names already minted here. So it is asserted against
-    `_minting_sources` directly, with the marker injected — the same claim, sourced
-    from the function that implements it rather than from a transient file state.
-    """
+    """A retired spelling stays absent from raw inputs and its canon stays usable."""
     shard = V._load(V.AFFIX_NAME_CORRECTIONS_PATH)["corrections"]
-    assert not [c for c in shard if c.get("pending_upstream")], (
-        "post-refresh the shard must carry no pending markers — "
-        "assert_canon_defense fails when one outlives its data")
+    pending = {c["source_name"]: c["canonical_name"] for c in shard
+               if name_corrections.is_pending(c)}
+    assert pending == {"Damage vs. the Helpless": "Damage to helpless enemies"}
+    assert pending.keys().isdisjoint(V.generate_registries()["affix_names"])
+    revived = V.armed_canon_variants([_raw_pair("Damage vs. the Helpless")],
+                                     {}, {}, alias_map=pending)
+    assert revived == pending
+    _raises(SystemExit, name_corrections.assert_canon_defense,
+            [c for c in shard if name_corrections.is_pending(c)], revived)
 
-    # take a real shipped correction whose canonical this section mints, and mark
-    # it pending: the canonical must still be a legitimate minting source.
     minted = set(V.local_affix_names())
-    victim = next(c for c in shard if c.get("canonical_name") in minted)
+    victim = next(c for c in shard if c.get("canonical_name") in minted and not name_corrections.is_pending(c))
     marked = [dict(c, pending_upstream=True) if c is victim else c for c in shard]
     renames, _folds = V._minting_sources({"corrections": marked})
     assert victim["canonical_name"] in renames, (

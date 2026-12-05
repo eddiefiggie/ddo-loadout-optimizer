@@ -125,6 +125,8 @@
     },
     {
       "source_name": "Damage vs. the Helpless",
+      "pending_upstream": true,
+      "pending_reason": "The last structured planner occurrence belonged to Eminence of Spring, now sourced independently from the Wiki. Recheck if a raw source reintroduces this spelling.",
       "canonical_name": "Damage to helpless enemies",
       "wiki_url": "https://ddowiki.com/page/Helpless",
       "verified": "2026-08-18",

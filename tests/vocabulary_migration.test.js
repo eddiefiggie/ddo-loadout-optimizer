@@ -105,7 +105,7 @@ const carriersOf = (name) => CHANNEL_INDEX.get(name) || [];
 // 1. The thirteen armed variants
 // ---------------------------------------------------------------------------
 
-test("#374: the correction roster is the declaration, and every entry is armed", () => {
+test("#374: the correction roster identifies its one retired upstream spelling", () => {
   assert.ok(CORRECTIONS.length > 0, "the declaration carries entries");
   // #632 — 15, not 13. The two additions are a different KIND of correction and
   // are declared as such: `Weighty Asset` and `Holding On` are not upstream
@@ -191,8 +191,8 @@ test("#374: the correction roster is the declaration, and every entry is armed",
   // lives ONLY in two set tiers, so nothing in the items channel can keep it honest.
   assert.ok(!CORRECTIONS.some(c => c.source_name === "Spell Saves"));
   for (const c of CORRECTIONS) {
-    assert.ok(!c.pending_upstream,
-      `${c.source_name} still carries a pending_upstream marker — it is not armed`);
+    assert.strictEqual(Boolean(c.pending_upstream), c.source_name === "Damage vs. the Helpless",
+      `unexpected upstream state for ${c.source_name}`);
     assert.ok(c.source_name && c.canonical_name, "both names are stated");
   }
 });

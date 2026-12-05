@@ -1,0 +1,5 @@
+# Fixed Intensity item grants
+
+The rendered [Intensity table, revision 699315](https://ddowiki.com/index.php?title=Intensity&oldid=699315) identifies the hosts, minimum levels, named effects and spell critical damage percentages. The ten Enhancement entries also have per-carrier rendered tooltips in `affix_tooltip.json` that explicitly state the type, percentage and channels. The other six entries use the table’s explicit Insightful or Quality designation. In `fixed_intensity.csv`, revision identifies the mechanic page and item_revision identifies the retained item metadata. The last column contains the exact label only where a separate item tooltip capture was used.
+
+Both Sceptres retain their separate unprefixed Acid Intensity fallback immediately after the verified Insight grant. Nineteen unprefixed placements still need item-specific confirmation of stacking type. No school or channel expansion is made. The Legendary Ruler of Ruin item tooltip mentions Force and Physical, while the mechanic page also mentions Untyped. The separate Staff of the Summer Solstice Light/Alignment scope question remains open.

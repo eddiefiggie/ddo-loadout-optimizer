@@ -240,3 +240,23 @@ Shared armor membership order was checked on the individual Legendary Robe of th
 The [named set table, revision 739434](https://ddowiki.com/index.php?title=Named_item_sets&oldid=739434) supplies 13 definitions. The six Desert tiers grant Artifact spell critical chance (2/4/6%) and spell power (10/20/30). Biting Sands applies to Force and adds 10/20/30 MRR cap. Burning Sun applies to Fire and adds 10/10/30 PRR. Heroic Menechtarun Scavenger grants 5 Artifact PRR/MRR and 10 each Positive, Negative and Repair amplification. Planar Focus: Prowess grants 4 Artifact attack/damage and 15 Artifact PRR. Last Line of Defense grants 1 Artifact critical multiplier on 19–20. Troubleshooter grants 1 Insight to all saves and 3 Competence to Open Lock and Disable Device.
 
 Heroic and Legendary Crypt Raider grant 5/15 Artifact melee and ranged power, 20% less melee and ranged threat and 1/3 imbue dice. The Legendary bonuses against evil (+5 hit and damage, +2 saves) retain their target-conditional flags. Heroic Dread Isle’s Curse grants 5 Profane melee and ranged power, 10 Universal Spell Power and PRR, 1 spell DC and 1 to all ability scores.
+
+### Final five item receipts
+
+The item-level revisions below are also the exact independently harvested revisions in wiki_item_meta.json. The Wiki renders no minimum as “None”; the metadata parser normalizes an infobox minimum of zero to character level one. For Clothing and Jewelry the inventory slot supplies the catalog category and slot. Thus Clothing/Cowl worn on Head uses Head items / Helm. The printed subtype remains Cowl.
+
+| Direct item revision | Printed ML, subtype and worn slot | Fixed membership order |
+|---|---|---|
+| [Protector’s Brooch 634056](https://ddowiki.com/index.php?oldid=634056) | None, Jewelry/Necklace, Neck | Protector's Heart |
+| [Protector’s Gloves 634057](https://ddowiki.com/index.php?oldid=634057) | None, Clothing/Gloves, Hand | Protector's Heart |
+| [Epic Skullduggery Cap 689541](https://ddowiki.com/index.php?oldid=689541) | 20, Clothing/Cowl, Head | Epic Saltmarsh Explorer |
+| [Epic Smuggler’s Cap 630448](https://ddowiki.com/index.php?oldid=630448) | 20, Clothing/Cowl, Head | Epic Saltmarsh Explorer |
+| [Steps’ Lenses 635051](https://ddowiki.com/index.php?oldid=635051) | None, Jewelry/Goggles, Eye | Forbidden Knowledge, Legendary Forbidden Knowledge |
+
+Steps’ Lenses lists Hidden Hand Secret Visibility before both memberships. Its enchantment remains separate.
+
+### Additional tier and flag definitions
+
+[Named item sets, revision 739434](https://ddowiki.com/index.php?title=Named_item_sets&oldid=739434) gives all six Eminence of Spring thresholds and all three Legendary Forbidden Knowledge thresholds. Spring uses the established helpless-damage target. Its former raw spelling no longer occurs in the structured Gear Planner sets, so its existing canon-defense and synonym guards track it as dormant and check for its return.
+
+Corsair's Cunning keeps Underwater Action at two pieces and Feather Falling at three. Pain and Suffering, One with the Swarm, Ravager and Wild Mage keep their two-piece effects as non-scoring text. Their dice, triggers, restrictions and historical Ravager annotation remain in the flag descriptions.

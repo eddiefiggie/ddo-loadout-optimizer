@@ -190,8 +190,19 @@ def catalog_from_raw(raw: dict, *, require_complete=False) -> dict:
     wiki = load_wiki_definitions()
     natural_armor_sets.check_catalog({k: v for k, v in raw.items() if canonical(k) not in wiki},
                                     require_complete=require_complete, wiki_owned=wiki)
-    out = {name: {"set_bonus": {"set": name, "type": "set", **definition}, "flagged": []}
-           for name, definition in wiki.items()}
+    out = {}
+    for name, definition in wiki.items():
+        if "non_scoring_effects" in definition:
+            if "piece_bonuses" in definition or not definition["non_scoring_effects"]:
+                raise ValueError(f"Invalid flag-only Wiki definition for {name}")
+            flagged = []
+            for effect in definition["non_scoring_effects"]:
+                affix = {"name": effect["text"], "type": "Bool", "value": 1}
+                _, reason = _clause(affix)
+                flagged.append({"threshold": effect["pieces"], "affix": affix, "reason": reason})
+            out[name] = {"set_bonus": None, "flagged": flagged}
+        else:
+            out[name] = {"set_bonus": {"set": name, "type": "set", **definition}, "flagged": []}
     for name, tiers in raw.items():
         ckey = canonical(name)
         if ckey in wiki:

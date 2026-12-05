@@ -1,0 +1,17 @@
+effect,revision,item_path,printed,bonus_type,ml,slot,category,catalog_name,item_revision,position,copies,retained_item_tooltip_label
+Ice Intensity,699315,/page/Item:Cavernous_Chill,12,Enhancement,11,Belt,Waist items,Cavernous Chill,707446,0,1,Ice Intensity +12%
+Void Intensity,699315,/page/Item:Cracked_Symbol_of_Lolth,12,Enhancement,11,Necklace,Neck items,Cracked Symbol of Lolth,707441,0,1,Void Intensity +12%
+Acid Intensity,699315,/page/Item:Envenomed_Craft,12,Enhancement,11,Offhand,Rune Arms,Envenomed Craft,707433,0,1,Acid Intensity +12%
+Fire Intensity,699315,/page/Item:Flamewhip_Belt,12,Enhancement,11,Belt,Waist items,Flamewhip Belt,707444,0,1,Fire Intensity +12%
+Repair Intensity,699315,/page/Item:Karazikar%27s_Cube,12,Enhancement,11,Trinket,Trinket items,Karazikar's Cube,707246,0,1,Repair Intensity +12%
+Lightning Intensity,699315,/page/Item:Legendary_Lightning_Soles,24,Enhancement,35,Boots,Feet items,Legendary Lightning Soles,711505,0,1,Lightning Intensity +24%
+Radiance Intensity,699315,/page/Item:Legendary_Mad_Angels%27_Manacles,24,Enhancement,35,Bracers,Wrist items,Legendary Mad Angels' Manacles,707458,0,1,Radiance Intensity +24%
+Sonic Intensity,699315,/page/Item:Legendary_Minotaur_Calling_Horn,24,Enhancement,35,Trinket,Trinket items,Legendary Minotaur Calling Horn,707442,0,1,Sonic Intensity +24%
+Kinetic Intensity,699315,/page/Item:Legendary_Ruler_of_Ruin,24,Enhancement,35,Ring,Finger items,Legendary Ruler of Ruin,707447,0,1,Kinetic Intensity +24%
+Acid Intensity,699315,/page/Item:Legendary_Sceptre_of_the_Oozing_Hunger,14,Insight,35,Weapon,Clubs,Legendary Sceptre of the Oozing Hunger,703495,5,1,
+Healing Intensity,699315,/page/Item:Legendary_Signet_of_the_Prince_of_Pleasure,24,Enhancement,35,Ring,Finger items,Legendary Signet of the Prince of Pleasure,707456,0,1,Healing Intensity +24%
+Void Intensity,699315,/page/Item:Legendary_Sporesphere,13,Insight,35,Offhand,Orbs,Legendary Sporesphere,707294,1,1,
+Acid Intensity,699315,/page/Item:Sceptre_of_the_Oozing_Hunger,7,Insight,11,Weapon,Clubs,Sceptre of the Oozing Hunger,703490,4,1,
+Void Intensity,699315,/page/Item:Sporesphere,7,Insight,11,Offhand,Orbs,Sporesphere,707295,1,1,
+Kinetic Intensity,699315,/page/Item:The_Butcher%27s_Mind,7,Quality,35,Offhand,Orbs,The Butcher's Mind,714109,4,1,
+Void Intensity,699315,/page/Item:The_Unspeakable_Power,7,Quality,35,Offhand,Orbs,The Unspeakable Power,714110,4,1,

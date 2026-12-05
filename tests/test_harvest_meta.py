@@ -158,8 +158,8 @@ def test_fixed_category_rosters_preserve_exact_hosts_and_copy_counts():
         raw = json.load(stream)
     members = HM.category_memberships()
     receipts = {(row["item_path"], int(row["ml"]), row["category"], row["slot"]): row for row in rows}
-    assert len(rows) == 1404
-    assert len(receipts) == len(members) == 1381
+    assert len(rows) == 1410
+    assert len(receipts) == len(members) == 1386
     copies = Counter()
     for item in raw:
         identity = item["url"], item["ml"], item["type"], item["slot"]
@@ -167,7 +167,7 @@ def test_fixed_category_rosters_preserve_exact_hosts_and_copy_counts():
             assert set(members[identity]).isdisjoint(item.get("sets", []))
             copies[identity] += 1
     assert copies == {key: int(row["copies"]) for key, row in receipts.items()}
-    assert sum(count * len(members[key]) for key, count in copies.items()) == 1411
+    assert sum(count * len(members[key]) for key, count in copies.items()) == 1417
     assert Counter(row["source_revision"] for row in rows) == {
         "518799": 97, "518599": 57, "548598": 39, "548597": 65, "460396": 49, "388750": 42, "495988": 40,
         "403418": 35, "495034": 32, "509430": 30,
@@ -219,9 +219,12 @@ def test_fixed_category_rosters_preserve_exact_hosts_and_copy_counts():
         "389264": 2, "413670": 1, "462996": 2, "463001": 2, "463003": 2, "463013": 2,
         "483157": 2, "500368": 2, "500369": 2, "500370": 2, "500373": 2, "500377": 2,
         "509081": 1, "509082": 1, "509083": 1, "512573": 2, "512574": 2, "601148": 1,
+        "689541": 1, "630448": 1, "634056": 1, "634057": 1, "635051": 2,
     }
+    assert all(not item.get("sets") for item in raw)
     ordered = {key[0]: names for key, names in members.items() if len(names) > 1}
     assert ordered == {
+        "/page/Item:Steps%27_Lenses_of_Seein%27_Hidden_Hand_Secrets": ["Forbidden Knowledge", "Legendary Forbidden Knowledge"],
         "/page/Item:Champion_of_the_Twins": ["Legacy of Lorikk", "Legacy of Levikk"],
         "/page/Item:Giant%27s_Platter": ["Wayward Warrior", "Seasons of Change"],
         "/page/Item:Legendary_Giant%27s_Platter": ["Wayward Warrior (Legendary)", "Seasons of Change (Legendary)"],

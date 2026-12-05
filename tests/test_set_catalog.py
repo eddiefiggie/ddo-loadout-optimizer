@@ -200,3 +200,19 @@ def test_companion_only_tiers_are_defined_without_player_affix_credit():
     assert coverage["sets_total"] == 3
     assert coverage["sets_with_applied_affixes"] == coverage["affixes_applied"] == 0
     assert coverage["membership_only_sets"] == []
+
+
+def test_wiki_flag_only_sets_keep_every_effect_as_a_non_scoring_threshold():
+    wiki = SC.load_wiki_definitions()
+    catalog = SC.catalog_from_raw({})
+    for name, thresholds in {
+        "Corsair's Cunning": [2, 3], "Pain and Suffering": [2],
+        "One with the Swarm": [2], "Ravager": [2], "Wild Mage": [2],
+    }.items():
+        effects = wiki[name]["non_scoring_effects"]
+        assert wiki[name]["wiki_url"].endswith("oldid=739434")
+        assert [effect["pieces"] for effect in effects] == thresholds
+        assert catalog[name]["set_bonus"] is None
+        assert [(flag["threshold"], flag["affix"]) for flag in catalog[name]["flagged"]] == [
+            (effect["pieces"], {"name": effect["text"], "type": "Bool", "value": 1}) for effect in effects]
+        assert name not in SC.load_raw()

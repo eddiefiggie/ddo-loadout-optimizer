@@ -18,7 +18,7 @@ Deathblock,695513,/page/Item:Deathwarden,10,10,Ring,Finger items,Deathwarden,629
 Deathblock,695513,/page/Item:Death%27s_Locket_(historic),11,,,,,,,0
 Deathblock,695513,/page/Item:Shining_Crest_of_St._Markus,11,11,Helm,Head items,Shining Crest of St. Markus,634649,0,1
 Deathblock,695513,/page/Item:Silver_Flame_Talisman,11,11,Necklace,Neck items,Silver Flame Talisman,634776,1,1
-Deathblock,695513,/page/Item:Cloak_of_Night_(level_12),12,,,,,,,0
+Deathblock,695513,/page/Item:Cloak_of_Night_(level_12),12,12,Cloak,Back items,Cloak of Night (level 12),722705,2,1
 Deathblock,695513,/page/Item:Cloak_of_the_Mimic_(level_12),12,12,Cloak,Back items,Cloak of the Mimic (level 12),648988,1,1
 Deathblock,695513,/page/Item:Death%27s_Locket_(level_12),12,12,Necklace,Neck items,Death's Locket (level 12),649054,0,1
 Deathblock,695513,/page/Item:Death%27s_Locket_(level_13),13,13,Necklace,Neck items,Death's Locket (level 13),649034,0,1
@@ -38,15 +38,15 @@ Deathblock,695513,/page/Item:Seal_of_the_Purple_Dragon,15,15,Ring,Finger items,S
 Deathblock,695513,/page/Item:Signet_of_Amaunator,15,15,Ring,Finger items,Signet of Amaunator,634754,0,1
 Deathblock,695513,/page/Item:Tira%27s_Splendor,15,,,,,,,0
 Deathblock,695513,/page/Item:Trailblazer%27s_Resilient_Hood,15,15,Helm,Head items,Trailblazer's Resilient Hood,635587,0,1
-Deathblock,695513,/page/Item:Cloak_of_Night_(level_16),16,,,,,,,0
+Deathblock,695513,/page/Item:Cloak_of_Night_(level_16),16,16,Cloak,Back items,Cloak of Night (level 16),722706,2,1
 Deathblock,695513,/page/Item:Cloak_of_the_Mimic_(level_16),16,16,Cloak,Back items,Cloak of the Mimic (level 16),648978,1,1
 Deathblock,695513,/page/Item:Cloak_of_the_Mimic_(level_20),20,20,Cloak,Back items,Cloak of the Mimic (level 20),648996,1,1
-Deathblock,695513,/page/Item:Epic_Cloak_of_Night_(level_20),20,,,,,,,0
+Deathblock,695513,/page/Item:Epic_Cloak_of_Night_(level_20),20,20,Cloak,Back items,Epic Cloak of Night (level 20),722703,2,1
 Deathblock,695513,/page/Item:Epic_Shining_Crest_of_St._Markus,20,20,Helm,Head items,Epic Shining Crest of St. Markus,630414,0,1
 Deathblock,695513,/page/Item:Death%27s_Locket_(level_23),23,23,Necklace,Neck items,Death's Locket (level 23),649049,0,1
 Deathblock,695513,/page/Item:Cloak_of_the_Mimic_(level_24),24,24,Cloak,Back items,Cloak of the Mimic (level 24),648977,1,1
 Deathblock,695513,/page/Item:Death%27s_Locket_(level_24),24,24,Necklace,Neck items,Death's Locket (level 24),649059,0,1
-Deathblock,695513,/page/Item:Epic_Cloak_of_Night_(level_24),24,,,,,,,0
+Deathblock,695513,/page/Item:Epic_Cloak_of_Night_(level_24),24,24,Cloak,Back items,Epic Cloak of Night (level 24),722702,2,1
 Deathblock,695513,/page/Item:Death%27s_Locket_(level_25),25,25,Necklace,Neck items,Death's Locket (level 25),649041,0,1
 Deathblock,695513,/page/Item:Necklace_of_Mystic_Eidolons,26,26,Necklace,Neck items,Necklace of Mystic Eidolons,633674,2,1
 Deathblock,695513,/page/Item:Shadow_Dragonhide_Armor,26,26,Armor,Light armor,Shadow Dragonhide Armor,708602,2,1
@@ -59,7 +59,7 @@ Deathblock,695513,/page/Item:Epic_Piece_of_Shattered_Horn,27,27,Trinket,Trinket 
 Deathblock,695513,/page/Item:Robe_of_the_Celestial_Sage,27,27,Armor,Cloth armor,Robe of the Celestial Sage,689631,7,1
 Deathblock,695513,/page/Item:Cloak_of_the_Mimic_(level_28),28,28,Cloak,Back items,Cloak of the Mimic (level 28),648982,1,1
 Deathblock,695513,/page/Item:Coat_of_Van_Richten,28,28,Armor,Medium armor,Coat of Van Richten,681160,1,1
-Deathblock,695513,/page/Item:Epic_Cloak_of_Night_(level_28),28,,,,,,,0
+Deathblock,695513,/page/Item:Epic_Cloak_of_Night_(level_28),28,28,Cloak,Back items,Epic Cloak of Night (level 28),722701,2,1
 Deathblock,695513,/page/Item:Mantle_of_Escher,28,28,Armor,Cloth armor,Mantle of Escher,686708,1,1
 Deathblock,695513,/page/Item:Memory_of_a_Tailor%27s_Duress,28,28,Armor,Docents,Memory of a Tailor's Duress,633487,0,1
 Deathblock,695513,/page/Item:Patience_Through_Peril,28,28,Armor,Cloth armor,Patience Through Peril,633878,1,1
