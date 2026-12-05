@@ -5329,13 +5329,12 @@
             "Claw (Weapon)",
             "Fang (Weapon)",
             "Horn (Weapon)",
-            "Scale (Weapon)",
-            "Orange Augment Slot",
-            "Purple Augment Slot"
+            "Scale (Weapon)"
         ],
         "name": "Attuned Bone Heavy Pick",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -7782,12 +7781,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Barovian's Heavy Pick",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Barovian%27s_Heavy_Pick"
     },
@@ -17805,12 +17802,12 @@
         "crafting": [
             "Dolorous (Weapon)",
             "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Red Augment Slot"
+            "Miserable (Weapon)"
         ],
         "name": "Calamitous Heavy Pick",
         "pack": "Lamordia",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Calamitous_Heavy_Pick"
     },
@@ -28166,11 +28163,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Crippling Rocksplitter",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Crippling_Rocksplitter"
     },
@@ -28216,12 +28211,10 @@
                 "value": "11"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Crisis Claw",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Crisis_Claw"
     },
@@ -31715,11 +31708,9 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Deathnip",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Deathnip"
     },
@@ -32780,11 +32771,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Defiled Reliquary Heavy Pick",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Defiled_Reliquary_Heavy_Pick"
     },
@@ -35089,13 +35078,12 @@
             "Claw (Weapon)",
             "Fang (Weapon)",
             "Horn (Weapon)",
-            "Scale (Weapon)",
-            "Orange Augment Slot",
-            "Purple Augment Slot"
+            "Scale (Weapon)"
         ],
         "name": "Dinosaur Bone Heavy Pick",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Dinosaur_Bone_Heavy_Pick"
     },
@@ -40780,12 +40768,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Duergarcraft Heavy Pick",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Duergarcraft_Heavy_Pick"
     },
@@ -47952,13 +47938,10 @@
                 "value": "19"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Epic Crisis Claw",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Crisis_Claw"
     },
@@ -50645,11 +50628,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Epic Ethereal Heavy Pick",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Ethereal_Heavy_Pick"
     },
@@ -55240,11 +55221,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Epic Periron's Talon",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -57249,12 +57228,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Epic Scalegouger",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Scalegouger"
     },
@@ -59161,12 +59137,10 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot"
-        ],
         "name": "Epic Sparkstriker",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Sparkstriker"
     },
@@ -60349,11 +60323,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Epic Sworn Silver Heavy Pick",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Sworn_Silver_Heavy_Pick"
     },
@@ -62926,11 +62898,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Ethereal Heavy Pick",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Ethereal_Heavy_Pick"
     },
@@ -65236,12 +65206,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Ferrocrystal Heavy Pick",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Ferrocrystal_Heavy_Pick"
     },
@@ -68065,11 +68033,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Flamesalt Heavy Pick",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Flamesalt_Heavy_Pick"
     },
@@ -81120,12 +81086,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Heavy Pick of the Fallen Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Heavy_Pick_of_the_Fallen_Age"
     },
@@ -81152,13 +81116,11 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Heavy Pick of the Golden Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Heavy_Pick_of_the_Golden_Age"
     },
@@ -81185,11 +81147,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Heavy Pick of the Oozing Hunger",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Heavy_Pick_of_the_Oozing_Hunger"
     },
@@ -81207,12 +81167,11 @@
             }
         ],
         "crafting": [
-            "Sealed in Fire",
-            "Orange Augment Slot",
-            "Purple Augment Slot"
+            "Sealed in Fire"
         ],
         "name": "Heavy Pick of the Undying Age",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Heavy_Pick_of_the_Undying_Age"
     },
@@ -89936,11 +89895,9 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Legendary Alchemical Heavy Pick",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -95692,13 +95649,12 @@
             "Dolorous (Weapon)",
             "Melancholic (Weapon)",
             "Miserable (Weapon)",
-            "Woeful (Weapon)",
-            "Orange Augment Slot",
-            "Purple Augment Slot"
+            "Woeful (Weapon)"
         ],
         "name": "Legendary Calamitous Heavy Pick",
         "pack": "Lamordia",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Calamitous_Heavy_Pick"
     },
@@ -96826,13 +96782,12 @@
             "Dolorous (Weapon)",
             "Melancholic (Weapon)",
             "Miserable (Weapon)",
-            "Woeful (Weapon)",
-            "Orange Augment Slot",
-            "Purple Augment Slot"
+            "Woeful (Weapon)"
         ],
         "name": "Legendary Cataclysmic Heavy Pick",
         "pack": "Lamordia",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Cataclysmic_Heavy_Pick"
     },
@@ -103130,12 +103085,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Defiled Reliquary Heavy Pick",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Defiled_Reliquary_Heavy_Pick"
     },
@@ -106824,13 +106776,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Duergarcraft Heavy Pick",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Duergarcraft_Heavy_Pick"
     },
@@ -109999,12 +109948,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Legendary Ferrocrystal Heavy Pick",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Ferrocrystal_Heavy_Pick"
     },
@@ -111570,11 +111517,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Legendary Flamesalt Heavy Pick",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Flamesalt_Heavy_Pick"
     },
@@ -118326,13 +118271,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Heavy Pick of the Fallen Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Heavy_Pick_of_the_Fallen_Age"
     },
@@ -118359,14 +118301,11 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Heavy Pick of the Golden Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Heavy_Pick_of_the_Golden_Age"
     },
@@ -118393,12 +118332,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Heavy Pick of the Oozing Hunger",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Heavy_Pick_of_the_Oozing_Hunger"
     },
@@ -126174,12 +126110,12 @@
             }
         ],
         "crafting": [
-            "Scale (Weapon)",
-            "Red Augment Slot"
+            "Scale (Weapon)"
         ],
         "name": "Legendary Naildriver",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -126540,13 +126476,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Oblivium Mattock",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -134817,13 +134750,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Shining Reliquary Heavy Pick",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Shining_Reliquary_Heavy_Pick"
     },
@@ -140538,11 +140468,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Legendary Syranian Heavy Pick",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Syranian_Heavy_Pick"
     },
@@ -150328,12 +150256,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot"
-        ],
         "name": "Macabre Heavy Pick",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Macabre_Heavy_Pick"
     },
@@ -152409,11 +152335,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Maiming Rocksplitter",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Maiming_Rocksplitter"
     },
@@ -157321,12 +157245,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Morninglord's Heavy Pick",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Morninglord%27s_Heavy_Pick"
     },
@@ -159531,12 +159453,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Naildriver",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -161199,11 +161119,9 @@
                 "value": "+5"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Nightforge Gouge",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Nightforge_Gouge"
     },
@@ -161780,12 +161698,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot"
-        ],
         "name": "Nightmother's Heavy Pick",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Nightmother%27s_Heavy_Pick"
     },
@@ -163389,12 +163305,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Oblivium Mattock",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -167370,11 +167284,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Periron's Talon",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -179438,12 +179350,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Scalegouger",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Scalegouger"
     },
@@ -185029,12 +184939,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Shining Reliquary Heavy Pick",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Shining_Reliquary_Heavy_Pick"
     },
@@ -191184,12 +191092,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot"
-        ],
         "name": "Sparkstriker",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Sparkstriker"
     },
@@ -198055,11 +197961,9 @@
                 "value": "+1"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Sworn Silver Heavy Pick",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Sworn_Silver_Heavy_Pick"
     },
@@ -199099,11 +199003,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Syranian Heavy Pick",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Syranian_Heavy_Pick"
     },
@@ -201588,13 +201490,12 @@
             "Dolorous (Weapon)",
             "Melancholic (Weapon)",
             "Miserable (Weapon)",
-            "Woeful (Weapon)",
-            "Orange Augment Slot",
-            "Purple Augment Slot"
+            "Woeful (Weapon)"
         ],
         "name": "The Bloody End",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -208857,11 +208758,9 @@
                 "value": "+9"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot"
-        ],
         "name": "Thunder-Forged Alloy Heavy Pick",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Thunder-Forged_Alloy_Heavy_Pick"
     },
@@ -213132,11 +213031,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Vampiric Rocksplitter",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Vampiric_Rocksplitter"
     },
@@ -213389,11 +213286,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Vengeful Rocksplitter",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Vengeful_Rocksplitter"
     },
