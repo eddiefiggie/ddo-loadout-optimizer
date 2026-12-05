@@ -5764,13 +5764,12 @@
             "Claw (Weapon)",
             "Fang (Weapon)",
             "Horn (Weapon)",
-            "Scale (Weapon)",
-            "Orange Augment Slot",
-            "Purple Augment Slot"
+            "Scale (Weapon)"
         ],
         "name": "Attuned Bone Shortsword",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -8460,12 +8459,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Barovian's Shortsword",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Barovian%27s_Shortsword"
     },
@@ -11288,11 +11285,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Blade of the Clouds",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Blade_of_the_Clouds"
     },
@@ -18286,12 +18281,12 @@
         "crafting": [
             "Dolorous (Weapon)",
             "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Red Augment Slot"
+            "Miserable (Weapon)"
         ],
         "name": "Calamitous Shortsword",
         "pack": "Lamordia",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Calamitous_Shortsword"
     },
@@ -28243,11 +28238,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Crippling Fury Shortsword",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -30030,11 +30023,9 @@
                 "value": "14"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Cutthroat's Smallblade (level 12)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -30061,11 +30052,9 @@
                 "value": "16"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Cutthroat's Smallblade (level 16)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -30092,11 +30081,9 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Cutthroat's Smallblade (level 4)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -30123,11 +30110,9 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Cutthroat's Smallblade (level 8)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -33496,11 +33481,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Defiled Reliquary Shortsword",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Defiled_Reliquary_Shortsword"
     },
@@ -35835,13 +35818,12 @@
             "Claw (Weapon)",
             "Fang (Weapon)",
             "Horn (Weapon)",
-            "Scale (Weapon)",
-            "Orange Augment Slot",
-            "Purple Augment Slot"
+            "Scale (Weapon)"
         ],
         "name": "Dinosaur Bone Shortsword",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Dinosaur_Bone_Shortsword"
     },
@@ -41667,12 +41649,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Duergarcraft Shortsword",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Duergarcraft_Shortsword"
     },
@@ -42886,13 +42866,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Red Augment Slot"
-        ],
         "name": "Echo of the Sunsword",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -48716,11 +48693,9 @@
                 "value": "17"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Epic Cutthroat's Smallblade (level 20)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -48747,11 +48722,9 @@
                 "value": "18"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Epic Cutthroat's Smallblade (level 24)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -48778,11 +48751,9 @@
                 "value": "19"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Epic Cutthroat's Smallblade (level 28)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -50315,11 +50286,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Epic Envenomed Blade",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -51514,11 +51483,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Epic Ethereal Shortsword",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Ethereal_Shortsword"
     },
@@ -52262,12 +52229,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Epic Garos' Malice",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -59907,11 +59871,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Epic Sting",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -61150,11 +61112,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Epic Sworn Silver Shortsword",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Sworn_Silver_Shortsword"
     },
@@ -62733,11 +62693,9 @@
                 "value": "11"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Epic Zephyr",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -63681,11 +63639,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Ethereal Shortsword",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Ethereal_Shortsword"
     },
@@ -66053,12 +66009,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Ferrocrystal Shortsword",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Ferrocrystal_Shortsword"
     },
@@ -66480,13 +66434,12 @@
             }
         ],
         "crafting": [
-            "Sealed in Fire",
-            "Orange Augment Slot",
-            "Purple Augment Slot"
+            "Sealed in Fire"
         ],
         "name": "Finality, the Fall of the Sun",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -68951,11 +68904,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Flamesalt Shortsword",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Flamesalt_Shortsword"
     },
@@ -72295,12 +72246,10 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Garos' Malice",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Garos%27_Malice"
     },
@@ -79877,11 +79826,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Gwylan's Blade",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -90642,11 +90589,9 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Legendary Alchemical Shortsword",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -93170,11 +93115,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Legendary Blade of the Clouds",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Blade_of_the_Clouds"
     },
@@ -96693,13 +96636,12 @@
             "Dolorous (Weapon)",
             "Melancholic (Weapon)",
             "Miserable (Weapon)",
-            "Woeful (Weapon)",
-            "Orange Augment Slot",
-            "Purple Augment Slot"
+            "Woeful (Weapon)"
         ],
         "name": "Legendary Calamitous Shortsword",
         "pack": "Lamordia",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Calamitous_Shortsword"
     },
@@ -97843,13 +97785,12 @@
             "Dolorous (Weapon)",
             "Melancholic (Weapon)",
             "Miserable (Weapon)",
-            "Woeful (Weapon)",
-            "Orange Augment Slot",
-            "Purple Augment Slot"
+            "Woeful (Weapon)"
         ],
         "name": "Legendary Cataclysmic Shortsword",
         "pack": "Lamordia",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Cataclysmic_Shortsword"
     },
@@ -101862,11 +101803,9 @@
                 "value": "21"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Legendary Cutthroat's Smallblade (level 32)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -101893,11 +101832,9 @@
                 "value": "22"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Legendary Cutthroat's Smallblade (level 36)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -104454,12 +104391,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Defiled Reliquary Shortsword",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Defiled_Reliquary_Shortsword"
     },
@@ -108196,13 +108130,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Duergarcraft Shortsword",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -109526,11 +109457,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Legendary Envenomed Blade",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -111148,12 +111077,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Legendary Ferrocrystal Shortsword",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Ferrocrystal_Shortsword"
     },
@@ -112787,11 +112714,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Legendary Flamesalt Shortsword",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Flamesalt_Shortsword"
     },
@@ -126610,12 +126535,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Legendary Moonwillow",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Moonwillow"
     },
@@ -127322,13 +127245,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Null Blade",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -128859,13 +128779,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Perfected Shortsword of the Weapon Master",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -136424,13 +136341,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Shining Reliquary Shortsword",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Shining_Reliquary_Shortsword"
     },
@@ -137114,13 +137028,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Shortsword of the Fallen Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Shortsword_of_the_Fallen_Age"
     },
@@ -137147,14 +137058,11 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Shortsword of the Golden Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Shortsword_of_the_Golden_Age"
     },
@@ -137181,12 +137089,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Shortsword of the Oozing Hunger",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Shortsword_of_the_Oozing_Hunger"
     },
@@ -139726,12 +139631,9 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot",
-            "Red Augment Slot"
-        ],
         "name": "Legendary Sting",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -142051,11 +141953,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Legendary Syranian Shortsword",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Syranian_Shortsword"
     },
@@ -147555,12 +147455,9 @@
                 "value": "15"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot",
-            "Red Augment Slot"
-        ],
         "name": "Legendary Zephyr",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -151961,12 +151858,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot"
-        ],
         "name": "Macabre Shortsword",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Macabre_Shortsword"
     },
@@ -153401,11 +153296,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Maiming Fury Shortsword",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -157656,12 +157549,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Moonwillow",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Moonwillow"
     },
@@ -159006,12 +158897,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Morninglord's Shortsword",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Morninglord%27s_Shortsword"
     },
@@ -163488,12 +163377,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot"
-        ],
         "name": "Nightmother's Shortsword",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Nightmother%27s_Shortsword"
     },
@@ -164231,12 +164118,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Null Blade",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Null_Blade"
     },
@@ -168091,12 +167976,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Perfected Shortsword of the Weapon Master",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Perfected_Shortsword_of_the_Weapon_Master"
     },
@@ -173165,11 +173048,9 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Razorend",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Razorend"
     },
@@ -173228,12 +173109,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Rebellion",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -186930,12 +186809,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Shining Reliquary Shortsword",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Shining_Reliquary_Shortsword"
     },
@@ -188179,12 +188056,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Shortsword of the Fallen Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Shortsword_of_the_Fallen_Age"
     },
@@ -188211,13 +188086,11 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Shortsword of the Golden Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Shortsword_of_the_Golden_Age"
     },
@@ -188244,11 +188117,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Shortsword of the Oozing Hunger",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Shortsword_of_the_Oozing_Hunger"
     },
@@ -188266,12 +188137,11 @@
             }
         ],
         "crafting": [
-            "Sealed in Fire",
-            "Orange Augment Slot",
-            "Purple Augment Slot"
+            "Sealed in Fire"
         ],
         "name": "Shortsword of the Undying Age",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Shortsword_of_the_Undying_Age"
     },
@@ -196512,11 +196382,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Sting",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -197922,11 +197790,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Sun Blade",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Sun_Blade"
     },
@@ -199625,11 +199491,9 @@
                 "value": "+1"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Sworn Silver Shortsword",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Sworn_Silver_Shortsword"
     },
@@ -200947,11 +200811,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Syranian Shortsword",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Syranian_Shortsword"
     },
@@ -202939,12 +202801,12 @@
             }
         ],
         "crafting": [
-            "Nearly Finished",
-            "Red Augment Slot"
+            "Nearly Finished"
         ],
         "name": "The Broken Blade of Constellation",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -205123,11 +204985,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "The Ice Dragon's Tooth",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -206119,11 +205979,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "The Legendary Willbreaker",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:The_Legendary_Willbreaker"
     },
@@ -208622,11 +208480,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "The Willbreaker",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:The_Willbreaker"
     },
@@ -210500,11 +210356,9 @@
                 "value": "+9"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot"
-        ],
         "name": "Thunder-Forged Alloy Shortsword",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Thunder-Forged_Alloy_Shortsword"
     },
@@ -210955,11 +210809,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Tiefling Assassin's Blade",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -214465,11 +214317,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Vampiric Fury Shortsword",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -214704,11 +214554,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Vengeful Fury Shortsword",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -219096,11 +218944,9 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Zephyr",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },

@@ -4154,3 +4154,87 @@ item_path,ml,category,slot,ordered_colors,source_kind,revision,status
 /page/Item:Toven%27s_Prototype,29,Rune Arms,Offhand,Green,category,622595,owned
 /page/Item:Unbridled_Power,8,Rune Arms,Offhand,Green,category,622595,owned socket tail
 /page/Item:Whirling_Words,14,Rune Arms,Offhand,Green,category,622595,owned
+/page/Item:Ethereal_Shortsword,2,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Sworn_Silver_Shortsword,2,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:The_Willbreaker,3,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Garos%27_Malice,4,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Tiefling_Assassin%27s_Blade,4,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:The_Ice_Dragon%27s_Tooth,4,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Cutthroat%27s_Smallblade_(level_4),4,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Ferrocrystal_Shortsword,5,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Flamesalt_Shortsword,5,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Gwylan%27s_Blade,6,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Sun_Blade,6,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Blade_of_the_Clouds,6,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Luck_Blade,8,Short Swords,Weapon,Red|Orange|Purple,category,706056,socket list hold
+/page/Item:Calamitous_Shortsword,8,Short Swords,Weapon,Red,category,706056,owned socket tail
+/page/Item:Cutthroat%27s_Smallblade_(level_8),8,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Sting,10,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Zephyr,10,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Barovian%27s_Shortsword,10,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Macabre_Shortsword,10,Short Swords,Weapon,Orange,category,706056,owned
+/page/Item:Null_Blade,11,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Perfected_Shortsword_of_the_Weapon_Master,11,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Duergarcraft_Shortsword,11,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Shortsword_of_the_Oozing_Hunger,11,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Vampiric_Fury_Shortsword,12,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Vengeful_Fury_Shortsword,12,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Maiming_Fury_Shortsword,12,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Crippling_Fury_Shortsword,12,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Cutthroat%27s_Smallblade_(level_12),12,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Shortsword_of_the_Fallen_Age,13,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Shortsword_of_the_Golden_Age,13,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Razorend,14,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Moonwillow,15,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Syranian_Shortsword,15,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Cutthroat%27s_Smallblade_(level_16),16,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Shining_Reliquary_Shortsword,18,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Defiled_Reliquary_Shortsword,18,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Epic_Sting,20,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Epic_Zephyr,20,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Epic_Envenomed_Blade,20,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Epic_Sworn_Silver_Shortsword,20,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Epic_Ethereal_Shortsword,20,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Epic_Garos%27_Malice,20,Short Swords,Weapon,Red|Colorless,category,706056,owned
+/page/Item:Epic_Cutthroat%27s_Smallblade_(level_20),20,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Thunder-Forged_Alloy_Shortsword,22,Short Swords,Weapon,Orange,category,706056,owned
+/page/Item:Epic_Cutthroat%27s_Smallblade_(level_24),24,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Rebellion,25,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Legendary_Blade_of_the_Clouds,27,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Echo_of_the_Sunsword,28,Short Swords,Weapon,Orange|Red,category,706056,owned
+/page/Item:Timeshard,28,Short Swords,Weapon,Red|Orange,category,706056,socket list hold
+/page/Item:Epic_Cutthroat%27s_Smallblade_(level_28),28,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:The_Broken_Blade_of_Constellation,29,Short Swords,Weapon,Red,category,706056,owned socket tail
+/page/Item:Legendary_Moonwillow,29,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:The_Legendary_Willbreaker,29,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Morninglord%27s_Shortsword,29,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Legendary_Syranian_Shortsword,29,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Legendary_Ferrocrystal_Shortsword,29,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Legendary_Alchemical_Shortsword,29,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Legendary_Flamesalt_Shortsword,29,Short Swords,Weapon,Red,category,706056,owned
+"/page/Item:Esper,_the_Shadowblade",29,Short Swords,Weapon,Red|Orange,category,706056,socket list hold
+/page/Item:Nightmother%27s_Shortsword,29,Short Swords,Weapon,Orange,category,706056,owned
+/page/Item:Legendary_Envenomed_Blade,30,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Legendary_Garos%27_Malice,30,Short Swords,Weapon,Red|Orange,category,706056,socket list hold
+/page/Item:Legendary_Sting,30,Short Swords,Weapon,Purple|Red,category,706056,owned
+/page/Item:Legendary_Zephyr,30,Short Swords,Weapon,Purple|Red,category,706056,owned
+/page/Item:Dinosaur_Bone_Shortsword,31,Short Swords,Weapon,Orange|Purple,category,706056,owned socket tail
+/page/Item:Attuned_Bone_Shortsword,31,Short Swords,Weapon,Orange|Purple,category,706056,owned socket tail
+/page/Item:Legendary_Crippling_Fury_Shortsword,31,Short Swords,Weapon,Red|Purple,category,706056,socket list hold
+/page/Item:Legendary_Maiming_Fury_Shortsword,31,Short Swords,Weapon,Red|Purple,category,706056,socket list hold
+/page/Item:Legendary_Vampiric_Fury_Shortsword,31,Short Swords,Weapon,Red|Purple,category,706056,socket list hold
+/page/Item:Legendary_Vengeful_Fury_Shortsword,31,Short Swords,Weapon,Red|Purple,category,706056,socket list hold
+/page/Item:Legendary_Shining_Reliquary_Shortsword,32,Short Swords,Weapon,Orange|Purple,category,706056,owned
+/page/Item:Legendary_Defiled_Reliquary_Shortsword,32,Short Swords,Weapon,Orange|Purple,category,706056,owned
+/page/Item:Legendary_Cutthroat%27s_Smallblade_(level_32),32,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Legendary_Shortsword_of_the_Fallen_Age,33,Short Swords,Weapon,Orange|Purple,category,706056,owned
+/page/Item:Legendary_Shortsword_of_the_Golden_Age,33,Short Swords,Weapon,Orange|Purple,category,706056,owned
+"/page/Item:Finality,_the_Fall_of_the_Sun",33,Short Swords,Weapon,Orange|Purple,category,706056,owned socket tail
+/page/Item:Shortsword_of_the_Undying_Age,33,Short Swords,Weapon,Orange|Purple,category,706056,owned socket tail
+/page/Item:Legendary_Calamitous_Shortsword,34,Short Swords,Weapon,Orange|Purple,category,706056,owned socket tail
+/page/Item:Legendary_Cataclysmic_Shortsword,34,Short Swords,Weapon,Orange|Purple,category,706056,owned socket tail
+/page/Item:Legendary_Duergarcraft_Shortsword,35,Short Swords,Weapon,Orange|Purple,category,706056,owned
+/page/Item:Legendary_Null_Blade,35,Short Swords,Weapon,Orange|Purple,category,706056,owned
+/page/Item:Legendary_Perfected_Shortsword_of_the_Weapon_Master,35,Short Swords,Weapon,Orange|Purple,category,706056,owned
+/page/Item:Legendary_Shortsword_of_the_Oozing_Hunger,35,Short Swords,Weapon,Orange|Purple,category,706056,owned
+/page/Item:Legendary_Cutthroat%27s_Smallblade_(level_36),36,Short Swords,Weapon,Red,category,706056,owned
