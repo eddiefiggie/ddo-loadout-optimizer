@@ -4314,3 +4314,84 @@ item_path,ml,category,slot,ordered_colors,source_kind,revision,status
 /page/Item:Legendary_Wave_of_Wailing,35,Great Swords,Weapon,Orange|Purple,category,671062,owned
 /page/Item:Legendary_Madness_of_the_Demon_Lords,35,Great Swords,Weapon,Orange|Purple,category,671062,owned
 /page/Item:Legendary_Greatsword_of_the_Oozing_Hunger,35,Great Swords,Weapon,Orange|Purple,category,671062,owned
+/page/Item:Ethereal_Scimitar,2,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Sworn_Silver_Scimitar,2,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Lacerator,4,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:T%27Korcha_Family_Scimitar,4,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Kron%27zek%27s_Cruelty,4,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Brigand%27s_Cutlass_(level_4),4,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Ferrocrystal_Scimitar,5,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Flamesalt_Scimitar,5,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Rusted_Shamshir,6,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Scoundrel%27s_Cutlass,6,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Leopard%27s_Chill,7,Scimitars,Weapon,Purple,category,671063,owned
+/page/Item:Commodore_Alaina%27s_Cutlass,7,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Calamitous_Scimitar,8,Scimitars,Weapon,Red,category,671063,owned socket tail
+/page/Item:Brigand%27s_Cutlass_(level_8),8,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Mirage,10,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Barovian%27s_Scimitar,10,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Macabre_Scimitar,10,Scimitars,Weapon,Orange,category,671063,owned
+/page/Item:Duergarcraft_Scimitar,11,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Menzoberranzan%27s_Memory,11,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Perfected_Scimitar_of_the_Weapon_Master,11,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Scimitar_of_the_Oozing_Hunger,11,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Brigand%27s_Cutlass_(level_12),12,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Scimitar_of_the_Fallen_Age,13,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Scimitar_of_the_Golden_Age,13,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Royal_Scimitar_(level_13),13,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Vulkoor%27s_Edge,14,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Royal_Scimitar_(level_14),14,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Syranian_Scimitar,15,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Brigand%27s_Cutlass_(level_16),16,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Frostbite_Blade_(level_17),17,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Shining_Reliquary_Scimitar,18,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Defiled_Reliquary_Scimitar,18,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Frostbite_Blade_(level_18),18,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Frostbite_Blade_(level_19),19,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Epic_Mirage,20,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Epic_Cruel_Nobility,20,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Epic_Sworn_Silver_Scimitar,20,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Epic_Ethereal_Scimitar,20,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Epic_Kron%27zek%27s_Cruelty,20,Scimitars,Weapon,Red|Purple,category,671063,socket list hold
+/page/Item:Epic_Brigand%27s_Cutlass_(level_20),20,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Thunder-Forged_Alloy_Scimitar,22,Scimitars,Weapon,Orange,category,671063,owned
+/page/Item:Royal_Scimitar_(level_23),23,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Epic_Brigand%27s_Cutlass_(level_24),24,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Royal_Scimitar_(level_24),24,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Royal_Scimitar_(level_25),25,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Epic_Leopard%27s_Chill,26,Scimitars,Weapon,Purple,category,671063,owned
+/page/Item:Frostbite_Blade_(level_26),26,Scimitars,Weapon,Purple|Red,category,671063,owned
+/page/Item:Frostbite_Blade_(level_27),27,Scimitars,Weapon,Purple|Red,category,671063,owned
+/page/Item:Nightshard,28,Scimitars,Weapon,Red|Orange,category,671063,socket list hold
+/page/Item:Reflection_of_The_Frostblade,28,Scimitars,Weapon,Red|Orange,category,671063,socket list hold
+/page/Item:Epic_Brigand%27s_Cutlass_(level_28),28,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Frostbite_Blade_(level_28),28,Scimitars,Weapon,Purple|Red,category,671063,owned
+/page/Item:Legendary_Vulkoor%27s_Edge,29,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:The_Fractured_Elegance,29,Scimitars,Weapon,Red,category,671063,owned socket tail
+/page/Item:Morninglord%27s_Scimitar,29,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Legendary_Syranian_Scimitar,29,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Legendary_Ferrocrystal_Scimitar,29,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Legendary_Alchemical_Scimitar,29,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Legendary_Flamesalt_Scimitar,29,Scimitars,Weapon,Red,category,671063,owned
+"/page/Item:Valorius,_the_Flameblade",29,Scimitars,Weapon,Red|Purple,category,671063,socket list hold
+/page/Item:Nightmother%27s_Scimitar,29,Scimitars,Weapon,Orange,category,671063,owned
+/page/Item:Legendary_Cruel_Nobility,30,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Legendary_Kron%27zek%27s_Cruelty,30,Scimitars,Weapon,Red|Purple,category,671063,socket list hold
+/page/Item:Legendary_Mirage,30,Scimitars,Weapon,Purple|Red,category,671063,owned
+/page/Item:Legendary_Commodore_Alaina%27s_Cutlass,31,Scimitars,Weapon,Red,category,671063,owned socket tail
+/page/Item:Dinosaur_Bone_Scimitar,31,Scimitars,Weapon,Orange|Purple,category,671063,owned socket tail
+/page/Item:Attuned_Bone_Scimitar,31,Scimitars,Weapon,Orange|Purple,category,671063,owned socket tail
+/page/Item:Legendary_Shining_Reliquary_Scimitar,32,Scimitars,Weapon,Orange|Purple,category,671063,owned
+/page/Item:Legendary_Defiled_Reliquary_Scimitar,32,Scimitars,Weapon,Orange|Purple,category,671063,owned
+/page/Item:Legendary_Brigand%27s_Cutlass_(level_32),32,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Legendary_Scimitar_of_the_Fallen_Age,33,Scimitars,Weapon,Orange|Purple,category,671063,owned
+/page/Item:Legendary_Scimitar_of_the_Golden_Age,33,Scimitars,Weapon,Orange|Purple,category,671063,owned
+"/page/Item:Kindling,_the_Twin_Flames_of_the_City",33,Scimitars,Weapon,Orange|Purple,category,671063,owned socket tail
+/page/Item:Scimitar_of_the_Undying_Age,33,Scimitars,Weapon,Orange|Purple,category,671063,owned socket tail
+/page/Item:Legendary_Calamitous_Scimitar,34,Scimitars,Weapon,Orange|Purple,category,671063,owned socket tail
+/page/Item:Legendary_Cataclysmic_Scimitar,34,Scimitars,Weapon,Orange|Purple,category,671063,owned socket tail
+/page/Item:Legendary_Duergarcraft_Scimitar,35,Scimitars,Weapon,Orange|Purple,category,671063,owned
+/page/Item:Legendary_Menzoberranzan%27s_Memory,35,Scimitars,Weapon,Orange|Purple,category,671063,owned
+/page/Item:Legendary_Perfected_Scimitar_of_the_Weapon_Master,35,Scimitars,Weapon,Orange|Purple,category,671063,owned
+/page/Item:Legendary_Scimitar_of_the_Oozing_Hunger,35,Scimitars,Weapon,Orange|Purple,category,671063,owned
+/page/Item:Legendary_Brigand%27s_Cutlass_(level_36),36,Scimitars,Weapon,Red,category,671063,owned
