@@ -4,7 +4,7 @@
 
 🎮 **Play it now:** https://eddiefiggie.github.io/ddo-loadout-optimizer/ · **Code:** https://github.com/eddiefiggie/ddo-loadout-optimizer
 
-Build 12052026.2 uses verified Wiki records for 8,205 item structures, 1,393 item links, 101 Minor Artifact flags and 7,986 acquisition lists. It also preserves 38 inactive Green Steel labels from the Wiki. The ordered item dataset matches the previous release.
+Build 12052026.2 uses the DDO Wiki to supply 8,205 item structures, 1,393 item links, 101 Minor Artifact flags and 7,986 acquisition lists. It also preserves 38 inactive Green Steel labels from the Wiki. The ordered item dataset matches the previous release.
 
 Build 12052026.1 retires 132 raw crafting choices and 14 host declarations. Epic Fell Shiv now allows both independent rolls at minimum levels 25, 26 and 27. The Blackstone Liturgy now grants its documented Poison spell power alongside Negative spell power.
 
