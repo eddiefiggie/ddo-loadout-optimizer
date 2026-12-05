@@ -4979,3 +4979,64 @@ item_path,ml,category,slot,ordered_colors,source_kind,revision,status
 /page/Item:Legendary_Duergarcraft_Heavy_Pick,35,Heavy Picks,Weapon,Orange|Purple,category,670920,owned
 /page/Item:Legendary_Oblivium_Mattock,35,Heavy Picks,Weapon,Orange|Purple,category,670920,owned
 /page/Item:Legendary_Heavy_Pick_of_the_Oozing_Hunger,35,Heavy Picks,Weapon,Orange|Purple,category,670920,owned
+/page/Item:Adherence,14,Tower shields,Offhand,Purple,category,326878,owned
+/page/Item:Aegis_of_Aosu%27riel,12,Tower shields,Offhand,Red,category,326878,owned
+/page/Item:Azure_Tower,18,Tower shields,Offhand,Red,category,326878,owned
+/page/Item:Bulwark_of_Snow,5,Tower shields,Offhand,Red,category,326878,owned
+/page/Item:Cataclysmic_Tower_Shield,8,Tower shields,Offhand,Red,category,326878,owned socket tail
+/page/Item:Defiled_Azure_Tower,18,Tower shields,Offhand,Red,category,326878,owned
+/page/Item:Demonic_Slab,14,Tower shields,Offhand,Purple,category,326878,owned
+/page/Item:Dinosaur_Bone_Tower_Shield,31,Tower shields,Offhand,Orange|Purple,category,326878,owned socket tail
+/page/Item:Duergarcraft_Tower_Shield,11,Tower shields,Offhand,Red,category,326878,owned
+/page/Item:Epic_Demonic_Slab,28,Tower shields,Offhand,Purple,category,326878,owned
+/page/Item:Epic_Skull_of_the_Sea,20,Tower shields,Offhand,Red,category,326878,owned
+/page/Item:Epic_Stone_Wall,26,Tower shields,Offhand,Purple,category,326878,owned
+/page/Item:Epic_Templar%27s_Bulwark,20,Tower shields,Offhand,Blue,category,326878,owned
+/page/Item:Fiendish_Requisition,11,Tower shields,Offhand,Red,category,326878,owned
+/page/Item:Frostforged_Tower_Shield,8,Tower shields,Offhand,Red,category,326878,owned socket tail
+/page/Item:Guardian_Mantle,6,Tower shields,Offhand,Purple,category,326878,owned
+/page/Item:Kundarak_Trooper%27s_Shield,8,Tower shields,Offhand,Purple,category,326878,owned
+/page/Item:Legendary_Aegis_of_Aosu%27riel,29,Tower shields,Offhand,Purple,category,326878,owned
+/page/Item:Legendary_Alchemical_Tower_Shield,29,Tower shields,Offhand,Red,category,326878,owned
+/page/Item:Legendary_Azure_Tower,32,Tower shields,Offhand,Purple|Orange,category,326878,socket list hold
+/page/Item:Legendary_Bulwark_of_Snow,29,Tower shields,Offhand,Purple,category,326878,owned
+/page/Item:Legendary_Cataclysmic_Tower_Shield,34,Tower shields,Offhand,Purple|Orange,category,326878,socket list hold
+/page/Item:Legendary_Defiled_Azure_Tower,32,Tower shields,Offhand,Purple|Orange,category,326878,socket list hold
+/page/Item:Legendary_Duergarcraft_Tower_Shield,35,Tower shields,Offhand,Purple|Orange,category,326878,socket list hold
+/page/Item:Legendary_Fiendish_Requisition,35,Tower shields,Offhand,Orange|Purple,category,326878,owned
+/page/Item:Legendary_Frostforged_Tower_Shield,34,Tower shields,Offhand,Purple|Orange,category,326878,socket list hold
+/page/Item:Legendary_Mirrorplate_Tower,29,Tower shields,Offhand,Purple,category,326878,owned
+/page/Item:Legendary_Rising_Sun,29,Tower shields,Offhand,Blue,category,326878,owned
+/page/Item:Legendary_Skull_of_the_Sea,30,Tower shields,Offhand,Red,category,326878,owned
+/page/Item:Legendary_Templar%27s_Bulwark,30,Tower shields,Offhand,Blue,category,326878,owned
+/page/Item:Legendary_Tower_Shield_of_the_Fallen_Age,33,Tower shields,Offhand,Purple|Orange,category,326878,socket list hold
+/page/Item:Legendary_Tower_Shield_of_the_Golden_Age,33,Tower shields,Offhand,Purple|Orange,category,326878,socket list hold
+/page/Item:Legendary_Tower_Shield_of_the_Oozing_Hunger,35,Tower shields,Offhand,Purple|Orange,category,326878,socket list hold
+/page/Item:Legendary_Wheel_of_the_St._Marie,31,Tower shields,Offhand,Red,category,326878,owned
+/page/Item:Mirrorplate_Tower,10,Tower shields,Offhand,Purple,category,326878,owned
+/page/Item:Rising_Sun,15,Tower shields,Offhand,Blue,category,326878,owned
+/page/Item:Skull_of_the_Sea,3,Tower shields,Offhand,Red,category,326878,owned
+/page/Item:Skyvault_Shield_(level_12),12,Tower shields,Offhand,Colorless,category,326878,owned
+/page/Item:Skyvault_Shield_(level_13),13,Tower shields,Offhand,Red,category,326878,owned
+/page/Item:Skyvault_Shield_(level_14),14,Tower shields,Offhand,Red|Colorless,category,326878,owned
+/page/Item:Skyvault_Shield_(level_23),23,Tower shields,Offhand,Purple|Colorless,category,326878,owned
+/page/Item:Skyvault_Shield_(level_24),24,Tower shields,Offhand,Purple|Blue,category,326878,owned
+/page/Item:Skyvault_Shield_(level_25),25,Tower shields,Offhand,Purple|Red|Blue,category,326878,owned
+/page/Item:Stone_Wall,18,Tower shields,Offhand,Red,category,326878,owned
+/page/Item:Sworn_Aegis,21,Tower shields,Offhand,Green,category,326878,owned
+/page/Item:Templar%27s_Bulwark,16,Tower shields,Offhand,Blue,category,326878,owned
+/page/Item:Terminus,27,Tower shields,Offhand,Red|Purple,category,326878,socket list hold
+/page/Item:The_Darkwood_Skull,4,Tower shields,Offhand,Orange,category,326878,owned
+/page/Item:The_Heart%27s_Walls,34,Tower shields,Offhand,Purple|Orange,category,326878,socket list hold
+/page/Item:The_Lunar_Eclipse,29,Tower shields,Offhand,Green|Purple,category,326878,owned
+/page/Item:The_Mother_Board_(level_10),10,Tower shields,Offhand,Purple,category,326878,owned
+/page/Item:The_Mother_Board_(level_15),15,Tower shields,Offhand,Purple,category,326878,owned
+/page/Item:The_Mother_Board_(level_20),20,Tower shields,Offhand,Purple,category,326878,owned
+/page/Item:The_Mother_Board_(level_25),25,Tower shields,Offhand,Purple,category,326878,owned
+/page/Item:The_Mother_Board_(level_30),30,Tower shields,Offhand,Purple,category,326878,owned
+/page/Item:The_Mother_Board_(level_5),5,Tower shields,Offhand,Purple,category,326878,owned
+/page/Item:Tower_Shield_of_the_Fallen_Age,13,Tower shields,Offhand,Red,category,326878,owned
+/page/Item:Tower_Shield_of_the_Golden_Age,13,Tower shields,Offhand,Red,category,326878,owned
+/page/Item:Tower_Shield_of_the_Oozing_Hunger,11,Tower shields,Offhand,Red,category,326878,owned
+/page/Item:Ultimatum,26,Tower shields,Offhand,Purple|Blue,category,326878,owned
+/page/Item:Wheel_of_the_St._Marie,7,Tower shields,Offhand,Red,category,326878,owned

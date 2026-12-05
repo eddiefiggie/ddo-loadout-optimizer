@@ -1173,11 +1173,9 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Adherence",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Adherence"
     },
@@ -1423,11 +1421,9 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Aegis of Aosu'riel",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Aegis_of_Aosu%27riel"
     },
@@ -6437,12 +6433,10 @@
                 "value": "35"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Azure Tower",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -17031,12 +17025,10 @@
                 "value": "14"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Bulwark of Snow",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -19169,11 +19161,11 @@
             "Dolorous (Weapon)",
             "Melancholic (Weapon)",
             "Miserable (Weapon)",
-            "Woeful (Weapon)",
-            "Red Augment Slot"
+            "Woeful (Weapon)"
         ],
         "name": "Cataclysmic Tower Shield",
         "pack": "Lamordia",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Cataclysmic_Tower_Shield"
     },
@@ -32128,11 +32120,9 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Defiled Azure Tower",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -33972,12 +33962,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Demonic Slab",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -35835,13 +35823,12 @@
             "Fang (Armor)",
             "Fang (Weapon)",
             "Scale (Armor)",
-            "Scale (Weapon)",
-            "Orange Augment Slot",
-            "Purple Augment Slot"
+            "Scale (Weapon)"
         ],
         "name": "Dinosaur Bone Tower Shield",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -41715,12 +41702,10 @@
                 "value": "11"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Duergarcraft Tower Shield",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Duergarcraft_Tower_Shield"
     },
@@ -48797,12 +48782,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Epic Demonic Slab",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -58872,10 +58855,8 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Epic Skull of the Sea",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -59680,12 +59661,10 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Epic Stone Wall",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -61035,10 +61014,8 @@
                 "value": "36"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Epic Templar's Bulwark",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -65953,12 +65930,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Fiendish Requisition",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -71172,12 +71147,12 @@
         ],
         "crafting": [
             "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Red Augment Slot"
+            "Melancholic (Weapon)"
         ],
         "name": "Frostforged Tower Shield",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Frostforged_Tower_Shield"
     },
@@ -78802,11 +78777,9 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Guardian Mantle",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Guardian_Mantle"
     },
@@ -88031,11 +88004,9 @@
                 "value": "+3"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Kundarak Trooper's Shield",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -89739,11 +89710,9 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Aegis of Aosu'riel",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Aegis_of_Aosu%27riel"
     },
@@ -90103,11 +90072,9 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Legendary Alchemical Tower Shield",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -95071,12 +95038,10 @@
                 "value": "50"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Bulwark of Snow",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -110635,13 +110600,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Fiendish Requisition",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -125520,12 +125482,10 @@
                 "value": "8"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Mirrorplate Tower",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -131139,12 +131099,10 @@
                 "value": "8"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Legendary Rising Sun",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Rising_Sun"
     },
@@ -137188,12 +137146,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Legendary Skull of the Sea",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -141461,10 +141417,8 @@
                 "value": "51"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Legendary Templar's Bulwark",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -145750,12 +145704,10 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Legendary Wheel of the St. Marie",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -155868,12 +155820,10 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Mirrorplate Tower",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -175538,12 +175488,10 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Rising Sun",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Rising_Sun"
     },
@@ -189449,12 +189397,10 @@
                 "value": "+2"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Skull of the Sea",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -189927,12 +189873,10 @@
                 "value": "+4"
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Skyvault Shield (level 12)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Skyvault_Shield_(level_12)"
     },
@@ -189944,12 +189888,10 @@
                 "value": "+5"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Skyvault Shield (level 13)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Skyvault_Shield_(level_13)"
     },
@@ -189961,13 +189903,10 @@
                 "value": "+5"
             }
         ],
-        "crafting": [
-            "Red Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Skyvault Shield (level 14)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Skyvault_Shield_(level_14)"
     },
@@ -189979,12 +189918,9 @@
                 "value": "+6"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Skyvault Shield (level 23)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Skyvault_Shield_(level_23)"
     },
@@ -189996,12 +189932,9 @@
                 "value": "+7"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Skyvault Shield (level 24)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Skyvault_Shield_(level_24)"
     },
@@ -190013,13 +189946,9 @@
                 "value": "+7"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot",
-            "Red Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Skyvault Shield (level 25)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Skyvault_Shield_(level_25)"
     },
@@ -195619,12 +195548,10 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Stone Wall",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -197716,11 +197643,9 @@
                 "value": "8"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Sworn Aegis",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Sworn_Aegis"
     },
@@ -200228,11 +200153,9 @@
                 "value": "30"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Templar's Bulwark",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -202035,11 +201958,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot"
-        ],
         "name": "The Darkwood Skull",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -204784,13 +204705,10 @@
                 "value": "17"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "The Lunar Eclipse",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -205344,11 +205262,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "The Mother Board (level 10)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -205375,11 +205291,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "The Mother Board (level 15)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -205406,11 +205320,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "The Mother Board (level 20)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -205437,11 +205349,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "The Mother Board (level 25)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -205468,11 +205378,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "The Mother Board (level 30)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -205499,11 +205407,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "The Mother Board (level 5)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -210377,12 +210283,10 @@
                 "value": "20"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Tower Shield of the Fallen Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Tower_Shield_of_the_Fallen_Age"
     },
@@ -210414,13 +210318,11 @@
                 "value": "7"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Tower Shield of the Golden Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Tower_Shield_of_the_Golden_Age"
     },
@@ -210447,11 +210349,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Tower Shield of the Oozing Hunger",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Tower_Shield_of_the_Oozing_Hunger"
     },
@@ -211725,13 +211625,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Purple Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Ultimatum",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -215273,12 +215170,10 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Wheel of the St. Marie",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
