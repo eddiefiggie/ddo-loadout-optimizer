@@ -6234,12 +6234,10 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Azure Buckler",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -7135,11 +7133,9 @@
                 "value": "12"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Barnacled Buckler",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -16596,13 +16592,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Purple Augment Slot",
-            "Red Augment Slot"
-        ],
         "name": "Buckler of the Celestial Soldier",
         "pack": "The Vale of Twilight",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Buckler_of_the_Celestial_Soldier"
     },
@@ -16629,12 +16622,10 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Buckler of the Demonic Soldier",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Buckler_of_the_Demonic_Soldier"
     },
@@ -16661,12 +16652,10 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Buckler of the Fallen Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Buckler_of_the_Fallen_Age"
     },
@@ -16693,13 +16682,11 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Buckler of the Golden Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Buckler_of_the_Golden_Age"
     },
@@ -16726,11 +16713,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Buckler of the Oozing Hunger",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Buckler_of_the_Oozing_Hunger"
     },
@@ -18935,11 +18920,11 @@
             "Dolorous (Weapon)",
             "Melancholic (Weapon)",
             "Miserable (Weapon)",
-            "Woeful (Weapon)",
-            "Red Augment Slot"
+            "Woeful (Weapon)"
         ],
         "name": "Cataclysmic Buckler",
         "pack": "Lamordia",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Cataclysmic_Buckler"
     },
@@ -27418,11 +27403,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot"
-        ],
         "name": "Crabshell Buckler",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -31788,11 +31771,9 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Defiled Azure Buckler",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -34426,13 +34407,12 @@
             "Fang (Armor)",
             "Fang (Weapon)",
             "Scale (Armor)",
-            "Scale (Weapon)",
-            "Orange Augment Slot",
-            "Purple Augment Slot"
+            "Scale (Weapon)"
         ],
         "name": "Dinosaur Bone Buckler",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -39955,12 +39935,10 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Duergarcraft Buckler",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Duergarcraft_Buckler"
     },
@@ -46312,12 +46290,10 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Epic Buckler of the Demonic Soldier",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Buckler_of_the_Demonic_Soldier"
     },
@@ -59227,11 +59203,9 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Epic Swashbuckler (level 20)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Swashbuckler_(level_20)"
     },
@@ -59263,11 +59237,9 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Epic Swashbuckler (level 24)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Swashbuckler_(level_24)"
     },
@@ -59299,11 +59271,9 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Epic Swashbuckler (level 28)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Swashbuckler_(level_28)"
     },
@@ -61508,10 +61478,8 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Epic Wind-Swept Buckler",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -70386,12 +70354,12 @@
         ],
         "crafting": [
             "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Red Augment Slot"
+            "Melancholic (Weapon)"
         ],
         "name": "Frostforged Buckler",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Frostforged_Buckler"
     },
@@ -80436,11 +80404,9 @@
                 "value": "8"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Hector's Bracer",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Hector%27s_Bracer"
     },
@@ -81323,12 +81289,10 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Hexbreaker",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -86716,12 +86680,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Kobold Admiral's Tiller",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Kobold_Admiral%27s_Tiller"
     },
@@ -88989,11 +88950,9 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Legendary Alchemical Buckler",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -90120,13 +90079,10 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Azure Buckler",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -93950,13 +93906,10 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Buckler of the Fallen Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Buckler_of_the_Fallen_Age"
     },
@@ -93983,14 +93936,11 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Buckler of the Golden Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Buckler_of_the_Golden_Age"
     },
@@ -94017,12 +93967,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Buckler of the Oozing Hunger",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Buckler_of_the_Oozing_Hunger"
     },
@@ -95517,13 +95464,12 @@
             "Dolorous (Weapon)",
             "Melancholic (Weapon)",
             "Miserable (Weapon)",
-            "Woeful (Weapon)",
-            "Orange Augment Slot",
-            "Purple Augment Slot"
+            "Woeful (Weapon)"
         ],
         "name": "Legendary Cataclysmic Buckler",
         "pack": "Lamordia",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Cataclysmic_Buckler"
     },
@@ -99242,11 +99188,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot"
-        ],
         "name": "Legendary Crabshell Buckler",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -101194,12 +101138,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Defiled Azure Buckler",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -105199,13 +105140,10 @@
                 "value": "11"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Duergarcraft Buckler",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Duergarcraft_Buckler"
     },
@@ -111715,13 +111653,12 @@
         ],
         "crafting": [
             "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Orange Augment Slot",
-            "Purple Augment Slot"
+            "Melancholic (Weapon)"
         ],
         "name": "Legendary Frostforged Buckler",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Frostforged_Buckler"
     },
@@ -117535,12 +117472,10 @@
                 "value": "38"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Hexbreaker",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -124280,12 +124215,10 @@
                 "value": "8"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Legendary Moonguard",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Moonguard"
     },
@@ -138284,11 +138217,9 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Legendary Swashbuckler (level 32)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Swashbuckler_(level_32)"
     },
@@ -138320,11 +138251,9 @@
                 "value": "7"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Legendary Swashbuckler (level 36)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Swashbuckler_(level_36)"
     },
@@ -144459,12 +144388,10 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Legendary Wind-Swept Buckler",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -144773,12 +144700,10 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Legendary Wreckage of the Tabernack",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -154691,12 +154616,10 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Moonguard",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Moonguard"
     },
@@ -182018,12 +181941,9 @@
                 "value": "22"
             }
         ],
-        "crafting": [
-            "Purple Augment Slot",
-            "Red Augment Slot"
-        ],
         "name": "Shield of the Hunter",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -195300,11 +195220,9 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Swashbuckler (level 12)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Swashbuckler_(level_12)"
     },
@@ -195336,11 +195254,9 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Swashbuckler (level 16)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Swashbuckler_(level_16)"
     },
@@ -195372,11 +195288,9 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Swashbuckler (level 4)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Swashbuckler_(level_4)"
     },
@@ -195408,11 +195322,9 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Swashbuckler (level 8)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Swashbuckler_(level_8)"
     },
@@ -210748,12 +210660,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot"
-        ],
         "name": "Van Richten's Cane",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -210770,12 +210680,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot"
-        ],
         "name": "Van Richten's Legendary Cane",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -213852,12 +213760,10 @@
                 "value": "53"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Wind-Swept Buckler",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -214877,12 +214783,10 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Wreckage of the Tabernack",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },

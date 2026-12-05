@@ -5374,3 +5374,59 @@ item_path,ml,category,slot,ordered_colors,source_kind,revision,status
 /page/Item:Legendary_Cataclysmic_Battle_Axe,34,Battle Axes,Weapon,Orange|Purple,category,671059,owned socket tail
 /page/Item:Legendary_Duergarcraft_Battle_Axe,35,Battle Axes,Weapon,Orange|Purple,category,671059,owned
 /page/Item:Legendary_Battle_Axe_of_the_Oozing_Hunger,35,Battle Axes,Weapon,Orange|Purple,category,671059,owned
+/page/Item:Azure_Buckler,18,Bucklers,Offhand,Red,category,326874,owned
+/page/Item:Barnacled_Buckler,24,Bucklers,Offhand,Purple,category,326874,owned
+/page/Item:Buckler_of_the_Celestial_Soldier,27,Bucklers,Offhand,Red|Purple,category,326874,owned export
+/page/Item:Buckler_of_the_Demonic_Soldier,13,Bucklers,Offhand,Purple,category,326874,owned
+/page/Item:Buckler_of_the_Fallen_Age,13,Bucklers,Offhand,Red,category,326874,owned
+/page/Item:Buckler_of_the_Golden_Age,13,Bucklers,Offhand,Red,category,326874,owned
+/page/Item:Buckler_of_the_Oozing_Hunger,11,Bucklers,Offhand,Red,category,326874,owned
+/page/Item:Cataclysmic_Buckler,8,Bucklers,Offhand,Red,category,326874,owned socket tail
+/page/Item:Crabshell_Buckler,9,Bucklers,Offhand,Orange,category,326874,owned
+/page/Item:Defiled_Azure_Buckler,18,Bucklers,Offhand,Red,category,326874,owned
+/page/Item:Dinosaur_Bone_Buckler,31,Bucklers,Offhand,Orange|Purple,category,326874,owned socket tail
+/page/Item:Duergarcraft_Buckler,11,Bucklers,Offhand,Red,category,326874,owned
+/page/Item:Epic_Buckler_of_the_Demonic_Soldier,28,Bucklers,Offhand,Purple,category,326874,owned
+/page/Item:Epic_Spectre_Deflector_(level_20),1,Bucklers,Offhand,Blue,category,326874,hold ML
+/page/Item:Epic_Spectre_Deflector_(level_24),1,Bucklers,Offhand,Blue,category,326874,hold ML
+/page/Item:Epic_Spectre_Deflector_(level_28),1,Bucklers,Offhand,Blue,category,326874,hold ML
+/page/Item:Epic_Swashbuckler_(level_20),20,Bucklers,Offhand,Blue,category,326874,owned
+/page/Item:Epic_Swashbuckler_(level_24),24,Bucklers,Offhand,Blue,category,326874,owned
+/page/Item:Epic_Swashbuckler_(level_28),28,Bucklers,Offhand,Blue,category,326874,owned
+/page/Item:Epic_Wind-Swept_Buckler,20,Bucklers,Offhand,Red,category,326874,owned
+/page/Item:Frostforged_Buckler,8,Bucklers,Offhand,Red,category,326874,owned socket tail
+/page/Item:Hector%27s_Bracer,21,Bucklers,Offhand,Blue,category,326874,owned
+/page/Item:Hexbreaker,5,Bucklers,Offhand,Red,category,326874,owned
+/page/Item:Kobold_Admiral%27s_Tiller,24,Bucklers,Offhand,Green|Colorless,category,326874,owned
+/page/Item:Legendary_Alchemical_Buckler,29,Bucklers,Offhand,Red,category,326874,owned
+/page/Item:Legendary_Azure_Buckler,32,Bucklers,Offhand,Purple|Orange,category,326874,owned export
+/page/Item:Legendary_Buckler_of_the_Fallen_Age,33,Bucklers,Offhand,Purple|Orange,category,326874,owned export
+/page/Item:Legendary_Buckler_of_the_Golden_Age,33,Bucklers,Offhand,Purple|Orange,category,326874,owned export
+/page/Item:Legendary_Buckler_of_the_Oozing_Hunger,35,Bucklers,Offhand,Orange|Purple,category,326874,owned
+/page/Item:Legendary_Cataclysmic_Buckler,34,Bucklers,Offhand,Purple|Orange,category,326874,owned export tail
+/page/Item:Legendary_Crabshell_Buckler,29,Bucklers,Offhand,Orange,category,326874,owned
+/page/Item:Legendary_Defiled_Azure_Buckler,32,Bucklers,Offhand,Purple|Orange,category,326874,owned export
+/page/Item:Legendary_Duergarcraft_Buckler,35,Bucklers,Offhand,Orange|Purple,category,326874,owned
+/page/Item:Legendary_Frostforged_Buckler,34,Bucklers,Offhand,Purple|Orange,category,326874,owned export tail
+/page/Item:Legendary_Hexbreaker,29,Bucklers,Offhand,Purple,category,326874,owned
+/page/Item:Legendary_Moonguard,29,Bucklers,Offhand,Blue,category,326874,owned
+/page/Item:Legendary_Spectre_Deflector_(level_32),1,Bucklers,Offhand,Blue,category,326874,hold ML
+/page/Item:Legendary_Spectre_Deflector_(level_36),1,Bucklers,Offhand,Blue,category,326874,hold ML
+/page/Item:Legendary_Swashbuckler_(level_32),32,Bucklers,Offhand,Blue,category,326874,owned
+/page/Item:Legendary_Swashbuckler_(level_36),36,Bucklers,Offhand,Blue,category,326874,owned
+/page/Item:Legendary_Wind-Swept_Buckler,30,Bucklers,Offhand,Red,category,326874,owned
+/page/Item:Legendary_Wreckage_of_the_Tabernack,31,Bucklers,Offhand,Red,category,326874,owned
+/page/Item:Moonguard,15,Bucklers,Offhand,Blue,category,326874,owned
+/page/Item:Shield_of_the_Hunter,29,Bucklers,Offhand,Red|Purple,category,326874,owned export
+/page/Item:Spectre_Deflector_(level_12),1,Bucklers,Offhand,Blue,category,326874,hold ML
+/page/Item:Spectre_Deflector_(level_16),1,Bucklers,Offhand,Blue,category,326874,hold ML
+/page/Item:Spectre_Deflector_(level_4),1,Bucklers,Offhand,Blue,category,326874,hold ML
+/page/Item:Spectre_Deflector_(level_8),1,Bucklers,Offhand,Blue,category,326874,hold ML
+/page/Item:Swashbuckler_(level_12),12,Bucklers,Offhand,Blue,category,326874,owned
+/page/Item:Swashbuckler_(level_16),16,Bucklers,Offhand,Blue,category,326874,owned
+/page/Item:Swashbuckler_(level_4),4,Bucklers,Offhand,Blue,category,326874,owned
+/page/Item:Swashbuckler_(level_8),8,Bucklers,Offhand,Blue,category,326874,owned
+/page/Item:Van_Richten%27s_Cane,10,Bucklers,Offhand,Orange,category,326874,owned
+/page/Item:Van_Richten%27s_Legendary_Cane,29,Bucklers,Offhand,Orange,category,326874,owned
+/page/Item:Wind-Swept_Buckler,3,Bucklers,Offhand,Red,category,326874,owned
+/page/Item:Wreckage_of_the_Tabernack,7,Bucklers,Offhand,Red,category,326874,owned
