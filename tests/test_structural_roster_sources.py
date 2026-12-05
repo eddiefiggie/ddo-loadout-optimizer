@@ -106,9 +106,9 @@ def test_item_link_and_pack_require_both_independent_sources():
 def test_fixed_socket_hosts_require_exact_complete_evidence():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owned = [r for r in raw if r.get("socket_source") == "wiki"]
-    assert len(owned) == 824 and all("crafting" not in r for r in owned)
+    assert len(owned) == 1458 and all("crafting" not in r for r in owned)
     lists = HM.fixed_host_sockets()
-    assert len(lists) == 824
+    assert len(lists) == 1375
     assert all(key[1] != "Black Wolfskin Cloak" for key in lists)
     host = next(r for r in owned if r["name"] == "Cloak of Ice")
     assert next(HM.resolve_structure([host]))["crafting"] == ["Yellow Augment Slot", "Colorless Augment Slot"]
@@ -124,7 +124,8 @@ def test_fixed_socket_hosts_require_exact_complete_evidence():
 def test_mixed_socket_sources_preserve_prefix_and_reject_duplicate_socket():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     mixed = [r for r in raw if r.get("socket_source") == "wiki_tail"]
-    assert len(mixed) == len(HM.fixed_host_sockets("owned socket tail")) == 248
+    assert len(mixed) == 334
+    assert len(HM.fixed_host_sockets("owned socket tail")) == 327
     for item in mixed:
         assert all(not marker.endswith(" Augment Slot") for marker in item["crafting"])
     host = next(r for r in mixed if r["name"] == "Downcast Stoic Cloak")
@@ -153,3 +154,22 @@ def test_moon_order_requires_unique_terminal_receipt():
                 assert "invalid Moon ordering receipt" in str(error)
             else:
                 raise AssertionError("invalid Moon order accepted")
+
+
+def test_long_bow_socket_receipts_preserve_both_catalog_copies_and_positions():
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    pairs = {}
+    positions = []
+    for index, (source, item) in enumerate(zip(raw, HM.resolve_structure(raw), strict=True)):
+        if item["type"] == "Long Bows" and source.get("socket_source") in ("wiki", "wiki_tail"):
+            path = item["url"]
+            pairs.setdefault(path, []).append(item)
+            positions.append((index, path))
+
+    assert len(pairs) == 90
+    for path, copies in pairs.items():
+        assert len(copies) == 2 and copies[0] == copies[1], path
+    # Ordered (catalog index, literal URL) pairs from the pre-transfer .4 roster.
+    assert hashlib.sha256(json.dumps(positions).encode()).hexdigest() == (
+        "de7e2744c02e944d5ba315ec2efff69c3d52a1277fc222928879d43ecc7254be"
+    )
