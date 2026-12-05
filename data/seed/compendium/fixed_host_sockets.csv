@@ -5324,3 +5324,53 @@ item_path,ml,category,slot,ordered_colors,source_kind,revision,status
 /page/Item:Legendary_Light_Mace_of_the_Oozing_Hunger,35,Light Maces,Weapon,Orange|Purple,category,670591,owned
 /page/Item:The_Butcher%27s_Tongue,35,Light Maces,Weapon,Orange|Purple,category,670591,owned
 /page/Item:Legendary_Hull-Melter%27s_Mace_(level_36),36,Light Maces,Weapon,Red,category,670591,owned
+/page/Item:Brakhash%27s_Axe,2,Battle Axes,Weapon,Red,category,671059,owned
+/page/Item:Ethereal_Battle_Axe,2,Battle Axes,Weapon,Red,category,671059,owned
+/page/Item:Sworn_Silver_Battle_Axe,2,Battle Axes,Weapon,Red,category,671059,owned
+/page/Item:Ferrocrystal_Battle_Axe,5,Battle Axes,Weapon,Red,category,671059,owned
+/page/Item:Flamesalt_Battle_Axe,5,Battle Axes,Weapon,Red,category,671059,owned
+/page/Item:Iron_Cleaver,6,Battle Axes,Weapon,Red,category,671059,owned
+/page/Item:Calamitous_Battle_Axe,8,Battle Axes,Weapon,Red,category,671059,owned socket tail
+/page/Item:Unkor%27s_Cleaver,10,Battle Axes,Weapon,Red,category,671059,owned
+/page/Item:Macabre_Battle_Axe,10,Battle Axes,Weapon,Orange,category,671059,owned
+/page/Item:Barovian%27s_Battle_Axe,10,Battle Axes,Weapon,Red,category,671059,owned
+/page/Item:Duergarcraft_Battle_Axe,11,Battle Axes,Weapon,Red,category,671059,owned
+/page/Item:Battle_Axe_of_the_Oozing_Hunger,11,Battle Axes,Weapon,Red,category,671059,owned
+/page/Item:Axe_of_Adaxus_(level_12),12,Battle Axes,Weapon,Red,category,671059,owned
+/page/Item:Axe_of_Adaxus_(level_13),13,Battle Axes,Weapon,Orange|Red,category,671059,owned
+/page/Item:Battle_Axe_of_the_Fallen_Age,13,Battle Axes,Weapon,Red,category,671059,owned
+/page/Item:Battle_Axe_of_the_Golden_Age,13,Battle Axes,Weapon,Red,category,671059,owned
+/page/Item:Serrulae,14,Battle Axes,Weapon,Orange|Red,category,671059,owned
+/page/Item:Axe_of_Adaxus_(level_14),14,Battle Axes,Weapon,Orange|Red,category,671059,owned
+/page/Item:Syranian_Battle_Axe,15,Battle Axes,Weapon,Red,category,671059,owned
+/page/Item:Shining_Reliquary_Battle_Axe,18,Battle Axes,Weapon,Red,category,671059,owned
+/page/Item:Defiled_Reliquary_Battle_Axe,18,Battle Axes,Weapon,Red,category,671059,owned
+/page/Item:Epic_Unkor%27s_Cleaver,20,Battle Axes,Weapon,Red,category,671059,owned
+/page/Item:Epic_Sworn_Silver_Battle_Axe,20,Battle Axes,Weapon,Red,category,671059,owned
+/page/Item:Epic_Ethereal_Battle_Axe,20,Battle Axes,Weapon,Red,category,671059,owned
+/page/Item:Thunder-Forged_Alloy_Battle_Axe,22,Battle Axes,Weapon,Orange,category,671059,owned
+/page/Item:Axe_of_Adaxus_(level_23),23,Battle Axes,Weapon,Orange|Red,category,671059,owned
+/page/Item:Axe_of_Adaxus_(level_24),24,Battle Axes,Weapon,Orange|Red,category,671059,owned
+/page/Item:Axe_of_Adaxus_(level_25),25,Battle Axes,Weapon,Orange|Red,category,671059,owned
+"/page/Item:Dusk,_the_Light_Descends",28,Battle Axes,Weapon,Orange|Red,category,671059,owned
+"/page/Item:Untold,_Crack_in_the_Sky",29,Battle Axes,Weapon,Red,category,671059,owned socket tail
+/page/Item:Morninglord%27s_Battle_Axe,29,Battle Axes,Weapon,Red,category,671059,owned
+/page/Item:Nightmother%27s_Battle_Axe,29,Battle Axes,Weapon,Orange,category,671059,owned
+/page/Item:Legendary_Syranian_Battle_Axe,29,Battle Axes,Weapon,Red,category,671059,owned
+/page/Item:Legendary_Flamesalt_Battle_Axe,29,Battle Axes,Weapon,Red,category,671059,owned
+/page/Item:Legendary_Ferrocrystal_Battle_Axe,29,Battle Axes,Weapon,Red,category,671059,owned
+/page/Item:Legendary_Alchemical_Battle_Axe,29,Battle Axes,Weapon,Red,category,671059,hold identity
+/page/Item:Legendary_Unkor%27s_Cleaver,30,Battle Axes,Weapon,Red,category,671059,owned
+/page/Item:Dinosaur_Bone_Battle_Axe,31,Battle Axes,Weapon,Orange|Purple,category,671059,owned socket tail
+/page/Item:Attuned_Bone_Battle_Axe,31,Battle Axes,Weapon,Orange|Purple,category,671059,owned socket tail
+/page/Item:Legendary_Shining_Reliquary_Battle_Axe,32,Battle Axes,Weapon,Orange|Purple,category,671059,owned
+/page/Item:Legendary_Defiled_Reliquary_Battle_Axe,32,Battle Axes,Weapon,Orange|Purple,category,671059,owned
+/page/Item:Legendary_Battle_Axe_of_the_Fallen_Age,33,Battle Axes,Weapon,Orange|Purple,category,671059,owned
+/page/Item:Legendary_Battle_Axe_of_the_Golden_Age,33,Battle Axes,Weapon,Orange|Purple,category,671059,owned
+/page/Item:Battle_Axe_of_the_Undying_Age,33,Battle Axes,Weapon,Orange|Purple,category,671059,owned socket tail
+"/page/Item:Clank,_the_Echo_of_Despair",33,Battle Axes,Weapon,Orange|Purple,category,671059,owned socket tail
+"/page/Item:Clatter,_the_Blunted_Edge",33,Battle Axes,Weapon,Orange|Purple,category,671059,owned socket tail
+/page/Item:Legendary_Calamitous_Battle_Axe,34,Battle Axes,Weapon,Orange|Purple,category,671059,owned socket tail
+/page/Item:Legendary_Cataclysmic_Battle_Axe,34,Battle Axes,Weapon,Orange|Purple,category,671059,owned socket tail
+/page/Item:Legendary_Duergarcraft_Battle_Axe,35,Battle Axes,Weapon,Orange|Purple,category,671059,owned
+/page/Item:Legendary_Battle_Axe_of_the_Oozing_Hunger,35,Battle Axes,Weapon,Orange|Purple,category,671059,owned

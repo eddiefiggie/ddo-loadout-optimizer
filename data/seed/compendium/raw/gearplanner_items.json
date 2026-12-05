@@ -4979,13 +4979,12 @@
             "Claw (Weapon)",
             "Fang (Weapon)",
             "Horn (Weapon)",
-            "Scale (Weapon)",
-            "Orange Augment Slot",
-            "Purple Augment Slot"
+            "Scale (Weapon)"
         ],
         "name": "Attuned Bone Battle Axe",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -6041,12 +6040,10 @@
                 "value": "20"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Axe of Adaxus (level 12)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Axe_of_Adaxus_(level_12)"
     },
@@ -6058,13 +6055,10 @@
                 "value": "+5"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Red Augment Slot"
-        ],
         "name": "Axe of Adaxus (level 13)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Axe_of_Adaxus_(level_13)"
     },
@@ -6076,13 +6070,10 @@
                 "value": "+5"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Red Augment Slot"
-        ],
         "name": "Axe of Adaxus (level 14)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Axe_of_Adaxus_(level_14)"
     },
@@ -6094,12 +6085,9 @@
                 "value": "+6"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Red Augment Slot"
-        ],
         "name": "Axe of Adaxus (level 23)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Axe_of_Adaxus_(level_23)"
     },
@@ -6111,12 +6099,9 @@
                 "value": "+7"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Red Augment Slot"
-        ],
         "name": "Axe of Adaxus (level 24)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Axe_of_Adaxus_(level_24)"
     },
@@ -6128,12 +6113,9 @@
                 "value": "+7"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Red Augment Slot"
-        ],
         "name": "Axe of Adaxus (level 25)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Axe_of_Adaxus_(level_25)"
     },
@@ -7341,12 +7323,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Barovian's Battle Axe",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Barovian%27s_Battle_Axe"
     },
@@ -9013,12 +8993,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Battle Axe of the Fallen Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Battle_Axe_of_the_Fallen_Age"
     },
@@ -9045,13 +9023,11 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Battle Axe of the Golden Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Battle_Axe_of_the_Golden_Age"
     },
@@ -9078,11 +9054,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Battle Axe of the Oozing Hunger",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Battle_Axe_of_the_Oozing_Hunger"
     },
@@ -9100,12 +9074,11 @@
             }
         ],
         "crafting": [
-            "Sealed in Fire",
-            "Orange Augment Slot",
-            "Purple Augment Slot"
+            "Sealed in Fire"
         ],
         "name": "Battle Axe of the Undying Age",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Battle_Axe_of_the_Undying_Age"
     },
@@ -14635,11 +14608,9 @@
                 "value": "+1"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Brakhash's Axe",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Brakhash%27s_Axe"
     },
@@ -17372,12 +17343,12 @@
         "crafting": [
             "Dolorous (Weapon)",
             "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Red Augment Slot"
+            "Miserable (Weapon)"
         ],
         "name": "Calamitous Battle Axe",
         "pack": "Lamordia",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Calamitous_Battle_Axe"
     },
@@ -22146,12 +22117,11 @@
             }
         ],
         "crafting": [
-            "Sealed in Mist",
-            "Orange Augment Slot",
-            "Purple Augment Slot"
+            "Sealed in Mist"
         ],
         "name": "Clank, the Echo of Despair",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -22203,12 +22173,11 @@
             }
         ],
         "crafting": [
-            "Sealed in Mist",
-            "Orange Augment Slot",
-            "Purple Augment Slot"
+            "Sealed in Mist"
         ],
         "name": "Clatter, the Blunted Edge",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Clatter,_the_Blunted_Edge"
     },
@@ -31943,11 +31912,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Defiled Reliquary Battle Axe",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Defiled_Reliquary_Battle_Axe"
     },
@@ -34390,13 +34357,12 @@
             "Claw (Weapon)",
             "Fang (Weapon)",
             "Horn (Weapon)",
-            "Scale (Weapon)",
-            "Orange Augment Slot",
-            "Purple Augment Slot"
+            "Scale (Weapon)"
         ],
         "name": "Dinosaur Bone Battle Axe",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Dinosaur_Bone_Battle_Axe"
     },
@@ -39926,12 +39892,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Duergarcraft Battle Axe",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Duergarcraft_Battle_Axe"
     },
@@ -41602,13 +41566,10 @@
                 "value": "7"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Red Augment Slot"
-        ],
         "name": "Dusk, the Light Descends",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -49756,11 +49717,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Epic Ethereal Battle Axe",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Ethereal_Battle_Axe"
     },
@@ -59429,11 +59388,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Epic Sworn Silver Battle Axe",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Sworn_Silver_Battle_Axe"
     },
@@ -61188,11 +61145,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Epic Unkor's Cleaver",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -61972,11 +61927,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Ethereal Battle Axe",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Ethereal_Battle_Axe"
     },
@@ -64297,12 +64250,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Ferrocrystal Battle Axe",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Ferrocrystal_Battle_Axe"
     },
@@ -67050,11 +67001,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Flamesalt Battle Axe",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Flamesalt_Battle_Axe"
     },
@@ -84475,11 +84424,9 @@
                 "value": "+3"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Iron Cleaver",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -90853,13 +90800,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Battle Axe of the Fallen Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Battle_Axe_of_the_Fallen_Age"
     },
@@ -90886,14 +90830,11 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Battle Axe of the Golden Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Battle_Axe_of_the_Golden_Age"
     },
@@ -90920,12 +90861,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Battle Axe of the Oozing Hunger",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Battle_Axe_of_the_Oozing_Hunger"
     },
@@ -94477,13 +94415,12 @@
             "Dolorous (Weapon)",
             "Melancholic (Weapon)",
             "Miserable (Weapon)",
-            "Woeful (Weapon)",
-            "Orange Augment Slot",
-            "Purple Augment Slot"
+            "Woeful (Weapon)"
         ],
         "name": "Legendary Calamitous Battle Axe",
         "pack": "Lamordia",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Calamitous_Battle_Axe"
     },
@@ -95559,13 +95496,12 @@
             "Dolorous (Weapon)",
             "Melancholic (Weapon)",
             "Miserable (Weapon)",
-            "Woeful (Weapon)",
-            "Orange Augment Slot",
-            "Purple Augment Slot"
+            "Woeful (Weapon)"
         ],
         "name": "Legendary Cataclysmic Battle Axe",
         "pack": "Lamordia",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Cataclysmic_Battle_Axe"
     },
@@ -101409,12 +101345,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Defiled Reliquary Battle Axe",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Defiled_Reliquary_Battle_Axe"
     },
@@ -105203,13 +105136,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Duergarcraft Battle Axe",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Duergarcraft_Battle_Axe"
     },
@@ -108608,12 +108538,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Legendary Ferrocrystal Battle Axe",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Ferrocrystal_Battle_Axe"
     },
@@ -110094,11 +110022,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Legendary Flamesalt Battle Axe",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Flamesalt_Battle_Axe"
     },
@@ -132616,13 +132542,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Shining Reliquary Battle Axe",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Shining_Reliquary_Battle_Axe"
     },
@@ -138579,11 +138502,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Legendary Syranian Battle Axe",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Syranian_Battle_Axe"
     },
@@ -142915,11 +142836,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Legendary Unkor's Cleaver",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -148276,12 +148195,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot"
-        ],
         "name": "Macabre Battle Axe",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Macabre_Battle_Axe"
     },
@@ -155194,12 +155111,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Morninglord's Battle Axe",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Morninglord%27s_Battle_Axe"
     },
@@ -159623,12 +159538,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot"
-        ],
         "name": "Nightmother's Battle Axe",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Nightmother%27s_Battle_Axe"
     },
@@ -179523,12 +179436,9 @@
                 "value": "+5"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Red Augment Slot"
-        ],
         "name": "Serrulae",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -182360,12 +182270,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Shining Reliquary Battle Axe",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Shining_Reliquary_Battle_Axe"
     },
@@ -195749,11 +195657,9 @@
                 "value": "+1"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Sworn Silver Battle Axe",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Sworn_Silver_Battle_Axe"
     },
@@ -196571,11 +196477,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Syranian Battle Axe",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Syranian_Battle_Axe"
     },
@@ -206381,11 +206285,9 @@
                 "value": "+9"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot"
-        ],
         "name": "Thunder-Forged Alloy Battle Axe",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Thunder-Forged_Alloy_Battle_Axe"
     },
@@ -210434,12 +210336,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Unkor's Cleaver",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -210486,12 +210386,12 @@
             }
         ],
         "crafting": [
-            "Nearly Finished",
-            "Red Augment Slot"
+            "Nearly Finished"
         ],
         "name": "Untold, Crack in the Sky",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
