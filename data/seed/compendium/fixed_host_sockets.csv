@@ -4856,3 +4856,66 @@ item_path,ml,category,slot,ordered_colors,source_kind,revision,status
 /page/Item:Legendary_Cataclysmic_Sickle,34,Sickles,Weapon,Orange|Purple,category,670592,owned socket tail
 /page/Item:Legendary_Duergarcraft_Sickle,35,Sickles,Weapon,Orange|Purple,category,670592,owned
 /page/Item:Legendary_Sickle_of_the_Oozing_Hunger,35,Sickles,Weapon,Orange|Purple,category,670592,owned
+/page/Item:Ethereal_Warhammer,2,War Hammers,Weapon,Red,category,670923,owned
+/page/Item:Sworn_Silver_Warhammer,2,War Hammers,Weapon,Red,category,670923,owned
+/page/Item:Hull-Wrecker%27s_Hammer_(level_4),4,War Hammers,Weapon,Red,category,670923,owned
+/page/Item:Squid_Smasher,4,War Hammers,Weapon,Orange|Purple,category,670923,owned
+/page/Item:Ferrocrystal_Warhammer,5,War Hammers,Weapon,Red,category,670923,owned
+/page/Item:Flamesalt_Warhammer,5,War Hammers,Weapon,Red,category,670923,owned
+/page/Item:Ol%27_Reliable,7,War Hammers,Weapon,Red,category,670923,owned
+/page/Item:Nightforge_Hammer,8,War Hammers,Weapon,Red,category,670923,owned
+/page/Item:Jeweled_Hammer,8,War Hammers,Weapon,Red,category,670923,owned
+/page/Item:Hull-Wrecker%27s_Hammer_(level_8),8,War Hammers,Weapon,Red,category,670923,owned
+/page/Item:Calamitous_Warhammer,8,War Hammers,Weapon,Red,category,670923,owned socket tail
+/page/Item:Echo_of_Whelm,9,War Hammers,Weapon,Orange|Red,category,670923,owned
+/page/Item:Barovian%27s_Warhammer,10,War Hammers,Weapon,Red,category,670923,owned
+/page/Item:Macabre_Warhammer,10,War Hammers,Weapon,Orange,category,670923,owned
+/page/Item:The_Forgehammer,11,War Hammers,Weapon,Red,category,670923,owned
+/page/Item:Perfected_Warhammer_of_the_Weapon_Master,11,War Hammers,Weapon,Red,category,670923,owned
+/page/Item:Duergarcraft_Warhammer,11,War Hammers,Weapon,Red,category,670923,owned
+/page/Item:Warhammer_of_the_Oozing_Hunger,11,War Hammers,Weapon,Red,category,670923,owned
+/page/Item:Hull-Wrecker%27s_Hammer_(level_12),12,War Hammers,Weapon,Red,category,670923,owned
+/page/Item:Warhammer_of_the_Fallen_Age,13,War Hammers,Weapon,Red,category,670923,owned
+/page/Item:Warhammer_of_the_Golden_Age,13,War Hammers,Weapon,Red,category,670923,owned
+/page/Item:Stormreach_Guardian%27s_Hammer,14,War Hammers,Weapon,Red,category,670923,owned
+/page/Item:The_Banhammer,15,War Hammers,Weapon,Red,category,670923,owned
+/page/Item:Forge,15,War Hammers,Weapon,Red,category,670923,owned
+/page/Item:Syranian_Warhammer,15,War Hammers,Weapon,Red,category,670923,owned
+/page/Item:Hull-Wrecker%27s_Hammer_(level_16),16,War Hammers,Weapon,Red,category,670923,owned
+/page/Item:Shining_Reliquary_Warhammer,18,War Hammers,Weapon,Red,category,670923,owned
+/page/Item:Defiled_Reliquary_Warhammer,18,War Hammers,Weapon,Red,category,670923,owned
+/page/Item:Epic_Hull-Wrecker%27s_Hammer_(level_20),20,War Hammers,Weapon,Red,category,670923,owned
+/page/Item:Epic_Sworn_Silver_Warhammer,20,War Hammers,Weapon,Red,category,670923,owned
+/page/Item:Epic_Ethereal_Warhammer,20,War Hammers,Weapon,Red,category,670923,owned
+/page/Item:Thunder-Forged_Alloy_Warhammer,22,War Hammers,Weapon,Orange,category,670923,owned
+/page/Item:Epic_Hull-Wrecker%27s_Hammer_(level_24),24,War Hammers,Weapon,Red,category,670923,owned
+/page/Item:Legendary_Forge,28,War Hammers,Weapon,Red,category,670923,owned
+/page/Item:Reflection_of_Whelm,28,War Hammers,Weapon,Red|Orange,category,670923,socket list hold
+/page/Item:Epic_Hull-Wrecker%27s_Hammer_(level_28),28,War Hammers,Weapon,Red,category,670923,owned
+/page/Item:Legendary_Stormreach_Guardian%27s_Hammer,29,War Hammers,Weapon,Red,category,670923,owned
+/page/Item:Legendary_Echo_of_Whelm,29,War Hammers,Weapon,Orange|Red,category,670923,owned
+/page/Item:Morninglord%27s_Warhammer,29,War Hammers,Weapon,Red,category,670923,owned
+/page/Item:Nightmother%27s_Warhammer,29,War Hammers,Weapon,Orange,category,670923,owned
+/page/Item:Legendary_Syranian_Warhammer,29,War Hammers,Weapon,Red,category,670923,owned
+/page/Item:Legendary_Ferrocrystal_Warhammer,29,War Hammers,Weapon,Red,category,670923,owned
+/page/Item:Legendary_Alchemical_Warhammer,29,War Hammers,Weapon,Red,category,670923,owned
+/page/Item:Legendary_Flamesalt_Warhammer,29,War Hammers,Weapon,Red,category,670923,owned
+/page/Item:Legendary_Ol%27_Reliable,31,War Hammers,Weapon,Red,category,670923,owned
+/page/Item:Dinosaur_Bone_Warhammer,31,War Hammers,Weapon,Orange|Purple,category,670923,owned socket tail
+/page/Item:Attuned_Bone_Warhammer,31,War Hammers,Weapon,Orange|Purple,category,670923,owned socket tail
+/page/Item:Legendary_Hull-Wrecker%27s_Hammer_(level_32),32,War Hammers,Weapon,Red,category,670923,owned
+/page/Item:Legendary_Shining_Reliquary_Warhammer,32,War Hammers,Weapon,Orange|Purple,category,670923,owned
+"/page/Item:Pestle,_the_Crucible_of_Bones",32,War Hammers,Weapon,Orange|Purple,category,670923,owned
+/page/Item:Legendary_Defiled_Reliquary_Warhammer,32,War Hammers,Weapon,Orange|Purple,category,670923,owned
+/page/Item:Legendary_Warhammer_of_the_Fallen_Age,33,War Hammers,Weapon,Orange|Purple,category,670923,owned
+/page/Item:Legendary_Warhammer_of_the_Golden_Age,33,War Hammers,Weapon,Orange|Purple,category,670923,owned
+/page/Item:Warhammer_of_the_Undying_Age,33,War Hammers,Weapon,Orange|Purple,category,670923,owned socket tail
+"/page/Item:Audion,_the_Shattering_Way",33,War Hammers,Weapon,Orange|Purple,category,670923,owned socket tail
+"/page/Item:Soniar,_the_Echo_of_Pain",33,War Hammers,Weapon,Orange|Purple,category,670923,owned socket tail
+/page/Item:Legendary_Calamitous_Warhammer,34,War Hammers,Weapon,Orange|Purple,category,670923,owned socket tail
+/page/Item:Legendary_Cataclysmic_Warhammer,34,War Hammers,Weapon,Orange|Purple,category,670923,owned socket tail
+/page/Item:Legendary_Duergarcraft_Warhammer,35,War Hammers,Weapon,Orange|Purple,category,670923,owned
+/page/Item:The_Legendary_Forgehammer,35,War Hammers,Weapon,Orange|Purple,category,670923,owned
+/page/Item:Legendary_Perfected_Warhammer_of_the_Weapon_Master,35,War Hammers,Weapon,Orange|Purple,category,670923,owned
+/page/Item:Legendary_Warhammer_of_the_Oozing_Hunger,35,War Hammers,Weapon,Orange|Purple,category,670923,owned
+/page/Item:Legendary_Hull-Wrecker%27s_Hammer_(level_36),36,War Hammers,Weapon,Red,category,670923,owned
