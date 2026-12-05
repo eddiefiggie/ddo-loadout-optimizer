@@ -447,7 +447,7 @@ def armed_canon_variants(items=None, crafting=None, sets=None, alias_map=None):
 
       * the VARIANT is gate-visible (``iter_affixes`` sees it — name + type +
         value together, the same walk ``check_referential_integrity`` uses), and
-      * the CANONICAL is absent from ``generate_registries()`` over that same raw.
+      * the CANONICAL is absent from the raw registry and the independently assembled named augment choices.
 
     That pair is exactly "upstream now emits this spelling and no longer emits
     ours", which is the state in which a picker alias resolves to a name the
@@ -457,11 +457,19 @@ def armed_canon_variants(items=None, crafting=None, sets=None, alias_map=None):
 
     Returns ``{variant: canonical}``.
     """
+    use_shipped_crafting = crafting is None
     items, crafting, sets = _sources(items, crafting, sets)
     if alias_map is None:
         alias_map, _distinct = load_affix_aliases()
     names = set(generate_registries(items, crafting, sets)["affix_names"])
     visible = set()
+    # Independently assembled named augments can supply either spelling.
+    # Keep raw spellings visible even when another owner supplies the canonical.
+    if use_shipped_crafting:
+        from src import named_socket_stones
+        for _, stone in named_socket_stones.named_hub_choices():
+            visible.update(affix["name"] for affix in iter_affixes(stone))
+        names.update(visible)
     for src in (items, crafting, sets):
         for a in iter_affixes(src):
             if isinstance(a.get("name"), str):

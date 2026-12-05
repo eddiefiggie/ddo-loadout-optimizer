@@ -1867,30 +1867,6 @@
                 "quests": [
                     "ToEE: Depths of the Temple"
                 ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Item becomes a Spellcasting Implement",
-                        "type": "Bool",
-                        "value": 1
-                    },
-                    {
-                        "name": "Positive Spell Power",
-                        "type": "Equipment",
-                        "value": "146"
-                    },
-                    {
-                        "name": "Force Spell Power",
-                        "type": "Equipment",
-                        "value": "146"
-                    }
-                ],
-                "ml": 30,
-                "name": "The Eye of Lamannia",
-                "quests": [
-                    "Growing Pains"
-                ]
             }
         ]
     },

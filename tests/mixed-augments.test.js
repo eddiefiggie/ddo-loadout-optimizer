@@ -63,3 +63,20 @@ atest("Blackstone Liturgy grants both spell powers, taking the Equipment maximum
     assert.deepStrictEqual(targets.map(stat => result.perTarget[stat]), [Math.max(153, negative), Math.max(153, poison)]);
   }
 });
+
+atest("Eye of Lamannia preserves saved spell power priorities and exact Implement spelling", async () => {
+  const { serializeCharacter } = require("../web/persist");
+  const { dataset, highs } = await solveEnv();
+  const stone = dataset.items.find(row => row.variant_id === "The Eye of Lamannia");
+  const base = dataset.items.find(row => row.category !== "augment" && row.augment_slots_norm?.colors.includes("Red"));
+  const priorities = ["Item becomes a Spellcasting Implement", "item becomes a Spellcasting Implement", "Devotion", "Impulse"];
+  const saved = JSON.parse(JSON.stringify(serializeCharacter("Eye", { priorities }, null, dataset.build_id)));
+  assert.deepStrictEqual(saved.inputs.priorities, priorities);
+  const model = buildModel([{ ...base, affixes: [] }, stone], {
+    mlCap: 36, targets: saved.inputs.priorities, pinnedAugments: [stone.variant_id],
+  });
+  const result = await solveLexicographic(model, highs);
+  assert.strictEqual(result.status, "optimal");
+  assert.ok(result.augmentsPlaced.some(row => row.variant_id === stone.variant_id));
+  assert.deepStrictEqual(priorities.map(name => result.perTarget[name] || 0), [1, 0, 146, 146]);
+});

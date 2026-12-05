@@ -93,3 +93,5 @@ def named_hub_choices():
                 presence("6 to 36 bonus Rust damage on hit vs Constructs"))
     yield stone("Purple", "The Blackstone Liturgy", 32, "Fire Over Morgrave", implement,
                 ("Negative Spell Power", "Equipment", "153"), ("Poison Spell Power", "Equipment", "153"))
+    yield stone("Red", "The Eye of Lamannia", 30, "Growing Pains", presence("Item becomes a Spellcasting Implement"),
+                ("Positive Spell Power", "Equipment", "146"), ("Force Spell Power", "Equipment", "146"))
