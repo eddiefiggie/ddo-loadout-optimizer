@@ -129,6 +129,9 @@ def generate_registries(items=None, crafting=None, sets=None):
     use_shipped_menus = crafting is None
     items, crafting, sets = _sources(items, crafting, sets)
     names, types = set(), set()
+    if use_shipped_menus:
+        from src import named_socket_stones, standard_stones
+        standard_stones.apply(crafting, named_socket_stones.named_hub_choices())
     for src in (items, crafting, sets):
         for a in iter_affixes(src):
             if isinstance(a.get("name"), str):

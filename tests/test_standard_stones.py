@@ -96,3 +96,22 @@ def test_standard_protection_and_proof_rows_physically_retired():
             assert name not in raw_names
             assert served[name]["ml"] == ml
             assert served[name]["affixes"] == [{"name": stat, "type": kind, "value": str(value)}]
+
+
+def test_named_hub_stones_keep_ordered_payloads_locations_and_physical_removal():
+    import json
+    from src import named_socket_stones
+    with open(crafting_catalog.CRAFTING_PATH, encoding="utf8") as source:
+        raw = json.load(source)
+    catalog = crafting_catalog.load_catalog()
+    choices = list(named_socket_stones.named_hub_choices())
+    assert Counter(color for color, _ in choices) == {"Red": 11, "Sun": 2, "Orange": 1}
+    for color, option in choices:
+        key = color + " Augment Slot"
+        assert option["name"] not in {r["name"] for r in raw[key]["*"]}
+        assert [r for r in catalog[key]["*"] if r["name"] == option["name"]] == [option]
+    for ml in (17, 18, 19, 26, 27, 28):
+        host = f"Magistrate's Scepter (level {ml})"
+        ghostbane = {"affixes": [{"name": "Ghostbane", "type": "Bool", "value": 1}]}
+        assert ghostbane not in raw["One of the following"][host]
+        assert catalog["One of the following"][host].count(ghostbane) == 1

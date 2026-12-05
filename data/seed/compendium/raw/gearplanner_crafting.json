@@ -1240,15 +1240,6 @@
             {
                 "affixes": [
                     {
-                        "name": "Ghostbane",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Stumbling",
                         "value": "5"
                     }
@@ -1287,15 +1278,6 @@
                     {
                         "name": "Draining",
                         "value": "5"
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Ghostbane",
-                        "type": "Bool",
-                        "value": 1
                     }
                 ]
             },
@@ -1346,15 +1328,6 @@
             {
                 "affixes": [
                     {
-                        "name": "Ghostbane",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Stumbling",
                         "value": "5"
                     }
@@ -1393,15 +1366,6 @@
                     {
                         "name": "Draining",
                         "value": "8"
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Ghostbane",
-                        "type": "Bool",
-                        "value": 1
                     }
                 ]
             },
@@ -1452,15 +1416,6 @@
             {
                 "affixes": [
                     {
-                        "name": "Ghostbane",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Stumbling",
                         "value": "8"
                     }
@@ -1499,15 +1454,6 @@
                     {
                         "name": "Draining",
                         "value": "8"
-                    }
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Ghostbane",
-                        "type": "Bool",
-                        "value": 1
                     }
                 ]
             },
@@ -1829,32 +1775,7 @@
         "Hide of the Goristro": []
     },
     "Orange Augment Slot": {
-        "*": [
-            {
-                "affixes": [
-                    {
-                        "name": "item becomes a Spellcasting Implement",
-                        "type": "Bool",
-                        "value": 1
-                    },
-                    {
-                        "name": "Force Spell Power",
-                        "type": "Equipment",
-                        "value": "153"
-                    },
-                    {
-                        "name": "You also gain immunity to Mind-Altering Enchantments as if you were under the effects of the Protection from Evil spell",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 32,
-                "name": "Facet of Psionic Intrusion",
-                "quests": [
-                    "Illithid Invasion"
-                ]
-            }
-        ]
+        "*": []
     },
     "Purple Augment Slot": {
         "*": [
@@ -1978,106 +1899,6 @@
             {
                 "affixes": [
                     {
-                        "name": "Adamantine",
-                        "type": "Bool",
-                        "value": 1
-                    },
-                    {
-                        "name": "Destruction",
-                        "type": "Bool",
-                        "value": 1
-                    },
-                    {
-                        "name": "6 to 36 bonus Rust damage on hit vs Constructs",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 28,
-                "name": "Deconstructor",
-                "quests": [
-                    "Brothers of the Forge"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Acid Spell Power",
-                        "type": "Equipment",
-                        "value": "146"
-                    },
-                    {
-                        "name": "item becomes a Spellcasting Implement",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 30,
-                "name": "Legendary Ruby of Implement's Acid",
-                "quests": [
-                    "ToEE: Depths of the Temple"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Fire Spell Power",
-                        "type": "Equipment",
-                        "value": "146"
-                    },
-                    {
-                        "name": "item becomes a Spellcasting Implement",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 30,
-                "name": "Legendary Ruby of Implement's Flame",
-                "quests": [
-                    "ToEE: Depths of the Temple"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Cold Spell Power",
-                        "type": "Equipment",
-                        "value": "146"
-                    },
-                    {
-                        "name": "item becomes a Spellcasting Implement",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 30,
-                "name": "Legendary Ruby of Implement's Frost",
-                "quests": [
-                    "ToEE: Depths of the Temple"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Electric Spell Power",
-                        "type": "Equipment",
-                        "value": "146"
-                    },
-                    {
-                        "name": "item becomes a Spellcasting Implement",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 30,
-                "name": "Legendary Ruby of Implement's Wind",
-                "quests": [
-                    "ToEE: Depths of the Temple"
-                ]
-            },
-            {
-                "affixes": [
-                    {
                         "name": "Greater Maiming",
                         "type": "Bool",
                         "value": 1
@@ -2087,110 +1908,6 @@
                 "name": "Legendary Ruby of Maiming",
                 "quests": [
                     "ToEE: Depths of the Temple"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Acid Spell Power",
-                        "type": "Equipment",
-                        "value": "70"
-                    },
-                    {
-                        "name": "item becomes a Spellcasting Implement",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 8,
-                "name": "Ruby of Implement's Acid",
-                "quests": [
-                    "ToEE: Depths of the Temple"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Fire Spell Power",
-                        "type": "Equipment",
-                        "value": "70"
-                    },
-                    {
-                        "name": "item becomes a Spellcasting Implement",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 8,
-                "name": "Ruby of Implement's Flame",
-                "quests": [
-                    "ToEE: Depths of the Temple"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Cold Spell Power",
-                        "type": "Equipment",
-                        "value": "70"
-                    },
-                    {
-                        "name": "item becomes a Spellcasting Implement",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 8,
-                "name": "Ruby of Implement's Frost",
-                "quests": [
-                    "ToEE: Depths of the Temple"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Electric Spell Power",
-                        "type": "Equipment",
-                        "value": "70"
-                    },
-                    {
-                        "name": "item becomes a Spellcasting Implement",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 8,
-                "name": "Ruby of Implement's Wind",
-                "quests": [
-                    "ToEE: Depths of the Temple"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Byeshk",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 8,
-                "name": "Ruby of the Gatekeepers",
-                "quests": [
-                    "DDO Store"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Crystal",
-                        "type": "Bool",
-                        "value": 1
-                    }
-                ],
-                "ml": 8,
-                "name": "Ruby of the Quori",
-                "quests": [
-                    "Lahar"
                 ]
             },
             {
@@ -2454,34 +2171,6 @@
     },
     "Sun Augment Slot": {
         "*": [
-            {
-                "affixes": [
-                    {
-                        "name": "Dodge Cap",
-                        "type": "Legendary",
-                        "value": "1"
-                    }
-                ],
-                "ml": 1,
-                "name": "Solar Gem of Dodge Cap (Heroic)",
-                "quests": [
-                    "Special Delivery"
-                ]
-            },
-            {
-                "affixes": [
-                    {
-                        "name": "Dodge Cap",
-                        "type": "Legendary",
-                        "value": "3"
-                    }
-                ],
-                "ml": 30,
-                "name": "Solar Gem of Dodge Cap (Legendary)",
-                "quests": [
-                    "Special Delivery"
-                ]
-            },
             {
                 "affixes": [
                     {

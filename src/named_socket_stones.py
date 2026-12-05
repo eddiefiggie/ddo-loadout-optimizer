@@ -67,3 +67,27 @@ def choices():
     # The existing quarantine strips the conditional stack ceiling before scoring.
     yield row("Yellow", "Crystallized Drop of Tea", 28, 735113, ("Efficient Metamagic - Empower", "Enhancement", "4"),
               ("Universal Spell Power", "Psionic", "24"))
+
+
+def named_hub_choices():
+    """Additional named stones with their existing public hub URL. Item revisions are in named-hub-augments.md."""
+    implement = presence("item becomes a Spellcasting Implement")
+
+    def stone(color, name, ml, quest, *effects):
+        return color, {"name": name, "ml": ml, "wiki_url": "https://ddowiki.com/page/Augment_Slot",
+                       "quests": [quest], "affixes": [{"name": stat, "type": kind, "value": value}
+                                                      for stat, kind, value in effects]}
+
+    for prefix, ml, power in (("", 8, "70"), ("Legendary ", 30, "146")):
+        for suffix, element in (("Acid", "Acid"), ("Flame", "Fire"), ("Frost", "Cold"), ("Wind", "Electric")):
+            yield stone("Red", f"{prefix}Ruby of Implement's {suffix}", ml, "ToEE: Depths of the Temple",
+                        (element + " Spell Power", "Equipment", power), implement)
+    for tier, ml, cap in (("Heroic", 1, "1"), ("Legendary", 30, "3")):
+        yield stone("Sun", f"Solar Gem of Dodge Cap ({tier})", ml, "Special Delivery", ("Dodge Cap", "Legendary", cap))
+    yield stone("Red", "Ruby of the Gatekeepers", 8, "DDO Store", presence("Byeshk"))
+    yield stone("Red", "Ruby of the Quori", 8, "Lahar", presence("Crystal"))
+    yield stone("Orange", "Facet of Psionic Intrusion", 32, "Illithid Invasion", implement,
+                ("Force Spell Power", "Equipment", "153"),
+                presence("You also gain immunity to Mind-Altering Enchantments as if you were under the effects of the Protection from Evil spell"))
+    yield stone("Red", "Deconstructor", 28, "Brothers of the Forge", presence("Adamantine"), presence("Destruction"),
+                presence("6 to 36 bonus Rust damage on hit vs Constructs"))

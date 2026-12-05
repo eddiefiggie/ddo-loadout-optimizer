@@ -78,6 +78,7 @@ def load_catalog(path: str = CRAFTING_PATH) -> dict:
     standard_stones.apply(data)
     standard_stones.apply(data, individual_stones.choices())
     standard_stones.apply(data, named_socket_stones.choices())
+    standard_stones.apply(data, named_socket_stones.named_hub_choices())
     return data
 
 
