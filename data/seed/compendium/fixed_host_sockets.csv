@@ -5856,3 +5856,47 @@ item_path,ml,category,slot,ordered_colors,source_kind,revision,status
 /page/Item:Legendary_Cataclysmic_Hand_Axe,34,Hand Axes,Weapon,Orange|Purple,category,671058,owned socket tail
 /page/Item:Legendary_Duergarcraft_Hand_Axe,35,Hand Axes,Weapon,Orange|Purple,category,671058,owned
 /page/Item:Legendary_Hand_Axe_of_the_Oozing_Hunger,35,Hand Axes,Weapon,Orange|Purple,category,671058,owned
+/page/Item:Sworn_Silver_Kukri,2,Kukris,Weapon,Red,category,671060,owned
+/page/Item:Ethereal_Kukri,2,Kukris,Weapon,Red,category,671060,owned
+/page/Item:Midnight_Greetings,5,Kukris,Weapon,Red,category,671060,owned
+/page/Item:Ferrocrystal_Kukri,5,Kukris,Weapon,Red,category,671060,owned
+/page/Item:Flamesalt_Kukri,5,Kukris,Weapon,Red,category,671060,owned
+/page/Item:Giant_Stalker%27s_Knife,6,Kukris,Weapon,Red,category,671060,owned
+/page/Item:Blood_Machete,8,Kukris,Weapon,Purple|Red,category,671060,owned
+/page/Item:Calamitous_Kukri,8,Kukris,Weapon,Red,category,671060,owned socket tail
+/page/Item:Macabre_Kukri,10,Kukris,Weapon,Orange,category,671060,owned
+/page/Item:Barovian%27s_Kukri,10,Kukris,Weapon,Red,category,671060,owned
+/page/Item:Duergarcraft_Kukri,11,Kukris,Weapon,Red,category,671060,owned
+/page/Item:Kukri_of_the_Oozing_Hunger,11,Kukris,Weapon,Red,category,671060,owned
+/page/Item:Kukri_of_the_Fallen_Age,13,Kukris,Weapon,Red,category,671060,owned
+/page/Item:Kukri_of_the_Golden_Age,13,Kukris,Weapon,Red,category,671060,owned
+/page/Item:Syranian_Kukri,15,Kukris,Weapon,Red,category,671060,owned
+/page/Item:Shining_Reliquary_Kukri,18,Kukris,Weapon,Red,category,671060,owned
+/page/Item:Defiled_Reliquary_Kukri,18,Kukris,Weapon,Red,category,671060,owned
+/page/Item:Epic_Green_Blade,20,Kukris,Weapon,Red,category,671060,owned
+/page/Item:Epic_Midnight_Greetings,20,Kukris,Weapon,Red,category,671060,owned
+/page/Item:Epic_Sworn_Silver_Kukri,20,Kukris,Weapon,Red,category,671060,owned
+/page/Item:Epic_Ethereal_Kukri,20,Kukris,Weapon,Red,category,671060,owned
+/page/Item:Thunder-Forged_Alloy_Kukri,22,Kukris,Weapon,Orange,category,671060,owned
+/page/Item:The_Labrythine_Edge,29,Kukris,Weapon,Red,category,671060,owned socket tail
+/page/Item:Morninglord%27s_Kukri,29,Kukris,Weapon,Red,category,671060,owned
+/page/Item:Nightmother%27s_Kukri,29,Kukris,Weapon,Orange,category,671060,owned
+/page/Item:Legendary_Syranian_Kukri,29,Kukris,Weapon,Red,category,671060,owned
+/page/Item:Legendary_Ferrocrystal_Kukri,29,Kukris,Weapon,Red,category,671060,owned
+/page/Item:The_Hunter%27s_Darkblade,29,Kukris,Weapon,Red|Orange,category,671060,owned export
+/page/Item:Legendary_Alchemical_Kukri,29,Kukris,Weapon,Red,category,671060,owned
+/page/Item:Legendary_Flamesalt_Kukri,29,Kukris,Weapon,Red,category,671060,owned
+/page/Item:Legendary_Midnight_Greetings,30,Kukris,Weapon,Red|Orange,category,671060,owned export
+/page/Item:Legendary_Green_Blade,30,Kukris,Weapon,Red,category,671060,owned
+/page/Item:Dinosaur_Bone_Kukri,31,Kukris,Weapon,Orange|Purple,category,671060,owned socket tail
+/page/Item:Attuned_Bone_Kukri,31,Kukris,Weapon,Orange|Purple,category,671060,owned socket tail
+/page/Item:Legendary_Shining_Reliquary_Kukri,32,Kukris,Weapon,Orange|Purple,category,671060,owned
+/page/Item:Legendary_Defiled_Reliquary_Kukri,32,Kukris,Weapon,Orange|Purple,category,671060,owned
+/page/Item:Legendary_Kukri_of_the_Fallen_Age,33,Kukris,Weapon,Orange|Purple,category,671060,owned
+/page/Item:Legendary_Kukri_of_the_Golden_Age,33,Kukris,Weapon,Orange|Purple,category,671060,owned
+"/page/Item:Maw,_the_Dracolich%27s_Bite",33,Kukris,Weapon,Orange|Purple,category,671060,owned socket tail
+/page/Item:Kukri_of_the_Undying_Age,33,Kukris,Weapon,Orange|Purple,category,671060,owned socket tail
+/page/Item:Legendary_Calamitous_Kukri,34,Kukris,Weapon,Orange|Purple,category,671060,owned socket tail
+/page/Item:Legendary_Cataclysmic_Kukri,34,Kukris,Weapon,Orange|Purple,category,671060,owned socket tail
+/page/Item:Legendary_Duergarcraft_Kukri,35,Kukris,Weapon,Orange|Purple,category,671060,owned
+/page/Item:Legendary_Kukri_of_the_Oozing_Hunger,35,Kukris,Weapon,Orange|Purple,category,671060,owned
