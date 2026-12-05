@@ -794,3 +794,112 @@ item_path,ml,category,slot,ordered_colors,source_kind,revision,status
 /page/Item:Legendary_Fancy_Flayer%27s_Headpiece,32,Head items,Helm,Green|Colorless,category,206374,owned
 /page/Item:Legendary_Hat_of_the_Head_Chef,32,Head items,Helm,Green|Colorless,category,206374,owned
 /page/Item:Legendary_Home_Renovation_Hat,32,Head items,Helm,Green|Colorless,category,206374,owned
+/page/Item:Helm_of_the_Sun%27s_Wrath,13,Head items,Helm,Blue|Sun,category,206374,owned sun-first
+/page/Item:Legendary_Helm_of_the_Sun%27s_Wrath,33,Head items,Helm,Green|Colorless|Sun,category,206374,owned sun-first
+/page/Item:Helm_of_Eternal_Night,13,Head items,Helm,Blue|Sun,category,206374,owned sun-first
+/page/Item:Legendary_Helm_of_Eternal_Night,33,Head items,Helm,Green|Colorless|Sun,category,206374,owned sun-first
+/page/Item:Crown_of_Morning%27s_Glory,13,Head items,Helm,Blue|Sun,category,206374,owned sun-first
+/page/Item:Legendary_Crown_of_Morning%27s_Glory,33,Head items,Helm,Green|Colorless|Sun,category,206374,owned sun-first
+/page/Item:Crown_of_Evening%27s_Rise,13,Head items,Helm,Blue|Sun,category,206374,owned sun-first
+/page/Item:Legendary_Crown_of_Evening%27s_Rise,33,Head items,Helm,Green|Colorless|Sun,category,206374,owned sun-first
+/page/Item:Helm_of_Eternal_Day,13,Head items,Helm,Blue|Sun,category,206374,owned sun-first
+/page/Item:Legendary_Helm_of_Eternal_Day,33,Head items,Helm,Green|Colorless|Sun,category,206374,owned sun-first
+/page/Item:Helm_of_the_Crownblade,13,Head items,Helm,Blue|Sun,category,206374,owned sun-first
+/page/Item:Legendary_Helm_of_the_Crownblade,33,Head items,Helm,Green|Colorless|Sun,category,206374,owned sun-first
+/page/Item:Helm_of_the_Warblade,13,Head items,Helm,Blue|Sun,category,206374,owned sun-first
+/page/Item:Legendary_Helm_of_the_Warblade,33,Head items,Helm,Green|Colorless|Sun,category,206374,owned sun-first
+/page/Item:Helm_of_the_Artblade,13,Head items,Helm,Blue|Sun,category,206374,owned sun-first
+/page/Item:Legendary_Helm_of_the_Artblade,33,Head items,Helm,Green|Colorless|Sun,category,206374,owned sun-first
+/page/Item:Circlet_of_Shar,4,Head items,Helm,Blue|Sun,category,206374,owned sun-first
+/page/Item:Legendary_Circlet_of_Shar,33,Head items,Helm,Green|Colorless|Sun,category,206374,owned sun-first
+/page/Item:Crisis_Helm,13,Head items,Helm,Blue|Sun,category,206374,owned sun-first
+/page/Item:Epic_Crisis_Helm,27,Head items,Helm,Green|Colorless|Sun,category,206374,owned sun-first
+/page/Item:Helm_of_Workplace_Safety,4,Head items,Helm,Blue|Sun,category,206374,owned sun-first
+/page/Item:Legendary_Helm_of_Workplace_Safety,33,Head items,Helm,Green|Colorless|Sun,category,206374,owned sun-first
+/page/Item:Downcast_Cowl,8,Head items,Helm,Blue|Sun,category,206374,owned sun-first tail
+/page/Item:Legendary_Downcast_Cowl,34,Head items,Helm,Green|Colorless|Sun,category,206374,owned sun-first tail
+/page/Item:Downcast_Top_Hat,8,Head items,Helm,Blue|Sun,category,206374,owned sun-first tail
+/page/Item:Legendary_Downcast_Top_Hat,34,Head items,Helm,Green|Colorless|Sun,category,206374,owned sun-first tail
+/page/Item:Downcast_Bowler,8,Head items,Helm,Blue|Sun,category,206374,owned sun-first tail
+/page/Item:Legendary_Downcast_Bowler,34,Head items,Helm,Green|Colorless|Sun,category,206374,owned sun-first tail
+/page/Item:Downcast_Cap,8,Head items,Helm,Blue|Sun,category,206374,owned sun-first tail
+/page/Item:Legendary_Downcast_Cap,34,Head items,Helm,Green|Colorless|Sun,category,206374,owned sun-first tail
+/page/Item:Downcast_Helm,8,Head items,Helm,Blue|Sun,category,206374,owned sun-first tail
+/page/Item:Legendary_Downcast_Helm,34,Head items,Helm,Green|Colorless|Sun,category,206374,owned sun-first tail
+/page/Item:Gravekeeper%27s_Cowl,8,Head items,Helm,Blue|Sun,category,206374,owned sun-first tail
+/page/Item:Legendary_Gravekeeper%27s_Cowl,34,Head items,Helm,Green|Colorless|Sun,category,206374,owned sun-first tail
+/page/Item:Gravekeeper%27s_Top_Hat,8,Head items,Helm,Blue|Sun,category,206374,owned sun-first tail
+/page/Item:Legendary_Gravekeeper%27s_Top_Hat,34,Head items,Helm,Green|Colorless|Sun,category,206374,owned sun-first tail
+/page/Item:Gravekeeper%27s_Bowler,8,Head items,Helm,Blue|Sun,category,206374,owned sun-first tail
+/page/Item:Legendary_Gravekeeper%27s_Bowler,34,Head items,Helm,Green|Colorless|Sun,category,206374,owned sun-first tail
+/page/Item:Gravekeeper%27s_Cap,8,Head items,Helm,Blue|Sun,category,206374,owned sun-first tail
+/page/Item:Legendary_Gravekeeper%27s_Cap,34,Head items,Helm,Green|Colorless|Sun,category,206374,owned sun-first tail
+/page/Item:Gravekeeper%27s_Helm,8,Head items,Helm,Blue|Sun,category,206374,owned sun-first tail
+/page/Item:Legendary_Gravekeeper%27s_Helm,34,Head items,Helm,Green|Colorless|Sun,category,206374,owned sun-first tail
+/page/Item:Lamordian_Cowl,8,Head items,Helm,Blue|Sun,category,206374,owned sun-first tail
+/page/Item:Legendary_Lamordian_Cowl,34,Head items,Helm,Green|Colorless|Sun,category,206374,owned sun-first tail
+/page/Item:Lamordian_Top_Hat,8,Head items,Helm,Blue|Sun,category,206374,owned sun-first tail
+/page/Item:Legendary_Lamordian_Top_Hat,34,Head items,Helm,Green|Colorless|Sun,category,206374,owned sun-first tail
+/page/Item:Lamordian_Bowler,8,Head items,Helm,Blue|Sun,category,206374,owned sun-first tail
+/page/Item:Legendary_Lamordian_Bowler,34,Head items,Helm,Green|Colorless|Sun,category,206374,owned sun-first tail
+/page/Item:Lamordian_Cap,8,Head items,Helm,Blue|Sun,category,206374,owned sun-first tail
+/page/Item:Legendary_Lamordian_Cap,34,Head items,Helm,Green|Colorless|Sun,category,206374,owned sun-first tail
+/page/Item:Lamordian_Helm,8,Head items,Helm,Blue|Sun,category,206374,owned sun-first tail
+/page/Item:Legendary_Lamordian_Helm,34,Head items,Helm,Green|Colorless|Sun,category,206374,owned sun-first tail
+/page/Item:The_Anguished_Mind,34,Head items,Helm,Green|Blue|Sun,category,206374,owned sun-first tail
+/page/Item:The_Mask_of_the_Killer,34,Head items,Helm,Green|Yellow|Blue|Sun,category,206374,owned sun-first tail
+/page/Item:The_Commander_of_Bling_(level_4),4,Head items,Helm,Blue|Sun,category,206374,owned sun-first
+/page/Item:The_Commander_of_Bling_(level_8),8,Head items,Helm,Blue|Sun,category,206374,owned sun-first
+/page/Item:The_Commander_of_Bling_(level_12),12,Head items,Helm,Blue|Sun,category,206374,owned sun-first
+/page/Item:The_Commander_of_Bling_(level_16),16,Head items,Helm,Blue|Sun,category,206374,owned sun-first
+/page/Item:The_Commander_of_Bling_(level_20),20,Head items,Helm,Green|Colorless|Sun,category,206374,owned sun-first
+/page/Item:The_Commander_of_Bling_(level_24),24,Head items,Helm,Green|Colorless|Sun,category,206374,owned sun-first
+/page/Item:The_Commander_of_Bling_(level_28),28,Head items,Helm,Green|Colorless|Sun,category,206374,owned sun-first
+/page/Item:The_Commander_of_Bling_(level_32),32,Head items,Helm,Green|Colorless|Sun,category,206374,owned sun-first
+/page/Item:The_Commander_of_Bling_(level_36),36,Head items,Helm,Green|Colorless|Sun,category,206374,owned sun-first
+/page/Item:Minos_Lorica_(level_4),4,Head items,Helm,Blue|Sun,category,206374,owned sun-first
+/page/Item:Minos_Lorica_(level_8),8,Head items,Helm,Blue|Sun,category,206374,owned sun-first
+/page/Item:Minos_Lorica_(level_12),12,Head items,Helm,Blue|Sun,category,206374,owned sun-first
+/page/Item:Minos_Lorica_(level_16),16,Head items,Helm,Blue|Sun,category,206374,owned sun-first
+/page/Item:Minos_Lorica_(level_20),20,Head items,Helm,Green|Colorless|Sun,category,206374,owned sun-first
+/page/Item:Minos_Lorica_(level_24),24,Head items,Helm,Green|Colorless|Sun,category,206374,owned sun-first
+/page/Item:Minos_Lorica_(level_28),28,Head items,Helm,Green|Colorless|Sun,category,206374,owned sun-first
+/page/Item:Minos_Lorica_(level_32),32,Head items,Helm,Green|Colorless|Sun,category,206374,owned sun-first
+/page/Item:Minos_Lorica_(level_36),36,Head items,Helm,Green|Colorless|Sun,category,206374,owned sun-first
+/page/Item:Malicia%27s_Crown_(level_4),4,Head items,Helm,Blue|Sun,category,206374,owned sun-first
+/page/Item:Malicia%27s_Crown_(level_8),8,Head items,Helm,Blue|Sun,category,206374,owned sun-first
+/page/Item:Malicia%27s_Crown_(level_12),12,Head items,Helm,Blue|Sun,category,206374,owned sun-first
+/page/Item:Malicia%27s_Crown_(level_16),16,Head items,Helm,Blue|Sun,category,206374,owned sun-first
+/page/Item:Malicia%27s_Crown_(level_20),20,Head items,Helm,Green|Colorless|Sun,category,206374,owned sun-first
+/page/Item:Malicia%27s_Crown_(level_24),24,Head items,Helm,Green|Colorless|Sun,category,206374,owned sun-first
+/page/Item:Malicia%27s_Crown_(level_28),28,Head items,Helm,Green|Colorless|Sun,category,206374,owned sun-first
+/page/Item:Malicia%27s_Crown_(level_32),32,Head items,Helm,Green|Colorless|Sun,category,206374,owned sun-first
+/page/Item:Malicia%27s_Crown_(level_36),36,Head items,Helm,Green|Colorless|Sun,category,206374,owned sun-first
+/page/Item:Duergarcraft_Cowl,11,Head items,Helm,Blue|Sun,category,206374,owned sun-first tail
+/page/Item:Legendary_Duergarcraft_Cowl,35,Head items,Helm,Green|Colorless|Sun,category,206374,owned sun-first tail
+/page/Item:Duergarcraft_Helm,11,Head items,Helm,Blue|Sun,category,206374,owned sun-first tail
+/page/Item:Legendary_Duergarcraft_Helm,35,Head items,Helm,Green|Colorless|Sun,category,206374,owned sun-first tail
+/page/Item:Great_Forge_Cowl,11,Head items,Helm,Blue|Sun,category,206374,owned sun-first tail
+/page/Item:Legendary_Great_Forge_Cowl,35,Head items,Helm,Blue|Sun,category,206374,owned sun-first tail
+/page/Item:Great_Forge_Helm,11,Head items,Helm,Blue|Sun,category,206374,owned sun-first tail
+/page/Item:Legendary_Great_Forge_Helm,35,Head items,Helm,Green|Colorless|Sun,category,206374,owned sun-first tail
+/page/Item:Shaped_Duergarcraft_Cowl,11,Head items,Helm,Blue|Sun,category,206374,owned sun-first tail
+/page/Item:Legendary_Shaped_Duergarcraft_Cowl,35,Head items,Helm,Green|Colorless|Sun,category,206374,owned sun-first tail
+/page/Item:Shaped_Duergarcraft_Helm,11,Head items,Helm,Blue|Sun,category,206374,owned sun-first tail
+/page/Item:Legendary_Shaped_Duergarcraft_Helm,35,Head items,Helm,Green|Colorless|Sun,category,206374,owned sun-first tail
+/page/Item:Shaped_Great_Forge_Cowl,11,Head items,Helm,Blue|Sun,category,206374,owned sun-first tail
+/page/Item:Legendary_Shaped_Great_Forge_Cowl,35,Head items,Helm,Green|Colorless|Sun,category,206374,owned sun-first tail
+/page/Item:Shaped_Great_Forge_Helm,11,Head items,Helm,Blue|Sun,category,206374,owned sun-first tail
+/page/Item:Legendary_Shaped_Great_Forge_Helm,35,Head items,Helm,Green|Colorless|Sun,category,206374,owned sun-first tail
+/page/Item:Cowl_of_the_Drow_Devotee,11,Head items,Helm,Blue|Sun,category,206374,owned sun-first tail
+/page/Item:Legendary_Cowl_of_the_Drow_Devotee,35,Head items,Helm,Green|Colorless|Sun,category,206374,owned sun-first tail
+/page/Item:Crown_of_Ioun,11,Head items,Helm,Blue|Sun,category,206374,owned sun-first tail
+/page/Item:Legendary_Crown_of_Ioun,35,Head items,Helm,Green|Colorless|Sun,category,206374,owned sun-first tail
+/page/Item:Drow_Captain%27s_Mask,11,Head items,Helm,Blue|Sun,category,206374,owned sun-first
+/page/Item:Legendary_Drow_Captain%27s_Mask,35,Head items,Helm,Green|Colorless|Sun,category,206374,owned sun-first
+/page/Item:Occultic_Circlet,11,Head items,Helm,Blue|Sun,category,206374,owned sun-first
+/page/Item:Legendary_Occultic_Circlet,35,Head items,Helm,Green|Colorless|Sun,category,206374,owned sun-first
+/page/Item:Lolth%27s_Protection,11,Head items,Helm,Blue|Sun,category,206374,owned sun-first
+/page/Item:Legendary_Lolth%27s_Protection,35,Head items,Helm,Green|Colorless|Sun,category,206374,owned sun-first
+/page/Item:The_Skull_of_the_Horned_King,35,Head items,Helm,Green|Yellow|Sun,category,206374,owned sun-first tail
+/page/Item:The_Diadem_of_Rot,35,Head items,Helm,Green|Yellow|Sun,category,206374,owned sun-first tail
