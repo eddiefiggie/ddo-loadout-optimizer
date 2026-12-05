@@ -56,8 +56,9 @@ def _raises(exc, fn, *args, **kwargs):
 
 
 def _real_records():
+    from src.harvest_meta import load_structural_roster
     # Build the vocabulary from both Wiki-owned grants and remaining upstream grants.
-    raw = vocabulary._load(vocabulary.ITEMS_PATH)
+    raw = load_structural_roster(vocabulary.ITEMS_PATH)
     recs, _ = harvest_affixes.apply(raw, harvest_affixes.load())
     name_corrections.apply(recs, name_corrections.load(NAME_SHARD))
     return recs

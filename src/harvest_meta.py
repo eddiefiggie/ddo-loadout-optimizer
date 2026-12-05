@@ -264,7 +264,8 @@ def apply(raw_items, shard: dict, rulings: dict | None = None):
                                  "(scripts/browser/harvest_items.js) and regenerate wiki_item_meta.json")
     if len(uncovered) > 10:
         stats["problems"].append(f"... and {len(uncovered) - 10} more uncovered record(s)")
-    stale = sorted(n for n in recs if n not in {it.get("name") for it in raw_items})
+    present_names = {it.get("name") for it in raw_items}
+    stale = sorted(set(recs) - present_names)
     for n in stale[:10]:
         stats["problems"].append(f"{n!r} is in wiki_item_meta.json but no longer vendored — regenerate the shard")
     return out, stats

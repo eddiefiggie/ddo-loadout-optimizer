@@ -285,7 +285,8 @@ def test_detector_finds_cooccurring_pairs_and_is_deterministic():
     # Fixed weapon receipts now own part of the evidence (including Freezing Ice).
     from src.harvest_affixes import _fixed_item_effects
     weapon_grants = _fixed_item_effects("fixed_weapon_effect_labels.csv")
-    items = V._load(V.ITEMS_PATH)
+    from src.harvest_meta import load_structural_roster
+    items = load_structural_roster(V.ITEMS_PATH)
     for item in items:
         key = item["url"], item["ml"], item["type"], item["name"], item["slot"]
         for _, grant in weapon_grants.get(key, ()):
