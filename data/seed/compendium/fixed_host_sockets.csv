@@ -2394,3 +2394,173 @@ item_path,ml,category,slot,ordered_colors,source_kind,revision,status
 /page/Item:Legendary_Lightning_Soles,35,Feet items,Boots,Green|Colorless|Moon,category,206368,owned moon-first tail
 /page/Item:Legendary_Marilithskin_Boots,35,Feet items,Boots,Green|Colorless|Moon,category,206368,owned moon-first tail
 /page/Item:Fraz-Urb%27luu%27s_Reign,35,Feet items,Boots,Green|Yellow|Blue|Moon,category,206368,owned moon-first
+/page/Item:Goggles_of_Grabbing,3,Eye items,Goggles,Yellow,category,206373,owned
+/page/Item:Black_Lace_Blindfold,7,Eye items,Goggles,Colorless,category,206373,owned
+/page/Item:Goggles_of_the_Inquisition,3,Eye items,Goggles,Yellow,category,206373,owned
+/page/Item:Spectacular_Optics,9,Eye items,Goggles,Green,category,206373,owned
+/page/Item:Jeweler%27s_Loupe,9,Eye items,Goggles,Yellow,category,206373,owned
+/page/Item:Epic_Sandstorm_Glasses,20,Eye items,Goggles,Yellow|Green,category,206373,socket list hold
+/page/Item:Glimpse_of_the_Soul,13,Eye items,Goggles,Yellow,category,206373,owned
+/page/Item:Goggles_of_Intuition,5,Eye items,Goggles,Colorless,category,206373,owned
+/page/Item:Goggles_of_Perception,9,Eye items,Goggles,Colorless,category,206373,owned
+/page/Item:Goggles_of_Shielding,5,Eye items,Goggles,Green,category,206373,owned
+/page/Item:Mentau%27s_Goggles,13,Eye items,Goggles,Yellow,category,206373,owned
+/page/Item:Spectacles_of_Spirit_Sight,11,Eye items,Goggles,Yellow,category,206373,owned
+/page/Item:Epic_Kundarak_Delving_Goggles,20,Eye items,Goggles,Yellow,category,206373,owned
+/page/Item:Goggles_of_Time-Sensing,5,Eye items,Goggles,Yellow|Colorless,category,206373,owned
+/page/Item:Epic_Goggles_of_Time-Sensing,20,Eye items,Goggles,Yellow|Colorless,category,206373,owned
+/page/Item:Epic_Raven%27s_Sight,20,Eye items,Goggles,Green|Colorless,category,206373,owned
+/page/Item:Epic_Spectacles_of_Spirit_Sight,20,Eye items,Goggles,Colorless|Green,category,206373,socket list hold
+/page/Item:Intricate_Field_Optics_(level_25),25,Eye items,Goggles,Yellow|Green,category,206373,socket list hold
+/page/Item:Dream_Visor_(level_25),25,Eye items,Goggles,Yellow,category,206373,owned
+/page/Item:Intricate_Field_Optics_(level_24),24,Eye items,Goggles,Colorless|Green,category,206373,socket list hold
+/page/Item:Dream_Visor_(level_24),24,Eye items,Goggles,Colorless,category,206373,owned
+/page/Item:Dream_Visor_(level_23),23,Eye items,Goggles,Colorless,category,206373,owned
+/page/Item:Dream_Visor_(level_14),14,Eye items,Goggles,Yellow,category,206373,owned
+/page/Item:Dream_Visor_(level_12),12,Eye items,Goggles,Colorless,category,206373,owned
+/page/Item:Intricate_Field_Optics_(level_23),23,Eye items,Goggles,Colorless|Yellow,category,206373,socket list hold
+/page/Item:Dream_Visor_(level_13),13,Eye items,Goggles,Yellow,category,206373,owned
+/page/Item:Intricate_Field_Optics_(level_14),14,Eye items,Goggles,Colorless|Yellow,category,206373,socket list hold
+/page/Item:Intricate_Field_Optics_(level_13),13,Eye items,Goggles,Yellow,category,206373,owned
+/page/Item:Intricate_Field_Optics_(level_12),12,Eye items,Goggles,Colorless,category,206373,owned
+/page/Item:Guardian%27s_Glasses_(level_19),19,Eye items,Goggles,Green,category,206373,owned
+/page/Item:Guardian%27s_Glasses_(level_27),27,Eye items,Goggles,Green,category,206373,owned
+/page/Item:Sage%27s_Spectacles_(level_27),27,Eye items,Goggles,Colorless,category,206373,owned
+/page/Item:Skirmisher%27s_Lenses_(level_27),27,Eye items,Goggles,Green,category,206373,owned
+/page/Item:Shadowsight_(level_25),25,Eye items,Goggles,Green,category,206373,owned
+/page/Item:Shadowsight_(level_27),27,Eye items,Goggles,Green,category,206373,owned
+/page/Item:Shadowsight_(level_26),26,Eye items,Goggles,Green,category,206373,owned
+/page/Item:Shadowsight_(level_16),16,Eye items,Goggles,Yellow,category,206373,owned
+/page/Item:Shadowsight_(level_14),14,Eye items,Goggles,Yellow,category,206373,owned
+/page/Item:Skirmisher%27s_Lenses_(level_19),19,Eye items,Goggles,Green,category,206373,owned
+/page/Item:Shadowsight_(level_15),15,Eye items,Goggles,Yellow,category,206373,owned
+/page/Item:Cannoneer%27s_Goggles,24,Eye items,Goggles,Green,category,206373,owned
+/page/Item:Epic_Four_Eyes,26,Eye items,Goggles,Green,category,206373,owned
+/page/Item:Four_Eyes,18,Eye items,Goggles,Green,category,206373,owned
+/page/Item:Visions_of_Precision,26,Eye items,Goggles,Blue|Green,category,206373,socket list hold
+/page/Item:Legendary_Paramnesial_Lenses,28,Eye items,Goggles,Green,category,206373,owned
+/page/Item:Paramnesial_Lenses,13,Eye items,Goggles,Green,category,206373,owned
+/page/Item:Dragon_Eyes,10,Eye items,Goggles,Blue,category,206373,owned
+/page/Item:Legendary_Dragon_Eyes,28,Eye items,Goggles,Blue,category,206373,owned
+/page/Item:Lenses_of_the_Orator,10,Eye items,Goggles,Green,category,206373,owned
+/page/Item:Legendary_Lenses_of_the_Orator,28,Eye items,Goggles,Green,category,206373,owned
+/page/Item:Discerning_Gaze,27,Eye items,Goggles,Green|Yellow,category,206373,owned
+/page/Item:Legendary_Symphonic_Lenses,29,Eye items,Goggles,Blue,category,206373,owned
+/page/Item:Legendary_Garstone%27s_Lenses,29,Eye items,Goggles,Blue,category,206373,owned
+/page/Item:Legendary_Feargaze,29,Eye items,Goggles,Green,category,206373,owned
+/page/Item:Feargaze,10,Eye items,Goggles,Green,category,206373,owned
+/page/Item:Negotiator%27s_Spectacles,10,Eye items,Goggles,Green,category,206373,owned
+/page/Item:Legendary_Summoner%27s_Spectacles,29,Eye items,Goggles,Green,category,206373,owned
+/page/Item:The_Masque,28,Eye items,Goggles,Yellow|Green,category,206373,socket list hold
+/page/Item:Symphonic_Lenses,10,Eye items,Goggles,Blue,category,206373,owned
+/page/Item:Van_Richten%27s_Spectacles,28,Eye items,Goggles,Blue|Green,category,206373,socket list hold
+/page/Item:Summoner%27s_Spectacles,10,Eye items,Goggles,Green,category,206373,owned
+/page/Item:Legendary_Negotiator%27s_Spectacles,29,Eye items,Goggles,Green,category,206373,owned
+/page/Item:Garstone%27s_Lenses,10,Eye items,Goggles,Blue,category,206373,owned
+/page/Item:Precision_Lenses,9,Eye items,Goggles,Blue,category,206373,owned
+/page/Item:Legendary_Precision_Lenses,29,Eye items,Goggles,Blue,category,206373,owned
+/page/Item:Legendary_Acolyte%27s_Lenses,29,Eye items,Goggles,Green,category,206373,owned
+/page/Item:Acolyte%27s_Lenses,15,Eye items,Goggles,Green,category,206373,owned
+/page/Item:Legendary_Dusk_Lenses,29,Eye items,Goggles,Yellow,category,206373,owned
+/page/Item:Legendary_Collective_Sight,29,Eye items,Goggles,Blue,category,206373,owned socket tail
+/page/Item:Collective_Sight,15,Eye items,Goggles,Blue,category,206373,owned socket tail
+/page/Item:Dusk_Lenses,15,Eye items,Goggles,Yellow,category,206373,owned
+/page/Item:Ir%27Kesslan%27s_Most_Prescient_Lens,29,Eye items,Goggles,Blue|Green|Yellow,category,206373,socket list hold
+/page/Item:Ethereal_Gaze,29,Eye items,Goggles,Blue|Green,category,206373,socket list hold
+/page/Item:Attunement%27s_Gaze,29,Eye items,Goggles,Blue|Green,category,206373,socket list hold
+/page/Item:Lenses_of_the_Dark_Depths,17,Eye items,Goggles,Blue,category,206373,owned
+/page/Item:Experimenter%27s_Goggles,17,Eye items,Goggles,Blue,category,206373,owned
+/page/Item:Legendary_Lenses_of_the_Dark_Depths,29,Eye items,Goggles,Blue,category,206373,owned
+/page/Item:Magnifying_Lens,21,Eye items,Goggles,Green,category,206373,owned
+/page/Item:Legendary_Experimenter%27s_Goggles,29,Eye items,Goggles,Blue,category,206373,owned
+/page/Item:Epic_Goggles_of_the_Inquisition,23,Eye items,Goggles,Yellow,category,206373,owned
+/page/Item:Epic_Black_Lace_Blindfold,25,Eye items,Goggles,Colorless,category,206373,owned
+/page/Item:Legendary_Tharne%27s_Goggles,29,Eye items,Goggles,Yellow|Blue,category,206373,owned
+/page/Item:Legendary_Tinkerer%27s_Goggles,29,Eye items,Goggles,Yellow|Green,category,206373,socket list hold
+/page/Item:Legendary_Magewright%27s_Spectacles,29,Eye items,Goggles,Green|Blue,category,206373,owned socket tail
+/page/Item:Sight_of_the_Sleepwalker,12,Eye items,Goggles,Blue,category,206373,owned
+/page/Item:Legendary_Sight_of_the_Sleepwalker,29,Eye items,Goggles,Green,category,206373,socket list hold
+/page/Item:Brightgaze,29,Eye items,Goggles,Yellow|Green|Blue,category,206373,socket list hold
+/page/Item:Perfected_Goggles_of_Time-Sensing,30,Eye items,Goggles,Yellow|Green|Blue,category,206373,socket list hold
+/page/Item:Epic_Corroded_Iron_Lenses,20,Eye items,Goggles,Green|Colorless,category,206373,owned
+/page/Item:Epic_Amethyst_Loupe,20,Eye items,Goggles,Green|Colorless,category,206373,owned
+/page/Item:Amethyst_Loupe,3,Eye items,Goggles,Blue,category,206373,owned
+/page/Item:Legendary_Amethyst_Loupe,30,Eye items,Goggles,Green|Yellow,category,206373,owned
+/page/Item:Corroded_Iron_Lenses,3,Eye items,Goggles,Blue,category,206373,owned
+/page/Item:Legendary_Corroded_Iron_Lenses,30,Eye items,Goggles,Green|Yellow,category,206373,owned
+/page/Item:Legendary_Goggles_of_Time-Sensing,30,Eye items,Goggles,Yellow|Colorless,category,206373,owned
+/page/Item:Legendary_Kundarak_Delving_Goggles,30,Eye items,Goggles,Yellow,category,206373,owned
+/page/Item:Legendary_Raven%27s_Sight,30,Eye items,Goggles,Green|Colorless,category,206373,owned
+/page/Item:Legendary_Spectacles_of_Spirit_Sight,30,Eye items,Goggles,Yellow|Green,category,206373,socket list hold
+/page/Item:Legendary_Sandstorm_Glasses,30,Eye items,Goggles,Blue|Green,category,206373,socket list hold
+/page/Item:Eyes_of_the_Lady_of_Rot_and_Decay,8,Eye items,Goggles,Green,category,206373,owned
+/page/Item:Eyes_of_the_Crushing_Wave,8,Eye items,Goggles,Yellow,category,206373,owned
+/page/Item:Black_Earth_Guardian%27s_Lenses,8,Eye items,Goggles,Blue,category,206373,owned
+/page/Item:Blazing_Sniper%27s_Sights,8,Eye items,Goggles,Yellow,category,206373,owned
+/page/Item:Eternal_Flameguard%27s_Lenses,8,Eye items,Goggles,Yellow,category,206373,owned
+/page/Item:Eyes_of_the_Black_Earth,8,Eye items,Goggles,Yellow,category,206373,owned
+/page/Item:Eyes_of_the_Eternal_Flame,8,Eye items,Goggles,Yellow,category,206373,owned
+/page/Item:Eyes_of_the_Howling_Hatred,8,Eye items,Goggles,Yellow,category,206373,owned
+/page/Item:Legendary_Black_Earth_Guardian%27s_Lenses,31,Eye items,Goggles,Blue,category,206373,owned
+/page/Item:Legendary_Blazing_Sniper%27s_Sights,31,Eye items,Goggles,Yellow,category,206373,owned
+/page/Item:Legendary_Eternal_Flameguard%27s_Lenses,31,Eye items,Goggles,Yellow,category,206373,owned
+/page/Item:Legendary_Eyes_of_the_Black_Earth,31,Eye items,Goggles,Yellow,category,206373,owned
+/page/Item:Legendary_Eyes_of_the_Crushing_Wave,31,Eye items,Goggles,Yellow,category,206373,owned
+/page/Item:Legendary_Eyes_of_the_Eternal_Flame,31,Eye items,Goggles,Yellow,category,206373,owned
+/page/Item:Legendary_Eyes_of_the_Howling_Hatred,31,Eye items,Goggles,Yellow,category,206373,owned
+/page/Item:Legendary_Eyes_of_the_Lady_of_Rot_and_Decay,31,Eye items,Goggles,Green,category,206373,owned
+/page/Item:Goggles_of_Dusk,16,Eye items,Goggles,Blue,category,206373,owned
+/page/Item:Legendary_Goggles_of_Dusk,31,Eye items,Goggles,Green|Colorless,category,206373,owned
+/page/Item:Legendary_Mystic_Monocle,32,Eye items,Goggles,Green|Colorless,category,206373,owned
+/page/Item:Mystic_Monocle,18,Eye items,Goggles,Yellow,category,206373,owned
+/page/Item:Eyes_of_Enlightenment,18,Eye items,Goggles,Yellow,category,206373,owned
+/page/Item:Legendary_Eyes_of_Enlightenment,32,Eye items,Goggles,Green|Colorless,category,206373,owned
+/page/Item:Study_Spectacles,18,Eye items,Goggles,Yellow,category,206373,owned
+/page/Item:Legendary_Study_Spectacles,32,Eye items,Goggles,Green|Colorless,category,206373,owned
+/page/Item:Desolation_Spectacles,32,Eye items,Goggles,Green|Yellow|Blue,category,206373,owned
+/page/Item:Eyes_of_Defilement,32,Eye items,Goggles,Green|Yellow|Blue,category,206373,owned
+/page/Item:Misery_Monocle,32,Eye items,Goggles,Green|Yellow|Blue,category,206373,owned
+/page/Item:Glasses_of_the_Studious_Mage,13,Eye items,Goggles,Yellow|Sun,category,206373,owned sun-first
+/page/Item:Goggles_of_the_Warrior,13,Eye items,Goggles,Yellow|Sun,category,206373,owned sun-first
+/page/Item:Goggles_of_the_Archer,13,Eye items,Goggles,Yellow|Sun,category,206373,owned sun-first
+/page/Item:Goggles_of_the_Berserker,13,Eye items,Goggles,Yellow|Sun,category,206373,owned sun-first
+/page/Item:Legendary_Goggles_of_the_Berserker,33,Eye items,Goggles,Green|Colorless|Sun,category,206373,owned sun-first
+/page/Item:Legendary_Goggles_of_the_Warrior,33,Eye items,Goggles,Green|Colorless|Sun,category,206373,owned sun-first
+/page/Item:Legendary_Glasses_of_the_Studious_Mage,33,Eye items,Goggles,Green|Colorless|Sun,category,206373,owned sun-first
+/page/Item:Glasses_of_the_Meditative_Mind,13,Eye items,Goggles,Yellow|Sun,category,206373,owned sun-first
+/page/Item:Legendary_Glasses_of_the_Meditative_Mind,33,Eye items,Goggles,Green|Colorless|Sun,category,206373,owned sun-first
+/page/Item:Legendary_Goggles_of_the_Archer,33,Eye items,Goggles,Green|Colorless|Sun,category,206373,owned sun-first
+/page/Item:Red_Wizard%27s_Sight,33,Eye items,Goggles,Green|Yellow|Sun,category,206373,owned sun-first tail
+/page/Item:Glasses_of_the_Night_Brigade,4,Eye items,Goggles,Yellow|Sun,category,206373,owned sun-first
+/page/Item:Karissa%27s_Goggles,4,Eye items,Goggles,Yellow|Sun,category,206373,owned sun-first
+/page/Item:Legendary_Glasses_of_the_Night_Brigade,33,Eye items,Goggles,Green|Colorless|Sun,category,206373,owned sun-first
+/page/Item:Legendary_Karissa%27s_Goggles,33,Eye items,Goggles,Green|Colorless|Sun,category,206373,owned sun-first
+"/page/Item:Syne,_the_Way_of_the_Melody",33,Eye items,Goggles,Green|Yellow|Blue|Sun,category,206373,owned sun-first tail
+/page/Item:Legendary_Sewersight,33,Eye items,Goggles,Green|Colorless|Sun,category,206373,owned sun-first
+/page/Item:Sewersight,4,Eye items,Goggles,Yellow|Sun,category,206373,owned sun-first
+/page/Item:Love_at_First_Sight,3,Eye items,Goggles,Yellow|Sun,category,206373,owned sun-first
+/page/Item:Legendary_Love_at_First_Sight,33,Eye items,Goggles,Green|Colorless|Sun,category,206373,owned sun-first
+/page/Item:Mining_Lenses,8,Eye items,Goggles,Yellow|Sun,category,206373,owned sun-first tail
+/page/Item:Legendary_Mining_Lenses,34,Eye items,Goggles,Green|Colorless|Sun,category,206373,owned sun-first tail
+/page/Item:Goggles_of_the_Frozen_Night,8,Eye items,Goggles,Yellow|Sun,category,206373,owned sun-first tail
+/page/Item:Legendary_Goggles_of_the_Frozen_Night,34,Eye items,Goggles,Green|Colorless|Sun,category,206373,owned sun-first tail
+/page/Item:Viktra%27s_Experiment,8,Eye items,Goggles,Yellow|Sun,category,206373,owned sun-first tail
+/page/Item:Legendary_Viktra%27s_Experiment,34,Eye items,Goggles,Green|Colorless|Sun,category,206373,owned sun-first tail
+/page/Item:Legendary_Agony%27s_Eyes,34,Eye items,Goggles,Green|Blue|Colorless|Sun,category,206373,owned sun-first tail
+/page/Item:Agony%27s_Eyes,8,Eye items,Goggles,Yellow|Sun,category,206373,owned sun-first tail
+/page/Item:Legendary_Scientist%27s_Sights,34,Eye items,Goggles,Green|Colorless|Sun,category,206373,owned sun-first tail
+/page/Item:Scientist%27s_Sights,8,Eye items,Goggles,Yellow|Sun,category,206373,owned sun-first tail
+/page/Item:The_Ruined_Vision,34,Eye items,Goggles,Green|Yellow|Sun,category,206373,owned sun-first tail
+/page/Item:Doctor_Gustav%27s_Warped_Lenses,8,Eye items,Goggles,Yellow|Sun,category,206373,owned sun-first
+/page/Item:Legendary_Doctor_Gustav%27s_Warped_Lenses,34,Eye items,Goggles,Green|Colorless|Sun,category,206373,owned sun-first
+/page/Item:Electric_Eyes,10,Eye items,Goggles,Yellow|Sun,category,206373,owned sun-first
+/page/Item:Legendary_Electric_Eyes,34,Eye items,Goggles,Green|Colorless|Sun,category,206373,owned sun-first
+/page/Item:Legendary_Jellysight,35,Eye items,Goggles,Green|Colorless|Sun,category,206373,owned sun-first tail
+/page/Item:Drider%27s_Vision,11,Eye items,Goggles,Yellow|Sun,category,206373,owned sun-first tail
+/page/Item:Lenses_of_Logic,11,Eye items,Goggles,Yellow|Sun,category,206373,owned sun-first
+/page/Item:Jellysight,11,Eye items,Goggles,Yellow|Sun,category,206373,owned sun-first tail
+/page/Item:Visor_of_Fraz-Urb%27luu,11,Eye items,Goggles,Yellow|Sun,category,206373,owned sun-first
+/page/Item:Legendary_Visor_of_Fraz-Urb%27luu,35,Eye items,Goggles,Green|Colorless|Sun,category,206373,owned sun-first
+/page/Item:Legendary_Drider%27s_Vision,35,Eye items,Goggles,Green|Colorless|Sun,category,206373,owned sun-first tail
+/page/Item:Legendary_Lenses_of_Logic,35,Eye items,Goggles,Green|Colorless|Sun,category,206373,owned sun-first
+/page/Item:Graz%27zt%27s_Reign,35,Eye items,Goggles,Green|Yellow|Blue|Sun,category,206373,owned sun-first

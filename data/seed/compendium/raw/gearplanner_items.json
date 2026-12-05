@@ -898,11 +898,9 @@
                 "value": "16"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Acolyte's Lenses",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Acolyte%27s_Lenses"
     },
@@ -1685,13 +1683,12 @@
         ],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Sun Augment Slot",
-            "Yellow Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Agony's Eyes",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Agony%27s_Eyes"
     },
@@ -2804,12 +2801,10 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Amethyst Loupe",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -11105,11 +11100,9 @@
                 "value": "18"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Black Earth Guardian's Lenses",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -11131,12 +11124,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Black Lace Blindfold",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Black_Lace_Blindfold"
     },
@@ -11684,11 +11675,9 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Blazing Sniper's Sights",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -19097,12 +19086,10 @@
                 "value": "114"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Cannoneer's Goggles",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -25371,12 +25358,12 @@
         ],
         "crafting": [
             "Almost There",
-            "Nearly Finished",
-            "Blue Augment Slot"
+            "Nearly Finished"
         ],
         "name": "Collective Sight",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -27341,12 +27328,10 @@
                 "value": "53"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Corroded Iron Lenses",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -34662,13 +34647,9 @@
             }
         ],
         "artifact_source": "wiki",
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Desolation Spectacles",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -36692,13 +36673,10 @@
                 "value": "30"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Discerning Gaze",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Discerning_Gaze"
     },
@@ -37972,12 +37950,9 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Doctor Gustav's Warped Lenses",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Doctor_Gustav%27s_Warped_Lenses"
     },
@@ -38611,12 +38586,10 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Dragon Eyes",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -39783,12 +39756,10 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Dream Visor (level 12)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Dream_Visor_(level_12)"
     },
@@ -39805,12 +39776,10 @@
                 "value": "13"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Dream Visor (level 13)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Dream_Visor_(level_13)"
     },
@@ -39827,12 +39796,10 @@
                 "value": "15"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Dream Visor (level 14)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Dream_Visor_(level_14)"
     },
@@ -39849,11 +39816,9 @@
                 "value": "17"
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Dream Visor (level 23)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Dream_Visor_(level_23)"
     },
@@ -39870,11 +39835,9 @@
                 "value": "20"
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Dream Visor (level 24)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Dream_Visor_(level_24)"
     },
@@ -39891,11 +39854,9 @@
                 "value": "20"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Dream Visor (level 25)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Dream_Visor_(level_25)"
     },
@@ -40012,13 +39973,12 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Skill",
-            "Sun Augment Slot",
-            "Yellow Augment Slot"
+            "Nearly Complete: Skill"
         ],
         "name": "Drider's Vision",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -42706,12 +42666,10 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Dusk Lenses",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -43794,12 +43752,9 @@
                 "value": "112"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Electric Eyes",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Electric_Eyes"
     },
@@ -45919,12 +45874,9 @@
                 "value": "9"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Epic Amethyst Loupe",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -46573,12 +46525,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Epic Black Lace Blindfold",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Black_Lace_Blindfold"
     },
@@ -48824,12 +48774,9 @@
                 "value": "24"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Epic Corroded Iron Lenses",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -52942,12 +52889,10 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Epic Four Eyes",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -53278,13 +53223,10 @@
                 "value": "30"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Epic Goggles of Time-Sensing",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -53311,12 +53253,10 @@
                 "value": "101"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Epic Goggles of the Inquisition",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Goggles_of_the_Inquisition"
     },
@@ -54664,10 +54604,8 @@
                 "value": "17"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Epic Kundarak Delving Goggles",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -56939,12 +56877,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Epic Raven's Sight",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -63806,11 +63741,9 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Eternal Flameguard's Lenses",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -65010,11 +64943,9 @@
                 "value": "16"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Experimenter's Goggles",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -65123,13 +65054,9 @@
             }
         ],
         "artifact_source": "wiki",
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Eyes of Defilement",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -65156,12 +65083,10 @@
                 "value": "7"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Eyes of Enlightenment",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -65188,11 +65113,9 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Eyes of the Black Earth",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -65214,11 +65137,9 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Eyes of the Crushing Wave",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -65245,11 +65166,9 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Eyes of the Eternal Flame",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -65276,11 +65195,9 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Eyes of the Howling Hatred",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -65302,11 +65219,9 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Eyes of the Lady of Rot and Decay",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -65937,12 +65852,10 @@
                 "value": "11"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Feargaze",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -72056,12 +71969,10 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Four Eyes",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -73420,12 +73331,10 @@
                 "value": "77"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Garstone's Lenses",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -75399,13 +75308,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Glasses of the Meditative Mind",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -75432,12 +75338,9 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Glasses of the Night Brigade",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Glasses_of_the_Night_Brigade"
     },
@@ -75459,13 +75362,10 @@
                 "value": "11"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Glasses of the Studious Mage",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -75667,12 +75567,10 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Glimpse of the Soul",
         "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Glimpse_of_the_Soul"
     },
@@ -76791,11 +76689,9 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Goggles of Dusk",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Goggles_of_Dusk"
     },
@@ -76807,11 +76703,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Goggles of Grabbing",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Goggles_of_Grabbing"
     },
@@ -76836,12 +76730,10 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Goggles of Intuition",
         "pack": "The Necropolis Part 1",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Goggles_of_Intuition"
     },
@@ -76863,11 +76755,9 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Goggles of Perception",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Goggles_of_Perception"
     },
@@ -76879,12 +76769,10 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Goggles of Shielding",
         "pack": "The Necropolis Part 1",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -76906,13 +76794,10 @@
                 "value": "7"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Goggles of Time-Sensing",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -76939,13 +76824,10 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Goggles of the Archer",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -76962,13 +76844,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Goggles of the Berserker",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -76983,14 +76862,13 @@
         "crafting": [
             "Dolorous (Accessory)",
             "Melancholic (Accessory)",
-            "Miserable (Accessory)",
-            "Sun Augment Slot",
-            "Yellow Augment Slot"
+            "Miserable (Accessory)"
         ],
         "name": "Goggles of the Frozen Night",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Goggles_of_the_Frozen_Night"
     },
@@ -77007,12 +76885,10 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Goggles of the Inquisition",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Goggles_of_the_Inquisition"
     },
@@ -77039,13 +76915,10 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Goggles of the Warrior",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Goggles_of_the_Warrior"
     },
@@ -78266,15 +78139,10 @@
             }
         ],
         "artifact_source": "wiki",
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Yellow Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Graz'zt's Reign",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -80778,12 +80646,10 @@
                 "value": "35"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Guardian's Glasses (level 19)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Guardian%27s_Glasses_(level_19)"
     },
@@ -80800,12 +80666,10 @@
                 "value": "7"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Guardian's Glasses (level 27)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Guardian%27s_Glasses_(level_27)"
     },
@@ -86767,12 +86631,10 @@
                 "value": "13"
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Intricate Field Optics (level 12)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -86784,12 +86646,10 @@
                 "value": "15"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Intricate Field Optics (level 13)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -87744,13 +87604,12 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Spell Focus",
-            "Sun Augment Slot",
-            "Yellow Augment Slot"
+            "Nearly Complete: Spell Focus"
         ],
         "name": "Jellysight",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -88040,11 +87899,9 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Jeweler's Loupe",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Jeweler%27s_Loupe"
     },
@@ -88449,12 +88306,9 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Karissa's Goggles",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -91464,11 +91318,9 @@
                 "value": "20"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Acolyte's Lenses",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Acolyte%27s_Lenses"
     },
@@ -91737,15 +91589,12 @@
         "crafting": [
             "Dolorous (Accessory)",
             "Melancholic (Accessory)",
-            "Miserable (Accessory)",
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Blue Augment Slot",
-            "Colorless Augment Slot"
+            "Miserable (Accessory)"
         ],
         "name": "Legendary Agony's Eyes",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -92235,13 +92084,10 @@
                 "value": "12"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Amethyst Loupe",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -94454,11 +94300,9 @@
                 "value": "53"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Legendary Black Earth Guardian's Lenses",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -94734,11 +94578,9 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Blazing Sniper's Sights",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -101167,12 +101009,12 @@
         ],
         "crafting": [
             "Almost There",
-            "Nearly Finished",
-            "Blue Augment Slot"
+            "Nearly Finished"
         ],
         "name": "Legendary Collective Sight",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -101933,13 +101775,10 @@
                 "value": "34"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Corroded Iron Lenses",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -107407,13 +107246,9 @@
                 "value": "7"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Doctor Gustav's Warped Lenses",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Doctor_Gustav%27s_Warped_Lenses"
     },
@@ -107880,12 +107715,10 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Legendary Dragon Eyes",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -108067,14 +107900,12 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Skill",
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Nearly Complete: Skill"
         ],
         "name": "Legendary Drider's Vision",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -110166,12 +109997,10 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Dusk Lenses",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -110791,13 +110620,9 @@
                 "value": "310"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Electric Eyes",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Electric_Eyes"
     },
@@ -111262,11 +111087,9 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Eternal Flameguard's Lenses",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -111474,11 +111297,9 @@
                 "value": "20"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Legendary Experimenter's Goggles",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -111505,13 +111326,10 @@
                 "value": "11"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Eyes of Enlightenment",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -111538,11 +111356,9 @@
                 "value": "11"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Eyes of the Black Earth",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -111569,11 +111385,9 @@
                 "value": "11"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Eyes of the Crushing Wave",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -111600,11 +111414,9 @@
                 "value": "11"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Eyes of the Eternal Flame",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -111631,11 +111443,9 @@
                 "value": "11"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Eyes of the Howling Hatred",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -111662,11 +111472,9 @@
                 "value": "11"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Eyes of the Lady of Rot and Decay",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Eyes_of_the_Lady_of_Rot_and_Decay"
     },
@@ -111997,12 +111805,10 @@
                 "value": "26"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Feargaze",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -116039,12 +115845,10 @@
                 "value": "142"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Legendary Garstone's Lenses",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -116595,14 +116399,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Glasses of the Meditative Mind",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -116629,13 +116429,9 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Glasses of the Night Brigade",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Glasses_of_the_Night_Brigade"
     },
@@ -116657,14 +116453,10 @@
                 "value": "23"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Glasses of the Studious Mage",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -117134,12 +116926,9 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Goggles of Dusk",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Goggles_of_Dusk"
     },
@@ -117166,11 +116955,8 @@
                 "value": "30"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Goggles of Time-Sensing",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -117187,14 +116973,10 @@
                 "value": "11"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Goggles of the Archer",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -117211,14 +116993,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Goggles of the Berserker",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -117233,15 +117011,13 @@
         "crafting": [
             "Dolorous (Accessory)",
             "Melancholic (Accessory)",
-            "Miserable (Accessory)",
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Miserable (Accessory)"
         ],
         "name": "Legendary Goggles of the Frozen Night",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Goggles_of_the_Frozen_Night"
     },
@@ -117268,14 +117044,10 @@
                 "value": "11"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Goggles of the Warrior",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Goggles_of_the_Warrior"
     },
@@ -122932,14 +122704,12 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Spell Focus",
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Nearly Complete: Spell Focus"
         ],
         "name": "Legendary Jellysight",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -123210,13 +122980,9 @@
                 "value": "11"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Karissa's Goggles",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -123855,10 +123621,8 @@
                 "value": "21"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Kundarak Delving Goggles",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -124547,14 +124311,10 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Lenses of Logic",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Lenses_of_Logic"
     },
@@ -124576,11 +124336,9 @@
                 "value": "30"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Legendary Lenses of the Dark Depths",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -124607,12 +124365,10 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Lenses of the Orator",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Lenses_of_the_Orator"
     },
@@ -126108,14 +125864,10 @@
                 "value": "56"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Love at First Sight",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Love_at_First_Sight"
     },
@@ -126420,12 +126172,11 @@
             }
         ],
         "crafting": [
-            "Nearly Finished",
-            "Green Augment Slot",
-            "Blue Augment Slot"
+            "Nearly Finished"
         ],
         "name": "Legendary Magewright's Spectacles",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -128298,14 +128049,12 @@
         ],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Legendary Mining Lenses",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Mining_Lenses"
     },
@@ -128916,13 +128665,10 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Mystic Monocle",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -129125,12 +128871,10 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Negotiator's Spectacles",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -130045,11 +129789,9 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Paramnesial Lenses",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -131825,11 +131567,9 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Legendary Precision Lenses",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -132540,11 +132280,8 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Raven's Sight",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -136074,14 +135811,12 @@
         ],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Legendary Scientist's Sights",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Scientist%27s_Sights"
     },
@@ -136413,13 +136148,9 @@
                 "value": "302"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Sewersight",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -142555,13 +142286,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Study Spectacles",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -142651,12 +142379,10 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Summoner's Spectacles",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -143223,12 +142949,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Legendary Symphonic Lenses",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -144944,12 +144668,9 @@
                 "value": "21"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Legendary Tharne's Goggles",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -148209,14 +147930,12 @@
         ],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Legendary Viktra's Experiment",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Viktra%27s_Experiment"
     },
@@ -148297,14 +148016,10 @@
                 "value": "14"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Visor of Fraz-Urb'luu",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -149946,13 +149661,10 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Lenses of Logic",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Lenses_of_Logic"
     },
@@ -150014,11 +149726,9 @@
                 "value": "27"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Lenses of the Dark Depths",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -150045,12 +149755,10 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Lenses of the Orator",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Lenses_of_the_Orator"
     },
@@ -152807,12 +152515,9 @@
                 "value": "11"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Love at First Sight",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Love_at_First_Sight"
     },
@@ -155704,11 +155409,9 @@
                 "value": "18"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Magnifying Lens",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Magnifying_Lens"
     },
@@ -158536,12 +158239,10 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Mentau's Goggles",
         "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Mentau%27s_Goggles"
     },
@@ -159018,13 +158719,12 @@
         ],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Sun Augment Slot",
-            "Yellow Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Mining Lenses",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Mining_Lenses"
     },
@@ -159478,13 +159178,9 @@
             }
         ],
         "artifact_source": "wiki",
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Misery Monocle",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -162911,12 +162607,10 @@
                 "value": "8"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Mystic Monocle",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -163872,12 +163566,10 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Negotiator's Spectacles",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -169084,11 +168776,9 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Paramnesial Lenses",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -172963,11 +172653,9 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Precision Lenses",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -176051,14 +175739,12 @@
             }
         ],
         "crafting": [
-            "Sealed in Undeath",
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Yellow Augment Slot"
+            "Sealed in Undeath"
         ],
         "name": "Red Wizard's Sight",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Red_Wizard%27s_Sight"
     },
@@ -182733,12 +182419,10 @@
                 "value": "132"
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Sage's Spectacles (level 27)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Sage%27s_Spectacles_(level_27)"
     },
@@ -184556,13 +184240,12 @@
         ],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Sun Augment Slot",
-            "Yellow Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Scientist's Sights",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Scientist%27s_Sights"
     },
@@ -185897,12 +185580,9 @@
                 "value": "63"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Sewersight",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -187061,12 +186741,10 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Shadowsight (level 14)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Shadowsight_(level_14)"
     },
@@ -187088,12 +186766,10 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Shadowsight (level 15)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Shadowsight_(level_15)"
     },
@@ -187115,12 +186791,10 @@
                 "value": "8"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Shadowsight (level 16)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Shadowsight_(level_16)"
     },
@@ -187142,12 +186816,10 @@
                 "value": "9"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Shadowsight (level 25)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Shadowsight_(level_25)"
     },
@@ -187169,12 +186841,10 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Shadowsight (level 26)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Shadowsight_(level_26)"
     },
@@ -187196,12 +186866,10 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Shadowsight (level 27)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Shadowsight_(level_27)"
     },
@@ -191663,11 +191331,9 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Sight of the Sleepwalker",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Sight_of_the_Sleepwalker"
     },
@@ -193558,12 +193224,10 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Skirmisher's Lenses (level 19)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -193575,12 +193239,10 @@
                 "value": "8"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Skirmisher's Lenses (level 27)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -195515,12 +195177,10 @@
                 "value": "17"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Spectacles of Spirit Sight",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -195532,11 +195192,9 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Spectacular Optics",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Spectacular_Optics"
     },
@@ -200788,12 +200446,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Study Spectacles",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -200924,12 +200580,10 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Summoner's Spectacles",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -202869,12 +202523,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Symphonic Lenses",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -202923,14 +202575,11 @@
         ],
         "artifact_source": "wiki",
         "crafting": [
-            "Sealed in Gloom",
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Yellow Augment Slot",
-            "Blue Augment Slot"
+            "Sealed in Gloom"
         ],
         "name": "Syne, the Way of the Melody",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -210743,14 +210392,12 @@
             "Dolorous (Accessory)",
             "Melancholic (Accessory)",
             "Miserable (Accessory)",
-            "Woeful (Accessory)",
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Yellow Augment Slot"
+            "Woeful (Accessory)"
         ],
         "name": "The Ruined Vision",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:The_Ruined_Vision"
     },
@@ -218312,13 +217959,12 @@
         ],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Sun Augment Slot",
-            "Yellow Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Viktra's Experiment",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Viktra%27s_Experiment"
     },
@@ -218536,13 +218182,10 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Visor of Fraz-Urb'luu",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
