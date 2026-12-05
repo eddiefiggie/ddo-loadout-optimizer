@@ -1302,12 +1302,10 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Admiral's Gumshoes",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -4906,22 +4904,18 @@
                 "value": "-2"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Asbestos Booties",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Asbestos_Booties"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Ash Boots",
         "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -6455,13 +6449,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Azure Guard",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -9616,12 +9607,10 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Beachcombers",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -11314,11 +11303,9 @@
                 "value": "30"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Blackfeather Boots",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -13306,13 +13293,10 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Boots of Blessed Travels",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Boots_of_Blessed_Travels"
     },
@@ -13334,13 +13318,10 @@
                 "value": "14"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Boots of Corrosion",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -13357,12 +13338,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Boots of Faith",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Boots_of_Faith"
     },
@@ -13384,13 +13363,10 @@
                 "value": "7"
             }
         ],
-        "crafting": [
-            "Moon Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Boots of Fleet and Fortune",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -13458,11 +13434,9 @@
                 "value": "8"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Boots of Tranquility",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -13489,13 +13463,10 @@
                 "value": "21"
             }
         ],
-        "crafting": [
-            "Moon Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Boots of Uncanny Mending",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Boots_of_Uncanny_Mending"
     },
@@ -13522,12 +13493,9 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Moon Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Boots of the Battlemaster",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Boots_of_the_Battlemaster"
     },
@@ -13554,12 +13522,10 @@
                 "value": "94"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Boots of the Devil Commander",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Boots_of_the_Devil_Commander"
     },
@@ -13571,12 +13537,10 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Boots of the Innocent",
         "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Boots_of_the_Innocent"
     },
@@ -13624,11 +13588,9 @@
                 "value": "8"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Boots of the Rose",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Boots_of_the_Rose"
     },
@@ -17231,12 +17193,9 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Moon Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Bugkickers",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Bugkickers"
     },
@@ -17259,12 +17218,11 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Skill",
-            "Moon Augment Slot",
-            "Blue Augment Slot"
+            "Nearly Complete: Skill"
         ],
         "name": "Bulette-Armored Boots",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Bulette-Armored_Boots"
     },
@@ -20478,13 +20436,10 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Cerulean Guard",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Cerulean_Guard"
     },
@@ -21054,11 +21009,9 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Chamber Boots",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Chamber_Boots"
     },
@@ -24384,11 +24337,9 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Clockwork Boots",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -25156,13 +25107,10 @@
                 "value": "8"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Cobalt Guard",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -25305,13 +25253,12 @@
         "affixes": [],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Moon Augment Slot",
-            "Blue Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Coldlight Runners",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -29045,12 +28992,10 @@
                 "value": "15"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Crocodile Skin Boots",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -31924,14 +31869,12 @@
             }
         ],
         "crafting": [
-            "Sealed in Undeath",
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Yellow Augment Slot"
+            "Sealed in Undeath"
         ],
         "name": "Death's Deferral",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Death%27s_Deferral"
     },
@@ -32549,12 +32492,10 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Deepsnow Boots",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -34582,13 +34523,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Moon Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Demonic Rush",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Demonic_Rush"
     },
@@ -38005,12 +37943,9 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Moon Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Doctor Gustav's Rubber Boots",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -40556,13 +40491,12 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Ability Score",
-            "Moon Augment Slot",
-            "Blue Augment Slot"
+            "Nearly Complete: Ability Score"
         ],
         "name": "Drow Wizard's Greaves",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Drow_Wizard%27s_Greaves"
     },
@@ -46959,11 +46893,8 @@
                 "value": "36"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Epic Boots of Corrosion",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -46985,12 +46916,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Epic Boots of Faith",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -47043,12 +46972,9 @@
                 "value": "17"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Epic Boots of the Mire",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -49303,12 +49229,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Epic Crocodile Skin Boots",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -54713,10 +54636,8 @@
                 "value": "8"
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Epic Kundarak Delving Boots",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -60402,12 +60323,9 @@
                 "value": "36"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Epic Sparksoles",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -60865,11 +60783,9 @@
                 "value": "38"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Epic Steelweave Shinguards",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Steelweave_Shinguards"
     },
@@ -61216,12 +61132,10 @@
                 "value": "9"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Epic Switchblade Boots",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -65064,13 +64978,12 @@
         ],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Moon Augment Slot",
-            "Blue Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Experimental Rocket Boots",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Experimental_Rocket_Boots"
     },
@@ -68130,11 +68043,9 @@
                 "value": "21"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Firestorm Greaves",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -71251,12 +71162,10 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Flightfoot Greaves",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -71472,12 +71381,10 @@
                 "value": "45"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Flower Boots",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -71556,15 +71463,12 @@
         ],
         "artifact_source": "wiki",
         "crafting": [
-            "Sealed in Undeath",
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Yellow Augment Slot",
-            "Blue Augment Slot"
+            "Sealed in Undeath"
         ],
         "name": "Footfalls of the Dracolich",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Footfalls_of_the_Dracolich"
     },
@@ -72218,15 +72122,10 @@
             }
         ],
         "artifact_source": "wiki",
-        "crafting": [
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Yellow Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Fraz-Urb'luu's Reign",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -76765,12 +76664,10 @@
                 "value": "8"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Goatskin Boots (level 17)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Goatskin_Boots_(level_17)"
     },
@@ -76782,12 +76679,10 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Goatskin Boots (level 18)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Goatskin_Boots_(level_18)"
     },
@@ -76799,12 +76694,10 @@
                 "value": "11"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Goatskin Boots (level 19)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Goatskin_Boots_(level_19)"
     },
@@ -76817,12 +76710,12 @@
             }
         ],
         "crafting": [
-            "One of the following",
-            "Green Augment Slot"
+            "One of the following"
         ],
         "name": "Goatskin Boots (level 26)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Goatskin_Boots_(level_26)"
     },
@@ -76835,12 +76728,12 @@
             }
         ],
         "crafting": [
-            "One of the following",
-            "Green Augment Slot"
+            "One of the following"
         ],
         "name": "Goatskin Boots (level 27)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Goatskin_Boots_(level_27)"
     },
@@ -76853,13 +76746,12 @@
             }
         ],
         "crafting": [
-            "One of the following",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "One of the following"
         ],
         "name": "Goatskin Boots (level 28)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Goatskin_Boots_(level_28)"
     },
@@ -77241,12 +77133,10 @@
                 "value": "15"
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Golden Greaves",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -78098,13 +77988,12 @@
         ],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Moon Augment Slot",
-            "Blue Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Gravekeeper's Greaves",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Gravekeeper%27s_Greaves"
     },
@@ -79611,13 +79500,10 @@
                 "value": "22"
             }
         ],
-        "crafting": [
-            "Moon Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Greaves of Seasons' Warding",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Greaves_of_Seasons%27_Warding"
     },
@@ -84191,11 +84077,9 @@
                 "value": "15"
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Hobnail Boots",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Hobnail_Boots"
     },
@@ -84322,13 +84206,10 @@
                 "value": "17"
             }
         ],
-        "crafting": [
-            "Moon Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Hooves of Orcus",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -84347,13 +84228,12 @@
         ],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Moon Augment Slot",
-            "Blue Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Hooves of the Nightmare",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Hooves_of_the_Nightmare"
     },
@@ -85123,14 +85003,13 @@
         ],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Moon Augment Slot",
-            "Blue Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Icewalkers",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -89288,11 +89167,9 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Knife Toed Boots",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -89837,11 +89714,9 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Krugg's Spiked Boots",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -91704,13 +91579,12 @@
             }
         ],
         "crafting": [
-            "Scale (Accessory)",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Scale (Accessory)"
         ],
         "name": "Legendary Admiral's Gumshoes",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -93922,13 +93796,12 @@
             }
         ],
         "crafting": [
-            "Scale (Accessory)",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Scale (Accessory)"
         ],
         "name": "Legendary Beachcombers",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -95613,12 +95486,9 @@
                 "value": "54"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Boots of Corrosion",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -95640,14 +95510,10 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Boots of Fleet and Fortune",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -95674,14 +95540,10 @@
                 "value": "38"
             }
         ],
-        "crafting": [
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Boots of Uncanny Mending",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Boots_of_Uncanny_Mending"
     },
@@ -95708,13 +95570,9 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Boots of the Battlemaster",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Boots_of_the_Battlemaster"
     },
@@ -95741,12 +95599,10 @@
                 "value": "142"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Legendary Boots of the Devil Commander",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Boots_of_the_Devil_Commander"
     },
@@ -95773,11 +95629,8 @@
                 "value": "45"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Boots of the Mire",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -95804,12 +95657,9 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Boots of the Rose",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Boots_of_the_Rose"
     },
@@ -97174,13 +97024,9 @@
                 "value": "12"
             }
         ],
-        "crafting": [
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Bugkickers",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Bugkickers"
     },
@@ -97203,13 +97049,11 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Skill",
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Nearly Complete: Skill"
         ],
         "name": "Legendary Bulette-Armored Boots",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Bulette-Armored_Boots"
     },
@@ -100132,11 +99976,9 @@
                 "value": "13"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Chamber Boots",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Chamber_Boots"
     },
@@ -101092,11 +100934,9 @@
                 "value": "142"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Legendary Clockwork Boots",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -101266,14 +101106,12 @@
         "affixes": [],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Legendary Coldlight Runners",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -102951,13 +102789,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Crocodile Skin Boots",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -104465,12 +104300,10 @@
                 "value": "11"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Deepsnow Boots",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -106628,14 +106461,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Demonic Rush",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Demonic_Rush"
     },
@@ -107549,13 +107378,9 @@
                 "value": "15"
             }
         ],
-        "crafting": [
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Doctor Gustav's Rubber Boots",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -108423,14 +108248,12 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Ability Score",
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Nearly Complete: Ability Score"
         ],
         "name": "Legendary Drow Wizard's Greaves",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Drow_Wizard%27s_Greaves"
     },
@@ -111619,15 +111442,12 @@
         "crafting": [
             "Dolorous (Accessory)",
             "Melancholic (Accessory)",
-            "Miserable (Accessory)",
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Yellow Augment Slot",
-            "Blue Augment Slot"
+            "Miserable (Accessory)"
         ],
         "name": "Legendary Experimental Rocket Boots",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Experimental_Rocket_Boots"
     },
@@ -115016,12 +114836,10 @@
                 "value": "11"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Flightfoot Greaves",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -117898,14 +117716,12 @@
         ],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Legendary Gravekeeper's Greaves",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Gravekeeper%27s_Greaves"
     },
@@ -118925,14 +118741,10 @@
                 "value": "37"
             }
         ],
-        "crafting": [
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Greaves of Seasons' Warding",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Greaves_of_Seasons%27_Warding"
     },
@@ -121750,13 +121562,10 @@
                 "value": "41"
             }
         ],
-        "crafting": [
-            "Moon Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Legendary Hooves of Orcus",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -121775,14 +121584,12 @@
         ],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Legendary Hooves of the Nightmare",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Hooves_of_the_Nightmare"
     },
@@ -122091,15 +121898,13 @@
         ],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Legendary Icewalkers",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -123804,11 +123609,9 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Knife Toed Boots",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -124019,10 +123822,8 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Kundarak Delving Boots",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -125677,13 +125478,10 @@
                 "value": "45"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Lightning Railworker's Boots",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -125696,13 +125494,11 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Spell Focus",
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Nearly Complete: Spell Focus"
         ],
         "name": "Legendary Lightning Soles",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -126681,13 +126477,12 @@
             }
         ],
         "crafting": [
-            "Scale (Accessory)",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Scale (Accessory)"
         ],
         "name": "Legendary Magma Waders",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -127571,13 +127366,11 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Insightful Ability Score",
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Nearly Complete: Insightful Ability Score"
         ],
         "name": "Legendary Marilithskin Boots",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Marilithskin_Boots"
     },
@@ -132912,12 +132705,10 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Red Dragonscale Boots",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -136138,13 +135929,9 @@
                 "value": "61"
             }
         ],
-        "crafting": [
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Scarletscale Boots",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Scarletscale_Boots"
     },
@@ -136685,12 +136472,10 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Legendary Shadow Sprinters",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Shadow_Sprinters"
     },
@@ -136778,12 +136563,10 @@
                 "value": "20"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Shadow's Footsteps",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -140680,13 +140463,10 @@
                 "value": "22"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Skymage's Shoes",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -141201,12 +140981,10 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Softsole Slippers",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -141395,13 +141173,10 @@
                 "value": "51"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Sparksoles",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -141513,11 +141288,9 @@
                 "value": "13"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Legendary Spectre Boots",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -142166,13 +141939,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Steel-Toed Steps",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -142364,12 +142134,10 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Stone Shoes",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -143068,11 +142836,11 @@
             }
         ],
         "crafting": [
-            "Nearly Finished",
-            "Yellow Augment Slot"
+            "Nearly Finished"
         ],
         "name": "Legendary Sunken Slippers",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Sunken_Slippers"
     },
@@ -145682,12 +145450,9 @@
                 "value": "12"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Thief's Escape",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Thief%27s_Escape"
     },
@@ -145736,12 +145501,10 @@
                 "value": "13"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Thorn Boots",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -148947,12 +148710,9 @@
                 "value": "30"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Warded Sewer Waders",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -149741,12 +149501,10 @@
                 "value": "13"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Windriders",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -150375,11 +150133,9 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Lesser Boots of Striding and Springing",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -151725,12 +151481,10 @@
                 "value": "30"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Lightning Railworker's Boots",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -151797,12 +151551,11 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Spell Focus",
-            "Moon Augment Slot",
-            "Blue Augment Slot"
+            "Nearly Complete: Spell Focus"
         ],
         "name": "Lightning Soles",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -155581,12 +155334,10 @@
                 "value": "17"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Magma Waders",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -157119,13 +156870,10 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Many-Hooked Greaves",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -157227,12 +156975,11 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Insightful Ability Score",
-            "Moon Augment Slot",
-            "Blue Augment Slot"
+            "Nearly Complete: Insightful Ability Score"
         ],
         "name": "Marilithskin Boots",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Marilithskin_Boots"
     },
@@ -167862,11 +167609,9 @@
                 "value": "30"
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Orcish Privateer's Boots",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Orcish_Privateer%27s_Boots"
     },
@@ -168294,13 +168039,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Osfield's Lightning Boots",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -176235,12 +175977,10 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Red Dragonscale Boots",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -184269,12 +184009,9 @@
                 "value": "22"
             }
         ],
-        "crafting": [
-            "Moon Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Scarletscale Boots",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Scarletscale_Boots"
     },
@@ -186030,11 +185767,9 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Severlin's Leaden Boots (level 10)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -186051,11 +185786,9 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Severlin's Leaden Boots (level 15)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -186072,11 +185805,9 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Severlin's Leaden Boots (level 20)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -186093,11 +185824,9 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Severlin's Leaden Boots (level 25)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -186114,11 +185843,9 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Severlin's Leaden Boots (level 30)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -186135,11 +185862,9 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Severlin's Leaden Boots (level 5)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -186565,12 +186290,10 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Shadow Sprinters",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Shadow_Sprinters"
     },
@@ -186686,12 +186409,10 @@
                 "value": "9"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Shadow's Footsteps",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -194453,12 +194174,10 @@
                 "value": "14"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Skymage's Shoes",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -194822,11 +194541,9 @@
                 "value": "7"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Sludge Fin Boots",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Sludge_Fin_Boots"
     },
@@ -195292,12 +195009,10 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Softsole Slippers",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -195644,12 +195359,10 @@
                 "value": "53"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Sparksoles",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -197515,11 +197228,9 @@
                 "value": "8"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Spectre Boots",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -197964,12 +197675,10 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Spiked Boots (level 12)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -197981,12 +197690,10 @@
                 "value": "13"
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Spiked Boots (level 13)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -197998,12 +197705,10 @@
                 "value": "15"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Spiked Boots (level 14)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -198015,12 +197720,9 @@
                 "value": "17"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Spiked Boots (level 23)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -198032,12 +197734,9 @@
                 "value": "20"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Spiked Boots (level 24)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -199747,12 +199446,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Steel-Toed Steps",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -199774,11 +199471,9 @@
                 "value": "15"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Steelweave Shinguards",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -200227,12 +199922,10 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Stone Shoes",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -201449,11 +201142,11 @@
             }
         ],
         "crafting": [
-            "Nearly Finished",
-            "Yellow Augment Slot"
+            "Nearly Finished"
         ],
         "name": "Sunken Slippers",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Sunken_Slippers"
     },
@@ -201646,12 +201339,10 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Surefooted Boots (level 12)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -201663,12 +201354,10 @@
                 "value": "11"
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Surefooted Boots (level 13)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -201680,12 +201369,10 @@
                 "value": "13"
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Surefooted Boots (level 14)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -201697,12 +201384,10 @@
                 "value": "17"
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Surefooted Boots (level 23)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -201713,13 +201398,11 @@
                 "type": "Competence",
                 "value": "20"
             }
-        ],
-        "crafting": [
-            "Yellow Augment Slot"
         ],
         "name": "Surefooted Boots (level 24)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -201731,12 +201414,10 @@
                 "value": "20"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Surefooted Boots (level 25)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -202219,12 +201900,10 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Switchblade Boots",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Switchblade_Boots"
     },
@@ -206957,14 +206636,10 @@
             }
         ],
         "artifact_source": "wiki",
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "The Devouring Way",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -207895,14 +207570,12 @@
             "Dolorous (Accessory)",
             "Melancholic (Accessory)",
             "Miserable (Accessory)",
-            "Woeful (Accessory)",
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Blue Augment Slot"
+            "Woeful (Accessory)"
         ],
         "name": "The Final Climb",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:The_Final_Climb"
     },
@@ -208040,14 +207713,10 @@
             }
         ],
         "artifact_source": "wiki",
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "The Furious Voyage",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -208790,14 +208459,10 @@
             }
         ],
         "artifact_source": "wiki",
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "The Kept Descent",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -209995,14 +209660,10 @@
             }
         ],
         "artifact_source": "wiki",
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "The Mocking Passage",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -211107,14 +210768,10 @@
             }
         ],
         "artifact_source": "wiki",
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "The Shadow Flight",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -211704,14 +211361,10 @@
             }
         ],
         "artifact_source": "wiki",
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "The Traveling Flow",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -212437,11 +212090,9 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Thief's Escape",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Thief%27s_Escape"
     },
@@ -212730,12 +212381,10 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Thorn Boots",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -219818,11 +219467,9 @@
                 "value": "28"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Warded Sewer Waders",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -221531,12 +221178,10 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Windriders",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },

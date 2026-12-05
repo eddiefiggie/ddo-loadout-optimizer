@@ -2226,3 +2226,171 @@ item_path,ml,category,slot,ordered_colors,source_kind,revision,status
 /page/Item:Legendary_Belt_of_the_Burrower,35,Waist items,Belt,Green|Colorless|Moon,category,206367,owned moon-first tail
 /page/Item:Legendary_Six-Blade_Belt,35,Waist items,Belt,Green|Colorless|Moon,category,206367,owned moon-first tail
 /page/Item:Orcus%27_Reign,35,Waist items,Belt,Green|Yellow|Blue|Moon,category,206367,owned moon-first
+/page/Item:Sludge_Fin_Boots,3,Feet items,Boots,Yellow,category,206368,owned
+/page/Item:Switchblade_Boots,7,Feet items,Boots,Yellow,category,206368,owned
+/page/Item:Krugg%27s_Spiked_Boots,5,Feet items,Boots,Green,category,206368,owned
+/page/Item:Boots_of_Faith,3,Feet items,Boots,Yellow,category,206368,owned
+/page/Item:Hobnail_Boots,9,Feet items,Boots,Colorless,category,206368,owned
+/page/Item:Asbestos_Booties,9,Feet items,Boots,Yellow,category,206368,owned
+/page/Item:Ash_Boots,13,Feet items,Boots,Green,category,206368,owned
+/page/Item:Firestorm_Greaves,11,Feet items,Boots,Yellow,category,206368,owned
+/page/Item:Golden_Greaves,11,Feet items,Boots,Colorless,category,206368,owned
+/page/Item:Boots_of_the_Innocent,13,Feet items,Boots,Yellow,category,206368,owned
+/page/Item:Lesser_Boots_of_Striding_and_Springing,7,Feet items,Boots,Colorless,category,206368,owned
+/page/Item:Spiked_Boots_(level_12),12,Feet items,Boots,Colorless,category,206368,owned
+/page/Item:Epic_Kundarak_Delving_Boots,20,Feet items,Boots,Colorless,category,206368,owned
+/page/Item:Epic_Firestorm_Greaves,20,Feet items,Boots,Colorless|Green,category,206368,socket list hold
+/page/Item:Epic_Golden_Greaves,20,Feet items,Boots,Yellow|Green,category,206368,socket list hold
+/page/Item:Boots_of_Corrosion,5,Feet items,Boots,Green|Colorless,category,206368,owned
+/page/Item:Epic_Boots_of_Corrosion,20,Feet items,Boots,Green|Colorless,category,206368,owned
+/page/Item:Epic_Dustless_Boots,20,Feet items,Boots,Yellow|Green,category,206368,socket list hold
+/page/Item:Epic_Boots_of_the_Mire,20,Feet items,Boots,Yellow|Colorless,category,206368,owned
+/page/Item:Surefooted_Boots_(level_25),25,Feet items,Boots,Green,category,206368,owned
+/page/Item:Spiked_Boots_(level_25),25,Feet items,Boots,Yellow|Green,category,206368,socket list hold
+/page/Item:Surefooted_Boots_(level_24),24,Feet items,Boots,Yellow,category,206368,owned
+/page/Item:Surefooted_Boots_(level_23),23,Feet items,Boots,Colorless,category,206368,owned
+/page/Item:Spiked_Boots_(level_13),13,Feet items,Boots,Colorless,category,206368,owned
+/page/Item:Spiked_Boots_(level_23),23,Feet items,Boots,Yellow|Colorless,category,206368,owned
+/page/Item:Spiked_Boots_(level_24),24,Feet items,Boots,Green|Colorless,category,206368,owned
+/page/Item:Surefooted_Boots_(level_14),14,Feet items,Boots,Colorless,category,206368,owned
+/page/Item:Spiked_Boots_(level_14),14,Feet items,Boots,Yellow,category,206368,owned
+/page/Item:Surefooted_Boots_(level_12),12,Feet items,Boots,Colorless,category,206368,owned
+/page/Item:Surefooted_Boots_(level_13),13,Feet items,Boots,Colorless,category,206368,owned
+/page/Item:Goatskin_Boots_(level_28),28,Feet items,Boots,Green|Colorless,category,206368,owned socket tail
+/page/Item:Goatskin_Boots_(level_26),26,Feet items,Boots,Green,category,206368,owned socket tail
+/page/Item:Goatskin_Boots_(level_27),27,Feet items,Boots,Green,category,206368,owned socket tail
+/page/Item:Goatskin_Boots_(level_18),18,Feet items,Boots,Yellow,category,206368,owned
+/page/Item:Orcish_Privateer%27s_Boots,24,Feet items,Boots,Colorless,category,206368,owned
+/page/Item:Goatskin_Boots_(level_19),19,Feet items,Boots,Green,category,206368,owned
+/page/Item:Many-Hooked_Greaves,26,Feet items,Boots,Green|Yellow,category,206368,owned
+/page/Item:Boots_of_Blessed_Travels,26,Feet items,Boots,Green|Yellow,category,206368,owned
+/page/Item:Ship_Kickers,14,Feet items,Boots,Yellow|Green,category,206368,socket list hold
+/page/Item:Epic_Ship_Kickers,28,Feet items,Boots,Yellow|Green,category,206368,socket list hold
+/page/Item:Boots_of_the_Devil_Commander,15,Feet items,Boots,Blue,category,206368,owned
+/page/Item:Legendary_Boots_of_the_Devil_Commander,29,Feet items,Boots,Blue,category,206368,owned
+/page/Item:Legendary_Knife_Toed_Boots,28,Feet items,Boots,Green,category,206368,owned
+/page/Item:Knife_Toed_Boots,13,Feet items,Boots,Green,category,206368,owned
+/page/Item:Azure_Guard,27,Feet items,Boots,Green|Yellow,category,206368,owned
+/page/Item:Cerulean_Guard,27,Feet items,Boots,Green|Yellow,category,206368,owned
+/page/Item:Cobalt_Guard,27,Feet items,Boots,Green|Yellow,category,206368,owned
+/page/Item:Goatskin_Boots_(level_17),17,Feet items,Boots,Yellow,category,206368,owned
+/page/Item:Legendary_Flightfoot_Greaves,29,Feet items,Boots,Yellow,category,206368,owned
+/page/Item:Legendary_Softsole_Slippers,29,Feet items,Boots,Green,category,206368,owned
+/page/Item:Legendary_Shadow%27s_Footsteps,29,Feet items,Boots,Yellow,category,206368,owned
+/page/Item:Flightfoot_Greaves,10,Feet items,Boots,Yellow,category,206368,owned
+/page/Item:Softsole_Slippers,10,Feet items,Boots,Green,category,206368,owned
+/page/Item:Shadow%27s_Footsteps,10,Feet items,Boots,Yellow,category,206368,owned
+/page/Item:Severlin%27s_Leaden_Boots_(level_5),5,Feet items,Boots,Green,category,206368,owned
+/page/Item:Severlin%27s_Leaden_Boots_(level_10),10,Feet items,Boots,Green,category,206368,owned
+/page/Item:Severlin%27s_Leaden_Boots_(level_15),15,Feet items,Boots,Green,category,206368,owned
+/page/Item:Severlin%27s_Leaden_Boots_(level_20),20,Feet items,Boots,Green,category,206368,owned
+/page/Item:Severlin%27s_Leaden_Boots_(level_25),25,Feet items,Boots,Green,category,206368,owned
+/page/Item:Severlin%27s_Leaden_Boots_(level_30),30,Feet items,Boots,Green,category,206368,owned
+/page/Item:Steelweave_Shinguards,6,Feet items,Boots,Green,category,206368,owned
+/page/Item:Epic_Steelweave_Shinguards,21,Feet items,Boots,Green,category,206368,owned
+/page/Item:Stone_Shoes,15,Feet items,Boots,Yellow,category,206368,owned
+/page/Item:Legendary_Stone_Shoes,29,Feet items,Boots,Yellow,category,206368,owned
+/page/Item:Shadow_Sprinters,15,Feet items,Boots,Blue,category,206368,owned
+/page/Item:Legendary_Shadow_Sprinters,29,Feet items,Boots,Blue,category,206368,owned
+/page/Item:Piston_Boots,29,Feet items,Boots,Blue|Green,category,206368,socket list hold
+/page/Item:Spectre_Boots,17,Feet items,Boots,Blue,category,206368,owned
+/page/Item:Legendary_Spectre_Boots,29,Feet items,Boots,Blue,category,206368,owned
+/page/Item:Legendary_Sunken_Slippers,29,Feet items,Boots,Yellow,category,206368,owned socket tail
+/page/Item:Sunken_Slippers,17,Feet items,Boots,Yellow,category,206368,owned socket tail
+/page/Item:Boots_of_Tranquility,21,Feet items,Boots,Yellow,category,206368,owned
+/page/Item:Blackfeather_Boots,21,Feet items,Boots,Blue,category,206368,owned
+/page/Item:Epic_Switchblade_Boots,25,Feet items,Boots,Yellow,category,206368,owned
+/page/Item:Epic_Boots_of_Faith,23,Feet items,Boots,Yellow,category,206368,owned
+/page/Item:Clockwork_Boots,3,Feet items,Boots,Blue,category,206368,owned
+/page/Item:The_Shrouded_Steps_of_the_Beyond,29,Feet items,Boots,Blue|Green|Yellow,category,206368,socket list hold
+/page/Item:Legendary_Clockwork_Boots,29,Feet items,Boots,Blue,category,206368,owned
+/page/Item:Red_Dragonscale_Boots,5,Feet items,Boots,Blue,category,206368,owned
+/page/Item:Legendary_Red_Dragonscale_Boots,29,Feet items,Boots,Green,category,206368,owned
+/page/Item:Deepsnow_Boots,5,Feet items,Boots,Blue,category,206368,owned
+/page/Item:Thorn_Boots,5,Feet items,Boots,Blue,category,206368,owned
+/page/Item:Windriders,5,Feet items,Boots,Blue,category,206368,owned
+/page/Item:Flower_Boots,29,Feet items,Boots,Green,category,206368,owned
+/page/Item:Legendary_Windriders,29,Feet items,Boots,Green,category,206368,owned
+/page/Item:Legendary_Deepsnow_Boots,29,Feet items,Boots,Green,category,206368,owned
+/page/Item:Legendary_Thorn_Boots,29,Feet items,Boots,Green,category,206368,owned
+/page/Item:The_Repulsor_Boots,29,Feet items,Boots,Yellow|Green,category,206368,socket list hold
+/page/Item:Chamber_Boots,12,Feet items,Boots,Blue,category,206368,owned
+/page/Item:Legendary_Chamber_Boots,29,Feet items,Boots,Green,category,206368,owned
+/page/Item:Epic_Crocodile_Skin_Boots,20,Feet items,Boots,Green|Colorless,category,206368,owned
+/page/Item:Epic_Sparksoles,20,Feet items,Boots,Green|Colorless,category,206368,owned
+/page/Item:Crocodile_Skin_Boots,3,Feet items,Boots,Blue,category,206368,owned
+/page/Item:Legendary_Sparksoles,30,Feet items,Boots,Green|Yellow,category,206368,owned
+/page/Item:Sparksoles,3,Feet items,Boots,Blue,category,206368,owned
+/page/Item:Legendary_Crocodile_Skin_Boots,30,Feet items,Boots,Green|Yellow,category,206368,owned
+/page/Item:Legendary_Boots_of_Corrosion,30,Feet items,Boots,Green|Colorless,category,206368,owned
+/page/Item:Legendary_Boots_of_the_Mire,30,Feet items,Boots,Yellow|Colorless,category,206368,owned
+/page/Item:Legendary_Kundarak_Delving_Boots,30,Feet items,Boots,Colorless,category,206368,owned
+/page/Item:Legendary_Dustless_Boots,30,Feet items,Boots,Yellow|Green,category,206368,socket list hold
+/page/Item:Legendary_Golden_Greaves,30,Feet items,Boots,Blue|Green,category,206368,socket list hold
+/page/Item:Legendary_Firestorm_Greaves,30,Feet items,Boots,Colorless|Yellow,category,206368,socket list hold
+/page/Item:Dinosaur_Bone_Boots,31,Feet items,Boots,Blue|Green|Yellow,category,206368,socket list hold
+/page/Item:Magma_Waders,7,Feet items,Boots,Blue,category,206368,owned
+/page/Item:Legendary_Admiral%27s_Gumshoes,31,Feet items,Boots,Green|Colorless,category,206368,owned socket tail
+/page/Item:Legendary_Magma_Waders,31,Feet items,Boots,Green|Colorless,category,206368,owned socket tail
+/page/Item:Admiral%27s_Gumshoes,7,Feet items,Boots,Blue,category,206368,owned
+/page/Item:Beachcombers,7,Feet items,Boots,Blue,category,206368,owned
+/page/Item:Legendary_Beachcombers,31,Feet items,Boots,Green|Colorless,category,206368,owned socket tail
+/page/Item:Boots_of_the_Rose,16,Feet items,Boots,Blue,category,206368,owned
+/page/Item:Legendary_Boots_of_the_Rose,31,Feet items,Boots,Green|Colorless,category,206368,owned
+/page/Item:Osfield%27s_Lightning_Boots,31,Feet items,Boots,Green|Yellow,category,206368,owned
+/page/Item:Legendary_Warded_Sewer_Waders,31,Feet items,Boots,Green|Colorless,category,206368,owned
+/page/Item:Warded_Sewer_Waders,18,Feet items,Boots,Blue,category,206368,owned
+/page/Item:Legendary_Lightning_Railworker%27s_Boots,32,Feet items,Boots,Green|Colorless,category,206368,owned
+/page/Item:Lightning_Railworker%27s_Boots,18,Feet items,Boots,Blue,category,206368,owned
+/page/Item:Legendary_Skymage%27s_Shoes,32,Feet items,Boots,Green|Colorless,category,206368,owned
+/page/Item:Skymage%27s_Shoes,18,Feet items,Boots,Blue,category,206368,owned
+/page/Item:Legendary_Steel-Toed_Steps,32,Feet items,Boots,Green|Colorless,category,206368,owned
+/page/Item:Steel-Toed_Steps,18,Feet items,Boots,Blue,category,206368,owned
+/page/Item:The_Shadow_Flight,32,Feet items,Boots,Green|Yellow|Blue,category,206368,owned
+/page/Item:The_Devouring_Way,32,Feet items,Boots,Green|Yellow|Blue,category,206368,owned
+/page/Item:The_Kept_Descent,32,Feet items,Boots,Green|Yellow|Blue,category,206368,owned
+/page/Item:The_Traveling_Flow,32,Feet items,Boots,Green|Yellow|Blue,category,206368,owned
+/page/Item:The_Mocking_Passage,32,Feet items,Boots,Green|Yellow|Blue,category,206368,owned
+/page/Item:The_Furious_Voyage,32,Feet items,Boots,Green|Yellow|Blue,category,206368,owned
+/page/Item:Thief%27s_Escape,4,Feet items,Boots,Blue,category,206368,owned
+/page/Item:Legendary_Thief%27s_Escape,32,Feet items,Boots,Green|Colorless,category,206368,owned
+/page/Item:Legendary_Greaves_of_Seasons%27_Warding,33,Feet items,Boots,Green|Colorless|Moon,category,206368,owned moon-first
+/page/Item:Boots_of_Fleet_and_Fortune,13,Feet items,Boots,Blue|Moon,category,206368,owned moon-first
+/page/Item:Boots_of_Uncanny_Mending,13,Feet items,Boots,Blue|Moon,category,206368,owned moon-first
+/page/Item:Greaves_of_Seasons%27_Warding,13,Feet items,Boots,Blue|Moon,category,206368,owned moon-first
+/page/Item:Legendary_Boots_of_Uncanny_Mending,33,Feet items,Boots,Green|Colorless|Moon,category,206368,owned moon-first
+/page/Item:Legendary_Boots_of_Fleet_and_Fortune,33,Feet items,Boots,Green|Colorless|Moon,category,206368,owned moon-first
+/page/Item:Footfalls_of_the_Dracolich,33,Feet items,Boots,Green|Yellow|Blue|Moon,category,206368,owned moon-first tail
+/page/Item:Death%27s_Deferral,33,Feet items,Boots,Green|Yellow|Moon,category,206368,owned moon-first tail
+/page/Item:Boots_of_the_Battlemaster,4,Feet items,Boots,Blue|Moon,category,206368,owned moon-first
+/page/Item:Legendary_Boots_of_the_Battlemaster,33,Feet items,Boots,Green|Colorless|Moon,category,206368,owned moon-first
+/page/Item:Bugkickers,4,Feet items,Boots,Blue|Moon,category,206368,owned moon-first
+/page/Item:Legendary_Bugkickers,33,Feet items,Boots,Green|Colorless|Moon,category,206368,owned moon-first
+/page/Item:Legendary_Gravekeeper%27s_Greaves,34,Feet items,Boots,Green|Colorless|Moon,category,206368,owned moon-first tail
+/page/Item:Gravekeeper%27s_Greaves,8,Feet items,Boots,Blue|Moon,category,206368,owned moon-first tail
+/page/Item:Coldlight_Runners,8,Feet items,Boots,Blue|Moon,category,206368,owned moon-first tail
+/page/Item:Legendary_Coldlight_Runners,34,Feet items,Boots,Green|Colorless|Moon,category,206368,owned moon-first tail
+/page/Item:Experimental_Rocket_Boots,8,Feet items,Boots,Blue|Moon,category,206368,owned moon-first tail
+/page/Item:Legendary_Experimental_Rocket_Boots,34,Feet items,Boots,Green|Yellow|Blue|Moon,category,206368,owned moon-first tail
+/page/Item:Hooves_of_the_Nightmare,8,Feet items,Boots,Blue|Moon,category,206368,owned moon-first tail
+/page/Item:Legendary_Hooves_of_the_Nightmare,34,Feet items,Boots,Green|Colorless|Moon,category,206368,owned moon-first tail
+/page/Item:Icewalkers,8,Feet items,Boots,Blue|Moon,category,206368,owned moon-first tail
+/page/Item:Legendary_Icewalkers,34,Feet items,Boots,Green|Colorless|Moon,category,206368,owned moon-first tail
+/page/Item:The_Final_Climb,34,Feet items,Boots,Green|Blue|Moon,category,206368,owned moon-first tail
+/page/Item:Doctor_Gustav%27s_Rubber_Boots,8,Feet items,Boots,Blue|Moon,category,206368,owned moon-first
+/page/Item:Legendary_Doctor_Gustav%27s_Rubber_Boots,34,Feet items,Boots,Green|Colorless|Moon,category,206368,owned moon-first
+/page/Item:Scarletscale_Boots,10,Feet items,Boots,Yellow|Moon,category,206368,owned moon-first
+/page/Item:Legendary_Scarletscale_Boots,34,Feet items,Boots,Green|Colorless|Moon,category,206368,owned moon-first
+/page/Item:Legendary_Demonic_Rush,35,Feet items,Boots,Green|Colorless|Moon,category,206368,owned moon-first
+/page/Item:Bulette-Armored_Boots,11,Feet items,Boots,Blue|Moon,category,206368,owned moon-first tail
+/page/Item:Drow_Wizard%27s_Greaves,11,Feet items,Boots,Blue|Moon,category,206368,owned moon-first tail
+/page/Item:Lightning_Soles,11,Feet items,Boots,Blue|Moon,category,206368,owned moon-first tail
+/page/Item:Marilithskin_Boots,11,Feet items,Boots,Blue|Moon,category,206368,owned moon-first tail
+/page/Item:Demonic_Rush,11,Feet items,Boots,Blue|Moon,category,206368,owned moon-first
+/page/Item:Hooves_of_Orcus,11,Feet items,Boots,Blue|Moon,category,206368,owned moon-first
+/page/Item:Legendary_Hooves_of_Orcus,35,Feet items,Boots,Blue|Moon,category,206368,owned moon-first
+/page/Item:Legendary_Bulette-Armored_Boots,35,Feet items,Boots,Green|Colorless|Moon,category,206368,owned moon-first tail
+/page/Item:Legendary_Drow_Wizard%27s_Greaves,35,Feet items,Boots,Green|Colorless|Moon,category,206368,owned moon-first tail
+/page/Item:Legendary_Lightning_Soles,35,Feet items,Boots,Green|Colorless|Moon,category,206368,owned moon-first tail
+/page/Item:Legendary_Marilithskin_Boots,35,Feet items,Boots,Green|Colorless|Moon,category,206368,owned moon-first tail
+/page/Item:Fraz-Urb%27luu%27s_Reign,35,Feet items,Boots,Green|Yellow|Blue|Moon,category,206368,owned moon-first
