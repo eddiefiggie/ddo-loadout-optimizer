@@ -1662,3 +1662,194 @@ item_path,ml,category,slot,ordered_colors,source_kind,revision,status
 /page/Item:Demogorgon%27s_Reign,35,Trinket items,Trinket,Green|Yellow|Blue|Sun,category,353097,owned sun-first
 /page/Item:The_Sixth_Toe_of_the_Shadow_King,35,Trinket items,Trinket,Green|Yellow|Sun,category,353097,owned sun-first tail
 /page/Item:Legendary_Treasure_Hunter%27s_Spyglass_(level_36),36,Trinket items,Trinket,Green,category,353097,owned
+/page/Item:Black_Widow_Bracers,3,Wrist items,Bracers,Colorless,category,206369,owned
+/page/Item:Blademaster_Bracers,5,Wrist items,Bracers,Yellow,category,206369,owned
+/page/Item:Iron_Manacles,7,Wrist items,Bracers,Colorless,category,206369,owned
+/page/Item:Chaosgarde,9,Wrist items,Bracers,Yellow,category,206369,owned
+/page/Item:Cliffdiver_Luck_Charms,9,Wrist items,Bracers,Yellow,category,206369,owned
+/page/Item:Epic_Bracers_of_Deftness,20,Wrist items,Bracers,Yellow|Green,category,206369,socket list hold
+/page/Item:Epic_Bracers_of_the_Hunter,20,Wrist items,Bracers,Colorless|Green,category,206369,socket list hold
+/page/Item:Bracers_of_Spiderkind,9,Wrist items,Bracers,Yellow,category,206369,owned
+/page/Item:Barbarian%27s_Spirit,5,Wrist items,Bracers,Yellow,category,206369,owned
+/page/Item:Jidz-Tet%27ka,5,Wrist items,Bracers,Green,category,206369,owned
+/page/Item:Epic_Jidz-Tet%27ka,20,Wrist items,Bracers,Colorless|Yellow,category,206369,socket list hold
+/page/Item:Bete_Noir,11,Wrist items,Bracers,Yellow,category,206369,owned
+/page/Item:Bracers_of_Deftness,11,Wrist items,Bracers,Yellow,category,206369,owned
+/page/Item:Bracers_of_the_Hunter,11,Wrist items,Bracers,Green,category,206369,owned
+/page/Item:Ethereal_Bracers,13,Wrist items,Bracers,Green|Colorless,category,206369,owned
+/page/Item:Inferno_Bracers,13,Wrist items,Bracers,Green,category,206369,owned
+/page/Item:Epic_Bracers_of_the_Demon%27s_Consort,20,Wrist items,Bracers,Colorless|Green,category,206369,socket list hold
+/page/Item:Epic_Kundarak_Warding_Bracers,20,Wrist items,Bracers,Yellow,category,206369,owned
+/page/Item:Scorched_Bracers,5,Wrist items,Bracers,Green,category,206369,owned
+/page/Item:Epic_Scorched_Bracers,20,Wrist items,Bracers,Green,category,206369,owned
+/page/Item:Wind_Howler_Bracers,12,Wrist items,Bracers,Yellow,category,206369,owned
+/page/Item:Silver_Flame_Bracers,3,Wrist items,Bracers,Yellow,category,206369,owned
+/page/Item:Epic_Bracers_of_the_Claw,20,Wrist items,Bracers,Green|Colorless,category,206369,owned
+/page/Item:Nightforge_Armbands,9,Wrist items,Bracers,Yellow,category,206369,owned
+/page/Item:Manacles_of_Ceaseless_Toil_(level_25),25,Wrist items,Bracers,Yellow,category,206369,owned
+/page/Item:Aquatic_Bracers_(level_25),25,Wrist items,Bracers,Yellow|Colorless,category,206369,owned
+/page/Item:Steady_Handed_Armbands_(level_25),25,Wrist items,Bracers,Colorless|Yellow,category,206369,socket list hold
+/page/Item:Steady_Handed_Armbands_(level_24),24,Wrist items,Bracers,Colorless|Yellow,category,206369,socket list hold
+/page/Item:Steady_Handed_Armbands_(level_23),23,Wrist items,Bracers,Colorless|Yellow,category,206369,socket list hold
+/page/Item:Steady_Handed_Armbands_(level_14),14,Wrist items,Bracers,Colorless,category,206369,owned
+/page/Item:Steady_Handed_Armbands_(level_13),13,Wrist items,Bracers,Colorless,category,206369,owned
+/page/Item:Aquatic_Bracers_(level_24),24,Wrist items,Bracers,Yellow,category,206369,owned
+/page/Item:Aquatic_Bracers_(level_23),23,Wrist items,Bracers,Colorless,category,206369,owned
+/page/Item:Aquatic_Bracers_(level_14),14,Wrist items,Bracers,Yellow,category,206369,owned
+/page/Item:Aquatic_Bracers_(level_13),13,Wrist items,Bracers,Colorless,category,206369,owned
+/page/Item:Prisoner%27s_Manacles_(level_16),16,Wrist items,Bracers,Yellow,category,206369,owned socket tail
+/page/Item:Prisoner%27s_Manacles_(level_25),25,Wrist items,Bracers,Yellow,category,206369,owned socket tail
+/page/Item:Prisoner%27s_Manacles_(level_26),26,Wrist items,Bracers,Green,category,206369,owned socket tail
+/page/Item:Prisoner%27s_Manacles_(level_27),27,Wrist items,Bracers,Green|Colorless,category,206369,owned socket tail
+/page/Item:Dumathoin%27s_Bracers,26,Wrist items,Bracers,Blue|Yellow,category,206369,socket list hold
+/page/Item:Mysterious_Bracers_(level_7),7,Wrist items,Bracers,Green|Colorless,category,206369,owned
+/page/Item:Mysterious_Bracers_(level_14),14,Wrist items,Bracers,Green|Colorless,category,206369,owned
+/page/Item:Mysterious_Bracers_(level_21),21,Wrist items,Bracers,Green|Colorless,category,206369,owned
+/page/Item:Armbands_of_the_Silenced_Ones,13,Wrist items,Bracers,Blue,category,206369,owned
+/page/Item:Epic_Armbands_of_the_Silenced_Ones,28,Wrist items,Bracers,Green,category,206369,owned
+/page/Item:Dissolution,26,Wrist items,Bracers,Blue|Green,category,206369,socket list hold
+/page/Item:Barbette%27s_Bracers,14,Wrist items,Bracers,Blue|Green,category,206369,socket list hold
+/page/Item:Epic_Barbette%27s_Bracer,28,Wrist items,Bracers,Blue|Green,category,206369,socket list hold
+/page/Item:Legendary_Bracers_of_the_Sun_and_Moon,28,Wrist items,Bracers,Green,category,206369,owned
+/page/Item:Legendary_Magewright%27s_Toolkit,28,Wrist items,Bracers,Green,category,206369,owned
+/page/Item:Magewright%27s_Toolkit,17,Wrist items,Bracers,Green,category,206369,owned
+/page/Item:Bracers_of_the_Sun_and_Moon,13,Wrist items,Bracers,Green,category,206369,owned
+/page/Item:Mystic_Wrappings,10,Wrist items,Bracers,Green,category,206369,owned
+/page/Item:Legendary_Mystic_Wrappings,28,Wrist items,Bracers,Green,category,206369,owned
+/page/Item:Bracers_of_the_Hidden_Blade,10,Wrist items,Bracers,Blue,category,206369,owned
+/page/Item:Legendary_Bracers_of_the_Hidden_Blade,28,Wrist items,Bracers,Blue,category,206369,owned
+/page/Item:Arm_of_the_Aggressor,27,Wrist items,Bracers,Green|Blue,category,206369,owned
+/page/Item:Legendary_Bracers_of_the_Fallen_Hero,29,Wrist items,Bracers,Green,category,206369,owned
+/page/Item:Legendary_Lore-Fueled_Packbanner,29,Wrist items,Bracers,Green,category,206369,owned
+/page/Item:Lore-Fueled_Packbanner,10,Wrist items,Bracers,Green,category,206369,owned
+/page/Item:Bracers_of_the_Fallen_Hero,10,Wrist items,Bracers,Green,category,206369,owned
+/page/Item:Construct_Champion%27s_Bands,14,Wrist items,Bracers,Green,category,206369,owned
+/page/Item:Legendary_Construct_Champion%27s_Bands,29,Wrist items,Bracers,Green,category,206369,owned
+/page/Item:Black_Opal_Bracers,9,Wrist items,Bracers,Yellow,category,206369,owned
+/page/Item:Legendary_Black_Opal_Bracers,29,Wrist items,Bracers,Yellow,category,206369,owned
+/page/Item:Bracers_of_the_Mountain,28,Wrist items,Bracers,Blue|Green,category,206369,socket list hold
+/page/Item:Bracers_of_Order_and_Chaos,15,Wrist items,Bracers,Blue,category,206369,owned
+/page/Item:Legendary_Bracers_of_Order_and_Chaos,29,Wrist items,Bracers,Blue,category,206369,owned
+/page/Item:Moonrise_Bracers,15,Wrist items,Bracers,Green,category,206369,owned
+/page/Item:Legendary_Moonrise_Bracers,29,Wrist items,Bracers,Green,category,206369,owned
+/page/Item:Hallowed_Castigators,15,Wrist items,Bracers,Green,category,206369,owned
+/page/Item:Band_of_Diani_ir%27Wynarn,29,Wrist items,Bracers,Blue|Green|Yellow,category,206369,socket list hold
+/page/Item:Aetherband,15,Wrist items,Bracers,Green,category,206369,owned
+/page/Item:Legendary_Aetherband,29,Wrist items,Bracers,Green,category,206369,owned
+/page/Item:Brand_of_Kalok_Shash,29,Wrist items,Bracers,Green|Yellow|Blue,category,206369,owned
+/page/Item:Legendary_Hallowed_Castigators,29,Wrist items,Bracers,Green,category,206369,owned
+/page/Item:Tattered_Scrolls_of_the_Broken_One,29,Wrist items,Bracers,Yellow|Blue,category,206369,owned
+/page/Item:Wildwood_Wrists,29,Wrist items,Bracers,Yellow|Blue,category,206369,owned socket tail
+/page/Item:Legendary_Necromancer%27s_Bracers,29,Wrist items,Bracers,Green,category,206369,owned
+/page/Item:Sunken_Chains,17,Wrist items,Bracers,Green,category,206369,owned socket tail
+/page/Item:Doctor_Vulcana%27s_Broken_Wristwatch,29,Wrist items,Bracers,Blue|Green|Yellow,category,206369,socket list hold
+/page/Item:Legendary_Sunken_Chains,29,Wrist items,Bracers,Green,category,206369,owned socket tail
+/page/Item:Necromancer%27s_Bracers,17,Wrist items,Bracers,Green,category,206369,owned
+/page/Item:Golden_Glittering_Bangle,21,Wrist items,Bracers,Blue,category,206369,owned
+/page/Item:Fiendblood_Bracers,21,Wrist items,Bracers,Yellow,category,206369,owned
+/page/Item:Bracers_of_the_Eagle,21,Wrist items,Bracers,Yellow,category,206369,owned
+/page/Item:Bracers_of_the_Owl,21,Wrist items,Bracers,Green,category,206369,owned
+/page/Item:Bracers_of_the_Fox,21,Wrist items,Bracers,Blue,category,206369,owned
+/page/Item:Epic_Iron_Manacles,25,Wrist items,Bracers,Colorless,category,206369,owned
+/page/Item:Epic_Silver_Flame_Bracers,23,Wrist items,Bracers,Yellow,category,206369,owned
+/page/Item:Ironclad_Armbands,3,Wrist items,Bracers,Green,category,206369,owned
+"/page/Item:Brightlord,_the_Sigil_of_the_Flame",29,Wrist items,Bracers,Blue|Green|Yellow,category,206369,socket list hold
+/page/Item:Legendary_Ironclad_Armbands,29,Wrist items,Bracers,Green,category,206369,owned
+/page/Item:Legendary_Bracers_of_the_Glacier,29,Wrist items,Bracers,Green|Yellow,category,206369,owned
+/page/Item:Legendary_Tharne%27s_Bracers,29,Wrist items,Bracers,Blue|Green,category,206369,socket list hold
+/page/Item:Devilscale_Bracers,29,Wrist items,Bracers,Yellow|Blue,category,206369,owned
+/page/Item:Legendary_Levik%27s_Bracers,29,Wrist items,Bracers,Green|Yellow,category,206369,owned
+/page/Item:Vambrace_of_the_Summer_Court,5,Wrist items,Bracers,Blue,category,206369,owned
+/page/Item:Green_Dragonscale_Bracers,5,Wrist items,Bracers,Blue,category,206369,owned
+/page/Item:Legendary_Vambrace_of_the_Summer_Court,29,Wrist items,Bracers,Green,category,206369,owned
+/page/Item:Legendary_Green_Dragonscale_Bracers,29,Wrist items,Bracers,Green,category,206369,owned
+/page/Item:Adamantine_Bracers,29,Wrist items,Bracers,Green,category,206369,owned
+/page/Item:Bloodbark_Bracers,29,Wrist items,Bracers,Green,category,206369,owned
+/page/Item:Legendary_Cold_Iron_Bracers,29,Wrist items,Bracers,Green,category,206369,owned
+/page/Item:Vinelash_Bracers,5,Wrist items,Bracers,Blue,category,206369,owned
+/page/Item:Legendary_Vinelash_Bracers,29,Wrist items,Bracers,Green,category,206369,owned
+/page/Item:Legendary_Fabricator%27s_Bracers,29,Wrist items,Bracers,Yellow|Green,category,206369,socket list hold
+/page/Item:Titan_Control_Matrix,29,Wrist items,Bracers,Blue|Green|Yellow,category,206369,socket list hold
+/page/Item:Cold_Iron_Bracers,5,Wrist items,Bracers,Blue,category,206369,owned
+/page/Item:Aosu%27riel%27s_Bracers,12,Wrist items,Bracers,Blue,category,206369,owned
+/page/Item:Legendary_Aosu%27riel%27s_Bracers,29,Wrist items,Bracers,Green,category,206369,owned
+/page/Item:Perfected_Jidz-Tet%27ka,30,Wrist items,Bracers,Yellow|Green|Blue,category,206369,socket list hold
+/page/Item:Epic_Driftwood_Bracers,20,Wrist items,Bracers,Green|Colorless,category,206369,owned
+/page/Item:Epic_Saltiron_Bracer,20,Wrist items,Bracers,Green|Colorless,category,206369,owned
+/page/Item:Driftwood_Bracers,3,Wrist items,Bracers,Blue,category,206369,owned
+/page/Item:Legendary_Driftwood_Bracers,30,Wrist items,Bracers,Green|Yellow,category,206369,owned
+/page/Item:Saltiron_Bracer,3,Wrist items,Bracers,Blue,category,206369,owned
+/page/Item:Legendary_Saltiron_Bracer,30,Wrist items,Bracers,Green|Yellow,category,206369,owned
+/page/Item:Legendary_Bracers_of_the_Claw,30,Wrist items,Bracers,Green|Colorless,category,206369,owned
+/page/Item:Legendary_Jidz-Tet%27ka,30,Wrist items,Bracers,Colorless|Yellow,category,206369,socket list hold
+/page/Item:Legendary_Kundarak_Warding_Bracers,30,Wrist items,Bracers,Yellow,category,206369,owned
+/page/Item:Legendary_Scorched_Bracers,30,Wrist items,Bracers,Green|Colorless,category,206369,owned
+/page/Item:Legendary_Bracers_of_Deftness,30,Wrist items,Bracers,Yellow|Green,category,206369,socket list hold
+/page/Item:Legendary_Bracers_of_the_Demon%27s_Consort,30,Wrist items,Bracers,Blue|Green,category,206369,socket list hold
+/page/Item:Legendary_Bracers_of_the_Hunter,30,Wrist items,Bracers,Colorless|Yellow,category,206369,socket list hold
+/page/Item:Grym%27s_Bone_Bracers,29,Wrist items,Bracers,Blue|Green|Yellow,category,206369,socket list hold
+/page/Item:Perfected_Bracers_of_the_Demon%27s_Consort,30,Wrist items,Bracers,Yellow|Green|Blue,category,206369,socket list hold
+/page/Item:Dinosaur_Bone_Bracers,31,Wrist items,Bracers,Blue|Green|Yellow,category,206369,socket list hold
+/page/Item:Admiral%27s_Wristwatch,7,Wrist items,Bracers,Blue,category,206369,owned
+/page/Item:Legendary_Admiral%27s_Wristwatch,31,Wrist items,Bracers,Green|Colorless,category,206369,owned socket tail
+/page/Item:Kopru_Bracers,7,Wrist items,Bracers,Blue,category,206369,owned
+/page/Item:Bronzed_Bracers,7,Wrist items,Bracers,Blue,category,206369,owned
+/page/Item:Legendary_Kopru_Bracers,31,Wrist items,Bracers,Green|Colorless,category,206369,owned socket tail
+/page/Item:Legendary_Bronzed_Bracers,31,Wrist items,Bracers,Green|Colorless,category,206369,owned socket tail
+/page/Item:Bracelets_of_Subtle_Life,8,Wrist items,Bracers,Blue,category,206369,owned
+/page/Item:Falrinth%27s_Folly,8,Wrist items,Bracers,Yellow,category,206369,owned
+/page/Item:Legendary_Bracelets_of_Subtle_Life,31,Wrist items,Bracers,Blue,category,206369,owned
+/page/Item:Legendary_Falrinth%27s_Folly,31,Wrist items,Bracers,Yellow,category,206369,owned
+/page/Item:Legendary_Manacles_of_Justice,31,Wrist items,Bracers,Green|Colorless,category,206369,owned
+/page/Item:Manacles_of_Justice,16,Wrist items,Bracers,Blue,category,206369,owned
+/page/Item:Legendary_Wind_Howler_Bracers,31,Wrist items,Bracers,Yellow|Colorless,category,206369,owned
+/page/Item:Legendary_World-Weary_Wrappings,32,Wrist items,Bracers,Green|Colorless,category,206369,owned
+/page/Item:World-Weary_Wrappings,18,Wrist items,Bracers,Blue,category,206369,owned
+/page/Item:Crystalline_Wristlet,18,Wrist items,Bracers,Blue,category,206369,owned
+/page/Item:Legendary_Crystalline_Wristlet,32,Wrist items,Bracers,Green|Colorless,category,206369,owned
+/page/Item:Legendary_Wristbound_Register,32,Wrist items,Bracers,Green|Colorless,category,206369,owned
+/page/Item:Wristbound_Register,18,Wrist items,Bracers,Blue,category,206369,owned
+/page/Item:Scarlet_Scale_Bracers,4,Wrist items,Bracers,Blue,category,206369,owned
+/page/Item:Legendary_Scarlet_Scale_Bracers,32,Wrist items,Bracers,Green|Colorless,category,206369,owned
+/page/Item:Charm_Bracelet,18,Wrist items,Bracers,Blue,category,206369,owned
+/page/Item:Legendary_Charm_Bracelet,32,Wrist items,Bracers,Green|Colorless,category,206369,owned
+/page/Item:Cuffs_of_the_Forbidden,13,Wrist items,Bracers,Blue|Moon,category,206369,owned moon-first
+/page/Item:Bracers_of_the_Unseen_Assassin,13,Wrist items,Bracers,Blue|Moon,category,206369,owned moon-first
+/page/Item:Bracelets_of_Flourishing_Fauna,13,Wrist items,Bracers,Blue|Moon,category,206369,owned moon-first
+/page/Item:Legendary_Bracelets_of_Flourishing_Fauna,33,Wrist items,Bracers,Green|Colorless|Moon,category,206369,owned moon-first
+/page/Item:Legendary_Bracers_of_the_Unseen_Assassin,33,Wrist items,Bracers,Green|Colorless|Moon,category,206369,owned moon-first
+/page/Item:Legendary_Cuffs_of_the_Forbidden,33,Wrist items,Bracers,Green|Colorless|Moon,category,206369,owned moon-first
+/page/Item:Thayan_Pactmage%27s_Bangle,33,Wrist items,Bracers,Green|Yellow|Moon,category,206369,owned moon-first tail
+/page/Item:Bracers_of_the_Battlerager,33,Wrist items,Bracers,Green|Yellow|Moon,category,206369,owned moon-first tail
+/page/Item:Legendary_Bracers_of_Method_and_Magic,33,Wrist items,Bracers,Green|Colorless|Moon,category,206369,owned moon-first
+/page/Item:Burning_Manacles,4,Wrist items,Bracers,Blue|Moon,category,206369,owned moon-first
+/page/Item:Bracers_of_Method_and_Magic,4,Wrist items,Bracers,Blue|Moon,category,206369,owned moon-first
+/page/Item:Legendary_Burning_Manacles,33,Wrist items,Bracers,Green|Colorless|Moon,category,206369,owned moon-first
+"/page/Item:Rocard,_Champion%27s_Cuffs",33,Wrist items,Bracers,Green|Yellow|Blue|Moon,category,206369,owned moon-first tail
+/page/Item:Dhovras%27_Armlet,5,Wrist items,Bracers,Blue|Moon,category,206369,owned moon-first
+/page/Item:Epic_Dhovras%27_Armlet,27,Wrist items,Bracers,Green|Colorless|Moon,category,206369,owned moon-first
+/page/Item:Legendary_Verminkeeper%27s_Bangle,33,Wrist items,Bracers,Green|Colorless|Moon,category,206369,owned moon-first
+/page/Item:Verminkeeper%27s_Bangle,4,Wrist items,Bracers,Blue|Moon,category,206369,owned moon-first
+/page/Item:Auspicious_Bracers,8,Wrist items,Bracers,Blue|Moon,category,206369,owned moon-first tail
+/page/Item:Legendary_Auspicious_Bracers,34,Wrist items,Bracers,Green|Colorless|Moon,category,206369,owned moon-first tail
+/page/Item:Bodysnatcher%27s_Bracers,8,Wrist items,Bracers,Blue|Moon,category,206369,owned moon-first tail
+/page/Item:Legendary_Bodysnatcher%27s_Bracers,34,Wrist items,Bracers,Green|Colorless|Moon,category,206369,owned moon-first tail
+/page/Item:Ghastly_Guards,8,Wrist items,Bracers,Blue|Moon,category,206369,owned moon-first tail
+/page/Item:Legendary_Ghastly_Guards,34,Wrist items,Bracers,Green|Colorless|Moon,category,206369,owned moon-first tail
+/page/Item:Surreptitious_Shackles,8,Wrist items,Bracers,Blue|Moon,category,206369,owned moon-first tail
+/page/Item:Legendary_Surreptitious_Shackles,34,Wrist items,Bracers,Green|Colorless|Moon,category,206369,owned moon-first tail
+/page/Item:Wintery_Wrappings,8,Wrist items,Bracers,Blue|Moon,category,206369,owned moon-first tail
+/page/Item:Legendary_Wintery_Wrappings,34,Wrist items,Bracers,Green|Colorless|Moon,category,206369,owned moon-first tail
+/page/Item:The_Life_for_the_Lifeless,34,Wrist items,Bracers,Green|Yellow|Blue|Moon,category,206369,owned moon-first tail
+/page/Item:The_Wicked_Spines,34,Wrist items,Bracers,Green|Blue|Moon,category,206369,owned moon-first tail
+/page/Item:Palescale_Bracers,10,Wrist items,Bracers,Blue|Moon,category,206369,owned moon-first
+/page/Item:Legendary_Palescale_Bracers,34,Wrist items,Bracers,Green|Colorless|Moon,category,206369,owned moon-first
+/page/Item:Bracers_of_Baphomet,11,Wrist items,Bracers,Blue|Moon,category,206369,owned moon-first tail
+/page/Item:Bracers_of_the_Spider_Queen,11,Wrist items,Bracers,Blue|Moon,category,206369,owned moon-first tail
+/page/Item:Goristro-Hide_Bracers,11,Wrist items,Bracers,Blue|Moon,category,206369,owned moon-first tail
+/page/Item:Mad_Angels%27_Manacles,11,Wrist items,Bracers,Blue|Moon,category,206369,owned moon-first tail
+/page/Item:Legendary_Goristro-Hide_Bracers,35,Wrist items,Bracers,Green|Colorless|Moon,category,206369,owned moon-first tail
+/page/Item:Legendary_Bracers_of_Baphomet,35,Wrist items,Bracers,Green|Colorless|Moon,category,206369,owned moon-first tail
+/page/Item:Legendary_Mad_Angels%27_Manacles,35,Wrist items,Bracers,Green|Colorless|Moon,category,206369,owned moon-first tail
+/page/Item:Legendary_Bracers_of_the_Spider_Queen,35,Wrist items,Bracers,Green|Colorless|Moon,category,206369,owned moon-first tail
+/page/Item:Yeenoghu%27s_Reign,35,Wrist items,Bracers,Green|Yellow|Blue|Moon,category,206369,owned moon-first

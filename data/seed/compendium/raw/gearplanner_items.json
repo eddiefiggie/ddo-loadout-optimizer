@@ -967,12 +967,10 @@
                 "value": "30"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Adamantine Bracers",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -1355,12 +1353,10 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Admiral's Wristwatch",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -1633,12 +1629,10 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Aetherband",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -3470,11 +3464,9 @@
                 "value": "25"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Aosu'riel's Bracers",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Aosu%27riel%27s_Bracers"
     },
@@ -3533,12 +3525,10 @@
                 "value": "20"
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Aquatic Bracers (level 13)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -3560,12 +3550,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Aquatic Bracers (level 14)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -3587,12 +3575,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Aquatic Bracers (level 23)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -3614,12 +3600,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Aquatic Bracers (level 24)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -3641,13 +3625,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Aquatic Bracers (level 25)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -4306,13 +4287,10 @@
                 "value": "13"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Arm of the Aggressor",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Arm_of_the_Aggressor"
     },
@@ -4360,12 +4338,10 @@
                 "value": "8"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Armbands of the Silenced Ones",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Armbands_of_the_Silenced_Ones"
     },
@@ -6162,13 +6138,12 @@
         ],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Moon Augment Slot",
-            "Blue Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Auspicious Bracers",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Auspicious_Bracers"
     },
@@ -7326,11 +7301,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Barbarian's Spirit",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Barbarian%27s_Spirit"
     },
@@ -10949,12 +10922,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Bete Noir",
         "pack": "The Necropolis Part 3",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -11286,11 +11257,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Black Opal Bracers",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -11384,11 +11353,9 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Black Widow Bracers",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -11722,11 +11689,9 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Blademaster Bracers",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Blademaster_Bracers"
     },
@@ -12350,12 +12315,10 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Bloodbark Bracers",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -13010,13 +12973,12 @@
         ],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Moon Augment Slot",
-            "Blue Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Bodysnatcher's Bracers",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Bodysnatcher%27s_Bracers"
     },
@@ -14324,13 +14286,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Moon Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Bracelets of Flourishing Fauna",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -14367,11 +14326,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Bracelets of Subtle Life",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -14407,13 +14364,12 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Quality Ability Score",
-            "Moon Augment Slot",
-            "Blue Augment Slot"
+            "Nearly Complete: Quality Ability Score"
         ],
         "name": "Bracers of Baphomet",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Bracers_of_Baphomet"
     },
@@ -14430,12 +14386,10 @@
                 "value": "13"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Bracers of Deftness",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -14462,12 +14416,9 @@
                 "value": "7"
             }
         ],
-        "crafting": [
-            "Moon Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Bracers of Method and Magic",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Bracers_of_Method_and_Magic"
     },
@@ -14494,11 +14445,9 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Bracers of Order and Chaos",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Bracers_of_Order_and_Chaos"
     },
@@ -14510,11 +14459,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Bracers of Spiderkind",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Bracers_of_Spiderkind"
     },
@@ -14785,14 +14732,12 @@
             }
         ],
         "crafting": [
-            "Sealed in Undeath",
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Yellow Augment Slot"
+            "Sealed in Undeath"
         ],
         "name": "Bracers of the Battlerager",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Bracers_of_the_Battlerager"
     },
@@ -14852,11 +14797,9 @@
                 "value": "101"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Bracers of the Eagle",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -14878,12 +14821,10 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Bracers of the Fallen Hero",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -14905,11 +14846,9 @@
                 "value": "101"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Bracers of the Fox",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -14950,12 +14889,10 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Bracers of the Hidden Blade",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -14982,11 +14919,9 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Bracers of the Hunter",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -15036,11 +14971,9 @@
                 "value": "101"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Bracers of the Owl",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -15063,13 +14996,12 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Ability Score",
-            "Moon Augment Slot",
-            "Blue Augment Slot"
+            "Nearly Complete: Ability Score"
         ],
         "name": "Bracers of the Spider Queen",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Bracers_of_the_Spider_Queen"
     },
@@ -15104,11 +15036,9 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Bracers of the Sun and Moon",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -15125,13 +15055,10 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Moon Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Bracers of the Unseen Assassin",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -15374,17 +15301,13 @@
             }
         ],
         "artifact_source": "wiki",
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Brand of Kalok Shash",
         "pack": "Masterminds of Sharn",
         "quests": [
             "Sharn quests"
         ],
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Brand_of_Kalok_Shash"
     },
@@ -17012,12 +16935,10 @@
                 "value": "66"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Bronzed Bracers",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -17966,12 +17887,9 @@
                 "value": "63"
             }
         ],
-        "crafting": [
-            "Moon Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Burning Manacles",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Burning_Manacles"
     },
@@ -21484,11 +21402,9 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Chaosgarde",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -21578,11 +21494,9 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Charm Bracelet",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -23202,11 +23116,9 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Cliffdiver Luck Charms",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -25511,12 +25423,10 @@
                 "value": "12"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Cold Iron Bracers",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -26429,11 +26339,9 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Construct Champion's Bands",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Construct_Champion%27s_Bands"
     },
@@ -30052,12 +29960,10 @@
                 "value": "33"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Crystalline Wristlet",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -30350,13 +30256,10 @@
                 "value": "21"
             }
         ],
-        "crafting": [
-            "Moon Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Cuffs of the Forbidden",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -35245,12 +35148,9 @@
                 "value": "11"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Devilscale Bracers",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -35406,13 +35306,10 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Moon Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Dhovras' Armlet",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Dhovras%27_Armlet"
     },
@@ -40430,12 +40327,10 @@
                 "value": "53"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Driftwood Bracers",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -46505,12 +46400,10 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Epic Armbands of the Silenced Ones",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Armbands_of_the_Silenced_Ones"
     },
@@ -47568,12 +47461,9 @@
                 "value": "36"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Epic Bracers of the Claw",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -50333,14 +50223,10 @@
                 "value": "18"
             }
         ],
-        "crafting": [
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Epic Dhovras' Armlet",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Dhovras%27_Armlet"
     },
@@ -50829,12 +50715,9 @@
                 "value": "195"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Epic Driftwood Bracers",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -54912,12 +54795,10 @@
                 "value": "7"
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Epic Iron Manacles",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -55169,10 +55050,8 @@
                 "value": "24"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Epic Kundarak Warding Bracers",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -58608,12 +58487,9 @@
                 "value": "32"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Epic Saltiron Bracer",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -59343,10 +59219,8 @@
                 "value": "36"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Epic Scorched Bracers",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -60335,12 +60209,10 @@
                 "value": "122"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Epic Silver Flame Bracers",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Silver_Flame_Bracers"
     },
@@ -64364,13 +64236,10 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Ethereal Bracers",
         "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Ethereal_Bracers"
     },
@@ -66110,11 +65979,9 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Falrinth's Folly",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Falrinth%27s_Folly"
     },
@@ -67843,11 +67710,9 @@
                 "value": "8"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Fiendblood Bracers",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -74355,13 +74220,12 @@
         "affixes": [],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Moon Augment Slot",
-            "Blue Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Ghastly Guards",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -77706,11 +77570,9 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Golden Glittering Bangle",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Golden_Glittering_Bangle"
     },
@@ -77930,13 +77792,12 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Quality Ability Score",
-            "Moon Augment Slot",
-            "Blue Augment Slot"
+            "Nearly Complete: Quality Ability Score"
         ],
         "name": "Goristro-Hide Bracers",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Goristro-Hide_Bracers"
     },
@@ -80175,12 +80036,10 @@
                 "value": "14"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Green Dragonscale Bracers",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -81822,12 +81681,10 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Hallowed Castigators",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -87076,12 +86933,10 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Inferno Bracers",
         "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Inferno_Bracers"
     },
@@ -87857,12 +87712,10 @@
                 "value": "11"
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Iron Manacles",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Iron_Manacles"
     },
@@ -87910,11 +87763,9 @@
                 "value": "8"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Ironclad Armbands",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Ironclad_Armbands"
     },
@@ -88721,12 +88572,10 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Jidz-Tet'ka",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -90321,12 +90170,10 @@
                 "value": "15"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Kopru Bracers",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -92290,13 +92137,12 @@
             }
         ],
         "crafting": [
-            "Scale (Accessory)",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Scale (Accessory)"
         ],
         "name": "Legendary Admiral's Wristwatch",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -92379,12 +92225,10 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Aetherband",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -93107,11 +92951,9 @@
                 "value": "53"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Aosu'riel's Bracers",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Aosu%27riel%27s_Bracers"
     },
@@ -93601,14 +93443,12 @@
         ],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Legendary Auspicious Bracers",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Auspicious_Bracers"
     },
@@ -95222,11 +95062,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Black Opal Bracers",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -96005,14 +95843,12 @@
         ],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Legendary Bodysnatcher's Bracers",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Bodysnatcher%27s_Bracers"
     },
@@ -96704,14 +96540,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Bracelets of Flourishing Fauna",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -96748,11 +96580,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Legendary Bracelets of Subtle Life",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -96775,14 +96605,12 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Quality Ability Score",
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Nearly Complete: Quality Ability Score"
         ],
         "name": "Legendary Bracers of Baphomet",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Bracers_of_Baphomet"
     },
@@ -96830,13 +96658,9 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Bracers of Method and Magic",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Bracers_of_Method_and_Magic"
     },
@@ -96863,11 +96687,9 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Legendary Bracers of Order and Chaos",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Bracers_of_Order_and_Chaos"
     },
@@ -96894,11 +96716,8 @@
                 "value": "51"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Bracers of the Claw",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -96941,12 +96760,10 @@
                 "value": "8"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Bracers of the Fallen Hero",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -96968,12 +96785,9 @@
                 "value": "35"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Bracers of the Glacier",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -96995,12 +96809,10 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Legendary Bracers of the Hidden Blade",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -97054,24 +96866,20 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Ability Score",
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Nearly Complete: Ability Score"
         ],
         "name": "Legendary Bracers of the Spider Queen",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Bracers_of_the_Spider_Queen"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Bracers of the Sun and Moon",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -97088,14 +96896,10 @@
                 "value": "12"
             }
         ],
-        "crafting": [
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Bracers of the Unseen Assassin",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -97630,13 +97434,12 @@
             }
         ],
         "crafting": [
-            "Scale (Accessory)",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Scale (Accessory)"
         ],
         "name": "Legendary Bronzed Bracers",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -98143,13 +97946,9 @@
                 "value": "302"
             }
         ],
-        "crafting": [
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Burning Manacles",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Burning_Manacles"
     },
@@ -100943,12 +100742,9 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Charm Bracelet",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -101965,12 +101761,10 @@
                 "value": "12"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Cold Iron Bracers",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -102572,11 +102366,9 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Construct Champion's Bands",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -104069,13 +103861,10 @@
                 "value": "54"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Crystalline Wristlet",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -104097,14 +103886,10 @@
                 "value": "38"
             }
         ],
-        "crafting": [
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Cuffs of the Forbidden",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -109016,13 +108801,10 @@
                 "value": "277"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Driftwood Bracers",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -112778,11 +112560,9 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Falrinth's Folly",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Falrinth%27s_Folly"
     },
@@ -117066,14 +116846,12 @@
         "affixes": [],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Legendary Ghastly Guards",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -118430,14 +118208,12 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Quality Ability Score",
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Nearly Complete: Quality Ability Score"
         ],
         "name": "Legendary Goristro-Hide Bracers",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Goristro-Hide_Bracers"
     },
@@ -119791,12 +119567,10 @@
                 "value": "50"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Green Dragonscale Bracers",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -120851,12 +120625,10 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Hallowed Castigators",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -123783,11 +123555,9 @@
                 "value": "142"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Ironclad Armbands",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Ironclad_Armbands"
     },
@@ -124678,13 +124448,12 @@
             }
         ],
         "crafting": [
-            "Scale (Accessory)",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Scale (Accessory)"
         ],
         "name": "Legendary Kopru Bracers",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -124939,10 +124708,8 @@
                 "value": "36"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Kundarak Warding Bracers",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -125703,12 +125470,9 @@
                 "value": "52"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Levik's Bracers",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -127083,12 +126847,10 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Lore-Fueled Packbanner",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -127290,14 +127052,12 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Spell Focus",
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Nearly Complete: Spell Focus"
         ],
         "name": "Legendary Mad Angels' Manacles",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -127499,11 +127259,9 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Magewright's Toolkit",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Magewright%27s_Toolkit"
     },
@@ -128194,12 +127952,9 @@
                 "value": "47"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Manacles of Justice",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -129608,12 +129363,10 @@
                 "value": "20"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Moonrise Bracers",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -130012,12 +129765,10 @@
                 "value": "8"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Mystic Wrappings",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Mystic_Wrappings"
     },
@@ -130105,11 +129856,9 @@
                 "value": "16"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Necromancer's Bracers",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -131070,13 +130819,9 @@
                 "value": "111"
             }
         ],
-        "crafting": [
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Palescale Bracers",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Palescale_Bracers"
     },
@@ -136385,13 +136130,10 @@
                 "value": "45"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Saltiron Bracer",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -136884,12 +136626,9 @@
                 "value": "14"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Scarlet Scale Bracers",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Scarlet_Scale_Bracers"
     },
@@ -137313,12 +137052,9 @@
                 "value": "54"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Scorched Bracers",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -143889,11 +143625,11 @@
             }
         ],
         "crafting": [
-            "Nearly Finished",
-            "Green Augment Slot"
+            "Nearly Finished"
         ],
         "name": "Legendary Sunken Chains",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -144175,14 +143911,12 @@
         ],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Legendary Surreptitious Shackles",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Surreptitious_Shackles"
     },
@@ -149027,12 +148761,10 @@
                 "value": "13"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Vambrace of the Summer Court",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -149365,13 +149097,9 @@
                 "value": "37"
             }
         ],
-        "crafting": [
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Verminkeeper's Bangle",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -149419,12 +149147,10 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Vinelash Bracers",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -150623,13 +150349,10 @@
                 "value": "11"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Wind Howler Bracers",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -150775,15 +150498,13 @@
         "crafting": [
             "Dolorous (Accessory)",
             "Melancholic (Accessory)",
-            "Miserable (Accessory)",
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Miserable (Accessory)"
         ],
         "name": "Legendary Wintery Wrappings",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Wintery_Wrappings"
     },
@@ -150867,13 +150588,10 @@
                 "value": "11"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary World-Weary Wrappings",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -151029,13 +150747,10 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Wristbound Register",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -153882,12 +153597,10 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Lore-Fueled Packbanner",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -155917,13 +155630,12 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Spell Focus",
-            "Moon Augment Slot",
-            "Blue Augment Slot"
+            "Nearly Complete: Spell Focus"
         ],
         "name": "Mad Angels' Manacles",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -156400,11 +156112,9 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Magewright's Toolkit",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Magewright%27s_Toolkit"
     },
@@ -157668,11 +157378,9 @@
                 "value": "8"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Manacles of Ceaseless Toil (level 25)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Manacles_of_Ceaseless_Toil_(level_25)"
     },
@@ -157694,11 +157402,9 @@
                 "value": "27"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Manacles of Justice",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -161335,12 +161041,10 @@
                 "value": "16"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Moonrise Bracers",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -163931,12 +163635,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Mysterious Bracers (level 14)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Mysterious_Bracers_(level_14)"
     },
@@ -163958,12 +163659,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Mysterious Bracers (level 21)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Mysterious_Bracers_(level_21)"
     },
@@ -163985,12 +163683,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Mysterious Bracers (level 7)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Mysterious_Bracers_(level_7)"
     },
@@ -164214,12 +163909,10 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Mystic Wrappings",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Mystic_Wrappings"
     },
@@ -164762,11 +164455,9 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Necromancer's Bracers",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -165943,11 +165634,9 @@
                 "value": "20"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Nightforge Armbands",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Nightforge_Armbands"
     },
@@ -170284,12 +169973,9 @@
                 "value": "46"
             }
         ],
-        "crafting": [
-            "Moon Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Palescale Bracers",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Palescale_Bracers"
     },
@@ -174987,12 +174673,12 @@
             }
         ],
         "crafting": [
-            "One of the following",
-            "Yellow Augment Slot"
+            "One of the following"
         ],
         "name": "Prisoner's Manacles (level 16)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -175005,12 +174691,12 @@
             }
         ],
         "crafting": [
-            "One of the following",
-            "Yellow Augment Slot"
+            "One of the following"
         ],
         "name": "Prisoner's Manacles (level 25)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -175023,12 +174709,12 @@
             }
         ],
         "crafting": [
-            "One of the following",
-            "Green Augment Slot"
+            "One of the following"
         ],
         "name": "Prisoner's Manacles (level 26)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -175041,13 +174727,12 @@
             }
         ],
         "crafting": [
-            "One of the following",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "One of the following"
         ],
         "name": "Prisoner's Manacles (level 27)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -182471,14 +182156,11 @@
         ],
         "artifact_source": "wiki",
         "crafting": [
-            "Sealed in Gloom",
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Yellow Augment Slot",
-            "Blue Augment Slot"
+            "Sealed in Gloom"
         ],
         "name": "Rocard, Champion's Cuffs",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Rocard,_Champion%27s_Cuffs"
     },
@@ -184183,12 +183865,10 @@
                 "value": "9"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Saltiron Bracer",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -185159,11 +184839,9 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Scarlet Scale Bracers",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Scarlet_Scale_Bracers"
     },
@@ -186036,12 +185714,10 @@
                 "value": "14"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Scorched Bracers",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -193714,12 +193390,10 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Silver Flame Bracers",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Silver_Flame_Bracers"
     },
@@ -200733,12 +200407,10 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Steady Handed Armbands (level 13)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Steady_Handed_Armbands_(level_13)"
     },
@@ -200750,12 +200422,10 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Steady Handed Armbands (level 14)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Steady_Handed_Armbands_(level_14)"
     },
@@ -202464,11 +202134,11 @@
             }
         ],
         "crafting": [
-            "Nearly Finished",
-            "Green Augment Slot"
+            "Nearly Finished"
         ],
         "name": "Sunken Chains",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -202884,13 +202554,12 @@
         ],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Moon Augment Slot",
-            "Blue Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Surreptitious Shackles",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Surreptitious_Shackles"
     },
@@ -205990,13 +205659,10 @@
                 "value": "18"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Tattered Scrolls of the Broken One",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -206707,14 +206373,12 @@
             }
         ],
         "crafting": [
-            "Sealed in Undeath",
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Yellow Augment Slot"
+            "Sealed in Undeath"
         ],
         "name": "Thayan Pactmage's Bangle",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -210740,15 +210404,12 @@
         "crafting": [
             "Dolorous (Accessory)",
             "Melancholic (Accessory)",
-            "Miserable (Accessory)",
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Yellow Augment Slot",
-            "Blue Augment Slot"
+            "Miserable (Accessory)"
         ],
         "name": "The Life for the Lifeless",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -213222,14 +212883,12 @@
             "Dolorous (Accessory)",
             "Melancholic (Accessory)",
             "Miserable (Accessory)",
-            "Woeful (Accessory)",
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Blue Augment Slot"
+            "Woeful (Accessory)"
         ],
         "name": "The Wicked Spines",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:The_Wicked_Spines"
     },
@@ -219091,12 +218750,10 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Vambrace of the Summer Court",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -219661,12 +219318,9 @@
                 "value": "8"
             }
         ],
-        "crafting": [
-            "Moon Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Verminkeeper's Bangle",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -219891,12 +219545,10 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Vinelash Bracers",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -222404,13 +222056,12 @@
             }
         ],
         "crafting": [
-            "Nearly Finished",
-            "Yellow Augment Slot",
-            "Blue Augment Slot"
+            "Nearly Finished"
         ],
         "name": "Wildwood Wrists",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -222437,12 +222088,10 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Wind Howler Bracers",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -222785,14 +222434,13 @@
         "crafting": [
             "Dolorous (Accessory)",
             "Melancholic (Accessory)",
-            "Miserable (Accessory)",
-            "Moon Augment Slot",
-            "Blue Augment Slot"
+            "Miserable (Accessory)"
         ],
         "name": "Wintery Wrappings",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Wintery_Wrappings"
     },
@@ -223199,12 +222847,10 @@
                 "value": "7"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "World-Weary Wrappings",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -223634,12 +223280,10 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Wristbound Register",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -223826,15 +223470,10 @@
             }
         ],
         "artifact_source": "wiki",
-        "crafting": [
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Yellow Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Yeenoghu's Reign",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Yeenoghu%27s_Reign"
     },
