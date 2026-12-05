@@ -407,7 +407,8 @@ def load_planner_items(path: str = RAW_PATH, verified_seal_types=None,
                              + "\n  ".join(harvest_stats["problems"]))
     else:
         memberships = harvest_meta_mod.category_memberships()
-        raw = [harvest_meta_mod.apply_category_membership(item, memberships) for item in raw]
+        raw = [harvest_meta_mod.apply_category_membership(item, memberships)
+               for item in harvest_meta_mod.resolve_quest_sources(raw)]
     affix_stats = None
     if harvest_affixes is not None:
         from src import harvest_affixes as harvest_affixes_mod

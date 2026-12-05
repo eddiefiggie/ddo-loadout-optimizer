@@ -123,6 +123,27 @@ def load_rulings(path: str = RULINGS_PATH) -> dict:
         return {(r["name"], r["field"]): r["ruling"] for r in json.load(fh)["rulings"]}
 
 
+def resolve_quest_sources(items, shard=None, rulings=None):
+    """Materialize explicitly Wiki-owned acquisition lists for catalog readers."""
+    records = None if shard is None else shard["records"]
+    for item in items:
+        if "quest_source" not in item:
+            yield item
+            continue
+        if records is None:
+            records = load()["records"]
+        receipt = records.get(item["name"], {})
+        quests = receipt.get("quests")
+        if (item["quest_source"] != "wiki" or "quests" in item or not receipt.get("revid")
+                or (rulings or {}).get((item["name"], "quests")) == "gp"
+                or not isinstance(quests, list) or not quests
+                or not all(isinstance(q, str) and q.strip() for q in quests)):
+            raise ValueError(f"{item['name']}: invalid or duplicate Wiki quest source")
+        resolved = dict(item, quests=list(quests))
+        del resolved["quest_source"]
+        yield resolved
+
+
 def apply(raw_items, shard: dict, rulings: dict | None = None):
     """Return `(records, stats)`: copies of `raw_items` with harvested metadata laid
     over them, and per-field counts. `stats["problems"]` non-empty means the shard
@@ -135,7 +156,7 @@ def apply(raw_items, shard: dict, rulings: dict | None = None):
         stats[f] = {"wiki": 0, "changed": 0, "fallback": 0, "ruled_gp": 0}
     memberships = category_memberships()
     out, uncovered = [], []
-    for it in raw_items:
+    for it in resolve_quest_sources(raw_items, shard, rulings):
         name = it.get("name")
         if name in excluded:
             out.append(it)

@@ -257,3 +257,32 @@ def test_built_helix_rings_retain_both_sets_in_wiki_order():
         for name in ("Ivy Helix", "Laurel Helix"):
             item, = [row for row in dataset["items"] if row["source_item"] == prefix + name]
             assert item["sets"] == [prefix + "Double Helix Set", prefix + "The Devil's Handiwork"]
+
+
+def test_wiki_quest_owners_have_no_raw_payload_and_resolve_exact_order():
+    with open(planner_items.RAW_PATH, encoding="utf-8") as fh:
+        rows = json.load(fh)
+    owned = [r for r in rows if r.get("quest_source") == "wiki"]
+    assert len(owned) == 7986 and len({r["name"] for r in owned}) == 7836
+    assert all("quests" not in r for r in owned)
+    shard = HM.load()
+    resolved = HM.resolve_quest_sources(owned, shard, HM.load_rulings())
+    for row, result in zip(owned, resolved):
+        assert result == {**{k: v for k, v in row.items() if k != "quest_source"},
+                          "quests": shard["records"][row["name"]]["quests"]}
+
+
+def test_wiki_quest_owner_requires_one_revisioned_source_and_respects_rulings():
+    item = {"name": "A", "quest_source": "wiki"}
+    for raw, receipt, rulings in [
+        (dict(item, quests=["Old"]), {"quests": ["New"], "revid": 1}, {}),
+        (item, {}, {}), (item, {"quests": ["New"]}, {}),
+        (item, {"quests": [], "revid": 1}, {}),
+        (item, {"quests": ["New"], "revid": 1}, {("A", "quests"): "gp"}),
+    ]:
+        try:
+            list(HM.resolve_quest_sources([raw], {"records": {"A": receipt}}, rulings))
+        except ValueError as exc:
+            assert "A: invalid or duplicate Wiki quest source" in str(exc)
+        else:
+            raise AssertionError("an invalid owner was accepted")
