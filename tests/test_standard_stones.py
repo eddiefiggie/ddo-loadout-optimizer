@@ -6,8 +6,9 @@ def test_standard_menus_rebuild_independently_and_only_for_released_tiers():
     catalog = {}
     standard_stones.apply(catalog)
     shipped = crafting_catalog.load_catalog()
-    assert Counter(color for color, _ in standard_stones.choices()) == {"Red": 126, "Blue": 116, "Yellow": 99}
+    assert Counter(color for color, _ in standard_stones.choices()) == {"Red": 126, "Blue": 126, "Yellow": 109}
     resistance_cap = {f"Topaz of {e} Resistance 50" for e in ("Acid", "Cold", "Electric", "Fire", "Sonic")}
+    resistance_cap.add("Sapphire of Protection +12")
     for key, group in catalog.items():
         reconstructed = group["*"]
         names = {row["name"] for row in reconstructed}
@@ -74,3 +75,24 @@ def test_elemental_resistance_topazes_rebuild_after_raw_removal():
             assert name not in raw_names
             assert by_name[name]["ml"] == ml
             assert by_name[name]["affixes"] == [{"name": stat, "type": "Enhancement", "value": str(value)}]
+
+def test_standard_protection_and_proof_rows_physically_retired():
+    import json
+
+    with open(crafting_catalog.CRAFTING_PATH, encoding="utf-8") as source:
+        raw = json.load(source)
+    native = crafting_catalog.load_catalog()
+    for color, label, stat, kind, levels, values in (
+        ("Blue", "Sapphire of Protection", "Armor Class", "Deflection",
+         (1, 4, 8, 12, 16, 20, 24, 28, 32, 36), (1, 3, 4, 5, 6, 8, 9, 10, 11, 12)),
+        *(("Yellow", f"Topaz of Proof Against {hazard}", f"Proof Against {hazard}", "Enhancement",
+           (4, 8, 12, 16, 20), (3, 4, 5, 6, 8)) for hazard in ("Disease", "Poison")),
+    ):
+        key = color + " Augment Slot"
+        raw_names = {row["name"] for row in raw[key]["*"]}
+        served = {row["name"]: row for row in native[key]["*"]}
+        for ml, value in zip(levels, values, strict=True):
+            name = f"{label} +{value}"
+            assert name not in raw_names
+            assert served[name]["ml"] == ml
+            assert served[name]["affixes"] == [{"name": stat, "type": kind, "value": str(value)}]
