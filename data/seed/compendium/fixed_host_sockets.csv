@@ -2564,3 +2564,966 @@ item_path,ml,category,slot,ordered_colors,source_kind,revision,status
 /page/Item:Legendary_Drider%27s_Vision,35,Eye items,Goggles,Green|Colorless|Sun,category,206373,owned sun-first tail
 /page/Item:Legendary_Lenses_of_Logic,35,Eye items,Goggles,Green|Colorless|Sun,category,206373,owned sun-first
 /page/Item:Graz%27zt%27s_Reign,35,Eye items,Goggles,Green|Yellow|Blue|Sun,category,206373,owned sun-first
+/page/Item:The_Balance_Beam,1,Quarterstaffs,Weapon,Red,category,671052,owned
+/page/Item:Scorpion_Staff,2,Quarterstaffs,Weapon,Red,category,671052,owned
+/page/Item:Melt_Wood_Staff,2,Quarterstaffs,Weapon,Red,category,671052,owned
+/page/Item:Ethereal_Quarterstaff,2,Quarterstaffs,Weapon,Red,category,671052,owned
+/page/Item:Sworn_Silver_Quarterstaff,2,Quarterstaffs,Weapon,Red,category,671052,owned
+/page/Item:Pillar_of_Light,2,Quarterstaffs,Weapon,Orange,category,671052,owned
+/page/Item:Bullywug_Priestess%27_Staff,3,Quarterstaffs,Weapon,Red,category,671052,owned
+/page/Item:Twig_of_the_Giant_Mage,4,Quarterstaffs,Weapon,Red,category,671052,owned
+/page/Item:Staff_of_Nat_Gann,4,Quarterstaffs,Weapon,Red,category,671052,owned
+/page/Item:Chieftain%27s_Spear,4,Quarterstaffs,Weapon,Red,category,671052,owned
+/page/Item:Broken_Oar_(level_4),4,Quarterstaffs,Weapon,Red,category,671052,owned
+/page/Item:Ferrocrystal_Quarterstaff,5,Quarterstaffs,Weapon,Red,category,671052,owned
+/page/Item:Flamesalt_Quarterstaff,5,Quarterstaffs,Weapon,Red,category,671052,owned
+/page/Item:Totemic_Staff_of_Splinterskull,6,Quarterstaffs,Weapon,Red|Purple,category,671052,socket list hold
+/page/Item:Arlyn%27s_Staff,6,Quarterstaffs,Weapon,Red,category,671052,owned
+/page/Item:Bludgeoning_Bankroll,6,Quarterstaffs,Weapon,Red,category,671052,owned
+/page/Item:Elemental_Bloom,7,Quarterstaffs,Weapon,Purple,category,671052,owned
+/page/Item:Spearfisher,7,Quarterstaffs,Weapon,Red,category,671052,owned
+/page/Item:Stave_of_the_Seer,8,Quarterstaffs,Weapon,Orange|Red,category,671052,owned
+/page/Item:Shamanic_Staff,8,Quarterstaffs,Weapon,Orange|Red,category,671052,owned
+/page/Item:Lightning_Rod,8,Quarterstaffs,Weapon,Red,category,671052,owned
+/page/Item:Witching_Hour,8,Quarterstaffs,Weapon,Red,category,671052,owned
+/page/Item:Broken_Oar_(level_8),8,Quarterstaffs,Weapon,Red,category,671052,owned
+/page/Item:Calamitous_Quarterstaff,8,Quarterstaffs,Weapon,Red,category,671052,owned socket tail
+/page/Item:Theurgic_Stave,8,Quarterstaffs,Weapon,Purple|Red,category,671052,owned
+/page/Item:Slave_Master%27s_Staff,8,Quarterstaffs,Weapon,Orange,category,671052,owned socket tail
+/page/Item:Echo_of_Wave,9,Quarterstaffs,Weapon,Orange|Red,category,671052,owned
+/page/Item:Tinder,10,Quarterstaffs,Weapon,Purple|Red,category,671052,owned
+/page/Item:Staff_of_Inner_Sight,10,Quarterstaffs,Weapon,Purple|Red,category,671052,owned
+/page/Item:Arcane_Shard,10,Quarterstaffs,Weapon,Red,category,671052,owned
+/page/Item:Barovian%27s_Quarterstaff,10,Quarterstaffs,Weapon,Red,category,671052,owned
+/page/Item:Macabre_Quarterstaff,10,Quarterstaffs,Weapon,Orange,category,671052,owned
+/page/Item:Staff_of_the_Deep,11,Quarterstaffs,Weapon,Red,category,671052,owned
+/page/Item:Perfected_Quarterstaff_of_the_Weapon_Master,11,Quarterstaffs,Weapon,Red,category,671052,owned
+/page/Item:Staff_of_the_Demonic_Resurrector,11,Quarterstaffs,Weapon,Red,category,671052,owned
+/page/Item:Duergarcraft_Quarterstaff,11,Quarterstaffs,Weapon,Red,category,671052,owned
+/page/Item:Quarterstaff_of_the_Oozing_Hunger,11,Quarterstaffs,Weapon,Red,category,671052,owned
+/page/Item:Infectious_Shadow_Staff,12,Quarterstaffs,Weapon,Red,category,671052,owned
+/page/Item:Petrifying_Shadow_Staff,12,Quarterstaffs,Weapon,Red,category,671052,owned
+/page/Item:Bloody_Shadow_Staff,12,Quarterstaffs,Weapon,Red,category,671052,owned
+/page/Item:Master_Transmuter%27s_Staff,12,Quarterstaffs,Weapon,Red,category,671052,owned
+/page/Item:Destructive_Shadow_Staff,12,Quarterstaffs,Weapon,Red,category,671052,owned
+/page/Item:Broken_Oar_(level_12),12,Quarterstaffs,Weapon,Red,category,671052,owned
+/page/Item:Combustible_Devoted_Quarterstaff,12,Quarterstaffs,Weapon,Red|Orange,category,671052,socket list hold
+/page/Item:Combustible_Nullified_Quarterstaff,12,Quarterstaffs,Weapon,Red|Orange,category,671052,socket list hold
+/page/Item:Combustible_Radiant_Quarterstaff,12,Quarterstaffs,Weapon,Red|Orange,category,671052,socket list hold
+/page/Item:Combustible_Reconstructed_Quarterstaff,12,Quarterstaffs,Weapon,Red|Orange,category,671052,socket list hold
+/page/Item:Combustible_Resonating_Quarterstaff,12,Quarterstaffs,Weapon,Red|Orange,category,671052,socket list hold
+/page/Item:Corrosive_Devoted_Quarterstaff,12,Quarterstaffs,Weapon,Red|Orange,category,671052,socket list hold
+/page/Item:Corrosive_Nullified_Quarterstaff,12,Quarterstaffs,Weapon,Red|Orange,category,671052,socket list hold
+/page/Item:Corrosive_Radiant_Quarterstaff,12,Quarterstaffs,Weapon,Red|Orange,category,671052,socket list hold
+/page/Item:Corrosive_Reconstructed_Quarterstaff,12,Quarterstaffs,Weapon,Red|Orange,category,671052,socket list hold
+/page/Item:Corrosive_Resonating_Quarterstaff,12,Quarterstaffs,Weapon,Red|Orange,category,671052,socket list hold
+/page/Item:Glaciated_Devoted_Quarterstaff,12,Quarterstaffs,Weapon,Red|Orange,category,671052,socket list hold
+/page/Item:Glaciated_Nullified_Quarterstaff,12,Quarterstaffs,Weapon,Red|Orange,category,671052,socket list hold
+/page/Item:Glaciated_Radiant_Quarterstaff,12,Quarterstaffs,Weapon,Red|Orange,category,671052,socket list hold
+/page/Item:Glaciated_Reconstructed_Quarterstaff,12,Quarterstaffs,Weapon,Red|Orange,category,671052,socket list hold
+/page/Item:Glaciated_Resonating_Quarterstaff,12,Quarterstaffs,Weapon,Red|Orange,category,671052,socket list hold
+/page/Item:Impulsive_Devoted_Quarterstaff,12,Quarterstaffs,Weapon,Red|Orange,category,671052,socket list hold
+/page/Item:Impulsive_Nullified_Quarterstaff,12,Quarterstaffs,Weapon,Red|Orange,category,671052,socket list hold
+/page/Item:Impulsive_Radiant_Quarterstaff,12,Quarterstaffs,Weapon,Red|Orange,category,671052,socket list hold
+/page/Item:Impulsive_Reconstructed_Quarterstaff,12,Quarterstaffs,Weapon,Red|Orange,category,671052,socket list hold
+/page/Item:Impulsive_Resonating_Quarterstaff,12,Quarterstaffs,Weapon,Red|Orange,category,671052,socket list hold
+/page/Item:Magnetic_Devoted_Quarterstaff,12,Quarterstaffs,Weapon,Red|Orange,category,671052,socket list hold
+/page/Item:Magnetic_Nullified_Quarterstaff,12,Quarterstaffs,Weapon,Red|Orange,category,671052,socket list hold
+/page/Item:Magnetic_Radiant_Quarterstaff,12,Quarterstaffs,Weapon,Red|Orange,category,671052,socket list hold
+/page/Item:Magnetic_Reconstructed_Quarterstaff,12,Quarterstaffs,Weapon,Red|Orange,category,671052,socket list hold
+/page/Item:Magnetic_Resonating_Quarterstaff,12,Quarterstaffs,Weapon,Red|Orange,category,671052,socket list hold
+/page/Item:Branch_of_Vile_Curses_(level_13),13,Quarterstaffs,Weapon,Red,category,671052,owned
+/page/Item:Light_Unending,13,Quarterstaffs,Weapon,Red,category,671052,owned
+/page/Item:Quarterstaff_of_the_Fallen_Age,13,Quarterstaffs,Weapon,Red,category,671052,owned
+/page/Item:Quarterstaff_of_the_Golden_Age,13,Quarterstaffs,Weapon,Red,category,671052,owned
+/page/Item:Branch_of_Vile_Curses_(level_14),14,Quarterstaffs,Weapon,Red,category,671052,owned
+/page/Item:Branch_of_Vile_Curses_(level_15),15,Quarterstaffs,Weapon,Red,category,671052,owned
+/page/Item:Stonework_Beam,15,Quarterstaffs,Weapon,Red,category,671052,owned
+/page/Item:Moonbeam,15,Quarterstaffs,Weapon,Red,category,671052,owned
+/page/Item:Syranian_Quarterstaff,15,Quarterstaffs,Weapon,Red,category,671052,owned
+/page/Item:Creeping_Dust_Conduit,15,Quarterstaffs,Weapon,Red|Orange,category,671052,socket list hold
+/page/Item:Firestorm_Conduit,15,Quarterstaffs,Weapon,Red|Orange,category,671052,socket list hold
+/page/Item:Broken_Oar_(level_16),16,Quarterstaffs,Weapon,Red,category,671052,owned
+/page/Item:Bone_Crusher,18,Quarterstaffs,Weapon,Purple,category,671052,owned
+/page/Item:Shining_Reliquary_Quarterstaff,18,Quarterstaffs,Weapon,Red,category,671052,owned
+/page/Item:Defiled_Reliquary_Quarterstaff,18,Quarterstaffs,Weapon,Red,category,671052,owned
+/page/Item:Epic_Staff_of_Arcane_Power,20,Quarterstaffs,Weapon,Purple,category,671052,owned
+/page/Item:Epic_Staff_of_Inner_Sight,20,Quarterstaffs,Weapon,Colorless|Purple,category,671052,socket list hold
+/page/Item:Epic_Souleater,20,Quarterstaffs,Weapon,Red,category,671052,owned
+/page/Item:Epic_Luminous_Truth,20,Quarterstaffs,Weapon,Red,category,671052,owned
+/page/Item:Epic_Broken_Oar_(level_20),20,Quarterstaffs,Weapon,Red,category,671052,owned
+/page/Item:Epic_Sworn_Silver_Quarterstaff,20,Quarterstaffs,Weapon,Red,category,671052,owned
+/page/Item:Epic_Ethereal_Quarterstaff,20,Quarterstaffs,Weapon,Red,category,671052,owned
+/page/Item:Epic_Staff_of_Nat_Gann,20,Quarterstaffs,Weapon,Red|Colorless,category,671052,owned
+/page/Item:Epic_Bullywug_Priestess%27_Staff,20,Quarterstaffs,Weapon,Red|Colorless,category,671052,owned
+/page/Item:Epic_Tinder,20,Quarterstaffs,Weapon,Purple|Red,category,671052,owned
+/page/Item:Epic_Bludgeoning_Bankroll,21,Quarterstaffs,Weapon,Red,category,671052,owned
+/page/Item:Thunder-Forged_Alloy_Quarterstaff,22,Quarterstaffs,Weapon,Orange,category,671052,owned
+/page/Item:Epic_Pillar_of_Light,23,Quarterstaffs,Weapon,Orange,category,671052,owned
+/page/Item:Epic_Broken_Oar_(level_24),24,Quarterstaffs,Weapon,Red,category,671052,owned
+/page/Item:Dreampiercer,25,Quarterstaffs,Weapon,Red,category,671052,owned
+/page/Item:Epic_Elemental_Bloom,26,Quarterstaffs,Weapon,Purple,category,671052,owned
+/page/Item:Epic_Bone_Crusher,26,Quarterstaffs,Weapon,Purple,category,671052,owned
+/page/Item:Mythic_Bone_Crusher,26,Quarterstaffs,Weapon,Purple,category,671052,owned
+/page/Item:Epic_Light_Unending,28,Quarterstaffs,Weapon,Purple,category,671052,owned
+/page/Item:Legendary_Stonework_Beam,28,Quarterstaffs,Weapon,Red,category,671052,owned
+/page/Item:Epic_Broken_Oar_(level_28),28,Quarterstaffs,Weapon,Red,category,671052,owned
+/page/Item:Legendary_Slave_Master%27s_Staff,28,Quarterstaffs,Weapon,Orange,category,671052,owned socket tail
+"/page/Item:Nocturne,_the_Song_of_Night",28,Quarterstaffs,Weapon,Orange|Red,category,671052,owned
+/page/Item:Gulthias_Staff,28,Quarterstaffs,Weapon,Purple|Red,category,671052,owned
+/page/Item:The_Staff_of_Shadow,28,Quarterstaffs,Weapon,Purple|Red|Orange,category,671052,socket list hold
+/page/Item:Staff_of_Irian,28,Quarterstaffs,Weapon,Red|Orange,category,671052,socket list hold
+/page/Item:Legendary_Echo_of_Wave,29,Quarterstaffs,Weapon,Orange|Red,category,671052,owned
+/page/Item:Reflection_of_Wave,29,Quarterstaffs,Weapon,Orange|Red,category,671052,owned
+/page/Item:The_Eclipse_Itself,29,Quarterstaffs,Weapon,Red,category,671052,owned socket tail
+/page/Item:Legendary_Moonbeam,29,Quarterstaffs,Weapon,Red,category,671052,owned
+/page/Item:Legendary_Syranian_Quarterstaff,29,Quarterstaffs,Weapon,Red,category,671052,owned
+/page/Item:Morninglord%27s_Quarterstaff,29,Quarterstaffs,Weapon,Red,category,671052,owned
+/page/Item:Legendary_Flamesalt_Quarterstaff,29,Quarterstaffs,Weapon,Red,category,671052,owned
+/page/Item:Legendary_Ferrocrystal_Quarterstaff,29,Quarterstaffs,Weapon,Red,category,671052,owned
+/page/Item:Legendary_Firestorm_Conduit,29,Quarterstaffs,Weapon,Red|Orange,category,671052,socket list hold
+/page/Item:Legendary_Creeping_Dust_Conduit,29,Quarterstaffs,Weapon,Red|Orange,category,671052,socket list hold
+/page/Item:Spear_of_the_Mournlands,29,Quarterstaffs,Weapon,Red|Orange,category,671052,socket list hold
+/page/Item:Staff_of_the_Summer_Solstice,29,Quarterstaffs,Weapon,Red|Orange,category,671052,socket list hold
+/page/Item:Blightstaff,29,Quarterstaffs,Weapon,Red|Purple|Orange,category,671052,socket list hold
+/page/Item:Staff_of_the_Winter_Solstice,29,Quarterstaffs,Weapon,Red|Purple,category,671052,socket list hold
+/page/Item:Spear_of_the_Hunter,29,Quarterstaffs,Weapon,Red|Purple,category,671052,socket list hold
+/page/Item:Nightmother%27s_Quarterstaff,29,Quarterstaffs,Weapon,Orange,category,671052,owned
+/page/Item:Legendary_Combustible_Devoted_Quarterstaff,29,Quarterstaffs,Weapon,Red|Orange,category,671052,socket list hold
+/page/Item:Legendary_Combustible_Nullified_Quarterstaff,29,Quarterstaffs,Weapon,Red|Orange,category,671052,socket list hold
+/page/Item:Legendary_Combustible_Radiant_Quarterstaff,29,Quarterstaffs,Weapon,Red|Orange,category,671052,socket list hold
+/page/Item:Legendary_Combustible_Reconstructed_Quarterstaff,29,Quarterstaffs,Weapon,Red|Orange,category,671052,socket list hold
+/page/Item:Legendary_Combustible_Resonating_Quarterstaff,29,Quarterstaffs,Weapon,Red|Orange,category,671052,socket list hold
+/page/Item:Legendary_Corrosive_Devoted_Quarterstaff,29,Quarterstaffs,Weapon,Red|Orange,category,671052,socket list hold
+/page/Item:Legendary_Corrosive_Nullified_Quarterstaff,29,Quarterstaffs,Weapon,Red|Orange,category,671052,socket list hold
+/page/Item:Legendary_Corrosive_Radiant_Quarterstaff,29,Quarterstaffs,Weapon,Red|Orange,category,671052,socket list hold
+/page/Item:Legendary_Corrosive_Reconstructed_Quarterstaff,29,Quarterstaffs,Weapon,Red|Orange,category,671052,socket list hold
+/page/Item:Legendary_Corrosive_Resonating_Quarterstaff,29,Quarterstaffs,Weapon,Red|Orange,category,671052,socket list hold
+/page/Item:Legendary_Glaciated_Devoted_Quarterstaff,29,Quarterstaffs,Weapon,Red|Orange,category,671052,socket list hold
+/page/Item:Legendary_Glaciated_Nullified_Quarterstaff,29,Quarterstaffs,Weapon,Red|Orange,category,671052,socket list hold
+/page/Item:Legendary_Glaciated_Radiant_Quarterstaff,29,Quarterstaffs,Weapon,Red|Orange,category,671052,socket list hold
+/page/Item:Legendary_Glaciated_Reconstructed_Quarterstaff,29,Quarterstaffs,Weapon,Red|Orange,category,671052,socket list hold
+/page/Item:Legendary_Glaciated_Resonating_Quarterstaff,29,Quarterstaffs,Weapon,Red|Orange,category,671052,socket list hold
+/page/Item:Legendary_Impulsive_Devoted_Quarterstaff,29,Quarterstaffs,Weapon,Red|Orange,category,671052,socket list hold
+/page/Item:Legendary_Impulsive_Nullified_Quarterstaff,29,Quarterstaffs,Weapon,Red|Orange,category,671052,socket list hold
+/page/Item:Legendary_Impulsive_Radiant_Quarterstaff,29,Quarterstaffs,Weapon,Red|Orange,category,671052,socket list hold
+/page/Item:Legendary_Impulsive_Reconstructed_Quarterstaff,29,Quarterstaffs,Weapon,Red|Orange,category,671052,socket list hold
+/page/Item:Legendary_Impulsive_Resonating_Quarterstaff,29,Quarterstaffs,Weapon,Red|Orange,category,671052,socket list hold
+/page/Item:Legendary_Magnetic_Devoted_Quarterstaff,29,Quarterstaffs,Weapon,Red|Orange,category,671052,socket list hold
+/page/Item:Legendary_Magnetic_Nullified_Quarterstaff,29,Quarterstaffs,Weapon,Red|Orange,category,671052,socket list hold
+/page/Item:Legendary_Magnetic_Radiant_Quarterstaff,29,Quarterstaffs,Weapon,Red|Orange,category,671052,socket list hold
+/page/Item:Legendary_Magnetic_Reconstructed_Quarterstaff,29,Quarterstaffs,Weapon,Red|Orange,category,671052,socket list hold
+/page/Item:Legendary_Magnetic_Resonating_Quarterstaff,29,Quarterstaffs,Weapon,Red|Orange,category,671052,socket list hold
+/page/Item:Legendary_Bullywug_Priestess%27_Staff,30,Quarterstaffs,Weapon,Red|Orange,category,671052,socket list hold
+/page/Item:Legendary_Luminous_Truth,30,Quarterstaffs,Weapon,Red,category,671052,owned
+/page/Item:Legendary_Souleater,30,Quarterstaffs,Weapon,Orange|Purple,category,671052,owned
+/page/Item:Legendary_Staff_of_Arcane_Power,30,Quarterstaffs,Weapon,Orange|Purple,category,671052,owned
+/page/Item:Legendary_Staff_of_Nat_Gann,30,Quarterstaffs,Weapon,Red|Purple,category,671052,socket list hold
+/page/Item:Legendary_Staff_of_Inner_Sight,30,Quarterstaffs,Weapon,Purple|Red,category,671052,owned
+/page/Item:Legendary_Tinder,30,Quarterstaffs,Weapon,Purple|Red,category,671052,owned
+/page/Item:Legendary_Spearfisher,31,Quarterstaffs,Weapon,Red,category,671052,owned socket tail
+/page/Item:Dinosaur_Bone_Quarterstaff,31,Quarterstaffs,Weapon,Orange|Purple,category,671052,owned socket tail
+/page/Item:Attuned_Bone_Quarterstaff,31,Quarterstaffs,Weapon,Orange|Purple,category,671052,owned socket tail
+/page/Item:Legendary_Staff_of_the_Shadow,31,Quarterstaffs,Weapon,Red|Purple,category,671052,socket list hold
+/page/Item:Legendary_Destructive_Shadow_Staff,31,Quarterstaffs,Weapon,Red|Purple,category,671052,socket list hold
+/page/Item:Legendary_Bloody_Shadow_Staff,31,Quarterstaffs,Weapon,Red|Purple,category,671052,socket list hold
+/page/Item:Legendary_Infectious_Shadow_Staff,31,Quarterstaffs,Weapon,Red|Purple,category,671052,socket list hold
+/page/Item:Legendary_Petrifying_Shadow_Staff,31,Quarterstaffs,Weapon,Red|Purple,category,671052,socket list hold
+/page/Item:Legendary_Master_Transmuter%27s_Staff,31,Quarterstaffs,Weapon,Red|Purple,category,671052,socket list hold
+/page/Item:Legendary_Broken_Oar_(level_32),32,Quarterstaffs,Weapon,Red,category,671052,owned
+/page/Item:Legendary_Shining_Reliquary_Quarterstaff,32,Quarterstaffs,Weapon,Orange|Purple,category,671052,owned
+/page/Item:Legendary_Defiled_Reliquary_Quarterstaff,32,Quarterstaffs,Weapon,Orange|Purple,category,671052,owned
+/page/Item:Legendary_Quarterstaff_of_the_Fallen_Age,33,Quarterstaffs,Weapon,Orange|Purple,category,671052,owned
+/page/Item:Legendary_Quarterstaff_of_the_Golden_Age,33,Quarterstaffs,Weapon,Orange|Purple,category,671052,owned
+/page/Item:Quarterstaff_of_the_Undying_Age,33,Quarterstaffs,Weapon,Orange|Purple,category,671052,owned socket tail
+"/page/Item:Amplin,_the_Channeling_Bolt",33,Quarterstaffs,Weapon,Orange|Purple,category,671052,owned socket tail
+"/page/Item:Conduct,_the_Bolt_of_Rage",33,Quarterstaffs,Weapon,Orange|Purple,category,671052,owned socket tail
+/page/Item:Legendary_Calamitous_Quarterstaff,34,Quarterstaffs,Weapon,Orange|Purple,category,671052,owned socket tail
+/page/Item:Legendary_Cataclysmic_Quarterstaff,34,Quarterstaffs,Weapon,Orange|Purple,category,671052,owned socket tail
+/page/Item:Legendary_Duergarcraft_Quarterstaff,35,Quarterstaffs,Weapon,Orange|Purple,category,671052,owned
+/page/Item:Legendary_Staff_of_the_Deep,35,Quarterstaffs,Weapon,Orange|Purple,category,671052,owned
+/page/Item:Legendary_Perfected_Quarterstaff_of_the_Weapon_Master,35,Quarterstaffs,Weapon,Orange|Purple,category,671052,owned
+/page/Item:Legendary_Staff_of_the_Demonic_Resurrector,35,Quarterstaffs,Weapon,Orange|Purple,category,671052,owned
+/page/Item:Legendary_Quarterstaff_of_the_Oozing_Hunger,35,Quarterstaffs,Weapon,Orange|Purple,category,671052,owned
+/page/Item:The_Slime_Father%27s_Staff,35,Quarterstaffs,Weapon,Orange|Purple,category,671052,owned
+/page/Item:Legendary_Broken_Oar_(level_36),36,Quarterstaffs,Weapon,Red,category,671052,owned
+/page/Item:Aberrant_Robe,6,Cloth armor,Armor,Blue,category,512261,owned
+/page/Item:Antithesis,12,Cloth armor,Armor,Colorless,category,512261,owned
+/page/Item:Barovian_Nobles%27_Regalia,10,Cloth armor,Armor,Green,category,512261,owned
+/page/Item:Brimstone_Boulder_Warden%27s_Robe,6,Cloth armor,Armor,Green,category,512261,owned
+/page/Item:Cloth_of_the_Faithful,16,Cloth armor,Armor,Green|Colorless,category,512261,owned
+/page/Item:Crisis_Gi,13,Cloth armor,Armor,Blue|Sun,category,512261,owned sun-first
+/page/Item:Crisis_Mantle,13,Cloth armor,Armor,Blue|Sun,category,512261,owned sun-first
+/page/Item:Deep_Arcanum,15,Cloth armor,Armor,Green,category,512261,owned
+/page/Item:Delera%27s_Vestment,6,Cloth armor,Armor,Blue,category,512261,owned
+/page/Item:Diabolist%27s_Robe,4,Cloth armor,Armor,Blue,category,512261,owned
+/page/Item:Dinosaur_Bone_Outfit,31,Cloth armor,Armor,Green|Blue,category,512261,owned socket tail
+/page/Item:Dinosaur_Bone_Robe,31,Cloth armor,Armor,Green|Blue,category,512261,owned socket tail
+/page/Item:Disciple_of_the_Dawn,10,Cloth armor,Armor,Green,category,512261,owned
+/page/Item:Dockworker%27s_Outfit,3,Cloth armor,Armor,Blue,category,512261,owned
+/page/Item:Downcast_Brawler%27s_Garb,8,Cloth armor,Armor,Blue|Sun,category,512261,owned sun-first tail
+/page/Item:Downcast_Robe,8,Cloth armor,Armor,Blue|Sun,category,512261,owned sun-first tail
+/page/Item:Dragonsoul_Vestments_(level_12),12,Cloth armor,Armor,Blue|Sun,category,512261,owned sun-first
+/page/Item:Dragonsoul_Vestments_(level_16),16,Cloth armor,Armor,Blue|Sun,category,512261,owned sun-first
+/page/Item:Dragonsoul_Vestments_(level_20),20,Cloth armor,Armor,Green|Colorless|Sun,category,512261,owned sun-first
+/page/Item:Dragonsoul_Vestments_(level_24),24,Cloth armor,Armor,Green|Colorless|Sun,category,512261,owned sun-first
+/page/Item:Dragonsoul_Vestments_(level_28),28,Cloth armor,Armor,Green|Colorless|Sun,category,512261,owned sun-first
+/page/Item:Dragonsoul_Vestments_(level_32),32,Cloth armor,Armor,Green|Colorless|Sun,category,512261,owned sun-first
+/page/Item:Dragonsoul_Vestments_(level_36),36,Cloth armor,Armor,Green|Colorless|Sun,category,512261,owned sun-first
+/page/Item:Dragonsoul_Vestments_(level_4),4,Cloth armor,Armor,Blue|Sun,category,512261,owned sun-first
+/page/Item:Dragonsoul_Vestments_(level_8),8,Cloth armor,Armor,Blue|Sun,category,512261,owned sun-first
+/page/Item:Drow_Priestess%27_Mantle,11,Cloth armor,Armor,Blue|Sun,category,512261,owned sun-first tail
+/page/Item:Duergarcraft_Outfit,11,Cloth armor,Armor,Blue|Sun,category,512261,owned sun-first tail
+/page/Item:Duergarcraft_Robe,11,Cloth armor,Armor,Blue|Sun,category,512261,owned sun-first tail
+/page/Item:Emissary%27s_Vestments,10,Cloth armor,Armor,Green,category,512261,owned
+/page/Item:Enlightened_Robes,6,Cloth armor,Armor,Green,category,512261,owned
+/page/Item:Epic_Brimstone_Boulder_Warden%27s_Robe,25,Cloth armor,Armor,Green,category,512261,owned
+/page/Item:Epic_Crisis_Gi,27,Cloth armor,Armor,Green|Colorless|Sun,category,512261,owned sun-first
+/page/Item:Epic_Crisis_Mantle,27,Cloth armor,Armor,Green|Colorless|Sun,category,512261,owned sun-first
+/page/Item:Epic_Delera%27s_Vestment,25,Cloth armor,Armor,Blue,category,512261,owned
+/page/Item:Epic_Diabolist%27s_Robe,20,Cloth armor,Armor,Blue|Colorless,category,512261,owned
+/page/Item:Epic_Dockworker%27s_Outfit,20,Cloth armor,Armor,Blue|Green,category,512261,socket list hold
+/page/Item:Epic_Illusionist%27s_Garb,20,Cloth armor,Armor,Blue,category,512261,owned
+/page/Item:Epic_Ironweave_Robe,20,Cloth armor,Armor,Blue,category,512261,corroborates item receipt
+/page/Item:Epic_Red_Dragonscale_Robe,20,Cloth armor,Armor,Colorless|Blue,category,512261,socket list hold
+/page/Item:Epic_Robe_of_Dissonance,20,Cloth armor,Armor,Blue,category,512261,corroborates item receipt
+/page/Item:Epic_Robe_of_Duality,23,Cloth armor,Armor,Blue,category,512261,owned
+/page/Item:Epic_Robe_of_Fire,20,Cloth armor,Armor,Blue,category,512261,owned
+/page/Item:Epic_Robe_of_Insight,28,Cloth armor,Armor,Green,category,512261,owned
+/page/Item:Epic_Shadowshimmer_Cladding,25,Cloth armor,Armor,Green,category,512261,owned
+/page/Item:Epic_Ship-Mage%27s_Attire,20,Cloth armor,Armor,Blue|Yellow,category,512261,socket list hold
+/page/Item:Epic_Vulkoorim_Dervish_Robe,20,Cloth armor,Armor,Blue,category,512261,owned
+/page/Item:Experiment_Garb,17,Cloth armor,Armor,Blue,category,512261,owned
+/page/Item:Fancy_Flayer%27s_Date_Night_Duds,18,Cloth armor,Armor,Blue,category,512261,owned
+/page/Item:Feyweave_Robe,17,Cloth armor,Armor,Blue,category,512261,owned
+/page/Item:Firefly_Garb,29,Cloth armor,Armor,Blue|Green,category,512261,socket list hold
+/page/Item:Flawless_Black_Dragonscale_Robe,25,Cloth armor,Armor,Blue,category,512261,owned
+/page/Item:Flawless_Blue_Dragonscale_Robe,25,Cloth armor,Armor,Blue,category,512261,owned
+/page/Item:Flawless_White_Dragonscale_Robe,25,Cloth armor,Armor,Blue,category,512261,owned
+/page/Item:Frostflame_Robe,12,Cloth armor,Armor,Blue,category,512261,owned
+/page/Item:Garb_of_the_Spring_Winds,5,Cloth armor,Armor,Blue|Yellow,category,512261,socket list hold
+/page/Item:Garments_of_Equilibrium,12,Cloth armor,Armor,Blue,category,512261,owned
+/page/Item:Gravekeeper%27s_Brawler_Garb,8,Cloth armor,Armor,Blue|Sun,category,512261,owned sun-first tail
+/page/Item:Gravekeeper%27s_Robe,8,Cloth armor,Armor,Blue|Sun,category,512261,owned sun-first tail
+/page/Item:Great_Forge_Outfit,11,Cloth armor,Armor,Blue|Sun,category,512261,owned sun-first tail
+/page/Item:Great_Forge_Robe,11,Cloth armor,Armor,Blue|Sun,category,512261,owned sun-first tail
+/page/Item:Illusionist%27s_Garb,4,Cloth armor,Armor,Blue,category,512261,owned
+/page/Item:Lamordian_Brawler%27s_Garb,8,Cloth armor,Armor,Blue|Sun,category,512261,owned sun-first tail
+/page/Item:Lamordian_Robe,8,Cloth armor,Armor,Blue|Sun,category,512261,owned sun-first tail
+/page/Item:Legendary_Barovian_Nobles%27_Regalia,29,Cloth armor,Armor,Green,category,512261,owned
+/page/Item:Legendary_Deep_Arcanum,28,Cloth armor,Armor,Green,category,512261,owned
+/page/Item:Legendary_Diabolist%27s_Robe,30,Cloth armor,Armor,Blue|Colorless,category,512261,owned
+/page/Item:Legendary_Disciple_of_the_Dawn,29,Cloth armor,Armor,Green,category,512261,owned
+/page/Item:Legendary_Dockworker%27s_Outfit,30,Cloth armor,Armor,Blue|Green,category,512261,socket list hold
+/page/Item:Legendary_Downcast_Brawler%27s_Garb,34,Cloth armor,Armor,Green|Colorless|Sun,category,512261,owned sun-first tail
+/page/Item:Legendary_Downcast_Robe,34,Cloth armor,Armor,Green|Colorless|Sun,category,512261,owned sun-first tail
+/page/Item:Legendary_Drow_Priestess%27_Mantle,35,Cloth armor,Armor,Green|Colorless|Sun,category,512261,owned sun-first tail
+/page/Item:Legendary_Duergarcraft_Outfit,35,Cloth armor,Armor,Green|Colorless|Sun,category,512261,owned sun-first tail
+/page/Item:Legendary_Duergarcraft_Robe,35,Cloth armor,Armor,Green|Colorless|Sun,category,512261,owned sun-first tail
+/page/Item:Legendary_Emissary%27s_Vestments,28,Cloth armor,Armor,Green,category,512261,owned
+/page/Item:Legendary_Experiment_Garb,29,Cloth armor,Armor,Green,category,512261,owned
+/page/Item:Legendary_Fancy_Flayer%27s_Date_Night_Duds,32,Cloth armor,Armor,Green|Colorless,category,512261,owned
+/page/Item:Legendary_Feyweave_Robe,29,Cloth armor,Armor,Green,category,512261,owned
+/page/Item:Legendary_Frostflame_Robe,31,Cloth armor,Armor,Blue|Colorless,category,512261,owned
+/page/Item:Legendary_Garb_of_the_Spring_Winds,29,Cloth armor,Armor,Blue|Green,category,512261,socket list hold
+/page/Item:Legendary_Garments_of_Equilibrium,31,Cloth armor,Armor,Blue|Colorless,category,512261,owned
+/page/Item:Legendary_Gravekeeper%27s_Brawler_Garb,34,Cloth armor,Armor,Green|Colorless|Sun,category,512261,owned sun-first tail
+/page/Item:Legendary_Gravekeeper%27s_Robe,34,Cloth armor,Armor,Green|Colorless|Sun,category,512261,owned sun-first tail
+/page/Item:Legendary_Great_Forge_Outfit,35,Cloth armor,Armor,Green|Colorless|Sun,category,512261,owned sun-first tail
+/page/Item:Legendary_Great_Forge_Robe,35,Cloth armor,Armor,Green|Colorless|Sun,category,512261,owned sun-first tail
+/page/Item:Legendary_Illusionist%27s_Garb,30,Cloth armor,Armor,Blue,category,512261,owned
+/page/Item:Legendary_Ironweave_Robe,30,Cloth armor,Armor,Blue,category,512261,owned
+/page/Item:Legendary_Lamordian_Brawler%27s_Garb,34,Cloth armor,Armor,Green|Colorless|Sun,category,512261,owned sun-first tail
+/page/Item:Legendary_Lamordian_Robe,34,Cloth armor,Armor,Green|Colorless|Sun,category,512261,owned sun-first tail
+/page/Item:Legendary_Order%27s_Garb,29,Cloth armor,Armor,Green,category,512261,owned
+/page/Item:Legendary_Outfit_of_Moonlight,33,Cloth armor,Armor,Green|Colorless|Sun,category,512261,owned sun-first
+/page/Item:Legendary_Outfit_of_Sunlight,33,Cloth armor,Armor,Green|Colorless|Sun,category,512261,owned sun-first
+/page/Item:Legendary_Outfit_of_the_Artblade,33,Cloth armor,Armor,Green|Colorless|Sun,category,512261,owned sun-first
+/page/Item:Legendary_Outfit_of_the_Crownblade,33,Cloth armor,Armor,Green|Colorless|Sun,category,512261,owned sun-first
+/page/Item:Legendary_Outfit_of_the_Warblade,33,Cloth armor,Armor,Green|Colorless|Sun,category,512261,owned sun-first
+/page/Item:Legendary_Red_Dragonscale_Robe,30,Cloth armor,Armor,Colorless|Blue,category,512261,socket list hold
+/page/Item:Legendary_Robe_of_Dissonance,30,Cloth armor,Armor,Blue,category,512261,corroborates item receipt
+/page/Item:Legendary_Robe_of_Fire,30,Cloth armor,Armor,Blue,category,512261,owned
+/page/Item:Legendary_Robe_of_Moonlight,33,Cloth armor,Armor,Green|Colorless|Sun,category,512261,owned sun-first
+/page/Item:Legendary_Robe_of_Sunlight,33,Cloth armor,Armor,Green|Colorless|Sun,category,512261,owned sun-first
+/page/Item:Legendary_Robe_of_the_Artblade,33,Cloth armor,Armor,Green|Colorless|Sun,category,512261,owned sun-first
+/page/Item:Legendary_Robe_of_the_Autumn_Winds,29,Cloth armor,Armor,Blue|Green,category,512261,socket list hold
+/page/Item:Legendary_Robe_of_the_Crownblade,33,Cloth armor,Armor,Green|Colorless|Sun,category,512261,owned sun-first
+/page/Item:Legendary_Robe_of_the_Locus,31,Cloth armor,Armor,Blue|Yellow,category,512261,socket list hold
+/page/Item:Legendary_Robe_of_the_Warblade,33,Cloth armor,Armor,Green|Colorless|Sun,category,512261,owned sun-first
+/page/Item:Legendary_Robes_of_the_Black_Earth,31,Cloth armor,Armor,Green,category,512261,owned
+/page/Item:Legendary_Robes_of_the_Crushing_Wave,31,Cloth armor,Armor,Green,category,512261,owned
+/page/Item:Legendary_Robes_of_the_Dreadkeeper,29,Cloth armor,Armor,Green,category,512261,owned
+/page/Item:Legendary_Robes_of_the_Eternal_Flame,31,Cloth armor,Armor,Green,category,512261,owned
+/page/Item:Legendary_Robes_of_the_Howling_Hatred,31,Cloth armor,Armor,Green,category,512261,owned
+/page/Item:Legendary_Ship-Mage%27s_Attire,30,Cloth armor,Armor,Blue|Yellow,category,512261,socket list hold
+/page/Item:Legendary_Slave_Rags,28,Cloth armor,Armor,Green,category,512261,owned socket tail
+/page/Item:Legendary_Stalker%27s_Outfit,31,Cloth armor,Armor,Blue|Green,category,512261,socket list hold
+/page/Item:Legendary_Turncoat,29,Cloth armor,Armor,Green,category,512261,owned
+/page/Item:Legendary_University_Bulwark%27s_Outfit,32,Cloth armor,Armor,Green|Colorless,category,512261,owned socket tail
+/page/Item:Legendary_University_Bulwark%27s_Robe,32,Cloth armor,Armor,Green|Colorless,category,512261,owned socket tail
+/page/Item:Legendary_University_Spellshield%27s_Outfit,32,Cloth armor,Armor,Green|Colorless,category,512261,owned socket tail
+/page/Item:Legendary_University_Spellshield%27s_Robe,32,Cloth armor,Armor,Green|Colorless,category,512261,owned socket tail
+/page/Item:Legendary_Vulkoorim_Dervish_Robe,30,Cloth armor,Armor,Blue,category,512261,owned
+/page/Item:Legendary_Webs_of_the_Drow_Penitent,35,Cloth armor,Armor,Green|Colorless|Sun,category,512261,owned sun-first tail
+/page/Item:Legendary_Wildwood_Outfit,29,Cloth armor,Armor,Green,category,512261,owned
+/page/Item:Mantle_of_Escher,28,Cloth armor,Armor,Green|Blue,category,512261,owned
+/page/Item:Necromantic_Robe,2,Cloth armor,Armor,Blue,category,512261,owned
+/page/Item:Order%27s_Garb,15,Cloth armor,Armor,Blue,category,512261,owned
+/page/Item:Outfit_of_Moonlight,13,Cloth armor,Armor,Blue|Sun,category,512261,owned sun-first
+/page/Item:Outfit_of_Sunlight,13,Cloth armor,Armor,Blue|Sun,category,512261,owned sun-first
+/page/Item:Outfit_of_the_Artblade,13,Cloth armor,Armor,Blue|Sun,category,512261,owned sun-first
+/page/Item:Outfit_of_the_Artblade%27s_Reflection,33,Cloth armor,Armor,Green|Colorless|Sun,category,512261,owned sun-first
+/page/Item:Outfit_of_the_Celestial_Avenger,27,Cloth armor,Armor,Green|Yellow,category,512261,owned
+/page/Item:Outfit_of_the_Celestial_Guardian,27,Cloth armor,Armor,Green|Yellow,category,512261,owned
+/page/Item:Outfit_of_the_Crownblade,13,Cloth armor,Armor,Blue|Sun,category,512261,owned sun-first
+/page/Item:Outfit_of_the_Crownblade%27s_Reflection,33,Cloth armor,Armor,Green|Colorless|Sun,category,512261,owned sun-first
+/page/Item:Outfit_of_the_Warblade,13,Cloth armor,Armor,Blue|Sun,category,512261,owned sun-first
+/page/Item:Outfit_of_the_Warblade%27s_Reflection,33,Cloth armor,Armor,Green|Colorless|Sun,category,512261,owned sun-first
+/page/Item:Pall_of_Blood,4,Cloth armor,Armor,Green,category,512261,owned
+/page/Item:Patience_Through_Peril,28,Cloth armor,Armor,Blue|Green,category,512261,socket list hold
+/page/Item:Quicksilver_Cassock,8,Cloth armor,Armor,Blue,category,512261,owned
+/page/Item:Raiment_of_the_Fervent,16,Cloth armor,Armor,Green|Colorless,category,512261,owned
+/page/Item:Robe_of_Acid,6,Cloth armor,Armor,Green,category,512261,owned
+/page/Item:Robe_of_Arcane_Puissance,8,Cloth armor,Armor,Green|Colorless,category,512261,owned
+/page/Item:Robe_of_Duality,2,Cloth armor,Armor,Blue,category,512261,owned
+/page/Item:Robe_of_Fire,10,Cloth armor,Armor,Blue,category,512261,owned
+/page/Item:Robe_of_Insight,14,Cloth armor,Armor,Green,category,512261,owned
+/page/Item:Robe_of_Moonlight,13,Cloth armor,Armor,Blue|Sun,category,512261,owned sun-first
+/page/Item:Robe_of_Potency,8,Cloth armor,Armor,Green|Colorless,category,512261,owned
+/page/Item:Robe_of_Resistance,2,Cloth armor,Armor,Blue,category,512261,owned
+/page/Item:Robe_of_Resonance_(level_12),12,Cloth armor,Armor,Blue|Sun,category,512261,owned sun-first
+/page/Item:Robe_of_Resonance_(level_16),16,Cloth armor,Armor,Blue|Sun,category,512261,owned sun-first
+/page/Item:Robe_of_Resonance_(level_20),20,Cloth armor,Armor,Green|Colorless|Sun,category,512261,owned sun-first
+/page/Item:Robe_of_Resonance_(level_24),24,Cloth armor,Armor,Green|Colorless|Sun,category,512261,owned sun-first
+/page/Item:Robe_of_Resonance_(level_28),28,Cloth armor,Armor,Green|Colorless|Sun,category,512261,owned sun-first
+/page/Item:Robe_of_Resonance_(level_32),32,Cloth armor,Armor,Green|Colorless|Sun,category,512261,owned sun-first
+/page/Item:Robe_of_Resonance_(level_36),36,Cloth armor,Armor,Green|Colorless|Sun,category,512261,owned sun-first
+/page/Item:Robe_of_Resonance_(level_4),4,Cloth armor,Armor,Blue|Sun,category,512261,owned sun-first
+/page/Item:Robe_of_Resonance_(level_8),8,Cloth armor,Armor,Blue|Sun,category,512261,owned sun-first
+/page/Item:Robe_of_Sunlight,13,Cloth armor,Armor,Blue|Sun,category,512261,owned sun-first
+/page/Item:Robe_of_Winter,6,Cloth armor,Armor,Blue,category,512261,owned
+/page/Item:Robe_of_the_Artblade,13,Cloth armor,Armor,Blue|Sun,category,512261,owned sun-first
+/page/Item:Robe_of_the_Artblade%27s_Reflection,33,Cloth armor,Armor,Green|Colorless|Sun,category,512261,owned sun-first
+/page/Item:Robe_of_the_Autumn_Winds,5,Cloth armor,Armor,Blue|Yellow,category,512261,socket list hold
+/page/Item:Robe_of_the_Celestial_Sage,27,Cloth armor,Armor,Green|Yellow,category,512261,owned
+/page/Item:Robe_of_the_Crownblade,13,Cloth armor,Armor,Blue|Sun,category,512261,owned sun-first
+/page/Item:Robe_of_the_Crownblade%27s_Reflection,33,Cloth armor,Armor,Green|Colorless|Sun,category,512261,owned sun-first
+/page/Item:Robe_of_the_Locus,7,Cloth armor,Armor,Blue,category,512261,owned
+/page/Item:Robe_of_the_Magi,14,Cloth armor,Armor,Green,category,512261,owned
+/page/Item:Robe_of_the_Warblade,13,Cloth armor,Armor,Blue|Sun,category,512261,owned sun-first
+/page/Item:Robe_of_the_Warblade%27s_Reflection,33,Cloth armor,Armor,Green|Colorless|Sun,category,512261,owned sun-first
+/page/Item:Robes_of_the_Black_Earth,8,Cloth armor,Armor,Green,category,512261,owned
+/page/Item:Robes_of_the_Crushing_Wave,8,Cloth armor,Armor,Green,category,512261,owned
+/page/Item:Robes_of_the_Dreadkeeper,17,Cloth armor,Armor,Blue,category,512261,owned
+/page/Item:Robes_of_the_Eternal_Flame,8,Cloth armor,Armor,Green,category,512261,owned
+/page/Item:Robes_of_the_Howling_Hatred,8,Cloth armor,Armor,Green,category,512261,owned
+/page/Item:Sewer_Smock,2,Cloth armor,Armor,Blue,category,512261,owned
+/page/Item:Shadowscale_Outfit,26,Cloth armor,Armor,Blue,category,512261,owned
+/page/Item:Shadowscale_Robe,26,Cloth armor,Armor,Blue,category,512261,owned
+/page/Item:Shadowshimmer_Cladding,6,Cloth armor,Armor,Green,category,512261,owned
+/page/Item:Ship-Mage%27s_Attire,3,Cloth armor,Armor,Blue,category,512261,owned
+/page/Item:Slave_Rags,8,Cloth armor,Armor,Green,category,512261,owned socket tail
+/page/Item:Spider_Silk_Robe,6,Cloth armor,Armor,Blue,category,512261,owned
+/page/Item:Stalker%27s_Outfit,7,Cloth armor,Armor,Blue,category,512261,owned
+/page/Item:Thanatos_Weave,8,Cloth armor,Armor,Blue|Colorless,category,512261,owned
+/page/Item:Turncoat,15,Cloth armor,Armor,Blue,category,512261,owned
+/page/Item:University_Bulwark%27s_Outfit,18,Cloth armor,Armor,Blue,category,512261,owned socket tail
+/page/Item:University_Bulwark%27s_Robe,18,Cloth armor,Armor,Blue,category,512261,owned socket tail
+/page/Item:University_Spellshield%27s_Outfit,18,Cloth armor,Armor,Blue,category,512261,owned socket tail
+/page/Item:University_Spellshield%27s_Robe,18,Cloth armor,Armor,Blue,category,512261,owned socket tail
+/page/Item:Vestments_of_Light,2,Cloth armor,Armor,Blue,category,512261,owned
+/page/Item:Vulkoorim_Dervish_Robe,10,Cloth armor,Armor,Green|Colorless,category,512261,owned
+/page/Item:Webs_of_the_Drow_Penitent,11,Cloth armor,Armor,Blue|Sun,category,512261,owned sun-first tail
+/page/Item:Wildwood_Outfit,15,Cloth armor,Armor,Blue,category,512261,owned
+/page/Item:Allegience_of_the_Wild_Hunt,5,Light armor,Armor,Blue,category,412487,owned
+/page/Item:Arcane_Armor,18,Light armor,Armor,Green,category,412487,owned
+/page/Item:Armor_of_Moonlight,13,Light armor,Armor,Blue|Sun,category,412487,owned sun-first
+/page/Item:Armor_of_Sunlight,13,Light armor,Armor,Blue|Sun,category,412487,owned sun-first
+/page/Item:Armor_of_the_Amok,6,Light armor,Armor,Blue,category,412487,owned
+/page/Item:Assassin_Initiate%27s_Leathers_(level_13),13,Light armor,Armor,Blue,category,412487,owned
+/page/Item:Assassin_Initiate%27s_Leathers_(level_14),14,Light armor,Armor,Blue,category,412487,owned
+/page/Item:Assassin_Initiate%27s_Leathers_(level_15),15,Light armor,Armor,Blue,category,412487,owned
+/page/Item:Azurescale_Armor,10,Light armor,Armor,Blue|Sun,category,412487,owned sun-first
+/page/Item:Breastplate_of_Vol,14,Light armor,Armor,Blue,category,412487,owned
+/page/Item:Calamity%27s_Carapace,2,Light armor,Armor,Blue,category,412487,owned
+/page/Item:Chain_Shirt_of_Toppling_(level_12),12,Light armor,Armor,Blue|Sun,category,412487,owned sun-first
+/page/Item:Chain_Shirt_of_Toppling_(level_16),16,Light armor,Armor,Blue|Sun,category,412487,owned sun-first
+/page/Item:Chain_Shirt_of_Toppling_(level_20),20,Light armor,Armor,Green|Colorless|Sun,category,412487,owned sun-first
+/page/Item:Chain_Shirt_of_Toppling_(level_24),24,Light armor,Armor,Green|Colorless|Sun,category,412487,owned sun-first
+/page/Item:Chain_Shirt_of_Toppling_(level_28),28,Light armor,Armor,Green|Colorless|Sun,category,412487,owned sun-first
+/page/Item:Chain_Shirt_of_Toppling_(level_32),32,Light armor,Armor,Green|Colorless|Sun,category,412487,owned sun-first
+/page/Item:Chain_Shirt_of_Toppling_(level_36),36,Light armor,Armor,Green|Colorless|Sun,category,412487,owned sun-first
+/page/Item:Chain_Shirt_of_Toppling_(level_4),4,Light armor,Armor,Blue|Sun,category,412487,owned sun-first
+/page/Item:Chain_Shirt_of_Toppling_(level_8),8,Light armor,Armor,Blue|Sun,category,412487,owned sun-first
+/page/Item:Chain_of_Conviction,16,Light armor,Armor,Green|Colorless,category,412487,owned
+/page/Item:Chainmail_of_the_First_Snow,29,Light armor,Armor,Green,category,412487,owned
+/page/Item:Cook%27s_Coat,18,Light armor,Armor,Blue,category,412487,owned
+/page/Item:Crimson_Chain,12,Light armor,Armor,Green,category,412487,owned
+/page/Item:Crisis_Mail,13,Light armor,Armor,Blue|Sun,category,412487,owned sun-first
+/page/Item:Desecrated_Leathers,12,Light armor,Armor,Blue,category,412487,owned
+/page/Item:Dink%27s_Leather_Wraps,1,Light armor,Armor,Blue,category,412487,owned
+/page/Item:Dinosaur_Bone_Mail,31,Light armor,Armor,Green|Blue,category,412487,owned socket tail
+/page/Item:Downcast_Vest,8,Light armor,Armor,Blue|Sun,category,412487,owned sun-first tail
+/page/Item:Drow_Outrunner_Armor,15,Light armor,Armor,Blue|Green,category,412487,socket list hold
+/page/Item:Duelist%27s_Leathers_(level_12),12,Light armor,Armor,Blue,category,412487,owned
+/page/Item:Duelist%27s_Leathers_(level_16),16,Light armor,Armor,Blue,category,412487,owned
+/page/Item:Duelist%27s_Leathers_(level_4),4,Light armor,Armor,Blue,category,412487,owned
+/page/Item:Duelist%27s_Leathers_(level_8),8,Light armor,Armor,Blue,category,412487,owned
+/page/Item:Duergarcraft_Chain,11,Light armor,Armor,Blue|Sun,category,412487,owned sun-first tail
+/page/Item:Elemental_Mithral_Breastplate,8,Light armor,Armor,Green|Yellow,category,412487,owned
+/page/Item:Elven_Chain,6,Light armor,Armor,Blue,category,412487,owned
+/page/Item:Epic_Arcane_Armor,26,Light armor,Armor,Green,category,412487,owned
+/page/Item:Epic_Crisis_Mail,27,Light armor,Armor,Green|Colorless|Sun,category,412487,owned sun-first
+/page/Item:Epic_Demon_Scale_Armor,20,Light armor,Armor,Blue,category,412487,owned
+/page/Item:Epic_Duelist%27s_Leathers_(level_20),20,Light armor,Armor,Blue,category,412487,owned
+/page/Item:Epic_Duelist%27s_Leathers_(level_24),24,Light armor,Armor,Blue,category,412487,owned
+/page/Item:Epic_Duelist%27s_Leathers_(level_28),28,Light armor,Armor,Blue,category,412487,owned
+/page/Item:Epic_Illicit_Warding_Armor,25,Light armor,Armor,Blue,category,412487,owned
+/page/Item:Epic_Infested_Chainmail,20,Light armor,Armor,Blue|Colorless,category,412487,owned
+/page/Item:Epic_Kundarak_Delving_Suit,20,Light armor,Armor,Colorless|Blue,category,412487,socket list hold
+/page/Item:Epic_Marilith_Chain,20,Light armor,Armor,Blue,category,412487,owned
+/page/Item:Epic_Mummy_Wrappings,20,Light armor,Armor,Blue,category,412487,owned
+/page/Item:Epic_Rakshasa_Hide,20,Light armor,Armor,Blue,category,412487,owned
+/page/Item:Epic_Red_Dragonhide_Armor,20,Light armor,Armor,Colorless|Blue,category,412487,socket list hold
+/page/Item:Epic_Silken_Mail,20,Light armor,Armor,Colorless|Blue,category,412487,socket list hold
+/page/Item:Epic_Smuggler%27s_Gear,20,Light armor,Armor,Green,category,412487,owned
+/page/Item:Epic_Templar%27s_Leather,23,Light armor,Armor,Blue,category,412487,owned
+/page/Item:Epic_Tourney_Armor,20,Light armor,Armor,Colorless|Blue,category,412487,socket list hold
+/page/Item:Epic_Utility_Vest,20,Light armor,Armor,Blue,category,412487,owned
+/page/Item:Epic_Vulkoorim_Fighting_Leathers,20,Light armor,Armor,Colorless|Blue,category,412487,socket list hold
+/page/Item:Faded_Leathers,1,Light armor,Armor,Blue,category,412487,owned
+/page/Item:Fencer%27s_Garb,8,Light armor,Armor,Blue,category,412487,owned
+/page/Item:Feycraft_Mail,17,Light armor,Armor,Blue,category,412487,owned
+/page/Item:Flawless_Black_Dragonhide_Armor,25,Light armor,Armor,Blue,category,412487,owned
+/page/Item:Flawless_Blue_Dragonhide_Armor,25,Light armor,Armor,Blue,category,412487,owned
+/page/Item:Flawless_White_Dragonhide_Armor,25,Light armor,Armor,Blue,category,412487,owned
+/page/Item:Gerard%27s_Mail,1,Light armor,Armor,Blue,category,412487,owned
+/page/Item:Gnashtooth_Piecemail_Chain,2,Light armor,Armor,Blue,category,412487,owned
+/page/Item:Gravekeeper%27s_Vest,8,Light armor,Armor,Blue|Sun,category,412487,owned sun-first tail
+/page/Item:Graz%27zt%27s_Habiliment,15,Light armor,Armor,Blue,category,412487,owned
+/page/Item:Great_Forge_Chain,11,Light armor,Armor,Blue|Sun,category,412487,owned sun-first tail
+/page/Item:Hide_of_the_Hunter,29,Light armor,Armor,Green|Blue,category,412487,owned
+/page/Item:Illicit_Warding_Armor,6,Light armor,Armor,Blue,category,412487,owned
+/page/Item:Infested_Chainmail,4,Light armor,Armor,Blue,category,412487,owned
+/page/Item:Ironweave_Tunic,6,Light armor,Armor,Blue,category,412487,owned
+/page/Item:Jadescale_Armor,10,Light armor,Armor,Blue|Sun,category,412487,owned sun-first
+/page/Item:Jetscale_Armor,10,Light armor,Armor,Blue|Sun,category,412487,owned sun-first
+/page/Item:Kindred_Spirit,10,Light armor,Armor,Blue,category,412487,owned
+/page/Item:Kobold_Admiral%27s_Uniform,4,Light armor,Armor,Blue,category,412487,owned
+/page/Item:Lamordian_Vest,8,Light armor,Armor,Blue|Sun,category,412487,owned sun-first tail
+/page/Item:Leathers_of_the_Celestial_Archer,27,Light armor,Armor,Blue|Green,category,412487,socket list hold
+/page/Item:Leathers_of_the_Celestial_Avenger,27,Light armor,Armor,Blue|Green,category,412487,socket list hold
+/page/Item:Leathers_of_the_Celestial_Sage,27,Light armor,Armor,Blue|Green,category,412487,socket list hold
+/page/Item:Legendary_Allegience_of_the_Wild_Hunt,29,Light armor,Armor,Green,category,412487,owned
+/page/Item:Legendary_Armor_of_Moonlight,33,Light armor,Armor,Green|Colorless|Sun,category,412487,owned sun-first
+/page/Item:Legendary_Armor_of_Sunlight,33,Light armor,Armor,Green|Colorless|Sun,category,412487,owned sun-first
+/page/Item:Legendary_Azurescale_Armor,34,Light armor,Armor,Green|Colorless|Sun,category,412487,owned sun-first
+/page/Item:Legendary_Cook%27s_Coat,32,Light armor,Armor,Green|Colorless,category,412487,owned
+/page/Item:Legendary_Crimson_Chain,31,Light armor,Armor,Green|Colorless,category,412487,owned
+/page/Item:Legendary_Demon_Scale_Armor,30,Light armor,Armor,Green|Blue,category,412487,owned
+/page/Item:Legendary_Downcast_Vest,34,Light armor,Armor,Green|Colorless|Sun,category,412487,owned sun-first tail
+/page/Item:Legendary_Drow_Outrunner_Armor,28,Light armor,Armor,Blue|Green,category,412487,socket list hold
+/page/Item:Legendary_Duelist%27s_Leathers_(level_32),32,Light armor,Armor,Blue,category,412487,owned
+/page/Item:Legendary_Duelist%27s_Leathers_(level_36),36,Light armor,Armor,Blue,category,412487,owned
+/page/Item:Legendary_Duergarcraft_Chain,35,Light armor,Armor,Green|Colorless|Sun,category,412487,owned sun-first tail
+/page/Item:Legendary_Feycraft_Mail,29,Light armor,Armor,Green,category,412487,owned
+/page/Item:Legendary_Gravekeeper%27s_Vest,34,Light armor,Armor,Green|Colorless|Sun,category,412487,owned sun-first tail
+/page/Item:Legendary_Graz%27zt%27s_Habiliment,28,Light armor,Armor,Blue,category,412487,owned
+/page/Item:Legendary_Great_Forge_Chain,35,Light armor,Armor,Green|Colorless|Sun,category,412487,owned sun-first tail
+/page/Item:Legendary_Infested_Chainmail,30,Light armor,Armor,Blue|Green,category,412487,socket list hold
+/page/Item:Legendary_Jadescale_Armor,34,Light armor,Armor,Green|Colorless|Sun,category,412487,owned sun-first
+/page/Item:Legendary_Jetscale_Armor,34,Light armor,Armor,Green|Colorless|Sun,category,412487,owned sun-first
+/page/Item:Legendary_Kindred_Spirit,29,Light armor,Armor,Blue,category,412487,owned
+/page/Item:Legendary_Kundarak_Delving_Suit,30,Light armor,Armor,Colorless|Blue,category,412487,socket list hold
+/page/Item:Legendary_Lamordian_Vest,34,Light armor,Armor,Green|Colorless|Sun,category,412487,owned sun-first tail
+/page/Item:Legendary_Light_Armor_of_the_Artblade,33,Light armor,Armor,Green|Colorless|Sun,category,412487,owned sun-first
+/page/Item:Legendary_Light_Armor_of_the_Black_Earth,31,Light armor,Armor,Green,category,412487,owned
+/page/Item:Legendary_Light_Armor_of_the_Crownblade,33,Light armor,Armor,Green|Colorless|Sun,category,412487,owned sun-first
+/page/Item:Legendary_Light_Armor_of_the_Crushing_Wave,31,Light armor,Armor,Green,category,412487,owned
+/page/Item:Legendary_Light_Armor_of_the_Eternal_Flame,31,Light armor,Armor,Green,category,412487,owned
+/page/Item:Legendary_Light_Armor_of_the_Howling_Hatred,31,Light armor,Armor,Green,category,412487,owned
+/page/Item:Legendary_Light_Armor_of_the_Warblade,33,Light armor,Armor,Green|Colorless|Sun,category,412487,owned sun-first
+/page/Item:Legendary_Manaweave_Armor,31,Light armor,Armor,Green|Colorless,category,412487,owned
+/page/Item:Legendary_Marilith_Chain,30,Light armor,Armor,Green|Blue,category,412487,owned
+/page/Item:Legendary_Mist-laden_Vestment,29,Light armor,Armor,Green,category,412487,owned
+/page/Item:Legendary_Mummy_Wrappings,30,Light armor,Armor,Colorless|Blue,category,412487,socket list hold
+/page/Item:Legendary_Palescale_Armor,34,Light armor,Armor,Green|Colorless|Sun,category,412487,owned sun-first
+/page/Item:Legendary_Rakshasa_Hide,30,Light armor,Armor,Blue,category,412487,owned
+/page/Item:Legendary_Red_Dragonhide_Armor,30,Light armor,Armor,Colorless|Blue,category,412487,socket list hold
+/page/Item:Legendary_Researcher%27s_Leathers,29,Light armor,Armor,Green,category,412487,owned
+/page/Item:Legendary_Scarletscale_Armor,34,Light armor,Armor,Green|Colorless|Sun,category,412487,owned sun-first
+/page/Item:Legendary_Silken_Mail,30,Light armor,Armor,Colorless|Blue,category,412487,socket list hold
+/page/Item:Legendary_Smuggler%27s_Gear,30,Light armor,Armor,Green,category,412487,owned
+/page/Item:Legendary_Snakeskin_Vest,31,Light armor,Armor,Blue|Colorless,category,412487,owned
+/page/Item:Legendary_Tanaroa_Sneaking_Suit,31,Light armor,Armor,Green|Colorless,category,412487,owned
+/page/Item:Legendary_The_Shadow_King%27s_Cruelty,35,Light armor,Armor,Green|Colorless|Sun,category,412487,owned sun-first tail
+/page/Item:Legendary_Tourney_Armor,30,Light armor,Armor,Colorless|Blue,category,412487,socket list hold
+/page/Item:Legendary_University_Bulwark%27s_Reinforced_Shirt,32,Light armor,Armor,Green|Colorless,category,412487,owned socket tail
+/page/Item:Legendary_University_Spellshield%27s_Reinforced_Shirt,32,Light armor,Armor,Green|Colorless,category,412487,owned socket tail
+/page/Item:Legendary_Utility_Vest,30,Light armor,Armor,Blue,category,412487,owned
+/page/Item:Legendary_Vulkoorim_Fighting_Leathers,30,Light armor,Armor,Colorless|Blue,category,412487,socket list hold
+/page/Item:Legendary_Wildcard,29,Light armor,Armor,Green,category,412487,owned
+/page/Item:Legendary_Wildwood_Vest,29,Light armor,Armor,Green,category,412487,owned
+/page/Item:Lhor-Tragu%27s_Shadowed_Armor,6,Light armor,Armor,Blue,category,412487,owned
+/page/Item:Light_Armor_of_the_Artblade,13,Light armor,Armor,Blue|Sun,category,412487,owned sun-first
+/page/Item:Light_Armor_of_the_Artblade%27s_Reflection,33,Light armor,Armor,Green|Colorless|Sun,category,412487,owned sun-first
+/page/Item:Light_Armor_of_the_Black_Earth,8,Light armor,Armor,Green,category,412487,owned
+/page/Item:Light_Armor_of_the_Crownblade,13,Light armor,Armor,Blue|Sun,category,412487,owned sun-first
+/page/Item:Light_Armor_of_the_Crownblade%27s_Reflection,33,Light armor,Armor,Green|Colorless|Sun,category,412487,owned sun-first
+/page/Item:Light_Armor_of_the_Crushing_Wave,8,Light armor,Armor,Green,category,412487,owned
+/page/Item:Light_Armor_of_the_Eternal_Flame,8,Light armor,Armor,Green,category,412487,owned
+/page/Item:Light_Armor_of_the_Howling_Hatred,8,Light armor,Armor,Green,category,412487,owned
+/page/Item:Light_Armor_of_the_Warblade,13,Light armor,Armor,Blue|Sun,category,412487,owned sun-first
+/page/Item:Light_Armor_of_the_Warblade%27s_Reflection,33,Light armor,Armor,Green|Colorless|Sun,category,412487,owned sun-first
+/page/Item:Madooroh%27s_Vest,1,Light armor,Armor,Blue,category,412487,owned
+/page/Item:Manaweave_Armor,7,Light armor,Armor,Green,category,412487,owned
+/page/Item:Mist-laden_Vestment,10,Light armor,Armor,Green,category,412487,owned
+/page/Item:Mummy_Wrappings,10,Light armor,Armor,Blue,category,412487,owned
+/page/Item:Mythic_Arcane_Armor,26,Light armor,Armor,Green,category,412487,owned
+/page/Item:Nightforge_Mesh,8,Light armor,Armor,Blue|Colorless,category,412487,owned
+/page/Item:Oilskin_Tunic,8,Light armor,Armor,Green|Colorless,category,412487,owned
+/page/Item:Palescale_Armor,10,Light armor,Armor,Blue|Sun,category,412487,owned sun-first
+/page/Item:Researcher%27s_Leathers,17,Light armor,Armor,Blue,category,412487,owned
+/page/Item:Resonant_Guard_Suit,8,Light armor,Armor,Blue,category,412487,owned
+/page/Item:Scales_of_Surety,16,Light armor,Armor,Green|Colorless,category,412487,owned
+/page/Item:Scarletscale_Armor,10,Light armor,Armor,Blue|Sun,category,412487,owned sun-first
+/page/Item:Shadow_Dragonhide_Armor,26,Light armor,Armor,Blue,category,412487,owned
+/page/Item:Silken_Mail,10,Light armor,Armor,Blue,category,412487,owned
+/page/Item:Smuggler%27s_Gear,3,Light armor,Armor,Green,category,412487,owned
+/page/Item:Snakeskin_Vest,8,Light armor,Armor,Blue,category,412487,owned
+/page/Item:Splinterskull_Chainmail,6,Light armor,Armor,Blue,category,412487,owned
+/page/Item:Stinkpelt%27s_Hide,10,Light armor,Armor,Green|Colorless,category,412487,owned
+/page/Item:Stonedust_Chain,2,Light armor,Armor,Blue,category,412487,owned
+/page/Item:Stonedust_Leather,2,Light armor,Armor,Blue,category,412487,owned
+/page/Item:Tanaroa_Sneaking_Suit,7,Light armor,Armor,Green,category,412487,owned
+/page/Item:Templar%27s_Leather,2,Light armor,Armor,Blue,category,412487,owned
+/page/Item:The_Grey_Leathers,17,Light armor,Armor,Blue,category,412487,owned
+/page/Item:The_Leaf_Mail,5,Light armor,Armor,Blue,category,412487,owned
+/page/Item:The_Legendary_Grey_Leathers,29,Light armor,Armor,Green,category,412487,owned
+/page/Item:The_Legendary_Leaf_Mail,29,Light armor,Armor,Green,category,412487,owned
+/page/Item:The_Legendary_Lotus_Mail,29,Light armor,Armor,Green,category,412487,owned
+/page/Item:The_Lotus_Mail,5,Light armor,Armor,Blue,category,412487,owned
+/page/Item:The_Shadow_King%27s_Cruelty,11,Light armor,Armor,Blue|Sun,category,412487,owned sun-first tail
+/page/Item:Thuranni_Stalker%27s_Mail,6,Light armor,Armor,Blue,category,412487,owned
+/page/Item:Tourney_Armor,10,Light armor,Armor,Blue|Colorless,category,412487,owned
+/page/Item:University_Bulwark%27s_Reinforced_Shirt,18,Light armor,Armor,Blue,category,412487,owned socket tail
+/page/Item:University_Spellshield%27s_Reinforced_Shirt,18,Light armor,Armor,Blue,category,412487,owned socket tail
+/page/Item:Utility_Vest,4,Light armor,Armor,Blue,category,412487,owned
+/page/Item:Vestments_of_Ravenloft,28,Light armor,Armor,Blue|Green,category,412487,socket list hold
+/page/Item:Vulkoorim_Fighting_Leathers,10,Light armor,Armor,Blue,category,412487,owned
+/page/Item:Wayfinder%27s_Armor,2,Light armor,Armor,Blue,category,412487,owned
+/page/Item:Wildcard,15,Light armor,Armor,Blue,category,412487,owned
+/page/Item:Wildwood_Vest,15,Light armor,Armor,Blue,category,412487,owned
+/page/Item:Wraith%27s_Skin,6,Light armor,Armor,Colorless,category,412487,owned
+/page/Item:Bittersnow,5,Docents,Armor,Blue|Yellow,category,412496,socket list hold
+/page/Item:Blademark%27s_Docent,5,Docents,Armor,Blue,category,412496,owned
+/page/Item:Brightsun,5,Docents,Armor,Blue|Yellow,category,412496,socket list hold
+/page/Item:Brilliant_Docent_of_the_Dawn,8,Docents,Armor,Blue,category,412496,owned
+/page/Item:Clearwater,5,Docents,Armor,Blue|Yellow,category,412496,socket list hold
+/page/Item:Crisis_Core,13,Docents,Armor,Blue|Sun,category,412496,owned sun-first
+/page/Item:Crystalline_Cacophony,6,Docents,Armor,Blue,category,412496,owned
+/page/Item:Cyran_Guard_(level_26),26,Docents,Armor,Green|Colorless,category,412496,owned
+/page/Item:Cyran_Guard_(level_27),27,Docents,Armor,Green|Colorless,category,412496,owned
+/page/Item:Cyran_Guard_(level_28),28,Docents,Armor,Green|Colorless,category,412496,owned
+/page/Item:Darkmoss,5,Docents,Armor,Blue|Yellow,category,412496,socket list hold
+/page/Item:Diabolist%27s_Docent,4,Docents,Armor,Blue,category,412496,owned
+/page/Item:Dinosaur_Bone_Docent,31,Docents,Armor,Green|Blue,category,412496,owned socket tail
+/page/Item:Disc_of_Acid_Warding,4,Docents,Armor,Blue,category,412496,owned
+/page/Item:Disc_of_Enhancement,6,Docents,Armor,Blue|Colorless,category,412496,owned
+/page/Item:Docent_of_Acid,6,Docents,Armor,Green,category,412496,owned
+/page/Item:Docent_of_Blood,4,Docents,Armor,Blue,category,412496,owned
+/page/Item:Docent_of_Corpsecraft,12,Docents,Armor,Green,category,412496,owned
+/page/Item:Docent_of_Defense,10,Docents,Armor,Blue,category,412496,owned
+/page/Item:Docent_of_Insight,14,Docents,Armor,Green,category,412496,owned
+/page/Item:Docent_of_Moonlight,13,Docents,Armor,Blue|Sun,category,412496,owned sun-first
+/page/Item:Docent_of_Quickening,12,Docents,Armor,Blue,category,412496,owned
+/page/Item:Docent_of_Sunlight,13,Docents,Armor,Blue|Sun,category,412496,owned sun-first
+/page/Item:Docent_of_the_Artblade,13,Docents,Armor,Blue|Sun,category,412496,owned sun-first
+/page/Item:Docent_of_the_Artblade%27s_Reflection,33,Docents,Armor,Green|Colorless|Sun,category,412496,owned sun-first
+/page/Item:Docent_of_the_Celestial_Avenger,27,Docents,Armor,Yellow|Green,category,412496,socket list hold
+/page/Item:Docent_of_the_Celestial_Sage,27,Docents,Armor,Green|Yellow,category,412496,owned
+/page/Item:Docent_of_the_Claw,16,Docents,Armor,Green|Colorless,category,412496,owned
+/page/Item:Docent_of_the_Crownblade,13,Docents,Armor,Blue|Sun,category,412496,owned sun-first
+/page/Item:Docent_of_the_Crownblade%27s_Reflection,33,Docents,Armor,Green|Colorless|Sun,category,412496,owned sun-first
+/page/Item:Docent_of_the_Flames,16,Docents,Armor,Green|Colorless,category,412496,owned
+/page/Item:Docent_of_the_Locus,7,Docents,Armor,Blue,category,412496,owned
+/page/Item:Docent_of_the_Tomb,6,Docents,Armor,Colorless,category,412496,owned
+/page/Item:Docent_of_the_Warblade,13,Docents,Armor,Blue|Sun,category,412496,owned sun-first
+/page/Item:Docent_of_the_Warblade%27s_Reflection,33,Docents,Armor,Green|Colorless|Sun,category,412496,owned sun-first
+/page/Item:Downcast_Docent,8,Docents,Armor,Blue|Sun,category,412496,owned sun-first tail
+/page/Item:Dreadcursed_Defender,10,Docents,Armor,Blue,category,412496,owned
+/page/Item:Duergarcraft_Docent,11,Docents,Armor,Blue|Sun,category,412496,owned sun-first tail
+/page/Item:Dusk,8,Docents,Armor,Blue,category,412496,owned
+/page/Item:Emissary%27s_Stone,10,Docents,Armor,Green,category,412496,owned
+/page/Item:Enigma_Core,15,Docents,Armor,Blue,category,412496,owned
+/page/Item:Entropic_Heartstone,15,Docents,Armor,Green,category,412496,owned
+/page/Item:Epic_Blademark%27s_Docent,20,Docents,Armor,Colorless|Blue,category,412496,socket list hold
+/page/Item:Epic_Crisis_Core,27,Docents,Armor,Green|Colorless|Sun,category,412496,owned sun-first
+/page/Item:Epic_Crystalline_Cacophony,25,Docents,Armor,Blue,category,412496,owned
+/page/Item:Epic_Diabolist%27s_Docent,20,Docents,Armor,Blue|Colorless,category,412496,owned
+/page/Item:Epic_Docent_of_Grace,20,Docents,Armor,Colorless|Blue,category,412496,socket list hold
+/page/Item:Epic_Docent_of_Insight,28,Docents,Armor,Green,category,412496,owned
+/page/Item:Epic_Docent_of_the_Tomb,25,Docents,Armor,Colorless,category,412496,owned
+/page/Item:Epic_Flamekeep_Docent,23,Docents,Armor,Blue,category,412496,owned
+/page/Item:Epic_Red_Dragonscale_Docent,20,Docents,Armor,Colorless|Blue,category,412496,socket list hold
+/page/Item:Epic_Saltiron_Docent,20,Docents,Armor,Blue|Yellow,category,412496,socket list hold
+/page/Item:Epic_Stone_Exoskeleton,26,Docents,Armor,Green,category,412496,owned
+/page/Item:Epic_Templar%27s_Docent,20,Docents,Armor,Blue,category,412496,owned
+/page/Item:Essence_of_the_Scout,6,Docents,Armor,Blue,category,412496,owned
+/page/Item:Executioner%27s_Docent,8,Docents,Armor,Green,category,412496,owned socket tail
+/page/Item:Filtration_Module,8,Docents,Armor,Blue,category,412496,owned
+/page/Item:Firestalker_Docent,7,Docents,Armor,Blue,category,412496,owned
+/page/Item:Flamekeep_Docent,2,Docents,Armor,Blue,category,412496,owned
+/page/Item:Flawless_Black_Dragonscale_Docent,25,Docents,Armor,Blue,category,412496,owned
+/page/Item:Flawless_Blue_Dragonscale_Docent,25,Docents,Armor,Blue,category,412496,owned
+/page/Item:Flawless_White_Dragonscale_Docent,25,Docents,Armor,Blue,category,412496,owned
+/page/Item:Frostflame_Docent,12,Docents,Armor,Blue,category,412496,owned
+/page/Item:Glass_Heart,17,Docents,Armor,Blue,category,412496,owned
+/page/Item:Gorgon_Docent,8,Docents,Armor,Blue,category,412496,owned
+/page/Item:Gravekeeper%27s_Docent,8,Docents,Armor,Blue|Sun,category,412496,owned sun-first tail
+/page/Item:Great_Forge_Docent,11,Docents,Armor,Blue|Sun,category,412496,owned sun-first tail
+/page/Item:Heartwood,15,Docents,Armor,Green,category,412496,owned
+/page/Item:Ironheart,15,Docents,Armor,Blue,category,412496,owned
+/page/Item:Lamordian_Docent,8,Docents,Armor,Blue|Sun,category,412496,owned sun-first tail
+/page/Item:Legendary_Bittersnow,29,Docents,Armor,Blue|Green,category,412496,socket list hold
+/page/Item:Legendary_Blademark%27s_Docent,30,Docents,Armor,Colorless|Blue,category,412496,socket list hold
+/page/Item:Legendary_Brightsun,29,Docents,Armor,Blue|Green,category,412496,socket list hold
+/page/Item:Legendary_Clearwater,29,Docents,Armor,Blue|Green,category,412496,socket list hold
+/page/Item:Legendary_Darkmoss,29,Docents,Armor,Blue|Green,category,412496,socket list hold
+/page/Item:Legendary_Diabolist%27s_Docent,30,Docents,Armor,Blue|Colorless,category,412496,owned
+/page/Item:Legendary_Docent_of_Grace,30,Docents,Armor,Colorless|Blue,category,412496,socket list hold
+/page/Item:Legendary_Docent_of_Moonlight,33,Docents,Armor,Green|Colorless|Sun,category,412496,owned sun-first
+/page/Item:Legendary_Docent_of_Sunlight,33,Docents,Armor,Green|Colorless|Sun,category,412496,owned sun-first
+/page/Item:Legendary_Docent_of_the_Artblade,33,Docents,Armor,Green|Colorless|Sun,category,412496,owned sun-first
+/page/Item:Legendary_Docent_of_the_Crownblade,33,Docents,Armor,Green|Colorless|Sun,category,412496,owned sun-first
+/page/Item:Legendary_Docent_of_the_Locus,31,Docents,Armor,Blue|Yellow,category,412496,socket list hold
+/page/Item:Legendary_Docent_of_the_Warblade,33,Docents,Armor,Green|Colorless|Sun,category,412496,owned sun-first
+/page/Item:Legendary_Downcast_Docent,34,Docents,Armor,Green|Colorless|Sun,category,412496,owned sun-first tail
+/page/Item:Legendary_Dreadcursed_Defender,29,Docents,Armor,Blue,category,412496,owned
+/page/Item:Legendary_Duergarcraft_Docent,35,Docents,Armor,Green|Colorless|Sun,category,412496,owned sun-first tail
+/page/Item:Legendary_Emissary%27s_Stone,28,Docents,Armor,Green,category,412496,owned
+/page/Item:Legendary_Enigma_Core,29,Docents,Armor,Green,category,412496,owned
+/page/Item:Legendary_Entropic_Heartstone,28,Docents,Armor,Green,category,412496,owned
+/page/Item:Legendary_Executioner%27s_Docent,28,Docents,Armor,Green,category,412496,owned socket tail
+/page/Item:Legendary_Firestalker_Docent,31,Docents,Armor,Blue|Yellow,category,412496,socket list hold
+/page/Item:Legendary_Frostflame_Docent,31,Docents,Armor,Blue,category,412496,owned
+/page/Item:Legendary_Glass_Heart,29,Docents,Armor,Green,category,412496,owned
+/page/Item:Legendary_Gorgon_Docent,31,Docents,Armor,Blue,category,412496,owned
+/page/Item:Legendary_Gravekeeper%27s_Docent,34,Docents,Armor,Green|Colorless|Sun,category,412496,owned sun-first tail
+/page/Item:Legendary_Great_Forge_Docent,35,Docents,Armor,Green|Colorless|Sun,category,412496,owned sun-first tail
+/page/Item:Legendary_Heartwood,28,Docents,Armor,Green,category,412496,owned
+/page/Item:Legendary_Ironheart,29,Docents,Armor,Green,category,412496,owned
+/page/Item:Legendary_Lamordian_Docent,34,Docents,Armor,Green|Colorless|Sun,category,412496,owned sun-first tail
+/page/Item:Legendary_Memory_of_Fine_Regalia,29,Docents,Armor,Green,category,412496,owned
+/page/Item:Legendary_Memory_of_Hiding_in_Darkness,29,Docents,Armor,Green,category,412496,owned
+/page/Item:Legendary_Plasma_Core,29,Docents,Armor,Green,category,412496,owned
+/page/Item:Legendary_Red_Dragonscale_Docent,30,Docents,Armor,Colorless|Blue,category,412496,socket list hold
+/page/Item:Legendary_Saltiron_Docent,30,Docents,Armor,Blue|Yellow,category,412496,socket list hold
+/page/Item:Legendary_Scale-Stone_of_Avarice,28,Docents,Armor,Blue,category,412496,owned
+/page/Item:Legendary_Scale-Stone_of_Malice,28,Docents,Armor,Green,category,412496,owned
+/page/Item:Legendary_Sinsoul,29,Docents,Armor,Green,category,412496,owned
+/page/Item:Legendary_Templar%27s_Docent,30,Docents,Armor,Blue,category,412496,owned
+/page/Item:Legendary_Umbral_Soul,29,Docents,Armor,Green,category,412496,owned
+/page/Item:Legendary_University_Bulwark%27s_Docent,32,Docents,Armor,Green|Colorless,category,412496,owned socket tail
+/page/Item:Legendary_University_Spellshield%27s_Docent,32,Docents,Armor,Green|Colorless,category,412496,owned socket tail
+/page/Item:Legendary_Wildheart,29,Docents,Armor,Green,category,412496,owned
+/page/Item:Lost_Docent_of_the_Mastermind,2,Docents,Armor,Blue,category,412496,owned
+/page/Item:Memory_of_Fine_Regalia,10,Docents,Armor,Green,category,412496,owned
+/page/Item:Memory_of_Hiding_in_Darkness,10,Docents,Armor,Green,category,412496,owned
+/page/Item:Memory_of_a_Tailor%27s_Duress,28,Docents,Armor,Blue|Green,category,412496,socket list hold
+/page/Item:Nightforge_Docent,8,Docents,Armor,Blue|Colorless,category,412496,owned
+/page/Item:Plasma_Core,15,Docents,Armor,Blue,category,412496,owned
+/page/Item:Quorforged_Docent_of_Victory_(level_12),12,Docents,Armor,Blue|Sun,category,412496,owned sun-first
+/page/Item:Quorforged_Docent_of_Victory_(level_16),16,Docents,Armor,Blue|Sun,category,412496,owned sun-first
+/page/Item:Quorforged_Docent_of_Victory_(level_20),20,Docents,Armor,Green|Colorless|Sun,category,412496,owned sun-first
+/page/Item:Quorforged_Docent_of_Victory_(level_24),24,Docents,Armor,Green|Colorless|Sun,category,412496,owned sun-first
+/page/Item:Quorforged_Docent_of_Victory_(level_28),28,Docents,Armor,Green|Colorless|Sun,category,412496,owned sun-first
+/page/Item:Quorforged_Docent_of_Victory_(level_32),32,Docents,Armor,Green|Colorless|Sun,category,412496,owned sun-first
+/page/Item:Quorforged_Docent_of_Victory_(level_36),36,Docents,Armor,Green|Colorless|Sun,category,412496,owned sun-first
+/page/Item:Quorforged_Docent_of_Victory_(level_4),4,Docents,Armor,Blue|Sun,category,412496,owned sun-first
+/page/Item:Quorforged_Docent_of_Victory_(level_8),8,Docents,Armor,Blue|Sun,category,412496,owned sun-first
+/page/Item:Rough_Docent,1,Docents,Armor,Blue,category,412496,owned
+/page/Item:Saltiron_Docent,3,Docents,Armor,Blue,category,412496,owned
+/page/Item:Scale-Stone_of_Avarice,10,Docents,Armor,Blue,category,412496,owned
+/page/Item:Scale-Stone_of_Malice,10,Docents,Armor,Green,category,412496,owned
+/page/Item:Shadowscale_Docent,26,Docents,Armor,Blue,category,412496,owned
+/page/Item:Sinsoul,17,Docents,Armor,Blue,category,412496,owned
+/page/Item:Spellshield_Docent,2,Docents,Armor,Blue,category,412496,owned
+/page/Item:Sphere_of_Souls,29,Docents,Armor,Blue|Green,category,412496,socket list hold
+/page/Item:Splinterskull_Docent,6,Docents,Armor,Green,category,412496,owned
+/page/Item:Stone_Exoskeleton,18,Docents,Armor,Green,category,412496,owned
+/page/Item:Thick_Skin_(level_10),10,Docents,Armor,Green,category,412496,owned
+/page/Item:Thick_Skin_(level_15),15,Docents,Armor,Green,category,412496,owned
+/page/Item:Thick_Skin_(level_20),20,Docents,Armor,Green,category,412496,owned
+/page/Item:Thick_Skin_(level_25),25,Docents,Armor,Green,category,412496,owned
+/page/Item:Thick_Skin_(level_30),30,Docents,Armor,Green,category,412496,owned
+/page/Item:Thick_Skin_(level_5),5,Docents,Armor,Green,category,412496,owned
+/page/Item:Umbral_Soul,15,Docents,Armor,Blue,category,412496,owned
+/page/Item:University_Bulwark%27s_Docent,18,Docents,Armor,Blue,category,412496,owned socket tail
+/page/Item:University_Spellshield%27s_Docent,18,Docents,Armor,Blue,category,412496,owned socket tail
+/page/Item:Wildheart,15,Docents,Armor,Blue,category,412496,owned
+/page/Item:Argenti%27s_Armor,12,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Armor_of_Sunset,13,Heavy armor,Armor,Blue|Sun,category,535846,owned sun-first
+/page/Item:Armor_of_the_New_Moon,13,Heavy armor,Armor,Blue|Sun,category,535846,owned sun-first
+/page/Item:Armor_of_the_Unknown_Hero,2,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Blessed_Bulwark,15,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Bloodplate_Armor,8,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Bronze_Dragonscale_Plate,15,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Brutish_Cuirass,12,Heavy armor,Armor,Green,category,535846,owned
+/page/Item:Bulwark_of_True_Law,16,Heavy armor,Armor,Green,category,535846,owned
+/page/Item:Cavalry_Plate_(level_12),12,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Cavalry_Plate_(level_16),16,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Cavalry_Plate_(level_4),4,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Cavalry_Plate_(level_8),8,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Confiscated_Heavy_Mail,6,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Crisis_Plate,13,Heavy armor,Armor,Blue|Sun,category,535846,owned sun-first
+/page/Item:Dinosaur_Plate_Armor,31,Heavy armor,Armor,Green|Blue,category,535846,owned socket tail
+/page/Item:Downcast_Armor,8,Heavy armor,Armor,Blue|Sun,category,535846,owned sun-first tail
+/page/Item:Duergarcraft_Plate,11,Heavy armor,Armor,Blue|Sun,category,535846,owned sun-first tail
+/page/Item:Enforcer%27s_Plate,15,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Epic_Cavalry_Plate_(level_20),20,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Epic_Cavalry_Plate_(level_24),24,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Epic_Cavalry_Plate_(level_28),28,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Epic_Confiscated_Heavy_Mail,25,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Epic_Crisis_Plate,27,Heavy armor,Armor,Green|Colorless|Sun,category,535846,owned sun-first
+/page/Item:Epic_Frozen_Plate,20,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Epic_Full_Plate_of_the_Ringleader,20,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Epic_Infested_Armor,20,Heavy armor,Armor,Blue|Colorless,category,535846,owned
+/page/Item:Epic_Red_Dragonplate_Armor,20,Heavy armor,Armor,Colorless|Blue,category,535846,socket list hold
+/page/Item:Epic_Saltiron_Plate,20,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Epic_Stonemeld_Plate_Armor,20,Heavy armor,Armor,Colorless|Blue,category,535846,socket list hold
+/page/Item:Epic_Templar%27s_Mail,23,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Epic_Vambraces_of_Inner_Light,20,Heavy armor,Armor,Colorless|Blue,category,535846,socket list hold
+/page/Item:Executioner%27s_Platemail,8,Heavy armor,Armor,Green,category,535846,owned socket tail
+/page/Item:Firemouth%27s_Bulwark,7,Heavy armor,Armor,Green,category,535846,owned
+/page/Item:Flawless_Black_Dragonplate_Armor,25,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Flawless_Blue_Dragonplate_Armor,25,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Flawless_White_Dragonplate_Armor,25,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Full_Plate_of_Giants,8,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Full_Plate_of_the_Ringleader,4,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Gargoyle_Granite_Plate,4,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Gleaming_Adamantine_Plate,8,Heavy armor,Armor,Green,category,535846,owned
+/page/Item:Gorgon_Armor,8,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Grand_Ringmaster%27s_Plate_(level_12),12,Heavy armor,Armor,Blue|Sun,category,535846,owned sun-first
+/page/Item:Grand_Ringmaster%27s_Plate_(level_16),16,Heavy armor,Armor,Blue|Sun,category,535846,owned sun-first
+/page/Item:Grand_Ringmaster%27s_Plate_(level_20),20,Heavy armor,Armor,Green|Colorless|Sun,category,535846,owned sun-first
+/page/Item:Grand_Ringmaster%27s_Plate_(level_24),24,Heavy armor,Armor,Green|Colorless|Sun,category,535846,owned sun-first
+/page/Item:Grand_Ringmaster%27s_Plate_(level_28),28,Heavy armor,Armor,Green|Colorless|Sun,category,535846,owned sun-first
+/page/Item:Grand_Ringmaster%27s_Plate_(level_32),32,Heavy armor,Armor,Green|Colorless|Sun,category,535846,owned sun-first
+/page/Item:Grand_Ringmaster%27s_Plate_(level_36),36,Heavy armor,Armor,Green|Colorless|Sun,category,535846,owned sun-first
+/page/Item:Grand_Ringmaster%27s_Plate_(level_4),4,Heavy armor,Armor,Blue|Sun,category,535846,owned sun-first
+/page/Item:Grand_Ringmaster%27s_Plate_(level_8),8,Heavy armor,Armor,Blue|Sun,category,535846,owned sun-first
+/page/Item:Gravekeeper%27s_Armor,8,Heavy armor,Armor,Blue|Sun,category,535846,owned sun-first tail
+/page/Item:Great_Forge_Plate,11,Heavy armor,Armor,Blue|Sun,category,535846,owned sun-first tail
+/page/Item:Grudgebearer%27s_Plate,6,Heavy armor,Armor,Green,category,535846,owned
+/page/Item:Guard_of_the_Shogun,8,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Heavy_Armor_of_the_Artblade,13,Heavy armor,Armor,Blue|Sun,category,535846,owned sun-first
+/page/Item:Heavy_Armor_of_the_Artblade%27s_Reflection,33,Heavy armor,Armor,Green|Colorless|Sun,category,535846,owned sun-first
+/page/Item:Heavy_Armor_of_the_Black_Earth,8,Heavy armor,Armor,Green,category,535846,owned
+/page/Item:Heavy_Armor_of_the_Crownblade,13,Heavy armor,Armor,Blue|Sun,category,535846,owned sun-first
+/page/Item:Heavy_Armor_of_the_Crownblade%27s_Reflection,33,Heavy armor,Armor,Green|Colorless|Sun,category,535846,owned sun-first
+/page/Item:Heavy_Armor_of_the_Crushing_Wave,8,Heavy armor,Armor,Green,category,535846,owned
+/page/Item:Heavy_Armor_of_the_Eternal_Flame,8,Heavy armor,Armor,Green,category,535846,owned
+/page/Item:Heavy_Armor_of_the_Howling_Hatred,8,Heavy armor,Armor,Green,category,535846,owned
+/page/Item:Heavy_Armor_of_the_Warblade,13,Heavy armor,Armor,Blue|Sun,category,535846,owned sun-first
+/page/Item:Heavy_Armor_of_the_Warblade%27s_Reflection,33,Heavy armor,Armor,Green|Colorless|Sun,category,535846,owned sun-first
+/page/Item:Infested_Armor,4,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Lamordian_Armor,8,Heavy armor,Armor,Blue|Sun,category,535846,owned sun-first tail
+/page/Item:Legendary_Armor_of_Sunset,33,Heavy armor,Armor,Green|Colorless|Sun,category,535846,owned sun-first
+/page/Item:Legendary_Armor_of_the_New_Moon,33,Heavy armor,Armor,Green|Colorless|Sun,category,535846,owned sun-first
+/page/Item:Legendary_Blessed_Bulwark,29,Heavy armor,Armor,Green,category,535846,owned
+/page/Item:Legendary_Bronze_Dragonscale_Plate,29,Heavy armor,Armor,Green,category,535846,owned
+/page/Item:Legendary_Brutish_Cuirass,31,Heavy armor,Armor,Green|Colorless,category,535846,owned
+/page/Item:Legendary_Bulwark_of_True_Law,31,Heavy armor,Armor,Green,category,535846,owned
+/page/Item:Legendary_Cavalry_Plate_(level_32),32,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Legendary_Cavalry_Plate_(level_36),36,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Legendary_Downcast_Armor,34,Heavy armor,Armor,Green|Colorless|Sun,category,535846,owned sun-first tail
+/page/Item:Legendary_Duergarcraft_Plate,35,Heavy armor,Armor,Green|Colorless|Sun,category,535846,owned sun-first tail
+/page/Item:Legendary_Enforcer%27s_Plate,29,Heavy armor,Armor,Green,category,535846,owned
+/page/Item:Legendary_Executioner%27s_Platemail,28,Heavy armor,Armor,Green,category,535846,owned socket tail
+/page/Item:Legendary_Firemouth%27s_Bulwark,31,Heavy armor,Armor,Green|Colorless,category,535846,owned
+/page/Item:Legendary_Frozen_Plate,30,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Legendary_Full_Plate_of_the_Ringleader,30,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Legendary_Gorgon_Armor,31,Heavy armor,Armor,Blue|Colorless,category,535846,owned
+/page/Item:Legendary_Gravekeeper%27s_Armor,34,Heavy armor,Armor,Green|Colorless|Sun,category,535846,owned sun-first tail
+/page/Item:Legendary_Great_Forge_Plate,35,Heavy armor,Armor,Green|Colorless|Sun,category,535846,owned sun-first tail
+/page/Item:Legendary_Heavy_Armor_of_the_Artblade,33,Heavy armor,Armor,Green|Colorless|Sun,category,535846,owned sun-first
+/page/Item:Legendary_Heavy_Armor_of_the_Black_Earth,31,Heavy armor,Armor,Green,category,535846,owned
+/page/Item:Legendary_Heavy_Armor_of_the_Crownblade,33,Heavy armor,Armor,Green|Colorless|Sun,category,535846,owned sun-first
+/page/Item:Legendary_Heavy_Armor_of_the_Crushing_Wave,31,Heavy armor,Armor,Green,category,535846,owned
+/page/Item:Legendary_Heavy_Armor_of_the_Eternal_Flame,31,Heavy armor,Armor,Green,category,535846,owned
+/page/Item:Legendary_Heavy_Armor_of_the_Howling_Hatred,31,Heavy armor,Armor,Green,category,535846,owned
+/page/Item:Legendary_Heavy_Armor_of_the_Warblade,33,Heavy armor,Armor,Green|Colorless|Sun,category,535846,owned sun-first
+/page/Item:Legendary_Infested_Armor,30,Heavy armor,Armor,Blue|Green,category,535846,socket list hold
+/page/Item:Legendary_Lamordian_Armor,34,Heavy armor,Armor,Green|Colorless|Sun,category,535846,owned sun-first tail
+/page/Item:Legendary_Plate_of_the_Summer_Solstice,29,Heavy armor,Armor,Green,category,535846,owned
+/page/Item:Legendary_Plate_of_the_Winter_Solstice,29,Heavy armor,Armor,Green,category,535846,owned
+/page/Item:Legendary_Platemail_of_the_Barovian_Lord,29,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Legendary_Red_Dragonplate_Armor,30,Heavy armor,Armor,Colorless|Blue,category,535846,socket list hold
+/page/Item:Legendary_Saltiron_Plate,30,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Legendary_Scales_of_Avarice,28,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Legendary_Scales_of_Demogorgon,35,Heavy armor,Armor,Green|Colorless|Sun,category,535846,owned sun-first
+/page/Item:Legendary_Scales_of_the_Exile,29,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Legendary_Stonemeld_Plate_Armor,30,Heavy armor,Armor,Colorless|Blue,category,535846,socket list hold
+/page/Item:Legendary_University_Bulwark%27s_Platemail,32,Heavy armor,Armor,Green|Colorless,category,535846,owned socket tail
+/page/Item:Legendary_University_Spellshield%27s_Platemail,32,Heavy armor,Armor,Green|Colorless,category,535846,owned socket tail
+/page/Item:Legendary_Vambraces_of_Inner_Light,30,Heavy armor,Armor,Colorless|Blue,category,535846,socket list hold
+/page/Item:Legendary_Watch_Captain%27s_Platemail,29,Heavy armor,Armor,Green,category,535846,owned
+/page/Item:Nightforge_Plate,8,Heavy armor,Armor,Blue|Colorless,category,535846,owned
+/page/Item:No_Worries_(level_10),10,Heavy armor,Armor,Green,category,535846,owned
+/page/Item:No_Worries_(level_15),15,Heavy armor,Armor,Green,category,535846,owned
+/page/Item:No_Worries_(level_20),20,Heavy armor,Armor,Green,category,535846,owned
+/page/Item:No_Worries_(level_25),25,Heavy armor,Armor,Green,category,535846,owned
+/page/Item:No_Worries_(level_30),30,Heavy armor,Armor,Green,category,535846,owned
+/page/Item:No_Worries_(level_5),5,Heavy armor,Armor,Green,category,535846,owned
+/page/Item:Nullscale_Armor,28,Heavy armor,Armor,Blue|Green,category,535846,socket list hold
+/page/Item:Plate_of_the_Summer_Solstice,5,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Plate_of_the_Winter_Solstice,5,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Platemail_of_Strahd,28,Heavy armor,Armor,Blue|Green,category,535846,socket list hold
+/page/Item:Platemail_of_the_Barovian_Lord,10,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Platemail_of_the_Celestial_Avenger,27,Heavy armor,Armor,Blue|Green,category,535846,socket list hold
+/page/Item:Platemail_of_the_Celestial_Sage,27,Heavy armor,Armor,Blue|Green,category,535846,socket list hold
+/page/Item:Rough_Plate,1,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Saltiron_Plate,3,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Scales_of_Avarice,10,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Scales_of_Demogorgon,11,Heavy armor,Armor,Blue|Sun,category,535846,owned sun-first
+/page/Item:Scales_of_the_Exile,14,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Scavenged_Warplate,8,Heavy armor,Armor,Blue|Colorless,category,535846,owned
+/page/Item:Shadow_Dragonplate_Armor,26,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Shining_Adamantine_Plate,8,Heavy armor,Armor,Green,category,535846,owned
+/page/Item:Silverflame_Hauberk,6,Heavy armor,Armor,Blue|Colorless,category,535846,owned
+/page/Item:Stormscale,29,Heavy armor,Armor,Green,category,535846,owned
+/page/Item:Templar%27s_Mail,2,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Unfinished_Elemental_Platemail,2,Heavy armor,Armor,Green,category,535846,owned
+/page/Item:University_Bulwark%27s_Platemail,18,Heavy armor,Armor,Blue,category,535846,owned socket tail
+/page/Item:University_Spellshield%27s_Platemail,18,Heavy armor,Armor,Blue,category,535846,owned socket tail
+/page/Item:Vambraces_of_Inner_Light,10,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Warmaster_Halfplate,6,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Watch_Captain%27s_Platemail,15,Heavy armor,Armor,Blue,category,535846,owned
+/page/Item:Yogg-Ratha_Plate,6,Heavy armor,Armor,Green,category,535846,owned
+/page/Item:Armor_of_Midday,13,Medium armor,Armor,Blue|Sun,category,412492,owned sun-first
+/page/Item:Armor_of_Midnight,13,Medium armor,Armor,Blue|Sun,category,412492,owned sun-first
+/page/Item:Baphomet%27s_Brutality,11,Medium armor,Armor,Blue|Sun,category,412492,owned sun-first tail
+/page/Item:Bastion_of_Fealty,16,Medium armor,Armor,Green|Colorless,category,412492,owned
+/page/Item:Blessed_Vestments,15,Medium armor,Armor,Blue,category,412492,owned
+/page/Item:Breastplate_of_the_Celestial_Avenger,27,Medium armor,Armor,Yellow|Green,category,412492,socket list hold
+/page/Item:Breastplate_of_the_Celestial_Sage,27,Medium armor,Armor,Yellow|Green,category,412492,socket list hold
+/page/Item:Cladding_of_Dead_Leaves,29,Medium armor,Armor,Green,category,412492,owned
+/page/Item:Coat_of_Van_Richten,28,Medium armor,Armor,Blue|Green,category,412492,socket list hold
+/page/Item:Coat_of_the_Traveler,10,Medium armor,Armor,Blue,category,412492,owned
+/page/Item:Coat_of_the_Wanderer_(level_12),12,Medium armor,Armor,Blue|Sun,category,412492,owned sun-first
+/page/Item:Coat_of_the_Wanderer_(level_16),16,Medium armor,Armor,Blue|Sun,category,412492,owned sun-first
+/page/Item:Coat_of_the_Wanderer_(level_20),20,Medium armor,Armor,Green|Colorless|Sun,category,412492,owned sun-first
+/page/Item:Coat_of_the_Wanderer_(level_24),24,Medium armor,Armor,Green|Colorless|Sun,category,412492,owned sun-first
+/page/Item:Coat_of_the_Wanderer_(level_28),28,Medium armor,Armor,Green|Colorless|Sun,category,412492,owned sun-first
+/page/Item:Coat_of_the_Wanderer_(level_32),32,Medium armor,Armor,Green|Colorless|Sun,category,412492,owned sun-first
+/page/Item:Coat_of_the_Wanderer_(level_36),36,Medium armor,Armor,Green|Colorless|Sun,category,412492,owned sun-first
+/page/Item:Coat_of_the_Wanderer_(level_4),4,Medium armor,Armor,Blue|Sun,category,412492,owned sun-first
+/page/Item:Coat_of_the_Wanderer_(level_8),8,Medium armor,Armor,Blue|Sun,category,412492,owned sun-first
+/page/Item:Coldharbor_Cladding,6,Medium armor,Armor,Blue,category,412492,owned
+/page/Item:Commander_Vishral%27s_Dragonscale,16,Medium armor,Armor,Green,category,412492,owned
+/page/Item:Crisis_Scale,13,Medium armor,Armor,Blue|Sun,category,412492,owned sun-first
+/page/Item:Demonic_Breastplate,10,Medium armor,Armor,Colorless,category,412492,owned
+/page/Item:Deneith_Heavy_Chain,5,Medium armor,Armor,Blue,category,412492,owned
+/page/Item:Dinosaur_Scale_Plate,31,Medium armor,Armor,Green|Blue,category,412492,owned socket tail
+/page/Item:Domus%27_Cuirass,8,Medium armor,Armor,Blue,category,412492,owned
+/page/Item:Downcast_Gambeson,8,Medium armor,Armor,Blue|Sun,category,412492,owned sun-first tail
+/page/Item:Duergarcraft_Brigandine,11,Medium armor,Armor,Blue|Sun,category,412492,owned sun-first tail
+/page/Item:Emerald_Guard,16,Medium armor,Armor,Green|Colorless,category,412492,owned
+/page/Item:Enchanted_Darkleaf_Banded_Armor,8,Medium armor,Armor,Blue,category,412492,owned
+/page/Item:Enforcer%27s_Coat,15,Medium armor,Armor,Blue,category,412492,owned
+/page/Item:Epic_Coldharbor_Cladding,25,Medium armor,Armor,Blue,category,412492,owned
+/page/Item:Epic_Crisis_Scale,27,Medium armor,Armor,Green|Colorless|Sun,category,412492,owned sun-first
+/page/Item:Epic_Deneith_Heavy_Chain,20,Medium armor,Armor,Colorless|Blue,category,412492,socket list hold
+/page/Item:Epic_Infested_Scalemail,20,Medium armor,Armor,Blue|Colorless,category,412492,owned
+/page/Item:Epic_Privateer%27s_Leathers,20,Medium armor,Armor,Blue,category,412492,owned
+/page/Item:Epic_Red_Dragonscale_Armor,20,Medium armor,Armor,Colorless|Blue,category,412492,socket list hold
+/page/Item:Epic_Stinkpelt%27s_Hide,20,Medium armor,Armor,Blue,category,412492,owned
+/page/Item:Epic_Templar%27s_Bastion,20,Medium armor,Armor,Blue,category,412492,owned
+/page/Item:Epic_Templar%27s_Chain,23,Medium armor,Armor,Blue,category,412492,owned
+/page/Item:Flawless_Black_Dragonscale_Armor,25,Medium armor,Armor,Blue,category,412492,owned
+/page/Item:Flawless_Blue_Dragonscale_Armor,25,Medium armor,Armor,Blue,category,412492,owned
+/page/Item:Flawless_White_Dragonscale_Armor,25,Medium armor,Armor,Blue,category,412492,owned
+/page/Item:Gravekeeper%27s_Gambeson,8,Medium armor,Armor,Blue|Sun,category,412492,owned sun-first tail
+/page/Item:Great_Forge_Brigandine,11,Medium armor,Armor,Blue|Sun,category,412492,owned sun-first tail
+/page/Item:Hardened_Hide_Armor,17,Medium armor,Armor,Green,category,412492,owned
+/page/Item:Imbued_Darkleaf_Banded_Armor,8,Medium armor,Armor,Blue,category,412492,owned
+/page/Item:Infested_Scalemail,4,Medium armor,Armor,Blue,category,412492,owned
+/page/Item:Jinx%27s_Vexation,10,Medium armor,Armor,Blue,category,412492,owned
+/page/Item:Lamordian_Gambeson,8,Medium armor,Armor,Blue|Sun,category,412492,owned sun-first tail
+/page/Item:Legendary_Armor_of_Midday,33,Medium armor,Armor,Green|Colorless|Sun,category,412492,owned sun-first
+/page/Item:Legendary_Armor_of_Midnight,33,Medium armor,Armor,Green|Colorless|Sun,category,412492,owned sun-first
+/page/Item:Legendary_Baphomet%27s_Brutality,35,Medium armor,Armor,Green|Colorless|Sun,category,412492,owned sun-first tail
+/page/Item:Legendary_Blessed_Vestments,29,Medium armor,Armor,Green,category,412492,owned
+/page/Item:Legendary_Coat_of_the_Traveler,29,Medium armor,Armor,Blue,category,412492,owned
+/page/Item:Legendary_Commander_Vishral%27s_Dragonscale,31,Medium armor,Armor,Green,category,412492,owned
+/page/Item:Legendary_Deneith_Heavy_Chain,30,Medium armor,Armor,Colorless|Blue,category,412492,socket list hold
+/page/Item:Legendary_Downcast_Gambeson,34,Medium armor,Armor,Green|Colorless|Sun,category,412492,owned sun-first tail
+/page/Item:Legendary_Duergarcraft_Brigandine,35,Medium armor,Armor,Green|Colorless|Sun,category,412492,owned sun-first tail
+/page/Item:Legendary_Enforcer%27s_Coat,29,Medium armor,Armor,Green,category,412492,owned
+/page/Item:Legendary_Gravekeeper%27s_Gambeson,34,Medium armor,Armor,Green|Colorless|Sun,category,412492,owned sun-first tail
+/page/Item:Legendary_Great_Forge_Brigandine,35,Medium armor,Armor,Green|Colorless|Sun,category,412492,owned sun-first tail
+/page/Item:Legendary_Hardened_Hide_Armor,28,Medium armor,Armor,Green,category,412492,owned
+/page/Item:Legendary_Infested_Scalemail,30,Medium armor,Armor,Blue|Green,category,412492,socket list hold
+/page/Item:Legendary_Lamordian_Gambeson,34,Medium armor,Armor,Green|Colorless|Sun,category,412492,owned sun-first tail
+/page/Item:Legendary_Medium_Armor_of_the_Artblade,33,Medium armor,Armor,Green|Colorless|Sun,category,412492,owned sun-first
+/page/Item:Legendary_Medium_Armor_of_the_Black_Earth,31,Medium armor,Armor,Green,category,412492,owned
+/page/Item:Legendary_Medium_Armor_of_the_Crownblade,33,Medium armor,Armor,Green|Colorless|Sun,category,412492,owned sun-first
+/page/Item:Legendary_Medium_Armor_of_the_Crushing_Wave,31,Medium armor,Armor,Green,category,412492,owned
+/page/Item:Legendary_Medium_Armor_of_the_Eternal_Flame,31,Medium armor,Armor,Green,category,412492,owned
+/page/Item:Legendary_Medium_Armor_of_the_Howling_Hatred,31,Medium armor,Armor,Green,category,412492,owned
+/page/Item:Legendary_Medium_Armor_of_the_Warblade,33,Medium armor,Armor,Green|Colorless|Sun,category,412492,owned sun-first
+/page/Item:Legendary_Privateer%27s_Leathers,30,Medium armor,Armor,Blue,category,412492,owned
+/page/Item:Legendary_Red_Dragonscale_Armor,30,Medium armor,Armor,Colorless|Blue,category,412492,socket list hold
+/page/Item:Legendary_Renovation_Regalia,32,Medium armor,Armor,Green|Colorless,category,412492,owned
+/page/Item:Legendary_Roughcut_Armor,31,Medium armor,Armor,Green|Colorless,category,412492,owned
+/page/Item:Legendary_Scales_of_Malice,28,Medium armor,Armor,Green,category,412492,owned
+/page/Item:Legendary_Scarlet_Scalemail,32,Medium armor,Armor,Green|Colorless,category,412492,owned
+/page/Item:Legendary_Snowscale,29,Medium armor,Armor,Green,category,412492,owned
+/page/Item:Legendary_Stinkpelt%27s_Hide,30,Medium armor,Armor,Colorless|Blue,category,412492,socket list hold
+/page/Item:Legendary_Sunscale,29,Medium armor,Armor,Green,category,412492,owned
+/page/Item:Legendary_Templar%27s_Bastion,30,Medium armor,Armor,Blue,category,412492,owned
+/page/Item:Legendary_University_Bulwark%27s_Coat,32,Medium armor,Armor,Green|Colorless,category,412492,owned socket tail
+/page/Item:Legendary_University_Spellshield%27s_Coat,32,Medium armor,Armor,Green|Colorless,category,412492,owned socket tail
+/page/Item:Mail_of_the_Mroranon,28,Medium armor,Armor,Blue|Green,category,412492,socket list hold
+/page/Item:Medium_Armor_of_the_Artblade,13,Medium armor,Armor,Blue|Sun,category,412492,owned sun-first
+/page/Item:Medium_Armor_of_the_Artblade%27s_Reflection,33,Medium armor,Armor,Green|Colorless|Sun,category,412492,owned sun-first
+/page/Item:Medium_Armor_of_the_Black_Earth,8,Medium armor,Armor,Green,category,412492,owned
+/page/Item:Medium_Armor_of_the_Crownblade,13,Medium armor,Armor,Blue|Sun,category,412492,owned sun-first
+/page/Item:Medium_Armor_of_the_Crownblade%27s_Reflection,33,Medium armor,Armor,Green|Colorless|Sun,category,412492,owned sun-first
+/page/Item:Medium_Armor_of_the_Crushing_Wave,8,Medium armor,Armor,Green,category,412492,owned
+/page/Item:Medium_Armor_of_the_Eternal_Flame,8,Medium armor,Armor,Green,category,412492,owned
+/page/Item:Medium_Armor_of_the_Howling_Hatred,8,Medium armor,Armor,Green,category,412492,owned
+/page/Item:Medium_Armor_of_the_Warblade,13,Medium armor,Armor,Blue|Sun,category,412492,owned sun-first
+/page/Item:Medium_Armor_of_the_Warblade%27s_Reflection,33,Medium armor,Armor,Green|Colorless|Sun,category,412492,owned sun-first
+/page/Item:Nightforge_Darkscale,8,Medium armor,Armor,Blue|Colorless,category,412492,owned
+/page/Item:Orcish_Privateer%27s_Plate,4,Medium armor,Armor,Blue,category,412492,owned
+/page/Item:Privateer%27s_Leathers,3,Medium armor,Armor,Blue,category,412492,owned
+/page/Item:Renovation_Regalia,18,Medium armor,Armor,Blue,category,412492,owned
+/page/Item:Roguebane_Breastplate,6,Medium armor,Armor,Blue,category,412492,owned
+/page/Item:Roughcut_Armor,7,Medium armor,Armor,Green,category,412492,owned
+/page/Item:Scalemail_of_the_Celestial_Avenger,27,Medium armor,Armor,Yellow|Green,category,412492,socket list hold
+/page/Item:Scalemail_of_the_Celestial_Sage,27,Medium armor,Armor,Yellow|Green,category,412492,socket list hold
+/page/Item:Scales_of_Malice,10,Medium armor,Armor,Green,category,412492,owned
+/page/Item:Scales_of_the_Ancestors,2,Medium armor,Armor,Blue,category,412492,owned
+/page/Item:Scarlet_Scalemail,4,Medium armor,Armor,Blue,category,412492,owned
+/page/Item:Scavenged_Scale,1,Medium armor,Armor,Blue,category,412492,owned
+/page/Item:Shadow_Dragonscale_Armor,26,Medium armor,Armor,Blue,category,412492,owned
+/page/Item:Snowscale,5,Medium armor,Armor,Blue,category,412492,owned
+/page/Item:Sunscale,5,Medium armor,Armor,Blue,category,412492,owned
+/page/Item:Swampscale_Armor,8,Medium armor,Armor,Blue|Colorless,category,412492,owned
+/page/Item:Templar%27s_Chain,2,Medium armor,Armor,Blue,category,412492,owned
+/page/Item:The_Blackmail,17,Medium armor,Armor,Blue,category,412492,owned
+/page/Item:The_Legendary_Blackmail,29,Medium armor,Armor,Green,category,412492,owned
+/page/Item:The_Legendary_Mark_IV,29,Medium armor,Armor,Green,category,412492,owned
+/page/Item:The_Mark_IV,15,Medium armor,Armor,Blue,category,412492,owned
+/page/Item:The_Only_Exception_(level_10),10,Medium armor,Armor,Green,category,412492,owned
+/page/Item:The_Only_Exception_(level_15),15,Medium armor,Armor,Green,category,412492,owned
+/page/Item:The_Only_Exception_(level_20),20,Medium armor,Armor,Green,category,412492,owned
+/page/Item:The_Only_Exception_(level_25),25,Medium armor,Armor,Green,category,412492,owned
+/page/Item:The_Only_Exception_(level_30),30,Medium armor,Armor,Green,category,412492,owned
+/page/Item:The_Only_Exception_(level_5),5,Medium armor,Armor,Green,category,412492,owned
+/page/Item:The_Prince_of_Demons,35,Medium armor,Armor,Green|Colorless|Sun,category,412492,owned sun-first tail
+/page/Item:University_Bulwark%27s_Coat,18,Medium armor,Armor,Blue,category,412492,owned socket tail
+/page/Item:University_Spellshield%27s_Coat,18,Medium armor,Armor,Blue,category,412492,owned socket tail
