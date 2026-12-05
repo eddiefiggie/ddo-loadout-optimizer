@@ -11,6 +11,7 @@ from __future__ import annotations
 import re
 
 from src import crafting_catalog
+from src.spell_focus import ALL_SKILLS
 
 SLOTS = ("Prefix", "Suffix", "Extra", "Bonus")
 TIERS = ("heroic", "legendary")
@@ -82,7 +83,14 @@ OWNED = {
 def slot_options(slot, tier, catalog):
     if slot == "Prefix":
         return prefix_options(tier)
-    options = list(crafting_catalog.menu_options(pool_key(slot, tier), catalog))
+    if slot == "Bonus":
+        # Station 715666 grants Quality skills. Preserve the established twenty
+        # non-UMD choices and their picker order; UMD Bonus is unverified.
+        value = 2 if tier == "heroic" else 5
+        options = [{"affixes": [{"name": skill, "type": "Quality", "value": value}]}
+                   for skill in ALL_SKILLS if skill != "Use Magic Device"]
+    else:
+        options = list(crafting_catalog.menu_options(pool_key(slot, tier), catalog))
     rows = list(OWNED[slot])
     if slot == "Suffix" and tier == "heroic":
         rows.append((6, "Deadly", "Competence", 4, None))
