@@ -76,7 +76,7 @@ atest("confirmed physical outcomes coexist only within their printed menus", asy
   async function roll(name, targets) {
     const host = dataset.items.find(i => i.variant_id === name);
     const r = await solveLexicographic({targets, mlCap: 36, worn: [{slot: host.slot,
-      cardinality: 1, variants: [{...host, affixes: [], scaling: [], parsed_set_bonuses: [], set_bonus: []}]}]}, highs);
+      cardinality: 1, variants: [host]}]}, highs);
     assert.equal(r.status, "optimal");
     return r;
   }
@@ -100,17 +100,21 @@ atest("confirmed physical outcomes coexist only within their printed menus", asy
       assert.equal(r.effective[tactic], 10);
       assert.equal(r.effective.Weakening, 1);
       assert.equal(r.effective.Enfeebling, 1);
-      assert.equal(r.effective.Doublestrike || 0, 0);
-      assert.equal(r.rollPlaced.length, 1);
+      assert.equal(r.effective.Doublestrike, 6);
+      assert.equal(r.rollPlaced.length, 2);
     }
     const tendon = await roll(name, ["Tendon Slice (on hit)", "Doublestrike", "Tendon Slice Proc Chance"]);
-    assert.equal(tendon.rollPlaced[0].name, "Debilitating (Tendon Slice)");
+    assert(tendon.rollPlaced.some(o => o.stat === "Tendon Slice (on hit)"));
     assert.equal(tendon.effective["Tendon Slice (on hit)"], 1);
     assert.equal(tendon.effective["Tendon Slice Proc Chance"] || 0, 0);
-    assert.equal(tendon.effective.Doublestrike || 0, 0);
-    const r = await roll(name, ["Doublestrike", "Stunning"]);
+    assert.equal(tendon.effective.Doublestrike, 6);
+    const r = await roll(name, ["Doublestrike", "Stunning", "Shatter", "Ghostbane", "Debilitating"]);
     assert.equal(r.effective.Doublestrike, 6);
-    assert.equal(r.effective.Stunning || 0, 0);
+    assert.equal(r.effective.Stunning, 10);
+    assert.equal(r.effective.Shatter || 0, 0);
+    assert.equal(r.effective.Ghostbane || 0, 0);
+    assert.equal(r.effective.Debilitating, 1);
+    assert.equal(r.rollPlaced.length, 2);
   }
 });
 
@@ -120,7 +124,7 @@ atest("unpinned physical rolls survive a competitor offering the same components
   const cases = [
     ["Star of Day", ["Fiery Detonation","Disruption"], 2],
     ["The Changestone", ["Strength","Doublestrike","Seeker","Movement Speed"], 4],
-    ...[25,26,27].map(ml => ["Fell Shiv (level " + ml + ")", ["Stunning","Weakening","Enfeebling","Doublestrike"], 1]),
+    ...[25,26,27].map(ml => ["Fell Shiv (level " + ml + ")", ["Stunning","Weakening","Enfeebling","Doublestrike"], 2]),
   ];
   for (const [id, targets, count] of cases) {
     const host = dataset.items.find(h => h.variant_id === id);
@@ -144,7 +148,7 @@ atest("unpinned physical rolls survive a competitor offering the same components
       assert.equal(r.effective.Stunning,10);
       assert.equal(r.effective.Weakening,1);
       assert.equal(r.effective.Enfeebling,1);
-      assert.equal(r.effective.Doublestrike || 0,0);
+      assert.equal(r.effective.Doublestrike,6);
     } else {
       for (const target of targets) assert(r.effective[target] > 0,target);
     }

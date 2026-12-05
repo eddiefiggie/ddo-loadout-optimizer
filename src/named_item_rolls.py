@@ -37,17 +37,12 @@ def menus():
     for ml in (25, 26, 27):
         shiv = presences(("Feeding", "Heartseeker", "Humanoid Bane", "Improved Disruption",
                           "Improved Smiting", "Natural Bane"))
-        for tactic in ("Stunning", "Shatter", "Tendon Slice", "Vertigo"):
-            grants = [{"name": proc, "type": "Bool", "value": 1}
-                      for proc in ("Debilitating", "Weakening", "Enfeebling")]
-            if tactic == "Tendon Slice":
-                grants.append({"name": "Tendon Slice (on hit)", "type": "Bool", "value": 1})
-            else:
-                grants.append({"name": tactic, "type": "Enhancement", "value": "10"})
-            shiv.append({"roll_name": f"Debilitating ({tactic})", "affixes": grants,
-                         **({"effect_detail": "10% chance to Hamstring on damaging attacks."}
-                            if tactic == "Tendon Slice" else {})})
-        yield GENERAL, f"Fell Shiv (level {ml})", shiv + [option("Doublestrike", "Enhancement", "6%"), riposte(3, 3, 6)]
+        host = f"Fell Shiv (level {ml})"
+        yield GENERAL, host, shiv + [option("Doublestrike", "Enhancement", "6%"), riposte(3, 3, 6)]
+        tactics = [option(stat, "Enhancement", 10) for stat in ("Stunning", "Shatter", "Vertigo")]
+        tactics.append({**option("Tendon Slice (on hit)", "Bool", 1), "choice_name": "Tendon Slice",
+                        "effect_detail": "10% chance to Hamstring on damaging attacks."})
+        yield "One of the following tactics bonuses", host, tactics
 
     for ml in (17, 18, 19, 26, 27, 28):
         # Canonical HP priority uses the False Life stat with the separate Vitality bucket.
