@@ -1853,3 +1853,192 @@ item_path,ml,category,slot,ordered_colors,source_kind,revision,status
 /page/Item:Legendary_Mad_Angels%27_Manacles,35,Wrist items,Bracers,Green|Colorless|Moon,category,206369,owned moon-first tail
 /page/Item:Legendary_Bracers_of_the_Spider_Queen,35,Wrist items,Bracers,Green|Colorless|Moon,category,206369,owned moon-first tail
 /page/Item:Yeenoghu%27s_Reign,35,Wrist items,Bracers,Green|Yellow|Blue|Moon,category,206369,owned moon-first
+/page/Item:Gloves_of_Deceit,3,Hand items,Gloves,Colorless,category,206372,owned
+/page/Item:Blademaster_Gauntlets,5,Hand items,Gloves,Yellow,category,206372,owned
+/page/Item:Cardinal%27s_Gloves,3,Hand items,Gloves,Yellow,category,206372,owned
+/page/Item:Rabbit_Gloves,9,Hand items,Gloves,Green,category,206372,owned
+/page/Item:Fanged_Gloves,13,Hand items,Gloves,Yellow,category,206372,owned
+/page/Item:Gloves_of_Gnoll_Hide,13,Hand items,Gloves,Yellow|Colorless,category,206372,owned
+/page/Item:Gloves_of_the_Falcon,11,Hand items,Gloves,Yellow,category,206372,owned
+/page/Item:Restorative_Gloves,5,Hand items,Gloves,Green,category,206372,owned
+/page/Item:Epic_Ruby_Encrusted_Gauntlets,20,Hand items,Gloves,Green|Colorless,category,206372,owned
+/page/Item:Epic_Bramble-Casters,20,Hand items,Gloves,Yellow|Green,category,206372,socket list hold
+/page/Item:Epic_Gloves_of_the_Falcon,20,Hand items,Gloves,Yellow|Green,category,206372,socket list hold
+/page/Item:Epic_Spectral_Gloves,20,Hand items,Gloves,Yellow|Green,category,206372,socket list hold
+/page/Item:Charged_Gauntlets,5,Hand items,Gloves,Yellow,category,206372,owned
+/page/Item:Maenya%27s_Iron_Fists,13,Hand items,Gloves,Green,category,206372,owned
+/page/Item:Epic_Gloves_of_the_Claw,20,Hand items,Gloves,Yellow|Colorless,category,206372,owned
+/page/Item:Epic_Charged_Gauntlets,20,Hand items,Gloves,Yellow,category,206372,owned
+/page/Item:Epic_Raven%27s_Talons,20,Hand items,Gloves,Yellow|Colorless,category,206372,owned
+/page/Item:Gloves_of_Forgotten_Craft_(level_25),25,Hand items,Gloves,Green|Yellow,category,206372,owned
+/page/Item:Backstabber%27s_Gloves_(level_25),25,Hand items,Gloves,Yellow,category,206372,owned
+/page/Item:Gloves_of_Forgotten_Craft_(level_14),14,Hand items,Gloves,Yellow,category,206372,owned
+/page/Item:Gloves_of_Forgotten_Craft_(level_24),24,Hand items,Gloves,Green|Colorless,category,206372,owned
+/page/Item:Backstabber%27s_Gloves_(level_23),23,Hand items,Gloves,Colorless,category,206372,owned
+/page/Item:Gloves_of_Forgotten_Craft_(level_23),23,Hand items,Gloves,Yellow|Colorless,category,206372,owned
+/page/Item:Backstabber%27s_Gloves_(level_24),24,Hand items,Gloves,Colorless,category,206372,owned
+/page/Item:Backstabber%27s_Gloves_(level_14),14,Hand items,Gloves,Yellow,category,206372,owned
+/page/Item:Gloves_of_Forgotten_Craft_(level_13),13,Hand items,Gloves,Colorless,category,206372,owned
+/page/Item:Gloves_of_Forgotten_Craft_(level_12),12,Hand items,Gloves,Colorless,category,206372,owned
+/page/Item:Gloves_of_the_Master_Illusionist_(level_26),26,Hand items,Gloves,Yellow,category,206372,owned
+/page/Item:Gloves_of_the_Master_Illusionist_(level_27),27,Hand items,Gloves,Yellow,category,206372,owned
+/page/Item:Gloves_of_the_Master_Illusionist_(level_28),28,Hand items,Gloves,Yellow,category,206372,owned
+/page/Item:Gloves_of_the_Master_Illusionist_(level_19),19,Hand items,Gloves,Yellow,category,206372,owned
+/page/Item:Iron_Mitts,24,Hand items,Gloves,Colorless,category,206372,owned
+/page/Item:Gauntlets_of_the_Arcane_Soldier,26,Hand items,Gloves,Green|Yellow,category,206372,owned
+/page/Item:Legendary_Dashing_Gloves,28,Hand items,Gloves,Green,category,206372,owned
+/page/Item:Dashing_Gloves,17,Hand items,Gloves,Green,category,206372,owned
+/page/Item:Lizardfolk_Gloves_of_Accuracy,10,Hand items,Gloves,Yellow,category,206372,owned
+/page/Item:Legendary_Lizardfolk_Gloves_of_Accuracy,28,Hand items,Gloves,Yellow,category,206372,owned
+/page/Item:Gauntlets_of_the_Aggressor,27,Hand items,Gloves,Green|Blue,category,206372,owned
+/page/Item:Bluescale_Guides,27,Hand items,Gloves,Green|Yellow,category,206372,owned
+/page/Item:Legendary_Gauntlets_of_Innate_Arcanum,29,Hand items,Gloves,Yellow,category,206372,owned
+/page/Item:Legendary_Knifepalm,29,Hand items,Gloves,Yellow,category,206372,owned
+/page/Item:Legendary_Blurfingered_Gloves,29,Hand items,Gloves,Blue,category,206372,owned
+/page/Item:Blurfingered_Gloves,10,Hand items,Gloves,Blue,category,206372,owned
+/page/Item:Crumbling_Gloves,10,Hand items,Gloves,Blue,category,206372,owned
+/page/Item:Legendary_Crumbling_Gloves,29,Hand items,Gloves,Blue,category,206372,owned
+/page/Item:Gauntlets_of_Innate_Arcanum,10,Hand items,Gloves,Yellow,category,206372,owned
+/page/Item:Molten_Silver_Gauntlets,28,Hand items,Gloves,Blue|Green,category,206372,socket list hold
+/page/Item:Knifepalm,10,Hand items,Gloves,Yellow,category,206372,owned
+/page/Item:Severlin%27s_Iron_Fists_(level_5),5,Hand items,Gloves,Green,category,206372,owned
+/page/Item:Severlin%27s_Iron_Fists_(level_10),10,Hand items,Gloves,Green,category,206372,owned
+/page/Item:Severlin%27s_Iron_Fists_(level_15),15,Hand items,Gloves,Green,category,206372,owned
+/page/Item:Severlin%27s_Iron_Fists_(level_20),20,Hand items,Gloves,Green,category,206372,owned
+/page/Item:Severlin%27s_Iron_Fists_(level_25),25,Hand items,Gloves,Green,category,206372,owned
+/page/Item:Severlin%27s_Iron_Fists_(level_30),30,Hand items,Gloves,Green,category,206372,owned
+/page/Item:Hands_of_House_Jorasco,14,Hand items,Gloves,Blue,category,206372,owned
+/page/Item:Legendary_Hands_of_House_Jorasco,29,Hand items,Gloves,Blue,category,206372,owned
+/page/Item:Leather_Gloves_of_the_Snake,6,Hand items,Gloves,Blue,category,206372,owned
+/page/Item:Epic_Leather_Gloves_of_the_Snake,21,Hand items,Gloves,Blue,category,206372,owned
+/page/Item:Brawling_Gloves_(level_4),4,Hand items,Gloves,Green,category,206372,owned
+/page/Item:Brawling_Gloves_(level_8),8,Hand items,Gloves,Green,category,206372,owned
+/page/Item:Brawling_Gloves_(level_12),12,Hand items,Gloves,Green,category,206372,owned
+/page/Item:Brawling_Gloves_(level_16),16,Hand items,Gloves,Green,category,206372,owned
+/page/Item:Epic_Brawling_Gloves_(level_20),20,Hand items,Gloves,Green,category,206372,owned
+/page/Item:Epic_Brawling_Gloves_(level_24),24,Hand items,Gloves,Green,category,206372,owned
+/page/Item:Epic_Brawling_Gloves_(level_28),28,Hand items,Gloves,Green,category,206372,owned
+/page/Item:Gauntlets_of_the_Stormreaver,28,Hand items,Gloves,Yellow|Green,category,206372,socket list hold
+/page/Item:Hammerfist,15,Hand items,Gloves,Blue,category,206372,owned
+/page/Item:Legendary_Attunement_Gauntlets,29,Hand items,Gloves,Green,category,206372,owned
+/page/Item:Mastermaker%27s_Fingers,15,Hand items,Gloves,Green,category,206372,owned
+/page/Item:Legendary_Hammerfist,29,Hand items,Gloves,Blue,category,206372,owned
+/page/Item:Legendary_Sunstone_Gauntlets,29,Hand items,Gloves,Blue,category,206372,owned
+/page/Item:Sunstone_Gauntlets,15,Hand items,Gloves,Blue,category,206372,owned
+/page/Item:Legendary_Mastermaker%27s_Fingers,29,Hand items,Gloves,Green,category,206372,owned
+/page/Item:Wildwood_Gauntlets,15,Hand items,Gloves,Yellow,category,206372,owned
+/page/Item:Legendary_Wildwood_Gauntlets,29,Hand items,Gloves,Yellow,category,206372,owned
+/page/Item:Attunement_Gauntlets,15,Hand items,Gloves,Green,category,206372,owned
+/page/Item:Gauntlet_of_the_Iron_Council,29,Hand items,Gloves,Yellow|Blue|Green,category,206372,socket list hold
+/page/Item:Crystalline_Gauntlets,29,Hand items,Gloves,Green|Yellow,category,206372,owned
+/page/Item:Staggershockers,29,Hand items,Gloves,Blue|Green,category,206372,socket list hold
+/page/Item:Molten_Adamantine_Gauntlets,29,Hand items,Gloves,Green|Yellow,category,206372,owned
+/page/Item:Legendary_Delicate_Thimbletips,29,Hand items,Gloves,Green,category,206372,owned
+/page/Item:Legendary_Skin-tight_Gloves,29,Hand items,Gloves,Blue,category,206372,owned
+/page/Item:Delicate_Thimbletips,17,Hand items,Gloves,Green,category,206372,owned
+/page/Item:Furyform_Gauntlets,21,Hand items,Gloves,Green,category,206372,owned
+/page/Item:Silver_Sigil_Gloves,21,Hand items,Gloves,Green,category,206372,owned
+/page/Item:Hallowed_Gauntlets,21,Hand items,Gloves,Blue,category,206372,owned
+/page/Item:Gossamer_Gloves,21,Hand items,Gloves,Yellow,category,206372,owned
+/page/Item:Skin-tight_Gloves,17,Hand items,Gloves,Blue,category,206372,owned
+/page/Item:Linen_Wraps,7,Hand items,Gloves,Colorless,category,206372,owned
+/page/Item:Epic_Cardinal%27s_Gloves,23,Hand items,Gloves,Yellow,category,206372,owned
+/page/Item:Stone-forged_Gauntlet,3,Hand items,Gloves,Blue,category,206372,owned
+/page/Item:Legendary_Stone-forged_Gauntlet,29,Hand items,Gloves,Blue,category,206372,owned
+/page/Item:Gilded_Gloves_of_Sanctity,29,Hand items,Gloves,Blue|Green|Yellow,category,206372,socket list hold
+/page/Item:Legendary_Gloves_of_the_Glacier,29,Hand items,Gloves,Blue|Green,category,206372,socket list hold
+/page/Item:Deadringers,5,Hand items,Gloves,Yellow,category,206372,owned
+/page/Item:Gloves_of_Tranquility,5,Hand items,Gloves,Yellow,category,206372,owned
+/page/Item:Legendary_Deadringers,29,Hand items,Gloves,Green,category,206372,owned
+/page/Item:Gloryborne_Gloves,29,Hand items,Gloves,Green,category,206372,owned
+/page/Item:Magmatic_Grasp,29,Hand items,Gloves,Blue|Green|Yellow,category,206372,socket list hold
+/page/Item:Legendary_Gloves_of_Tranquility,29,Hand items,Gloves,Green,category,206372,owned
+/page/Item:Legendary_Tinkerer%27s_Gloves,29,Hand items,Gloves,Green|Blue,category,206372,owned socket tail
+/page/Item:Legendary_Fabricator%27s_Gauntlets,29,Hand items,Gloves,Blue|Yellow,category,206372,socket list hold
+/page/Item:Epic_Linen_Wraps,25,Hand items,Gloves,Colorless,category,206372,owned
+/page/Item:Gloves_of_the_Master_Illusionist_(level_18),18,Hand items,Gloves,Yellow,category,206372,owned
+/page/Item:Gloves_of_the_Master_Illusionist_(level_17),17,Hand items,Gloves,Colorless,category,206372,owned
+/page/Item:Clarissa%27s_Lace_Gloves,12,Hand items,Gloves,Yellow,category,206372,owned
+/page/Item:Legendary_Clarissa%27s_Lace_Gloves,29,Hand items,Gloves,Green,category,206372,owned
+/page/Item:Epic_Cinderfingers,20,Hand items,Gloves,Green|Colorless,category,206372,owned
+/page/Item:Epic_Gloves_of_the_Tinkerer,20,Hand items,Gloves,Green|Colorless,category,206372,owned
+/page/Item:Perfected_Cinderfingers,30,Hand items,Gloves,Yellow|Green|Blue,category,206372,socket list hold
+/page/Item:Perfected_Charged_Gauntlets,30,Hand items,Gloves,Yellow|Green|Blue,category,206372,socket list hold
+/page/Item:Gloves_of_the_Tinkerer,3,Hand items,Gloves,Blue,category,206372,owned
+/page/Item:Cinderfingers,3,Hand items,Gloves,Blue,category,206372,owned
+/page/Item:Legendary_Gloves_of_the_Tinkerer,30,Hand items,Gloves,Green|Yellow,category,206372,owned
+/page/Item:Legendary_Charged_Gauntlets,30,Hand items,Gloves,Yellow|Colorless,category,206372,owned
+/page/Item:Legendary_Cinderfingers,30,Hand items,Gloves,Green|Yellow,category,206372,owned
+/page/Item:Legendary_Gloves_of_the_Claw,30,Hand items,Gloves,Yellow|Colorless,category,206372,owned
+/page/Item:Legendary_Raven%27s_Talons,30,Hand items,Gloves,Yellow|Colorless,category,206372,owned
+/page/Item:Legendary_Ruby_Encrusted_Gauntlets,30,Hand items,Gloves,Green|Colorless,category,206372,owned
+/page/Item:Legendary_Bramble-Casters,30,Hand items,Gloves,Yellow|Green,category,206372,socket list hold
+/page/Item:Legendary_Gloves_of_the_Falcon,30,Hand items,Gloves,Colorless|Yellow,category,206372,socket list hold
+/page/Item:Legendary_Spectral_Gloves,30,Hand items,Gloves,Yellow|Green,category,206372,socket list hold
+/page/Item:Dinosaur_Bone_Gloves,31,Hand items,Gloves,Blue|Green|Yellow,category,206372,socket list hold
+/page/Item:Legendary_Admiral%27s_Gloves,31,Hand items,Gloves,Green|Colorless,category,206372,owned socket tail
+/page/Item:Legendary_Greenpine_Gauntlets,31,Hand items,Gloves,Green|Colorless,category,206372,owned socket tail
+/page/Item:Birchlore_Gauntlets,7,Hand items,Gloves,Blue,category,206372,owned
+/page/Item:Legendary_Birchlore_Gauntlets,31,Hand items,Gloves,Green|Colorless,category,206372,owned socket tail
+/page/Item:Admiral%27s_Gloves,7,Hand items,Gloves,Blue,category,206372,owned
+/page/Item:Greenpine_Gauntlets,7,Hand items,Gloves,Blue,category,206372,owned
+/page/Item:Crystal-Lined_Magegloves,8,Hand items,Gloves,Yellow,category,206372,owned
+/page/Item:Intricate_Magegloves,8,Hand items,Gloves,Yellow,category,206372,owned
+/page/Item:Legendary_Crystal-Lined_Magegloves,31,Hand items,Gloves,Yellow,category,206372,owned
+/page/Item:Legendary_Intricate_Magegloves,31,Hand items,Gloves,Yellow,category,206372,owned
+/page/Item:Legendary_Wondrous_Magegloves,31,Hand items,Gloves,Yellow,category,206372,owned
+/page/Item:Wondrous_Magegloves,8,Hand items,Gloves,Yellow,category,206372,owned
+/page/Item:Legendary_Brawling_Gloves_(level_32),32,Hand items,Gloves,Green,category,206372,owned
+/page/Item:Gorth%27s_Mage_Hand,31,Hand items,Gloves,Green|Yellow,category,206372,owned
+/page/Item:Alaric%27s_Grim_Gauntlets,31,Hand items,Gloves,Green|Blue,category,206372,owned
+/page/Item:Legendary_Maenya%27s_Fists,31,Hand items,Gloves,Green|Colorless,category,206372,owned
+/page/Item:Legendary_Maenya%27s_Iron_Fists,31,Hand items,Gloves,Green|Yellow,category,206372,owned
+/page/Item:Legendary_The_Dark_Six-Fingered_Glove,32,Hand items,Gloves,Green|Colorless,category,206372,owned
+/page/Item:The_Dark_Six-Fingered_Glove,18,Hand items,Gloves,Yellow,category,206372,owned
+/page/Item:Absorption_Gauntlet,18,Hand items,Gloves,Yellow,category,206372,owned
+/page/Item:Legendary_Absorption_Gauntlet,32,Hand items,Gloves,Green|Colorless,category,206372,owned
+/page/Item:Control_Gauntlet,18,Hand items,Gloves,Yellow,category,206372,owned
+/page/Item:Legendary_Control_Gauntlet,32,Hand items,Gloves,Green|Colorless,category,206372,owned
+/page/Item:Masterwork_Gauntlet,32,Hand items,Gloves,Green|Yellow,category,206372,owned
+/page/Item:Liar%27s_Fingers,4,Hand items,Gloves,Blue,category,206372,owned
+/page/Item:Legendary_Liar%27s_Fingers,32,Hand items,Gloves,Green|Colorless,category,206372,owned
+/page/Item:Gloves_of_the_Nimble,13,Hand items,Gloves,Yellow|Moon,category,206372,owned moon-first
+/page/Item:Gloves_of_the_Resilient,13,Hand items,Gloves,Yellow|Moon,category,206372,owned moon-first
+/page/Item:Legendary_Gloves_of_the_Strong,33,Hand items,Gloves,Green|Colorless|Moon,category,206372,owned moon-first
+/page/Item:Legendary_Gloves_of_the_Nimble,33,Hand items,Gloves,Green|Colorless|Moon,category,206372,owned moon-first
+/page/Item:Gloves_of_the_Strong,13,Hand items,Gloves,Yellow|Moon,category,206372,owned moon-first
+/page/Item:Legendary_Gloves_of_the_Resilient,33,Hand items,Gloves,Green|Colorless|Moon,category,206372,owned moon-first
+/page/Item:Darstil%27s_Gloves,4,Hand items,Gloves,Yellow|Moon,category,206372,owned moon-first
+/page/Item:Legendary_Darstil%27s_Gloves,33,Hand items,Gloves,Green|Colorless|Moon,category,206372,owned moon-first
+"/page/Item:Trifalny,_Gauntlet_of_Grace",33,Hand items,Gloves,Green|Yellow|Blue|Moon,category,206372,owned moon-first tail
+/page/Item:Blooming_Gauntlets,5,Hand items,Gloves,Yellow|Moon,category,206372,owned moon-first
+/page/Item:Epic_Blooming_Gauntlets,27,Hand items,Gloves,Green|Colorless|Moon,category,206372,owned moon-first
+/page/Item:Hands_of_Waste,4,Hand items,Gloves,Yellow|Moon,category,206372,owned moon-first
+/page/Item:Legendary_Hands_of_Waste,33,Hand items,Gloves,Green|Colorless|Moon,category,206372,owned moon-first
+/page/Item:Legendary_Grick-skin_Gauntlets,34,Hand items,Gloves,Green|Colorless|Moon,category,206372,owned moon-first tail
+/page/Item:Grick-skin_Gauntlets,8,Hand items,Gloves,Blue|Moon,category,206372,owned moon-first tail
+/page/Item:Baron_Aubrecker%27s_Monogrammed_Gloves,8,Hand items,Gloves,Blue|Moon,category,206372,owned moon-first tail
+/page/Item:Legendary_Baron_Aubrecker%27s_Monogrammed_Gloves,34,Hand items,Gloves,Green|Colorless|Moon,category,206372,owned moon-first tail
+/page/Item:Claws_of_the_Coldlight_Walker,8,Hand items,Gloves,Blue|Moon,category,206372,owned moon-first tail
+/page/Item:Legendary_Claws_of_the_Coldlight_Walker,34,Hand items,Gloves,Green|Colorless|Moon,category,206372,owned moon-first tail
+/page/Item:Elise%27s_Grasp,8,Hand items,Gloves,Yellow|Moon,category,206372,owned moon-first tail
+/page/Item:Legendary_Elise%27s_Grasp,34,Hand items,Gloves,Green|Colorless|Moon,category,206372,owned moon-first tail
+/page/Item:Gloves_of_the_Graverobber,8,Hand items,Gloves,Blue|Moon,category,206372,owned moon-first tail
+/page/Item:Legendary_Gloves_of_the_Graverobber,34,Hand items,Gloves,Green|Colorless|Moon,category,206372,owned moon-first tail
+/page/Item:The_Cruel_Hands_of_Fate,34,Hand items,Gloves,Green|Yellow|Moon,category,206372,owned moon-first tail
+/page/Item:Blood-Stained_Doctor%27s_Gloves,8,Hand items,Gloves,Yellow|Moon,category,206372,owned moon-first
+/page/Item:Legendary_Blood-Stained_Doctor%27s_Gloves,34,Hand items,Gloves,Green|Colorless|Moon,category,206372,owned moon-first
+/page/Item:Jetscale_Gauntlets,10,Hand items,Gloves,Yellow|Moon,category,206372,owned moon-first
+/page/Item:Legendary_Jetscale_Gauntlets,34,Hand items,Gloves,Green|Colorless|Moon,category,206372,owned moon-first
+/page/Item:Balorskin_Gauntlets,11,Hand items,Gloves,Yellow|Moon,category,206372,owned moon-first tail
+/page/Item:Burrowing_Claws,11,Hand items,Gloves,Yellow|Moon,category,206372,owned moon-first tail
+/page/Item:Gauntlets_of_Devoured_Divinity,11,Hand items,Gloves,Yellow|Moon,category,206372,owned moon-first tail
+/page/Item:Grip_of_the_Marilith,11,Hand items,Gloves,Yellow|Moon,category,206372,owned moon-first tail
+/page/Item:Legendary_Gauntlets_of_Devoured_Divinity,35,Hand items,Gloves,Green|Colorless|Moon,category,206372,owned moon-first tail
+/page/Item:Legendary_Balorskin_Gauntlets,35,Hand items,Gloves,Green|Colorless|Moon,category,206372,owned moon-first tail
+/page/Item:Legendary_Burrowing_Claws,35,Hand items,Gloves,Green|Colorless|Moon,category,206372,owned moon-first tail
+/page/Item:Legendary_Grip_of_the_Marilith,35,Hand items,Gloves,Green|Colorless|Moon,category,206372,owned moon-first tail
+/page/Item:Lolth%27s_Reign,35,Hand items,Gloves,Green|Yellow|Blue|Moon,category,206372,owned moon-first
+/page/Item:The_Prince%27s_Gauntlet,29,Hand items,Gloves,Blue|Green|Yellow,category,206372,socket list hold
+/page/Item:The_Volley%27s_Aria,35,Hand items,Gloves,Green|Yellow|Moon,category,206372,owned moon-first tail
+/page/Item:Legendary_Brawling_Gloves_(level_36),36,Hand items,Gloves,Green,category,206372,owned
