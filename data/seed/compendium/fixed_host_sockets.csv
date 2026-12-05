@@ -515,3 +515,91 @@ item_path,ml,category,slot,ordered_colors,source_kind,revision,status
 /page/Item:Cherished_Wedding_Ring,18,Finger items,Ring,Blue,category,650636,owned
 /page/Item:Legendary_Katra%27s_Wit,31,Finger items,Ring,Green|Colorless,category,650636,owned
 /page/Item:Legendary_Katra%27s_Razor_Wit,31,Finger items,Ring,Green|Yellow,category,650636,owned
+/page/Item:Legendary_Ring_of_the_Unlocked_Mind,32,Finger items,Ring,Green|Colorless,category,650636,owned
+/page/Item:Legendary_Ring_of_the_Transformed_Voice,32,Finger items,Ring,Green|Colorless,category,650636,owned
+/page/Item:Legendary_Illithid_Hunter%27s_Signet,32,Finger items,Ring,Green|Colorless,category,650636,owned
+/page/Item:Legendary_Ring_of_Unnatural_Accuracy,32,Finger items,Ring,Green|Colorless,category,650636,owned
+/page/Item:Legendary_Ring_of_the_Altered_Soul,32,Finger items,Ring,Green|Colorless,category,650636,owned
+/page/Item:Legendary_Ring_of_Unbridled_Might,32,Finger items,Ring,Green|Colorless,category,650636,owned
+/page/Item:Diabolist%27s_Ring,4,Finger items,Ring,Blue,category,650636,owned
+/page/Item:Epic_Diabolist%27s_Ring,20,Finger items,Ring,Green|Colorless,category,650636,owned
+/page/Item:Legendary_Diabolist%27s_Ring,30,Finger items,Ring,Green|Yellow,category,650636,owned
+/page/Item:Ring_of_the_Blue_Abishai,5,Finger items,Ring,Blue,category,650636,owned
+/page/Item:Epic_Ring_of_the_Blue_Abishai,20,Finger items,Ring,Green|Colorless,category,650636,owned
+/page/Item:Legendary_Ring_of_the_Blue_Abishai,30,Finger items,Ring,Green|Yellow,category,650636,owned
+/page/Item:Ring_of_the_Red_Abishai,5,Finger items,Ring,Blue,category,650636,owned
+/page/Item:Epic_Ring_of_the_Red_Abishai,20,Finger items,Ring,Green|Colorless,category,650636,owned
+/page/Item:Legendary_Ring_of_the_Red_Abishai,30,Finger items,Ring,Green|Yellow,category,650636,owned
+/page/Item:Ring_of_the_White_Abishai,5,Finger items,Ring,Blue,category,650636,owned
+/page/Item:Epic_Ring_of_the_White_Abishai,20,Finger items,Ring,Green|Colorless,category,650636,owned
+/page/Item:Legendary_Ring_of_the_White_Abishai,30,Finger items,Ring,Green|Yellow,category,650636,owned
+/page/Item:Ring_of_the_Green_Abishai,5,Finger items,Ring,Blue,category,650636,owned
+/page/Item:Epic_Ring_of_the_Green_Abishai,20,Finger items,Ring,Green|Colorless,category,650636,owned
+/page/Item:Legendary_Ring_of_the_Green_Abishai,30,Finger items,Ring,Green|Yellow,category,650636,owned
+/page/Item:Ring_of_the_Black_Abishai,5,Finger items,Ring,Blue,category,650636,owned
+/page/Item:Epic_Ring_of_the_Black_Abishai,20,Finger items,Ring,Green|Colorless,category,650636,owned
+/page/Item:Legendary_Ring_of_the_Black_Abishai,30,Finger items,Ring,Green|Yellow,category,650636,owned
+/page/Item:Band_of_Mental_Magic,13,Finger items,Ring,Blue,category,650636,owned
+/page/Item:Legendary_Band_of_Mental_Magic,33,Finger items,Ring,Green|Colorless,category,650636,owned
+/page/Item:Band_of_the_Holy_Way,13,Finger items,Ring,Blue,category,650636,owned
+/page/Item:Legendary_Band_of_the_Holy_Way,33,Finger items,Ring,Green|Colorless,category,650636,owned
+/page/Item:Band_of_Acrobatics,13,Finger items,Ring,Blue,category,650636,owned
+/page/Item:Legendary_Band_of_Acrobatics,33,Finger items,Ring,Green|Colorless,category,650636,owned
+/page/Item:Band_of_Faith_and_Fortress,13,Finger items,Ring,Blue,category,650636,owned
+/page/Item:Legendary_Band_of_Faith_and_Fortress,33,Finger items,Ring,Green|Colorless,category,650636,owned
+/page/Item:Band_of_Seasons%27_Warding,13,Finger items,Ring,Blue,category,650636,owned
+/page/Item:Legendary_Band_of_Seasons%27_Warding,33,Finger items,Ring,Green|Colorless,category,650636,owned
+/page/Item:Band_of_Manifest_Magic,13,Finger items,Ring,Blue,category,650636,owned
+/page/Item:Legendary_Band_of_Manifest_Magic,33,Finger items,Ring,Green|Colorless,category,650636,owned
+/page/Item:Ring_of_Mystic_Charisma,13,Finger items,Ring,Blue,category,650636,owned
+/page/Item:Legendary_Ring_of_Mystic_Charisma,33,Finger items,Ring,Green|Colorless,category,650636,owned
+/page/Item:Ring_of_Mystic_Constitution,13,Finger items,Ring,Blue,category,650636,owned
+/page/Item:Legendary_Ring_of_Mystic_Constitution,33,Finger items,Ring,Green|Colorless,category,650636,owned
+/page/Item:Ring_of_Mystic_Dexterity,13,Finger items,Ring,Blue,category,650636,owned
+/page/Item:Legendary_Ring_of_Mystic_Dexterity,33,Finger items,Ring,Green|Colorless,category,650636,owned
+/page/Item:Ring_of_Mystic_Intelligence,13,Finger items,Ring,Blue,category,650636,owned
+/page/Item:Legendary_Ring_of_Mystic_Intelligence,33,Finger items,Ring,Green|Colorless,category,650636,owned
+/page/Item:Ring_of_Mystic_Strength,13,Finger items,Ring,Blue,category,650636,owned
+/page/Item:Legendary_Ring_of_Mystic_Strength,33,Finger items,Ring,Green|Colorless,category,650636,owned
+/page/Item:Ring_of_Mystic_Wisdom,13,Finger items,Ring,Blue,category,650636,owned
+/page/Item:Legendary_Ring_of_Mystic_Wisdom,33,Finger items,Ring,Green|Colorless,category,650636,owned
+/page/Item:Trapmaker%27s_Mark,13,Finger items,Ring,Blue,category,650636,owned
+/page/Item:Legendary_Trapmaker%27s_Mark,33,Finger items,Ring,Green|Colorless,category,650636,owned
+/page/Item:The_Spring_Equinox,33,Finger items,Ring,Green|Yellow|Blue,category,650636,owned
+/page/Item:The_Summer_Solstice,33,Finger items,Ring,Green|Yellow|Blue,category,650636,owned
+/page/Item:The_Winter_Solstice,33,Finger items,Ring,Green|Yellow|Blue,category,650636,owned
+/page/Item:The_Theurgy_of_Winter,33,Finger items,Ring,Green|Yellow|Blue,category,650636,owned
+/page/Item:The_Theurgy_of_Spring,33,Finger items,Ring,Green|Yellow|Blue,category,650636,owned
+/page/Item:The_Theurgy_of_Summer,33,Finger items,Ring,Green|Yellow|Blue,category,650636,owned
+/page/Item:The_Theurgy_of_Autumn,33,Finger items,Ring,Green|Yellow|Blue,category,650636,owned
+/page/Item:The_Autumn_Equinox,33,Finger items,Ring,Green|Yellow|Blue,category,650636,owned
+/page/Item:Storm_Signet,3,Finger items,Ring,Blue,category,650636,owned
+/page/Item:Legendary_Storm_Signet,33,Finger items,Ring,Green|Colorless,category,650636,owned
+/page/Item:Contraption_Keyring,8,Finger items,Ring,Blue,category,650636,owned socket tail
+/page/Item:Legendary_Contraption_Keyring,34,Finger items,Ring,Green|Colorless,category,650636,owned socket tail
+/page/Item:Deadmonger_Gang%27s_Signet,8,Finger items,Ring,Blue,category,650636,owned socket tail
+/page/Item:Legendary_Deadmonger_Gang%27s_Signet,34,Finger items,Ring,Green|Colorless,category,650636,owned socket tail
+/page/Item:Frost_Worm_Tooth_Ring,8,Finger items,Ring,Blue,category,650636,owned socket tail
+/page/Item:Legendary_Frost_Worm_Tooth_Ring,34,Finger items,Ring,Green|Colorless,category,650636,owned socket tail
+/page/Item:Ludendorf_Class_Ring,8,Finger items,Ring,Blue,category,650636,owned socket tail
+/page/Item:Legendary_Ludendorf_Class_Ring,34,Finger items,Ring,Green|Colorless,category,650636,owned socket tail
+/page/Item:Socket_Band,8,Finger items,Ring,Blue,category,650636,owned socket tail
+/page/Item:Legendary_Socket_Band,34,Finger items,Ring,Green|Colorless,category,650636,owned socket tail
+/page/Item:The_Band_of_Binding,34,Finger items,Ring,Green|Yellow|Blue,category,650636,owned socket tail
+/page/Item:The_Time_Taken,34,Finger items,Ring,Green|Blue,category,650636,owned socket tail
+/page/Item:Argonnessen_Eye_Band,10,Finger items,Ring,Yellow,category,650636,owned
+/page/Item:Legendary_Argonnessen_Eye_Band,34,Finger items,Ring,Green|Colorless,category,650636,owned
+/page/Item:Band_of_the_Imprisoned_One,11,Finger items,Ring,Blue,category,650636,owned socket tail
+/page/Item:Legendary_Band_of_the_Imprisoned_One,35,Finger items,Ring,Green|Colorless,category,650636,owned socket tail
+/page/Item:Ruler_of_Ruin,11,Finger items,Ring,Blue,category,650636,owned socket tail
+/page/Item:Legendary_Ruler_of_Ruin,35,Finger items,Ring,Green|Colorless,category,650636,owned socket tail
+/page/Item:Signet_of_the_Prince_of_Pleasure,11,Finger items,Ring,Blue,category,650636,owned socket tail
+/page/Item:Legendary_Signet_of_the_Prince_of_Pleasure,35,Finger items,Ring,Green|Colorless,category,650636,owned socket tail
+/page/Item:Vizeran%27s_Band,11,Finger items,Ring,Blue,category,650636,owned socket tail
+/page/Item:Legendary_Vizeran%27s_Band,35,Finger items,Ring,Green|Colorless,category,650636,owned socket tail
+/page/Item:Wormwrithe_Ring,11,Finger items,Ring,Blue,category,650636,owned socket tail
+/page/Item:Legendary_Wormwrithe_Ring,35,Finger items,Ring,Green|Colorless,category,650636,owned socket tail
+/page/Item:Lantern_of_the_Abyss,11,Finger items,Ring,Blue,category,650636,owned
+/page/Item:Legendary_Lantern_of_the_Abyss,35,Finger items,Ring,Green|Colorless,category,650636,owned
+/page/Item:Baphomet%27s_Reign,35,Finger items,Ring,Green|Yellow|Blue,category,650636,owned
+/page/Item:Legendary_Ring_of_the_Buccaneer_(level_36),36,Finger items,Ring,Green,category,650636,owned

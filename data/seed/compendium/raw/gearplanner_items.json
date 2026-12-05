@@ -4166,11 +4166,9 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Argonnessen Eye Band",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Argonnessen_Eye_Band"
     },
@@ -6995,12 +6993,10 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Band of Acrobatics",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Band_of_Acrobatics"
     },
@@ -7060,12 +7056,10 @@
                 "value": "26"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Band of Faith and Fortress",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -7140,12 +7134,10 @@
                 "value": "68"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Band of Manifest Magic",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Band_of_Manifest_Magic"
     },
@@ -7172,12 +7164,10 @@
                 "value": "68"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Band of Mental Magic",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Band_of_Mental_Magic"
     },
@@ -7204,12 +7194,10 @@
                 "value": "26"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Band of Seasons' Warding",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Band_of_Seasons%27_Warding"
     },
@@ -7245,12 +7233,10 @@
                 "value": "7"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Band of the Holy Way",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -7273,12 +7259,12 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Ability Score",
-            "Blue Augment Slot"
+            "Nearly Complete: Ability Score"
         ],
         "name": "Band of the Imprisoned One",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Band_of_the_Imprisoned_One"
     },
@@ -7350,14 +7336,10 @@
             }
         ],
         "artifact_source": "wiki",
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Baphomet's Reign",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -26783,13 +26765,13 @@
         "crafting": [
             "Dolorous (Accessory)",
             "Melancholic (Accessory)",
-            "Miserable (Accessory)",
-            "Blue Augment Slot"
+            "Miserable (Accessory)"
         ],
         "name": "Contraption Keyring",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Contraption_Keyring"
     },
@@ -32352,13 +32334,13 @@
         "crafting": [
             "Dolorous (Accessory)",
             "Melancholic (Accessory)",
-            "Miserable (Accessory)",
-            "Blue Augment Slot"
+            "Miserable (Accessory)"
         ],
         "name": "Deadmonger Gang's Signet",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Deadmonger_Gang%27s_Signet"
     },
@@ -35767,12 +35749,10 @@
                 "value": "31"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Diabolist's Ring",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -50793,11 +50773,8 @@
                 "value": "97"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Epic Diabolist's Ring",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -58420,12 +58397,9 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Epic Ring of the Black Abishai",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -58452,12 +58426,9 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Epic Ring of the Blue Abishai",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -58541,12 +58512,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Epic Ring of the Green Abishai",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -58597,12 +58565,9 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Epic Ring of the Red Abishai",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -58666,12 +58631,9 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Epic Ring of the White Abishai",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -73509,12 +73471,12 @@
         ],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Blue Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Frost Worm Tooth Ring",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -92186,12 +92148,10 @@
                 "value": "7"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Lantern of the Abyss",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Lantern_of_the_Abyss"
     },
@@ -94177,12 +94137,9 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Argonnessen Eye Band",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Argonnessen_Eye_Band"
     },
@@ -94799,13 +94756,10 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Band of Acrobatics",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Band_of_Acrobatics"
     },
@@ -94827,13 +94781,10 @@
                 "value": "56"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Band of Faith and Fortress",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -94890,13 +94841,10 @@
                 "value": "151"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Band of Manifest Magic",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Band_of_Manifest_Magic"
     },
@@ -94923,13 +94871,10 @@
                 "value": "151"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Band of Mental Magic",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Band_of_Mental_Magic"
     },
@@ -94956,13 +94901,10 @@
                 "value": "56"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Band of Seasons' Warding",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Band_of_Seasons%27_Warding"
     },
@@ -94979,13 +94921,10 @@
                 "value": "14"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Band of the Holy Way",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -95008,13 +94947,12 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Ability Score",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Nearly Complete: Ability Score"
         ],
         "name": "Legendary Band of the Imprisoned One",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Band_of_the_Imprisoned_One"
     },
@@ -103603,14 +103541,13 @@
         "crafting": [
             "Dolorous (Accessory)",
             "Melancholic (Accessory)",
-            "Miserable (Accessory)",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Miserable (Accessory)"
         ],
         "name": "Legendary Contraption Keyring",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Contraption_Keyring"
     },
@@ -105873,14 +105810,13 @@
         "crafting": [
             "Dolorous (Accessory)",
             "Melancholic (Accessory)",
-            "Miserable (Accessory)",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Miserable (Accessory)"
         ],
         "name": "Legendary Deadmonger Gang's Signet",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Deadmonger_Gang%27s_Signet"
     },
@@ -108750,12 +108686,9 @@
                 "value": "145"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Diabolist's Ring",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -117423,13 +117356,12 @@
         ],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Legendary Frost Worm Tooth Ring",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -124278,12 +124210,9 @@
                 "value": "12"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Illithid Hunter's Signet",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -126738,13 +126667,10 @@
                 "value": "16"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Lantern of the Abyss",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Lantern_of_the_Abyss"
     },
@@ -128539,13 +128465,12 @@
         ],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Legendary Ludendorf Class Ring",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Ludendorf_Class_Ring"
     },
@@ -135904,13 +135829,10 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Ring of Mystic Charisma",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Ring_of_Mystic_Charisma"
     },
@@ -135937,13 +135859,10 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Ring of Mystic Constitution",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Ring_of_Mystic_Constitution"
     },
@@ -135970,13 +135889,10 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Ring of Mystic Dexterity",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Ring_of_Mystic_Dexterity"
     },
@@ -136003,13 +135919,10 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Ring of Mystic Intelligence",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Ring_of_Mystic_Intelligence"
     },
@@ -136036,13 +135949,10 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Ring of Mystic Strength",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Ring_of_Mystic_Strength"
     },
@@ -136069,13 +135979,10 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Ring of Mystic Wisdom",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Ring_of_Mystic_Wisdom"
     },
@@ -136284,12 +136191,9 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Ring of Unbridled Might",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Ring_of_Unbridled_Might"
     },
@@ -136306,12 +136210,9 @@
                 "value": "22"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Ring of Unnatural Accuracy",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -136386,12 +136287,9 @@
                 "value": "11"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Ring of the Altered Soul",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Ring_of_the_Altered_Soul"
     },
@@ -136418,12 +136316,9 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Ring of the Black Abishai",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -136450,12 +136345,9 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Ring of the Blue Abishai",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -136491,11 +136383,9 @@
                 "value": "12"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Ring of the Buccaneer (level 36)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -136546,12 +136436,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Ring of the Green Abishai",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -136601,12 +136488,9 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Ring of the Red Abishai",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -136661,12 +136545,9 @@
                 "value": "11"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Ring of the Transformed Voice",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Ring_of_the_Transformed_Voice"
     },
@@ -136693,12 +136574,9 @@
                 "value": "11"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Ring of the Unlocked Mind",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Ring_of_the_Unlocked_Mind"
     },
@@ -136725,12 +136603,9 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Ring of the White Abishai",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -137558,13 +137433,12 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Spell Focus",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Nearly Complete: Spell Focus"
         ],
         "name": "Legendary Ruler of Ruin",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -142662,13 +142536,12 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Spell Focus",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Nearly Complete: Spell Focus"
         ],
         "name": "Legendary Signet of the Prince of Pleasure",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -143686,13 +143559,12 @@
         ],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Legendary Socket Band",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -145107,12 +144979,9 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Storm Signet",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Storm_Signet"
     },
@@ -149402,12 +149271,9 @@
                 "value": "14"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Trapmaker's Mark",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -151256,13 +151122,12 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Ability Score",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Nearly Complete: Ability Score"
         ],
         "name": "Legendary Vizeran's Band",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Vizeran%27s_Band"
     },
@@ -152636,13 +152501,12 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Healing Amplification",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Nearly Complete: Healing Amplification"
         ],
         "name": "Legendary Wormwrithe Ring",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Wormwrithe_Ring"
     },
@@ -155879,12 +155743,12 @@
         ],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Blue Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Ludendorf Class Ring",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Ludendorf_Class_Ring"
     },
@@ -181404,12 +181268,10 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Ring of Mystic Charisma",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Ring_of_Mystic_Charisma"
     },
@@ -181436,12 +181298,10 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Ring of Mystic Constitution",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Ring_of_Mystic_Constitution"
     },
@@ -181468,12 +181328,10 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Ring of Mystic Dexterity",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Ring_of_Mystic_Dexterity"
     },
@@ -181500,12 +181358,10 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Ring of Mystic Intelligence",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Ring_of_Mystic_Intelligence"
     },
@@ -181532,12 +181388,10 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Ring of Mystic Strength",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Ring_of_Mystic_Strength"
     },
@@ -181564,12 +181418,10 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Ring of Mystic Wisdom",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Ring_of_Mystic_Wisdom"
     },
@@ -182168,12 +182020,10 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Ring of the Black Abishai",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -182200,12 +182050,10 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Ring of the Blue Abishai",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -182473,12 +182321,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Ring of the Green Abishai",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -182598,12 +182444,10 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Ring of the Red Abishai",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -182829,12 +182673,10 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Ring of the White Abishai",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -185314,12 +185156,12 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Spell Focus",
-            "Blue Augment Slot"
+            "Nearly Complete: Spell Focus"
         ],
         "name": "Ruler of Ruin",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -195702,12 +195544,12 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Spell Focus",
-            "Blue Augment Slot"
+            "Nearly Complete: Spell Focus"
         ],
         "name": "Signet of the Prince of Pleasure",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -198567,12 +198409,12 @@
         ],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Blue Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Socket Band",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -203896,11 +203738,9 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Storm Signet",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Storm_Signet"
     },
@@ -209215,15 +209055,11 @@
             }
         ],
         "artifact_source": "wiki",
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "The Autumn Equinox",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -209276,14 +209112,12 @@
         "crafting": [
             "Dolorous (Accessory)",
             "Melancholic (Accessory)",
-            "Miserable (Accessory)",
-            "Green Augment Slot",
-            "Yellow Augment Slot",
-            "Blue Augment Slot"
+            "Miserable (Accessory)"
         ],
         "name": "The Band of Binding",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -214981,15 +214815,11 @@
             }
         ],
         "artifact_source": "wiki",
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "The Spring Equinox",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -215048,15 +214878,11 @@
             }
         ],
         "artifact_source": "wiki",
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "The Summer Solstice",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -215100,15 +214926,11 @@
             }
         ],
         "artifact_source": "wiki",
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "The Theurgy of Autumn",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -215131,15 +214953,11 @@
             }
         ],
         "artifact_source": "wiki",
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "The Theurgy of Spring",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -215162,15 +214980,11 @@
             }
         ],
         "artifact_source": "wiki",
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "The Theurgy of Summer",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -215193,15 +215007,11 @@
             }
         ],
         "artifact_source": "wiki",
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "The Theurgy of Winter",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -215211,13 +215021,12 @@
             "Dolorous (Accessory)",
             "Melancholic (Accessory)",
             "Miserable (Accessory)",
-            "Woeful (Accessory)",
-            "Green Augment Slot",
-            "Blue Augment Slot"
+            "Woeful (Accessory)"
         ],
         "name": "The Time Taken",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:The_Time_Taken"
     },
@@ -215725,15 +215534,11 @@
             }
         ],
         "artifact_source": "wiki",
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "The Winter Solstice",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -219308,11 +219113,9 @@
                 "value": "7"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Trapmaker's Mark",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -222621,12 +222424,12 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Ability Score",
-            "Blue Augment Slot"
+            "Nearly Complete: Ability Score"
         ],
         "name": "Vizeran's Band",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Vizeran%27s_Band"
     },
@@ -225739,12 +225542,12 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Healing Amplification",
-            "Blue Augment Slot"
+            "Nearly Complete: Healing Amplification"
         ],
         "name": "Wormwrithe Ring",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Wormwrithe_Ring"
     },
