@@ -5,15 +5,19 @@ from pathlib import Path
 from urllib.parse import parse_qs, unquote, urlsplit
 
 
-def article_title(url, relative=False):
+def article_title(url, relative=False, *, continuation=False):
     parts = urlsplit(url)
+    query = parse_qs(parts.query)
+    member_anchor = (continuation and not relative and parts.fragment == "mw-pages"
+                     and parts.path == "/index.php" and len(query.get("pagefrom", [])) == 1
+                     and len(query.get("title", [])) == 1 and query["title"][0].startswith("Category:"))
     if ((parts.scheme, parts.netloc) != (("", "") if relative else ("https", "ddowiki.com"))
-            or parts.fragment):
+            or (parts.fragment and not member_anchor)):
         raise ValueError(f"Unexpected Wiki link: {url}")
     if parts.path.startswith("/page/"):
         return unquote(parts.path[6:]).replace("_", " ")
     if parts.path == "/index.php":
-        names = parse_qs(parts.query).get("title", [])
+        names = query.get("title", [])
         if len(names) == 1:
             return names[0].replace("_", " ")
     raise ValueError(f"Missing article identity: {url}")
@@ -43,7 +47,7 @@ def build_index(scope, capture):
                 raise ValueError(f"Missing or repeated continuation: {url}")
             seen.add(url)
             p = pages[url]
-            if (article_title(url) != category or p["title"] != category or not positive(p["revision"])
+            if (article_title(url, continuation=url != start) != category or p["title"] != category or not positive(p["revision"])
                     or not positive(p["pageId"]) or (revision and revision != p["revision"])
                     or (page_id and page_id != p["pageId"]) or not p["members"]):
                 raise ValueError(f"Changed or empty category: {url}")

@@ -9,8 +9,8 @@ import tempfile
 
 from scripts.equipment_index import build_index, compatibility
 
-START = "https://ddowiki.com/page/Category:Test"
-NEXT = "https://ddowiki.com/index.php?title=Category:Test&pagefrom=B"
+START = "https://ddowiki.com/page/Category:Back_items"
+NEXT = "https://ddowiki.com/index.php?title=Category:Back_items&pagefrom=Legendary+Cowl+of+the+Giant+Warriors#mw-pages"
 
 
 def fixture():
@@ -18,7 +18,7 @@ def fixture():
     for page_id, name, url, following in [(4, "A", START, NEXT), (5, "Wiki Only", NEXT, None)]:
         title = "Item:" + name
         href = "/page/" + title.replace(" ", "_")
-        pages.append(dict(title="Category:Test", url=url, revision=10, pageId=1, total=2,
+        pages.append(dict(title="Category:Back items", url=url, revision=10, pageId=1, total=2,
                           next=following, members=[dict(title=title, href=href)]))
         identities[title] = dict(title=title, pageId=page_id, revision=20,
                                  canonical="https://ddowiki.com" + href)
@@ -35,6 +35,7 @@ def test_raw_absent_and_wiki_only_item_discovered():
         out = subprocess.check_output([sys.executable, "-I", script.name, "scope", "capture"],
                                       cwd=directory)
     index = json.loads(out)
+    assert index["items"]["Item:Wiki Only"]["appearances"][0]["page"] == NEXT
     report = compatibility(index, [dict(publishedId=k, pageId=4) for k in ("a", "a-alt")])
     assert report["wikiOnly"] == [5]
     assert [r["position"] for r in report["positions"]] == [0, 1]
@@ -64,3 +65,15 @@ def reject(capture):
     except ValueError:
         return
     raise AssertionError("Incomplete or ambiguous source was accepted")
+
+def test_fragment_only_allowed_on_category_member_continuation():
+    from scripts.equipment_index import article_title
+    for url, continuation in [(NEXT, False), (START + "#mw-pages", True),
+                              (NEXT.replace("#mw-pages", "#other"), True),
+                              (NEXT.replace("Category:Back_items", "Item:A"), True),
+                              (NEXT.replace("pagefrom=", "other="), True)]:
+        try:
+            article_title(url, continuation=continuation)
+        except ValueError:
+            continue
+        raise AssertionError("Unexpected fragment accepted")
