@@ -1359,3 +1359,105 @@ item_path,ml,category,slot,ordered_colors,source_kind,revision,status
 /page/Item:Legendary_Duergarcraft_Sceptre,35,Clubs,Weapon,Orange|Purple,category,671051,owned
 /page/Item:Echo_of_the_Wand_of_Orcus,35,Clubs,Weapon,Orange|Purple,category,671051,owned
 /page/Item:The_Shadow_Lord%27s_Arcana,35,Clubs,Weapon,Orange|Purple,category,671051,owned socket tail
+/page/Item:Cloven-jaw_Longbow,2,Long Bows,Weapon,Red,category,671066,owned
+/page/Item:Guardkiller_Bow,2,Long Bows,Weapon,Red,category,671066,owned
+/page/Item:Zaramang%27s_Longbow,2,Long Bows,Weapon,Red,category,671066,owned
+/page/Item:Ethereal_Longbow,2,Long Bows,Weapon,Red,category,671066,owned
+/page/Item:Sworn_Silver_Longbow,2,Long Bows,Weapon,Red,category,671066,owned
+/page/Item:Lumric%27s_Longbow,4,Long Bows,Weapon,Red,category,671066,owned
+/page/Item:Greatbow_of_the_Scrag,4,Long Bows,Weapon,Red,category,671066,owned
+/page/Item:Ship-Siege_Bow_(level_4),4,Long Bows,Weapon,Red,category,671066,owned
+/page/Item:Cheap_Shot_(level_5),5,Long Bows,Weapon,Orange,category,671066,owned
+/page/Item:Ferrocrystal_Longbow,5,Long Bows,Weapon,Red,category,671066,owned
+/page/Item:Flamesalt_Longbow,5,Long Bows,Weapon,Red,category,671066,owned
+/page/Item:Serpentbranch,6,Long Bows,Weapon,Purple|Orange,category,671066,socket list hold
+/page/Item:Giant%27s_Roar,6,Long Bows,Weapon,Red,category,671066,owned
+/page/Item:Ghostbane_Longbow,6,Long Bows,Weapon,Red,category,671066,owned
+/page/Item:Shadowstrike,6,Long Bows,Weapon,Red,category,671066,owned
+/page/Item:Sapphire_Sting,7,Long Bows,Weapon,Purple,category,671066,owned
+/page/Item:Silver_Longbow,8,Long Bows,Weapon,Red,category,671066,owned
+/page/Item:Ship-Siege_Bow_(level_8),8,Long Bows,Weapon,Red,category,671066,owned
+/page/Item:Calamitous_Longbow,8,Long Bows,Weapon,Red,category,671066,owned socket tail
+/page/Item:Inferno_Sniper,9,Long Bows,Weapon,Red,category,671066,owned
+/page/Item:Bow_of_the_Elements_(Air),10,Long Bows,Weapon,Red,category,671066,owned
+/page/Item:Thornlord,10,Long Bows,Weapon,Red,category,671066,owned
+/page/Item:Cheap_Shot_(level_10),10,Long Bows,Weapon,Orange,category,671066,owned
+/page/Item:Barovian%27s_Longbow,10,Long Bows,Weapon,Red,category,671066,owned
+/page/Item:Macabre_Longbow,10,Long Bows,Weapon,Orange,category,671066,owned
+/page/Item:Demogorgon%27s_Sinew,11,Long Bows,Weapon,Red,category,671066,owned
+/page/Item:Demon%27s_Arc,11,Long Bows,Weapon,Red,category,671066,owned
+/page/Item:Duergarcraft_Longbow,11,Long Bows,Weapon,Red,category,671066,owned
+/page/Item:Longbow_of_the_Oozing_Hunger,11,Long Bows,Weapon,Red,category,671066,owned
+/page/Item:Bloody_War_Bow,12,Long Bows,Weapon,Red,category,671066,owned
+/page/Item:Bow_of_the_Elements_(Ice),12,Long Bows,Weapon,Red,category,671066,owned
+/page/Item:Destructive_War_Bow,12,Long Bows,Weapon,Red,category,671066,owned
+/page/Item:Petrifying_War_Bow,12,Long Bows,Weapon,Red,category,671066,owned
+/page/Item:Infectious_War_Bow,12,Long Bows,Weapon,Red,category,671066,owned
+/page/Item:Ship-Siege_Bow_(level_12),12,Long Bows,Weapon,Red,category,671066,owned
+/page/Item:Longbow_of_the_Fallen_Age,13,Long Bows,Weapon,Red,category,671066,owned
+/page/Item:Longbow_of_the_Golden_Age,13,Long Bows,Weapon,Red,category,671066,owned
+/page/Item:Tortured_Livewood_Bow_(level_14),14,Long Bows,Weapon,Red,category,671066,owned
+/page/Item:Twisted_Willow,15,Long Bows,Weapon,Red,category,671066,owned
+/page/Item:Cheap_Shot_(level_15),15,Long Bows,Weapon,Orange,category,671066,owned
+/page/Item:Syranian_Longbow,15,Long Bows,Weapon,Red,category,671066,owned
+/page/Item:Ship-Siege_Bow_(level_16),16,Long Bows,Weapon,Red,category,671066,owned
+/page/Item:Shining_Reliquary_Longbow,18,Long Bows,Weapon,Red,category,671066,owned
+/page/Item:Defiled_Reliquary_Longbow,18,Long Bows,Weapon,Red,category,671066,owned
+/page/Item:First_Course_Finder,18,Long Bows,Weapon,Red,category,671066,owned
+/page/Item:Epic_Thornlord,20,Long Bows,Weapon,Colorless|Red,category,671066,socket list hold
+/page/Item:Epic_Shatterbow,20,Long Bows,Weapon,Red,category,671066,owned
+/page/Item:Epic_Bow_of_the_Elements_(Air),20,Long Bows,Weapon,Colorless|Red,category,671066,socket list hold
+/page/Item:Epic_Bow_of_the_Silver_Flame,20,Long Bows,Weapon,Red,category,671066,owned
+/page/Item:Cheap_Shot_(level_20),20,Long Bows,Weapon,Orange,category,671066,owned
+/page/Item:Epic_Ship-Siege_Bow_(level_20),20,Long Bows,Weapon,Red,category,671066,owned
+/page/Item:Epic_Sworn_Silver_Longbow,20,Long Bows,Weapon,Red,category,671066,owned
+/page/Item:Epic_Ethereal_Longbow,20,Long Bows,Weapon,Red,category,671066,owned
+/page/Item:Epic_Shadowstrike,21,Long Bows,Weapon,Red,category,671066,owned
+/page/Item:Thunder-Forged_Alloy_Longbow,22,Long Bows,Weapon,Orange,category,671066,owned
+/page/Item:Tortured_Livewood_Bow_(level_23),23,Long Bows,Weapon,Red,category,671066,owned
+/page/Item:Tortured_Livewood_Bow_(level_24),24,Long Bows,Weapon,Red,category,671066,owned
+/page/Item:Epic_Ship-Siege_Bow_(level_24),24,Long Bows,Weapon,Red,category,671066,owned
+/page/Item:Tortured_Livewood_Bow_(level_25),25,Long Bows,Weapon,Red|Orange,category,671066,socket list hold
+/page/Item:Cheap_Shot_(level_25),25,Long Bows,Weapon,Orange,category,671066,owned
+/page/Item:Epic_Serpentbranch,25,Long Bows,Weapon,Purple|Orange,category,671066,socket list hold
+/page/Item:Epic_Sapphire_Sting,26,Long Bows,Weapon,Purple,category,671066,owned
+"/page/Item:Void,_the_Endless_Cold",28,Long Bows,Weapon,Purple|Red,category,671066,owned
+/page/Item:Chaosbow,28,Long Bows,Weapon,Red|Orange,category,671066,socket list hold
+/page/Item:Epic_Ship-Siege_Bow_(level_28),28,Long Bows,Weapon,Red,category,671066,owned
+/page/Item:Legendary_Inferno_Sniper,29,Long Bows,Weapon,Red,category,671066,owned
+/page/Item:Legendary_Twisted_Willow,29,Long Bows,Weapon,Red,category,671066,owned
+"/page/Item:Aerania,_the_Boltbow",29,Long Bows,Weapon,Red|Purple,category,671066,socket list hold
+/page/Item:Morninglord%27s_Longbow,29,Long Bows,Weapon,Red,category,671066,owned
+/page/Item:Nightmother%27s_Longbow,29,Long Bows,Weapon,Orange,category,671066,owned
+/page/Item:Legendary_Syranian_Longbow,29,Long Bows,Weapon,Red,category,671066,owned
+/page/Item:Legendary_Ferrocrystal_Longbow,29,Long Bows,Weapon,Red,category,671066,owned
+/page/Item:Legendary_Flamesalt_Longbow,29,Long Bows,Weapon,Red,category,671066,owned
+/page/Item:Cheap_Shot_(level_30),30,Long Bows,Weapon,Orange,category,671066,owned
+/page/Item:Legendary_Bow_of_the_Silver_Flame,30,Long Bows,Weapon,Red,category,671066,owned
+/page/Item:Legendary_Shatterbow,30,Long Bows,Weapon,Orange|Purple,category,671066,owned
+/page/Item:Legendary_Bow_of_the_Elements_(Air),30,Long Bows,Weapon,Purple|Red,category,671066,owned
+/page/Item:Legendary_Thornlord,30,Long Bows,Weapon,Purple|Red,category,671066,owned
+/page/Item:Dinosaur_Bone_Longbow,31,Long Bows,Weapon,Orange|Purple,category,671066,owned socket tail
+/page/Item:Attuned_Bone_Longbow,31,Long Bows,Weapon,Orange|Purple,category,671066,owned socket tail
+/page/Item:Legendary_Gnollish_War_Bow,31,Long Bows,Weapon,Red|Purple,category,671066,socket list hold
+/page/Item:Legendary_Bloody_War_Bow,31,Long Bows,Weapon,Red|Purple,category,671066,socket list hold
+/page/Item:Legendary_Destructive_War_Bow,31,Long Bows,Weapon,Red|Purple,category,671066,socket list hold
+/page/Item:Legendary_Infectious_War_Bow,31,Long Bows,Weapon,Red|Purple,category,671066,socket list hold
+/page/Item:Legendary_Petrifying_War_Bow,31,Long Bows,Weapon,Red|Purple,category,671066,socket list hold
+"/page/Item:Eon,_the_Poisoned_Reign",31,Long Bows,Weapon,Orange|Purple,category,671066,owned
+/page/Item:Legendary_Ship-Siege_Bow_(level_32),32,Long Bows,Weapon,Red,category,671066,owned
+/page/Item:Legendary_Shining_Reliquary_Longbow,32,Long Bows,Weapon,Orange|Purple,category,671066,owned
+/page/Item:Legendary_Defiled_Reliquary_Longbow,32,Long Bows,Weapon,Orange|Purple,category,671066,owned
+/page/Item:Legendary_First_Course_Finder,32,Long Bows,Weapon,Orange|Purple,category,671066,owned
+/page/Item:Legendary_Longbow_of_the_Fallen_Age,33,Long Bows,Weapon,Orange|Purple,category,671066,owned
+/page/Item:Legendary_Longbow_of_the_Golden_Age,33,Long Bows,Weapon,Orange|Purple,category,671066,owned
+"/page/Item:Aeon,_the_Blazing_Reign",33,Long Bows,Weapon,Orange|Purple,category,671066,owned socket tail
+/page/Item:Longbow_of_the_Undying_Age,33,Long Bows,Weapon,Orange|Purple,category,671066,owned socket tail
+/page/Item:Legendary_Calamitous_Longbow,34,Long Bows,Weapon,Orange|Purple,category,671066,owned socket tail
+/page/Item:Legendary_Cataclysmic_Longbow,34,Long Bows,Weapon,Orange|Purple,category,671066,owned socket tail
+/page/Item:Legendary_Demon%27s_Arc,35,Long Bows,Weapon,Orange|Purple,category,671066,owned
+/page/Item:Legendary_Duergarcraft_Longbow,35,Long Bows,Weapon,Orange|Purple,category,671066,owned
+/page/Item:Legendary_Demogorgon%27s_Sinew,35,Long Bows,Weapon,Orange|Purple,category,671066,owned
+/page/Item:Legendary_Longbow_of_the_Oozing_Hunger,35,Long Bows,Weapon,Orange|Purple,category,671066,owned
+/page/Item:The_Faceless_Lord%27s_Reach,35,Long Bows,Weapon,Orange|Purple,category,671066,owned
+/page/Item:Legendary_Ship-Siege_Bow_(level_36),36,Long Bows,Weapon,Red,category,671066,owned
