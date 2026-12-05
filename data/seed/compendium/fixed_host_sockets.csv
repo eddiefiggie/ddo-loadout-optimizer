@@ -4238,3 +4238,79 @@ item_path,ml,category,slot,ordered_colors,source_kind,revision,status
 /page/Item:Legendary_Perfected_Shortsword_of_the_Weapon_Master,35,Short Swords,Weapon,Orange|Purple,category,706056,owned
 /page/Item:Legendary_Shortsword_of_the_Oozing_Hunger,35,Short Swords,Weapon,Orange|Purple,category,706056,owned
 /page/Item:Legendary_Cutthroat%27s_Smallblade_(level_36),36,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Sword_of_the_Giant_Slave-master,2,Great Swords,Weapon,Red,category,671062,owned
+/page/Item:Guardian%27s_Dagger,2,Great Swords,Weapon,Red,category,671062,owned
+/page/Item:Ethereal_Greatsword,2,Great Swords,Weapon,Red,category,671062,owned
+/page/Item:Sworn_Silver_Greatsword,2,Great Swords,Weapon,Red,category,671062,owned
+/page/Item:The_Sword_of_Snow,4,Great Swords,Weapon,Red,category,671062,owned
+/page/Item:Nightbringer%27s_Wake,4,Great Swords,Weapon,Red,category,671062,owned
+/page/Item:Ferrocrystal_Greatsword,5,Great Swords,Weapon,Red,category,671062,owned
+/page/Item:Flamesalt_Greatsword,5,Great Swords,Weapon,Red,category,671062,owned
+/page/Item:Yarkuch%27s_Greatsword,6,Great Swords,Weapon,Red,category,671062,owned
+/page/Item:Sword_of_the_Thirty,6,Great Swords,Weapon,Red,category,671062,owned
+/page/Item:Scoundrel%27s_Greatsword,6,Great Swords,Weapon,Red,category,671062,owned
+/page/Item:Greenstone_Greatsword,7,Great Swords,Weapon,Red,category,671062,owned
+/page/Item:Frostbrand,8,Great Swords,Weapon,Purple,category,671062,owned
+/page/Item:Calamitous_Greatsword,8,Great Swords,Weapon,Red,category,671062,owned socket tail
+/page/Item:Echo_of_Blackrazor,9,Great Swords,Weapon,Orange|Red,category,671062,owned
+/page/Item:Whirlwind,10,Great Swords,Weapon,Red,category,671062,owned
+/page/Item:Barovian%27s_Greatsword,10,Great Swords,Weapon,Red,category,671062,owned
+/page/Item:Macabre_Greatsword,10,Great Swords,Weapon,Orange,category,671062,owned
+/page/Item:Wave_of_Wailing,11,Great Swords,Weapon,Red,category,671062,owned
+/page/Item:Madness_of_the_Demon_Lords,11,Great Swords,Weapon,Red,category,671062,owned
+/page/Item:Duergarcraft_Greatsword,11,Great Swords,Weapon,Red,category,671062,owned
+/page/Item:Greatsword_of_the_Oozing_Hunger,11,Great Swords,Weapon,Red,category,671062,owned
+/page/Item:Atonement,12,Great Swords,Weapon,Red,category,671062,owned
+/page/Item:Vengeful_Fury_Blade,12,Great Swords,Weapon,Red,category,671062,owned
+/page/Item:Vampiric_Fury_Blade,12,Great Swords,Weapon,Red,category,671062,owned
+/page/Item:Crippling_Fury_Blade,12,Great Swords,Weapon,Red,category,671062,owned
+/page/Item:Maiming_Fury_Blade,12,Great Swords,Weapon,Red,category,671062,owned
+/page/Item:Greatsword_of_the_Fallen_Age,13,Great Swords,Weapon,Red,category,671062,owned
+/page/Item:Greatsword_of_the_Golden_Age,13,Great Swords,Weapon,Red,category,671062,owned
+/page/Item:Wave_of_Sorrow,15,Great Swords,Weapon,Red,category,671062,owned
+/page/Item:Syranian_Greatsword,15,Great Swords,Weapon,Red,category,671062,owned
+/page/Item:Shining_Reliquary_Greatsword,18,Great Swords,Weapon,Red,category,671062,owned
+/page/Item:Defiled_Reliquary_Greatsword,18,Great Swords,Weapon,Red,category,671062,owned
+/page/Item:Epic_Whirlwind,20,Great Swords,Weapon,Colorless|Red,category,671062,socket list hold
+/page/Item:Epic_Sword_of_Shadow,20,Great Swords,Weapon,Colorless|Red,category,671062,socket list hold
+/page/Item:Epic_Sworn_Silver_Greatsword,20,Great Swords,Weapon,Red,category,671062,owned
+/page/Item:Epic_Ethereal_Greatsword,20,Great Swords,Weapon,Red,category,671062,owned
+/page/Item:Thunder-Forged_Alloy_Greatsword,22,Great Swords,Weapon,Orange,category,671062,owned
+/page/Item:Hunter%27s_Slayer_(level_24),24,Great Swords,Weapon,Orange|Colorless,category,671062,owned
+/page/Item:Hunter%27s_Slayer_(level_25),25,Great Swords,Weapon,Orange|Colorless,category,671062,owned
+/page/Item:Hunter%27s_Slayer_(level_26),26,Great Swords,Weapon,Orange|Colorless,category,671062,owned
+/page/Item:Legendary_Wave_of_Sorrow,28,Great Swords,Weapon,Red,category,671062,owned
+/page/Item:Reflection_of_Blackrazor,28,Great Swords,Weapon,Red|Orange,category,671062,socket list hold
+/page/Item:Reflection_of_Angdrelve,28,Great Swords,Weapon,Red|Orange,category,671062,socket list hold
+"/page/Item:Sanctity,_the_Morninglord%27s_Keep",28,Great Swords,Weapon,Orange|Red,category,671062,owned
+/page/Item:Legendary_Echo_of_Blackrazor,29,Great Swords,Weapon,Orange|Red,category,671062,owned
+"/page/Item:Constellation,_Cursed_Blade",29,Great Swords,Weapon,Red,category,671062,owned socket tail
+/page/Item:Legendary_Syranian_Greatsword,29,Great Swords,Weapon,Red,category,671062,owned
+/page/Item:Legendary_Ferrocrystal_Greatsword,29,Great Swords,Weapon,Red,category,671062,owned
+/page/Item:Morninglord%27s_Greatsword,29,Great Swords,Weapon,Red,category,671062,owned
+/page/Item:Legendary_Greenstone_Greatsword,29,Great Swords,Weapon,Red,category,671062,owned
+/page/Item:Legendary_Flamesalt_Greatsword,29,Great Swords,Weapon,Red,category,671062,owned
+/page/Item:Eidolon_of_the_Shadow,29,Great Swords,Weapon,Red|Purple,category,671062,socket list hold
+/page/Item:Nightmother%27s_Greatsword,29,Great Swords,Weapon,Orange,category,671062,owned
+/page/Item:Legendary_Whirlwind,30,Great Swords,Weapon,Purple|Red,category,671062,owned
+/page/Item:Dinosaur_Bone_Greatsword,31,Great Swords,Weapon,Orange|Purple,category,671062,owned socket tail
+/page/Item:Attuned_Bone_Greatsword,31,Great Swords,Weapon,Orange|Purple,category,671062,owned socket tail
+/page/Item:Legendary_Maiming_Fury_Blade,31,Great Swords,Weapon,Red|Purple,category,671062,socket list hold
+/page/Item:Legendary_Crippling_Fury_Blade,31,Great Swords,Weapon,Red|Purple,category,671062,socket list hold
+/page/Item:Legendary_Vampiric_Fury_Blade,31,Great Swords,Weapon,Red|Purple,category,671062,socket list hold
+/page/Item:Legendary_Vengeful_Fury_Blade,31,Great Swords,Weapon,Red|Purple,category,671062,socket list hold
+/page/Item:Legendary_Shining_Reliquary_Greatsword,32,Great Swords,Weapon,Orange|Purple,category,671062,owned
+"/page/Item:Outburst,_the_Electric_End",32,Great Swords,Weapon,Orange|Purple,category,671062,owned
+/page/Item:Legendary_Defiled_Reliquary_Greatsword,32,Great Swords,Weapon,Orange|Purple,category,671062,owned
+/page/Item:Legendary_Greatsword_of_the_Fallen_Age,33,Great Swords,Weapon,Orange|Purple,category,671062,owned
+/page/Item:Legendary_Greatsword_of_the_Golden_Age,33,Great Swords,Weapon,Orange|Purple,category,671062,owned
+/page/Item:Greatsword_of_the_Undying_Age,33,Great Swords,Weapon,Orange|Purple,category,671062,owned socket tail
+/page/Item:Legendary_Nightbringer%27s_Wake,33,Great Swords,Weapon,Orange|Purple,category,671062,owned
+"/page/Item:Erosion,_the_Crumbling_Arcana",33,Great Swords,Weapon,Orange|Purple,category,671062,owned socket tail
+"/page/Item:Acera,_the_Dissolution_of_All",33,Great Swords,Weapon,Orange|Purple,category,671062,owned socket tail
+/page/Item:Legendary_Calamitous_Greatsword,34,Great Swords,Weapon,Orange|Purple,category,671062,owned socket tail
+/page/Item:Legendary_Cataclysmic_Greatsword,34,Great Swords,Weapon,Orange|Purple,category,671062,owned socket tail
+/page/Item:Legendary_Duergarcraft_Greatsword,35,Great Swords,Weapon,Orange|Purple,category,671062,owned
+/page/Item:Legendary_Wave_of_Wailing,35,Great Swords,Weapon,Orange|Purple,category,671062,owned
+/page/Item:Legendary_Madness_of_the_Demon_Lords,35,Great Swords,Weapon,Orange|Purple,category,671062,owned
+/page/Item:Legendary_Greatsword_of_the_Oozing_Hunger,35,Great Swords,Weapon,Orange|Purple,category,671062,owned
