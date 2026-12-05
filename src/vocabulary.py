@@ -201,7 +201,8 @@ def generate_crafting_slot_registry(crafting=None, items=None):
     from src.viktranium_equipment import recipe_menus
     slots = set(crafting) | set(recipe_menus())
     if items is None:
-        items = _load(ITEMS_PATH)
+        from src.harvest_meta import load_structural_roster
+        items = load_structural_roster(ITEMS_PATH)
     item_list = items.get("items", items) if isinstance(items, dict) else items
     from src.slavers import crafting_labels
     for it in item_list or []:
