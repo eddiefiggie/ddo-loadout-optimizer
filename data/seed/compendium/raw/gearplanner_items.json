@@ -9798,11 +9798,9 @@
                 "value": "78"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Beacon of Tira",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Beacon_of_Tira"
     },
@@ -14095,12 +14093,10 @@
                 "value": "94"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Boundless",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Boundless"
     },
@@ -21260,11 +21256,9 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Chainmail Coif",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -22466,12 +22460,10 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Chimera's Crown",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Chimera%27s_Crown"
     },
@@ -26311,11 +26303,9 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Compliance",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -39291,13 +39281,10 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Dragon Masque",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -41056,11 +41043,9 @@
                 "value": "7"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Drow Sage's Cowl",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -45353,12 +45338,10 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Eloquence",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -47265,12 +47248,10 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Epic Big Top",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Big_Top"
     },
@@ -50402,10 +50383,8 @@
                 "value": "111"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Epic Darkstorm Helm",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Darkstorm_Helm"
     },
@@ -51569,12 +51548,9 @@
                 "value": "8"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Epic Elder's Cap",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -51727,12 +51703,10 @@
                 "value": "12"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Epic Eloquence",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -54404,11 +54378,9 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Epic Halcyonia",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -54592,12 +54564,10 @@
                 "value": "36"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Epic Helm of Frost",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -54624,10 +54594,8 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Epic Helm of the Mroranon",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -54654,12 +54622,10 @@
                 "value": "111"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Epic Helm of the Red Dragon",
         "pack": "The Vault of Night",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -56167,10 +56133,8 @@
                 "value": "73"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Epic Mask of Comedy",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -56202,10 +56166,8 @@
                 "value": "73"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Epic Mask of Tragedy",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Mask_of_Tragedy"
     },
@@ -56259,11 +56221,9 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Epic Memories of Charity",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -56285,11 +56245,9 @@
                 "value": "43"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Epic Memories of Immortality",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -56316,11 +56274,9 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Epic Memories of Insight",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Memories_of_Insight"
     },
@@ -56342,11 +56298,9 @@
                 "value": "7"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Epic Memories of Kindness",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -56363,11 +56317,9 @@
                 "value": "9"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Epic Memories of the Mighty",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -56389,11 +56341,9 @@
                 "value": "18"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Epic Memories of the Unseen",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -58980,12 +58930,9 @@
                 "value": "9"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Epic Sacred Helm",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -65903,12 +65850,12 @@
             }
         ],
         "crafting": [
-            "Slaver's Set Bonus",
-            "Green Augment Slot"
+            "Slaver's Set Bonus"
         ],
         "name": "Executioner's Helm",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -66420,11 +66367,9 @@
                 "value": "-5"
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Face of the Demon",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Face_of_the_Demon"
     },
@@ -76055,11 +76000,9 @@
                 "value": "54"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Glacial Casque",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Glacial_Casque"
     },
@@ -78996,11 +78939,9 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Graskitch's Skullcap",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Graskitch%27s_Skullcap"
     },
@@ -82117,12 +82058,10 @@
                 "value": "7"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Guardian's Helmet (level 27)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Guardian%27s_Helmet_(level_27)"
     },
@@ -82472,11 +82411,9 @@
                 "value": "11"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Halcyonia",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -83341,12 +83278,12 @@
             }
         ],
         "crafting": [
-            "Slaver's Set Bonus",
-            "Green Augment Slot"
+            "Slaver's Set Bonus"
         ],
         "name": "Hardened Hide Helm",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Hardened_Hide_Helm"
     },
@@ -83439,12 +83376,10 @@
                 "value": "9"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Headman's Hood",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Headman%27s_Hood"
     },
@@ -84530,13 +84465,10 @@
                 "value": "22"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Helm of Freewill",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -84568,12 +84500,10 @@
                 "value": "14"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Helm of Frost",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -84651,12 +84581,10 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Helm of the Black Dragon (level 12)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Helm_of_the_Black_Dragon_(level_12)"
     },
@@ -84668,12 +84596,10 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Helm of the Black Dragon (level 13)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Helm_of_the_Black_Dragon_(level_13)"
     },
@@ -84685,48 +84611,43 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Helm of the Black Dragon (level 14)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Helm_of_the_Black_Dragon_(level_14)"
     },
     {
         "affixes": [],
         "crafting": [
-            "One of the following ability bonuses",
-            "Yellow Augment Slot",
-            "Colorless Augment Slot"
+            "One of the following ability bonuses"
         ],
         "name": "Helm of the Black Dragon (level 23)",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
     {
         "affixes": [],
         "crafting": [
-            "One of the following ability bonuses",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "One of the following ability bonuses"
         ],
         "name": "Helm of the Black Dragon (level 24)",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
     {
         "affixes": [],
         "crafting": [
-            "One of the following ability bonuses",
-            "Green Augment Slot",
-            "Yellow Augment Slot"
+            "One of the following ability bonuses"
         ],
         "name": "Helm of the Black Dragon (level 25)",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -84738,12 +84659,10 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Helm of the Blue Dragon (level 12)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Helm_of_the_Blue_Dragon_(level_12)"
     },
@@ -84755,12 +84674,10 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Helm of the Blue Dragon (level 13)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Helm_of_the_Blue_Dragon_(level_13)"
     },
@@ -84772,48 +84689,43 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Helm of the Blue Dragon (level 14)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Helm_of_the_Blue_Dragon_(level_14)"
     },
     {
         "affixes": [],
         "crafting": [
-            "One of the following ability bonuses",
-            "Yellow Augment Slot",
-            "Colorless Augment Slot"
+            "One of the following ability bonuses"
         ],
         "name": "Helm of the Blue Dragon (level 23)",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
     {
         "affixes": [],
         "crafting": [
-            "One of the following ability bonuses",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "One of the following ability bonuses"
         ],
         "name": "Helm of the Blue Dragon (level 24)",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
     {
         "affixes": [],
         "crafting": [
-            "One of the following ability bonuses",
-            "Green Augment Slot",
-            "Yellow Augment Slot"
+            "One of the following ability bonuses"
         ],
         "name": "Helm of the Blue Dragon (level 25)",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -84918,11 +84830,9 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Helm of the Flame",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Helm_of_the_Flame"
     },
@@ -85042,12 +84952,10 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Helm of the White Dragon (level 12)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Helm_of_the_White_Dragon_(level_12)"
     },
@@ -85059,12 +84967,10 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Helm of the White Dragon (level 13)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Helm_of_the_White_Dragon_(level_13)"
     },
@@ -85076,48 +84982,43 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Helm of the White Dragon (level 14)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Helm_of_the_White_Dragon_(level_14)"
     },
     {
         "affixes": [],
         "crafting": [
-            "One of the following ability bonuses",
-            "Yellow Augment Slot",
-            "Colorless Augment Slot"
+            "One of the following ability bonuses"
         ],
         "name": "Helm of the White Dragon (level 23)",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
     {
         "affixes": [],
         "crafting": [
-            "One of the following ability bonuses",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "One of the following ability bonuses"
         ],
         "name": "Helm of the White Dragon (level 24)",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
     {
         "affixes": [],
         "crafting": [
-            "One of the following ability bonuses",
-            "Green Augment Slot",
-            "Yellow Augment Slot"
+            "One of the following ability bonuses"
         ],
         "name": "Helm of the White Dragon (level 25)",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -97413,12 +97314,10 @@
                 "value": "142"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Boundless",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Boundless"
     },
@@ -103366,11 +103265,9 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Compliance",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -110187,11 +110084,9 @@
                 "value": "11"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Drow Sage's Cowl",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -113351,12 +113246,12 @@
             }
         ],
         "crafting": [
-            "Legendary Slaver's Set Bonus",
-            "Green Augment Slot"
+            "Legendary Slaver's Set Bonus"
         ],
         "name": "Legendary Executioner's Helm",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -122441,12 +122336,12 @@
             }
         ],
         "crafting": [
-            "Legendary Slaver's Set Bonus",
-            "Green Augment Slot"
+            "Legendary Slaver's Set Bonus"
         ],
         "name": "Legendary Hardened Hide",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Hardened_Hide"
     },
@@ -129843,11 +129738,9 @@
                 "value": "11"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Mask of the Vulkoorim",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -130597,11 +130490,9 @@
                 "value": "13"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Mighty Stormreach Guardian's Helm",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -132409,11 +132300,9 @@
                 "value": "15"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Pansophic Circlet",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -143649,11 +143538,9 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Legendary Sojourner's Cowl",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Sojourner%27s_Cowl"
     },
@@ -148791,11 +148678,9 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Tiara of Madness",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -149752,11 +149637,9 @@
                 "value": "142"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Unbreakable Stormreach Guardian's Helm",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -160097,12 +159980,10 @@
                 "value": "41"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Mask of the Asylum",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Mask_of_the_Asylum"
     },
@@ -160142,11 +160023,9 @@
                 "value": "7"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Mask of the Vulkoorim",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -161135,11 +161014,9 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Memories of Charity",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -161161,11 +161038,9 @@
                 "value": "16"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Memories of Immortality",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -161192,11 +161067,9 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Memories of Insight",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Memories_of_Insight"
     },
@@ -161218,11 +161091,9 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Memories of Kindness",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -161239,11 +161110,9 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Memories of the Mighty",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -161265,11 +161134,9 @@
                 "value": "8"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Memories of the Unseen",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -161618,11 +161485,9 @@
                 "value": "7"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Mighty Stormreach Guardian's Helm",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -162022,11 +161887,9 @@
                 "value": "100"
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Minos Legens",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Minos_Legens"
     },
@@ -165443,11 +165306,9 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Muffled Veneer",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Muffled_Veneer"
     },
@@ -165875,13 +165736,10 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Mystic Band",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Mystic_Band"
     },
@@ -167796,11 +167654,9 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Nightforge Darkhelm",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Nightforge_Darkhelm"
     },
@@ -172183,11 +172039,9 @@
                 "value": "8"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Pansophic Circlet",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -174486,11 +174340,9 @@
                 "value": "60"
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Phantasmic Masque",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Phantasmic_Masque"
     },
@@ -175822,11 +175674,9 @@
                 "value": "78"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Plume of Adherence",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Plume_of_Adherence"
     },
@@ -175843,12 +175693,9 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Plundered Pirate Hat",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -185935,12 +185782,10 @@
                 "value": "132"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Sage's Skullcap (level 27)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Sage%27s_Skullcap_(level_27)"
     },
@@ -189234,12 +189079,10 @@
                 "value": "7"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Shaagh's Helm",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Shaagh%27s_Helm"
     },
@@ -189314,12 +189157,12 @@
             }
         ],
         "crafting": [
-            "One of the following",
-            "Yellow Augment Slot"
+            "One of the following"
         ],
         "name": "Shade's Hood (level 14)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Shade%27s_Hood_(level_14)"
     },
@@ -189337,13 +189180,12 @@
             }
         ],
         "crafting": [
-            "One of the following",
-            "Yellow Augment Slot",
-            "Colorless Augment Slot"
+            "One of the following"
         ],
         "name": "Shade's Hood (level 15)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Shade%27s_Hood_(level_15)"
     },
@@ -189361,13 +189203,12 @@
             }
         ],
         "crafting": [
-            "One of the following",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "One of the following"
         ],
         "name": "Shade's Hood (level 16)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Shade%27s_Hood_(level_16)"
     },
@@ -189385,13 +189226,12 @@
             }
         ],
         "crafting": [
-            "One of the following",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "One of the following"
         ],
         "name": "Shade's Hood (level 25)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Shade%27s_Hood_(level_25)"
     },
@@ -189409,13 +189249,12 @@
             }
         ],
         "crafting": [
-            "One of the following",
-            "Green Augment Slot",
-            "Yellow Augment Slot"
+            "One of the following"
         ],
         "name": "Shade's Hood (level 26)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Shade%27s_Hood_(level_26)"
     },
@@ -189433,13 +189272,12 @@
             }
         ],
         "crafting": [
-            "One of the following",
-            "Green Augment Slot",
-            "Yellow Augment Slot"
+            "One of the following"
         ],
         "name": "Shade's Hood (level 27)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Shade%27s_Hood_(level_27)"
     },
@@ -195112,13 +194950,10 @@
                 "value": "13"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Sightless",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -196919,12 +196754,10 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Skirmisher's Circlet (level 27)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Skirmisher%27s_Circlet_(level_27)"
     },
@@ -198498,11 +198331,9 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Sojourner's Cowl",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Sojourner%27s_Cowl"
     },
@@ -201277,11 +201108,9 @@
                 "value": "15"
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Spiked Turban",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -208492,11 +208321,9 @@
                 "value": "7"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Teraza's Perfect Sight",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -217884,11 +217711,9 @@
                 "value": "7"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Tiara of Madness",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -218952,11 +218777,9 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Tradusor",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Tradusor"
     },
@@ -220297,11 +220120,9 @@
                 "value": "90"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Unbreakable Stormreach Guardian's Helm",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -220360,11 +220181,9 @@
                 "value": "11"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Undying Gaze",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },

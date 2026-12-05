@@ -603,3 +603,106 @@ item_path,ml,category,slot,ordered_colors,source_kind,revision,status
 /page/Item:Legendary_Lantern_of_the_Abyss,35,Finger items,Ring,Green|Colorless,category,650636,owned
 /page/Item:Baphomet%27s_Reign,35,Finger items,Ring,Green|Yellow|Blue,category,650636,owned
 /page/Item:Legendary_Ring_of_the_Buccaneer_(level_36),36,Finger items,Ring,Green,category,650636,owned
+/page/Item:Graskitch%27s_Skullcap,3,Head items,Helm,Yellow,category,206374,owned
+/page/Item:Headman%27s_Hood,7,Head items,Helm,Green,category,206374,owned
+/page/Item:Mask_of_the_Asylum,3,Head items,Helm,Yellow,category,206374,owned
+/page/Item:Beacon_of_Tira,15,Head items,Helm,Green,category,206374,owned
+/page/Item:Minos_Legens,11,Head items,Helm,Colorless,category,206374,owned
+/page/Item:Face_of_the_Demon,7,Head items,Helm,Colorless,category,206374,owned
+/page/Item:Tradusor,11,Head items,Helm,Yellow,category,206374,owned
+/page/Item:Muffled_Veneer,11,Head items,Helm,Yellow,category,206374,owned
+/page/Item:Undying_Gaze,11,Head items,Helm,Yellow,category,206374,owned
+/page/Item:Phantasmic_Masque,9,Head items,Helm,Colorless,category,206374,owned
+/page/Item:Plume_of_Adherence,15,Head items,Helm,Green,category,206374,owned
+/page/Item:Mystic_Band,9,Head items,Helm,Green|Colorless,category,206374,owned
+/page/Item:Helm_of_Freewill,11,Head items,Helm,Green|Colorless,category,206374,owned
+/page/Item:Glacial_Casque,9,Head items,Helm,Green,category,206374,owned
+/page/Item:Chainmail_Coif,11,Head items,Helm,Green,category,206374,owned
+/page/Item:Helm_of_the_Flame,7,Head items,Helm,Colorless,category,206374,owned
+/page/Item:Chimera%27s_Crown,5,Head items,Helm,Green,category,206374,owned
+/page/Item:Spiked_Turban,11,Head items,Helm,Colorless,category,206374,owned
+/page/Item:Epic_Chainmail_Coif,20,Head items,Helm,Yellow|Green,category,206374,socket list hold
+/page/Item:Epic_Helm_of_the_Mroranon,20,Head items,Helm,Yellow,category,206374,owned
+/page/Item:Epic_Spiked_Turban,20,Head items,Helm,Yellow|Green,category,206374,socket list hold
+/page/Item:Epic_Chimera%27s_Crown,20,Head items,Helm,Colorless|Yellow,category,206374,socket list hold
+/page/Item:Epic_Helm_of_the_Red_Dragon,20,Head items,Helm,Yellow,category,206374,owned
+/page/Item:Epic_Shining_Crest_of_St._Markus,20,Head items,Helm,Yellow|Green,category,206374,socket list hold
+/page/Item:Helm_of_Frost,5,Head items,Helm,Yellow,category,206374,owned
+/page/Item:Epic_Helm_of_Frost,20,Head items,Helm,Yellow,category,206374,owned
+/page/Item:Shaagh%27s_Helm,3,Head items,Helm,Yellow,category,206374,owned
+/page/Item:Epic_Elder%27s_Cap,20,Head items,Helm,Yellow|Colorless,category,206374,owned
+/page/Item:Teraza%27s_Perfect_Sight,13,Head items,Helm,Green,category,206374,owned
+/page/Item:Epic_Mask_of_Tragedy,20,Head items,Helm,Yellow,category,206374,owned
+/page/Item:Epic_Sacred_Helm,20,Head items,Helm,Green|Colorless,category,206374,owned
+/page/Item:Epic_Mask_of_Comedy,20,Head items,Helm,Yellow,category,206374,owned
+/page/Item:Epic_Big_Top,20,Head items,Helm,Colorless,category,206374,owned
+/page/Item:Epic_Darkstorm_Helm,20,Head items,Helm,Green,category,206374,owned
+/page/Item:Helm_of_the_Black_Dragon_(level_25),25,Head items,Helm,Green|Yellow,category,206374,owned socket tail
+/page/Item:Helm_of_the_Black_Dragon_(level_24),24,Head items,Helm,Green|Colorless,category,206374,owned socket tail
+/page/Item:Helm_of_the_Black_Dragon_(level_23),23,Head items,Helm,Yellow|Colorless,category,206374,owned socket tail
+/page/Item:Helm_of_the_Black_Dragon_(level_14),14,Head items,Helm,Yellow,category,206374,owned
+/page/Item:Helm_of_the_Black_Dragon_(level_13),13,Head items,Helm,Colorless,category,206374,owned
+/page/Item:Helm_of_the_Black_Dragon_(level_12),12,Head items,Helm,Colorless,category,206374,owned
+/page/Item:Helm_of_the_Blue_Dragon_(level_25),25,Head items,Helm,Green|Yellow,category,206374,owned socket tail
+/page/Item:Helm_of_the_Blue_Dragon_(level_24),24,Head items,Helm,Green|Colorless,category,206374,owned socket tail
+/page/Item:Helm_of_the_Blue_Dragon_(level_23),23,Head items,Helm,Yellow|Colorless,category,206374,owned socket tail
+/page/Item:Helm_of_the_Blue_Dragon_(level_14),14,Head items,Helm,Yellow,category,206374,owned
+/page/Item:Helm_of_the_Blue_Dragon_(level_13),13,Head items,Helm,Colorless,category,206374,owned
+/page/Item:Helm_of_the_Blue_Dragon_(level_12),12,Head items,Helm,Colorless,category,206374,owned
+/page/Item:Helm_of_the_White_Dragon_(level_25),25,Head items,Helm,Green|Yellow,category,206374,owned socket tail
+/page/Item:Helm_of_the_White_Dragon_(level_24),24,Head items,Helm,Green|Colorless,category,206374,owned socket tail
+/page/Item:Helm_of_the_White_Dragon_(level_23),23,Head items,Helm,Yellow|Colorless,category,206374,owned socket tail
+/page/Item:Helm_of_the_White_Dragon_(level_14),14,Head items,Helm,Yellow,category,206374,owned
+/page/Item:Helm_of_the_White_Dragon_(level_13),13,Head items,Helm,Colorless,category,206374,owned
+/page/Item:Helm_of_the_White_Dragon_(level_12),12,Head items,Helm,Colorless,category,206374,owned
+/page/Item:Nightforge_Darkhelm,9,Head items,Helm,Yellow,category,206374,owned
+/page/Item:Guardian%27s_Helmet_(level_27),27,Head items,Helm,Yellow,category,206374,owned
+/page/Item:Sage%27s_Skullcap_(level_27),27,Head items,Helm,Yellow,category,206374,owned
+/page/Item:Skirmisher%27s_Circlet_(level_27),27,Head items,Helm,Yellow,category,206374,owned
+/page/Item:Shade%27s_Hood_(level_14),14,Head items,Helm,Yellow,category,206374,owned socket tail
+/page/Item:Shade%27s_Hood_(level_15),15,Head items,Helm,Yellow|Colorless,category,206374,owned socket tail
+/page/Item:Shade%27s_Hood_(level_25),25,Head items,Helm,Green|Colorless,category,206374,owned socket tail
+/page/Item:Shade%27s_Hood_(level_27),27,Head items,Helm,Green|Yellow,category,206374,owned socket tail
+/page/Item:Shade%27s_Hood_(level_16),16,Head items,Helm,Green|Colorless,category,206374,owned socket tail
+/page/Item:Shade%27s_Hood_(level_26),26,Head items,Helm,Green|Yellow,category,206374,owned socket tail
+/page/Item:Dragon_Masque,26,Head items,Helm,Yellow|Colorless,category,206374,owned
+/page/Item:Plundered_Pirate_Hat,24,Head items,Helm,Blue|Colorless,category,206374,owned
+/page/Item:Halcyonia,13,Head items,Helm,Yellow,category,206374,owned
+/page/Item:Epic_Halcyonia,28,Head items,Helm,Green,category,206374,owned
+/page/Item:Epic_Eloquence,28,Head items,Helm,Green,category,206374,owned
+/page/Item:Eloquence,13,Head items,Helm,Green,category,206374,owned
+/page/Item:Sightless,26,Head items,Helm,Green|Blue,category,206374,owned
+/page/Item:Boundless,15,Head items,Helm,Green,category,206374,owned
+/page/Item:Legendary_Boundless,29,Head items,Helm,Green,category,206374,owned
+/page/Item:Legendary_Pansophic_Circlet,28,Head items,Helm,Green,category,206374,owned
+/page/Item:Pansophic_Circlet,13,Head items,Helm,Green,category,206374,owned
+/page/Item:Executioner%27s_Helm,8,Head items,Helm,Green,category,206374,owned socket tail
+/page/Item:Legendary_Executioner%27s_Helm,28,Head items,Helm,Green,category,206374,owned socket tail
+/page/Item:Hardened_Hide_Helm,8,Head items,Helm,Green,category,206374,owned socket tail
+/page/Item:Legendary_Hardened_Hide,28,Head items,Helm,Green,category,206374,owned socket tail
+/page/Item:Sojourner%27s_Cowl,15,Head items,Helm,Blue,category,206374,owned
+/page/Item:Legendary_Sojourner%27s_Cowl,28,Head items,Helm,Blue,category,206374,owned
+/page/Item:Mighty_Stormreach_Guardian%27s_Helm,14,Head items,Helm,Blue,category,206374,owned
+/page/Item:Legendary_Mighty_Stormreach_Guardian%27s_Helm,29,Head items,Helm,Green,category,206374,owned
+/page/Item:Compliance,14,Head items,Helm,Blue,category,206374,owned
+/page/Item:Legendary_Compliance,29,Head items,Helm,Green,category,206374,owned
+/page/Item:Tiara_of_Madness,14,Head items,Helm,Blue,category,206374,owned
+/page/Item:Legendary_Tiara_of_Madness,29,Head items,Helm,Green,category,206374,owned
+/page/Item:Drow_Sage%27s_Cowl,14,Head items,Helm,Blue,category,206374,owned
+/page/Item:Legendary_Drow_Sage%27s_Cowl,29,Head items,Helm,Green,category,206374,owned
+/page/Item:Unbreakable_Stormreach_Guardian%27s_Helm,14,Head items,Helm,Blue,category,206374,owned
+/page/Item:Legendary_Unbreakable_Stormreach_Guardian%27s_Helm,29,Head items,Helm,Green,category,206374,owned
+/page/Item:Mask_of_the_Vulkoorim,14,Head items,Helm,Blue,category,206374,owned
+/page/Item:Legendary_Mask_of_the_Vulkoorim,29,Head items,Helm,Green,category,206374,owned
+/page/Item:Memories_of_Insight,6,Head items,Helm,Blue,category,206374,owned
+/page/Item:Epic_Memories_of_Insight,23,Head items,Helm,Green,category,206374,owned
+/page/Item:Memories_of_the_Mighty,6,Head items,Helm,Blue,category,206374,owned
+/page/Item:Epic_Memories_of_the_Mighty,23,Head items,Helm,Green,category,206374,owned
+/page/Item:Memories_of_Charity,6,Head items,Helm,Blue,category,206374,owned
+/page/Item:Epic_Memories_of_Charity,23,Head items,Helm,Green,category,206374,owned
+/page/Item:Memories_of_the_Unseen,6,Head items,Helm,Blue,category,206374,owned
+/page/Item:Epic_Memories_of_the_Unseen,23,Head items,Helm,Green,category,206374,owned
+/page/Item:Memories_of_Kindness,6,Head items,Helm,Blue,category,206374,owned
+/page/Item:Epic_Memories_of_Kindness,23,Head items,Helm,Green,category,206374,owned
+/page/Item:Memories_of_Immortality,6,Head items,Helm,Blue,category,206374,owned
+/page/Item:Epic_Memories_of_Immortality,23,Head items,Helm,Green,category,206374,owned
