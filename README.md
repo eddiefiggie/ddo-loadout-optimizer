@@ -4,7 +4,7 @@
 
 🎮 **Play it now:** https://eddiefiggie.github.io/ddo-loadout-optimizer/ · **Code:** https://github.com/eddiefiggie/ddo-loadout-optimizer
 
-Build 12042026.11 sources 115 fixed memberships from 60 verified Wiki set rosters.
+Build 12042026.11 sources 115 fixed memberships from 60 verified Wiki set rosters and 13 set definitions from the Wiki’s named set table.
 
 Build 12042026.10 sources 210 fixed memberships from verified Wiki set rosters and item pages.
 
