@@ -5607,13 +5607,12 @@
             "Claw (Weapon)",
             "Fang (Weapon)",
             "Horn (Weapon)",
-            "Scale (Weapon)",
-            "Orange Augment Slot",
-            "Purple Augment Slot"
+            "Scale (Weapon)"
         ],
         "name": "Attuned Bone Longsword",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -8182,12 +8181,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Barovian's Longsword",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Barovian%27s_Longsword"
     },
@@ -11310,12 +11307,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Blade of Inquisition",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Blade_of_Inquisition"
     },
@@ -11769,12 +11764,10 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Blessed Longsword of the Fallen Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -11811,13 +11804,11 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Blessed Longsword of the Golden Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -11850,12 +11841,11 @@
             }
         ],
         "crafting": [
-            "Sealed in Fire",
-            "Orange Augment Slot",
-            "Purple Augment Slot"
+            "Sealed in Fire"
         ],
         "name": "Blessed Longsword of the Undying Age",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -13088,12 +13078,10 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Booming Longsword of the Fallen Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -13130,13 +13118,11 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Booming Longsword of the Golden Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -13169,12 +13155,11 @@
             }
         ],
         "crafting": [
-            "Sealed in Fire",
-            "Orange Augment Slot",
-            "Purple Augment Slot"
+            "Sealed in Fire"
         ],
         "name": "Booming Longsword of the Undying Age",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -17423,11 +17408,9 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Burning Blade of Estelar",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Burning_Blade_of_Estelar"
     },
@@ -17492,12 +17475,10 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Burning Longsword of the Fallen Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -17534,13 +17515,11 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Burning Longsword of the Golden Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -17573,12 +17552,11 @@
             }
         ],
         "crafting": [
-            "Sealed in Fire",
-            "Orange Augment Slot",
-            "Purple Augment Slot"
+            "Sealed in Fire"
         ],
         "name": "Burning Longsword of the Undying Age",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -18184,12 +18162,12 @@
         "crafting": [
             "Dolorous (Weapon)",
             "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Red Augment Slot"
+            "Miserable (Weapon)"
         ],
         "name": "Calamitous Longsword",
         "pack": "Lamordia",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Calamitous_Longsword"
     },
@@ -19641,12 +19619,10 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Caustic Longsword of the Fallen Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -19683,13 +19659,11 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Caustic Longsword of the Golden Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -19722,12 +19696,11 @@
             }
         ],
         "crafting": [
-            "Sealed in Fire",
-            "Orange Augment Slot",
-            "Purple Augment Slot"
+            "Sealed in Fire"
         ],
         "name": "Caustic Longsword of the Undying Age",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -31890,12 +31863,10 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Deathly Longsword of the Fallen Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -31932,13 +31903,11 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Deathly Longsword of the Golden Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -31971,12 +31940,11 @@
             }
         ],
         "crafting": [
-            "Sealed in Fire",
-            "Orange Augment Slot",
-            "Purple Augment Slot"
+            "Sealed in Fire"
         ],
         "name": "Deathly Longsword of the Undying Age",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -33371,11 +33339,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Defiled Reliquary Longsword",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Defiled_Reliquary_Longsword"
     },
@@ -35691,13 +35657,12 @@
             "Claw (Weapon)",
             "Fang (Weapon)",
             "Horn (Weapon)",
-            "Scale (Weapon)",
-            "Orange Augment Slot",
-            "Purple Augment Slot"
+            "Scale (Weapon)"
         ],
         "name": "Dinosaur Bone Longsword",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Dinosaur_Bone_Longsword"
     },
@@ -38310,12 +38275,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Dragon Sword of Acid",
         "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -40219,11 +40182,9 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Drysvayla's Razor",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Drysvayla%27s_Razor"
     },
@@ -41495,12 +41456,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Duergarcraft Longsword",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Duergarcraft_Longsword"
     },
@@ -42989,13 +42948,11 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Echo of the Artblade",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -43037,13 +42994,11 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Echo of the Crownblade",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Echo_of_the_Crownblade"
     },
@@ -43186,13 +43141,11 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Echo of the Warblade",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Echo_of_the_Warblade"
     },
@@ -46148,12 +46101,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Epic Blade of Inquisition",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Blade_of_Inquisition"
     },
@@ -51462,11 +51413,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Epic Ethereal Longsword",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Ethereal_Longsword"
     },
@@ -59440,11 +59389,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Epic Sirocco",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -61220,11 +61167,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Epic Sworn Silver Longsword",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Sworn_Silver_Longsword"
     },
@@ -62089,12 +62034,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Epic Timeblade",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -63800,11 +63742,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Ethereal Longsword",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Ethereal_Longsword"
     },
@@ -66173,12 +66113,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Ferrocrystal Longsword",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Ferrocrystal_Longsword"
     },
@@ -66802,12 +66740,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Fimbric, Lost Longsword",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -69077,11 +69013,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Flamesalt Longsword",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Flamesalt_Longsword"
     },
@@ -71471,12 +71405,10 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Freezing Longsword of the Fallen Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -71513,13 +71445,11 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Freezing Longsword of the Golden Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -71552,12 +71482,11 @@
             }
         ],
         "crafting": [
-            "Sealed in Fire",
-            "Orange Augment Slot",
-            "Purple Augment Slot"
+            "Sealed in Fire"
         ],
         "name": "Freezing Longsword of the Undying Age",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -71629,11 +71558,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Fried Sword Fish",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Fried_Sword_Fish"
     },
@@ -72183,11 +72110,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Frozen Sword Fish",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Frozen_Sword_Fish"
     },
@@ -74790,12 +74715,10 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Gleaming Longsword of the Fallen Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -74832,13 +74755,11 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Gleaming Longsword of the Golden Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -74871,12 +74792,11 @@
             }
         ],
         "crafting": [
-            "Sealed in Fire",
-            "Orange Augment Slot",
-            "Purple Augment Slot"
+            "Sealed in Fire"
         ],
         "name": "Gleaming Longsword of the Undying Age",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -88119,12 +88039,10 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Kinetic Longsword of the Fallen Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -88161,13 +88079,11 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Kinetic Longsword of the Golden Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -88200,12 +88116,11 @@
             }
         ],
         "crafting": [
-            "Sealed in Fire",
-            "Orange Augment Slot",
-            "Purple Augment Slot"
+            "Sealed in Fire"
         ],
         "name": "Kinetic Longsword of the Undying Age",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -91018,11 +90933,9 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Legendary Alchemical Longsword",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -93854,13 +93767,10 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Blessed Longsword of the Fallen Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -93897,14 +93807,11 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Blessed Longsword of the Golden Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -94454,13 +94361,10 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Booming Longsword of the Fallen Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -94497,14 +94401,11 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Booming Longsword of the Golden Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -96220,12 +96121,9 @@
                 "value": "7"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Burning Blade of Estelar",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -96262,13 +96160,10 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Burning Longsword of the Fallen Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -96305,14 +96200,11 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Burning Longsword of the Golden Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -96966,13 +96858,12 @@
             "Dolorous (Weapon)",
             "Melancholic (Weapon)",
             "Miserable (Weapon)",
-            "Woeful (Weapon)",
-            "Orange Augment Slot",
-            "Purple Augment Slot"
+            "Woeful (Weapon)"
         ],
         "name": "Legendary Calamitous Longsword",
         "pack": "Lamordia",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Calamitous_Longsword"
     },
@@ -98140,13 +98031,12 @@
             "Dolorous (Weapon)",
             "Melancholic (Weapon)",
             "Miserable (Weapon)",
-            "Woeful (Weapon)",
-            "Orange Augment Slot",
-            "Purple Augment Slot"
+            "Woeful (Weapon)"
         ],
         "name": "Legendary Cataclysmic Longsword",
         "pack": "Lamordia",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Cataclysmic_Longsword"
     },
@@ -98576,13 +98466,10 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Caustic Longsword of the Fallen Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -98619,14 +98506,11 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Caustic Longsword of the Golden Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -103107,13 +102991,10 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Deathly Longsword of the Fallen Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -103150,14 +103031,11 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Deathly Longsword of the Golden Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -104629,12 +104507,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Defiled Reliquary Longsword",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Defiled_Reliquary_Longsword"
     },
@@ -107293,12 +107168,9 @@
                 "value": "7"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Drysvayla's Razor",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -108361,13 +108233,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Duergarcraft Longsword",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Duergarcraft_Longsword"
     },
@@ -109497,14 +109366,11 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Echo of the Artblade",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -109546,14 +109412,11 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Echo of the Crownblade",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Echo_of_the_Crownblade"
     },
@@ -109590,14 +109453,11 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Echo of the Warblade",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Echo_of_the_Warblade"
     },
@@ -111496,12 +111356,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Legendary Ferrocrystal Longsword",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Ferrocrystal_Longsword"
     },
@@ -112019,12 +111877,12 @@
             }
         ],
         "crafting": [
-            "Scale (Weapon)",
-            "Red Augment Slot"
+            "Scale (Weapon)"
         ],
         "name": "Legendary Fimbric, Lost Longsword",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -113139,11 +112997,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Legendary Flamesalt Longsword",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -114033,13 +113889,10 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Freezing Longsword of the Fallen Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -114076,14 +113929,11 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Freezing Longsword of the Golden Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -114155,12 +114005,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Fried Sword Fish",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Fried_Sword_Fish"
     },
@@ -114526,12 +114373,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Frozen Sword Fish",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Frozen_Sword_Fish"
     },
@@ -115548,13 +115392,10 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Gleaming Longsword of the Fallen Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -115591,14 +115432,11 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Gleaming Longsword of the Golden Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -122252,13 +122090,10 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Kinetic Longsword of the Fallen Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -122295,14 +122130,11 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Kinetic Longsword of the Golden Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -124660,13 +124492,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Longsword of the Fallen Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Longsword_of_the_Fallen_Age"
     },
@@ -124693,14 +124522,11 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Longsword of the Golden Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -124727,12 +124553,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Longsword of the Oozing Hunger",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Longsword_of_the_Oozing_Hunger"
     },
@@ -126788,13 +126611,10 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Mending Longsword of the Fallen Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -126831,14 +126651,11 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Mending Longsword of the Golden Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -129396,13 +129213,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Perfected Longsword of the Weapon Master",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Perfected_Longsword_of_the_Weapon_Master"
     },
@@ -136774,13 +136588,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Shining Reliquary Longsword",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Shining_Reliquary_Longsword"
     },
@@ -137658,13 +137469,10 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Shocking Longsword of the Fallen Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -137701,14 +137509,11 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Shocking Longsword of the Golden Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -138530,11 +138335,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Legendary Silver Blade of the Flame",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Silver_Blade_of_the_Flame"
     },
@@ -138791,12 +138594,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Purple Augment Slot",
-            "Red Augment Slot"
-        ],
         "name": "Legendary Sirocco",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -141633,12 +141433,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Sword Fish",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Sword_Fish"
     },
@@ -141670,13 +141467,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Sword of Spiders",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Sword_of_Spiders"
     },
@@ -142525,11 +142319,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Legendary Syranian Longsword",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -144579,12 +144371,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Timeblade",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -150939,12 +150728,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Longsword of the Fallen Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Longsword_of_the_Fallen_Age"
     },
@@ -150971,13 +150758,11 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Longsword of the Golden Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Longsword_of_the_Golden_Age"
     },
@@ -151004,11 +150789,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Longsword of the Oozing Hunger",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Longsword_of_the_Oozing_Hunger"
     },
@@ -151026,12 +150809,11 @@
             }
         ],
         "crafting": [
-            "Sealed in Fire",
-            "Orange Augment Slot",
-            "Purple Augment Slot"
+            "Sealed in Fire"
         ],
         "name": "Longsword of the Undying Age",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -152433,12 +152215,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot"
-        ],
         "name": "Macabre Longsword",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Macabre_Longsword"
     },
@@ -155649,12 +155429,12 @@
             }
         ],
         "crafting": [
-            "One of the following effects",
-            "Red Augment Slot"
+            "One of the following effects"
         ],
         "name": "Master's Riposte (level 17)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -155667,12 +155447,12 @@
             }
         ],
         "crafting": [
-            "One of the following effects",
-            "Red Augment Slot"
+            "One of the following effects"
         ],
         "name": "Master's Riposte (level 18)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -155685,12 +155465,12 @@
             }
         ],
         "crafting": [
-            "One of the following effects",
-            "Red Augment Slot"
+            "One of the following effects"
         ],
         "name": "Master's Riposte (level 19)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -155703,12 +155483,12 @@
             }
         ],
         "crafting": [
-            "One of the following effects",
-            "Red Augment Slot"
+            "One of the following effects"
         ],
         "name": "Master's Riposte (level 26)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -155721,12 +155501,12 @@
             }
         ],
         "crafting": [
-            "One of the following effects",
-            "Red Augment Slot"
+            "One of the following effects"
         ],
         "name": "Master's Riposte (level 27)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -155739,12 +155519,12 @@
             }
         ],
         "crafting": [
-            "One of the following effects",
-            "Red Augment Slot"
+            "One of the following effects"
         ],
         "name": "Master's Riposte (level 28)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -156779,12 +156559,10 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Mending Longsword of the Fallen Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -156821,13 +156599,11 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Mending Longsword of the Golden Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -156860,12 +156636,11 @@
             }
         ],
         "crafting": [
-            "Sealed in Fire",
-            "Orange Augment Slot",
-            "Purple Augment Slot"
+            "Sealed in Fire"
         ],
         "name": "Mending Longsword of the Undying Age",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -159499,12 +159274,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Morninglord's Longsword",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -163003,11 +162776,9 @@
                 "value": "+5"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Nightforge Avenger Blade",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Nightforge_Avenger_Blade"
     },
@@ -164005,12 +163776,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot"
-        ],
         "name": "Nightmother's Longsword",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Nightmother%27s_Longsword"
     },
@@ -168744,12 +168513,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Perfected Longsword of the Weapon Master",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Perfected_Longsword_of_the_Weapon_Master"
     },
@@ -174469,12 +174236,11 @@
             }
         ],
         "crafting": [
-            "Sealed in Fire",
-            "Orange Augment Slot",
-            "Purple Augment Slot"
+            "Sealed in Fire"
         ],
         "name": "Reflection of the Artblade",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Reflection_of_the_Artblade"
     },
@@ -174512,12 +174278,11 @@
             }
         ],
         "crafting": [
-            "Sealed in Fire",
-            "Orange Augment Slot",
-            "Purple Augment Slot"
+            "Sealed in Fire"
         ],
         "name": "Reflection of the Crownblade",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Reflection_of_the_Crownblade"
     },
@@ -174545,12 +174310,11 @@
             }
         ],
         "crafting": [
-            "Sealed in Fire",
-            "Orange Augment Slot",
-            "Purple Augment Slot"
+            "Sealed in Fire"
         ],
         "name": "Reflection of the Warblade",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -175503,11 +175267,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Retribution",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -182997,11 +182759,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Scoundrel's Longsword",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Scoundrel%27s_Longsword"
     },
@@ -187492,12 +187252,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Shining Reliquary Longsword",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Shining_Reliquary_Longsword"
     },
@@ -188857,12 +188615,10 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Shocking Longsword of the Fallen Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -188899,13 +188655,11 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Shocking Longsword of the Golden Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -188938,12 +188692,11 @@
             }
         ],
         "crafting": [
-            "Sealed in Fire",
-            "Orange Augment Slot",
-            "Purple Augment Slot"
+            "Sealed in Fire"
         ],
         "name": "Shocking Longsword of the Undying Age",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -190252,11 +190005,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Silver Blade of the Flame",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Silver_Blade_of_the_Flame"
     },
@@ -191167,12 +190918,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Sirocco",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -199864,11 +199613,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Sword Fish",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Sword_Fish"
     },
@@ -199932,12 +199679,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Sword of Spiders",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Sword_of_Spiders"
     },
@@ -200455,11 +200200,9 @@
                 "value": "+1"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Sworn Silver Longsword",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Sworn_Silver_Longsword"
     },
@@ -201648,11 +201391,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Syranian Longsword",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Syranian_Longsword"
     },
@@ -211407,11 +211148,9 @@
                 "value": "+9"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot"
-        ],
         "name": "Thunder-Forged Alloy Longsword",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Thunder-Forged_Alloy_Longsword"
     },
@@ -212048,12 +211787,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Timeblade",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -219963,11 +219700,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Xoriat Forged Blade",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Xoriat_Forged_Blade"
     },

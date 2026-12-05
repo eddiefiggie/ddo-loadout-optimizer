@@ -3527,3 +3527,139 @@ item_path,ml,category,slot,ordered_colors,source_kind,revision,status
 /page/Item:The_Prince_of_Demons,35,Medium armor,Armor,Green|Colorless|Sun,category,412492,owned sun-first tail
 /page/Item:University_Bulwark%27s_Coat,18,Medium armor,Armor,Blue,category,412492,owned socket tail
 /page/Item:University_Spellshield%27s_Coat,18,Medium armor,Armor,Blue,category,412492,owned socket tail
+/page/Item:Blade_of_Inquisition,2,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Sworn_Silver_Longsword,2,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Ethereal_Longsword,2,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Silver_Blade_of_the_Flame,3,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Flametongue,4,Long Swords,Weapon,Red|Orange,category,671061,socket list hold
+/page/Item:Timeblade,4,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Ferrocrystal_Longsword,5,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Flamesalt_Longsword,5,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Xoriat_Forged_Blade,6,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Scoundrel%27s_Longsword,6,Long Swords,Weapon,Red,category,671061,owned
+"/page/Item:Fimbric,_Lost_Longsword",7,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Threnalian_War_Blade,8,Long Swords,Weapon,Red|Purple,category,671061,socket list hold
+/page/Item:Retribution,8,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Nightforge_Avenger_Blade,8,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Calamitous_Longsword,8,Long Swords,Weapon,Red,category,671061,owned socket tail
+/page/Item:Sirocco,10,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Barovian%27s_Longsword,10,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Burning_Blade_of_Estelar,10,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Drysvayla%27s_Razor,10,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Macabre_Longsword,10,Long Swords,Weapon,Orange,category,671061,owned
+/page/Item:Sword_of_Spiders,11,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Perfected_Longsword_of_the_Weapon_Master,11,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Duergarcraft_Longsword,11,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Longsword_of_the_Oozing_Hunger,11,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Echo_of_the_Artblade,13,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Echo_of_the_Warblade,13,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Echo_of_the_Crownblade,13,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Longsword_of_the_Fallen_Age,13,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Blessed_Longsword_of_the_Fallen_Age,13,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Booming_Longsword_of_the_Fallen_Age,13,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Burning_Longsword_of_the_Fallen_Age,13,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Caustic_Longsword_of_the_Fallen_Age,13,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Deathly_Longsword_of_the_Fallen_Age,13,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Freezing_Longsword_of_the_Fallen_Age,13,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Gleaming_Longsword_of_the_Fallen_Age,13,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Shocking_Longsword_of_the_Fallen_Age,13,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Mending_Longsword_of_the_Fallen_Age,13,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Kinetic_Longsword_of_the_Fallen_Age,13,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Longsword_of_the_Golden_Age,13,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Blessed_Longsword_of_the_Golden_Age,13,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Booming_Longsword_of_the_Golden_Age,13,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Burning_Longsword_of_the_Golden_Age,13,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Caustic_Longsword_of_the_Golden_Age,13,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Deathly_Longsword_of_the_Golden_Age,13,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Freezing_Longsword_of_the_Golden_Age,13,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Gleaming_Longsword_of_the_Golden_Age,13,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Shocking_Longsword_of_the_Golden_Age,13,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Mending_Longsword_of_the_Golden_Age,13,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Kinetic_Longsword_of_the_Golden_Age,13,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Dragon_Sword_of_Acid,14,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Syranian_Longsword,15,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Master%27s_Riposte_(level_17),17,Long Swords,Weapon,Red,category,671061,owned socket tail
+/page/Item:Shining_Reliquary_Longsword,18,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Defiled_Reliquary_Longsword,18,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Fried_Sword_Fish,18,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Frozen_Sword_Fish,18,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Sword_Fish,18,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Master%27s_Riposte_(level_18),18,Long Swords,Weapon,Red,category,671061,owned socket tail
+/page/Item:Master%27s_Riposte_(level_19),19,Long Swords,Weapon,Red,category,671061,owned socket tail
+/page/Item:Epic_Sirocco,20,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Epic_Sworn_Silver_Longsword,20,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Epic_Ethereal_Longsword,20,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Epic_Timeblade,20,Long Swords,Weapon,Red|Colorless,category,671061,owned
+/page/Item:Thunder-Forged_Alloy_Longsword,22,Long Swords,Weapon,Orange,category,671061,owned
+/page/Item:Epic_Blade_of_Inquisition,23,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Fellblade_(longsword),26,Long Swords,Weapon,Red|Orange,category,671061,socket list hold
+/page/Item:Master%27s_Riposte_(level_26),26,Long Swords,Weapon,Red,category,671061,owned socket tail
+/page/Item:Master%27s_Riposte_(level_27),27,Long Swords,Weapon,Red,category,671061,owned socket tail
+/page/Item:Soulrazor,28,Long Swords,Weapon,Red|Orange,category,671061,socket list hold
+/page/Item:Master%27s_Riposte_(level_28),28,Long Swords,Weapon,Red,category,671061,owned socket tail
+/page/Item:Legendary_Silver_Blade_of_the_Flame,29,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Legendary_Ferrocrystal_Longsword,29,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Morninglord%27s_Longsword,29,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Legendary_Syranian_Longsword,29,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Legendary_Alchemical_Longsword,29,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Legendary_Flamesalt_Longsword,29,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:The_Bitter_Edge,29,Long Swords,Weapon,Red|Orange,category,671061,socket list hold
+/page/Item:Rauven_of_the_Frost,29,Long Swords,Weapon,Red|Orange,category,671061,socket list hold
+/page/Item:Nightmother%27s_Longsword,29,Long Swords,Weapon,Orange,category,671061,owned
+/page/Item:Legendary_Timeblade,30,Long Swords,Weapon,Red|Colorless,category,671061,owned
+/page/Item:Legendary_Sirocco,30,Long Swords,Weapon,Purple|Red,category,671061,owned
+"/page/Item:Legendary_Fimbric,_Lost_Longsword",31,Long Swords,Weapon,Red,category,671061,owned socket tail
+/page/Item:Dinosaur_Bone_Longsword,31,Long Swords,Weapon,Orange|Purple,category,671061,owned socket tail
+/page/Item:Attuned_Bone_Longsword,31,Long Swords,Weapon,Orange|Purple,category,671061,owned socket tail
+/page/Item:Legendary_Shining_Reliquary_Longsword,32,Long Swords,Weapon,Orange|Purple,category,671061,owned
+/page/Item:Legendary_Defiled_Reliquary_Longsword,32,Long Swords,Weapon,Orange|Purple,category,671061,owned
+/page/Item:Legendary_Fried_Sword_Fish,32,Long Swords,Weapon,Orange|Purple,category,671061,owned
+/page/Item:Legendary_Frozen_Sword_Fish,32,Long Swords,Weapon,Orange|Purple,category,671061,owned
+/page/Item:Legendary_Sword_Fish,32,Long Swords,Weapon,Orange|Purple,category,671061,owned
+/page/Item:Legendary_Echo_of_the_Artblade,33,Long Swords,Weapon,Orange|Purple,category,671061,owned
+/page/Item:Legendary_Echo_of_the_Warblade,33,Long Swords,Weapon,Orange|Purple,category,671061,owned
+/page/Item:Legendary_Echo_of_the_Crownblade,33,Long Swords,Weapon,Orange|Purple,category,671061,owned
+/page/Item:Reflection_of_the_Crownblade,33,Long Swords,Weapon,Orange|Purple,category,671061,owned socket tail
+/page/Item:Reflection_of_the_Warblade,33,Long Swords,Weapon,Orange|Purple,category,671061,owned socket tail
+/page/Item:Reflection_of_the_Artblade,33,Long Swords,Weapon,Orange|Purple,category,671061,owned socket tail
+/page/Item:Legendary_Longsword_of_the_Fallen_Age,33,Long Swords,Weapon,Orange|Purple,category,671061,owned
+/page/Item:Legendary_Blessed_Longsword_of_the_Fallen_Age,33,Long Swords,Weapon,Orange|Purple,category,671061,owned
+/page/Item:Legendary_Booming_Longsword_of_the_Fallen_Age,33,Long Swords,Weapon,Orange|Purple,category,671061,owned
+/page/Item:Legendary_Burning_Longsword_of_the_Fallen_Age,33,Long Swords,Weapon,Orange|Purple,category,671061,owned
+/page/Item:Legendary_Caustic_Longsword_of_the_Fallen_Age,33,Long Swords,Weapon,Orange|Purple,category,671061,owned
+/page/Item:Legendary_Deathly_Longsword_of_the_Fallen_Age,33,Long Swords,Weapon,Orange|Purple,category,671061,owned
+/page/Item:Legendary_Freezing_Longsword_of_the_Fallen_Age,33,Long Swords,Weapon,Orange|Purple,category,671061,owned
+/page/Item:Legendary_Gleaming_Longsword_of_the_Fallen_Age,33,Long Swords,Weapon,Orange|Purple,category,671061,owned
+/page/Item:Legendary_Shocking_Longsword_of_the_Fallen_Age,33,Long Swords,Weapon,Orange|Purple,category,671061,owned
+/page/Item:Legendary_Mending_Longsword_of_the_Fallen_Age,33,Long Swords,Weapon,Orange|Purple,category,671061,owned
+/page/Item:Legendary_Kinetic_Longsword_of_the_Fallen_Age,33,Long Swords,Weapon,Orange|Purple,category,671061,owned
+/page/Item:Legendary_Longsword_of_the_Golden_Age,33,Long Swords,Weapon,Orange|Purple,category,671061,owned
+/page/Item:Legendary_Blessed_Longsword_of_the_Golden_Age,33,Long Swords,Weapon,Orange|Purple,category,671061,owned
+/page/Item:Legendary_Booming_Longsword_of_the_Golden_Age,33,Long Swords,Weapon,Orange|Purple,category,671061,owned
+/page/Item:Legendary_Burning_Longsword_of_the_Golden_Age,33,Long Swords,Weapon,Orange|Purple,category,671061,owned
+/page/Item:Legendary_Caustic_Longsword_of_the_Golden_Age,33,Long Swords,Weapon,Orange|Purple,category,671061,owned
+/page/Item:Legendary_Deathly_Longsword_of_the_Golden_Age,33,Long Swords,Weapon,Orange|Purple,category,671061,owned
+/page/Item:Legendary_Freezing_Longsword_of_the_Golden_Age,33,Long Swords,Weapon,Orange|Purple,category,671061,owned
+/page/Item:Legendary_Gleaming_Longsword_of_the_Golden_Age,33,Long Swords,Weapon,Orange|Purple,category,671061,owned
+/page/Item:Legendary_Shocking_Longsword_of_the_Golden_Age,33,Long Swords,Weapon,Orange|Purple,category,671061,owned
+/page/Item:Legendary_Mending_Longsword_of_the_Golden_Age,33,Long Swords,Weapon,Orange|Purple,category,671061,owned
+/page/Item:Legendary_Kinetic_Longsword_of_the_Golden_Age,33,Long Swords,Weapon,Orange|Purple,category,671061,owned
+/page/Item:Longsword_of_the_Undying_Age,33,Long Swords,Weapon,Orange|Purple,category,671061,owned socket tail
+/page/Item:Blessed_Longsword_of_the_Undying_Age,33,Long Swords,Weapon,Orange|Purple,category,671061,owned socket tail
+/page/Item:Booming_Longsword_of_the_Undying_Age,33,Long Swords,Weapon,Orange|Purple,category,671061,owned socket tail
+/page/Item:Burning_Longsword_of_the_Undying_Age,33,Long Swords,Weapon,Orange|Purple,category,671061,owned socket tail
+/page/Item:Caustic_Longsword_of_the_Undying_Age,33,Long Swords,Weapon,Orange|Purple,category,671061,owned socket tail
+/page/Item:Deathly_Longsword_of_the_Undying_Age,33,Long Swords,Weapon,Orange|Purple,category,671061,owned socket tail
+/page/Item:Freezing_Longsword_of_the_Undying_Age,33,Long Swords,Weapon,Orange|Purple,category,671061,owned socket tail
+/page/Item:Gleaming_Longsword_of_the_Undying_Age,33,Long Swords,Weapon,Orange|Purple,category,671061,owned socket tail
+/page/Item:Shocking_Longsword_of_the_Undying_Age,33,Long Swords,Weapon,Orange|Purple,category,671061,owned socket tail
+/page/Item:Mending_Longsword_of_the_Undying_Age,33,Long Swords,Weapon,Orange|Purple,category,671061,owned socket tail
+/page/Item:Kinetic_Longsword_of_the_Undying_Age,33,Long Swords,Weapon,Orange|Purple,category,671061,owned socket tail
+/page/Item:Legendary_Calamitous_Longsword,34,Long Swords,Weapon,Orange|Purple,category,671061,owned socket tail
+/page/Item:Legendary_Cataclysmic_Longsword,34,Long Swords,Weapon,Orange|Purple,category,671061,owned socket tail
+/page/Item:Legendary_Drysvayla%27s_Razor,34,Long Swords,Weapon,Orange|Purple,category,671061,owned
+/page/Item:Legendary_Burning_Blade_of_Estelar,34,Long Swords,Weapon,Orange|Purple,category,671061,owned
+/page/Item:Legendary_Duergarcraft_Longsword,35,Long Swords,Weapon,Orange|Purple,category,671061,owned
+/page/Item:Legendary_Sword_of_Spiders,35,Long Swords,Weapon,Orange|Purple,category,671061,owned
+/page/Item:Legendary_Perfected_Longsword_of_the_Weapon_Master,35,Long Swords,Weapon,Orange|Purple,category,671061,owned
+/page/Item:Legendary_Longsword_of_the_Oozing_Hunger,35,Long Swords,Weapon,Orange|Purple,category,671061,owned
