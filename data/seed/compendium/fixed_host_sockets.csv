@@ -1104,3 +1104,49 @@ item_path,ml,category,slot,ordered_colors,source_kind,revision,status
 /page/Item:Legendary_Pendant_of_the_White_Abishai,30,Neck items,Necklace,Green|Yellow,category,206376,owned
 /page/Item:Legendary_Pendant_of_the_Red_Abishai,30,Neck items,Necklace,Green|Yellow,category,206376,owned
 /page/Item:Legendary_Pendant_of_the_Green_Abishai,30,Neck items,Necklace,Green|Yellow,category,206376,owned
+/page/Item:Pendant_of_Crippling_Strikes,13,Neck items,Necklace,Blue|Moon,category,206376,owned moon-first
+/page/Item:Legendary_Pendant_of_Crippling_Strikes,33,Neck items,Necklace,Green|Colorless|Moon,category,206376,owned moon-first
+/page/Item:Pendant_of_Silence,13,Neck items,Necklace,Blue|Moon,category,206376,owned moon-first
+/page/Item:Legendary_Pendant_of_Silence,33,Neck items,Necklace,Green|Colorless|Moon,category,206376,owned moon-first
+/page/Item:Pendant_of_Hardy_Presence,13,Neck items,Necklace,Blue|Moon,category,206376,owned moon-first
+/page/Item:Legendary_Pendant_of_Hardy_Presence,33,Neck items,Necklace,Green|Colorless|Moon,category,206376,owned moon-first
+/page/Item:Dracolich%27s_Eye,33,Neck items,Necklace,Green|Yellow|Moon,category,206376,owned moon-first tail
+/page/Item:Breath_of_Vitality,33,Neck items,Necklace,Green|Yellow|Blue|Moon,category,206376,owned moon-first tail
+/page/Item:Cranium_Sphere,4,Neck items,Necklace,Blue|Moon,category,206376,owned moon-first
+/page/Item:Legendary_Cranium_Sphere,33,Neck items,Necklace,Green|Colorless|Moon,category,206376,owned moon-first
+/page/Item:Storna%27s_Pendant,4,Neck items,Necklace,Blue|Moon,category,206376,owned moon-first
+/page/Item:Legendary_Storna%27s_Pendant,33,Neck items,Necklace,Green|Colorless|Moon,category,206376,owned moon-first
+/page/Item:Night_Brigade_Necklace,4,Neck items,Necklace,Blue|Moon,category,206376,owned moon-first
+/page/Item:Legendary_Night_Brigade_Necklace,33,Neck items,Necklace,Green|Colorless|Moon,category,206376,owned moon-first
+/page/Item:Icon_of_Mielikki,5,Neck items,Necklace,Blue|Moon,category,206376,owned moon-first
+/page/Item:Epic_Icon_of_Mielikki,27,Neck items,Necklace,Green|Colorless|Moon,category,206376,owned moon-first
+/page/Item:Baron_Aubrecker%27s_Family_Amulet,8,Neck items,Necklace,Blue|Moon,category,206376,owned moon-first tail
+/page/Item:Legendary_Baron_Aubrecker%27s_Family_Amulet,34,Neck items,Necklace,Green|Colorless|Moon,category,206376,owned moon-first tail
+/page/Item:Beads_of_Winter,8,Neck items,Necklace,Blue|Moon,category,206376,owned moon-first tail
+/page/Item:Legendary_Beads_of_Winter,34,Neck items,Necklace,Green|Colorless|Moon,category,206376,owned moon-first tail
+/page/Item:Black_Dynamo,8,Neck items,Necklace,Blue|Moon,category,206376,owned moon-first tail
+/page/Item:Legendary_Black_Dynamo,34,Neck items,Necklace,Green|Colorless|Moon,category,206376,owned moon-first tail
+/page/Item:Climber%27s_Remembrance,8,Neck items,Necklace,Blue|Moon,category,206376,owned moon-first tail
+/page/Item:Legendary_Climber%27s_Remembrance,34,Neck items,Necklace,Green|Colorless|Moon,category,206376,owned moon-first tail
+/page/Item:Socket_Chain,8,Neck items,Necklace,Blue|Moon,category,206376,owned moon-first tail
+/page/Item:Legendary_Socket_Chain,34,Neck items,Necklace,Green|Colorless|Moon,category,206376,owned moon-first tail
+/page/Item:The_Dying_Hope,34,Neck items,Necklace,Green|Blue|Moon,category,206376,owned moon-first tail
+/page/Item:The_Harrowing_Remains,34,Neck items,Necklace,Green|Yellow|Blue|Moon,category,206376,owned moon-first tail
+/page/Item:Memento_of_Flame,10,Neck items,Necklace,Yellow|Moon,category,206376,owned moon-first
+/page/Item:Legendary_Memento_of_Flame,34,Neck items,Necklace,Green|Colorless|Moon,category,206376,owned moon-first
+/page/Item:Astral_Spore_Pendant,11,Neck items,Necklace,Blue|Moon,category,206376,owned moon-first tail
+/page/Item:Legendary_Astral_Spore_Pendant,35,Neck items,Necklace,Green|Colorless|Moon,category,206376,owned moon-first tail
+/page/Item:Chains_of_Yeenoghu,11,Neck items,Necklace,Blue|Moon,category,206376,owned moon-first
+/page/Item:Legendary_Chains_of_Yeenoghu,35,Neck items,Necklace,Green|Colorless|Moon,category,206376,owned moon-first
+/page/Item:Cracked_Symbol_of_Lolth,11,Neck items,Necklace,Blue|Moon,category,206376,owned moon-first tail
+/page/Item:Legendary_Cracked_Symbol_of_Lolth,35,Neck items,Necklace,Green|Colorless|Moon,category,206376,owned moon-first tail
+/page/Item:Glabrezu_Claw_Pendant,11,Neck items,Necklace,Blue|Moon,category,206376,owned moon-first tail
+/page/Item:Legendary_Glabrezu_Claw_Pendant,35,Neck items,Necklace,Green|Colorless|Moon,category,206376,owned moon-first tail
+/page/Item:Mad_Brew_Bottle,11,Neck items,Necklace,Blue|Moon,category,206376,owned moon-first tail
+/page/Item:Legendary_Mad_Brew_Bottle,35,Neck items,Necklace,Green|Colorless|Moon,category,206376,owned moon-first tail
+/page/Item:The_Blood_of_Demons,11,Neck items,Necklace,Blue|Moon,category,206376,owned moon-first
+/page/Item:Legendary_The_Blood_of_Demons,35,Neck items,Necklace,Green|Colorless|Moon,category,206376,owned moon-first
+/page/Item:Torc_of_the_Lords_of_the_Abyss,11,Neck items,Necklace,Blue|Moon,category,206376,owned moon-first
+/page/Item:Legendary_Torc_of_the_Lords_of_the_Abyss,35,Neck items,Necklace,Green|Colorless|Moon,category,206376,owned moon-first
+/page/Item:Zuggtmoy%27s_Reign,35,Neck items,Necklace,Green|Yellow|Blue|Moon,category,206376,owned moon-first
+/page/Item:The_Unbreakable_Divinity,35,Neck items,Necklace,Green|Yellow|Moon,category,206376,owned moon-first tail

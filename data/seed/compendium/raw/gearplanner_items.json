@@ -5112,13 +5112,12 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Quality Ability Score",
-            "Moon Augment Slot",
-            "Blue Augment Slot"
+            "Nearly Complete: Quality Ability Score"
         ],
         "name": "Astral Spore Pendant",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Astral_Spore_Pendant"
     },
@@ -7434,13 +7433,12 @@
         ],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Moon Augment Slot",
-            "Blue Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Baron Aubrecker's Family Amulet",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Baron_Aubrecker%27s_Family_Amulet"
     },
@@ -9806,13 +9804,12 @@
         ],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Moon Augment Slot",
-            "Blue Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Beads of Winter",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Beads_of_Winter"
     },
@@ -11225,13 +11222,12 @@
         ],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Moon Augment Slot",
-            "Blue Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Black Dynamo",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Black_Dynamo"
     },
@@ -16019,15 +16015,12 @@
         ],
         "artifact_source": "wiki",
         "crafting": [
-            "Sealed in Undeath",
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Yellow Augment Slot",
-            "Blue Augment Slot"
+            "Sealed in Undeath"
         ],
         "name": "Breath of Vitality",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Breath_of_Vitality"
     },
@@ -21337,13 +21330,10 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Moon Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Chains of Yeenoghu",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Chains_of_Yeenoghu"
     },
@@ -23338,14 +23328,13 @@
         "crafting": [
             "Dolorous (Accessory)",
             "Melancholic (Accessory)",
-            "Miserable (Accessory)",
-            "Moon Augment Slot",
-            "Blue Augment Slot"
+            "Miserable (Accessory)"
         ],
         "name": "Climber's Remembrance",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Climber%27s_Remembrance"
     },
@@ -28584,13 +28573,12 @@
     {
         "affixes": [],
         "crafting": [
-            "Nearly Complete: Spell Focus",
-            "Moon Augment Slot",
-            "Blue Augment Slot"
+            "Nearly Complete: Spell Focus"
         ],
         "name": "Cracked Symbol of Lolth",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -28668,12 +28656,9 @@
                 "value": "56"
             }
         ],
-        "crafting": [
-            "Moon Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Cranium Sphere",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -39115,14 +39100,12 @@
             }
         ],
         "crafting": [
-            "Sealed in Undeath",
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Yellow Augment Slot"
+            "Sealed in Undeath"
         ],
         "name": "Dracolich's Eye",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -54857,13 +54840,9 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Epic Icon of Mielikki",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -75809,13 +75788,12 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Insightful Ability Score",
-            "Moon Augment Slot",
-            "Blue Augment Slot"
+            "Nearly Complete: Insightful Ability Score"
         ],
         "name": "Glabrezu Claw Pendant",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Glabrezu_Claw_Pendant"
     },
@@ -86095,12 +86073,9 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Moon Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Icon of Mielikki",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -94031,14 +94006,12 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Quality Ability Score",
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Nearly Complete: Quality Ability Score"
         ],
         "name": "Legendary Astral Spore Pendant",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Astral_Spore_Pendant"
     },
@@ -94639,14 +94612,12 @@
         ],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Legendary Baron Aubrecker's Family Amulet",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Baron_Aubrecker%27s_Family_Amulet"
     },
@@ -95074,14 +95045,12 @@
         ],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Legendary Beads of Winter",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Beads_of_Winter"
     },
@@ -95648,14 +95617,12 @@
         ],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Legendary Black Dynamo",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Black_Dynamo"
     },
@@ -101330,14 +101297,10 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Chains of Yeenoghu",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Chains_of_Yeenoghu"
     },
@@ -101817,15 +101780,13 @@
         "crafting": [
             "Dolorous (Accessory)",
             "Melancholic (Accessory)",
-            "Miserable (Accessory)",
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Miserable (Accessory)"
         ],
         "name": "Legendary Climber's Remembrance",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Climber%27s_Remembrance"
     },
@@ -103804,14 +103765,12 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Spell Focus",
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Nearly Complete: Spell Focus"
         ],
         "name": "Legendary Cracked Symbol of Lolth",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -103863,13 +103822,9 @@
                 "value": "156"
             }
         ],
-        "crafting": [
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Cranium Sphere",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -117812,14 +117767,12 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Insightful Ability Score",
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Nearly Complete: Insightful Ability Score"
         ],
         "name": "Legendary Glabrezu Claw Pendant",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Glabrezu_Claw_Pendant"
     },
@@ -128053,14 +128006,12 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Ability Score",
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Nearly Complete: Ability Score"
         ],
         "name": "Legendary Mad Brew Bottle",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Mad_Brew_Bottle"
     },
@@ -129820,13 +129771,9 @@
                 "value": "23"
             }
         ],
-        "crafting": [
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Memento of Flame",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Memento_of_Flame"
     },
@@ -130968,13 +130915,9 @@
                 "value": "23"
             }
         ],
-        "crafting": [
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Night Brigade Necklace",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -132008,14 +131951,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Pendant of Crippling Strikes",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Pendant_of_Crippling_Strikes"
     },
@@ -132042,14 +131981,10 @@
                 "value": "21"
             }
         ],
-        "crafting": [
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Pendant of Hardy Presence",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Pendant_of_Hardy_Presence"
     },
@@ -132100,14 +132035,10 @@
                 "value": "56"
             }
         ],
-        "crafting": [
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Pendant of Silence",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -142967,14 +142898,12 @@
         ],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Legendary Socket Chain",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Socket_Chain"
     },
@@ -144503,13 +144432,9 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Storna's Pendant",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Storna%27s_Pendant"
     },
@@ -147103,14 +147028,10 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary The Blood of Demons",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -148373,14 +148294,10 @@
                 "value": "7"
             }
         ],
-        "crafting": [
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Torc of the Lords of the Abyss",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Torc_of_the_Lords_of_the_Abyss"
     },
@@ -156914,13 +156831,12 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Ability Score",
-            "Moon Augment Slot",
-            "Blue Augment Slot"
+            "Nearly Complete: Ability Score"
         ],
         "name": "Mad Brew Bottle",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Mad_Brew_Bottle"
     },
@@ -160363,12 +160279,9 @@
                 "value": "9"
             }
         ],
-        "crafting": [
-            "Moon Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Memento of Flame",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Memento_of_Flame"
     },
@@ -166852,12 +166765,9 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Moon Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Night Brigade Necklace",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -171771,13 +171681,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Moon Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Pendant of Crippling Strikes",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Pendant_of_Crippling_Strikes"
     },
@@ -171804,13 +171711,10 @@
                 "value": "15"
             }
         ],
-        "crafting": [
-            "Moon Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Pendant of Hardy Presence",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Pendant_of_Hardy_Presence"
     },
@@ -171891,13 +171795,10 @@
                 "value": "26"
             }
         ],
-        "crafting": [
-            "Moon Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Pendant of Silence",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -197544,13 +197445,12 @@
         ],
         "crafting": [
             "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Moon Augment Slot",
-            "Blue Augment Slot"
+            "Melancholic (Accessory)"
         ],
         "name": "Socket Chain",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Socket_Chain"
     },
@@ -203158,12 +203058,9 @@
                 "value": "28"
             }
         ],
-        "crafting": [
-            "Moon Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Storna's Pendant",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Storna%27s_Pendant"
     },
@@ -208530,13 +208427,10 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Moon Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "The Blood of Demons",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -209817,14 +209711,12 @@
             "Dolorous (Accessory)",
             "Melancholic (Accessory)",
             "Miserable (Accessory)",
-            "Woeful (Accessory)",
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Blue Augment Slot"
+            "Woeful (Accessory)"
         ],
         "name": "The Dying Hope",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:The_Dying_Hope"
     },
@@ -210557,15 +210449,12 @@
         "crafting": [
             "Dolorous (Accessory)",
             "Melancholic (Accessory)",
-            "Miserable (Accessory)",
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Yellow Augment Slot",
-            "Blue Augment Slot"
+            "Miserable (Accessory)"
         ],
         "name": "The Harrowing Remains",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -214270,14 +214159,12 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Insightful Ability Score",
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Yellow Augment Slot"
+            "Nearly Complete: Insightful Ability Score"
         ],
         "name": "The Unbreakable Divinity",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:The_Unbreakable_Divinity"
     },
@@ -217410,13 +217297,10 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Moon Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Torc of the Lords of the Abyss",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Torc_of_the_Lords_of_the_Abyss"
     },
@@ -225288,15 +225172,10 @@
             }
         ],
         "artifact_source": "wiki",
-        "crafting": [
-            "Moon Augment Slot",
-            "Green Augment Slot",
-            "Yellow Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Zuggtmoy's Reign",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },

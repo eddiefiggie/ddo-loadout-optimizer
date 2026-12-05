@@ -200,23 +200,26 @@ def revision_item_paths():
 def fixed_host_sockets(status="owned"):
     """Only complete, checked lists may supply a host's ordered crafting markers."""
     from src.colors import CANONICAL
+    socket_tail = " tail" if status == "owned socket tail" else ""
+    first_colors = {f"owned {color.lower()}-first{socket_tail}": color
+                    for color in ("Sun", "Moon")}
     sockets = {}
     with open(os.path.join(os.path.dirname(SHARD_PATH), "fixed_host_sockets.csv"),
               newline="", encoding="utf-8") as stream:
         for row in csv.DictReader(stream):
-            sun_status = {"owned": "owned sun-first", "owned socket tail": "owned sun-first tail"}[status]
-            if row["status"] not in (status, sun_status):
+            first_color = first_colors.get(row["status"])
+            if row["status"] != status and first_color is None:
                 continue
             path = row["item_path"]
             colors = row["ordered_colors"].split("|")
             if (not path.startswith("/page/Item:") or not set(colors) <= CANONICAL
                     or row["source_kind"] not in ("item", "category") or int(row["revision"]) <= 0):
                 raise ValueError(f"{path}: invalid fixed socket receipt")
-            if row["status"] == sun_status:
-                # The published catalog puts Sun first. Preserve the relative
+            if first_color:
+                # The published catalog puts Sun or Moon first. Preserve the relative
                 # order of the other sockets only on separately checked hosts.
-                if colors[-1] != "Sun" or colors.count("Sun") != 1 or len(colors) < 2:
-                    raise ValueError(f"{path}: invalid Sun ordering receipt")
+                if colors[-1] != first_color or colors.count(first_color) != 1 or len(colors) < 2:
+                    raise ValueError(f"{path}: invalid {first_color} ordering receipt")
                 colors = colors[-1:] + colors[:-1]
             title = unquote(path[len("/page/Item:"):]).replace("_", " ")
             key = (path, title, int(row["ml"]), row["category"], row["slot"])
