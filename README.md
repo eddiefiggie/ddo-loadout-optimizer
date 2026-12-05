@@ -4,7 +4,7 @@
 
 🎮 **Play it now:** https://eddiefiggie.github.io/ddo-loadout-optimizer/ · **Code:** https://github.com/eddiefiggie/ddo-loadout-optimizer
 
-Build 12042026.12 sources the final six fixed item memberships, seven set definitions and 16 fixed Intensity grants from the DDO Wiki.
+Build 12042026.12 sources the final six fixed item memberships, seven set definitions, 16 fixed Intensity grants and five fixed Deathblock grants from the DDO Wiki.
 
 Build 12042026.11 sources 115 fixed memberships from 60 verified Wiki set rosters and 13 set definitions from the Wiki’s named set table.
 

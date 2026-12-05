@@ -4,7 +4,7 @@ import json
 from collections import Counter, defaultdict
 from pathlib import Path
 
-from src import harvest_affixes as harvest
+from src import harvest_affixes as harvest, harvest_meta
 
 SEED = Path(harvest.SHARD_PATH).parent
 
@@ -15,7 +15,8 @@ def test_defensive_effect_copy_counts_and_source_ranks():
     raw = json.loads((SEED / "raw/gearplanner_items.json").read_text())
     metadata = json.loads((SEED / "wiki_item_meta.json").read_text())["records"]
     hosts = defaultdict(list)
-    for item in raw:
+    normalized, _ = harvest_meta.apply(raw, harvest_meta.load(), harvest_meta.load_rulings())
+    for item in normalized:
         hosts[item["url"], item["name"], item["ml"], item["type"], item["slot"]].append(item)
     counts = Counter()
     for row in rows:
@@ -35,7 +36,7 @@ def test_defensive_effect_copy_counts_and_source_ranks():
             assert row["revision"] == "592302" and row["printed"] in "12345"
             assert row["item_path"] != "/page/Item:Dream_Edge"
         counts[row["effect"]] += copies
-    assert counts == {"Deathblock": 69, "Good Luck": 63}
+    assert counts == {"Deathblock": 74, "Good Luck": 63}
     assert all(int(r["copies"]) == 0 for r in rows if "/" in r["printed"])
 
 

@@ -27454,11 +27454,6 @@
                 "name": "Dusk",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "ml": 1,
@@ -27476,11 +27471,6 @@
             },
             {
                 "name": "Ghostly",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Deathblock",
                 "type": "Bool",
                 "value": 1
             },
@@ -57034,11 +57024,6 @@
                 "value": 1
             },
             {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Nightmare Guard",
                 "type": "Bool",
                 "value": 1
@@ -57073,11 +57058,6 @@
                 "value": 1
             },
             {
-                "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Nightmare Guard",
                 "type": "Bool",
                 "value": 1
@@ -57108,11 +57088,6 @@
             },
             {
                 "name": "Ghostly",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Deathblock",
                 "type": "Bool",
                 "value": 1
             },
