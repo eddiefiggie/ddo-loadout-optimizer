@@ -182,80 +182,6 @@
             "threshold": 3
         }
     ],
-    "Crypt Raider Set (Heroic)": [
-        {
-            "affixes": [
-                {
-                    "name": "Imbue Dice",
-                    "type": "Artifact",
-                    "value": "1"
-                },
-                {
-                    "name": "Melee Power",
-                    "type": "Artifact",
-                    "value": "5"
-                },
-                {
-                    "name": "Ranged Power",
-                    "type": "Artifact",
-                    "value": "5"
-                },
-                {
-                    "name": "Melee Diversion",
-                    "type": "Artifact",
-                    "value": "20"
-                },
-                {
-                    "name": "Ranged Diversion",
-                    "type": "Artifact",
-                    "value": "20"
-                }
-            ],
-            "threshold": 3
-        }
-    ],
-    "Crypt Raider Set (Legendary)": [
-        {
-            "affixes": [
-                {
-                    "name": "hit and damage vs. Evil creatures",
-                    "type": "Artifact",
-                    "value": "5"
-                },
-                {
-                    "name": "Saves vs. Evil Creatures",
-                    "type": "Artifact",
-                    "value": "2"
-                },
-                {
-                    "name": "Melee Power",
-                    "type": "Artifact",
-                    "value": "15"
-                },
-                {
-                    "name": "Ranged Power",
-                    "type": "Artifact",
-                    "value": "15"
-                },
-                {
-                    "name": "Melee Diversion",
-                    "type": "Artifact",
-                    "value": "20"
-                },
-                {
-                    "name": "Ranged Diversion",
-                    "type": "Artifact",
-                    "value": "20"
-                },
-                {
-                    "name": "Imbue Dice",
-                    "type": "Artifact",
-                    "value": "3"
-                }
-            ],
-            "threshold": 3
-        }
-    ],
     "Curse Necromancer": [
         {
             "affixes": [
@@ -772,18 +698,6 @@
             "threshold": 2
         }
     ],
-    "Last Line of Defense": [
-        {
-            "affixes": [
-                {
-                    "name": "Critical Multiplier on a roll of 19-20",
-                    "type": "Artifact",
-                    "value": "1"
-                }
-            ],
-            "threshold": 2
-        }
-    ],
     "Legendary Forbidden Knowledge": [
         {
             "affixes": [
@@ -1075,33 +989,6 @@
             "threshold": 2
         }
     ],
-    "Menechtarun Scavenger": [
-        {
-            "affixes": [
-                {
-                    "name": "Sheltering",
-                    "type": "Artifact",
-                    "value": "5"
-                },
-                {
-                    "name": "Healing Amplification",
-                    "type": "Artifact",
-                    "value": "10"
-                },
-                {
-                    "name": "Negative Amplification",
-                    "type": "Artifact",
-                    "value": "10"
-                },
-                {
-                    "name": "Repair Amplification",
-                    "type": "Artifact",
-                    "value": "10"
-                }
-            ],
-            "threshold": 2
-        }
-    ],
     "Mountainskin Set": [
         {
             "affixes": [
@@ -1260,28 +1147,6 @@
                     "name": "Wizardry",
                     "type": "Enhancement",
                     "value": "250"
-                }
-            ],
-            "threshold": 2
-        }
-    ],
-    "Planar Focus: Prowess": [
-        {
-            "affixes": [
-                {
-                    "name": "Accuracy",
-                    "type": "Artifact",
-                    "value": "4"
-                },
-                {
-                    "name": "Deadly",
-                    "type": "Artifact",
-                    "value": "4"
-                },
-                {
-                    "name": "Physical Sheltering",
-                    "type": "Artifact",
-                    "value": "15"
                 }
             ],
             "threshold": 2
@@ -1580,175 +1445,6 @@
             "threshold": 3
         }
     ],
-    "The Desert's Biting Sands": [
-        {
-            "affixes": [
-                {
-                    "name": "Kinetic Lore",
-                    "type": "Artifact",
-                    "value": "2"
-                },
-                {
-                    "name": "Force Spell Power",
-                    "type": "Artifact",
-                    "value": "10"
-                },
-                {
-                    "name": "Magical Sheltering Cap",
-                    "type": "Artifact",
-                    "value": "10"
-                }
-            ],
-            "threshold": 2
-        }
-    ],
-    "The Desert's Burning Sun": [
-        {
-            "affixes": [
-                {
-                    "name": "Fire Lore",
-                    "type": "Artifact",
-                    "value": "2"
-                },
-                {
-                    "name": "Fire Spell Power",
-                    "type": "Artifact",
-                    "value": "10"
-                },
-                {
-                    "name": "Physical Sheltering",
-                    "type": "Artifact",
-                    "value": "10"
-                }
-            ],
-            "threshold": 2
-        }
-    ],
-    "The Dread Isle's Curse": [
-        {
-            "affixes": [
-                {
-                    "name": "Melee Power",
-                    "type": "Profane",
-                    "value": "5"
-                },
-                {
-                    "name": "Ranged Power",
-                    "type": "Profane",
-                    "value": "5"
-                },
-                {
-                    "name": "Universal Spell Power",
-                    "type": "Profane",
-                    "value": "10"
-                },
-                {
-                    "name": "Physical Sheltering",
-                    "type": "Profane",
-                    "value": "10"
-                },
-                {
-                    "name": "Spell Focus Mastery",
-                    "type": "Profane",
-                    "value": "1"
-                },
-                {
-                    "name": "Well Rounded",
-                    "type": "Profane",
-                    "value": "1"
-                }
-            ],
-            "threshold": 5
-        }
-    ],
-    "The Epic Desert's Biting Sands": [
-        {
-            "affixes": [
-                {
-                    "name": "Kinetic Lore",
-                    "type": "Artifact",
-                    "value": "4"
-                },
-                {
-                    "name": "Force Spell Power",
-                    "type": "Artifact",
-                    "value": "20"
-                },
-                {
-                    "name": "Magical Sheltering Cap",
-                    "type": "Artifact",
-                    "value": "20"
-                }
-            ],
-            "threshold": 2
-        }
-    ],
-    "The Epic Desert's Burning Sun": [
-        {
-            "affixes": [
-                {
-                    "name": "Fire Lore",
-                    "type": "Artifact",
-                    "value": "4"
-                },
-                {
-                    "name": "Fire Spell Power",
-                    "type": "Artifact",
-                    "value": "20"
-                },
-                {
-                    "name": "Physical Sheltering",
-                    "type": "Artifact",
-                    "value": "10"
-                }
-            ],
-            "threshold": 2
-        }
-    ],
-    "The Legendary Desert's Biting Sands": [
-        {
-            "affixes": [
-                {
-                    "name": "Kinetic Lore",
-                    "type": "Artifact",
-                    "value": "6"
-                },
-                {
-                    "name": "Force Spell Power",
-                    "type": "Artifact",
-                    "value": "30"
-                },
-                {
-                    "name": "Magical Sheltering Cap",
-                    "type": "Artifact",
-                    "value": "30"
-                }
-            ],
-            "threshold": 2
-        }
-    ],
-    "The Legendary Desert's Burning Sun": [
-        {
-            "affixes": [
-                {
-                    "name": "Fire Lore",
-                    "type": "Artifact",
-                    "value": "6"
-                },
-                {
-                    "name": "Fire Spell Power",
-                    "type": "Artifact",
-                    "value": "30"
-                },
-                {
-                    "name": "Physical Sheltering",
-                    "type": "Artifact",
-                    "value": "30"
-                }
-            ],
-            "threshold": 2
-        }
-    ],
     "Thief Acrobat": [
         {
             "affixes": [
@@ -1778,28 +1474,6 @@
                     "name": "Deception",
                     "type": "Enhancement",
                     "value": "5"
-                }
-            ],
-            "threshold": 2
-        }
-    ],
-    "Troubleshooter": [
-        {
-            "affixes": [
-                {
-                    "name": "Resistance",
-                    "type": "Insight",
-                    "value": "1"
-                },
-                {
-                    "name": "Open Lock",
-                    "type": "Competence",
-                    "value": "3"
-                },
-                {
-                    "name": "Disable Device",
-                    "type": "Competence",
-                    "value": "3"
                 }
             ],
             "threshold": 2

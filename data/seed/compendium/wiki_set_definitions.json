@@ -1286,5 +1286,96 @@
     "piece_bonuses": {
       "2 Pieces": "Summons, charmed monsters and hirelings gain +12 to all ability scores."
     }
+  },
+  "The Desert's Biting Sands": {
+    "source": "DDO Wiki: Named item sets, revision 739434",
+    "piece_bonuses": {
+      "2 Pieces": "+2 Artifact bonus to Kinetic Lore; +10 Artifact bonus to Impulse; +10 Artifact bonus to Magical Sheltering Cap"
+    },
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=739434"
+  },
+  "The Desert's Burning Sun": {
+    "source": "DDO Wiki: Named item sets, revision 739434",
+    "piece_bonuses": {
+      "2 Pieces": "+2 Artifact bonus to Fire Lore; +10 Artifact bonus to Combustion; +10 Artifact bonus to Physical Sheltering"
+    },
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=739434"
+  },
+  "The Epic Desert's Biting Sands": {
+    "source": "DDO Wiki: Named item sets, revision 739434",
+    "piece_bonuses": {
+      "2 Pieces": "+4 Artifact bonus to Kinetic Lore; +20 Artifact bonus to Impulse; +20 Artifact bonus to Magical Sheltering Cap"
+    },
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=739434"
+  },
+  "The Epic Desert's Burning Sun": {
+    "source": "DDO Wiki: Named item sets, revision 739434",
+    "piece_bonuses": {
+      "2 Pieces": "+4 Artifact bonus to Fire Lore; +20 Artifact bonus to Combustion; +10 Artifact bonus to Physical Sheltering"
+    },
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=739434"
+  },
+  "The Legendary Desert's Biting Sands": {
+    "source": "DDO Wiki: Named item sets, revision 739434",
+    "piece_bonuses": {
+      "2 Pieces": "+6 Artifact bonus to Kinetic Lore; +30 Artifact bonus to Impulse; +30 Artifact bonus to Magical Sheltering Cap"
+    },
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=739434"
+  },
+  "The Legendary Desert's Burning Sun": {
+    "source": "DDO Wiki: Named item sets, revision 739434",
+    "piece_bonuses": {
+      "2 Pieces": "+6 Artifact bonus to Fire Lore; +30 Artifact bonus to Combustion; +30 Artifact bonus to Physical Sheltering"
+    },
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=739434"
+  },
+  "Menechtarun Scavenger": {
+    "source": "DDO Wiki: Named item sets, revision 739434",
+    "piece_bonuses": {
+      "2 Pieces": "+5 Artifact bonus to Sheltering; +10 Artifact bonus to Healing Amplification; +10 Artifact bonus to Negative Amplification; +10 Artifact bonus to Repair Amplification"
+    },
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=739434"
+  },
+  "Planar Focus: Prowess": {
+    "source": "DDO Wiki: Named item sets, revision 739434",
+    "piece_bonuses": {
+      "2 Pieces": "+4 Artifact bonus to Accuracy; +4 Artifact bonus to Deadly; +15 Artifact bonus to Physical Sheltering"
+    },
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=739434"
+  },
+  "Last Line of Defense": {
+    "source": "DDO Wiki: Named item sets, revision 739434",
+    "piece_bonuses": {
+      "2 Pieces": "+1 Artifact bonus to Critical Multiplier on a roll of 19-20"
+    },
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=739434"
+  },
+  "The Dread Isle's Curse": {
+    "source": "DDO Wiki: Named item sets, revision 739434",
+    "piece_bonuses": {
+      "5 Pieces": "+5 Profane bonus to Melee Power; +5 Profane bonus to Ranged Power; +10 Profane bonus to Universal Spell Power; +10 Profane bonus to Physical Sheltering; +1 Profane bonus to Spell Focus Mastery; +1 Profane bonus to Well Rounded"
+    },
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=739434"
+  },
+  "Troubleshooter": {
+    "source": "DDO Wiki: Named item sets, revision 739434",
+    "piece_bonuses": {
+      "2 Pieces": "+1 Insight bonus to Resistance; +3 Competence bonus to Open Lock; +3 Competence bonus to Disable Device"
+    },
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=739434"
+  },
+  "Crypt Raider (Heroic)": {
+    "source": "DDO Wiki: Named item sets, revision 739434",
+    "piece_bonuses": {
+      "3 Pieces": "+1 Artifact bonus to Imbue Dice; +5 Artifact bonus to Melee Power; +5 Artifact bonus to Ranged Power; +20 Artifact bonus to Melee Diversion; +20 Artifact bonus to Ranged Diversion"
+    },
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=739434"
+  },
+  "Crypt Raider (Legendary)": {
+    "source": "DDO Wiki: Named item sets, revision 739434",
+    "piece_bonuses": {
+      "3 Pieces": "+5 Artifact bonus to hit and damage vs. Evil creatures; +2 Artifact bonus to Saves vs. Evil Creatures; +15 Artifact bonus to Melee Power; +15 Artifact bonus to Ranged Power; +20 Artifact bonus to Melee Diversion; +20 Artifact bonus to Ranged Diversion; +3 Artifact bonus to Imbue Dice"
+    },
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=739434"
   }
 }

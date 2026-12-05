@@ -144,13 +144,8 @@ def test_374_load_raw_exposes_the_affix_dicts_that_load_catalog_synthesizes_away
 
 
 def test_374_catalog_from_raw_reads_the_corrected_raw_not_the_file():
-    # #374/U4 — the probe name was hard-coded as `Combustion`, our canon, which
-    # the refreshed sets file no longer carries: upstream flipped it to
-    # `Fire Spell Power`, so the loop matched nothing and the mutation never
-    # happened. Nothing about `catalog_from_raw` moved. The probe is now DERIVED
-    # from the canon-defence shard — whichever spelling upstream currently emits
-    # for that mechanic — so the next flip carries the fixture with it instead of
-    # silently emptying it. The vacuity assert below is what caught this.
+    # The Desert Fire grants are Wiki-owned. Corrosion still exercises the
+    # legacy-to-canonical conversion on a real remaining raw set.
     import sys as _sys, os as _os
     _sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))))
     import json as _json
@@ -158,7 +153,7 @@ def test_374_catalog_from_raw_reads_the_corrected_raw_not_the_file():
                             "data", "seed", "compendium",
                             "affix_name_corrections.json"), encoding="utf-8") as fh:
         probe = next(c["source_name"] for c in _json.load(fh)["corrections"]
-                     if c["canonical_name"] == "Combustion")
+                     if c["canonical_name"] == "Corrosion")
 
     raw = SC.load_raw()
     hits = 0

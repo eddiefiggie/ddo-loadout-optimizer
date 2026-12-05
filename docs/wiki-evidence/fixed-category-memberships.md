@@ -167,3 +167,76 @@ Shared armor membership order was checked on the individual Legendary Robe of th
 - [Corsair's Bandana, revision 629171](https://ddowiki.com/index.php?oldid=629171)
 - [Corsair's Cufflinks, revision 629173](https://ddowiki.com/index.php?oldid=629173)
 - [Corsair's Galoshes, revision 629174](https://ddowiki.com/index.php?oldid=629174)
+
+## Build 12042026.11
+
+115 fixed placements on 114 item paths were checked in 60 rendered category rosters. Champion of the Twins lists Legacy of Lorikk first and Legacy of Levikk second. The three Planar Focus trinkets print their set separately from selectable effects. Six raw placements remain: two Protector’s Heart items, two Epic Saltmarsh caps and both Steps’ Lenses memberships.
+
+| Set | Category revision | Fixed placements |
+|---|---:|---:|
+| Air Savant | [389210](https://ddowiki.com/index.php?oldid=389210) | 2 |
+| Earth Savant | [389190](https://ddowiki.com/index.php?oldid=389190) | 2 |
+| Fire Savant | [389264](https://ddowiki.com/index.php?oldid=389264) | 2 |
+| Water Savant | [389232](https://ddowiki.com/index.php?oldid=389232) | 2 |
+| Arcane Archer | [389239](https://ddowiki.com/index.php?oldid=389239) | 2 |
+| Archmage | [389195](https://ddowiki.com/index.php?oldid=389195) | 2 |
+| Assassin | [389191](https://ddowiki.com/index.php?oldid=389191) | 2 |
+| Deepwood Sniper | [389209](https://ddowiki.com/index.php?oldid=389209) | 2 |
+| Defender of Siberys | [389205](https://ddowiki.com/index.php?oldid=389205) | 2 |
+| Dragonmark Heir | [389222](https://ddowiki.com/index.php?oldid=389222) | 2 |
+| Exorcist of the Silver Flame | [389245](https://ddowiki.com/index.php?oldid=389245) | 2 |
+| Frenzied Berserker | [389238](https://ddowiki.com/index.php?oldid=389238) | 2 |
+| Henshin Mystic | [389225](https://ddowiki.com/index.php?oldid=389225) | 2 |
+| Hunter of the Dead | [389221](https://ddowiki.com/index.php?oldid=389221) | 2 |
+| Kensai | [389244](https://ddowiki.com/index.php?oldid=389244) | 2 |
+| Knight of the Chalice | [389240](https://ddowiki.com/index.php?oldid=389240) | 2 |
+| Mechanic | [389254](https://ddowiki.com/index.php?oldid=389254) | 2 |
+| Ninja Spy | [389220](https://ddowiki.com/index.php?oldid=389220) | 2 |
+| Occult Slayer | [389217](https://ddowiki.com/index.php?oldid=389217) | 2 |
+| Pale Master | [389243](https://ddowiki.com/index.php?oldid=389243) | 2 |
+| Purple Dragon Knight | [389203](https://ddowiki.com/index.php?oldid=389203) | 2 |
+| Radiant Servant | [389197](https://ddowiki.com/index.php?oldid=389197) | 2 |
+| Ravager | [389193](https://ddowiki.com/index.php?oldid=389193) | 2 |
+| Shintao Monk | [389224](https://ddowiki.com/index.php?oldid=389224) | 2 |
+| Spell Singer | [389219](https://ddowiki.com/index.php?oldid=389219) | 2 |
+| Stalwart Defender | [389196](https://ddowiki.com/index.php?oldid=389196) | 2 |
+| Tempest | [389192](https://ddowiki.com/index.php?oldid=389192) | 2 |
+| Thief Acrobat | [389249](https://ddowiki.com/index.php?oldid=389249) | 2 |
+| Virtuoso | [389262](https://ddowiki.com/index.php?oldid=389262) | 2 |
+| Warchanter | [389235](https://ddowiki.com/index.php?oldid=389235) | 2 |
+| Warpriest | [389256](https://ddowiki.com/index.php?oldid=389256) | 2 |
+| Wild Mage | [389201](https://ddowiki.com/index.php?oldid=389201) | 2 |
+| Anger of the Avalanche | [500373](https://ddowiki.com/index.php?oldid=500373) | 2 |
+| Fastidious Fabricator | [463001](https://ddowiki.com/index.php?oldid=463001) | 2 |
+| Legacy of Levikk | [500370](https://ddowiki.com/index.php?oldid=500370) | 2 |
+| Legacy of Lorikk | [500369](https://ddowiki.com/index.php?oldid=500369) | 2 |
+| Legacy of Tharne | [500368](https://ddowiki.com/index.php?oldid=500368) | 2 |
+| Mantle of Suulomades | [483157](https://ddowiki.com/index.php?oldid=483157) | 2 |
+| Masterful Magewright | [463003](https://ddowiki.com/index.php?oldid=463003) | 2 |
+| One with the Swarm | [463013](https://ddowiki.com/index.php?oldid=463013) | 2 |
+| Tyrannical Tinkerer | [462996](https://ddowiki.com/index.php?oldid=462996) | 2 |
+| Anger's Wrath | [389200](https://ddowiki.com/index.php?oldid=389200) | 2 |
+| Arcane Mind | [388752](https://ddowiki.com/index.php?oldid=388752) | 2 |
+| Archivist | [388753](https://ddowiki.com/index.php?oldid=388753) | 2 |
+| Devoted Heart | [388757](https://ddowiki.com/index.php?oldid=388757) | 2 |
+| Nimble Hand | [388747](https://ddowiki.com/index.php?oldid=388747) | 2 |
+| Pathfinders | [388771](https://ddowiki.com/index.php?oldid=388771) | 2 |
+| Troubleshooter | [389242](https://ddowiki.com/index.php?oldid=389242) | 2 |
+| Glacial Assault | [388762](https://ddowiki.com/index.php?oldid=388762) | 2 |
+| Levik's Defender | [512573](https://ddowiki.com/index.php?oldid=512573) | 2 |
+| Lorikk's Champion | [389204](https://ddowiki.com/index.php?oldid=389204) | 2 |
+| Tharne's Wrath | [512574](https://ddowiki.com/index.php?oldid=512574) | 2 |
+| Risk and Reward | [389253](https://ddowiki.com/index.php?oldid=389253) | 2 |
+| Mountainskin Set | [500377](https://ddowiki.com/index.php?oldid=500377) | 2 |
+| Pain and Suffering | [389247](https://ddowiki.com/index.php?oldid=389247) | 2 |
+| Planar Focus: Erudition | [509083](https://ddowiki.com/index.php?oldid=509083) | 1 |
+| Planar Focus: Prowess | [509081](https://ddowiki.com/index.php?oldid=509081) | 1 |
+| Planar Focus: Subterfuge | [509082](https://ddowiki.com/index.php?oldid=509082) | 1 |
+| Brilliant Crescents | [413670](https://ddowiki.com/index.php?oldid=413670) | 1 |
+| Last Line of Defense | [601148](https://ddowiki.com/index.php?oldid=601148) | 1 |
+
+### Set definitions
+
+The [named set table, revision 739434](https://ddowiki.com/index.php?title=Named_item_sets&oldid=739434) supplies 13 definitions. The six Desert tiers grant Artifact spell critical chance (2/4/6%) and spell power (10/20/30). Biting Sands applies to Force and adds 10/20/30 MRR cap. Burning Sun applies to Fire and adds 10/10/30 PRR. Heroic Menechtarun Scavenger grants 5 Artifact PRR/MRR and 10 each Positive, Negative and Repair amplification. Planar Focus: Prowess grants 4 Artifact attack/damage and 15 Artifact PRR. Last Line of Defense grants 1 Artifact critical multiplier on 19–20. Troubleshooter grants 1 Insight to all saves and 3 Competence to Open Lock and Disable Device.
+
+Heroic and Legendary Crypt Raider grant 5/15 Artifact melee and ranged power, 20% less melee and ranged threat and 1/3 imbue dice. The Legendary bonuses against evil (+5 hit and damage, +2 saves) retain their target-conditional flags. Heroic Dread Isle’s Curse grants 5 Profane melee and ranged power, 10 Universal Spell Power and PRR, 1 spell DC and 1 to all ability scores.

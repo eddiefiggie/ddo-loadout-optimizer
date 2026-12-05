@@ -3300,9 +3300,6 @@
         "quests": [
             "Tower of Despair"
         ],
-        "sets": [
-            "Exorcist of the Silver Flame"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Amara%27s_Band"
@@ -3325,9 +3322,6 @@
         "pack": "The Devils of Shavarath",
         "quests": [
             "A New Invasion"
-        ],
-        "sets": [
-            "Exorcist of the Silver Flame"
         ],
         "slot": "Belt",
         "type": "Waist items",
@@ -3888,9 +3882,6 @@
         "quests": [
             "The Salvation of Korthos"
         ],
-        "sets": [
-            "Anger's Wrath"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Anger%27s_Gift"
@@ -3912,9 +3903,6 @@
         "name": "Anger's Step",
         "quests": [
             "Sacrifices"
-        ],
-        "sets": [
-            "Anger's Wrath"
         ],
         "slot": "Boots",
         "type": "Feet items",
@@ -4001,9 +3989,6 @@
         "quests": [
             "Tower of Despair"
         ],
-        "sets": [
-            "Hunter of the Dead"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Ann_Velsing%27s_Band"
@@ -4021,9 +4006,6 @@
         "pack": "The Devils of Shavarath",
         "quests": [
             "Bastion of Power"
-        ],
-        "sets": [
-            "Hunter of the Dead"
         ],
         "slot": "Belt",
         "type": "Waist items",
@@ -4565,9 +4547,6 @@
         "quests": [
             "Sacrifices"
         ],
-        "sets": [
-            "Arcane Mind"
-        ],
         "slot": "Goggles",
         "type": "Eye items",
         "url": "/page/Item:Arcane_Goggles"
@@ -4589,9 +4568,6 @@
         "name": "Arcane Necklace",
         "quests": [
             "The Salvation of Korthos"
-        ],
-        "sets": [
-            "Arcane Mind"
         ],
         "slot": "Necklace",
         "type": "Neck items",
@@ -4715,9 +4691,6 @@
         "quests": [
             "Sacrifices"
         ],
-        "sets": [
-            "Archivist"
-        ],
         "slot": "Goggles",
         "type": "Eye items",
         "url": "/page/Item:Archivist%27s_Goggles"
@@ -4734,9 +4707,6 @@
         "name": "Archivist's Necklace",
         "quests": [
             "The Salvation of Korthos"
-        ],
-        "sets": [
-            "Archivist"
         ],
         "slot": "Necklace",
         "type": "Neck items",
@@ -7403,9 +7373,6 @@
         "quests": [
             "Sins of Attrition"
         ],
-        "sets": [
-            "Assassin"
-        ],
         "slot": "Belt",
         "type": "Waist items",
         "url": "/page/Item:Awanahu_Sash"
@@ -8522,9 +8489,6 @@
         "pack": "The Devils of Shavarath",
         "quests": [
             "Tower of Despair"
-        ],
-        "sets": [
-            "Defender of Siberys"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -12318,9 +12282,6 @@
         "pack": "The Devils of Shavarath",
         "quests": [
             "Genesis Point"
-        ],
-        "sets": [
-            "Defender of Siberys"
         ],
         "slot": "Belt",
         "type": "Waist items",
@@ -17517,9 +17478,6 @@
         "quests": [
             "A Vision of Destruction"
         ],
-        "sets": [
-            "Glacial Assault"
-        ],
         "slot": "Bracers",
         "type": "Wrist items",
         "url": "/page/Item:Bracers_of_the_Glacier"
@@ -17617,9 +17575,6 @@
         "pack": "Dragonblood Prophecy",
         "quests": [
             "Killing Time"
-        ],
-        "sets": [
-            "Mountainskin Set"
         ],
         "slot": "Bracers",
         "type": "Wrist items",
@@ -19117,9 +19072,6 @@
         "pack": "Dragonblood Prophecy",
         "quests": [
             "Killing Time"
-        ],
-        "sets": [
-            "Brilliant Crescents"
         ],
         "slot": "Weapon",
         "type": "Sickles",
@@ -22182,9 +22134,6 @@
         "quests": [
             "Tower of Despair"
         ],
-        "sets": [
-            "Air Savant"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Calitomes%27_Ring"
@@ -22207,9 +22156,6 @@
         "pack": "The Devils of Shavarath",
         "quests": [
             "Sins of Attrition"
-        ],
-        "sets": [
-            "Air Savant"
         ],
         "slot": "Belt",
         "type": "Waist items",
@@ -24963,10 +24909,6 @@
         "quests": [
             "Legendary Vision of Destruction"
         ],
-        "sets": [
-            "Legacy of Lorikk",
-            "Legacy of Levikk"
-        ],
         "slot": "Offhand",
         "type": "Large shields",
         "url": "/page/Item:Champion_of_the_Twins"
@@ -26367,9 +26309,6 @@
         "pack": "The Devils of Shavarath",
         "quests": [
             "Tower of Despair"
-        ],
-        "sets": [
-            "Stalwart Defender"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -28910,9 +28849,6 @@
         "quests": [
             "Killing Time"
         ],
-        "sets": [
-            "Mountainskin Set"
-        ],
         "slot": "Cloak",
         "type": "Back items",
         "url": "/page/Item:Cloak_of_the_Mountain"
@@ -30121,9 +30057,6 @@
         "quests": [
             "A New Invasion"
         ],
-        "sets": [
-            "Ravager"
-        ],
         "slot": "Belt",
         "type": "Waist items",
         "url": "/page/Item:Colethenis%27s_Belt"
@@ -30953,9 +30886,6 @@
         "quests": [
             "Tower of Despair"
         ],
-        "sets": [
-            "Deepwood Sniper"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Connor%27s_Band"
@@ -30978,9 +30908,6 @@
         "pack": "The Devils of Shavarath",
         "quests": [
             "A New Invasion"
-        ],
-        "sets": [
-            "Deepwood Sniper"
         ],
         "slot": "Necklace",
         "type": "Neck items",
@@ -41328,9 +41255,6 @@
         "quests": [
             "Legendary Vision of Destruction"
         ],
-        "sets": [
-            "Mantle of Suulomades"
-        ],
         "slot": "Bracers",
         "type": "Wrist items",
         "url": "/page/Item:Devilscale_Bracers"
@@ -41353,9 +41277,6 @@
         "quests": [
             "Sacrifices"
         ],
-        "sets": [
-            "Devoted Heart"
-        ],
         "slot": "Goggles",
         "type": "Eye items",
         "url": "/page/Item:Devoted_Goggles"
@@ -41377,9 +41298,6 @@
         "name": "Devoted Necklace",
         "quests": [
             "The Salvation of Korthos"
-        ],
-        "sets": [
-            "Devoted Heart"
         ],
         "slot": "Necklace",
         "type": "Neck items",
@@ -45616,9 +45534,6 @@
         "quests": [
             "Bastion of Power"
         ],
-        "sets": [
-            "Purple Dragon Knight"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Draconic_Necklace"
@@ -45641,9 +45556,6 @@
         "pack": "The Devils of Shavarath",
         "quests": [
             "Tower of Despair"
-        ],
-        "sets": [
-            "Purple Dragon Knight"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -46035,9 +45947,6 @@
         "quests": [
             "Bastion of Power"
         ],
-        "sets": [
-            "Dragonmark Heir"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Dragonmarked_Necklace"
@@ -46060,9 +45969,6 @@
         "pack": "The Devils of Shavarath",
         "quests": [
             "Tower of Despair"
-        ],
-        "sets": [
-            "Dragonmark Heir"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -51556,9 +51462,6 @@
         "quests": [
             "Genesis Point"
         ],
-        "sets": [
-            "Pale Master"
-        ],
         "slot": "Belt",
         "type": "Waist items",
         "url": "/page/Item:Eerie_Belt"
@@ -53559,9 +53462,6 @@
         "pack": "The Devils of Shavarath",
         "quests": [
             "Tower of Despair"
-        ],
-        "sets": [
-            "Frenzied Berserker"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -87450,9 +87350,6 @@
         "quests": [
             "Genesis Point"
         ],
-        "sets": [
-            "Arcane Archer"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Gilvaenor%27s_Necklace"
@@ -87475,9 +87372,6 @@
         "pack": "The Devils of Shavarath",
         "quests": [
             "Tower of Despair"
-        ],
-        "sets": [
-            "Arcane Archer"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -89307,9 +89201,6 @@
         "quests": [
             "A Vision of Destruction"
         ],
-        "sets": [
-            "Glacial Assault"
-        ],
         "slot": "Gloves",
         "type": "Hand items",
         "url": "/page/Item:Gloves_of_the_Glacier"
@@ -89779,9 +89670,6 @@
         "pack": "The Devils of Shavarath",
         "quests": [
             "Tower of Despair"
-        ],
-        "sets": [
-            "Occult Slayer"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -96144,9 +96032,6 @@
         "name": "Handwraps of the Hound",
         "quests": [
             "Legendary Vision of Destruction"
-        ],
-        "sets": [
-            "One with the Swarm"
         ],
         "slot": "Weapon",
         "type": "Handwraps",
@@ -104363,9 +104248,6 @@
         "quests": [
             "Tower of Despair"
         ],
-        "sets": [
-            "Tempest"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Kilau%27s_Band"
@@ -104388,9 +104270,6 @@
         "pack": "The Devils of Shavarath",
         "quests": [
             "Sins of Attrition"
-        ],
-        "sets": [
-            "Tempest"
         ],
         "slot": "Necklace",
         "type": "Neck items",
@@ -104424,9 +104303,6 @@
         "pack": "Magic of Myth Drannor",
         "quests": [
             "Threats Old and New"
-        ],
-        "sets": [
-            "Last Line of Defense"
         ],
         "slot": "Weapon",
         "type": "Scimitars",
@@ -105024,9 +104900,6 @@
         "quests": [
             "Genesis Point"
         ],
-        "sets": [
-            "Frenzied Berserker"
-        ],
         "slot": "Belt",
         "type": "Waist items",
         "url": "/page/Item:Knost%27s_Belt"
@@ -105337,9 +105210,6 @@
         "quests": [
             "Sins of Attrition"
         ],
-        "sets": [
-            "Wild Mage"
-        ],
         "slot": "Belt",
         "type": "Waist items",
         "url": "/page/Item:Kormor%27s_Belt"
@@ -105357,9 +105227,6 @@
         "pack": "The Devils of Shavarath",
         "quests": [
             "Tower of Despair"
-        ],
-        "sets": [
-            "Wild Mage"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -105804,9 +105671,6 @@
         "quests": [
             "Tower of Despair"
         ],
-        "sets": [
-            "Shintao Monk"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Kyosho%27s_Ring"
@@ -105829,9 +105693,6 @@
         "pack": "The Devils of Shavarath",
         "quests": [
             "Tower of Despair"
-        ],
-        "sets": [
-            "Fire Savant"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -112972,9 +112833,6 @@
         "name": "Legendary Bracers of the Glacier",
         "quests": [
             "Legendary Vision of Destruction"
-        ],
-        "sets": [
-            "Anger of the Avalanche"
         ],
         "slot": "Bracers",
         "type": "Wrist items",
@@ -130976,9 +130834,6 @@
         "quests": [
             "Legendary Lord of Blades"
         ],
-        "sets": [
-            "Fastidious Fabricator"
-        ],
         "slot": "Bracers",
         "type": "Wrist items",
         "url": "/page/Item:Legendary_Fabricator%27s_Bracers"
@@ -131010,9 +130865,6 @@
         "name": "Legendary Fabricator's Gauntlets",
         "quests": [
             "Legendary Master Artificer"
-        ],
-        "sets": [
-            "Fastidious Fabricator"
         ],
         "slot": "Gloves",
         "type": "Hand items",
@@ -136969,9 +136821,6 @@
         "name": "Legendary Gloves of the Glacier",
         "quests": [
             "Legendary Vision of Destruction"
-        ],
-        "sets": [
-            "Anger of the Avalanche"
         ],
         "slot": "Gloves",
         "type": "Hand items",
@@ -146028,9 +145877,6 @@
         "quests": [
             "Legendary Vision of Destruction"
         ],
-        "sets": [
-            "Legacy of Levikk"
-        ],
         "slot": "Bracers",
         "type": "Wrist items",
         "url": "/page/Item:Legendary_Levik%27s_Bracers"
@@ -147653,9 +147499,6 @@
         "quests": [
             "Legendary Vision of Destruction"
         ],
-        "sets": [
-            "Legacy of Lorikk"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Legendary_Lorik%27s_Necklace"
@@ -148032,9 +147875,6 @@
         "quests": [
             "Legendary Lord of Blades"
         ],
-        "sets": [
-            "Masterful Magewright"
-        ],
         "slot": "Cloak",
         "type": "Back items",
         "url": "/page/Item:Legendary_Magewright%27s_Cloak"
@@ -148066,9 +147906,6 @@
         "name": "Legendary Magewright's Spectacles",
         "quests": [
             "Legendary Master Artificer"
-        ],
-        "sets": [
-            "Masterful Magewright"
         ],
         "slot": "Goggles",
         "type": "Eye items",
@@ -169437,9 +169274,6 @@
         "quests": [
             "Legendary Vision of Destruction"
         ],
-        "sets": [
-            "Legacy of Tharne"
-        ],
         "slot": "Bracers",
         "type": "Wrist items",
         "url": "/page/Item:Legendary_Tharne%27s_Bracers"
@@ -169465,9 +169299,6 @@
         "name": "Legendary Tharne's Goggles",
         "quests": [
             "Legendary Vision of Destruction"
-        ],
-        "sets": [
-            "Legacy of Tharne"
         ],
         "slot": "Goggles",
         "type": "Eye items",
@@ -170871,9 +170702,6 @@
         "quests": [
             "Legendary Lord of Blades"
         ],
-        "sets": [
-            "Tyrannical Tinkerer"
-        ],
         "slot": "Gloves",
         "type": "Hand items",
         "url": "/page/Item:Legendary_Tinkerer%27s_Gloves"
@@ -170900,9 +170728,6 @@
         "name": "Legendary Tinkerer's Goggles",
         "quests": [
             "Legendary Master Artificer"
-        ],
-        "sets": [
-            "Tyrannical Tinkerer"
         ],
         "slot": "Goggles",
         "type": "Eye items",
@@ -175657,9 +175482,6 @@
         "quests": [
             "Hound of Xoriat"
         ],
-        "sets": [
-            "Levik's Defender"
-        ],
         "slot": "Bracers",
         "type": "Wrist items",
         "url": "/page/Item:Levik%27s_Bracers"
@@ -175682,9 +175504,6 @@
         "pack": "The Vale of Twilight",
         "quests": [
             "Hound of Xoriat"
-        ],
-        "sets": [
-            "Levik's Defender"
         ],
         "slot": "Offhand",
         "type": "Tower shields",
@@ -178406,9 +178225,6 @@
         "quests": [
             "Hound of Xoriat"
         ],
-        "sets": [
-            "Lorikk's Champion"
-        ],
         "slot": "Offhand",
         "type": "Large shields",
         "url": "/page/Item:Lorikk%27s_Champion"
@@ -178426,9 +178242,6 @@
         "pack": "The Devils of Shavarath",
         "quests": [
             "Sins of Attrition"
-        ],
-        "sets": [
-            "Knight of the Chalice"
         ],
         "slot": "Belt",
         "type": "Waist items",
@@ -178452,9 +178265,6 @@
         "pack": "The Devils of Shavarath",
         "quests": [
             "Tower of Despair"
-        ],
-        "sets": [
-            "Knight of the Chalice"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -178483,9 +178293,6 @@
         "pack": "The Vale of Twilight",
         "quests": [
             "Hound of Xoriat"
-        ],
-        "sets": [
-            "Lorikk's Champion"
         ],
         "slot": "Necklace",
         "type": "Neck items",
@@ -184245,9 +184052,6 @@
         "quests": [
             "A New Invasion"
         ],
-        "sets": [
-            "Mechanic"
-        ],
         "slot": "Belt",
         "type": "Waist items",
         "url": "/page/Item:Mechanic%27s_Belt"
@@ -187147,9 +186951,6 @@
         "quests": [
             "Tower of Despair"
         ],
-        "sets": [
-            "Thief Acrobat"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Morah%27s_Band"
@@ -187178,9 +186979,6 @@
         "quests": [
             "Bastion of Power"
         ],
-        "sets": [
-            "Thief Acrobat"
-        ],
         "slot": "Belt",
         "type": "Waist items",
         "url": "/page/Item:Morah%27s_Belt"
@@ -187204,9 +187002,6 @@
         "quests": [
             "Bastion of Power"
         ],
-        "sets": [
-            "Warpriest"
-        ],
         "slot": "Belt",
         "type": "Waist items",
         "url": "/page/Item:Morgana%27s_Belt"
@@ -187229,9 +187024,6 @@
         "pack": "The Devils of Shavarath",
         "quests": [
             "Tower of Despair"
-        ],
-        "sets": [
-            "Warpriest"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -194439,9 +194231,6 @@
         "quests": [
             "The Salvation of Korthos"
         ],
-        "sets": [
-            "Nimble Hand"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Nimble_Brooch"
@@ -194458,9 +194247,6 @@
         "name": "Nimble Grasp",
         "quests": [
             "Sacrifices"
-        ],
-        "sets": [
-            "Nimble Hand"
         ],
         "slot": "Gloves",
         "type": "Hand items",
@@ -195110,9 +194896,6 @@
         "quests": [
             "Tower of Despair"
         ],
-        "sets": [
-            "Ninja Spy"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Nyoko%27s_Band"
@@ -195130,9 +194913,6 @@
         "pack": "The Devils of Shavarath",
         "quests": [
             "Genesis Point"
-        ],
-        "sets": [
-            "Ninja Spy"
         ],
         "slot": "Necklace",
         "type": "Neck items",
@@ -196027,9 +195807,6 @@
         "quests": [
             "Bastion of Power"
         ],
-        "sets": [
-            "Henshin Mystic"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Oremi%27s_Necklace"
@@ -196052,9 +195829,6 @@
         "pack": "The Devils of Shavarath",
         "quests": [
             "Tower of Despair"
-        ],
-        "sets": [
-            "Henshin Mystic"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -197259,9 +197033,6 @@
         "quests": [
             "The Curse of Strahd"
         ],
-        "sets": [
-            "Pain and Suffering"
-        ],
         "slot": "Weapon",
         "type": "Daggers",
         "url": "/page/Item:Pain,_the_Half_of_Whole"
@@ -197687,9 +197458,6 @@
         "quests": [
             "Sacrifices"
         ],
-        "sets": [
-            "Pathfinders"
-        ],
         "slot": "Boots",
         "type": "Feet items",
         "url": "/page/Item:Pathfinder%27s_Boots"
@@ -197711,9 +197479,6 @@
         "name": "Pathfinder's Necklace",
         "quests": [
             "The Salvation of Korthos"
-        ],
-        "sets": [
-            "Pathfinders"
         ],
         "slot": "Necklace",
         "type": "Neck items",
@@ -201133,9 +200898,6 @@
         "quests": [
             "Reclaiming the Rift"
         ],
-        "sets": [
-            "Planar Focus: Erudition"
-        ],
         "slot": "Trinket",
         "type": "Trinket items",
         "url": "/page/Item:Planar_Focus_of_Erudition"
@@ -201151,9 +200913,6 @@
         "quests": [
             "The Deal and the Demon"
         ],
-        "sets": [
-            "Planar Focus: Prowess"
-        ],
         "slot": "Trinket",
         "type": "Trinket items",
         "url": "/page/Item:Planar_Focus_of_Prowess"
@@ -201168,9 +200927,6 @@
         "pack": "Menace of the Underdark",
         "quests": [
             "Trial by Fury"
-        ],
-        "sets": [
-            "Planar Focus: Subterfuge"
         ],
         "slot": "Trinket",
         "type": "Trinket items",
@@ -204678,9 +204434,6 @@
         "quests": [
             "Tower of Despair"
         ],
-        "sets": [
-            "Radiant Servant"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Radiant_Ring"
@@ -204797,9 +204550,6 @@
         "quests": [
             "Tower of Despair"
         ],
-        "sets": [
-            "Archmage"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Rahkir%27s_Ring"
@@ -204822,9 +204572,6 @@
         "pack": "The Devils of Shavarath",
         "quests": [
             "A New Invasion"
-        ],
-        "sets": [
-            "Archmage"
         ],
         "slot": "Belt",
         "type": "Waist items",
@@ -207519,9 +207266,6 @@
         "quests": [
             "Advance to level 15"
         ],
-        "sets": [
-            "Risk and Reward"
-        ],
         "slot": "Weapon",
         "type": "Daggers",
         "url": "/page/Item:Reward"
@@ -207894,9 +207638,6 @@
         "pack": "The Devils of Shavarath",
         "quests": [
             "Tower of Despair"
-        ],
-        "sets": [
-            "Mechanic"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -209608,9 +209349,6 @@
         "quests": [
             "Tower of Despair"
         ],
-        "sets": [
-            "Ravager"
-        ],
         "slot": "Ring",
         "type": "Finger items",
         "url": "/page/Item:Ring_of_the_Ravager"
@@ -210033,9 +209771,6 @@
         "name": "Risk",
         "quests": [
             "Advance to level 15"
-        ],
-        "sets": [
-            "Risk and Reward"
         ],
         "slot": "Weapon",
         "type": "Daggers",
@@ -214272,9 +214007,6 @@
         "pack": "The Devils of Shavarath",
         "quests": [
             "Tower of Despair"
-        ],
-        "sets": [
-            "Pale Master"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -222399,9 +222131,6 @@
         "quests": [
             "A New Invasion"
         ],
-        "sets": [
-            "Shintao Monk"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Shintao_Cord"
@@ -222425,9 +222154,6 @@
         "quests": [
             "A New Invasion"
         ],
-        "sets": [
-            "Spell Singer"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Shiona%27s_Pendant"
@@ -222450,9 +222176,6 @@
         "pack": "The Devils of Shavarath",
         "quests": [
             "Tower of Despair"
-        ],
-        "sets": [
-            "Spell Singer"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -225696,9 +225419,6 @@
         "quests": [
             "Genesis Point"
         ],
-        "sets": [
-            "Fire Savant"
-        ],
         "slot": "Belt",
         "type": "Waist items",
         "url": "/page/Item:Singed_Belt"
@@ -227795,9 +227515,6 @@
         "quests": [
             "Bastion of Power"
         ],
-        "sets": [
-            "Virtuoso"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Smedgar%27s_Necklace"
@@ -227820,9 +227537,6 @@
         "pack": "The Devils of Shavarath",
         "quests": [
             "Tower of Despair"
-        ],
-        "sets": [
-            "Virtuoso"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -232467,9 +232181,6 @@
         "quests": [
             "Sins of Attrition"
         ],
-        "sets": [
-            "Stalwart Defender"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Stalwart_Necklace"
@@ -235013,9 +234724,6 @@
         "pack": "Mists of Ravenloft",
         "quests": [
             "Old Baba's Hut"
-        ],
-        "sets": [
-            "Pain and Suffering"
         ],
         "slot": "Weapon",
         "type": "Daggers",
@@ -239381,9 +239089,6 @@
         "quests": [
             "Bastion of Power"
         ],
-        "sets": [
-            "Water Savant"
-        ],
         "slot": "Belt",
         "type": "Waist items",
         "url": "/page/Item:Telvi%27s_Sash"
@@ -239406,9 +239111,6 @@
         "pack": "The Devils of Shavarath",
         "quests": [
             "Tower of Despair"
-        ],
-        "sets": [
-            "Water Savant"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -240037,9 +239739,6 @@
         "quests": [
             "A New Invasion"
         ],
-        "sets": [
-            "Earth Savant"
-        ],
         "slot": "Belt",
         "type": "Waist items",
         "url": "/page/Item:Thamor%27s_Belt"
@@ -240062,9 +239761,6 @@
         "pack": "The Devils of Shavarath",
         "quests": [
             "Tower of Despair"
-        ],
-        "sets": [
-            "Earth Savant"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -240124,9 +239820,6 @@
         "quests": [
             "A Vision of Destruction"
         ],
-        "sets": [
-            "Tharne's Wrath"
-        ],
         "slot": "Bracers",
         "type": "Wrist items",
         "url": "/page/Item:Tharne%27s_Bracers"
@@ -240154,9 +239847,6 @@
         "pack": "The Vale of Twilight",
         "quests": [
             "A Vision of Destruction"
-        ],
-        "sets": [
-            "Tharne's Wrath"
         ],
         "slot": "Goggles",
         "type": "Eye items",
@@ -242829,9 +242519,6 @@
         "quests": [
             "Legendary Vision of Destruction"
         ],
-        "sets": [
-            "One with the Swarm"
-        ],
         "slot": "Trinket",
         "type": "Trinket items",
         "url": "/page/Item:The_Fang_of_Xyzzy"
@@ -243338,9 +243025,6 @@
         "name": "The Heart of Suulomades",
         "quests": [
             "Legendary Vision of Destruction"
-        ],
-        "sets": [
-            "Mantle of Suulomades"
         ],
         "slot": "Trinket",
         "type": "Trinket items",
@@ -251002,9 +250686,6 @@
         "quests": [
             "Genesis Point"
         ],
-        "sets": [
-            "Radiant Servant"
-        ],
         "slot": "Belt",
         "type": "Waist items",
         "url": "/page/Item:Tokala%27s_Belt"
@@ -251184,9 +250865,6 @@
         "pack": "The Devils of Shavarath",
         "quests": [
             "Sins of Attrition"
-        ],
-        "sets": [
-            "Warchanter"
         ],
         "slot": "Necklace",
         "type": "Neck items",
@@ -252717,9 +252395,6 @@
         "quests": [
             "Sacrifices"
         ],
-        "sets": [
-            "Troubleshooter"
-        ],
         "slot": "Goggles",
         "type": "Eye items",
         "url": "/page/Item:Troubleshooter%27s_Goggles"
@@ -252741,9 +252416,6 @@
         "name": "Troubleshooter's Necklace",
         "quests": [
             "The Salvation of Korthos"
-        ],
-        "sets": [
-            "Troubleshooter"
         ],
         "slot": "Necklace",
         "type": "Neck items",
@@ -255259,9 +254931,6 @@
         "quests": [
             "A New Invasion"
         ],
-        "sets": [
-            "Kensai"
-        ],
         "slot": "Necklace",
         "type": "Neck items",
         "url": "/page/Item:Verik%27s_Necklace"
@@ -255284,9 +254953,6 @@
         "pack": "The Devils of Shavarath",
         "quests": [
             "Tower of Despair"
-        ],
-        "sets": [
-            "Kensai"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -256017,9 +255683,6 @@
         "quests": [
             "Sins of Attrition"
         ],
-        "sets": [
-            "Occult Slayer"
-        ],
         "slot": "Belt",
         "type": "Waist items",
         "url": "/page/Item:Vorne%27s_Belt"
@@ -256729,9 +256392,6 @@
         "pack": "The Devils of Shavarath",
         "quests": [
             "Tower of Despair"
-        ],
-        "sets": [
-            "Warchanter"
         ],
         "slot": "Ring",
         "type": "Finger items",
@@ -257616,9 +257276,6 @@
         "pack": "The Devils of Shavarath",
         "quests": [
             "Tower of Despair"
-        ],
-        "sets": [
-            "Assassin"
         ],
         "slot": "Ring",
         "type": "Finger items",
