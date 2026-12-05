@@ -5980,3 +5980,41 @@ item_path,ml,category,slot,ordered_colors,source_kind,revision,status
 /page/Item:Legendary_Cataclysmic_Shortbow,34,Short Bows,Weapon,Orange|Purple,category,670926,owned socket tail
 /page/Item:Legendary_Duergarcraft_Shortbow,35,Short Bows,Weapon,Orange|Purple,category,670926,owned
 /page/Item:Legendary_Shortbow_of_the_Oozing_Hunger,35,Short Bows,Weapon,Orange|Purple,category,670926,owned
+/page/Item:Ethereal_Heavy_Crossbow,2,Heavy Crossbows,Weapon,Red,category,671056,owned
+/page/Item:Sworn_Silver_Heavy_Crossbow,2,Heavy Crossbows,Weapon,Red,category,671056,owned
+/page/Item:Ferrocrystal_Heavy_Crossbow,5,Heavy Crossbows,Weapon,Red,category,671056,owned
+/page/Item:Flamesalt_Heavy_Crossbow,5,Heavy Crossbows,Weapon,Red,category,671056,owned
+/page/Item:Swift_Demise,6,Heavy Crossbows,Weapon,Red,category,671056,owned
+/page/Item:Calamitous_Heavy_Crossbow,8,Heavy Crossbows,Weapon,Red,category,671056,owned socket tail
+/page/Item:Barovian%27s_Heavy_Crossbow,10,Heavy Crossbows,Weapon,Red,category,671056,owned
+/page/Item:Macabre_Heavy_Crossbow,10,Heavy Crossbows,Weapon,Orange,category,671056,owned
+/page/Item:Duergarcraft_Heavy_Crossbow,11,Heavy Crossbows,Weapon,Red,category,671056,owned
+/page/Item:Heavy_Crossbow_of_the_Oozing_Hunger,11,Heavy Crossbows,Weapon,Red,category,671056,owned
+/page/Item:Heavy_Crossbow_of_the_Fallen_Age,13,Heavy Crossbows,Weapon,Red,category,671056,owned
+/page/Item:Heavy_Crossbow_of_the_Golden_Age,13,Heavy Crossbows,Weapon,Red,category,671056,owned
+/page/Item:Syranian_Heavy_Crossbow,15,Heavy Crossbows,Weapon,Red,category,671056,owned
+/page/Item:Shining_Reliquary_Heavy_Crossbow,18,Heavy Crossbows,Weapon,Red,category,671056,owned
+/page/Item:Defiled_Reliquary_Heavy_Crossbow,18,Heavy Crossbows,Weapon,Red,category,671056,owned
+/page/Item:Epic_Storm,20,Heavy Crossbows,Weapon,Colorless|Red,category,671056,owned export
+/page/Item:Epic_Sworn_Silver_Heavy_Crossbow,20,Heavy Crossbows,Weapon,Red,category,671056,owned
+/page/Item:Epic_Ethereal_Heavy_Crossbow,20,Heavy Crossbows,Weapon,Red,category,671056,owned
+/page/Item:Thunder-Forged_Alloy_Heavy_Crossbow,22,Heavy Crossbows,Weapon,Orange,category,671056,owned
+/page/Item:The_Hallowed_Splinters,29,Heavy Crossbows,Weapon,Red,category,671056,owned socket tail
+/page/Item:Legendary_Ferrocrystal_Heavy_Crossbow,29,Heavy Crossbows,Weapon,Red,category,671056,owned
+/page/Item:Morninglord%27s_Heavy_Crossbow,29,Heavy Crossbows,Weapon,Red,category,671056,owned
+/page/Item:Nightmother%27s_Heavy_Crossbow,29,Heavy Crossbows,Weapon,Orange,category,671056,owned
+/page/Item:Legendary_Syranian_Heavy_Crossbow,29,Heavy Crossbows,Weapon,Red,category,671056,owned
+/page/Item:Legendary_Flamesalt_Heavy_Crossbow,29,Heavy Crossbows,Weapon,Red,category,671056,owned
+/page/Item:Legendary_Storm,30,Heavy Crossbows,Weapon,Colorless|Red,category,671056,owned export
+/page/Item:Dinosaur_Bone_Heavy_Crossbow,31,Heavy Crossbows,Weapon,Orange|Purple,category,671056,owned socket tail
+/page/Item:Attuned_Bone_Heavy_Crossbow,31,Heavy Crossbows,Weapon,Orange|Purple,category,671056,owned socket tail
+/page/Item:Legendary_Shining_Reliquary_Heavy_Crossbow,32,Heavy Crossbows,Weapon,Orange|Purple,category,671056,owned
+/page/Item:The_Anarchist%27s_Crossbow_(Abridged),32,Heavy Crossbows,Weapon,Orange|Purple,category,671056,owned
+/page/Item:Legendary_Defiled_Reliquary_Heavy_Crossbow,32,Heavy Crossbows,Weapon,Orange|Purple,category,671056,owned
+/page/Item:Legendary_Heavy_Crossbow_of_the_Fallen_Age,33,Heavy Crossbows,Weapon,Orange|Purple,category,671056,owned
+/page/Item:Legendary_Heavy_Crossbow_of_the_Golden_Age,33,Heavy Crossbows,Weapon,Orange|Purple,category,671056,owned
+/page/Item:Heavy_Crossbow_of_the_Undying_Age,33,Heavy Crossbows,Weapon,Orange|Purple,category,671056,owned socket tail
+/page/Item:Legendary_Calamitous_Heavy_Crossbow,34,Heavy Crossbows,Weapon,Orange|Purple,category,671056,owned socket tail
+/page/Item:Legendary_Cataclysmic_Heavy_Crossbow,34,Heavy Crossbows,Weapon,Orange|Purple,category,671056,owned socket tail
+/page/Item:Legendary_Duergarcraft_Heavy_Crossbow,35,Heavy Crossbows,Weapon,Orange|Purple,category,671056,owned
+/page/Item:Legendary_Heavy_Crossbow_of_the_Oozing_Hunger,35,Heavy Crossbows,Weapon,Orange|Purple,category,671056,owned
