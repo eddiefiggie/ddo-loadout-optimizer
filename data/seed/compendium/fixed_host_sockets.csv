@@ -5211,3 +5211,60 @@ item_path,ml,category,slot,ordered_colors,source_kind,revision,status
 /page/Item:Legendary_Duergarcraft_Heavy_Mace,35,Heavy Maces,Weapon,Orange|Purple,category,671054,owned
 /page/Item:Legendary_Heavy_Mace_of_the_Oozing_Hunger,35,Heavy Maces,Weapon,Orange|Purple,category,671054,owned
 /page/Item:The_Butcher%27s_Teeth,35,Heavy Maces,Weapon,Orange|Purple,category,671054,owned
+/page/Item:Morningstar_of_the_Heretic,2,Morningstars,Weapon,Red,category,671055,owned
+/page/Item:Spiked_Mace_of_the_Elements,2,Morningstars,Weapon,Red,category,671055,owned
+/page/Item:Ethereal_Morningstar,2,Morningstars,Weapon,Red,category,671055,owned
+/page/Item:Sworn_Silver_Morningstar,2,Morningstars,Weapon,Red,category,671055,owned
+/page/Item:Ship-Chaplain%27s_Sidearm_(level_4),4,Morningstars,Weapon,Red,category,671055,owned
+/page/Item:Ferrocrystal_Morningstar,5,Morningstars,Weapon,Red,category,671055,owned
+/page/Item:Flamesalt_Morningstar,5,Morningstars,Weapon,Red,category,671055,owned
+/page/Item:Crushing_Capital,6,Morningstars,Weapon,Red,category,671055,owned
+/page/Item:Shrieking_Star,8,Morningstars,Weapon,Red,category,671055,owned
+/page/Item:Star_of_Irian,8,Morningstars,Weapon,Red|Orange,category,671055,owned export
+/page/Item:Ship-Chaplain%27s_Sidearm_(level_8),8,Morningstars,Weapon,Red,category,671055,owned
+/page/Item:Calamitous_Morningstar,8,Morningstars,Weapon,Red,category,671055,owned socket tail
+/page/Item:Macabre_Morningstar,10,Morningstars,Weapon,Orange,category,671055,owned
+/page/Item:Barovian%27s_Morningstar,10,Morningstars,Weapon,Red,category,671055,owned
+/page/Item:Duergarcraft_Morningstar,11,Morningstars,Weapon,Red,category,671055,owned
+/page/Item:Morningstar_of_the_Oozing_Hunger,11,Morningstars,Weapon,Red,category,671055,owned
+/page/Item:Ship-Chaplain%27s_Sidearm_(level_12),12,Morningstars,Weapon,Red,category,671055,owned
+/page/Item:Morningstar_of_the_Fallen_Age,13,Morningstars,Weapon,Red,category,671055,owned
+/page/Item:Morningstar_of_the_Golden_Age,13,Morningstars,Weapon,Red,category,671055,owned
+/page/Item:Coronation,14,Morningstars,Weapon,Purple|Red,category,671055,owned
+/page/Item:Suncrusher,15,Morningstars,Weapon,Red,category,671055,owned
+/page/Item:Syranian_Morningstar,15,Morningstars,Weapon,Red,category,671055,owned
+/page/Item:Ship-Chaplain%27s_Sidearm_(level_16),16,Morningstars,Weapon,Red,category,671055,owned
+/page/Item:Shining_Reliquary_Morningstar,18,Morningstars,Weapon,Red,category,671055,owned
+/page/Item:Defiled_Reliquary_Morningstar,18,Morningstars,Weapon,Red,category,671055,owned
+/page/Item:Epic_Ship-Chaplain%27s_Sidearm_(level_20),20,Morningstars,Weapon,Red,category,671055,owned
+/page/Item:Epic_Sworn_Silver_Morningstar,20,Morningstars,Weapon,Red,category,671055,owned
+/page/Item:Epic_Ethereal_Morningstar,20,Morningstars,Weapon,Red,category,671055,owned
+/page/Item:Epic_Crushing_Capital,21,Morningstars,Weapon,Red,category,671055,owned
+/page/Item:Thunder-Forged_Alloy_Morningstar,22,Morningstars,Weapon,Orange,category,671055,owned
+/page/Item:Epic_Morningstar_of_the_Heretic,23,Morningstars,Weapon,Red,category,671055,owned
+/page/Item:Epic_Ship-Chaplain%27s_Sidearm_(level_24),24,Morningstars,Weapon,Red,category,671055,owned
+/page/Item:Braisingstar,25,Morningstars,Weapon,Red,category,671055,owned
+/page/Item:Epic_Ship-Chaplain%27s_Sidearm_(level_28),28,Morningstars,Weapon,Red,category,671055,owned
+/page/Item:Legendary_Suncrusher,29,Morningstars,Weapon,Red,category,671055,owned
+/page/Item:Lamplighter,29,Morningstars,Weapon,Red|Orange,category,671055,owned export
+/page/Item:Nightmother%27s_Morningstar,29,Morningstars,Weapon,Orange,category,671055,owned
+/page/Item:The_Bitterstar,29,Morningstars,Weapon,Red|Orange,category,671055,owned export
+/page/Item:Morninglord%27s_Morningstar,29,Morningstars,Weapon,Red,category,671055,owned
+/page/Item:Legendary_Syranian_Morningstar,29,Morningstars,Weapon,Red,category,671055,owned
+/page/Item:Legendary_Ferrocrystal_Morningstar,29,Morningstars,Weapon,Red,category,671055,owned
+/page/Item:Legendary_Alchemical_Morningstar,29,Morningstars,Weapon,Red,category,671055,owned
+/page/Item:Legendary_Flamesalt_Morningstar,29,Morningstars,Weapon,Red,category,671055,owned
+/page/Item:Dinosaur_Bone_Morningstar,31,Morningstars,Weapon,Orange|Purple,category,671055,owned socket tail
+/page/Item:Attuned_Bone_Morningstar,31,Morningstars,Weapon,Orange|Purple,category,671055,owned socket tail
+/page/Item:Legendary_Ship-Chaplain%27s_Sidearm_(level_32),32,Morningstars,Weapon,Red,category,671055,owned
+/page/Item:Legendary_Shining_Reliquary_Morningstar,32,Morningstars,Weapon,Orange|Purple,category,671055,owned
+/page/Item:Legendary_Defiled_Reliquary_Morningstar,32,Morningstars,Weapon,Orange|Purple,category,671055,owned
+/page/Item:Legendary_Morningstar_of_the_Fallen_Age,33,Morningstars,Weapon,Orange|Purple,category,671055,owned
+/page/Item:Legendary_Morningstar_of_the_Golden_Age,33,Morningstars,Weapon,Orange|Purple,category,671055,owned
+/page/Item:Morningstar_of_the_Undying_Age,33,Morningstars,Weapon,Orange|Purple,category,671055,owned socket tail
+/page/Item:Legendary_Calamitous_Morningstar,34,Morningstars,Weapon,Orange|Purple,category,671055,owned socket tail
+/page/Item:Legendary_Cataclysmic_Morningstar,34,Morningstars,Weapon,Orange|Purple,category,671055,owned socket tail
+/page/Item:Legendary_Duergarcraft_Morningstar,35,Morningstars,Weapon,Orange|Purple,category,671055,owned
+/page/Item:Legendary_Morningstar_of_the_Oozing_Hunger,35,Morningstars,Weapon,Orange|Purple,category,671055,owned
+/page/Item:The_Butcher%27s_Mouth,35,Morningstars,Weapon,Orange|Purple,category,671055,owned
+/page/Item:Legendary_Ship-Chaplain%27s_Sidearm_(level_36),36,Morningstars,Weapon,Red,category,671055,owned
