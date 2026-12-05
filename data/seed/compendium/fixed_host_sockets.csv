@@ -3402,3 +3402,128 @@ item_path,ml,category,slot,ordered_colors,source_kind,revision,status
 /page/Item:Warmaster_Halfplate,6,Heavy armor,Armor,Blue,category,535846,owned
 /page/Item:Watch_Captain%27s_Platemail,15,Heavy armor,Armor,Blue,category,535846,owned
 /page/Item:Yogg-Ratha_Plate,6,Heavy armor,Armor,Green,category,535846,owned
+/page/Item:Armor_of_Midday,13,Medium armor,Armor,Blue|Sun,category,412492,owned sun-first
+/page/Item:Armor_of_Midnight,13,Medium armor,Armor,Blue|Sun,category,412492,owned sun-first
+/page/Item:Baphomet%27s_Brutality,11,Medium armor,Armor,Blue|Sun,category,412492,owned sun-first tail
+/page/Item:Bastion_of_Fealty,16,Medium armor,Armor,Green|Colorless,category,412492,owned
+/page/Item:Blessed_Vestments,15,Medium armor,Armor,Blue,category,412492,owned
+/page/Item:Breastplate_of_the_Celestial_Avenger,27,Medium armor,Armor,Yellow|Green,category,412492,socket list hold
+/page/Item:Breastplate_of_the_Celestial_Sage,27,Medium armor,Armor,Yellow|Green,category,412492,socket list hold
+/page/Item:Cladding_of_Dead_Leaves,29,Medium armor,Armor,Green,category,412492,owned
+/page/Item:Coat_of_Van_Richten,28,Medium armor,Armor,Blue|Green,category,412492,socket list hold
+/page/Item:Coat_of_the_Traveler,10,Medium armor,Armor,Blue,category,412492,owned
+/page/Item:Coat_of_the_Wanderer_(level_12),12,Medium armor,Armor,Blue|Sun,category,412492,owned sun-first
+/page/Item:Coat_of_the_Wanderer_(level_16),16,Medium armor,Armor,Blue|Sun,category,412492,owned sun-first
+/page/Item:Coat_of_the_Wanderer_(level_20),20,Medium armor,Armor,Green|Colorless|Sun,category,412492,owned sun-first
+/page/Item:Coat_of_the_Wanderer_(level_24),24,Medium armor,Armor,Green|Colorless|Sun,category,412492,owned sun-first
+/page/Item:Coat_of_the_Wanderer_(level_28),28,Medium armor,Armor,Green|Colorless|Sun,category,412492,owned sun-first
+/page/Item:Coat_of_the_Wanderer_(level_32),32,Medium armor,Armor,Green|Colorless|Sun,category,412492,owned sun-first
+/page/Item:Coat_of_the_Wanderer_(level_36),36,Medium armor,Armor,Green|Colorless|Sun,category,412492,owned sun-first
+/page/Item:Coat_of_the_Wanderer_(level_4),4,Medium armor,Armor,Blue|Sun,category,412492,owned sun-first
+/page/Item:Coat_of_the_Wanderer_(level_8),8,Medium armor,Armor,Blue|Sun,category,412492,owned sun-first
+/page/Item:Coldharbor_Cladding,6,Medium armor,Armor,Blue,category,412492,owned
+/page/Item:Commander_Vishral%27s_Dragonscale,16,Medium armor,Armor,Green,category,412492,owned
+/page/Item:Crisis_Scale,13,Medium armor,Armor,Blue|Sun,category,412492,owned sun-first
+/page/Item:Demonic_Breastplate,10,Medium armor,Armor,Colorless,category,412492,owned
+/page/Item:Deneith_Heavy_Chain,5,Medium armor,Armor,Blue,category,412492,owned
+/page/Item:Dinosaur_Scale_Plate,31,Medium armor,Armor,Green|Blue,category,412492,owned socket tail
+/page/Item:Domus%27_Cuirass,8,Medium armor,Armor,Blue,category,412492,owned
+/page/Item:Downcast_Gambeson,8,Medium armor,Armor,Blue|Sun,category,412492,owned sun-first tail
+/page/Item:Duergarcraft_Brigandine,11,Medium armor,Armor,Blue|Sun,category,412492,owned sun-first tail
+/page/Item:Emerald_Guard,16,Medium armor,Armor,Green|Colorless,category,412492,owned
+/page/Item:Enchanted_Darkleaf_Banded_Armor,8,Medium armor,Armor,Blue,category,412492,owned
+/page/Item:Enforcer%27s_Coat,15,Medium armor,Armor,Blue,category,412492,owned
+/page/Item:Epic_Coldharbor_Cladding,25,Medium armor,Armor,Blue,category,412492,owned
+/page/Item:Epic_Crisis_Scale,27,Medium armor,Armor,Green|Colorless|Sun,category,412492,owned sun-first
+/page/Item:Epic_Deneith_Heavy_Chain,20,Medium armor,Armor,Colorless|Blue,category,412492,socket list hold
+/page/Item:Epic_Infested_Scalemail,20,Medium armor,Armor,Blue|Colorless,category,412492,owned
+/page/Item:Epic_Privateer%27s_Leathers,20,Medium armor,Armor,Blue,category,412492,owned
+/page/Item:Epic_Red_Dragonscale_Armor,20,Medium armor,Armor,Colorless|Blue,category,412492,socket list hold
+/page/Item:Epic_Stinkpelt%27s_Hide,20,Medium armor,Armor,Blue,category,412492,owned
+/page/Item:Epic_Templar%27s_Bastion,20,Medium armor,Armor,Blue,category,412492,owned
+/page/Item:Epic_Templar%27s_Chain,23,Medium armor,Armor,Blue,category,412492,owned
+/page/Item:Flawless_Black_Dragonscale_Armor,25,Medium armor,Armor,Blue,category,412492,owned
+/page/Item:Flawless_Blue_Dragonscale_Armor,25,Medium armor,Armor,Blue,category,412492,owned
+/page/Item:Flawless_White_Dragonscale_Armor,25,Medium armor,Armor,Blue,category,412492,owned
+/page/Item:Gravekeeper%27s_Gambeson,8,Medium armor,Armor,Blue|Sun,category,412492,owned sun-first tail
+/page/Item:Great_Forge_Brigandine,11,Medium armor,Armor,Blue|Sun,category,412492,owned sun-first tail
+/page/Item:Hardened_Hide_Armor,17,Medium armor,Armor,Green,category,412492,owned
+/page/Item:Imbued_Darkleaf_Banded_Armor,8,Medium armor,Armor,Blue,category,412492,owned
+/page/Item:Infested_Scalemail,4,Medium armor,Armor,Blue,category,412492,owned
+/page/Item:Jinx%27s_Vexation,10,Medium armor,Armor,Blue,category,412492,owned
+/page/Item:Lamordian_Gambeson,8,Medium armor,Armor,Blue|Sun,category,412492,owned sun-first tail
+/page/Item:Legendary_Armor_of_Midday,33,Medium armor,Armor,Green|Colorless|Sun,category,412492,owned sun-first
+/page/Item:Legendary_Armor_of_Midnight,33,Medium armor,Armor,Green|Colorless|Sun,category,412492,owned sun-first
+/page/Item:Legendary_Baphomet%27s_Brutality,35,Medium armor,Armor,Green|Colorless|Sun,category,412492,owned sun-first tail
+/page/Item:Legendary_Blessed_Vestments,29,Medium armor,Armor,Green,category,412492,owned
+/page/Item:Legendary_Coat_of_the_Traveler,29,Medium armor,Armor,Blue,category,412492,owned
+/page/Item:Legendary_Commander_Vishral%27s_Dragonscale,31,Medium armor,Armor,Green,category,412492,owned
+/page/Item:Legendary_Deneith_Heavy_Chain,30,Medium armor,Armor,Colorless|Blue,category,412492,socket list hold
+/page/Item:Legendary_Downcast_Gambeson,34,Medium armor,Armor,Green|Colorless|Sun,category,412492,owned sun-first tail
+/page/Item:Legendary_Duergarcraft_Brigandine,35,Medium armor,Armor,Green|Colorless|Sun,category,412492,owned sun-first tail
+/page/Item:Legendary_Enforcer%27s_Coat,29,Medium armor,Armor,Green,category,412492,owned
+/page/Item:Legendary_Gravekeeper%27s_Gambeson,34,Medium armor,Armor,Green|Colorless|Sun,category,412492,owned sun-first tail
+/page/Item:Legendary_Great_Forge_Brigandine,35,Medium armor,Armor,Green|Colorless|Sun,category,412492,owned sun-first tail
+/page/Item:Legendary_Hardened_Hide_Armor,28,Medium armor,Armor,Green,category,412492,owned
+/page/Item:Legendary_Infested_Scalemail,30,Medium armor,Armor,Blue|Green,category,412492,socket list hold
+/page/Item:Legendary_Lamordian_Gambeson,34,Medium armor,Armor,Green|Colorless|Sun,category,412492,owned sun-first tail
+/page/Item:Legendary_Medium_Armor_of_the_Artblade,33,Medium armor,Armor,Green|Colorless|Sun,category,412492,owned sun-first
+/page/Item:Legendary_Medium_Armor_of_the_Black_Earth,31,Medium armor,Armor,Green,category,412492,owned
+/page/Item:Legendary_Medium_Armor_of_the_Crownblade,33,Medium armor,Armor,Green|Colorless|Sun,category,412492,owned sun-first
+/page/Item:Legendary_Medium_Armor_of_the_Crushing_Wave,31,Medium armor,Armor,Green,category,412492,owned
+/page/Item:Legendary_Medium_Armor_of_the_Eternal_Flame,31,Medium armor,Armor,Green,category,412492,owned
+/page/Item:Legendary_Medium_Armor_of_the_Howling_Hatred,31,Medium armor,Armor,Green,category,412492,owned
+/page/Item:Legendary_Medium_Armor_of_the_Warblade,33,Medium armor,Armor,Green|Colorless|Sun,category,412492,owned sun-first
+/page/Item:Legendary_Privateer%27s_Leathers,30,Medium armor,Armor,Blue,category,412492,owned
+/page/Item:Legendary_Red_Dragonscale_Armor,30,Medium armor,Armor,Colorless|Blue,category,412492,socket list hold
+/page/Item:Legendary_Renovation_Regalia,32,Medium armor,Armor,Green|Colorless,category,412492,owned
+/page/Item:Legendary_Roughcut_Armor,31,Medium armor,Armor,Green|Colorless,category,412492,owned
+/page/Item:Legendary_Scales_of_Malice,28,Medium armor,Armor,Green,category,412492,owned
+/page/Item:Legendary_Scarlet_Scalemail,32,Medium armor,Armor,Green|Colorless,category,412492,owned
+/page/Item:Legendary_Snowscale,29,Medium armor,Armor,Green,category,412492,owned
+/page/Item:Legendary_Stinkpelt%27s_Hide,30,Medium armor,Armor,Colorless|Blue,category,412492,socket list hold
+/page/Item:Legendary_Sunscale,29,Medium armor,Armor,Green,category,412492,owned
+/page/Item:Legendary_Templar%27s_Bastion,30,Medium armor,Armor,Blue,category,412492,owned
+/page/Item:Legendary_University_Bulwark%27s_Coat,32,Medium armor,Armor,Green|Colorless,category,412492,owned socket tail
+/page/Item:Legendary_University_Spellshield%27s_Coat,32,Medium armor,Armor,Green|Colorless,category,412492,owned socket tail
+/page/Item:Mail_of_the_Mroranon,28,Medium armor,Armor,Blue|Green,category,412492,socket list hold
+/page/Item:Medium_Armor_of_the_Artblade,13,Medium armor,Armor,Blue|Sun,category,412492,owned sun-first
+/page/Item:Medium_Armor_of_the_Artblade%27s_Reflection,33,Medium armor,Armor,Green|Colorless|Sun,category,412492,owned sun-first
+/page/Item:Medium_Armor_of_the_Black_Earth,8,Medium armor,Armor,Green,category,412492,owned
+/page/Item:Medium_Armor_of_the_Crownblade,13,Medium armor,Armor,Blue|Sun,category,412492,owned sun-first
+/page/Item:Medium_Armor_of_the_Crownblade%27s_Reflection,33,Medium armor,Armor,Green|Colorless|Sun,category,412492,owned sun-first
+/page/Item:Medium_Armor_of_the_Crushing_Wave,8,Medium armor,Armor,Green,category,412492,owned
+/page/Item:Medium_Armor_of_the_Eternal_Flame,8,Medium armor,Armor,Green,category,412492,owned
+/page/Item:Medium_Armor_of_the_Howling_Hatred,8,Medium armor,Armor,Green,category,412492,owned
+/page/Item:Medium_Armor_of_the_Warblade,13,Medium armor,Armor,Blue|Sun,category,412492,owned sun-first
+/page/Item:Medium_Armor_of_the_Warblade%27s_Reflection,33,Medium armor,Armor,Green|Colorless|Sun,category,412492,owned sun-first
+/page/Item:Nightforge_Darkscale,8,Medium armor,Armor,Blue|Colorless,category,412492,owned
+/page/Item:Orcish_Privateer%27s_Plate,4,Medium armor,Armor,Blue,category,412492,owned
+/page/Item:Privateer%27s_Leathers,3,Medium armor,Armor,Blue,category,412492,owned
+/page/Item:Renovation_Regalia,18,Medium armor,Armor,Blue,category,412492,owned
+/page/Item:Roguebane_Breastplate,6,Medium armor,Armor,Blue,category,412492,owned
+/page/Item:Roughcut_Armor,7,Medium armor,Armor,Green,category,412492,owned
+/page/Item:Scalemail_of_the_Celestial_Avenger,27,Medium armor,Armor,Yellow|Green,category,412492,socket list hold
+/page/Item:Scalemail_of_the_Celestial_Sage,27,Medium armor,Armor,Yellow|Green,category,412492,socket list hold
+/page/Item:Scales_of_Malice,10,Medium armor,Armor,Green,category,412492,owned
+/page/Item:Scales_of_the_Ancestors,2,Medium armor,Armor,Blue,category,412492,owned
+/page/Item:Scarlet_Scalemail,4,Medium armor,Armor,Blue,category,412492,owned
+/page/Item:Scavenged_Scale,1,Medium armor,Armor,Blue,category,412492,owned
+/page/Item:Shadow_Dragonscale_Armor,26,Medium armor,Armor,Blue,category,412492,owned
+/page/Item:Snowscale,5,Medium armor,Armor,Blue,category,412492,owned
+/page/Item:Sunscale,5,Medium armor,Armor,Blue,category,412492,owned
+/page/Item:Swampscale_Armor,8,Medium armor,Armor,Blue|Colorless,category,412492,owned
+/page/Item:Templar%27s_Chain,2,Medium armor,Armor,Blue,category,412492,owned
+/page/Item:The_Blackmail,17,Medium armor,Armor,Blue,category,412492,owned
+/page/Item:The_Legendary_Blackmail,29,Medium armor,Armor,Green,category,412492,owned
+/page/Item:The_Legendary_Mark_IV,29,Medium armor,Armor,Green,category,412492,owned
+/page/Item:The_Mark_IV,15,Medium armor,Armor,Blue,category,412492,owned
+/page/Item:The_Only_Exception_(level_10),10,Medium armor,Armor,Green,category,412492,owned
+/page/Item:The_Only_Exception_(level_15),15,Medium armor,Armor,Green,category,412492,owned
+/page/Item:The_Only_Exception_(level_20),20,Medium armor,Armor,Green,category,412492,owned
+/page/Item:The_Only_Exception_(level_25),25,Medium armor,Armor,Green,category,412492,owned
+/page/Item:The_Only_Exception_(level_30),30,Medium armor,Armor,Green,category,412492,owned
+/page/Item:The_Only_Exception_(level_5),5,Medium armor,Armor,Green,category,412492,owned
+/page/Item:The_Prince_of_Demons,35,Medium armor,Armor,Green|Colorless|Sun,category,412492,owned sun-first tail
+/page/Item:University_Bulwark%27s_Coat,18,Medium armor,Armor,Blue,category,412492,owned socket tail
+/page/Item:University_Spellshield%27s_Coat,18,Medium armor,Armor,Blue,category,412492,owned socket tail

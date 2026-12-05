@@ -4337,13 +4337,10 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Armor of Midday",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Armor_of_Midday"
     },
@@ -4375,13 +4372,10 @@
                 "value": "55"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Armor of Midnight",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Armor_of_Midnight"
     },
@@ -7172,13 +7166,12 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Ability Score",
-            "Sun Augment Slot",
-            "Blue Augment Slot"
+            "Nearly Complete: Ability Score"
         ],
         "name": "Baphomet's Brutality",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -9007,12 +9000,9 @@
                 "value": "30"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Bastion of Fealty",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -11897,12 +11887,10 @@
                 "value": "29"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Blessed Vestments",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -22271,12 +22259,10 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Cladding of Dead Leaves",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -24597,12 +24583,10 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Coat of the Traveler",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -24634,12 +24618,9 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Coat of the Wanderer (level 12)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Coat_of_the_Wanderer_(level_12)"
     },
@@ -24671,12 +24652,9 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Coat of the Wanderer (level 16)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Coat_of_the_Wanderer_(level_16)"
     },
@@ -24708,13 +24686,9 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Coat of the Wanderer (level 20)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Coat_of_the_Wanderer_(level_20)"
     },
@@ -24746,13 +24720,9 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Coat of the Wanderer (level 24)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Coat_of_the_Wanderer_(level_24)"
     },
@@ -24784,13 +24754,9 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Coat of the Wanderer (level 28)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Coat_of_the_Wanderer_(level_28)"
     },
@@ -24822,13 +24788,9 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Coat of the Wanderer (level 32)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Coat_of_the_Wanderer_(level_32)"
     },
@@ -24860,13 +24822,9 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Coat of the Wanderer (level 36)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Coat_of_the_Wanderer_(level_36)"
     },
@@ -24898,12 +24856,9 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Coat of the Wanderer (level 4)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Coat_of_the_Wanderer_(level_4)"
     },
@@ -24935,12 +24890,9 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Coat of the Wanderer (level 8)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Coat_of_the_Wanderer_(level_8)"
     },
@@ -25091,11 +25043,9 @@
                 "value": "12"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Coldharbor Cladding",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -25639,11 +25589,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Commander Vishral's Dragonscale",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Commander_Vishral%27s_Dragonscale"
     },
@@ -28743,12 +28691,9 @@
                 "value": "23"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Crisis Scale",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Crisis_Scale"
     },
@@ -34296,11 +34241,9 @@
                 "value": "20"
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Demonic Breastplate",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -34421,12 +34364,10 @@
                 "value": "9"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Deneith Heavy Chain",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -36328,13 +36269,12 @@
             "Fang (Armor)",
             "Horn (Accessory)",
             "Isle of Dread: Set Bonus Slot: Empty",
-            "Scale (Armor)",
-            "Green Augment Slot",
-            "Blue Augment Slot"
+            "Scale (Armor)"
         ],
         "name": "Dinosaur Scale Plate",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Dinosaur_Scale_Plate"
     },
@@ -37815,11 +37755,9 @@
                 "value": "+5"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Domus' Cuirass",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Domus%27_Cuirass"
     },
@@ -38045,14 +37983,13 @@
             "Dolorous (Armor)",
             "Melancholic (Armor)",
             "Miserable (Accessory)",
-            "Woeful (Accessory)",
-            "Sun Augment Slot",
-            "Blue Augment Slot"
+            "Woeful (Accessory)"
         ],
         "name": "Downcast Gambeson",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Downcast_Gambeson"
     },
@@ -40697,13 +40634,12 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Ability Score",
-            "Sun Augment Slot",
-            "Blue Augment Slot"
+            "Nearly Complete: Ability Score"
         ],
         "name": "Duergarcraft Brigandine",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Duergarcraft_Brigandine"
     },
@@ -44761,12 +44697,9 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Emerald Guard",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -44961,11 +44894,9 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Enchanted Darkleaf Banded Armor",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Enchanted_Darkleaf_Banded_Armor"
     },
@@ -45038,12 +44969,10 @@
                 "value": "29"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Enforcer's Coat",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -48263,11 +48192,9 @@
                 "value": "26"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Epic Coldharbor Cladding",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -48733,13 +48660,9 @@
                 "value": "41"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Epic Crisis Scale",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Crisis_Scale"
     },
@@ -53972,11 +53895,8 @@
                 "value": "28"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Epic Infested Scalemail",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -56141,11 +56061,9 @@
                 "value": "8"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Epic Privateer's Leathers",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -60326,10 +60244,8 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Epic Stinkpelt's Hide",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -61743,10 +61659,8 @@
                 "value": "24"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Epic Templar's Bastion",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -61808,12 +61722,10 @@
                 "value": "31"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Epic Templar's Chain",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -69971,11 +69883,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Flawless Black Dragonscale Armor",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -70133,11 +70043,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Flawless Blue Dragonscale Armor",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -70310,11 +70218,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Flawless White Dragonscale Armor",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -77256,13 +77162,12 @@
         "crafting": [
             "Dolorous (Armor)",
             "Melancholic (Armor)",
-            "Miserable (Accessory)",
-            "Sun Augment Slot",
-            "Blue Augment Slot"
+            "Miserable (Accessory)"
         ],
         "name": "Gravekeeper's Gambeson",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -77857,12 +77762,11 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Ability Score",
-            "Sun Augment Slot",
-            "Blue Augment Slot"
+            "Nearly Complete: Ability Score"
         ],
         "name": "Great Forge Brigandine",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Great_Forge_Brigandine"
     },
@@ -81273,11 +81177,9 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Hardened Hide Armor",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -84782,11 +84684,9 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Imbued Darkleaf Banded Armor",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Imbued_Darkleaf_Banded_Armor"
     },
@@ -85798,12 +85698,10 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Infested Scalemail",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -87293,12 +87191,10 @@
                 "value": "-3"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Jinx's Vexation",
         "pack": "The Necropolis Part 3",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -89561,13 +89457,12 @@
         ],
         "crafting": [
             "Dolorous (Armor)",
-            "Melancholic (Armor)",
-            "Sun Augment Slot",
-            "Blue Augment Slot"
+            "Melancholic (Armor)"
         ],
         "name": "Lamordian Gambeson",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Lamordian_Gambeson"
     },
@@ -91826,14 +91721,10 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Armor of Midday",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Armor_of_Midday"
     },
@@ -91865,14 +91756,10 @@
                 "value": "109"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Armor of Midnight",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Armor_of_Midnight"
     },
@@ -92600,14 +92487,12 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Ability Score",
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Nearly Complete: Ability Score"
         ],
         "name": "Legendary Baphomet's Brutality",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -94051,12 +93936,10 @@
                 "value": "50"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Blessed Vestments",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -100203,12 +100086,10 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Legendary Coat of the Traveler",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -100659,11 +100540,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Commander Vishral's Dragonscale",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Commander_Vishral%27s_Dragonscale"
     },
@@ -106733,15 +106612,13 @@
             "Dolorous (Armor)",
             "Melancholic (Armor)",
             "Miserable (Accessory)",
-            "Woeful (Accessory)",
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Woeful (Accessory)"
         ],
         "name": "Legendary Downcast Gambeson",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Downcast_Gambeson"
     },
@@ -107606,14 +107483,12 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Ability Score",
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Nearly Complete: Ability Score"
         ],
         "name": "Legendary Duergarcraft Brigandine",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Duergarcraft_Brigandine"
     },
@@ -110080,12 +109955,10 @@
                 "value": "50"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Enforcer's Coat",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -116633,14 +116506,12 @@
         "crafting": [
             "Dolorous (Armor)",
             "Melancholic (Armor)",
-            "Miserable (Accessory)",
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Miserable (Accessory)"
         ],
         "name": "Legendary Gravekeeper's Gambeson",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -117024,13 +116895,11 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Ability Score",
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Nearly Complete: Ability Score"
         ],
         "name": "Legendary Great Forge Brigandine",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Great_Forge_Brigandine"
     },
@@ -119254,11 +119123,9 @@
                 "value": "14"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Hardened Hide Armor",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -123069,14 +122936,12 @@
         ],
         "crafting": [
             "Dolorous (Armor)",
-            "Melancholic (Armor)",
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Melancholic (Armor)"
         ],
         "name": "Legendary Lamordian Gambeson",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -126590,15 +126455,11 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Medium Armor of the Artblade",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Medium_Armor_of_the_Artblade"
     },
@@ -126630,11 +126491,9 @@
                 "value": "149"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Medium Armor of the Black Earth",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -126666,15 +126525,11 @@
                 "value": "15"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Medium Armor of the Crownblade",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Medium_Armor_of_the_Crownblade"
     },
@@ -126706,11 +126561,9 @@
                 "value": "149"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Medium Armor of the Crushing Wave",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -126742,11 +126595,9 @@
                 "value": "149"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Medium Armor of the Eternal Flame",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -126778,11 +126629,9 @@
                 "value": "149"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Medium Armor of the Howling Hatred",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -126809,15 +126658,11 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Medium Armor of the Warblade",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -130635,12 +130480,10 @@
                 "value": "11"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Legendary Privateer's Leathers",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -131632,12 +131475,9 @@
                 "value": "30"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Renovation Regalia",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -133593,13 +133433,10 @@
                 "value": "74"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Roughcut Armor",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -134436,12 +134273,10 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Scales of Malice",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Scales_of_Malice"
     },
@@ -134571,12 +134406,9 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Scarlet Scalemail",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Scarlet_Scalemail"
     },
@@ -139598,12 +139430,10 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Snowscale",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -141578,12 +141408,10 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Sunscale",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -143373,11 +143201,9 @@
                 "value": "34"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Legendary Templar's Bastion",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -145732,13 +145558,12 @@
             }
         ],
         "crafting": [
-            "Legendary Lost Purpose",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Legendary Lost Purpose"
         ],
         "name": "Legendary University Bulwark's Coat",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_University_Bulwark%27s_Coat"
     },
@@ -146172,13 +145997,12 @@
             }
         ],
         "crafting": [
-            "Legendary Lost Purpose",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Legendary Lost Purpose"
         ],
         "name": "Legendary University Spellshield's Coat",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_University_Spellshield%27s_Coat"
     },
@@ -156267,14 +156091,11 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Medium Armor of the Artblade",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Medium_Armor_of_the_Artblade"
     },
@@ -156306,13 +156127,9 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Medium Armor of the Artblade's Reflection",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Medium_Armor_of_the_Artblade%27s_Reflection"
     },
@@ -156344,11 +156161,9 @@
                 "value": "70"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Medium Armor of the Black Earth",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -156380,14 +156195,11 @@
                 "value": "15"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Medium Armor of the Crownblade",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Medium_Armor_of_the_Crownblade"
     },
@@ -156419,13 +156231,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Medium Armor of the Crownblade's Reflection",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Medium_Armor_of_the_Crownblade%27s_Reflection"
     },
@@ -156457,11 +156265,9 @@
                 "value": "70"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Medium Armor of the Crushing Wave",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -156493,11 +156299,9 @@
                 "value": "70"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Medium Armor of the Eternal Flame",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -156529,11 +156333,9 @@
                 "value": "70"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Medium Armor of the Howling Hatred",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -156560,14 +156362,11 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Medium Armor of the Warblade",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -156599,13 +156398,9 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Medium Armor of the Warblade's Reflection",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Medium_Armor_of_the_Warblade%27s_Reflection"
     },
@@ -163248,12 +163043,9 @@
                 "value": "+5"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Nightforge Darkscale",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -166125,11 +165917,9 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Orcish Privateer's Plate",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -172207,12 +171997,10 @@
                 "value": "8"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Privateer's Leathers",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -174935,11 +174723,9 @@
                 "value": "28"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Renovation Regalia",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -179736,11 +179522,9 @@
                 "value": "+4"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Roguebane Breastplate",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Roguebane_Breastplate"
     },
@@ -179927,12 +179711,10 @@
                 "value": "33"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Roughcut Armor",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -181945,12 +181727,10 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Scales of Malice",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Scales_of_Malice"
     },
@@ -181986,11 +181766,9 @@
                 "value": "+2"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Scales of the Ancestors",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Scales_of_the_Ancestors"
     },
@@ -182178,11 +181956,9 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Scarlet Scalemail",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Scarlet_Scalemail"
     },
@@ -182306,11 +182082,9 @@
                 "value": "38"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Scavenged Scale",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Scavenged_Scale"
     },
@@ -184491,11 +184265,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Shadow Dragonscale Armor",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -193120,12 +192892,10 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Snowscale",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -199373,12 +199143,10 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Sunscale",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -199844,12 +199612,9 @@
                 "value": "11"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Swampscale Armor",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Swampscale_Armor"
     },
@@ -202849,12 +202614,10 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Templar's Chain",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -203953,11 +203716,9 @@
                 "value": "32"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "The Blackmail",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -206788,11 +206549,9 @@
                 "value": "50"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "The Legendary Blackmail",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -207219,12 +206978,10 @@
                 "value": "50"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "The Legendary Mark IV",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -207670,12 +207427,10 @@
                 "value": "29"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "The Mark IV",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -208369,11 +208124,9 @@
                 "value": "9"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "The Only Exception (level 10)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -208395,11 +208148,9 @@
                 "value": "12"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "The Only Exception (level 15)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -208421,11 +208172,9 @@
                 "value": "15"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "The Only Exception (level 20)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -208447,11 +208196,9 @@
                 "value": "18"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "The Only Exception (level 25)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -208473,11 +208220,9 @@
                 "value": "21"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "The Only Exception (level 30)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -208499,11 +208244,9 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "The Only Exception (level 5)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -208571,14 +208314,12 @@
             }
         ],
         "crafting": [
-            "Nearly Complete: Ability Score",
-            "Sun Augment Slot",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Nearly Complete: Ability Score"
         ],
         "name": "The Prince of Demons",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:The_Prince_of_Demons"
     },
@@ -214785,12 +214526,12 @@
             }
         ],
         "crafting": [
-            "Lost Purpose",
-            "Blue Augment Slot"
+            "Lost Purpose"
         ],
         "name": "University Bulwark's Coat",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:University_Bulwark%27s_Coat"
     },
@@ -215224,12 +214965,12 @@
             }
         ],
         "crafting": [
-            "Lost Purpose",
-            "Blue Augment Slot"
+            "Lost Purpose"
         ],
         "name": "University Spellshield's Coat",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:University_Spellshield%27s_Coat"
     },
