@@ -202,16 +202,34 @@ def test_verified_partial_menus_build_without_residual_rows():
     from src import crafting_catalog
     catalog = crafting_catalog.load_catalog()
     for tier in slavers.TIERS:
-        for slot, remaining in (("Bonus", 20), ("Extra", 23), ("Suffix", 2 if tier == "heroic" else 3)):
+        assert slavers.pool_key("Bonus", tier) not in catalog
+        for slot, remaining in (("Extra", 23), ("Suffix", 2 if tier == "heroic" else 3)):
             options = catalog[slavers.pool_key(slot, tier)]["*"]
             assert len(options) == remaining
             options.clear()
     result = slavers.build_slavers(catalog)
-    assert len(result["records"]) == 93  # 20 existing Prefix and 73 additional Wiki recipes
+    assert len(result["records"]) == 133  # The two complete Bonus menus include 40 Quality skill choices.
     for tier in slavers.TIERS:
         choices = [r for r in result["records"] if r["tier"] == tier]
-        assert len([r for r in choices if r["slot"] == "Bonus"]) == 10
+        assert len([r for r in choices if r["slot"] == "Bonus"]) == 30
         assert len([r for r in choices if r["slot"] == "Extra"]) == 4
         lore = [r for r in choices if r["name"].split(" +")[0].endswith(" Lore")]
         assert len(lore) == 9
         assert all(r["affixes"][0]["unit"] == "pct" for r in lore)
+
+
+def test_quality_skill_menus_have_no_raw_pool_and_preserve_skill_order():
+    from src import crafting_catalog
+
+    with open(crafting_catalog.CRAFTING_PATH, encoding="utf-8") as source:
+        raw = json.load(source)
+    skills = ("Balance|Bluff|Concentration|Diplomacy|Disable Device|Haggle|Heal|Hide|"
+              "Intimidate|Jump|Listen|Move Silently|Open Lock|Perform|Repair|Search|"
+              "Spellcraft|Spot|Swim|Tumble").split("|")
+    for tier, value in (("heroic", 2), ("legendary", 5)):
+        assert slavers.pool_key("Bonus", tier) not in raw
+        options = slavers.slot_options("Bonus", tier, {})
+        affixes = [opt["affixes"][0] for opt in options]
+        assert all(a["name"] != "Use Magic Device" for a in affixes)
+        assert [a for a in affixes if a["name"] in skills] == [
+            {"name": skill, "type": "Quality", "value": value} for skill in skills]

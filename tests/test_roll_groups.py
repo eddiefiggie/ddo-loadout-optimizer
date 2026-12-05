@@ -193,3 +193,23 @@ def test_verified_spell_rolls_keep_drop_identity_after_raw_menu_removal():
             assert group["options"] == [
                 {"stat": stat, "bonus_type": "Equipment", "value": value, "unit": "flat", "raw": label}
                 for stat in stats]
+
+
+def test_fourteen_wiki_tactics_hosts_rebuild_without_raw_host_declarations():
+    import json
+    from src import ability_defense_tactics_rolls as tactics, crafting_catalog
+
+    with open(crafting_catalog.CRAFTING_PATH, encoding="utf-8") as source:
+        raw = json.load(source)
+    native = crafting_catalog.load_catalog()
+    weapons = [name + " of the Weapon Master" for name in tactics.WEAPON_NAMES]
+    assert len(weapons) == 12
+    for host in weapons + ["Seal of House Dun'Robar", "Hide of the Goristro"]:
+        key = tactics.TACTICS if host == "Hide of the Goristro" else tactics.GENERAL
+        assert host not in raw.get(key, {})
+        options = native[key][host]
+        labels = [opt.get("roll_name") or opt["affixes"][0]["name"] for opt in options]
+        expected = ["Shatter", "Stunning", "Tendon Slice (on hit)", "Vertigo"]
+        if key == tactics.GENERAL:
+            expected.insert(0, "Combat Mastery")
+        assert labels == expected

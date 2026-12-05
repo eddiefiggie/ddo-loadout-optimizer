@@ -220,7 +220,9 @@ def _fixed_item_effects(filename):
             if not int(row["copies"]):
                 continue
             key = (row["item_path"], int(row["ml"]), row["category"], row["catalog_name"], row["slot"])
-            if filename == "fixed_category_procs.csv" and row["bonus_type"] == "Bool" and (
+            if filename == "fell_shiv_fixed.csv" and row["effect"] == row["printed"] and row["bonus_type"] == "Bool" and row["effect"] in {"Debilitating", "Weakening", "Enfeebling"}:
+                grant = {"name": row["effect"], "type": "Bool", "value": 1}
+            elif filename == "fixed_category_procs.csv" and row["bonus_type"] == "Bool" and (
                     row["printed"] == row["effect"] or row["printed"] in {
                         "Critical Befouling 1", "Critical Befouling 2", "Critical Befouling 3",
                         "Holy Burst 2", "Holy Burst 7", "Anarchic Burst 4", "Anarchic Burst 6",
@@ -412,6 +414,7 @@ def apply(raw_items, shard: dict, switched=SWITCHED):
                          _fixed_item_effects("fixed_enhancement_combat.csv"),
                          _fixed_item_effects("fixed_combat_ranks.csv"),
                          _fixed_item_effects("fixed_doubleshot.csv"),
+                         _fixed_item_effects("fell_shiv_fixed.csv"),
                          _fixed_item_effects("ranked_bleeding.csv"),
                          _fixed_item_effects("fear_metalline.csv"),
                          _fixed_item_effects("defensive_effects.csv"))

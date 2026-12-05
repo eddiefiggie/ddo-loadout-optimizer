@@ -49,8 +49,8 @@ def apply(catalog):
 
     hosts = [f"{weapon} of the Weapon Master" for weapon in WEAPON_NAMES]
     for name in [*hosts, "Seal of House Dun'Robar", "Hide of the Goristro"]:
-        pool = catalog[TACTICS] if name == "Hide of the Goristro" else general
-        options = pool[name] + [option(stat, "Enhancement", 10) for stat in ("Shatter", "Stunning", "Vertigo")]
+        pool = catalog.setdefault(TACTICS, {}) if name == "Hide of the Goristro" else general
+        options = [option(stat, "Enhancement", 10) for stat in ("Shatter", "Stunning", "Vertigo")]
         detail = ("Tendon Slice +10 (linked Hamstring effect; chance unverified)." if name == "Hide of the Goristro"
                   else "10% chance to Hamstring on damaging attacks.")
         options.append({**option("Tendon Slice (on hit)", "Bool", 1),

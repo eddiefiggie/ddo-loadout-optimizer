@@ -6,7 +6,7 @@ ELEMENTS = ("Acid", "Flaming", "Frost", "Shock")
 ALIGNED = ("Anarchic", "Axiomatic")
 BASE = ELEMENTS + ALIGNED + ("Poison", "Shrieking")
 BURSTS = ("Acid Burst", "Flaming Burst", "Icy Burst", "Shocking Burst")
-MAGISTRATE = ("Feeding", "Humanoid Bane", "Natural Bane", "Ribcracker")
+MAGISTRATE = ("Feeding", "Ghostbane", "Humanoid Bane", "Natural Bane", "Ribcracker")
 
 
 def verified_options(host, ml):

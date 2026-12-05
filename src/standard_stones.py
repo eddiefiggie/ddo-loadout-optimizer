@@ -80,6 +80,35 @@ def choices():
             stone["affixes"].append({"name": "Melee Alacrity", "type": "Enhancement", "value": f"{value}%"})
         yield color, stone
 
+    # Numeric effects from the standard table (717357). Protection (682708)
+    # grants Deflection AC. Proof (706283/474480) affects disease/poison
+    # saves; no immunity or flat damage resistance is derived here.
+    hub_url = "https://ddowiki.com/page/Augment_Slot"
+    for ml, value in zip((*LEVELS, 36), (*RESISTANCE, 12), strict=True):
+        yield "Blue", {"name": f"Sapphire of Protection +{value}", "ml": ml, "wiki_url": hub_url,
+                       "affixes": [{"name": "Armor Class", "type": "Deflection", "value": str(value)}]}
+    for stat in ("Proof Against Disease", "Proof Against Poison"):
+        for ml, value in zip((4, 8, 12, 16, 20), (3, 4, 5, 6, 8), strict=True):
+            yield "Yellow", {"name": f"Topaz of {stat} +{value}", "ml": ml, "wiki_url": hub_url,
+                             "affixes": [{"name": stat, "type": "Enhancement", "value": str(value)}]}
+    yield from elemental_resistance_choices()
+
+
+def elemental_resistance_choices():
+    """Augment Slot 717357 and Elemental Resistance 705153, flat Enhancement points."""
+    for element in ("Acid", "Cold", "Electric", "Fire", "Sonic"):
+        stat = element + " Resistance"
+        for ml, value in zip((*LEVELS, 36), range(5, 51, 5), strict=True):
+            stone = {
+                "name": f"Topaz of {stat} {value}", "ml": ml,
+                "wiki_url": "https://ddowiki.com/page/Augment_Slot",
+                "affixes": [{"name": stat, "type": "Enhancement", "value": str(value)}],
+            }
+            # Both ML36 infoboxes name this vendor (ml36-augment-tier.md).
+            if ml == 36 and element in ("Fire", "Sonic"):
+                stone["quests"] = ["Randall Lyric (Gravenhollow)"]
+            yield "Yellow", stone
+
 
 def apply(catalog, records=None):
     groups = {}

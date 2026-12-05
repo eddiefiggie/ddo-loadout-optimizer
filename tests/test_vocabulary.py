@@ -1198,3 +1198,16 @@ def test_229_the_integrity_gate_reads_the_FROZEN_registry_not_a_fresh_generate()
     # and with the real frozen registry it resolves, so the failure above is about
     # the missing entry rather than about untyped affixes being rejected wholesale.
     assert V.check_referential_integrity(items, {}, {}, frozen, alias_map) == 1
+
+
+def test_eye_of_lamannia_canonical_depends_on_actual_source():
+    from unittest.mock import patch
+    from src import named_socket_stones
+
+    alias = "item becomes a Spellcasting Implement"
+    canonical = "Item becomes a Spellcasting Implement"
+    assert alias not in V.armed_canon_variants()
+    choices = list(named_socket_stones.named_hub_choices())
+    missing_eye = [row for row in choices if row[1]["name"] != "The Eye of Lamannia"]
+    with patch.object(named_socket_stones, "named_hub_choices", return_value=missing_eye):
+        assert V.armed_canon_variants()[alias] == canonical

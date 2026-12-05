@@ -1,7 +1,6 @@
 """Native mixed-color augments from the individual Wiki item revisions.
 
-Blackstone Liturgy and Psionic Intrusion retain their legacy records pending
-host-level Implement attribution. Order follows existing saved menu ordering.
+Blackstone Liturgy and Psionic Intrusion are sourced in named_socket_stones. Order follows existing saved menu ordering.
 """
 
 SOURCE = "https://ddowiki.com/?oldid="

@@ -167,3 +167,9 @@ Saved result snapshots keep the figures from their original solve. Native
 percent units now reach the result, farming plan, exclusion picker and exports
 for these two recipes, all 18 lore recipes, and four Fortification recipes.
 [Tendon Slice](https://ddowiki.com/?oldid=673271) · [Worn duration receipts](tactics-affix-ownership.md)
+
+The Slave Lords station lists Quality Skills in the Bonus slot at +2 for ML8
+and +5 for ML28. Both menus now build their twenty non-UMD skill choices from
+the skill roster. The Extra slot remains separate. Its +10/+20 skill amounts
+and +1/+5 Use Magic Device amounts do not establish their stacking type.
+[Station](https://ddowiki.com/?oldid=715666) · [Skill roster](https://ddowiki.com/?oldid=701579)

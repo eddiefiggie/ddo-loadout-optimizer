@@ -129,6 +129,9 @@ def generate_registries(items=None, crafting=None, sets=None):
     use_shipped_menus = crafting is None
     items, crafting, sets = _sources(items, crafting, sets)
     names, types = set(), set()
+    if use_shipped_menus:
+        from src import named_socket_stones, standard_stones
+        standard_stones.apply(crafting, named_socket_stones.named_hub_choices())
     for src in (items, crafting, sets):
         for a in iter_affixes(src):
             if isinstance(a.get("name"), str):
@@ -154,9 +157,10 @@ def generate_registries(items=None, crafting=None, sets=None):
     crafting_slots = sorted(set(crafting) | set(recipe_menus()) | nc_labels | {f"Sealed in {t}" for t in VERIFIED_SEAL_TYPES}
                             | {"Nearly Finished", "Almost There", "Dolorous (Accessory)", "Melancholic (Accessory)", "Miserable (Weapon)", LEGENDARY_GREEN_STEEL_KEYS["accessory", 1]})
     if use_shipped_menus:
-        from src import spell_rolls, upgraded_items, shadowfell_gianthold_rolls
-        crafting_slots = sorted(set(crafting_slots) | {spell_rolls.SPELL_POWER, upgraded_items.POOL_KEY,
-            shadowfell_gianthold_rolls.ABILITY, shadowfell_gianthold_rolls.KIT})
+        from src import ability_defense_tactics_rolls, slavers, spell_rolls, upgraded_items, shadowfell_gianthold_rolls
+        bonus_slots = {slavers.pool_key("Bonus", tier) for tier in slavers.TIERS}
+        crafting_slots = sorted(set(crafting_slots) | bonus_slots | {spell_rolls.SPELL_POWER, upgraded_items.POOL_KEY,
+            ability_defense_tactics_rolls.TACTICS, shadowfell_gianthold_rolls.ABILITY, shadowfell_gianthold_rolls.KIT})
     # Augment names live in the "<Color> Augment Slot" crafting pools.
     augments = set()
     if isinstance(crafting, dict):
@@ -443,7 +447,7 @@ def armed_canon_variants(items=None, crafting=None, sets=None, alias_map=None):
 
       * the VARIANT is gate-visible (``iter_affixes`` sees it — name + type +
         value together, the same walk ``check_referential_integrity`` uses), and
-      * the CANONICAL is absent from ``generate_registries()`` over that same raw.
+      * the CANONICAL is absent from the raw registry and the independently assembled named augment choices.
 
     That pair is exactly "upstream now emits this spelling and no longer emits
     ours", which is the state in which a picker alias resolves to a name the
@@ -453,11 +457,19 @@ def armed_canon_variants(items=None, crafting=None, sets=None, alias_map=None):
 
     Returns ``{variant: canonical}``.
     """
+    use_shipped_crafting = crafting is None
     items, crafting, sets = _sources(items, crafting, sets)
     if alias_map is None:
         alias_map, _distinct = load_affix_aliases()
     names = set(generate_registries(items, crafting, sets)["affix_names"])
     visible = set()
+    # Independently assembled named augments can supply either spelling.
+    # Keep raw spellings visible even when another owner supplies the canonical.
+    if use_shipped_crafting:
+        from src import named_socket_stones
+        for _, stone in named_socket_stones.named_hub_choices():
+            visible.update(affix["name"] for affix in iter_affixes(stone))
+        names.update(visible)
     for src in (items, crafting, sets):
         for a in iter_affixes(src):
             if isinstance(a.get("name"), str):
