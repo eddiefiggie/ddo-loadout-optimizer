@@ -706,3 +706,91 @@ item_path,ml,category,slot,ordered_colors,source_kind,revision,status
 /page/Item:Epic_Memories_of_Kindness,23,Head items,Helm,Green,category,206374,owned
 /page/Item:Memories_of_Immortality,6,Head items,Helm,Blue,category,206374,owned
 /page/Item:Epic_Memories_of_Immortality,23,Head items,Helm,Green,category,206374,owned
+/page/Item:Wind_Howler_Mask,28,Head items,Helm,Blue|Green,category,206374,socket list hold
+/page/Item:Wallwatch_Circlet,15,Head items,Helm,Blue,category,206374,owned
+/page/Item:Legendary_Wallwatch_Circlet,29,Head items,Helm,Blue,category,206374,owned
+/page/Item:Arcsteel_Brim,15,Head items,Helm,Yellow,category,206374,owned
+/page/Item:Legendary_Arcsteel_Brim,29,Head items,Helm,Yellow,category,206374,owned
+/page/Item:Legendary_Umber_Brim,29,Head items,Helm,Green,category,206374,owned
+/page/Item:Standard_Issue_Faceplate,15,Head items,Helm,Blue,category,206374,owned
+/page/Item:Umber_Brim,15,Head items,Helm,Green,category,206374,owned
+/page/Item:Legendary_Standard_Issue_Faceplate,29,Head items,Helm,Blue,category,206374,owned
+/page/Item:Citadel%27s_Gaze,29,Head items,Helm,Blue|Green,category,206374,socket list hold
+/page/Item:Helm_of_the_Final_Watcher,29,Head items,Helm,Green|Yellow,category,206374,owned
+/page/Item:Silver_Dragonscale_Helmet,29,Head items,Helm,Yellow|Blue,category,206374,owned socket tail
+/page/Item:Helm_of_the_Dire_Cult,21,Head items,Helm,Green,category,206374,owned
+/page/Item:Sworn_Silver_Helm,21,Head items,Helm,Yellow,category,206374,owned
+/page/Item:White_Hood_of_Schemes,21,Head items,Helm,Blue,category,206374,owned
+/page/Item:Epic_Mask_of_the_Asylum,23,Head items,Helm,Yellow,category,206374,owned
+/page/Item:Epic_Headman%27s_Hood,25,Head items,Helm,Green,category,206374,owned
+/page/Item:Explorer%27s_Hat,6,Head items,Helm,Yellow,category,206374,owned
+/page/Item:Legendary_Alchemist%27s_Crown,29,Head items,Helm,Green|Blue,category,206374,owned socket tail
+/page/Item:Legendary_Crown_of_Fireflies,29,Head items,Helm,Green,category,206374,owned
+/page/Item:Legendary_Crown_of_Butterflies,29,Head items,Helm,Green,category,206374,owned
+/page/Item:Crown_of_Fireflies,5,Head items,Helm,Yellow,category,206374,owned
+/page/Item:Crown_of_Leaves,5,Head items,Helm,Yellow,category,206374,owned
+/page/Item:Titania%27s_Glory,29,Head items,Helm,Green,category,206374,owned
+/page/Item:Faedark_Faerielights,29,Head items,Helm,Green,category,206374,owned
+/page/Item:Epic_Explorer%27s_Hat,27,Head items,Helm,Green,category,206374,owned
+/page/Item:Legendary_Crown_of_Leaves,29,Head items,Helm,Green,category,206374,owned
+/page/Item:Legendary_Crown_of_Snow,29,Head items,Helm,Green,category,206374,owned
+/page/Item:Crown_of_Butterflies,5,Head items,Helm,Yellow,category,206374,owned
+/page/Item:Crown_of_Snow,5,Head items,Helm,Yellow,category,206374,owned
+/page/Item:Aspect_of_the_Wild_Hunt,29,Head items,Helm,Green|Yellow,category,206374,owned
+/page/Item:Morion_of_the_Undying,29,Head items,Helm,Yellow|Green|Blue,category,206374,socket list hold
+/page/Item:Explorer_of_the_Depths,29,Head items,Helm,Yellow|Green|Blue,category,206374,socket list hold
+/page/Item:Epic_Smuggler%27s_Cap,20,Head items,Helm,Green|Colorless,category,206374,owned
+/page/Item:Epic_Skullduggery_Cap,20,Head items,Helm,Green|Colorless,category,206374,owned
+/page/Item:Perfected_Darkstorm_Helm,30,Head items,Helm,Yellow|Green|Blue,category,206374,socket list hold
+/page/Item:Perfected_Helm_of_the_Red_Dragon,30,Head items,Helm,Yellow|Green|Blue,category,206374,socket list hold
+/page/Item:Smuggler%27s_Cap,3,Head items,Helm,Blue,category,206374,owned
+/page/Item:Skullduggery_Cap,3,Head items,Helm,Blue,category,206374,owned
+/page/Item:The_Brass_Admiral,29,Head items,Helm,Yellow|Green|Blue,category,206374,socket list hold
+/page/Item:Legendary_Chimera%27s_Crown,30,Head items,Helm,Colorless|Yellow,category,206374,socket list hold
+/page/Item:Crown_of_Bone,29,Head items,Helm,Blue|Green|Yellow,category,206374,socket list hold
+/page/Item:Legendary_Big_Top,30,Head items,Helm,Colorless,category,206374,owned
+/page/Item:Legendary_Darkstorm_Helm,30,Head items,Helm,Green,category,206374,owned
+/page/Item:Legendary_Helm_of_Frost,30,Head items,Helm,Yellow|Colorless,category,206374,owned
+/page/Item:Legendary_Elder%27s_Cap,30,Head items,Helm,Yellow|Colorless,category,206374,owned
+/page/Item:Legendary_Helm_of_the_Mroranon,30,Head items,Helm,Yellow,category,206374,owned
+/page/Item:Legendary_Helm_of_the_Red_Dragon,30,Head items,Helm,Yellow,category,206374,owned
+/page/Item:Legendary_Mask_of_Comedy,30,Head items,Helm,Yellow,category,206374,owned
+/page/Item:Legendary_Mask_of_Tragedy,30,Head items,Helm,Yellow,category,206374,owned
+/page/Item:Legendary_Sacred_Helm,30,Head items,Helm,Green|Colorless,category,206374,owned
+/page/Item:Legendary_Skullduggery_Cap,30,Head items,Helm,Green|Yellow,category,206374,owned
+/page/Item:Legendary_Smuggler%27s_Cap,30,Head items,Helm,Green|Yellow,category,206374,owned
+/page/Item:Legendary_Chainmail_Coif,30,Head items,Helm,Colorless|Yellow,category,206374,socket list hold
+/page/Item:Legendary_Shining_Crest_of_St._Markus,30,Head items,Helm,Blue|Green,category,206374,socket list hold
+/page/Item:Legendary_Spiked_Turban,30,Head items,Helm,Yellow|Blue,category,206374,owned
+/page/Item:Helm_of_the_Hunter,29,Head items,Helm,Green|Colorless,category,206374,owned
+/page/Item:Legendary_Defender%27s_Masque,31,Head items,Helm,Green|Colorless,category,206374,owned
+/page/Item:Legendary_Dread_Stalker%27s_Skullcap,31,Head items,Helm,Green|Colorless,category,206374,owned
+/page/Item:Defender%27s_Masque,7,Head items,Helm,Blue,category,206374,owned
+/page/Item:Dread_Stalker%27s_Skullcap,7,Head items,Helm,Blue,category,206374,owned
+/page/Item:Firemouth%27s_Diving_Helmet,7,Head items,Helm,Blue,category,206374,owned
+/page/Item:Sacrarium_Suncatcher,7,Head items,Helm,Blue,category,206374,owned
+/page/Item:Walking_Ancestor%27s_Helmet,7,Head items,Helm,Blue,category,206374,owned
+/page/Item:Legendary_Walking_Ancestor%27s_Helmet,31,Head items,Helm,Green|Colorless,category,206374,owned
+/page/Item:Legendary_Firemouth%27s_Diving_Helmet,31,Head items,Helm,Green|Colorless,category,206374,owned
+/page/Item:Legendary_Sacrarium_Suncatcher,31,Head items,Helm,Green|Colorless,category,206374,owned
+/page/Item:Dinosaur_Bone_Helmet,31,Head items,Helm,Green|Yellow,category,206374,owned socket tail
+/page/Item:Cowl_of_the_Devotee,8,Head items,Helm,Green,category,206374,owned
+/page/Item:Flame_Priest%27s_Focus,8,Head items,Helm,Green,category,206374,owned
+/page/Item:Legendary_Cowl_of_the_Devotee,31,Head items,Helm,Green,category,206374,owned
+/page/Item:Legendary_Flame_Priest%27s_Focus,31,Head items,Helm,Green,category,206374,owned
+/page/Item:Legendary_Teraza%27s_Sight,31,Head items,Helm,Green|Colorless,category,206374,owned
+/page/Item:Legendary_Teraza%27s_Perfect_Sight,31,Head items,Helm,Green|Yellow,category,206374,owned
+/page/Item:Legendary_University_Sentry%27s_Helm,32,Head items,Helm,Green|Colorless,category,206374,owned socket tail
+/page/Item:University_Sentry%27s_Helm,18,Head items,Helm,Blue,category,206374,owned socket tail
+/page/Item:University_Investigator%27s_Hat,18,Head items,Helm,Blue,category,206374,owned socket tail
+/page/Item:Legendary_University_Investigator%27s_Hat,32,Head items,Helm,Green|Colorless,category,206374,owned socket tail
+/page/Item:University_Champion%27s_Helm,18,Head items,Helm,Blue,category,206374,owned socket tail
+/page/Item:Legendary_University_Champion%27s_Helm,32,Head items,Helm,Green|Colorless,category,206374,owned socket tail
+/page/Item:University_Mage%27s_Hat,18,Head items,Helm,Blue,category,206374,owned socket tail
+/page/Item:Legendary_University_Mage%27s_Hat,32,Head items,Helm,Green|Colorless,category,206374,owned socket tail
+/page/Item:Fancy_Flayer%27s_Headpiece,18,Head items,Helm,Blue,category,206374,owned
+/page/Item:Hat_of_the_Head_Chef,18,Head items,Helm,Blue,category,206374,owned
+/page/Item:Home_Renovation_Hat,18,Head items,Helm,Blue,category,206374,owned
+/page/Item:Legendary_Fancy_Flayer%27s_Headpiece,32,Head items,Helm,Green|Colorless,category,206374,owned
+/page/Item:Legendary_Hat_of_the_Head_Chef,32,Head items,Helm,Green|Colorless,category,206374,owned
+/page/Item:Legendary_Home_Renovation_Hat,32,Head items,Helm,Green|Colorless,category,206374,owned
