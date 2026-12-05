@@ -25,7 +25,7 @@ The structural overlay previously used Wiki values for the merged dataset. This 
 
 The revisioned [List of artifacts](https://ddowiki.com/?oldid=704408) matches all 101 catalog flags by exact item path and ML, including the six synthetic Dinosaur Bone accessory identities. The existing [artifact evidence](minor-artifact-capacity.md) records the actual roster. A catalog row marked for this owner must be listed; a filigree slot count by itself does not establish artifact status.
 
-## Item revision links and quest pack ownership
+## Build 12052026.3 — item revision links and quest pack ownership
 
 A further 2,251 roster rows resolve their literal href from existing receipt CSVs by decoded title, native ML, type, slot and the same item revision as the metadata harvest. The independent item URL now supplies the served link. Another 3,525 rows resolve their raw catalog pack metadata from their Wiki-owned ordered quest list and the existing quest-to-pack mapping. Every listed quest must identify the same nonempty pack and carry a source explanation. The farming display already resolved packs separately. Neither migration establishes independent catalog ordering.
 
