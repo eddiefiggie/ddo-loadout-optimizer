@@ -106,10 +106,11 @@ def test_item_link_and_pack_require_both_independent_sources():
 def test_fixed_socket_hosts_require_exact_complete_evidence():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owned = [r for r in raw if r.get("socket_source") == "wiki"]
-    assert len(owned) == 3462 and all("crafting" not in r for r in owned)
+    assert len(owned) == 4409 and all("crafting" not in r for r in owned)
     lists = HM.fixed_host_sockets()
-    assert len(lists) == 3379
-    assert all(key[1] != "Black Wolfskin Cloak" for key in lists)
+    assert len(lists) == 4314
+    assert next(v for k, v in lists.items() if k[1] == "Black Wolfskin Cloak") == [
+        "Green Augment Slot", "Yellow Augment Slot"]
     host = next(r for r in owned if r["name"] == "Cloak of Ice")
     assert next(HM.resolve_structure([host]))["crafting"] == ["Yellow Augment Slot", "Colorless Augment Slot"]
     for row, receipts in [(host, {}), (dict(host, crafting=[]), lists),
@@ -124,8 +125,8 @@ def test_fixed_socket_hosts_require_exact_complete_evidence():
 def test_mixed_socket_sources_preserve_prefix_and_reject_duplicate_socket():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     mixed = [r for r in raw if r.get("socket_source") == "wiki_tail"]
-    assert len(mixed) == 688
-    assert len(HM.fixed_host_sockets("owned socket tail")) == 681
+    assert len(mixed) == 784
+    assert len(HM.fixed_host_sockets("owned socket tail")) == 777
     for item in mixed:
         assert all(not marker.endswith(" Augment Slot") for marker in item["crafting"])
     host = next(r for r in mixed if r["name"] == "Downcast Stoic Cloak")
@@ -145,6 +146,7 @@ def test_moon_order_requires_unique_terminal_receipt():
 
     header = "item_path,ml,category,slot,ordered_colors,source_kind,revision,status"
     with TemporaryDirectory() as tmp, patch.object(HM, "SHARD_PATH", str(Path(tmp) / "fixture")):
+        (Path(tmp) / "socket_export_order.csv").write_text("item_path,receipt_sha256,positions\n")
         for colors in ("Moon|Blue", "Moon|Moon", "Blue", "Moon"):
             receipt = f"/page/Item:Test,4,Neck items,Necklace,{colors},category,206376,owned moon-first"
             (Path(tmp) / "fixed_host_sockets.csv").write_text(f"{header}\n{receipt}\n")
@@ -166,10 +168,16 @@ def test_long_bow_socket_receipts_preserve_both_catalog_copies_and_positions():
             pairs.setdefault(path, []).append(item)
             positions.append((index, path))
 
-    assert len(pairs) == 90
+    assert len(pairs) == 102
     for path, copies in pairs.items():
         assert len(copies) == 2 and copies[0] == copies[1], path
-    # Ordered (catalog index, literal URL) pairs from the pre-transfer .4 roster.
+    assert hashlib.sha256(json.dumps(positions).encode()).hexdigest() == (
+        "bcd6f56072874cec5bd56dd4a247f8f89a2a6290f61b6f9ff29070dced4f5139"
+    )
+    # Keep the original 90-pair baseline independently pinned as well.
+    new_paths = HM._socket_export_orders(Path(planner_items.RAW_PATH).parent.parent)
+    positions = [(i, path) for i, path in positions if path not in new_paths]
+    assert len(positions) == 180
     assert hashlib.sha256(json.dumps(positions).encode()).hexdigest() == (
         "de7e2744c02e944d5ba315ec2efff69c3d52a1277fc222928879d43ecc7254be"
     )
@@ -197,3 +205,80 @@ def test_slave_lords_blank_menus_require_exact_dual_slot_receipts():
         except ValueError:
             continue
         raise AssertionError(f"Invalid blank accepted: {changes}")
+
+
+def test_socket_export_policy_requires_original_receipt_and_valid_positions():
+    from tempfile import TemporaryDirectory
+    from unittest.mock import patch
+
+    path = "/page/Item:Black_Wolfskin_Cloak"
+    receipt = f"{path},5,Back items,Cloak,Yellow|Green,category,206371,owned export"
+    digest = "23d93fc0ce6ff348805f80c4de75e2b1c752d15670a888d02e2e144aa99fd7f0"
+    policy = f"{path},{digest},2|1"
+    key = (path, "Black Wolfskin Cloak", 5, "Back items", "Cloak")
+    with TemporaryDirectory() as tmp, patch.object(HM, "SHARD_PATH", str(Path(tmp) / "fixture")):
+        def load(source, order):
+            (Path(tmp) / "fixed_host_sockets.csv").write_text(
+                "item_path,ml,category,slot,ordered_colors,source_kind,revision,status\n" + source + "\n")
+            (Path(tmp) / "socket_export_order.csv").write_text("item_path,receipt_sha256,positions\n" + order + "\n")
+            return HM.fixed_host_sockets()
+        assert load(receipt, policy)[key] == ["Green Augment Slot", "Yellow Augment Slot"]
+        for source, order in [
+            ("", policy), (receipt, ""), (receipt, policy + "\n" + policy),
+            (receipt.replace("206371", "206372"), policy),
+            (receipt.replace("Yellow|Green", "Green|Yellow"), policy),
+            (receipt.replace("Yellow|Green", "Yellow|Yellow"), policy),
+            (receipt.replace(",5,", ",6,"), policy),
+            (receipt.replace("Cloak,Yellow", "Boots,Yellow"), policy),
+            (receipt.replace("Black_Wolfskin", "White_Wolfskin"), policy),
+            (receipt.replace("owned export", "owned"), policy),
+            (receipt, policy.replace("2|1", "2|2")),
+            (receipt, policy.replace("2|1", "2")),
+            (receipt, policy.replace("2|1", "3|1")),
+            (receipt, policy.replace("2|1", "0|1")),
+        ]:
+            try:
+                load(source, order)
+            except ValueError:
+                continue
+            raise AssertionError(f"Invalid socket export binding accepted: {source}, {order}")
+
+
+def test_export_policy_keeps_magewright_prefix_and_thirteen_positions():
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    names = {"Legendary Magewright's Cloak", "Thirteen", "Legendary Thirteen"}
+    hosts = {r["name"]: r for r in raw if r["name"] in names}
+    cloak = hosts["Legendary Magewright's Cloak"]
+    assert cloak["crafting"] == ["Nearly Finished"]
+    assert next(HM.resolve_structure([cloak]))["crafting"] == [
+        "Nearly Finished", "Yellow Augment Slot", "Blue Augment Slot"]
+    for name in ("Thirteen", "Legendary Thirteen"):
+        assert "crafting" not in hosts[name]
+        assert next(HM.resolve_structure([hosts[name]]))["crafting"] == [
+            color + " Augment Slot" for color in
+            ("Green", "Orange", "Purple", "Red", "Yellow", "Blue", "Colorless")]
+
+
+def test_socket_export_policy_rejects_malformed_data_rows():
+    from tempfile import TemporaryDirectory
+
+    header = "item_path,receipt_sha256,positions\n"
+    path = '"/page/Item:Example,_Test"'
+    digest = "ab" * 32
+    valid = f"{path},{digest},2|1"
+    with TemporaryDirectory() as directory:
+        table = Path(directory) / "socket_export_order.csv"
+        table.write_text(header + valid + "\n")
+        assert HM._socket_export_orders(directory)["/page/Item:Example,_Test"]["positions"] == "2|1"
+        for row in (
+            valid + ",", valid + ",Red", f"{path},{digest}", "", f",{digest},2|1",
+            f"{path},,2|1", f"{path},{digest},", f"{path},{digest},  ",
+            valid.replace(digest, digest[:-1]), valid.replace(digest, digest + "0"),
+            valid.replace(digest, "g" + digest[1:]),
+        ):
+            table.write_text(header + row + "\n")
+            try:
+                HM._socket_export_orders(directory)
+            except ValueError:
+                continue
+            raise AssertionError(f"Accepted malformed socket export row: {row!r}")
