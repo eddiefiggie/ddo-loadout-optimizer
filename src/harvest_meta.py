@@ -163,9 +163,9 @@ def apply(raw_items, shard: dict, rulings: dict | None = None):
             fixed["sets"] = [pair, handiwork]
         if name in _ROSTER_MEMBERS:
             ml, membership = _ROSTER_MEMBERS[name]
-            if h.get("ml") != ml or membership in it.get("sets", []):
+            if h.get("ml") != ml or membership in fixed.get("sets", []):
                 stats["problems"].append(f"{name}: recheck Wiki roster identity and membership")
-            fixed["sets"] = [*it.get("sets", []), membership]
+            fixed["sets"] = [*fixed.get("sets", []), membership]
         for f in FIELDS:
             if rulings.get((name, f)) == "gp":
                 stats[f]["ruled_gp"] += 1
