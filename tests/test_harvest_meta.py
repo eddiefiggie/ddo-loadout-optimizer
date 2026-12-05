@@ -266,9 +266,17 @@ def test_wiki_quest_owners_have_no_raw_payload_and_resolve_exact_order():
     assert all("quests" not in r for r in owned)
     shard = HM.load()
     resolved = HM.resolve_quest_sources(owned, shard, HM.load_rulings())
+    from src import adventure_packs
+    mapping = adventure_packs.load()
     for row, result in zip(owned, resolved):
-        assert result == {**{k: v for k, v in row.items() if k != "quest_source"},
-                          "quests": shard["records"][row["name"]]["quests"]}
+        expected = dict(row)
+        del expected["quest_source"]
+        quests = shard["records"][row["name"]]["quests"]
+        expected["quests"] = quests
+        if "pack_source" in expected:
+            assert expected.pop("pack_source") == "wiki_quests"
+            expected["pack"], = {mapping[q]["pack"] for q in quests}
+        assert result == expected
 
 
 def test_wiki_quest_owner_requires_one_revisioned_source_and_respects_rulings():
