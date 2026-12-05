@@ -10,6 +10,7 @@ from pathlib import Path
 
 from src import set_catalog as SC, wiki_sets as W
 from src.affix_parser import BONUS_TYPES
+from src.set_parser import parse_set_bonuses
 from test_wiki_sets import D
 
 FIXTURE = Path(__file__).parent / 'fixtures' / 'vulkoor_sneak_evidence.json'
@@ -52,9 +53,18 @@ def popup_tiers():
     return tiers
 
 
+def native_tiers(definition):
+    return [
+        {'threshold': tier['pieces_required'],
+         'affixes': [{'name': a['stat'], 'type': a['bonus_type'], 'value': a['value']}
+                     for a in tier['affixes']]}
+        for tier in parse_set_bonuses([definition])
+    ]
+
+
 def catalog_names():
-    names = {a['name'] for tiers in SC.load_raw().values()
-             for tier in tiers for a in tier['affixes']}
+    names = {a['name'] for entry in SC.load_catalog().values() if entry['set_bonus']
+             for tier in native_tiers(entry['set_bonus']) for a in tier['affixes']}
     assert {'Deception', 'Sneak Attack Damage', 'Sneak Attack Dice'} <= names
     return names
 
@@ -98,11 +108,11 @@ def test_literal_fields_stay_distinct_if_a_caller_supplies_both_literal_names():
 
 
 def test_current_catalog_discrepancy_remains_visible_for_each_own_popup():
-    catalog = SC.load_raw()
+    catalog = SC.load_catalog()
     before = copy.deepcopy(catalog)
     for tiers in popup_tiers():
         source = copy.deepcopy(tiers)
-        classification, detail = D.classify(tiers, D.gp_tiers(catalog[SET]), catalog_names(), SET)
+        classification, detail = D.classify(tiers, D.gp_tiers(native_tiers(catalog[SET]["set_bonus"])), catalog_names(), SET)
         assert classification == 'ours-differs'
         assert detail['extra'] == [{'threshold': 2, 'affix': ['Sneak Attack Damage', 'Artifact', 3]}]
         assert any(q['line'] == AMBIGUOUS and q['threshold'] == 2 for q in detail['quarantined'])
@@ -112,7 +122,7 @@ def test_current_catalog_discrepancy_remains_visible_for_each_own_popup():
 
 def test_an_exact_flat_field_does_not_discharge_the_other_unresolved_field():
     # Hypothetical comparison input only; it is never written into production.
-    candidate = copy.deepcopy(SC.load_raw()[SET])
+    candidate = native_tiers(SC.load_catalog()[SET]["set_bonus"])
     candidate[0]['affixes'] = [a for a in candidate[0]['affixes'] if a['name'] != 'Deception']
     candidate[0]['affixes'].append(flat_affix())
     for tiers in popup_tiers():
