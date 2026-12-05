@@ -1,5 +1,5 @@
 """Colorless menu from Augment Slot rev 717357, Common augments rev 596231 and named receipts."""
-from src import membership, ml36_stones
+from src import ml36_stones
 
 
 ABILITY_TIERS = ((1, 1), (4, 3), (8, 5), (12, 6), (16, 8), (20, 9), (24, 11), (28, 12), (32, 14))
@@ -29,6 +29,8 @@ NAMED = (
 
 
 def choices():
+    from src.membership import build_augment_set_defs
+
     def stone(name, ml, rev, stat, kind, value):
         return {"name": name, "ml": ml, "wiki_url": f"https://ddowiki.com/?oldid={rev}",
                 "affixes": [{"name": stat, "type": kind, "value": value}]}
@@ -47,7 +49,7 @@ def choices():
 
     for record in NAMED:
         yield stone(*record)
-    for name in membership.build_augment_set_defs():
+    for name in build_augment_set_defs():
         yield {"name": f"Set Augment: {name}", "set": name, "ml": 30,
                "quests": ["Cauldron of Cadence"], "wiki_url": "https://ddowiki.com/page/Augment_Slot/Set_Augment"}
 

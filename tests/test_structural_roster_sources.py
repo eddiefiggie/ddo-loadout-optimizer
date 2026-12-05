@@ -154,3 +154,22 @@ def test_moon_order_requires_unique_terminal_receipt():
                 assert "invalid Moon ordering receipt" in str(error)
             else:
                 raise AssertionError("invalid Moon order accepted")
+
+
+def test_long_bow_socket_receipts_preserve_both_catalog_copies_and_positions():
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    pairs = {}
+    positions = []
+    for index, (source, item) in enumerate(zip(raw, HM.resolve_structure(raw), strict=True)):
+        if item["type"] == "Long Bows" and source.get("socket_source") in ("wiki", "wiki_tail"):
+            path = item["url"]
+            pairs.setdefault(path, []).append(item)
+            positions.append((index, path))
+
+    assert len(pairs) == 90
+    for path, copies in pairs.items():
+        assert len(copies) == 2 and copies[0] == copies[1], path
+    # Ordered (catalog index, literal URL) pairs from the pre-transfer .4 roster.
+    assert hashlib.sha256(json.dumps(positions).encode()).hexdigest() == (
+        "de7e2744c02e944d5ba315ec2efff69c3d52a1277fc222928879d43ecc7254be"
+    )
