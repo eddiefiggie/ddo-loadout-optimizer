@@ -20,6 +20,7 @@ Three rules:
 from __future__ import annotations
 
 import csv
+import hashlib
 import json
 import os
 from urllib.parse import unquote
@@ -197,6 +198,33 @@ def revision_item_paths():
     return paths
 
 
+def _socket_export_orders(directory):
+    orders = {}
+    with open(os.path.join(directory, "socket_export_order.csv"), newline="", encoding="utf-8") as stream:
+        reader = csv.DictReader(stream)
+        if reader.fieldnames != ["item_path", "receipt_sha256", "positions"]:
+            raise ValueError("invalid socket export policy columns")
+        for row in reader:
+            path = row["item_path"]
+            if path in orders:
+                raise ValueError(f"{path}: duplicate socket export order")
+            orders[path] = row
+    return orders
+
+
+def _socket_export_colors(row, colors, policy):
+    """Apply published display positions to an exact, independently sourced receipt."""
+    fields = ("item_path", "ml", "category", "slot", "ordered_colors", "source_kind", "revision", "status")
+    receipt = json.dumps([row[field] for field in fields], separators=(",", ":")).encode()
+    if policy is None or hashlib.sha256(receipt).hexdigest() != policy["receipt_sha256"]:
+        raise ValueError(f"{row['item_path']}: missing or changed socket export receipt")
+    positions = [int(p) for p in policy["positions"].split("|")]
+    if (len(set(colors)) != len(colors)
+            or sorted(positions) != list(range(1, len(colors) + 1))):
+        raise ValueError(f"{row['item_path']}: invalid socket export permutation")
+    return [colors[p - 1] for p in positions]
+
+
 def fixed_host_sockets(status="owned"):
     """Only complete, checked lists may supply a host's ordered crafting markers."""
     from src.colors import CANONICAL
@@ -204,14 +232,18 @@ def fixed_host_sockets(status="owned"):
     first_colors = {f"owned {color.lower()}-first{socket_tail}": color
                     for color in ("Sun", "Moon")}
     sockets = {}
-    with open(os.path.join(os.path.dirname(SHARD_PATH), "fixed_host_sockets.csv"),
+    directory = os.path.dirname(SHARD_PATH)
+    orders = _socket_export_orders(directory)
+    with open(os.path.join(directory, "fixed_host_sockets.csv"),
               newline="", encoding="utf-8") as stream:
         for row in csv.DictReader(stream):
             first_color = first_colors.get(row["status"])
-            if row["status"] != status and first_color is None:
-                continue
             path = row["item_path"]
             colors = row["ordered_colors"].split("|")
+            if row["status"] in ("owned export", "owned export tail"):
+                colors = _socket_export_colors(row, colors, orders.pop(path, None))
+            if row["status"] not in (status, f"owned export{socket_tail}") and first_color is None:
+                continue
             if (not path.startswith("/page/Item:") or not set(colors) <= CANONICAL
                     or row["source_kind"] not in ("item", "category") or int(row["revision"]) <= 0):
                 raise ValueError(f"{path}: invalid fixed socket receipt")
@@ -226,6 +258,8 @@ def fixed_host_sockets(status="owned"):
             if key in sockets:
                 raise ValueError(f"{key}: duplicate fixed socket receipt")
             sockets[key] = [color + " Augment Slot" for color in colors]
+    if orders:
+        raise ValueError(f"{next(iter(orders))}: socket export policy has no matching receipt")
     return sockets
 
 
