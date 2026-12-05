@@ -4733,3 +4733,61 @@ item_path,ml,category,slot,ordered_colors,source_kind,revision,status
 /page/Item:Legendary_Duergarcraft_Falchion,35,Falchions,Weapon,Orange|Purple,category,671064,owned
 /page/Item:Legendary_Falchion_of_the_Oozing_Hunger,35,Falchions,Weapon,Orange|Purple,category,671064,owned
 /page/Item:Legendary_Captain%27s_Cutter_(level_36),36,Falchions,Weapon,Red,category,671064,owned
+/page/Item:Ethereal_Bastard_Sword,2,Bastard Swords,Weapon,Red,category,670917,owned
+/page/Item:Sworn_Silver_Bastard_Sword,2,Bastard Swords,Weapon,Red,category,670917,owned
+/page/Item:Savage_Sword,4,Bastard Swords,Weapon,Red,category,670917,owned
+/page/Item:Chimera%27s_Fang,5,Bastard Swords,Weapon,Red,category,670917,owned
+/page/Item:Ferrocrystal_Bastard_Sword,5,Bastard Swords,Weapon,Red,category,670917,owned
+/page/Item:Flamesalt_Bastard_Sword,5,Bastard Swords,Weapon,Red,category,670917,owned
+/page/Item:Cutting_Currency,6,Bastard Swords,Weapon,Red,category,670917,owned
+/page/Item:Spinal_Tap,7,Bastard Swords,Weapon,Purple,category,670917,owned
+/page/Item:Calamitous_Bastard_Sword,8,Bastard Swords,Weapon,Red,category,670917,owned socket tail
+/page/Item:Prysuul%27s_Bane,10,Bastard Swords,Weapon,Red,category,670917,owned
+/page/Item:Barovian%27s_Bastard_Sword,10,Bastard Swords,Weapon,Red,category,670917,owned
+/page/Item:Macabre_Bastard_Sword,10,Bastard Swords,Weapon,Orange,category,670917,owned
+/page/Item:Perfected_Bastard_Sword_of_the_Weapon_Master,11,Bastard Swords,Weapon,Red,category,670917,owned
+/page/Item:Duergarcraft_Bastard_Sword,11,Bastard Swords,Weapon,Red,category,670917,owned
+/page/Item:Bastard_Sword_of_the_Oozing_Hunger,11,Bastard Swords,Weapon,Red,category,670917,owned
+/page/Item:Bastard_Sword_of_the_Fallen_Age,13,Bastard Swords,Weapon,Red,category,670917,owned
+/page/Item:Bastard_Sword_of_the_Golden_Age,13,Bastard Swords,Weapon,Red,category,670917,owned
+/page/Item:Twinblade,14,Bastard Swords,Weapon,Orange|Purple,category,670917,owned
+/page/Item:Charoush%27s_Inferno_(level_14),14,Bastard Swords,Weapon,Red,category,670917,owned
+/page/Item:Wave_of_Despair,15,Bastard Swords,Weapon,Red,category,670917,owned
+/page/Item:Syranian_Bastard_Sword,15,Bastard Swords,Weapon,Red,category,670917,owned
+/page/Item:Thirteen,16,Bastard Swords,Weapon,Red|Orange|Yellow|Green|Blue|Purple|Colorless,category,670917,socket list hold
+/page/Item:Shining_Reliquary_Bastard_Sword,18,Bastard Swords,Weapon,Red,category,670917,owned
+/page/Item:Defiled_Reliquary_Bastard_Sword,18,Bastard Swords,Weapon,Red,category,670917,owned
+/page/Item:Epic_Chimera%27s_Fang,20,Bastard Swords,Weapon,Red,category,670917,owned
+/page/Item:Epic_Templar%27s_Retribution,20,Bastard Swords,Weapon,Red,category,670917,owned
+/page/Item:Epic_Sworn_Silver_Bastard_Sword,20,Bastard Swords,Weapon,Red,category,670917,owned
+/page/Item:Epic_Ethereal_Bastard_Sword,20,Bastard Swords,Weapon,Red,category,670917,owned
+/page/Item:Epic_Cutting_Currency,21,Bastard Swords,Weapon,Red,category,670917,owned
+/page/Item:Thunder-Forged_Alloy_Bastard_Sword,22,Bastard Swords,Weapon,Orange,category,670917,owned
+/page/Item:Charoush%27s_Inferno_(level_25),25,Bastard Swords,Weapon,Red,category,670917,owned
+/page/Item:Epic_Spinal_Tap,26,Bastard Swords,Weapon,Purple,category,670917,owned
+/page/Item:Legendary_Wave_of_Despair,28,Bastard Swords,Weapon,Red,category,670917,owned
+"/page/Item:Divinity,_the_Morninglord%27s_Goal",28,Bastard Swords,Weapon,Purple|Red,category,670917,owned
+/page/Item:Soul%27s_Sorrow,28,Bastard Swords,Weapon,Red|Orange,category,670917,socket list hold
+/page/Item:The_Shattered_Hilt_of_Constellation,29,Bastard Swords,Weapon,Red,category,670917,owned socket tail
+/page/Item:Legendary_Ferrocrystal_Bastard_Sword,29,Bastard Swords,Weapon,Red,category,670917,owned
+/page/Item:The_Bitter_Blade,29,Bastard Swords,Weapon,Red|Purple,category,670917,socket list hold
+/page/Item:Morninglord%27s_Bastard_Sword,29,Bastard Swords,Weapon,Red,category,670917,owned
+/page/Item:Nightmother%27s_Bastard_Sword,29,Bastard Swords,Weapon,Orange,category,670917,owned
+/page/Item:Legendary_Syranian_Bastard_Sword,29,Bastard Swords,Weapon,Red,category,670917,owned
+/page/Item:Legendary_Flamesalt_Bastard_Sword,29,Bastard Swords,Weapon,Red,category,670917,owned
+/page/Item:Legendary_Chimera%27s_Fang,30,Bastard Swords,Weapon,Red|Orange,category,670917,socket list hold
+/page/Item:Legendary_Templar%27s_Retribution,30,Bastard Swords,Weapon,Red,category,670917,owned
+/page/Item:Legendary_Thirteen,31,Bastard Swords,Weapon,Red|Orange|Yellow|Green|Blue|Purple|Colorless,category,670917,socket list hold
+/page/Item:Dinosaur_Bone_Bastard_Sword,31,Bastard Swords,Weapon,Orange|Purple,category,670917,owned socket tail
+/page/Item:Attuned_Bone_Bastard_Sword,31,Bastard Swords,Weapon,Orange|Purple,category,670917,owned socket tail
+/page/Item:Legendary_Shining_Reliquary_Bastard_Sword,32,Bastard Swords,Weapon,Orange|Purple,category,670917,owned
+"/page/Item:Ignition,_the_Fear_and_Flame",32,Bastard Swords,Weapon,Orange|Purple,category,670917,owned
+/page/Item:Legendary_Defiled_Reliquary_Bastard_Sword,32,Bastard Swords,Weapon,Orange|Purple,category,670917,owned
+/page/Item:Legendary_Bastard_Sword_of_the_Fallen_Age,33,Bastard Swords,Weapon,Orange|Purple,category,670917,owned
+/page/Item:Legendary_Bastard_Sword_of_the_Golden_Age,33,Bastard Swords,Weapon,Orange|Purple,category,670917,owned
+/page/Item:Bastard_Sword_of_the_Undying_Age,33,Bastard Swords,Weapon,Orange|Purple,category,670917,owned socket tail
+/page/Item:Legendary_Calamitous_Bastard_Sword,34,Bastard Swords,Weapon,Orange|Purple,category,670917,owned socket tail
+/page/Item:Legendary_Cataclysmic_Bastard_Sword,34,Bastard Swords,Weapon,Orange|Purple,category,670917,owned socket tail
+/page/Item:Legendary_Duergarcraft_Bastard_Sword,35,Bastard Swords,Weapon,Orange|Purple,category,670917,owned
+/page/Item:Legendary_Perfected_Bastard_Sword_of_the_Weapon_Master,35,Bastard Swords,Weapon,Orange|Purple,category,670917,owned
+/page/Item:Legendary_Bastard_Sword_of_the_Oozing_Hunger,35,Bastard Swords,Weapon,Orange|Purple,category,670917,owned
