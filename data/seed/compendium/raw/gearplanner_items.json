@@ -5315,13 +5315,12 @@
             "Claw (Weapon)",
             "Fang (Weapon)",
             "Horn (Weapon)",
-            "Scale (Weapon)",
-            "Orange Augment Slot",
-            "Purple Augment Slot"
+            "Scale (Weapon)"
         ],
         "name": "Attuned Bone Handwraps",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -7379,12 +7378,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Barovian Handwraps",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Barovian_Handwraps"
     },
@@ -11415,11 +11412,9 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Bladed Handwraps",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Bladed_Handwraps"
     },
@@ -17882,12 +17877,12 @@
         "crafting": [
             "Dolorous (Weapon)",
             "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Red Augment Slot"
+            "Miserable (Weapon)"
         ],
         "name": "Calamitous Handwraps",
         "pack": "Lamordia",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Calamitous_Handwraps"
     },
@@ -25160,12 +25155,11 @@
             }
         ],
         "crafting": [
-            "Sealed in Mist",
-            "Orange Augment Slot",
-            "Purple Augment Slot"
+            "Sealed in Mist"
         ],
         "name": "Collision, the Unstoppable Arcana",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -28378,11 +28372,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Crippling Stonedust Wraps",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -28685,12 +28677,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Crocodile Maw",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -32922,11 +32912,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Defiled Reliquary Handwraps",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Defiled_Reliquary_Handwraps"
     },
@@ -34625,12 +34613,10 @@
                 "value": "63"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Devotion (Handwraps)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Devotion_(Handwraps)"
     },
@@ -34669,12 +34655,10 @@
                 "value": "+3"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Devout Handwraps",
         "pack": "The Necropolis Part 2",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -35283,13 +35267,12 @@
             "Claw (Weapon)",
             "Fang (Weapon)",
             "Horn (Weapon)",
-            "Scale (Weapon)",
-            "Orange Augment Slot",
-            "Purple Augment Slot"
+            "Scale (Weapon)"
         ],
         "name": "Dinosaur Bone Handwraps",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Dinosaur_Bone_Handwraps"
     },
@@ -40989,12 +40972,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Duergarcraft Handwraps",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Duergarcraft_Handwraps"
     },
@@ -42371,11 +42352,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Dwarven Brawler's Wraps",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -48571,11 +48550,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Epic Crocodile Maw",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Crocodile_Maw"
     },
@@ -49248,12 +49225,10 @@
                 "value": "46"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Epic Devotion",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Devotion"
     },
@@ -50486,12 +50461,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Epic Eternal Rest",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -50937,11 +50910,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Epic Ethereal Handwraps",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Ethereal_Handwraps"
     },
@@ -54379,12 +54350,10 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot"
-        ],
         "name": "Epic Locked and Loaded",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Locked_and_Loaded"
     },
@@ -58180,11 +58149,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Purple Augment Slot"
-        ],
         "name": "Epic Scraps of Enlightenment",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Scraps_of_Enlightenment"
     },
@@ -60726,11 +60693,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Epic Sworn Silver Handwraps",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -63030,12 +62995,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Eternal Rest",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -63358,11 +63321,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Ethereal Handwraps",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Ethereal_Handwraps"
     },
@@ -65020,11 +64981,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Fanged Wraps",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Fanged_Wraps"
     },
@@ -65420,11 +65379,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Fernian Wraps",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -65706,12 +65663,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Ferrocrystal Handwraps",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Ferrocrystal_Handwraps"
     },
@@ -66426,12 +66381,12 @@
             }
         ],
         "crafting": [
-            "Nearly Finished",
-            "Red Augment Slot"
+            "Nearly Finished"
         ],
         "name": "Fetters of the Forgewraith",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -68550,11 +68505,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Flamesalt Handwraps",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Flamesalt_Handwraps"
     },
@@ -80800,12 +80753,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Handwraps of the Fallen Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Handwraps_of_the_Fallen_Age"
     },
@@ -80832,13 +80783,11 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Handwraps of the Golden Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Handwraps_of_the_Golden_Age"
     },
@@ -80887,11 +80836,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Handwraps of the Oozing Hunger",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Handwraps_of_the_Oozing_Hunger"
     },
@@ -80909,12 +80856,11 @@
             }
         ],
         "crafting": [
-            "Sealed in Fire",
-            "Orange Augment Slot",
-            "Purple Augment Slot"
+            "Sealed in Fire"
         ],
         "name": "Handwraps of the Undying Age",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Handwraps_of_the_Undying_Age"
     },
@@ -83691,11 +83637,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Hunter's Wraps",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Hunter%27s_Wraps"
     },
@@ -87831,12 +87775,11 @@
             }
         ],
         "crafting": [
-            "Sealed in Mist",
-            "Orange Augment Slot",
-            "Purple Augment Slot"
+            "Sealed in Mist"
         ],
         "name": "Kinesis, the Hidden Force",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Kinesis,_the_Hidden_Force"
     },
@@ -96390,13 +96333,12 @@
             "Dolorous (Weapon)",
             "Melancholic (Weapon)",
             "Miserable (Weapon)",
-            "Woeful (Weapon)",
-            "Orange Augment Slot",
-            "Purple Augment Slot"
+            "Woeful (Weapon)"
         ],
         "name": "Legendary Calamitous Handwraps",
         "pack": "Lamordia",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Calamitous_Handwraps"
     },
@@ -97540,13 +97482,12 @@
             "Dolorous (Weapon)",
             "Melancholic (Weapon)",
             "Miserable (Weapon)",
-            "Woeful (Weapon)",
-            "Orange Augment Slot",
-            "Purple Augment Slot"
+            "Woeful (Weapon)"
         ],
         "name": "Legendary Cataclysmic Handwraps",
         "pack": "Lamordia",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Cataclysmic_Handwraps"
     },
@@ -101466,12 +101407,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Legendary Crocodile Maw",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Crocodile_Maw"
     },
@@ -103851,12 +103790,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Defiled Reliquary Handwraps",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Defiled_Reliquary_Handwraps"
     },
@@ -107604,13 +107540,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Duergarcraft Handwraps",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Duergarcraft_Handwraps"
     },
@@ -108837,11 +108770,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Legendary Dwarven Brawler's Wraps",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -110862,12 +110793,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Legendary Ferrocrystal Handwraps",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Ferrocrystal_Handwraps"
     },
@@ -112447,11 +112376,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Legendary Flamesalt Handwraps",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Flamesalt_Handwraps"
     },
@@ -118601,13 +118528,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Handwraps of the Fallen Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Handwraps_of_the_Fallen_Age"
     },
@@ -118634,14 +118558,11 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Handwraps of the Golden Age",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Handwraps_of_the_Golden_Age"
     },
@@ -118668,12 +118589,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Handwraps of the Oozing Hunger",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Handwraps_of_the_Oozing_Hunger"
     },
@@ -129883,12 +129801,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Legendary Platinum Knuckles",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -134941,13 +134857,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Shards of the Deep",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Shards_of_the_Deep"
     },
@@ -135873,13 +135786,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Shining Reliquary Handwraps",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Shining_Reliquary_Handwraps"
     },
@@ -141664,11 +141574,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Legendary Syranian Handwraps",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Syranian_Handwraps"
     },
@@ -142610,12 +142518,9 @@
                 "value": "7"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "Legendary Tailara's Wraps",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -142706,11 +142611,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Legendary Tatterchain",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Tatterchain"
     },
@@ -150041,12 +149944,10 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot"
-        ],
         "name": "Locked and Loaded",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Locked_and_Loaded"
     },
@@ -151537,12 +151438,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot"
-        ],
         "name": "Macabre Handwraps",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Macabre_Handwraps"
     },
@@ -153755,11 +153654,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Maiming Stonedust Wraps",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -158581,12 +158478,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Morninglord's Handwraps",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Morninglord%27s_Handwraps"
     },
@@ -163075,12 +162970,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot"
-        ],
         "name": "Nightmother's Handwraps",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Nightmother%27s_Handwraps"
     },
@@ -170217,12 +170110,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Platinum Knuckles",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -182545,11 +182436,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Scraps of Enlightenment",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -185181,12 +185070,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Shards of the Deep",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -186472,12 +186359,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Shining Reliquary Handwraps",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Shining_Reliquary_Handwraps"
     },
@@ -199626,11 +199511,9 @@
                 "value": "+1"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Sworn Silver Handwraps",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -200649,11 +200532,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Syranian Handwraps",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Syranian_Handwraps"
     },
@@ -201648,11 +201529,9 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Tailara's Wraps",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -201805,11 +201684,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Tatterchain",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Tatterchain"
     },
@@ -203472,13 +203349,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Orange Augment Slot",
-            "Purple Augment Slot"
-        ],
         "name": "The Claws of the Balor",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -210218,12 +210092,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Thunder and Lightning (level 17)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Thunder_and_Lightning_(level_17)"
     },
@@ -210250,12 +210122,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Thunder and Lightning (level 18)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Thunder_and_Lightning_(level_18)"
     },
@@ -210282,12 +210152,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Thunder and Lightning (level 19)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Thunder_and_Lightning_(level_19)"
     },
@@ -210314,12 +210182,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Thunder and Lightning (level 26)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Thunder_and_Lightning_(level_26)"
     },
@@ -210346,12 +210212,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Thunder and Lightning (level 27)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Thunder_and_Lightning_(level_27)"
     },
@@ -210378,12 +210242,10 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Thunder and Lightning (level 28)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Thunder_and_Lightning_(level_28)"
     },
@@ -211062,11 +210924,9 @@
                 "value": "+9"
             }
         ],
-        "crafting": [
-            "Orange Augment Slot"
-        ],
         "name": "Thunder-Forged Handwraps",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Thunder-Forged_Handwraps"
     },
@@ -214951,11 +214811,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Vampiric Stonedust Wraps",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -215224,11 +215082,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Vengeful Stonedust Wraps",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -217154,11 +217010,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Red Augment Slot"
-        ],
         "name": "Weeping Handwraps",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Weeping_Handwraps"
     },

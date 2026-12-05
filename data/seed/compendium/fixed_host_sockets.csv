@@ -3895,3 +3895,93 @@ item_path,ml,category,slot,ordered_colors,source_kind,revision,status
 /page/Item:The_Mistfallen,10,Orbs,Offhand,Purple,category,383631,owned
 /page/Item:The_Unspeakable_Power,35,Orbs,Offhand,Orange|Purple,category,383631,owned socket tail
 /page/Item:Thunder-Forged_Orb,22,Orbs,Offhand,Orange,category,383631,owned
+/page/Item:Eternal_Rest,2,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Weeping_Handwraps,2,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Ethereal_Handwraps,2,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Sworn_Silver_Handwraps,2,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Crocodile_Maw,3,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Ferrocrystal_Handwraps,5,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Flamesalt_Handwraps,5,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Fanged_Wraps,6,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Devotion_(Handwraps),6,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Skin_of_the_Mockery,8,Handwraps,Weapon,Red|Orange,category,670930,socket list hold
+/page/Item:Devout_Handwraps,8,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Fernian_Wraps,8,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Calamitous_Handwraps,8,Handwraps,Weapon,Red,category,670930,owned socket tail
+/page/Item:Macabre_Handwraps,10,Handwraps,Weapon,Orange,category,670930,owned
+/page/Item:Barovian_Handwraps,10,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Tailara%27s_Wraps,10,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Shards_of_the_Deep,11,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Duergarcraft_Handwraps,11,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Handwraps_of_the_Oozing_Hunger,11,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Vampiric_Stonedust_Wraps,12,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Vengeful_Stonedust_Wraps,12,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Crippling_Stonedust_Wraps,12,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Maiming_Stonedust_Wraps,12,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Adamantine_Knuckles_(level_12),12,Handwraps,Weapon,Red|Orange,category,670930,socket list hold
+/page/Item:Scraps_of_Enlightenment,13,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Handwraps_of_the_Fallen_Age,13,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Handwraps_of_the_Golden_Age,13,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Adamantine_Knuckles_(level_13),13,Handwraps,Weapon,Red|Orange,category,670930,socket list hold
+/page/Item:Locked_and_Loaded,14,Handwraps,Weapon,Orange,category,670930,owned
+/page/Item:Adamantine_Knuckles_(level_14),14,Handwraps,Weapon,Red|Orange,category,670930,socket list hold
+/page/Item:Dwarven_Brawler%27s_Wraps,15,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Platinum_Knuckles,15,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Syranian_Handwraps,15,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Hunter%27s_Wraps,15,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Bladed_Handwraps,16,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Tatterchain,17,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Thunder_and_Lightning_(level_17),17,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Shining_Reliquary_Handwraps,18,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Defiled_Reliquary_Handwraps,18,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Thunder_and_Lightning_(level_18),18,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Thunder_and_Lightning_(level_19),19,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Epic_Sworn_Silver_Handwraps,20,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Epic_Ethereal_Handwraps,20,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Epic_Crocodile_Maw,20,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Thunder-Forged_Handwraps,22,Handwraps,Weapon,Orange,category,670930,owned
+/page/Item:Epic_Eternal_Rest,23,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Adamantine_Knuckles_(level_23),23,Handwraps,Weapon,Red|Orange|Purple,category,670930,socket list hold
+/page/Item:Adamantine_Knuckles_(level_24),24,Handwraps,Weapon,Red|Orange|Purple,category,670930,socket list hold
+/page/Item:Epic_Devotion,25,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Adamantine_Knuckles_(level_25),25,Handwraps,Weapon,Red|Orange|Purple,category,670930,socket list hold
+/page/Item:Thunder_and_Lightning_(level_26),26,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Storm%27s_Harness,27,Handwraps,Weapon,Red|Orange,category,670930,socket list hold
+/page/Item:Thunder_and_Lightning_(level_27),27,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Epic_Scraps_of_Enlightenment,28,Handwraps,Weapon,Purple,category,670930,owned
+/page/Item:Epic_Locked_and_Loaded,28,Handwraps,Weapon,Orange,category,670930,owned
+/page/Item:Legendary_Dwarven_Brawler%27s_Wraps,28,Handwraps,Weapon,Red,category,670930,owned
+"/page/Item:Duality,_The_Moral_Compass",28,Handwraps,Weapon,Red|Orange,category,670930,socket list hold
+/page/Item:Thunder_and_Lightning_(level_28),28,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Fetters_of_the_Forgewraith,29,Handwraps,Weapon,Red,category,670930,owned socket tail
+/page/Item:Legendary_Platinum_Knuckles,29,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Legendary_Tatterchain,29,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Morninglord%27s_Handwraps,29,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Legendary_Syranian_Handwraps,29,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Legendary_Ferrocrystal_Handwraps,29,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Legendary_Flamesalt_Handwraps,29,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Handwraps_of_the_Hound,29,Handwraps,Weapon,Red|Orange,category,670930,socket list hold
+/page/Item:Nightmother%27s_Handwraps,29,Handwraps,Weapon,Orange,category,670930,owned
+/page/Item:Legendary_Crocodile_Maw,30,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Legendary_Bladed_Handwraps,31,Handwraps,Weapon,Red|Purple,category,670930,socket list hold
+/page/Item:Legendary_Stonedust_Handwraps,31,Handwraps,Weapon,Red|Purple,category,670930,socket list hold
+/page/Item:Legendary_Vampiric_Stonedust_Wraps,31,Handwraps,Weapon,Red|Purple,category,670930,socket list hold
+/page/Item:Legendary_Crippling_Stonedust_Wraps,31,Handwraps,Weapon,Red|Purple,category,670930,socket list hold
+/page/Item:Legendary_Maiming_Stonedust_Wraps,31,Handwraps,Weapon,Red|Purple,category,670930,socket list hold
+/page/Item:Legendary_Vengeful_Stonedust_Wraps,31,Handwraps,Weapon,Red|Purple,category,670930,socket list hold
+/page/Item:Dinosaur_Bone_Handwraps,31,Handwraps,Weapon,Orange|Purple,category,670930,owned socket tail
+/page/Item:Attuned_Bone_Handwraps,31,Handwraps,Weapon,Orange|Purple,category,670930,owned socket tail
+/page/Item:Legendary_Shining_Reliquary_Handwraps,32,Handwraps,Weapon,Orange|Purple,category,670930,owned
+/page/Item:The_Claws_of_the_Balor,32,Handwraps,Weapon,Orange|Purple,category,670930,owned
+/page/Item:Legendary_Defiled_Reliquary_Handwraps,32,Handwraps,Weapon,Orange|Purple,category,670930,owned
+/page/Item:Legendary_Handwraps_of_the_Fallen_Age,33,Handwraps,Weapon,Orange|Purple,category,670930,owned
+/page/Item:Legendary_Handwraps_of_the_Golden_Age,33,Handwraps,Weapon,Orange|Purple,category,670930,owned
+/page/Item:Handwraps_of_the_Undying_Age,33,Handwraps,Weapon,Orange|Purple,category,670930,owned socket tail
+"/page/Item:Collision,_the_Unstoppable_Arcana",33,Handwraps,Weapon,Orange|Purple,category,670930,owned socket tail
+"/page/Item:Kinesis,_the_Hidden_Force",33,Handwraps,Weapon,Orange|Purple,category,670930,owned socket tail
+/page/Item:Legendary_Calamitous_Handwraps,34,Handwraps,Weapon,Orange|Purple,category,670930,owned socket tail
+/page/Item:Legendary_Cataclysmic_Handwraps,34,Handwraps,Weapon,Orange|Purple,category,670930,owned socket tail
+/page/Item:Legendary_Tailara%27s_Wraps,34,Handwraps,Weapon,Orange|Purple,category,670930,owned
+/page/Item:Legendary_Duergarcraft_Handwraps,35,Handwraps,Weapon,Orange|Purple,category,670930,owned
+/page/Item:Legendary_Shards_of_the_Deep,35,Handwraps,Weapon,Orange|Purple,category,670930,owned
+/page/Item:Legendary_Handwraps_of_the_Oozing_Hunger,35,Handwraps,Weapon,Orange|Purple,category,670930,owned
