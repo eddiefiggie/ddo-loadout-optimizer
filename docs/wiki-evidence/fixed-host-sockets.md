@@ -2,7 +2,7 @@
 
 The [receipt ledger](../../data/seed/compendium/fixed_host_sockets.csv) preserves the 297 supplied rows from the rendered [Back items equipment table](https://ddowiki.com/page/Category:Back_items) observed 2026-12-05 10:45 UTC. Revision 206371 belongs to the category page; its dynamic contents are dated by observation. Only the signed-off subset of rows is represented. Original literal links and ordered colors are retained even on holds. Six individual item revisions in the ledger come from the retained [bottles](chaos-in-a-bottle.md), [Dissonance robes](dissonance-robes.md), [Ironweave robe](ironweave-and-phoenix-robes.md) and [Golden Guile](epic-golden-guile.md) receipts.
 
-The Wiki supplies 9,028 sockets across 6,001 distinct hosts. Of these, 5,078 have only sockets and 923 retain a catalog-owned prefix of other crafting choices. Counting both copies of each migrated Long Bow, these receipts replace 9,163 raw socket declarations across 6,103 catalog records (5,173 socket-only and 930 mixed).
+The Wiki supplies 9,079 sockets across 6,041 distinct hosts. Of these, 5,112 have only sockets and 929 retain a catalog-owned prefix of other crafting choices. Counting both copies of each migrated Long Bow, these receipts replace 9,214 raw socket declarations across 6,143 catalog records (5,207 socket-only and 936 mixed).
 
 Build 12052026.5 adds 703 receipts to the ledger. They transfer ownership for 630 distinct hosts, leave 71 on the catalog, and corroborate two existing item receipts. The Hand, Waist, Feet and Eye cohorts add 711 receipts, bringing the ledger to 2,565.
 
@@ -127,3 +127,5 @@ The [Light Hammers table](https://ddowiki.com/index.php?title=Category:Light_Ham
 The [Short Bows table](https://ddowiki.com/index.php?title=Category:Short_Bows&oldid=670926) rendered 44 item rows on 2026-12-05 at 23:50 UTC. All 39 supplied fixed lists matched exact identity, minimum level, colors and multiplicity. They supply 53 sockets across 33 socket-only and six mixed hosts. Epic Collapsible Shortbow prints Colorless then Red. Its receipt-bound 2|1 vector preserves the published Red then Colorless order.
 
 The [Heavy Crossbows table](https://ddowiki.com/index.php?title=Category:Heavy_Crossbows&oldid=671056) rendered 42 item rows on 2026-12-05 at 23:52 UTC. All 38 supplied fixed lists matched exact identity, minimum level, colors and multiplicity. They supply 52 sockets across 31 socket-only and seven mixed hosts. Epic Storm and Legendary Storm print Colorless then Red. Their receipt-bound 2|1 vectors preserve the published Red then Colorless order.
+
+The [Repeating Light Crossbows table](https://ddowiki.com/index.php?title=Category:Repeating_Light_Crossbows&oldid=670933) rendered 50 item rows on 2026-12-05 at 23:53 UTC. All 40 supplied fixed lists matched exact identity, minimum level, colors, multiplicity and published order. They supply 51 sockets across 34 socket-only and six mixed hosts.
