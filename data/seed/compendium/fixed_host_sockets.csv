@@ -4666,3 +4666,70 @@ item_path,ml,category,slot,ordered_colors,source_kind,revision,status
 /page/Item:Legendary_Duergarcraft_Khopesh,35,Khopeshes,Weapon,Orange|Purple,category,670929,owned
 /page/Item:Legendary_Perfected_Khopesh_of_the_Weapon_Master,35,Khopeshes,Weapon,Orange|Purple,category,670929,owned
 /page/Item:Legendary_Khopesh_of_the_Oozing_Hunger,35,Khopeshes,Weapon,Orange|Purple,category,670929,owned
+/page/Item:Ethereal_Falchion,2,Falchions,Weapon,Red,category,671064,owned
+/page/Item:Sworn_Silver_Falchion,2,Falchions,Weapon,Red,category,671064,owned
+/page/Item:Captain%27s_Cutter_(level_4),4,Falchions,Weapon,Red,category,671064,owned
+/page/Item:Ferrocrystal_Falchion,5,Falchions,Weapon,Red,category,671064,owned
+/page/Item:Flamesalt_Falchion,5,Falchions,Weapon,Red,category,671064,owned
+/page/Item:Fellblade_(falchion),8,Falchions,Weapon,Red,category,671064,owned
+/page/Item:Nightblade,8,Falchions,Weapon,Red|Purple,category,671064,socket list hold
+/page/Item:Captain%27s_Cutter_(level_8),8,Falchions,Weapon,Red,category,671064,owned
+/page/Item:Calamitous_Falchion,8,Falchions,Weapon,Red,category,671064,owned socket tail
+/page/Item:Xuum,10,Falchions,Weapon,Red,category,671064,owned
+/page/Item:Barovian%27s_Falchion,10,Falchions,Weapon,Red,category,671064,owned
+/page/Item:Macabre_Falchion,10,Falchions,Weapon,Orange,category,671064,owned
+/page/Item:Duergarcraft_Falchion,11,Falchions,Weapon,Red,category,671064,owned
+/page/Item:Falchion_of_the_Oozing_Hunger,11,Falchions,Weapon,Red,category,671064,owned
+/page/Item:Crippling_Cleaver,12,Falchions,Weapon,Red,category,671064,owned
+/page/Item:Vampiric_Cleaver,12,Falchions,Weapon,Red,category,671064,owned
+/page/Item:Maiming_Cleaver,12,Falchions,Weapon,Red,category,671064,owned
+/page/Item:Vengeful_Cleaver,12,Falchions,Weapon,Red,category,671064,owned
+/page/Item:Windlasher_(level_12),12,Falchions,Weapon,Red,category,671064,owned
+/page/Item:Captain%27s_Cutter_(level_12),12,Falchions,Weapon,Red,category,671064,owned
+/page/Item:Windlasher_(level_13),13,Falchions,Weapon,Red,category,671064,owned
+/page/Item:Falchion_of_the_Fallen_Age,13,Falchions,Weapon,Red,category,671064,owned
+/page/Item:Falchion_of_the_Golden_Age,13,Falchions,Weapon,Red,category,671064,owned
+/page/Item:Windlasher_(level_14),14,Falchions,Weapon,Red,category,671064,owned
+/page/Item:Tail_of_the_Scorpion,14,Falchions,Weapon,Red,category,671064,owned
+/page/Item:Syranian_Falchion,15,Falchions,Weapon,Red,category,671064,owned
+/page/Item:Captain%27s_Cutter_(level_16),16,Falchions,Weapon,Red,category,671064,owned
+/page/Item:Shining_Reliquary_Falchion,18,Falchions,Weapon,Red,category,671064,owned
+/page/Item:Defiled_Reliquary_Falchion,18,Falchions,Weapon,Red,category,671064,owned
+/page/Item:Epic_Xuum,20,Falchions,Weapon,Colorless|Purple,category,671064,socket list hold
+/page/Item:Epic_Captain%27s_Cutter_(level_20),20,Falchions,Weapon,Red,category,671064,owned
+/page/Item:Epic_Sworn_Silver_Falchion,20,Falchions,Weapon,Red,category,671064,owned
+/page/Item:Epic_Ethereal_Falchion,20,Falchions,Weapon,Red,category,671064,owned
+/page/Item:Thunder-Forged_Alloy_Falchion,22,Falchions,Weapon,Orange,category,671064,owned
+/page/Item:Windlasher_(level_23),23,Falchions,Weapon,Red,category,671064,owned
+/page/Item:Windlasher_(level_24),24,Falchions,Weapon,Red,category,671064,owned
+/page/Item:Epic_Captain%27s_Cutter_(level_24),24,Falchions,Weapon,Red,category,671064,owned
+/page/Item:Windlasher_(level_25),25,Falchions,Weapon,Red,category,671064,owned
+/page/Item:Epic_Captain%27s_Cutter_(level_28),28,Falchions,Weapon,Red,category,671064,owned
+/page/Item:Legendary_Tail_of_the_Scorpion,29,Falchions,Weapon,Red,category,671064,owned
+/page/Item:Tail_of_Suulomades,29,Falchions,Weapon,Red|Purple,category,671064,socket list hold
+/page/Item:Mirana_of_the_Flame,29,Falchions,Weapon,Red|Purple,category,671064,socket list hold
+/page/Item:Morninglord%27s_Falchion,29,Falchions,Weapon,Red,category,671064,owned
+/page/Item:Nightmother%27s_Falchion,29,Falchions,Weapon,Orange,category,671064,owned
+/page/Item:Legendary_Syranian_Falchion,29,Falchions,Weapon,Red,category,671064,owned
+/page/Item:Legendary_Ferrocrystal_Falchion,29,Falchions,Weapon,Red,category,671064,owned
+/page/Item:Legendary_Flamesalt_Falchion,29,Falchions,Weapon,Red,category,671064,owned
+/page/Item:Legendary_Xuum,30,Falchions,Weapon,Purple|Red,category,671064,owned
+/page/Item:Dinosaur_Bone_Falchion,31,Falchions,Weapon,Orange|Purple,category,671064,owned socket tail
+/page/Item:Attuned_Bone_Falchion,31,Falchions,Weapon,Orange|Purple,category,671064,owned socket tail
+/page/Item:Legendary_Bloody_Cleaver,31,Falchions,Weapon,Red|Purple,category,671064,socket list hold
+/page/Item:Legendary_Vampiric_Cleaver,31,Falchions,Weapon,Red|Purple,category,671064,socket list hold
+/page/Item:Legendary_Vengeful_Cleaver,31,Falchions,Weapon,Red|Purple,category,671064,socket list hold
+/page/Item:Legendary_Maiming_Cleaver,31,Falchions,Weapon,Red|Purple,category,671064,socket list hold
+/page/Item:Legendary_Crippling_Cleaver,31,Falchions,Weapon,Red|Purple,category,671064,socket list hold
+/page/Item:Legendary_Captain%27s_Cutter_(level_32),32,Falchions,Weapon,Red,category,671064,owned
+/page/Item:Legendary_Shining_Reliquary_Falchion,32,Falchions,Weapon,Orange|Purple,category,671064,owned
+/page/Item:Legendary_Defiled_Reliquary_Falchion,32,Falchions,Weapon,Orange|Purple,category,671064,owned
+/page/Item:Legendary_Falchion_of_the_Fallen_Age,33,Falchions,Weapon,Orange|Purple,category,671064,owned
+/page/Item:Legendary_Falchion_of_the_Golden_Age,33,Falchions,Weapon,Orange|Purple,category,671064,owned
+"/page/Item:Omen,_Herald_of_the_Fall",33,Falchions,Weapon,Orange|Purple,category,671064,owned socket tail
+/page/Item:Falchion_of_the_Undying_Age,33,Falchions,Weapon,Orange|Purple,category,671064,owned socket tail
+/page/Item:Legendary_Calamitous_Falchion,34,Falchions,Weapon,Orange|Purple,category,671064,owned socket tail
+/page/Item:Legendary_Cataclysmic_Falchion,34,Falchions,Weapon,Orange|Purple,category,671064,owned socket tail
+/page/Item:Legendary_Duergarcraft_Falchion,35,Falchions,Weapon,Orange|Purple,category,671064,owned
+/page/Item:Legendary_Falchion_of_the_Oozing_Hunger,35,Falchions,Weapon,Orange|Purple,category,671064,owned
+/page/Item:Legendary_Captain%27s_Cutter_(level_36),36,Falchions,Weapon,Red,category,671064,owned
