@@ -3527,3 +3527,1006 @@ item_path,ml,category,slot,ordered_colors,source_kind,revision,status
 /page/Item:The_Prince_of_Demons,35,Medium armor,Armor,Green|Colorless|Sun,category,412492,owned sun-first tail
 /page/Item:University_Bulwark%27s_Coat,18,Medium armor,Armor,Blue,category,412492,owned socket tail
 /page/Item:University_Spellshield%27s_Coat,18,Medium armor,Armor,Blue,category,412492,owned socket tail
+/page/Item:Blade_of_Inquisition,2,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Sworn_Silver_Longsword,2,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Ethereal_Longsword,2,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Silver_Blade_of_the_Flame,3,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Flametongue,4,Long Swords,Weapon,Red|Orange,category,671061,socket list hold
+/page/Item:Timeblade,4,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Ferrocrystal_Longsword,5,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Flamesalt_Longsword,5,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Xoriat_Forged_Blade,6,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Scoundrel%27s_Longsword,6,Long Swords,Weapon,Red,category,671061,owned
+"/page/Item:Fimbric,_Lost_Longsword",7,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Threnalian_War_Blade,8,Long Swords,Weapon,Red|Purple,category,671061,socket list hold
+/page/Item:Retribution,8,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Nightforge_Avenger_Blade,8,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Calamitous_Longsword,8,Long Swords,Weapon,Red,category,671061,owned socket tail
+/page/Item:Sirocco,10,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Barovian%27s_Longsword,10,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Burning_Blade_of_Estelar,10,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Drysvayla%27s_Razor,10,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Macabre_Longsword,10,Long Swords,Weapon,Orange,category,671061,owned
+/page/Item:Sword_of_Spiders,11,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Perfected_Longsword_of_the_Weapon_Master,11,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Duergarcraft_Longsword,11,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Longsword_of_the_Oozing_Hunger,11,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Echo_of_the_Artblade,13,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Echo_of_the_Warblade,13,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Echo_of_the_Crownblade,13,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Longsword_of_the_Fallen_Age,13,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Blessed_Longsword_of_the_Fallen_Age,13,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Booming_Longsword_of_the_Fallen_Age,13,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Burning_Longsword_of_the_Fallen_Age,13,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Caustic_Longsword_of_the_Fallen_Age,13,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Deathly_Longsword_of_the_Fallen_Age,13,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Freezing_Longsword_of_the_Fallen_Age,13,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Gleaming_Longsword_of_the_Fallen_Age,13,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Shocking_Longsword_of_the_Fallen_Age,13,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Mending_Longsword_of_the_Fallen_Age,13,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Kinetic_Longsword_of_the_Fallen_Age,13,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Longsword_of_the_Golden_Age,13,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Blessed_Longsword_of_the_Golden_Age,13,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Booming_Longsword_of_the_Golden_Age,13,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Burning_Longsword_of_the_Golden_Age,13,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Caustic_Longsword_of_the_Golden_Age,13,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Deathly_Longsword_of_the_Golden_Age,13,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Freezing_Longsword_of_the_Golden_Age,13,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Gleaming_Longsword_of_the_Golden_Age,13,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Shocking_Longsword_of_the_Golden_Age,13,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Mending_Longsword_of_the_Golden_Age,13,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Kinetic_Longsword_of_the_Golden_Age,13,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Dragon_Sword_of_Acid,14,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Syranian_Longsword,15,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Master%27s_Riposte_(level_17),17,Long Swords,Weapon,Red,category,671061,owned socket tail
+/page/Item:Shining_Reliquary_Longsword,18,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Defiled_Reliquary_Longsword,18,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Fried_Sword_Fish,18,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Frozen_Sword_Fish,18,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Sword_Fish,18,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Master%27s_Riposte_(level_18),18,Long Swords,Weapon,Red,category,671061,owned socket tail
+/page/Item:Master%27s_Riposte_(level_19),19,Long Swords,Weapon,Red,category,671061,owned socket tail
+/page/Item:Epic_Sirocco,20,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Epic_Sworn_Silver_Longsword,20,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Epic_Ethereal_Longsword,20,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Epic_Timeblade,20,Long Swords,Weapon,Red|Colorless,category,671061,owned
+/page/Item:Thunder-Forged_Alloy_Longsword,22,Long Swords,Weapon,Orange,category,671061,owned
+/page/Item:Epic_Blade_of_Inquisition,23,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Fellblade_(longsword),26,Long Swords,Weapon,Red|Orange,category,671061,socket list hold
+/page/Item:Master%27s_Riposte_(level_26),26,Long Swords,Weapon,Red,category,671061,owned socket tail
+/page/Item:Master%27s_Riposte_(level_27),27,Long Swords,Weapon,Red,category,671061,owned socket tail
+/page/Item:Soulrazor,28,Long Swords,Weapon,Red|Orange,category,671061,socket list hold
+/page/Item:Master%27s_Riposte_(level_28),28,Long Swords,Weapon,Red,category,671061,owned socket tail
+/page/Item:Legendary_Silver_Blade_of_the_Flame,29,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Legendary_Ferrocrystal_Longsword,29,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Morninglord%27s_Longsword,29,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Legendary_Syranian_Longsword,29,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Legendary_Alchemical_Longsword,29,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:Legendary_Flamesalt_Longsword,29,Long Swords,Weapon,Red,category,671061,owned
+/page/Item:The_Bitter_Edge,29,Long Swords,Weapon,Red|Orange,category,671061,socket list hold
+/page/Item:Rauven_of_the_Frost,29,Long Swords,Weapon,Red|Orange,category,671061,socket list hold
+/page/Item:Nightmother%27s_Longsword,29,Long Swords,Weapon,Orange,category,671061,owned
+/page/Item:Legendary_Timeblade,30,Long Swords,Weapon,Red|Colorless,category,671061,owned
+/page/Item:Legendary_Sirocco,30,Long Swords,Weapon,Purple|Red,category,671061,owned
+"/page/Item:Legendary_Fimbric,_Lost_Longsword",31,Long Swords,Weapon,Red,category,671061,owned socket tail
+/page/Item:Dinosaur_Bone_Longsword,31,Long Swords,Weapon,Orange|Purple,category,671061,owned socket tail
+/page/Item:Attuned_Bone_Longsword,31,Long Swords,Weapon,Orange|Purple,category,671061,owned socket tail
+/page/Item:Legendary_Shining_Reliquary_Longsword,32,Long Swords,Weapon,Orange|Purple,category,671061,owned
+/page/Item:Legendary_Defiled_Reliquary_Longsword,32,Long Swords,Weapon,Orange|Purple,category,671061,owned
+/page/Item:Legendary_Fried_Sword_Fish,32,Long Swords,Weapon,Orange|Purple,category,671061,owned
+/page/Item:Legendary_Frozen_Sword_Fish,32,Long Swords,Weapon,Orange|Purple,category,671061,owned
+/page/Item:Legendary_Sword_Fish,32,Long Swords,Weapon,Orange|Purple,category,671061,owned
+/page/Item:Legendary_Echo_of_the_Artblade,33,Long Swords,Weapon,Orange|Purple,category,671061,owned
+/page/Item:Legendary_Echo_of_the_Warblade,33,Long Swords,Weapon,Orange|Purple,category,671061,owned
+/page/Item:Legendary_Echo_of_the_Crownblade,33,Long Swords,Weapon,Orange|Purple,category,671061,owned
+/page/Item:Reflection_of_the_Crownblade,33,Long Swords,Weapon,Orange|Purple,category,671061,owned socket tail
+/page/Item:Reflection_of_the_Warblade,33,Long Swords,Weapon,Orange|Purple,category,671061,owned socket tail
+/page/Item:Reflection_of_the_Artblade,33,Long Swords,Weapon,Orange|Purple,category,671061,owned socket tail
+/page/Item:Legendary_Longsword_of_the_Fallen_Age,33,Long Swords,Weapon,Orange|Purple,category,671061,owned
+/page/Item:Legendary_Blessed_Longsword_of_the_Fallen_Age,33,Long Swords,Weapon,Orange|Purple,category,671061,owned
+/page/Item:Legendary_Booming_Longsword_of_the_Fallen_Age,33,Long Swords,Weapon,Orange|Purple,category,671061,owned
+/page/Item:Legendary_Burning_Longsword_of_the_Fallen_Age,33,Long Swords,Weapon,Orange|Purple,category,671061,owned
+/page/Item:Legendary_Caustic_Longsword_of_the_Fallen_Age,33,Long Swords,Weapon,Orange|Purple,category,671061,owned
+/page/Item:Legendary_Deathly_Longsword_of_the_Fallen_Age,33,Long Swords,Weapon,Orange|Purple,category,671061,owned
+/page/Item:Legendary_Freezing_Longsword_of_the_Fallen_Age,33,Long Swords,Weapon,Orange|Purple,category,671061,owned
+/page/Item:Legendary_Gleaming_Longsword_of_the_Fallen_Age,33,Long Swords,Weapon,Orange|Purple,category,671061,owned
+/page/Item:Legendary_Shocking_Longsword_of_the_Fallen_Age,33,Long Swords,Weapon,Orange|Purple,category,671061,owned
+/page/Item:Legendary_Mending_Longsword_of_the_Fallen_Age,33,Long Swords,Weapon,Orange|Purple,category,671061,owned
+/page/Item:Legendary_Kinetic_Longsword_of_the_Fallen_Age,33,Long Swords,Weapon,Orange|Purple,category,671061,owned
+/page/Item:Legendary_Longsword_of_the_Golden_Age,33,Long Swords,Weapon,Orange|Purple,category,671061,owned
+/page/Item:Legendary_Blessed_Longsword_of_the_Golden_Age,33,Long Swords,Weapon,Orange|Purple,category,671061,owned
+/page/Item:Legendary_Booming_Longsword_of_the_Golden_Age,33,Long Swords,Weapon,Orange|Purple,category,671061,owned
+/page/Item:Legendary_Burning_Longsword_of_the_Golden_Age,33,Long Swords,Weapon,Orange|Purple,category,671061,owned
+/page/Item:Legendary_Caustic_Longsword_of_the_Golden_Age,33,Long Swords,Weapon,Orange|Purple,category,671061,owned
+/page/Item:Legendary_Deathly_Longsword_of_the_Golden_Age,33,Long Swords,Weapon,Orange|Purple,category,671061,owned
+/page/Item:Legendary_Freezing_Longsword_of_the_Golden_Age,33,Long Swords,Weapon,Orange|Purple,category,671061,owned
+/page/Item:Legendary_Gleaming_Longsword_of_the_Golden_Age,33,Long Swords,Weapon,Orange|Purple,category,671061,owned
+/page/Item:Legendary_Shocking_Longsword_of_the_Golden_Age,33,Long Swords,Weapon,Orange|Purple,category,671061,owned
+/page/Item:Legendary_Mending_Longsword_of_the_Golden_Age,33,Long Swords,Weapon,Orange|Purple,category,671061,owned
+/page/Item:Legendary_Kinetic_Longsword_of_the_Golden_Age,33,Long Swords,Weapon,Orange|Purple,category,671061,owned
+/page/Item:Longsword_of_the_Undying_Age,33,Long Swords,Weapon,Orange|Purple,category,671061,owned socket tail
+/page/Item:Blessed_Longsword_of_the_Undying_Age,33,Long Swords,Weapon,Orange|Purple,category,671061,owned socket tail
+/page/Item:Booming_Longsword_of_the_Undying_Age,33,Long Swords,Weapon,Orange|Purple,category,671061,owned socket tail
+/page/Item:Burning_Longsword_of_the_Undying_Age,33,Long Swords,Weapon,Orange|Purple,category,671061,owned socket tail
+/page/Item:Caustic_Longsword_of_the_Undying_Age,33,Long Swords,Weapon,Orange|Purple,category,671061,owned socket tail
+/page/Item:Deathly_Longsword_of_the_Undying_Age,33,Long Swords,Weapon,Orange|Purple,category,671061,owned socket tail
+/page/Item:Freezing_Longsword_of_the_Undying_Age,33,Long Swords,Weapon,Orange|Purple,category,671061,owned socket tail
+/page/Item:Gleaming_Longsword_of_the_Undying_Age,33,Long Swords,Weapon,Orange|Purple,category,671061,owned socket tail
+/page/Item:Shocking_Longsword_of_the_Undying_Age,33,Long Swords,Weapon,Orange|Purple,category,671061,owned socket tail
+/page/Item:Mending_Longsword_of_the_Undying_Age,33,Long Swords,Weapon,Orange|Purple,category,671061,owned socket tail
+/page/Item:Kinetic_Longsword_of_the_Undying_Age,33,Long Swords,Weapon,Orange|Purple,category,671061,owned socket tail
+/page/Item:Legendary_Calamitous_Longsword,34,Long Swords,Weapon,Orange|Purple,category,671061,owned socket tail
+/page/Item:Legendary_Cataclysmic_Longsword,34,Long Swords,Weapon,Orange|Purple,category,671061,owned socket tail
+/page/Item:Legendary_Drysvayla%27s_Razor,34,Long Swords,Weapon,Orange|Purple,category,671061,owned
+/page/Item:Legendary_Burning_Blade_of_Estelar,34,Long Swords,Weapon,Orange|Purple,category,671061,owned
+/page/Item:Legendary_Duergarcraft_Longsword,35,Long Swords,Weapon,Orange|Purple,category,671061,owned
+/page/Item:Legendary_Sword_of_Spiders,35,Long Swords,Weapon,Orange|Purple,category,671061,owned
+/page/Item:Legendary_Perfected_Longsword_of_the_Weapon_Master,35,Long Swords,Weapon,Orange|Purple,category,671061,owned
+/page/Item:Legendary_Longsword_of_the_Oozing_Hunger,35,Long Swords,Weapon,Orange|Purple,category,671061,owned
+/page/Item:Miasma%27s_Fang,2,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Dagger_of_Inquisition,2,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Bloodletter%27s_Knife,2,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Rhakmel%27s_Dagger,2,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Mutiny%27s_Tooth,2,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Sworn_Silver_Dagger,2,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Ethereal_Dagger,2,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Dagger_of_the_Liturgist,3,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Goldcursed_Dagger,3,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Sky_Pirate%27s_Dagger,4,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Phiarlan_Spy_Dagger,4,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Poniard_of_Pain,4,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Flotsam_(level_4),4,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Ornamented_Dagger_(level_4),4,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Ferrocrystal_Dagger,5,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Flamesalt_Dagger,5,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Whisperdoom%27s_Fang,6,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Grievous_Blade,6,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Onyxhorn,6,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Cursed_Shard,6,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Obsidian_Dagger,6,Daggers,Weapon,Purple,category,671053,owned
+/page/Item:Dagger_of_the_Deep_Ones,6,Daggers,Weapon,Purple,category,671053,owned
+/page/Item:Assassin%27s_Kiss,7,Daggers,Weapon,Purple,category,671053,owned
+/page/Item:Greenstone_Dagger,7,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Bottle_o%27_Rum,7,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Threnalian_War_Dagger,8,Daggers,Weapon,Red|Orange,category,671053,socket list hold
+/page/Item:Tenebrous_Stiletto,8,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Sheridan%27s_Wrack,8,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Nightforge_Stiletto,8,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Calamitous_Dagger,8,Daggers,Weapon,Red,category,671053,owned socket tail
+/page/Item:Flotsam_(level_8),8,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Ornamented_Dagger_(level_8),8,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Flint,10,Daggers,Weapon,Orange|Red,category,671053,owned
+/page/Item:Ancient_Vulkoorim_Dagger,10,Daggers,Weapon,Purple|Red,category,671053,owned
+/page/Item:Bejeweled_Letter_Opener,10,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Barovian%27s_Dagger,10,Daggers,Weapon,Red,category,671053,owned
+/page/Item:The_Dragon_Dagger,10,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Macabre_Dagger,10,Daggers,Weapon,Orange,category,671053,owned
+/page/Item:Perfected_Dagger_of_the_Weapon_Master,11,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Duergarcraft_Dagger,11,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Dagger_of_the_Oozing_Hunger,11,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Guardian_of_the_Liturgy,12,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Flotsam_(level_12),12,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Ornamented_Dagger_(level_12),12,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Dagger_of_the_Fallen_Age,13,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Dagger_of_the_Golden_Age,13,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Skiver,14,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Slice,14,Daggers,Weapon,Purple,category,671053,owned
+/page/Item:Dice,14,Daggers,Weapon,Purple,category,671053,owned
+/page/Item:Fell_Shiv_(level_14),14,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Deep_Demise,15,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Moonslice,15,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Sunslice,15,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Syranian_Dagger,15,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Fell_Shiv_(level_15),15,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Lamannian_Hunting_Dagger,16,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Fell_Shiv_(level_16),16,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Flotsam_(level_16),16,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Ornamented_Dagger_(level_16),16,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Shining_Reliquary_Dagger,18,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Defiled_Reliquary_Dagger,18,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Epic_Flint,20,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Epic_Bejeweled_Letter_Opener,20,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Epic_Sworn_Silver_Dagger,20,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Epic_Ethereal_Dagger,20,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Epic_Ancient_Vulkoorim_Dagger,20,Daggers,Weapon,Purple|Red,category,671053,owned
+/page/Item:Epic_Phiarlan_Spy_Dagger,20,Daggers,Weapon,Purple|Red,category,671053,owned
+/page/Item:Epic_Goldcursed_Dagger,20,Daggers,Weapon,Red|Colorless,category,671053,owned
+/page/Item:Epic_Flotsam_(level_20),20,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Epic_Ornamented_Dagger_(level_20),20,Daggers,Weapon,Orange,category,671053,owned
+/page/Item:Epic_Cursed_Shard,21,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Thunder-Forged_Alloy_Dagger,22,Daggers,Weapon,Orange,category,671053,owned
+/page/Item:Epic_Dagger_of_Inquisition,23,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Epic_Flotsam_(level_24),24,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Epic_Ornamented_Dagger_(level_24),24,Daggers,Weapon,Orange,category,671053,owned
+/page/Item:Epic_Obsidian_Dagger,25,Daggers,Weapon,Purple,category,671053,owned
+/page/Item:Fell_Shiv_(level_25),25,Daggers,Weapon,Red,category,671053,owned socket tail
+/page/Item:Epic_Assassin%27s_Kiss,26,Daggers,Weapon,Purple,category,671053,owned
+/page/Item:Fell_Shiv_(level_26),26,Daggers,Weapon,Red,category,671053,owned socket tail
+/page/Item:Legendary_Dagger_of_the_Deep_Ones,27,Daggers,Weapon,Purple,category,671053,owned
+/page/Item:Fell_Shiv_(level_27),27,Daggers,Weapon,Red,category,671053,owned socket tail
+/page/Item:Epic_Dice,28,Daggers,Weapon,Purple,category,671053,owned
+/page/Item:Epic_Slice,28,Daggers,Weapon,Purple,category,671053,owned
+/page/Item:Legendary_Deep_Demise,28,Daggers,Weapon,Red,category,671053,owned
+"/page/Item:Pain,_the_Half_of_Whole",28,Daggers,Weapon,Purple|Red,category,671053,owned
+"/page/Item:Suffering,_the_Half_of_Whole",28,Daggers,Weapon,Orange|Red,category,671053,owned
+/page/Item:Epic_Flotsam_(level_28),28,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Epic_Ornamented_Dagger_(level_28),28,Daggers,Weapon,Orange,category,671053,owned
+/page/Item:Legendary_Moonslice,29,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Legendary_Sunslice,29,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Legendary_Dagger_of_the_Liturgist,29,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Morninglord%27s_Dagger,29,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Legendary_Syranian_Dagger,29,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Legendary_Ferrocrystal_Dagger,29,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Legendary_Flamesalt_Dagger,29,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Legendary_Greenstone_Dagger,29,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Legendary_Alchemical_Dagger,29,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Dull_Dagger,29,Daggers,Weapon,Red|Orange,category,671053,socket list hold
+/page/Item:Keeper_of_the_Crimson_Covenant,29,Daggers,Weapon,Red|Orange,category,671053,socket list hold
+"/page/Item:Raellia,_the_Frostblade",29,Daggers,Weapon,Red|Orange,category,671053,socket list hold
+/page/Item:Nightmother%27s_Dagger,29,Daggers,Weapon,Orange,category,671053,owned
+/page/Item:Legendary_Phiarlan_Spy_Dagger,30,Daggers,Weapon,Purple|Orange,category,671053,socket list hold
+/page/Item:Legendary_Goldcursed_Dagger,30,Daggers,Weapon,Red|Orange,category,671053,socket list hold
+/page/Item:Legendary_Ancient_Vulkoorim_Dagger,30,Daggers,Weapon,Purple|Red,category,671053,owned
+/page/Item:Legendary_Bejeweled_Letter_Opener,30,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Legendary_Flint,30,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Legendary_Bottle_o%27_Rum,31,Daggers,Weapon,Red,category,671053,owned socket tail
+/page/Item:Dinosaur_Bone_Dagger,31,Daggers,Weapon,Orange|Purple,category,671053,owned socket tail
+/page/Item:Attuned_Bone_Dagger,31,Daggers,Weapon,Orange|Purple,category,671053,owned socket tail
+/page/Item:Legendary_Lamannian_Hunting_Dagger,31,Daggers,Weapon,Orange|Red,category,671053,owned
+/page/Item:Legendary_Shining_Reliquary_Dagger,32,Daggers,Weapon,Orange|Purple,category,671053,owned
+/page/Item:Legendary_Defiled_Reliquary_Dagger,32,Daggers,Weapon,Orange|Purple,category,671053,owned
+/page/Item:Legendary_Flotsam_(level_32),32,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Legendary_Ornamented_Dagger_(level_32),32,Daggers,Weapon,Orange,category,671053,owned
+/page/Item:Legendary_Dagger_of_the_Fallen_Age,33,Daggers,Weapon,Orange|Purple,category,671053,owned
+/page/Item:Legendary_Dagger_of_the_Golden_Age,33,Daggers,Weapon,Orange|Purple,category,671053,owned
+/page/Item:Dagger_of_the_Undying_Age,33,Daggers,Weapon,Orange|Purple,category,671053,owned socket tail
+/page/Item:Legendary_Poniard_of_Pain,33,Daggers,Weapon,Orange|Purple,category,671053,owned
+/page/Item:Legendary_Calamitous_Dagger,34,Daggers,Weapon,Orange|Purple,category,671053,owned socket tail
+/page/Item:Legendary_Cataclysmic_Dagger,34,Daggers,Weapon,Orange|Purple,category,671053,owned socket tail
+/page/Item:Legendary_The_Dragon_Dagger,34,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Legendary_Duergarcraft_Dagger,35,Daggers,Weapon,Orange|Purple,category,671053,owned
+/page/Item:Legendary_Perfected_Dagger_of_the_Weapon_Master,35,Daggers,Weapon,Orange|Purple,category,671053,owned
+/page/Item:Legendary_Dagger_of_the_Oozing_Hunger,35,Daggers,Weapon,Orange|Purple,category,671053,owned
+/page/Item:The_Deep_Father%27s_Fang,35,Daggers,Weapon,Orange|Purple,category,671053,owned
+/page/Item:Legendary_Flotsam_(level_36),36,Daggers,Weapon,Red,category,671053,owned
+/page/Item:Legendary_Ornamented_Dagger_(level_36),36,Daggers,Weapon,Orange,category,671053,owned
+/page/Item:Acidic_Sphere,10,Orbs,Offhand,Orange,category,383631,owned
+/page/Item:Arcane_Contraption,8,Orbs,Offhand,Purple,category,383631,owned socket tail
+/page/Item:Blazing_Sun,18,Orbs,Offhand,Orange,category,383631,owned
+/page/Item:Bolt_Sphere,10,Orbs,Offhand,Orange,category,383631,owned
+"/page/Item:Brimstone,_the_Heart_of_the_Dracolich",33,Orbs,Offhand,Purple|Orange,category,383631,socket list hold
+/page/Item:Coalesced_Coinage,6,Orbs,Offhand,Purple,category,383631,owned
+/page/Item:Concentrated_Chaos,17,Orbs,Offhand,Purple,category,383631,owned socket tail
+/page/Item:Core_of_a_War_Machine,18,Orbs,Offhand,Purple,category,383631,owned
+/page/Item:Cursed_Skull,14,Orbs,Offhand,Purple,category,383631,owned
+/page/Item:Darksphere,21,Orbs,Offhand,Purple,category,383631,owned
+/page/Item:Death%27s_Anchor,8,Orbs,Offhand,Purple,category,383631,owned socket tail
+/page/Item:Death%27s_Handiwork,15,Orbs,Offhand,Orange,category,383631,owned
+/page/Item:Dinosaur_Bone_Orb,31,Orbs,Offhand,Orange|Purple,category,383631,owned socket tail
+/page/Item:Echo_of_The_Tome_of_Strahd,28,Orbs,Offhand,Orange|Purple,category,383631,owned
+/page/Item:Epic_Blazing_Sun,26,Orbs,Offhand,Orange,category,383631,owned
+/page/Item:Epic_Coalesced_Coinage,21,Orbs,Offhand,Purple,category,383631,owned
+/page/Item:Epic_Immaculate_Globe,20,Orbs,Offhand,Purple,category,383631,owned
+/page/Item:Epic_Increased_Potential,28,Orbs,Offhand,Orange,category,383631,owned
+/page/Item:Epic_The_Drowned_(level_20),20,Orbs,Offhand,Blue,category,383631,owned
+/page/Item:Epic_The_Drowned_(level_24),24,Orbs,Offhand,Blue,category,383631,owned
+/page/Item:Epic_The_Drowned_(level_28),28,Orbs,Offhand,Blue,category,383631,owned
+/page/Item:Feast_of_the_Four_Fighters_Commemorative_Cookbook,18,Orbs,Offhand,Purple,category,383631,owned
+/page/Item:Flame_Sphere,10,Orbs,Offhand,Orange,category,383631,owned
+/page/Item:Flickering_Divinity,8,Orbs,Offhand,Purple,category,383631,owned socket tail
+/page/Item:Forgotten_Tome,18,Orbs,Offhand,Purple,category,383631,owned
+/page/Item:Frostwell,8,Orbs,Offhand,Purple,category,383631,owned socket tail
+/page/Item:Glacial_Sphere,10,Orbs,Offhand,Orange,category,383631,owned
+/page/Item:Globe_of_Incandescence,21,Orbs,Offhand,Purple,category,383631,owned
+/page/Item:Golden_Orb_of_Death_(level_26),26,Orbs,Offhand,Purple|Orange,category,383631,socket list hold
+/page/Item:Golden_Orb_of_Death_(level_7),7,Orbs,Offhand,Purple|Orange,category,383631,socket list hold
+/page/Item:Hallowsphere,5,Orbs,Offhand,Purple,category,383631,owned
+/page/Item:High_Priestess%27_Focus,11,Orbs,Offhand,Purple,category,383631,owned socket tail
+/page/Item:Hyrsam%27s_Fiddle,29,Orbs,Offhand,Purple|Red,category,383631,owned
+/page/Item:Immaculate_Globe,3,Orbs,Offhand,Purple,category,383631,owned
+/page/Item:Increased_Potential,14,Orbs,Offhand,Orange,category,383631,owned
+/page/Item:Kelas%27_Volatile_Mixture,31,Orbs,Offhand,Orange|Purple,category,383631,owned
+/page/Item:Kinetic_Sphere,3,Orbs,Offhand,Purple,category,383631,owned
+/page/Item:Legendary_Acidic_Sphere,28,Orbs,Offhand,Orange,category,383631,owned
+/page/Item:Legendary_Alchemical_Orb,29,Orbs,Offhand,Red,category,383631,owned
+/page/Item:Legendary_Arcane_Contraption,34,Orbs,Offhand,Purple|Orange,category,383631,socket list hold
+/page/Item:Legendary_Bolt_Sphere,28,Orbs,Offhand,Orange,category,383631,owned
+/page/Item:Legendary_Concentrated_Chaos,29,Orbs,Offhand,Purple,category,383631,owned socket tail
+/page/Item:Legendary_Core_of_a_War_Machine,32,Orbs,Offhand,Purple|Orange,category,383631,socket list hold
+/page/Item:Legendary_Cursed_Skull,29,Orbs,Offhand,Purple,category,383631,owned
+/page/Item:Legendary_Death%27s_Anchor,34,Orbs,Offhand,Purple|Orange,category,383631,socket list hold
+/page/Item:Legendary_Death%27s_Handiwork,29,Orbs,Offhand,Orange,category,383631,owned
+/page/Item:Legendary_Feast_of_the_Four_Fighters_Commemorative_Cookbook,32,Orbs,Offhand,Purple|Orange,category,383631,socket list hold
+/page/Item:Legendary_Flame_Sphere,28,Orbs,Offhand,Orange,category,383631,owned
+/page/Item:Legendary_Flickering_Divinity,34,Orbs,Offhand,Purple|Orange,category,383631,socket list hold
+/page/Item:Legendary_Forgotten_Tome,32,Orbs,Offhand,Purple|Orange,category,383631,socket list hold
+/page/Item:Legendary_Frostwell,34,Orbs,Offhand,Purple|Orange,category,383631,socket list hold
+/page/Item:Legendary_Glacial_Sphere,28,Orbs,Offhand,Orange,category,383631,owned
+/page/Item:Legendary_Hallowsphere,29,Orbs,Offhand,Purple,category,383631,owned
+/page/Item:Legendary_High_Priestess%27_Focus,35,Orbs,Offhand,Purple|Orange,category,383631,socket list hold
+/page/Item:Legendary_Immaculate_Globe,30,Orbs,Offhand,Purple,category,383631,owned
+/page/Item:Legendary_Kinetic_Sphere,29,Orbs,Offhand,Purple,category,383631,owned
+/page/Item:Legendary_Liturgy_of_the_Dark_Six,32,Orbs,Offhand,Purple|Orange,category,383631,socket list hold
+/page/Item:Legendary_Mutilator_of_Minds,28,Orbs,Offhand,Orange,category,383631,owned socket tail
+/page/Item:Legendary_Powder-Packed_Barrel,31,Orbs,Offhand,Purple,category,383631,owned
+/page/Item:Legendary_Resplendant_Fury,29,Orbs,Offhand,Purple,category,383631,owned socket tail
+/page/Item:Legendary_Solid_Sound,29,Orbs,Offhand,Purple,category,383631,owned socket tail
+/page/Item:Legendary_Sporesphere,35,Orbs,Offhand,Purple|Orange,category,383631,socket list hold
+/page/Item:Legendary_Stygian_Wrath,29,Orbs,Offhand,Purple,category,383631,owned socket tail
+/page/Item:Legendary_The_Binding_of_the_Blood,32,Orbs,Offhand,Purple|Orange,category,383631,socket list hold
+/page/Item:Legendary_The_Cold_of_Night,33,Orbs,Offhand,Purple|Orange,category,383631,socket list hold
+/page/Item:Legendary_The_Drowned_(level_32),32,Orbs,Offhand,Blue,category,383631,owned
+/page/Item:Legendary_The_Drowned_(level_36),36,Orbs,Offhand,Blue,category,383631,owned
+/page/Item:Liturgy_of_the_Dark_Six,18,Orbs,Offhand,Purple,category,383631,owned
+/page/Item:Madstone_Skull_(level_12),12,Orbs,Offhand,Blue|Colorless,category,383631,owned
+/page/Item:Madstone_Skull_(level_13),13,Orbs,Offhand,Blue|Yellow,category,383631,socket list hold
+/page/Item:Madstone_Skull_(level_14),14,Orbs,Offhand,Purple|Yellow,category,383631,owned
+/page/Item:Madstone_Skull_(level_23),23,Orbs,Offhand,Purple|Yellow,category,383631,owned
+/page/Item:Madstone_Skull_(level_24),24,Orbs,Offhand,Purple|Orange,category,383631,socket list hold
+/page/Item:Madstone_Skull_(level_25),25,Orbs,Offhand,Purple|Orange,category,383631,socket list hold
+/page/Item:Mutilator_of_Minds,8,Orbs,Offhand,Orange,category,383631,owned socket tail
+/page/Item:Mythic_Blazing_Sun,26,Orbs,Offhand,Orange,category,383631,owned
+/page/Item:Nether_Orb_(level_17),17,Orbs,Offhand,Red,category,383631,owned socket tail
+/page/Item:Nether_Orb_(level_18),18,Orbs,Offhand,Red,category,383631,owned socket tail
+/page/Item:Nether_Orb_(level_19),19,Orbs,Offhand,Red,category,383631,owned socket tail
+/page/Item:Nether_Orb_(level_26),26,Orbs,Offhand,Red,category,383631,owned socket tail
+/page/Item:Nether_Orb_(level_27),27,Orbs,Offhand,Red,category,383631,owned socket tail
+/page/Item:Nether_Orb_(level_28),28,Orbs,Offhand,Red,category,383631,owned socket tail
+/page/Item:Orb_of_Acid,21,Orbs,Offhand,Purple,category,383631,owned
+/page/Item:Orb_of_Electricity,21,Orbs,Offhand,Purple,category,383631,owned
+/page/Item:Orb_of_Flame,21,Orbs,Offhand,Purple,category,383631,owned
+/page/Item:Orb_of_Frost,21,Orbs,Offhand,Purple,category,383631,owned
+/page/Item:Orb_of_Many_Charts,4,Orbs,Offhand,Orange,category,383631,owned
+/page/Item:Powder-Packed_Barrel,7,Orbs,Offhand,Purple,category,383631,owned
+/page/Item:Resplendant_Fury,15,Orbs,Offhand,Purple,category,383631,owned socket tail
+/page/Item:Solid_Sound,17,Orbs,Offhand,Purple,category,383631,owned socket tail
+/page/Item:Sphere_of_Waves,28,Orbs,Offhand,Purple|Orange,category,383631,socket list hold
+/page/Item:Sporesphere,11,Orbs,Offhand,Purple,category,383631,owned socket tail
+/page/Item:Stygian_Wrath,15,Orbs,Offhand,Purple,category,383631,owned socket tail
+/page/Item:The_Binding_of_the_Blood,18,Orbs,Offhand,Purple,category,383631,owned
+/page/Item:The_Butcher%27s_Mind,35,Orbs,Offhand,Orange|Purple,category,383631,owned socket tail
+/page/Item:The_Cold_of_Night,4,Orbs,Offhand,Purple,category,383631,owned
+/page/Item:The_Drowned_(level_12),12,Orbs,Offhand,Blue,category,383631,owned
+/page/Item:The_Drowned_(level_16),16,Orbs,Offhand,Blue,category,383631,owned
+/page/Item:The_Drowned_(level_4),4,Orbs,Offhand,Blue,category,383631,owned
+/page/Item:The_Drowned_(level_8),8,Orbs,Offhand,Blue,category,383631,owned
+/page/Item:The_Heart_of_the_Prince,29,Orbs,Offhand,Purple,category,383631,owned
+/page/Item:The_Legendary_Mistfallen,29,Orbs,Offhand,Purple,category,383631,owned
+/page/Item:The_Mistfallen,10,Orbs,Offhand,Purple,category,383631,owned
+/page/Item:The_Unspeakable_Power,35,Orbs,Offhand,Orange|Purple,category,383631,owned socket tail
+/page/Item:Thunder-Forged_Orb,22,Orbs,Offhand,Orange,category,383631,owned
+/page/Item:Eternal_Rest,2,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Weeping_Handwraps,2,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Ethereal_Handwraps,2,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Sworn_Silver_Handwraps,2,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Crocodile_Maw,3,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Ferrocrystal_Handwraps,5,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Flamesalt_Handwraps,5,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Fanged_Wraps,6,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Devotion_(Handwraps),6,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Skin_of_the_Mockery,8,Handwraps,Weapon,Red|Orange,category,670930,socket list hold
+/page/Item:Devout_Handwraps,8,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Fernian_Wraps,8,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Calamitous_Handwraps,8,Handwraps,Weapon,Red,category,670930,owned socket tail
+/page/Item:Macabre_Handwraps,10,Handwraps,Weapon,Orange,category,670930,owned
+/page/Item:Barovian_Handwraps,10,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Tailara%27s_Wraps,10,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Shards_of_the_Deep,11,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Duergarcraft_Handwraps,11,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Handwraps_of_the_Oozing_Hunger,11,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Vampiric_Stonedust_Wraps,12,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Vengeful_Stonedust_Wraps,12,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Crippling_Stonedust_Wraps,12,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Maiming_Stonedust_Wraps,12,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Adamantine_Knuckles_(level_12),12,Handwraps,Weapon,Red|Orange,category,670930,socket list hold
+/page/Item:Scraps_of_Enlightenment,13,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Handwraps_of_the_Fallen_Age,13,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Handwraps_of_the_Golden_Age,13,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Adamantine_Knuckles_(level_13),13,Handwraps,Weapon,Red|Orange,category,670930,socket list hold
+/page/Item:Locked_and_Loaded,14,Handwraps,Weapon,Orange,category,670930,owned
+/page/Item:Adamantine_Knuckles_(level_14),14,Handwraps,Weapon,Red|Orange,category,670930,socket list hold
+/page/Item:Dwarven_Brawler%27s_Wraps,15,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Platinum_Knuckles,15,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Syranian_Handwraps,15,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Hunter%27s_Wraps,15,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Bladed_Handwraps,16,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Tatterchain,17,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Thunder_and_Lightning_(level_17),17,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Shining_Reliquary_Handwraps,18,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Defiled_Reliquary_Handwraps,18,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Thunder_and_Lightning_(level_18),18,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Thunder_and_Lightning_(level_19),19,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Epic_Sworn_Silver_Handwraps,20,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Epic_Ethereal_Handwraps,20,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Epic_Crocodile_Maw,20,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Thunder-Forged_Handwraps,22,Handwraps,Weapon,Orange,category,670930,owned
+/page/Item:Epic_Eternal_Rest,23,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Adamantine_Knuckles_(level_23),23,Handwraps,Weapon,Red|Orange|Purple,category,670930,socket list hold
+/page/Item:Adamantine_Knuckles_(level_24),24,Handwraps,Weapon,Red|Orange|Purple,category,670930,socket list hold
+/page/Item:Epic_Devotion,25,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Adamantine_Knuckles_(level_25),25,Handwraps,Weapon,Red|Orange|Purple,category,670930,socket list hold
+/page/Item:Thunder_and_Lightning_(level_26),26,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Storm%27s_Harness,27,Handwraps,Weapon,Red|Orange,category,670930,socket list hold
+/page/Item:Thunder_and_Lightning_(level_27),27,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Epic_Scraps_of_Enlightenment,28,Handwraps,Weapon,Purple,category,670930,owned
+/page/Item:Epic_Locked_and_Loaded,28,Handwraps,Weapon,Orange,category,670930,owned
+/page/Item:Legendary_Dwarven_Brawler%27s_Wraps,28,Handwraps,Weapon,Red,category,670930,owned
+"/page/Item:Duality,_The_Moral_Compass",28,Handwraps,Weapon,Red|Orange,category,670930,socket list hold
+/page/Item:Thunder_and_Lightning_(level_28),28,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Fetters_of_the_Forgewraith,29,Handwraps,Weapon,Red,category,670930,owned socket tail
+/page/Item:Legendary_Platinum_Knuckles,29,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Legendary_Tatterchain,29,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Morninglord%27s_Handwraps,29,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Legendary_Syranian_Handwraps,29,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Legendary_Ferrocrystal_Handwraps,29,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Legendary_Flamesalt_Handwraps,29,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Handwraps_of_the_Hound,29,Handwraps,Weapon,Red|Orange,category,670930,socket list hold
+/page/Item:Nightmother%27s_Handwraps,29,Handwraps,Weapon,Orange,category,670930,owned
+/page/Item:Legendary_Crocodile_Maw,30,Handwraps,Weapon,Red,category,670930,owned
+/page/Item:Legendary_Bladed_Handwraps,31,Handwraps,Weapon,Red|Purple,category,670930,socket list hold
+/page/Item:Legendary_Stonedust_Handwraps,31,Handwraps,Weapon,Red|Purple,category,670930,socket list hold
+/page/Item:Legendary_Vampiric_Stonedust_Wraps,31,Handwraps,Weapon,Red|Purple,category,670930,socket list hold
+/page/Item:Legendary_Crippling_Stonedust_Wraps,31,Handwraps,Weapon,Red|Purple,category,670930,socket list hold
+/page/Item:Legendary_Maiming_Stonedust_Wraps,31,Handwraps,Weapon,Red|Purple,category,670930,socket list hold
+/page/Item:Legendary_Vengeful_Stonedust_Wraps,31,Handwraps,Weapon,Red|Purple,category,670930,socket list hold
+/page/Item:Dinosaur_Bone_Handwraps,31,Handwraps,Weapon,Orange|Purple,category,670930,owned socket tail
+/page/Item:Attuned_Bone_Handwraps,31,Handwraps,Weapon,Orange|Purple,category,670930,owned socket tail
+/page/Item:Legendary_Shining_Reliquary_Handwraps,32,Handwraps,Weapon,Orange|Purple,category,670930,owned
+/page/Item:The_Claws_of_the_Balor,32,Handwraps,Weapon,Orange|Purple,category,670930,owned
+/page/Item:Legendary_Defiled_Reliquary_Handwraps,32,Handwraps,Weapon,Orange|Purple,category,670930,owned
+/page/Item:Legendary_Handwraps_of_the_Fallen_Age,33,Handwraps,Weapon,Orange|Purple,category,670930,owned
+/page/Item:Legendary_Handwraps_of_the_Golden_Age,33,Handwraps,Weapon,Orange|Purple,category,670930,owned
+/page/Item:Handwraps_of_the_Undying_Age,33,Handwraps,Weapon,Orange|Purple,category,670930,owned socket tail
+"/page/Item:Collision,_the_Unstoppable_Arcana",33,Handwraps,Weapon,Orange|Purple,category,670930,owned socket tail
+"/page/Item:Kinesis,_the_Hidden_Force",33,Handwraps,Weapon,Orange|Purple,category,670930,owned socket tail
+/page/Item:Legendary_Calamitous_Handwraps,34,Handwraps,Weapon,Orange|Purple,category,670930,owned socket tail
+/page/Item:Legendary_Cataclysmic_Handwraps,34,Handwraps,Weapon,Orange|Purple,category,670930,owned socket tail
+/page/Item:Legendary_Tailara%27s_Wraps,34,Handwraps,Weapon,Orange|Purple,category,670930,owned
+/page/Item:Legendary_Duergarcraft_Handwraps,35,Handwraps,Weapon,Orange|Purple,category,670930,owned
+/page/Item:Legendary_Shards_of_the_Deep,35,Handwraps,Weapon,Orange|Purple,category,670930,owned
+/page/Item:Legendary_Handwraps_of_the_Oozing_Hunger,35,Handwraps,Weapon,Orange|Purple,category,670930,owned
+/page/Item:Aegis_of_Flame,16,Large shields,Offhand,Purple|Colorless,category,326875,owned
+/page/Item:Alveo,8,Large shields,Offhand,Purple,category,326875,owned
+/page/Item:Arrondi,14,Large shields,Offhand,Purple,category,326875,owned
+/page/Item:Artemist%27s_Aegis_(level_10),10,Large shields,Offhand,Purple,category,326875,owned
+/page/Item:Artemist%27s_Aegis_(level_15),15,Large shields,Offhand,Purple,category,326875,owned
+/page/Item:Artemist%27s_Aegis_(level_20),20,Large shields,Offhand,Purple,category,326875,owned
+/page/Item:Artemist%27s_Aegis_(level_25),25,Large shields,Offhand,Purple,category,326875,owned
+/page/Item:Artemist%27s_Aegis_(level_30),30,Large shields,Offhand,Purple,category,326875,owned
+/page/Item:Artemist%27s_Aegis_(level_5),5,Large shields,Offhand,Purple,category,326875,owned
+/page/Item:Azure_Rotella,18,Large shields,Offhand,Red,category,326875,owned
+/page/Item:Bijio,14,Large shields,Offhand,Purple,category,326875,owned
+/page/Item:Blood%27s_Bellows,16,Large shields,Offhand,Purple|Colorless,category,326875,owned
+/page/Item:Breaker_of_Bodies,8,Large shields,Offhand,Purple,category,326875,owned socket tail
+/page/Item:Bulwark_of_the_Storm%27s_Fist_(level_12),12,Large shields,Offhand,Colorless,category,326875,owned
+/page/Item:Bulwark_of_the_Storm%27s_Fist_(level_13),13,Large shields,Offhand,Colorless,category,326875,owned
+/page/Item:Bulwark_of_the_Storm%27s_Fist_(level_14),14,Large shields,Offhand,Purple,category,326875,owned
+/page/Item:Bulwark_of_the_Storm%27s_Fist_(level_23),23,Large shields,Offhand,Purple|Colorless,category,326875,owned
+/page/Item:Bulwark_of_the_Storm%27s_Fist_(level_24),24,Large shields,Offhand,Purple|Colorless,category,326875,owned
+/page/Item:Bulwark_of_the_Storm%27s_Fist_(level_25),25,Large shields,Offhand,Purple|Blue,category,326875,owned
+/page/Item:Carved_Bone_Shield,12,Large shields,Offhand,Purple,category,326875,owned
+/page/Item:Cataclysmic_Large_Shield,8,Large shields,Offhand,Red,category,326875,owned socket tail
+/page/Item:Champion_of_the_Twins,29,Large shields,Offhand,Purple|Blue,category,326875,owned
+"/page/Item:Colossus,_the_Breaking_Wall",32,Large shields,Offhand,Purple|Orange,category,326875,socket list hold
+/page/Item:Coronation_Shield,10,Large shields,Offhand,Blue,category,326875,owned
+/page/Item:Crystalline_Ward,15,Large shields,Offhand,Blue,category,326875,owned
+/page/Item:Dalorent%27s_Seal,10,Large shields,Offhand,Purple,category,326875,owned
+/page/Item:Death%27s_Door,14,Large shields,Offhand,Purple,category,326875,owned
+/page/Item:Defiled_Azure_Rotella,18,Large shields,Offhand,Red,category,326875,owned
+/page/Item:Demon%27s_Door,11,Large shields,Offhand,Red,category,326875,owned
+/page/Item:Dethek_Runestone,26,Large shields,Offhand,Purple,category,326875,owned
+/page/Item:Devil%27s_Defense,27,Large shields,Offhand,Red|Purple,category,326875,socket list hold
+/page/Item:Dhakaani_Shield,2,Large shields,Offhand,Blue,category,326875,owned
+/page/Item:Dinosaur_Bone_Large_Shield,31,Large shields,Offhand,Orange|Purple,category,326875,owned socket tail
+/page/Item:Duergarcraft_Large_Shield,11,Large shields,Offhand,Red,category,326875,owned
+/page/Item:Epic_Coronation_Shield,20,Large shields,Offhand,Blue|Purple,category,326875,socket list hold
+/page/Item:Epic_Kundarak_Warding_Shield,20,Large shields,Offhand,Blue|Purple,category,326875,socket list hold
+/page/Item:Epic_Saltiron_Targe,20,Large shields,Offhand,Red,category,326875,owned
+/page/Item:Epic_Sanctuary,23,Large shields,Offhand,Purple,category,326875,owned
+/page/Item:Epic_Shield_of_Tireless_Aid,28,Large shields,Offhand,Green,category,326875,owned
+/page/Item:Epic_Shield_of_the_Scorpion,20,Large shields,Offhand,Blue|Purple,category,326875,socket list hold
+/page/Item:Epic_Ward_of_Undeath,20,Large shields,Offhand,Red|Blue,category,326875,owned
+/page/Item:Epic_Wrath_of_Siberys,25,Large shields,Offhand,Purple,category,326875,owned
+/page/Item:Fanion,14,Large shields,Offhand,Purple,category,326875,owned
+/page/Item:Ferrocrystal_Shield,5,Large shields,Offhand,Red,category,326875,owned
+/page/Item:Focal_Point,21,Large shields,Offhand,Blue,category,326875,owned
+/page/Item:Frostforged_Large_Shield,8,Large shields,Offhand,Red,category,326875,owned socket tail
+/page/Item:Giant%27s_Platter,14,Large shields,Offhand,Purple,category,326875,owned
+/page/Item:Glory%27s_Guard,1,Large shields,Offhand,Blue,category,326875,owned
+/page/Item:Interogator%27s_Shield,2,Large shields,Offhand,Colorless,category,326875,owned
+/page/Item:Large_Shield_of_the_Fallen_Age,13,Large shields,Offhand,Red,category,326875,owned
+/page/Item:Large_Shield_of_the_Golden_Age,13,Large shields,Offhand,Red,category,326875,owned
+/page/Item:Large_Shield_of_the_Oozing_Hunger,11,Large shields,Offhand,Red,category,326875,owned
+/page/Item:Legendary_Alchemical_Large_Shield,29,Large shields,Offhand,Red,category,326875,owned
+/page/Item:Legendary_Azure_Rotella,32,Large shields,Offhand,Purple|Orange,category,326875,socket list hold
+/page/Item:Legendary_Breaker_of_Bodies,28,Large shields,Offhand,Purple,category,326875,owned socket tail
+/page/Item:Legendary_Cataclysmic_Large_Shield,34,Large shields,Offhand,Purple|Orange,category,326875,socket list hold
+/page/Item:Legendary_Coronation_Shield,30,Large shields,Offhand,Blue|Purple,category,326875,socket list hold
+/page/Item:Legendary_Crystalline_Ward,29,Large shields,Offhand,Blue,category,326875,owned
+/page/Item:Legendary_Defiled_Azure_Rotella,32,Large shields,Offhand,Purple|Orange,category,326875,socket list hold
+/page/Item:Legendary_Demon%27s_Door,35,Large shields,Offhand,Orange|Purple,category,326875,owned
+/page/Item:Legendary_Duergarcraft_Large_Shield,35,Large shields,Offhand,Purple|Orange,category,326875,socket list hold
+/page/Item:Legendary_Ferrocrystal_Shield,29,Large shields,Offhand,Purple,category,326875,owned
+/page/Item:Legendary_Frostforged_Large_Shield,34,Large shields,Offhand,Purple|Orange,category,326875,socket list hold
+/page/Item:Legendary_Giant%27s_Platter,29,Large shields,Offhand,Purple,category,326875,owned
+/page/Item:Legendary_Kundarak_Warding_Shield,30,Large shields,Offhand,Blue|Purple,category,326875,socket list hold
+/page/Item:Legendary_Large_Shield_of_the_Fallen_Age,33,Large shields,Offhand,Purple|Orange,category,326875,socket list hold
+/page/Item:Legendary_Large_Shield_of_the_Golden_Age,33,Large shields,Offhand,Purple|Orange,category,326875,socket list hold
+/page/Item:Legendary_Large_Shield_of_the_Oozing_Hunger,35,Large shields,Offhand,Purple|Orange,category,326875,socket list hold
+/page/Item:Legendary_Saltiron_Targe,30,Large shields,Offhand,Red,category,326875,owned
+/page/Item:Legendary_Shield_of_Reflecting,31,Large shields,Offhand,Blue|Purple,category,326875,socket list hold
+/page/Item:Legendary_Shield_of_the_Scorpion,30,Large shields,Offhand,Blue|Purple,category,326875,socket list hold
+/page/Item:Legendary_Ward_of_Undeath,30,Large shields,Offhand,Red|Blue,category,326875,owned
+/page/Item:Legendary_Wreckage_of_the_Beachcomber,31,Large shields,Offhand,Red,category,326875,owned
+/page/Item:Nightforge_Aegis,8,Large shields,Offhand,Purple|Colorless,category,326875,owned
+/page/Item:Ooze_Guard,2,Large shields,Offhand,Blue,category,326875,owned
+"/page/Item:Palisade,_the_Ward_of_Karliath",33,Large shields,Offhand,Purple|Orange,category,326875,socket list hold
+/page/Item:Saltiron_Targe,3,Large shields,Offhand,Red,category,326875,owned
+/page/Item:Sanctuary,2,Large shields,Offhand,Purple,category,326875,owned
+/page/Item:Shield_of_Tireless_Aid,13,Large shields,Offhand,Yellow,category,326875,owned
+/page/Item:Shield_of_the_Scorpion,10,Large shields,Offhand,Blue,category,326875,owned
+/page/Item:Sorrel,14,Large shields,Offhand,Purple,category,326875,owned
+/page/Item:Talon,14,Large shields,Offhand,Purple,category,326875,owned
+/page/Item:The_Best_Defense,10,Large shields,Offhand,Purple,category,326875,owned
+/page/Item:The_Legendary_Best_Defense,29,Large shields,Offhand,Purple,category,326875,owned
+/page/Item:The_Vengeance_Manifest,34,Large shields,Offhand,Purple|Orange,category,326875,socket list hold
+/page/Item:Vengeful_Calamity,29,Large shields,Offhand,Purple|Blue,category,326875,owned
+/page/Item:Ward_of_Undeath,10,Large shields,Offhand,Red,category,326875,owned
+/page/Item:Wharfrat%27s_Plank,8,Large shields,Offhand,Purple|Colorless,category,326875,owned
+/page/Item:Wrath_of_Siberys,6,Large shields,Offhand,Purple,category,326875,owned
+/page/Item:Wreckage_of_the_Beachcomber,7,Large shields,Offhand,Red,category,326875,owned
+/page/Item:Arcing_Sky_(level_23),23,Rune Arms,Offhand,Yellow|Colorless,category,622595,owned
+/page/Item:Arcing_Sky_(level_24),24,Rune Arms,Offhand,Green|Colorless,category,622595,owned
+/page/Item:Arcing_Sky_(level_25),25,Rune Arms,Offhand,Green|Yellow,category,622595,owned
+/page/Item:Arm_of_the_Archons,13,Rune Arms,Offhand,Green,category,622595,owned
+/page/Item:Blight_Inferno,10,Rune Arms,Offhand,Green,category,622595,owned
+/page/Item:Breaking_the_Bank,15,Rune Arms,Offhand,Green,category,622595,owned
+/page/Item:Chill_of_Winter_(level_23),23,Rune Arms,Offhand,Yellow|Colorless,category,622595,owned
+/page/Item:Chill_of_Winter_(level_24),24,Rune Arms,Offhand,Green|Colorless,category,622595,owned
+/page/Item:Chill_of_Winter_(level_25),25,Rune Arms,Offhand,Green|Yellow,category,622595,owned
+/page/Item:Dinosaur_Bone_Runearm,31,Rune Arms,Offhand,Green|Yellow,category,622595,owned socket tail
+/page/Item:Driftwood,29,Rune Arms,Offhand,Green|Yellow,category,622595,owned
+/page/Item:Echoes_of_Night,4,Rune Arms,Offhand,Green,category,622595,owned
+/page/Item:Envenomed_Craft,11,Rune Arms,Offhand,Green,category,622595,owned socket tail
+/page/Item:Epic_Arm_of_the_Archons,28,Rune Arms,Offhand,Green,category,622595,owned
+/page/Item:Epic_Resplendence,26,Rune Arms,Offhand,Yellow,category,622595,owned
+/page/Item:Epic_Whirling_Words,27,Rune Arms,Offhand,Green,category,622595,owned
+/page/Item:Forge%27s_Flame,11,Rune Arms,Offhand,Green,category,622595,owned socket tail
+/page/Item:Frozen_Contraption,8,Rune Arms,Offhand,Green,category,622595,owned socket tail
+/page/Item:Glass_Cannon,24,Rune Arms,Offhand,Green,category,622595,owned
+/page/Item:Glass_Cannon_(legacy)_(tier_3),24,Rune Arms,Offhand,Yellow,category,622595,owned
+/page/Item:Legendary_Blight_Inferno,29,Rune Arms,Offhand,Green,category,622595,owned
+/page/Item:Legendary_Breaking_the_Bank,29,Rune Arms,Offhand,Green,category,622595,owned
+/page/Item:Legendary_Echoes_of_Night,33,Rune Arms,Offhand,Green|Yellow,category,622595,owned
+/page/Item:Legendary_Envenomed_Craft,35,Rune Arms,Offhand,Green|Yellow,category,622595,owned socket tail
+/page/Item:Legendary_Forge%27s_Flame,35,Rune Arms,Offhand,Green|Yellow,category,622595,owned socket tail
+/page/Item:Legendary_Frozen_Contraption,34,Rune Arms,Offhand,Green|Yellow,category,622595,owned socket tail
+/page/Item:Legendary_Lucid_Dreams,29,Rune Arms,Offhand,Green,category,622595,owned
+/page/Item:Legendary_Necronomicannon,29,Rune Arms,Offhand,Green,category,622595,owned
+/page/Item:Legendary_Ol%27_Ironsides,31,Rune Arms,Offhand,Green|Yellow,category,622595,owned
+/page/Item:Legendary_Prototype_I:_Siren_Test,32,Rune Arms,Offhand,Green|Yellow,category,622595,owned
+/page/Item:Legendary_Prototype_II:_Cooling_Mechanism,32,Rune Arms,Offhand,Green|Yellow,category,622595,owned
+/page/Item:Legendary_Prototype_III:_Propulsion_Module,32,Rune Arms,Offhand,Green|Yellow,category,622595,owned
+/page/Item:Legendary_Prototype_IV:_Discharge_System,32,Rune Arms,Offhand,Green|Yellow,category,622595,owned
+/page/Item:Legendary_Prototype_V:_Byproduct_Disposal,32,Rune Arms,Offhand,Green|Yellow,category,622595,owned
+/page/Item:Legendary_Prototype_VI:_Impact_Redistributor,32,Rune Arms,Offhand,Green|Yellow,category,622595,owned
+/page/Item:Legendary_Prototype_VII:_Flash_Transferal,32,Rune Arms,Offhand,Green|Yellow,category,622595,owned
+/page/Item:Legendary_Quarantine,29,Rune Arms,Offhand,Green,category,622595,owned
+/page/Item:Legendary_Rune_Arm_of_Nature%27s_Wrath,33,Rune Arms,Offhand,Green|Yellow,category,622595,owned
+/page/Item:Legendary_Rune_Arm_of_the_Great_Decay,33,Rune Arms,Offhand,Green|Yellow,category,622595,owned
+/page/Item:Legendary_Suppressive_Fire,29,Rune Arms,Offhand,Green,category,622595,owned
+/page/Item:Legendary_Toven%27s_Hammer,29,Rune Arms,Offhand,Green,category,622595,owned
+/page/Item:Legendary_Trial_by_Fire,31,Rune Arms,Offhand,Green|Yellow,category,622595,owned
+/page/Item:Legendary_Unbridled_Power,34,Rune Arms,Offhand,Green|Yellow,category,622595,owned socket tail
+/page/Item:Machination_of_Madness,27,Rune Arms,Offhand,Yellow|Green,category,622595,socket list hold
+/page/Item:Necronomicannon,5,Rune Arms,Offhand,Green,category,622595,owned
+/page/Item:Ol%27_Ironsides,7,Rune Arms,Offhand,Green,category,622595,owned socket tail
+/page/Item:Prototype_I:_Siren_Test,18,Rune Arms,Offhand,Green,category,622595,owned
+/page/Item:Prototype_II:_Cooling_Mechanism,18,Rune Arms,Offhand,Green,category,622595,owned
+/page/Item:Prototype_III:_Propulsion_Module,18,Rune Arms,Offhand,Green,category,622595,owned
+/page/Item:Prototype_IV:_Discharge_System,18,Rune Arms,Offhand,Green,category,622595,owned
+/page/Item:Prototype_V:_Byproduct_Disposal,18,Rune Arms,Offhand,Green,category,622595,owned
+/page/Item:Prototype_VI:_Impact_Redistributor,18,Rune Arms,Offhand,Green,category,622595,owned
+/page/Item:Prototype_VII:_Flash_Transferal,18,Rune Arms,Offhand,Green,category,622595,owned
+/page/Item:Quarantine,14,Rune Arms,Offhand,Green,category,622595,owned
+/page/Item:Resplendence,18,Rune Arms,Offhand,Yellow,category,622595,owned
+/page/Item:Rune_Arm_of_Nature%27s_Wrath,13,Rune Arms,Offhand,Green,category,622595,owned
+/page/Item:Rune_Arm_of_the_Great_Decay,13,Rune Arms,Offhand,Green,category,622595,owned
+"/page/Item:Sir_Squilliam_III,_Esq.",3,Rune Arms,Offhand,Green,category,622595,owned
+"/page/Item:Sir_Squilliam_IV,_Esq.",20,Rune Arms,Offhand,Green|Yellow,category,622595,owned
+"/page/Item:Sir_Squilliam_V,_Esq.",30,Rune Arms,Offhand,Green|Yellow,category,622595,owned
+/page/Item:St._Mu%27Ray%27s_Fire,24,Rune Arms,Offhand,Blue,category,622595,owned
+/page/Item:Suppressive_Fire,10,Rune Arms,Offhand,Green,category,622595,owned
+/page/Item:The_Arc_Welder_(close_range),15,Rune Arms,Offhand,Green,category,622595,owned
+/page/Item:The_Arc_Welder_(long_range),15,Rune Arms,Offhand,Green,category,622595,owned
+/page/Item:The_Astral_Projector,???,Rune Arms,Offhand,Green,category,622595,unknown ML hold
+/page/Item:The_Demon_Engine,32,Rune Arms,Offhand,Green|Yellow,category,622595,owned
+/page/Item:The_Dragon_Keeper,1,Rune Arms,Offhand,Green,category,622595,owned
+/page/Item:The_Dumpster_Fire,15,Rune Arms,Offhand,Green,category,622595,owned
+/page/Item:The_Epic_Astral_Projector,???,Rune Arms,Offhand,Green,category,622595,unknown ML hold
+/page/Item:The_Legendary_Arc_Welder_(close_range),28,Rune Arms,Offhand,Green,category,622595,owned
+/page/Item:The_Legendary_Arc_Welder_(long_range),28,Rune Arms,Offhand,Green,category,622595,owned
+/page/Item:The_Legendary_Dumpster_Fire,29,Rune Arms,Offhand,Green,category,622595,owned
+/page/Item:The_Turmoil_Within_(level_23),23,Rune Arms,Offhand,Yellow|Colorless,category,622595,owned
+/page/Item:The_Turmoil_Within_(level_24),24,Rune Arms,Offhand,Green|Colorless,category,622595,owned
+/page/Item:The_Turmoil_Within_(level_25),25,Rune Arms,Offhand,Green|Yellow,category,622595,owned
+/page/Item:The_Unspeakable_Maw,35,Rune Arms,Offhand,Green|Yellow,category,622595,owned
+/page/Item:Toven%27s_Prototype,29,Rune Arms,Offhand,Green,category,622595,owned
+/page/Item:Unbridled_Power,8,Rune Arms,Offhand,Green,category,622595,owned socket tail
+/page/Item:Whirling_Words,14,Rune Arms,Offhand,Green,category,622595,owned
+/page/Item:Ethereal_Shortsword,2,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Sworn_Silver_Shortsword,2,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:The_Willbreaker,3,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Garos%27_Malice,4,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Tiefling_Assassin%27s_Blade,4,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:The_Ice_Dragon%27s_Tooth,4,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Cutthroat%27s_Smallblade_(level_4),4,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Ferrocrystal_Shortsword,5,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Flamesalt_Shortsword,5,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Gwylan%27s_Blade,6,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Sun_Blade,6,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Blade_of_the_Clouds,6,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Luck_Blade,8,Short Swords,Weapon,Red|Orange|Purple,category,706056,socket list hold
+/page/Item:Calamitous_Shortsword,8,Short Swords,Weapon,Red,category,706056,owned socket tail
+/page/Item:Cutthroat%27s_Smallblade_(level_8),8,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Sting,10,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Zephyr,10,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Barovian%27s_Shortsword,10,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Macabre_Shortsword,10,Short Swords,Weapon,Orange,category,706056,owned
+/page/Item:Null_Blade,11,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Perfected_Shortsword_of_the_Weapon_Master,11,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Duergarcraft_Shortsword,11,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Shortsword_of_the_Oozing_Hunger,11,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Vampiric_Fury_Shortsword,12,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Vengeful_Fury_Shortsword,12,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Maiming_Fury_Shortsword,12,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Crippling_Fury_Shortsword,12,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Cutthroat%27s_Smallblade_(level_12),12,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Shortsword_of_the_Fallen_Age,13,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Shortsword_of_the_Golden_Age,13,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Razorend,14,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Moonwillow,15,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Syranian_Shortsword,15,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Cutthroat%27s_Smallblade_(level_16),16,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Shining_Reliquary_Shortsword,18,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Defiled_Reliquary_Shortsword,18,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Epic_Sting,20,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Epic_Zephyr,20,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Epic_Envenomed_Blade,20,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Epic_Sworn_Silver_Shortsword,20,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Epic_Ethereal_Shortsword,20,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Epic_Garos%27_Malice,20,Short Swords,Weapon,Red|Colorless,category,706056,owned
+/page/Item:Epic_Cutthroat%27s_Smallblade_(level_20),20,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Thunder-Forged_Alloy_Shortsword,22,Short Swords,Weapon,Orange,category,706056,owned
+/page/Item:Epic_Cutthroat%27s_Smallblade_(level_24),24,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Rebellion,25,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Legendary_Blade_of_the_Clouds,27,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Echo_of_the_Sunsword,28,Short Swords,Weapon,Orange|Red,category,706056,owned
+/page/Item:Timeshard,28,Short Swords,Weapon,Red|Orange,category,706056,socket list hold
+/page/Item:Epic_Cutthroat%27s_Smallblade_(level_28),28,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:The_Broken_Blade_of_Constellation,29,Short Swords,Weapon,Red,category,706056,owned socket tail
+/page/Item:Legendary_Moonwillow,29,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:The_Legendary_Willbreaker,29,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Morninglord%27s_Shortsword,29,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Legendary_Syranian_Shortsword,29,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Legendary_Ferrocrystal_Shortsword,29,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Legendary_Alchemical_Shortsword,29,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Legendary_Flamesalt_Shortsword,29,Short Swords,Weapon,Red,category,706056,owned
+"/page/Item:Esper,_the_Shadowblade",29,Short Swords,Weapon,Red|Orange,category,706056,socket list hold
+/page/Item:Nightmother%27s_Shortsword,29,Short Swords,Weapon,Orange,category,706056,owned
+/page/Item:Legendary_Envenomed_Blade,30,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Legendary_Garos%27_Malice,30,Short Swords,Weapon,Red|Orange,category,706056,socket list hold
+/page/Item:Legendary_Sting,30,Short Swords,Weapon,Purple|Red,category,706056,owned
+/page/Item:Legendary_Zephyr,30,Short Swords,Weapon,Purple|Red,category,706056,owned
+/page/Item:Dinosaur_Bone_Shortsword,31,Short Swords,Weapon,Orange|Purple,category,706056,owned socket tail
+/page/Item:Attuned_Bone_Shortsword,31,Short Swords,Weapon,Orange|Purple,category,706056,owned socket tail
+/page/Item:Legendary_Crippling_Fury_Shortsword,31,Short Swords,Weapon,Red|Purple,category,706056,socket list hold
+/page/Item:Legendary_Maiming_Fury_Shortsword,31,Short Swords,Weapon,Red|Purple,category,706056,socket list hold
+/page/Item:Legendary_Vampiric_Fury_Shortsword,31,Short Swords,Weapon,Red|Purple,category,706056,socket list hold
+/page/Item:Legendary_Vengeful_Fury_Shortsword,31,Short Swords,Weapon,Red|Purple,category,706056,socket list hold
+/page/Item:Legendary_Shining_Reliquary_Shortsword,32,Short Swords,Weapon,Orange|Purple,category,706056,owned
+/page/Item:Legendary_Defiled_Reliquary_Shortsword,32,Short Swords,Weapon,Orange|Purple,category,706056,owned
+/page/Item:Legendary_Cutthroat%27s_Smallblade_(level_32),32,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Legendary_Shortsword_of_the_Fallen_Age,33,Short Swords,Weapon,Orange|Purple,category,706056,owned
+/page/Item:Legendary_Shortsword_of_the_Golden_Age,33,Short Swords,Weapon,Orange|Purple,category,706056,owned
+"/page/Item:Finality,_the_Fall_of_the_Sun",33,Short Swords,Weapon,Orange|Purple,category,706056,owned socket tail
+/page/Item:Shortsword_of_the_Undying_Age,33,Short Swords,Weapon,Orange|Purple,category,706056,owned socket tail
+/page/Item:Legendary_Calamitous_Shortsword,34,Short Swords,Weapon,Orange|Purple,category,706056,owned socket tail
+/page/Item:Legendary_Cataclysmic_Shortsword,34,Short Swords,Weapon,Orange|Purple,category,706056,owned socket tail
+/page/Item:Legendary_Duergarcraft_Shortsword,35,Short Swords,Weapon,Orange|Purple,category,706056,owned
+/page/Item:Legendary_Null_Blade,35,Short Swords,Weapon,Orange|Purple,category,706056,owned
+/page/Item:Legendary_Perfected_Shortsword_of_the_Weapon_Master,35,Short Swords,Weapon,Orange|Purple,category,706056,owned
+/page/Item:Legendary_Shortsword_of_the_Oozing_Hunger,35,Short Swords,Weapon,Orange|Purple,category,706056,owned
+/page/Item:Legendary_Cutthroat%27s_Smallblade_(level_36),36,Short Swords,Weapon,Red,category,706056,owned
+/page/Item:Sword_of_the_Giant_Slave-master,2,Great Swords,Weapon,Red,category,671062,owned
+/page/Item:Guardian%27s_Dagger,2,Great Swords,Weapon,Red,category,671062,owned
+/page/Item:Ethereal_Greatsword,2,Great Swords,Weapon,Red,category,671062,owned
+/page/Item:Sworn_Silver_Greatsword,2,Great Swords,Weapon,Red,category,671062,owned
+/page/Item:The_Sword_of_Snow,4,Great Swords,Weapon,Red,category,671062,owned
+/page/Item:Nightbringer%27s_Wake,4,Great Swords,Weapon,Red,category,671062,owned
+/page/Item:Ferrocrystal_Greatsword,5,Great Swords,Weapon,Red,category,671062,owned
+/page/Item:Flamesalt_Greatsword,5,Great Swords,Weapon,Red,category,671062,owned
+/page/Item:Yarkuch%27s_Greatsword,6,Great Swords,Weapon,Red,category,671062,owned
+/page/Item:Sword_of_the_Thirty,6,Great Swords,Weapon,Red,category,671062,owned
+/page/Item:Scoundrel%27s_Greatsword,6,Great Swords,Weapon,Red,category,671062,owned
+/page/Item:Greenstone_Greatsword,7,Great Swords,Weapon,Red,category,671062,owned
+/page/Item:Frostbrand,8,Great Swords,Weapon,Purple,category,671062,owned
+/page/Item:Calamitous_Greatsword,8,Great Swords,Weapon,Red,category,671062,owned socket tail
+/page/Item:Echo_of_Blackrazor,9,Great Swords,Weapon,Orange|Red,category,671062,owned
+/page/Item:Whirlwind,10,Great Swords,Weapon,Red,category,671062,owned
+/page/Item:Barovian%27s_Greatsword,10,Great Swords,Weapon,Red,category,671062,owned
+/page/Item:Macabre_Greatsword,10,Great Swords,Weapon,Orange,category,671062,owned
+/page/Item:Wave_of_Wailing,11,Great Swords,Weapon,Red,category,671062,owned
+/page/Item:Madness_of_the_Demon_Lords,11,Great Swords,Weapon,Red,category,671062,owned
+/page/Item:Duergarcraft_Greatsword,11,Great Swords,Weapon,Red,category,671062,owned
+/page/Item:Greatsword_of_the_Oozing_Hunger,11,Great Swords,Weapon,Red,category,671062,owned
+/page/Item:Atonement,12,Great Swords,Weapon,Red,category,671062,owned
+/page/Item:Vengeful_Fury_Blade,12,Great Swords,Weapon,Red,category,671062,owned
+/page/Item:Vampiric_Fury_Blade,12,Great Swords,Weapon,Red,category,671062,owned
+/page/Item:Crippling_Fury_Blade,12,Great Swords,Weapon,Red,category,671062,owned
+/page/Item:Maiming_Fury_Blade,12,Great Swords,Weapon,Red,category,671062,owned
+/page/Item:Greatsword_of_the_Fallen_Age,13,Great Swords,Weapon,Red,category,671062,owned
+/page/Item:Greatsword_of_the_Golden_Age,13,Great Swords,Weapon,Red,category,671062,owned
+/page/Item:Wave_of_Sorrow,15,Great Swords,Weapon,Red,category,671062,owned
+/page/Item:Syranian_Greatsword,15,Great Swords,Weapon,Red,category,671062,owned
+/page/Item:Shining_Reliquary_Greatsword,18,Great Swords,Weapon,Red,category,671062,owned
+/page/Item:Defiled_Reliquary_Greatsword,18,Great Swords,Weapon,Red,category,671062,owned
+/page/Item:Epic_Whirlwind,20,Great Swords,Weapon,Colorless|Red,category,671062,socket list hold
+/page/Item:Epic_Sword_of_Shadow,20,Great Swords,Weapon,Colorless|Red,category,671062,socket list hold
+/page/Item:Epic_Sworn_Silver_Greatsword,20,Great Swords,Weapon,Red,category,671062,owned
+/page/Item:Epic_Ethereal_Greatsword,20,Great Swords,Weapon,Red,category,671062,owned
+/page/Item:Thunder-Forged_Alloy_Greatsword,22,Great Swords,Weapon,Orange,category,671062,owned
+/page/Item:Hunter%27s_Slayer_(level_24),24,Great Swords,Weapon,Orange|Colorless,category,671062,owned
+/page/Item:Hunter%27s_Slayer_(level_25),25,Great Swords,Weapon,Orange|Colorless,category,671062,owned
+/page/Item:Hunter%27s_Slayer_(level_26),26,Great Swords,Weapon,Orange|Colorless,category,671062,owned
+/page/Item:Legendary_Wave_of_Sorrow,28,Great Swords,Weapon,Red,category,671062,owned
+/page/Item:Reflection_of_Blackrazor,28,Great Swords,Weapon,Red|Orange,category,671062,socket list hold
+/page/Item:Reflection_of_Angdrelve,28,Great Swords,Weapon,Red|Orange,category,671062,socket list hold
+"/page/Item:Sanctity,_the_Morninglord%27s_Keep",28,Great Swords,Weapon,Orange|Red,category,671062,owned
+/page/Item:Legendary_Echo_of_Blackrazor,29,Great Swords,Weapon,Orange|Red,category,671062,owned
+"/page/Item:Constellation,_Cursed_Blade",29,Great Swords,Weapon,Red,category,671062,owned socket tail
+/page/Item:Legendary_Syranian_Greatsword,29,Great Swords,Weapon,Red,category,671062,owned
+/page/Item:Legendary_Ferrocrystal_Greatsword,29,Great Swords,Weapon,Red,category,671062,owned
+/page/Item:Morninglord%27s_Greatsword,29,Great Swords,Weapon,Red,category,671062,owned
+/page/Item:Legendary_Greenstone_Greatsword,29,Great Swords,Weapon,Red,category,671062,owned
+/page/Item:Legendary_Flamesalt_Greatsword,29,Great Swords,Weapon,Red,category,671062,owned
+/page/Item:Eidolon_of_the_Shadow,29,Great Swords,Weapon,Red|Purple,category,671062,socket list hold
+/page/Item:Nightmother%27s_Greatsword,29,Great Swords,Weapon,Orange,category,671062,owned
+/page/Item:Legendary_Whirlwind,30,Great Swords,Weapon,Purple|Red,category,671062,owned
+/page/Item:Dinosaur_Bone_Greatsword,31,Great Swords,Weapon,Orange|Purple,category,671062,owned socket tail
+/page/Item:Attuned_Bone_Greatsword,31,Great Swords,Weapon,Orange|Purple,category,671062,owned socket tail
+/page/Item:Legendary_Maiming_Fury_Blade,31,Great Swords,Weapon,Red|Purple,category,671062,socket list hold
+/page/Item:Legendary_Crippling_Fury_Blade,31,Great Swords,Weapon,Red|Purple,category,671062,socket list hold
+/page/Item:Legendary_Vampiric_Fury_Blade,31,Great Swords,Weapon,Red|Purple,category,671062,socket list hold
+/page/Item:Legendary_Vengeful_Fury_Blade,31,Great Swords,Weapon,Red|Purple,category,671062,socket list hold
+/page/Item:Legendary_Shining_Reliquary_Greatsword,32,Great Swords,Weapon,Orange|Purple,category,671062,owned
+"/page/Item:Outburst,_the_Electric_End",32,Great Swords,Weapon,Orange|Purple,category,671062,owned
+/page/Item:Legendary_Defiled_Reliquary_Greatsword,32,Great Swords,Weapon,Orange|Purple,category,671062,owned
+/page/Item:Legendary_Greatsword_of_the_Fallen_Age,33,Great Swords,Weapon,Orange|Purple,category,671062,owned
+/page/Item:Legendary_Greatsword_of_the_Golden_Age,33,Great Swords,Weapon,Orange|Purple,category,671062,owned
+/page/Item:Greatsword_of_the_Undying_Age,33,Great Swords,Weapon,Orange|Purple,category,671062,owned socket tail
+/page/Item:Legendary_Nightbringer%27s_Wake,33,Great Swords,Weapon,Orange|Purple,category,671062,owned
+"/page/Item:Erosion,_the_Crumbling_Arcana",33,Great Swords,Weapon,Orange|Purple,category,671062,owned socket tail
+"/page/Item:Acera,_the_Dissolution_of_All",33,Great Swords,Weapon,Orange|Purple,category,671062,owned socket tail
+/page/Item:Legendary_Calamitous_Greatsword,34,Great Swords,Weapon,Orange|Purple,category,671062,owned socket tail
+/page/Item:Legendary_Cataclysmic_Greatsword,34,Great Swords,Weapon,Orange|Purple,category,671062,owned socket tail
+/page/Item:Legendary_Duergarcraft_Greatsword,35,Great Swords,Weapon,Orange|Purple,category,671062,owned
+/page/Item:Legendary_Wave_of_Wailing,35,Great Swords,Weapon,Orange|Purple,category,671062,owned
+/page/Item:Legendary_Madness_of_the_Demon_Lords,35,Great Swords,Weapon,Orange|Purple,category,671062,owned
+/page/Item:Legendary_Greatsword_of_the_Oozing_Hunger,35,Great Swords,Weapon,Orange|Purple,category,671062,owned
+/page/Item:Ethereal_Scimitar,2,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Sworn_Silver_Scimitar,2,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Lacerator,4,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:T%27Korcha_Family_Scimitar,4,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Kron%27zek%27s_Cruelty,4,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Brigand%27s_Cutlass_(level_4),4,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Ferrocrystal_Scimitar,5,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Flamesalt_Scimitar,5,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Rusted_Shamshir,6,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Scoundrel%27s_Cutlass,6,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Leopard%27s_Chill,7,Scimitars,Weapon,Purple,category,671063,owned
+/page/Item:Commodore_Alaina%27s_Cutlass,7,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Calamitous_Scimitar,8,Scimitars,Weapon,Red,category,671063,owned socket tail
+/page/Item:Brigand%27s_Cutlass_(level_8),8,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Mirage,10,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Barovian%27s_Scimitar,10,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Macabre_Scimitar,10,Scimitars,Weapon,Orange,category,671063,owned
+/page/Item:Duergarcraft_Scimitar,11,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Menzoberranzan%27s_Memory,11,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Perfected_Scimitar_of_the_Weapon_Master,11,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Scimitar_of_the_Oozing_Hunger,11,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Brigand%27s_Cutlass_(level_12),12,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Scimitar_of_the_Fallen_Age,13,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Scimitar_of_the_Golden_Age,13,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Royal_Scimitar_(level_13),13,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Vulkoor%27s_Edge,14,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Royal_Scimitar_(level_14),14,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Syranian_Scimitar,15,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Brigand%27s_Cutlass_(level_16),16,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Frostbite_Blade_(level_17),17,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Shining_Reliquary_Scimitar,18,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Defiled_Reliquary_Scimitar,18,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Frostbite_Blade_(level_18),18,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Frostbite_Blade_(level_19),19,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Epic_Mirage,20,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Epic_Cruel_Nobility,20,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Epic_Sworn_Silver_Scimitar,20,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Epic_Ethereal_Scimitar,20,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Epic_Kron%27zek%27s_Cruelty,20,Scimitars,Weapon,Red|Purple,category,671063,socket list hold
+/page/Item:Epic_Brigand%27s_Cutlass_(level_20),20,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Thunder-Forged_Alloy_Scimitar,22,Scimitars,Weapon,Orange,category,671063,owned
+/page/Item:Royal_Scimitar_(level_23),23,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Epic_Brigand%27s_Cutlass_(level_24),24,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Royal_Scimitar_(level_24),24,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Royal_Scimitar_(level_25),25,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Epic_Leopard%27s_Chill,26,Scimitars,Weapon,Purple,category,671063,owned
+/page/Item:Frostbite_Blade_(level_26),26,Scimitars,Weapon,Purple|Red,category,671063,owned
+/page/Item:Frostbite_Blade_(level_27),27,Scimitars,Weapon,Purple|Red,category,671063,owned
+/page/Item:Nightshard,28,Scimitars,Weapon,Red|Orange,category,671063,socket list hold
+/page/Item:Reflection_of_The_Frostblade,28,Scimitars,Weapon,Red|Orange,category,671063,socket list hold
+/page/Item:Epic_Brigand%27s_Cutlass_(level_28),28,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Frostbite_Blade_(level_28),28,Scimitars,Weapon,Purple|Red,category,671063,owned
+/page/Item:Legendary_Vulkoor%27s_Edge,29,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:The_Fractured_Elegance,29,Scimitars,Weapon,Red,category,671063,owned socket tail
+/page/Item:Morninglord%27s_Scimitar,29,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Legendary_Syranian_Scimitar,29,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Legendary_Ferrocrystal_Scimitar,29,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Legendary_Alchemical_Scimitar,29,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Legendary_Flamesalt_Scimitar,29,Scimitars,Weapon,Red,category,671063,owned
+"/page/Item:Valorius,_the_Flameblade",29,Scimitars,Weapon,Red|Purple,category,671063,socket list hold
+/page/Item:Nightmother%27s_Scimitar,29,Scimitars,Weapon,Orange,category,671063,owned
+/page/Item:Legendary_Cruel_Nobility,30,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Legendary_Kron%27zek%27s_Cruelty,30,Scimitars,Weapon,Red|Purple,category,671063,socket list hold
+/page/Item:Legendary_Mirage,30,Scimitars,Weapon,Purple|Red,category,671063,owned
+/page/Item:Legendary_Commodore_Alaina%27s_Cutlass,31,Scimitars,Weapon,Red,category,671063,owned socket tail
+/page/Item:Dinosaur_Bone_Scimitar,31,Scimitars,Weapon,Orange|Purple,category,671063,owned socket tail
+/page/Item:Attuned_Bone_Scimitar,31,Scimitars,Weapon,Orange|Purple,category,671063,owned socket tail
+/page/Item:Legendary_Shining_Reliquary_Scimitar,32,Scimitars,Weapon,Orange|Purple,category,671063,owned
+/page/Item:Legendary_Defiled_Reliquary_Scimitar,32,Scimitars,Weapon,Orange|Purple,category,671063,owned
+/page/Item:Legendary_Brigand%27s_Cutlass_(level_32),32,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Legendary_Scimitar_of_the_Fallen_Age,33,Scimitars,Weapon,Orange|Purple,category,671063,owned
+/page/Item:Legendary_Scimitar_of_the_Golden_Age,33,Scimitars,Weapon,Orange|Purple,category,671063,owned
+"/page/Item:Kindling,_the_Twin_Flames_of_the_City",33,Scimitars,Weapon,Orange|Purple,category,671063,owned socket tail
+/page/Item:Scimitar_of_the_Undying_Age,33,Scimitars,Weapon,Orange|Purple,category,671063,owned socket tail
+/page/Item:Legendary_Calamitous_Scimitar,34,Scimitars,Weapon,Orange|Purple,category,671063,owned socket tail
+/page/Item:Legendary_Cataclysmic_Scimitar,34,Scimitars,Weapon,Orange|Purple,category,671063,owned socket tail
+/page/Item:Legendary_Duergarcraft_Scimitar,35,Scimitars,Weapon,Orange|Purple,category,671063,owned
+/page/Item:Legendary_Menzoberranzan%27s_Memory,35,Scimitars,Weapon,Orange|Purple,category,671063,owned
+/page/Item:Legendary_Perfected_Scimitar_of_the_Weapon_Master,35,Scimitars,Weapon,Orange|Purple,category,671063,owned
+/page/Item:Legendary_Scimitar_of_the_Oozing_Hunger,35,Scimitars,Weapon,Orange|Purple,category,671063,owned
+/page/Item:Legendary_Brigand%27s_Cutlass_(level_36),36,Scimitars,Weapon,Red,category,671063,owned
+/page/Item:Ethereal_Greataxe,2,Great Axes,Weapon,Red,category,670965,owned
+/page/Item:Sworn_Silver_Greataxe,2,Great Axes,Weapon,Red,category,670965,owned
+/page/Item:Carnifex,4,Great Axes,Weapon,Orange,category,670965,owned
+/page/Item:Antique_Greataxe,4,Great Axes,Weapon,Red,category,670965,owned
+/page/Item:Hellstroke_Great_Axe,4,Great Axes,Weapon,Red,category,670965,owned
+/page/Item:Ferrocrystal_Greataxe,5,Great Axes,Weapon,Red,category,670965,owned
+/page/Item:Flamesalt_Greataxe,5,Great Axes,Weapon,Red,category,670965,owned
+/page/Item:Twinchopper,7,Great Axes,Weapon,Red,category,670965,owned
+/page/Item:Maelstrom,8,Great Axes,Weapon,Red|Purple,category,670965,socket list hold
+/page/Item:Calamitous_Greataxe,8,Great Axes,Weapon,Red,category,670965,owned socket tail
+/page/Item:Garzuul%27s_Bane,10,Great Axes,Weapon,Red,category,670965,owned
+/page/Item:Barovian%27s_Greataxe,10,Great Axes,Weapon,Red,category,670965,owned
+/page/Item:Macabre_Greataxe,10,Great Axes,Weapon,Orange,category,670965,owned
+/page/Item:Drysvayla%27s_Axe,10,Great Axes,Weapon,Red,category,670965,owned
+/page/Item:Spider%27s_Bite,11,Great Axes,Weapon,Red,category,670965,owned
+/page/Item:Perfected_Greataxe_of_the_Weapon_Master,11,Great Axes,Weapon,Red,category,670965,owned
+/page/Item:Duergarcraft_Greataxe,11,Great Axes,Weapon,Red,category,670965,owned
+/page/Item:Greataxe_of_the_Oozing_Hunger,11,Great Axes,Weapon,Red,category,670965,owned
+/page/Item:Insurrection,12,Great Axes,Weapon,Red,category,670965,owned
+/page/Item:Petrifying_War_Axe,12,Great Axes,Weapon,Red,category,670965,owned
+/page/Item:Bloody_War_Axe,12,Great Axes,Weapon,Red,category,670965,owned
+/page/Item:Infectious_War_Axe,12,Great Axes,Weapon,Red,category,670965,owned
+/page/Item:Destructive_War_Axe,12,Great Axes,Weapon,Red,category,670965,owned
+/page/Item:Great_Axe_of_the_Chained_Soldier_(level_13),13,Great Axes,Weapon,Red,category,670965,owned
+/page/Item:Riftmaker,13,Great Axes,Weapon,Orange,category,670965,owned
+/page/Item:Greataxe_of_the_Fallen_Age,13,Great Axes,Weapon,Red,category,670965,owned
+/page/Item:Greataxe_of_the_Golden_Age,13,Great Axes,Weapon,Red,category,670965,owned
+/page/Item:Great_Axe_of_the_Chained_Soldier_(level_14),14,Great Axes,Weapon,Red,category,670965,owned
+/page/Item:Syranian_Greataxe,15,Great Axes,Weapon,Red,category,670965,owned
+/page/Item:Shining_Reliquary_Greataxe,18,Great Axes,Weapon,Red,category,670965,owned
+/page/Item:Defiled_Reliquary_Greataxe,18,Great Axes,Weapon,Red,category,670965,owned
+/page/Item:Epic_Antique_Greataxe,20,Great Axes,Weapon,Red|Colorless,category,670965,owned
+/page/Item:Epic_Hellstroke_Great_Axe,20,Great Axes,Weapon,Red|Colorless,category,670965,owned
+/page/Item:Epic_Sworn_Silver_Greataxe,20,Great Axes,Weapon,Red,category,670965,owned
+/page/Item:Epic_Ethereal_Greataxe,20,Great Axes,Weapon,Red,category,670965,owned
+/page/Item:Thunder-Forged_Alloy_Greataxe,22,Great Axes,Weapon,Orange,category,670965,owned
+/page/Item:Great_Axe_of_the_Chained_Soldier_(level_23),23,Great Axes,Weapon,Red,category,670965,owned
+/page/Item:Great_Axe_of_the_Chained_Soldier_(level_24),24,Great Axes,Weapon,Red|Orange,category,670965,socket list hold
+/page/Item:Great_Axe_of_the_Chained_Soldier_(level_25),25,Great Axes,Weapon,Red|Orange,category,670965,socket list hold
+/page/Item:Epic_Carnifex,25,Great Axes,Weapon,Orange,category,670965,owned
+/page/Item:Epic_Riftmaker,28,Great Axes,Weapon,Orange,category,670965,owned
+"/page/Item:Torn,_That_Which_Renders_Despair",28,Great Axes,Weapon,Orange|Red,category,670965,owned
+"/page/Item:Baz%27Morath,_the_Curator_of_Decay",29,Great Axes,Weapon,Red,category,670965,owned socket tail
+/page/Item:The_Magmatic_Cleaver,29,Great Axes,Weapon,Red|Orange,category,670965,socket list hold
+/page/Item:Morninglord%27s_Greataxe,29,Great Axes,Weapon,Red,category,670965,owned
+/page/Item:Nightmother%27s_Greataxe,29,Great Axes,Weapon,Orange,category,670965,owned
+/page/Item:Legendary_Syranian_Greataxe,29,Great Axes,Weapon,Red,category,670965,owned
+/page/Item:Legendary_Ferrocrystal_Greataxe,29,Great Axes,Weapon,Red,category,670965,owned
+/page/Item:Legendary_Flamesalt_Greataxe,29,Great Axes,Weapon,Red,category,670965,owned
+/page/Item:Legendary_Antique_Greataxe,30,Great Axes,Weapon,Red|Orange,category,670965,socket list hold
+/page/Item:Legendary_Hellstroke_Great_Axe,30,Great Axes,Weapon,Red|Purple,category,670965,socket list hold
+/page/Item:Legendary_Twinchopper,31,Great Axes,Weapon,Red,category,670965,owned socket tail
+/page/Item:Dinosaur_Bone_Greataxe,31,Great Axes,Weapon,Orange|Purple,category,670965,owned socket tail
+/page/Item:Attuned_Bone_Greataxe,31,Great Axes,Weapon,Orange|Purple,category,670965,owned socket tail
+/page/Item:Legendary_Ogrish_War_Axe,31,Great Axes,Weapon,Red|Purple,category,670965,socket list hold
+/page/Item:Legendary_Infectious_War_Axe,31,Great Axes,Weapon,Red|Purple,category,670965,socket list hold
+/page/Item:Legendary_Bloody_War_Axe,31,Great Axes,Weapon,Red|Purple,category,670965,socket list hold
+/page/Item:Legendary_Destructive_War_Axe,31,Great Axes,Weapon,Red|Purple,category,670965,socket list hold
+/page/Item:Legendary_Petrifying_War_Axe,31,Great Axes,Weapon,Red|Purple,category,670965,socket list hold
+/page/Item:Legendary_Shining_Reliquary_Greataxe,32,Great Axes,Weapon,Orange|Purple,category,670965,owned
+/page/Item:Legendary_Defiled_Reliquary_Greataxe,32,Great Axes,Weapon,Orange|Purple,category,670965,owned
+/page/Item:Legendary_Greataxe_of_the_Fallen_Age,33,Great Axes,Weapon,Orange|Purple,category,670965,owned
+/page/Item:Legendary_Greataxe_of_the_Golden_Age,33,Great Axes,Weapon,Orange|Purple,category,670965,owned
+/page/Item:Greataxe_of_the_Undying_Age,33,Great Axes,Weapon,Orange|Purple,category,670965,owned socket tail
+"/page/Item:Arctica,_the_Mystic_Cold",33,Great Axes,Weapon,Orange|Purple,category,670965,owned socket tail
+"/page/Item:Iceshard,_the_Bitter_Bite",33,Great Axes,Weapon,Orange|Purple,category,670965,owned socket tail
+/page/Item:Legendary_Calamitous_Greataxe,34,Great Axes,Weapon,Orange|Purple,category,670965,owned socket tail
+/page/Item:Legendary_Cataclysmic_Greataxe,34,Great Axes,Weapon,Orange|Purple,category,670965,owned socket tail
+/page/Item:Legendary_Drysvayla%27s_Axe,34,Great Axes,Weapon,Orange|Purple,category,670965,owned
+/page/Item:Legendary_Duergarcraft_Greataxe,35,Great Axes,Weapon,Orange|Purple,category,670965,owned
+/page/Item:Legendary_Spider%27s_Bite,35,Great Axes,Weapon,Orange|Purple,category,670965,owned
+/page/Item:Legendary_Perfected_Greataxe_of_the_Weapon_Master,35,Great Axes,Weapon,Orange|Purple,category,670965,owned
+/page/Item:Legendary_Greataxe_of_the_Oozing_Hunger,35,Great Axes,Weapon,Orange|Purple,category,670965,owned
+/page/Item:Ethereal_Dwarven_Waraxe,2,Dwarven War Axes,Weapon,Red,category,671067,owned
+/page/Item:Sworn_Silver_Dwarven_Waraxe,2,Dwarven War Axes,Weapon,Red,category,671067,owned
+/page/Item:Copper_Dwarven_War_Axe,4,Dwarven War Axes,Weapon,Orange|Purple,category,671067,owned
+/page/Item:Ferrocrystal_Dwarven_Waraxe,5,Dwarven War Axes,Weapon,Red,category,671067,owned
+/page/Item:Flamesalt_Dwarven_Waraxe,5,Dwarven War Axes,Weapon,Red,category,671067,owned
+/page/Item:Calamitous_Dwarven_Waraxe,8,Dwarven War Axes,Weapon,Red,category,671067,owned socket tail
+/page/Item:Barovian%27s_Dwarven_Waraxe,10,Dwarven War Axes,Weapon,Red,category,671067,owned
+/page/Item:Macabre_Dwarven_Waraxe,10,Dwarven War Axes,Weapon,Orange,category,671067,owned
+/page/Item:Claws_of_Phinorae,10,Dwarven War Axes,Weapon,Red,category,671067,owned
+/page/Item:The_Heart_of_Gauntlgrym,11,Dwarven War Axes,Weapon,Red,category,671067,owned
+/page/Item:The_Iron_Tabernacle,11,Dwarven War Axes,Weapon,Red,category,671067,owned
+/page/Item:Perfected_Dwarven_Waraxe_of_the_Weapon_Master,11,Dwarven War Axes,Weapon,Red,category,671067,owned
+/page/Item:Duergarcraft_Dwarven_Waraxe,11,Dwarven War Axes,Weapon,Red,category,671067,owned
+/page/Item:Dwarven_Waraxe_of_the_Oozing_Hunger,11,Dwarven War Axes,Weapon,Red,category,671067,owned
+/page/Item:The_Mountain%27s_Fist_(level_12),12,Dwarven War Axes,Weapon,Red|Orange,category,671067,socket list hold
+/page/Item:The_Mountain%27s_Fist_(level_13),13,Dwarven War Axes,Weapon,Red|Orange,category,671067,socket list hold
+/page/Item:Dwarven_Waraxe_of_the_Fallen_Age,13,Dwarven War Axes,Weapon,Red,category,671067,owned
+/page/Item:Dwarven_Waraxe_of_the_Golden_Age,13,Dwarven War Axes,Weapon,Red,category,671067,owned
+/page/Item:Sever,14,Dwarven War Axes,Weapon,Red,category,671067,owned
+/page/Item:The_Mountain%27s_Fist_(level_14),14,Dwarven War Axes,Weapon,Red|Orange,category,671067,socket list hold
+/page/Item:Stormreach_Guardian%27s_Axe,14,Dwarven War Axes,Weapon,Red,category,671067,owned
+/page/Item:Drowhunter,15,Dwarven War Axes,Weapon,Red,category,671067,owned
+/page/Item:Syranian_Dwarven_Waraxe,15,Dwarven War Axes,Weapon,Red,category,671067,owned
+/page/Item:Shining_Reliquary_Dwarven_Waraxe,18,Dwarven War Axes,Weapon,Red,category,671067,owned
+/page/Item:Defiled_Reliquary_Dwarven_Waraxe,18,Dwarven War Axes,Weapon,Red,category,671067,owned
+/page/Item:Epic_Templar%27s_Justice,20,Dwarven War Axes,Weapon,Red,category,671067,owned
+/page/Item:Epic_Sworn_Silver_Dwarven_Waraxe,20,Dwarven War Axes,Weapon,Red,category,671067,owned
+/page/Item:Epic_Ethereal_Dwarven_Waraxe,20,Dwarven War Axes,Weapon,Red,category,671067,owned
+/page/Item:Thunder-Forged_Alloy_Dwarven_Waraxe,22,Dwarven War Axes,Weapon,Orange,category,671067,owned
+/page/Item:The_Mountain%27s_Fist_(level_23),23,Dwarven War Axes,Weapon,Red|Orange|Purple,category,671067,socket list hold
+/page/Item:The_Mountain%27s_Fist_(level_24),24,Dwarven War Axes,Weapon,Red|Orange|Purple,category,671067,socket list hold
+/page/Item:The_Mountain%27s_Fist_(level_25),25,Dwarven War Axes,Weapon,Red|Orange|Purple,category,671067,socket list hold
+/page/Item:Prison_Break_(level_27),27,Dwarven War Axes,Weapon,Red,category,671067,owned socket tail
+/page/Item:Legendary_Drowhunter,28,Dwarven War Axes,Weapon,Red,category,671067,owned
+/page/Item:Legendary_Stormreach_Guardian%27s_Axe,29,Dwarven War Axes,Weapon,Red,category,671067,owned
+"/page/Item:Hoarfrost,_Herald_of_the_Bitter_Ice",29,Dwarven War Axes,Weapon,Red,category,671067,owned socket tail
+/page/Item:The_Obsidian_Reaver,29,Dwarven War Axes,Weapon,Red|Orange,category,671067,socket list hold
+/page/Item:Morninglord%27s_Dwarven_Waraxe,29,Dwarven War Axes,Weapon,Red,category,671067,owned
+/page/Item:Nightmother%27s_Dwarven_Waraxe,29,Dwarven War Axes,Weapon,Orange,category,671067,owned
+/page/Item:Legendary_Syranian_Dwarven_Waraxe,29,Dwarven War Axes,Weapon,Red,category,671067,owned
+/page/Item:Legendary_Ferrocrystal_Dwarven_Waraxe,29,Dwarven War Axes,Weapon,Red,category,671067,owned
+/page/Item:The_Hunter%27s_Axe,29,Dwarven War Axes,Weapon,Red|Orange,category,671067,socket list hold
+/page/Item:Legendary_Flamesalt_Dwarven_Waraxe,29,Dwarven War Axes,Weapon,Red,category,671067,owned
+/page/Item:Legendary_Alchemical_Dwarven_Waraxe,29,Dwarven War Axes,Weapon,Red,category,671067,owned
+/page/Item:Legendary_Templar%27s_Justice,30,Dwarven War Axes,Weapon,Red,category,671067,owned
+/page/Item:Dinosaur_Bone_Dwarven_Waraxe,31,Dwarven War Axes,Weapon,Orange|Purple,category,671067,owned socket tail
+/page/Item:Attuned_Bone_Dwarven_Waraxe,31,Dwarven War Axes,Weapon,Orange|Purple,category,671067,owned socket tail
+/page/Item:Legendary_Shining_Reliquary_Dwarven_Waraxe,32,Dwarven War Axes,Weapon,Orange|Purple,category,671067,owned
+"/page/Item:Demise,_the_Beginning_of_the_Fall",32,Dwarven War Axes,Weapon,Orange|Purple,category,671067,owned
+/page/Item:Legendary_Defiled_Reliquary_Dwarven_Waraxe,32,Dwarven War Axes,Weapon,Orange|Purple,category,671067,owned
+/page/Item:Legendary_Dwarven_Waraxe_of_the_Fallen_Age,33,Dwarven War Axes,Weapon,Orange|Purple,category,671067,owned
+/page/Item:Legendary_Dwarven_Waraxe_of_the_Golden_Age,33,Dwarven War Axes,Weapon,Orange|Purple,category,671067,owned
+/page/Item:Dwarven_Waraxe_of_the_Undying_Age,33,Dwarven War Axes,Weapon,Orange|Purple,category,671067,owned socket tail
+/page/Item:Legendary_Calamitous_Dwarven_Waraxe,34,Dwarven War Axes,Weapon,Orange|Purple,category,671067,owned socket tail
+/page/Item:Legendary_Cataclysmic_Dwarven_Waraxe,34,Dwarven War Axes,Weapon,Orange|Purple,category,671067,owned socket tail
+/page/Item:Legendary_Claws_of_Phinorae,34,Dwarven War Axes,Weapon,Orange|Purple,category,671067,owned
+/page/Item:Legendary_Duergarcraft_Dwarven_Waraxe,35,Dwarven War Axes,Weapon,Orange|Purple,category,671067,owned
+/page/Item:The_Legendary_Heart_of_Gauntlgrym,35,Dwarven War Axes,Weapon,Orange|Purple,category,671067,owned
+/page/Item:The_Legendary_Iron_Tabernacle,35,Dwarven War Axes,Weapon,Orange|Purple,category,671067,owned
+/page/Item:Legendary_Perfected_Dwarven_Waraxe_of_the_Weapon_Master,35,Dwarven War Axes,Weapon,Orange|Purple,category,671067,owned
+/page/Item:Legendary_Dwarven_Waraxe_of_the_Oozing_Hunger,35,Dwarven War Axes,Weapon,Orange|Purple,category,671067,owned
+/page/Item:Echo_of_Heartcleaver,35,Dwarven War Axes,Weapon,Orange|Purple,category,671067,owned

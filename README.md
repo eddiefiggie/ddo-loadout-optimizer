@@ -4,6 +4,8 @@
 
 🎮 **Play it now:** https://eddiefiggie.github.io/ddo-loadout-optimizer/ · **Code:** https://github.com/eddiefiggie/ddo-loadout-optimizer
 
+Build 12052026.8 sources 1,139 fixed augment sockets across 893 weapons, large shields, orbs, and rune arms from eleven DDO Wiki equipment tables.
+
 Build 12052026.7 sources 1,271 fixed augment sockets across 813 quarterstaffs, docents, and suits of cloth, light, medium, and heavy armor from the DDO Wiki.
 
 Build 12052026.6 sources 1,044 sockets on 652 Hand, Waist, Feet, and Eye items and reconstructs 60 Slave Lords menu markers on six dual-slot Slave Lords items.
@@ -98,7 +100,7 @@ Release 12012026.4 sources 126 rune arm charge tiers from the Wiki.
 
 Release 12012026.3 extends raid exclusion to Dinosaur Bone Cloak and Helmet following an internal audit. Thanks to [Jeronimo, forum post #426](https://forums.ddo.com/index.php?threads/ddo-loadout-optimizer-your-best-in-slot-gear-proven-by-math.29709/post-465260), for the original Dinosaur Bone Runearm reproduction.
 
-**Current build:** 12052026.7 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
+**Current build:** 12052026.8 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
 
 
 ---
