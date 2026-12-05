@@ -254,3 +254,9 @@ The item-level revisions below are also the exact independently harvested revisi
 | [Steps’ Lenses 635051](https://ddowiki.com/index.php?oldid=635051) | None, Jewelry/Goggles, Eye | Forbidden Knowledge, Legendary Forbidden Knowledge |
 
 Steps’ Lenses lists Hidden Hand Secret Visibility before both memberships. Its enchantment remains separate.
+
+### Additional tier and flag definitions
+
+[Named item sets, revision 739434](https://ddowiki.com/index.php?title=Named_item_sets&oldid=739434) gives all six Eminence of Spring thresholds and all three Legendary Forbidden Knowledge thresholds. Spring uses the established helpless-damage target. Its former raw spelling no longer occurs in the structured Gear Planner sets, so its existing canon-defense and synonym guards track it as dormant and check for its return.
+
+Corsair's Cunning keeps Underwater Action at two pieces and Feather Falling at three. Pain and Suffering, One with the Swarm, Ravager and Wild Mage keep their two-piece effects as non-scoring text. Their dice, triggers, restrictions and historical Ravager annotation remain in the flag descriptions.

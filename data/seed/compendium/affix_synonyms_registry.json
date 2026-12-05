@@ -23,6 +23,7 @@
       ],
       "evidence": "docs/wiki-evidence/helpless-damage.md (#305): the ddowiki Helpless hub page lists every gear source of the ONE percent-extra-damage-vs-helpless mechanic in a single table; the canonical spelling is the one carried natively by the Solar Gem of Cruelty affixes.",
       "unmatched_synonyms": [
+        "Damage vs. the Helpless",
         "Additional Damage to Helpless Targets",
         "damage versus the Helpless",
         "Damage vs the Helpless",
@@ -33,7 +34,7 @@
         "Damage vs. Helpless opponents",
         "Helplessness Damage"
       ],
-      "unmatched_evidence": "#374/U4 — the gear-planner refresh (upstream 767a7f7, 2026-08-18) CONSOLIDATED the whole helpless family to one spelling: only `Damage vs. the Helpless` (structured affix names) and `damage vs. the helpless` (Dino free text) still occur, so nine of the eleven #305 spellings now match nothing. Retained rather than deleted, on the precedent of the `Damage vs. Helpless` entry below it: every spelling here is a RECORDED WIKI WORDING (docs/wiki-evidence/helpless-damage.md tabulates each one with the set or item that carries it), upstream re-scrapes ddowiki near-daily, and a re-harvest or an upstream revert would bring the spelling back verbatim — at which point the fold must already exist or the one mechanic re-splits into two buckets silently. check_local_synonym_staleness is two-directional, so a returning spelling fails the build until its allowlist entry is dropped in the same commit. Per-spelling detail: `Damage vs. Helpless` is the Cruel Cut augment-set tier wording, canonicalized IN PLACE in data/seed/compendium/augment_sets.json by #305 (see its stat_note), so it was already a no-op before this refresh."
+      "unmatched_evidence": "The transfer of Eminence of Spring to Wiki revision 739434 retired the last structured Damage vs. the Helpless occurrence. #374/U4 — the gear-planner refresh (upstream 767a7f7, 2026-08-18) CONSOLIDATED the whole helpless family to one spelling: only `Damage vs. the Helpless` (structured affix names) and `damage vs. the helpless` (Dino free text) still occur, so nine of the eleven #305 spellings now match nothing. Retained rather than deleted, on the precedent of the `Damage vs. Helpless` entry below it: every spelling here is a RECORDED WIKI WORDING (docs/wiki-evidence/helpless-damage.md tabulates each one with the set or item that carries it), upstream re-scrapes ddowiki near-daily, and a re-harvest or an upstream revert would bring the spelling back verbatim — at which point the fold must already exist or the one mechanic re-splits into two buckets silently. check_local_synonym_staleness is two-directional, so a returning spelling fails the build until its allowlist entry is dropped in the same commit. Per-spelling detail: `Damage vs. Helpless` is the Cruel Cut augment-set tier wording, canonicalized IN PLACE in data/seed/compendium/augment_sets.json by #305 (see its stat_note), so it was already a no-op before this refresh."
     },
     {
       "name": "Well Rounded",

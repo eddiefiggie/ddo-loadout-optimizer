@@ -479,10 +479,9 @@ def test_374_the_shard_declares_thirteen_and_marks_the_canon_defence():
     # `Undying` renames stopped being tidy-ups and became load-bearing canon
     # defences. `armed_canon_variants()` arms all sixteen.
     assert len(defence) == 17, [e["source_name"] for e in defence]
-    # And no pending markers survive: the refresh armed every entry, and the
-    # exemption is self-retiring — `assert_canon_defense` is red while one outlives
-    # its data (pinned by test_374_assert_canon_defense_fires_when_a_landed_entry…).
-    assert not [e for e in defence if name_corrections.is_pending(e)]
+    # Spring supplied the last raw structured occurrence of this spelling.
+    assert [e["source_name"] for e in defence if name_corrections.is_pending(e)] == [
+        "Damage vs. the Helpless"]
     # `Force Lore` must NOT be declared: it has zero occurrences in refreshed raw,
     # so a correction for it would be a rename nobody applies. `Kinetic Lore`
     # survives natively.
@@ -684,8 +683,7 @@ def test_374_assert_canon_defense_fires_when_a_landed_entry_keeps_its_marker():
     guard would have caught U4 landing the data while leaving a marker behind.
     """
     shard = _shard()
-    assert not [e for e in shard if name_corrections.is_pending(e)], \
-        "post-refresh the shipped shard must carry no markers"
+    assert not name_corrections.is_pending(next(e for e in shard if e["source_name"] == "Fire Spell Power"))
     relapsed = [dict(e, pending_upstream=True,
                      pending_reason="marker left behind by a landed refresh")
                 if e["source_name"] == "Fire Spell Power" else e
@@ -711,7 +709,7 @@ def test_374_assert_canon_defense_passes_on_the_refreshed_tree():
     armed = vocabulary.armed_canon_variants()
     # 397c673 — 16: the three `Unconsciousness Range` renames armed when upstream
     # stopped emitting our canonical. See the sibling shard test for the evidence.
-    assert len(armed) == 17, armed
+    assert len(armed) == 16 and "Damage vs. the Helpless" not in armed, armed
     name_corrections.assert_canon_defense(_shard(), armed)
     # the equality is real, checked from the declared side too
     declared = {c["source_name"] for c in _shard()

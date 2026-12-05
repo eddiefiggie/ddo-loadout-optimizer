@@ -160,28 +160,6 @@
             "threshold": 4
         }
     ],
-    "Corsair's Cunning": [
-        {
-            "affixes": [
-                {
-                    "name": "Underwater Action",
-                    "type": "Bool",
-                    "value": 1
-                }
-            ],
-            "threshold": 2
-        },
-        {
-            "affixes": [
-                {
-                    "name": "Feather Falling",
-                    "type": "Bool",
-                    "value": 1
-                }
-            ],
-            "threshold": 3
-        }
-    ],
     "Curse Necromancer": [
         {
             "affixes": [
@@ -373,78 +351,6 @@
                 }
             ],
             "threshold": 2
-        }
-    ],
-    "Eminence of Spring": [
-        {
-            "affixes": [
-                {
-                    "name": "Missile Deflection",
-                    "type": "Artifact",
-                    "value": "10"
-                }
-            ],
-            "threshold": 2
-        },
-        {
-            "affixes": [
-                {
-                    "name": "Damage vs. the Helpless",
-                    "type": "Artifact",
-                    "value": "15"
-                }
-            ],
-            "threshold": 3
-        },
-        {
-            "affixes": [
-                {
-                    "name": "Dodge Cap",
-                    "type": "Legendary",
-                    "value": "3"
-                }
-            ],
-            "threshold": 4
-        },
-        {
-            "affixes": [
-                {
-                    "name": "Sneak Attack Dice",
-                    "type": "Artifact",
-                    "value": "3"
-                }
-            ],
-            "threshold": 5
-        },
-        {
-            "affixes": [
-                {
-                    "name": "Doublestrike",
-                    "type": "Artifact",
-                    "value": "15"
-                },
-                {
-                    "name": "Doubleshot",
-                    "type": "Artifact",
-                    "value": "15"
-                }
-            ],
-            "threshold": 6
-        },
-        {
-            "affixes": [
-                {
-                    "name": "Melee Power",
-                    "type": "Artifact",
-                    "value": "15"
-                },
-                {
-                    "name": "Ranged Power",
-                    "type": "Artifact",
-                    "value": "15"
-                }
-            ],
-            "threshold": 7
         }
     ],
     "Epic Divine Blessing": [
@@ -696,63 +602,6 @@
                 }
             ],
             "threshold": 2
-        }
-    ],
-    "Legendary Forbidden Knowledge": [
-        {
-            "affixes": [
-                {
-                    "name": "Physical Sheltering",
-                    "type": "Profane",
-                    "value": "30"
-                }
-            ],
-            "threshold": 3
-        },
-        {
-            "affixes": [
-                {
-                    "name": "Well Rounded",
-                    "type": "Profane",
-                    "value": "3"
-                },
-                {
-                    "name": "Accuracy",
-                    "type": "Profane",
-                    "value": "4"
-                },
-                {
-                    "name": "Deadly",
-                    "type": "Profane",
-                    "value": "4"
-                }
-            ],
-            "threshold": 4
-        },
-        {
-            "affixes": [
-                {
-                    "name": "Melee Power",
-                    "type": "Profane",
-                    "value": "15"
-                },
-                {
-                    "name": "Ranged Power",
-                    "type": "Profane",
-                    "value": "15"
-                },
-                {
-                    "name": "Universal Spell Power",
-                    "type": "Profane",
-                    "value": "25"
-                },
-                {
-                    "name": "Spell Focus Mastery",
-                    "type": "Profane",
-                    "value": "3"
-                }
-            ],
-            "threshold": 5
         }
     ],
     "Legendary Raven's Eye": [
@@ -1077,30 +926,6 @@
             "threshold": 2
         }
     ],
-    "One with the Swarm": [
-        {
-            "affixes": [
-                {
-                    "name": "You are protected by a swarm of hostile bees that lash out when you are struck in melee range. On vorpal melee strikes, they will also swarm your enemies, dealing Piercing damage over time. (The piercing damage is a non-scaling 1d4 that lasts 6 seconds and ticks every 2 seconds while being able to stack up to 20 times.)",
-                    "type": "Bool",
-                    "value": 1
-                }
-            ],
-            "threshold": 2
-        }
-    ],
-    "Pain and Suffering": [
-        {
-            "affixes": [
-                {
-                    "name": "+0.5[W] to each of your Daggers",
-                    "type": "Bool",
-                    "value": 1
-                }
-            ],
-            "threshold": 2
-        }
-    ],
     "Pale Master": [
         {
             "affixes": [
@@ -1228,18 +1053,6 @@
                 },
                 {
                     "name": "Exceptional Bonus to Turn Undead Cleric Level",
-                    "type": "Bool",
-                    "value": 1
-                }
-            ],
-            "threshold": 2
-        }
-    ],
-    "Ravager": [
-        {
-            "affixes": [
-                {
-                    "name": "chance to inflict damage over time effect (Ravager's Cut: 2d6 slashing damage vs creatures that can bleed on melee hit or glancing blow plus four rounds of additional damage. Does not work with handwraps. This is Working As Intended\u00a0ARCHIVE ME!.)",
                     "type": "Bool",
                     "value": 1
                 }
@@ -1557,18 +1370,6 @@
                     "name": "Accuracy",
                     "type": "Exceptional",
                     "value": "2"
-                }
-            ],
-            "threshold": 2
-        }
-    ],
-    "Wild Mage": [
-        {
-            "affixes": [
-                {
-                    "name": "Set Bonus: Your 8th level spells and spells lower than 8th level gain a +2 bonus to the die roll to penetrate the target's Spell resistance. (Non-stacking)",
-                    "type": "Bool",
-                    "value": 1
                 }
             ],
             "threshold": 2

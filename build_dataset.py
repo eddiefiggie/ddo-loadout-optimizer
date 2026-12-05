@@ -306,7 +306,8 @@ def _local_synonym_corpus():
     free_text = [sa.get("tier_text") for sa
                  in dino_native_mod.native_dino_seed().get("set_augments") or []]
     for definition in set_catalog_mod.load_wiki_definitions().values():
-        free_text.extend(definition["piece_bonuses"].values())
+        if "piece_bonuses" in definition:
+            free_text.extend(definition["piece_bonuses"].values())
     return exact, [t for t in free_text if isinstance(t, str)]
 
 

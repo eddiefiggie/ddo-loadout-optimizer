@@ -1377,5 +1377,80 @@
       "3 Pieces": "+5 Artifact bonus to hit and damage vs. Evil creatures; +2 Artifact bonus to Saves vs. Evil Creatures; +15 Artifact bonus to Melee Power; +15 Artifact bonus to Ranged Power; +20 Artifact bonus to Melee Diversion; +20 Artifact bonus to Ranged Diversion; +3 Artifact bonus to Imbue Dice"
     },
     "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=739434"
+  },
+  "Eminence of Spring": {
+    "source": "DDO Wiki: Named item sets, revision 739434",
+    "piece_bonuses": {
+      "2 Pieces": "+10 Artifact bonus to Missile Deflection",
+      "3 Pieces": "+15 Artifact bonus to Damage to helpless enemies",
+      "4 Pieces": "+3 Legendary bonus to Dodge Cap",
+      "5 Pieces": "+3 Artifact bonus to Sneak Attack Dice",
+      "6 Pieces": "+15 Artifact bonus to Doublestrike; +15 Artifact bonus to Doubleshot",
+      "7 Pieces": "+15 Artifact bonus to Melee Power; +15 Artifact bonus to Ranged Power"
+    },
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=739434"
+  },
+  "Legendary Forbidden Knowledge": {
+    "source": "DDO Wiki: Named item sets, revision 739434",
+    "piece_bonuses": {
+      "3 Pieces": "+30 Profane bonus to Physical Sheltering",
+      "4 Pieces": "+3 Profane bonus to Well Rounded; +4 Profane bonus to Accuracy; +4 Profane bonus to Deadly",
+      "5 Pieces": "+15 Profane bonus to Melee Power; +15 Profane bonus to Ranged Power; +25 Profane bonus to Universal Spell Power; +3 Profane bonus to Spell Focus Mastery"
+    },
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=739434"
+  },
+  "Corsair's Cunning": {
+    "source": "DDO Wiki: Named item sets, revision 739434",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=739434",
+    "non_scoring_effects": [
+      {
+        "pieces": 2,
+        "text": "Underwater Action"
+      },
+      {
+        "pieces": 3,
+        "text": "Feather Falling"
+      }
+    ]
+  },
+  "Pain and Suffering": {
+    "source": "DDO Wiki: Named item sets, revision 739434",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=739434",
+    "non_scoring_effects": [
+      {
+        "pieces": 2,
+        "text": "+0.5[W] to each of your Daggers"
+      }
+    ]
+  },
+  "One with the Swarm": {
+    "source": "DDO Wiki: Named item sets, revision 739434",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=739434",
+    "non_scoring_effects": [
+      {
+        "pieces": 2,
+        "text": "You are protected by a swarm of hostile bees that lash out when you are struck in melee range. On vorpal melee strikes, they will also swarm your enemies, dealing Piercing damage over time. (The piercing damage is a non-scaling 1d4 that lasts 6 seconds and ticks every 2 seconds while being able to stack up to 20 times.)"
+      }
+    ]
+  },
+  "Ravager": {
+    "source": "DDO Wiki: Named item sets, revision 739434",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=739434",
+    "non_scoring_effects": [
+      {
+        "pieces": 2,
+        "text": "chance to inflict damage over time effect (Ravager's Cut: 2d6 slashing damage vs creatures that can bleed on melee hit or glancing blow plus four rounds of additional damage. Does not work with handwraps. This is Working As Intended ARCHIVE ME!.)"
+      }
+    ]
+  },
+  "Wild Mage": {
+    "source": "DDO Wiki: Named item sets, revision 739434",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=739434",
+    "non_scoring_effects": [
+      {
+        "pieces": 2,
+        "text": "Set Bonus: Your 8th level spells and spells lower than 8th level gain a +2 bonus to the die roll to penetrate the target's Spell resistance. (Non-stacking)"
+      }
+    ]
   }
 }
