@@ -584,12 +584,9 @@
                 "value": "22"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "A Memento of Mori",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:A_Memento_of_Mori"
     },
@@ -14060,12 +14057,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Bound Elemental Ring of Frost",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -20546,12 +20540,12 @@
             }
         ],
         "crafting": [
-            "Nearly Finished",
-            "Green Augment Slot"
+            "Nearly Finished"
         ],
         "name": "Celestial Amethyst Ring",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -20605,12 +20599,12 @@
             }
         ],
         "crafting": [
-            "Nearly Finished",
-            "Blue Augment Slot"
+            "Nearly Finished"
         ],
         "name": "Celestial Emerald Ring",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Celestial_Emerald_Ring"
     },
@@ -20698,12 +20692,12 @@
             }
         ],
         "crafting": [
-            "Nearly Finished",
-            "Green Augment Slot"
+            "Nearly Finished"
         ],
         "name": "Celestial Ruby Ring",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -20726,12 +20720,12 @@
             }
         ],
         "crafting": [
-            "Nearly Finished",
-            "Yellow Augment Slot"
+            "Nearly Finished"
         ],
         "name": "Celestial Sapphire Ring",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Celestial_Sapphire_Ring"
     },
@@ -20754,12 +20748,12 @@
             }
         ],
         "crafting": [
-            "Nearly Finished",
-            "Yellow Augment Slot"
+            "Nearly Finished"
         ],
         "name": "Celestial Topaz Ring",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Celestial_Topaz_Ring"
     },
@@ -22228,11 +22222,9 @@
                 "value": "33"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Cherished Wedding Ring",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Cherished_Wedding_Ring"
     },
@@ -43479,12 +43471,10 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Duskbone Ring",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -53049,12 +53039,9 @@
                 "value": "9"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Epic Ethereal Ring",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -58403,12 +58390,10 @@
                 "value": "122"
             }
         ],
-        "crafting": [
-            "Colorless Augment Slot"
-        ],
         "name": "Epic Ring of the Archbishop",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Epic_Ring_of_the_Archbishop"
     },
@@ -59095,12 +59080,9 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Epic Salt-Pearl Ring",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -60837,12 +60819,10 @@
                 "value": "19"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Epic Sigil of Stormreach",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -65662,12 +65642,10 @@
                 "value": "15"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Ethereal Ring",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -86916,11 +86894,9 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Ik'thanor's Signet Ring",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -101524,12 +101500,12 @@
             }
         ],
         "crafting": [
-            "Nearly Finished",
-            "Green Augment Slot"
+            "Nearly Finished"
         ],
         "name": "Legendary Celestial Amethyst Ring",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -101583,12 +101559,12 @@
             }
         ],
         "crafting": [
-            "Nearly Finished",
-            "Blue Augment Slot"
+            "Nearly Finished"
         ],
         "name": "Legendary Celestial Emerald Ring",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Celestial_Emerald_Ring"
     },
@@ -101606,12 +101582,12 @@
             }
         ],
         "crafting": [
-            "Nearly Finished",
-            "Green Augment Slot"
+            "Nearly Finished"
         ],
         "name": "Legendary Celestial Ruby Ring",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -101634,12 +101610,12 @@
             }
         ],
         "crafting": [
-            "Nearly Finished",
-            "Yellow Augment Slot"
+            "Nearly Finished"
         ],
         "name": "Legendary Celestial Sapphire Ring",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Celestial_Sapphire_Ring"
     },
@@ -101662,12 +101638,12 @@
             }
         ],
         "crafting": [
-            "Nearly Finished",
-            "Yellow Augment Slot"
+            "Nearly Finished"
         ],
         "name": "Legendary Celestial Topaz Ring",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Celestial_Topaz_Ring"
     },
@@ -101960,12 +101936,9 @@
                 "value": "53"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Cherished Wedding Ring",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Cherished_Wedding_Ring"
     },
@@ -112274,12 +112247,10 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Duskbone Ring",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -113383,13 +113354,10 @@
                 "value": "12"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Ethereal Ring",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -124259,11 +124227,9 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Ik'thanor's Signet Ring",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -125576,12 +125542,9 @@
                 "value": "12"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Katra's Razor Wit",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -125608,12 +125571,9 @@
                 "value": "12"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Katra's Wit",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -127967,12 +127927,10 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Lionheart Ring",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -131585,12 +131543,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Neglected Wedding Ring",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Neglected_Wedding_Ring"
     },
@@ -131747,12 +131702,10 @@
                 "value": "71"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Nocturne Ring",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -132037,12 +131990,9 @@
                 "value": "148"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Omniscience",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -135832,11 +135782,9 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Legendary Ring of Changes",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Ring_of_Changes"
     },
@@ -135868,11 +135816,9 @@
                 "value": "277"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Ring of Elemental Essence",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Ring_of_Elemental_Essence"
     },
@@ -135899,12 +135845,10 @@
                 "value": "142"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Ring of Fall's Decay",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -135931,11 +135875,9 @@
                 "value": "8"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Legendary Ring of Flickering Steel",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Ring_of_Flickering_Steel"
     },
@@ -136227,11 +136169,8 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Legendary Ring of Spell Storing",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -136258,12 +136197,10 @@
                 "value": "142"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Ring of Spring's Storms",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -136290,12 +136227,10 @@
                 "value": "142"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Ring of Summer's Heat",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -136403,11 +136338,8 @@
                 "value": "51"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Ring of Venom",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -136424,12 +136356,10 @@
                 "value": "142"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Ring of Winter's Chill",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -136542,11 +136472,9 @@
                 "value": "11"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Ring of the Buccaneer (level 32)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -136589,11 +136517,9 @@
                 "value": "142"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Ring of the Dread Seas",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -136647,11 +136573,8 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Ring of the Mire",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -136710,10 +136633,8 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Ring of the Silver Concord",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -137442,12 +137363,10 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Legendary Rockslide Ring",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -137888,11 +137807,8 @@
                 "value": "20"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Sacred Band",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -137970,13 +137886,10 @@
                 "value": "8"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Salt-Pearl Ring",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -139365,11 +139278,8 @@
                 "value": "12"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Shaman's Band",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -142519,13 +142429,12 @@
             }
         ],
         "crafting": [
-            "Claw (Accessory)",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Claw (Accessory)"
         ],
         "name": "Legendary Signet Ring of the Earth",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -142548,13 +142457,12 @@
             }
         ],
         "crafting": [
-            "Claw (Accessory)",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Claw (Accessory)"
         ],
         "name": "Legendary Signet Ring of the Sea",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -142577,13 +142485,12 @@
             }
         ],
         "crafting": [
-            "Claw (Accessory)",
-            "Green Augment Slot",
-            "Colorless Augment Slot"
+            "Claw (Accessory)"
         ],
         "name": "Legendary Signet Ring of the Sky",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -142605,12 +142512,9 @@
                 "value": "11"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Signet of Daanvi",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -142637,12 +142541,9 @@
                 "value": "47"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Signet of Dolurrh",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Signet_of_Dolurrh"
     },
@@ -142664,12 +142565,9 @@
                 "value": "35"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Signet of Lamannia",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -142696,12 +142594,9 @@
                 "value": "11"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Signet of Risia",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Signet_of_Risia"
     },
@@ -142723,12 +142618,9 @@
                 "value": "286"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Signet of Shavarath",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -142755,12 +142647,9 @@
                 "value": "12"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Signet of Thelanis",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Signet_of_Thelanis"
     },
@@ -148226,11 +148115,9 @@
                 "value": "17"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Legendary The Earth and the Sky",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -148257,11 +148144,9 @@
                 "value": "17"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Legendary The Flame and the Frost",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -149639,12 +149524,9 @@
                 "value": "11"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Legendary Tumbleweed",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -151293,12 +151175,9 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Colorless Augment Slot"
-        ],
         "name": "Legendary Vishral's Signet",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Legendary_Vishral%27s_Signet"
     },
@@ -154810,12 +154689,10 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Lionheart Ring",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -167190,11 +167067,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Neglected Wedding Ring",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Neglected_Wedding_Ring"
     },
@@ -169945,12 +169820,10 @@
                 "value": "29"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Nocturne Ring",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -176283,12 +176156,9 @@
                 "value": "35"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Pomura's Memento",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Pomura%27s_Memento"
     },
@@ -181154,11 +181024,9 @@
                 "value": "33"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Ring of Blind Devotion",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Ring_of_Blind_Devotion"
     },
@@ -181185,11 +181053,9 @@
                 "value": "33"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Ring of Brutal Force",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Ring_of_Brutal_Force"
     },
@@ -181206,11 +181072,9 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Ring of Changes",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Ring_of_Changes"
     },
@@ -181237,11 +181101,9 @@
                 "value": "33"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Ring of Crystalline Vanity",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Ring_of_Crystalline_Vanity"
     },
@@ -181358,12 +181220,10 @@
                 "value": "59"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Ring of Fall's Decay",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -181403,11 +181263,9 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Ring of Flickering Steel",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Ring_of_Flickering_Steel"
     },
@@ -182032,12 +181890,10 @@
                 "value": "59"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Ring of Spring's Storms",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -182064,11 +181920,9 @@
                 "value": "33"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Ring of Subtle Villainy",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Ring_of_Subtle_Villainy"
     },
@@ -182095,12 +181949,10 @@
                 "value": "59"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Ring of Summer's Heat",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -182229,11 +182081,9 @@
                 "value": "33"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Ring of Wicked Insanity",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Ring_of_Wicked_Insanity"
     },
@@ -182250,12 +182100,10 @@
                 "value": "59"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Ring of Winter's Chill",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -182393,11 +182241,9 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Ring of the Buccaneer (level 16)",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -182598,11 +182444,9 @@
                 "value": "63"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Ring of the Dread Seas",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -184770,12 +184614,10 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Rockslide Ring",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -186403,12 +186245,10 @@
                 "value": "53"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Salt-Pearl Ring",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -195522,17 +195362,13 @@
             }
         ],
         "artifact_source": "wiki",
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot",
-            "Blue Augment Slot"
-        ],
         "name": "Sigil of the Triumvirate",
         "pack": "Masterminds of Sharn",
         "quests": [
             "Sharn quests"
         ],
         "rare": true,
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Sigil_of_the_Triumvirate"
     },
@@ -195596,12 +195432,10 @@
                 "value": "66"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Signet Ring of the Earth",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -195628,12 +195462,10 @@
                 "value": "66"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Signet Ring of the Sea",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -195660,12 +195492,10 @@
                 "value": "66"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Signet Ring of the Sky",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -195717,11 +195547,9 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Signet of Daanvi",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -195748,11 +195576,9 @@
                 "value": "27"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Signet of Dolurrh",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Signet_of_Dolurrh"
     },
@@ -195774,11 +195600,9 @@
                 "value": "20"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Signet of Lamannia",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -195805,11 +195629,9 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Signet of Risia",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Signet_of_Risia"
     },
@@ -195831,11 +195653,9 @@
                 "value": "162"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Signet of Shavarath",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -195862,11 +195682,9 @@
                 "value": "7"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Signet of Thelanis",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Signet_of_Thelanis"
     },
@@ -211147,11 +210965,9 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "The Earth and the Sky",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -211596,11 +211412,9 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "The Flame and the Frost",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki"
     },
@@ -213245,12 +213059,12 @@
             }
         ],
         "crafting": [
-            "Nearly Finished",
-            "Blue Augment Slot"
+            "Nearly Finished"
         ],
         "name": "The Legendary Shattered Onyx",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:The_Legendary_Shattered_Onyx"
     },
@@ -214931,12 +214745,12 @@
             }
         ],
         "crafting": [
-            "Nearly Finished",
-            "Blue Augment Slot"
+            "Nearly Finished"
         ],
         "name": "The Shattered Onyx",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url": "/page/Item:The_Shattered_Onyx"
     },
@@ -222615,11 +222429,9 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Vishral's Signet",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Vishral%27s_Signet"
     },
@@ -224580,11 +224392,9 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Whispering Ring",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },

@@ -404,3 +404,114 @@ item_path,ml,category,slot,ordered_colors,source_kind,revision,status
 /page/Item:Epic_Ring_of_the_Buccaneer_(level_20),20,Finger items,Ring,Green,category,650636,owned
 /page/Item:Epic_Ring_of_the_Buccaneer_(level_24),24,Finger items,Ring,Green,category,650636,owned
 /page/Item:Epic_Ring_of_the_Buccaneer_(level_28),28,Finger items,Ring,Green,category,650636,owned
+/page/Item:Ring_of_the_Silver_Tongue,28,Finger items,Ring,Blue|Green,category,650636,socket list hold
+/page/Item:Clouded_Dreams,28,Finger items,Ring,Yellow|Green,category,650636,socket list hold
+/page/Item:Legendary_Ring_of_Flickering_Steel,29,Finger items,Ring,Blue,category,650636,owned
+/page/Item:Ring_of_Flickering_Steel,15,Finger items,Ring,Blue,category,650636,owned
+/page/Item:Celestial_Amethyst_Ring,15,Finger items,Ring,Green,category,650636,owned socket tail
+/page/Item:The_Shattered_Onyx,15,Finger items,Ring,Blue,category,650636,owned socket tail
+/page/Item:Legendary_Celestial_Sapphire_Ring,29,Finger items,Ring,Yellow,category,650636,owned socket tail
+/page/Item:Celestial_Sapphire_Ring,15,Finger items,Ring,Yellow,category,650636,owned socket tail
+/page/Item:The_Legendary_Shattered_Onyx,29,Finger items,Ring,Blue,category,650636,owned socket tail
+/page/Item:Celestial_Topaz_Ring,15,Finger items,Ring,Yellow,category,650636,owned socket tail
+/page/Item:Stolen_Signet_of_ir%27Wynarn,29,Finger items,Ring,Blue|Green|Yellow,category,650636,socket list hold
+/page/Item:Legendary_Celestial_Topaz_Ring,29,Finger items,Ring,Yellow,category,650636,owned socket tail
+/page/Item:Legendary_Celestial_Ruby_Ring,29,Finger items,Ring,Green,category,650636,owned socket tail
+/page/Item:Sigil_of_the_Triumvirate,29,Finger items,Ring,Green|Yellow|Blue,category,650636,owned
+/page/Item:Radiant_Ring_of_Taer_Valaestas,29,Finger items,Ring,Yellow|Blue|Green,category,650636,socket list hold
+/page/Item:Legendary_Celestial_Amethyst_Ring,29,Finger items,Ring,Green,category,650636,owned socket tail
+/page/Item:Legendary_Celestial_Emerald_Ring,29,Finger items,Ring,Blue,category,650636,owned socket tail
+/page/Item:Celestial_Ruby_Ring,15,Finger items,Ring,Green,category,650636,owned socket tail
+/page/Item:Celestial_Emerald_Ring,15,Finger items,Ring,Blue,category,650636,owned socket tail
+/page/Item:Ring_of_Blind_Devotion,21,Finger items,Ring,Green,category,650636,owned
+/page/Item:Ring_of_Wicked_Insanity,21,Finger items,Ring,Yellow,category,650636,owned
+/page/Item:Ring_of_Subtle_Villainy,21,Finger items,Ring,Blue,category,650636,owned
+/page/Item:Ring_of_Brutal_Force,21,Finger items,Ring,Green,category,650636,owned
+/page/Item:Ring_of_Crystalline_Vanity,21,Finger items,Ring,Blue,category,650636,owned
+/page/Item:Whispering_Ring,21,Finger items,Ring,Yellow,category,650636,owned
+/page/Item:Ring_of_the_Buccaneer_(level_16),16,Finger items,Ring,Green,category,650636,owned
+/page/Item:Epic_Ring_of_the_Archbishop,23,Finger items,Ring,Colorless,category,650636,owned
+/page/Item:Epic_Sigil_of_Stormreach,25,Finger items,Ring,Green,category,650636,owned
+/page/Item:Legendary_Ring_of_Changes,29,Finger items,Ring,Blue,category,650636,owned
+/page/Item:The_Bloodsigil_Ring,29,Finger items,Ring,Blue|Green|Yellow,category,650636,socket list hold
+/page/Item:Ring_of_Changes,3,Finger items,Ring,Blue,category,650636,owned
+/page/Item:Legendary_Omniscience,29,Finger items,Ring,Green|Yellow,category,650636,owned
+/page/Item:Legendary_Ring_of_Thelis,29,Finger items,Ring,Yellow|Green,category,650636,socket list hold
+/page/Item:Legendary_Tumbleweed,29,Finger items,Ring,Green|Yellow,category,650636,owned
+/page/Item:Legendary_Lionheart_Ring,29,Finger items,Ring,Green,category,650636,owned
+/page/Item:Legendary_Rockslide_Ring,29,Finger items,Ring,Green,category,650636,owned
+/page/Item:Rockslide_Ring,5,Finger items,Ring,Yellow,category,650636,owned
+/page/Item:Ring_of_Fall%27s_Decay,5,Finger items,Ring,Yellow,category,650636,owned
+/page/Item:Duskbone_Ring,5,Finger items,Ring,Yellow,category,650636,owned
+/page/Item:Ring_of_Spring%27s_Storms,5,Finger items,Ring,Yellow,category,650636,owned
+/page/Item:Ring_of_Winter%27s_Chill,5,Finger items,Ring,Yellow,category,650636,owned
+/page/Item:Ring_of_Summer%27s_Heat,5,Finger items,Ring,Yellow,category,650636,owned
+/page/Item:Legendary_Ring_of_Fall%27s_Decay,29,Finger items,Ring,Green,category,650636,owned
+/page/Item:Legendary_Duskbone_Ring,29,Finger items,Ring,Green,category,650636,owned
+/page/Item:Legendary_Ring_of_Summer%27s_Heat,29,Finger items,Ring,Green,category,650636,owned
+/page/Item:Legendary_Ring_of_Winter%27s_Chill,29,Finger items,Ring,Green,category,650636,owned
+/page/Item:Legendary_Nocturne_Ring,29,Finger items,Ring,Green,category,650636,owned
+/page/Item:Nocturne_Ring,5,Finger items,Ring,Yellow,category,650636,owned
+/page/Item:Legendary_Ring_of_Spring%27s_Storms,29,Finger items,Ring,Green,category,650636,owned
+/page/Item:Bound_Elemental_Ring_of_Flames,29,Finger items,Ring,Yellow|Green,category,650636,socket list hold
+/page/Item:Bound_Elemental_Ring_of_Frost,29,Finger items,Ring,Green|Blue,category,650636,owned
+/page/Item:Bound_Elemental_Ring_of_Lightning,29,Finger items,Ring,Blue|Yellow,category,650636,socket list hold
+/page/Item:Bound_Elemental_Ring_of_Acid,29,Finger items,Ring,Yellow|Green,category,650636,socket list hold
+/page/Item:Lionheart_Ring,5,Finger items,Ring,Yellow,category,650636,owned
+/page/Item:Ik%27thanor%27s_Signet_Ring,12,Finger items,Ring,Yellow,category,650636,owned
+/page/Item:Legendary_Ik%27thanor%27s_Signet_Ring,29,Finger items,Ring,Green,category,650636,owned
+/page/Item:Perfected_Ring_of_Elemental_Essence,30,Finger items,Ring,Yellow|Green|Blue,category,650636,socket list hold
+/page/Item:Perfected_Salt-Pearl_Ring,30,Finger items,Ring,Yellow|Green|Blue,category,650636,socket list hold
+/page/Item:Salt-Pearl_Ring,3,Finger items,Ring,Blue,category,650636,owned
+/page/Item:Epic_Ethereal_Ring,20,Finger items,Ring,Green|Colorless,category,650636,owned
+/page/Item:Epic_Salt-Pearl_Ring,20,Finger items,Ring,Green|Colorless,category,650636,owned
+/page/Item:Ring_of_the_Kraken,29,Finger items,Ring,Yellow|Green|Blue,category,650636,socket list hold
+/page/Item:Black_Pearl_Ring,29,Finger items,Ring,Yellow|Green|Blue,category,650636,socket list hold
+/page/Item:Ethereal_Ring,3,Finger items,Ring,Blue,category,650636,owned
+/page/Item:Legendary_Ethereal_Ring,30,Finger items,Ring,Green|Yellow,category,650636,owned
+/page/Item:Legendary_Ring_of_Elemental_Essence,30,Finger items,Ring,Yellow,category,650636,owned
+/page/Item:Legendary_Ring_of_the_Mire,30,Finger items,Ring,Green|Colorless,category,650636,owned
+/page/Item:Legendary_Ring_of_the_Silver_Concord,30,Finger items,Ring,Yellow,category,650636,owned
+/page/Item:Legendary_Ring_of_Venom,30,Finger items,Ring,Yellow|Colorless,category,650636,owned
+/page/Item:Legendary_Sacred_Band,30,Finger items,Ring,Yellow|Colorless,category,650636,owned
+/page/Item:Legendary_Salt-Pearl_Ring,30,Finger items,Ring,Green|Yellow,category,650636,owned
+/page/Item:Legendary_Shaman%27s_Band,30,Finger items,Ring,Yellow|Colorless,category,650636,owned
+/page/Item:Legendary_Ring_of_Baphomet,30,Finger items,Ring,Blue|Green,category,650636,socket list hold
+/page/Item:Legendary_Ring_of_Spell_Storing,30,Finger items,Ring,Yellow|Blue,category,650636,owned
+/page/Item:Legendary_Seal_of_the_Earth,30,Finger items,Ring,Yellow|Green,category,650636,socket list hold
+/page/Item:Legendary_Ring_of_the_Dread_Seas,29,Finger items,Ring,Green,category,650636,owned
+/page/Item:Ring_of_the_Dread_Seas,6,Finger items,Ring,Blue,category,650636,owned
+/page/Item:A_Memento_of_Mori,29,Finger items,Ring,Green|Yellow,category,650636,owned
+/page/Item:Pomura%27s_Memento,29,Finger items,Ring,Green|Blue,category,650636,owned
+/page/Item:Signet_Ring_of_the_Earth,7,Finger items,Ring,Blue,category,650636,owned
+/page/Item:Dinosaur_Bone_Ring,31,Finger items,Ring,Blue|Green|Yellow,category,650636,socket list hold
+/page/Item:Legendary_Signet_Ring_of_the_Sky,31,Finger items,Ring,Green|Colorless,category,650636,owned socket tail
+/page/Item:Legendary_Signet_Ring_of_the_Earth,31,Finger items,Ring,Green|Colorless,category,650636,owned socket tail
+/page/Item:Signet_Ring_of_the_Sea,7,Finger items,Ring,Blue,category,650636,owned
+/page/Item:Signet_Ring_of_the_Sky,7,Finger items,Ring,Blue,category,650636,owned
+/page/Item:Legendary_Signet_Ring_of_the_Sea,31,Finger items,Ring,Green|Colorless,category,650636,owned socket tail
+/page/Item:Legendary_The_Earth_and_the_Sky,31,Finger items,Ring,Blue,category,650636,owned
+/page/Item:Legendary_The_Flame_and_the_Frost,31,Finger items,Ring,Blue,category,650636,owned
+/page/Item:The_Earth_and_the_Sky,8,Finger items,Ring,Blue,category,650636,owned
+/page/Item:The_Flame_and_the_Frost,8,Finger items,Ring,Blue,category,650636,owned
+/page/Item:Legendary_Ring_of_the_Buccaneer_(level_32),32,Finger items,Ring,Green,category,650636,owned
+/page/Item:Legendary_Vishral%27s_Signet,31,Finger items,Ring,Green|Colorless,category,650636,owned
+/page/Item:Vishral%27s_Signet,16,Finger items,Ring,Blue,category,650636,owned
+/page/Item:Legendary_Signet_of_Shavarath,31,Finger items,Ring,Green|Colorless,category,650636,owned
+/page/Item:Signet_of_Shavarath,16,Finger items,Ring,Blue,category,650636,owned
+/page/Item:Legendary_Signet_of_Dolurrh,31,Finger items,Ring,Green|Colorless,category,650636,owned
+/page/Item:Signet_of_Dolurrh,16,Finger items,Ring,Blue,category,650636,owned
+/page/Item:Legendary_Signet_of_Risia,31,Finger items,Ring,Green|Colorless,category,650636,owned
+/page/Item:Signet_of_Risia,16,Finger items,Ring,Blue,category,650636,owned
+/page/Item:Legendary_Signet_of_Thelanis,31,Finger items,Ring,Green|Colorless,category,650636,owned
+/page/Item:Signet_of_Thelanis,16,Finger items,Ring,Blue,category,650636,owned
+/page/Item:Signet_of_Lamannia,16,Finger items,Ring,Blue,category,650636,owned
+/page/Item:Legendary_Signet_of_Lamannia,31,Finger items,Ring,Green|Colorless,category,650636,owned
+/page/Item:Legendary_Signet_of_Daanvi,31,Finger items,Ring,Green|Colorless,category,650636,owned
+/page/Item:Signet_of_Daanvi,16,Finger items,Ring,Blue,category,650636,owned
+/page/Item:Legendary_Neglected_Wedding_Ring,31,Finger items,Ring,Green|Colorless,category,650636,owned
+/page/Item:Neglected_Wedding_Ring,18,Finger items,Ring,Blue,category,650636,owned
+/page/Item:Legendary_Cherished_Wedding_Ring,31,Finger items,Ring,Green|Colorless,category,650636,owned
+/page/Item:Cherished_Wedding_Ring,18,Finger items,Ring,Blue,category,650636,owned
+/page/Item:Legendary_Katra%27s_Wit,31,Finger items,Ring,Green|Colorless,category,650636,owned
+/page/Item:Legendary_Katra%27s_Razor_Wit,31,Finger items,Ring,Green|Yellow,category,650636,owned
