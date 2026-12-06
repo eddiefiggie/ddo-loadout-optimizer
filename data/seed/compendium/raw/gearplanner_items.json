@@ -27503,18 +27503,16 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Essence Crafting: Trinket - Extra",
-            "Essence Crafting: Trinket - Prefix",
-            "Essence Crafting: Trinket - Suffix",
-            "Random set 1 (from Epic Vault of Night or Epic Red Fens)",
-            "Random set 2 (from Epic Chronoscope or Epic Sands of Menechtarun)"
-        ],
         "name": "Epic Gem of Many Facets",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:849f0ac03de1d74bd39161f6655359468497d53f041d1aa74bdef2d1d5a546cc"
+        "url_source": "wiki_receipt_path:849f0ac03de1d74bd39161f6655359468497d53f041d1aa74bdef2d1d5a546cc",
+        "crafting": [
+            "Random set 1 (from Epic Vault of Night or Epic Red Fens)",
+            "Random set 2 (from Epic Chronoscope or Epic Sands of Menechtarun)"
+        ],
+        "named_essence_source": "2e1c0a32c3fa9dc0d23673a311eb6c69af66d4a762852fb48d07556f549ede15"
     },
     {
         "affixes": [],
@@ -34789,17 +34787,13 @@
     {
         "affix_carrier_source": "5a1ea931e43082538ba5e1260e3127086ba20232452bde289300f51741fa8e19",
         "affixes": [],
-        "crafting": [
-            "Essence Crafting: Melee - Extra",
-            "Essence Crafting: Melee - Prefix",
-            "Essence Crafting: Melee - Suffix"
-        ],
         "name": "Fire Touch Heavy Mace",
         "quests": [
             "Essence Crafting Tutorial"
         ],
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:46d9d907eb23df53f19435a0a1123d7d60f892d8bc0e2850cdae89919430c1c2"
+        "url_source": "wiki_receipt_path:46d9d907eb23df53f19435a0a1123d7d60f892d8bc0e2850cdae89919430c1c2",
+        "named_essence_source": "327c1295176d4e4cbb85dd5747d796f9eab7cff23b844d53d03b84bfacd74e32"
     },
     {
         "affixes": [],
@@ -37525,19 +37519,17 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Essence Crafting: Trinket - Extra",
-            "Essence Crafting: Trinket - Prefix",
-            "Essence Crafting: Trinket - Suffix",
-            "Random set 1 (from Red Fens or Vault of Night)",
-            "Random set 2 (from Chronoscope or Sands of Menechtarun)"
-        ],
         "name": "Gem of Many Facets",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:1893d44123a3e031d9131b8c70dca77f14764c16f2c7e4d14a28f055ba254035"
+        "url_source": "wiki_receipt_path:1893d44123a3e031d9131b8c70dca77f14764c16f2c7e4d14a28f055ba254035",
+        "crafting": [
+            "Random set 1 (from Red Fens or Vault of Night)",
+            "Random set 2 (from Chronoscope or Sands of Menechtarun)"
+        ],
+        "named_essence_source": "a0c6801824952a28a8755124b0d88d6e61c2d06d19a0f2948e5cde777fbe5d89"
     },
     {
         "affixes": [],
@@ -57816,18 +57808,16 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Essence Crafting: Trinket - Extra",
-            "Essence Crafting: Trinket - Prefix",
-            "Essence Crafting: Trinket - Suffix",
-            "Random set 1 (Legendary Vault of Night or Legendary Red Fens)",
-            "Random set 2 (Legendary Chronoscope or Legendary Sands of Menechtarun)"
-        ],
         "name": "Legendary Gem of Many Facets",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:424582513a1a1a66aa1bfe482dc76b6492e2be27bcc4b9be938f9a27246640af"
+        "url_source": "wiki_receipt_path:424582513a1a1a66aa1bfe482dc76b6492e2be27bcc4b9be938f9a27246640af",
+        "crafting": [
+            "Random set 1 (Legendary Vault of Night or Legendary Red Fens)",
+            "Random set 2 (Legendary Chronoscope or Legendary Sands of Menechtarun)"
+        ],
+        "named_essence_source": "2f7d525baa21cc96cf8134c02d334c48014ffeb30fe444524a7a0b9eaeac1b25"
     },
     {
         "affixes": [],
@@ -78060,18 +78050,16 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Essence Crafting: Ring - Extra",
-            "Essence Crafting: Ring - Prefix",
-            "Essence Crafting: Ring - Suffix",
-            "One of the following sets, at random"
-        ],
         "name": "Mysterious Ring",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:2015d58593e3cf51335d60310b3366c2e761668cfe420986092dce61ec477f66"
+        "url_source": "wiki_receipt_path:2015d58593e3cf51335d60310b3366c2e761668cfe420986092dce61ec477f66",
+        "crafting": [
+            "One of the following sets, at random"
+        ],
+        "named_essence_source": "9075714a1cb59332c988c8a001985ee521a26aa05d66cc7bdf7debc1dd03460a"
     },
     {
         "affixes": [],
@@ -105932,15 +105920,11 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Essence Crafting: Trinket - Extra",
-            "Essence Crafting: Trinket - Prefix",
-            "Essence Crafting: Trinket - Suffix"
-        ],
         "name": "Trinket",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:fe9a964af891aa62cec108dcb341499012ec38f3d0faf89668fd75223cd24a98"
+        "url_source": "wiki_receipt_path:fe9a964af891aa62cec108dcb341499012ec38f3d0faf89668fd75223cd24a98",
+        "named_essence_source": "035040a2d9281bdacb3ea76adeb56f6e70ca24e5d5f3bcd085275557b9e02a78"
     },
     {
         "affixes": [],

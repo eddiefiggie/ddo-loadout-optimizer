@@ -918,3 +918,9 @@ rule (checked per part), and every single-enchantment row — they are the same
 grants, now inside an `affixes` list of one. The wiki pool's 38 rows are still all
 present. `essence_crafting_coverage.compound_deferred` and its issue pointer are
 gone: the deferral is served, not carried.
+
+## Six named non-rune hosts
+
+The December 6 item-page observations and [Essence Crafting station, revision 739382](https://ddowiki.com/?oldid=739382) establish the three menu families on the four trinkets, Mysterious Ring and Fire Touch Heavy Mace. The literal “None” levels for [Trinket](https://ddowiki.com/?oldid=722369) and [Fire Touch Heavy Mace](https://ddowiki.com/?oldid=630838) agree with independently stored level-one metadata at those same revisions. The export preserves Extra, Prefix, Suffix order and retains the Gems’ and ring’s separate random-set tails.
+
+Extra is conditional on the Mark of House Cannith at crafted ML10+. The optimizer already filters Extra recipes by their minimum crafted level in both offer discovery and solver placement. The custom crafting bench applies its Extra slot minimum to the selected level. A menu declaration by itself therefore grants no Extra effect below ML10. This transfer leaves crafted-level selection and ingredient handling unchanged.

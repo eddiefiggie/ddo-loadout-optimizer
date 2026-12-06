@@ -1221,3 +1221,26 @@ def test_named_slave_lords_set_precedes_socket_tail_and_requires_exact_evidence(
         except ValueError:
             continue
         raise AssertionError(f"accepted changed Slave Lords set receipt: {change}")
+
+
+def test_named_essence_host_receipts_preserve_raw_tails_and_match_typed_revision():
+    from src.named_essence_hosts import host_receipts, restore_menus
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    owned = [r for r in raw if "named_essence_source" in r]
+    hosts = host_receipts()
+    assert len(owned) == len(hosts) == 6
+    for r, i in zip(owned, HM.resolve_structure(owned)):
+        key, menus, token = hosts[i["url"]]
+        tail = r.get("crafting", [])
+        assert all(not label.startswith("Essence Crafting:") for label in tail)
+        assert i["crafting"][:3 + len(tail)] == [*menus, *tail]
+        item = dict(i, crafting=tail, named_essence_source=token)
+        meta = HM.load()["records"][i["name"]]
+        for change, m in (({"url": "/page/Item:Other"}, meta), ({"slot": "Other"}, meta),
+                          ({"ml": 0}, meta), ({"crafting": [menus[0], *tail]}, meta),
+                          ({"named_essence_source": ""}, meta), ({}, dict(meta, revid=0))):
+            try:
+                restore_menus(dict(item, **change), hosts, m)
+            except ValueError:
+                continue
+            raise AssertionError(f"accepted invalid named Essence host: {key}, {change}")
