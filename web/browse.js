@@ -118,6 +118,7 @@ function filterVariants(items, c) {
   c = c || {};
   const q = (c.query || "").trim().toLowerCase();
   return items.filter((v) => {
+    if (v.preview_only === true) return false;
     // #915 — a dual-slot item (Chains) is listed under both of its slots.
     if (c.slot && v.slot !== c.slot && !(v.alt_slots || []).includes(c.slot)) return false;
     if (c.verification && c.verification !== "all" && v.verification !== c.verification) return false;

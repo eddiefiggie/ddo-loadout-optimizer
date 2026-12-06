@@ -2301,6 +2301,25 @@ def build() -> dict:
         _no_drop_meta = {"no_drop_source_coverage":
                          no_drop_source_mod.coverage(variants, _no_drop_entries)}
 
+    # #1245: individual U75 item pages explicitly identify Lamannia-only
+    # previews. Keep their identities available for saved loadouts.
+    preview_shields = {
+        "Cataclysmic Buckler": (683721, "Bucklers"),
+        "Cataclysmic Large Shield": (683722, "Large shields"),
+        "Cataclysmic Small Shield": (683723, "Small shields"),
+        "Cataclysmic Tower Shield": (683724, "Tower shields"),
+    }
+    item_meta = harvest_meta_mod.load()["records"]
+    for variant in variants:
+        name = variant["variant_id"]
+        if name in preview_shields:
+            revision, shield_type = preview_shields[name]
+            meta = item_meta.get(name, {})
+            if (meta.get("revid") != revision or variant.get("ml") != 8
+                    or variant.get("type") != shield_type or variant.get("location_quest")):
+                raise ValueError(f"{name}: review Lamannia-only source before publication")
+            variant["preview_only"] = True
+
     # Catalog schema version (U1 / KTD5). build_id is computed below over the
     # full assembled dataset so a persisted loadout snapshot can detect a stale
     # catalog. Deterministic for unchanged input — same data rebuilds to the same

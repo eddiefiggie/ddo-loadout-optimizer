@@ -901,6 +901,7 @@ function acquisitionConflict(v, query) {
 }
 
 function variantConflict(v, query, gates) {
+  if (v.preview_only === true) return "this item was only released on Lamannia";
   const g = gates || queryGates(query);
   // Verification: a gate for the solver's filter. Never surfaces from a pin because
   // the picker only offers verified items (KTD3), but kept here for eligible() parity.

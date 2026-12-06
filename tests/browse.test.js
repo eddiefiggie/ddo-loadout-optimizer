@@ -787,3 +787,23 @@ test("#753: Browse and the Advanced panel share ONE wording source", () => {
   assert.ok(lines.some((l) => /augment,/.test(l)), "an augment route is named as an augment");
 });
 
+
+test("#1245: only the four heroic preview shields are unavailable in live Browse and solves", () => {
+  const M = require("../web/model.js");
+  const names = ["Buckler", "Large Shield", "Small Shield", "Tower Shield"]
+    .map(type => "Cataclysmic " + type);
+  const previews = items.filter(v => v.preview_only);
+  assert.deepStrictEqual(previews.map(v => v.variant_id).sort(), names.slice().sort());
+  const query = { targets: ["Armor Class"], mlCap: 36 };
+  for (const name of names) {
+    const preview = items.find(v => v.variant_id === name);
+    const legendary = items.find(v => v.variant_id === "Legendary " + name);
+    assert.ok(legendary);
+    assert.deepStrictEqual(filterVariants([preview, legendary], {}), [legendary]);
+    assert.deepStrictEqual(M.eligible([preview, legendary], query), [legendary]);
+  }
+  const historical = items.find(v => v.no_drop_source && !v.preview_only &&
+    M.eligible([v], query).length);
+  assert.ok(historical);
+  assert.deepStrictEqual(filterVariants([historical], {}), [historical]);
+});
