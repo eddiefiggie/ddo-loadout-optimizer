@@ -1550,6 +1550,16 @@
       ],
       "coordinates": [
         [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
           3,
           2,
           3
@@ -1580,6 +1590,16 @@
         "Quality Spell Focus Mastery +1"
       ],
       "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
         [
           2,
           2,
@@ -1622,6 +1642,16 @@
       ],
       "coordinates": [
         [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
           2,
           2,
           2
@@ -1660,6 +1690,16 @@
       ],
       "coordinates": [
         [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
           2,
           2,
           2
@@ -1688,6 +1728,16 @@
       ],
       "coordinates": [
         [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
           2,
           2,
           2
@@ -1712,9 +1762,20 @@
         "+15 Enhancement Bonus",
         "Legendary Cerulean Wave",
         "Frozen Storm Lore +21%",
-        "Power of the Frozen Storm +142"
+        "Power of the Frozen Storm +142",
+        "Freedom of Movement"
       ],
       "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
         [
           3,
           2,
@@ -1724,6 +1785,11 @@
           4,
           3,
           4
+        ],
+        [
+          5,
+          4,
+          5
         ]
       ],
       "damage_bonus": 15
@@ -1743,6 +1809,16 @@
         "Power of the Frozen Thunderstorm +145"
       ],
       "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
         [
           3,
           2,
@@ -1773,6 +1849,16 @@
       ],
       "coordinates": [
         [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
           4,
           2,
           4
@@ -1801,6 +1887,16 @@
         "Profane Spell Focus Mastery +2"
       ],
       "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
         [
           3,
           2,
@@ -5413,47 +5509,72 @@
     },
     "Legendary Souleater": {
       "name": "Legendary Souleater",
+      "item_revision": 632963,
       "url": "/page/Item:Legendary_Souleater",
-      "ml": 30,
       "type": "Quarterstaffs",
       "slot": "Weapon",
-      "item_revision": 632963,
-      "category_revision": 671052,
+      "ml": 30,
       "lines": [
         "+15 Enhancement Bonus",
         "Legendary Trap the Soul",
-        "Profane Well Rounded +3"
+        "Profane Well Rounded +3",
+        "Feeding 30",
+        "Vampirism 3",
+        "Negativity 6",
+        "Profane Lifeforce +45"
       ],
       "coordinates": [
         [
           2,
           1,
           2
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          5,
+          3,
+          4
+        ],
+        [
+          6,
+          4,
+          5
         ]
       ],
+      "category_revision": 671052,
       "damage_bonus": 15
     },
     "The Slime Father's Staff": {
       "name": "The Slime Father's Staff",
+      "item_revision": 714120,
       "url": "/page/Item:The_Slime_Father%27s_Staff",
-      "ml": 35,
       "type": "Quarterstaffs",
       "slot": "Weapon",
-      "item_revision": 714120,
-      "category_revision": 671052,
+      "ml": 35,
       "lines": [
         "+16 Enhancement Bonus",
         "Legendary Slime",
         "Revel in Blood (Bludgeoning)",
-        "Blunt Trauma"
+        "Blunt Trauma",
+        "Disintegrate 7"
       ],
       "coordinates": [
         [
           3,
           1,
           3
+        ],
+        [
+          4,
+          2,
+          4
         ]
       ],
+      "category_revision": 671052,
       "damage_bonus": 16
     },
     "Shield of the Demonic Soldier": {
@@ -7335,6 +7456,11 @@
           0
         ],
         [
+          1,
+          1,
+          1
+        ],
+        [
           2,
           2,
           2
@@ -8844,6 +8970,327 @@
           6,
           4,
           5
+        ]
+      ]
+    },
+    "-1 Quarterstaff of Lesser Halfling Bane": {
+      "name": "-1 Quarterstaff of Lesser Halfling Bane",
+      "item_revision": 682638,
+      "url": "/page/Item:-1_Quarterstaff_of_Lesser_Halfling_Bane",
+      "type": "Quarterstaffs",
+      "slot": "Weapon",
+      "ml": 1,
+      "lines": [
+        "-1 Enhancement Bonus",
+        "Lesser Halfling Bane"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "Arlyn's Staff": {
+      "name": "Arlyn's Staff",
+      "item_revision": 628309,
+      "url": "/page/Item:Arlyn%27s_Staff",
+      "type": "Quarterstaffs",
+      "slot": "Weapon",
+      "ml": 6,
+      "lines": [
+        "+3 Enhancement Bonus",
+        "Protection +3"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "category_revision": 671052,
+      "damage_bonus": 3
+    },
+    "Breeze": {
+      "name": "Breeze",
+      "item_revision": 691302,
+      "url": "/page/Item:Breeze",
+      "type": "Quarterstaffs",
+      "slot": "Weapon",
+      "ml": 14,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Screaming"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "category_revision": 671052,
+      "damage_bonus": 5
+    },
+    "Nature's Vengeance": {
+      "name": "Nature's Vengeance",
+      "item_revision": 679760,
+      "url": "/page/Item:Nature%27s_Vengeance",
+      "type": "Quarterstaffs",
+      "slot": "Weapon",
+      "ml": 16,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Greater Aberration Bane"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "category_revision": 671052,
+      "damage_bonus": 5
+    },
+    "Gulthias Staff": {
+      "name": "Gulthias Staff",
+      "item_revision": 681353,
+      "url": "/page/Item:Gulthias_Staff",
+      "type": "Quarterstaffs",
+      "slot": "Weapon",
+      "ml": 28,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Choked by Mother Night",
+        "Animal Bane 6",
+        "Aberration Bane 6"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ],
+      "category_revision": 671052,
+      "damage_bonus": 15
+    },
+    "Epic Souleater": {
+      "name": "Epic Souleater",
+      "item_revision": 640376,
+      "url": "/page/Item:Epic_Souleater",
+      "type": "Quarterstaffs",
+      "slot": "Weapon",
+      "ml": 20,
+      "lines": [
+        "+6 Enhancement Bonus",
+        "Epic Trap the Soul",
+        "Demonic Might",
+        "Feeding 20",
+        "Vampirism 2",
+        "Negativity 4"
+      ],
+      "coordinates": [
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          5,
+          2,
+          3
+        ]
+      ],
+      "category_revision": 671052,
+      "damage_bonus": 6
+    },
+    "Stonework Beam": {
+      "name": "Stonework Beam",
+      "item_revision": 679864,
+      "url": "/page/Item:Stonework_Beam",
+      "type": "Quarterstaffs",
+      "slot": "Weapon",
+      "ml": 15,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Percussive Maintenance 2",
+        "Paralyzing",
+        "Quality Deception +1"
+      ],
+      "coordinates": [
+        [
+          3,
+          1,
+          2
+        ]
+      ],
+      "category_revision": 671052,
+      "damage_bonus": 5
+    },
+    "Legendary Stonework Beam": {
+      "name": "Legendary Stonework Beam",
+      "item_revision": 679865,
+      "url": "/page/Item:Legendary_Stonework_Beam",
+      "type": "Quarterstaffs",
+      "slot": "Weapon",
+      "ml": 28,
+      "lines": [
+        "+13 Enhancement Bonus",
+        "Percussive Maintenance 3",
+        "Improved Paralyzing",
+        "Quality Deception +2"
+      ],
+      "coordinates": [
+        [
+          3,
+          1,
+          2
+        ]
+      ],
+      "category_revision": 671052,
+      "damage_bonus": 13
+    },
+    "Alarphon's Staff": {
+      "name": "Alarphon's Staff",
+      "url": "/page/Item:Alarphon%27s_Staff",
+      "ml": 20,
+      "type": "Quarterstaffs",
+      "slot": "Weapon",
+      "item_revision": 688154,
+      "lines": [
+        "Spellcasting Implement +18",
+        "+6 Enhancement Bonus",
+        "Elemental Manipulation +90",
+        "Spell Lore VI"
+      ],
+      "damage_bonus": 6,
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ]
+    },
+    "Echo of Wave": {
+      "name": "Echo of Wave",
+      "url": "/page/Item:Echo_of_Wave",
+      "ml": 9,
+      "type": "Quarterstaffs",
+      "slot": "Weapon",
+      "item_revision": 722304,
+      "lines": [
+        "Spellcasting Implement +9",
+        "+3 Enhancement Bonus",
+        "Cerulean Wave",
+        "Frozen Storm Lore +11%",
+        "Power of the Frozen Storm +73"
+      ],
+      "damage_bonus": 3,
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          4,
+          2,
+          4
+        ]
+      ]
+    },
+    "Shamanic Staff": {
+      "name": "Shamanic Staff",
+      "url": "/page/Item:Shamanic_Staff",
+      "ml": 8,
+      "type": "Quarterstaffs",
+      "slot": "Weapon",
+      "item_revision": 679486,
+      "lines": [
+        "Spellcasting Implement +12",
+        "+4 Enhancement Bonus",
+        "True Chaos",
+        "Glaciation +42"
+      ],
+      "damage_bonus": 4,
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ]
+    },
+    "Staff of Irian": {
+      "name": "Staff of Irian",
+      "url": "/page/Item:Staff_of_Irian",
+      "ml": 28,
+      "type": "Quarterstaffs",
+      "slot": "Weapon",
+      "item_revision": 690675,
+      "lines": [
+        "Spellcasting Implement +28",
+        "+15 Enhancement Bonus",
+        "Deific Focus III",
+        "Purifying Flame Lore +21%",
+        "Power of the Flames of Purity +145"
+      ],
+      "damage_bonus": 15,
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          4,
+          2,
+          4
         ]
       ]
     }

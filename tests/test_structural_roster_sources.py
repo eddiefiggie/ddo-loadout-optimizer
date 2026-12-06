@@ -1648,7 +1648,7 @@ def test_category_first_enhancement_receipts_and_negative_controls():
         "Long Bows": 7, "Handwraps": 13, "Great Clubs": 12, "Dwarven War Axes": 12, "Kamas": 11,
         "Small shields": 11, "Falchions": 11, "Bucklers": 10,
         "Great Swords": 5, "Great Crossbows": 9, "Light Hammers": 8, "Throwing Daggers": 9, "Morningstars": 8, "Bastard Swords": 6, "Rapiers": 6, "Darts": 6}
-    assert sum(len(r["affixes"]) for r in rows) == 3905
+    assert sum(len(r["affixes"]) for r in rows) == 3808
     bow_names = {name for name, receipt in hosts.items() if receipt["category"] == "Long Bows"}
     copies = Counter(r["name"] for r in owners if r["name"] in bow_names)
     assert copies == {name: 2 for name in bow_names}
@@ -1725,7 +1725,7 @@ def test_ordered_numeric_receipts_fail_closed():
     from unittest import TestCase
     from src import wiki_affix_carriers as carriers
     hosts = carriers.ordered_numeric_hosts()
-    assert len(hosts) == 246 and sum(len(row["positions"]) for row in hosts.values()) == 612
+    assert len(hosts) == 248 and sum(len(row["positions"]) for row in hosts.values()) == 659
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     item = next(r for r in raw if r["name"] == "Frozen Plate")
     name = item["name"]
@@ -1976,7 +1976,7 @@ def test_activated_first_line_keeps_charges_and_binds_all_three_coordinates():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = [r for r in raw if r.get("affix_carrier_source", "").startswith("partial:item:activated:")]
     assert {r["name"] for r in owners} == hosts.keys() and len(owners) == 97
-    assert sum(len(row["coordinates"]) for row in hosts.values()) == 285
+    assert sum(len(row["coordinates"]) for row in hosts.values()) == 288
     for item in owners:
         name = item["name"]
         row, receipt = hosts[name], receipts[name]
@@ -2092,8 +2092,8 @@ def test_passive_item_coordinates_reject_source_drift_and_double_ownership():
     owners = [r for r in items if r.get("affix_carrier_source", "").startswith(("partial:item:passive:", "partial:category:item:passive:"))]
     bow_counts = Counter(r["name"] for r in owners if rows[r["name"]]["type"] == "Long Bows")
     assert len(bow_counts) == 9 and set(bow_counts.values()) == {2}
-    assert len(owners) == 309 and len(rows) == 300
-    assert sum(len(row["coordinates"]) for row in rows.values()) == 706
+    assert len(owners) == 321 and len(rows) == 312
+    assert sum(len(row["coordinates"]) for row in rows.values()) == 753
     for item in owners:
         n = item["name"]
         row = rows[n]
@@ -2261,3 +2261,34 @@ def test_sword_effect_ranks_and_on_hit_vs_critical_order():
         lines[index] = wrong
         with TestCase().assertRaises(ValueError):
             c.passive_item_carrier(items[name], receipts[name], dict(row, lines=lines))
+
+def test_quarterstaff_weapon_and_spell_grants_keep_order_type_and_rank():
+    from unittest import TestCase
+    from src import wiki_affix_carriers as c
+    raw = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    receipts = json.loads(c.SHARD.read_text())["records"]
+    passive = json.loads(c.SHARD.with_name("passive_item_prefix_rows.json").read_text())["records"]
+    for name, index, wrong in (("Epic Souleater", 4, "Vampirism 3"),
+                               ("Legendary Souleater", 5, "Negativity 4"),
+                               ("Arcane Shard", 0, "Spellcasting Implement +10")):
+        row = passive[name]
+        lines = list(row["lines"])
+        lines[index] = wrong
+        with TestCase().assertRaises(ValueError):
+            c.passive_item_carrier(raw[name], receipts[name], dict(row, lines=lines))
+    for index, wrong in ((0, "Spellcasting Implement +29"), (1, "+6 Enhancement Bonus"), (2, "Firestorm Lore +21%")):
+        name = "Firestorm Conduit"
+        row = c.ordered_numeric_hosts()[name]
+        lines = list(row["lines"])
+        lines[index] = wrong
+        with TestCase().assertRaises(ValueError):
+            c.ordered_numeric_carrier(raw[name], receipts[name], dict(row, lines=lines))
+
+    for name, index, wrong in (("The Eclipse Itself", 2, "Completed Weapon"),
+                               ("Staff of the Necromancer", 5, "Arcane Augmentation IX"),
+                               ("Legendary Slave Master's Staff", 6, "Elemental Resonance +70")):
+        row = c.ordered_numeric_hosts()[name]
+        lines = list(row["lines"])
+        lines[index] = wrong
+        with TestCase().assertRaises(ValueError):
+            c.ordered_numeric_carrier(raw[name], receipts[name], dict(row, lines=lines))

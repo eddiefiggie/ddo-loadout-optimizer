@@ -44,11 +44,14 @@
         "Red Augment Slot"
       ],
       "positions": [
+        0,
+        1,
         2,
         3,
         4,
         5,
-        6
+        6,
+        7
       ]
     },
     "Firestorm Conduit": {
@@ -72,9 +75,13 @@
         "Orange Augment Slot"
       ],
       "positions": [
+        0,
+        1,
+        2,
         3,
         4,
-        5
+        5,
+        6
       ]
     },
     "Implement of the Deep Woods": {
@@ -97,6 +104,8 @@
         "Restoration — 1 Charges (Recharged/Day:1)"
       ],
       "positions": [
+        0,
+        1,
         2,
         3,
         4,
@@ -121,9 +130,12 @@
         "Necromancy Focus III"
       ],
       "positions": [
+        0,
+        1,
         2,
         3,
-        4
+        4,
+        5
       ]
     },
     "Twilight, Element of Magic": {
@@ -146,10 +158,13 @@
         "Attuned to Heroism"
       ],
       "positions": [
+        0,
+        1,
         2,
         3,
         4,
-        5
+        5,
+        6
       ]
     },
     "Legendary Firestorm Conduit": {
@@ -173,9 +188,13 @@
         "Orange Augment Slot"
       ],
       "positions": [
+        0,
+        1,
+        2,
         3,
         4,
-        5
+        5,
+        6
       ]
     },
     "Blightstaff": {
@@ -200,6 +219,9 @@
         "Orange Augment Slot"
       ],
       "positions": [
+        0,
+        1,
+        2,
         3,
         4,
         5
@@ -4574,7 +4596,11 @@
         "Holy 1"
       ],
       "positions": [
-        3
+        0,
+        1,
+        2,
+        3,
+        4
       ]
     },
     "Epic Pillar of Light": {
@@ -4596,7 +4622,11 @@
         "Sacred +11"
       ],
       "positions": [
-        3
+        0,
+        1,
+        2,
+        3,
+        4
       ]
     },
     "Brine Shaman's Staff": {
@@ -4641,6 +4671,8 @@
         "Efficient Metamagic - Empower Healing II"
       ],
       "positions": [
+        0,
+        1,
         2,
         4
       ]
@@ -4909,10 +4941,14 @@
         "Insightful Conjuration Focus +1"
       ],
       "positions": [
+        0,
+        1,
         2,
         3,
         4,
-        5
+        5,
+        6,
+        7
       ]
     },
     "Glittering Waistwrap": {
@@ -5017,10 +5053,14 @@
         "Insightful Conjuration Focus +3"
       ],
       "positions": [
+        0,
+        1,
         2,
         3,
         4,
-        5
+        5,
+        6,
+        7
       ]
     },
     "Legendary Glittering Waistwrap": {
@@ -5665,6 +5705,47 @@
       ],
       "positions": [
         0
+      ]
+    },
+    "Legendary Tinder": {
+      "name": "Legendary Tinder",
+      "url": "/page/Item:Legendary_Tinder",
+      "ml": 30,
+      "type": "Quarterstaffs",
+      "slot": "Weapon",
+      "category_revision": 671052,
+      "item_revision": 645956,
+      "lines": [
+        "Spellcasting Implement +30",
+        "+15 Enhancement Bonus"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "The Eclipse Itself": {
+      "name": "The Eclipse Itself",
+      "url": "/page/Item:The_Eclipse_Itself",
+      "ml": 29,
+      "type": "Quarterstaffs",
+      "slot": "Weapon",
+      "category_revision": 671052,
+      "item_revision": 690680,
+      "lines": [
+        "Spellcasting Implement +29",
+        "+15 Enhancement Bonus",
+        "Nearly Finished",
+        "Quality Potency +25",
+        "Spell Lore +12",
+        "Quality Spell Focus Mastery +2"
+      ],
+      "positions": [
+        0,
+        1,
+        2,
+        3,
+        4
       ]
     }
   }

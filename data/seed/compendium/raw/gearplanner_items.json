@@ -214,11 +214,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+1"
-            },
-            {
                 "name": "Starter",
                 "type": "Bool",
                 "value": 1
@@ -228,7 +223,7 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:36ebfaf22e61d2b5cd84142290ecd4d35e60bb8d40d4ec2da4f194fde3b7f8da",
-        "affix_carrier_source": "partial:item:passive:b6a9aa775fccc3fcc98dd42856bc344c7b0ac8175b9bc11638978949c7195319"
+        "affix_carrier_source": "partial:item:passive:d37b17c712f9487cb1ef7623aa044b79a4989bd15f820093c7c7d43dfa0c27b3"
     },
     {
         "affixes": [
@@ -372,16 +367,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Penalty",
-                "value": "-1"
-            },
-            {
-                "name": "Lesser Halfling Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Curse of Weakness",
                 "type": "Bool",
                 "value": 1
@@ -390,7 +375,8 @@
         "name": "-1 Quarterstaff of Lesser Halfling Bane",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:811057071b10749e5845bf60740b0617bf651f8fe7ae2c19338ff399d73c0207"
+        "url_source": "wiki_receipt_path:811057071b10749e5845bf60740b0617bf651f8fe7ae2c19338ff399d73c0207",
+        "affix_carrier_source": "partial:item:passive:0c4281c0404b8e908c1b65adcd86be6b5e577c378a5dea316a86eda75d744adc"
     },
     {
         "affixes": [],
@@ -984,24 +970,9 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "18"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+6"
-            },
-            {
                 "name": "Elemental Manipulation",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Spell Lore",
-                "type": "Equipment",
-                "value": "6"
             },
             {
                 "name": "Alarphon's Staff: Spell Selection clicky",
@@ -1013,7 +984,8 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:21c392dcd4cb4f0d252c9caff3a1b250aaf7c6ee6f5ed8053ce3234134d97d54",
-        "reward_pack_source": "3d84d268674107ddd6bacda11511c531e0675e61695820793862eb769a61da08"
+        "reward_pack_source": "3d84d268674107ddd6bacda11511c531e0675e61695820793862eb769a61da08",
+        "affix_carrier_source": "partial:item:passive:388c591d883e4c75b852646eba9ca99e05110cdc56ac0a99a8956d22240b1930"
     },
     {
         "affixes": [
@@ -2096,16 +2068,6 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "15"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
                 "name": "Efficient Metamagic - Maximize",
                 "type": "Enhancement",
                 "value": "2"
@@ -2116,7 +2078,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:31ec8703a712cd115266f0b70c6083058e6b56e729f89cf9a06e4cdf311f6b0d",
-        "affix_carrier_source": "partial:item:passive:752673678c780a32b7e520bd5a7221477d5771e162dd421a242e37f60120ed30"
+        "affix_carrier_source": "partial:item:passive:f0fa2858e51b74f90051675778647b5f9f858b06431f94cdedf863b5b25359da"
     },
     {
         "affixes": [],
@@ -2318,11 +2280,6 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Deflection",
-                "value": "3"
-            },
-            {
                 "name": "Force",
                 "type": "Bool",
                 "value": 1
@@ -2333,7 +2290,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:8dc01060bdb6f31962e5e69b983ae0706352f3eefc0dfcab509f4697680426fb",
-        "affix_carrier_source": "partial:category:0:0:9fdca5bc022a59f93a5d603b7c34fa711c6c6a3aa0a256bfe3c8e0a2fe888555"
+        "affix_carrier_source": "partial:category:item:passive:701f7c569b1d00e5fd71ab50da78548beb47a9a1194344382eeb6c3f6bb5eaaf"
     },
     {
         "affixes": [],
@@ -5873,21 +5830,6 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "29"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
-                "name": "Blighted Lore",
-                "type": "Equipment",
-                "value": "22"
-            },
-            {
                 "name": "Inflict Blight",
                 "type": "Bool",
                 "value": 1
@@ -5903,7 +5845,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:d72b6772f8b4182805b79de98f3d70de07776d53db0b8a79429b76dd3f513844",
-        "affix_carrier_source": "partial:lines:6970248a0e09d570c8e2b1551d83915f0908468d88346890ea56aeb46d780fec"
+        "affix_carrier_source": "partial:lines:59caec72b59fb0781ac632c89d8759bf8981ed7bb02f48d94332b79506b1420b"
     },
     {
         "affixes": [],
@@ -7679,11 +7621,6 @@
     {
         "affixes": [
             {
-                "name": "Screaming",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Slicing Winds",
                 "type": "Bool",
                 "value": 1
@@ -7695,7 +7632,7 @@
         "url_source": "wiki_item_revision",
         "fixed_raid_source": "164fb208cb2fdd9eb884bd522164b68b41d72b7922db4929a49a882ddc06c965",
         "pack_source": "wiki_quests_export:The Necropolis, Part 4",
-        "affix_carrier_source": "partial:category:0:0:f4046e2bf3893d40b6cf2beb920357335107daebd613cb7c6d303b73e719b0c0"
+        "affix_carrier_source": "partial:category:item:passive:d0fedec728de2eef2202be25315e1f8579823f4432d5b83abe5d46f370795521"
     },
     {
         "affixes": [],
@@ -13150,16 +13087,6 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "15"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
                 "name": "Power of Creeping Dust",
                 "type": "Equipment",
                 "value": "94"
@@ -13176,7 +13103,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:87ba1e2df86a1590cc9ff5327fa92c9af0cf68a4be227bae74b6272b2d51f41c",
-        "affix_carrier_source": "partial:item:passive:b71e18277d31ffa7f0e5c6003b4ebc3d0dcd6ab09ebd6a21084dc11d7dcfd4ab"
+        "affix_carrier_source": "partial:item:passive:996ff79ca49422f2ba951f644e53ad610066c2b1a2ee26045221442a13b162b5"
     },
     {
         "affixes": [],
@@ -20058,16 +19985,6 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "9"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+3"
-            },
-            {
                 "name": "Cerulean Wave",
                 "type": "Bool",
                 "value": 1
@@ -20076,11 +19993,6 @@
                 "name": "Frozen Storm Lore",
                 "type": "Equipment",
                 "value": "11"
-            },
-            {
-                "name": "Power of the Frozen Storm",
-                "type": "Equipment",
-                "value": "73"
             },
             {
                 "name": "Swirling Icy Shield clicky",
@@ -20092,7 +20004,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:70e0f83e1b9cdfad03fb29f455e7bc67b47b82ef0fe963d89394de64c60a4519"
     },
     {
         "affixes": [
@@ -26059,26 +25972,6 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "23"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+6"
-            },
-            {
-                "name": "Silver Flame Lore",
-                "type": "Equipment",
-                "value": "18"
-            },
-            {
-                "name": "Holy",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Turn Undead",
                 "type": "Enhancement",
                 "value": "11"
@@ -26095,7 +25988,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:lines:f9340a3f65b3351c302bde8b6eabec74d479dcf16cc63cc5a35d4f82961d5464"
+        "affix_carrier_source": "partial:lines:ec1f7ab1925ffb3a1d73aa178144ce17609ec21ab750e701426f7e7122965c61"
     },
     {
         "affixes": [],
@@ -27696,16 +27589,6 @@
                 "name": "Epic Trap the Soul",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Feeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Negativity",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Epic Souleater",
@@ -27713,7 +27596,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:6fb96ade875d6ff3f6210526786c697b763d6da18ed8a0a5266c605e65633392"
+        "affix_carrier_source": "partial:category:item:passive:d4a21c2349827a3b213e5429126d7377402fd9ca6c9ebc3e65ea1f1d8b2b2008"
     },
     {
         "affixes": [],
@@ -30903,29 +30786,9 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "15"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
-                "name": "Firestorm Lore",
-                "type": "Equipment",
-                "value": "14"
-            },
-            {
                 "name": "Arcane Augmentation",
                 "type": "Untyped",
                 "value": "9"
-            },
-            {
-                "name": "Spell Focus Mastery",
-                "type": "Quality",
-                "value": "1"
             }
         ],
         "name": "Firestorm Conduit",
@@ -30934,7 +30797,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:f8fca4d27b3507c182f6cb49749de0674059996c14a708fe1e873fa70f7ca622",
-        "affix_carrier_source": "partial:lines:3be6c6fbdd65f20d8668444f0e55293e1e030c11b803289e875306b54b51e4ad"
+        "affix_carrier_source": "partial:lines:a3ef956399defe85e2ecb65cfdc19bbc730e611b1505a074ca71bfa2251a2130"
     },
     {
         "affixes": [],
@@ -36977,16 +36840,6 @@
                 "name": "Choked by Mother Night",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Animal Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Aberration Bane",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Gulthias Staff",
@@ -36995,7 +36848,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:cf238613c7ebee9eeac4bbd196445ed2ae5cc91191e9a3b3ab373ce9d62ebd82",
-        "affix_carrier_source": "partial:category:0:0:065a19ba190cb78eb3a9b5d9ddfa0f96a3732d457cb143623bc108617aa735c1"
+        "affix_carrier_source": "partial:category:item:passive:51adf2802fddf4a03064179a0cf542cdc567b74ae6e01d29978b0acfa6c6690e"
     },
     {
         "affixes": [],
@@ -39029,16 +38882,6 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "18"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+6"
-            },
-            {
                 "name": "Fire Lore",
                 "type": "Equipment",
                 "value": "6"
@@ -39059,7 +38902,7 @@
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:65ab503ad9fea2d6b0d594cf3cb9c5c4519bcd43cc7b8902a48c2011564875b6",
         "reward_pack_source": "5a241b0967450cffb38936c9be5c669c756664e4cfa72d0c76a7f0be122a4c5b",
-        "affix_carrier_source": "partial:lines:8653ba783472ba7f4e69336f818e5ed1776819a77a60a173c5791c5cfd748c1c"
+        "affix_carrier_source": "partial:lines:c3f0400d94cafd69d70cc8b006cd8bdb9fdbd382667a47527c8aac88257a5ce7"
     },
     {
         "affixes": [],
@@ -46367,16 +46210,6 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "29"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
                 "name": "Power of Creeping Dust",
                 "type": "Equipment",
                 "value": "142"
@@ -46393,7 +46226,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:a4a1c789cd789a41d6809db8338ef938f9378fba80624630e07d235e56f79f81",
-        "affix_carrier_source": "partial:item:passive:52633c9592988ea242feac3f88f3e7a72c3a99bb60e55465eca3c82e3c65501c"
+        "affix_carrier_source": "partial:item:passive:419f603d92ccf77396b6661b38b6c040e5f3936c7b385e57f672b834b6791bfb"
     },
     {
         "affixes": [],
@@ -49460,22 +49293,7 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "29"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
                 "name": "Legendary Cerulean Wave",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Freedom of Movement",
                 "type": "Bool",
                 "value": 1
             },
@@ -49490,7 +49308,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:e313c144dc37436d8ffbe0c8ab8c4d316d0d312783fe9915d7fe981a93e0de96"
+        "affix_carrier_source": "partial:item:passive:1af1610b0ae126ec02ea674d33027ae05b36760165251cb6b799745895f4155c"
     },
     {
         "affixes": [
@@ -50623,29 +50441,9 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "29"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
-                "name": "Firestorm Lore",
-                "type": "Equipment",
-                "value": "21"
-            },
-            {
                 "name": "Arcane Augmentation",
                 "type": "Untyped",
                 "value": "9"
-            },
-            {
-                "name": "Spell Focus Mastery",
-                "type": "Quality",
-                "value": "2"
             }
         ],
         "name": "Legendary Firestorm Conduit",
@@ -50654,7 +50452,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:ceeb74fe8e7c4615a51d4d84630639650944918b2ee8d3d85f9b6ac747f6497c",
-        "affix_carrier_source": "partial:lines:0b606adb42bd84c15d314f42ca2ff47141808a74407620219bf7e4625281da22"
+        "affix_carrier_source": "partial:lines:da77bd14183f57aa0480e9a08ae4c244d28d959227b9bfcb97c54a3481717357"
     },
     {
         "affixes": [],
@@ -55782,16 +55580,6 @@
                 "name": "Disintegrate clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "31"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
             }
         ],
         "name": "Legendary Master Transmuter's Staff",
@@ -55799,7 +55587,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:e9312a5d851aeb2568e28a23241af90313eb89683c95558c11cdb0543c7eb656",
-        "affix_carrier_source": "partial:item:activated:2efe7b4924804892b40838e05a541e636bf03013de879a6f46c5597ce020bb5d"
+        "affix_carrier_source": "partial:item:activated:95b9c8a1687ba593900d5162da8ea83a95dc8a16fa43fa1db038c44dc33a660f"
     },
     {
         "affixes": [],
@@ -60561,29 +60349,9 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "28"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+14"
-            },
-            {
                 "name": "Elemental Resonance",
                 "type": "Equipment",
                 "value": "142"
-            },
-            {
-                "name": "Acid Lore",
-                "type": "Equipment",
-                "value": "21"
-            },
-            {
-                "name": "Conjuration Focus",
-                "type": "Insight",
-                "value": "3"
             }
         ],
         "name": "Legendary Slave Master's Staff",
@@ -60593,7 +60361,7 @@
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:100df9f9c96af063cbe9da45d7adf88ce65e8531d6bced1aae5617a0a6a19582",
         "slavers_set_source": "62f1657fe5dd838e614a58bd9f56a5ddb8ab8b67ab70760c0143855e9279f54e",
-        "affix_carrier_source": "partial:lines:dbdc4c9b75253a643e034e5c976f9bcb30985e8d3c036f6027010dc0af267a50"
+        "affix_carrier_source": "partial:lines:672654b9a2cbffb58d1796ebe151da5e189d59d712326cf35e5cf69b8fc2c859"
     },
     {
         "affixes": [],
@@ -60801,21 +60569,6 @@
                 "name": "Legendary Trap the Soul",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Feeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Negativity",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "False Life",
-                "type": "Profane",
-                "value": "45"
             }
         ],
         "name": "Legendary Souleater",
@@ -60823,7 +60576,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:5e460c0d644923eff40700911388089b47f2fea24bc2e026a965d5c76e12b98a",
-        "affix_carrier_source": "partial:category:item:passive:812441cb7ecac99ff6ecea75a550645d779856b51e440c7a21753a10911e8b7b"
+        "affix_carrier_source": "partial:category:item:passive:a5745cdfff2ab8dacb086bb7798304fe1db3bba6d7475596730856e8608ebb78"
     },
     {
         "affixes": [
@@ -61053,11 +60806,6 @@
                 "value": 1
             },
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
                 "name": "Arcane Augmentation",
                 "type": "Untyped",
                 "value": "9"
@@ -61088,7 +60836,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:item:activated:7a508ce02f1436db449d3bbf807a3307eeb00bc412ca3155bf02451664c06c4a"
+        "affix_carrier_source": "partial:item:activated:01c568c96e96240757ca02540552cdd5eea5b68370c4efa3ede3df3081c1ed9d"
     },
     {
         "affixes": [],
@@ -61121,16 +60869,6 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "35"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+16"
-            },
-            {
                 "name": "Blighted Lore",
                 "type": "Equipment",
                 "value": "25"
@@ -61147,7 +60885,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:edb32802369ab0ae775a9682188b4f2567135520b797020055056225bc1cf475",
-        "affix_carrier_source": "partial:item:passive:0ed286745c447c572aa93576b6d63b884a2bdb5db2b92428b51716f721a58b05"
+        "affix_carrier_source": "partial:item:passive:29b043b3a6fa0ba5f63749e5bf46234b6f36e73776a91274e58bc9c4c7503ea7"
     },
     {
         "affixes": [],
@@ -61336,11 +61074,6 @@
                 "name": "Percussive Maintenance",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Deception",
-                "type": "Quality",
-                "value": "2"
             }
         ],
         "name": "Legendary Stonework Beam",
@@ -61348,7 +61081,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:2dd5367335702f39ec4c3482a169132068a0904f7eee4b129a4f47650ad947d3"
+        "affix_carrier_source": "partial:category:item:passive:48311bc4e33e988f53f5ab2c2af9cad323460496d07657ec7041fef123cd9d97"
     },
     {
         "affixes": [
@@ -62796,16 +62529,6 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "30"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
                 "name": "Legendary Magma Surge",
                 "type": "Bool",
                 "value": 1
@@ -62830,7 +62553,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:lines:b72887856b8f3912a862d175246b4ff56cf09d409eb63734c53db8e93d092358"
     },
     {
         "affixes": [],
@@ -67465,21 +67189,6 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "12"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
-                "name": "Healing Lore",
-                "type": "Equipment",
-                "value": "12"
-            },
-            {
                 "name": "Disintegrate clicky",
                 "type": "Bool",
                 "value": 1
@@ -67490,7 +67199,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:c6bdecf897c52d0dc82bbc2fb60439be93d7dbb055dba1b8022313d5703257e3",
-        "affix_carrier_source": "partial:lines:42d688953be992425423699d1cb98425dc737ad83e9e15ea2c6cb9a1d99418aa"
+        "affix_carrier_source": "partial:lines:6b66642f4d1d58668cd050a6c420dbb00c451a5847da41a8432d2c0091ec1749"
     },
     {
         "affixes": [],
@@ -69956,11 +69665,6 @@
     {
         "affixes": [
             {
-                "name": "Greater Aberration Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Sun Burst",
                 "type": "Bool",
                 "value": 1
@@ -69981,7 +69685,7 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:c219a1fd8cf29874fe8f7750d2e155afb4fe052668ded1b690045f5eca60a699",
-        "affix_carrier_source": "partial:category:0:0:2e7370f94ddd44b49e3a9f4ffab77ee6df6df6c7493c2b10b2b33cbad1b256ec"
+        "affix_carrier_source": "partial:category:item:passive:11b82130433e5cf872c7c2e01ed21d58c54db05d047ea179e251ac929d4eeecb"
     },
     {
         "affixes": [],
@@ -73574,26 +73278,6 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "2"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+2"
-            },
-            {
-                "name": "Silver Flame Lore",
-                "type": "Equipment",
-                "value": "6"
-            },
-            {
-                "name": "Holy",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Searing Light clicky",
                 "type": "Bool",
                 "value": 1
@@ -73605,7 +73289,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:ef95675433a071e03b84695d2aabdc476f3987d07548b19170b7b81cac47b799",
-        "affix_carrier_source": "partial:lines:d744863e43001c8c18d567de22697a82cea92ba18bbeb75c0d437fb338c2f170"
+        "affix_carrier_source": "partial:lines:d0ea9752edf27a67f6a2c47eb7a53919920b0f68dd9d4344bbdfe8e082f892f6"
     },
     {
         "affixes": [],
@@ -75886,16 +75570,6 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "29"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
                 "name": "Paragon Cerulean Wave",
                 "type": "Bool",
                 "value": 1
@@ -75916,7 +75590,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:6885525d4514606d2bfe1b5671da1514235e829e6fbfd7e5fcab2e9a1117b612"
+        "affix_carrier_source": "partial:item:passive:c39d5c8749863e0c76020e55787da2f06d4bac06f6d81415898373d798d8e603"
     },
     {
         "affixes": [],
@@ -81432,31 +81106,17 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "12"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+4"
-            },
-            {
                 "name": "True Chaos",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Cold Spell Power",
-                "type": "Equipment",
-                "value": "42"
             }
         ],
         "name": "Shamanic Staff",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:4a06e40cbee9ce553ac24ac85c3d05745a0c78c3c0260e5ef8daca3a354a9e14"
+        "url_source": "wiki_socket_path:4a06e40cbee9ce553ac24ac85c3d05745a0c78c3c0260e5ef8daca3a354a9e14",
+        "affix_carrier_source": "partial:item:passive:c4c79ee5026fe1a607f5658d705b25d4a77510828aaede91aef9028a3ea1caeb"
     },
     {
         "affixes": [],
@@ -84284,29 +83944,9 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "8"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+3"
-            },
-            {
                 "name": "Elemental Resonance",
                 "type": "Equipment",
                 "value": "70"
-            },
-            {
-                "name": "Acid Lore",
-                "type": "Equipment",
-                "value": "10"
-            },
-            {
-                "name": "Conjuration Focus",
-                "type": "Insight",
-                "value": "1"
             }
         ],
         "name": "Slave Master's Staff",
@@ -84316,7 +83956,7 @@
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:aba523f663c8ba00b61a42137f7d70245105f1e63eb45d5a790b0ee99ce3b4b7",
         "slavers_set_source": "365662ff00c95ae8d27cf25cce0de14dc6a2da59d90141a6af06865ad7a0d9ac",
-        "affix_carrier_source": "partial:lines:436b9a1ce9a6e84e8a68e88a57ea01fb386856f981901e40deccf57bc61b4d92"
+        "affix_carrier_source": "partial:lines:7316204613a01d7097f83017cb423937e2f1da82411551c8676ae7aefb2c3b57"
     },
     {
         "affixes": [],
@@ -85972,16 +85612,6 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "15"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
                 "name": "Healing Lore",
                 "type": "Equipment",
                 "value": "5"
@@ -86002,7 +85632,7 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:08569cbf2fe0a2e17fcba1e1a9b70e8cb0f89a33699de36ce76695193aca8fc8",
-        "affix_carrier_source": "partial:lines:404d6854b1d734e78e0d07de4a00601aeb753b303f7d7014b4af83c526225c7d"
+        "affix_carrier_source": "partial:lines:b9084b1568305b931cbc045717ef94cbf20d4add06fa9c82a035aad20f0149ca"
     },
     {
         "affixes": [],
@@ -86017,16 +85647,6 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "28"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
                 "name": "Deific Focus",
                 "type": "Sacred",
                 "value": "3"
@@ -86035,11 +85655,6 @@
                 "name": "Purifying Flame Lore",
                 "type": "Equipment",
                 "value": "21"
-            },
-            {
-                "name": "Power of the Flames of Purity",
-                "type": "Equipment",
-                "value": "145"
             },
             {
                 "name": "Irian's Fury",
@@ -86057,7 +85672,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:be2cb6064cecb12dfb20782161ad62404abb623938e4734cb8d73829284bf38d"
     },
     {
         "affixes": [],
@@ -86082,16 +85698,6 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "11"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
                 "name": "Blighted Lore",
                 "type": "Equipment",
                 "value": "13"
@@ -86108,29 +85714,14 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:c5530d93da7a369854bbb2be25f7d39368e1044e0444197484ba2d195e4f3e62"
+        "affix_carrier_source": "partial:item:passive:b4add91411760d69064f5a1b3a985611b94cc59e99242d1b3e064c2dde76756e"
     },
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "18"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+6"
-            },
-            {
                 "name": "Lesser Arcane Augmentation",
                 "type": "Untyped",
                 "value": "9"
-            },
-            {
-                "name": "Necromancy Focus",
-                "type": "Equipment",
-                "value": "3"
             }
         ],
         "name": "Staff of the Necromancer",
@@ -86138,7 +85729,7 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:1ce64e7008a3d367e7b81684124b612ea7786cd881a0fb0e79005d30a5dc333e",
-        "affix_carrier_source": "partial:lines:8e8496973c7f49ff523aaa0db6e77f36a7260f69a0329c94b9b4e3aa94e38979"
+        "affix_carrier_source": "partial:lines:e9a007eef06caa86b19eb1006817d02d63abacc826ceb6ae657f6260836e3ac4"
     },
     {
         "affixes": [],
@@ -86162,16 +85753,6 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "29"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
                 "name": "Titania's Warmth",
                 "type": "Bool",
                 "value": 1
@@ -86193,20 +85774,10 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:519d8b3d2bb7bd1404a0979167d86a7f06ffccc3d59b4364c9e9f2e233dd10a8",
-        "affix_carrier_source": "partial:item:passive:d17a835c7398b7eb233d71154d629c71632988b5b9c1559bc402e7ae842af7d9"
+        "affix_carrier_source": "partial:item:passive:ece1aeeed5502466428954875f8ce1feeaa15745d5e81d5438717c3abb7b3a9a"
     },
     {
         "affixes": [
-            {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "29"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
             {
                 "name": "Shielded by Moonlight",
                 "type": "Bool",
@@ -86224,7 +85795,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:e41aed94d8d69c356257491d2bd81f87227804e316ad6d0cb01de731ffe85643",
-        "affix_carrier_source": "partial:item:passive:bf0c25fe846760fe6ebb57f68e9c4d7d910287b361630a3c1e49a34d69db6116"
+        "affix_carrier_source": "partial:item:passive:6372f5dbe598ed650770e97ed9888feff15eea28daab74e8d219b03e5423ba31"
     },
     {
         "affixes": [],
@@ -86972,11 +86543,6 @@
                 "name": "Percussive Maintenance",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Deception",
-                "type": "Quality",
-                "value": "1"
             }
         ],
         "name": "Stonework Beam",
@@ -86984,7 +86550,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:6a552393e97feb7830aa9a01e8ba4a5081c03bd380a06ea597774c1094aaee65"
+        "affix_carrier_source": "partial:category:item:passive:3031571e6cf61c2c1ed68b507f0707e65eaeb8794d7e53dc3385c6c07a8b4a80"
     },
     {
         "affixes": [],
@@ -90286,31 +89852,6 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "29"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
-                "name": "Potency",
-                "type": "Quality",
-                "value": "25"
-            },
-            {
-                "name": "Spell Lore",
-                "type": "Equipment",
-                "value": "12"
-            },
-            {
-                "name": "Spell Focus Mastery",
-                "type": "Quality",
-                "value": "2"
-            },
-            {
                 "name": "Arcane Augmentation",
                 "type": "Untyped",
                 "value": "9"
@@ -90324,7 +89865,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:bc0ca936f3713ed99f5ac8708955b712c450f761140659c36cf587c2d8d8db02"
+        "url_source": "wiki_receipt_path:bc0ca936f3713ed99f5ac8708955b712c450f761140659c36cf587c2d8d8db02",
+        "affix_carrier_source": "partial:lines:6be38692c6b0fecac3d05f45f4cb31e083411289d36ecc6a2e77e07a3a5f0704"
     },
     {
         "affixes": [
@@ -92082,11 +91624,6 @@
                 "name": "Revel in Blood (Bludgeoning)",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Disintegrate",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "The Slime Father's Staff",
@@ -92095,7 +91632,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:ad3e3ecec12f81505bd7bd138a58c67852421b700a75cdae8e33866f906b88a7",
-        "affix_carrier_source": "partial:category:item:passive:17e87c34b0710d4ce315fab891b2302da63e22b920ea23c7fc7e24c1cf05d311"
+        "affix_carrier_source": "partial:category:item:passive:8d130d422e71eb34b883bf8082210258572e2f2c95ec57febeef2a8e326f11b4"
     },
     {
         "affixes": [],
@@ -94654,24 +94191,9 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "21"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+7"
-            },
-            {
                 "name": "Arcane Augmentation",
                 "type": "Untyped",
                 "value": "9"
-            },
-            {
-                "name": "Spell Lore",
-                "type": "Equipment",
-                "value": "6"
             },
             {
                 "name": "Attuned to Heroism",
@@ -94684,7 +94206,7 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:546565482e55c232fb4ddbf6f640e0021a33e6c29b7283028676dcad3d2de3d1",
-        "affix_carrier_source": "partial:lines:9983dc4441d6692f5c5dcf6554ce58d4b2a7bb6e77549f2ec68e9594cb9daf8c"
+        "affix_carrier_source": "partial:lines:364f456b6daca9712fbbde4e9be3e634e30dc36becb63aa5dd828e578ab37ae2"
     },
     {
         "affixes": [],
