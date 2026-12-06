@@ -101298,19 +101298,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "The Bloody End",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:2f3eaa6b7ca2448a5323edec33315b7baa3278931feee8596b8fa71172410809"
+        "affix_carrier_source": "numeric:2f3eaa6b7ca2448a5323edec33315b7baa3278931feee8596b8fa71172410809",
+        "unique_weapon_prefix_source": "22f2fd7ae1134b104647a7f09da72bbe00540eb1194593ef1a732463cf0e8720"
     },
     {
         "affixes": [
@@ -101490,18 +101485,13 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "The Cleaving Claw",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "unique_weapon_prefix_source": "28fe2488b958c3bc346f07e0953211ee063fa4f17c6d2b9637e7aacb2a6c57eb"
     },
     {
         "affixes": [],
@@ -103603,19 +103593,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "The Piercing Pain",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:257894804bc01f101221ecb8188d3119f25fc0851f2a0c25a3833443541740e7"
+        "affix_carrier_source": "numeric:257894804bc01f101221ecb8188d3119f25fc0851f2a0c25a3833443541740e7",
+        "unique_weapon_prefix_source": "59b1d6fc5dc2c539e3a1e91bf7de5c6bdd9a8ed6b03423d47193a68e9aeff7fd"
     },
     {
         "affixes": [
@@ -103708,18 +103693,13 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "The Reaper of Lives",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "unique_weapon_prefix_source": "92fdca5913281cb7f4d0c0e266fd000d8f8a98248144e2b8f3c9aaa857e9b3b4"
     },
     {
         "affixes": [],
@@ -103881,35 +103861,15 @@
         "affix_carrier_source": "numeric:8c59d2ba7cb72d459d12afcf5bd03f527b9b976ef222625da2ca1c98d972b11c"
     },
     {
-        "affixes": [
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
-                "name": "Murderous Swing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Revel in Blood (Bludgeoning)",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
+        "affixes": [],
         "name": "The Shattering Death",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:f713245ee664d1267a8fb190e7f3442e19f010996d2398b8705a77f9b1e4f960"
+        "url_source": "wiki_receipt_path:f713245ee664d1267a8fb190e7f3442e19f010996d2398b8705a77f9b1e4f960",
+        "unique_weapon_prefix_source": "81438d5d8a8a24b0cc4c53033594dc9fc168503f8106e789349775064eae3726",
+        "affix_carrier_source": "viktranium:dc4c5f8ec2e1636e4198b837e8673ac2aa187e85368ac13fb45fbe67a5e1b40b"
     },
     {
         "affixes": [],
@@ -103970,19 +103930,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "The Slaughtering Shot",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:d20871a7176a8d09841c65c657cba53625b2c7e79ea837ff61e399f98bcfe79d"
+        "affix_carrier_source": "numeric:d20871a7176a8d09841c65c657cba53625b2c7e79ea837ff61e399f98bcfe79d",
+        "unique_weapon_prefix_source": "296fcb6df0c730712578615665427fc89be1c4423c794733e9d596d382cad9f1"
     },
     {
         "affixes": [

@@ -1068,3 +1068,24 @@ def test_shield_category_menus_are_bound_to_exact_host_and_wiki_tail():
             except ValueError:
                 continue
             raise AssertionError("invalid category shield crafting receipt accepted")
+
+
+def test_final_weapon_receipts_require_the_exact_menu_and_complete_affix_carrier():
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    hosts = {r["name"]: r for r in raw if "unique_weapon_prefix_source" in r}
+    assert len(hosts) == 6 and all("crafting" not in r for r in hosts.values())
+    assert not any(label.split(" (")[0] in {"Melancholic", "Dolorous", "Miserable", "Woeful"}
+                   for row in raw for label in row.get("crafting", []))
+    maul = hosts["The Shattering Death"]
+    resolved, = HM.resolve_structure([maul])
+    assert [v["name"] for v in resolved["affixes"]] == [
+        "Enhancement Bonus (Weapon)", "Murderous Swing", "Revel in Blood (Bludgeoning)"]
+    for name in ("The Reaper of Lives", "The Cleaving Claw"):
+        assert len(hosts[name]["affixes"]) == 2 and "affix_carrier_source" not in hosts[name]
+    for invalid in (dict(maul, crafting=[]), dict(maul, affix_carrier_source="viktranium:bad"),
+                    dict(maul, unique_weapon_prefix_source=hosts["The Bloody End"]["unique_weapon_prefix_source"])):
+        try:
+            list(HM.resolve_structure([invalid]))
+        except ValueError:
+            continue
+        raise AssertionError("unverified weapon source accepted")

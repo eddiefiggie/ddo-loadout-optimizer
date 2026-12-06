@@ -71,3 +71,30 @@ def shield_prefixes(directory, metadata):
         digest = hashlib.sha256(json.dumps(payload, separators=(",", ":")).encode()).hexdigest()
         hosts[key] = digest, tuple(sorted(f"{mood} (Weapon)" for mood in moods))
     return hosts
+
+
+UNIQUE_WEAPON_PAGES = {
+    "The_Bloody_End": (687007, "Heavy Picks", "Murderous Point", "Piercing"),
+    "The_Cleaving_Claw": (678377, "Kamas", "Murderous Edge", "Slashing"),
+    "The_Piercing_Pain": (681921, "Light Picks", "Murderous Point", "Piercing"),
+    "The_Reaper_of_Lives": (700887, "Sickles", "Murderous Edge", "Slashing"),
+    "The_Shattering_Death": (665374, "Mauls", "Murderous Swing", "Bludgeoning"),
+    "The_Slaughtering_Shot": (667266, "Light Crossbows", "Murderous Point", "Piercing"),
+}
+
+
+def unique_weapon_receipts(metadata):
+    hosts = {}
+    moods = ("Melancholic", "Dolorous", "Miserable", "Woeful")
+    for suffix, (revision, category, effect, damage) in UNIQUE_WEAPON_PAGES.items():
+        name = suffix.replace("_", " ")
+        key = ("/page/Item:" + suffix, name, 34, category, "Weapon")
+        meta = metadata.get(name, {})
+        if (meta.get("ml"), meta.get("type"), meta.get("slot"), meta.get("revid")) != (*key[2:], revision):
+            raise ValueError(f"{name}: unique weapon item page mismatch")
+        lines = ("+15 Enhancement Bonus", effect, f"Revel in Blood ({damage})",
+                 *(f"Lamordia: {m} Slot (Weapon)" for m in moods), "Orange Augment Slot",
+                 "Purple Augment Slot", "Mythic Weapon Boost +2 or +4")
+        payload = json.dumps((key, revision, lines), separators=(",", ":"))
+        hosts[key] = hashlib.sha256(payload.encode()).hexdigest(), tuple(f"{m} (Weapon)" for m in sorted(moods))
+    return hosts
