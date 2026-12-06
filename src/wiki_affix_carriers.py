@@ -508,7 +508,14 @@ def activated_prefix_carrier(item, receipt, row):
     if not row or row["name"] != name or receipt.get("revid") != row["item_revision"] or receipt.get("unread"):
         raise ValueError(f"{name}: missing or changed activated item receipt")
     categories = {("Trinket items", "Trinket"): 353097, ("Head items", "Helm"): 206374}
-    if categories.get((row["type"], row["slot"])) != row["category_revision"]:
+    individual = row.get("source_kind") == "individual item"
+    if individual:
+        domains = {("Finger items", "Ring"), ("Cloth armor", "Armor"), ("Docents", "Armor"),
+                   ("Neck items", "Necklace"), ("Wrist items", "Bracers"), ("Hand items", "Gloves"),
+                   ("Waist items", "Belt")}
+        if (row["type"], row["slot"]) not in domains or "category_revision" in row:
+            raise ValueError(f"{name}: invalid individual item domain")
+    elif categories.get((row["type"], row["slot"])) != row["category_revision"]:
         raise ValueError(f"{name}: invalid activated category")
     if any(key in item and item[key] != row[key] for key in ("url", "ml", "slot", "type")):
         raise ValueError(f"{name}: activated host identity changed")
@@ -528,6 +535,35 @@ def activated_prefix_carrier(item, receipt, row):
                      or tail[1:2] != [dict(name=retained, type="Bool", value=1)]):
         raise ValueError(f"{name}: changed retained fixed effect")
     expected_coords = [[i+1, i, i+1] for i in range(start, len(lines)-1)]
+    if individual and lines[1].endswith(" Enhancement Bonus"):
+        value = grants[0][2]
+        if (row["slot"] != "Armor" or grants[0] != ["Enhancement Bonus (Armor)", "Enhancement", value]
+                or lines[1] != f"+{value} Enhancement Bonus"
+                or tail[1:2] != [dict(name=grants[0][0], type="Enhancement", value=f"+{value}")]):
+            raise ValueError(f"{name}: changed retained armor enhancement")
+        expected_coords = expected_coords[1:]
+    if name == "Belt of Braided Beards":
+        fixed = "Lesser Displacement"
+        if lines[3] != fixed or grants[2] != [fixed, "Bool", 1] or tail[1:2] != [dict(name=fixed, type="Bool", value=1)]:
+            raise ValueError(f"{name}: changed retained displacement")
+        expected_coords.remove([3, 2, 3])
+    if name in ("Perfected Torc of Prince Raiyum-de II", "Scorched Bracers", "Legendary Scorched Bracers"):
+        if row["slot"] == "Necklace":
+            pos, filename, effect, literal, value, bonus, revision = (1, "fixed_named_effect_families.csv", "The Mummy's Gift",
+                "The Mummy's Gift", "The Mummy's Gift", "Bool", 206376)
+        else:
+            pos, filename, effect, bonus, revision = 2, "fixed_ac_and_tier_labels.csv", "Armor Class", "Armor", row["item_revision"]
+            value = "4" if name == "Scorched Bracers" else "14"
+            literal = f"Armor Bonus +{value}"
+        with SHARD.with_name(filename).open(newline="") as stream:
+            anchors = [r for r in csv.DictReader(stream) if r["catalog_name"] == name and r["effect"] == effect]
+        fields = ("item_path", "item_revision", "category", "slot", "ml", "position", "printed", "bonus_type", "revision", "copies")
+        expected = [row["url"], str(row["item_revision"]), row["type"], row["slot"], str(row["ml"]), str(pos),
+                    value, bonus, str(revision), "1"]
+        if (len(anchors) != 1 or [anchors[0][key] for key in fields] != expected
+                or lines[pos] != literal or any(a["name"] == effect for a in tail)):
+            raise ValueError(f"{name}: changed independent fixed grant")
+        expected_coords = [[i, i-1-int(i>pos), i-int(i>pos)] for i in range(1, len(lines)) if i != pos]
     eye_positions = {"Epic Dragon's Eye": 2, "Legendary Dragon's Eye": 2, "Perfected Dragon's Eye": 4}
     if name in eye_positions:
         pos = eye_positions[name]
@@ -586,6 +622,8 @@ def activated_prefix_carrier(item, receipt, row):
                        ("Armor-Piercing", "Insight", 11, "Insightful Armor-Piercing 11%")
                     or name == "Mindfury Symbiont" and stat in ("Constitution", "Fortitude Save")
                        and bonus == "Penalty" and value == -2 and lines[printed] == f"{stat} -2"
+                    or name == "Legendary Ring of Baphomet" and (stat, bonus, value, lines[printed]) ==
+                       ("Alignment Absorption", "Enhancement", 22, "Alignment Absorption +22%")
                     or stat == "Listen" and bonus == "Penalty" and value == -7 and lines[printed] == "Listen -7")):
             raise ValueError(f"{name}: ambiguous or changed grant at {printed}")
         output.insert(exported, dict(name=stat, type=bonus, value=fmt(stat, value, bonus)))
