@@ -51,6 +51,15 @@ def receipt_paths(directory, metadata):
             raise ValueError(f"{key}: conflicting literal item links")
         entries["wiki_receipt_path:" + signature] = path
 
+    # A new item-page observation and the older typed metadata harvest each
+    # retain their own revision. Both observed paths participate in ownership.
+    for row in rows("individual_url_checks"):
+        canonical = row["canonical_path"]
+        if not canonical.startswith("/page/Item:") or not row["revision"].isdecimal():
+            raise ValueError("invalid individual item-page receipt")
+        source = f"individual_url_checks:{canonical}:{row['revision']}"
+        add(source, row, row["category"], row["slot"], "item", row["metadata_revision"])
+
     for table in ("weapon_blank_properties", "ranked_weapon_families", "weapon_proc_rosters",
                   "fixed_rune_arm_grants", "cannith_weapon_tooltips"):
         for row in rows(table):
@@ -70,7 +79,9 @@ def receipt_paths(directory, metadata):
             add("fixed_host_sockets", row, row["category"], row["slot"], row["source_kind"], row["revision"])
     weapon_revisions = {"Dwarven War Axes": "671067", "Bastard Swords": "670917",
                         "Daggers": "671053", "Handwraps": "670930", "Long Swords": "671061",
-                        "Rapiers": "670919"}
+                        "Rapiers": "670919", "Falchions": "671064", "Light Hammers": "670922",
+                        "Mauls": "670924", "Great Swords": "671062", "Light Picks": "670921",
+                        "Kamas": "670928"}
     for row in rows("weapon_category_url_rows"):
         category = row["category"]
         add("weapon_category_url_rows", row, category, "Weapon", "category", weapon_revisions[category])

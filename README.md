@@ -4,6 +4,8 @@
 
 🎮 **Play it now:** https://eddiefiggie.github.io/ddo-loadout-optimizer/ · **Code:** https://github.com/eddiefiggie/ddo-loadout-optimizer
 
+Build 12062026.2 sources the final 48 raw item links and the remaining structural fields, including eight Night Revels level corrections and the excluded Leaves of the Forest family index. Wiki receipts also supply ordered drop menus and quarterstaff insert declarations. All served items retain their exact bytes. The minimum-level overlay correction count falls from eight to zero.
+
 Build 12062026.1 sources 146 crafting declarations and 32 item links from DDO Wiki receipts. The upgrade, crafting and random-set menus retain their existing order. All 8,222 roster positions and the exported dataset match build 12052026.17 byte for byte.
 
 Build 12052026.17 sources 50 item links and 193 crafting declarations, including the three tiers on Legendary Green Steel blanks and the selectable set on all 44 Lost Purpose hosts. The ordered roster and exported dataset reproduce build 12052026.16 byte for byte.
@@ -120,7 +122,7 @@ Release 12012026.4 sources 126 rune arm charge tiers from the Wiki.
 
 Release 12012026.3 extends raid exclusion to Dinosaur Bone Cloak and Helmet following an internal audit. Thanks to [Jeronimo, forum post #426](https://forums.ddo.com/index.php?threads/ddo-loadout-optimizer-your-best-in-slot-gear-proven-by-math.29709/post-465260), for the original Dinosaur Bone Runearm reproduction.
 
-**Current build:** 12062026.1 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
+**Current build:** 12062026.2 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
 
 
 ---

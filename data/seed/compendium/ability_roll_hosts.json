@@ -1,0 +1,19 @@
+[
+  ["/page/Item:Seal_of_House_Szind", 21, "Finger items", "Ring", 634540, ["Charisma", "Intelligence"], 7, 2],
+  ["/page/Item:Planar_Focus_of_Erudition", 22, "Trinket items", "Trinket", 633977, ["Charisma", "Intelligence", "Wisdom"], 8, 3],
+  ["/page/Item:Planar_Focus_of_Prowess", 22, "Trinket items", "Trinket", 633978, ["Constitution", "Dexterity", "Strength"], 8, 3],
+  ["/page/Item:Planar_Focus_of_Subterfuge", 22, "Trinket items", "Trinket", 633979, ["Dexterity", "Intelligence", "Wisdom"], 8, 3],
+  ["/page/Item:Spider-spun_Caparison", 22, "Cloth armor", "Armor", 708531, ["Dexterity", "Wisdom"], 8, 3],
+  ["/page/Item:Helm_of_the_Black_Dragon_(level_23)", 23, "Head items", "Helm", 649271, ["Constitution", "Dexterity", "Strength"], 8, 3],
+  ["/page/Item:Helm_of_the_Black_Dragon_(level_24)", 24, "Head items", "Helm", 649269, ["Constitution", "Dexterity", "Strength"], 8, 3],
+  ["/page/Item:Helm_of_the_Black_Dragon_(level_25)", 25, "Head items", "Helm", 649282, ["Constitution", "Dexterity", "Strength"], 8, 3],
+  ["/page/Item:Helm_of_the_Blue_Dragon_(level_23)", 23, "Head items", "Helm", 649965, ["Charisma", "Intelligence", "Wisdom"], 8, 3],
+  ["/page/Item:Helm_of_the_Blue_Dragon_(level_24)", 24, "Head items", "Helm", 649223, ["Charisma", "Intelligence", "Wisdom"], 8, 3],
+  ["/page/Item:Helm_of_the_Blue_Dragon_(level_25)", 25, "Head items", "Helm", 649227, ["Charisma", "Intelligence", "Wisdom"], 8, 3],
+  ["/page/Item:Helm_of_the_White_Dragon_(level_23)", 23, "Head items", "Helm", 649222, ["Constitution", "Dexterity", "Strength"], 8, 3],
+  ["/page/Item:Helm_of_the_White_Dragon_(level_24)", 24, "Head items", "Helm", 649226, ["Constitution", "Dexterity", "Strength"], 8, 3],
+  ["/page/Item:Helm_of_the_White_Dragon_(level_25)", 25, "Head items", "Helm", 649968, ["Constitution", "Dexterity", "Strength"], 8, 3],
+  ["/page/Item:Intricate_Field_Optics_(level_23)", 23, "Eye items", "Goggles", 649994, ["Charisma", "Intelligence", "Wisdom"], 8, 3],
+  ["/page/Item:Intricate_Field_Optics_(level_24)", 24, "Eye items", "Goggles", 649984, ["Charisma", "Intelligence", "Wisdom"], 8, 3],
+  ["/page/Item:Intricate_Field_Optics_(level_25)", 25, "Eye items", "Goggles", 649987, ["Charisma", "Intelligence", "Wisdom"], 8, 3]
+]

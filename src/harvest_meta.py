@@ -338,6 +338,36 @@ def ordinary_bone_weapon_hosts():
     return by_identity
 
 
+# Exact exceptions from the two item infoboxes. The raw-roster export uses
+# the page's equipment category, while apply() consumes the base armor type.
+# Fields are item revision, level, base, proficiency, material, and category.
+_MITHRAL_ITEM_STRUCTURE = {
+    "Epic Cavalry Plate (legacy) (level 24)": (
+        708443, 24, "Heavy armor", "Medium Armor Proficiency", "Mithral", "Medium armor"),
+    "Restored Elfcraft Breastplate": (
+        708256, 23, "Medium armor", "Light Armor Proficiency", "Mithral", "Light armor"),
+}
+
+
+def _exception_structure(name, owner, receipt, shard):
+    if owner == "excluded_index_714483":
+        if (name != "Leaves of the Forest" or receipt or name not in shard.get("excluded", {})
+                or any(shard["records"].get(f"{name} (level {ml})", {}).get("ml") != ml
+                       for ml in (15, 16, 17, 22, 23, 24))):
+            raise ValueError(f"{name}: missing family-index exclusion or variant")
+        # Historical index-row serialization only. The index has no item ML.
+        return {"ml": 1, "slot": "Armor", "type": "Medium armor", "revid": 714483}
+    facts = _MITHRAL_ITEM_STRUCTURE.get(name)
+    if facts:
+        rev, ml, base, proficiency, material, category = facts
+        if (owner == f"wiki_equipment_category_{rev}" and material == "Mithral"
+                and proficiency == category.title() + " Proficiency"
+                and (receipt.get("revid"), receipt.get("ml"), receipt.get("slot"), receipt.get("type"))
+                    == (rev, ml, "Armor", base)):
+            return dict(receipt, type=category)
+    raise ValueError(f"{name}: unsupported item equipment category")
+
+
 def resolve_structure(items, shard=None, paths=None, artifact_roster=None, revision_paths=None, socket_lists=None):
     """Resolve only explicitly owned fields, preserving row order and duplicate hosts."""
     rune_arm_hosts = None
@@ -347,6 +377,8 @@ def resolve_structure(items, shard=None, paths=None, artifact_roster=None, revis
     finish_menus = None
     fixed_raids = None
     upgrade_hosts = None
+    ordered_hosts = {}
+    ability_hosts = None
     random_memberships = None
     named_essence = None
     named_slavers = None
@@ -356,7 +388,7 @@ def resolve_structure(items, shard=None, paths=None, artifact_roster=None, revis
     socket_paths = None
     socket_tails = None
     for item in items:
-        if not any(k in item for k in ("structure_source", "affix_carrier_source", "spell_roll_source", "url_source", "artifact_source", "socket_source", "seal_source", "finish_source", "trinket_prefix_source", "finger_prefix_source", "back_prefix_source", "head_prefix_source", "neck_prefix_source", "wrist_prefix_source", "waist_prefix_source", "hand_prefix_source", "feet_prefix_source", "quarterstaff_prefix_source", "runearm_prefix_source", "club_prefix_source", "docent_prefix_source", "longbow_prefix_source", "shortsword_prefix_source", "scimitar_prefix_source", "eye_prefix_source", "cloth_prefix_source", "greataxe_prefix_source", "heavymace_prefix_source", "orb_prefix_source", "large_shield_prefix_source", "tower_shield_prefix_source", "buckler_prefix_source", "small_shield_prefix_source", "heavy_prefix_source", "medium_prefix_source", "light_prefix_source", "viktranium_weapon_prefix_source", "viktranium_shield_prefix_source", "unique_weapon_prefix_source", "random_membership_source", "named_essence_source", "slavers_set_source", "fixed_raid_source", "upgrade_host_source", "lost_purpose_source", "lgs_blank_source", "rune_arm_essence_source", "bone_blank_source", "named_scale_source", "bone_weapon_source", "slavers_blank_source")):
+        if not any(k in item for k in ("structure_source", "affix_carrier_source", "spell_roll_source", "url_source", "artifact_source", "socket_source", "seal_source", "finish_source", "trinket_prefix_source", "finger_prefix_source", "back_prefix_source", "head_prefix_source", "neck_prefix_source", "wrist_prefix_source", "waist_prefix_source", "hand_prefix_source", "feet_prefix_source", "quarterstaff_prefix_source", "runearm_prefix_source", "club_prefix_source", "docent_prefix_source", "longbow_prefix_source", "shortsword_prefix_source", "scimitar_prefix_source", "eye_prefix_source", "cloth_prefix_source", "greataxe_prefix_source", "heavymace_prefix_source", "orb_prefix_source", "large_shield_prefix_source", "tower_shield_prefix_source", "buckler_prefix_source", "small_shield_prefix_source", "heavy_prefix_source", "medium_prefix_source", "light_prefix_source", "viktranium_weapon_prefix_source", "viktranium_shield_prefix_source", "unique_weapon_prefix_source", "ordered_roll_source", "staff_insert_source", "ability_roll_source", "random_membership_source", "named_essence_source", "slavers_set_source", "fixed_raid_source", "upgrade_host_source", "lost_purpose_source", "lgs_blank_source", "rune_arm_essence_source", "bone_blank_source", "named_scale_source", "bone_weapon_source", "slavers_blank_source")):
             yield item
             continue
         if "structure_source" in item:
@@ -370,7 +402,9 @@ def resolve_structure(items, shard=None, paths=None, artifact_roster=None, revis
                 if item.get("slavers_blank_source") != "wiki":
                     raise ValueError(f"{item['name']}: missing Slave Lords blank receipt")
                 receipt = dict(receipt, **alternate_blank_structure(item["name"], receipt))
-            if (owner not in ("wiki", "wiki_slavers_alternate") or any(k in item for k in fields)
+            elif owner != "wiki":
+                receipt = _exception_structure(item["name"], owner, receipt, shard)
+            if (any(k in item for k in fields)
                     or not receipt.get("revid") or type(receipt.get("ml")) is not int
                     or not all(isinstance(receipt.get(k), str) and receipt[k] for k in ("slot", "type"))):
                 raise ValueError(f"{item['name']}: invalid or duplicate structural source")
@@ -446,6 +480,25 @@ def resolve_structure(items, shard=None, paths=None, artifact_roster=None, revis
                 raise ValueError(f"{identity}: missing or duplicate Minor Artifact listing")
             item = dict(item, artifact=True)
             del item["artifact_source"]
+        for source in ("ordered_roll_source", "staff_insert_source"):
+            if source in item:
+                from src import ordered_roll_hosts
+                if source not in ordered_hosts:
+                    ordered_hosts[source] = (ordered_roll_hosts.host_receipts() if source == "ordered_roll_source"
+                                             else ordered_roll_hosts.staff_receipts())
+                if shard is None:
+                    shard = load()
+                markers = ordered_roll_hosts.restore(item, ordered_hosts[source], shard["records"].get(item["name"], {}), source)
+                item = dict(item, crafting=markers)
+                del item[source]
+        if "ability_roll_source" in item:
+            from src.ability_roll_hosts import host_receipts, restore_marker
+            if ability_hosts is None:
+                ability_hosts = host_receipts()
+            if shard is None:
+                shard = load()
+            item = dict(item, crafting=restore_marker(item, ability_hosts, shard["records"].get(item["name"], {})))
+            del item["ability_roll_source"]
         if "random_membership_source" in item:
             from src.random_membership_hosts import host_receipts, restore_markers
             if random_memberships is None:

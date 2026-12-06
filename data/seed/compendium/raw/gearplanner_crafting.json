@@ -1040,24 +1040,6 @@
                     }
                 ]
             }
-        ],
-        "Sphere of Souls": [
-            {
-                "name": "Eminence of Autumn",
-                "set": "Eminence of Autumn"
-            },
-            {
-                "name": "Eminence of Spring",
-                "set": "Eminence of Spring"
-            },
-            {
-                "name": "Eminence of Summer",
-                "set": "Eminence of Summer"
-            },
-            {
-                "name": "Eminence of Winter",
-                "set": "Eminence of Winter"
-            }
         ]
     },
     "One of the following combinations": {

@@ -63,6 +63,17 @@ def load_catalog(path: str = CRAFTING_PATH) -> dict:
         raise CraftingCatalogError(
             f"crafting catalog at {path!r} is {type(data).__name__}, expected a dict of pools")
     from src import upgraded_items, crafting_set_names, spell_rolls, shadowfell_gianthold_rolls, shadowfell_weapon_rolls
+    # Sphere of Souls rolls one Feytwisted membership (item revision 634976).
+    sphere_name = "Sphere of Souls"
+    pool = data["One of the following"]
+    if sphere_name in pool:
+        raise CraftingCatalogError("duplicate raw Sphere of Souls set menu")
+    joker_path = os.path.join(os.path.dirname(CRAFTING_PATH), "..", "..", "joker_sets.json")
+    with open(joker_path, encoding="utf-8") as stream:
+        sphere = json.load(stream)["items"][sphere_name]
+    if not sphere.get("drop_roll") or len(sphere["groups"]) != 1:
+        raise CraftingCatalogError("invalid Sphere of Souls membership receipt")
+    pool[sphere_name] = [{"name": name, "set": name} for name in sphere["groups"][0]]
     spell_rolls.apply(data)
     from src import ability_defense_tactics_rolls, named_item_rolls
     ability_defense_tactics_rolls.apply(data)
