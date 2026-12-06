@@ -125,6 +125,50 @@ def first_weapon_enhancement(item, receipt):
     return "partial:0:0:" + digest, [dict(name=stat, type=bonus, value=fmt(stat, value, bonus)), *tail]
 
 
+# Individual item pages directly inspected on December 6. Record the first
+# enchantment and the separate damage-row reading for the same revision.
+ITEM_FIRST_GRANTS = {
+    "+1 Starter Great Axe": ("%2B1_Starter_Great_Axe", 2, "Great Axes", 627665, "+1 Enhancement Bonus", 1),
+    "+2 Starter Great Axe": ("%2B2_Starter_Great_Axe", 4, "Great Axes", 627686, "+2 Enhancement Bonus", 2),
+    "Drysvayla's Axe": ("Drysvayla%27s_Axe", 10, "Great Axes", 683312, "+5 Enhancement Bonus", 5),
+    "Epic Riftmaker": ("Epic_Riftmaker", 28, "Great Axes", 630321, "+12 Enhancement Bonus", 12),
+    "Great Axe of the Chained Soldier (historic)": ("Great_Axe_of_the_Chained_Soldier_(historic)", 12,
+                                                    "Great Axes", 631219, "+5 Enhancement Bonus", 5),
+    "Legendary Drysvayla's Axe": ("Legendary_Drysvayla%27s_Axe", 34, "Great Axes", 683313, "+15 Enhancement Bonus", 15),
+    "Divinity, the Morninglord's Goal": ("Divinity,_the_Morninglord%27s_Goal", 28, "Bastard Swords",
+                                         654106, "+15 Enhancement Bonus", 15),
+    "Sanctity, the Morninglord's Keep": ("Sanctity,_the_Morninglord%27s_Keep", 28, "Great Swords",
+                                         654045, "+15 Enhancement Bonus", 15),
+}
+
+
+def individual_first_grant(item, receipt):
+    name = item["name"]
+    if name not in ITEM_FIRST_GRANTS:
+        raise ValueError(f"{name}: missing individual enhancement evidence")
+    suffix, ml, category, rev, line, damage = ITEM_FIRST_GRANTS[name]
+    identity = ["/page/Item:" + suffix, ml, category, "Weapon"]
+    for key, value in zip(("url", "ml", "type", "slot"), identity):
+        if key in item and item[key] != value:
+            raise ValueError(f"{name}: individual enhancement identity changed")
+    # Only these two revisions have a qualified reading, for the later
+    # Paladin-only Coruscating and Metalline effects.
+    unread = ["<qualified>"] if rev in (654106, 654045) else []
+    grants = receipt.get("affixes", [])
+    stat = "Enhancement Bonus (Weapon)"
+    if (receipt.get("revid") != rev or receipt.get("unread", []) != unread
+            or line != f"+{damage} Enhancement Bonus" or not grants
+            or grants[0] != [stat, "Enhancement", damage]
+            or sum(g[0] == stat for g in grants) != 1):
+        raise ValueError(f"{name}: first grant disagrees with independent item or damage reading")
+    tail = item["affixes"]
+    if any(a["name"] == stat for a in tail):
+        raise ValueError(f"{name}: duplicate enhancement owner")
+    payload = [identity, rev, line, damage, unread, signature(name, receipt), len(tail)]
+    digest = hashlib.sha256(json.dumps(payload, separators=(",", ":")).encode()).hexdigest()
+    return "partial:item:first:" + digest, [dict(name=stat, type="Enhancement", value=f"+{damage}"), *tail]
+
+
 CATEGORY_ENHANCEMENTS = {
     "Light armor": 412487, "Medium armor": 412492, "Heavy armor": 535846,
     "Docents": 412496, "Daggers": 671053,
@@ -468,6 +512,8 @@ def carrier_affixes(item):
     if token.startswith("partial:"):
         if token.startswith(("partial:lines:", "partial:category:lines:")):
             expected, result = ordered_numeric_carrier(item, receipt, ordered_numeric_hosts().get(name))
+        elif token.startswith("partial:item:first:"):
+            expected, result = individual_first_grant(item, receipt)
         elif token.startswith("partial:category:"):
             expected, result = category_first_enhancement(item, receipt, category_enhancement_hosts().get(name))
         else:

@@ -51,11 +51,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+1"
-            },
-            {
                 "name": "Flaming",
                 "type": "Bool",
                 "value": 1
@@ -69,7 +64,8 @@
         "name": "+1 Starter Great Axe",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:0405b9c93325365766bb859a7571d6c072c770a1b0af968f7bbfdeda23d42fc8"
+        "url_source": "wiki_receipt_path:0405b9c93325365766bb859a7571d6c072c770a1b0af968f7bbfdeda23d42fc8",
+        "affix_carrier_source": "partial:item:first:15b22b5ada71973b1aae4fd60314e5b29d910c1bb02b7243c888885be56871df"
     },
     {
         "affixes": [
@@ -361,11 +357,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+2"
-            },
-            {
                 "name": "Shock",
                 "type": "Bool",
                 "value": 1
@@ -379,7 +370,8 @@
         "name": "+2 Starter Great Axe",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:742c04cca1a91f70e7272d4d2b9f7431ca715758ca2676b866c555663ae6197a"
+        "url_source": "wiki_receipt_path:742c04cca1a91f70e7272d4d2b9f7431ca715758ca2676b866c555663ae6197a",
+        "affix_carrier_source": "partial:item:first:378c30c0bb8ba39f7001593a5e44b03c6582753d6f38aef0b5517538dfb6f31a"
     },
     {
         "affixes": [
@@ -17702,11 +17694,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
                 "name": "Holy",
                 "type": "Bool",
                 "value": 1
@@ -17742,7 +17729,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:722f02a40e9eb1924a8c412c66b0036ef65446987f562faab923d6458d7acaec"
+        "url_source": "wiki_socket_path:722f02a40e9eb1924a8c412c66b0036ef65446987f562faab923d6458d7acaec",
+        "affix_carrier_source": "partial:item:first:71d07a783f9eac68f4b681fcb4c8db1e751a85998bd656b0a66aaa5e5c5381bc"
     },
     {
         "affixes": [],
@@ -19528,11 +19516,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
                 "name": "Poisonous",
                 "type": "Bool",
                 "value": 1
@@ -19557,7 +19540,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:fefb4f3f96df1af2d3b82289332c9064ceaf883056e489bb64bcdde19b832d8b"
+        "url_source": "wiki_socket_path:fefb4f3f96df1af2d3b82289332c9064ceaf883056e489bb64bcdde19b832d8b",
+        "affix_carrier_source": "partial:item:first:26f58a37776c5de347d9f7d20f5921dcb0fe600514bc880033cfa1e99fc7ceb8"
     },
     {
         "affixes": [
@@ -27814,11 +27798,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+12"
-            },
-            {
                 "name": "Bloodletter",
                 "type": "Bool",
                 "value": 1
@@ -27834,7 +27813,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:first:98a9a9df06311e9f3f5ca7f392b471a25af6407675d3be291a6ab57c5d96297c"
     },
     {
         "affixes": [
@@ -37339,11 +37319,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
                 "name": "Break Enchantment clicky",
                 "type": "Bool",
                 "value": 1
@@ -37353,7 +37328,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:first:8320ddfdda7afaafbce6f23815f9876434e97800622e6c307a4e29cb1bae53ee"
     },
     {
         "affixes": [],
@@ -50970,11 +50946,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
                 "name": "Poisonous",
                 "type": "Bool",
                 "value": 1
@@ -50999,7 +50970,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:1eeedd70edf5f74699a60fbd50b2720d73331ec803dddeacce92521bce7ac322"
+        "url_source": "wiki_socket_path:1eeedd70edf5f74699a60fbd50b2720d73331ec803dddeacce92521bce7ac322",
+        "affix_carrier_source": "partial:item:first:02141a1df47393f091170823c70530435d019d3ef53686d4032b2d5efaef43ef"
     },
     {
         "affixes": [
@@ -83372,11 +83344,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
                 "name": "Holy",
                 "type": "Bool",
                 "value": 1
@@ -83412,7 +83379,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:ec61c643bfc341e379eb98993bd6b44ab9bd619695ec143c9793c1dc861d80b0"
+        "url_source": "wiki_socket_path:ec61c643bfc341e379eb98993bd6b44ab9bd619695ec143c9793c1dc861d80b0",
+        "affix_carrier_source": "partial:item:first:280cf914b0f554c979464ff468cf31714ca2b06cf9f9cd619afe84b74e572761"
     },
     {
         "affixes": [],

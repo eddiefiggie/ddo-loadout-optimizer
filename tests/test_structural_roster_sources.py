@@ -1648,7 +1648,7 @@ def test_category_first_enhancement_receipts_and_negative_controls():
         "Long Bows": 7, "Handwraps": 13, "Great Clubs": 12, "Dwarven War Axes": 12, "Kamas": 11,
         "Small shields": 11, "Falchions": 11, "Bucklers": 10,
         "Great Swords": 5, "Great Crossbows": 9, "Light Hammers": 8, "Throwing Daggers": 9, "Morningstars": 8, "Bastard Swords": 6, "Rapiers": 6, "Darts": 6}
-    assert sum(len(r["affixes"]) for r in rows) == 4936
+    assert sum(len(r["affixes"]) for r in rows) == 4928
     bow_names = {name for name, receipt in hosts.items() if receipt["category"] == "Long Bows"}
     copies = Counter(r["name"] for r in owners if r["name"] in bow_names)
     assert copies == {name: 2 for name in bow_names}
@@ -1921,3 +1921,29 @@ def test_inserted_effect_coordinates_reject_changed_or_duplicate_evidence():
         lines[4] = lines[4].replace(qualifier, "Insightful")
         with TestCase().assertRaises(ValueError):
             c.ordered_numeric_carrier(raw[name], receipts[name], dict(row, lines=lines))
+
+
+def test_individual_first_enhancements_pin_conditions_revision_damage_and_identity():
+    from unittest import TestCase
+    from unittest.mock import patch
+    from src import wiki_affix_carriers as c
+    receipts = json.loads(c.SHARD.read_text())["records"]
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    owners = [r for r in raw if r.get("affix_carrier_source", "").startswith("partial:item:first:")]
+    assert len(owners) == len(c.ITEM_FIRST_GRANTS) == 8
+    for row in owners:
+        name = row["name"]
+        receipt = receipts[name]
+        c.carrier_affixes(row)
+        for key, value in (("ml", -1), ("slot", "Armor"), ("url", "/page/Item:Other"), ("type", "Clubs")):
+            with TestCase().assertRaises(ValueError):
+                c.individual_first_grant(dict(row, **{key: value}), receipt)
+        for change in ({"unread": ["<unknown>"]}, {"revid": 0}, {"affixes": receipt["affixes"] * 2},
+                       {"affixes": [["Other", "Enhancement", 1], *receipt["affixes"]]}):
+            with TestCase().assertRaises(ValueError):
+                c.individual_first_grant(row, dict(receipt, **change))
+        record = c.ITEM_FIRST_GRANTS[name]
+        with patch.dict(c.ITEM_FIRST_GRANTS, {name: (*record[:-1], 0)}), TestCase().assertRaises(ValueError):
+            c.individual_first_grant(row, receipt)
+        with TestCase().assertRaises(ValueError):
+            c.individual_first_grant(dict(row, affixes=[{"name": "Enhancement Bonus (Weapon)"}]), receipt)
