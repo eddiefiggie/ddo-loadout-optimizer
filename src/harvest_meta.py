@@ -309,14 +309,44 @@ def owned_socket_item_paths():
     return paths
 
 
+def ordinary_bone_weapon_hosts():
+    """Bind each reviewed blank to its original linked weapon-category row."""
+    directory = os.path.dirname(SHARD_PATH)
+    with open(os.path.join(directory, "ordinary_bone_weapon_hosts.csv"), encoding="utf-8") as stream:
+        hosts = {}
+        for row in csv.DictReader(stream):
+            key = (row["item_path"], row["category"], row["category_revision"])
+            if key in hosts:
+                raise ValueError(f"{key}: duplicate bone weapon identity")
+            hosts[key] = int(row["item_revision"])
+    matched = {}
+    with open(os.path.join(directory, "fixed_host_sockets.csv"), encoding="utf-8") as stream:
+        for row in csv.DictReader(stream):
+            key = row["item_path"], row["category"], row["revision"]
+            if key not in hosts:
+                continue
+            if (key in matched or row["ml"] != "31" or row["slot"] != "Weapon"
+                    or row["category"] == "Quarterstaffs" or row["source_kind"] != "category"
+                    or row["status"] != "owned socket tail" or row["ordered_colors"] != "Orange|Purple"):
+                raise ValueError(f"{key}: conflicting bone weapon category receipt")
+            matched[key] = hosts[key]
+    if matched != hosts:
+        raise ValueError("missing bone weapon category receipt")
+    by_identity = {(path, category): revision for (path, category, _), revision in matched.items()}
+    if len(by_identity) != len(matched):
+        raise ValueError("ambiguous ordinary bone weapon identity")
+    return by_identity
+
+
 def resolve_structure(items, shard=None, paths=None, artifact_roster=None, revision_paths=None, socket_lists=None):
     """Resolve only explicitly owned fields, preserving row order and duplicate hosts."""
+    bone_hosts = None
     finish_menus = None
     retained_paths = None
     socket_paths = None
     socket_tails = None
     for item in items:
-        if not any(k in item for k in ("structure_source", "url_source", "artifact_source", "socket_source", "seal_source", "finish_source", "slavers_blank_source")):
+        if not any(k in item for k in ("structure_source", "url_source", "artifact_source", "socket_source", "seal_source", "finish_source", "bone_weapon_source", "slavers_blank_source")):
             yield item
             continue
         if "structure_source" in item:
@@ -380,6 +410,24 @@ def resolve_structure(items, shard=None, paths=None, artifact_roster=None, revis
                 raise ValueError(f"{identity}: missing or duplicate Minor Artifact listing")
             item = dict(item, artifact=True)
             del item["artifact_source"]
+        if "bone_weapon_source" in item:
+            from src.dino_native import ordinary_weapon_prefix
+            if bone_hosts is None:
+                bone_hosts = ordinary_bone_weapon_hosts()
+            if shard is None:
+                shard = load()
+            meta = shard["records"].get(item["name"], {})
+            path = item.get("url", "")
+            revision = bone_hosts.get((path, item.get("type")))
+            if (not revision or item["bone_weapon_source"] != revision or meta.get("revid") != revision
+                    or unquote(path[11:]).replace("_", " ") != item["name"]
+                    or (item["ml"], item["slot"]) != (31, "Weapon")
+                    or any(item[k] != meta.get(k) for k in ("ml", "type", "slot"))
+                    or item.get("socket_source") != "wiki_tail" or "crafting" in item
+                    or "augmentUpgrades" in item):
+                raise ValueError(f"{item['name']}: invalid ordinary bone weapon ownership")
+            item = dict(item, crafting=ordinary_weapon_prefix())
+            del item["bone_weapon_source"]
         if "finish_source" in item:
             from src.nearly_finished import host_menus
             if finish_menus is None:

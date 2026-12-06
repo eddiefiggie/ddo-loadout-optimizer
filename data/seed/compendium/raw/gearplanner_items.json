@@ -4933,12 +4933,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 628341,
         "name": "Attuned Bone Bastard Sword",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -4954,12 +4949,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 628342,
         "name": "Attuned Bone Battle Axe",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -4975,12 +4965,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 628343,
         "name": "Attuned Bone Club",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -4996,12 +4981,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 671235,
         "name": "Attuned Bone Dagger",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -5022,12 +5002,7 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 668222,
         "name": "Attuned Bone Dart",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -5043,12 +5018,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 628346,
         "name": "Attuned Bone Dwarven Waraxe",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -5064,12 +5034,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 628347,
         "name": "Attuned Bone Falchion",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -5085,12 +5050,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 666247,
         "name": "Attuned Bone Great Crossbow",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -5106,12 +5066,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 628349,
         "name": "Attuned Bone Greataxe",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -5127,12 +5082,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 628350,
         "name": "Attuned Bone Greatclub",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -5148,12 +5098,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 628351,
         "name": "Attuned Bone Greatsword",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -5169,12 +5114,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 671310,
         "name": "Attuned Bone Hand Axe",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -5190,12 +5130,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 672326,
         "name": "Attuned Bone Handwraps",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -5211,12 +5146,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 666296,
         "name": "Attuned Bone Heavy Crossbow",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -5232,12 +5162,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 628355,
         "name": "Attuned Bone Heavy Mace",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -5253,12 +5178,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 628356,
         "name": "Attuned Bone Heavy Pick",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -5274,12 +5194,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 672438,
         "name": "Attuned Bone Kama",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -5295,12 +5210,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 628358,
         "name": "Attuned Bone Khopesh",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -5316,12 +5226,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 672493,
         "name": "Attuned Bone Kukri",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -5337,12 +5242,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 666347,
         "name": "Attuned Bone Light Crossbow",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -5358,12 +5258,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 672539,
         "name": "Attuned Bone Light Hammer",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -5379,12 +5274,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 628362,
         "name": "Attuned Bone Light Mace",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -5400,12 +5290,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 672587,
         "name": "Attuned Bone Light Pick",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -5421,12 +5306,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 706192,
         "name": "Attuned Bone Longbow",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -5442,12 +5322,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 706192,
         "name": "Attuned Bone Longbow",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -5463,12 +5338,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 628365,
         "name": "Attuned Bone Longsword",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -5484,12 +5354,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 628366,
         "name": "Attuned Bone Maul",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -5505,12 +5370,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 713083,
         "name": "Attuned Bone Morningstar",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -5547,12 +5407,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 672637,
         "name": "Attuned Bone Rapier",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -5568,12 +5423,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 666416,
         "name": "Attuned Bone Repeating Heavy Crossbow",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -5589,12 +5439,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 666473,
         "name": "Attuned Bone Repeating Light Crossbow",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -5610,12 +5455,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 672715,
         "name": "Attuned Bone Scimitar",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -5631,12 +5471,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 628373,
         "name": "Attuned Bone Shortbow",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -5652,12 +5487,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 672814,
         "name": "Attuned Bone Shortsword",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -5678,12 +5508,7 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 668748,
         "name": "Attuned Bone Shuriken",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -5699,12 +5524,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 672910,
         "name": "Attuned Bone Sickle",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -5725,12 +5545,7 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 667601,
         "name": "Attuned Bone Throwing Axe",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -5751,12 +5566,7 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 713345,
         "name": "Attuned Bone Throwing Dagger",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -5777,12 +5587,7 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 667635,
         "name": "Attuned Bone Throwing Hammer",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -5798,12 +5603,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 628381,
         "name": "Attuned Bone Warhammer",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -34065,12 +33865,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 629474,
         "name": "Dinosaur Bone Bastard Sword",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -34086,12 +33881,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 629475,
         "name": "Dinosaur Bone Battle Axe",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -34192,12 +33982,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 713481,
         "name": "Dinosaur Bone Club",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -34213,12 +33998,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 671233,
         "name": "Dinosaur Bone Dagger",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -34239,12 +34019,7 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 668221,
         "name": "Dinosaur Bone Dart",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -34282,12 +34057,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 629485,
         "name": "Dinosaur Bone Dwarven Waraxe",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -34303,12 +34073,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 716908,
         "name": "Dinosaur Bone Falchion",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -34340,12 +34105,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 666248,
         "name": "Dinosaur Bone Great Crossbow",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -34361,12 +34121,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 687383,
         "name": "Dinosaur Bone Greataxe",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -34382,12 +34137,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 629490,
         "name": "Dinosaur Bone Greatclub",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -34403,12 +34153,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 716913,
         "name": "Dinosaur Bone Greatsword",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -34424,12 +34169,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 671309,
         "name": "Dinosaur Bone Hand Axe",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -34445,12 +34185,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 672340,
         "name": "Dinosaur Bone Handwraps",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -34466,12 +34201,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 666295,
         "name": "Dinosaur Bone Heavy Crossbow",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -34487,12 +34217,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 713074,
         "name": "Dinosaur Bone Heavy Mace",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -34508,12 +34233,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 629496,
         "name": "Dinosaur Bone Heavy Pick",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -34545,12 +34265,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 672444,
         "name": "Dinosaur Bone Kama",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -34566,12 +34281,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 629499,
         "name": "Dinosaur Bone Khopesh",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -34587,12 +34297,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 672498,
         "name": "Dinosaur Bone Kukri",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -34629,12 +34334,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 666346,
         "name": "Dinosaur Bone Light Crossbow",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -34650,12 +34350,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 713056,
         "name": "Dinosaur Bone Light Hammer",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -34671,12 +34366,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 713062,
         "name": "Dinosaur Bone Light Mace",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -34692,12 +34382,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 672591,
         "name": "Dinosaur Bone Light Pick",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -34713,12 +34398,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 706193,
         "name": "Dinosaur Bone Longbow",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -34734,12 +34414,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 706193,
         "name": "Dinosaur Bone Longbow",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -34755,12 +34430,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 629507,
         "name": "Dinosaur Bone Longsword",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -34798,12 +34468,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 716916,
         "name": "Dinosaur Bone Maul",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -34819,12 +34484,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 629510,
         "name": "Dinosaur Bone Morningstar",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -34920,12 +34580,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 672648,
         "name": "Dinosaur Bone Rapier",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -34941,12 +34596,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 666415,
         "name": "Dinosaur Bone Repeating Heavy Crossbow",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -34962,12 +34612,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 666472,
         "name": "Dinosaur Bone Repeating Light Crossbow",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -35036,12 +34681,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 672733,
         "name": "Dinosaur Bone Scimitar",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -35057,12 +34697,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 629522,
         "name": "Dinosaur Bone Shortbow",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -35078,12 +34713,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 672829,
         "name": "Dinosaur Bone Shortsword",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -35104,12 +34734,7 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 713320,
         "name": "Dinosaur Bone Shuriken",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -35125,12 +34750,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 672918,
         "name": "Dinosaur Bone Sickle",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -35172,12 +34792,7 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 713337,
         "name": "Dinosaur Bone Throwing Axe",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -35198,12 +34813,7 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 667689,
         "name": "Dinosaur Bone Throwing Dagger",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -35224,12 +34834,7 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 713359,
         "name": "Dinosaur Bone Throwing Hammer",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -35266,12 +34871,7 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon)",
-            "Horn (Weapon)",
-            "Scale (Weapon)"
-        ],
+        "bone_weapon_source": 629531,
         "name": "Dinosaur Bone Warhammer",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",

@@ -434,3 +434,36 @@ def test_retained_tooltip_url_requires_its_metadata_revision_and_equipment_ident
     for change in ({"revid": 1}, {"ml": 6}, {"slot": "Weapon"}, {"type": "Clubs"}):
         altered = {**records, key[0]: {**records[key[0]], **change}}
         assert original not in receipt_paths(directory, altered).get(key, {})
+
+
+def test_ordinary_bone_weapon_prefix_requires_complete_host_and_class_receipts():
+    from unittest.mock import patch
+    from src import dino_native
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    owned = [r for r in raw if "bone_weapon_source" in r]
+    assert len(owned) == 80 and len({r["name"] for r in owned}) == 78
+    assert all("crafting" not in r for r in owned)
+    host = next(r for r in owned if r["name"] == "Attuned Bone Longbow")
+    assert sum(r == host for r in owned) == 2
+    assert next(HM.resolve_structure([host]))["crafting"] == [
+        "Claw (Weapon)", "Fang (Weapon)", "Horn (Weapon)", "Scale (Weapon)",
+        "Orange Augment Slot", "Purple Augment Slot"]
+
+    def rejected(row):
+        try:
+            next(HM.resolve_structure([row]))
+        except ValueError:
+            return
+        raise AssertionError("invalid bone weapon receipt or prefix accepted")
+
+    for change in (dict(bone_weapon_source=1), dict(crafting=[]), dict(augmentUpgrades={}),
+                   dict(socket_source="wiki"), dict(name="Dinosaur Bone Unverified")):
+        rejected(dict(host, **change))
+    with patch.object(HM, "ordinary_bone_weapon_hosts", return_value={}):
+        rejected(host)
+    for slots in ([], [{"type": "Scale", "category": "Armor"}]):
+        with patch.dict(dino_native._DINO_LAYOUT, crafted_hosts=[
+                {"host_category": "Weapons", "iod_slots": slots, "set_bonus_slot": False}]):
+            rejected(host)
+    staff = next(r for r in raw if r["name"] == "Dinosaur Bone Quarterstaff")
+    assert "bone_weapon_source" not in staff and "Scale (Weapon) (quarterstaff)" in staff["crafting"]

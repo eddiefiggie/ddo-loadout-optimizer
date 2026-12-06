@@ -204,3 +204,12 @@ def native_dino_seed() -> dict:
     """The Dino synthetic-host layout (blank bodies + set records), as the
     seed-shaped dict build_dino expects. Deterministic; no file I/O."""
     return _DINO_LAYOUT
+
+
+def ordinary_weapon_prefix():
+    """The crafting table prints Scale/Fang/Claw/Horn; export uses legacy alphabetical order."""
+    groups = [row for row in _DINO_LAYOUT["crafted_hosts"] if row["host_category"] == "Weapons"]
+    expected = [{"type": kind, "category": "Weapon"} for kind in ("Scale", "Fang", "Claw", "Horn")]
+    if len(groups) != 1 or groups[0]["iod_slots"] != expected or groups[0]["set_bonus_slot"] is not False:
+        raise ValueError("missing or changed Dinosaur Bone weapon class layout")
+    return sorted(f"{slot['type']} ({slot['category']})" for slot in groups[0]["iod_slots"])
