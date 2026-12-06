@@ -46,3 +46,5 @@ direct evidence.
 On December 6 the coordinator inspected seven individual ML31 named weapons, each showing one empty Scale Slot (Weapon). Their exact paths, categories and item-page revisions are in `src/named_dino_scales.py`.
 
 [Attuned Bone Quarterstaff](https://ddowiki.com/?oldid=628368) and [Dinosaur Bone Quarterstaff](https://ddowiki.com/?oldid=691395) both print Scale, Fang, Claw, Horn. Their frozen crafting declarations are ordered Claw, quarterstaff Fang, Horn, quarterstaff Scale. The station and insert receipts support the specialty pools. The order difference leaves these eight declarations pending.
+
+The December 6 compatibility check resolved those eight declarations. The two item revisions establish printed Scale/Fang/Claw/Horn order. Station 704041 and the individual insert receipts in dino_wiki_menus supply the specialty Scale and Fang pools. The export alphabetizes the four labels by the same rule used on ordinary weapon blanks. Each host receipt binds its identity, revision, printed order, exported labels and all four ordered typed pools. This changes host provenance only.

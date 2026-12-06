@@ -1,0 +1,202 @@
+{
+  "hosts": [
+    ["/page/Item:Drow_Dagger_of_the_Weapon_Master", 21, "Daggers", "Weapon", 693661, ["weapon"]],
+    ["/page/Item:Drow_Greataxe_of_the_Weapon_Master", 21, "Great Axes", "Weapon", 693659, ["weapon"]],
+    ["/page/Item:Drow_Khopesh_of_the_Weapon_Master", 21, "Khopeshes", "Weapon", 693658, ["weapon"]],
+    ["/page/Item:Drow_Light_Mace_of_the_Weapon_Master", 21, "Light Maces", "Weapon", 693657, ["weapon"]],
+    ["/page/Item:Drow_Longsword_of_the_Weapon_Master", 21, "Long Swords", "Weapon", 693654, ["weapon"]],
+    ["/page/Item:Drow_Maul_of_the_Weapon_Master", 21, "Mauls", "Weapon", 693655, ["weapon"]],
+    ["/page/Item:Drow_Quarterstaff_of_the_Weapon_Master", 21, "Quarterstaffs", "Weapon", 693656, ["weapon"]],
+    ["/page/Item:Drow_Rapier_of_the_Weapon_Master", 21, "Rapiers", "Weapon", 693653, ["weapon"]],
+    ["/page/Item:Drow_Scimitar_of_the_Weapon_Master", 21, "Scimitars", "Weapon", 693652, ["weapon"]],
+    ["/page/Item:Drow_Shortsword_of_the_Weapon_Master", 21, "Short Swords", "Weapon", 693651, ["weapon"]],
+    ["/page/Item:Drow_Warhammer_of_the_Weapon_Master", 21, "War Hammers", "Weapon", 693650, ["weapon"]],
+    ["/page/Item:Duergar_Waraxe_of_the_Weapon_Master", 21, "Dwarven War Axes", "Weapon", 693660, ["weapon"]],
+    ["/page/Item:Embrace_of_the_Spider_Queen", 22, "Heavy armor", "Armor", 708426, ["Embrace_of_the_Spider_Queen"]],
+    ["/page/Item:Hide_of_the_Goristro", 22, "Light armor", "Armor", 708590, ["Hide_of_the_Goristro", "hide"]],
+    ["/page/Item:Spidersilk_Robes", 22, "Cloth armor", "Armor", 713833, ["Spidersilk_Robes"]],
+    ["/page/Item:Terrorweb_Chitin_Breastplate", 22, "Medium armor", "Armor", 708257, ["Terrorweb_Chitin_Breastplate"]],
+    ["/page/Item:Goatskin_Boots_(level_26)", 26, "Feet items", "Boots", 649901, ["boots"]],
+    ["/page/Item:Goatskin_Boots_(level_27)", 27, "Feet items", "Boots", 649893, ["boots"]],
+    ["/page/Item:Goatskin_Boots_(level_28)", 28, "Feet items", "Boots", 649894, ["boots"]],
+    ["/page/Item:Shade%27s_Hood_(level_14)", 14, "Head items", "Helm", 649461, ["hood25"]],
+    ["/page/Item:Shade%27s_Hood_(level_15)", 15, "Head items", "Helm", 649469, ["hood25"]],
+    ["/page/Item:Shade%27s_Hood_(level_16)", 16, "Head items", "Helm", 649463, ["hood30"]],
+    ["/page/Item:Shade%27s_Hood_(level_25)", 25, "Head items", "Helm", 649466, ["hood40"]],
+    ["/page/Item:Shade%27s_Hood_(level_26)", 26, "Head items", "Helm", 649471, ["hood40"]],
+    ["/page/Item:Shade%27s_Hood_(level_27)", 27, "Head items", "Helm", 649472, ["hood45"]],
+    ["/page/Item:Prisoner%27s_Manacles_(level_14)", 14, "Wrist items", "Bracers", 649599, ["manacles"]],
+    ["/page/Item:Prisoner%27s_Manacles_(level_15)", 15, "Wrist items", "Bracers", 649600, ["manacles"]],
+    ["/page/Item:Prisoner%27s_Manacles_(level_16)", 16, "Wrist items", "Bracers", 649606, ["manacles"]],
+    ["/page/Item:Prisoner%27s_Manacles_(level_25)", 25, "Wrist items", "Bracers", 649605, ["epic_manacles"]],
+    ["/page/Item:Prisoner%27s_Manacles_(level_26)", 26, "Wrist items", "Bracers", 649601, ["epic_manacles"]],
+    ["/page/Item:Prisoner%27s_Manacles_(level_27)", 27, "Wrist items", "Bracers", 649607, ["epic_manacles"]],
+    ["/page/Item:Prison_Break_(level_14)", 14, "Dwarven War Axes", "Weapon", 649594, ["prison"]],
+    ["/page/Item:Prison_Break_(level_15)", 15, "Dwarven War Axes", "Weapon", 649586, ["prison"]],
+    ["/page/Item:Prison_Break_(level_16)", 16, "Dwarven War Axes", "Weapon", 649588, ["prison"]]
+  ],
+  "layouts": {
+    "weapon": {
+      "marker": "One of the following",
+      "options": [
+        {"printed": "Insightful Combat Mastery +5", "typed": {"roll_name": "Combat Mastery", "affixes": [{"name": "Stunning", "type": "Insight", "value": "5"}, {"name": "Vertigo", "type": "Insight", "value": "5"}, {"name": "Shatter", "type": "Insight", "value": "5"}]}},
+        {"printed": "Shatter +10", "typed": {"affixes": [{"name": "Shatter", "type": "Enhancement", "value": "10"}]}},
+        {"printed": "Stunning +10", "typed": {"affixes": [{"name": "Stunning", "type": "Enhancement", "value": "10"}]}},
+        {"printed": "Vertigo +10", "typed": {"affixes": [{"name": "Vertigo", "type": "Enhancement", "value": "10"}]}},
+        {"printed": "Tendon Slice 10%", "typed": {"affixes": [{"name": "Tendon Slice (on hit)", "type": "Bool", "value": "1"}], "choice_name": "Tendon Slice", "effect_detail": "10% chance to Hamstring on damaging attacks. Ranks presence only. Adds no duration or stacked proc chance."}}
+      ]
+    },
+    "hide": {
+      "marker": "One of the following tactics bonuses",
+      "options": [
+        {"printed": "Shatter +10", "typed": {"affixes": [{"name": "Shatter", "type": "Enhancement", "value": "10"}]}},
+        {"printed": "Stunning +10", "typed": {"affixes": [{"name": "Stunning", "type": "Enhancement", "value": "10"}]}},
+        {"printed": "Vertigo +10", "typed": {"affixes": [{"name": "Vertigo", "type": "Enhancement", "value": "10"}]}},
+        {"printed": "Tendon Slice +10", "typed": {"affixes": [{"name": "Tendon Slice (on hit)", "type": "Bool", "value": "1"}], "choice_name": "Tendon Slice", "effect_detail": "Tendon Slice +10 (linked Hamstring effect; chance unverified). Ranks presence only. Adds no duration or stacked proc chance."}}
+      ]
+    },
+    "Embrace_of_the_Spider_Queen": {
+      "marker": "One of the following ability bonuses",
+      "options": [
+        {"printed": "Strength +8", "typed": {"affixes": [{"name": "Strength", "type": "Enhancement", "value": "8"}]}},
+        {"printed": "Insightful Strength +3", "typed": {"affixes": [{"name": "Strength", "type": "Insight", "value": "3"}]}},
+        {"printed": "Constitution +8", "typed": {"affixes": [{"name": "Constitution", "type": "Enhancement", "value": "8"}]}},
+        {"printed": "Insightful Constitution +3", "typed": {"affixes": [{"name": "Constitution", "type": "Insight", "value": "3"}]}}
+      ]
+    },
+    "Hide_of_the_Goristro": {
+      "marker": "One of the following ability bonuses",
+      "options": [
+        {"printed": "Strength +8", "typed": {"affixes": [{"name": "Strength", "type": "Enhancement", "value": "8"}]}},
+        {"printed": "Insightful Strength +3", "typed": {"affixes": [{"name": "Strength", "type": "Insight", "value": "3"}]}},
+        {"printed": "Dexterity +8", "typed": {"affixes": [{"name": "Dexterity", "type": "Enhancement", "value": "8"}]}},
+        {"printed": "Insightful Dexterity +3", "typed": {"affixes": [{"name": "Dexterity", "type": "Insight", "value": "3"}]}},
+        {"printed": "Constitution +8", "typed": {"affixes": [{"name": "Constitution", "type": "Enhancement", "value": "8"}]}},
+        {"printed": "Insightful Constitution +3", "typed": {"affixes": [{"name": "Constitution", "type": "Insight", "value": "3"}]}}
+      ]
+    },
+    "Spidersilk_Robes": {
+      "marker": "One of the following ability bonuses",
+      "options": [
+        {"printed": "Intelligence +8", "typed": {"affixes": [{"name": "Intelligence", "type": "Enhancement", "value": "8"}]}},
+        {"printed": "Insightful Intelligence +3", "typed": {"affixes": [{"name": "Intelligence", "type": "Insight", "value": "3"}]}},
+        {"printed": "Charisma +8", "typed": {"affixes": [{"name": "Charisma", "type": "Enhancement", "value": "8"}]}},
+        {"printed": "Insightful Charisma +3", "typed": {"affixes": [{"name": "Charisma", "type": "Insight", "value": "3"}]}}
+      ]
+    },
+    "Terrorweb_Chitin_Breastplate": {
+      "marker": "One of the following ability bonuses",
+      "options": [
+        {"printed": "Strength +8", "typed": {"affixes": [{"name": "Strength", "type": "Enhancement", "value": "8"}]}},
+        {"printed": "Insightful Strength +3", "typed": {"affixes": [{"name": "Strength", "type": "Insight", "value": "3"}]}},
+        {"printed": "Constitution +8", "typed": {"affixes": [{"name": "Constitution", "type": "Enhancement", "value": "8"}]}},
+        {"printed": "Insightful Constitution +3", "typed": {"affixes": [{"name": "Constitution", "type": "Insight", "value": "3"}]}},
+        {"printed": "Wisdom +8", "typed": {"affixes": [{"name": "Wisdom", "type": "Enhancement", "value": "8"}]}},
+        {"printed": "Insightful Wisdom +3", "typed": {"affixes": [{"name": "Wisdom", "type": "Insight", "value": "3"}]}}
+      ]
+    },
+    "boots": {
+      "marker": "One of the following",
+      "options": [
+        {"printed": "Armor Bonus +10", "typed": {"affixes": [{"name": "Armor Class", "type": "Armor", "value": "10"}]}},
+        {"printed": "Constitution +8", "typed": {"affixes": [{"name": "Constitution", "type": "Enhancement", "value": "8"}]}},
+        {"printed": "Dexterity +8", "typed": {"affixes": [{"name": "Dexterity", "type": "Enhancement", "value": "8"}]}},
+        {"printed": "Strength +8", "typed": {"affixes": [{"name": "Strength", "type": "Enhancement", "value": "8"}]}},
+        {"printed": "Fortification +115%", "typed": {"affixes": [{"name": "Fortification", "type": "Enhancement", "value": "115%"}]}},
+        {"printed": "Acid Resistance +40", "typed": {"affixes": [{"name": "Acid Resistance", "type": "Enhancement", "value": "40"}]}},
+        {"printed": "Cold Resistance +40", "typed": {"affixes": [{"name": "Cold Resistance", "type": "Enhancement", "value": "40"}]}},
+        {"printed": "Electric Resistance +40", "typed": {"affixes": [{"name": "Electric Resistance", "type": "Enhancement", "value": "40"}]}},
+        {"printed": "Fire Resistance +40", "typed": {"affixes": [{"name": "Fire Resistance", "type": "Enhancement", "value": "40"}]}},
+        {"printed": "Sonic Resistance +40", "typed": {"affixes": [{"name": "Sonic Resistance", "type": "Enhancement", "value": "40"}]}}
+      ]
+    },
+    "hood25": {
+      "marker": "One of the following",
+      "options": [
+        {"printed": "Acid Resistance +25", "typed": {"affixes": [{"name": "Acid Resistance", "type": "Enhancement", "value": "25"}]}},
+        {"printed": "Cold Resistance +25", "typed": {"affixes": [{"name": "Cold Resistance", "type": "Enhancement", "value": "25"}]}},
+        {"printed": "Fire Resistance +25", "typed": {"affixes": [{"name": "Fire Resistance", "type": "Enhancement", "value": "25"}]}},
+        {"printed": "Electric Resistance +25", "typed": {"affixes": [{"name": "Electric Resistance", "type": "Enhancement", "value": "25"}]}},
+        {"printed": "Sonic Resistance +25", "typed": {"affixes": [{"name": "Sonic Resistance", "type": "Enhancement", "value": "25"}]}}
+      ]
+    },
+    "hood30": {
+      "marker": "One of the following",
+      "options": [
+        {"printed": "Acid Resistance +30", "typed": {"affixes": [{"name": "Acid Resistance", "type": "Enhancement", "value": "30"}]}},
+        {"printed": "Cold Resistance +30", "typed": {"affixes": [{"name": "Cold Resistance", "type": "Enhancement", "value": "30"}]}},
+        {"printed": "Fire Resistance +30", "typed": {"affixes": [{"name": "Fire Resistance", "type": "Enhancement", "value": "30"}]}},
+        {"printed": "Electric Resistance +30", "typed": {"affixes": [{"name": "Electric Resistance", "type": "Enhancement", "value": "30"}]}},
+        {"printed": "Sonic Resistance +30", "typed": {"affixes": [{"name": "Sonic Resistance", "type": "Enhancement", "value": "30"}]}}
+      ]
+    },
+    "hood40": {
+      "marker": "One of the following",
+      "options": [
+        {"printed": "Acid Resistance +40", "typed": {"affixes": [{"name": "Acid Resistance", "type": "Enhancement", "value": "40"}]}},
+        {"printed": "Cold Resistance +40", "typed": {"affixes": [{"name": "Cold Resistance", "type": "Enhancement", "value": "40"}]}},
+        {"printed": "Fire Resistance +40", "typed": {"affixes": [{"name": "Fire Resistance", "type": "Enhancement", "value": "40"}]}},
+        {"printed": "Electric Resistance +40", "typed": {"affixes": [{"name": "Electric Resistance", "type": "Enhancement", "value": "40"}]}},
+        {"printed": "Sonic Resistance +40", "typed": {"affixes": [{"name": "Sonic Resistance", "type": "Enhancement", "value": "40"}]}}
+      ]
+    },
+    "hood45": {
+      "marker": "One of the following",
+      "options": [
+        {"printed": "Acid Resistance +45", "typed": {"affixes": [{"name": "Acid Resistance", "type": "Enhancement", "value": "45"}]}},
+        {"printed": "Cold Resistance +45", "typed": {"affixes": [{"name": "Cold Resistance", "type": "Enhancement", "value": "45"}]}},
+        {"printed": "Fire Resistance +45", "typed": {"affixes": [{"name": "Fire Resistance", "type": "Enhancement", "value": "45"}]}},
+        {"printed": "Electric Resistance +45", "typed": {"affixes": [{"name": "Electric Resistance", "type": "Enhancement", "value": "45"}]}},
+        {"printed": "Sonic Resistance +45", "typed": {"affixes": [{"name": "Sonic Resistance", "type": "Enhancement", "value": "45"}]}}
+      ]
+    },
+    "manacles": {
+      "marker": "One of the following",
+      "options": [
+        {"printed": "Armor Bonus +8", "typed": {"affixes": [{"name": "Armor Class", "type": "Armor", "value": "8"}]}},
+        {"printed": "Acid Resistance +30", "typed": {"affixes": [{"name": "Acid Resistance", "type": "Enhancement", "value": "30"}]}},
+        {"printed": "Cold Resistance +30", "typed": {"affixes": [{"name": "Cold Resistance", "type": "Enhancement", "value": "30"}]}},
+        {"printed": "Fire Resistance +30", "typed": {"affixes": [{"name": "Fire Resistance", "type": "Enhancement", "value": "30"}]}},
+        {"printed": "Electric Resistance +30", "typed": {"affixes": [{"name": "Electric Resistance", "type": "Enhancement", "value": "30"}]}},
+        {"printed": "Sonic Resistance +30", "typed": {"affixes": [{"name": "Sonic Resistance", "type": "Enhancement", "value": "30"}]}},
+        {"printed": "Fortification +105%", "typed": {"affixes": [{"name": "Fortification", "type": "Enhancement", "value": "105%"}]}},
+        {"printed": "Strength +6", "typed": {"affixes": [{"name": "Strength", "type": "Enhancement", "value": "6"}]}},
+        {"printed": "Dexterity +6", "typed": {"affixes": [{"name": "Dexterity", "type": "Enhancement", "value": "6"}]}},
+        {"printed": "Constitution +6", "typed": {"affixes": [{"name": "Constitution", "type": "Enhancement", "value": "6"}]}}
+      ]
+    },
+    "epic_manacles": {
+      "marker": "One of the following",
+      "options": [
+        {"printed": "Armor Bonus +11", "typed": {"affixes": [{"name": "Armor Class", "type": "Armor", "value": "11"}]}},
+        {"printed": "Acid Resistance +45", "typed": {"affixes": [{"name": "Acid Resistance", "type": "Enhancement", "value": "45"}]}},
+        {"printed": "Cold Resistance +45", "typed": {"affixes": [{"name": "Cold Resistance", "type": "Enhancement", "value": "45"}]}},
+        {"printed": "Fire Resistance +45", "typed": {"affixes": [{"name": "Fire Resistance", "type": "Enhancement", "value": "45"}]}},
+        {"printed": "Electric Resistance +45", "typed": {"affixes": [{"name": "Electric Resistance", "type": "Enhancement", "value": "45"}]}},
+        {"printed": "Sonic Resistance +45", "typed": {"affixes": [{"name": "Sonic Resistance", "type": "Enhancement", "value": "45"}]}},
+        {"printed": "Fortification +120%", "typed": {"affixes": [{"name": "Fortification", "type": "Enhancement", "value": "120%"}]}},
+        {"printed": "Strength +9", "typed": {"affixes": [{"name": "Strength", "type": "Enhancement", "value": "9"}]}},
+        {"printed": "Dexterity +9", "typed": {"affixes": [{"name": "Dexterity", "type": "Enhancement", "value": "9"}]}},
+        {"printed": "Constitution +9", "typed": {"affixes": [{"name": "Constitution", "type": "Enhancement", "value": "9"}]}}
+      ]
+    },
+    "prison": {
+      "marker": "One of the following",
+      "options": [
+        {"printed": "Acid Burst", "typed": {"affixes": [{"name": "Acid Burst", "type": "Bool", "value": 1}]}},
+        {"printed": "Acid II", "typed": {"affixes": [{"name": "Acid", "type": "Bool", "value": 1}]}},
+        {"printed": "Anarchic I", "typed": {"affixes": [{"name": "Anarchic", "type": "Bool", "value": 1}]}},
+        {"printed": "Axiomatic I", "typed": {"affixes": [{"name": "Axiomatic", "type": "Bool", "value": 1}]}},
+        {"printed": "Flaming Burst", "typed": {"affixes": [{"name": "Flaming Burst", "type": "Bool", "value": 1}]}},
+        {"printed": "Flaming II", "typed": {"affixes": [{"name": "Flaming", "type": "Bool", "value": 1}]}},
+        {"printed": "Frost II", "typed": {"affixes": [{"name": "Frost", "type": "Bool", "value": 1}]}},
+        {"printed": "Icy Burst", "typed": {"affixes": [{"name": "Icy Burst", "type": "Bool", "value": 1}]}},
+        {"printed": "Poison II", "typed": {"affixes": [{"name": "Poison", "type": "Bool", "value": 1}]}},
+        {"printed": "Seeker +4", "typed": {"affixes": [{"name": "Seeker", "type": "Enhancement", "value": "4"}]}},
+        {"printed": "Shocking Burst", "typed": {"affixes": [{"name": "Shocking Burst", "type": "Bool", "value": 1}]}},
+        {"printed": "Shock II", "typed": {"affixes": [{"name": "Shock", "type": "Bool", "value": 1}]}},
+        {"printed": "Shrieking I", "typed": {"affixes": [{"name": "Shrieking", "type": "Bool", "value": 1}]}}
+      ]
+    }
+  }
+}

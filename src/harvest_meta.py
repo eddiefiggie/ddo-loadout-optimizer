@@ -347,6 +347,7 @@ def resolve_structure(items, shard=None, paths=None, artifact_roster=None, revis
     finish_menus = None
     fixed_raids = None
     upgrade_hosts = None
+    ordered_hosts = {}
     ability_hosts = None
     random_memberships = None
     named_essence = None
@@ -357,7 +358,7 @@ def resolve_structure(items, shard=None, paths=None, artifact_roster=None, revis
     socket_paths = None
     socket_tails = None
     for item in items:
-        if not any(k in item for k in ("structure_source", "affix_carrier_source", "spell_roll_source", "url_source", "artifact_source", "socket_source", "seal_source", "finish_source", "trinket_prefix_source", "finger_prefix_source", "back_prefix_source", "head_prefix_source", "neck_prefix_source", "wrist_prefix_source", "waist_prefix_source", "hand_prefix_source", "feet_prefix_source", "quarterstaff_prefix_source", "runearm_prefix_source", "club_prefix_source", "docent_prefix_source", "longbow_prefix_source", "shortsword_prefix_source", "scimitar_prefix_source", "eye_prefix_source", "cloth_prefix_source", "greataxe_prefix_source", "heavymace_prefix_source", "orb_prefix_source", "large_shield_prefix_source", "tower_shield_prefix_source", "buckler_prefix_source", "small_shield_prefix_source", "heavy_prefix_source", "medium_prefix_source", "light_prefix_source", "viktranium_weapon_prefix_source", "viktranium_shield_prefix_source", "unique_weapon_prefix_source", "ability_roll_source", "random_membership_source", "named_essence_source", "slavers_set_source", "fixed_raid_source", "upgrade_host_source", "lost_purpose_source", "lgs_blank_source", "rune_arm_essence_source", "bone_blank_source", "named_scale_source", "bone_weapon_source", "slavers_blank_source")):
+        if not any(k in item for k in ("structure_source", "affix_carrier_source", "spell_roll_source", "url_source", "artifact_source", "socket_source", "seal_source", "finish_source", "trinket_prefix_source", "finger_prefix_source", "back_prefix_source", "head_prefix_source", "neck_prefix_source", "wrist_prefix_source", "waist_prefix_source", "hand_prefix_source", "feet_prefix_source", "quarterstaff_prefix_source", "runearm_prefix_source", "club_prefix_source", "docent_prefix_source", "longbow_prefix_source", "shortsword_prefix_source", "scimitar_prefix_source", "eye_prefix_source", "cloth_prefix_source", "greataxe_prefix_source", "heavymace_prefix_source", "orb_prefix_source", "large_shield_prefix_source", "tower_shield_prefix_source", "buckler_prefix_source", "small_shield_prefix_source", "heavy_prefix_source", "medium_prefix_source", "light_prefix_source", "viktranium_weapon_prefix_source", "viktranium_shield_prefix_source", "unique_weapon_prefix_source", "ordered_roll_source", "staff_insert_source", "ability_roll_source", "random_membership_source", "named_essence_source", "slavers_set_source", "fixed_raid_source", "upgrade_host_source", "lost_purpose_source", "lgs_blank_source", "rune_arm_essence_source", "bone_blank_source", "named_scale_source", "bone_weapon_source", "slavers_blank_source")):
             yield item
             continue
         if "structure_source" in item:
@@ -447,6 +448,17 @@ def resolve_structure(items, shard=None, paths=None, artifact_roster=None, revis
                 raise ValueError(f"{identity}: missing or duplicate Minor Artifact listing")
             item = dict(item, artifact=True)
             del item["artifact_source"]
+        for source in ("ordered_roll_source", "staff_insert_source"):
+            if source in item:
+                from src import ordered_roll_hosts
+                if source not in ordered_hosts:
+                    ordered_hosts[source] = (ordered_roll_hosts.host_receipts() if source == "ordered_roll_source"
+                                             else ordered_roll_hosts.staff_receipts())
+                if shard is None:
+                    shard = load()
+                markers = ordered_roll_hosts.restore(item, ordered_hosts[source], shard["records"].get(item["name"], {}), source)
+                item = dict(item, crafting=markers)
+                del item[source]
         if "ability_roll_source" in item:
             from src.ability_roll_hosts import host_receipts, restore_marker
             if ability_hosts is None:

@@ -3226,19 +3226,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon) (quarterstaff)",
-            "Horn (Weapon)",
-            "Scale (Weapon) (quarterstaff)"
-        ],
         "name": "Attuned Bone Quarterstaff",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "numeric:27a746afd4639f4a9672dba0a9563f68e59e32e9fd3f4f2de6ac89003fed4e40"
+        "affix_carrier_source": "numeric:27a746afd4639f4a9672dba0a9563f68e59e32e9fd3f4f2de6ac89003fed4e40",
+        "staff_insert_source": "1d705e4e71d7f137c61f33ef0692d0e8ca9ca3a769b742b8205b0318d7a36b70"
     },
     {
         "affixes": [],
@@ -18688,19 +18683,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Claw (Weapon)",
-            "Fang (Weapon) (quarterstaff)",
-            "Horn (Weapon)",
-            "Scale (Weapon) (quarterstaff)"
-        ],
         "name": "Dinosaur Bone Quarterstaff",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:e298f29807eb8b9f66354d04e8089580b4fe3556685cdf880b409ddda4685752",
-        "affix_carrier_source": "numeric:a98ac218303099f771a6a5734e4acb109d009c00e10ff83339366b5a75d7e21d"
+        "affix_carrier_source": "numeric:a98ac218303099f771a6a5734e4acb109d009c00e10ff83339366b5a75d7e21d",
+        "staff_insert_source": "e980cd54768b7dd35a56594d788650756feceb2db8d9b96b1aed5ced99952a2a"
     },
     {
         "affixes": [],
@@ -20750,27 +20740,23 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "One of the following"
-        ],
         "name": "Drow Dagger of the Weapon Master",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:cadc5a1406c5a64ce922d992d34eea9153d42659921b2e3ead914498683f4f3e",
-        "affix_carrier_source": "numeric:418a9e9ab2a4608352be4524bdfb0fe6db853b32a71e464d455b7466d0b720a3"
+        "affix_carrier_source": "numeric:418a9e9ab2a4608352be4524bdfb0fe6db853b32a71e464d455b7466d0b720a3",
+        "ordered_roll_source": "5dc9e37ff96b34bbc18ec48c18eccfe84100ce93d2603f8d76f1bfd7309ea77e"
     },
     {
         "affixes": [],
-        "crafting": [
-            "One of the following"
-        ],
         "name": "Drow Greataxe of the Weapon Master",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:20c1ff7503b0152518f8cf22c1e6b12a2639d24bee50c1a4a9f2d9ed7eb73325",
-        "affix_carrier_source": "numeric:4ffdeadda38f4719f2f8433dd2ef0dd2c9d3af629762ca79fc41a3d702222316"
+        "affix_carrier_source": "numeric:4ffdeadda38f4719f2f8433dd2ef0dd2c9d3af629762ca79fc41a3d702222316",
+        "ordered_roll_source": "940c239f7b220223cc7d655aea0397375c6c6363f24711f2d2a063a51fd98081"
     },
     {
         "affixes": [],
@@ -20782,51 +20768,43 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "One of the following"
-        ],
         "name": "Drow Khopesh of the Weapon Master",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:4cdd8f8638fe8688dc9f77340a3f2bae9e525b1abef2c169e5ac9a3d357dc1b0",
-        "affix_carrier_source": "numeric:c396bf2dc81503958cb71fab81637c3cf3a3d28d61b641a4c5077a2033e778e7"
+        "affix_carrier_source": "numeric:c396bf2dc81503958cb71fab81637c3cf3a3d28d61b641a4c5077a2033e778e7",
+        "ordered_roll_source": "0d6615b83512657ee645f0d88b9d050384073b4b60985e87814deb274aaec60b"
     },
     {
         "affixes": [],
-        "crafting": [
-            "One of the following"
-        ],
         "name": "Drow Light Mace of the Weapon Master",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:59b6e3533cd944fbd38c4b7d03b76f41863eed727eca8b1cb6836c2f249e0b10",
-        "affix_carrier_source": "numeric:0ffc407fb7bad496f81658c7cb44c4260b706ecd8851539836ed9c08a3e79795"
+        "affix_carrier_source": "numeric:0ffc407fb7bad496f81658c7cb44c4260b706ecd8851539836ed9c08a3e79795",
+        "ordered_roll_source": "b3a2681d9980ac10ba53a687709a040a1d37e4a96efaa032d7c24829eb5271a9"
     },
     {
         "affixes": [],
-        "crafting": [
-            "One of the following"
-        ],
         "name": "Drow Longsword of the Weapon Master",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:564eef3901a2593b623bcf9e551037baee2ddacfeec7e9688e5e11bc537e8e65",
-        "affix_carrier_source": "numeric:4609df953da2cb4f2fe5c1245ddac81fa4d2ee0f34f6a7dc996d0ae7dd0dc33b"
+        "affix_carrier_source": "numeric:4609df953da2cb4f2fe5c1245ddac81fa4d2ee0f34f6a7dc996d0ae7dd0dc33b",
+        "ordered_roll_source": "a11c221c47468fc0ebee4ced3bf90ba95825da0b7977e6567e1d237e024aeac6"
     },
     {
         "affixes": [],
-        "crafting": [
-            "One of the following"
-        ],
         "name": "Drow Maul of the Weapon Master",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:32e209d1f9662955f305ddb1ceaa65d2ad4578ae2a9db99aace069b9ca79c0e3",
-        "affix_carrier_source": "numeric:b9388c01f9bdf18be5685ec657384b9fa9196733c04d34a572d55e96b8027ca5"
+        "affix_carrier_source": "numeric:b9388c01f9bdf18be5685ec657384b9fa9196733c04d34a572d55e96b8027ca5",
+        "ordered_roll_source": "dba1550471e0d82192a6f7d375f7395bab6349d61c320f0b8fc43ce7e9318369"
     },
     {
         "affixes": [
@@ -20930,26 +20908,22 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "One of the following"
-        ],
         "name": "Drow Quarterstaff of the Weapon Master",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:2b5d4c6b2515e2c56cf5de0b2607d78dc4334fb0b4c9a6ffb66af257ae3c59ab"
+        "url_source": "wiki_receipt_path:2b5d4c6b2515e2c56cf5de0b2607d78dc4334fb0b4c9a6ffb66af257ae3c59ab",
+        "ordered_roll_source": "94bb7b4b39584928fe602fe620dd40d37bf00a26e5e9d4083a2f0393dc26fcbe"
     },
     {
         "affixes": [],
-        "crafting": [
-            "One of the following"
-        ],
         "name": "Drow Rapier of the Weapon Master",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:00ef64af6c94e1de80fd306bf0104c7945b04656c078f2d2a704f4fa8f543e29",
-        "affix_carrier_source": "numeric:82103857deff6767ab701f0fdd0e37bd8741e345832fb9fe1ec9ae184a36957d"
+        "affix_carrier_source": "numeric:82103857deff6767ab701f0fdd0e37bd8741e345832fb9fe1ec9ae184a36957d",
+        "ordered_roll_source": "c603f877b86d959a062cd895bd94e4310445f27231d659a537a465a02c9fa89d"
     },
     {
         "affixes": [],
@@ -20962,27 +20936,23 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "One of the following"
-        ],
         "name": "Drow Scimitar of the Weapon Master",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:32d4effd5be10d5462d49e802a8ccf83bde8a72a971f08eed53700735d228ac1",
-        "affix_carrier_source": "numeric:b9055553a8f360a617cc3c7d13d2cbae5dcefff4d93015679650c8f44a19563e"
+        "affix_carrier_source": "numeric:b9055553a8f360a617cc3c7d13d2cbae5dcefff4d93015679650c8f44a19563e",
+        "ordered_roll_source": "ee541f48ed1b3facde3329ac0e11200fb852c0a2d97b68d79fad5af0b027cae1"
     },
     {
         "affixes": [],
-        "crafting": [
-            "One of the following"
-        ],
         "name": "Drow Shortsword of the Weapon Master",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:54a39ec2fb283d5675bbfa8ea0a6b091591320442d0422e6253a8419babbfa78",
-        "affix_carrier_source": "numeric:5995efe759fe6a14ed03642086d6dc49c2b768479a9fecb83fee4e851dbb24d7"
+        "affix_carrier_source": "numeric:5995efe759fe6a14ed03642086d6dc49c2b768479a9fecb83fee4e851dbb24d7",
+        "ordered_roll_source": "9caec3ab798af5e59638ef7a03e2b8c26521b7d51643da8f7e5167219b0cb2bb"
     },
     {
         "affixes": [],
@@ -20995,15 +20965,13 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "One of the following"
-        ],
         "name": "Drow Warhammer of the Weapon Master",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:042a839d3191c5e3f8ba8a4897783f33f96694324c8ecaa5699d5f377f6a53e9",
-        "affix_carrier_source": "numeric:e76c9cbce32d47967d67743ff0e6f6e6286792dab76c0a73fa5a3612c9befbc3"
+        "affix_carrier_source": "numeric:e76c9cbce32d47967d67743ff0e6f6e6286792dab76c0a73fa5a3612c9befbc3",
+        "ordered_roll_source": "9dda1d4df0167149886b5c4d7eb6a5dfd48d1598858758ae2e72b6338843e2f7"
     },
     {
         "affixes": [
@@ -21319,15 +21287,13 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "One of the following"
-        ],
         "name": "Duergar Waraxe of the Weapon Master",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:69851388a8393eafa0ceb4a764a681bc859185bec605a07569bec1e6f3b1d3ba",
-        "affix_carrier_source": "numeric:428881bb1fc5b026c46ec87edbfc12df2d73baeabf3469822b9bcb320336f4dd"
+        "affix_carrier_source": "numeric:428881bb1fc5b026c46ec87edbfc12df2d73baeabf3469822b9bcb320336f4dd",
+        "ordered_roll_source": "0b783464b7b4b3744110a3fa185144224828fd0ad4ed62c6f3a79f5d2e7b5f97"
     },
     {
         "affixes": [],
@@ -23536,14 +23502,12 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "One of the following ability bonuses"
-        ],
         "name": "Embrace of the Spider Queen",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "ordered_roll_source": "9fdc7c17f63448887795a34d00a634d3e11e0b6c531f4cd70a1eb00835f900b7"
     },
     {
         "affixes": [
@@ -39221,42 +39185,36 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "One of the following"
-        ],
         "name": "Goatskin Boots (level 26)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:55e9607d3c3d30543415e3c3e1651460b2c8fc305ea93be024ad912b39555df6",
-        "affix_carrier_source": "numeric:6b90511ea5bab4b5126a720f01eb2b6e70e9bf22e4f7db5b4f82010eb2dffdf9"
+        "affix_carrier_source": "numeric:6b90511ea5bab4b5126a720f01eb2b6e70e9bf22e4f7db5b4f82010eb2dffdf9",
+        "ordered_roll_source": "fcd7abab458b496884dfbadf1fb35e6b15074333a1e78b34bfa5317dd3d7a377"
     },
     {
         "affixes": [],
-        "crafting": [
-            "One of the following"
-        ],
         "name": "Goatskin Boots (level 27)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:525e1ac2cfc5b6343490cf2eabe2b88baf5ca68da84547498473f79a9ad365dc",
-        "affix_carrier_source": "numeric:9661fe40702b33de833249159c10575d639c98ff42af0b4655f93a427b781763"
+        "affix_carrier_source": "numeric:9661fe40702b33de833249159c10575d639c98ff42af0b4655f93a427b781763",
+        "ordered_roll_source": "9e7ef188331cd746a44c8e893bc7b3007e3969c216de79e95df2deab7df77bc8"
     },
     {
         "affixes": [],
-        "crafting": [
-            "One of the following"
-        ],
         "name": "Goatskin Boots (level 28)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:61793df6032106c0d61189b633429fdd313897a723f118de032aedb2ed78a71e",
-        "affix_carrier_source": "numeric:69aaf60ae0e13087393db51eff9712789283cb299c0ac302d120639b057ad6bc"
+        "affix_carrier_source": "numeric:69aaf60ae0e13087393db51eff9712789283cb299c0ac302d120639b057ad6bc",
+        "ordered_roll_source": "fc7f49b02b8774beeef3953d9d5efcd84d5d9069ec69bb2494d8181a07c64ef9"
     },
     {
         "affixes": [],
@@ -43051,15 +43009,12 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "One of the following ability bonuses",
-            "One of the following tactics bonuses"
-        ],
         "name": "Hide of the Goristro",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "ordered_roll_source": "f2f9e7197e0eca6bc675d9e8087dd983fb4cbae17407db0e1a56064914914fb5"
     },
     {
         "affixes": [],
@@ -83217,14 +83172,12 @@
                 "value": "8"
             }
         ],
-        "crafting": [
-            "One of the following"
-        ],
         "name": "Prison Break (level 14)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:d7ac8e4183cc588d31fbfef7e0cee491ff24a6284b32d3beb1751d3515a3f8db"
+        "url_source": "wiki_receipt_path:d7ac8e4183cc588d31fbfef7e0cee491ff24a6284b32d3beb1751d3515a3f8db",
+        "ordered_roll_source": "b22005186a3d6473af95c497ca7e458c35d5c7947862bd6f5f6b09d2da9a4532"
     },
     {
         "affixes": [
@@ -83239,14 +83192,12 @@
                 "value": "8"
             }
         ],
-        "crafting": [
-            "One of the following"
-        ],
         "name": "Prison Break (level 15)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:77067e914cac498713be83b8731e9ec1ba4111caa3fe0838748c7e68fefba2cb"
+        "url_source": "wiki_receipt_path:77067e914cac498713be83b8731e9ec1ba4111caa3fe0838748c7e68fefba2cb",
+        "ordered_roll_source": "031ca7be0b9310ff67c3bd1790232c0ec851098a99e8e67e415b4efaaf749679"
     },
     {
         "affixes": [
@@ -83261,14 +83212,12 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "One of the following"
-        ],
         "name": "Prison Break (level 16)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:6b496a0933512080a489a582c368825c613224e6b5f9d6a045e21d44640533f3"
+        "url_source": "wiki_receipt_path:6b496a0933512080a489a582c368825c613224e6b5f9d6a045e21d44640533f3",
+        "ordered_roll_source": "9f6f5ca54b05a2023c062bf451010bff5c44c2198e4137f7a4eeb301dd681b9c"
     },
     {
         "affixes": [
@@ -83339,79 +83288,67 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "One of the following"
-        ],
         "name": "Prisoner's Manacles (level 14)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:4ec8a9b58e90de619dff8e5491f626a9f9bcaef1e138709019e02aea8c768d89"
+        "affix_carrier_source": "numeric:4ec8a9b58e90de619dff8e5491f626a9f9bcaef1e138709019e02aea8c768d89",
+        "ordered_roll_source": "a384dfb63ab998658e19a3a78ab990aa2f1cdcdff0e164fe31cb5c0648bd0368"
     },
     {
         "affixes": [],
-        "crafting": [
-            "One of the following"
-        ],
         "name": "Prisoner's Manacles (level 15)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:00f92d4f10407616100a40788f959f516b70ea482c7cc4f0267c608443ba81bc"
+        "affix_carrier_source": "numeric:00f92d4f10407616100a40788f959f516b70ea482c7cc4f0267c608443ba81bc",
+        "ordered_roll_source": "9a1c4fa86f6167c05bb5b029aa006a01bc3210c21b4cbff340dbef75c20149f0"
     },
     {
         "affixes": [],
-        "crafting": [
-            "One of the following"
-        ],
         "name": "Prisoner's Manacles (level 16)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:5e49c4c3b10e4dcd9ec224575465986da0431333b53e563b507f35b9107951c1"
+        "affix_carrier_source": "numeric:5e49c4c3b10e4dcd9ec224575465986da0431333b53e563b507f35b9107951c1",
+        "ordered_roll_source": "5aada1c2e9f283dd510c4a83417188585e9fc5e5cd2a3ca69896cf6bbd5192db"
     },
     {
         "affixes": [],
-        "crafting": [
-            "One of the following"
-        ],
         "name": "Prisoner's Manacles (level 25)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:6f5f78bd78877def252e5b25c739240f8754c9a15ca1eb2d4f66861082da4634"
+        "affix_carrier_source": "numeric:6f5f78bd78877def252e5b25c739240f8754c9a15ca1eb2d4f66861082da4634",
+        "ordered_roll_source": "e4105a199a28b208147fd732b7cd12ea0b45978b39adebb93d5a62b8c1138f4f"
     },
     {
         "affixes": [],
-        "crafting": [
-            "One of the following"
-        ],
         "name": "Prisoner's Manacles (level 26)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:11bb0456b310456f6a9c351a38dfb56282417194c52d702cbb6a16b62b4d2b0a"
+        "affix_carrier_source": "numeric:11bb0456b310456f6a9c351a38dfb56282417194c52d702cbb6a16b62b4d2b0a",
+        "ordered_roll_source": "257a8079472ef759f607af8d81a5083aa3acf6301d1518477267b7b460ab9542"
     },
     {
         "affixes": [],
-        "crafting": [
-            "One of the following"
-        ],
         "name": "Prisoner's Manacles (level 27)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:f13cfabf0eac70e4b216a1c4753ce24a242f79d32c19bd7dc8b23beea402efa9"
+        "affix_carrier_source": "numeric:f13cfabf0eac70e4b216a1c4753ce24a242f79d32c19bd7dc8b23beea402efa9",
+        "ordered_roll_source": "27be794d00eec343d1ee1ac9de172c24b055ab72f0de3f79ed83e14d3f595eb7"
     },
     {
         "affixes": [],
@@ -90508,15 +90445,13 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "One of the following"
-        ],
         "name": "Shade's Hood (level 14)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:db29a369cf9368e364658c1dc54d3db02384ce0e2643bdf8db6030f55b41473d"
+        "url_source": "wiki_receipt_path:db29a369cf9368e364658c1dc54d3db02384ce0e2643bdf8db6030f55b41473d",
+        "ordered_roll_source": "9b9af7b67f511e7954bec51b3c702ce1b8a32341c07a49c0debbe5bc93453fac"
     },
     {
         "affixes": [
@@ -90530,16 +90465,14 @@
                 "type": "Resistance",
                 "value": "6"
             }
-        ],
-        "crafting": [
-            "One of the following"
         ],
         "name": "Shade's Hood (level 15)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:54a3451b5b2a2f9b1d2f8e3ee5e328c93ce495755af7e357b8e9bfc92557996b"
+        "url_source": "wiki_receipt_path:54a3451b5b2a2f9b1d2f8e3ee5e328c93ce495755af7e357b8e9bfc92557996b",
+        "ordered_roll_source": "cb64007bd46b77c860fc6e6b0ad642161956c3aecb302b78f59af1bea5678ea0"
     },
     {
         "affixes": [
@@ -90554,15 +90487,13 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "One of the following"
-        ],
         "name": "Shade's Hood (level 16)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:eb407eca650a2f419957f1d2383d5da58e9f5993fa95683bcf35f4069b3d80f0"
+        "url_source": "wiki_receipt_path:eb407eca650a2f419957f1d2383d5da58e9f5993fa95683bcf35f4069b3d80f0",
+        "ordered_roll_source": "5ac54acea9c5aaee936108ed9692e70320c047d4b51138904ae15e168146fefb"
     },
     {
         "affixes": [
@@ -90577,15 +90508,13 @@
                 "value": "8"
             }
         ],
-        "crafting": [
-            "One of the following"
-        ],
         "name": "Shade's Hood (level 25)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:f5e55eb73b0520674bfa05083c903713ef7b84aae1a62b6361deab074f3109dc"
+        "url_source": "wiki_receipt_path:f5e55eb73b0520674bfa05083c903713ef7b84aae1a62b6361deab074f3109dc",
+        "ordered_roll_source": "ceba5430742bf546d5215f61a1a29edea91d2902372e61c1954c8b9bc4a10559"
     },
     {
         "affixes": [
@@ -90599,16 +90528,14 @@
                 "type": "Resistance",
                 "value": "9"
             }
-        ],
-        "crafting": [
-            "One of the following"
         ],
         "name": "Shade's Hood (level 26)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:2cd7b82677ef7ea8e9c5e92620ad00662dbbd0564a7ed223b026326e48b9513b"
+        "url_source": "wiki_receipt_path:2cd7b82677ef7ea8e9c5e92620ad00662dbbd0564a7ed223b026326e48b9513b",
+        "ordered_roll_source": "3cffa7241ede8ef1058af015530c3c3de5b83491a072d8a3c5f2198088e1f0cd"
     },
     {
         "affixes": [
@@ -90623,15 +90550,13 @@
                 "value": "9"
             }
         ],
-        "crafting": [
-            "One of the following"
-        ],
         "name": "Shade's Hood (level 27)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:9d873ee4ce4636de6e3b8b6e4e57aaff48780c62c52a72297ba8e66a3bbb53b7"
+        "url_source": "wiki_receipt_path:9d873ee4ce4636de6e3b8b6e4e57aaff48780c62c52a72297ba8e66a3bbb53b7",
+        "ordered_roll_source": "d99a1c3baab9f304dfe6fcfd5e1ccc75515d1571b1fffaae8071c44fb321d946"
     },
     {
         "affixes": [],
@@ -96095,14 +96020,12 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "One of the following ability bonuses"
-        ],
         "name": "Spidersilk Robes",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:3ecec33db28b48adfc3cdf72ad875566be7ea7120e0b22bc0f128591aabbf569"
+        "url_source": "wiki_receipt_path:3ecec33db28b48adfc3cdf72ad875566be7ea7120e0b22bc0f128591aabbf569",
+        "ordered_roll_source": "794a04852b53925095ec0e2e21ef18bbec2a778ab78f2621338b1560ef3c82c9"
     },
     {
         "affixes": [],
@@ -99996,14 +99919,12 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "One of the following ability bonuses"
-        ],
         "name": "Terrorweb Chitin Breastplate",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:869810f6364a5b6a47a6e90f2965df16cf25b5a5922f5ee38bcbe6d3f228dbbc"
+        "url_source": "wiki_receipt_path:869810f6364a5b6a47a6e90f2965df16cf25b5a5922f5ee38bcbe6d3f228dbbc",
+        "ordered_roll_source": "d9cd029215f953f976a56f7e949780cf10e1c6de2c87830aa7420c35ddb9f18a"
     },
     {
         "affixes": [

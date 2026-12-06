@@ -476,7 +476,7 @@ def test_ordinary_bone_weapon_prefix_requires_complete_host_and_class_receipts()
                 {"host_category": "Weapons", "iod_slots": slots, "set_bonus_slot": False}]):
             rejected(host)
     staff = next(r for r in raw if r["name"] == "Dinosaur Bone Quarterstaff")
-    assert "bone_weapon_source" not in staff and "Scale (Weapon) (quarterstaff)" in staff["crafting"]
+    assert "bone_weapon_source" not in staff and "staff_insert_source" in staff and "crafting" not in staff
 
 
 def test_trinket_prefix_ownership_and_receipt_drift():
@@ -744,8 +744,10 @@ def test_quarterstaff_prefix_domain_and_specialty_holds():
     assert next(HM.resolve_structure([spear]))["crafting"][0] == "Scale (Weapon)"
     for name in ("Attuned Bone Quarterstaff", "Dinosaur Bone Quarterstaff"):
         host = by_name[name]
-        assert "Fang (Weapon) (quarterstaff)" in host["crafting"]
-        assert "Scale (Weapon) (quarterstaff)" in host["crafting"]
+        assert "crafting" not in host and "staff_insert_source" in host
+        restored = next(HM.resolve_structure([host]))["crafting"]
+        assert restored[:4] == ["Claw (Weapon)", "Fang (Weapon) (quarterstaff)",
+                                "Horn (Weapon)", "Scale (Weapon) (quarterstaff)"]
         assert "quarterstaff_prefix_source" not in host
     assert by_name["The Eclipse Itself"]["crafting"] == ["Nearly Finished"]
     for changed in [dict(spear, crafting=["Scale (Weapon)"]),
@@ -1340,3 +1342,68 @@ def test_ability_roll_receipts_bind_host_revision_order_and_existing_typed_menu(
         except ValueError:
             return
     raise AssertionError("accepted reordered ability menu")
+
+
+def test_ordered_host_receipts_bind_whole_options_printed_order_and_revision():
+    from copy import deepcopy
+    from unittest.mock import patch
+    from src import ordered_roll_hosts as o
+    from src import crafting_catalog
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    hosts = o.host_receipts()
+    owned = [r for r in raw if "ordered_roll_source" in r]
+    assert len(owned) == len(hosts) == 34
+    assert sum(len(entry[2]) for entry in hosts.values()) == 35
+    assert all("crafting" not in r for r in owned)
+    item = next(i for i in HM.resolve_structure(owned) if i["name"].startswith("Drow Dagger"))
+    key, token, (label,) = hosts[item["url"]]
+    meta = HM.load()["records"][item["name"]]
+    probe = dict(item, ordered_roll_source=token)
+    del probe["crafting"]
+    for change, m in (({"ordered_roll_source": ""}, meta), ({}, dict(meta, revid=0)),
+                      ({"slot": "Other"}, meta), ({"crafting": []}, meta)):
+        try:
+            o.restore(dict(probe, **change), hosts, m, "ordered_roll_source")
+        except ValueError:
+            continue
+        raise AssertionError("accepted conflicting ordered host")
+    catalog = crafting_catalog.load_catalog()
+    for mode in ("missing", "duplicate", "split", "value", "type"):
+        changed = deepcopy(catalog[label][item["name"]])
+        if mode == "missing":
+            changed.pop()
+        elif mode == "duplicate":
+            changed[-1] = changed[-2]
+        elif mode == "split":
+            changed[0]["affixes"].pop()
+        else:
+            changed[0]["affixes"][0][mode] = "wrong"
+        with patch.dict(catalog[label], {item["name"]: changed}), patch.object(crafting_catalog, "load_catalog", return_value=catalog):
+            try:
+                o.host_receipts()
+            except ValueError:
+                continue
+            raise AssertionError(f"accepted {mode} option drift")
+
+
+def test_quarterstaff_receipt_rejects_collapsed_specialty_pool_and_extra_prefix():
+    from unittest.mock import patch
+    from src import ordered_roll_hosts as o
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    staff = next(r for r in raw if r["name"] == "Attuned Bone Quarterstaff")
+    resolved = next(HM.resolve_structure([staff]))
+    assert resolved["crafting"][:4] == ["Claw (Weapon)", "Fang (Weapon) (quarterstaff)",
+                                       "Horn (Weapon)", "Scale (Weapon) (quarterstaff)"]
+    item = dict(resolved, staff_insert_source=staff["staff_insert_source"], socket_source="wiki_tail")
+    del item["crafting"]
+    meta = HM.load()["records"][staff["name"]]
+    pools = o.dino_wiki_menus.menus()
+    pools["Fang (Weapon) (quarterstaff)"] = pools["Fang (Weapon)"]
+    with patch.object(o.dino_wiki_menus, "menus", return_value=pools):
+        collapsed = o.staff_receipts()
+    for bad, hosts in ((item, collapsed), (dict(item, crafting=[]), o.staff_receipts())):
+        try:
+            o.restore(bad, hosts, meta, "staff_insert_source")
+        except ValueError:
+            continue
+        raise AssertionError("accepted changed quarterstaff specialty pool or duplicate prefix")
