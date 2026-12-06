@@ -1195,13 +1195,41 @@ def _dazing_rank_receipt():
         return json.load(stream)["harvested"]["Dazing"]
 
 
+# Direct item tooltips establish the rank of each hit or critical-hit proc.
+# The legacy Bool grant records its presence. Rank and trigger stay in the receipt.
+_SERIES_WEAPON_LINES = {
+    672555: ('Light Hammers', 5, 'Negative Energy Absorption +16%', 'Negative Resistance +14', 'Blazing 5', 'Coruscating 2'),
+    672550: ('Light Hammers', 10, 'Negative Energy Absorption +20%', 'Negative Resistance +21', 'Blazing 7', 'Coruscating 3'),
+    672551: ('Light Hammers', 15, 'Negative Energy Absorption +24%', 'Negative Resistance +29', 'Blazing 9', 'Coruscating 4'),
+    672552: ('Light Hammers', 20, 'Negative Energy Absorption +27%', 'Negative Resistance +36', 'Blazing 10', 'Coruscating 4'),
+    672553: ('Light Hammers', 25, 'Negative Energy Absorption +31%', 'Negative Resistance +44', 'Blazing 12', 'Coruscating 5'),
+    672554: ('Light Hammers', 30, 'Negative Energy Absorption +35%', 'Negative Resistance +51', 'Blazing 14', 'Coruscating 6'),
+    707103: ('Scimitars', 10, 'Flameblade', 'Fiery 3', 'Flaming Blast 3'),
+    707104: ('Scimitars', 15, 'Flameblade', 'Fiery 4', 'Flaming Blast 4'),
+    707105: ('Scimitars', 20, 'Flameblade', 'Fiery 4', 'Flaming Blast 4'),
+    707106: ('Scimitars', 25, 'Flameblade', 'Fiery 5', 'Flaming Blast 5'),
+    707107: ('Scimitars', 30, 'Flameblade', 'Fiery 9', 'Flaming Blast 9'),
+    707096: ('Scimitars', 10, 'Thornblade', 'Acidic 3', 'Poison Blast 3'),
+    707097: ('Scimitars', 15, 'Thornblade', 'Acidic 4', 'Poison Blast 4'),
+    707098: ('Scimitars', 20, 'Thornblade', 'Acidic 4', 'Poison Blast 4'),
+    707099: ('Scimitars', 25, 'Thornblade', 'Acidic 5', 'Poison Blast 5'),
+    707100: ('Scimitars', 30, 'Thornblade', 'Acidic 6', 'Poison Blast 6'),
+    707117: ('Short Swords', 10, 'Shadowblade', 'Impactful 3', 'Force Blast 3'),
+    707118: ('Short Swords', 15, 'Shadowblade', 'Impactful 4', 'Force Blast 4'),
+    707119: ('Short Swords', 20, 'Shadowblade', 'Impactful 4', 'Force Blast 4'),
+    707120: ('Short Swords', 25, 'Shadowblade', 'Impactful 5', 'Force Blast 5'),
+    707121: ('Short Swords', 30, 'Shadowblade', 'Impactful 6', 'Force Blast 6'),
+}
+
+
 def passive_item_carrier(item, receipt, row):
     name = item["name"]
     first_implement = _FIRST_IMPLEMENT.get(row["item_revision"]) if row else None
     implement_domain = first_implement and (row["type"], row["slot"]) == (
         first_implement[0], "Offhand" if first_implement[0] == "Orbs" else "Weapon")
+    series = _SERIES_WEAPON_LINES.get(row["item_revision"]) if row else None
     if (not row or row["name"] != name or receipt.get("revid") != row["item_revision"] or receipt.get("unread")
-            or not implement_domain and (row["type"], row["slot"]) not in (("Long Bows", "Weapon"), ("Hand items", "Gloves"), ("Orbs", "Offhand"), ("Neck items", "Necklace"), ("Head items", "Helm"), ("Trinket items", "Trinket"), ("Feet items", "Boots"), ("Finger items", "Ring"), ("Quarterstaffs", "Weapon"), ("Eye items", "Goggles"), ("Docents", "Armor"), ("Cloth armor", "Armor"), ("Clubs", "Weapon"), ("Kamas", "Weapon"), ("Rune Arms", "Offhand"), ("Waist items", "Belt"), ("Wrist items", "Bracers"), ("Back items", "Cloak"), ("Light armor", "Armor"), ("Medium armor", "Armor"), ("Heavy armor", "Armor"), ("Small shields", "Offhand"), ("Large shields", "Offhand"), ("Tower shields", "Offhand"), ("Bucklers", "Offhand"), ("Daggers", "Weapon"), ("Mauls", "Weapon"), ("Long Swords", "Weapon"))
+            or not series and not implement_domain and (row["type"], row["slot"]) not in (("Long Bows", "Weapon"), ("Hand items", "Gloves"), ("Orbs", "Offhand"), ("Neck items", "Necklace"), ("Head items", "Helm"), ("Trinket items", "Trinket"), ("Feet items", "Boots"), ("Finger items", "Ring"), ("Quarterstaffs", "Weapon"), ("Eye items", "Goggles"), ("Docents", "Armor"), ("Cloth armor", "Armor"), ("Clubs", "Weapon"), ("Kamas", "Weapon"), ("Rune Arms", "Offhand"), ("Waist items", "Belt"), ("Wrist items", "Bracers"), ("Back items", "Cloak"), ("Light armor", "Armor"), ("Medium armor", "Armor"), ("Heavy armor", "Armor"), ("Small shields", "Offhand"), ("Large shields", "Offhand"), ("Tower shields", "Offhand"), ("Bucklers", "Offhand"), ("Daggers", "Weapon"), ("Mauls", "Weapon"), ("Long Swords", "Weapon"))
             or any(key in item and row[key] != item[key] for key in ("ml", "url", "type", "slot"))):
         raise ValueError(f"{name}: passive item receipt or identity changed")
     tail = item["affixes"]
@@ -1212,6 +1240,18 @@ def passive_item_carrier(item, receipt, row):
     retained.update(_ITEM_PREFIXES.get((name, row["item_revision"]), {}))
     ranked = {}
     revision = row["item_revision"]
+    if series:
+        domain, level, *labels = series
+        if ((row["type"], row["slot"], row["ml"]) != (domain, "Weapon", level)
+                or row["lines"][1:] != labels or name not in category_enhancement_hosts()):
+            raise ValueError(f"{name}: changed item series, level, rank or order")
+        for label in labels:
+            if label.startswith("Negative Energy Absorption +"):
+                retained[label] = ("Negative Energy Absorption", "Enhancement", label.split("+")[1][:-1])
+            elif label.startswith("Negative Resistance +"):
+                ranked[label] = ["Negative Resistance", "Enhancement", int(label.split("+")[1])]
+            else:
+                ranked[label] = [re.sub(r" [0-9]+$", "", label), "Bool", 1]
     forest_fortification = {
         653714: (3, 10), 653715: (3, 10), 653716: (4, 25),
         708481: (3, 10), 708482: (3, 10), 708484: (4, 25),

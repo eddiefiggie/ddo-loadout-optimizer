@@ -30429,21 +30429,6 @@
                 "name": "Negative Energy Absorption",
                 "type": "Enhancement",
                 "value": "20"
-            },
-            {
-                "name": "Negative Resistance",
-                "type": "Enhancement",
-                "value": "21"
-            },
-            {
-                "name": "Blazing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Coruscating",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "First Light (level 10)",
@@ -30451,7 +30436,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:ee680d8d12c9adb1e9dd859b87512ca2ac18f4dd8d4328f57dbfc0649da3b79f",
-        "affix_carrier_source": "partial:category:0:0:4379321c5ad11e22cf0703fa16659402730bdbf33fcad3d1e3893b02a86d0969"
+        "affix_carrier_source": "partial:category:item:passive:9a1de97c01370e9db25edf173569e3d46d459cd4a811598ab0d53a9b94f2754d"
     },
     {
         "affixes": [
@@ -30459,21 +30444,6 @@
                 "name": "Negative Energy Absorption",
                 "type": "Enhancement",
                 "value": "24"
-            },
-            {
-                "name": "Negative Resistance",
-                "type": "Enhancement",
-                "value": "29"
-            },
-            {
-                "name": "Blazing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Coruscating",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "First Light (level 15)",
@@ -30481,7 +30451,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:25c78fe35bbe33b2eed69e032343011a1355b6c76cc413614984f93fe1df1d8a",
-        "affix_carrier_source": "partial:category:0:0:aa5e9e1b7d7b272ed8d36062f538115a1eddcb825dcdad427d09c603b704d2fc"
+        "affix_carrier_source": "partial:category:item:passive:01fca2d5b7a202cc390e03589e7f14d92287f1be2db9ad1e61b926c25b1f895d"
     },
     {
         "affixes": [
@@ -30489,21 +30459,6 @@
                 "name": "Negative Energy Absorption",
                 "type": "Enhancement",
                 "value": "27"
-            },
-            {
-                "name": "Negative Resistance",
-                "type": "Enhancement",
-                "value": "36"
-            },
-            {
-                "name": "Blazing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Coruscating",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "First Light (level 20)",
@@ -30511,7 +30466,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:0cdae52677c9e5ba6c876160ae248d425dddd95f941434da220a42729bd593b1",
-        "affix_carrier_source": "partial:category:0:0:4af97d3d4e9d23cd8acdd24f6455e6ecb99162fe727d793402a61ed689a4ba16"
+        "affix_carrier_source": "partial:category:item:passive:db4e2ee9ddd40992367f584b49a2e909da45503b3575b1033d665f123193a212"
     },
     {
         "affixes": [
@@ -30519,21 +30474,6 @@
                 "name": "Negative Energy Absorption",
                 "type": "Enhancement",
                 "value": "31"
-            },
-            {
-                "name": "Negative Resistance",
-                "type": "Enhancement",
-                "value": "44"
-            },
-            {
-                "name": "Blazing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Coruscating",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "First Light (level 25)",
@@ -30541,7 +30481,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:e62be75316e05b9910a9a77be5e0a375c92af2503415716fc385487ad6058832",
-        "affix_carrier_source": "partial:category:0:0:c61ef5a6a2a028572d1d7363da552678f0c3997a7408b40e0b202eeafc3f87ee"
+        "affix_carrier_source": "partial:category:item:passive:55c9733aed8d6811ae0d754589ff92dba781044f8c6afac3749df83244d4d57a"
     },
     {
         "affixes": [
@@ -30549,21 +30489,6 @@
                 "name": "Negative Energy Absorption",
                 "type": "Enhancement",
                 "value": "35"
-            },
-            {
-                "name": "Negative Resistance",
-                "type": "Enhancement",
-                "value": "51"
-            },
-            {
-                "name": "Blazing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Coruscating",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "First Light (level 30)",
@@ -30571,7 +30496,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:fb753d6f790e3322a7450e4484e8a966da335126949c75ba11d06b587bdf3145",
-        "affix_carrier_source": "partial:category:0:0:9239c6215c1c81bc274533265a5a8fe744c51a2e263bb79d5e4ed961f0b73b9d"
+        "affix_carrier_source": "partial:category:item:passive:0d5141d727537792726e41546be0095806ea72b57395136028ed6bf0752a0a80"
     },
     {
         "affixes": [
@@ -30579,21 +30504,6 @@
                 "name": "Negative Energy Absorption",
                 "type": "Enhancement",
                 "value": "16"
-            },
-            {
-                "name": "Negative Resistance",
-                "type": "Enhancement",
-                "value": "14"
-            },
-            {
-                "name": "Blazing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Coruscating",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "First Light (level 5)",
@@ -30601,7 +30511,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:782fac154a65faaabd62ef1a47a3d5bf5a1d88176090a02d6741a6ec470b580c",
-        "affix_carrier_source": "partial:category:0:0:54e8996aa9c5d8f9559b5ea47dde7730a889aefbdafa5eeb9e6c6cb21ff97e6d"
+        "affix_carrier_source": "partial:category:item:passive:306c22c4e3d634b669a6f228f361911c8816be6e551662cd99aa860fad62e16e"
     },
     {
         "affixes": [],
@@ -30667,21 +30577,6 @@
     {
         "affixes": [
             {
-                "name": "Flameblade",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Fiery",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Flaming Blast",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Incineration",
                 "type": "Bool",
                 "value": 1
@@ -30690,25 +30585,10 @@
         "name": "Flame Blade (level 10)",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:359bc1237d9898cbd0a0d5348d3a1416d3aed2f563009e1e613eefa3d6bc7509",
-        "affix_carrier_source": "partial:category:0:0:712728a50b37c75f56a87ec12a658136a7723a550c14d36b0f2aa768684cdcab"
+        "affix_carrier_source": "partial:category:item:passive:55dc96375743c9e409bc5a608a24abed1bddbc5fe5f78490ee6e8e56b2a7ebcb"
     },
     {
         "affixes": [
-            {
-                "name": "Flameblade",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Fiery",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Flaming Blast",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Incineration",
                 "type": "Bool",
@@ -30723,25 +30603,10 @@
         "name": "Flame Blade (level 15)",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:c11bb40da27227cc1304e60111ea673d0707014d57da7b92f2f89ef5c4c36581",
-        "affix_carrier_source": "partial:category:0:0:42c708234f5e2a9a536439dafad2646c4ed1be1602c8077ed5a20eaeb49ec790"
+        "affix_carrier_source": "partial:category:item:passive:8275c4df3fbc65d4edac41950280d69507be29e4a6cd2ee5b59d79e2f5aaa045"
     },
     {
         "affixes": [
-            {
-                "name": "Flameblade",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Fiery",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Flaming Blast",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Overwhelming Incineration",
                 "type": "Bool",
@@ -30756,25 +30621,10 @@
         "name": "Flame Blade (level 20)",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:3c91364b7fa05721b4f694a077c421a4c68619373c6ec6906b466f36638e45b3",
-        "affix_carrier_source": "partial:category:0:0:75a3a245a1f081c66550d537d29e6dd838f111798908a8f3800de859bc1157bc"
+        "affix_carrier_source": "partial:category:item:passive:3aa328dd631ccd8771bb21e9c654a94f1455c4225427cc04a2156486702b35c3"
     },
     {
         "affixes": [
-            {
-                "name": "Flameblade",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Fiery",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Flaming Blast",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Overwhelming Incineration",
                 "type": "Bool",
@@ -30789,25 +30639,10 @@
         "name": "Flame Blade (level 25)",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:9b35f7a274bedf71d8570093fc538cce427555e60574bb9f4520fd1be7144912",
-        "affix_carrier_source": "partial:category:0:0:7b110ffbce7944688624831d79169bdf5bb43f3ce8f07668d21e8b7109e342eb"
+        "affix_carrier_source": "partial:category:item:passive:ce8e5e613f4a63dfc6c47ae1e0836fa7668a77a761aef34a2950ba5ad012f8b4"
     },
     {
         "affixes": [
-            {
-                "name": "Flameblade",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Fiery",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Flaming Blast",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Overwhelming Incineration",
                 "type": "Bool",
@@ -30822,7 +30657,7 @@
         "name": "Flame Blade (level 30)",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:fafede536583a0aa6d9c37106efb6a3ec57525f7fd1429daa0593112cfbc6948",
-        "affix_carrier_source": "partial:category:0:0:8e4770bb1e8d8dc86766cf19f2d41ac117988caaf7d31f846b0386fda119dcff"
+        "affix_carrier_source": "partial:category:item:passive:1371a51c88a7e53e995a9e631f74ab62839e25915520f3109a1b80bbbf660b00"
     },
     {
         "affixes": [],
@@ -79406,21 +79241,6 @@
     {
         "affixes": [
             {
-                "name": "Shadowblade",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Impactful",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Force Blast",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Nightmares",
                 "type": "Bool",
                 "value": 1
@@ -79429,25 +79249,10 @@
         "name": "Shadowblade (level 10)",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:dd7dca44cdb1d08a169e089b9005106876cad66e862be8cea5080d2746a3a790",
-        "affix_carrier_source": "partial:category:0:0:57ea1f135cb4ef532021b1f20b76a7d21902ab5f35f5960058b25044b982111e"
+        "affix_carrier_source": "partial:category:item:passive:e0c569f59b93c3742ca7de6e80020f6455e27d789d2cb2cff6ec71bb9dc1326f"
     },
     {
         "affixes": [
-            {
-                "name": "Shadowblade",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Impactful",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Force Blast",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Greater Nightmares",
                 "type": "Bool",
@@ -79457,25 +79262,10 @@
         "name": "Shadowblade (level 15)",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:a4d166c94d6fac153d3d19de93d85d14393b503e87c0b8abb284e3f0b2677922",
-        "affix_carrier_source": "partial:category:0:0:50f94a7f2eaff09a5e5724146a944cc87a4e6d917398d9e8e07da1a2f06fc672"
+        "affix_carrier_source": "partial:category:item:passive:679aadabbb8510c6abe2426308839e5fc378a4c711fad18840269277a8675197"
     },
     {
         "affixes": [
-            {
-                "name": "Shadowblade",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Impactful",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Force Blast",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Improved Nightmares",
                 "type": "Bool",
@@ -79485,25 +79275,10 @@
         "name": "Shadowblade (level 20)",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:05ae4c95bb20e69c0c7155e3b97576675a5d5310a158432675e1794e15cc1a88",
-        "affix_carrier_source": "partial:category:0:0:9504107904fe73de5f282ee45408ddf64bfdcc5f1d506163638ca458bf6f6230"
+        "affix_carrier_source": "partial:category:item:passive:ff7c8860e629d66ad4f76fe1da09f5068e424ebb5afba3de3eb08694a53e8620"
     },
     {
         "affixes": [
-            {
-                "name": "Shadowblade",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Impactful",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Force Blast",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Superior Nightmares",
                 "type": "Bool",
@@ -79513,25 +79288,10 @@
         "name": "Shadowblade (level 25)",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:23bb1eff41dbc9f17256d9f96414437337a0cff89a64fb878e049a55657ad598",
-        "affix_carrier_source": "partial:category:0:0:fd0fe1b3b583e492115cc5b6e19605c6a063f087f7d79e3926a1ec0dc7550175"
+        "affix_carrier_source": "partial:category:item:passive:b17fdaac3a37b6f2516f4b3dd0e70dee4a00dd7b0a41b2d73605e8b9731a52b9"
     },
     {
         "affixes": [
-            {
-                "name": "Shadowblade",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Impactful",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Force Blast",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Sovereign Nightmares",
                 "type": "Bool",
@@ -79541,7 +79301,7 @@
         "name": "Shadowblade (level 30)",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:8063e96daec82de9df95bed8e2ebd1dccd6dc13b9d3a7671b0b31b53fb97359d",
-        "affix_carrier_source": "partial:category:0:0:416a47e23f80a79a9274d0f36188e19af3158e256a9d3c38c5b4049176ce1d06"
+        "affix_carrier_source": "partial:category:item:passive:3364626c707eafcb80a1bf1f7387abf2a04dc3de36262ab842b624145c43d69f"
     },
     {
         "affixes": [],
@@ -91052,21 +90812,6 @@
     {
         "affixes": [
             {
-                "name": "Thornblade",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Acidic",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Poison Blast",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Critical Wounding",
                 "type": "Bool",
                 "value": 1
@@ -91075,25 +90820,10 @@
         "name": "Thorn Blade (level 10)",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:dbed43c4a7a14dd930ccfb558b9a022b492ea9cc51e5f9cb8818fc291d156378",
-        "affix_carrier_source": "partial:category:0:0:c0c6c08f7223be618e7fb913a39d2dae13288a60a50a9da359bf4083af5777cb"
+        "affix_carrier_source": "partial:category:item:passive:0bd5634082cc8fb32ced8fcd46b9316aaeca026e58b5c7d3bb46225e4bee0d4a"
     },
     {
         "affixes": [
-            {
-                "name": "Thornblade",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Acidic",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Poison Blast",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Critical Wounding",
                 "type": "Bool",
@@ -91108,25 +90838,10 @@
         "name": "Thorn Blade (level 15)",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:3c08da157cb5716c886da570cab7d3b7ec78a1bdfa849a22b97d2616458a9024",
-        "affix_carrier_source": "partial:category:0:0:27010c79a6d7615ba8a1b860a510e631024b7050880bb0dbcf440bb0e602ebf5"
+        "affix_carrier_source": "partial:category:item:passive:524b728deb802566d337f5bf5b63c41fc5517123224eb1fd3c13663b3938f776"
     },
     {
         "affixes": [
-            {
-                "name": "Thornblade",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Acidic",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Poison Blast",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Critical Wounding",
                 "type": "Bool",
@@ -91136,25 +90851,10 @@
         "name": "Thorn Blade (level 20)",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:c930339fbc3329a11f04a1e7d05f8cb27af4c9d688935228776b61392fbf1b9d",
-        "affix_carrier_source": "partial:category:0:0:0e8c44133ec297402995f0f9eb41941cedbe5f34d57b412d6054724738558311"
+        "affix_carrier_source": "partial:category:item:passive:ab251157f1cfb122672c3e12b3f9b56dc1a08eae93a96cfd8d15602f3344dd04"
     },
     {
         "affixes": [
-            {
-                "name": "Thornblade",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Acidic",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Poison Blast",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Critical Wounding",
                 "type": "Bool",
@@ -91169,25 +90869,10 @@
         "name": "Thorn Blade (level 25)",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:9115a5ac4191406e07be03cb2827d0c7c6302619f9d5e073ba1eda60d3b8c745",
-        "affix_carrier_source": "partial:category:0:0:fd7d8e670a36798a107adc899e2f5365ce4a802a1fafd962ad7be93b369d8965"
+        "affix_carrier_source": "partial:category:item:passive:1696b8fba11907564065ddb08988eded879144dba4219fda4125f62b681ffc05"
     },
     {
         "affixes": [
-            {
-                "name": "Thornblade",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Acidic",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Poison Blast",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Critical Wounding",
                 "type": "Bool",
@@ -91202,7 +90887,7 @@
         "name": "Thorn Blade (level 30)",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:0ad40dc65e068c6a0da65a0be52e4ee1f252a62e580408cb6b510718de94d7c2",
-        "affix_carrier_source": "partial:category:0:0:fa17f60e757a7ee03ae3153409fdc38a2331570d2919ec89929fe8a9a8b53d06"
+        "affix_carrier_source": "partial:category:item:passive:88438c2d35871c7e4d225e136d8839816752617703419d11053b7d09e80b611c"
     },
     {
         "affixes": [],

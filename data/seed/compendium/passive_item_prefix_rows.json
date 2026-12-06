@@ -10955,6 +10955,684 @@
       ],
       "category_revision": 671053,
       "damage_bonus": 3
+    },
+    "First Light (level 10)": {
+      "name": "First Light (level 10)",
+      "url": "/page/Item:First_Light_(level_10)",
+      "ml": 10,
+      "type": "Light Hammers",
+      "slot": "Weapon",
+      "item_revision": 672550,
+      "category_revision": 670922,
+      "lines": [
+        "+4 Enhancement Bonus",
+        "Negative Energy Absorption +20%",
+        "Negative Resistance +21",
+        "Blazing 7",
+        "Coruscating 3"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ]
+    },
+    "First Light (level 15)": {
+      "name": "First Light (level 15)",
+      "url": "/page/Item:First_Light_(level_15)",
+      "ml": 15,
+      "type": "Light Hammers",
+      "slot": "Weapon",
+      "item_revision": 672551,
+      "category_revision": 670922,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Negative Energy Absorption +24%",
+        "Negative Resistance +29",
+        "Blazing 9",
+        "Coruscating 4"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ]
+    },
+    "First Light (level 20)": {
+      "name": "First Light (level 20)",
+      "url": "/page/Item:First_Light_(level_20)",
+      "ml": 20,
+      "type": "Light Hammers",
+      "slot": "Weapon",
+      "item_revision": 672552,
+      "category_revision": 670922,
+      "lines": [
+        "+6 Enhancement Bonus",
+        "Negative Energy Absorption +27%",
+        "Negative Resistance +36",
+        "Blazing 10",
+        "Coruscating 4"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ]
+    },
+    "First Light (level 25)": {
+      "name": "First Light (level 25)",
+      "url": "/page/Item:First_Light_(level_25)",
+      "ml": 25,
+      "type": "Light Hammers",
+      "slot": "Weapon",
+      "item_revision": 672553,
+      "category_revision": 670922,
+      "lines": [
+        "+7 Enhancement Bonus",
+        "Negative Energy Absorption +31%",
+        "Negative Resistance +44",
+        "Blazing 12",
+        "Coruscating 5"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ]
+    },
+    "First Light (level 30)": {
+      "name": "First Light (level 30)",
+      "url": "/page/Item:First_Light_(level_30)",
+      "ml": 30,
+      "type": "Light Hammers",
+      "slot": "Weapon",
+      "item_revision": 672554,
+      "category_revision": 670922,
+      "lines": [
+        "+14 Enhancement Bonus",
+        "Negative Energy Absorption +35%",
+        "Negative Resistance +51",
+        "Blazing 14",
+        "Coruscating 6"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ]
+    },
+    "First Light (level 5)": {
+      "name": "First Light (level 5)",
+      "url": "/page/Item:First_Light_(level_5)",
+      "ml": 5,
+      "type": "Light Hammers",
+      "slot": "Weapon",
+      "item_revision": 672555,
+      "category_revision": 670922,
+      "lines": [
+        "+2 Enhancement Bonus",
+        "Negative Energy Absorption +16%",
+        "Negative Resistance +14",
+        "Blazing 5",
+        "Coruscating 2"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ]
+    },
+    "Flame Blade (level 10)": {
+      "name": "Flame Blade (level 10)",
+      "url": "/page/Item:Flame_Blade_(level_10)",
+      "ml": 10,
+      "type": "Scimitars",
+      "slot": "Weapon",
+      "item_revision": 707103,
+      "category_revision": 671063,
+      "lines": [
+        "+4 Enhancement Bonus",
+        "Flameblade",
+        "Fiery 3",
+        "Flaming Blast 3"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ]
+      ]
+    },
+    "Flame Blade (level 15)": {
+      "name": "Flame Blade (level 15)",
+      "url": "/page/Item:Flame_Blade_(level_15)",
+      "ml": 15,
+      "type": "Scimitars",
+      "slot": "Weapon",
+      "item_revision": 707104,
+      "category_revision": 671063,
+      "lines": [
+        "+6 Enhancement Bonus",
+        "Flameblade",
+        "Fiery 4",
+        "Flaming Blast 4"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ]
+      ]
+    },
+    "Flame Blade (level 20)": {
+      "name": "Flame Blade (level 20)",
+      "url": "/page/Item:Flame_Blade_(level_20)",
+      "ml": 20,
+      "type": "Scimitars",
+      "slot": "Weapon",
+      "item_revision": 707105,
+      "category_revision": 671063,
+      "lines": [
+        "+8 Enhancement Bonus",
+        "Flameblade",
+        "Fiery 4",
+        "Flaming Blast 4"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ]
+      ]
+    },
+    "Flame Blade (level 25)": {
+      "name": "Flame Blade (level 25)",
+      "url": "/page/Item:Flame_Blade_(level_25)",
+      "ml": 25,
+      "type": "Scimitars",
+      "slot": "Weapon",
+      "item_revision": 707106,
+      "category_revision": 671063,
+      "lines": [
+        "+10 Enhancement Bonus",
+        "Flameblade",
+        "Fiery 5",
+        "Flaming Blast 5"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ]
+      ]
+    },
+    "Flame Blade (level 30)": {
+      "name": "Flame Blade (level 30)",
+      "url": "/page/Item:Flame_Blade_(level_30)",
+      "ml": 30,
+      "type": "Scimitars",
+      "slot": "Weapon",
+      "item_revision": 707107,
+      "category_revision": 671063,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Flameblade",
+        "Fiery 9",
+        "Flaming Blast 9"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ]
+      ]
+    },
+    "Shadowblade (level 10)": {
+      "name": "Shadowblade (level 10)",
+      "url": "/page/Item:Shadowblade_(level_10)",
+      "ml": 10,
+      "type": "Short Swords",
+      "slot": "Weapon",
+      "item_revision": 707117,
+      "category_revision": 706056,
+      "lines": [
+        "+4 Enhancement Bonus",
+        "Shadowblade",
+        "Impactful 3",
+        "Force Blast 3"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ]
+      ]
+    },
+    "Shadowblade (level 15)": {
+      "name": "Shadowblade (level 15)",
+      "url": "/page/Item:Shadowblade_(level_15)",
+      "ml": 15,
+      "type": "Short Swords",
+      "slot": "Weapon",
+      "item_revision": 707118,
+      "category_revision": 706056,
+      "lines": [
+        "+6 Enhancement Bonus",
+        "Shadowblade",
+        "Impactful 4",
+        "Force Blast 4"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ]
+      ]
+    },
+    "Shadowblade (level 20)": {
+      "name": "Shadowblade (level 20)",
+      "url": "/page/Item:Shadowblade_(level_20)",
+      "ml": 20,
+      "type": "Short Swords",
+      "slot": "Weapon",
+      "item_revision": 707119,
+      "category_revision": 706056,
+      "lines": [
+        "+8 Enhancement Bonus",
+        "Shadowblade",
+        "Impactful 4",
+        "Force Blast 4"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ]
+      ]
+    },
+    "Shadowblade (level 25)": {
+      "name": "Shadowblade (level 25)",
+      "url": "/page/Item:Shadowblade_(level_25)",
+      "ml": 25,
+      "type": "Short Swords",
+      "slot": "Weapon",
+      "item_revision": 707120,
+      "category_revision": 706056,
+      "lines": [
+        "+10 Enhancement Bonus",
+        "Shadowblade",
+        "Impactful 5",
+        "Force Blast 5"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ]
+      ]
+    },
+    "Shadowblade (level 30)": {
+      "name": "Shadowblade (level 30)",
+      "url": "/page/Item:Shadowblade_(level_30)",
+      "ml": 30,
+      "type": "Short Swords",
+      "slot": "Weapon",
+      "item_revision": 707121,
+      "category_revision": 706056,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Shadowblade",
+        "Impactful 6",
+        "Force Blast 6"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ]
+      ]
+    },
+    "Thorn Blade (level 10)": {
+      "name": "Thorn Blade (level 10)",
+      "url": "/page/Item:Thorn_Blade_(level_10)",
+      "ml": 10,
+      "type": "Scimitars",
+      "slot": "Weapon",
+      "item_revision": 707096,
+      "category_revision": 671063,
+      "lines": [
+        "+4 Enhancement Bonus",
+        "Thornblade",
+        "Acidic 3",
+        "Poison Blast 3"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ]
+      ]
+    },
+    "Thorn Blade (level 15)": {
+      "name": "Thorn Blade (level 15)",
+      "url": "/page/Item:Thorn_Blade_(level_15)",
+      "ml": 15,
+      "type": "Scimitars",
+      "slot": "Weapon",
+      "item_revision": 707097,
+      "category_revision": 671063,
+      "lines": [
+        "+6 Enhancement Bonus",
+        "Thornblade",
+        "Acidic 4",
+        "Poison Blast 4"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ]
+      ]
+    },
+    "Thorn Blade (level 20)": {
+      "name": "Thorn Blade (level 20)",
+      "url": "/page/Item:Thorn_Blade_(level_20)",
+      "ml": 20,
+      "type": "Scimitars",
+      "slot": "Weapon",
+      "item_revision": 707098,
+      "category_revision": 671063,
+      "lines": [
+        "+8 Enhancement Bonus",
+        "Thornblade",
+        "Acidic 4",
+        "Poison Blast 4"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ]
+      ]
+    },
+    "Thorn Blade (level 25)": {
+      "name": "Thorn Blade (level 25)",
+      "url": "/page/Item:Thorn_Blade_(level_25)",
+      "ml": 25,
+      "type": "Scimitars",
+      "slot": "Weapon",
+      "item_revision": 707099,
+      "category_revision": 671063,
+      "lines": [
+        "+10 Enhancement Bonus",
+        "Thornblade",
+        "Acidic 5",
+        "Poison Blast 5"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ]
+      ]
+    },
+    "Thorn Blade (level 30)": {
+      "name": "Thorn Blade (level 30)",
+      "url": "/page/Item:Thorn_Blade_(level_30)",
+      "ml": 30,
+      "type": "Scimitars",
+      "slot": "Weapon",
+      "item_revision": 707100,
+      "category_revision": 671063,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Thornblade",
+        "Acidic 6",
+        "Poison Blast 6"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ]
+      ]
     }
   }
 }
