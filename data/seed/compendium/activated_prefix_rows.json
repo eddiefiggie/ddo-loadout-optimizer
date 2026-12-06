@@ -1939,6 +1939,16 @@
       ],
       "coordinates": [
         [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
           3,
           2,
           3
@@ -1987,6 +1997,11 @@
       ],
       "coordinates": [
         [
+          1,
+          0,
+          1
+        ],
+        [
           2,
           1,
           2
@@ -2016,6 +2031,16 @@
         "Devotion +149"
       ],
       "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
         [
           3,
           2,
@@ -2051,6 +2076,16 @@
         "Healing Lore +22%"
       ],
       "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
         [
           3,
           2,
@@ -3156,7 +3191,9 @@
       "lines": [
         "Gorgon Breath — 3 Charges",
         "+5 Enhancement Bonus",
-        "Constitution +5"
+        "Constitution +5",
+        "Earthen Guard",
+        "Natural Armor +5"
       ],
       "activation": "Gorgon Breath — 3 Charges",
       "coordinates": [
@@ -3164,6 +3201,11 @@
           2,
           1,
           2
+        ],
+        [
+          4,
+          2,
+          3
         ]
       ]
     },
@@ -3178,7 +3220,9 @@
       "lines": [
         "Gorgon Breath — 3 Charges",
         "+15 Enhancement Bonus",
-        "Constitution +14"
+        "Constitution +14",
+        "Legendary Stone Guard",
+        "Natural Armor +14"
       ],
       "activation": "Gorgon Breath — 3 Charges",
       "coordinates": [
@@ -3186,6 +3230,32 @@
           2,
           1,
           2
+        ],
+        [
+          4,
+          2,
+          3
+        ]
+      ]
+    },
+    "Jungle Cloak": {
+      "name": "Jungle Cloak",
+      "url": "/page/Item:Jungle_Cloak",
+      "slot": "Cloak",
+      "type": "Back items",
+      "ml": 9,
+      "item_revision": 687219,
+      "source_kind": "individual item",
+      "lines": [
+        "Regrowth — 1 Charges",
+        "Hide +10"
+      ],
+      "activation": "Regrowth — 1 Charges",
+      "coordinates": [
+        [
+          1,
+          0,
+          1
         ]
       ]
     }

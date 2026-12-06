@@ -4,6 +4,8 @@
 
 🎮 **Play it now:** https://eddiefiggie.github.io/ddo-loadout-optimizer/ · **Code:** https://github.com/eddiefiggie/ddo-loadout-optimizer
 
+Build 12062026.10 sources 317 ordered affix placements from DDO Wiki. All 9,232 exported variants retain their IDs, order and mechanics.
+
 Build 12062026.9 sources 147 ordered affix placements from DDO Wiki. The 9,232 exported variants retain their IDs, order and mechanics.
 
 Build 12062026.8 sources 131 ordered affix placements and eight set definitions from DDO Wiki. Existing item IDs, grants and conditional effects are preserved. Seven sets have updated citations.
@@ -136,7 +138,7 @@ Release 12012026.4 sources 126 rune arm charge tiers from the Wiki.
 
 Release 12012026.3 extends raid exclusion to Dinosaur Bone Cloak and Helmet following an internal audit. Thanks to [Jeronimo, forum post #426](https://forums.ddo.com/index.php?threads/ddo-loadout-optimizer-your-best-in-slot-gear-proven-by-math.29709/post-465260), for the original Dinosaur Bone Runearm reproduction.
 
-**Current build:** 12062026.9 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
+**Current build:** 12062026.10 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
 
 
 ---

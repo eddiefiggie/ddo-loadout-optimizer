@@ -452,6 +452,39 @@ def _verify_inserted_effect_coordinates(row, grants):
     return printed
 
 
+# Item revisions whose printed first two weapon lines were independently read
+# alongside the complete Quarterstaffs category at revision 671052.
+_STAFF_PREFIX_GRANTS = {
+    627676: (3, 1), 688154: (18, 6), 628289: (15, 5), 688274: (29, 15),
+    689887: (15, 5), 688276: (29, 15), 689891: (15, 5), 688278: (29, 15),
+    722304: (9, 3), 722378: (29, 15), 654939: (29, 15), 633965: (2, 2),
+    630275: (23, 6), 631529: (18, 6), 691215: (12, 5), 690660: (8, 3),
+    690661: (28, 14), 699660: (11, 5), 700285: (35, 16), 645956: (30, 15),
+    679486: (12, 4), 635010: (15, 5), 690675: (28, 15), 693665: (18, 6),
+    691457: (29, 15), 691458: (29, 15), 690680: (29, 15), 635634: (21, 7),
+}
+
+
+_RELIQUARY_HEROIC = (629387, 629388, 629389, 629390, 629394, 629397, 629398, 629410, 629420, 629427)
+_RELIQUARY_LEGENDARY = (632055, 632056, 632057, 632058, 632062, 632065, 632066, 632078, 632087, 632094)
+_CLUB_PREFIX_GRANTS = {
+    **dict.fromkeys(_RELIQUARY_HEROIC, (18, 5)), **dict.fromkeys(_RELIQUARY_LEGENDARY, (32, 15)),
+    708893: (25, 8), 634493: (12, 5), 703490: (11, 5), 703495: (35, 16),
+    633869: (18, 6), 629663: (21, 7), 714124: (35, 16), 633431: (32, 15),
+    701975: (11, 5), 701999: (35, 16), 654048: (28, 15), 714344: (35, 16), 665376: (34, 15),
+}
+
+
+def _casting_weapon_prefix(row):
+    table = {"Quarterstaffs": _STAFF_PREFIX_GRANTS, "Clubs": _CLUB_PREFIX_GRANTS}.get(row["type"], {})
+    pair = table.get(row["item_revision"])
+    if not pair or row["slot"] != "Weapon":
+        return {}
+    implement, enhancement = pair
+    return {f"Spellcasting Implement +{implement}": ["Universal Spell Power", "Implement", implement],
+            f"+{enhancement} Enhancement Bonus": ["Enhancement Bonus (Weapon)", "Enhancement", enhancement]}
+
+
 def ordered_numeric_carrier(item, receipt, row):
     name = item["name"]
     revisions = {**CATEGORY_ENHANCEMENTS, "Finger items": 650636, "Back items": 206371, "Rune Arms": 622595, "Neck items": 206376, "Wrist items": 206369,
@@ -480,10 +513,64 @@ def ordered_numeric_carrier(item, receipt, row):
     printed = _verify_rune_coordinates(row) if row["type"] == "Rune Arms" else positions
     if row["type"] != "Rune Arms" and "printed_positions" in row:
         printed = _verify_inserted_effect_coordinates(row, grants)
+    # These printed occurrences remain in the export but have no typed grant.
+    # Later grants therefore move by one on both the printed and export axes.
+    staff_gap = {
+        689891: (6, "Arcane Augmentation IX", "Arcane Augmentation", "Untyped", "9"),
+        688278: (6, "Arcane Augmentation IX", "Arcane Augmentation", "Untyped", "9"),
+        690660: (6, "Elemental Resonance +70", "Elemental Resonance", "Equipment", "70"),
+        690661: (6, "Elemental Resonance +142", "Elemental Resonance", "Equipment", "142"),
+        693665: (5, "Lesser Arcane Augmentation IX", "Lesser Arcane Augmentation", "Untyped", "9"),
+        635634: (6, "Arcane Augmentation IX", "Arcane Augmentation", "Untyped", "9"),
+    }.get(row["item_revision"])
     for i, source in zip(positions, printed, strict=True):
-        if type(i) is not int or not offset <= i < len(grants) or source >= len(lines) or i-offset > len(output):
+        export_index = i - offset
+        reliquary_taint = row["item_revision"] in _RELIQUARY_LEGENDARY and i == 4
+        if reliquary_taint:
+            effect = "Legendary Vile Grip of the Hidden Hand"
+            with SHARD.with_name("vile_grip.csv").open(newline="") as stream:
+                anchors = [r for r in csv.DictReader(stream) if r["item_path"] == row["url"]]
+            fields = ("category", "ml", "effect", "catalog_name", "position", "copies", "item_revision")
+            expected = ["Clubs", "32", effect, name, "5", "1", str(row["item_revision"])]
+            maximize = dict(name="Efficient Metamagic - Maximize", type="Enhancement", value="2")
+            if (len(anchors) != 1 or [anchors[0][k] for k in fields] != expected
+                    or lines[4:7] != ["Efficient Metamagic - Maximize II", effect, "Taint of Evil"]
+                    or output[4:5] != [maximize] or any(a["name"] == effect for a in tail)
+                    or grants[i] != ["Taint of Evil", "Bool", 1]):
+                raise ValueError(f"{name}: changed separate grip or metamagic occurrence")
+            source, export_index = 6, 5
+        if row["item_revision"] == 690680 and i >= 2:
+            if (row["name"] != "The Eclipse Itself" or row["type"] != "Quarterstaffs"
+                    or lines[2:3] != ["Nearly Finished"] or item.get("crafting", [])[:1] != ["Nearly Finished"]
+                    or any(a["name"] == "Nearly Finished" for a in tail)):
+                raise ValueError(f"{name}: changed separately declared crafting marker")
+            source += 1
+        if staff_gap and i >= staff_gap[0]:
+            pos, label, stat, bonus, value = staff_gap
+            anchor = dict(name=stat, type=bonus, value=value)
+            if (row["type"] != "Quarterstaffs" or row["category_revision"] != 671052
+                    or lines[pos:pos+1] != [label] or output[pos:pos+1] != [anchor]
+                    or output.count(anchor) != 1 or any(g[0] == stat for g in grants)):
+                raise ValueError(f"{name}: changed intervening staff grant")
+            source += 1
+            export_index += 1
+        if type(i) is not int or not offset <= i < len(grants) or source >= len(lines) or export_index > len(output):
             raise ValueError(f"{name}: numeric position out of range")
         stat, bonus, value = grants[i]
+        staff = _casting_weapon_prefix(row)
+        staff_prefix = (i == source and i in (0, 1) and lines[:2] == list(staff)
+                        and staff.get(lines[source]) == grants[i])
+        staff_lore = (row["item_revision"] in (688274, 689891, 688278, 633965, 630275)
+                      and row["type"] == "Quarterstaffs" and source == i == 2 and bonus == "Equipment"
+                      and stat in ("Blighted Lore", "Firestorm Lore", "Silver Flame Lore")
+                      and lines[source] == f"{stat} +{value}%")
+        eclipse_spell_lore = (row["item_revision"], source, i, lines[source], stat, bonus, value) == (
+            690680, 4, 3, "Spell Lore +12", "Spell Lore", "Equipment", 12)
+        staff_roman = (row["item_revision"], source, lines[source], stat, bonus, value) in (
+            (693665, 6, "Necromancy Focus III", "Necromancy Focus", "Equipment", 3),
+            (635634, 7, "Spell Lore VI", "Spell Lore", "Equipment", 6))
+        staff_holy = (row["type"] == "Quarterstaffs" and source == i == 4 and grants[i] == ["Holy", "Bool", 1]
+                      and (row["item_revision"], lines[source]) in ((633965, "Holy 1"), (630275, "Holy 5")))
         raid_armor_enhancement = (row["type"] in ("Heavy armor", "Medium armor") and "printed_positions" in row
                                 and (source, i) == (1, 0) and lines[source] == "+11 Enhancement Bonus"
                                 and grants[i] == ["Enhancement Bonus (Armor)", "Enhancement", 11])
@@ -492,9 +579,11 @@ def ordered_numeric_carrier(item, receipt, row):
                               and grants[i] == ["Healing Amplification", "Equipment", 40])
         if (lines.count(lines[source]) != 1 or sum(g[0] == stat for g in grants) != 1
                 or any(a.get("name") == stat for a in tail) or not (printed_numeric_matches(lines[source], grants[i])
-                        or raid_armor_enhancement or wall_equipment_amp or _legacy_category_grant(row, source, i, grants[i]))):
+                        or reliquary_taint or (row["item_revision"] == 703495 and i == source == 2
+                            and lines[source] == "Lingering Acidic Burn" and grants[i] == [lines[source], "Bool", 1])
+                        or eclipse_spell_lore or staff_roman or staff_prefix or staff_lore or staff_holy or raid_armor_enhancement or wall_equipment_amp or _legacy_category_grant(row, source, i, grants[i]))):
             raise ValueError(f"{name}: ambiguous numeric line or typed mismatch at {i}")
-        output.insert(i-offset, dict(name=stat, type=bonus, value=fmt(stat, value, bonus)))
+        output.insert(export_index, dict(name=stat, type=bonus, value=fmt(stat, value, bonus)))
     first_token = None
     if first:
         if first["line"] != lines[0]:
@@ -603,14 +692,31 @@ def activated_prefix_carrier(item, receipt, row):
                      or tail[1:2] != [dict(name=retained, type="Bool", value=1)]):
         raise ValueError(f"{name}: changed retained fixed effect")
     expected_coords = [[i+1, i, i+1] for i in range(start, len(lines)-1)]
-    if individual and grants and grants[0][0].startswith("Enhancement Bonus ("):
+    activated_staff = {
+        ("Legendary Master Transmuter's Staff", 688279): [
+            ("Spellcasting Implement +31", ["Universal Spell Power", "Implement", 31]),
+            ("+15 Enhancement Bonus", ["Enhancement Bonus (Weapon)", "Enhancement", 15])],
+        ("Legendary Staff of Arcane Power", 720050): [
+            ("+15 Enhancement Bonus", ["Enhancement Bonus (Weapon)", "Enhancement", 15])],
+    }.get((name, row["item_revision"]), [])
+    activated_club = (name, row["item_revision"]) in (
+        ("Legendary Scepter of the Fleshweaver", 689643), ("Legendary Scepter of the Ogre Magi", 632827))
+    if activated_club:
+        activated_staff = [("Spellcasting Implement +31", ["Universal Spell Power", "Implement", 31]),
+                           ("+15 Enhancement Bonus", ["Enhancement Bonus (Weapon)", "Enhancement", 15])]
+    if activated_staff:
+        if (not individual or row["type"] != ("Clubs" if activated_club else "Quarterstaffs") or row["slot"] != "Weapon"
+                or lines[1:1+len(activated_staff)] != [label for label, _ in activated_staff]
+                or grants[:len(activated_staff)] != [grant for _, grant in activated_staff]):
+            raise ValueError(f"{name}: changed post-activation weapon prefix")
+    if not activated_staff and individual and grants and grants[0][0].startswith("Enhancement Bonus ("):
         value = grants[0][2]
         if (row["slot"] not in ("Armor", "Weapon") or grants[0] != [f"Enhancement Bonus ({row['slot']})", "Enhancement", value]
                 or lines[1] != f"+{value} Enhancement Bonus"
                 or tail[1:2] != [dict(name=grants[0][0], type="Enhancement", value=f"+{value}")]):
             raise ValueError(f"{name}: changed retained armor enhancement")
         expected_coords = expected_coords[1:]
-    if individual and lines[1].startswith("Spellcasting Implement"):
+    if not activated_staff and individual and lines[1].startswith("Spellcasting Implement"):
         ml = row["ml"]
         if (row["slot"] not in ("Weapon", "Offhand") or lines[1] != f"Spellcasting Implement +{ml}"
                 or grants[0] != ["Universal Spell Power", "Implement", ml]
@@ -627,7 +733,9 @@ def activated_prefix_carrier(item, receipt, row):
                 or tail[2:3] != [dict(name="Spell Lore", type="Insight", value="5")]):
             raise ValueError(f"{name}: changed retained Lore rank")
         expected_coords.remove([4, 3, 4])
-    armor_sources = {"Legendary Smuggler's Gear": ("Haste Guard", "Haste Guard", 4, "Bool", "fixed_guard_procs.csv", 697802),
+    armor_sources = {"Gorgon Armor": ("Earthen Guard", "Earthen Guard", 3, "Bool", "fixed_guard_immunities.csv", 708380),
+                     "Legendary Gorgon Armor": ("Legendary Stone Guard", "Legendary Stone Guard", 3, "Bool", "fixed_guard_immunities.csv", 708430),
+                     "Legendary Smuggler's Gear": ("Haste Guard", "Haste Guard", 4, "Bool", "fixed_guard_procs.csv", 697802),
                      "Legendary Stinkpelt's Hide": ("Proof Against Poison", "11", 3, "Enhancement", "fixed_sensory_defense.csv", 527640)}
     if name in armor_sources:
         effect, value, pos, bonus, filename, revision = armor_sources[name]
@@ -637,7 +745,7 @@ def activated_prefix_carrier(item, receipt, row):
         expected = [row["url"], str(row["item_revision"]), row["type"], row["slot"], str(row["ml"]), str(pos),
                     value, bonus, str(revision), "1"]
         literal = value if bonus == "Bool" else f"{effect} +{value}"
-        if (len(anchors) != 1 or [anchors[0][key] for key in fields] != expected or lines[pos] != literal
+        if (len(anchors) != 1 or [anchors[0][key] for key in fields] != expected or lines[pos:pos+1] != [literal]
                 or any(a["name"] == effect for a in tail)):
             raise ValueError(f"{name}: changed intervening armor effect")
         expected_coords = [[i, i-1-int(i>pos), i-int(i>pos)] for i in range(2, len(lines)) if i != pos]
@@ -715,7 +823,8 @@ def activated_prefix_carrier(item, receipt, row):
         stat, bonus, value = grants[typed]
         if (lines.count(lines[printed]) != 1 or sum(g[0] == stat for g in grants) != 1
                 or any(a["name"] == stat for a in tail) or not (
-                    printed_numeric_matches(lines[printed], grants[typed])
+                    (lines[printed], grants[typed]) in activated_staff
+                    or printed_numeric_matches(lines[printed], grants[typed])
                     or stat == "Dodge" and bonus == "Enhancement" and lines[printed] == f"Dodge +{value}%"
                     or name in eye_positions and (stat, bonus, value, lines[printed]) ==
                        ("Universal Spell Lore", "Exceptional", 5, "Exceptional Universal Spell Lore +5%")
@@ -800,6 +909,14 @@ _TYPED_ACCESSORY_REVISIONS = {685489, 685411, 634406, 632804, 635065, 632983, 68
 
 
 _ITEM_PREFIXES = {
+    ("Alarphon's Staff", 688154): {"Elemental Manipulation +90": ("Elemental Manipulation", "Bool", 1)},
+    ("Echo of Wave", 722304): {"Cerulean Wave": ("Cerulean Wave", "Bool", 1),
+        "Frozen Storm Lore +11%": ("Frozen Storm Lore", "Equipment", "11")},
+    ("Shamanic Staff", 679486): {"True Chaos": ("True Chaos", "Bool", 1)},
+    ("Staff of Irian", 690675): {"Deific Focus III": ("Deific Focus", "Sacred", "3"),
+        "Purifying Flame Lore +21%": ("Purifying Flame Lore", "Equipment", "21")},
+    ("Mantle of the Deep", 690655): {"Efficient Metamagic - Maximize II": ("Efficient Metamagic - Maximize", "Enhancement", "2")},
+    ("Guardian's Cloak (level 27)", 649933): {f"{effect} VI": (effect, "Untyped", "6") for effect in ("Axeblock", "Spearblock")},
     ("Club of the Holy Flame (starter)", 640746): {
         "Starter": ("Starter", "Bool", 1), "Greater Good": ("Greater Good", "Bool", 1),
     },
@@ -981,6 +1098,9 @@ _ITEM_PREFIXES = {
 
 # Unconditional first-line implements observed on these individual item pages.
 _FIRST_IMPLEMENT = {
+    678601: ("Long Swords", 13), 678635: ("Long Swords", 33),
+    640343: ("Long Bows", 20), 720054: ("Long Bows", 30),
+    649948: ("War Hammers", 15), 649254: ("War Hammers", 21),
     629663: ("Clubs", 21), 633431: ("Clubs", 32), 665376: ("Clubs", 34),
     714344: ("Clubs", 35), 627668: ("Heavy Maces", 3), 627676: ("Quarterstaffs", 3),
     699661: ("Great Clubs", 11), 700286: ("Great Clubs", 35), 634178: ("Long Swords", 33),
@@ -1043,7 +1163,7 @@ def passive_item_carrier(item, receipt, row):
     implement_domain = first_implement and (row["type"], row["slot"]) == (
         first_implement[0], "Offhand" if first_implement[0] == "Orbs" else "Weapon")
     if (not row or row["name"] != name or receipt.get("revid") != row["item_revision"] or receipt.get("unread")
-            or not implement_domain and (row["type"], row["slot"]) not in (("Hand items", "Gloves"), ("Orbs", "Offhand"), ("Neck items", "Necklace"), ("Head items", "Helm"), ("Trinket items", "Trinket"), ("Feet items", "Boots"), ("Finger items", "Ring"), ("Quarterstaffs", "Weapon"), ("Eye items", "Goggles"), ("Docents", "Armor"), ("Cloth armor", "Armor"), ("Clubs", "Weapon"), ("Kamas", "Weapon"), ("Rune Arms", "Offhand"), ("Waist items", "Belt"), ("Wrist items", "Bracers"), ("Back items", "Cloak"), ("Light armor", "Armor"), ("Medium armor", "Armor"), ("Heavy armor", "Armor"), ("Small shields", "Offhand"), ("Large shields", "Offhand"), ("Tower shields", "Offhand"), ("Bucklers", "Offhand"), ("Daggers", "Weapon"), ("Mauls", "Weapon"), ("Long Swords", "Weapon"))
+            or not implement_domain and (row["type"], row["slot"]) not in (("Long Bows", "Weapon"), ("Hand items", "Gloves"), ("Orbs", "Offhand"), ("Neck items", "Necklace"), ("Head items", "Helm"), ("Trinket items", "Trinket"), ("Feet items", "Boots"), ("Finger items", "Ring"), ("Quarterstaffs", "Weapon"), ("Eye items", "Goggles"), ("Docents", "Armor"), ("Cloth armor", "Armor"), ("Clubs", "Weapon"), ("Kamas", "Weapon"), ("Rune Arms", "Offhand"), ("Waist items", "Belt"), ("Wrist items", "Bracers"), ("Back items", "Cloak"), ("Light armor", "Armor"), ("Medium armor", "Armor"), ("Heavy armor", "Armor"), ("Small shields", "Offhand"), ("Large shields", "Offhand"), ("Tower shields", "Offhand"), ("Bucklers", "Offhand"), ("Daggers", "Weapon"), ("Mauls", "Weapon"), ("Long Swords", "Weapon"))
             or any(key in item and row[key] != item[key] for key in ("ml", "url", "type", "slot"))):
         raise ValueError(f"{name}: passive item receipt or identity changed")
     tail = item["affixes"]
@@ -1053,10 +1173,68 @@ def passive_item_carrier(item, receipt, row):
     retained = dict(_PASSIVE_RETAINED)
     retained.update(_ITEM_PREFIXES.get((name, row["item_revision"]), {}))
     ranked = {}
+    bow = row["type"] == "Long Bows"
+    if bow:
+        revision = row["item_revision"]
+        bow_labels = {
+            627674: ("Flaming",), 679657: ("Masterwork", "Fire Touch"),
+            629307: ("Screaming", "Construct Bane"),
+            660423: ("Elasticity", "Corrosive Salt", "Fiery 4", "Animal Bane 4"),
+            632248: ("Elasticity", "Concentrated Corrosive Salt", "Fiery 6", "Animal Bane 6"),
+            640343: ("Shocking Blast 4",), 720054: ("Shocking Blast 6",),
+            718141: ("Elasticity", "Disintegrate 7"), 635734: ("Chilling 6",),
+        }
+        if revision not in bow_labels:
+            raise ValueError(f"{name}: missing exact bow receipt")
+        for label in bow_labels[revision]:
+            ranked[label] = [re.sub(r" [0-9]+$", "", label), "Bool", 1]
+        if revision in (629307, 640343, 720054):
+            enhancement = {629307: 1, 640343: 6, 720054: 15}[revision]
+            ranked[f"+{enhancement} Enhancement Bonus"] = ["Enhancement Bonus (Weapon)", "Enhancement", enhancement]
+        if revision == 629307:
+            retained["Dampened"] = ("Dampened", "Bool", 1)
+            ranked["Move Silently -5"] = ["Move Silently", "Penalty", -5]
+        if revision == 718141:
+            retained["Legendary Slime"] = ("Legendary Slime", "Bool", 1)
+    sword_presence_labels = {}
+    if row["type"] == "Long Swords":
+        revision = row["item_revision"]
+        rank_labels = {
+            682900: ("Fiery 3", "Flaming 6"), 683341: ("Fiery 7", "Flaming 16"),
+            683734: ("Poisonous 3", "Toxic 6"), 683735: ("Poisonous 7", "Toxic 16"),
+            635150: ("Slashing 4", "Gashing 10"), 633013: ("Slashing 6", "Gashing 15"),
+            719229: ("Fiery 4", "Flaming 10"), 719228: ("Fiery 6", "Flaming 15"),
+            719230: ("Chilling 4", "Freezing 10"), 719227: ("Chilling 6", "Freezing 15"),
+            678602: ("Coruscating 4", "Electrifying 4", "Blazing 8"),
+            678636: ("Coruscating 7", "Electrifying 7", "Blazing 16"),
+            678603: ("Slashing 4", "Gashing 8", "Fiery 4"), 678637: ("Slashing 7", "Gashing 16"),
+            629768: ("Masterwork", "Fire Touch"), 678601: ("Eversight",), 678635: ("Eversight",),
+            634178: ("Felling the Oak",),
+        }
+        fish_piercing = {635150: 14, 719229: 14, 719230: 14, 633013: 22, 719228: 22, 719227: 22}.get(revision)
+        if fish_piercing:
+            ranked[f"Armor-Piercing {fish_piercing}%"] = ["Armor-Piercing", "Enhancement", fish_piercing]
+        for label in rank_labels.get(revision, ()):
+            stat = re.sub(r" [0-9]+$", "", label)
+            sword_presence_labels[stat] = label
+            ranked[label] = [stat, "Bool", 1]
+        if revision in (678601, 678635, 634178):
+            amount = 5 if revision == 678601 else 15
+            ranked[f"+{amount} Enhancement Bonus"] = ["Enhancement Bonus (Weapon)", "Enhancement", amount]
+            if revision == 634178:
+                retained["Legendary Radiance"] = ("Legendary Radiance", "Bool", 1)
+            else:
+                retained["Greater Arcane Casting Dexterity"] = ("Arcane Casting Dexterity", "Untyped", "15")
+        if revision in (678602, 678636):
+            amount = 7 if revision == 678602 else 11
+            ranked[f"Exceptional Alluring Skills Bonus +{amount}"] = ["Alluring Skills Bonus", "Exceptional", amount]
+        if revision in (678603, 678637):
+            amount = 2 if revision == 678603 else 5
+            ranked[f"Legendary Accuracy +{amount}"] = ["Accuracy", "Legendary", amount]
     category_row = category_enhancement_hosts().get(name)
     category_token = None
     shield = row["type"] in ("Small shields", "Large shields", "Tower shields", "Bucklers")
-    category_weapon = category_row and row["type"] in ("Quarterstaffs", "Daggers", "Mauls", "Long Swords")
+    category_weapon = category_row and row["type"] in ("Quarterstaffs", "Daggers", "Mauls", "Long Swords", "Clubs")
     if shield:
         with SHARD.with_name("shield_bonuses.csv").open(newline="") as stream:
             bonuses = [r for r in csv.DictReader(stream) if r["item_path"] == row["url"]]
@@ -1102,17 +1280,42 @@ def passive_item_carrier(item, receipt, row):
                 or grants[:1] != [["Universal Spell Power", "Implement", value]]):
             raise ValueError(f"{name}: changed first implement")
         ranked[row["lines"][0]] = ["Universal Spell Power", "Implement", value]
+    hammer_rank = {649948: ("V", 5, 5), 649254: ("VI", 6, 7)}.get(row["item_revision"])
+    if hammer_rank:
+        roman, rank, enhancement = hammer_rank
+        retained[f"+{enhancement} Enhancement Bonus"] = ("Enhancement Bonus (Weapon)", "Enhancement", f"+{enhancement}")
+        retained[f"Sonic Lore {roman}"] = ("Sonic Lore", "Equipment", str(rank))
+    dream = {("Dream of the Worldshaper", 715859): (5, 1), ("Legendary Dream of the Worldshaper", 715860): (20, 5)}.get((name, row["item_revision"]))
+    if dream:
+        charges, recharge = dream
+        retained["Heroic Inspiration"] = ("Heroic Inspiration", "Bool", 1)
+        retained[f"Spell Absorption - {charges} Charges (Recharged/Day: {recharge})"] = ("Spell Absorption clicky", "Bool", 1)
+    if (name, row["item_revision"]) == ("Mantle of the Deep", 690655):
+        ranked["Illusion Focus II"] = ["Illusion Focus", "Equipment", 2]
+    if (name, row["item_revision"]) == ("Guardian's Cloak (level 27)", 649933):
+        ranked["Accuracy VI"] = ["Accuracy", "Competence", 6]
     holy_starter = (name, row["item_revision"]) == ("Club of the Holy Flame (starter)", 640746)
     if holy_starter:
         ranked["-1 Enhancement Bonus"] = ["Enhancement Bonus (Weapon)", "Penalty", -1]
-    if not category_weapon and not first_implement and not holy_starter and row["type"] in ("Quarterstaffs", "Clubs", "Kamas"):
-        implement, enhancement = _WEAPON_PREFIX.get(row["item_revision"], (None, None))
+    negative_staff = (name, row["item_revision"]) == ("-1 Quarterstaff of Lesser Halfling Bane", 682638)
+    if negative_staff:
+        ranked["-1 Enhancement Bonus"] = ["Enhancement Bonus (Weapon)", "Penalty", -1]
+        ranked["Lesser Halfling Bane"] = ["Lesser Halfling Bane", "Bool", 1]
+    if not category_weapon and not first_implement and not holy_starter and not negative_staff and row["type"] in ("Quarterstaffs", "Clubs", "Kamas"):
+        implement, enhancement = _WEAPON_PREFIX.get(row["item_revision"], _STAFF_PREFIX_GRANTS.get(row["item_revision"], (None, None)))
         literal = f"+{enhancement} Enhancement Bonus"
         if (row.get("damage_bonus") != enhancement or implement is None
                 or row["lines"][:2] != [f"Spellcasting Implement +{implement}", literal]):
             raise ValueError(f"{name}: changed staff implement, damage or enhancement")
         retained[row["lines"][0]] = ("Universal Spell Power", "Implement", str(implement))
         retained[literal] = ("Enhancement Bonus (Weapon)", "Enhancement", f"+{enhancement}")
+    staff = _casting_weapon_prefix(row)
+    if staff:
+        if row["lines"][:2] != list(staff):
+            raise ValueError(f"{name}: changed casting implement or weapon bonus")
+        for label in staff:
+            retained.pop(label, None)
+        ranked.update(staff)
     if row["item_revision"] in _ZERO_SHIELD_ORBS:
         if row["type"] != "Orbs" or row.get("shield_bonus") != "+0" or any(a["name"] == "Armor Class" for a in tail):
             raise ValueError(f"{name}: changed zero shield bonus")
@@ -1164,6 +1367,35 @@ def passive_item_carrier(item, receipt, row):
         if row.get("effect_revision") != 682735 or row["lines"][:2] != ["Hallowed +10", "Sacred +10"]:
             raise ValueError(f"{name}: changed Sacred occurrence")
         retained["Sacred +10"] = ("Turn Undead", "Enhancement", "10")
+    if (name, row["item_revision"]) == ("Alarphon's Staff", 688154):
+        ranked["Spell Lore VI"] = ["Spell Lore", "Equipment", 6]
+    if (name, row["item_revision"]) == ("Legendary Echo of Wave", 722378):
+        ranked["Freedom of Movement"] = ["Freedom of Movement", "Bool", 1]
+    if (name, row["item_revision"]) == ("Legendary Muck's Ascension", 701999):
+        ranked["Lingering Acidic Burn"] = ["Lingering Acidic Burn", "Bool", 1]
+    if (name, row["item_revision"]) == ("Marro, the Bone of Demons", 633431):
+        retained.update({
+            "Efficient Metamagic - Embolden II": ("Efficient Metamagic - Embolden", "Enhancement", "2"),
+            "Efficient Metamagic - Intensify II": ("Efficient Metamagic - Intensify", "Enhancement", "2"),
+            "Greater Elemental Spell Power": ("Greater Elemental Spell Power", "Bool", 1),
+        })
+        ranked["Planar Searing"] = ["Planar Searing", "Bool", 1]
+    staff_presence = {
+        628795: ("Ooze Bane 5", "Bludgeoning 5", "Smashing 12"),
+        681353: ("Animal Bane 6", "Aberration Bane 6"), 714120: ("Disintegrate 7",),
+        640376: ("Feeding 20", "Negativity 4"), 632963: ("Feeding 30", "Negativity 6"),
+    }.get(row["item_revision"], ())
+    for label in staff_presence:
+        ranked[label] = [label.rsplit(" ", 1)[0], "Bool", 1]
+    staff_anchors = {
+        681353: ("Choked by Mother Night", "Choked by Mother Night"),
+        640376: ("Epic Trap the Soul", "Epic Trap the Soul"),
+        679864: ("Percussive Maintenance 2", "Percussive Maintenance"),
+        679865: ("Percussive Maintenance 3", "Percussive Maintenance"),
+    }.get(row["item_revision"])
+    if staff_anchors:
+        label, effect = staff_anchors
+        retained[label] = (effect, "Bool", 1)
     for printed, line in enumerate(row["lines"]):
         if row["lines"].count(line) != 1:
             raise ValueError(f"{name}: duplicate passive item line")
@@ -1182,7 +1414,32 @@ def passive_item_carrier(item, receipt, row):
                     or line != "Armor Bonus +" + anchors[0]["armor_class"]):
                 raise ValueError(f"{name}: changed separately sourced cloth armor bonus")
             continue
+        if row["item_revision"] in (640376, 632963) and printed == 4:
+            rank = 2 if row["item_revision"] == 640376 else 3
+            with SHARD.with_name("weapon_proc_rosters.csv").open(newline="") as stream:
+                anchors = [r for r in csv.DictReader(stream) if r["item_path"] == row["url"] and r["effect"] == "Vampirism"]
+            fields = ("catalog_name", "category", "ml", "item_revision", "source_revision", "position", "printed_rank", "copies")
+            expected = [name, "Quarterstaffs", str(row["ml"]), str(row["item_revision"]), "682785", "4", str(rank), "1"]
+            if (len(anchors) != 1 or [anchors[0][k] for k in fields] != expected or line != f"Vampirism {rank}"
+                    or any(a["name"] == "Vampirism" for a in tail)):
+                raise ValueError(f"{name}: changed independent Vampirism occurrence")
+            continue
         fixed = _PASSIVE_FIXED.get(line)
+        if (row["item_revision"], line) in ((679864, "Paralyzing"), (679865, "Improved Paralyzing")):
+            fixed = ("fixed_category_procs", 671052, line, line, "Bool")
+        if (row["item_revision"], line) == (640376, "Demonic Might"):
+            fixed = ("fixed_weapon_effect_labels", 671052, line, line, "Bool")
+        if bow:
+            bow_fixed = {
+                (640343, "Lightning Strike"): "fixed_category_procs",
+                (720054, "Sovereign Lightning Strike"): "fixed_weapon_effect_labels",
+                (718141, "Revel in Blood (Piercing)"): "fixed_named_effect_families",
+                (635734, "Frozen Aether"): "fixed_named_effect_families",
+            }.get((row["item_revision"], line))
+            if bow_fixed:
+                fixed = (bow_fixed, 671066, line, line, "Bool")
+        if (dream or row["item_revision"] in (678601, 678635)) and line == "Nullmagic Guard":
+            fixed = ("fixed_guard_immunities", row["item_revision"], line, line, "Bool")
         if (name, row["item_revision"], line) == ("Lightning Coil", 722368, "Lightning Lore +21%"):
             fixed = ("fixed_equipment_lore", 722368, "Lightning Lore", "21", "Equipment")
         if (name, row["item_revision"], line) == ("Mori's Focus", 633536, "Acid Vulnerability"):
@@ -1196,7 +1453,10 @@ def passive_item_carrier(item, receipt, row):
         if (name, row["item_revision"], line) == ("Pendant of Bottled Moonlight", 633891, "Overwhelming Despair"):
             fixed = ("fixed_named_effect_families", 206376, line, line, "Bool")
         if name == f"Cloak of the Mimic (level {row['ml']})":
-            if (row["type"] != "Back items" or row.get("category_revision") != 206371
+            individual_revision = {4: 648994, 8: 648981}.get(row["ml"])
+            source_matches = (row["item_revision"] == individual_revision and "category_revision" not in row
+                              if individual_revision else row.get("category_revision") == 206371)
+            if (row["type"] != "Back items" or not source_matches
                     or row["lines"][:2] != ["Sticky Goo Guard", "Deathblock"]):
                 raise ValueError(f"{name}: changed cloak category or guard order")
             if line == "Sticky Goo Guard":
@@ -1245,7 +1505,7 @@ def passive_item_carrier(item, receipt, row):
                 anchors = [r for r in csv.DictReader(stream) if r["catalog_name"] == name and r["effect"] == effect]
             fields = ("item_path", "ml", "category", "slot", "item_revision", "position", "revision", "printed", "bonus_type", "copies")
             expected = [row["url"], str(row["ml"]), row["type"], row["slot"], str(row["item_revision"]),
-                        str(printed), str(rev), value, bonus, "1"]
+                        str(printed), str(rev), value, bonus, "2" if bow else "1"]
             if (len(anchors) != 1 or [anchors[0].get(key) for key in fields] != expected
                     or any(a["name"] == effect for a in tail
                            if not (name == "Legendary Corroded Iron Figurine" and line == "Stunning +15"
@@ -1261,7 +1521,12 @@ def passive_item_carrier(item, receipt, row):
                 raise ValueError(f"{name}: changed retained occurrence at {printed}")
             output.append(raw)
             raw_index += 1
-            if ((name == "The Unbreakable Divinity" and line == "Temperance of Spirit")
+            if hammer_rank and stat == "Sonic Lore":
+                if grants[typed:typed+1] != [[stat, bonus, rank + 10]]:
+                    raise ValueError(f"{name}: changed elemental Lore percentage")
+                typed += 1
+            if ((dream and line == "Heroic Inspiration")
+                    or (name == "The Unbreakable Divinity" and line == "Temperance of Spirit")
                     or (name in ("Cape of the Roc", "Legendary Cape of the Roc") and line == "Feather Falling")
                     or (name == "Epic Locus of Vol" and line in ("Fearsome", "Taint of Evil", "Manslayer"))
                     or (name == "Boots of Blessed Travels" and line == "Freedom of Movement")
@@ -1293,6 +1558,10 @@ def passive_item_carrier(item, receipt, row):
             expected_types = ("Insight", "Quality", "Equipment")
             if printed >= len(expected_types) or bonus != expected_types[printed]:
                 raise ValueError(f"{name}: changed ring bonus type at {printed}")
+        if any(label.rsplit(" ", 1)[0] == stat and label != line for label in staff_presence):
+            raise ValueError(f"{name}: changed quarterstaff effect rank at {printed}")
+        if stat in sword_presence_labels and line != sword_presence_labels[stat]:
+            raise ValueError(f"{name}: changed printed sword effect rank at {printed}")
         special_literal = {
             ("Armor-Piercing", "Legendary"): f"Legendary Armor-Piercing {value}%",
             ("Armor-Piercing", "Insight"): f"Insightful Armor-Piercing {value}%",

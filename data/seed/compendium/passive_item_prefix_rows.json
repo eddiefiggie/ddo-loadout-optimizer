@@ -1550,6 +1550,16 @@
       ],
       "coordinates": [
         [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
           3,
           2,
           3
@@ -1580,6 +1590,16 @@
         "Quality Spell Focus Mastery +1"
       ],
       "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
         [
           2,
           2,
@@ -1622,6 +1642,16 @@
       ],
       "coordinates": [
         [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
           2,
           2,
           2
@@ -1660,6 +1690,16 @@
       ],
       "coordinates": [
         [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
           2,
           2,
           2
@@ -1688,6 +1728,16 @@
       ],
       "coordinates": [
         [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
           2,
           2,
           2
@@ -1712,9 +1762,20 @@
         "+15 Enhancement Bonus",
         "Legendary Cerulean Wave",
         "Frozen Storm Lore +21%",
-        "Power of the Frozen Storm +142"
+        "Power of the Frozen Storm +142",
+        "Freedom of Movement"
       ],
       "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
         [
           3,
           2,
@@ -1724,6 +1785,11 @@
           4,
           3,
           4
+        ],
+        [
+          5,
+          4,
+          5
         ]
       ],
       "damage_bonus": 15
@@ -1743,6 +1809,16 @@
         "Power of the Frozen Thunderstorm +145"
       ],
       "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
         [
           3,
           2,
@@ -1773,6 +1849,16 @@
       ],
       "coordinates": [
         [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
           4,
           2,
           4
@@ -1801,6 +1887,16 @@
         "Profane Spell Focus Mastery +2"
       ],
       "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
         [
           3,
           2,
@@ -2486,6 +2582,16 @@
       ],
       "coordinates": [
         [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
           3,
           2,
           3
@@ -2515,6 +2621,16 @@
         "Corrosion +145"
       ],
       "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
         [
           3,
           2,
@@ -5413,47 +5529,72 @@
     },
     "Legendary Souleater": {
       "name": "Legendary Souleater",
+      "item_revision": 632963,
       "url": "/page/Item:Legendary_Souleater",
-      "ml": 30,
       "type": "Quarterstaffs",
       "slot": "Weapon",
-      "item_revision": 632963,
-      "category_revision": 671052,
+      "ml": 30,
       "lines": [
         "+15 Enhancement Bonus",
         "Legendary Trap the Soul",
-        "Profane Well Rounded +3"
+        "Profane Well Rounded +3",
+        "Feeding 30",
+        "Vampirism 3",
+        "Negativity 6",
+        "Profane Lifeforce +45"
       ],
       "coordinates": [
         [
           2,
           1,
           2
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          5,
+          3,
+          4
+        ],
+        [
+          6,
+          4,
+          5
         ]
       ],
+      "category_revision": 671052,
       "damage_bonus": 15
     },
     "The Slime Father's Staff": {
       "name": "The Slime Father's Staff",
+      "item_revision": 714120,
       "url": "/page/Item:The_Slime_Father%27s_Staff",
-      "ml": 35,
       "type": "Quarterstaffs",
       "slot": "Weapon",
-      "item_revision": 714120,
-      "category_revision": 671052,
+      "ml": 35,
       "lines": [
         "+16 Enhancement Bonus",
         "Legendary Slime",
         "Revel in Blood (Bludgeoning)",
-        "Blunt Trauma"
+        "Blunt Trauma",
+        "Disintegrate 7"
       ],
       "coordinates": [
         [
           3,
           1,
           3
+        ],
+        [
+          4,
+          2,
+          4
         ]
       ],
+      "category_revision": 671052,
       "damage_bonus": 16
     },
     "Shield of the Demonic Soldier": {
@@ -6968,6 +7109,11 @@
           0
         ],
         [
+          1,
+          1,
+          1
+        ],
+        [
           2,
           2,
           2
@@ -6991,13 +7137,19 @@
         "+16 Enhancement Bonus",
         "Corrosion +169",
         "Acid Intensity +25%",
-        "Insightful Corrosion +84"
+        "Insightful Corrosion +84",
+        "Lingering Acidic Burn"
       ],
       "coordinates": [
         [
           0,
           0,
           0
+        ],
+        [
+          1,
+          1,
+          1
         ],
         [
           2,
@@ -7008,6 +7160,11 @@
           4,
           3,
           4
+        ],
+        [
+          5,
+          4,
+          5
         ]
       ]
     },
@@ -7235,6 +7392,11 @@
           0
         ],
         [
+          1,
+          1,
+          1
+        ],
+        [
           2,
           2,
           2
@@ -7251,7 +7413,11 @@
       "lines": [
         "Spellcasting Implement +32",
         "+15 Enhancement Bonus",
-        "Power of the Firestorm +158"
+        "Power of the Firestorm +158",
+        "Efficient Metamagic - Embolden II",
+        "Efficient Metamagic - Intensify II",
+        "Greater Elemental Spell Power",
+        "Planar Searing"
       ],
       "coordinates": [
         [
@@ -7260,9 +7426,19 @@
           0
         ],
         [
+          1,
+          1,
+          1
+        ],
+        [
           2,
           2,
           2
+        ],
+        [
+          6,
+          3,
+          6
         ]
       ]
     },
@@ -7283,6 +7459,11 @@
           0,
           0,
           0
+        ],
+        [
+          1,
+          1,
+          1
         ],
         [
           2,
@@ -7335,6 +7516,11 @@
           0
         ],
         [
+          1,
+          1,
+          1
+        ],
+        [
           2,
           2,
           2
@@ -7385,13 +7571,32 @@
       "type": "Long Swords",
       "item_revision": 634178,
       "lines": [
-        "Spellcasting Implement +33"
+        "Spellcasting Implement +33",
+        "+15 Enhancement Bonus",
+        "Felling the Oak",
+        "Legendary Radiance",
+        "Quality Devotion +40"
       ],
       "coordinates": [
         [
           0,
           0,
           0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          4,
+          3,
+          4
         ]
       ]
     },
@@ -7413,6 +7618,11 @@
           0,
           0,
           0
+        ],
+        [
+          1,
+          1,
+          1
         ],
         [
           3,
@@ -7660,6 +7870,1567 @@
           3,
           2,
           3
+        ]
+      ]
+    },
+    "Hammer of the Leaden Clouds (level 13)": {
+      "name": "Hammer of the Leaden Clouds (level 13)",
+      "url": "/page/Item:Hammer_of_the_Leaden_Clouds_(level_13)",
+      "ml": 13,
+      "slot": "Weapon",
+      "type": "War Hammers",
+      "item_revision": 649948,
+      "lines": [
+        "Spellcasting Implement +15",
+        "+5 Enhancement Bonus",
+        "Sonic Lore V",
+        "Resonance +66"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          3,
+          3
+        ]
+      ]
+    },
+    "Hammer of the Leaden Clouds (level 25)": {
+      "name": "Hammer of the Leaden Clouds (level 25)",
+      "url": "/page/Item:Hammer_of_the_Leaden_Clouds_(level_25)",
+      "ml": 25,
+      "slot": "Weapon",
+      "type": "War Hammers",
+      "item_revision": 649254,
+      "lines": [
+        "Spellcasting Implement +21",
+        "+7 Enhancement Bonus",
+        "Sonic Lore VI",
+        "Resonance +120"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          3,
+          3
+        ]
+      ]
+    },
+    "Cloak of the Mimic (level 4)": {
+      "name": "Cloak of the Mimic (level 4)",
+      "url": "/page/Item:Cloak_of_the_Mimic_(level_4)",
+      "ml": 4,
+      "slot": "Cloak",
+      "type": "Back items",
+      "item_revision": 648994,
+      "lines": [
+        "Sticky Goo Guard",
+        "Deathblock",
+        "Fortification +55%"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          0
+        ]
+      ]
+    },
+    "Cloak of the Mimic (level 8)": {
+      "name": "Cloak of the Mimic (level 8)",
+      "url": "/page/Item:Cloak_of_the_Mimic_(level_8)",
+      "ml": 8,
+      "slot": "Cloak",
+      "type": "Back items",
+      "item_revision": 648981,
+      "lines": [
+        "Sticky Goo Guard",
+        "Deathblock",
+        "Fortification +70%"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          0
+        ]
+      ]
+    },
+    "Battle-Plated Cloak": {
+      "name": "Battle-Plated Cloak",
+      "url": "/page/Item:Battle-Plated_Cloak",
+      "ml": 15,
+      "slot": "Cloak",
+      "type": "Back items",
+      "item_revision": 628491,
+      "lines": [
+        "Protection +4"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Epic Cloak of Ice": {
+      "name": "Epic Cloak of Ice",
+      "url": "/page/Item:Epic_Cloak_of_Ice",
+      "ml": 27,
+      "slot": "Cloak",
+      "type": "Back items",
+      "item_revision": 684809,
+      "lines": [
+        "Fire Resistance +40"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Mantle of the Deep": {
+      "name": "Mantle of the Deep",
+      "url": "/page/Item:Mantle_of_the_Deep",
+      "ml": 15,
+      "slot": "Cloak",
+      "type": "Back items",
+      "item_revision": 690655,
+      "lines": [
+        "Efficient Metamagic - Maximize II",
+        "Illusion Focus II"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ]
+      ]
+    },
+    "Guardian's Cloak (level 27)": {
+      "name": "Guardian's Cloak (level 27)",
+      "url": "/page/Item:Guardian%27s_Cloak_(level_27)",
+      "ml": 27,
+      "slot": "Cloak",
+      "type": "Back items",
+      "item_revision": 649933,
+      "lines": [
+        "Axeblock VI",
+        "Spearblock VI",
+        "Accuracy VI"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          2
+        ]
+      ]
+    },
+    "Dream of the Worldshaper": {
+      "name": "Dream of the Worldshaper",
+      "url": "/page/Item:Dream_of_the_Worldshaper",
+      "ml": 11,
+      "slot": "Cloak",
+      "type": "Back items",
+      "item_revision": 715859,
+      "lines": [
+        "Heroic Inspiration",
+        "Spell Absorption - 5 Charges (Recharged/Day: 1)",
+        "Nullmagic Guard",
+        "Spell Save +5"
+      ],
+      "coordinates": [
+        [
+          3,
+          1,
+          2
+        ]
+      ]
+    },
+    "Legendary Dream of the Worldshaper": {
+      "name": "Legendary Dream of the Worldshaper",
+      "url": "/page/Item:Legendary_Dream_of_the_Worldshaper",
+      "ml": 35,
+      "slot": "Cloak",
+      "type": "Back items",
+      "item_revision": 715860,
+      "lines": [
+        "Heroic Inspiration",
+        "Spell Absorption - 20 Charges (Recharged/Day: 5)",
+        "Nullmagic Guard",
+        "Spell Save +13"
+      ],
+      "coordinates": [
+        [
+          3,
+          1,
+          2
+        ]
+      ]
+    },
+    "+1 Starter Longbow": {
+      "name": "+1 Starter Longbow",
+      "url": "/page/Item:%2B1_Starter_Longbow",
+      "ml": 2,
+      "slot": "Weapon",
+      "type": "Long Bows",
+      "item_revision": 627674,
+      "lines": [
+        "+1 Enhancement Bonus",
+        "Flaming"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "category_revision": 671066
+    },
+    "Ember Longbow": {
+      "name": "Ember Longbow",
+      "url": "/page/Item:Ember_Longbow",
+      "ml": 1,
+      "slot": "Weapon",
+      "type": "Long Bows",
+      "item_revision": 679657,
+      "lines": [
+        "Masterwork",
+        "Fire Touch"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "Dampened Shatterbow": {
+      "name": "Dampened Shatterbow",
+      "url": "/page/Item:Dampened_Shatterbow",
+      "ml": 7,
+      "slot": "Weapon",
+      "type": "Long Bows",
+      "item_revision": 629307,
+      "lines": [
+        "Dampened",
+        "+1 Enhancement Bonus",
+        "Screaming",
+        "Construct Bane",
+        "Move Silently -5"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ]
+    },
+    "First Course Finder": {
+      "name": "First Course Finder",
+      "url": "/page/Item:First_Course_Finder",
+      "ml": 18,
+      "slot": "Weapon",
+      "type": "Long Bows",
+      "item_revision": 660423,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Elasticity",
+        "Corrosive Salt",
+        "Fiery 4",
+        "Animal Bane 4"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          4,
+          4,
+          4
+        ]
+      ],
+      "category_revision": 671066
+    },
+    "Legendary First Course Finder": {
+      "name": "Legendary First Course Finder",
+      "url": "/page/Item:Legendary_First_Course_Finder",
+      "ml": 32,
+      "slot": "Weapon",
+      "type": "Long Bows",
+      "item_revision": 632248,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Elasticity",
+        "Concentrated Corrosive Salt",
+        "Fiery 6",
+        "Animal Bane 6"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          4,
+          4,
+          4
+        ]
+      ],
+      "category_revision": 671066
+    },
+    "Epic Bow of the Elements (Air)": {
+      "name": "Epic Bow of the Elements (Air)",
+      "url": "/page/Item:Epic_Bow_of_the_Elements_(Air)",
+      "ml": 20,
+      "slot": "Weapon",
+      "type": "Long Bows",
+      "item_revision": 640343,
+      "lines": [
+        "Spellcasting Implement +20",
+        "+6 Enhancement Bonus",
+        "Lightning Strike",
+        "Shocking Blast 4",
+        "Lightning Lore +16%",
+        "Magnetism +111"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          2
+        ],
+        [
+          4,
+          3,
+          3
+        ],
+        [
+          5,
+          4,
+          4
+        ]
+      ]
+    },
+    "Legendary Bow of the Elements (Air)": {
+      "name": "Legendary Bow of the Elements (Air)",
+      "url": "/page/Item:Legendary_Bow_of_the_Elements_(Air)",
+      "ml": 30,
+      "slot": "Weapon",
+      "type": "Long Bows",
+      "item_revision": 720054,
+      "lines": [
+        "Spellcasting Implement +30",
+        "+15 Enhancement Bonus",
+        "Sovereign Lightning Strike",
+        "Shocking Blast 6",
+        "Lightning Lore +21%",
+        "Magnetism +146"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          2
+        ],
+        [
+          4,
+          3,
+          3
+        ],
+        [
+          5,
+          4,
+          4
+        ]
+      ]
+    },
+    "The Faceless Lord's Reach": {
+      "name": "The Faceless Lord's Reach",
+      "url": "/page/Item:The_Faceless_Lord%27s_Reach",
+      "ml": 35,
+      "slot": "Weapon",
+      "type": "Long Bows",
+      "item_revision": 718141,
+      "lines": [
+        "+16 Enhancement Bonus",
+        "Legendary Slime",
+        "Revel in Blood (Piercing)",
+        "Elasticity",
+        "Disintegrate 7"
+      ],
+      "coordinates": [
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          4,
+          2,
+          3
+        ]
+      ],
+      "category_revision": 671066
+    },
+    "Void, the Endless Cold": {
+      "name": "Void, the Endless Cold",
+      "url": "/page/Item:Void,_the_Endless_Cold",
+      "ml": 28,
+      "slot": "Weapon",
+      "type": "Long Bows",
+      "item_revision": 635734,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Frozen Aether",
+        "Chilling 6"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          1
+        ]
+      ],
+      "category_revision": 671066
+    },
+    "+1 Starter Longsword": {
+      "name": "+1 Starter Longsword",
+      "url": "/page/Item:%2B1_Starter_Longsword",
+      "ml": 2,
+      "slot": "Weapon",
+      "type": "Long Swords",
+      "item_revision": 627675,
+      "lines": [
+        "+1 Enhancement Bonus",
+        "Flaming"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "category_revision": 671061,
+      "damage_bonus": 1
+    },
+    "Ember Longsword": {
+      "name": "Ember Longsword",
+      "url": "/page/Item:Ember_Longsword",
+      "ml": 1,
+      "slot": "Weapon",
+      "type": "Long Swords",
+      "item_revision": 629768,
+      "lines": [
+        "Masterwork",
+        "Fire Touch"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "Retribution": {
+      "name": "Retribution",
+      "url": "/page/Item:Retribution",
+      "ml": 8,
+      "slot": "Weapon",
+      "type": "Long Swords",
+      "item_revision": 634214,
+      "lines": [
+        "+4 Enhancement Bonus",
+        "Holy"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "category_revision": 671061,
+      "damage_bonus": 4
+    },
+    "Burning Blade of Estelar": {
+      "name": "Burning Blade of Estelar",
+      "url": "/page/Item:Burning_Blade_of_Estelar",
+      "ml": 10,
+      "slot": "Weapon",
+      "type": "Long Swords",
+      "item_revision": 682900,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Fiery 3",
+        "Flaming 6"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "category_revision": 671061,
+      "damage_bonus": 5
+    },
+    "Drysvayla's Razor": {
+      "name": "Drysvayla's Razor",
+      "url": "/page/Item:Drysvayla%27s_Razor",
+      "ml": 10,
+      "slot": "Weapon",
+      "type": "Long Swords",
+      "item_revision": 683734,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Poisonous 3",
+        "Toxic 6"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "category_revision": 671061,
+      "damage_bonus": 5
+    },
+    "Legendary Burning Blade of Estelar": {
+      "name": "Legendary Burning Blade of Estelar",
+      "url": "/page/Item:Legendary_Burning_Blade_of_Estelar",
+      "ml": 34,
+      "slot": "Weapon",
+      "type": "Long Swords",
+      "item_revision": 683341,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Fiery 7",
+        "Flaming 16"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "category_revision": 671061,
+      "damage_bonus": 15
+    },
+    "Legendary Drysvayla's Razor": {
+      "name": "Legendary Drysvayla's Razor",
+      "url": "/page/Item:Legendary_Drysvayla%27s_Razor",
+      "ml": 34,
+      "slot": "Weapon",
+      "type": "Long Swords",
+      "item_revision": 683735,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Poisonous 7",
+        "Toxic 16"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "category_revision": 671061,
+      "damage_bonus": 15
+    },
+    "Sword Fish": {
+      "name": "Sword Fish",
+      "url": "/page/Item:Sword_Fish",
+      "ml": 18,
+      "slot": "Weapon",
+      "type": "Long Swords",
+      "item_revision": 635150,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Armor-Piercing 14%",
+        "Corrosive Salt",
+        "Slashing 4",
+        "Gashing 10"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          4,
+          4,
+          4
+        ]
+      ],
+      "category_revision": 671061,
+      "damage_bonus": 5
+    },
+    "Fried Sword Fish": {
+      "name": "Fried Sword Fish",
+      "url": "/page/Item:Fried_Sword_Fish",
+      "ml": 18,
+      "slot": "Weapon",
+      "type": "Long Swords",
+      "item_revision": 719229,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Armor-Piercing 14%",
+        "Corrosive Salt",
+        "Fiery 4",
+        "Flaming 10"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          4,
+          4,
+          4
+        ]
+      ],
+      "category_revision": 671061,
+      "damage_bonus": 5
+    },
+    "Frozen Sword Fish": {
+      "name": "Frozen Sword Fish",
+      "url": "/page/Item:Frozen_Sword_Fish",
+      "ml": 18,
+      "slot": "Weapon",
+      "type": "Long Swords",
+      "item_revision": 719230,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Armor-Piercing 14%",
+        "Corrosive Salt",
+        "Chilling 4",
+        "Freezing 10"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          4,
+          4,
+          4
+        ]
+      ],
+      "category_revision": 671061,
+      "damage_bonus": 5
+    },
+    "Legendary Sword Fish": {
+      "name": "Legendary Sword Fish",
+      "url": "/page/Item:Legendary_Sword_Fish",
+      "ml": 32,
+      "slot": "Weapon",
+      "type": "Long Swords",
+      "item_revision": 633013,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Armor-Piercing 22%",
+        "Concentrated Corrosive Salt",
+        "Slashing 6",
+        "Gashing 15"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          4,
+          4,
+          4
+        ]
+      ],
+      "category_revision": 671061,
+      "damage_bonus": 15
+    },
+    "Legendary Fried Sword Fish": {
+      "name": "Legendary Fried Sword Fish",
+      "url": "/page/Item:Legendary_Fried_Sword_Fish",
+      "ml": 32,
+      "slot": "Weapon",
+      "type": "Long Swords",
+      "item_revision": 719228,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Armor-Piercing 22%",
+        "Concentrated Corrosive Salt",
+        "Fiery 6",
+        "Flaming 15"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          4,
+          4,
+          4
+        ]
+      ],
+      "category_revision": 671061,
+      "damage_bonus": 15
+    },
+    "Legendary Frozen Sword Fish": {
+      "name": "Legendary Frozen Sword Fish",
+      "url": "/page/Item:Legendary_Frozen_Sword_Fish",
+      "ml": 32,
+      "slot": "Weapon",
+      "type": "Long Swords",
+      "item_revision": 719227,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Armor-Piercing 22%",
+        "Concentrated Corrosive Salt",
+        "Chilling 6",
+        "Freezing 15"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          4,
+          4,
+          4
+        ]
+      ],
+      "category_revision": 671061,
+      "damage_bonus": 15
+    },
+    "Echo of the Crownblade": {
+      "name": "Echo of the Crownblade",
+      "url": "/page/Item:Echo_of_the_Crownblade",
+      "ml": 13,
+      "slot": "Weapon",
+      "type": "Long Swords",
+      "item_revision": 678602,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Exceptional Alluring Skills Bonus +7",
+        "Felling the Oak",
+        "Coruscating 4",
+        "Electrifying 4",
+        "Blazing 8"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          4,
+          4,
+          4
+        ],
+        [
+          5,
+          5,
+          5
+        ]
+      ],
+      "category_revision": 671061,
+      "damage_bonus": 5
+    },
+    "Echo of the Warblade": {
+      "name": "Echo of the Warblade",
+      "url": "/page/Item:Echo_of_the_Warblade",
+      "ml": 13,
+      "slot": "Weapon",
+      "type": "Long Swords",
+      "item_revision": 678603,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Legendary Accuracy +2",
+        "Slashing 4",
+        "Gashing 8",
+        "Fiery 4"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          4,
+          4,
+          4
+        ]
+      ],
+      "category_revision": 671061,
+      "damage_bonus": 5
+    },
+    "Echo of the Artblade": {
+      "name": "Echo of the Artblade",
+      "url": "/page/Item:Echo_of_the_Artblade",
+      "ml": 13,
+      "slot": "Weapon",
+      "type": "Long Swords",
+      "item_revision": 678601,
+      "lines": [
+        "Spellcasting Implement +13",
+        "+5 Enhancement Bonus",
+        "Nullmagic Guard",
+        "Eversight",
+        "Greater Arcane Casting Dexterity",
+        "Quality Potency +14",
+        "Sacred Spell Focus Mastery +1"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          2
+        ],
+        [
+          5,
+          3,
+          4
+        ],
+        [
+          6,
+          4,
+          5
+        ]
+      ]
+    },
+    "Legendary Echo of the Crownblade": {
+      "name": "Legendary Echo of the Crownblade",
+      "url": "/page/Item:Legendary_Echo_of_the_Crownblade",
+      "ml": 33,
+      "slot": "Weapon",
+      "type": "Long Swords",
+      "item_revision": 678636,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Exceptional Alluring Skills Bonus +11",
+        "Felling the Oak",
+        "Coruscating 7",
+        "Electrifying 7",
+        "Blazing 16"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          4,
+          4,
+          4
+        ],
+        [
+          5,
+          5,
+          5
+        ]
+      ],
+      "category_revision": 671061,
+      "damage_bonus": 15
+    },
+    "Legendary Echo of the Warblade": {
+      "name": "Legendary Echo of the Warblade",
+      "url": "/page/Item:Legendary_Echo_of_the_Warblade",
+      "ml": 33,
+      "slot": "Weapon",
+      "type": "Long Swords",
+      "item_revision": 678637,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Legendary Accuracy +5",
+        "Slashing 7",
+        "Gashing 16",
+        "Dripping with Magma"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          4,
+          4,
+          4
+        ]
+      ],
+      "category_revision": 671061,
+      "damage_bonus": 15
+    },
+    "Legendary Echo of the Artblade": {
+      "name": "Legendary Echo of the Artblade",
+      "url": "/page/Item:Legendary_Echo_of_the_Artblade",
+      "ml": 33,
+      "slot": "Weapon",
+      "type": "Long Swords",
+      "item_revision": 678635,
+      "lines": [
+        "Spellcasting Implement +33",
+        "+15 Enhancement Bonus",
+        "Nullmagic Guard",
+        "Eversight",
+        "Greater Arcane Casting Dexterity",
+        "Quality Potency +27",
+        "Sacred Spell Focus Mastery +3"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          2
+        ],
+        [
+          5,
+          3,
+          4
+        ],
+        [
+          6,
+          4,
+          5
+        ]
+      ]
+    },
+    "-1 Quarterstaff of Lesser Halfling Bane": {
+      "name": "-1 Quarterstaff of Lesser Halfling Bane",
+      "item_revision": 682638,
+      "url": "/page/Item:-1_Quarterstaff_of_Lesser_Halfling_Bane",
+      "type": "Quarterstaffs",
+      "slot": "Weapon",
+      "ml": 1,
+      "lines": [
+        "-1 Enhancement Bonus",
+        "Lesser Halfling Bane"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "Arlyn's Staff": {
+      "name": "Arlyn's Staff",
+      "item_revision": 628309,
+      "url": "/page/Item:Arlyn%27s_Staff",
+      "type": "Quarterstaffs",
+      "slot": "Weapon",
+      "ml": 6,
+      "lines": [
+        "+3 Enhancement Bonus",
+        "Protection +3"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "category_revision": 671052,
+      "damage_bonus": 3
+    },
+    "Breeze": {
+      "name": "Breeze",
+      "item_revision": 691302,
+      "url": "/page/Item:Breeze",
+      "type": "Quarterstaffs",
+      "slot": "Weapon",
+      "ml": 14,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Screaming"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "category_revision": 671052,
+      "damage_bonus": 5
+    },
+    "Nature's Vengeance": {
+      "name": "Nature's Vengeance",
+      "item_revision": 679760,
+      "url": "/page/Item:Nature%27s_Vengeance",
+      "type": "Quarterstaffs",
+      "slot": "Weapon",
+      "ml": 16,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Greater Aberration Bane"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "category_revision": 671052,
+      "damage_bonus": 5
+    },
+    "Gulthias Staff": {
+      "name": "Gulthias Staff",
+      "item_revision": 681353,
+      "url": "/page/Item:Gulthias_Staff",
+      "type": "Quarterstaffs",
+      "slot": "Weapon",
+      "ml": 28,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Choked by Mother Night",
+        "Animal Bane 6",
+        "Aberration Bane 6"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ],
+      "category_revision": 671052,
+      "damage_bonus": 15
+    },
+    "Epic Souleater": {
+      "name": "Epic Souleater",
+      "item_revision": 640376,
+      "url": "/page/Item:Epic_Souleater",
+      "type": "Quarterstaffs",
+      "slot": "Weapon",
+      "ml": 20,
+      "lines": [
+        "+6 Enhancement Bonus",
+        "Epic Trap the Soul",
+        "Demonic Might",
+        "Feeding 20",
+        "Vampirism 2",
+        "Negativity 4"
+      ],
+      "coordinates": [
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          5,
+          2,
+          3
+        ]
+      ],
+      "category_revision": 671052,
+      "damage_bonus": 6
+    },
+    "Stonework Beam": {
+      "name": "Stonework Beam",
+      "item_revision": 679864,
+      "url": "/page/Item:Stonework_Beam",
+      "type": "Quarterstaffs",
+      "slot": "Weapon",
+      "ml": 15,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Percussive Maintenance 2",
+        "Paralyzing",
+        "Quality Deception +1"
+      ],
+      "coordinates": [
+        [
+          3,
+          1,
+          2
+        ]
+      ],
+      "category_revision": 671052,
+      "damage_bonus": 5
+    },
+    "Legendary Stonework Beam": {
+      "name": "Legendary Stonework Beam",
+      "item_revision": 679865,
+      "url": "/page/Item:Legendary_Stonework_Beam",
+      "type": "Quarterstaffs",
+      "slot": "Weapon",
+      "ml": 28,
+      "lines": [
+        "+13 Enhancement Bonus",
+        "Percussive Maintenance 3",
+        "Improved Paralyzing",
+        "Quality Deception +2"
+      ],
+      "coordinates": [
+        [
+          3,
+          1,
+          2
+        ]
+      ],
+      "category_revision": 671052,
+      "damage_bonus": 13
+    },
+    "Alarphon's Staff": {
+      "name": "Alarphon's Staff",
+      "url": "/page/Item:Alarphon%27s_Staff",
+      "ml": 20,
+      "type": "Quarterstaffs",
+      "slot": "Weapon",
+      "item_revision": 688154,
+      "lines": [
+        "Spellcasting Implement +18",
+        "+6 Enhancement Bonus",
+        "Elemental Manipulation +90",
+        "Spell Lore VI"
+      ],
+      "damage_bonus": 6,
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ]
+    },
+    "Echo of Wave": {
+      "name": "Echo of Wave",
+      "url": "/page/Item:Echo_of_Wave",
+      "ml": 9,
+      "type": "Quarterstaffs",
+      "slot": "Weapon",
+      "item_revision": 722304,
+      "lines": [
+        "Spellcasting Implement +9",
+        "+3 Enhancement Bonus",
+        "Cerulean Wave",
+        "Frozen Storm Lore +11%",
+        "Power of the Frozen Storm +73"
+      ],
+      "damage_bonus": 3,
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          4,
+          2,
+          4
+        ]
+      ]
+    },
+    "Shamanic Staff": {
+      "name": "Shamanic Staff",
+      "url": "/page/Item:Shamanic_Staff",
+      "ml": 8,
+      "type": "Quarterstaffs",
+      "slot": "Weapon",
+      "item_revision": 679486,
+      "lines": [
+        "Spellcasting Implement +12",
+        "+4 Enhancement Bonus",
+        "True Chaos",
+        "Glaciation +42"
+      ],
+      "damage_bonus": 4,
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ]
+    },
+    "Staff of Irian": {
+      "name": "Staff of Irian",
+      "url": "/page/Item:Staff_of_Irian",
+      "ml": 28,
+      "type": "Quarterstaffs",
+      "slot": "Weapon",
+      "item_revision": 690675,
+      "lines": [
+        "Spellcasting Implement +28",
+        "+15 Enhancement Bonus",
+        "Deific Focus III",
+        "Purifying Flame Lore +21%",
+        "Power of the Flames of Purity +145"
+      ],
+      "damage_bonus": 15,
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          4,
+          2,
+          4
+        ]
+      ]
+    },
+    "Boneshard Flute": {
+      "name": "Boneshard Flute",
+      "url": "/page/Item:Boneshard_Flute",
+      "type": "Clubs",
+      "slot": "Weapon",
+      "item_revision": 628657,
+      "ml": 6,
+      "category_revision": 671051,
+      "damage_bonus": 2,
+      "lines": [
+        "+2 Enhancement Bonus",
+        "Perform +8"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "Broccoli Bashers": {
+      "name": "Broccoli Bashers",
+      "url": "/page/Item:Broccoli_Bashers",
+      "type": "Clubs",
+      "slot": "Weapon",
+      "item_revision": 628795,
+      "ml": 25,
+      "category_revision": 671051,
+      "damage_bonus": 7,
+      "lines": [
+        "+7 Enhancement Bonus",
+        "Ooze Bane 5",
+        "Bludgeoning 5",
+        "Smashing 12"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ]
+      ]
+    },
+    "Legendary Cruel Baton": {
+      "name": "Legendary Cruel Baton",
+      "url": "/page/Item:Legendary_Cruel_Baton",
+      "type": "Clubs",
+      "slot": "Weapon",
+      "item_revision": 670016,
+      "ml": 34,
+      "category_revision": 671051,
+      "damage_bonus": 15,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Legendary Paralysis"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
         ]
       ]
     }
