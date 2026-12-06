@@ -77,7 +77,7 @@
         "name": "+1 Starter Great Axe",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:%2B1_Starter_Great_Axe"
+        "url_source": "wiki_receipt_path:0405b9c93325365766bb859a7571d6c072c770a1b0af968f7bbfdeda23d42fc8"
     },
     {
         "affixes": [
@@ -151,7 +151,7 @@
         "name": "+1 Starter Heavy Mace",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:%2B1_Starter_Heavy_Mace"
+        "url_source": "wiki_receipt_path:2e99d4ac55f05c85e0e6e97a0521f5d08af7331ad78b88f5de7d40a1ff50ea45"
     },
     {
         "affixes": [
@@ -431,7 +431,7 @@
         "name": "+2 Starter Great Axe",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:%2B2_Starter_Great_Axe"
+        "url_source": "wiki_receipt_path:742c04cca1a91f70e7272d4d2b9f7431ca715758ca2676b866c555663ae6197a"
     },
     {
         "affixes": [
@@ -464,7 +464,7 @@
         "name": "+5 Heirloom Spelltouched Dart",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:%2B5_Heirloom_Spelltouched_Dart"
+        "url_source": "wiki_receipt_path:3748461dd3e868caa9b667ab0afc309a21518e97a81feacb4672b87e8d723d2f"
     },
     {
         "affixes": [
@@ -16413,8 +16413,8 @@
         "name": "Dawnbreaker",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Dawnbreaker",
-        "affix_carrier_source": "numeric:17924b9ad46b5cd0f6c94d3025053744ccd72232875641793f13b73b58bc5dfb"
+        "affix_carrier_source": "numeric:17924b9ad46b5cd0f6c94d3025053744ccd72232875641793f13b73b58bc5dfb",
+        "url_source": "wiki_receipt_path:6a435430be7dae502d08d1eaa6495d2a93401f970fa388e87ab312d1fe866bd2"
     },
     {
         "affixes": [],
@@ -23334,7 +23334,7 @@
         "name": "Ember Great Axe",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Ember_Great_Axe"
+        "url_source": "wiki_receipt_path:d18947de99ac0bca8e2830026b69216ba23870ec3df66d7f057d26c8622fc934"
     },
     {
         "affixes": [
@@ -23357,7 +23357,7 @@
         "name": "Ember Heavy Mace",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Ember_Heavy_Mace"
+        "url_source": "wiki_receipt_path:23ead14c1ea21e42a1bfc7caf5721e4c949efed667945c4dffde87ec12048401"
     },
     {
         "affixes": [
@@ -29230,7 +29230,7 @@
         "name": "Epic Mournlode Greataxe",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Epic_Mournlode_Greataxe"
+        "url_source": "wiki_receipt_path:e75bb582e3dfb706fee759ca49f43600da39a6ff8acecc24491bfc9a9383ef21"
     },
     {
         "affixes": [],
@@ -29891,7 +29891,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Epic_Purifying_Quiver"
+        "url_source": "wiki_receipt_path:ad63b925d8849d5bc4fb0e7c7b0ce49d737f63dd54ffc0476dd1e2843a7c6c46"
     },
     {
         "affixes": [
@@ -35122,7 +35122,7 @@
             "Essence Crafting Tutorial"
         ],
         "structure_source": "wiki",
-        "url": "/page/Item:Fire_Touch_Heavy_Mace"
+        "url_source": "wiki_receipt_path:46d9d907eb23df53f19435a0a1123d7d60f892d8bc0e2850cdae89919430c1c2"
     },
     {
         "affixes": [],
@@ -36402,7 +36402,7 @@
         "name": "Flametouched Fiddle",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Flametouched_Fiddle"
+        "url_source": "wiki_receipt_path:f064722d0f931795c2fd9725ca2a93ff88205b0bee9132bdb49288710b40b3e0"
     },
     {
         "affixes": [],
@@ -36972,8 +36972,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Forgotten_Light_(level_16)",
-        "affix_carrier_source": "numeric:4873f77cd7187ac62aed0daf53e3acb31db722f9a76f00857591e2d3d9b18272"
+        "affix_carrier_source": "numeric:4873f77cd7187ac62aed0daf53e3acb31db722f9a76f00857591e2d3d9b18272",
+        "url_source": "wiki_receipt_path:1a4f55859321e5b8ee3da9463583f10422326b351b71f58ccbfd2f6ffcba8e99"
     },
     {
         "affixes": [],
@@ -36981,8 +36981,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Forgotten_Light_(level_17)",
-        "affix_carrier_source": "numeric:42edc24f3eb8f93af726d136cfc4814d3ba2da802793e7abd70e1ce28ead54c7"
+        "affix_carrier_source": "numeric:42edc24f3eb8f93af726d136cfc4814d3ba2da802793e7abd70e1ce28ead54c7",
+        "url_source": "wiki_receipt_path:3e8203197d4541636956c6c5ee25c9d4277b49c51d2ef49b44a36b5578cf02e4"
     },
     {
         "affixes": [],
@@ -38945,7 +38945,7 @@
         "name": "Gloaming Philter",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Gloaming_Philter"
+        "url_source": "wiki_receipt_path:a9302c6fc34250594c62b5d0d6f0045c2ff8511463cdf1bb25c6711b14f865b6"
     },
     {
         "affixes": [],
@@ -40860,7 +40860,7 @@
         "name": "Greater Vial of Seafog",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Greater_Vial_of_Seafog"
+        "url_source": "wiki_receipt_path:a7e9a9738b88238b580c578bc6051721f916fc95a9a196a83630230840bb821b"
     },
     {
         "affixes": [],
@@ -45599,7 +45599,7 @@
         "name": "Jolly Roger Bomb",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Jolly_Roger_Bomb"
+        "url_source": "wiki_receipt_path:3f699c075e0afae3d85418878714cfc680d199e5c65e57775682eeb8e8763a5e"
     },
     {
         "affixes": [],
@@ -59194,632 +59194,436 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Bastard Sword",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:da149367ee04ae04ac5d97121a61905b9b76f6cf8982e0f480dcf1aa6de9c6fb",
-        "affix_carrier_source": "numeric:3246ab6a34d816937ccffc1abadad52795aee988995ceef2db45c293b2d4c7c5"
+        "affix_carrier_source": "numeric:3246ab6a34d816937ccffc1abadad52795aee988995ceef2db45c293b2d4c7c5",
+        "lgs_blank_source": "b2043ef63ec5b24661ba9cae2cc25a0846fb2b85280fe71ecfbf95ba114cad35"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Battle Axe",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:7b7619aeee973338786c53eca2af3b526e6403666eeaaccd2fd5ddd55517e062",
-        "affix_carrier_source": "numeric:d04217a3f3700f88a002f09e6620cc817ff053c904d469d0ef7e0793e04e2a2c"
+        "affix_carrier_source": "numeric:d04217a3f3700f88a002f09e6620cc817ff053c904d469d0ef7e0793e04e2a2c",
+        "lgs_blank_source": "f413676c2c5b8ab99cb7b2ac3db2ff6e5a7022a7149de1b803be69d91af131e3"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Equipment)",
-            "T2 (Equipment)",
-            "T3 (Equipment)"
-        ],
         "name": "Legendary Green Steel Belt",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "lgs_blank_source": "df2b7876511f6e109716458f769ebbf19ae421c7412e4076492920f828d4643f"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Equipment)",
-            "T2 (Equipment)",
-            "T3 (Equipment)"
-        ],
         "name": "Legendary Green Steel Bracers",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "lgs_blank_source": "f3e95ad1cfa5491b47a7806b1604bc21c480f8d9f213a44a089d35a012b697c2"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Dagger",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:9957fb3fbab363966c047174e85a209f14311346d64240cf9b249de92b5d34fe",
-        "affix_carrier_source": "numeric:7982fb9f84ed009686d86c2fca862a4f445155cf8acb1b19a538638359ee76f5"
+        "affix_carrier_source": "numeric:7982fb9f84ed009686d86c2fca862a4f445155cf8acb1b19a538638359ee76f5",
+        "lgs_blank_source": "a20b92545cb1bda3c40a700bf22c48ecc001721aa2fe56dc4f163beb8834a80d"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Dart",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:5507147f2abb858d274e6321a197032f805485d9b8877ec07702ba05c26d21cb",
-        "affix_carrier_source": "numeric:99b18f93a6cc5e1146fbe081bbf2202ae93ebe8ad9f49f285fbe160bdd0aff1e"
+        "affix_carrier_source": "numeric:99b18f93a6cc5e1146fbe081bbf2202ae93ebe8ad9f49f285fbe160bdd0aff1e",
+        "lgs_blank_source": "0ba740e86e035a46eacf68b7d038966097ba3d1b9e1081fd498abbf389e2dfa4"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Dwarven Waraxe",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:3452f412980533187c70fe5a6446351d25a724a043bfcd935cef45380c5678ee",
-        "affix_carrier_source": "numeric:3b0ee1f5bc815e53a239bfe9bfef4d69baba113abb5c4d46e81cb8aaf297f1e6"
+        "affix_carrier_source": "numeric:3b0ee1f5bc815e53a239bfe9bfef4d69baba113abb5c4d46e81cb8aaf297f1e6",
+        "lgs_blank_source": "b0f790d27e70aa8869de49b5b1d872d6c4e1afe65dc27882a0c40695e6ddc948"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Falchion",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:837071cf570ef6a950d0002802698a15a2f9027a8f1fc70627c9bfa85fb9feb4",
-        "affix_carrier_source": "numeric:8bdb9a1a719b419d3631eec539c6bddf6e060b492c2d8abfc52df238b6637291"
+        "affix_carrier_source": "numeric:8bdb9a1a719b419d3631eec539c6bddf6e060b492c2d8abfc52df238b6637291",
+        "lgs_blank_source": "8f5e2ca633b9e1265809bde7159093af59c65b10b6e00130f7e8106654c47703"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Equipment)",
-            "T2 (Equipment)",
-            "T3 (Equipment)"
-        ],
         "name": "Legendary Green Steel Goggles",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "lgs_blank_source": "42b7c31b07e3922c9ac83c6567117c64d99ad32a2aef7faceeffbcc3cf9215da"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Great Crossbow",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:f7c83145ae8253a8f97dffe3d14bad7d8b0fd3fb25b3b06477379046714d61b2"
+        "affix_carrier_source": "numeric:f7c83145ae8253a8f97dffe3d14bad7d8b0fd3fb25b3b06477379046714d61b2",
+        "lgs_blank_source": "812f71751e7c33fa6b011f8b9c89dc4d1709eadaa5eb5d8e52f092f4aa326e66"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Greataxe",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:9a677afbd030795a0916472f11c7636e9e40b34117f7655eb82059ccc16d59e5",
-        "affix_carrier_source": "numeric:19b432f127a9d8cf29d392182e5d60def0db06116a0329b3d214e8fe25d3a328"
+        "affix_carrier_source": "numeric:19b432f127a9d8cf29d392182e5d60def0db06116a0329b3d214e8fe25d3a328",
+        "lgs_blank_source": "3b1e4ad45e48b27aefb65ef9ca2a7440245fbac564f4b7550b90f2b79d54f072"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Greatclub",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:ef066741c9af9036b7cc87e290a2b7d424e1c3dab5425dd48e073f917de4e6de"
+        "affix_carrier_source": "numeric:ef066741c9af9036b7cc87e290a2b7d424e1c3dab5425dd48e073f917de4e6de",
+        "lgs_blank_source": "8336454ec6ea926b74f9c23d2a622fa3b722f7b70f664fdac171c475d1490006"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Greatsword",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:54e8564ca7306b5d51f4d7a65565227bcbdae37147e8613b23d057cc6aaca050",
-        "affix_carrier_source": "numeric:6d5bc9460f888fe466a90e45e49940eaf8227f64f90c115bd8056ae31187042b"
+        "affix_carrier_source": "numeric:6d5bc9460f888fe466a90e45e49940eaf8227f64f90c115bd8056ae31187042b",
+        "lgs_blank_source": "de26e99724720b6607d6931e75789b2fdb885bd3b809ba201975a59e0bd7620e"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Hand Axe",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:bc3dc37133279a0aea32b95b119efe9bcab11b076320bd492122960fb28d235f",
-        "affix_carrier_source": "numeric:90a753fb4922fe83bfef9fc564b18cde239c9b619cf4331c513d5955f25b408a"
+        "affix_carrier_source": "numeric:90a753fb4922fe83bfef9fc564b18cde239c9b619cf4331c513d5955f25b408a",
+        "lgs_blank_source": "44e61eb9d766b9cb3d0beb3926bc35ca66460132cf7dd8ea8d27e05cbfd84c04"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Handwraps",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:b1f3393c25456d4a0d96a356e545397a4603b66265369521a76283bdbfa2686c",
-        "affix_carrier_source": "numeric:dfe452ce5a40d1bf79c13c0005c3a81daae98398f0bc2e0b0633b41ab70eba2b"
+        "affix_carrier_source": "numeric:dfe452ce5a40d1bf79c13c0005c3a81daae98398f0bc2e0b0633b41ab70eba2b",
+        "lgs_blank_source": "c89ec681263915dbfaf3fdb0f61ed03280378e49847fa3912b4c578c8d5eb7b4"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Heavy Crossbow",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:02b01d15a588f308479caec29925065bc2f897a19577a0ef070237727cc0a249",
-        "affix_carrier_source": "numeric:f14283d7d3e1d0819ddb0f1567e93bcb51f6c616fef3dcfa67d654c5d4d32919"
+        "affix_carrier_source": "numeric:f14283d7d3e1d0819ddb0f1567e93bcb51f6c616fef3dcfa67d654c5d4d32919",
+        "lgs_blank_source": "8778108b49bf1395d2dc1071ba2c4edabfe288b5996b0f6e450fe4dfff6e74ee"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Heavy Mace",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:c12a57b798f46cd22eb109f8cd88850aa755be8858b87d21b4c6229bf0171bb0",
-        "affix_carrier_source": "numeric:a4b9004221aef0447ca1593a0658d89104bf9b269a9ea5bb8e60f710e0869f82"
+        "affix_carrier_source": "numeric:a4b9004221aef0447ca1593a0658d89104bf9b269a9ea5bb8e60f710e0869f82",
+        "lgs_blank_source": "2dbbe6af055a8813433c27cff255d0dd7a34faf1e8e0133a06ee2ab347728ee8"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Heavy Pick",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:1280a15dd4f6ccfbafe1d91a62f803a61a79de570fc699aed864cb4d83b9070b",
-        "affix_carrier_source": "numeric:e2c8d1e1f2d46e7fa28dcfcb0e0bf46b14e214c9c5fd8264bec6b0cdbc315b6a"
+        "affix_carrier_source": "numeric:e2c8d1e1f2d46e7fa28dcfcb0e0bf46b14e214c9c5fd8264bec6b0cdbc315b6a",
+        "lgs_blank_source": "25da9a48dde0a7b679eddddd2568b8038f5a229a7b4ff360ff0eeae325d023d8"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Equipment)",
-            "T2 (Equipment)",
-            "T3 (Equipment)"
-        ],
         "name": "Legendary Green Steel Helm",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "lgs_blank_source": "233f04c4b3293f5efd1c90f155e129b042581aed8edfb4709d869edce2246699"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Kama",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:8bfd372a6dd64a62ef24c8da8571fdc529a75add846ae1cf2322a682dbf53feb",
-        "affix_carrier_source": "numeric:f31501b064994ef823c080d82ffd29df9478c59763ee687f60d8a9f97fe9e031"
+        "affix_carrier_source": "numeric:f31501b064994ef823c080d82ffd29df9478c59763ee687f60d8a9f97fe9e031",
+        "lgs_blank_source": "683560c4fd3ef6dc5397124a143e3c519e0f70cb6b14d862068169469da7e973"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Khopesh",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:e51ec8460af585ff8fb0977a7fce040da6b74c0d8807a3dba9f987b441e9126f",
-        "affix_carrier_source": "numeric:7a925b3b1312d8c14919a8dd7a76a40cfac6570d19d1a5abd274428259beabd0"
+        "affix_carrier_source": "numeric:7a925b3b1312d8c14919a8dd7a76a40cfac6570d19d1a5abd274428259beabd0",
+        "lgs_blank_source": "b08978698dc87e52aa45848516ad6ce1c0c46b4d0533ac36f9c44e4a07479928"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Kukri",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:7f60409468cef1a07910f898e0b53b978cb3410360eb2e7aaf2a94f3ade4c22a",
-        "affix_carrier_source": "numeric:d29bbad81d0bdc8913d70105fa0f0739a62f2bb0061ea36156672f7141451aec"
+        "affix_carrier_source": "numeric:d29bbad81d0bdc8913d70105fa0f0739a62f2bb0061ea36156672f7141451aec",
+        "lgs_blank_source": "b05a13a21ac98caaba89802142c62bfecc6f906c8f22b352fe0cd7306bffb2e6"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Light Crossbow",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:84d657054e4f8a871c8539dc0a88e66c0f9a3f5a77c923b5877f5b3e43e86bab",
-        "affix_carrier_source": "numeric:755f3a9f52e9ec4b3c1d39d6e1d4715b1a2b0c93a9cb676c8484afb62f7c6a90"
+        "affix_carrier_source": "numeric:755f3a9f52e9ec4b3c1d39d6e1d4715b1a2b0c93a9cb676c8484afb62f7c6a90",
+        "lgs_blank_source": "521c53f49627a05f7baf4c394aa1eab22443079298b3d80ac01d8eda96190748"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Light Hammer",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:62046a01c390bc8719ffbe6f382032253cc9bbe571e565c8be11017d13500981",
-        "affix_carrier_source": "numeric:d080ec93d459cc1e234cf196705a78e48f508ce3b0ec85fd37f9d94d36caa29e"
+        "affix_carrier_source": "numeric:d080ec93d459cc1e234cf196705a78e48f508ce3b0ec85fd37f9d94d36caa29e",
+        "lgs_blank_source": "5fc2de18fdd7ed296246e49f92e716fa8d1269c7e3d36263ea665eb266b22920"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Light Mace",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:6d5210ab6deb0a5d46bd1a92532567864f7b3fad342619f55b0806040636d277",
-        "affix_carrier_source": "numeric:30c28b6a7decf2adda4154585688dd5a7c82ff3a127bb74cb0540ba9892cc481"
+        "affix_carrier_source": "numeric:30c28b6a7decf2adda4154585688dd5a7c82ff3a127bb74cb0540ba9892cc481",
+        "lgs_blank_source": "c96a1b19d9bc296b35e9cac9ce658f8fa3acf6fb162c86c458bd2b9677bcd7bf"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Light Pick",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:f2dbcbb124c6002ebc42b724743f8688a2dc9549347c057ef30a092c426bae07",
-        "affix_carrier_source": "numeric:09506c3debe3fc6db1f4473be9236403f4e7fb74e1c6c824efe36466be3f00bf"
+        "affix_carrier_source": "numeric:09506c3debe3fc6db1f4473be9236403f4e7fb74e1c6c824efe36466be3f00bf",
+        "lgs_blank_source": "78f7bea78eedf4d485c98c696e693b111629bec440cb8842d20a86742e9dc6eb"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Longbow",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:01c96a4dd88d0636631e6c90da00e5c1a2baf4d9a127ae638f943d98345ca5f2"
+        "affix_carrier_source": "numeric:01c96a4dd88d0636631e6c90da00e5c1a2baf4d9a127ae638f943d98345ca5f2",
+        "lgs_blank_source": "4e9352486138226ad75ec2e6db307b2188958113840753a7fd915a5de654f6b5"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Longbow",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:01c96a4dd88d0636631e6c90da00e5c1a2baf4d9a127ae638f943d98345ca5f2"
+        "affix_carrier_source": "numeric:01c96a4dd88d0636631e6c90da00e5c1a2baf4d9a127ae638f943d98345ca5f2",
+        "lgs_blank_source": "4e9352486138226ad75ec2e6db307b2188958113840753a7fd915a5de654f6b5"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Longsword",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:642e10e7f9a4e01358067dd39625cee51df049fb36d38e5888b01b4fb4a1f19f",
-        "affix_carrier_source": "numeric:e666e7e57925f26fad3821676101565d207c05b48441666eaea5c47975173b6c"
+        "affix_carrier_source": "numeric:e666e7e57925f26fad3821676101565d207c05b48441666eaea5c47975173b6c",
+        "lgs_blank_source": "5fa175c05bff498f7948623c8850c245873c1e74a9cf4ec934c3eba6fe2a1450"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Maul",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:9e5d54a5b497fa0e1ab73ca962ba52167b974c62e701b549ff19e48f3ee7a692",
-        "affix_carrier_source": "numeric:7a220211730ae0d42a832ba218ac9f15b141fe95953af1a670bafbfc080f5003"
+        "affix_carrier_source": "numeric:7a220211730ae0d42a832ba218ac9f15b141fe95953af1a670bafbfc080f5003",
+        "lgs_blank_source": "06ca29dad8f6628e43dc57bb07d401c6ab4a96bea802ce35c789abc7934141dd"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Morningstar",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:244853d15ef5cc2db10a7f517ffcff29707fea67702a70078f5d192a31143a7d",
-        "affix_carrier_source": "numeric:a927dc702dd906f0cd890b0ab91e293c10007abbeb3a9c3df7cc9e764b29b054"
+        "affix_carrier_source": "numeric:a927dc702dd906f0cd890b0ab91e293c10007abbeb3a9c3df7cc9e764b29b054",
+        "lgs_blank_source": "16ecfa8746d591f3a818b49ded197592ca3f282ff4dca8c34b74b62396957426"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Equipment)",
-            "T2 (Equipment)",
-            "T3 (Equipment)"
-        ],
         "name": "Legendary Green Steel Necklace",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "lgs_blank_source": "6bae7102a6962da41f24d25f68f9102991979391920d791005a293d37add9e2e"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Quarterstaff",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:24b07488a4c301e24d8eb73ca1d3871135729ad8c5153ab49b0f0a5b4ca52ae5",
-        "affix_carrier_source": "numeric:32c71612d373496943ed68bc670841015ddb62d871b291627c060a595727187b"
+        "affix_carrier_source": "numeric:32c71612d373496943ed68bc670841015ddb62d871b291627c060a595727187b",
+        "lgs_blank_source": "37171de4f64a39936206eabd934567acc981d51300b3b159efe89fdf9cbb5b30"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Rapier",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:006b085877c023417e18796d242cd3f186c7630c1cb739cf1b84102c314d2d8f",
-        "affix_carrier_source": "numeric:3caba929f9c9bfd919a9d6674d8af9d07a604eb33b6e3d4803e6afc1c47cd60a"
+        "affix_carrier_source": "numeric:3caba929f9c9bfd919a9d6674d8af9d07a604eb33b6e3d4803e6afc1c47cd60a",
+        "lgs_blank_source": "07f0fdf380642ba683be2c1ae4c751aa3d7469deb04fb29bc4c14b3bb7e43bb6"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Repeating Heavy Crossbow",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:96f970ac0e81d784f7ad95b1d657ef882c4a265d488d866610c25ebcb0fff088"
+        "affix_carrier_source": "numeric:96f970ac0e81d784f7ad95b1d657ef882c4a265d488d866610c25ebcb0fff088",
+        "lgs_blank_source": "263a35f243f627f61ec10ec60716fa961a2a09d54006aa092e043f10c9b7d87c"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Repeating Light Crossbow",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:236823a7877cd0dee0901b06ed84e913de75825144896b9178ba0edf1dce40b7"
+        "affix_carrier_source": "numeric:236823a7877cd0dee0901b06ed84e913de75825144896b9178ba0edf1dce40b7",
+        "lgs_blank_source": "32e757b3f754bab81386ffd56db06ec5856246de51af3d30101346ef84d2e4e6"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Sceptre",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:9122c4cdf9a7c21b34ad6d9a7d062c4d0a17e8ae9fe5cbfc9660479f9e5a6939",
-        "affix_carrier_source": "numeric:bc347a52af8b57d54802155460338892fa94e4051728f67c0734bced84eb9b22"
+        "affix_carrier_source": "numeric:bc347a52af8b57d54802155460338892fa94e4051728f67c0734bced84eb9b22",
+        "lgs_blank_source": "8f6f3d559319f3d0fb9feccd1618f2453a472f07d786767f0e415e214b57a08c"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Scimitar",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:521af28f986acc1d18b4ede79ed71733ca23e60b6e3c457a5fdcf8fdf065e659",
-        "affix_carrier_source": "numeric:54a750d35347535fbfa331534381eefa04a9e286c10223f389db18a5d36af421"
+        "affix_carrier_source": "numeric:54a750d35347535fbfa331534381eefa04a9e286c10223f389db18a5d36af421",
+        "lgs_blank_source": "71d8e6e1f35e8a46e377821e7649fe1bd315298c6f189821b44256ef98b254b3"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Shortbow",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:f0a4d3e16648a1cd1ef7ff447313850455c7f78391e56ac14e8c124c69de9a87"
+        "affix_carrier_source": "numeric:f0a4d3e16648a1cd1ef7ff447313850455c7f78391e56ac14e8c124c69de9a87",
+        "lgs_blank_source": "5ebe2394555208cc1a0d42b168bd7a8c75a5c0d66814c9f38aa72dc827da104d"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Shortsword",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:ed2e3f0d48bcdede340011d2a28fee88acd39b46735d2c40c6673d6b27cc8078",
-        "affix_carrier_source": "numeric:31edd76484517f41af24d6cd920a9f4c8f360749b7b62937eeba4b5d2c08ea78"
+        "affix_carrier_source": "numeric:31edd76484517f41af24d6cd920a9f4c8f360749b7b62937eeba4b5d2c08ea78",
+        "lgs_blank_source": "4c7235a5afed6bca19e72e72a57215f8a843228220f8f279fd5a8b46ac0f14a1"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Shuriken",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:b629c906f3575d5b998701f2ee8b4b0a729d15ce29eb2c9f8b295e7db30bb15a",
-        "affix_carrier_source": "numeric:a539fd077e6db5151da3e55bf694896913c7a40df78a3e0c024ae21f157ae281"
+        "affix_carrier_source": "numeric:a539fd077e6db5151da3e55bf694896913c7a40df78a3e0c024ae21f157ae281",
+        "lgs_blank_source": "634a8bd1f04a90950b749fd323956579ad572aaa6e3b2450393f1e10cb454a20"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Sickle",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:9b9d24f1cd5f99f01dc7735120a38c8322a278920c92491b627ae2f0a79fb4e5",
-        "affix_carrier_source": "numeric:e9484b3d138c6e3c9369d68052b592adf921ca3894ceaa04f58f3d25e482d370"
+        "affix_carrier_source": "numeric:e9484b3d138c6e3c9369d68052b592adf921ca3894ceaa04f58f3d25e482d370",
+        "lgs_blank_source": "2dd1f3aebba00de8cac1aff5861dddeca69c24e35886b510b48a3cb2cc4214fa"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Throwing Axe",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:339d2742e78bb80b34446fac330709101342a341df06bda86018f54d93b897d0",
-        "affix_carrier_source": "numeric:135ca4bd167e185239ff2f355af99f9f1d0cc6292830debe82629b7949364656"
+        "affix_carrier_source": "numeric:135ca4bd167e185239ff2f355af99f9f1d0cc6292830debe82629b7949364656",
+        "lgs_blank_source": "ab693b14b7de3acf10443bb3c259b478f82f42ed24e12353acdb0e8470880a58"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Throwing Dagger",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:b3036588cc65db3a6df40c74a7da8e73d2ebc7c1c1eddcd332a92a2befbc2e88",
-        "affix_carrier_source": "numeric:8215dc82e2874c4d165918ddc24da7933fb458f7dc38accc3a62d49805c85eb9"
+        "affix_carrier_source": "numeric:8215dc82e2874c4d165918ddc24da7933fb458f7dc38accc3a62d49805c85eb9",
+        "lgs_blank_source": "6bfbd679e160e8fb2b617d9b2b5c2c2a5ca8575a2df74935d421725d73ec5390"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Throwing Hammer",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:249ff194001c18f385cb46c3025315b82d8443b2f9f62aa937f137bb972fd382",
-        "affix_carrier_source": "numeric:8e8cad4d474392cf3a99a1f117064f704bf76e54d03ca1b90f8afad6bf79795b"
+        "affix_carrier_source": "numeric:8e8cad4d474392cf3a99a1f117064f704bf76e54d03ca1b90f8afad6bf79795b",
+        "lgs_blank_source": "5f1b26e7cbb39a8f71dd140cb73cc738ae9ba45500b852b03020476173cff725"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Weapon)",
-            "T2 (Weapon)",
-            "T3 (Weapon)"
-        ],
         "name": "Legendary Green Steel Warhammer",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:665809e1d86d96ddcd1105fa4aad36837ef458999677c111808492ce85bc5d93"
+        "affix_carrier_source": "numeric:665809e1d86d96ddcd1105fa4aad36837ef458999677c111808492ce85bc5d93",
+        "lgs_blank_source": "72d504aa7ba7ed709c82795314651e1406379f5d24054bd84900fefc00227fbf"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Equipment)",
-            "T2 (Equipment)",
-            "T3 (Equipment)"
-        ],
         "name": "Legendary Green Steel Weave Boots",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "lgs_blank_source": "fc3611707ac50a59effe704c14dadb0abced3713f3cf2edbe73028857f37101e"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Equipment)",
-            "T2 (Equipment)",
-            "T3 (Equipment)"
-        ],
         "name": "Legendary Green Steel Weave Cloak",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "lgs_blank_source": "7721a4acddfa8f0cab9d34bcd034d4b9c4e9621f8979b4146de733913c5deb4d"
     },
     {
         "affixes": [],
-        "crafting": [
-            "T1 (Equipment)",
-            "T2 (Equipment)",
-            "T3 (Equipment)"
-        ],
         "name": "Legendary Green Steel Weave Gloves",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "lgs_blank_source": "7d215d4c7cf872d2c819365b75da346cb98b646a9ed6d6e8b0a8cf966715c9e0"
     },
     {
         "affixes": [],
@@ -66262,16 +66066,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Scale (Weapon)"
-        ],
         "name": "Legendary Rope and Pulley",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "numeric:6e9627da6b0db66b5716c9ce4b3958785bf5f27f36beae91e5769eb3d1b27929"
+        "affix_carrier_source": "numeric:6e9627da6b0db66b5716c9ce4b3958785bf5f27f36beae91e5769eb3d1b27929",
+        "heavymace_prefix_source": "6048d111cd2071630bc4646ec41c20c006b98f798de43bd266cf548fa14e2fc6"
     },
     {
         "affixes": [],
@@ -71267,16 +71069,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Scale (Weapon)"
-        ],
         "name": "Legendary Twinchopper",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "numeric:22b38669559034fd1fbe20f77aa22a659f53b4b9148e58fddbdfa0800df73506"
+        "affix_carrier_source": "numeric:22b38669559034fd1fbe20f77aa22a659f53b4b9148e58fddbdfa0800df73506",
+        "greataxe_prefix_source": "7e9fdbd433f5093b54c342c93667bb07fffab53a8951ee3d80e847a085f2f2c4"
     },
     {
         "affixes": [
@@ -71392,263 +71192,223 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Legendary Lost Purpose"
-        ],
         "name": "Legendary University Archer's Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:0098be1c60be6b4512474bb5d97bbe999eb4abead56bab5d119d2205136d098d"
+        "affix_carrier_source": "numeric:0098be1c60be6b4512474bb5d97bbe999eb4abead56bab5d119d2205136d098d",
+        "lost_purpose_source": "d46ac26d8e7ac76b30d5662f2265c3f48b83ea25c38440b5145c34181a56e551"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Legendary Lost Purpose"
-        ],
         "name": "Legendary University Bulwark's Coat",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:3c6c8aa44ec5a9d1641d47c4a1d8332a50832af9b742cdae7e69e471c7216b07",
-        "affix_carrier_source": "numeric:8b29b612d29c8f4ad93830b50c738d387fdef96c93f1c6c12751c2addfc6f304"
+        "affix_carrier_source": "numeric:8b29b612d29c8f4ad93830b50c738d387fdef96c93f1c6c12751c2addfc6f304",
+        "lost_purpose_source": "3cc602857012a495c930809bf2457597e3f3fc9de2d02fec9e0fbd9bf94b3561"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Legendary Lost Purpose"
-        ],
         "name": "Legendary University Bulwark's Docent",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:7e37d20797bdbd8af549bec89b37df8f5e1a8a1b25095f3dd4beb579c87a1336",
-        "affix_carrier_source": "numeric:db13254345a32cdd786f309f2f1e040a585b31e0c598dca7e726c5d45b9f67ed"
+        "affix_carrier_source": "numeric:db13254345a32cdd786f309f2f1e040a585b31e0c598dca7e726c5d45b9f67ed",
+        "lost_purpose_source": "d1633cea4171d2bb8fe54b9af0eb3235454363811748218381a88c3e1be4e842"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Legendary Lost Purpose"
-        ],
         "name": "Legendary University Bulwark's Outfit",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:8340ef5d96c772b43a0ed5ba15e8745dfab950369ee31b853ca52c1b251a9262",
-        "affix_carrier_source": "numeric:e3d119da5e18f8fab4d26a8e0300e171148c0647798330bf4a7efcf359f76cd0"
+        "affix_carrier_source": "numeric:e3d119da5e18f8fab4d26a8e0300e171148c0647798330bf4a7efcf359f76cd0",
+        "lost_purpose_source": "eda7985599254acd5724b7d5711a5c8a62cd25f59ad6948245d6b239903df700"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Legendary Lost Purpose"
-        ],
         "name": "Legendary University Bulwark's Platemail",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:0b77886463f3f556419bf05d680189d2f37489e81dbcfeefdb51463fe55a4307",
-        "affix_carrier_source": "numeric:2e6025742d367251e6ab3aca8f875554e0aeefb25ec73a37a79f4383ff64e10b"
+        "affix_carrier_source": "numeric:2e6025742d367251e6ab3aca8f875554e0aeefb25ec73a37a79f4383ff64e10b",
+        "lost_purpose_source": "2593435d852326999225d3d4d3c8d8baa69f7f8d7f880a57dc6b97145fe15cda"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Legendary Lost Purpose"
-        ],
         "name": "Legendary University Bulwark's Reinforced Shirt",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:641d0db9564f0a459b7dad2dc16d06db35d1cdd2c9c24bd4f00cf650d494da7c",
-        "affix_carrier_source": "numeric:ea9615e5778f1223ced3bb7bc7606ebd3456c9ecce4ec4ce8bd692529519e4f2"
+        "affix_carrier_source": "numeric:ea9615e5778f1223ced3bb7bc7606ebd3456c9ecce4ec4ce8bd692529519e4f2",
+        "lost_purpose_source": "0555d43c47d973149ace190098e62bd12aa362af3edb4c09579dc6286af0fe4a"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Legendary Lost Purpose"
-        ],
         "name": "Legendary University Bulwark's Robe",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:24040ec1556ebc1cfc29634995edbb1f39d11ae1adee3febd049cd4c7918097f",
-        "affix_carrier_source": "numeric:a10fad6082ad781d5b1c1b3f712db6d90316bb163a6ffbe479515ee3c76bccc8"
+        "affix_carrier_source": "numeric:a10fad6082ad781d5b1c1b3f712db6d90316bb163a6ffbe479515ee3c76bccc8",
+        "lost_purpose_source": "0eee7f3323962b2ae36dd8015d7eb6fce54d04a8478c6ac0bac512717eba1ec7"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Legendary Lost Purpose"
-        ],
         "name": "Legendary University Champion's Helm",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:5661faa9490bb056d891042fbd47964ee7699f629d3e8df24c81396614729aa8",
-        "affix_carrier_source": "numeric:12a4cd5a3650c6163c58600a9978055b0b3c43f6bf366f081b0bbb8957d396a8"
+        "affix_carrier_source": "numeric:12a4cd5a3650c6163c58600a9978055b0b3c43f6bf366f081b0bbb8957d396a8",
+        "lost_purpose_source": "1805f00bc43c799ec6c676a17231902747e88d059495590bf0a094b3503e7b7d"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Legendary Lost Purpose"
-        ],
         "name": "Legendary University Defender's Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:37e005cb7ed2b9a3b6051b4391c3130548e5155bc2bd87e26225e15fb07bffe7"
+        "affix_carrier_source": "numeric:37e005cb7ed2b9a3b6051b4391c3130548e5155bc2bd87e26225e15fb07bffe7",
+        "lost_purpose_source": "2db6712ca2f09ed0189beea4a4518625d4227a8110e8091a4509c6b44a761130"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Legendary Lost Purpose"
-        ],
         "name": "Legendary University Duelist's Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:d5ccfe398d52d80c3ce3e2addb0c6de0f2913cbf42c418528594c9c964ebd7fc",
-        "affix_carrier_source": "numeric:2dad41e9b08d16179d260bf3dd2066878e4aa8edfda99d6d4e0677c91912b808"
+        "affix_carrier_source": "numeric:2dad41e9b08d16179d260bf3dd2066878e4aa8edfda99d6d4e0677c91912b808",
+        "lost_purpose_source": "46544bdea18b78b3f7fdd865c5ba36ceca984bd24e9085b93af89499445ddc02"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Legendary Lost Purpose"
-        ],
         "name": "Legendary University Investigator's Hat",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:73917517e4223eeeda2771463721a88ce24ba3bed1f3633744936e57707179d3"
+        "affix_carrier_source": "numeric:73917517e4223eeeda2771463721a88ce24ba3bed1f3633744936e57707179d3",
+        "lost_purpose_source": "7c3d736d9e0daef4741568dedc587a9049bce02a6a106ee7509e52d5c47ad732"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Legendary Lost Purpose"
-        ],
         "name": "Legendary University Mage's Hat",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:f8b279b697ab7763497f2c315f78e048c188a4647f226d2b73552cfe9b7683d8",
-        "affix_carrier_source": "numeric:255b8f4eb1fa571e75709660827823893a7bcba866e96897e6916b7cc9070b01"
+        "affix_carrier_source": "numeric:255b8f4eb1fa571e75709660827823893a7bcba866e96897e6916b7cc9070b01",
+        "lost_purpose_source": "571a23af38da9fa6fcf1136ec11bd9951c76061b6185a361d5453e6041da8c97"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Legendary Lost Purpose"
-        ],
         "name": "Legendary University Researcher's Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:fad26d4f98a80c2aab37efbacc73ed19063502fde4021fd0e3171b004fc4f131"
+        "affix_carrier_source": "numeric:fad26d4f98a80c2aab37efbacc73ed19063502fde4021fd0e3171b004fc4f131",
+        "lost_purpose_source": "a62ebc62839fd958bd3d2e51acb044e896eb27761d08b129e527b99320adf763"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Legendary Lost Purpose"
-        ],
         "name": "Legendary University Sentry's Helm",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:05cfeb87f196da8d2cdf6895467d6c07865ce3686bbe3f1b25ee7f1010f6a301"
+        "affix_carrier_source": "numeric:05cfeb87f196da8d2cdf6895467d6c07865ce3686bbe3f1b25ee7f1010f6a301",
+        "lost_purpose_source": "b56e8dc74933b3d6c3832f8418ee6cc794c3cda8778e238db7e949be281faa93"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Legendary Lost Purpose"
-        ],
         "name": "Legendary University Spellshield's Coat",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:ce55be79af1973e97ebafeba7df982e0dd33f287ebd540f53ee7c2dddd4a913a",
-        "affix_carrier_source": "numeric:04778ee56e40340847f6c6161e9fd61cfa434b226e7e38d99de6094d94ff419e"
+        "affix_carrier_source": "numeric:04778ee56e40340847f6c6161e9fd61cfa434b226e7e38d99de6094d94ff419e",
+        "lost_purpose_source": "73ce0d2bd7f89c7bbec3ab2d73c5c8bd3ccefab11961809af5030dcf9297fb78"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Legendary Lost Purpose"
-        ],
         "name": "Legendary University Spellshield's Docent",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:8272c95523be49c6f2d6000065da8411e221c9904dd37240889c4fd1bfeca1fa",
-        "affix_carrier_source": "numeric:92a519d96dbcbbb89ef3e3ac5f21a7a9c2993e582a8591c8eae4907b0f89ea68"
+        "affix_carrier_source": "numeric:92a519d96dbcbbb89ef3e3ac5f21a7a9c2993e582a8591c8eae4907b0f89ea68",
+        "lost_purpose_source": "de865a83d28dc883ea80c8431e87290059f1f86bb02b2e58105118a537decd24"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Legendary Lost Purpose"
-        ],
         "name": "Legendary University Spellshield's Outfit",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:78d55998d530ca2fb9f872f2a81bb65446db15e5060208f995ac601c650c37c6",
-        "affix_carrier_source": "numeric:b0564e84604162a1cc42dc27866d80833be4d0611b11f579a2221c688268b457"
+        "affix_carrier_source": "numeric:b0564e84604162a1cc42dc27866d80833be4d0611b11f579a2221c688268b457",
+        "lost_purpose_source": "402a1fed382e58e673e83bad49694672bdead0c677e21354952ed8c613bbe5ea"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Legendary Lost Purpose"
-        ],
         "name": "Legendary University Spellshield's Platemail",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:110ec97057bb7ff1672440cadde106c0e6de433c526b573b2852440de13731d9",
-        "affix_carrier_source": "numeric:c8974754c8a3026753746535c5539caac25c6a03a10e707ecf54717ff58f570d"
+        "affix_carrier_source": "numeric:c8974754c8a3026753746535c5539caac25c6a03a10e707ecf54717ff58f570d",
+        "lost_purpose_source": "eefed74116c567e51b54f01c4010fb9a21fa1195d3ba67879e9b7dc9c694b573"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Legendary Lost Purpose"
-        ],
         "name": "Legendary University Spellshield's Reinforced Shirt",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:1bb48cd65219085e79a9263969f02811d37e6256faf8cb5bdeafe2ceb5d6831a",
-        "affix_carrier_source": "numeric:40a97e0272d51b4babfbf72e1e0e91d1a715ace44c7028767519217088890172"
+        "affix_carrier_source": "numeric:40a97e0272d51b4babfbf72e1e0e91d1a715ace44c7028767519217088890172",
+        "lost_purpose_source": "dc0ac7fb60bd327aad39bab4cfa5aa0f5defa71abbd8c3a0ecf4a7fbf4070eab"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Legendary Lost Purpose"
-        ],
         "name": "Legendary University Spellshield's Robe",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:566c862b6ff3afa99d9171bf20c8fc06134b1adae8aa2f990f90f439db307f13",
-        "affix_carrier_source": "numeric:67b4b39365ecc368a41eec950a6efbb468d0cfd157f2718fa1b02c42c91acdd1"
+        "affix_carrier_source": "numeric:67b4b39365ecc368a41eec950a6efbb468d0cfd157f2718fa1b02c42c91acdd1",
+        "lost_purpose_source": "72293632b14503a9aa73c23b0a45632950a6baffd6951af2a1e1b20496deb42e"
     },
     {
         "affixes": [
@@ -72747,7 +72507,7 @@
         "name": "Lesser Vial of Seafog",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Lesser_Vial_of_Seafog"
+        "url_source": "wiki_receipt_path:c90b2d5a63ca088755485b12ea7bbc772a6d444d58b655567cb686781290ac22"
     },
     {
         "affixes": [],
@@ -74155,7 +73915,7 @@
         "name": "Lump of Coal",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Lump_of_Coal"
+        "url_source": "wiki_receipt_path:b095904b01961cf7f053f5cd0162326602049e86cc91fe011af1c6a3fae43d11"
     },
     {
         "affixes": [],
@@ -77298,7 +77058,7 @@
         "name": "Molin's Great Axe",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Molin%27s_Great_Axe"
+        "url_source": "wiki_receipt_path:c987d7470ea78d3516d6592d1ce7f0ae2112e41ef3e675c92a9ea0ca06122f0b"
     },
     {
         "affixes": [
@@ -78198,29 +77958,29 @@
         "name": "Mournlode Greataxe (level 12)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Mournlode_Greataxe_(level_12)"
+        "url_source": "wiki_receipt_path:d47704bfe28c63dc0cf1ca8c1cd373cf11c32972c19b6603fdc083be6dbec57a"
     },
     {
         "affixes": [],
         "name": "Mournlode Greataxe (level 16)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Mournlode_Greataxe_(level_16)"
+        "url_source": "wiki_receipt_path:eaf9a77bc407bb8761b30fae335a67f34219de489f186b06da5c69db2dbcb1a4"
     },
     {
         "affixes": [],
         "name": "Mournlode Greataxe (level 4)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Mournlode_Greataxe_(level_4)",
-        "affix_carrier_source": "numeric:25d101ea5811d3f70d07b00f13682102c3555bc41786c1d3966b257315b7d624"
+        "affix_carrier_source": "numeric:25d101ea5811d3f70d07b00f13682102c3555bc41786c1d3966b257315b7d624",
+        "url_source": "wiki_receipt_path:81faf09ef9704cf12c00def2a7bd2da4e20de547d05401ed87ce4469034c8547"
     },
     {
         "affixes": [],
         "name": "Mournlode Greataxe (level 8)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Mournlode_Greataxe_(level_8)"
+        "url_source": "wiki_receipt_path:c44f62c7b1c295e8c2a0b0ed787a4514b3fe7184c83cb47495599e0dd09d3e4f"
     },
     {
         "affixes": [],
@@ -81345,16 +81105,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Legendary Lost Purpose"
-        ],
         "name": "Page Regalia: Blasphemer's Manuscript",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:5e319cec7c9c36d4b573ef0355d90db13b053c4f6cdc24e6645b8d8fbb7706ad"
+        "affix_carrier_source": "numeric:5e319cec7c9c36d4b573ef0355d90db13b053c4f6cdc24e6645b8d8fbb7706ad",
+        "lost_purpose_source": "fe04ce67289eb984b507e9b0164a900b82ac895e76fc768a8ab07469eb309d0b"
     },
     {
         "affixes": [
@@ -81379,15 +81137,13 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Legendary Lost Purpose"
-        ],
         "name": "Page Regalia: Divinity's Hand",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:aad42435ce847b5067dcca4adc19b445ea29a9d23820ebd11ca480df43cd49d6"
+        "url_source": "wiki_receipt_path:aad42435ce847b5067dcca4adc19b445ea29a9d23820ebd11ca480df43cd49d6",
+        "lost_purpose_source": "45c7e90be0d6ef3637e0cb2b22611272c5bd144ea8cf2702e3c5d79598976358"
     },
     {
         "affixes": [
@@ -81407,15 +81163,13 @@
                 "value": "11"
             }
         ],
-        "crafting": [
-            "Legendary Lost Purpose"
-        ],
         "name": "Page Regalia: Exiled Tactica",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "lost_purpose_source": "85398f00c27ac7647998aa3e1dad3bec3c4e1dd7b39cde8acb9db1bc35c85988"
     },
     {
         "affixes": [
@@ -81435,15 +81189,13 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Legendary Lost Purpose"
-        ],
         "name": "Page Regalia: Unsanctioned Arcana",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "lost_purpose_source": "3087118a43d54417894954fbbf272770c5dc52a6a073468e85c73cf726c3c014"
     },
     {
         "affixes": [],
@@ -84394,7 +84146,7 @@
         "name": "Pumpkin Head",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Pumpkin_Head"
+        "url_source": "wiki_receipt_path:baeb492c4cdcc1ef7cff71e0ddc3e076d5597ccb62398102c0fe3fbb919eac3b"
     },
     {
         "affixes": [
@@ -84435,7 +84187,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Purifying_Quiver"
+        "url_source": "wiki_receipt_path:520d666752843419072a7a662f90b6f70b7e4bf5172e9271bc2899a10607f60c"
     },
     {
         "affixes": [
@@ -84723,7 +84475,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Quiver_of_Poison_(level_12)"
+        "url_source": "wiki_receipt_path:265a050722029174b75e325a0df7bc36c9c86d500ca614b67da786489f2d3cb0"
     },
     {
         "affixes": [
@@ -84737,7 +84489,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Quiver_of_Poison_(level_13)"
+        "url_source": "wiki_receipt_path:ff733ef359fbd58c944a9ea93753212440a438e247739533d9c7952fd2d59ba3"
     },
     {
         "affixes": [
@@ -84751,7 +84503,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Quiver_of_Poison_(level_14)"
+        "url_source": "wiki_receipt_path:98d0fd5871449a73f6ad98c429567a15f8bbdeed702ef04ae49591c9d53fa597"
     },
     {
         "affixes": [
@@ -84765,7 +84517,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Quiver_of_Poison_(level_23)"
+        "url_source": "wiki_receipt_path:59ee93fa1194a99a7db1a3348891eba502bbef9cb6766411c4b97a928696df6a"
     },
     {
         "affixes": [
@@ -84779,7 +84531,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Quiver_of_Poison_(level_24)"
+        "url_source": "wiki_receipt_path:59e056dfd6887a72018cc9a9c4afb29234f0cfb9c3e15f823db5f1e6128c2270"
     },
     {
         "affixes": [
@@ -84793,7 +84545,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Quiver_of_Poison_(level_25)"
+        "url_source": "wiki_receipt_path:69c6988bc26be94f3ee3d8ad2ec2a53595ea7d9f6abb4592f0448bd10eb585d6"
     },
     {
         "affixes": [
@@ -84807,7 +84559,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Quivering_Quiver"
+        "url_source": "wiki_receipt_path:8d3980fa82c971cf052be7da2e0b57c28df770b31768b86bd44abe40f87416ed"
     },
     {
         "affixes": [
@@ -89137,7 +88889,7 @@
         "name": "Rusty Great Axe",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Rusty_Great_Axe"
+        "url_source": "wiki_receipt_path:c485eaf2070abf399cbfa0cfebb7cf70a38568645dbaa8b9c7e635a62a163e80"
     },
     {
         "affixes": [
@@ -89150,7 +88902,7 @@
         "name": "Rusty Heavy Mace",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Rusty_Heavy_Mace"
+        "url_source": "wiki_receipt_path:1242257a94e5d550c41c496dbc495a991c1681da30918afc52167af5e425cc62"
     },
     {
         "affixes": [
@@ -90921,7 +90673,7 @@
         "name": "Seeker Tap of Spellsight",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Seeker_Tap_of_Spellsight"
+        "url_source": "wiki_receipt_path:9ee8104197340f85a9081143e6707dd19341320117930a59f2b89246e1e9a9f2"
     },
     {
         "affixes": [],
@@ -95080,7 +94832,7 @@
         "name": "Skull Head",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Skull_Head"
+        "url_source": "wiki_receipt_path:eb58aea85f2db67203a657c9aab1c944c30d090bfd6b9ec6daaf166641ea27dd"
     },
     {
         "affixes": [],
@@ -96236,8 +95988,8 @@
         "name": "Spectral Great Axe (level 4)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Spectral_Great_Axe_(level_4)",
-        "affix_carrier_source": "numeric:f29732d0404d605f0a99d3180de940458e4813f3671b8a2d227c896a13bced66"
+        "affix_carrier_source": "numeric:f29732d0404d605f0a99d3180de940458e4813f3671b8a2d227c896a13bced66",
+        "url_source": "wiki_receipt_path:487cc6e0ba55ceecdfae39c6725c4502ef13345ec2a5c24ee6777939454f6f24"
     },
     {
         "affixes": [],
@@ -96723,7 +96475,7 @@
         "name": "Sphere of Silver Flame Essence",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Sphere_of_Silver_Flame_Essence"
+        "url_source": "wiki_receipt_path:48960cd3427460adde6fd3b3dd7880a80b57dd77cdbaa51e5459f15d4a1e68c9"
     },
     {
         "affixes": [],
@@ -97615,72 +97367,72 @@
         "name": "Star of Endless Night (level 12)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Star_of_Endless_Night_(level_12)",
-        "affix_carrier_source": "numeric:d99e8d1f457c2a791c5b2475996016aea989d67b1b09e185aa060c93fa740452"
+        "affix_carrier_source": "numeric:d99e8d1f457c2a791c5b2475996016aea989d67b1b09e185aa060c93fa740452",
+        "url_source": "wiki_receipt_path:373de254f9712c8fcdeb9a31e8dea3e65158946fcc342071a6bcee5ce2779769"
     },
     {
         "affixes": [],
         "name": "Star of Endless Night (level 16)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Star_of_Endless_Night_(level_16)",
-        "affix_carrier_source": "numeric:8638b2900d9ec87e985b12ef9ddf3326854c7584d30972a5ff6af2f2e3dcd67d"
+        "affix_carrier_source": "numeric:8638b2900d9ec87e985b12ef9ddf3326854c7584d30972a5ff6af2f2e3dcd67d",
+        "url_source": "wiki_receipt_path:46e89f1677ba41a34877047fc8cdb450743162fe692c37652343e2198ce45179"
     },
     {
         "affixes": [],
         "name": "Star of Endless Night (level 20)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Star_of_Endless_Night_(level_20)",
-        "affix_carrier_source": "numeric:2ab985d4ac2925a5d0ad71975a7bc4f8e2ea8d43474dae18351b93bdb7e0cfc8"
+        "affix_carrier_source": "numeric:2ab985d4ac2925a5d0ad71975a7bc4f8e2ea8d43474dae18351b93bdb7e0cfc8",
+        "url_source": "wiki_receipt_path:1577b6d68d4c2bce03989b35b9d43173d0b8fa15d06e6c1f30ba8f00a690e218"
     },
     {
         "affixes": [],
         "name": "Star of Endless Night (level 24)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Star_of_Endless_Night_(level_24)",
-        "affix_carrier_source": "numeric:8bdf3d3777ba903dc5d7231fe9e347284a0499a5d904fa2ca17d129210709556"
+        "affix_carrier_source": "numeric:8bdf3d3777ba903dc5d7231fe9e347284a0499a5d904fa2ca17d129210709556",
+        "url_source": "wiki_receipt_path:83ab369df8a7a763ea554e6cf16cdb8e1370302dc591518f11be9563f04ffb3d"
     },
     {
         "affixes": [],
         "name": "Star of Endless Night (level 28)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Star_of_Endless_Night_(level_28)",
-        "affix_carrier_source": "numeric:c85573cecfcc2f09aa5af6eb19de5b83d21a9f36c5e2b47c13c88fc4c160f7b2"
+        "affix_carrier_source": "numeric:c85573cecfcc2f09aa5af6eb19de5b83d21a9f36c5e2b47c13c88fc4c160f7b2",
+        "url_source": "wiki_receipt_path:feb814f8d4a86d4db76f1f5d94d6149431aca4373b00553189452643a2c3324b"
     },
     {
         "affixes": [],
         "name": "Star of Endless Night (level 32)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Star_of_Endless_Night_(level_32)",
-        "affix_carrier_source": "numeric:5d3c83ab20a70e75eb6ac3478b7fe42bf26b25d722482b72bb2614057b0e0637"
+        "affix_carrier_source": "numeric:5d3c83ab20a70e75eb6ac3478b7fe42bf26b25d722482b72bb2614057b0e0637",
+        "url_source": "wiki_receipt_path:24def99409387946a6fd5cff20a4fc702b52b322a42e85ec5dc621aa1b98c947"
     },
     {
         "affixes": [],
         "name": "Star of Endless Night (level 36)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Star_of_Endless_Night_(level_36)",
-        "affix_carrier_source": "numeric:80737605ee59f7df47a44d223f150ced5895c46a950bd878984645eda86b237d"
+        "affix_carrier_source": "numeric:80737605ee59f7df47a44d223f150ced5895c46a950bd878984645eda86b237d",
+        "url_source": "wiki_receipt_path:436dbdb83062e28df87d695c5275def9b4fd8cf52371b138801fef04b38ef3fc"
     },
     {
         "affixes": [],
         "name": "Star of Endless Night (level 4)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Star_of_Endless_Night_(level_4)",
-        "affix_carrier_source": "numeric:38aac115fb0bb2fbed0705d727e2c76d0e6eb7147b79198970cf5e324a16bdeb"
+        "affix_carrier_source": "numeric:38aac115fb0bb2fbed0705d727e2c76d0e6eb7147b79198970cf5e324a16bdeb",
+        "url_source": "wiki_receipt_path:583dcb8285d279950f571a646ef31f394adadcf0adc0ceacdee4d05fbab2a5b1"
     },
     {
         "affixes": [],
         "name": "Star of Endless Night (level 8)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Star_of_Endless_Night_(level_8)",
-        "affix_carrier_source": "numeric:dbdfeb9108e75c110cc56bf98271f7908c17e40f25579fc75017c4879530cf4b"
+        "affix_carrier_source": "numeric:dbdfeb9108e75c110cc56bf98271f7908c17e40f25579fc75017c4879530cf4b",
+        "url_source": "wiki_receipt_path:56622ac1616eba2fc593464d61997317f6623b1bbd2e6befe5f6aa915951eb47"
     },
     {
         "affixes": [],
@@ -98808,7 +98560,7 @@
         "affixes": [],
         "name": "Sun Flask",
         "structure_source": "wiki",
-        "url": "/page/Item:Sun_Flask"
+        "url_source": "wiki_receipt_path:bbce2f6c984437b49a17cb4a0a5128077f5768541f98c238abd8fbb4f39fd522"
     },
     {
         "affixes": [
@@ -107032,263 +106784,223 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Lost Purpose"
-        ],
         "name": "University Archer's Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:1ba5c4379dfeb039ce2093b8b92534337bb19cef6f20c682dddf11b4c41751c6"
+        "affix_carrier_source": "numeric:1ba5c4379dfeb039ce2093b8b92534337bb19cef6f20c682dddf11b4c41751c6",
+        "lost_purpose_source": "74c230c573e8186b620b0e223bb3d4561c80b04248d9f956509b26fdaff25771"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Lost Purpose"
-        ],
         "name": "University Bulwark's Coat",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:3c2a96a9d1b7aebb83f2f747323f94044b09f73452d6c45522c9190f90ad5bc6",
-        "affix_carrier_source": "numeric:1abccb5001f25b3e9b17a6477c2a568bd651514ffc0791a540672aba0a93ae72"
+        "affix_carrier_source": "numeric:1abccb5001f25b3e9b17a6477c2a568bd651514ffc0791a540672aba0a93ae72",
+        "lost_purpose_source": "3a025309bed565f26c2b912971340077f2ec16587ffbf9d6afb2f2a4fba07bd2"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Lost Purpose"
-        ],
         "name": "University Bulwark's Docent",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:b4580af093523d01ca7a2d771edd4af6768886ada412166ea1627fc434c76345",
-        "affix_carrier_source": "numeric:6cf9ce1e34867ea5437a8defdabd8295364297066713230f9db5e9f9e7c2ae76"
+        "affix_carrier_source": "numeric:6cf9ce1e34867ea5437a8defdabd8295364297066713230f9db5e9f9e7c2ae76",
+        "lost_purpose_source": "ebbb055836bd67b415a934c43dd7244773b8103015322a7513561002e8e750df"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Lost Purpose"
-        ],
         "name": "University Bulwark's Outfit",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:1105a4e49f093ab3aa6ce33758fb86097297bc219ca86d02354375275bda9e02",
-        "affix_carrier_source": "numeric:395d2c21dc6dbaa4a3f65e90da445e66173f4f4a1ba4035b62c2308cb072b5e6"
+        "affix_carrier_source": "numeric:395d2c21dc6dbaa4a3f65e90da445e66173f4f4a1ba4035b62c2308cb072b5e6",
+        "lost_purpose_source": "3f0a1354c5510954c13430d5671acc078770b0a384da6a65fb92c2faaa0079be"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Lost Purpose"
-        ],
         "name": "University Bulwark's Platemail",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:9aac027eb068901392b51303b38847ddb9daa0723b2ec77e7ada725706bace91",
-        "affix_carrier_source": "numeric:c1912d9152ea4f2d9c3be98728b7068982ebd357199501c38a718f0e83408481"
+        "affix_carrier_source": "numeric:c1912d9152ea4f2d9c3be98728b7068982ebd357199501c38a718f0e83408481",
+        "lost_purpose_source": "a063f0be37989ea8c2cc752fd2e068b582e3874d92460eafddd737d5f437c653"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Lost Purpose"
-        ],
         "name": "University Bulwark's Reinforced Shirt",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:301e77681cc2a85b5d288a46876646f45ab60689e02700a4ac662d2986f5b67b",
-        "affix_carrier_source": "numeric:261be16e14186f42606616741712eaff888a5ed3d58a66d757c01680055a208d"
+        "affix_carrier_source": "numeric:261be16e14186f42606616741712eaff888a5ed3d58a66d757c01680055a208d",
+        "lost_purpose_source": "088ab936827b88e636fddcca59fce9c9c65fffa19110dccfdabdd410c4611912"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Lost Purpose"
-        ],
         "name": "University Bulwark's Robe",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:f9682b290076a8235e5d66c1b1993b5820781ae61d4b7212d7b998c92816834e",
-        "affix_carrier_source": "numeric:f228ac5e45c10c877b35b6605e7b9cfd4fdd0614d738b893486dcb1739fdd66d"
+        "affix_carrier_source": "numeric:f228ac5e45c10c877b35b6605e7b9cfd4fdd0614d738b893486dcb1739fdd66d",
+        "lost_purpose_source": "24f8de1afa462838df62262f5ff9cd17e943acb6c826a7dcadd423f39249535f"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Lost Purpose"
-        ],
         "name": "University Champion's Helm",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:c8673dd2f1536ae1c6d856e5a36d97f2e3868489d7683d9e02b5042d3faafd2e",
-        "affix_carrier_source": "numeric:f85ee87e393159735329bb60972836d4126341cba81f62a604073e5388714454"
+        "affix_carrier_source": "numeric:f85ee87e393159735329bb60972836d4126341cba81f62a604073e5388714454",
+        "lost_purpose_source": "b64cf1ed970be9abdaaa9e698f7e919f3f9ae4860a1ac2c99407b827fbe0d3d7"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Lost Purpose"
-        ],
         "name": "University Defender's Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:a76073de6a899b6fc1c976dbc2045b170c906487c9c1d90b94fc74d261544de6"
+        "affix_carrier_source": "numeric:a76073de6a899b6fc1c976dbc2045b170c906487c9c1d90b94fc74d261544de6",
+        "lost_purpose_source": "ce7dd7584dc229895b0660e511629fde0eca9b951be1c28aa2ecc78a80fb03dc"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Lost Purpose"
-        ],
         "name": "University Duelist's Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:02c0f30994fe107f200d5695794f3ea9460fa03f71ad46bcc91e51d084ef6b69",
-        "affix_carrier_source": "numeric:74dbc59a3ec9a6d146a00f7c5dd74a1fa74945524991d7ad3f065b1bf793493b"
+        "affix_carrier_source": "numeric:74dbc59a3ec9a6d146a00f7c5dd74a1fa74945524991d7ad3f065b1bf793493b",
+        "lost_purpose_source": "b00eabbe64cff459e0c611f7c0aef842f7361449b64919d52e1207ef212f41d6"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Lost Purpose"
-        ],
         "name": "University Investigator's Hat",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:ade74c9e1224bcf9f400be5033058f6a79a057712025a45f7acd3ceb04eea9a8"
+        "affix_carrier_source": "numeric:ade74c9e1224bcf9f400be5033058f6a79a057712025a45f7acd3ceb04eea9a8",
+        "lost_purpose_source": "57c936c629903675a3b9cacf763ac1602c4b0b1f5eb0213afd562b019aa98f08"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Lost Purpose"
-        ],
         "name": "University Mage's Hat",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:3c7e5f9d25381c98034244e1c7f13de57a5e04d5a7be75b40d115cf3e095f866",
-        "affix_carrier_source": "numeric:f617a19c43d1336f3b56e601eda387c18c21a6ff62ba71608782646c399ae4ac"
+        "affix_carrier_source": "numeric:f617a19c43d1336f3b56e601eda387c18c21a6ff62ba71608782646c399ae4ac",
+        "lost_purpose_source": "368ba1f199dbb9aac87c1758167aa6b6d5d58dd1685075e3356149337ff01c43"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Lost Purpose"
-        ],
         "name": "University Researcher's Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:f0932db226df204b66bfa6ddd04b7dd1287f3cdf872211acd41dc632b7eb6717"
+        "affix_carrier_source": "numeric:f0932db226df204b66bfa6ddd04b7dd1287f3cdf872211acd41dc632b7eb6717",
+        "lost_purpose_source": "32074fbffef6e69c9295319f1016272b2c71adb5a61fa9469c0757c60702d8d3"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Lost Purpose"
-        ],
         "name": "University Sentry's Helm",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:42a5d9c354e35a60cd04edafcb966a760b975961e0ca3d32265478caba1f1207"
+        "affix_carrier_source": "numeric:42a5d9c354e35a60cd04edafcb966a760b975961e0ca3d32265478caba1f1207",
+        "lost_purpose_source": "8265af2baddfd8b7b54060d080ffbf46404b78b8f35fc8a6c0d43a97ae63d788"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Lost Purpose"
-        ],
         "name": "University Spellshield's Coat",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:3395251533380e9a87837a0e9f7f1c7035a9afd4363a0b1960b387c0cf10b6aa",
-        "affix_carrier_source": "numeric:1ac08d11a2c985732dc90f181cbbf26ed7268272fb6d40a20169e2c1d16fcc01"
+        "affix_carrier_source": "numeric:1ac08d11a2c985732dc90f181cbbf26ed7268272fb6d40a20169e2c1d16fcc01",
+        "lost_purpose_source": "107a2ff986e3edb2ebc008d9d004171ffae69abff7fdb4bd8dfa6237a2754d6f"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Lost Purpose"
-        ],
         "name": "University Spellshield's Docent",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:4fece2be598e6d9c179a8d5073bef90b05d0737b02611f8e7dbe3c6b484dd105",
-        "affix_carrier_source": "numeric:291a8e3e5cc340fc96565a55304a421c601dddbac34f8056d68b04226c4669f5"
+        "affix_carrier_source": "numeric:291a8e3e5cc340fc96565a55304a421c601dddbac34f8056d68b04226c4669f5",
+        "lost_purpose_source": "04f90b13ee8f1d19653bbe3cd6a85ae801d6218b5bbf4abc98f5df0674ae4b36"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Lost Purpose"
-        ],
         "name": "University Spellshield's Outfit",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:8ff3cae071d59b12494e7ed227dc61c703af5bbe6acbd7fab8393cd1604219c5",
-        "affix_carrier_source": "numeric:76c7429f19d2f497d86d40dc84af4d732a1894d6e519aa985f4e280c33d2ffff"
+        "affix_carrier_source": "numeric:76c7429f19d2f497d86d40dc84af4d732a1894d6e519aa985f4e280c33d2ffff",
+        "lost_purpose_source": "685ddb708b37bb00c78a54f673ea8ff1cdf7c99402270a671f3dc2daf8de5a2e"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Lost Purpose"
-        ],
         "name": "University Spellshield's Platemail",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:0f91eab35e71cb5b03c7336ecf98c7a3366f5c13dc7f4a8dcd1b059fff95e38d",
-        "affix_carrier_source": "numeric:2324b0f5716dbb62f6ba2b5af256dd39a5fcfd9b597751630c769d192cfda7b6"
+        "affix_carrier_source": "numeric:2324b0f5716dbb62f6ba2b5af256dd39a5fcfd9b597751630c769d192cfda7b6",
+        "lost_purpose_source": "7a2ccb258ea7d4b4d6895367d25f2774407fb24c4146d1198e84d1421e672cf3"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Lost Purpose"
-        ],
         "name": "University Spellshield's Reinforced Shirt",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:68db4b847f212d02ad8245be0be3355ec7d78368d4defd424deca362ffd5e6dc",
-        "affix_carrier_source": "numeric:a72e8a81a5a147ff54a27c27946abbce63e92f17dbc04f628f8c5e7b5f89abd5"
+        "affix_carrier_source": "numeric:a72e8a81a5a147ff54a27c27946abbce63e92f17dbc04f628f8c5e7b5f89abd5",
+        "lost_purpose_source": "de70d121f28b011b76cf73d949726d8ddd2d9bfe5bd4cf80aa4a82bf96e86355"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Lost Purpose"
-        ],
         "name": "University Spellshield's Robe",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:14846b51cf8ee46f11a84745a0eb9735c2fbcf1b7c0f962f8688e0143e5496c4",
-        "affix_carrier_source": "numeric:215f40d1f573b0cab9f9f79b74fa7bb29632ee94f374f5bad2096c50b8b6d96c"
+        "affix_carrier_source": "numeric:215f40d1f573b0cab9f9f79b74fa7bb29632ee94f374f5bad2096c50b8b6d96c",
+        "lost_purpose_source": "1d8b91e495e525d00d4eab92f4d65ce827ce31b351c196f42f6ff5f0cd801d74"
     },
     {
         "affixes": [],
@@ -107385,7 +107097,7 @@
         "name": "Valen's Mace",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Valen%27s_Mace"
+        "url_source": "wiki_receipt_path:4d52e74b6d734efb3e1c392cf436901eca11111e328f55acf615cbd0a5ea558a"
     },
     {
         "affixes": [],
@@ -107741,7 +107453,7 @@
         "name": "Vial of Seafog",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Vial_of_Seafog"
+        "url_source": "wiki_receipt_path:dcc9e8d4c3b0fe1bc43727ee5d8c9f8feddc3e5be9ec8b76d01770691af47f12"
     },
     {
         "affixes": [

@@ -12,7 +12,7 @@ def test_structural_owners_reproduce_the_entire_reviewed_roster():
     owned = [item for item in raw if "structure_source" in item]
     linked = [item for item in raw if "url_source" in item]
     assert len(owned) == 8211 and all(not {"ml", "slot", "type"}.intersection(r) for r in owned)
-    assert len(linked) == 1393 + 2251 + 2421 + 1397 + 107 + 64 + 51 + 52 + 42 + 40 + 35 + 35 + 32 + 30 + 3 + 47 + 53 + 30 + 9 and all("url" not in r for r in linked)
+    assert len(linked) == 1393 + 2251 + 2421 + 1397 + 107 + 64 + 51 + 52 + 42 + 40 + 35 + 35 + 32 + 30 + 3 + 47 + 53 + 30 + 9 + 33 + 17 and all("url" not in r for r in linked)
     restored = list(HM.resolve_quest_sources(HM.resolve_structure(raw)))
     assert len(restored) == 8222
     assert LH.seed_titles(raw) == LH.seed_titles(restored)
@@ -64,7 +64,7 @@ def test_item_link_and_pack_require_both_independent_sources():
     packs = [r for r in raw if "pack_source" in r]
     assert len(links) == 2251 and all("url" not in r for r in links)
     assert len(packs) == 3525 and all("pack" not in r for r in packs)
-    assert sum("url" in r for r in raw) == 130
+    assert sum("url" in r for r in raw) == 80
     assert sum("pack" in r for r in raw) == 325
     item = next(r for r in links if r["name"] == "Adamantine Knuckles (level 12)")
     shard = HM.load()
@@ -406,7 +406,7 @@ def test_retained_url_and_finishing_receipts_reject_drift():
     from src import nearly_finished, receipt_urls
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = [r for r in raw if str(r.get("url_source")).startswith("wiki_receipt_path:")]
-    assert len(owners) == 2027 and all("url" not in r for r in owners)
+    assert len(owners) == 2077 and all("url" not in r for r in owners)
     finish = [r for r in raw if "finish_source" in r]
     assert len(finish) == 43 and all("crafting" not in r for r in finish)
     host = next(r for r in finish if r["name"] == "Collective Sight")
@@ -1089,3 +1089,63 @@ def test_final_weapon_receipts_require_the_exact_menu_and_complete_affix_carrier
         except ValueError:
             continue
         raise AssertionError("unverified weapon source accepted")
+
+
+def test_greataxe_scale_receipt_and_dart_level_hold():
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    items = list(HM.resolve_structure(raw))
+    hosts = [(r, i) for r, i in zip(raw, items) if "greataxe_prefix_source" in r]
+    assert len(hosts) == 1
+    carrier, host = hosts[0]
+    assert host["name"] == "Legendary Twinchopper" and host["ml"] == 31
+    assert "crafting" not in carrier and host["crafting"][0] == "Scale (Weapon)"
+    held = [(r, i) for r, i in zip(raw, items) if i["name"] == "Bottled Fear"]
+    assert len(held) == 1
+    carrier, host = held[0]
+    assert host["ml"] == 1 and carrier["url"] == "/page/Item:Bottled_Fear"
+
+
+def test_lgs_exact_blank_ownership_and_rejected_mismatches():
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    owned = [row for row in raw if "lgs_blank_source" in row]
+    assert len(owned) == 49 and len({row["name"] for row in owned}) == 48
+    assert all("crafting" not in row for row in owned)
+    restored = list(HM.resolve_structure(owned))
+    assert sum(row["name"] == "Legendary Green Steel Longbow" for row in restored) == 2
+    for row in restored:
+        domain = "Weapon" if row["slot"] == "Weapon" else "Equipment"
+        assert row["crafting"] == [f"T{i} ({domain})" for i in (1, 2, 3)]
+    item = dict(restored[0], lgs_blank_source=owned[0]["lgs_blank_source"])
+    del item["crafting"]
+    for change in ({"ml": 12}, {"type": "Orbs"}, {"slot": "Armor"}, {"name": "Other"},
+                   {"url": "/page/Item:Other"}, {"crafting": []}, {"lgs_blank_source": "unknown"}):
+        try:
+            list(HM.resolve_structure([dict(item, **change)]))
+        except ValueError:
+            continue
+        raise AssertionError(f"unexpected Legendary Green Steel receipt match for {change}")
+
+
+def test_lost_purpose_requires_exact_station_host_and_tier():
+    from collections import Counter
+    from src.lost_purpose_hosts import host_receipts, restore_host
+
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    hosts = host_receipts(Path(HM.SHARD_PATH).parent)
+    owned = [record for record in raw if "lost_purpose_source" in record]
+    assert len(hosts) == len(owned) == 44
+    assert all("crafting" not in record for record in owned)
+    items = list(HM.resolve_structure(owned))
+    assert {item["url"] for item in items} == set(hosts)
+    assert Counter((item["ml"], item["crafting"][0]) for item in items) == {
+        (18, "Lost Purpose"): 20, (32, "Legendary Lost Purpose"): 24}
+    item = dict(items[0], lost_purpose_source=owned[0]["lost_purpose_source"])
+    del item["crafting"]
+    for change in ({"ml": 1}, {"type": "Orbs"}, {"slot": "Weapon"}, {"url": "/page/Item:Other"},
+                   {"name": "Other"}, {"lost_purpose_source": owned[1]["lost_purpose_source"]},
+                   {"crafting": ["Lost Purpose"]}):
+        try:
+            restore_host(dict(item, **change), hosts)
+        except ValueError:
+            continue
+        raise AssertionError(f"unexpected Lost Purpose receipt match for {change}")
