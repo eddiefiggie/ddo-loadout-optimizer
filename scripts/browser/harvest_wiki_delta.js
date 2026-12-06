@@ -1,111 +1,92 @@
-// #899 — the wiki delta: every Item: page created or edited since our upstream pin.
-//
-// gear-planner is the catalog's baseline. When it stops updating (#223, 2026-10-14)
-// the wiki keeps moving, and this snippet is how we see what moved. It reads
-// RecentChanges for the Item: namespace since a date — normally SOURCE.json's
-// `upstream_commit_date` — and, for each page, its infobox fields, its
-// enchantment lines, and its rendered tooltips (the evidence layer).
-//
-// It does NOT decide anything. `scripts/triage_wiki_delta.py` classifies the dump
-// (already upstream / cosmetic / sibling-buildable / manual) and drafts
-// `wiki_supplement_items.json` entries for review. See
-// docs/wiki-evidence/harvest-method.md, "When upstream is stale".
-//
-// HOW TO RUN: open any https://ddowiki.com page, DevTools > Console, set SINCE,
-// paste. Paced at ~1.8 s per request with backoff (ddowiki throttles bursts).
-// The full dump is `window.__delta.items`; `copy(JSON.stringify(window.__delta))`
-// puts it on the clipboard for scripts/triage_wiki_delta.py.
-//
-// Via the Browser pane, return `window.__delta.summaryText` only: the privacy
-// guard strips `| = & ?`, which corrupts wikitext, so the raw dump cannot come
-// back that way. The summary encodes `|` as `~` for that reason.
-//
-// A throttled ddowiki answers the API with HTTP 202 and an empty body. Every call
-// refreshes clearance (a hidden same-origin page load, as harvest_items.js does)
-// and backs off before retrying. If RecentChanges still cannot be read, or reads
-// zero changed pages, the run stops with `done: false` and says why in
-// `window.__delta.state`: an empty delta is indistinguishable from a throttled
-// one, and on 2026-10-24 a throttled read finished `done: true` with 0 items.
-
+// Read a bounded Item: RecentChanges interval from an already authorized Wiki tab.
+// Set window.__deltaSince to a UTC date or timestamp. Inspect window.__delta.state
+// on failure. Only a complete run has summaryText and a proposed nextSince.
 (async () => {
-  const SINCE = window.__deltaSince || "2026-10-13"; // SOURCE.json upstream_commit_date
-  const PACE_MS = 1800;
-  const D = (window.__delta = { since: SINCE, harvested: new Date().toISOString(), items: {}, done: false,
-    state: "running", throttles: 0 });
-  const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
-  const refreshClearance = async () => {
-    const f = document.createElement("iframe");
-    f.style.display = "none";
-    f.src = "/page/Main_Page?delta=" + Date.now();
-    document.body.appendChild(f);
-    await new Promise((r) => { f.onload = r; setTimeout(r, 15000); });
-    await sleep(4000);
-    f.remove();
-  };
-  // null when every attempt came back throttled (or not JSON); never a stand-in {}.
-  const api = async (params) => {
-    for (let i = 0; i < 5; i++) {
-      try {
-        const res = await fetch("/api.php", { method: "POST", body: new URLSearchParams({ format: "json", ...params }) });
-        return JSON.parse(await res.text());
-      } catch (e) {
-        D.throttles++;
-        await refreshClearance();
-        await sleep(5000 * (i + 1));
+  const since = window.__deltaSince ?? "2026-10-13";
+  const until = new Date().toISOString();
+  const D = window.__delta = { since, harvested: until, items: Object.create(null),
+    done: false, state: "running", throttles: 0 };
+  const pause = () => new Promise(resolve => setTimeout(resolve, 1800));
+  async function api(params) {
+    const res = await fetch("/api.php", { method: "POST", redirect: "error",
+      body: new URLSearchParams({ format: "json", ...params }) });
+    if (res.status !== 200) {
+      if ([202, 429].includes(res.status)) D.throttles++;
+      throw Error("HTTP " + res.status);
+    }
+    const data = JSON.parse(await res.text());
+    if (!data || data.error || data.errors || data.warnings) throw Error("invalid API result");
+    return data;
+  }
+
+  let stage = "RecentChanges";
+  try {
+    const start = /^\d{4}-\d{2}-\d{2}$/.test(since) ? since + "T00:00:00Z" : since;
+    if (typeof start !== "string" || !/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d{3})?Z$/.test(start)
+        || !Number.isFinite(Date.parse(start)) || Date.parse(start) > Date.parse(until)) throw Error("invalid interval");
+    const changed = new Map();
+    const tokens = new Set();
+    let continuation = {};
+    for (let n = 1; ; n++) {
+      const data = await api({ action: "query", list: "recentchanges", rcnamespace: "500",
+        rctype: "new|edit", rcprop: "ids|title|timestamp", rcstart: until, rcend: start,
+        rclimit: "500", ...continuation });
+      if (!Array.isArray(data.query?.recentchanges)) throw Error("missing change list");
+      for (const c of data.query.recentchanges) {
+        if (!["new", "edit"].includes(c?.type) || typeof c.title !== "string" ||
+            !/^Item:.+/.test(c.title) || !Number.isSafeInteger(c.revid) || c.revid < 1 ||
+            !Number.isFinite(Date.parse(c.timestamp)) || Date.parse(c.timestamp) < Date.parse(start) ||
+            Date.parse(c.timestamp) > Date.parse(until)) throw Error("invalid change");
+        const title = c.title.slice(5);
+        const meta = changed.get(title) || { created: false, edits: 0, revision: c.revid };
+        meta.revision = Math.max(meta.revision, c.revid);
+        if (c.type === "new") meta.created = true;
+        else meta.edits++;
+        changed.set(title, meta);
       }
+      if (!Object.hasOwn(data, "continue")) break;
+      const token = data.continue;
+      if (!token || typeof token.rccontinue !== "string" || !token.rccontinue ||
+          typeof token.continue !== "string" || Object.keys(token).some(k => !["continue", "rccontinue"].includes(k)) ||
+          tokens.has(token.rccontinue) || n >= 20) throw Error("incomplete pagination");
+      tokens.add(token.rccontinue);
+      continuation = token;
+      await pause();
     }
-    return null;
-  };
-
-  // 1. Every Item: page created or edited since SINCE (newest first).
-  const changed = new Map();
-  let cont = {};
-  for (let i = 0; i < 20; i++) {
-    const r = await api({ action: "query", list: "recentchanges", rcnamespace: "500", rctype: "new|edit",
-      rcprop: "title|timestamp|loginfo", rclimit: "500", rcend: SINCE + "T00:00:00Z", ...cont });
-    if (!Array.isArray(r?.query?.recentchanges)) {
-      D.state = "failed: RecentChanges unreadable (throttled) after " + changed.size + " pages; reload and re-run";
-      return;
+    D.expectedTitles = changed.size;
+    const pick = (wt, k) => { const m = wt.match(new RegExp("\\|\\s*" + k + "\\s*=\\s*([^\\n]*)", "i")); return m ? m[1].trim() : null; };
+    for (const [title, meta] of changed) {
+      stage = "raw revision for " + title;
+      D.items[title] = { ...meta, missing: true };
+      await pause();
+      const raw = await api({ action: "query", prop: "revisions", rvprop: "ids|content",
+        rvslots: "main", revids: meta.revision });
+      const pages = Object.values(raw.query?.pages || {});
+      const page = pages[0];
+      const rev = page?.revisions?.[0];
+      const wt = rev?.slots?.main?.["*"];
+      if (pages.length !== 1 || page?.title !== "Item:" + title || page.revisions?.length !== 1 ||
+          rev?.revid !== meta.revision || typeof wt !== "string" || !wt.trim()) throw Error("unverified revision");
+      const i = wt.search(/\|\s*enhancements\s*=/i);
+      const ench = [];
+      if (i >= 0) for (const l of wt.slice(i).split("\n").slice(1)) { if (/^\s*\|/.test(l)) break; if (l.trim()) ench.push(l.trim()); }
+      stage = "rendered revision for " + title;
+      await pause();
+      const { parse } = await api({ action: "parse", oldid: meta.revision, prop: "text|revid" });
+      const html = parse?.text?.["*"];
+      if (parse?.title !== page.title || parse?.revid !== rev.revid || typeof html !== "string" ||
+          !html.trim()) throw Error("unverified rendering");
+      const doc = new DOMParser().parseFromString(html, "text/html");
+      const tips = [...new Set([...doc.querySelectorAll("span.tooltip")].map(s => s.textContent.replace(/\s+/g, " ").trim()))];
+      D.items[title] = { ...meta, rawRevision: rev.revid, renderedRevision: parse.revid, missing: false,
+        ml: pick(wt, "minimum level") || pick(wt, "minlevel"), type: pick(wt, "type"), slot: pick(wt, "slot"),
+        enchantments: ench, tooltips: tips };
     }
-    for (const c of r.query.recentchanges) {
-      const t = c.title.replace(/^Item:/, "");
-      const prev = changed.get(t) || { created: false, edits: 0 };
-      if (c.type === "new") prev.created = true; else prev.edits++;
-      changed.set(t, prev);
-    }
-    if (!r.continue) break;
-    cont = { rccontinue: r.continue.rccontinue };
-    await sleep(PACE_MS);
+    D.done = true;
+    D.state = "done";
+    D.nextSince = until;
+    D.summaryText = JSON.stringify({ ...D, diagnosticOnly: true }).replace(/\|/g, "~").replace(/[=&?]/g, " ");
+  } catch (error) {
+    D.state = "failed: " + stage + ": " + error.message;
   }
-  if (!changed.size) {
-    D.state = "failed: RecentChanges lists 0 Item: pages since " + SINCE + "; check SINCE before trusting an empty delta";
-    return;
-  }
-
-  // 2. Each page's infobox, enchantment lines and rendered tooltips.
-  const pick = (wt, k) => { const m = wt.match(new RegExp("\\|\\s*" + k + "\\s*=\\s*([^\\n]*)", "i")); return m ? m[1].trim() : null; };
-  for (const [title, meta] of changed) {
-    await sleep(PACE_MS);
-    const rev = await api({ action: "query", prop: "revisions", rvprop: "content", rvslots: "main", titles: "Item:" + title });
-    const page = Object.values(rev?.query?.pages || {})[0] || {};
-    const wt = page.revisions ? page.revisions[0].slots.main["*"] : "";
-    const i = wt.search(/\|\s*enhancements\s*=/i);
-    const ench = [];
-    if (i >= 0) for (const l of wt.slice(i).split("\n").slice(1)) { if (/^\s*\|/.test(l)) break; if (l.trim()) ench.push(l.trim()); }
-    await sleep(PACE_MS);
-    const par = await api({ action: "parse", page: "Item:" + title, prop: "text" });
-    let tips = [];
-    if (par?.parse) {
-      const doc = new DOMParser().parseFromString(par.parse.text["*"], "text/html");
-      tips = [...new Set([...doc.querySelectorAll("span.tooltip")].map((s) => s.textContent.replace(/\s+/g, " ").trim()))];
-    }
-    D.items[title] = { ...meta, missing: !wt,
-      ml: pick(wt, "minimum level") || pick(wt, "minlevel"), type: pick(wt, "type"), slot: pick(wt, "slot"),
-      enchantments: ench, tooltips: tips };
-  }
-  D.done = true;
-  D.state = "done";
-  const enc = (s) => String(s).replace(/\|/g, "~").replace(/[=&?]/g, " ");
-  D.summaryText = enc(JSON.stringify(D));
-  console.log(`harvested ${Object.keys(D.items).length} Item: pages changed since ${SINCE}`);
 })();

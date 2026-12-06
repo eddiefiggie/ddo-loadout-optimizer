@@ -5,7 +5,7 @@ Reads the dump `scripts/browser/harvest_wiki_delta.js` produces (every Item: pag
 created or edited since our upstream pin) and sorts each page into one bucket:
 
   * ``in_upstream``  — upstream already carries a record of this name. An edit to
-                       it reaches us on the next re-vendor; nothing to do here.
+                       it needs review against its revision-linked evidence.
   * ``cosmetic``     — a cosmetic slot the optimizer does not model.
   * ``missing``      — the page could not be read; re-run the harvest.
   * ``sibling``      — a tier of a family upstream already parses (`X (level N)`).
@@ -68,11 +68,14 @@ def triage(dump: dict, raw_items: list, today: str) -> dict:
     by_name = {r.get("name"): r for r in raw_items or []}
     out = {"in_upstream": [], "cosmetic": [], "missing": [], "sibling": [], "manual": []}
     for title, page in sorted((dump.get("items") or {}).items()):
+        if page.get("missing"):
+            out["missing"].append(title)
+            continue
         if title in by_name:
             out["in_upstream"].append(title)
             continue
-        if page.get("missing"):
-            out["missing"].append(title)
+        if page.get("created") is not True:
+            out["manual"].append(title)
             continue
         kind = f"{page.get('type') or ''} {page.get('slot') or ''}"
         if "cosmetic" in kind.lower():
@@ -107,7 +110,7 @@ def report(result: dict, since: str) -> str:
     for key, label in (("sibling", "Sibling-buildable (draft supplement entries)"),
                        ("manual", "Needs a manual read"), ("missing", "Could not be read"),
                        ("cosmetic", "Cosmetic (not modelled)"),
-                       ("in_upstream", "Already upstream (edits arrive with the next re-vendor)")):
+                       ("in_upstream", "Already upstream (review revision evidence)")):
         rows = result[key]
         lines.append(f"## {label}: {len(rows)}")
         for r in rows:
@@ -116,12 +119,42 @@ def report(result: dict, since: str) -> str:
     return "\n".join(lines)
 
 
+def complete_capture(dump):
+    """Validate the collector's completion receipt before producing review drafts."""
+    if not isinstance(dump, dict) or dump.get("done") is not True or dump.get("state") != "done":
+        return False
+    if dump.get("diagnosticOnly"):
+        return False
+    if not dump.get("nextSince") or dump["nextSince"] != dump.get("harvested"):
+        return False
+    pages = dump.get("items")
+    if not isinstance(pages, dict) or dump.get("expectedTitles") != len(pages):
+        return False
+    for page in pages.values():
+        if not isinstance(page, dict) or page.get("missing") is not False:
+            return False
+        revision = page.get("revision")
+        if type(revision) is not int or revision <= 0:
+            return False
+        if any(type(page.get(key)) is not int or page[key] != revision
+               for key in ("rawRevision", "renderedRevision")):
+            return False
+        if type(page.get("created")) is not bool or type(page.get("edits")) is not int:
+            return False
+        if page["edits"] < 0 or not (page["created"] or page["edits"]):
+            return False
+    return True
+
+
 def main(argv):
     if not argv:
         print(__doc__)
         return 2
     with open(argv[0], encoding="utf-8") as fh:
         dump = json.load(fh)
+    if not complete_capture(dump):
+        print("Incomplete or legacy capture. Drafts and next checkpoint withheld.", file=sys.stderr)
+        return 1
     from src import planner_items
     with open(planner_items.RAW_PATH, encoding="utf-8") as fh:
         raw = json.load(fh)
