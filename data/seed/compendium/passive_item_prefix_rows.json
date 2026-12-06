@@ -2770,6 +2770,773 @@
         15,
         6
       ]
+    },
+    "Drow Outrunner Armor": {
+      "name": "Drow Outrunner Armor",
+      "url": "/page/Item:Drow_Outrunner_Armor",
+      "ml": 15,
+      "type": "Light armor",
+      "slot": "Armor",
+      "item_revision": 708474,
+      "category_revision": 412487,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Quality Spell Resistance +5",
+        "Resistance +7",
+        "Quality Proof Against Poison +1",
+        "Quality Spell Save +1"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ],
+      "ac_mdb_asf_percent": [
+        13,
+        22,
+        10
+      ]
+    },
+    "Legendary Drow Outrunner Armor": {
+      "name": "Legendary Drow Outrunner Armor",
+      "url": "/page/Item:Legendary_Drow_Outrunner_Armor",
+      "ml": 28,
+      "type": "Light armor",
+      "slot": "Armor",
+      "item_revision": 647809,
+      "category_revision": 412487,
+      "lines": [
+        "+14 Enhancement Bonus",
+        "Quality Spell Resistance +10",
+        "Resistance +10",
+        "Quality Proof Against Poison +2",
+        "Quality Spell Save +2"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ],
+      "ac_mdb_asf_percent": [
+        22,
+        22,
+        10
+      ]
+    },
+    "Legendary Infested Chainmail": {
+      "name": "Legendary Infested Chainmail",
+      "url": "/page/Item:Legendary_Infested_Chainmail",
+      "ml": 30,
+      "type": "Light armor",
+      "slot": "Armor",
+      "item_revision": 644166,
+      "category_revision": 412487,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Fortification +151%",
+        "Legendary Disease Guard",
+        "Sheltering +36",
+        "Legendary Demonic Shield",
+        "DR 30/Good",
+        "Spell Resistance +41"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          2
+        ],
+        [
+          6,
+          3,
+          4
+        ]
+      ],
+      "ac_mdb_asf_percent": [
+        25,
+        20,
+        10
+      ]
+    },
+    "Legendary Infested Scalemail": {
+      "name": "Legendary Infested Scalemail",
+      "url": "/page/Item:Legendary_Infested_Scalemail",
+      "ml": 30,
+      "type": "Medium armor",
+      "slot": "Armor",
+      "item_revision": 644167,
+      "category_revision": 412492,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Fortification +151%",
+        "Legendary Disease Guard",
+        "Sheltering +36",
+        "Legendary Demonic Shield",
+        "DR 30/Good",
+        "Spell Resistance +41"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          2
+        ],
+        [
+          6,
+          3,
+          4
+        ]
+      ],
+      "ac_mdb_asf_percent": [
+        33,
+        10,
+        20
+      ]
+    },
+    "Legendary Infested Armor": {
+      "name": "Legendary Infested Armor",
+      "url": "/page/Item:Legendary_Infested_Armor",
+      "ml": 30,
+      "type": "Heavy armor",
+      "slot": "Armor",
+      "item_revision": 632492,
+      "category_revision": 535846,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Fortification +151%",
+        "Legendary Disease Guard",
+        "Sheltering +36",
+        "Legendary Demonic Shield",
+        "DR 30/Good",
+        "Spell Resistance +41"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          2
+        ],
+        [
+          6,
+          3,
+          4
+        ]
+      ],
+      "ac_mdb_asf_percent": [
+        40,
+        1,
+        35
+      ]
+    },
+    "Epic Infested Armor": {
+      "name": "Epic Infested Armor",
+      "url": "/page/Item:Epic_Infested_Armor",
+      "ml": 20,
+      "type": "Heavy armor",
+      "slot": "Armor",
+      "item_revision": 630187,
+      "category_revision": 535846,
+      "lines": [
+        "+6 Enhancement Bonus",
+        "Fortification +111%",
+        "Greater Disease Guard",
+        "Sheltering +24",
+        "Demonic Shield",
+        "DR 15/Good",
+        "Spell Resistance +28"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          2
+        ],
+        [
+          6,
+          3,
+          4
+        ]
+      ],
+      "ac_mdb_asf_percent": [
+        26,
+        1,
+        35
+      ]
+    },
+    "Light Armor of the Warblade's Reflection": {
+      "name": "Light Armor of the Warblade's Reflection",
+      "url": "/page/Item:Light_Armor_of_the_Warblade%27s_Reflection",
+      "ml": 33,
+      "type": "Light armor",
+      "slot": "Armor",
+      "item_revision": 685449,
+      "category_revision": 412487,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Accuracy +24",
+        "Deadly +12",
+        "Shadow Striker",
+        "Legendary Armor-Piercing 5%"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ],
+      "ac_mdb_asf_percent": [
+        50,
+        20,
+        10
+      ]
+    },
+    "Medium Armor of the Warblade's Reflection": {
+      "name": "Medium Armor of the Warblade's Reflection",
+      "url": "/page/Item:Medium_Armor_of_the_Warblade%27s_Reflection",
+      "ml": 33,
+      "type": "Medium armor",
+      "slot": "Armor",
+      "item_revision": 685466,
+      "category_revision": 412492,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Accuracy +24",
+        "Deadly +12",
+        "Shadow Striker",
+        "Legendary Armor-Piercing 5%"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ],
+      "ac_mdb_asf_percent": [
+        55,
+        10,
+        25
+      ]
+    },
+    "Heavy Armor of the Warblade's Reflection": {
+      "name": "Heavy Armor of the Warblade's Reflection",
+      "url": "/page/Item:Heavy_Armor_of_the_Warblade%27s_Reflection",
+      "ml": 33,
+      "type": "Heavy armor",
+      "slot": "Armor",
+      "item_revision": 685226,
+      "category_revision": 535846,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Accuracy +24",
+        "Deadly +12",
+        "Shadow Striker",
+        "Legendary Armor-Piercing 5%"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ],
+      "ac_mdb_asf_percent": [
+        58,
+        6,
+        35
+      ]
+    },
+    "Docent of the Warblade's Reflection": {
+      "name": "Docent of the Warblade's Reflection",
+      "url": "/page/Item:Docent_of_the_Warblade%27s_Reflection",
+      "ml": 33,
+      "type": "Docents",
+      "slot": "Armor",
+      "item_revision": 685123,
+      "category_revision": 412496,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Accuracy +24",
+        "Deadly +12",
+        "Shadow Striker",
+        "Legendary Armor-Piercing 5%"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ],
+      "docent_body_ac": [
+        26,
+        15,
+        6
+      ]
+    },
+    "Outfit of the Warblade's Reflection": {
+      "name": "Outfit of the Warblade's Reflection",
+      "url": "/page/Item:Outfit_of_the_Warblade%27s_Reflection",
+      "ml": 33,
+      "type": "Cloth armor",
+      "slot": "Armor",
+      "item_revision": 685488,
+      "category_revision": 512261,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Accuracy +24",
+        "Deadly +12",
+        "Shadow Striker",
+        "Legendary Armor-Piercing 5%"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ],
+      "clothing_ac": [
+        15
+      ]
+    },
+    "Robe of the Warblade's Reflection": {
+      "name": "Robe of the Warblade's Reflection",
+      "url": "/page/Item:Robe_of_the_Warblade%27s_Reflection",
+      "ml": 33,
+      "type": "Cloth armor",
+      "slot": "Armor",
+      "item_revision": 685527,
+      "category_revision": 512261,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Accuracy +24",
+        "Deadly +12",
+        "Shadow Striker",
+        "Legendary Armor-Piercing 5%"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ],
+      "clothing_ac": [
+        15
+      ]
+    },
+    "Elocator's Habiliment": {
+      "name": "Elocator's Habiliment",
+      "url": "/page/Item:Elocator%27s_Habiliment",
+      "ml": 18,
+      "type": "Medium armor",
+      "slot": "Armor",
+      "item_revision": 708498,
+      "category_revision": 412492,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Displacement — 5 Charges (Recharged/Day:2)",
+        "Attack Bonus +2",
+        "Jump +10",
+        "Tumble +10",
+        "Feat: Mobility",
+        "Resistance +5"
+      ],
+      "coordinates": [
+        [
+          3,
+          1,
+          3
+        ],
+        [
+          4,
+          2,
+          4
+        ],
+        [
+          6,
+          3,
+          5
+        ]
+      ],
+      "ac_mdb_asf_percent": [
+        22,
+        5,
+        30
+      ]
+    },
+    "Epic Stinkpelt's Hide": {
+      "name": "Epic Stinkpelt's Hide",
+      "url": "/page/Item:Epic_Stinkpelt%27s_Hide",
+      "ml": 20,
+      "type": "Medium armor",
+      "slot": "Armor",
+      "item_revision": 630478,
+      "category_revision": 412492,
+      "lines": [
+        "+6 Enhancement Bonus",
+        "Cloudkill — 2 Charges",
+        "Constitution +9",
+        "Proof Against Poison +8",
+        "Poison Resistance +36",
+        "Reflex Save +9"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          4,
+          2,
+          3
+        ],
+        [
+          5,
+          3,
+          4
+        ]
+      ],
+      "ac_mdb_asf_percent": [
+        14,
+        14,
+        20
+      ]
+    },
+    "Docent of Insight": {
+      "name": "Docent of Insight",
+      "url": "/page/Item:Docent_of_Insight",
+      "ml": 14,
+      "type": "Docents",
+      "slot": "Armor",
+      "item_revision": 629554,
+      "category_revision": 412496,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Insightful Intelligence +2",
+        "Quality Armor Bonus +2",
+        "Insightful Wizardry II",
+        "Insightful Potency +5"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ],
+      "docent_body_ac": [
+        12,
+        5,
+        1
+      ]
+    },
+    "Epic Docent of Insight": {
+      "name": "Epic Docent of Insight",
+      "url": "/page/Item:Epic_Docent_of_Insight",
+      "ml": 28,
+      "type": "Docents",
+      "slot": "Armor",
+      "item_revision": 629993,
+      "category_revision": 412496,
+      "lines": [
+        "+12 Enhancement Bonus",
+        "Insightful Intelligence +4",
+        "Quality Armor Bonus +4",
+        "Insightful Wizardry V",
+        "Insightful Potency +10"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ],
+      "docent_body_ac": [
+        24,
+        12,
+        4
+      ]
+    },
+    "Emissary's Stone": {
+      "name": "Emissary's Stone",
+      "url": "/page/Item:Emissary%27s_Stone",
+      "ml": 10,
+      "type": "Docents",
+      "slot": "Armor",
+      "item_revision": 652062,
+      "category_revision": 412496,
+      "lines": [
+        "+4 Enhancement Bonus",
+        "Physical Sheltering +14",
+        "Insightful Magical Sheltering +6",
+        "Quality Stunning +1",
+        "Fortification +77%"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ],
+      "docent_body_ac": [
+        15,
+        8,
+        6
+      ]
+    },
+    "Legendary Emissary's Stone": {
+      "name": "Legendary Emissary's Stone",
+      "url": "/page/Item:Legendary_Emissary%27s_Stone",
+      "ml": 28,
+      "type": "Docents",
+      "slot": "Armor",
+      "item_revision": 652063,
+      "category_revision": 412496,
+      "lines": [
+        "+14 Enhancement Bonus",
+        "Physical Sheltering +33",
+        "Insightful Magical Sheltering +16",
+        "Quality Stunning +3",
+        "Fortification +142%"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ],
+      "docent_body_ac": [
+        26,
+        15,
+        6
+      ]
+    },
+    "Epic Red Dragonscale Docent": {
+      "name": "Epic Red Dragonscale Docent",
+      "url": "/page/Item:Epic_Red_Dragonscale_Docent",
+      "ml": 20,
+      "type": "Docents",
+      "slot": "Armor",
+      "item_revision": 630315,
+      "category_revision": 412496,
+      "lines": [
+        "+6 Enhancement Bonus",
+        "Eternal Fire",
+        "Fire Lore +16%",
+        "Combustion +111",
+        "Fire Resistance +36"
+      ],
+      "coordinates": [
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          4,
+          4,
+          4
+        ]
+      ],
+      "docent_body_ac": [
+        21,
+        10,
+        4
+      ]
+    },
+    "Legendary Red Dragonscale Docent": {
+      "name": "Legendary Red Dragonscale Docent",
+      "url": "/page/Item:Legendary_Red_Dragonscale_Docent",
+      "ml": 30,
+      "type": "Docents",
+      "slot": "Armor",
+      "item_revision": 632733,
+      "category_revision": 412496,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Dripping with Magma",
+        "Fire Lore +22%",
+        "Combustion +151",
+        "Fire Resistance +54"
+      ],
+      "coordinates": [
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          4,
+          4,
+          4
+        ]
+      ],
+      "docent_body_ac": [
+        28,
+        14,
+        5
+      ]
     }
   }
 }

@@ -744,6 +744,10 @@ def activated_prefix_carrier(item, receipt, row):
 
 # Already-owned fixed grants in the observed prefix, keyed by the literal line.
 _PASSIVE_FIXED = {
+    "Feat: Mobility": ("fixed_ranked_equipment", 600577, "Feat: Mobility", "1", "Bool"),
+    "Proof Against Poison +8": ("fixed_sensory_defense", 527640, "Proof Against Poison", "8", "Enhancement"),
+    "Legendary Demonic Shield": ("fixed_guard_procs", 509118, "Legendary Demonic Shield", "Legendary Demonic Shield", "Bool"),
+    "Demonic Shield": ("fixed_wards_lore", 352754, "Demonic Shield", "1", "Bool"),
     "Life Shield": ("fixed_category_procs", 699587, "Life Shield", "Life Shield", "Bool"),
     "Hallowed +13": ("fixed_wards_lore", 408649, "Hallowed", "13", "Enhancement"),
     "Overwhelming Incineration": ("fixed_category_procs", 670928, "Overwhelming Incineration", "Overwhelming Incineration", "Bool"),
@@ -790,6 +794,20 @@ _NETHER_LEVELS = {16: 649299, 17: 649309, 18: 649290, 23: 649253, 24: 649313, 25
 # Literal preceding lines at these exact item revisions. Some historical
 # structural entries have no type field. Keep their original representation.
 _ITEM_PREFIXES = {
+    ('Drow Outrunner Armor', 708474): {'Quality Proof Against Poison +1': ('Proof Against Poison', 'Quality', '1')},
+    ('Legendary Drow Outrunner Armor', 647809): {'Quality Proof Against Poison +2': ('Proof Against Poison', 'Quality', '2')},
+    ('Legendary Infested Chainmail', 644166): {'DR 30/Good': ('DR', 'Good', '30')},
+    ('Legendary Infested Scalemail', 644167): {'DR 30/Good': ('DR', 'Good', '30')},
+    ('Legendary Infested Armor', 632492): {'DR 30/Good': ('DR', 'Good', '30')},
+    ('Epic Infested Armor', 630187): {'DR 15/Good': ('DR', 'Good', '15')},
+    ("Elocator's Habiliment", 708498): {'Displacement — 5 Charges (Recharged/Day:2)': ('Displacement clicky', 'Bool', 1), 'Attack Bonus +2': ('Accuracy', 'Competence', '2')},
+    ("Epic Stinkpelt's Hide", 630478): {'Cloudkill — 2 Charges': ('Cloudkill clicky', 'Bool', 1)},
+    ('Docent of Insight', 629554): {'Quality Armor Bonus +2': ('Armor Class', 'Quality', '2')},
+    ('Epic Docent of Insight', 629993): {'Quality Armor Bonus +4': ('Armor Class', 'Quality', '4')},
+    ("Emissary's Stone", 652062): {'Quality Stunning +1': ('Stunning', 'Quality', '1')},
+    ("Legendary Emissary's Stone", 652063): {'Quality Stunning +3': ('Stunning', 'Quality', '3')},
+    ('Epic Red Dragonscale Docent', 630315): {'Eternal Fire': ('Eternal Fire', 'Bool', 1)},
+    ('Legendary Red Dragonscale Docent', 632733): {'Dripping with Magma': ('Dripping with Magma', 'Bool', 1)},
     ('Epic Coronach', 699587): {'Coronach': ('Coronach', 'Bool', 1)},
     ('Knives Eternal', 699631): {'Spike Guard': ('Spike Guard', 'Bool', 1)},
     ('Necronomicannon', 676775): {'Ghostly': ('Ghostly', 'Bool', 1), 'Trap the Soul': ('Trap the Soul', 'Bool', 1)},
@@ -899,7 +917,7 @@ def shadow_retained_prefix(row, grants):
 def passive_item_carrier(item, receipt, row):
     name = item["name"]
     if (not row or row["name"] != name or receipt.get("revid") != row["item_revision"] or receipt.get("unread")
-            or (row["type"], row["slot"]) not in (("Hand items", "Gloves"), ("Orbs", "Offhand"), ("Neck items", "Necklace"), ("Head items", "Helm"), ("Trinket items", "Trinket"), ("Feet items", "Boots"), ("Finger items", "Ring"), ("Quarterstaffs", "Weapon"), ("Eye items", "Goggles"), ("Docents", "Armor"), ("Cloth armor", "Armor"), ("Clubs", "Weapon"), ("Kamas", "Weapon"), ("Rune Arms", "Offhand"), ("Waist items", "Belt"), ("Wrist items", "Bracers"), ("Back items", "Cloak"))
+            or (row["type"], row["slot"]) not in (("Hand items", "Gloves"), ("Orbs", "Offhand"), ("Neck items", "Necklace"), ("Head items", "Helm"), ("Trinket items", "Trinket"), ("Feet items", "Boots"), ("Finger items", "Ring"), ("Quarterstaffs", "Weapon"), ("Eye items", "Goggles"), ("Docents", "Armor"), ("Cloth armor", "Armor"), ("Clubs", "Weapon"), ("Kamas", "Weapon"), ("Rune Arms", "Offhand"), ("Waist items", "Belt"), ("Wrist items", "Bracers"), ("Back items", "Cloak"), ("Light armor", "Armor"), ("Medium armor", "Armor"), ("Heavy armor", "Armor"))
             or any(key in item and row[key] != item[key] for key in ("ml", "url", "type", "slot"))):
         raise ValueError(f"{name}: passive item receipt or identity changed")
     tail = item["affixes"]
@@ -909,6 +927,15 @@ def passive_item_carrier(item, receipt, row):
     retained = dict(_PASSIVE_RETAINED)
     retained.update(_ITEM_PREFIXES.get((name, row["item_revision"]), {}))
     ranked = {}
+    category_row = category_enhancement_hosts().get(name)
+    category_token = None
+    if category_row:
+        if (row["category_revision"] != int(category_row["category_revision"]) or row["lines"][0] != category_row["line"]
+                or (row["url"], row["type"], row["ml"]) != (category_row["path"], category_row["category"], int(category_row["ml"]))):
+            raise ValueError(f"{name}: conflicting item and category enhancement receipts")
+        category_token, prior = category_first_enhancement(item, receipt, category_row)
+        output.append(prior[0])
+        typed = 1
     heartstone = row["item_revision"] in (629812, 632167)
     if heartstone:
         body = [15, 8, 6] if row["ml"] == 15 else [26, 15, 6]
@@ -920,7 +947,7 @@ def passive_item_carrier(item, receipt, row):
         _verify_rune_fields(row, row.get("rune_fields"))
     if name == "Tattered Scrolls of the Broken One" and row.get("effect_revision") != 682735:
         raise ValueError(f"{name}: missing Sacred source")
-    shadow = row["type"] in ("Docents", "Cloth armor") and not heartstone
+    shadow = row["type"] in ("Docents", "Cloth armor") and not heartstone and not category_row
     if shadow:
         retained.update(shadow_retained_prefix(row, grants))
         rank = {12: "I", 16: "I", 20: "II", 24: "III"}[row["ml"]]
@@ -987,12 +1014,17 @@ def passive_item_carrier(item, receipt, row):
     for printed, line in enumerate(row["lines"]):
         if row["lines"].count(line) != 1:
             raise ValueError(f"{name}: duplicate passive item line")
+        if category_row and printed == 0:
+            continue
         if shadow and printed == 0:
             if any(a["name"] == "Nightshield clicky" for a in tail):
                 raise ValueError(f"{name}: duplicate activation owner")
             continue
-        if line in _PASSIVE_FIXED:
-            table, rev, effect, value, bonus = _PASSIVE_FIXED[line]
+        fixed = _PASSIVE_FIXED.get(line)
+        if category_row and line in ("Legendary Disease Guard", "Greater Disease Guard"):
+            fixed = ("fixed_armor_shield_labels", row["category_revision"], line, line, "Bool")
+        if fixed:
+            table, rev, effect, value, bonus = fixed
             with SHARD.with_name(table + ".csv").open(newline="") as stream:
                 anchors = [r for r in csv.DictReader(stream) if r["catalog_name"] == name and r["effect"] == effect]
             fields = ("item_path", "ml", "category", "slot", "item_revision", "position", "revision", "printed", "bonus_type", "copies")
@@ -1021,6 +1053,10 @@ def passive_item_carrier(item, receipt, row):
                 typed += 1
             if shadow and printed == 2:
                 typed += 1
+            if line in ("Eternal Fire", "Dripping with Magma") and category_row:
+                if grants[typed:typed+1] != [[stat, bonus, value]]:
+                    raise ValueError(f"{name}: changed typed fire effect")
+                typed += 1
             if ((line == "Ghostly" and name in ("Necronomicannon", "Legendary Necronomicannon"))
                     or (line == "Keen" and name == "The Inferno's Demands")):
                 if grants[typed:typed+1] != [[stat, bonus, value]]:
@@ -1036,6 +1072,7 @@ def passive_item_carrier(item, receipt, row):
             raise ValueError(f"{name}: missing typed grant")
         stat, bonus, value = grants[typed]
         special_literal = {
+            ("Armor-Piercing", "Legendary"): f"Legendary Armor-Piercing {value}%",
             ("Armor-Piercing", "Insight"): f"Insightful Armor-Piercing {value}%",
             ("Combat Mastery", "Profane"): f"Profane Combat Mastery +{value}",
             ("Creeping Dust Lore", "Equipment"): f"Creeping Dust Lore +{value}%",
@@ -1067,6 +1104,9 @@ def passive_item_carrier(item, receipt, row):
         raise ValueError(f"{name}: changed passive grant coordinates")
     payload = [row, signature(name, receipt), len(tail)]
     digest = hashlib.sha256(json.dumps(payload, sort_keys=True, separators=(",", ":")).encode()).hexdigest()
+    if category_token:
+        digest = hashlib.sha256((category_token + digest).encode()).hexdigest()
+        return "partial:category:item:passive:" + digest, output + tail[raw_index:]
     return "partial:item:passive:" + digest, output + tail[raw_index:]
 
 
@@ -1080,7 +1120,7 @@ def carrier_affixes(item):
     if token.startswith("partial:"):
         if token.startswith(("partial:lines:", "partial:category:lines:")):
             expected, result = ordered_numeric_carrier(item, receipt, ordered_numeric_hosts().get(name))
-        elif token.startswith("partial:item:passive:"):
+        elif token.startswith(("partial:item:passive:", "partial:category:item:passive:")):
             path = SHARD.with_name("passive_item_prefix_rows.json")
             row = _records(path, path.stat().st_mtime_ns).get(name)
             expected, result = passive_item_carrier(item, receipt, row)

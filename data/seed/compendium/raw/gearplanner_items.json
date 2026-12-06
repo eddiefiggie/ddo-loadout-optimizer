@@ -17511,24 +17511,9 @@
     {
         "affixes": [
             {
-                "name": "Intelligence",
-                "type": "Insight",
-                "value": "2"
-            },
-            {
                 "name": "Armor Class",
                 "type": "Quality",
                 "value": "2"
-            },
-            {
-                "name": "Wizardry",
-                "type": "Insight",
-                "value": "2"
-            },
-            {
-                "name": "Potency",
-                "type": "Insight",
-                "value": "5"
             }
         ],
         "name": "Docent of Insight",
@@ -17537,7 +17522,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:d56d64733bff6620e0a9dbdf9d9da88b42714d3bb3b0e4e650b5c5b66da76f5c",
-        "affix_carrier_source": "partial:category:0:0:6804fa42afe09b9bbeb1e0b81f76b6d24f9e0e0b7685cd81bed19c351980c47f"
+        "affix_carrier_source": "partial:category:item:passive:935ab163892fa67d8ca1836ff191b7a41b603c8d3d7ef9e8be2458b63c033f3a"
     },
     {
         "affixes": [],
@@ -17878,24 +17863,9 @@
     {
         "affixes": [
             {
-                "name": "Accuracy",
-                "type": "Competence",
-                "value": "24"
-            },
-            {
-                "name": "Deadly",
-                "type": "Competence",
-                "value": "12"
-            },
-            {
                 "name": "Shadow Striker",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Armor-Piercing",
-                "type": "Legendary",
-                "value": "5"
             }
         ],
         "name": "Docent of the Warblade's Reflection",
@@ -17903,7 +17873,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:002db4d56dad13fa650a2109e8f100f679e6c42ebfa753e3376982ddf07c501c",
-        "affix_carrier_source": "partial:category:0:0:f1ffa74fb08722f78d7bb5111488484a037c3d138cc5c2474926e431af5aac51"
+        "affix_carrier_source": "partial:category:item:passive:e5baa54e8ec6b0359b2cadb126f5e14fb9d1817f4a3d8ba86c37e56dcb13c6de"
     },
     {
         "affixes": [],
@@ -19001,22 +18971,7 @@
     {
         "affixes": [
             {
-                "name": "Spell Resistance",
-                "type": "Quality",
-                "value": "5"
-            },
-            {
-                "name": "Resistance",
-                "type": "Resistance",
-                "value": "7"
-            },
-            {
                 "name": "Proof Against Poison",
-                "type": "Quality",
-                "value": "1"
-            },
-            {
-                "name": "Spell Save",
                 "type": "Quality",
                 "value": "1"
             }
@@ -19026,7 +18981,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:c723871c9cbe3899bd503fc8d9b9c0937e3bfbf095b1c47208d4fb957722f12e",
-        "affix_carrier_source": "partial:category:0:0:5a06fe558d07bfb7002e995a02c81a73298957c9d04203c0b8f5dffa4d4e7c5e"
+        "affix_carrier_source": "partial:category:item:passive:ab10443eaf69c8e99f23a703c8b2bfb9f091e144d2e5154fdd404e8e96d9e3d5"
     },
     {
         "affixes": [
@@ -21221,21 +21176,6 @@
                 "name": "Accuracy",
                 "type": "Competence",
                 "value": "2"
-            },
-            {
-                "name": "Jump",
-                "type": "Competence",
-                "value": "10"
-            },
-            {
-                "name": "Tumble",
-                "type": "Competence",
-                "value": "10"
-            },
-            {
-                "name": "Resistance",
-                "type": "Resistance",
-                "value": "5"
             }
         ],
         "name": "Elocator's Habiliment",
@@ -21243,7 +21183,7 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:1d48e5a9970d3141779990b76d0e89911867ead4fc94e6202ac3dbac57651be5"
+        "affix_carrier_source": "partial:category:item:passive:f7e90dd84494ad7fbfc3cbbbf51a88b8792943a06c3327a453c462b733347957"
     },
     {
         "affixes": [],
@@ -21645,24 +21585,9 @@
     {
         "affixes": [
             {
-                "name": "Physical Sheltering",
-                "type": "Enhancement",
-                "value": "14"
-            },
-            {
-                "name": "Magical Sheltering",
-                "type": "Insight",
-                "value": "6"
-            },
-            {
                 "name": "Stunning",
                 "type": "Quality",
                 "value": "1"
-            },
-            {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "77"
             }
         ],
         "name": "Emissary's Stone",
@@ -21671,7 +21596,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:27b65a2d9823e4ca33d457f9cc04848f728fdb3e4aab2632e75e67ff16204617",
-        "affix_carrier_source": "partial:category:0:0:6a9ae7f433fe50a377163c50dc5d9e133d2fd53353f024b59ab3f0c7c65310c5"
+        "affix_carrier_source": "partial:category:item:passive:2115eac9ec77ac0b2b37d35754b3d38f3977ad34533c149191a3c9bf81f49385"
     },
     {
         "affixes": [
@@ -23988,24 +23913,9 @@
     {
         "affixes": [
             {
-                "name": "Intelligence",
-                "type": "Insight",
-                "value": "4"
-            },
-            {
                 "name": "Armor Class",
                 "type": "Quality",
                 "value": "4"
-            },
-            {
-                "name": "Wizardry",
-                "type": "Insight",
-                "value": "5"
-            },
-            {
-                "name": "Potency",
-                "type": "Insight",
-                "value": "10"
             }
         ],
         "name": "Epic Docent of Insight",
@@ -24014,7 +23924,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:f39e3f6983f7e6cfdf1a660d1f8ae6651eab23aa88e866cea0e6d962137ea583",
-        "affix_carrier_source": "partial:category:0:0:ec9215b6c96f432231feae0195ab46597f70475d7a70e72332926717f6a648df"
+        "affix_carrier_source": "partial:category:item:passive:f3a5d4ba90d92d87714de905a43921fda9752c14131cb7e095adf4f000d46819"
     },
     {
         "affixes": [
@@ -25609,24 +25519,9 @@
     {
         "affixes": [
             {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "111"
-            },
-            {
-                "name": "Sheltering",
-                "type": "Enhancement",
-                "value": "24"
-            },
-            {
                 "name": "DR",
                 "type": "Good",
                 "value": "15"
-            },
-            {
-                "name": "Spell Resistance",
-                "type": "Enhancement",
-                "value": "28"
             }
         ],
         "name": "Epic Infested Armor",
@@ -25634,7 +25529,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:24eca55ac1fbb065bd087a7bb7e9ae15a164f3ef21b58d924c9215d7461fb558"
+        "affix_carrier_source": "partial:category:item:passive:94c8420c1f6883e06d600c6a2e0baa98c525ad7520027b2ae9bd0b47be2f1308"
     },
     {
         "affixes": [
@@ -27054,21 +26949,6 @@
                 "value": 1
             },
             {
-                "name": "Fire Lore",
-                "type": "Equipment",
-                "value": "16"
-            },
-            {
-                "name": "Fire Spell Power",
-                "type": "Equipment",
-                "value": "111"
-            },
-            {
-                "name": "Fire Resistance",
-                "type": "Enhancement",
-                "value": "36"
-            },
-            {
                 "name": "Fortification",
                 "type": "Insight",
                 "value": "10"
@@ -27080,7 +26960,7 @@
         "structure_source": "wiki",
         "url_source": "wiki",
         "pack_source": "wiki_quests_export:Vault of Night",
-        "affix_carrier_source": "partial:category:0:0:5fe1a9a85708f251279030ae2a15486b7b9d9b9d90f288f08db0e63a7f114ee0"
+        "affix_carrier_source": "partial:category:item:passive:9eaca861723cb607b56ce0f33a43c3d24977d198409d64462244348bbe20175e"
     },
     {
         "affixes": [],
@@ -28761,21 +28641,6 @@
                 "value": 1
             },
             {
-                "name": "Constitution",
-                "type": "Enhancement",
-                "value": "9"
-            },
-            {
-                "name": "Poison Resistance",
-                "type": "Enhancement",
-                "value": "36"
-            },
-            {
-                "name": "Reflex Save",
-                "type": "Resistance",
-                "value": "9"
-            },
-            {
                 "name": "Curse of Repulsiveness",
                 "type": "Bool",
                 "value": 1
@@ -28785,7 +28650,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:category:0:0:d86f094b37f1bbec42613379be54ce7122034244da3b756a0122a7717d31337c"
+        "affix_carrier_source": "partial:category:item:passive:60cd4185889bd78ab349aa59f0833b8bf5fc9e0a728915b3076e8abf2ba59ab0"
     },
     {
         "affixes": [],
@@ -38593,24 +38458,9 @@
     {
         "affixes": [
             {
-                "name": "Accuracy",
-                "type": "Competence",
-                "value": "24"
-            },
-            {
-                "name": "Deadly",
-                "type": "Competence",
-                "value": "12"
-            },
-            {
                 "name": "Shadow Striker",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Armor-Piercing",
-                "type": "Legendary",
-                "value": "5"
             }
         ],
         "name": "Heavy Armor of the Warblade's Reflection",
@@ -38618,7 +38468,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:00ea0e789a9548956c603c87656af50338ac7eed323b0ee7cfe97793ac5b4ca6",
-        "affix_carrier_source": "partial:category:0:0:c74149f7e15e79dcbca237db813abac35dbd2b07bb61fbaa756ce7377fdd5999"
+        "affix_carrier_source": "partial:category:item:passive:19cd3c231f5ebcf5c50f00a080d517abe7e8e3c7c963b7525fd6b2d3c9e02b85"
     },
     {
         "affixes": [],
@@ -49720,22 +49570,7 @@
     {
         "affixes": [
             {
-                "name": "Spell Resistance",
-                "type": "Quality",
-                "value": "10"
-            },
-            {
-                "name": "Resistance",
-                "type": "Resistance",
-                "value": "10"
-            },
-            {
                 "name": "Proof Against Poison",
-                "type": "Quality",
-                "value": "2"
-            },
-            {
-                "name": "Spell Save",
                 "type": "Quality",
                 "value": "2"
             }
@@ -49745,7 +49580,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:0b850b9714237436d35895a60d32652461c23554b712bdb55857d553ee4f5500",
-        "affix_carrier_source": "partial:category:0:0:39969422a4c451f97832def6cd9a8675673432522ce91fda2374c1746c3958cc"
+        "affix_carrier_source": "partial:category:item:passive:bbd5c0d09ce094a9a533419b87c333ef402a98b341935e17af9c0a19fc3f933b"
     },
     {
         "affixes": [
@@ -50966,24 +50801,9 @@
     {
         "affixes": [
             {
-                "name": "Physical Sheltering",
-                "type": "Enhancement",
-                "value": "33"
-            },
-            {
-                "name": "Magical Sheltering",
-                "type": "Insight",
-                "value": "16"
-            },
-            {
                 "name": "Stunning",
                 "type": "Quality",
                 "value": "3"
-            },
-            {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "142"
             }
         ],
         "name": "Legendary Emissary's Stone",
@@ -50992,7 +50812,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:7b3a2da3c4e03752d30f4da4e8f42ae91716563fc69e0fc4b92e9c9327c4c89a",
-        "affix_carrier_source": "partial:category:0:0:b2c99ea466c7d0965d84179f191a1764f5e928fac4cfae7d595e6dc2438c4721"
+        "affix_carrier_source": "partial:category:item:passive:7de4cda14e07522727f20a7e3e65fe807257d98c87807edbbd3b6601d64a2c38"
     },
     {
         "affixes": [
@@ -55460,24 +55280,9 @@
     {
         "affixes": [
             {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "151"
-            },
-            {
-                "name": "Sheltering",
-                "type": "Enhancement",
-                "value": "36"
-            },
-            {
                 "name": "DR",
                 "type": "Good",
                 "value": "30"
-            },
-            {
-                "name": "Spell Resistance",
-                "type": "Enhancement",
-                "value": "41"
             }
         ],
         "name": "Legendary Infested Armor",
@@ -55485,29 +55290,14 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:8b4c0aa2422b4714ea9c075cb433b99d1ab70466cfb99d0b473cbb5a6fd12e4d"
+        "affix_carrier_source": "partial:category:item:passive:9033148b62bbb90e708e06b23de86420bb35628ea2c778802ab0b1b35b113954"
     },
     {
         "affixes": [
             {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "151"
-            },
-            {
-                "name": "Sheltering",
-                "type": "Enhancement",
-                "value": "36"
-            },
-            {
                 "name": "DR",
                 "type": "Good",
                 "value": "30"
-            },
-            {
-                "name": "Spell Resistance",
-                "type": "Enhancement",
-                "value": "41"
             }
         ],
         "name": "Legendary Infested Chainmail",
@@ -55515,29 +55305,14 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:898c2f9a9d8a798a653b4bf175a5ba9387a7a1a6f0c42b6ff40120001a31eac4"
+        "affix_carrier_source": "partial:category:item:passive:79de6b910dbf6585acef366bfc868e5368c50bc0b8897f4d3268feb54a88042f"
     },
     {
         "affixes": [
             {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "151"
-            },
-            {
-                "name": "Sheltering",
-                "type": "Enhancement",
-                "value": "36"
-            },
-            {
                 "name": "DR",
                 "type": "Good",
                 "value": "30"
-            },
-            {
-                "name": "Spell Resistance",
-                "type": "Enhancement",
-                "value": "41"
             }
         ],
         "name": "Legendary Infested Scalemail",
@@ -55545,7 +55320,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:64a5d43b31da9a8fc078c3b18ff7137bd2f3f78cdbf7b33391361609bdbde101"
+        "affix_carrier_source": "partial:category:item:passive:f0bf654862568706598a2e885f8bf7f8977247c05a077fb85b9badaa76c225ce"
     },
     {
         "affixes": [],
@@ -59343,21 +59118,6 @@
                 "value": 1
             },
             {
-                "name": "Fire Lore",
-                "type": "Equipment",
-                "value": "22"
-            },
-            {
-                "name": "Fire Spell Power",
-                "type": "Equipment",
-                "value": "151"
-            },
-            {
-                "name": "Fire Resistance",
-                "type": "Enhancement",
-                "value": "54"
-            },
-            {
                 "name": "Fortification",
                 "type": "Insight",
                 "value": "10"
@@ -59368,7 +59128,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:category:0:0:0620aea162fc36b68402da8d76e798a296c0499fa634e59792e039f7597f56d2"
+        "affix_carrier_source": "partial:category:item:passive:e29459c871192a256c09e3b0e7612d94ff1a2e8ce95e8ca34ad24a1b72a26db6"
     },
     {
         "affixes": [],
@@ -66455,24 +66215,9 @@
     {
         "affixes": [
             {
-                "name": "Accuracy",
-                "type": "Competence",
-                "value": "24"
-            },
-            {
-                "name": "Deadly",
-                "type": "Competence",
-                "value": "12"
-            },
-            {
                 "name": "Shadow Striker",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Armor-Piercing",
-                "type": "Legendary",
-                "value": "5"
             }
         ],
         "name": "Light Armor of the Warblade's Reflection",
@@ -66480,7 +66225,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:c1b1378edeeea15f4020481e122cbc59b1853a79089cae049db1e126a50b9caa",
-        "affix_carrier_source": "partial:category:0:0:8611793652686df4e5e9480f4ff9bbf8a1523c2783912e7fdd1881708b70ab31"
+        "affix_carrier_source": "partial:category:item:passive:89f59cd09cd1823b8bfd51030df1aab81e5127ba28e1b8f3d6f21bdda365a0e5"
     },
     {
         "affixes": [],
@@ -69731,24 +69476,9 @@
     {
         "affixes": [
             {
-                "name": "Accuracy",
-                "type": "Competence",
-                "value": "24"
-            },
-            {
-                "name": "Deadly",
-                "type": "Competence",
-                "value": "12"
-            },
-            {
                 "name": "Shadow Striker",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Armor-Piercing",
-                "type": "Legendary",
-                "value": "5"
             }
         ],
         "name": "Medium Armor of the Warblade's Reflection",
@@ -69756,7 +69486,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:fee81182d5a47049a1ff84be243c96bfb3aa6ebae8f5218529df2a148fa077f5",
-        "affix_carrier_source": "partial:category:0:0:29d1f94312dd7a5d80c891b07bdb19e522cc770fc123050e14bdd81540021024"
+        "affix_carrier_source": "partial:category:item:passive:6571ee97f360b26933a9ad328d1bcc92d43be390579cb4aec98f1507604fe280"
     },
     {
         "affixes": [
@@ -74147,24 +73877,9 @@
     {
         "affixes": [
             {
-                "name": "Accuracy",
-                "type": "Competence",
-                "value": "24"
-            },
-            {
-                "name": "Deadly",
-                "type": "Competence",
-                "value": "12"
-            },
-            {
                 "name": "Shadow Striker",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Armor-Piercing",
-                "type": "Legendary",
-                "value": "5"
             }
         ],
         "name": "Outfit of the Warblade's Reflection",
@@ -74172,7 +73887,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:181252d33506a4cd147ab9ceabb6a25c9afe708712bd3be3092dd59f8a877edd",
-        "affix_carrier_source": "partial:category:0:0:f200c8470a95ba7617a9b25dd9a9808c4b0a8fdb531d797356df72282000baf4"
+        "affix_carrier_source": "partial:category:item:passive:8d11116a6155afae7735ced3cf7b4591445b7dd895da6800d84ae57a0c9f6f64"
     },
     {
         "affixes": [],
@@ -80316,24 +80031,9 @@
     {
         "affixes": [
             {
-                "name": "Accuracy",
-                "type": "Competence",
-                "value": "24"
-            },
-            {
-                "name": "Deadly",
-                "type": "Competence",
-                "value": "12"
-            },
-            {
                 "name": "Shadow Striker",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Armor-Piercing",
-                "type": "Legendary",
-                "value": "5"
             }
         ],
         "name": "Robe of the Warblade's Reflection",
@@ -80341,7 +80041,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:9bf2e0d052f088c6f030e1fdc1ee2b97f6a53ff1f7bfe33e039dbcf1a79b5f61",
-        "affix_carrier_source": "partial:category:0:0:0492111af4ccdf673dea8b221e48eab3a054c6bc2c8087a094e6c1d6d444fded"
+        "affix_carrier_source": "partial:category:item:passive:e27855d434e4f02078f88eb062246f63073cda7822276755f5320fcad6cc3cc5"
     },
     {
         "affixes": [],
