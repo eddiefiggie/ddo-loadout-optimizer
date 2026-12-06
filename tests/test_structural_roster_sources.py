@@ -1311,3 +1311,32 @@ def test_membership_receipts_preserve_order_and_reject_stale_or_duplicate_carrie
             except ValueError:
                 continue
             raise AssertionError(f"invalid random membership receipt accepted for {change}")
+
+
+def test_ability_roll_receipts_bind_host_revision_order_and_existing_typed_menu():
+    from unittest.mock import patch
+    from src import ability_roll_hosts as a
+    from src.crafting_catalog import load_catalog
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    owned = [r for r in raw if "ability_roll_source" in r]
+    assert len(owned) == 17 and all("crafting" not in r for r in owned)
+    hosts = a.host_receipts()
+    item = next(HM.resolve_structure(owned))
+    meta = HM.load()["records"][item["name"]]
+    probe = dict(item, ability_roll_source=owned[0]["ability_roll_source"])
+    del probe["crafting"]
+    for change, metadata in (({"slot": "other"}, meta), ({"crafting": []}, meta),
+                             ({"ability_roll_source": ""}, meta), ({}, dict(meta, revid=0))):
+        try:
+            a.restore_marker(dict(probe, **change), hosts, metadata)
+        except ValueError:
+            continue
+        raise AssertionError("accepted conflicting ability host")
+    pool = load_catalog()
+    pool[a.ABILITY][item["name"]].reverse()
+    with patch("src.crafting_catalog.load_catalog", return_value=pool):
+        try:
+            a.host_receipts()
+        except ValueError:
+            return
+    raise AssertionError("accepted reordered ability menu")

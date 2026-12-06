@@ -42705,36 +42705,30 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "One of the following ability bonuses"
-        ],
         "name": "Helm of the Black Dragon (level 23)",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "ability_roll_source": "b8c10d608df5b8a66f7817ecac5945545c1cf8693f37ebff371a3ad7ee7b3b8f"
     },
     {
         "affixes": [],
-        "crafting": [
-            "One of the following ability bonuses"
-        ],
         "name": "Helm of the Black Dragon (level 24)",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "ability_roll_source": "4120e368eb371f7d5589a275012bc6940d2993bfd0591fd96b602c696bbe8ae9"
     },
     {
         "affixes": [],
-        "crafting": [
-            "One of the following ability bonuses"
-        ],
         "name": "Helm of the Black Dragon (level 25)",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "ability_roll_source": "2f277dc45220e5d0771f4bd2047929d513c1e0c3be1c09421bc034e1530d7c7f"
     },
     {
         "affixes": [],
@@ -42768,36 +42762,30 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "One of the following ability bonuses"
-        ],
         "name": "Helm of the Blue Dragon (level 23)",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "ability_roll_source": "b75249054b0d67978c4443ef11c6efdb4dbd019f1293f928e202990835b0cd07"
     },
     {
         "affixes": [],
-        "crafting": [
-            "One of the following ability bonuses"
-        ],
         "name": "Helm of the Blue Dragon (level 24)",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "ability_roll_source": "2f8adfc05947f469b27140767a2e4acb1323ebc3307046fa77f34a2d091df4ce"
     },
     {
         "affixes": [],
-        "crafting": [
-            "One of the following ability bonuses"
-        ],
         "name": "Helm of the Blue Dragon (level 25)",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "ability_roll_source": "53e6640afbb7d8a19efdd5a6d70c53afec4486f7e3c0c71dca795475de65fdd7"
     },
     {
         "affixes": [],
@@ -42924,36 +42912,30 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "One of the following ability bonuses"
-        ],
         "name": "Helm of the White Dragon (level 23)",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "ability_roll_source": "1a7ecbe20f2b5b34bdc58322805b6deb617f046d5643d457dfbb8ae076d093e5"
     },
     {
         "affixes": [],
-        "crafting": [
-            "One of the following ability bonuses"
-        ],
         "name": "Helm of the White Dragon (level 24)",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "ability_roll_source": "7720803de66852ae8ae9043e318dee7b4d8bb7ec036af9f185f98d7557f76b88"
     },
     {
         "affixes": [],
-        "crafting": [
-            "One of the following ability bonuses"
-        ],
         "name": "Helm of the White Dragon (level 25)",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "ability_roll_source": "cf33d1e355fabfcc8109874511bf25a1dabbc63ca02a23a9bd7d5469c60d2845"
     },
     {
         "affixes": [],
@@ -44385,39 +44367,33 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "One of the following ability bonuses"
-        ],
         "name": "Intricate Field Optics (level 23)",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:88e5c920d1794e1312cb5b47dd9b6656b8ae44765ba495ed81bcfcad169ee82f"
+        "affix_carrier_source": "numeric:88e5c920d1794e1312cb5b47dd9b6656b8ae44765ba495ed81bcfcad169ee82f",
+        "ability_roll_source": "e94f2036a42132c5f4ce306966ae576354a640929a7ac34e54347de092bd316a"
     },
     {
         "affixes": [],
-        "crafting": [
-            "One of the following ability bonuses"
-        ],
         "name": "Intricate Field Optics (level 24)",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:7565ae1ef74d626795942db5250297b79334cea936d0d3ad97efbe3d4c5a0aaf"
+        "affix_carrier_source": "numeric:7565ae1ef74d626795942db5250297b79334cea936d0d3ad97efbe3d4c5a0aaf",
+        "ability_roll_source": "2c1256c1071b91ddc5d50dae74db9d3c0c0509cd582b3319daa5948949698723"
     },
     {
         "affixes": [],
-        "crafting": [
-            "One of the following ability bonuses"
-        ],
         "name": "Intricate Field Optics (level 25)",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:aff1a1e17cd10c3e3e3219a1c79f963eb56571aeadc1c4f163cbdca92b80dc87"
+        "affix_carrier_source": "numeric:aff1a1e17cd10c3e3e3219a1c79f963eb56571aeadc1c4f163cbdca92b80dc87",
+        "ability_roll_source": "4bb13ec01f36db630b705349b3a46c3a99afd5d65cbee47188ab20e2a8fa9d86"
     },
     {
         "affixes": [
@@ -82375,36 +82351,30 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "One of the following ability bonuses"
-        ],
         "name": "Planar Focus of Erudition",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "ability_roll_source": "607b9b9567dbbc3ba846d496ff76a5a8c250f4e4cab7b546717faead7bf12ce0"
     },
     {
         "affixes": [],
-        "crafting": [
-            "One of the following ability bonuses"
-        ],
         "name": "Planar Focus of Prowess",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "ability_roll_source": "3f611211cac1a1ecfd179013c564df94f9dfe7aded1c65a7aa4ee3d671b523aa"
     },
     {
         "affixes": [],
-        "crafting": [
-            "One of the following ability bonuses"
-        ],
         "name": "Planar Focus of Subterfuge",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "ability_roll_source": "cd4185c916abc7ddb9bc0d30314c2b8153391313aad6d596a175002b8e53df98"
     },
     {
         "affixes": [
@@ -90159,15 +90129,13 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "One of the following ability bonuses"
-        ],
         "name": "Seal of House Szind",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:21a959c206867bab955e6af94dc391d3668683cc4013454e41d7b6bd16239df7",
-        "affix_carrier_source": "numeric:1b12c19d679fd941f6791645cd92df6564d786f7bea3ec334bd6a76c8455720b"
+        "affix_carrier_source": "numeric:1b12c19d679fd941f6791645cd92df6564d786f7bea3ec334bd6a76c8455720b",
+        "ability_roll_source": "b4c92f273f17df5685fc33325e64968f9d7eb6afa88b1a60d2703f527e1ead56"
     },
     {
         "affixes": [],
@@ -96087,14 +96055,12 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "One of the following ability bonuses"
-        ],
         "name": "Spider-spun Caparison",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "ability_roll_source": "f5feff75e2781a7d2b43dc60b9f34dcaf856d2f2e00f83dbd5b65a0786d1d762"
     },
     {
         "affixes": [
