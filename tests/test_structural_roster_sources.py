@@ -859,7 +859,7 @@ def test_numeric_carrier_rejects_changed_receipt_fields_and_ambiguous_amount():
     assert build([item], {}) == {}
 
 
-def test_rune_arm_prefixes_preserve_mixed_domains_and_hold_essence():
+def test_rune_arm_prefixes_preserve_mixed_domains_and_only_hold_unsupported_extra():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = [r for r in raw if "runearm_prefix_source" in r]
     assert len(owners) == 8 and all("crafting" not in r for r in owners)
@@ -877,7 +877,22 @@ def test_rune_arm_prefixes_preserve_mixed_domains_and_hold_essence():
             continue
         raise AssertionError("unverified rune arm prefix accepted")
     labels = ["Essence Crafting: Rune Arm - " + s for s in ("Extra", "Prefix", "Suffix")]
-    assert sum(r.get("crafting") == labels for r in raw) == 39
+    from src.rune_arm_craftability import EXTRA, menus_at_level
+    assert menus_at_level(10) == tuple(labels[1:]) and menus_at_level(11) == tuple(labels)
+    essence = [r for r in raw if "rune_arm_essence_source" in r]
+    assert len(essence) == 39 and sum(r.get("crafting") == [EXTRA] for r in essence) == 23
+    assert sum("crafting" not in r for r in essence) == 16
+    assert all(r["crafting"][:3] == labels for r in HM.resolve_structure(essence))
+    by_name = {r["name"]: r for r in essence}
+    low, high = by_name["Candlelight"], by_name["Titan's Fist"]
+    for changed in (dict(low, crafting=[]), dict(high, crafting=[EXTRA]),
+                    dict(high, rune_arm_essence_source=low["rune_arm_essence_source"])):
+        try:
+            list(HM.resolve_structure([changed]))
+        except ValueError:
+            continue
+        raise AssertionError("invalid Rune Arm eligibility or retained marker accepted")
+
 
 
 def test_complete_offhand_receipts_require_the_reviewed_order_and_revision():

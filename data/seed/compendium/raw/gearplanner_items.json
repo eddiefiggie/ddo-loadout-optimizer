@@ -618,14 +618,13 @@
     {
         "affixes": [],
         "crafting": [
-            "Essence Crafting: Rune Arm - Extra",
-            "Essence Crafting: Rune Arm - Prefix",
-            "Essence Crafting: Rune Arm - Suffix"
+            "Essence Crafting: Rune Arm - Extra"
         ],
         "name": "Acid Rune Arm",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:7e6f60401564ea3d98d73bf140cb66f46c56fd1190c3197d7a1601ff27cdadcb"
+        "url_source": "wiki_receipt_path:7e6f60401564ea3d98d73bf140cb66f46c56fd1190c3197d7a1601ff27cdadcb",
+        "rune_arm_essence_source": "154d0ba31afc998d17e3628890d7df03914c664364a7be48e56f1c0233108b6d"
     },
     {
         "affixes": [
@@ -2010,15 +2009,11 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Essence Crafting: Rune Arm - Extra",
-            "Essence Crafting: Rune Arm - Prefix",
-            "Essence Crafting: Rune Arm - Suffix"
-        ],
         "name": "Animus",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:c58b268401f625e2c091d0513c9b6ea87d779b405cc7350fca13d08e1a6ecb51"
+        "url_source": "wiki_receipt_path:c58b268401f625e2c091d0513c9b6ea87d779b405cc7350fca13d08e1a6ecb51",
+        "rune_arm_essence_source": "3d5044a631e5ef338c5e778cb6f6cb841e6d8319072e942b871471fa9a456df9"
     },
     {
         "affixes": [],
@@ -2390,16 +2385,12 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Essence Crafting: Rune Arm - Extra",
-            "Essence Crafting: Rune Arm - Prefix",
-            "Essence Crafting: Rune Arm - Suffix"
-        ],
         "name": "Arcing Sky (level 13)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:ac07cbcdc2390b7c30bbd2dca6ef6170f2f9b7a3ce7404c151d8e98bebbda958"
+        "url_source": "wiki_receipt_path:ac07cbcdc2390b7c30bbd2dca6ef6170f2f9b7a3ce7404c151d8e98bebbda958",
+        "rune_arm_essence_source": "422d690ea1442326d0975de5aa6e4394b75e29fc699644624a585661fed3afed"
     },
     {
         "affixes": [],
@@ -10422,16 +10413,15 @@
     {
         "affixes": [],
         "crafting": [
-            "Essence Crafting: Rune Arm - Extra",
-            "Essence Crafting: Rune Arm - Prefix",
-            "Essence Crafting: Rune Arm - Suffix"
+            "Essence Crafting: Rune Arm - Extra"
         ],
         "name": "Candlelight",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:99100ea7a3a13687d01886347f1d363ef683e862d39b0288406219bbda3a4d46",
-        "affix_carrier_source": "numeric:cec85304b969da99fc2ec12f2514f18b549edb297c13bb43b31100df12d47905"
+        "affix_carrier_source": "numeric:cec85304b969da99fc2ec12f2514f18b549edb297c13bb43b31100df12d47905",
+        "rune_arm_essence_source": "2f33194e2fb6dffb049c374148d32e80901875469fa56d04a2a53aa357cbaf6c"
     },
     {
         "affixes": [],
@@ -11760,16 +11750,12 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Essence Crafting: Rune Arm - Extra",
-            "Essence Crafting: Rune Arm - Prefix",
-            "Essence Crafting: Rune Arm - Suffix"
-        ],
         "name": "Chill of Winter (level 13)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "rune_arm_essence_source": "0155e623591a6e68fc67c2d89b3f893798bd1ef073e11e0d0603a71271692619"
     },
     {
         "affixes": [],
@@ -11831,15 +11817,14 @@
             }
         ],
         "crafting": [
-            "Essence Crafting: Rune Arm - Extra",
-            "Essence Crafting: Rune Arm - Prefix",
-            "Essence Crafting: Rune Arm - Suffix"
+            "Essence Crafting: Rune Arm - Extra"
         ],
         "name": "Chimera's Breath",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:610d56b437091026c883e7df787a78e00558a286ff2b75fae68325a8cb6a49b1"
+        "url_source": "wiki_receipt_path:610d56b437091026c883e7df787a78e00558a286ff2b75fae68325a8cb6a49b1",
+        "rune_arm_essence_source": "755d532b3bba07c71b1500171d528f27683d6708bc0b763540f88a41561527d8"
     },
     {
         "affixes": [
@@ -11936,14 +11921,13 @@
     {
         "affixes": [],
         "crafting": [
-            "Essence Crafting: Rune Arm - Extra",
-            "Essence Crafting: Rune Arm - Prefix",
-            "Essence Crafting: Rune Arm - Suffix"
+            "Essence Crafting: Rune Arm - Extra"
         ],
         "name": "Chulchannad's Claw",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:3c9d6d49279fc333907e8ecfd35aade7770a4d93b4830d1c5276921268764a6a"
+        "url_source": "wiki_receipt_path:3c9d6d49279fc333907e8ecfd35aade7770a4d93b4830d1c5276921268764a6a",
+        "rune_arm_essence_source": "5e9a4eba0ad5ef3ee031c366fc24b8ae4a8cfc8c9c88cb0b7559fa60f9903fcd"
     },
     {
         "affixes": [],
@@ -14337,15 +14321,14 @@
             }
         ],
         "crafting": [
-            "Essence Crafting: Rune Arm - Extra",
-            "Essence Crafting: Rune Arm - Prefix",
-            "Essence Crafting: Rune Arm - Suffix"
+            "Essence Crafting: Rune Arm - Extra"
         ],
         "name": "Coronach",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "rune_arm_essence_source": "748d29fa8d0b305dea227dfaac4483d4fe5a00b7a55ea8a8cc163f87a10ac9be"
     },
     {
         "affixes": [
@@ -14356,13 +14339,12 @@
             }
         ],
         "crafting": [
-            "Essence Crafting: Rune Arm - Extra",
-            "Essence Crafting: Rune Arm - Prefix",
-            "Essence Crafting: Rune Arm - Suffix"
+            "Essence Crafting: Rune Arm - Extra"
         ],
         "name": "Coronach (historic)",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "rune_arm_essence_source": "de0585ce51445cb1dc23d48903c23ec70ee7578da6bc92cd609b23a9c2d7b85c"
     },
     {
         "affixes": [],
@@ -35360,14 +35342,13 @@
     {
         "affixes": [],
         "crafting": [
-            "Essence Crafting: Rune Arm - Extra",
-            "Essence Crafting: Rune Arm - Prefix",
-            "Essence Crafting: Rune Arm - Suffix"
+            "Essence Crafting: Rune Arm - Extra"
         ],
         "name": "Fire Rune Arm",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:55cda701964862bbb9f89fcb4df950f6bf85050a8c3e343e85f4920e9d8758d6"
+        "url_source": "wiki_receipt_path:55cda701964862bbb9f89fcb4df950f6bf85050a8c3e343e85f4920e9d8758d6",
+        "rune_arm_essence_source": "f2ddd62ebfdd4ea9f637aa64e970a5f3c6f6162c353f65c302874f7bdb87bcc0"
     },
     {
         "affix_carrier_source": "5a1ea931e43082538ba5e1260e3127086ba20232452bde289300f51741fa8e19",
@@ -36193,14 +36174,13 @@
     {
         "affixes": [],
         "crafting": [
-            "Essence Crafting: Rune Arm - Extra",
-            "Essence Crafting: Rune Arm - Prefix",
-            "Essence Crafting: Rune Arm - Suffix"
+            "Essence Crafting: Rune Arm - Extra"
         ],
         "name": "Flame Warden",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:563a5a05daf6164073876cc6ab861bd504e81f1d3ada9bcf99980d24397dcc9e"
+        "url_source": "wiki_receipt_path:563a5a05daf6164073876cc6ab861bd504e81f1d3ada9bcf99980d24397dcc9e",
+        "rune_arm_essence_source": "a570ff8649645aeeb7ec98c8f44a247130f3219b3a175555e93a98fbb0d06944"
     },
     {
         "affixes": [
@@ -36933,15 +36913,14 @@
     {
         "affixes": [],
         "crafting": [
-            "Essence Crafting: Rune Arm - Extra",
-            "Essence Crafting: Rune Arm - Prefix",
-            "Essence Crafting: Rune Arm - Suffix"
+            "Essence Crafting: Rune Arm - Extra"
         ],
         "name": "Flicker",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:5424e199c7c623250fffed26c19c110fc1eb335b345267861867e390bf2c6268"
+        "url_source": "wiki_receipt_path:5424e199c7c623250fffed26c19c110fc1eb335b345267861867e390bf2c6268",
+        "rune_arm_essence_source": "df6ae6c8f3e946b9c6321b4df0585dd0d6bcc4769b903e35eaa6dfd50b2a027b"
     },
     {
         "affixes": [],
@@ -37077,14 +37056,13 @@
     {
         "affixes": [],
         "crafting": [
-            "Essence Crafting: Rune Arm - Extra",
-            "Essence Crafting: Rune Arm - Prefix",
-            "Essence Crafting: Rune Arm - Suffix"
+            "Essence Crafting: Rune Arm - Extra"
         ],
         "name": "Force Rune Arm",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:c2bb328d03d8a053012c8070c89c33c19c7709c4c4d95020992cea61ac350321"
+        "url_source": "wiki_receipt_path:c2bb328d03d8a053012c8070c89c33c19c7709c4c4d95020992cea61ac350321",
+        "rune_arm_essence_source": "dd53535578c88231cea364958abc9b0bf1f2f0980f5e125bc81b3f593252dfb3"
     },
     {
         "affixes": [],
@@ -39370,16 +39348,12 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Essence Crafting: Rune Arm - Extra",
-            "Essence Crafting: Rune Arm - Prefix",
-            "Essence Crafting: Rune Arm - Suffix"
-        ],
         "name": "Glorious Obscenity",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:d31ec4e2854b9502300c7c633724e6aeed70c1c173d517ef967567c898ff9fc2"
+        "url_source": "wiki_receipt_path:d31ec4e2854b9502300c7c633724e6aeed70c1c173d517ef967567c898ff9fc2",
+        "rune_arm_essence_source": "22d61a0e4c8b9ce55e32fa5e845bff77f297b9c7b479b818e3c9d3e807f4abab"
     },
     {
         "affixes": [
@@ -41038,15 +41012,11 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Essence Crafting: Rune Arm - Extra",
-            "Essence Crafting: Rune Arm - Prefix",
-            "Essence Crafting: Rune Arm - Suffix"
-        ],
         "name": "Greater Acid Rune Arm",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:58befa9b74469510e6b542056225d3723526af209de32ec2d78b6456d711dddb"
+        "url_source": "wiki_receipt_path:58befa9b74469510e6b542056225d3723526af209de32ec2d78b6456d711dddb",
+        "rune_arm_essence_source": "692f7259bf0c0d9ccfd128bc6cb275245232498c5e58d48fd4fd5bb7722dfcee"
     },
     {
         "affixes": [
@@ -41109,51 +41079,35 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Essence Crafting: Rune Arm - Extra",
-            "Essence Crafting: Rune Arm - Prefix",
-            "Essence Crafting: Rune Arm - Suffix"
-        ],
         "name": "Greater Fire Rune Arm",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:bce829192e5eb0adb30d55f666d15c048b2182797718c3b9e149ab92de8cf26d"
+        "url_source": "wiki_receipt_path:bce829192e5eb0adb30d55f666d15c048b2182797718c3b9e149ab92de8cf26d",
+        "rune_arm_essence_source": "d395dc6109766b693ff2fea3fb1ed67e97c2caed56200f32251e96439b60dc5e"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Essence Crafting: Rune Arm - Extra",
-            "Essence Crafting: Rune Arm - Prefix",
-            "Essence Crafting: Rune Arm - Suffix"
-        ],
         "name": "Greater Force Rune Arm",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:2d47c94a7b939ec78c1f9322b93f66fa65107eff6fb0f28c61ee5b35f7eda816"
+        "url_source": "wiki_receipt_path:2d47c94a7b939ec78c1f9322b93f66fa65107eff6fb0f28c61ee5b35f7eda816",
+        "rune_arm_essence_source": "066cc7fe607a57afed701c344332026289f143d8dc33d28f2cd10df6deb516af"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Essence Crafting: Rune Arm - Extra",
-            "Essence Crafting: Rune Arm - Prefix",
-            "Essence Crafting: Rune Arm - Suffix"
-        ],
         "name": "Greater Ice Rune Arm",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:a072b300e71f32777db02e0bc81abcd1ea6af14c9a062b96e0cf824a7504c58d"
+        "url_source": "wiki_receipt_path:a072b300e71f32777db02e0bc81abcd1ea6af14c9a062b96e0cf824a7504c58d",
+        "rune_arm_essence_source": "c59fed961f53ab1962997b6970d4874b2231ff8e47077044ce8919f8cf419429"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Essence Crafting: Rune Arm - Extra",
-            "Essence Crafting: Rune Arm - Prefix",
-            "Essence Crafting: Rune Arm - Suffix"
-        ],
         "name": "Greater Lightning Rune Arm",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:db0d8c67d696b4c3f2175e137c26dde83843fba40672e6bd2542f5120998df12"
+        "url_source": "wiki_receipt_path:db0d8c67d696b4c3f2175e137c26dde83843fba40672e6bd2542f5120998df12",
+        "rune_arm_essence_source": "e69b0c39818d6b7cda4edbe26d579710d1ef18efd8763e1b889f7872e447ed16"
     },
     {
         "affixes": [
@@ -41180,15 +41134,11 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Essence Crafting: Rune Arm - Extra",
-            "Essence Crafting: Rune Arm - Prefix",
-            "Essence Crafting: Rune Arm - Suffix"
-        ],
         "name": "Greater Radiant Rune Arm",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:ac577df6c69ac342e3cafaeb8986ac19d6e437626a449646cee7bc537a26213c"
+        "url_source": "wiki_receipt_path:ac577df6c69ac342e3cafaeb8986ac19d6e437626a449646cee7bc537a26213c",
+        "rune_arm_essence_source": "80a9cccec22831695e33fa318034241c6bced4a7ba457f320e5235c164917e5b"
     },
     {
         "affixes": [],
@@ -42691,15 +42641,14 @@
             }
         ],
         "crafting": [
-            "Essence Crafting: Rune Arm - Extra",
-            "Essence Crafting: Rune Arm - Prefix",
-            "Essence Crafting: Rune Arm - Suffix"
+            "Essence Crafting: Rune Arm - Extra"
         ],
         "name": "Hand of the Tombs",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:ad70bea9b39a8ad5debf93660565dff5d21e0ede977d600add6675b68479c932"
+        "url_source": "wiki_receipt_path:ad70bea9b39a8ad5debf93660565dff5d21e0ede977d600add6675b68479c932",
+        "rune_arm_essence_source": "5b92c2914a91d1357adaa6d33d43e1c55e18907bfef3e67052510f1a6cd84cd0"
     },
     {
         "affixes": [],
@@ -44214,14 +44163,13 @@
     {
         "affixes": [],
         "crafting": [
-            "Essence Crafting: Rune Arm - Extra",
-            "Essence Crafting: Rune Arm - Prefix",
-            "Essence Crafting: Rune Arm - Suffix"
+            "Essence Crafting: Rune Arm - Extra"
         ],
         "name": "Ice Rune Arm",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:7cf5062a0df0bd9423a38e07530377e3a3a795d8b747dd9870980833a6bad698"
+        "url_source": "wiki_receipt_path:7cf5062a0df0bd9423a38e07530377e3a3a795d8b747dd9870980833a6bad698",
+        "rune_arm_essence_source": "2642b576d8671edc725811047f3a3440db231d7364867825aa29d04f86498d88"
     },
     {
         "affixes": [
@@ -46334,14 +46282,13 @@
     {
         "affixes": [],
         "crafting": [
-            "Essence Crafting: Rune Arm - Extra",
-            "Essence Crafting: Rune Arm - Prefix",
-            "Essence Crafting: Rune Arm - Suffix"
+            "Essence Crafting: Rune Arm - Extra"
         ],
         "name": "Khyber's Fury",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:782027d658af48cfddda9667c296ee743fe2686dfbbffa753a11af213be2a4e6"
+        "url_source": "wiki_receipt_path:782027d658af48cfddda9667c296ee743fe2686dfbbffa753a11af213be2a4e6",
+        "rune_arm_essence_source": "37f0b82efbadfdf06371d696f9391b7244f1d6a5e951971c0b4ad691850adae9"
     },
     {
         "affixes": [],
@@ -74226,14 +74173,13 @@
     {
         "affixes": [],
         "crafting": [
-            "Essence Crafting: Rune Arm - Extra",
-            "Essence Crafting: Rune Arm - Prefix",
-            "Essence Crafting: Rune Arm - Suffix"
+            "Essence Crafting: Rune Arm - Extra"
         ],
         "name": "Lightning Rune Arm",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:e965e62b914ba47d384f80b9f49729b130544e23b828ffcbd7e3bfafa5fc4238"
+        "url_source": "wiki_receipt_path:e965e62b914ba47d384f80b9f49729b130544e23b828ffcbd7e3bfafa5fc4238",
+        "rune_arm_essence_source": "8923ebc7ce30a92be697e33e4f303650a00ee4bb9a5931be1a3b27a412436ccb"
     },
     {
         "affixes": [
@@ -75047,16 +74993,12 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Essence Crafting: Rune Arm - Extra",
-            "Essence Crafting: Rune Arm - Prefix",
-            "Essence Crafting: Rune Arm - Suffix"
-        ],
         "name": "Lucid Dreams",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "rune_arm_essence_source": "ec2da4c8ba2f99975c0a50715a1e90f689b47e6634340e2a68c6776a890c3938"
     },
     {
         "affixes": [],
@@ -81639,9 +81581,7 @@
     {
         "affixes": [],
         "crafting": [
-            "Essence Crafting: Rune Arm - Extra",
-            "Essence Crafting: Rune Arm - Prefix",
-            "Essence Crafting: Rune Arm - Suffix"
+            "Essence Crafting: Rune Arm - Extra"
         ],
         "name": "Ol' Ironsides",
         "pack_source": "wiki_quests",
@@ -81649,7 +81589,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "numeric:827638ff5b4522e97f39a9f14a27a2873b76b17023f999aed010d7b2ad6e5b50"
+        "affix_carrier_source": "numeric:827638ff5b4522e97f39a9f14a27a2873b76b17023f999aed010d7b2ad6e5b50",
+        "rune_arm_essence_source": "002ef3b546cc4dba68e13bbce7038a2e11c1ad3340d7047c58fda6308143748b"
     },
     {
         "affixes": [],
@@ -85938,14 +85879,13 @@
     {
         "affixes": [],
         "crafting": [
-            "Essence Crafting: Rune Arm - Extra",
-            "Essence Crafting: Rune Arm - Prefix",
-            "Essence Crafting: Rune Arm - Suffix"
+            "Essence Crafting: Rune Arm - Extra"
         ],
         "name": "Radiant Rune Arm",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:74c967f795b03d5c1cf66c60fe5c5a96598e2d07cc7d35e0ece1c8717d851579"
+        "url_source": "wiki_receipt_path:74c967f795b03d5c1cf66c60fe5c5a96598e2d07cc7d35e0ece1c8717d851579",
+        "rune_arm_essence_source": "70726bdfaf093ab49e41959b722da26dc69b85336129daa8b3793ca7b45ee6ba"
     },
     {
         "affixes": [],
@@ -86468,14 +86408,13 @@
     {
         "affixes": [],
         "crafting": [
-            "Essence Crafting: Rune Arm - Extra",
-            "Essence Crafting: Rune Arm - Prefix",
-            "Essence Crafting: Rune Arm - Suffix"
+            "Essence Crafting: Rune Arm - Extra"
         ],
         "name": "Recoyle",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:2ca645ee9111e83d0357d82a2faf9b63c0ed42feb58b82c9ab7fa914ed26e244"
+        "url_source": "wiki_receipt_path:2ca645ee9111e83d0357d82a2faf9b63c0ed42feb58b82c9ab7fa914ed26e244",
+        "rune_arm_essence_source": "5323498ad6c6c96e44d569f4c62379e4051b987302e5215b58460ada207d1941"
     },
     {
         "affixes": [],
@@ -99655,14 +99594,13 @@
     {
         "affixes": [],
         "crafting": [
-            "Essence Crafting: Rune Arm - Extra",
-            "Essence Crafting: Rune Arm - Prefix",
-            "Essence Crafting: Rune Arm - Suffix"
+            "Essence Crafting: Rune Arm - Extra"
         ],
         "name": "Strinati's Hand Cannon",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:284cb915e8ed007f6f0c4afd0a2623ccd1b299fafb5c56971c245861aeb5b525"
+        "url_source": "wiki_receipt_path:284cb915e8ed007f6f0c4afd0a2623ccd1b299fafb5c56971c245861aeb5b525",
+        "rune_arm_essence_source": "0e6922fda018524803d341529314a8db55ad5882153828a0e4018e2fd18f1afb"
     },
     {
         "affixes": [],
@@ -102696,14 +102634,13 @@
     {
         "affixes": [],
         "crafting": [
-            "Essence Crafting: Rune Arm - Extra",
-            "Essence Crafting: Rune Arm - Prefix",
-            "Essence Crafting: Rune Arm - Suffix"
+            "Essence Crafting: Rune Arm - Extra"
         ],
         "name": "The Devourer's Hunger",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:4f1f86dc5b5eb5e2a0e0468bcd145dbc73efcac99839c6ad6f8342ff9491d459"
+        "url_source": "wiki_receipt_path:4f1f86dc5b5eb5e2a0e0468bcd145dbc73efcac99839c6ad6f8342ff9491d459",
+        "rune_arm_essence_source": "6c428198ef2d69839cd60534ba7af3988a302a9317310de0e533a9e51da53fae"
     },
     {
         "affixes": [],
@@ -102790,15 +102727,14 @@
             }
         ],
         "crafting": [
-            "Essence Crafting: Rune Arm - Extra",
-            "Essence Crafting: Rune Arm - Prefix",
-            "Essence Crafting: Rune Arm - Suffix"
+            "Essence Crafting: Rune Arm - Extra"
         ],
         "name": "The Disciplinator",
         "pack": "The Vault of Night",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:0b245c7adcd5dde7f53c8974cc169dd92f6cd34f5c2fb044384fe3aa4046daba"
+        "url_source": "wiki_receipt_path:0b245c7adcd5dde7f53c8974cc169dd92f6cd34f5c2fb044384fe3aa4046daba",
+        "rune_arm_essence_source": "912e7ac479d5a2f30f583bca8d636eda4bed4250b2732d350a19bd054bc9adfd"
     },
     {
         "affixes": [
@@ -104577,15 +104513,14 @@
     {
         "affixes": [],
         "crafting": [
-            "Essence Crafting: Rune Arm - Extra",
-            "Essence Crafting: Rune Arm - Prefix",
-            "Essence Crafting: Rune Arm - Suffix"
+            "Essence Crafting: Rune Arm - Extra"
         ],
         "name": "The Pea Shooter",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:eeda4ca411ccbda0fc65c88d5c59aff6bc6c04d8759da39c94114e80932b8d66"
+        "url_source": "wiki_receipt_path:eeda4ca411ccbda0fc65c88d5c59aff6bc6c04d8759da39c94114e80932b8d66",
+        "rune_arm_essence_source": "91ef7d68e1e78840ec5d7a657adbf3d8aa71db0c62c3e78cfa18e9a28c1c5cf2"
     },
     {
         "affixes": [],
@@ -105186,16 +105121,12 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Essence Crafting: Rune Arm - Extra",
-            "Essence Crafting: Rune Arm - Prefix",
-            "Essence Crafting: Rune Arm - Suffix"
-        ],
         "name": "The Turmoil Within (level 13)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:f8014022c244999decf9cb60f09b8b497e83a43255cb5e10dda7d93db72952e6"
+        "url_source": "wiki_receipt_path:f8014022c244999decf9cb60f09b8b497e83a43255cb5e10dda7d93db72952e6",
+        "rune_arm_essence_source": "d9b6352bdb060a6eb8ff89f2354e8ef3ec6b53d8d07bd7932f1e1bfce85a885f"
     },
     {
         "affixes": [
@@ -105920,26 +105851,24 @@
     {
         "affixes": [],
         "crafting": [
-            "Essence Crafting: Rune Arm - Extra",
-            "Essence Crafting: Rune Arm - Prefix",
-            "Essence Crafting: Rune Arm - Suffix"
+            "Essence Crafting: Rune Arm - Extra"
         ],
         "name": "Thought Spike",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:836d9a844c639c372a7556daf72035f14b209d22ead089d1284304e6ba19a837"
+        "url_source": "wiki_receipt_path:836d9a844c639c372a7556daf72035f14b209d22ead089d1284304e6ba19a837",
+        "rune_arm_essence_source": "88650bbe2a7c7d0da1457e70d249aaa0d744215d9a5a176787f18b8350759807"
     },
     {
         "affixes": [],
         "crafting": [
-            "Essence Crafting: Rune Arm - Extra",
-            "Essence Crafting: Rune Arm - Prefix",
-            "Essence Crafting: Rune Arm - Suffix"
+            "Essence Crafting: Rune Arm - Extra"
         ],
         "name": "Thought Spike (starter)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:ad389f9c672309f361e779a23523abae8e53b223e0941c65e1ff0a1d9f373420"
+        "url_source": "wiki_receipt_path:ad389f9c672309f361e779a23523abae8e53b223e0941c65e1ff0a1d9f373420",
+        "rune_arm_essence_source": "d14604db5326faebfb200ffefd03872ddeb38884908c068aee1959e064ab3a56"
     },
     {
         "affixes": [],
@@ -106787,15 +106716,11 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Essence Crafting: Rune Arm - Extra",
-            "Essence Crafting: Rune Arm - Prefix",
-            "Essence Crafting: Rune Arm - Suffix"
-        ],
         "name": "Tira's Splendor",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:8631ea43a28111ed250696be940ffb9a6ab59c66659df6f75ab42b976a569ef0"
+        "url_source": "wiki_receipt_path:8631ea43a28111ed250696be940ffb9a6ab59c66659df6f75ab42b976a569ef0",
+        "rune_arm_essence_source": "c5a2ac74d9bc9dfb8ac8b4523d09d0f8d2ec1845324ed8edefad72548bfd826b"
     },
     {
         "affixes": [],
@@ -106810,16 +106735,12 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Essence Crafting: Rune Arm - Extra",
-            "Essence Crafting: Rune Arm - Prefix",
-            "Essence Crafting: Rune Arm - Suffix"
-        ],
         "name": "Titan's Fist",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:c99db09f689a0326222c00d376245d6e8773565125f519dd5a5241f33aac4c90"
+        "url_source": "wiki_receipt_path:c99db09f689a0326222c00d376245d6e8773565125f519dd5a5241f33aac4c90",
+        "rune_arm_essence_source": "68366c3d94d11ce133a5c76ad0903d7fedb9ce0dd3912a085db2d9d34cf708eb"
     },
     {
         "affixes": [
@@ -107180,16 +107101,12 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Essence Crafting: Rune Arm - Extra",
-            "Essence Crafting: Rune Arm - Prefix",
-            "Essence Crafting: Rune Arm - Suffix"
-        ],
         "name": "Toven's Hammer",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:c58ef600610451d30b2c18030b4a21add931ff776908e5fb872064ad3bc64a29"
+        "url_source": "wiki_receipt_path:c58ef600610451d30b2c18030b4a21add931ff776908e5fb872064ad3bc64a29",
+        "rune_arm_essence_source": "1c070dce0726a809596b79f8f85bd35ffcf9a755c05e7bfd17c1672afd31fb34"
     },
     {
         "affixes": [],
@@ -107675,16 +107592,12 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Essence Crafting: Rune Arm - Extra",
-            "Essence Crafting: Rune Arm - Prefix",
-            "Essence Crafting: Rune Arm - Suffix"
-        ],
         "name": "Trial by Fire",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:7dae65797b4378816b0837fac2fb6bb061eba4e4cdf28fe6ef512af5f4c16642"
+        "url_source": "wiki_receipt_path:7dae65797b4378816b0837fac2fb6bb061eba4e4cdf28fe6ef512af5f4c16642",
+        "rune_arm_essence_source": "a8d50582479b514157f4a9c066828efa323197318477998e025a252682d8cd17"
     },
     {
         "affixes": [],
