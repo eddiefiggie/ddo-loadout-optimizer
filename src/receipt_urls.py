@@ -68,6 +68,12 @@ def receipt_paths(directory, metadata):
     for row in rows("fixed_host_sockets"):
         if row["status"] in SOCKET_STATUSES and row["source_kind"] in ("item", "category"):
             add("fixed_host_sockets", row, row["category"], row["slot"], row["source_kind"], row["revision"])
+    weapon_revisions = {"Dwarven War Axes": "671067", "Bastard Swords": "670917",
+                        "Daggers": "671053", "Handwraps": "670930", "Long Swords": "671061",
+                        "Rapiers": "670919"}
+    for row in rows("weapon_category_url_rows"):
+        category = row["category"]
+        add("weapon_category_url_rows", row, category, "Weapon", "category", weapon_revisions[category])
     for table in ("trinket_identity_rows", "trinket_crafting_rows"):
         for row in rows(table):
             add(table, row, "Trinket items", "Trinket", "category", "353097")

@@ -4,8 +4,8 @@
         "name": "+1 Intimidating Dagger of Acid",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:%2B1_Intimidating_Dagger_of_Acid",
-        "affix_carrier_source": "numeric:29a837760847b1ed883b073ce187a1b75e7d475c77a8ac63e51816d2ff0c130d"
+        "affix_carrier_source": "numeric:29a837760847b1ed883b073ce187a1b75e7d475c77a8ac63e51816d2ff0c130d",
+        "url_source": "wiki_receipt_path:69997548af9e3ed8bce757d8290d674685c5f3d87051fbcd4130a569f9b408d5"
     },
     {
         "affixes": [
@@ -41,7 +41,7 @@
         "name": "+1 Starter Dagger",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:%2B1_Starter_Dagger"
+        "url_source": "wiki_receipt_path:2077c12aa0d2970bb928d0641d0a15d3ab296fa9c1abcfd1c7b5bd6d5ae9cfea"
     },
     {
         "affixes": [
@@ -123,7 +123,7 @@
         "name": "+1 Starter Handwraps",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:%2B1_Starter_Handwraps"
+        "url_source": "wiki_receipt_path:e712a3ba57a2b8ce710dff050b9817dcb40a6ae23f33d8b7ab4691b2c3eac28c"
     },
     {
         "affixes": [
@@ -277,7 +277,7 @@
         "name": "+1 Starter Longsword",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:%2B1_Starter_Longsword"
+        "url_source": "wiki_receipt_path:76874ac620e3fa0862c80a62c1fb7b066d81ee97f8d299646833485c5c6e4aba"
     },
     {
         "affixes": [
@@ -328,7 +328,7 @@
         "name": "+1 Starter Rapier",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:%2B1_Starter_Rapier"
+        "url_source": "wiki_receipt_path:dccb01319e9ce020f30137badd8768240427a55ebecf532134c3347b7c8d152e"
     },
     {
         "affixes": [
@@ -23400,7 +23400,7 @@
         "name": "Ember Longsword",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Ember_Longsword"
+        "url_source": "wiki_receipt_path:8e72deb6e084ae9cc6a480b537d51567c4a544cdd0fe57de8a21c008e9040f95"
     },
     {
         "affixes": [
@@ -23423,7 +23423,7 @@
         "name": "Ember Rapier",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Ember_Rapier"
+        "url_source": "wiki_receipt_path:dbcfe21dede4be15e32a51837e7b04467a509dd6dcb376f8d22cabc97d2981c9"
     },
     {
         "affixes": [
@@ -34957,8 +34957,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:First_Blood_(level_14)",
-        "affix_carrier_source": "numeric:56e85d30a1f3b6150124c0653580856971283e3e7a334fc25c55c6292c121ed7"
+        "affix_carrier_source": "numeric:56e85d30a1f3b6150124c0653580856971283e3e7a334fc25c55c6292c121ed7",
+        "url_source": "wiki_receipt_path:6b867f1b898627c99d58e6d6e7e82c4827d82e1aede82c87ec477c2e9d722ea3"
     },
     {
         "affixes": [],
@@ -34966,8 +34966,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:First_Blood_(level_15)",
-        "affix_carrier_source": "numeric:69db28d19e77427ce45012e5eacdc60400afd599c39d16b2419ac29fd2049f46"
+        "affix_carrier_source": "numeric:69db28d19e77427ce45012e5eacdc60400afd599c39d16b2419ac29fd2049f46",
+        "url_source": "wiki_receipt_path:89c60dd5136d25bf3b1305768026e426eae262e4866f615b5e4dbd47290b3d56"
     },
     {
         "affixes": [],
@@ -34975,8 +34975,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:First_Blood_(level_16)",
-        "affix_carrier_source": "numeric:a50044a1506a75aa9710a581267339465e17f0bf70eae2df56046b073f065083"
+        "affix_carrier_source": "numeric:a50044a1506a75aa9710a581267339465e17f0bf70eae2df56046b073f065083",
+        "url_source": "wiki_receipt_path:93458543f069f91d3535e3eff216f9b9c4432e05c491d1eeebaad7558fdf6108"
     },
     {
         "affixes": [],
@@ -34984,8 +34984,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:First_Blood_(level_25)",
-        "affix_carrier_source": "numeric:588bb3d53e2ab1835d4f97ecdf569f4b734dbc15186fa3dacf2e1a2ea5317b04"
+        "affix_carrier_source": "numeric:588bb3d53e2ab1835d4f97ecdf569f4b734dbc15186fa3dacf2e1a2ea5317b04",
+        "url_source": "wiki_receipt_path:cc36a090079300614508abd4439585ccf8d97d6afbaa748810559a07afa1f229"
     },
     {
         "affixes": [],
@@ -34993,8 +34993,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:First_Blood_(level_26)",
-        "affix_carrier_source": "numeric:de19b275b339930baf03541c30617c6da11b4971c67fefeb9e14c5d21bdf3676"
+        "affix_carrier_source": "numeric:de19b275b339930baf03541c30617c6da11b4971c67fefeb9e14c5d21bdf3676",
+        "url_source": "wiki_receipt_path:7be1ace4fbd0513f11e06a9084766b50c05234c2f5c70cc3bb3c19fcc5e8118f"
     },
     {
         "affixes": [],
@@ -35002,8 +35002,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:First_Blood_(level_27)",
-        "affix_carrier_source": "numeric:af48178f763bb742c392979a80f8297dc65d09397973458e1fd2f8586035a0e2"
+        "affix_carrier_source": "numeric:af48178f763bb742c392979a80f8297dc65d09397973458e1fd2f8586035a0e2",
+        "url_source": "wiki_receipt_path:d83f15fff17cb28ce49adcccc2c72e818afedd4fda45a30b715417105fae754f"
     },
     {
         "affixes": [
@@ -35635,7 +35635,7 @@
         "name": "Flamedagger",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Flamedagger"
+        "url_source": "wiki_receipt_path:7721f012a5ce721e8bb5404f5eea7386b5d74e829cb06ded42be82315cdc3c13"
     },
     {
         "affixes": [],
@@ -72174,7 +72174,7 @@
         "name": "Lhorne's Blade",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Lhorne%27s_Blade"
+        "url_source": "wiki_receipt_path:aa4884f57d837e78219d01c48c6cfc695e196520af5924b11e0b58cb25c3971b"
     },
     {
         "affixes": [],
@@ -76140,7 +76140,7 @@
         "name": "Min's Handwraps",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Min%27s_Handwraps"
+        "url_source": "wiki_receipt_path:0270e82422409bf8e63ca471a1635d2ee578d857d4c30d1c3f86fbce4617ab38"
     },
     {
         "affixes": [],
@@ -76154,8 +76154,8 @@
         "affixes": [],
         "name": "Mindcleaver (level 1)",
         "structure_source": "wiki",
-        "url": "/page/Item:Mindcleaver_(level_1)",
-        "affix_carrier_source": "numeric:9e4ab9899d4ff565874b6d17950b29fb655eeff7f51868c6cd1d1e782e82fa9d"
+        "affix_carrier_source": "numeric:9e4ab9899d4ff565874b6d17950b29fb655eeff7f51868c6cd1d1e782e82fa9d",
+        "url_source": "wiki_receipt_path:79a8fdaa637148ba43a85eae38e308688432481bb7de9c9af9a48eaf51885d86"
     },
     {
         "affixes": [],
@@ -76196,8 +76196,8 @@
         "affixes": [],
         "name": "Mindcleaver (level 5)",
         "structure_source": "wiki",
-        "url": "/page/Item:Mindcleaver_(level_5)",
-        "affix_carrier_source": "numeric:e1ed3557061c1696871060061ddd8adec1f6ce3ae989ff1890e53d268875d227"
+        "affix_carrier_source": "numeric:e1ed3557061c1696871060061ddd8adec1f6ce3ae989ff1890e53d268875d227",
+        "url_source": "wiki_receipt_path:6cc1477cbc44a4d05a0e1dddee246888da1bf36a8e4c748b151c5234cb1b0cda"
     },
     {
         "affixes": [],
@@ -78829,8 +78829,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Nicked_Longsword",
-        "affix_carrier_source": "numeric:e38b0f2b3ec159e7d2ebe2616c215da8d2871ab5aadccb8d55b86ed3e14c48c1"
+        "affix_carrier_source": "numeric:e38b0f2b3ec159e7d2ebe2616c215da8d2871ab5aadccb8d55b86ed3e14c48c1",
+        "url_source": "wiki_receipt_path:818f6c5dfe5f5858ff4a0b9a1c1b87fdbddc70a0837575c577a68b60d406d29b"
     },
     {
         "affixes": [],
@@ -83254,7 +83254,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Prison_Break_(level_14)"
+        "url_source": "wiki_receipt_path:d7ac8e4183cc588d31fbfef7e0cee491ff24a6284b32d3beb1751d3515a3f8db"
     },
     {
         "affixes": [
@@ -83276,7 +83276,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Prison_Break_(level_15)"
+        "url_source": "wiki_receipt_path:77067e914cac498713be83b8731e9ec1ba4111caa3fe0838748c7e68fefba2cb"
     },
     {
         "affixes": [
@@ -83298,7 +83298,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Prison_Break_(level_16)"
+        "url_source": "wiki_receipt_path:6b496a0933512080a489a582c368825c613224e6b5f9d6a045e21d44640533f3"
     },
     {
         "affixes": [
@@ -83320,7 +83320,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Prison_Break_(level_25)"
+        "url_source": "wiki_receipt_path:3de332365f20f400d6395a1d6e22389934801ebb133d15abb8a956d2ab411f5b"
     },
     {
         "affixes": [
@@ -83342,7 +83342,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Prison_Break_(level_26)"
+        "url_source": "wiki_receipt_path:179f3c1b2a3123d67c8b2d86505012450f503a3c55a51bce55ed901801b69b54"
     },
     {
         "affixes": [
@@ -88483,7 +88483,7 @@
         "name": "Rusty Longsword",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Rusty_Longsword"
+        "url_source": "wiki_receipt_path:0241a043bdcefd4c997e7a70ef1a8840280cf09565e4a7ef0a99e9e7cb832ed6"
     },
     {
         "affixes": [
@@ -88496,7 +88496,7 @@
         "name": "Rusty Rapier",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Rusty_Rapier"
+        "url_source": "wiki_receipt_path:0c7b3705d86eba899086302216e1b1b8f6634f5e221e8330503c5289612f8124"
     },
     {
         "affixes": [],
@@ -88576,7 +88576,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Sacrificial_Dagger"
+        "url_source": "wiki_receipt_path:a1216f84bab70a24c777b4c33e74a228292c5c0b9289cef9f9ec639c77558417"
     },
     {
         "affixes": [
@@ -95444,8 +95444,8 @@
         "name": "Spectral Dagger (level 4)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Spectral_Dagger_(level_4)",
-        "affix_carrier_source": "numeric:98b726a012590ee69fbd986d021d8ce184291effb352e601e133a9293b2b4e3f"
+        "affix_carrier_source": "numeric:98b726a012590ee69fbd986d021d8ce184291effb352e601e133a9293b2b4e3f",
+        "url_source": "wiki_receipt_path:87425c19138ae57987873803021c6df8309799252972b8d371347a72b8edda2b"
     },
     {
         "affixes": [],
@@ -103768,7 +103768,7 @@
         "name": "Thera's Rapier",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Thera%27s_Rapier"
+        "url_source": "wiki_receipt_path:e4b1fce687294e792359fa26bb3adfbffa58f3eab7614940294145f428590b27"
     },
     {
         "affixes": [],
@@ -105078,7 +105078,7 @@
         "pack": "Reaver's Reach",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Toothpick"
+        "url_source": "wiki_receipt_path:da139e0747c0451a8b59f09bf9740b811a0fb992fc1f4b7617f6222f5649001d"
     },
     {
         "affixes": [
@@ -109073,16 +109073,16 @@
         "name": "Wraps of Endless Light (level 12)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Wraps_of_Endless_Light_(level_12)",
-        "affix_carrier_source": "numeric:fd78c0118e40aefd98122c3226a13d40b461c676409a1db503084267388abcc3"
+        "affix_carrier_source": "numeric:fd78c0118e40aefd98122c3226a13d40b461c676409a1db503084267388abcc3",
+        "url_source": "wiki_receipt_path:9a209be7b06b7e77dae194f903bb415033cdc0257374c3d3a70749fd72c98c44"
     },
     {
         "affixes": [],
         "name": "Wraps of Endless Light (level 16)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Wraps_of_Endless_Light_(level_16)",
-        "affix_carrier_source": "numeric:cfe760d049b6cb036b516f94cac305649a4a716b8636c68dec81e23d683f467b"
+        "affix_carrier_source": "numeric:cfe760d049b6cb036b516f94cac305649a4a716b8636c68dec81e23d683f467b",
+        "url_source": "wiki_receipt_path:cf25f7685899c2622d86c785b7b4a16e00bbed4dd917f6b7ea80f2d73e1c82fd"
     },
     {
         "affixes": [],
