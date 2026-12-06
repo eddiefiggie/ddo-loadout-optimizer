@@ -5520,6 +5520,68 @@
         1,
         2
       ]
+    },
+    "Epic Death's Rampart": {
+      "name": "Epic Death's Rampart",
+      "url": "/page/Item:Epic_Death%27s_Rampart",
+      "ml": 27,
+      "printed_ml": "27",
+      "type": "Heavy armor",
+      "slot": "Armor",
+      "category_revision": 535846,
+      "item_revision": 684797,
+      "lines": [
+        "Nightshield — 1 Charges",
+        "+11 Enhancement Bonus",
+        "Insightful Spell Save +1",
+        "Elemental Resistance +30",
+        "Competence Elemental Resistance - 10",
+        "Insightful Will Save +2",
+        "Insightful Fortitude Save +2"
+      ],
+      "positions": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "printed_positions": [
+        1,
+        2,
+        5,
+        6
+      ]
+    },
+    "Epic Chain of Conviction": {
+      "name": "Epic Chain of Conviction",
+      "url": "/page/Item:Epic_Chain_of_Conviction",
+      "ml": 27,
+      "printed_ml": "27",
+      "type": "Medium armor",
+      "slot": "Armor",
+      "category_revision": 412492,
+      "item_revision": 684804,
+      "lines": [
+        "Nightshield — 1 Charges",
+        "+11 Enhancement Bonus",
+        "Insightful Spell Save +1",
+        "Elemental Resistance +30",
+        "Competence Elemental Resistance - 10",
+        "Insightful Will Save +2",
+        "Insightful Fortitude Save +2"
+      ],
+      "positions": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "printed_positions": [
+        1,
+        2,
+        5,
+        6
+      ]
     }
   }
 }

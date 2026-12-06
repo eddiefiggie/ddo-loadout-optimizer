@@ -376,9 +376,20 @@ def _verify_inserted_effect_coordinates(row, grants):
         anchor, literal = 0, "Nightshield — 5 Charges"
         exported, printed = [0, 1], [1, 2]
         channels = [("Negative Spell Power", "Equipment"), ("Negative Lore", "Equipment")]
+    elif ml == 27 and row["type"] in ("Heavy armor", "Medium armor"):
+        name = "Epic Death's Rampart" if row["type"] == "Heavy armor" else "Epic Chain of Conviction"
+        slot = "Armor"
+        filename = "fixed_activated_effects.csv"
+        expected = dict(effect="Nightshield clicky", printed="Nightshield", position="0",
+                        uses_per_day="1", copies="1", bonus_type="Bool", slot=slot,
+                        item_revision=str(row["item_revision"]))
+        anchor, literal = 0, "Nightshield — 1 Charges"
+        exported, printed = [0, 1, 4, 5], [1, 2, 5, 6]
+        channels = [("Enhancement Bonus (Armor)", "Enhancement"), ("Spell Save", "Insight"),
+                    ("Will Save", "Insight"), ("Fortitude Save", "Insight")]
     else:
         raise ValueError("Unsupported inserted effect coordinates")
-    if (row["name"] != name or row["url"] != "/page/Item:" + name.replace(" ", "_")
+    if (row["name"] != name or row["url"] != "/page/Item:" + name.replace(" ", "_").replace("'", "%27")
             or row["slot"] != slot or row["positions"] != exported
             or row["printed_positions"] != printed or len(grants) <= exported[-1]
             or len(row["lines"]) <= printed[-1] or row["lines"][anchor] != literal
@@ -425,12 +436,15 @@ def ordered_numeric_carrier(item, receipt, row):
         if type(i) is not int or not offset <= i < len(grants) or source >= len(lines) or i-offset > len(output):
             raise ValueError(f"{name}: numeric position out of range")
         stat, bonus, value = grants[i]
+        raid_armor_enhancement = (row["type"] in ("Heavy armor", "Medium armor") and "printed_positions" in row
+                                and (source, i) == (1, 0) and lines[source] == "+11 Enhancement Bonus"
+                                and grants[i] == ["Enhancement Bonus (Armor)", "Enhancement", 11])
         wall_equipment_amp = (row["type"] == "Large shields" and "printed_positions" in row
                               and (source, i) == (4, 3) and lines[source] == "Equipment Healing Amplification +40"
                               and grants[i] == ["Healing Amplification", "Equipment", 40])
         if (lines.count(lines[source]) != 1 or sum(g[0] == stat for g in grants) != 1
                 or any(a.get("name") == stat for a in tail) or not (printed_numeric_matches(lines[source], grants[i])
-                        or wall_equipment_amp or _legacy_category_grant(row, source, i, grants[i]))):
+                        or raid_armor_enhancement or wall_equipment_amp or _legacy_category_grant(row, source, i, grants[i]))):
             raise ValueError(f"{name}: ambiguous numeric line or typed mismatch at {i}")
         output.insert(i-offset, dict(name=stat, type=bonus, value=fmt(stat, value, bonus)))
     first_token = None

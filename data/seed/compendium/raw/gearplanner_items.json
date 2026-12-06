@@ -23553,16 +23553,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+11"
-            },
-            {
-                "name": "Spell Save",
-                "type": "Insight",
-                "value": "1"
-            },
-            {
                 "name": "Elemental Resistance",
                 "type": "Enhancement",
                 "value": "30"
@@ -23571,23 +23561,14 @@
                 "name": "Elemental Resistance",
                 "type": "Competence",
                 "value": "10"
-            },
-            {
-                "name": "Will Save",
-                "type": "Insight",
-                "value": "2"
-            },
-            {
-                "name": "Fortitude Save",
-                "type": "Insight",
-                "value": "2"
             }
         ],
         "name": "Epic Chain of Conviction",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "upgrade_host_source": "492179aa9543563745328fb39189cec2583027dc0c436ce5ede69c927f49f7f0"
+        "upgrade_host_source": "492179aa9543563745328fb39189cec2583027dc0c436ce5ede69c927f49f7f0",
+        "affix_carrier_source": "partial:lines:94b037355db76484bf4bd945196c83fe66b542d1d2c5bac61ed5df532a856166"
     },
     {
         "affixes": [
@@ -24231,16 +24212,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+11"
-            },
-            {
-                "name": "Spell Save",
-                "type": "Insight",
-                "value": "1"
-            },
-            {
                 "name": "Elemental Resistance",
                 "type": "Enhancement",
                 "value": "30"
@@ -24249,23 +24220,14 @@
                 "name": "Elemental Resistance",
                 "type": "Competence",
                 "value": "10"
-            },
-            {
-                "name": "Will Save",
-                "type": "Insight",
-                "value": "2"
-            },
-            {
-                "name": "Fortitude Save",
-                "type": "Insight",
-                "value": "2"
             }
         ],
         "name": "Epic Death's Rampart",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "upgrade_host_source": "31350e4dabee9c3cd91d39f65a253a4585dc92270f66314de5d626d26d445efa"
+        "upgrade_host_source": "31350e4dabee9c3cd91d39f65a253a4585dc92270f66314de5d626d26d445efa",
+        "affix_carrier_source": "partial:lines:a4e1aa4640432d8a4d5117ea6af93b65c68a5f3dc524085a8073212ece0934e3"
     },
     {
         "affixes": [
