@@ -627,7 +627,9 @@ def activated_prefix_carrier(item, receipt, row):
                 or tail[2:3] != [dict(name="Spell Lore", type="Insight", value="5")]):
             raise ValueError(f"{name}: changed retained Lore rank")
         expected_coords.remove([4, 3, 4])
-    armor_sources = {"Legendary Smuggler's Gear": ("Haste Guard", "Haste Guard", 4, "Bool", "fixed_guard_procs.csv", 697802),
+    armor_sources = {"Gorgon Armor": ("Earthen Guard", "Earthen Guard", 3, "Bool", "fixed_guard_immunities.csv", 708380),
+                     "Legendary Gorgon Armor": ("Legendary Stone Guard", "Legendary Stone Guard", 3, "Bool", "fixed_guard_immunities.csv", 708430),
+                     "Legendary Smuggler's Gear": ("Haste Guard", "Haste Guard", 4, "Bool", "fixed_guard_procs.csv", 697802),
                      "Legendary Stinkpelt's Hide": ("Proof Against Poison", "11", 3, "Enhancement", "fixed_sensory_defense.csv", 527640)}
     if name in armor_sources:
         effect, value, pos, bonus, filename, revision = armor_sources[name]
@@ -637,7 +639,7 @@ def activated_prefix_carrier(item, receipt, row):
         expected = [row["url"], str(row["item_revision"]), row["type"], row["slot"], str(row["ml"]), str(pos),
                     value, bonus, str(revision), "1"]
         literal = value if bonus == "Bool" else f"{effect} +{value}"
-        if (len(anchors) != 1 or [anchors[0][key] for key in fields] != expected or lines[pos] != literal
+        if (len(anchors) != 1 or [anchors[0][key] for key in fields] != expected or lines[pos:pos+1] != [literal]
                 or any(a["name"] == effect for a in tail)):
             raise ValueError(f"{name}: changed intervening armor effect")
         expected_coords = [[i, i-1-int(i>pos), i-int(i>pos)] for i in range(2, len(lines)) if i != pos]

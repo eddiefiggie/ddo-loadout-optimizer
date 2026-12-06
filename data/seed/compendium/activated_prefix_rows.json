@@ -3156,7 +3156,9 @@
       "lines": [
         "Gorgon Breath — 3 Charges",
         "+5 Enhancement Bonus",
-        "Constitution +5"
+        "Constitution +5",
+        "Earthen Guard",
+        "Natural Armor +5"
       ],
       "activation": "Gorgon Breath — 3 Charges",
       "coordinates": [
@@ -3164,6 +3166,11 @@
           2,
           1,
           2
+        ],
+        [
+          4,
+          2,
+          3
         ]
       ]
     },
@@ -3178,7 +3185,9 @@
       "lines": [
         "Gorgon Breath — 3 Charges",
         "+15 Enhancement Bonus",
-        "Constitution +14"
+        "Constitution +14",
+        "Legendary Stone Guard",
+        "Natural Armor +14"
       ],
       "activation": "Gorgon Breath — 3 Charges",
       "coordinates": [
@@ -3186,6 +3195,11 @@
           2,
           1,
           2
+        ],
+        [
+          4,
+          2,
+          3
         ]
       ]
     }

@@ -35456,11 +35456,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+5"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Natural",
-                "value": "5"
             }
         ],
         "name": "Gorgon Armor",
@@ -35468,7 +35463,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:activated:b567b971d0e37bae8614e59442e1e522f50e2ee1e408da43d21b8f941e89dc7a"
+        "affix_carrier_source": "partial:item:activated:266e4ba900363863bf8aafe6ea49703db45aa1284c4171c6e3a30699aba56f2e"
     },
     {
         "affixes": [
@@ -52596,11 +52591,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Natural",
-                "value": "14"
             }
         ],
         "name": "Legendary Gorgon Armor",
@@ -52608,7 +52598,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:activated:4566fc198f19d5f92519b719f4d19682d1aefd3336c51ace10f668ffd2bc837c"
+        "affix_carrier_source": "partial:item:activated:053ed9196b0ac8a9fc106a053ec34115b7d4afd4f6972ebb6220b1f3aed2fb25"
     },
     {
         "affixes": [
