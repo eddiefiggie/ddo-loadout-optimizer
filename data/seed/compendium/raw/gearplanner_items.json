@@ -5702,16 +5702,13 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
         "name": "Auspicious Bracers",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:9737747d92d4aa8f5bd474159e292e6606fffb2d7f6f92d9c70cbec3bd557855"
+        "url_source": "wiki_receipt_path:9737747d92d4aa8f5bd474159e292e6606fffb2d7f6f92d9c70cbec3bd557855",
+        "wrist_prefix_source": "2e95ebd91999a391c98a6c1b06889789522b9875eb2de7966b3a096ae7480c21"
     },
     {
         "affixes": [
@@ -5781,7 +5778,7 @@
         "name": "Axe Bane",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Axe_Bane"
+        "url_source": "wiki_receipt_path:c5770384923032b80f0d346c3bea2d1199f77e17fcdf5dce10d7556b7a54c326"
     },
     {
         "affixes": [
@@ -10232,7 +10229,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Berserker_Bracers"
+        "url_source": "wiki_receipt_path:5f5cebe559e32f9f6bebedac61cd4067706e66ce9a2a1b34da12f6d8a067e3b6"
     },
     {
         "affixes": [
@@ -12188,16 +12185,13 @@
                 "value": "65"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
         "name": "Bodysnatcher's Bracers",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:429a7fc2673cf45ea938e4d1bb45ea980bd649cb8a96d238e786e00f74898eef"
+        "url_source": "wiki_receipt_path:429a7fc2673cf45ea938e4d1bb45ea980bd649cb8a96d238e786e00f74898eef",
+        "wrist_prefix_source": "fb8b98a0c596147fe692320a69c4a68d0d630fa89a64b6c0a36d7c6bb33bb7e8"
     },
     {
         "affixes": [
@@ -13498,7 +13492,7 @@
         "name": "Bracers of Assistance",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Bracers_of_Assistance"
+        "url_source": "wiki_receipt_path:c266512e87d740c58848951f1b4c5dc0211a2f5af789b480c3f07d21c75cc39d"
     },
     {
         "affixes": [
@@ -13518,15 +13512,13 @@
                 "value": "9"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Quality Ability Score"
-        ],
         "name": "Bracers of Baphomet",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:9bef14ba4c23f7036b5b2158b9aa0583c863c955eae47e7eeed51dd819f87391"
+        "url_source": "wiki_receipt_path:9bef14ba4c23f7036b5b2158b9aa0583c863c955eae47e7eeed51dd819f87391",
+        "wrist_prefix_source": "69984ba76203c4d5ae75ae79f82fa9bbd7e2e970181a3a47a99150bd62181ad0"
     },
     {
         "affixes": [
@@ -13652,7 +13644,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Bracers_of_Twisting_Shade_(level_16)"
+        "url_source": "wiki_receipt_path:88540f287538b9ec87d54ad3f351d3f2ff1530f6cf7ea5ba9615a64cddef9418"
     },
     {
         "affixes": [
@@ -13686,7 +13678,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Bracers_of_Twisting_Shade_(level_17)"
+        "url_source": "wiki_receipt_path:0c6b13f077d7f9eb32df7ef4e7e5389c530dc72103430cc7ec7107102e2788f4"
     },
     {
         "affixes": [
@@ -13720,7 +13712,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Bracers_of_Twisting_Shade_(level_18)"
+        "url_source": "wiki_receipt_path:38a1278c09a81b860cd24754c28e6268619ff9ec5bd17a7c2a494c09cf58e0b1"
     },
     {
         "affixes": [
@@ -13754,7 +13746,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Bracers_of_Twisting_Shade_(level_23)"
+        "url_source": "wiki_receipt_path:8d4b9a996d279dd6f06ea043c0a36edb396079f30d625bcd2998e90f40d7544f"
     },
     {
         "affixes": [
@@ -13788,7 +13780,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Bracers_of_Twisting_Shade_(level_24)"
+        "url_source": "wiki_receipt_path:e920e8040d5202cee65fbedb8d320acc56b5e1cc23f28b8803a13d17f99f37bb"
     },
     {
         "affixes": [
@@ -13822,21 +13814,21 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Bracers_of_Twisting_Shade_(level_25)"
+        "url_source": "wiki_receipt_path:0d592db914d19eff90d57e3dba27c5949c8a6cc4f72b9fd244d0a6653d9b3d65"
     },
     {
         "affixes": [],
         "name": "Bracers of Wind (level 11)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Bracers_of_Wind_(level_11)"
+        "url_source": "wiki_receipt_path:0decf65c4d1ff6f36b87afc1ab83ad79b03f0869ca612fc5daef20f6c55363c4"
     },
     {
         "affixes": [],
         "name": "Bracers of Wind (level 15)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Bracers_of_Wind_(level_15)"
+        "url_source": "wiki_receipt_path:a780f8ec8b249789c44b54c87eb94d4619dbba4d8aca3b287bff6d66bb61f1d8"
     },
     {
         "affixes": [
@@ -13859,14 +13851,14 @@
         "name": "Bracers of Wind (level 3)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Bracers_of_Wind_(level_3)"
+        "url_source": "wiki_receipt_path:14ce49bb95137a891ff491f357286d23c2dca6dfbf636bab2e3b74988fd0564b"
     },
     {
         "affixes": [],
         "name": "Bracers of Wind (level 7)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Bracers_of_Wind_(level_7)"
+        "url_source": "wiki_receipt_path:6cb52897d21f4c9bf10ceb1ac318a444d2bc33ed22d54d29cebb8d5b2f955dbb"
     },
     {
         "affixes": [
@@ -14145,15 +14137,13 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
         "name": "Bracers of the Spider Queen",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:1fdb9d93f178115a766d0e96685903edacc0845a6b37894fca4d145634665ce5"
+        "url_source": "wiki_receipt_path:1fdb9d93f178115a766d0e96685903edacc0845a6b37894fca4d145634665ce5",
+        "wrist_prefix_source": "39d89f8d1e03b91a8908b1a29c2b962abb68965f7ed99b8bbd461b2f34e7862d"
     },
     {
         "affixes": [
@@ -14182,7 +14172,7 @@
         "pack": "Menace of the Underdark",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Bracers_of_the_Sun_Soul"
+        "url_source": "wiki_receipt_path:289bbdf5191cb30fe8f5fb6f3024c05e9260deed99428099389e8bf0c1074c14"
     },
     {
         "affixes": [],
@@ -27240,7 +27230,7 @@
         "name": "Creation Forge Vambraces",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Creation_Forge_Vambraces"
+        "url_source": "wiki_receipt_path:6830d5c028026b19a27d4b4abd4775a65638cb49e8761dde2e53a5ccf4ed8e16"
     },
     {
         "affixes": [
@@ -31291,7 +31281,7 @@
         "name": "Defensive Wrists",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Defensive_Wrists"
+        "url_source": "wiki_receipt_path:c57957822ad55376d8df78b7f1851315b96732f0f0e197eaf1cd7cc76aace3e4"
     },
     {
         "affixes": [
@@ -44903,7 +44893,7 @@
         "name": "Epic Bracers of Wind",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Epic_Bracers_of_Wind"
+        "url_source": "wiki_receipt_path:d2ff40c7753f10bb37c5f948f77db28d8391914a5d95341d392b5f6525262196"
     },
     {
         "affixes": [
@@ -51770,7 +51760,7 @@
         "name": "Epic Inferno Bracers",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Epic_Inferno_Bracers"
+        "url_source": "wiki_receipt_path:42235a688d827c5b889bce7286c3bd6385d190472e6f5b57b80183543e8b618f"
     },
     {
         "affixes": [
@@ -62242,7 +62232,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Fabricator%27s_Bracers"
+        "url_source": "wiki_receipt_path:08d3022206707b9c1d345e5b4e9649b97e1e8a6acdc30c6804afacb1e379c398"
     },
     {
         "affixes": [
@@ -70351,16 +70341,13 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
         "name": "Ghastly Guards",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "wrist_prefix_source": "a280beae1625103864c2fa9617bd7198490baac4fd61709be57e990e41b7ef82"
     },
     {
         "affixes": [
@@ -73732,15 +73719,13 @@
                 "value": "21"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Quality Ability Score"
-        ],
         "name": "Goristro-Hide Bracers",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:834d9bb4db4a026e4aba6602ba81ede4fa1e59a4e090029cd8b890eedde713cd"
+        "url_source": "wiki_receipt_path:834d9bb4db4a026e4aba6602ba81ede4fa1e59a4e090029cd8b890eedde713cd",
+        "wrist_prefix_source": "88acddd859a8ec79e6b67a8dc38df94a67723cc796924091fc81db4b2bf2b81e"
     },
     {
         "affixes": [
@@ -76584,7 +76569,7 @@
         "name": "Grim Greaves",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Grim_Greaves"
+        "url_source": "wiki_receipt_path:b0c7c3379265bf6d0f2ccfbba3d51eaf8b4b77bf6d8d0a97fc22e7f6e67ebe49"
     },
     {
         "affixes": [
@@ -80032,7 +80017,7 @@
         "name": "Hidden Armlets",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Hidden_Armlets"
+        "url_source": "wiki_receipt_path:b4917fc000e0e7b27a55c65c68096acfc246cb4b4061bf036e44d17e444bc1b5"
     },
     {
         "affixes": [
@@ -82665,7 +82650,7 @@
         "name": "Ingenious Bracers",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Ingenious_Bracers"
+        "url_source": "wiki_receipt_path:a62418ce19c0f4ac1a8da0cfaa8b59b39e83868a8db21ebeb92554550c3cc006"
     },
     {
         "affixes": [
@@ -85275,7 +85260,7 @@
         "name": "Knight's Vambraces",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Knight%27s_Vambraces"
+        "url_source": "wiki_receipt_path:827885978e08677d36acc047a06781d5aae5058ac4593b29bc2a4e4a0f4521a6"
     },
     {
         "affixes": [
@@ -87433,15 +87418,13 @@
                 "value": "11"
             }
         ],
-        "crafting": [
-            "Scale (Accessory)"
-        ],
         "name": "Legendary Admiral's Wristwatch",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "wrist_prefix_source": "4f36f349b7db35c623f85fc5ec73c12958e182d05f7fb398256d3b609459e245"
     },
     {
         "affixes": [
@@ -88635,16 +88618,13 @@
                 "value": "22"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
         "name": "Legendary Auspicious Bracers",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:0ab1395997966fe637c16d3c9f727393ccab07595342811a74fa133edd1ef22d"
+        "url_source": "wiki_receipt_path:0ab1395997966fe637c16d3c9f727393ccab07595342811a74fa133edd1ef22d",
+        "wrist_prefix_source": "0cd79cbe52333b4c6ae2746f52bae269011da74f13ddad67d62092af72b8ac9d"
     },
     {
         "affixes": [
@@ -90872,16 +90852,13 @@
                 "value": "285"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
         "name": "Legendary Bodysnatcher's Bracers",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:75c5b655958118039ca32abdf8020acc4edaf16a08dd4107e56075ff44284713"
+        "url_source": "wiki_receipt_path:75c5b655958118039ca32abdf8020acc4edaf16a08dd4107e56075ff44284713",
+        "wrist_prefix_source": "387475143462999ab521913d0e3b9f7b2fd9f4f5faead5442508e18565ef74b9"
     },
     {
         "affixes": [
@@ -91601,15 +91578,13 @@
                 "value": "24"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Quality Ability Score"
-        ],
         "name": "Legendary Bracers of Baphomet",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:e549c4fff77d36c40149d4c1c0cc7a3909dbd606262a75a6669de9b83610db31"
+        "url_source": "wiki_receipt_path:e549c4fff77d36c40149d4c1c0cc7a3909dbd606262a75a6669de9b83610db31",
+        "wrist_prefix_source": "a19c0a42635aeea443cb22aa8db5ec3ae9c7fc203b94872ab48485340a4639a5"
     },
     {
         "affixes": [
@@ -91853,15 +91828,13 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
         "name": "Legendary Bracers of the Spider Queen",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:1086d1f6d5de59c528fd5d88a65c3bc2ff70af2cbef8727fcd625a68376555ff"
+        "url_source": "wiki_receipt_path:1086d1f6d5de59c528fd5d88a65c3bc2ff70af2cbef8727fcd625a68376555ff",
+        "wrist_prefix_source": "6a09ceb0dcfb07631e886e26f898439e889881339f2e09c4fabd16c6cd960a17"
     },
     {
         "affixes": [],
@@ -92395,15 +92368,13 @@
                 "value": "149"
             }
         ],
-        "crafting": [
-            "Scale (Accessory)"
-        ],
         "name": "Legendary Bronzed Bracers",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "wrist_prefix_source": "0b3e32ad4a36ce72451642b3eec4a64f337cf34bc6848c01d3fe0c3b926f5539"
     },
     {
         "affixes": [
@@ -110605,16 +110576,13 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
         "name": "Legendary Ghastly Guards",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "wrist_prefix_source": "d30706d636e6469f339aacdca353efe1c3a4683ccfac841be840e6c5d2ce4304"
     },
     {
         "affixes": [
@@ -111856,15 +111824,13 @@
                 "value": "39"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Quality Ability Score"
-        ],
         "name": "Legendary Goristro-Hide Bracers",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:5690553cf803c88b2f39ae0ac503f6d19c3c3724b3ab85aca81e53e3f7f4e22f"
+        "url_source": "wiki_receipt_path:5690553cf803c88b2f39ae0ac503f6d19c3c3724b3ab85aca81e53e3f7f4e22f",
+        "wrist_prefix_source": "0e3374320674cbabffbbf2eb12cc95534bd1c6d6baa0f67c136adcf072e3d46b"
     },
     {
         "affixes": [
@@ -117743,15 +117709,13 @@
                 "value": "47"
             }
         ],
-        "crafting": [
-            "Scale (Accessory)"
-        ],
         "name": "Legendary Kopru Bracers",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "wrist_prefix_source": "fd8019653dee511045cdabb4ef1b7621d24538e17590e283d1f4adfabe876a26"
     },
     {
         "affixes": [
@@ -120164,15 +120128,13 @@
                 "value": "9"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Spell Focus"
-        ],
         "name": "Legendary Mad Angels' Manacles",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "wrist_prefix_source": "760f31576756befb8a9ab925462eca074029721cc0b6d61fed9f68fc0d4c9e1d"
     },
     {
         "affixes": [
@@ -129841,7 +129803,7 @@
         "quest_source": "wiki",
         "slavers_blank_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Legendary_Shackles"
+        "url_source": "wiki_receipt_path:e798c8f65969692125117ad728394f908d52d211e58d018976e33b169eb89cbe"
     },
     {
         "affixes": [
@@ -136065,16 +136027,13 @@
                 "value": "13"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
         "name": "Legendary Surreptitious Shackles",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:d9fdfb94d4b4a2854beb2bf3e3206d233a2cdab08213bdbb629fc9fed98ce421"
+        "url_source": "wiki_receipt_path:d9fdfb94d4b4a2854beb2bf3e3206d233a2cdab08213bdbb629fc9fed98ce421",
+        "wrist_prefix_source": "04d95bc13680496eb3a57cf0e1beb71e8279c86344488f27c83b9ffc58ec213c"
     },
     {
         "affixes": [
@@ -142288,18 +142247,14 @@
                 "value": "57"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Miserable (Accessory)"
-        ],
         "name": "Legendary Wintery Wrappings",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:b87490756765a8044876ed9ce768452596441b2bcc0ae13fb6a6d20d53903f4f"
+        "url_source": "wiki_receipt_path:b87490756765a8044876ed9ce768452596441b2bcc0ae13fb6a6d20d53903f4f",
+        "wrist_prefix_source": "d963b97a122feb9b9c11faa2033a57cc4870332d0a1d449bf3fb35fdca95c9c7"
     },
     {
         "affixes": [
@@ -147154,15 +147109,13 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Spell Focus"
-        ],
         "name": "Mad Angels' Manacles",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "wrist_prefix_source": "ed86784e3b0a1ea666c46137de7e32ad3f57c4d5f986a266b1f97583ca65d542"
     },
     {
         "affixes": [
@@ -148724,7 +148677,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Manacles_of_Ceaseless_Toil_(level_12)"
+        "url_source": "wiki_receipt_path:ddc39fa2523a3129b416235f89b0b9dba8a4af33cbcb5f0aa7c2870021c701be"
     },
     {
         "affixes": [
@@ -148748,7 +148701,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Manacles_of_Ceaseless_Toil_(level_13)"
+        "url_source": "wiki_receipt_path:484d65e770ee2315380dd9a6e4d1f04773c7d4e97d7d576211136741d4ee8aaf"
     },
     {
         "affixes": [
@@ -148772,7 +148725,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Manacles_of_Ceaseless_Toil_(level_14)"
+        "url_source": "wiki_receipt_path:559d30ab4a32f0abaf047cfd0bb53d5f6386ad8af8ab4707ec17bb5eb7f1da00"
     },
     {
         "affixes": [
@@ -148795,7 +148748,7 @@
         "name": "Manacles of Ceaseless Toil (level 23)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Manacles_of_Ceaseless_Toil_(level_23)"
+        "url_source": "wiki_receipt_path:424df7fb1ea83146d8862045b53fbfaa50f2ed03baf27078023859b0810c2e4a"
     },
     {
         "affixes": [
@@ -148818,7 +148771,7 @@
         "name": "Manacles of Ceaseless Toil (level 24)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Manacles_of_Ceaseless_Toil_(level_24)"
+        "url_source": "wiki_receipt_path:3eba98dc3c43c9b7c7d275fa4e607cd9029b54f92824afc87e2f232bb70eea1b"
     },
     {
         "affixes": [
@@ -158453,7 +158406,7 @@
         "name": "Nimble Wrists",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Nimble_Wrists"
+        "url_source": "wiki_receipt_path:3da4361df4acaf582f8f5c583ee45d942d9aeb54de3ba1009390776a1df67484"
     },
     {
         "affixes": [
@@ -171046,7 +170999,7 @@
         "name": "Ringed Bracer",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Ringed_Bracer"
+        "url_source": "wiki_receipt_path:200ed776cb0e026e0af036bd06670c60ea3fee711fe63bc977b3032a3b28fa13"
     },
     {
         "affixes": [
@@ -173841,7 +173794,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Sage%27s_Cuffs_(level_15)"
+        "url_source": "wiki_receipt_path:0ef07d27536cecaf1555bdaa78c1c86f2a2c854fe0b3ab32cb1c9ed81e8574a3"
     },
     {
         "affixes": [
@@ -173860,7 +173813,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Sage%27s_Cuffs_(level_26)"
+        "url_source": "wiki_receipt_path:2c613fe23ecf07f1b6864bb400ab4af724980fdbf7c6584b1b304ed3aa291dd7"
     },
     {
         "affixes": [
@@ -176176,7 +176129,7 @@
         "name": "Scoundrel's Bracers",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Scoundrel%27s_Bracers"
+        "url_source": "wiki_receipt_path:dc8f792f7b2a7564ccdc66408576e714566244b823c18873a02f07c53e5d81eb"
     },
     {
         "affixes": [
@@ -177263,7 +177216,7 @@
         "quest_source": "wiki",
         "slavers_blank_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Shackles"
+        "url_source": "wiki_receipt_path:92e58b3dad7095c1cb0577e4ec1c0e05f2d0c2eb6066000e8e0445bc572dd800"
     },
     {
         "affixes": [
@@ -184491,7 +184444,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Skirmisher%27s_Bracers_(level_15)"
+        "url_source": "wiki_receipt_path:4a718ecb2ebcc36136f9545a4f74395286b441bfeb1039eea794fca9be95f0c7"
     },
     {
         "affixes": [
@@ -184510,7 +184463,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Skirmisher%27s_Bracers_(level_26)"
+        "url_source": "wiki_receipt_path:7aed8f2415a6d464aeb9fd457bbedf01d7cd9ee04b1639ee8dfcd45533140d91"
     },
     {
         "affixes": [
@@ -186384,7 +186337,7 @@
         "name": "Spear Bane",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Spear_Bane"
+        "url_source": "wiki_receipt_path:5c429a29993baa8cbc59cce8315488aeae8b480e69c473126ba775a536cafd40"
     },
     {
         "affixes": [
@@ -190215,7 +190168,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Steady_Handed_Armbands_(level_12)"
+        "url_source": "wiki_receipt_path:610ed79cb0d5f350fffb7ec34ff9e5aeda12bdc35ff6397e3ba2e53b0331972f"
     },
     {
         "affixes": [
@@ -192247,16 +192200,13 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
         "name": "Surreptitious Shackles",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:6e5329c86b195b449a9e14ec00a3b4f7bc0bcaef61477ae6cb9c3d2614e2e37f"
+        "url_source": "wiki_receipt_path:6e5329c86b195b449a9e14ec00a3b4f7bc0bcaef61477ae6cb9c3d2614e2e37f",
+        "wrist_prefix_source": "1ad99c35b4f1dd4ddb30e08bf011efe05847554f9dbc2e3c8a99569a2380013f"
     },
     {
         "affixes": [
@@ -195670,7 +195620,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Thaarak_Bracelet"
+        "url_source": "wiki_receipt_path:451448af13f0901c25d792f5de82880ab32263b13aca3ef6642a3d621b290741"
     },
     {
         "affixes": [
@@ -199615,17 +199565,13 @@
     {
         "affixes": [],
         "artifact_source": "wiki",
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Miserable (Accessory)"
-        ],
         "name": "The Life for the Lifeless",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "wrist_prefix_source": "9f5c646814f625980a4dc2076b6b7ab7f6d7eaadc840f610ada41fa1da2a11a3"
     },
     {
         "affixes": [
@@ -201924,18 +201870,13 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Miserable (Accessory)",
-            "Woeful (Accessory)"
-        ],
         "name": "The Wicked Spines",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:4633ce774ee9cbf5e5e91c9f0ffcb86b6a206a4dedaaf39a8c2d8d3c0d382584"
+        "url_source": "wiki_receipt_path:4633ce774ee9cbf5e5e91c9f0ffcb86b6a206a4dedaaf39a8c2d8d3c0d382584",
+        "wrist_prefix_source": "319215889695416e009aa22deb0c004a91d68bdb71e5970201affd1ad6c5f602"
     },
     {
         "affixes": [
@@ -211043,18 +210984,14 @@
                 "value": "18"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Miserable (Accessory)"
-        ],
         "name": "Wintery Wrappings",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "rare": true,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:34484e505254f8c0425f6ec9e058e2bdc8ba5845b578bb8176fb31a1ca225b04"
+        "url_source": "wiki_receipt_path:34484e505254f8c0425f6ec9e058e2bdc8ba5845b578bb8176fb31a1ca225b04",
+        "wrist_prefix_source": "c61f5e8edb3f511762202b8bd806059bf06d073a36b62cac07cba1c4d1b6a451"
     },
     {
         "affixes": [

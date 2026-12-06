@@ -9,6 +9,7 @@ from urllib.parse import unquote
 def host_prefixes(directory, table="trinket"):
     category, revision, slot = {
         "trinket": ("Trinket items", 353097, "Trinket"),
+        "wrist": ("Wrist items", 206369, "Bracers"),
         "neck": ("Neck items", 206376, "Necklace"),
         "head": ("Head items", 206374, "Helm"),
         "back": ("Back items", 206371, "Cloak"),
@@ -20,6 +21,8 @@ def host_prefixes(directory, table="trinket"):
         printed = tuple(f"Lamordia: {mood} Slot (Accessory)" for mood in melancholy[:size])
         # The serialized prefix places Dolorous first on these verified hosts.
         menus[printed] = tuple(f"{mood} (Accessory)" for mood in sorted(melancholy[:size]))
+    if table == "wrist":
+        menus[("Isle of Dread: Scale Slot (Accessory): Empty",)] = ("Scale (Accessory)",)
     menus[("Isle of Dread: Fang Slot (Accessory): Empty",)] = ("Fang (Accessory)",)
     menus[("Isle of Dread: Claw Slot (Accessory): Empty",)] = ("Claw (Accessory)",)
     artifact_slots = ("Scale", "Fang", "Claw", "Horn")
