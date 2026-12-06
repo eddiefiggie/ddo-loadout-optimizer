@@ -213,7 +213,9 @@ def test_every_correction_has_a_matching_alias_so_the_upstream_name_still_resolv
 
 
 def test_the_shipping_shard_applies_cleanly_to_the_real_roster():
-    records = vocabulary._load(vocabulary.ITEMS_PATH)
+    from src.harvest_meta import load_structural_roster
+    records = load_structural_roster(vocabulary.ITEMS_PATH)
+    raw_names = {a.get("name") for a in name_corrections._iter_affix_dicts(records)}
     cov = name_corrections.apply(records, name_corrections.load(SHARD))
     # #374/U4 — re-ratified. Pre-refresh only `Ki` had carriers in the ITEM roster
     # (19 affixes): `False Life (%)` was augment-pool-only (#376) and the eleven
@@ -239,8 +241,6 @@ def test_the_shipping_shard_applies_cleanly_to_the_real_roster():
     # which assert_all_reached covers across channels.
     assert cov["names_corrected"] == 25
     shard = name_corrections.load(SHARD)
-    raw_names = {a.get("name") for a in name_corrections._iter_affix_dicts(
-        vocabulary._load(vocabulary.ITEMS_PATH))}
     assert cov["hit_names"] == sorted(
         e["source_name"] for e in shard if e["source_name"] in raw_names)
     # `Damage vs. the Helpless` is the one entry with no ITEM-roster carrier — it
