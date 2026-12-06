@@ -10,6 +10,11 @@
 //   node tests/parity/capture_golden.js
 //
 // Ratifications:
+//   #1245 — excluding four heroic Lamannia-only shields replaces Cataclysmic
+//   Buckler with Shield of the Scorpion in heroic-str-melee. Physical Sheltering
+//   drops from 41 to 29 at the same Strength and Constitution (18 each).
+//   Re-enabling only the four flags reproduces the complete prior solve.
+//   The other 23 fixture records match exactly.
 //   #1052 — the ML34 Riposte fixture switches from Legendary Siren's Ward
 //   (15% Artifact AC) to heroic Siren's Ward (+3 flat Artifact AC). The
 //   flat Armor Class total falls from 171 to 159.
