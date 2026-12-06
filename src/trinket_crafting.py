@@ -7,6 +7,9 @@ from urllib.parse import unquote
 
 
 def host_prefixes(directory, table="trinket"):
+    if table == "viktranium_weapon":
+        from src.viktranium_weapon_hosts import weapon_prefixes
+        return weapon_prefixes(directory)
     category, revision, slot = {
         "trinket": ("Trinket items", 353097, "Trinket"),
         "hand": ("Hand items", 206372, "Gloves"),
@@ -14,7 +17,15 @@ def host_prefixes(directory, table="trinket"):
         "longbow": ("Long Bows", 671066, "Weapon"),
         "shortsword": ("Short Swords", 706056, "Weapon"),
         "scimitar": ("Scimitars", 671063, "Weapon"),
+        "large_shield": ("Large shields", 326875, "Offhand"),
+        "tower_shield": ("Tower shields", 326878, "Offhand"),
+        "buckler": ("Bucklers", 326874, "Offhand"),
+        "small_shield": ("Small shields", 326877, "Offhand"),
+        "orb": ("Orbs", 383631, "Offhand"),
         "eye": ("Eye items", 206373, "Goggles"),
+        "heavy": ("Heavy armor", 535846, "Armor"),
+        "medium": ("Medium armor", 412492, "Armor"),
+        "light": ("Light armor", 412487, "Armor"),
         "cloth": ("Cloth armor", 512261, "Armor"),
         "club": ("Clubs", 671051, "Weapon"),
         "docent": ("Docents", 412496, "Armor"),
@@ -58,13 +69,24 @@ def host_prefixes(directory, table="trinket"):
 
     if table == "club":
         menus[("Nearly Complete: Spell Focus",)] = ("Nearly Complete: Spell Focus",)
-    if table in ("docent", "cloth"):
+    if table in ("docent", "cloth", "heavy", "medium", "light"):
         menus = {("Nearly Complete: Ability Score",): ("Nearly Complete: Ability Score",)}
         domains = ("Armor", "Armor", "Accessory", "Accessory")
         for size in (2, 3, 4):
             pairs = list(zip(melancholy, domains))[:size]
             printed = tuple(f"Lamordia: {mood} Slot ({domain})" for mood, domain in pairs)
             menus[printed] = tuple(sorted(f"{mood} ({domain})" for mood, domain in pairs))
+
+    if table in ("large_shield", "tower_shield", "buckler", "small_shield"):
+        menus = {}
+        for size in (2, 4):
+            printed = tuple(f"Lamordia: {mood} Slot (Weapon)" for mood in melancholy[:size])
+            menus[printed] = tuple(f"{mood} (Weapon)" for mood in sorted(melancholy[:size]))
+    if table == "orb":
+        menus = {(f"Nearly Complete: {pool}",): (f"Nearly Complete: {pool}",)
+                 for pool in ("Skill", "Healing Amplification", "Spell Focus")}
+        menus[("Lamordia: Melancholic Slot (Weapon)", "Lamordia: Dolorous Slot (Weapon)")] = (
+            "Dolorous (Weapon)", "Melancholic (Weapon)")
 
     if table == "runearm":
         weapon = ("Melancholic (Weapon)", "Dolorous (Weapon)")

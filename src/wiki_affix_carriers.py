@@ -31,6 +31,20 @@ def carrier_affixes(item):
     token = item["affix_carrier_source"]
     if not isinstance(token, str):
         raise ValueError(f"{name}: invalid affix carrier signature")
+    if token.startswith("viktranium:"):
+        from src.viktranium_weapon_hosts import UNIQUE_WEAPON_PAGES
+        suffix = "The_Shattering_Death"
+        revision, _, effect, damage = UNIQUE_WEAPON_PAGES[suffix]
+        if (name != suffix.replace("_", " ") or receipt.get("revid") != revision or receipt.get("unread")
+                or values != [["Enhancement Bonus (Weapon)", "Enhancement", 15]] or item.get("affixes") != []):
+            raise ValueError(f"{name}: invalid complete weapon affix carrier")
+        result = [dict(name=values[0][0], type="Enhancement", value=fmt(values[0][0], 15, "Enhancement")),
+                  dict(name=effect, type="Bool", value=1),
+                  dict(name=f"Revel in Blood ({damage})", type="Bool", value=1)]
+        payload = json.dumps((name, revision, result), separators=(",", ":"))
+        if token != "viktranium:" + hashlib.sha256(payload.encode()).hexdigest():
+            raise ValueError(f"{name}: changed complete weapon affix carrier")
+        return revision, result
     if token.startswith("offhand:"):
         if (name not in _OFFHAND_RECEIPTS or item.get("affixes") != [] or receipt.get("unread")
                 or not receipt.get("revid") or not values):

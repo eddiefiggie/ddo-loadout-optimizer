@@ -1,0 +1,13 @@
+The December 6 05:28 UTC Chrome capture of the [Viktranium Experiment crafting station](https://ddowiki.com/index.php?oldid=720728) lists Melancholic, Dolorous, and Miserable Weapon slots at ML8. The ML34 Calamitous and Cataclysmic menus append Woeful. The [Calamitous roster](https://ddowiki.com/index.php?oldid=657527) contains 82 weapon links. The [Cataclysmic roster](https://ddowiki.com/index.php?oldid=674490) contains 41 weapon links and four shields. The membership CSV retains all 123 observed weapon paths, including the separate Burning Sceptre spelling. Each joins an independent typed equipment row on its exact path and minimum level.
+
+The raw transfer covers 105 positions and 385 labels. Eighteen previously sourced weapon identities occupy 21 positions, including duplicate longbows. The export retains its existing label order and independently owned socket tail. The four shields were subsequently verified individually on December 6 at 05:43 UTC. Their item revisions are 683764 (Buckler), 683761 (Large), 683760 (Small) and 683757 (Tower). Each prints all four Weapon slots, Purple then Orange, and +15 Enhancement Bonus. The separate shield-bonus table gives 35, 38, 35 and 41 respectively. The numeric affix carrier already supplies +15 on each. No DR value was established by the enhancements receipt. Unique weapons outside these two rosters require their own receipts.
+
+## Final six individual weapon receipts
+
+The Heavy (revision 535846), Medium (412492) and Light (412487) armor tables establish all 54 previously outstanding armor mood labels and 17 Nearly Complete declarations. Their three Dinosaur Bone layouts corroborate existing blank receipts.
+
+The Orbs table (revision 383631) also establishes 16 Weapon-domain mood labels and six Nearly Complete prefixes. The two Slaver’s set labels on Mutilator of Minds and its Legendary counterpart remain raw.
+
+Large shields (326875), Tower shields (326878), Bucklers (326874) and Small shields (326877) establish the complete Weapon-domain prefixes for 14 additional hosts and corroborate four Legendary Cataclysmic shield pages. All four Dinosaur Bone layouts already have independent mixed-domain blank receipts.
+
+The six ML34 item pages establish the full four-slot Weapon prefix. The identities and pinned revisions are in `src/viktranium_weapon_hosts.py`. No literal Viktranium host labels remain. The Shattering Death's three ordered raw affixes match its entire represented enhancement and effect list. The Cleaving Claw and The Reaper of Lives omit Revel in Blood (Slashing) from the raw affix list, so their carriers remain held. The three piercing weapons already have source-owned carriers. This transfer preserves the existing serialized affix lists.

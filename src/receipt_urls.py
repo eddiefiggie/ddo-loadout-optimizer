@@ -90,6 +90,7 @@ def receipt_paths(directory, metadata):
         for row in rows(table):
             add(table, row, "Waist items", "Belt", "category", "206367")
     for table, category, slot, revision in (
+        ("orb_identity_rows", "Orbs", "Offhand", "383631"),
         ("eye_identity_rows", "Eye items", "Goggles", "206373"),
         ("cloth_identity_rows", "Cloth armor", "Armor", "512261"),
     ):

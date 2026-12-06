@@ -12,7 +12,7 @@ def test_structural_owners_reproduce_the_entire_reviewed_roster():
     owned = [item for item in raw if "structure_source" in item]
     linked = [item for item in raw if "url_source" in item]
     assert len(owned) == 8211 and all(not {"ml", "slot", "type"}.intersection(r) for r in owned)
-    assert len(linked) == 1393 + 2251 + 2421 + 1397 + 107 + 64 + 51 + 52 + 42 + 40 + 35 + 35 + 32 + 30 + 3 + 47 + 53 + 30 and all("url" not in r for r in linked)
+    assert len(linked) == 1393 + 2251 + 2421 + 1397 + 107 + 64 + 51 + 52 + 42 + 40 + 35 + 35 + 32 + 30 + 3 + 47 + 53 + 30 + 9 and all("url" not in r for r in linked)
     restored = list(HM.resolve_quest_sources(HM.resolve_structure(raw)))
     assert len(restored) == 8222
     assert LH.seed_titles(raw) == LH.seed_titles(restored)
@@ -64,7 +64,7 @@ def test_item_link_and_pack_require_both_independent_sources():
     packs = [r for r in raw if "pack_source" in r]
     assert len(links) == 2251 and all("url" not in r for r in links)
     assert len(packs) == 3525 and all("pack" not in r for r in packs)
-    assert sum("url" in r for r in raw) == 139
+    assert sum("url" in r for r in raw) == 130
     assert sum("pack" in r for r in raw) == 325
     item = next(r for r in links if r["name"] == "Adamantine Knuckles (level 12)")
     shard = HM.load()
@@ -406,7 +406,7 @@ def test_retained_url_and_finishing_receipts_reject_drift():
     from src import nearly_finished, receipt_urls
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = [r for r in raw if str(r.get("url_source")).startswith("wiki_receipt_path:")]
-    assert len(owners) == 2018 and all("url" not in r for r in owners)
+    assert len(owners) == 2027 and all("url" not in r for r in owners)
     finish = [r for r in raw if "finish_source" in r]
     assert len(finish) == 43 and all("crafting" not in r for r in finish)
     host = next(r for r in finish if r["name"] == "Collective Sight")
@@ -973,3 +973,119 @@ def test_eye_and_cloth_categories_bind_complete_prefix_to_each_host():
             raise AssertionError("incorrect Eye or Cloth crafting receipt accepted")
     held = {r["name"]: r.get("crafting") for r in raw if r["name"] in ("Tinker's Goggles", "Magewright's Spectacles")}
     assert held == {"Tinker's Goggles": ["Nearly Finished"], "Magewright's Spectacles": ["Nearly Finished"]}
+
+
+def test_viktranium_station_requires_exact_weapon_membership_and_complete_receipt():
+    from src.viktranium_weapon_hosts import weapon_prefixes
+    receipts = weapon_prefixes(Path(HM.SHARD_PATH).parent)
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    marker = "viktranium_weapon_prefix_source"
+    owners = [r for r in raw if marker in r]
+    assert len(receipts) == 123 and len(owners) == 105
+    assert all("crafting" not in r for r in owners)
+    assert sum(len(labels) for digest, labels in receipts.values()
+               if digest in {r[marker] for r in owners}) == 385
+    assert all(key[-1] == "Weapon" for key in receipts)
+    holds = [r for r in raw if r["name"] in {
+        "Legendary Cataclysmic Buckler", "Legendary Cataclysmic Large Shield",
+        "Legendary Cataclysmic Small Shield", "Legendary Cataclysmic Tower Shield"}]
+    assert len(holds) == 4 and all(marker not in r for r in holds)
+    for invalid in (dict(owners[0], crafting=[]), {**owners[0], marker: owners[1][marker]},
+                    {**holds[0], marker: owners[0][marker]}):
+        try:
+            list(HM.resolve_structure([invalid]))
+        except ValueError:
+            continue
+        raise AssertionError("unverified or duplicate Viktranium prefix accepted")
+
+
+def test_cataclysmic_shield_pages_bind_weapon_menu_and_preserve_existing_affix_carrier():
+    from src.viktranium_weapon_hosts import shield_prefixes
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    marker = "viktranium_shield_prefix_source"
+    hosts = [r for r in raw if marker in r]
+    assert len(hosts) == 4 and all("crafting" not in r and r["affixes"] == [] for r in hosts)
+    for row in HM.resolve_structure(hosts):
+        assert row["affixes"] == [{"name": "Enhancement Bonus (Armor)", "type": "Enhancement", "value": "+15"}]
+        assert row["crafting"] == ["Dolorous (Weapon)", "Melancholic (Weapon)", "Miserable (Weapon)",
+                                   "Woeful (Weapon)", "Orange Augment Slot", "Purple Augment Slot"]
+    for invalid in (dict(hosts[0], crafting=[]), {**hosts[0], marker: hosts[1][marker]}):
+        try:
+            list(HM.resolve_structure([invalid]))
+        except ValueError:
+            continue
+        raise AssertionError("invalid shield receipt accepted")
+    metadata = dict(HM.load()["records"])
+    name = hosts[0]["name"]
+    metadata[name] = dict(metadata[name], revid=1)
+    try:
+        shield_prefixes(Path(HM.SHARD_PATH).parent, metadata)
+    except ValueError:
+        return
+    raise AssertionError("changed shield revision accepted")
+
+
+def test_typed_armor_receipts_reject_cross_type_and_duplicate_prefixes():
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    for table, count in (("heavy", 10), ("medium", 13), ("light", 12)):
+        marker = table + "_prefix_source"
+        owners = [r for r in raw if marker in r]
+        assert len(owners) == count and all("crafting" not in r for r in owners)
+        for invalid in (dict(owners[0], crafting=[]), {**owners[0], marker: owners[1][marker]},
+                        {**owners[0], "type": "Cloth armor"}):
+            try:
+                list(HM.resolve_structure([invalid]))
+            except ValueError:
+                continue
+            raise AssertionError("mismatched or duplicate armor crafting prefix accepted")
+
+
+def test_orb_crafting_requires_matching_host_and_keeps_slavers_choice():
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    owners = [r for r in raw if "orb_prefix_source" in r]
+    assert len(owners) == 14 and all("crafting" not in r for r in owners)
+    by_name = {r["name"]: r for r in owners}
+    host = by_name["Arcane Contraption"]
+    for invalid in (dict(host, crafting=[]), dict(host, orb_prefix_source=by_name["Sporesphere"]["orb_prefix_source"])):
+        try:
+            list(HM.resolve_structure([invalid]))
+        except ValueError:
+            continue
+        raise AssertionError("incorrect orb prefix accepted")
+    held = [r for r in raw if r["name"] in ("Mutilator of Minds", "Legendary Mutilator of Minds")]
+    assert len(held) == 2 and all("Slaver's Set Bonus" in r["crafting"][0] for r in held)
+
+
+def test_shield_category_menus_are_bound_to_exact_host_and_wiki_tail():
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    for table, count in (("large_shield", 4), ("tower_shield", 4), ("buckler", 3), ("small_shield", 3)):
+        marker = table + "_prefix_source"
+        hosts = [r for r in raw if marker in r]
+        assert len(hosts) == count and all("crafting" not in r for r in hosts)
+        for changed in (dict(hosts[0], crafting=[]), {**hosts[0], marker: hosts[1][marker]}):
+            try:
+                list(HM.resolve_structure([changed]))
+            except ValueError:
+                continue
+            raise AssertionError("invalid category shield crafting receipt accepted")
+
+
+def test_final_weapon_receipts_require_the_exact_menu_and_complete_affix_carrier():
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    hosts = {r["name"]: r for r in raw if "unique_weapon_prefix_source" in r}
+    assert len(hosts) == 6 and all("crafting" not in r for r in hosts.values())
+    assert not any(label.split(" (")[0] in {"Melancholic", "Dolorous", "Miserable", "Woeful"}
+                   for row in raw for label in row.get("crafting", []))
+    maul = hosts["The Shattering Death"]
+    resolved, = HM.resolve_structure([maul])
+    assert [v["name"] for v in resolved["affixes"]] == [
+        "Enhancement Bonus (Weapon)", "Murderous Swing", "Revel in Blood (Bludgeoning)"]
+    for name in ("The Reaper of Lives", "The Cleaving Claw"):
+        assert len(hosts[name]["affixes"]) == 2 and "affix_carrier_source" not in hosts[name]
+    for invalid in (dict(maul, crafting=[]), dict(maul, affix_carrier_source="viktranium:bad"),
+                    dict(maul, unique_weapon_prefix_source=hosts["The Bloody End"]["unique_weapon_prefix_source"])):
+        try:
+            list(HM.resolve_structure([invalid]))
+        except ValueError:
+            continue
+        raise AssertionError("unverified weapon source accepted")
