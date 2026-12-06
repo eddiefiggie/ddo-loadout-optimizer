@@ -2161,23 +2161,14 @@
                 "name": "Efficient Metamagic - Maximize",
                 "type": "Enhancement",
                 "value": "2"
-            },
-            {
-                "name": "Spell Penetration",
-                "type": "Equipment",
-                "value": "2"
-            },
-            {
-                "name": "Potency",
-                "type": "Equipment",
-                "value": "40"
             }
         ],
         "name": "Arcane Shard",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:31ec8703a712cd115266f0b70c6083058e6b56e729f89cf9a06e4cdf311f6b0d"
+        "url_source": "wiki_socket_path:31ec8703a712cd115266f0b70c6083058e6b56e729f89cf9a06e4cdf311f6b0d",
+        "affix_carrier_source": "partial:item:passive:752673678c780a32b7e520bd5a7221477d5771e162dd421a242e37f60120ed30"
     },
     {
         "affixes": [],
@@ -13418,34 +13409,14 @@
                 "value": "+5"
             },
             {
-                "name": "Creeping Dust Lore",
-                "type": "Equipment",
-                "value": "14"
-            },
-            {
                 "name": "Power of Creeping Dust",
                 "type": "Equipment",
                 "value": "94"
             },
             {
-                "name": "Conjuration Focus",
-                "type": "Equipment",
-                "value": "5"
-            },
-            {
-                "name": "Evocation Focus",
-                "type": "Equipment",
-                "value": "5"
-            },
-            {
                 "name": "Arcane Augmentation",
                 "type": "Untyped",
                 "value": "9"
-            },
-            {
-                "name": "Spell Focus Mastery",
-                "type": "Quality",
-                "value": "1"
             }
         ],
         "name": "Creeping Dust Conduit",
@@ -13453,7 +13424,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:87ba1e2df86a1590cc9ff5327fa92c9af0cf68a4be227bae74b6272b2d51f41c"
+        "url_source": "wiki_receipt_path:87ba1e2df86a1590cc9ff5327fa92c9af0cf68a4be227bae74b6272b2d51f41c",
+        "affix_carrier_source": "partial:item:passive:b71e18277d31ffa7f0e5c6003b4ebc3d0dcd6ab09ebd6a21084dc11d7dcfd4ab"
     },
     {
         "affixes": [],
@@ -13727,22 +13699,13 @@
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "5"
-            },
-            {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "25"
-            },
-            {
-                "name": "Intimidate",
-                "type": "Competence",
-                "value": "3"
             }
         ],
         "name": "Crude Bauble",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:2c553e0d285786391cd2c6c0ce661c951e635cedf2ffff3db348c8130c3e7e5c"
+        "url_source": "wiki_receipt_path:2c553e0d285786391cd2c6c0ce661c951e635cedf2ffff3db348c8130c3e7e5c",
+        "affix_carrier_source": "partial:item:passive:ac1ebf4611b9452a423fcde3c130e257de5b93980c885e161f3e585486bbe0ad"
     },
     {
         "affixes": [],
@@ -17627,11 +17590,6 @@
     {
         "affixes": [
             {
-                "name": "Negative Spell Power",
-                "type": "Equipment",
-                "value": "78"
-            },
-            {
                 "name": "Negative Lore",
                 "type": "Equipment",
                 "value": "5"
@@ -17640,17 +17598,13 @@
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "30"
-            },
-            {
-                "name": "Necromancy Focus",
-                "type": "Equipment",
-                "value": "1"
             }
         ],
         "name": "Docent of Shadow (level 16)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:c1494010b980c283061c7c294043afb1639fe24259c5dcdbc32e6ac2519d3e1f"
     },
     {
         "affixes": [
@@ -24092,11 +24046,6 @@
     {
         "affixes": [
             {
-                "name": "Negative Spell Power",
-                "type": "Equipment",
-                "value": "90"
-            },
-            {
                 "name": "Negative Lore",
                 "type": "Equipment",
                 "value": "6"
@@ -24105,25 +24054,16 @@
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "40"
-            },
-            {
-                "name": "Necromancy Focus",
-                "type": "Equipment",
-                "value": "2"
             }
         ],
         "name": "Epic Docent of Shadow (level 20)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:22078e7a0eac93d96b10a1b630276e1088d3a7c8b9401d6777f76c9aabcc6933"
     },
     {
         "affixes": [
-            {
-                "name": "Negative Spell Power",
-                "type": "Equipment",
-                "value": "114"
-            },
             {
                 "name": "Negative Lore",
                 "type": "Equipment",
@@ -24133,17 +24073,13 @@
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "40"
-            },
-            {
-                "name": "Necromancy Focus",
-                "type": "Equipment",
-                "value": "3"
             }
         ],
         "name": "Epic Docent of Shadow (level 24)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:3706582a51e3ef71e57800a7c461f8386325da50c9f8470cb4ee8a26c4e14777"
     },
     {
         "affixes": [
@@ -25655,11 +25591,6 @@
     {
         "affixes": [
             {
-                "name": "Orb Bonus",
-                "type": "Orb",
-                "value": "+6"
-            },
-            {
                 "name": "Permanent Efficacy",
                 "type": "Bool",
                 "value": 1
@@ -25668,23 +25599,14 @@
                 "name": "Superior Stability",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Elemental Resistance",
-                "type": "Enhancement",
-                "value": "30"
-            },
-            {
-                "name": "Spell Penetration",
-                "type": "Equipment",
-                "value": "6"
             }
         ],
         "name": "Epic Immaculate Globe",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:c0346990731e657b7a0ec615c11fec449dc884b9d55b38fae89aed3b66820c49"
     },
     {
         "affixes": [
@@ -27659,11 +27581,6 @@
     {
         "affixes": [
             {
-                "name": "Negative Spell Power",
-                "type": "Equipment",
-                "value": "90"
-            },
-            {
                 "name": "Negative Lore",
                 "type": "Equipment",
                 "value": "6"
@@ -27672,25 +27589,16 @@
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "40"
-            },
-            {
-                "name": "Necromancy Focus",
-                "type": "Equipment",
-                "value": "2"
             }
         ],
         "name": "Epic Robe of Shadow (level 20)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:2b8d905c9c75269e540bb0d4e3e70e2b97108264b1ee10bf938deafa37370b59"
     },
     {
         "affixes": [
-            {
-                "name": "Negative Spell Power",
-                "type": "Equipment",
-                "value": "114"
-            },
             {
                 "name": "Negative Lore",
                 "type": "Equipment",
@@ -27700,17 +27608,13 @@
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "40"
-            },
-            {
-                "name": "Necromancy Focus",
-                "type": "Equipment",
-                "value": "3"
             }
         ],
         "name": "Epic Robe of Shadow (level 24)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:5154059c61271c455597b4d7701fe50a68fe960f34f84948282990503897f2eb"
     },
     {
         "affixes": [
@@ -29732,11 +29636,6 @@
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "40"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Natural",
-                "value": "9"
             }
         ],
         "name": "Epic Vim and Vigor",
@@ -29745,7 +29644,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:8d9f1536ad666ccc4d832f3187208be9465d47c1b9d001d4f65744bd07fed243"
+        "affix_carrier_source": "partial:item:passive:7c1388a27dc7fc862f1ae2536cad5dfdc60d34f4b6b80e00a7b5678aff595b55"
     },
     {
         "affix_carrier_source": "769d1511279bbf325643c22ea44a25c4f2be1f065d0b5ecd797dca338be8bd80",
@@ -35141,16 +35040,6 @@
                 "name": "Efficient Metamagic - Empower",
                 "type": "Enhancement",
                 "value": "1"
-            },
-            {
-                "name": "Potency",
-                "type": "Insight",
-                "value": "27"
-            },
-            {
-                "name": "Mystic Diversion",
-                "type": "Enhancement",
-                "value": "11"
             }
         ],
         "name": "Glasses of the Studious Mage",
@@ -35158,7 +35047,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:5fabe530588927f4df1b073333a603b19cbe38250b6d886cb1c9fe111ae20dff"
     },
     {
         "affixes": [],
@@ -35957,23 +35847,14 @@
                 "name": "Accuracy",
                 "type": "Competence",
                 "value": "2"
-            },
-            {
-                "name": "Spot",
-                "type": "Competence",
-                "value": "10"
-            },
-            {
-                "name": "Search",
-                "type": "Competence",
-                "value": "10"
             }
         ],
         "name": "Goggles of Perception",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:f83de47697a7a01af8c054a1ba60045756a710f1b8699283bd19011e05c4f5c7"
+        "url_source": "wiki_socket_path:f83de47697a7a01af8c054a1ba60045756a710f1b8699283bd19011e05c4f5c7",
+        "affix_carrier_source": "partial:item:passive:22b8d1146b37954f190f18c593faa4d8bf576b7493b65f601c7f17f17c33dec3"
     },
     {
         "affixes": [
@@ -36140,11 +36021,6 @@
     {
         "affixes": [
             {
-                "name": "Orb Bonus",
-                "type": "Orb",
-                "value": "+10"
-            },
-            {
                 "name": "Elemental Absorption",
                 "type": "Enhancement",
                 "value": "20"
@@ -36164,15 +36040,11 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:eff073a8204596fc59ab66292d884c550c8c795bb095e48256434d4190e704b5"
+        "url_source": "wiki_receipt_path:eff073a8204596fc59ab66292d884c550c8c795bb095e48256434d4190e704b5",
+        "affix_carrier_source": "partial:item:passive:d651ffa8d90a541cbf5f4e110452566935c6865edcaf24d11aec66fc924118bf"
     },
     {
         "affixes": [
-            {
-                "name": "Orb Bonus",
-                "type": "Orb",
-                "value": "+3"
-            },
             {
                 "name": "Elemental Absorption",
                 "type": "Enhancement",
@@ -36193,7 +36065,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:e3f0cbddf1d055dbf720d6f003449dbdac1086c2003a8e2c95807f860ea29abb"
+        "url_source": "wiki_receipt_path:e3f0cbddf1d055dbf720d6f003449dbdac1086c2003a8e2c95807f860ea29abb",
+        "affix_carrier_source": "partial:item:passive:01474cf80930f40ac6afdf99f0bb15149fcea1815a300451565db9e438536f31"
     },
     {
         "affixes": [
@@ -40176,19 +40049,9 @@
     {
         "affixes": [
             {
-                "name": "Orb Bonus",
-                "type": "Orb",
-                "value": "+2"
-            },
-            {
                 "name": "Stability",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Spell Penetration",
-                "type": "Equipment",
-                "value": "2"
             }
         ],
         "name": "Immaculate Globe",
@@ -40196,7 +40059,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:4204f760633f2d1903b61e598eed7efd75d82d0aa0d259dea4eff295bd26efb4"
     },
     {
         "affixes": [],
@@ -47736,34 +47600,14 @@
                 "value": "+15"
             },
             {
-                "name": "Creeping Dust Lore",
-                "type": "Equipment",
-                "value": "21"
-            },
-            {
                 "name": "Power of Creeping Dust",
                 "type": "Equipment",
                 "value": "142"
             },
             {
-                "name": "Conjuration Focus",
-                "type": "Equipment",
-                "value": "7"
-            },
-            {
-                "name": "Evocation Focus",
-                "type": "Equipment",
-                "value": "7"
-            },
-            {
                 "name": "Arcane Augmentation",
                 "type": "Untyped",
                 "value": "9"
-            },
-            {
-                "name": "Spell Focus Mastery",
-                "type": "Quality",
-                "value": "2"
             }
         ],
         "name": "Legendary Creeping Dust Conduit",
@@ -47771,7 +47615,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:a4a1c789cd789a41d6809db8338ef938f9378fba80624630e07d235e56f79f81"
+        "url_source": "wiki_receipt_path:a4a1c789cd789a41d6809db8338ef938f9378fba80624630e07d235e56f79f81",
+        "affix_carrier_source": "partial:item:passive:52633c9592988ea242feac3f88f3e7a72c3a99bb60e55465eca3c82e3c65501c"
     },
     {
         "affixes": [],
@@ -50917,16 +50762,6 @@
                 "value": 1
             },
             {
-                "name": "Frozen Storm Lore",
-                "type": "Equipment",
-                "value": "21"
-            },
-            {
-                "name": "Power of the Frozen Storm",
-                "type": "Equipment",
-                "value": "142"
-            },
-            {
                 "name": "Freedom of Movement",
                 "type": "Bool",
                 "value": 1
@@ -50941,7 +50776,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:e313c144dc37436d8ffbe0c8ab8c4d316d0d312783fe9915d7fe981a93e0de96"
     },
     {
         "affixes": [
@@ -53349,16 +53185,6 @@
                 "name": "Efficient Metamagic - Empower",
                 "type": "Enhancement",
                 "value": "2"
-            },
-            {
-                "name": "Potency",
-                "type": "Insight",
-                "value": "54"
-            },
-            {
-                "name": "Mystic Diversion",
-                "type": "Enhancement",
-                "value": "23"
             }
         ],
         "name": "Legendary Glasses of the Studious Mage",
@@ -53366,7 +53192,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:416348458f66543e6e31b8a4aed54147d743a8d56af4f1084a6354fe7dd1a0f8"
     },
     {
         "affixes": [],
@@ -55563,11 +55390,6 @@
     {
         "affixes": [
             {
-                "name": "Orb Bonus",
-                "type": "Orb",
-                "value": "+15"
-            },
-            {
                 "name": "Permanent Efficacy",
                 "type": "Bool",
                 "value": 1
@@ -55576,16 +55398,6 @@
                 "name": "Superior Stability",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Elemental Resistance",
-                "type": "Enhancement",
-                "value": "45"
-            },
-            {
-                "name": "Spell Penetration",
-                "type": "Equipment",
-                "value": "9"
             }
         ],
         "name": "Legendary Immaculate Globe",
@@ -55593,7 +55405,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:b5099d0b547a72d6f79e84b964dad8d0f193d861f0b89304490a4216c133d784"
     },
     {
         "affixes": [],
@@ -63065,19 +62878,9 @@
                 "value": "+16"
             },
             {
-                "name": "Necromancy Focus",
-                "type": "Insight",
-                "value": "7"
-            },
-            {
                 "name": "Blighted Lore",
                 "type": "Equipment",
                 "value": "25"
-            },
-            {
-                "name": "Power of the Blight",
-                "type": "Equipment",
-                "value": "169"
             },
             {
                 "name": "Arcane Augmentation",
@@ -63090,7 +62893,8 @@
         "rare": true,
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:edb32802369ab0ae775a9682188b4f2567135520b797020055056225bc1cf475"
+        "url_source": "wiki_socket_path:edb32802369ab0ae775a9682188b4f2567135520b797020055056225bc1cf475",
+        "affix_carrier_source": "partial:item:passive:0ed286745c447c572aa93576b6d63b884a2bdb5db2b92428b51716f721a58b05"
     },
     {
         "affixes": [],
@@ -78302,16 +78106,6 @@
                 "value": 1
             },
             {
-                "name": "Frozen Thunderstorm Lore",
-                "type": "Equipment",
-                "value": "21"
-            },
-            {
-                "name": "Power of the Frozen Thunderstorm",
-                "type": "Equipment",
-                "value": "145"
-            },
-            {
                 "name": "Greater Water Elemental Form",
                 "type": "Bool",
                 "value": 1
@@ -78326,7 +78120,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:6885525d4514606d2bfe1b5671da1514235e829e6fbfd7e5fcab2e9a1117b612"
     },
     {
         "affixes": [],
@@ -80427,11 +80222,6 @@
     {
         "affixes": [
             {
-                "name": "Negative Spell Power",
-                "type": "Equipment",
-                "value": "66"
-            },
-            {
                 "name": "Negative Lore",
                 "type": "Equipment",
                 "value": "4"
@@ -80440,25 +80230,16 @@
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "20"
-            },
-            {
-                "name": "Necromancy Focus",
-                "type": "Equipment",
-                "value": "1"
             }
         ],
         "name": "Robe of Shadow (level 12)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:49b135680005737a6c203fef45873ffb10270f8fc7ec59cbb64e6bd3279ed005"
     },
     {
         "affixes": [
-            {
-                "name": "Negative Spell Power",
-                "type": "Equipment",
-                "value": "78"
-            },
             {
                 "name": "Negative Lore",
                 "type": "Equipment",
@@ -80468,17 +80249,13 @@
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "30"
-            },
-            {
-                "name": "Necromancy Focus",
-                "type": "Equipment",
-                "value": "1"
             }
         ],
         "name": "Robe of Shadow (level 16)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:089e9d2d67d1bdb1a5bd563ca40202ccd4bf59fc7bfcc4448e7c83709b040a8d"
     },
     {
         "affixes": [
@@ -88739,19 +88516,9 @@
                 "value": "+5"
             },
             {
-                "name": "Necromancy Focus",
-                "type": "Insight",
-                "value": "2"
-            },
-            {
                 "name": "Blighted Lore",
                 "type": "Equipment",
                 "value": "13"
-            },
-            {
-                "name": "Power of the Blight",
-                "type": "Equipment",
-                "value": "86"
             },
             {
                 "name": "Lesser Arcane Augmentation",
@@ -88764,7 +88531,8 @@
         "rare": true,
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:c5530d93da7a369854bbb2be25f7d39368e1044e0444197484ba2d195e4f3e62"
     },
     {
         "affixes": [
@@ -88838,16 +88606,6 @@
                 "value": "22"
             },
             {
-                "name": "Power of the Flames of Purity",
-                "type": "Equipment",
-                "value": "148"
-            },
-            {
-                "name": "Spell Focus Mastery",
-                "type": "Sacred",
-                "value": "2"
-            },
-            {
                 "name": "Summer's Impertenence",
                 "type": "Bool",
                 "value": 1
@@ -88858,7 +88616,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:519d8b3d2bb7bd1404a0979167d86a7f06ffccc3d59b4364c9e9f2e233dd10a8"
+        "url_source": "wiki_receipt_path:519d8b3d2bb7bd1404a0979167d86a7f06ffccc3d59b4364c9e9f2e233dd10a8",
+        "affix_carrier_source": "partial:item:passive:d17a835c7398b7eb233d71154d629c71632988b5b9c1559bc402e7ae842af7d9"
     },
     {
         "affixes": [
@@ -88878,21 +88637,6 @@
                 "value": 1
             },
             {
-                "name": "Moonlit Haunt Lore",
-                "type": "Equipment",
-                "value": "22"
-            },
-            {
-                "name": "Power of the Moonlit Haunt",
-                "type": "Equipment",
-                "value": "148"
-            },
-            {
-                "name": "Spell Focus Mastery",
-                "type": "Profane",
-                "value": "2"
-            },
-            {
                 "name": "Winter's Impertenence",
                 "type": "Bool",
                 "value": 1
@@ -88903,7 +88647,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:e41aed94d8d69c356257491d2bd81f87227804e316ad6d0cb01de731ffe85643"
+        "url_source": "wiki_receipt_path:e41aed94d8d69c356257491d2bd81f87227804e316ad6d0cb01de731ffe85643",
+        "affix_carrier_source": "partial:item:passive:bf0c25fe846760fe6ebb57f68e9c4d7d910287b361630a3c1e49a34d69db6116"
     },
     {
         "affixes": [],
@@ -90374,11 +90119,6 @@
                 "value": "30"
             },
             {
-                "name": "Constitution",
-                "type": "Exceptional",
-                "value": "1"
-            },
-            {
                 "name": "Fortification",
                 "type": "Insight",
                 "value": "10"
@@ -90388,7 +90128,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:0f0676dbd82ec1bbca752c8f0213ec4f065188847e1d75e5b21c49f25a26c9d1"
     },
     {
         "affixes": [
@@ -98506,11 +98247,6 @@
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "30"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Natural",
-                "value": "6"
             }
         ],
         "name": "Vim and Vigor",
@@ -98519,7 +98255,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:passive:719a2531ef85d132207b77d29981f06780a5e5d4a4616391b8c80402972a58ab"
+        "affix_carrier_source": "partial:item:passive:c95c33dabc2843a29d6c2030cba2c1f2d337f2bf8f843f804b6b6c44d36fc040"
     },
     {
         "affixes": [],

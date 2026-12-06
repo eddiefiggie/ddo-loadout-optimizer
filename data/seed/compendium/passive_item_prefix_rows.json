@@ -876,15 +876,24 @@
       "type": "Neck items",
       "item_revision": 635721,
       "lines": [
-        "Strength +7"
+        "Strength +7",
+        "Greater False Life",
+        "Greater Heroism",
+        "Natural Armor +6"
       ],
       "coordinates": [
         [
           0,
           0,
           0
+        ],
+        [
+          3,
+          1,
+          2
         ]
-      ]
+      ],
+      "effect_revision": 718160
     },
     "Epic Vim and Vigor": {
       "name": "Epic Vim and Vigor",
@@ -894,15 +903,24 @@
       "type": "Neck items",
       "item_revision": 630574,
       "lines": [
-        "Strength +11"
+        "Strength +11",
+        "Superior False Life",
+        "Greater Heroism",
+        "Natural Armor +9"
       ],
       "coordinates": [
         [
           0,
           0,
           0
+        ],
+        [
+          3,
+          1,
+          2
         ]
-      ]
+      ],
+      "effect_revision": 718160
     },
     "Epic Headman's Hood": {
       "name": "Epic Headman's Hood",
@@ -1515,6 +1533,741 @@
           2
         ]
       ]
+    },
+    "Arcane Shard": {
+      "name": "Arcane Shard",
+      "url": "/page/Item:Arcane_Shard",
+      "ml": 10,
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "item_revision": 628289,
+      "lines": [
+        "Spellcasting Implement +15",
+        "+5 Enhancement Bonus",
+        "Efficient Metamagic - Maximize II",
+        "Spell Penetration II",
+        "Potency +40"
+      ],
+      "coordinates": [
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ],
+      "damage_bonus": 5
+    },
+    "Creeping Dust Conduit": {
+      "name": "Creeping Dust Conduit",
+      "url": "/page/Item:Creeping_Dust_Conduit",
+      "ml": 15,
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "item_revision": 689887,
+      "lines": [
+        "Spellcasting Implement +15",
+        "+5 Enhancement Bonus",
+        "Creeping Dust Lore +14%",
+        "Power of Creeping Dust +94",
+        "Conjuration Focus +5",
+        "Evocation Focus +5",
+        "Arcane Augmentation IX",
+        "Quality Spell Focus Mastery +1"
+      ],
+      "coordinates": [
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          4,
+          3,
+          4
+        ],
+        [
+          5,
+          4,
+          5
+        ],
+        [
+          7,
+          5,
+          7
+        ]
+      ],
+      "damage_bonus": 5
+    },
+    "Legendary Creeping Dust Conduit": {
+      "name": "Legendary Creeping Dust Conduit",
+      "url": "/page/Item:Legendary_Creeping_Dust_Conduit",
+      "ml": 29,
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "item_revision": 688276,
+      "lines": [
+        "Spellcasting Implement +29",
+        "+15 Enhancement Bonus",
+        "Creeping Dust Lore +21%",
+        "Power of Creeping Dust +142",
+        "Conjuration Focus +7",
+        "Evocation Focus +7",
+        "Arcane Augmentation IX",
+        "Quality Spell Focus Mastery +2"
+      ],
+      "coordinates": [
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          4,
+          3,
+          4
+        ],
+        [
+          5,
+          4,
+          5
+        ],
+        [
+          7,
+          5,
+          7
+        ]
+      ],
+      "damage_bonus": 15
+    },
+    "Staff of the Demonic Resurrector": {
+      "name": "Staff of the Demonic Resurrector",
+      "url": "/page/Item:Staff_of_the_Demonic_Resurrector",
+      "ml": 11,
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "item_revision": 699660,
+      "lines": [
+        "Spellcasting Implement +11",
+        "+5 Enhancement Bonus",
+        "Insightful Necromancy Focus +2",
+        "Blighted Lore +13%",
+        "Power of the Blight +86"
+      ],
+      "coordinates": [
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ],
+      "damage_bonus": 5
+    },
+    "Legendary Staff of the Demonic Resurrector": {
+      "name": "Legendary Staff of the Demonic Resurrector",
+      "url": "/page/Item:Legendary_Staff_of_the_Demonic_Resurrector",
+      "ml": 35,
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "item_revision": 700285,
+      "lines": [
+        "Spellcasting Implement +35",
+        "+16 Enhancement Bonus",
+        "Insightful Necromancy Focus +7",
+        "Blighted Lore +25%",
+        "Power of the Blight +169"
+      ],
+      "coordinates": [
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ],
+      "damage_bonus": 16
+    },
+    "Legendary Echo of Wave": {
+      "name": "Legendary Echo of Wave",
+      "url": "/page/Item:Legendary_Echo_of_Wave",
+      "ml": 29,
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "item_revision": 722378,
+      "lines": [
+        "Spellcasting Implement +29",
+        "+15 Enhancement Bonus",
+        "Legendary Cerulean Wave",
+        "Frozen Storm Lore +21%",
+        "Power of the Frozen Storm +142"
+      ],
+      "coordinates": [
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ],
+      "damage_bonus": 15
+    },
+    "Reflection of Wave": {
+      "name": "Reflection of Wave",
+      "url": "/page/Item:Reflection_of_Wave",
+      "ml": 29,
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "item_revision": 654939,
+      "lines": [
+        "Spellcasting Implement +29",
+        "+15 Enhancement Bonus",
+        "Paragon Cerulean Wave",
+        "Frozen Thunderstorm Lore +21%",
+        "Power of the Frozen Thunderstorm +145"
+      ],
+      "coordinates": [
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ],
+      "damage_bonus": 15
+    },
+    "Staff of the Summer Solstice": {
+      "name": "Staff of the Summer Solstice",
+      "url": "/page/Item:Staff_of_the_Summer_Solstice",
+      "ml": 29,
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "item_revision": 691457,
+      "lines": [
+        "Spellcasting Implement +29",
+        "+15 Enhancement Bonus",
+        "Titania's Warmth",
+        "Purifying Flame Lore +22%",
+        "Power of the Flames of Purity +148",
+        "Sacred Spell Focus Mastery +2"
+      ],
+      "coordinates": [
+        [
+          4,
+          2,
+          4
+        ],
+        [
+          5,
+          3,
+          5
+        ]
+      ],
+      "damage_bonus": 15
+    },
+    "Staff of the Winter Solstice": {
+      "name": "Staff of the Winter Solstice",
+      "url": "/page/Item:Staff_of_the_Winter_Solstice",
+      "ml": 29,
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "item_revision": 691458,
+      "lines": [
+        "Spellcasting Implement +29",
+        "+15 Enhancement Bonus",
+        "Shielded by Moonlight",
+        "Moonlit Haunt Lore +22%",
+        "Power of the Moonlit Haunt +148",
+        "Profane Spell Focus Mastery +2"
+      ],
+      "coordinates": [
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "damage_bonus": 15
+    },
+    "Robe of Shadow (level 12)": {
+      "name": "Robe of Shadow (level 12)",
+      "url": "/page/Item:Robe_of_Shadow_(level_12)",
+      "ml": 12,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "item_revision": 722207,
+      "lines": [
+        "Nightshield — 2 Charges",
+        "Nullification +66",
+        "Void Lore IV",
+        "Improved False Life",
+        "Necromancy Focus I"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          4,
+          2,
+          3
+        ]
+      ],
+      "effect_revision": 718160
+    },
+    "Robe of Shadow (level 16)": {
+      "name": "Robe of Shadow (level 16)",
+      "url": "/page/Item:Robe_of_Shadow_(level_16)",
+      "ml": 16,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "item_revision": 722754,
+      "lines": [
+        "Nightshield — 3 Charges (Recharged/Day:3)",
+        "Nullification +78",
+        "Void Lore V",
+        "Greater False Life",
+        "Necromancy Focus I"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          4,
+          2,
+          3
+        ]
+      ],
+      "effect_revision": 718160
+    },
+    "Epic Robe of Shadow (level 20)": {
+      "name": "Epic Robe of Shadow (level 20)",
+      "url": "/page/Item:Epic_Robe_of_Shadow_(level_20)",
+      "ml": 20,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "item_revision": 722756,
+      "lines": [
+        "Nightshield — 5 Charges",
+        "Nullification +90",
+        "Void Lore VI",
+        "Superior False Life",
+        "Necromancy Focus II"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          4,
+          2,
+          3
+        ]
+      ],
+      "effect_revision": 718160
+    },
+    "Epic Robe of Shadow (level 24)": {
+      "name": "Epic Robe of Shadow (level 24)",
+      "url": "/page/Item:Epic_Robe_of_Shadow_(level_24)",
+      "ml": 24,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "item_revision": 722757,
+      "lines": [
+        "Nightshield — 5 Charges",
+        "Nullification +114",
+        "Void Lore VI",
+        "Superior False Life",
+        "Necromancy Focus III"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          4,
+          2,
+          3
+        ]
+      ],
+      "effect_revision": 718160
+    },
+    "Docent of Shadow (level 16)": {
+      "name": "Docent of Shadow (level 16)",
+      "url": "/page/Item:Docent_of_Shadow_(level_16)",
+      "ml": 16,
+      "slot": "Armor",
+      "type": "Docents",
+      "item_revision": 722711,
+      "lines": [
+        "Nightshield — 3 Charges (Recharged/Day:3)",
+        "Nullification +78",
+        "Void Lore V",
+        "Greater False Life",
+        "Necromancy Focus I"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          4,
+          2,
+          3
+        ]
+      ],
+      "effect_revision": 718160
+    },
+    "Epic Docent of Shadow (level 20)": {
+      "name": "Epic Docent of Shadow (level 20)",
+      "url": "/page/Item:Epic_Docent_of_Shadow_(level_20)",
+      "ml": 20,
+      "slot": "Armor",
+      "type": "Docents",
+      "item_revision": 722712,
+      "lines": [
+        "Nightshield — 5 Charges",
+        "Nullification +90",
+        "Void Lore VI",
+        "Superior False Life",
+        "Necromancy Focus II"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          4,
+          2,
+          3
+        ]
+      ],
+      "effect_revision": 718160
+    },
+    "Epic Docent of Shadow (level 24)": {
+      "name": "Epic Docent of Shadow (level 24)",
+      "url": "/page/Item:Epic_Docent_of_Shadow_(level_24)",
+      "ml": 24,
+      "slot": "Armor",
+      "type": "Docents",
+      "item_revision": 722713,
+      "lines": [
+        "Nightshield — 5 Charges",
+        "Nullification +114",
+        "Void Lore VI",
+        "Superior False Life",
+        "Necromancy Focus III"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          4,
+          2,
+          3
+        ]
+      ],
+      "effect_revision": 718160
+    },
+    "Golden Orb of Death (level 7)": {
+      "name": "Golden Orb of Death (level 7)",
+      "url": "/page/Item:Golden_Orb_of_Death_(level_7)",
+      "ml": 7,
+      "slot": "Offhand",
+      "type": "Orbs",
+      "item_revision": 700643,
+      "lines": [
+        "+3 Orb Bonus"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "shield_bonus": "+0"
+    },
+    "Golden Orb of Death (level 26)": {
+      "name": "Golden Orb of Death (level 26)",
+      "url": "/page/Item:Golden_Orb_of_Death_(level_26)",
+      "ml": 26,
+      "slot": "Offhand",
+      "type": "Orbs",
+      "item_revision": 700642,
+      "lines": [
+        "+10 Orb Bonus"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "shield_bonus": "+0"
+    },
+    "Immaculate Globe": {
+      "name": "Immaculate Globe",
+      "url": "/page/Item:Immaculate_Globe",
+      "ml": 3,
+      "slot": "Offhand",
+      "type": "Orbs",
+      "item_revision": 631527,
+      "lines": [
+        "+2 Orb Bonus",
+        "Stability",
+        "Spell Penetration +2"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ],
+      "shield_bonus": "+0"
+    },
+    "Epic Immaculate Globe": {
+      "name": "Epic Immaculate Globe",
+      "url": "/page/Item:Epic_Immaculate_Globe",
+      "ml": 20,
+      "slot": "Offhand",
+      "type": "Orbs",
+      "item_revision": 630184,
+      "lines": [
+        "+6 Orb Bonus",
+        "Permanent Efficacy",
+        "Superior Stability",
+        "Elemental Resistance +30",
+        "Spell Penetration +6"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          1,
+          3
+        ],
+        [
+          4,
+          2,
+          4
+        ]
+      ],
+      "shield_bonus": "+0"
+    },
+    "Legendary Immaculate Globe": {
+      "name": "Legendary Immaculate Globe",
+      "url": "/page/Item:Legendary_Immaculate_Globe",
+      "ml": 30,
+      "slot": "Offhand",
+      "type": "Orbs",
+      "item_revision": 632481,
+      "lines": [
+        "+15 Orb Bonus",
+        "Permanent Efficacy",
+        "Superior Stability",
+        "Elemental Resistance +45",
+        "Spell Penetration +9"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          1,
+          3
+        ],
+        [
+          4,
+          2,
+          4
+        ]
+      ],
+      "shield_bonus": "+0"
+    },
+    "Glasses of the Studious Mage": {
+      "name": "Glasses of the Studious Mage",
+      "url": "/page/Item:Glasses_of_the_Studious_Mage",
+      "ml": 13,
+      "slot": "Goggles",
+      "type": "Eye items",
+      "item_revision": 685181,
+      "lines": [
+        "Efficient Metamagic - Empower I",
+        "Insightful Potency +27",
+        "Magical Efficiency 5%",
+        "Mystic Diversion +11%"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          2
+        ]
+      ]
+    },
+    "Legendary Glasses of the Studious Mage": {
+      "name": "Legendary Glasses of the Studious Mage",
+      "url": "/page/Item:Legendary_Glasses_of_the_Studious_Mage",
+      "ml": 33,
+      "slot": "Goggles",
+      "type": "Eye items",
+      "item_revision": 710245,
+      "lines": [
+        "Efficient Metamagic - Empower II",
+        "Insightful Potency +54",
+        "Magical Efficiency 10%",
+        "Mystic Diversion +23%"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          2
+        ]
+      ]
+    },
+    "Goggles of Perception": {
+      "name": "Goggles of Perception",
+      "url": "/page/Item:Goggles_of_Perception",
+      "ml": 9,
+      "slot": "Goggles",
+      "type": "Eye items",
+      "item_revision": 631182,
+      "lines": [
+        "Attack Bonus +2",
+        "Spot +10",
+        "Search +10"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "Crude Bauble": {
+      "name": "Crude Bauble",
+      "url": "/page/Item:Crude_Bauble",
+      "ml": 2,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "item_revision": 629240,
+      "lines": [
+        "Lesser False Life",
+        "Fortification +25%",
+        "Intimidate +3"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ],
+      "effect_revision": 718160
+    },
+    "Sustaining Symbiont": {
+      "name": "Sustaining Symbiont",
+      "url": "/page/Item:Sustaining_Symbiont",
+      "ml": 15,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "item_revision": 635129,
+      "lines": [
+        "Greater False Life",
+        "Suppress Madness",
+        "Exceptional Constitution +1"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          1
+        ]
+      ],
+      "effect_revision": 718160
     }
   }
 }

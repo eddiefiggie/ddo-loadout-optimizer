@@ -740,6 +740,9 @@ def activated_prefix_carrier(item, receipt, row):
 
 # Already-owned fixed grants in the observed prefix, keyed by the literal line.
 _PASSIVE_FIXED = {
+    "Suppress Madness": ("fixed_named_effect_families", 353097, "Suppress Madness", "Suppress Madness", "Bool"),
+    "Greater Heroism": ("fixed_accessory_families", 206376, "Greater Heroism", "Greater Heroism", "Bool"),
+    "Magical Efficiency 5%": ("fixed_ranked_equipment", 527620, "Magical Efficiency", "5", "Enhancement"),
     "Deathblock": ("defensive_effects", 695513, "Deathblock", "29", None),
     "Unstoppable Staggering Blow": ("fixed_accessory_families", 650636, "Unstoppable Staggering Blow", "Unstoppable Staggering Blow", "Bool"),
     "Armor-Piercing 12%": ("fixed_enhancement_combat", 399204, "Armor-Piercing", "12", "Enhancement"),
@@ -780,6 +783,21 @@ _NETHER_LEVELS = {16: 649299, 17: 649309, 18: 649290, 23: 649253, 24: 649313, 25
 # Literal preceding lines at these exact item revisions. Some historical
 # structural entries have no type field. Keep their original representation.
 _ITEM_PREFIXES = {
+    ('Arcane Shard', 628289): {'Efficient Metamagic - Maximize II': ('Efficient Metamagic - Maximize', 'Enhancement', '2')},
+    ('Creeping Dust Conduit', 689887): {'Power of Creeping Dust +94': ('Power of Creeping Dust', 'Equipment', '94')},
+    ('Legendary Creeping Dust Conduit', 688276): {'Power of Creeping Dust +142': ('Power of Creeping Dust', 'Equipment', '142')},
+    ('Legendary Echo of Wave', 722378): {'Legendary Cerulean Wave': ('Legendary Cerulean Wave', 'Bool', 1)},
+    ('Reflection of Wave', 654939): {'Paragon Cerulean Wave': ('Paragon Cerulean Wave', 'Bool', 1)},
+    ('Staff of the Winter Solstice', 691458): {'Shielded by Moonlight': ('Shielded by Moonlight', 'Bool', 1)},
+    ('Staff of the Demonic Resurrector', 699660): {'Blighted Lore +13%': ('Blighted Lore', 'Equipment', '13')},
+    ('Legendary Staff of the Demonic Resurrector', 700285): {'Blighted Lore +25%': ('Blighted Lore', 'Equipment', '25')},
+    ('Staff of the Summer Solstice', 691457): {"Titania's Warmth": ("Titania's Warmth", 'Bool', 1), 'Purifying Flame Lore +22%': ('Purifying Flame Lore', 'Equipment', '22')},
+    ('Immaculate Globe', 631527): {'Stability': ('Stability', 'Bool', 1)},
+    ('Epic Immaculate Globe', 630184): {'Permanent Efficacy': ('Permanent Efficacy', 'Bool', 1), 'Superior Stability': ('Superior Stability', 'Bool', 1)},
+    ('Legendary Immaculate Globe', 632481): {'Permanent Efficacy': ('Permanent Efficacy', 'Bool', 1), 'Superior Stability': ('Superior Stability', 'Bool', 1)},
+    ('Glasses of the Studious Mage', 685181): {'Efficient Metamagic - Empower I': ('Efficient Metamagic - Empower', 'Enhancement', '1')},
+    ('Legendary Glasses of the Studious Mage', 710245): {'Efficient Metamagic - Empower II': ('Efficient Metamagic - Empower', 'Enhancement', '2')},
+    ('Goggles of Perception', 631182): {'Attack Bonus +2': ('Accuracy', 'Competence', '2')},
     ("Baphomet's Reign", 700300): {"Legendary Conditioning +15%": ("False Life (%)", "Legendary", "15")},
     ("Black Pearl Ring", 628574): {"Frozen Depths Lore +22%": ("Frozen Depths Lore", "Equipment", "22")},
     ("Legendary Deathwarden", 632042): {"Efficient Metamagic - Empower Healing II": ("Efficient Metamagic - Empower Healing", "Enhancement", "2")},
@@ -815,10 +833,50 @@ _ITEM_PREFIXES = {
 }
 
 
+_STAFF_PREFIX = {
+    628289: (15, 5), 689887: (15, 5), 688276: (29, 15), 722378: (29, 15),
+    700285: (35, 16), 645956: (30, 15), 654939: (29, 15), 699660: (11, 5),
+    691457: (29, 15), 691458: (29, 15),
+}
+_ZERO_SHIELD_ORBS = {630184, 700642, 700643, 631527, 632481}
+_FALSE_LIFE_RANKS = {"Lesser False Life": 5, "Greater False Life": 30, "Superior False Life": 40}
+
+
+def shadow_retained_prefix(row, grants):
+    """The activation has its own owner. The historical carrier spells Lore as its rank."""
+    ml, name = row["ml"], row["name"]
+    kind = {"Docents": "Docent", "Cloth armor": "Robe"}[row["type"]]
+    charges, roman, rank, false_life = {12: (2, "IV", 4, "Improved False Life"),
+                                      16: (3, "V", 5, "Greater False Life"),
+                                      20: (5, "VI", 6, "Superior False Life"),
+                                      24: (5, "VI", 6, "Superior False Life")}[ml]
+    expected_name = f"{'Epic ' if ml >= 20 else ''}{kind} of Shadow (level {ml})"
+    activation = f"Nightshield — {charges} Charges" + (" (Recharged/Day:3)" if ml == 16 else "")
+    with SHARD.with_name("fixed_activated_effects.csv").open(newline="") as stream:
+        anchors = [a for a in csv.DictReader(stream) if a["item_path"] == row["url"]]
+    fields = ("catalog_name", "item_revision", "ml", "category", "slot", "effect", "printed",
+              "uses_per_day", "position", "copies")
+    expected = (name, str(row["item_revision"]), str(ml),row["type"], "Armor", "Nightshield clicky",
+                "Nightshield", str(charges), "0", "1")
+    path = SHARD.with_name("roman_element_lore.json")
+    entry = dict(stat="Void Lore", numeral=roman, **{"from": str(rank), "to": str(rank+10)},
+                 category=f"Category:Void Lore {roman} items")
+    if (name != expected_name or row["url"] != "/page/Item:" + name.replace(" ", "_")
+            or row.get("effect_revision") != 718160 or row["lines"][0] != activation
+            or row["lines"][2:4] != [f"Void Lore {roman}", false_life]
+            or len(anchors) != 1 or tuple(anchors[0][k] for k in fields) != expected
+            or _lore_members(path, path.stat().st_mtime_ns).get(name) != [entry]
+            or grants[1:2] != [["Negative Lore", "Equipment", rank+10]]):
+        raise ValueError(f"{name}: changed Shadow activation, Lore or False Life")
+    hp = {"Improved False Life": 20, **_FALSE_LIFE_RANKS}[false_life]
+    return {f"Void Lore {roman}": ("Negative Lore", "Equipment", str(rank)),
+            false_life: ("False Life", "Enhancement", str(hp))}
+
+
 def passive_item_carrier(item, receipt, row):
     name = item["name"]
     if (not row or row["name"] != name or receipt.get("revid") != row["item_revision"] or receipt.get("unread")
-            or (row["type"], row["slot"]) not in (("Hand items", "Gloves"), ("Orbs", "Offhand"), ("Neck items", "Necklace"), ("Head items", "Helm"), ("Trinket items", "Trinket"), ("Feet items", "Boots"), ("Finger items", "Ring"))
+            or (row["type"], row["slot"]) not in (("Hand items", "Gloves"), ("Orbs", "Offhand"), ("Neck items", "Necklace"), ("Head items", "Helm"), ("Trinket items", "Trinket"), ("Feet items", "Boots"), ("Finger items", "Ring"), ("Quarterstaffs", "Weapon"), ("Eye items", "Goggles"), ("Docents", "Armor"), ("Cloth armor", "Armor"))
             or any(key in item and row[key] != item[key] for key in ("ml", "url", "type", "slot"))):
         raise ValueError(f"{name}: passive item receipt or identity changed")
     tail = item["affixes"]
@@ -828,6 +886,28 @@ def passive_item_carrier(item, receipt, row):
     retained = dict(_PASSIVE_RETAINED)
     retained.update(_ITEM_PREFIXES.get((name, row["item_revision"]), {}))
     ranked = {}
+    shadow = row["type"] in ("Docents", "Cloth armor")
+    if shadow:
+        retained.update(shadow_retained_prefix(row, grants))
+        rank = {12: "I", 16: "I", 20: "II", 24: "III"}[row["ml"]]
+        ranked[f"Necromancy Focus {rank}"] = ["Necromancy Focus", "Equipment", {"I": 1, "II": 2, "III": 3}[rank]]
+    if row["type"] == "Quarterstaffs":
+        implement, enhancement = _STAFF_PREFIX.get(row["item_revision"], (None, None))
+        literal = f"+{enhancement} Enhancement Bonus"
+        if (row.get("damage_bonus") != enhancement or implement is None
+                or row["lines"][:2] != [f"Spellcasting Implement +{implement}", literal]):
+            raise ValueError(f"{name}: changed staff implement, damage or enhancement")
+        retained[row["lines"][0]] = ("Universal Spell Power", "Implement", str(implement))
+        retained[literal] = ("Enhancement Bonus (Weapon)", "Enhancement", f"+{enhancement}")
+    if row["item_revision"] in _ZERO_SHIELD_ORBS:
+        if row["type"] != "Orbs" or row.get("shield_bonus") != "+0" or any(a["name"] == "Armor Class" for a in tail):
+            raise ValueError(f"{name}: changed zero shield bonus")
+        retained.pop("+15 Orb Bonus")
+    if name in ("Crude Bauble", "Vim and Vigor", "Epic Vim and Vigor", "Sustaining Symbiont") and len(row["lines"]) > 1:
+        label = {"Crude Bauble": "Lesser False Life", "Epic Vim and Vigor": "Superior False Life"}.get(name, "Greater False Life")
+        if row.get("effect_revision") != 718160 or label not in row["lines"]:
+            raise ValueError(f"{name}: changed False Life source")
+        retained[label] = ("False Life", "Enhancement", str(_FALSE_LIFE_RANKS[label]))
     if name in _ORB_SHIELDS:
         revision, ml, shield = _ORB_SHIELDS[name]
         armor = dict(name="Armor Class", type="Shield", value=str(shield))
@@ -873,6 +953,10 @@ def passive_item_carrier(item, receipt, row):
     for printed, line in enumerate(row["lines"]):
         if row["lines"].count(line) != 1:
             raise ValueError(f"{name}: duplicate passive item line")
+        if shadow and printed == 0:
+            if any(a["name"] == "Nightshield clicky" for a in tail):
+                raise ValueError(f"{name}: duplicate activation owner")
+            continue
         if line in _PASSIVE_FIXED:
             table, rev, effect, value, bonus = _PASSIVE_FIXED[line]
             with SHARD.with_name(table + ".csv").open(newline="") as stream:
@@ -901,7 +985,9 @@ def passive_item_carrier(item, receipt, row):
                 if grants[typed:typed+1] != [[stat, bonus, value]]:
                     raise ValueError(f"{name}: changed typed presence")
                 typed += 1
-            if bonus in ("Orb", "Implement"):
+            if shadow and printed == 2:
+                typed += 1
+            if bonus in ("Orb", "Implement") or stat == "Enhancement Bonus (Weapon)":
                 if grants[typed:typed+1] != [[stat, bonus, int(value)]]:
                     raise ValueError(f"{name}: changed typed orb bonus")
                 typed += 1
@@ -910,6 +996,12 @@ def passive_item_carrier(item, receipt, row):
             raise ValueError(f"{name}: missing typed grant")
         stat, bonus, value = grants[typed]
         special_literal = {
+            ("Creeping Dust Lore", "Equipment"): f"Creeping Dust Lore +{value}%",
+            ("Frozen Storm Lore", "Equipment"): f"Frozen Storm Lore +{value}%",
+            ("Frozen Thunderstorm Lore", "Equipment"): f"Frozen Thunderstorm Lore +{value}%",
+            ("Spell Focus Mastery", "Sacred"): f"Sacred Spell Focus Mastery +{value}",
+            ("Spell Focus Mastery", "Profane"): f"Profane Spell Focus Mastery +{value}",
+            ("Mystic Diversion", "Enhancement"): f"Mystic Diversion +{value}%",
             ("Deadly", "Legendary"): f"Legendary Deadly +{value}",
             ("Dodge", "Enhancement"): f"Dodge +{value}%",
             ("Doublestrike", "Enhancement"): f"Doublestrike {value}%",
