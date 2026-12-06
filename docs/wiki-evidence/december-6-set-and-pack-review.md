@@ -38,3 +38,11 @@ All 22 have a declaration and no served per-host option list. Each needs an exac
 | 18 | `Tinker%27s_Gloves` · [revision 635548](https://ddowiki.com/?oldid=635548) |
 | 18 | `Tinker%27s_Goggles` · [revision 635549](https://ddowiki.com/?oldid=635549) |
 | 29 | `Untold,_Crack_in_the_Sky` · [revision 635677](https://ddowiki.com/?oldid=635677) |
+
+## Direct affix receipts at 08:59–09:01 UTC
+
+Each row of `printed_affix_carrier_effects.csv` supplements the typed harvest from the same individual item revision. Six Bronze and six Copper Ingot Arcanum quarterstaffs carry Acid or Lightning Lore V/VI. The historical roster stores the numeral as 5/6 and the typed item receipt records 15/16 percent. The resolver checks both representations. Conditional Mythic boosts are outside the base carrier. [Element Lore conversion and retained tooltip evidence](spell-lore.md)
+
+Nine Robes of Resonance print Rough Hide between Physical Sheltering and Insightful Fortification. The previously retained natural armor evidence establishes the Primal bonus to AC, serialized as Primal Natural. The robe sockets retain their separate owners. [Rough Hide type evidence](bonus-type-equivalence.md)
+
+All nine Crystallized Eternity item revisions list Armor-Piercing, absent from the raw four-affix carrier. The legacy carrier also represents Electrifying and Freezing as presence flags. The direct Power I–X, Discarded Ring and base Vibrant Purple Ioun Stone receipts establish rank. A revision-pinned Power enchantment description or tooltip establishing its bonus type and spell-point conversion is still needed. The unsuppressed stone upgrade is a separate configuration.

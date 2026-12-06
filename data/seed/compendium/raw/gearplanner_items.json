@@ -8773,235 +8773,55 @@
         "url_source": "wiki_receipt_path:b1f62b1b9984a7df1ea6b88f478f07de3f18fab6b343905f2c0fd96b93593e2f"
     },
     {
-        "affixes": [
-            {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "12"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+4"
-            },
-            {
-                "name": "Acid Lore",
-                "type": "Equipment",
-                "value": "5"
-            },
-            {
-                "name": "Acid Spell Power",
-                "type": "Equipment",
-                "value": "66"
-            },
-            {
-                "name": "Force Spell Power",
-                "type": "Equipment",
-                "value": "66"
-            },
-            {
-                "name": "Potency",
-                "type": "Equipment",
-                "value": "44"
-            }
-        ],
+        "affixes": [],
         "name": "Bronze Ingot Arcanum (level 12)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:6eab72a9da04dd90a05aa6897b739ebd61b8707ff53a89c6aca11c1549494c90"
+        "url_source": "wiki_receipt_path:6eab72a9da04dd90a05aa6897b739ebd61b8707ff53a89c6aca11c1549494c90",
+        "affix_carrier_source": "printed:f10aaf02ba6a4db4f80d1ea48b7107160e48dbd1814ca2acceeae6400bc9273d"
     },
     {
-        "affixes": [
-            {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "15"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
-                "name": "Acid Lore",
-                "type": "Equipment",
-                "value": "5"
-            },
-            {
-                "name": "Acid Spell Power",
-                "type": "Equipment",
-                "value": "66"
-            },
-            {
-                "name": "Force Spell Power",
-                "type": "Equipment",
-                "value": "66"
-            },
-            {
-                "name": "Potency",
-                "type": "Equipment",
-                "value": "44"
-            }
-        ],
+        "affixes": [],
         "name": "Bronze Ingot Arcanum (level 13)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:0080c6d1f8d27639fef0704213913e25c6fe3a51fdae36646fe7cf894a520b0f"
+        "url_source": "wiki_receipt_path:0080c6d1f8d27639fef0704213913e25c6fe3a51fdae36646fe7cf894a520b0f",
+        "affix_carrier_source": "printed:55ef5739722649e3eacc72fda40ca0c180e4267c1b5b2a0dcc8aa9c73d82561e"
     },
     {
-        "affixes": [
-            {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "15"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
-                "name": "Acid Lore",
-                "type": "Equipment",
-                "value": "5"
-            },
-            {
-                "name": "Acid Spell Power",
-                "type": "Equipment",
-                "value": "72"
-            },
-            {
-                "name": "Force Spell Power",
-                "type": "Equipment",
-                "value": "72"
-            },
-            {
-                "name": "Potency",
-                "type": "Equipment",
-                "value": "48"
-            }
-        ],
+        "affixes": [],
         "name": "Bronze Ingot Arcanum (level 14)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:e85cfc39d3467272a717a65ad51ce43c4ae526c2b53d26dd3ac591e51de8ffe5"
+        "url_source": "wiki_receipt_path:e85cfc39d3467272a717a65ad51ce43c4ae526c2b53d26dd3ac591e51de8ffe5",
+        "affix_carrier_source": "printed:c38bc273dd6edc6967d61b4b76623b6f67d0a660ba503a8bfbbcbf6affc12ab7"
     },
     {
-        "affixes": [
-            {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "24"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+8"
-            },
-            {
-                "name": "Acid Lore",
-                "type": "Equipment",
-                "value": "6"
-            },
-            {
-                "name": "Acid Spell Power",
-                "type": "Equipment",
-                "value": "108"
-            },
-            {
-                "name": "Force Spell Power",
-                "type": "Equipment",
-                "value": "108"
-            },
-            {
-                "name": "Potency",
-                "type": "Equipment",
-                "value": "72"
-            }
-        ],
+        "affixes": [],
         "name": "Bronze Ingot Arcanum (level 23)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:d71349bc816bb7e67ab3775cc8b2ee9083b0ce5f16fccdbd199d823f69ac53ed"
+        "url_source": "wiki_receipt_path:d71349bc816bb7e67ab3775cc8b2ee9083b0ce5f16fccdbd199d823f69ac53ed",
+        "affix_carrier_source": "printed:63edd7a297b41de816daa1b6065696a764ccbbf4a6828f33039ff7eb5b341487"
     },
     {
-        "affixes": [
-            {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "27"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+9"
-            },
-            {
-                "name": "Acid Lore",
-                "type": "Equipment",
-                "value": "6"
-            },
-            {
-                "name": "Acid Spell Power",
-                "type": "Equipment",
-                "value": "114"
-            },
-            {
-                "name": "Force Spell Power",
-                "type": "Equipment",
-                "value": "114"
-            },
-            {
-                "name": "Potency",
-                "type": "Equipment",
-                "value": "76"
-            }
-        ],
+        "affixes": [],
         "name": "Bronze Ingot Arcanum (level 24)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:8c0a48f998c92812a9d71b16db3268b92302cbdd26dce75eda1018ec8f20d1dc"
+        "url_source": "wiki_receipt_path:8c0a48f998c92812a9d71b16db3268b92302cbdd26dce75eda1018ec8f20d1dc",
+        "affix_carrier_source": "printed:02ca037e4d6af8c198e7dbd0b0f1da21d3d2e2c7f2eee8c6627c74ac92c62aa1"
     },
     {
-        "affixes": [
-            {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "30"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+10"
-            },
-            {
-                "name": "Acid Lore",
-                "type": "Equipment",
-                "value": "6"
-            },
-            {
-                "name": "Acid Spell Power",
-                "type": "Equipment",
-                "value": "120"
-            },
-            {
-                "name": "Force Spell Power",
-                "type": "Equipment",
-                "value": "120"
-            },
-            {
-                "name": "Potency",
-                "type": "Equipment",
-                "value": "80"
-            }
-        ],
+        "affixes": [],
         "name": "Bronze Ingot Arcanum (level 25)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:6229de0036d4760190fc9bd61b58183b6108a8fedcaf96ac6e8bde941c30d49e"
+        "url_source": "wiki_receipt_path:6229de0036d4760190fc9bd61b58183b6108a8fedcaf96ac6e8bde941c30d49e",
+        "affix_carrier_source": "printed:402e0dce41380045537adbf50a779c81a592ea8994b4eddd746ca0216f53ee45"
     },
     {
         "affixes": [],
@@ -13638,235 +13458,55 @@
         "url_source": "wiki_receipt_path:1eab058a1f12e18e3a6170b4d429dfbadad7e8a69b660a29379d4e46cbd43937"
     },
     {
-        "affixes": [
-            {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "12"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+4"
-            },
-            {
-                "name": "Lightning Lore",
-                "type": "Equipment",
-                "value": "5"
-            },
-            {
-                "name": "Electric Spell Power",
-                "type": "Equipment",
-                "value": "66"
-            },
-            {
-                "name": "Force Spell Power",
-                "type": "Equipment",
-                "value": "66"
-            },
-            {
-                "name": "Potency",
-                "type": "Equipment",
-                "value": "44"
-            }
-        ],
+        "affixes": [],
         "name": "Copper Ingot Arcanum (level 12)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:c9a5bfe095b9b8bea61037cf397d102217c1abb51b8b7e605e9fdb8cb9aad96e"
+        "url_source": "wiki_receipt_path:c9a5bfe095b9b8bea61037cf397d102217c1abb51b8b7e605e9fdb8cb9aad96e",
+        "affix_carrier_source": "printed:6a6da23ee419949c51543c4d76950ea38e6c510f3db34dbe30e7131067018ca8"
     },
     {
-        "affixes": [
-            {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "15"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
-                "name": "Lightning Lore",
-                "type": "Equipment",
-                "value": "5"
-            },
-            {
-                "name": "Electric Spell Power",
-                "type": "Equipment",
-                "value": "66"
-            },
-            {
-                "name": "Force Spell Power",
-                "type": "Equipment",
-                "value": "66"
-            },
-            {
-                "name": "Potency",
-                "type": "Equipment",
-                "value": "44"
-            }
-        ],
+        "affixes": [],
         "name": "Copper Ingot Arcanum (level 13)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:dc6f686e47d6b99e13d537e954f5a051b74881e3705a4eb08a3caeb77e76ef7c"
+        "url_source": "wiki_receipt_path:dc6f686e47d6b99e13d537e954f5a051b74881e3705a4eb08a3caeb77e76ef7c",
+        "affix_carrier_source": "printed:20724a1b51e87e8011a871c9c614803f7eb7f26962debf0778d1f2beb7a152cb"
     },
     {
-        "affixes": [
-            {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "15"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
-                "name": "Lightning Lore",
-                "type": "Equipment",
-                "value": "5"
-            },
-            {
-                "name": "Electric Spell Power",
-                "type": "Equipment",
-                "value": "72"
-            },
-            {
-                "name": "Force Spell Power",
-                "type": "Equipment",
-                "value": "72"
-            },
-            {
-                "name": "Potency",
-                "type": "Equipment",
-                "value": "48"
-            }
-        ],
+        "affixes": [],
         "name": "Copper Ingot Arcanum (level 14)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:b92afcc3e997944cfa1e9c3efece8e682e21f0aa784d6f780929536cfd509b79"
+        "url_source": "wiki_receipt_path:b92afcc3e997944cfa1e9c3efece8e682e21f0aa784d6f780929536cfd509b79",
+        "affix_carrier_source": "printed:d91f33b27020632ad7e93d16af7f58231d7f5fa5d6dab86f6612e327e54a807f"
     },
     {
-        "affixes": [
-            {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "24"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+8"
-            },
-            {
-                "name": "Lightning Lore",
-                "type": "Equipment",
-                "value": "6"
-            },
-            {
-                "name": "Electric Spell Power",
-                "type": "Equipment",
-                "value": "108"
-            },
-            {
-                "name": "Force Spell Power",
-                "type": "Equipment",
-                "value": "108"
-            },
-            {
-                "name": "Potency",
-                "type": "Equipment",
-                "value": "72"
-            }
-        ],
+        "affixes": [],
         "name": "Copper Ingot Arcanum (level 23)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:00687120cb1fa4d366b11588ca594c056a900870cc34c0dea8ecc6812567f4f1"
+        "url_source": "wiki_receipt_path:00687120cb1fa4d366b11588ca594c056a900870cc34c0dea8ecc6812567f4f1",
+        "affix_carrier_source": "printed:913e63ce6728f2b31867155c380b2f7f9cc7a837df9d6723dc1bed424da33a7b"
     },
     {
-        "affixes": [
-            {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "27"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+9"
-            },
-            {
-                "name": "Lightning Lore",
-                "type": "Equipment",
-                "value": "6"
-            },
-            {
-                "name": "Electric Spell Power",
-                "type": "Equipment",
-                "value": "114"
-            },
-            {
-                "name": "Force Spell Power",
-                "type": "Equipment",
-                "value": "114"
-            },
-            {
-                "name": "Potency",
-                "type": "Equipment",
-                "value": "76"
-            }
-        ],
+        "affixes": [],
         "name": "Copper Ingot Arcanum (level 24)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:c9725229c4df4797d2864692625b1bc63f746b736346728b16586b63ec95cb0b"
+        "url_source": "wiki_receipt_path:c9725229c4df4797d2864692625b1bc63f746b736346728b16586b63ec95cb0b",
+        "affix_carrier_source": "printed:de927d8d7a8a780adc0d15a5fec231b136fa582a7ac30f6370d0a398d0d8e4db"
     },
     {
-        "affixes": [
-            {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "30"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+10"
-            },
-            {
-                "name": "Lightning Lore",
-                "type": "Equipment",
-                "value": "6"
-            },
-            {
-                "name": "Electric Spell Power",
-                "type": "Equipment",
-                "value": "120"
-            },
-            {
-                "name": "Force Spell Power",
-                "type": "Equipment",
-                "value": "120"
-            },
-            {
-                "name": "Potency",
-                "type": "Equipment",
-                "value": "80"
-            }
-        ],
+        "affixes": [],
         "name": "Copper Ingot Arcanum (level 25)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:df04340b245af4213c8728a7130c9904491e3d3267bf750172c05b4d91422caf"
+        "url_source": "wiki_receipt_path:df04340b245af4213c8728a7130c9904491e3d3267bf750172c05b4d91422caf",
+        "affix_carrier_source": "printed:fc99d65b02dee68d3a88a3c4eafbf7e64029bfb4a2b74360522b54b26da5d41c"
     },
     {
         "affixes": [],
@@ -85750,7 +85390,7 @@
                 "value": 1
             },
             {
-                "name": "Increases spellcasting, melee, and ranged threat by 15%\u2714",
+                "name": "Increases spellcasting, melee, and ranged threat by 15%✔",
                 "type": "Bool",
                 "value": 1
             }
@@ -87008,310 +86648,85 @@
         "affix_carrier_source": "numeric:74da7f75ca27ed275db4727faf2fcdae8b1af67bd60388471558a41eb2f41b69"
     },
     {
-        "affixes": [
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
-                "name": "Sonic Spell Power",
-                "type": "Equipment",
-                "value": "84"
-            },
-            {
-                "name": "Physical Sheltering",
-                "type": "Enhancement",
-                "value": "16"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Primal Natural",
-                "value": "6"
-            },
-            {
-                "name": "Fortification",
-                "type": "Insight",
-                "value": "42"
-            }
-        ],
+        "affixes": [],
         "name": "Robe of Resonance (level 12)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:2b9242c1ce4272d962c70d81608adef289186b2383d1858cb3c4a9da957ecf93"
+        "url_source": "wiki_receipt_path:2b9242c1ce4272d962c70d81608adef289186b2383d1858cb3c4a9da957ecf93",
+        "affix_carrier_source": "printed:a0de70af3880c1564af1c6ea77612e0a1ed88db3791a201d2f6be894bf4609ef"
     },
     {
-        "affixes": [
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
-                "name": "Sonic Spell Power",
-                "type": "Equipment",
-                "value": "97"
-            },
-            {
-                "name": "Physical Sheltering",
-                "type": "Enhancement",
-                "value": "20"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Primal Natural",
-                "value": "8"
-            },
-            {
-                "name": "Fortification",
-                "type": "Insight",
-                "value": "48"
-            }
-        ],
+        "affixes": [],
         "name": "Robe of Resonance (level 16)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:8d712e8fd81606665c754f24577c9338ac9ea1a49f919b0d94547b3f3d516cc8"
+        "url_source": "wiki_receipt_path:8d712e8fd81606665c754f24577c9338ac9ea1a49f919b0d94547b3f3d516cc8",
+        "affix_carrier_source": "printed:be9ac4fa8e977492aba8521b48b94c49c5593f3241529e8b7783ff9240113849"
     },
     {
-        "affixes": [
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+6"
-            },
-            {
-                "name": "Sonic Spell Power",
-                "type": "Equipment",
-                "value": "111"
-            },
-            {
-                "name": "Physical Sheltering",
-                "type": "Enhancement",
-                "value": "24"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Primal Natural",
-                "value": "9"
-            },
-            {
-                "name": "Fortification",
-                "type": "Insight",
-                "value": "55"
-            }
-        ],
+        "affixes": [],
         "name": "Robe of Resonance (level 20)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:b8e2910ed99db59424a90a097dc1d3de4640ab12ec06e8d8e064e4b621e64d1e"
+        "url_source": "wiki_receipt_path:b8e2910ed99db59424a90a097dc1d3de4640ab12ec06e8d8e064e4b621e64d1e",
+        "affix_carrier_source": "printed:dea79be0c2432fd99b2b70bc9ec9c1f0a87cafe88b0ce1f5003b615f9bfa9286"
     },
     {
-        "affixes": [
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+7"
-            },
-            {
-                "name": "Sonic Spell Power",
-                "type": "Equipment",
-                "value": "125"
-            },
-            {
-                "name": "Physical Sheltering",
-                "type": "Enhancement",
-                "value": "28"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Primal Natural",
-                "value": "11"
-            },
-            {
-                "name": "Fortification",
-                "type": "Insight",
-                "value": "62"
-            }
-        ],
+        "affixes": [],
         "name": "Robe of Resonance (level 24)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:8eb7e16ea2efe24e8dafe91bbe58e280ddb1d674bc9dd1261667c36baea1309d"
+        "url_source": "wiki_receipt_path:8eb7e16ea2efe24e8dafe91bbe58e280ddb1d674bc9dd1261667c36baea1309d",
+        "affix_carrier_source": "printed:40e0bc51eaa85e709db5f2031096bd9dcbf8350fa4ab69a6da134b624cebdcf5"
     },
     {
-        "affixes": [
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+14"
-            },
-            {
-                "name": "Sonic Spell Power",
-                "type": "Equipment",
-                "value": "139"
-            },
-            {
-                "name": "Physical Sheltering",
-                "type": "Enhancement",
-                "value": "32"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Primal Natural",
-                "value": "12"
-            },
-            {
-                "name": "Fortification",
-                "type": "Insight",
-                "value": "69"
-            }
-        ],
+        "affixes": [],
         "name": "Robe of Resonance (level 28)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:e2593512589b42e9fe27dd0946fece1d225e8c6be24bc0d428860836b475c010"
+        "url_source": "wiki_receipt_path:e2593512589b42e9fe27dd0946fece1d225e8c6be24bc0d428860836b475c010",
+        "affix_carrier_source": "printed:81a96265d6b11c019491606463dafd8fef2814303b95925801ba94ebed53c0af"
     },
     {
-        "affixes": [
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
-                "name": "Sonic Spell Power",
-                "type": "Equipment",
-                "value": "153"
-            },
-            {
-                "name": "Physical Sheltering",
-                "type": "Enhancement",
-                "value": "36"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Primal Natural",
-                "value": "14"
-            },
-            {
-                "name": "Fortification",
-                "type": "Insight",
-                "value": "76"
-            }
-        ],
+        "affixes": [],
         "name": "Robe of Resonance (level 32)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:ae2f49f26ca1fc125a47519806bcd1e9f56cbaa97d5ef606661d23de31573efc"
+        "url_source": "wiki_receipt_path:ae2f49f26ca1fc125a47519806bcd1e9f56cbaa97d5ef606661d23de31573efc",
+        "affix_carrier_source": "printed:713cea9dd37d27d44cebde7211be7bca3cf96de05a71dc66c82eadca3f1b74b7"
     },
     {
-        "affixes": [
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
-                "name": "Sonic Spell Power",
-                "type": "Equipment",
-                "value": "166"
-            },
-            {
-                "name": "Physical Sheltering",
-                "type": "Enhancement",
-                "value": "40"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Primal Natural",
-                "value": "15"
-            },
-            {
-                "name": "Fortification",
-                "type": "Insight",
-                "value": "83"
-            }
-        ],
+        "affixes": [],
         "name": "Robe of Resonance (level 36)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:a418d3962129316e44bb4eae91144b3d58a126098c391dc55eebddf70286b3f8"
+        "url_source": "wiki_receipt_path:a418d3962129316e44bb4eae91144b3d58a126098c391dc55eebddf70286b3f8",
+        "affix_carrier_source": "printed:158245d164cf12a4f6cf891e76946048e7f194e44dd3a8b49cd4b790b3c6717c"
     },
     {
-        "affixes": [
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+2"
-            },
-            {
-                "name": "Sonic Spell Power",
-                "type": "Equipment",
-                "value": "56"
-            },
-            {
-                "name": "Physical Sheltering",
-                "type": "Enhancement",
-                "value": "8"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Primal Natural",
-                "value": "3"
-            },
-            {
-                "name": "Fortification",
-                "type": "Insight",
-                "value": "28"
-            }
-        ],
+        "affixes": [],
         "name": "Robe of Resonance (level 4)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:00a6e58de14e059068d8d95f09f53622c30ecf2ad478eed3ab93bacbc4d9b0b0"
+        "url_source": "wiki_receipt_path:00a6e58de14e059068d8d95f09f53622c30ecf2ad478eed3ab93bacbc4d9b0b0",
+        "affix_carrier_source": "printed:2414bbbe8e2307a959607f1e89422ae48df19cd5fbaca9572f21f158e5aa79cf"
     },
     {
-        "affixes": [
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+4"
-            },
-            {
-                "name": "Sonic Spell Power",
-                "type": "Equipment",
-                "value": "70"
-            },
-            {
-                "name": "Physical Sheltering",
-                "type": "Enhancement",
-                "value": "12"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Primal Natural",
-                "value": "5"
-            },
-            {
-                "name": "Fortification",
-                "type": "Insight",
-                "value": "35"
-            }
-        ],
+        "affixes": [],
         "name": "Robe of Resonance (level 8)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:a132a0fd630c5f3e11779a1edbe87aa044533ea8177f7e8c3d97ef06fa91903f"
+        "url_source": "wiki_receipt_path:a132a0fd630c5f3e11779a1edbe87aa044533ea8177f7e8c3d97ef06fa91903f",
+        "affix_carrier_source": "printed:a9a81018a9f570b62b0214f9e3b22fe736cbff10861e3114a7fd7b2b7d67ac4f"
     },
     {
         "affixes": [
