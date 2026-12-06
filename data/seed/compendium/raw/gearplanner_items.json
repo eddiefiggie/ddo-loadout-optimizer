@@ -320,7 +320,7 @@
         "name": "+1 Starter Quarterstaff",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:%2B1_Starter_Quarterstaff"
+        "url_source": "wiki_receipt_path:36ebfaf22e61d2b5cd84142290ecd4d35e60bb8d40d4ec2da4f194fde3b7f8da"
     },
     {
         "affixes": [
@@ -527,7 +527,7 @@
         "name": "-1 Quarterstaff of Lesser Halfling Bane",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:-1_Quarterstaff_of_Lesser_Halfling_Bane"
+        "url_source": "wiki_receipt_path:811057071b10749e5845bf60740b0617bf651f8fe7ae2c19338ff399d73c0207"
     },
     {
         "affixes": [
@@ -1748,7 +1748,7 @@
         "pack": "Menace of the Underdark",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Alarphon%27s_Staff"
+        "url_source": "wiki_receipt_path:21c392dcd4cb4f0d252c9caff3a1b250aaf7c6ee6f5ed8053ce3234134d97d54"
     },
     {
         "affixes": [
@@ -15458,7 +15458,7 @@
         "name": "Brine Shaman's Staff",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Brine_Shaman%27s_Staff"
+        "url_source": "wiki_receipt_path:0cd1abf89dcd7877d2e58d8b44cb60a43ce5bdeeb32671e7daef5686d0ac88f6"
     },
     {
         "affixes": [
@@ -15745,7 +15745,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Bronze_Ingot_Arcanum_(historic)"
+        "url_source": "wiki_receipt_path:b1f62b1b9984a7df1ea6b88f478f07de3f18fab6b343905f2c0fd96b93593e2f"
     },
     {
         "affixes": [
@@ -15784,7 +15784,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Bronze_Ingot_Arcanum_(level_12)"
+        "url_source": "wiki_receipt_path:6eab72a9da04dd90a05aa6897b739ebd61b8707ff53a89c6aca11c1549494c90"
     },
     {
         "affixes": [
@@ -15823,7 +15823,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Bronze_Ingot_Arcanum_(level_13)"
+        "url_source": "wiki_receipt_path:0080c6d1f8d27639fef0704213913e25c6fe3a51fdae36646fe7cf894a520b0f"
     },
     {
         "affixes": [
@@ -15862,7 +15862,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Bronze_Ingot_Arcanum_(level_14)"
+        "url_source": "wiki_receipt_path:e85cfc39d3467272a717a65ad51ce43c4ae526c2b53d26dd3ac591e51de8ffe5"
     },
     {
         "affixes": [
@@ -15900,7 +15900,7 @@
         "name": "Bronze Ingot Arcanum (level 23)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Bronze_Ingot_Arcanum_(level_23)"
+        "url_source": "wiki_receipt_path:d71349bc816bb7e67ab3775cc8b2ee9083b0ce5f16fccdbd199d823f69ac53ed"
     },
     {
         "affixes": [
@@ -15938,7 +15938,7 @@
         "name": "Bronze Ingot Arcanum (level 24)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Bronze_Ingot_Arcanum_(level_24)"
+        "url_source": "wiki_receipt_path:8c0a48f998c92812a9d71b16db3268b92302cbdd26dce75eda1018ec8f20d1dc"
     },
     {
         "affixes": [
@@ -15976,7 +15976,7 @@
         "name": "Bronze Ingot Arcanum (level 25)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Bronze_Ingot_Arcanum_(level_25)"
+        "url_source": "wiki_receipt_path:6229de0036d4760190fc9bd61b58183b6108a8fedcaf96ac6e8bde941c30d49e"
     },
     {
         "affixes": [
@@ -17515,13 +17515,9 @@
                 "value": "+4"
             }
         ],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)"
-        ],
         "name": "Calamitous Quarterstaff",
         "pack": "Lamordia",
+        "quarterstaff_prefix_source": "0f1bd50074e4370489c7dfcee330e1f8472374749a7de1e6c4c776ee6ce0d6e8",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
@@ -25319,7 +25315,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Copper_Ingot_Arcanum_(historic)"
+        "url_source": "wiki_receipt_path:1eab058a1f12e18e3a6170b4d429dfbadad7e8a69b660a29379d4e46cbd43937"
     },
     {
         "affixes": [
@@ -25358,7 +25354,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Copper_Ingot_Arcanum_(level_12)"
+        "url_source": "wiki_receipt_path:c9a5bfe095b9b8bea61037cf397d102217c1abb51b8b7e605e9fdb8cb9aad96e"
     },
     {
         "affixes": [
@@ -25397,7 +25393,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Copper_Ingot_Arcanum_(level_13)"
+        "url_source": "wiki_receipt_path:dc6f686e47d6b99e13d537e954f5a051b74881e3705a4eb08a3caeb77e76ef7c"
     },
     {
         "affixes": [
@@ -25436,7 +25432,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Copper_Ingot_Arcanum_(level_14)"
+        "url_source": "wiki_receipt_path:b92afcc3e997944cfa1e9c3efece8e682e21f0aa784d6f780929536cfd509b79"
     },
     {
         "affixes": [
@@ -25474,7 +25470,7 @@
         "name": "Copper Ingot Arcanum (level 23)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Copper_Ingot_Arcanum_(level_23)"
+        "url_source": "wiki_receipt_path:00687120cb1fa4d366b11588ca594c056a900870cc34c0dea8ecc6812567f4f1"
     },
     {
         "affixes": [
@@ -25512,7 +25508,7 @@
         "name": "Copper Ingot Arcanum (level 24)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Copper_Ingot_Arcanum_(level_24)"
+        "url_source": "wiki_receipt_path:c9725229c4df4797d2864692625b1bc63f746b736346728b16586b63ec95cb0b"
     },
     {
         "affixes": [
@@ -25550,7 +25546,7 @@
         "name": "Copper Ingot Arcanum (level 25)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Copper_Ingot_Arcanum_(level_25)"
+        "url_source": "wiki_receipt_path:df04340b245af4213c8728a7130c9904491e3d3267bf750172c05b4d91422caf"
     },
     {
         "affixes": [
@@ -38369,7 +38365,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Drow_Quarterstaff_of_the_Weapon_Master"
+        "url_source": "wiki_receipt_path:2b5d4c6b2515e2c56cf5de0b2607d78dc4334fb0b4c9a6ffb66af257ae3c59ab"
     },
     {
         "affixes": [
@@ -81698,7 +81694,7 @@
         "pack": "Menace of the Underdark",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Implement_of_the_Deep_Woods"
+        "url_source": "wiki_receipt_path:65ab503ad9fea2d6b0d594cf3cb9c5c4519bcd43cc7b8902a48c2011564875b6"
     },
     {
         "affixes": [
@@ -93478,14 +93474,9 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Calamitous Quarterstaff",
         "pack": "Lamordia",
+        "quarterstaff_prefix_source": "03060c4d941a452c9e5ce45305af082816be1976f8799e4102ce099996877212",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
@@ -94606,14 +94597,9 @@
                 "value": "+15"
             }
         ],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Cataclysmic Quarterstaff",
         "pack": "Lamordia",
+        "quarterstaff_prefix_source": "74d51a24150987ce5402e67c40735cd3528e3b2e3cc77c17c8aa2d9b5c4b920d",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
@@ -134265,11 +134251,9 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Scale (Weapon)"
-        ],
         "name": "Legendary Spearfisher",
         "pack_source": "wiki_quests",
+        "quarterstaff_prefix_source": "eaed4b6e8ce6ce98635522c4f42c9f3f3ca2f6edb0040883dc788e7a15591272",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
@@ -144757,7 +144741,7 @@
         "name": "Long Broom of Mystery",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Long_Broom_of_Mystery"
+        "url_source": "wiki_receipt_path:f5730ef9a673f9d67b47b998ff7f861a7cebb5c1cc257d0c3cfd1e0ac5fe93e2"
     },
     {
         "affixes": [
@@ -152039,7 +152023,7 @@
         "name": "Moldy Quarterstaff",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Moldy_Quarterstaff"
+        "url_source": "wiki_receipt_path:5fd2e649b3c4e254b994a6fc56449fa8622e90dec2dff1c40d355f297e8f9ee3"
     },
     {
         "affix_carrier_source": "6d11607b7b386706ab786444b6f9db6ae42858356d34bcd18aa607af80911ae6",
@@ -155199,7 +155183,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Nature%27s_Vengeance"
+        "url_source": "wiki_receipt_path:c219a1fd8cf29874fe8f7750d2e155afb4fe052668ded1b690045f5eca60a699"
     },
     {
         "affixes": [
@@ -183404,7 +183388,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Silver_Ingot_Arcanum_(historic)"
+        "url_source": "wiki_receipt_path:bac35643731d501bebc24e8811319e89366164d728e08e44044088814f53bea1"
     },
     {
         "affixes": [
@@ -183443,7 +183427,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Silver_Ingot_Arcanum_(level_12)"
+        "url_source": "wiki_receipt_path:634884f2acbac965a1cc9249f8b67cef7860b6b8df96b7ffb77bd6e987c71285"
     },
     {
         "affixes": [
@@ -183482,7 +183466,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Silver_Ingot_Arcanum_(level_13)"
+        "url_source": "wiki_receipt_path:4e9d401d2fec8ab86bbc1823a3246c6ead63a3bd30813f6fde1e3600d05cf5b5"
     },
     {
         "affixes": [
@@ -183521,7 +183505,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Silver_Ingot_Arcanum_(level_14)"
+        "url_source": "wiki_receipt_path:fff4bcf55fba0a57d72394b3df158ea1c3296adefd1637a3ec7fd1dd324a5fc6"
     },
     {
         "affixes": [
@@ -183559,7 +183543,7 @@
         "name": "Silver Ingot Arcanum (level 23)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Silver_Ingot_Arcanum_(level_23)"
+        "url_source": "wiki_receipt_path:e8afda40112a6544ce55313f37a052d533bee31a5a00e4ddfa6fd75bb23b0e05"
     },
     {
         "affixes": [
@@ -183597,7 +183581,7 @@
         "name": "Silver Ingot Arcanum (level 24)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Silver_Ingot_Arcanum_(level_24)"
+        "url_source": "wiki_receipt_path:99ff6f2e2aac412e47fcbb63622a0928692439b21c6cf53c8fcd5f94582919ec"
     },
     {
         "affixes": [
@@ -183635,7 +183619,7 @@
         "name": "Silver Ingot Arcanum (level 25)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Silver_Ingot_Arcanum_(level_25)"
+        "url_source": "wiki_receipt_path:ac2762edd586327bbbeef4a2d68e79bd4fdf8ebb155aa12f8388f22d64065ca9"
     },
     {
         "affixes": [
@@ -189079,7 +189063,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Staff_of_Fleshshaping"
+        "url_source": "wiki_receipt_path:08569cbf2fe0a2e17fcba1e1a9b70e8cb0f89a33699de36ce76695193aca8fc8"
     },
     {
         "affixes": [
@@ -189313,7 +189297,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Staff_of_the_Necromancer"
+        "url_source": "wiki_receipt_path:1ce64e7008a3d367e7b81684124b612ea7786cd881a0fb0e79005d30a5dc333e"
     },
     {
         "affixes": [
@@ -189355,7 +189339,7 @@
         "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Staff_of_the_Petitioner"
+        "url_source": "wiki_receipt_path:659cdf56d8b1da197b60d0fd3fe40e54d0bf880574d557eb482f8c862968a995"
     },
     {
         "affixes": [
@@ -191331,7 +191315,7 @@
         "pack": "Menace of the Underdark",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Stout_Oak_Walking_Stick"
+        "url_source": "wiki_receipt_path:d199fae4bcf50272287618d8276f1f87b51ef4af41f93c348fc77764c0e40de0"
     },
     {
         "affixes": [
@@ -205978,7 +205962,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Twilight,_Element_of_Magic"
+        "url_source": "wiki_receipt_path:546565482e55c232fb4ddbf6f640e0021a33e6c29b7283028676dcad3d2de3d1"
     },
     {
         "affixes": [

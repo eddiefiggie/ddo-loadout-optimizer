@@ -9,6 +9,7 @@ from urllib.parse import unquote
 def host_prefixes(directory, table="trinket"):
     category, revision, slot = {
         "trinket": ("Trinket items", 353097, "Trinket"),
+        "quarterstaff": ("Quarterstaffs", 671052, "Weapon"),
         "waist": ("Waist items", 206367, "Belt"),
         "wrist": ("Wrist items", 206369, "Bracers"),
         "neck": ("Neck items", 206376, "Necklace"),
@@ -32,6 +33,12 @@ def host_prefixes(directory, table="trinket"):
     for pool in ("Ability Score", "Spell Focus", "Insightful Ability Score", "Healing Amplification", "Quality Ability Score"):
         labels = (f"Nearly Complete: {pool}",)
         menus[labels] = labels
+
+    if table == "quarterstaff":
+        menus = {("Isle of Dread: Scale Slot (Weapon): Empty",): ("Scale (Weapon)",)}
+        for size in (3, 4):
+            printed = tuple(f"Lamordia: {mood} Slot (Weapon)" for mood in melancholy[:size])
+            menus[printed] = tuple(f"{mood} (Weapon)" for mood in sorted(melancholy[:size]))
 
     hosts = {}
     with (Path(directory) / f"{table}_crafting_rows.csv").open(newline="", encoding="utf-8") as stream:

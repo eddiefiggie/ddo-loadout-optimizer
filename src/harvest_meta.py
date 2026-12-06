@@ -340,7 +340,7 @@ def ordinary_bone_weapon_hosts():
 
 def resolve_structure(items, shard=None, paths=None, artifact_roster=None, revision_paths=None, socket_lists=None):
     """Resolve only explicitly owned fields, preserving row order and duplicate hosts."""
-    accessory_hosts = {}
+    prefix_hosts = {}
     blank_hosts = None
     bone_hosts = None
     finish_menus = None
@@ -348,7 +348,7 @@ def resolve_structure(items, shard=None, paths=None, artifact_roster=None, revis
     socket_paths = None
     socket_tails = None
     for item in items:
-        if not any(k in item for k in ("structure_source", "affix_carrier_source", "url_source", "artifact_source", "socket_source", "seal_source", "finish_source", "trinket_prefix_source", "finger_prefix_source", "back_prefix_source", "head_prefix_source", "neck_prefix_source", "wrist_prefix_source", "waist_prefix_source", "bone_blank_source", "bone_weapon_source", "slavers_blank_source")):
+        if not any(k in item for k in ("structure_source", "affix_carrier_source", "url_source", "artifact_source", "socket_source", "seal_source", "finish_source", "trinket_prefix_source", "finger_prefix_source", "back_prefix_source", "head_prefix_source", "neck_prefix_source", "wrist_prefix_source", "waist_prefix_source", "quarterstaff_prefix_source", "bone_blank_source", "bone_weapon_source", "slavers_blank_source")):
             yield item
             continue
         if "structure_source" in item:
@@ -431,19 +431,20 @@ def resolve_structure(items, shard=None, paths=None, artifact_roster=None, revis
                 raise ValueError(f"{identity}: missing or duplicate Minor Artifact listing")
             item = dict(item, artifact=True)
             del item["artifact_source"]
-        for table in ("trinket", "finger", "back", "head", "neck", "wrist", "waist"):
+        for table in ("trinket", "finger", "back", "head", "neck", "wrist", "waist", "quarterstaff"):
             source = table + "_prefix_source"
             if source not in item:
                 continue
             from src.trinket_crafting import host_prefixes
-            if table not in accessory_hosts:
-                accessory_hosts[table] = host_prefixes(os.path.dirname(SHARD_PATH), table)
+            if table not in prefix_hosts:
+                prefix_hosts[table] = host_prefixes(os.path.dirname(SHARD_PATH), table)
             key = (item.get("url"), item["name"], item.get("ml"), item.get("type"), item.get("slot"))
-            entry = accessory_hosts[table].get(key)
+            entry = prefix_hosts[table].get(key)
             if (entry is None or entry[0] != item[source]
                     or item.get("socket_source") != "wiki_tail"
                     or "crafting" in item or "augmentUpgrades" in item):
-                raise ValueError(f"{key}: invalid or duplicate accessory crafting prefix")
+                domain = "weapon" if table == "quarterstaff" else "accessory"
+                raise ValueError(f"{key}: invalid or duplicate {domain} crafting prefix")
             if any("(artifact)" in label for label in entry[1]):
                 if item.get("artifact") is not True or artifact_roster is None or (key[0], key[2]) not in artifact_roster:
                     raise ValueError(f"{key}: missing independent artifact membership")

@@ -12,7 +12,7 @@ def test_structural_owners_reproduce_the_entire_reviewed_roster():
     owned = [item for item in raw if "structure_source" in item]
     linked = [item for item in raw if "url_source" in item]
     assert len(owned) == 8211 and all(not {"ml", "slot", "type"}.intersection(r) for r in owned)
-    assert len(linked) == 1393 + 2251 + 2421 + 1397 + 107 + 64 + 51 + 52 + 42 + 40 + 35 and all("url" not in r for r in linked)
+    assert len(linked) == 1393 + 2251 + 2421 + 1397 + 107 + 64 + 51 + 52 + 42 + 40 + 35 + 35 and all("url" not in r for r in linked)
     restored = list(HM.resolve_quest_sources(HM.resolve_structure(raw)))
     assert len(restored) == 8222
     assert LH.seed_titles(raw) == LH.seed_titles(restored)
@@ -64,7 +64,7 @@ def test_item_link_and_pack_require_both_independent_sources():
     packs = [r for r in raw if "pack_source" in r]
     assert len(links) == 2251 and all("url" not in r for r in links)
     assert len(packs) == 3525 and all("pack" not in r for r in packs)
-    assert sum("url" in r for r in raw) == 369
+    assert sum("url" in r for r in raw) == 334
     assert sum("pack" in r for r in raw) == 325
     item = next(r for r in links if r["name"] == "Adamantine Knuckles (level 12)")
     shard = HM.load()
@@ -406,7 +406,7 @@ def test_retained_url_and_finishing_receipts_reject_drift():
     from src import nearly_finished, receipt_urls
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = [r for r in raw if str(r.get("url_source")).startswith("wiki_receipt_path:")]
-    assert len(owners) == 1788 and all("url" not in r for r in owners)
+    assert len(owners) == 1823 and all("url" not in r for r in owners)
     finish = [r for r in raw if "finish_source" in r]
     assert len(finish) == 43 and all("crafting" not in r for r in finish)
     host = next(r for r in finish if r["name"] == "Collective Sight")
@@ -721,3 +721,25 @@ def test_waist_prefix_ownership_and_corroborating_finished_choices():
         assert len(menus[name]) == 3
         assert {(r["stat"], r["bonus_type"], r["value"]) for r in menus[name]} == {
             (stat, "Quality", value) for stat in stats}
+
+
+def test_quarterstaff_prefix_domain_and_specialty_holds():
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    by_name = {row["name"]: row for row in raw}
+    owners = [row for row in raw if "quarterstaff_prefix_source" in row]
+    assert len(owners) == 4 and all("crafting" not in row for row in owners)
+    spear = by_name["Legendary Spearfisher"]
+    assert next(HM.resolve_structure([spear]))["crafting"][0] == "Scale (Weapon)"
+    for name in ("Attuned Bone Quarterstaff", "Dinosaur Bone Quarterstaff"):
+        host = by_name[name]
+        assert "Fang (Weapon) (quarterstaff)" in host["crafting"]
+        assert "Scale (Weapon) (quarterstaff)" in host["crafting"]
+        assert "quarterstaff_prefix_source" not in host
+    assert by_name["The Eclipse Itself"]["crafting"] == ["Nearly Finished"]
+    for changed in [dict(spear, crafting=["Scale (Weapon)"]),
+                    dict(spear, quarterstaff_prefix_source=by_name["Calamitous Quarterstaff"]["quarterstaff_prefix_source"])]:
+        try:
+            list(HM.resolve_structure([changed]))
+        except ValueError:
+            continue
+        raise AssertionError("incorrect or duplicate quarterstaff source accepted")
