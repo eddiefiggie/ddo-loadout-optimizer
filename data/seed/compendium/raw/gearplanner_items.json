@@ -37693,16 +37693,6 @@
     {
         "affixes": [
             {
-                "name": "Heal",
-                "type": "Competence",
-                "value": "12"
-            },
-            {
-                "name": "Repair",
-                "type": "Competence",
-                "value": "12"
-            },
-            {
                 "name": "Restoration clicky",
                 "type": "Bool",
                 "value": 1
@@ -37713,7 +37703,7 @@
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "pack_source": "wiki_quests_export:Vault of Night",
-        "affix_carrier_source": "partial:category:0:0:ecbd682fd67a667682830a06a238bde0c567997bacf288d4022b3a405f0c6d11"
+        "affix_carrier_source": "partial:category:item:passive:c5cf70e231a118595ef0ef64d5ffcb7c420d92f49e5461a2fa86021600b13a24"
     },
     {
         "affixes": [
@@ -74810,19 +74800,9 @@
     {
         "affixes": [
             {
-                "name": "Strength",
-                "type": "Enhancement",
-                "value": "2"
-            },
-            {
                 "name": "Curse of Clumsiness",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Balance",
-                "type": "Penalty",
-                "value": "-5"
             }
         ],
         "name": "Piledriver",
@@ -74830,7 +74810,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:4ae2b4a41ebc11d2f4f769678328fc4c9474d236ef2067aa0c1e49b2fe7dd932",
-        "affix_carrier_source": "partial:category:0:0:645e45b5621a7434bd66054d24523b20e7a7990be91e9c6cc7785f7626366416"
+        "affix_carrier_source": "partial:category:item:passive:bd2ff934d8203a1905eef266f4f1021d15799759fb684f00ec6e45645912d339"
     },
     {
         "affixes": [
@@ -77191,16 +77171,6 @@
     {
         "affixes": [
             {
-                "name": "Spell Lore",
-                "type": "Equipment",
-                "value": "13"
-            },
-            {
-                "name": "Spell Focus Mastery",
-                "type": "Sacred",
-                "value": "2"
-            },
-            {
                 "name": "The Artblade's Gift",
                 "type": "Bool",
                 "value": 1
@@ -77217,7 +77187,7 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:1d694d4f61f4a0eea3900f700fb214bad223970dc574a96bb037b1721d4c1fd8",
-        "affix_carrier_source": "partial:category:0:0:ed3d7eeee335cf2de58abc0ffc3421c144a0ff83ac021a946549540c059e880f"
+        "affix_carrier_source": "partial:category:item:passive:732312b1c8ee2ad5de54728f3cb5460658581079380ad03e4a93c58f9e078e9d"
     },
     {
         "affixes": [

@@ -794,6 +794,7 @@ _NETHER_LEVELS = {16: 649299, 17: 649309, 18: 649290, 23: 649253, 24: 649313, 25
 # Literal preceding lines at these exact item revisions. Some historical
 # structural entries have no type field. Keep their original representation.
 _ITEM_PREFIXES = {
+    ('Piledriver', 633964): {'Curse of Clumsiness': ('Curse of Clumsiness', 'Bool', 1)},
     ('Shield of the Demonic Soldier', 634640): {'Dazing IV': ('Dazing', 'Enhancement', '8')},
     ('Buckler of the Demonic Soldier', 628823): {'Dazing IV': ('Dazing', 'Enhancement', '8')},
     ('Duergarcraft Large Shield', 719253): {'Legendary Conditioning +15%': ('False Life (%)', 'Legendary', '15')},
@@ -963,7 +964,7 @@ def _dazing_rank_receipt():
 def passive_item_carrier(item, receipt, row):
     name = item["name"]
     if (not row or row["name"] != name or receipt.get("revid") != row["item_revision"] or receipt.get("unread")
-            or (row["type"], row["slot"]) not in (("Hand items", "Gloves"), ("Orbs", "Offhand"), ("Neck items", "Necklace"), ("Head items", "Helm"), ("Trinket items", "Trinket"), ("Feet items", "Boots"), ("Finger items", "Ring"), ("Quarterstaffs", "Weapon"), ("Eye items", "Goggles"), ("Docents", "Armor"), ("Cloth armor", "Armor"), ("Clubs", "Weapon"), ("Kamas", "Weapon"), ("Rune Arms", "Offhand"), ("Waist items", "Belt"), ("Wrist items", "Bracers"), ("Back items", "Cloak"), ("Light armor", "Armor"), ("Medium armor", "Armor"), ("Heavy armor", "Armor"), ("Small shields", "Offhand"), ("Large shields", "Offhand"), ("Tower shields", "Offhand"), ("Bucklers", "Offhand"), ("Daggers", "Weapon"))
+            or (row["type"], row["slot"]) not in (("Hand items", "Gloves"), ("Orbs", "Offhand"), ("Neck items", "Necklace"), ("Head items", "Helm"), ("Trinket items", "Trinket"), ("Feet items", "Boots"), ("Finger items", "Ring"), ("Quarterstaffs", "Weapon"), ("Eye items", "Goggles"), ("Docents", "Armor"), ("Cloth armor", "Armor"), ("Clubs", "Weapon"), ("Kamas", "Weapon"), ("Rune Arms", "Offhand"), ("Waist items", "Belt"), ("Wrist items", "Bracers"), ("Back items", "Cloak"), ("Light armor", "Armor"), ("Medium armor", "Armor"), ("Heavy armor", "Armor"), ("Small shields", "Offhand"), ("Large shields", "Offhand"), ("Tower shields", "Offhand"), ("Bucklers", "Offhand"), ("Daggers", "Weapon"), ("Mauls", "Weapon"), ("Long Swords", "Weapon"))
             or any(key in item and row[key] != item[key] for key in ("ml", "url", "type", "slot"))):
         raise ValueError(f"{name}: passive item receipt or identity changed")
     tail = item["affixes"]
@@ -976,7 +977,7 @@ def passive_item_carrier(item, receipt, row):
     category_row = category_enhancement_hosts().get(name)
     category_token = None
     shield = row["type"] in ("Small shields", "Large shields", "Tower shields", "Bucklers")
-    category_weapon = category_row and row["type"] in ("Quarterstaffs", "Daggers")
+    category_weapon = category_row and row["type"] in ("Quarterstaffs", "Daggers", "Mauls", "Long Swords")
     if shield:
         with SHARD.with_name("shield_bonuses.csv").open(newline="") as stream:
             bonuses = [r for r in csv.DictReader(stream) if r["item_path"] == row["url"]]
@@ -1096,6 +1097,8 @@ def passive_item_carrier(item, receipt, row):
             continue
         if shield and line == "Superior Stability":
             fixed = ("fixed_armor_shield_labels", row["category_revision"], line, line, "Bool")
+        if category_weapon and line in ("Disruption", "Greater Disruption Guard"):
+            fixed = ("fixed_weapon_effect_labels", row["category_revision"], line, line, "Bool")
         if category_weapon and line in ("Rockslide", "Shockwave"):
             table = "fixed_named_effect_families" if line == "Rockslide" else "fixed_category_procs"
             fixed = (table, row["category_revision"], line, line, "Bool")
@@ -1177,6 +1180,7 @@ def passive_item_carrier(item, receipt, row):
             ("False Life", "Profane"): f"Profane Lifeforce +{value}",
             ("False Life", "Vitality"): f"Vitality +{value}",
             ("Will Save", "Penalty"): f"Will Save {value}",
+            ("Balance", "Penalty"): f"Balance {value}",
             ("Negative Amplification", "Profane"): f"Profane Negative Amplification +{value}",
             ("Well Rounded", "Profane"): f"Profane Well Rounded +{value}",
         }.get((stat, bonus))

@@ -5532,6 +5532,90 @@
         ]
       ],
       "damage_bonus": 5
+    },
+    "Hammer of Life": {
+      "name": "Hammer of Life",
+      "url": "/page/Item:Hammer_of_Life",
+      "ml": 10,
+      "type": "Mauls",
+      "slot": "Weapon",
+      "item_revision": 631351,
+      "category_revision": 670924,
+      "lines": [
+        "+4 Enhancement Bonus",
+        "Disruption",
+        "Greater Disruption Guard",
+        "Heal +12",
+        "Repair +12"
+      ],
+      "coordinates": [
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          4,
+          2,
+          2
+        ]
+      ],
+      "damage_bonus": 4
+    },
+    "Piledriver": {
+      "name": "Piledriver",
+      "url": "/page/Item:Piledriver",
+      "ml": 8,
+      "type": "Mauls",
+      "slot": "Weapon",
+      "item_revision": 633964,
+      "category_revision": 670924,
+      "lines": [
+        "+4 Enhancement Bonus",
+        "Strength +2",
+        "Curse of Clumsiness",
+        "Balance -5"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ],
+      "damage_bonus": 4
+    },
+    "Reflection of the Artblade": {
+      "name": "Reflection of the Artblade",
+      "url": "/page/Item:Reflection_of_the_Artblade",
+      "ml": 33,
+      "type": "Long Swords",
+      "slot": "Weapon",
+      "item_revision": 634177,
+      "category_revision": 671061,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Spell Lore +13",
+        "Sacred Spell Focus Mastery +2"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "damage_bonus": 15
     }
   }
 }
