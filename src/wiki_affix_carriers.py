@@ -132,6 +132,8 @@ CATEGORY_ENHANCEMENTS = {
     "Long Swords": 671061, "Mauls": 670924, "Large shields": 326875, "Clubs": 671051,
     "Cloth armor": 512261, "Scimitars": 671063, "Long Bows": 671066,
     "Handwraps": 670930, "Great Clubs": 670925,
+    "Dwarven War Axes": 671067, "Kamas": 670928, "Small shields": 326877,
+    "Falchions": 671064, "Bucklers": 326874,
 }
 
 
@@ -180,7 +182,7 @@ def category_first_enhancement(item, receipt, row):
     name = item["name"]
     if not row or row["item"] != name or CATEGORY_ENHANCEMENTS.get(row["category"]) != int(row["category_revision"]):
         raise ValueError(f"{name}: invalid category enhancement receipt")
-    if row["category"] in ("Large shields", "Tower shields"):
+    if row["category"] in ("Large shields", "Tower shields", "Small shields", "Bucklers"):
         slot = "Offhand"
     elif row["category"] in ("Light armor", "Medium armor", "Heavy armor", "Cloth armor", "Docents"):
         slot = "Armor"

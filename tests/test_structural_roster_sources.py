@@ -1645,13 +1645,20 @@ def test_category_first_enhancement_receipts_and_negative_controls():
         "Light armor": 48, "Medium armor": 34, "Heavy armor": 26, "Docents": 34, "Daggers": 31,
         "Short Swords": 22, "Tower shields": 22, "Quarterstaffs": 20, "Long Swords": 19,
         "Mauls": 13, "Large shields": 18, "Clubs": 15, "Cloth armor": 16, "Scimitars": 15,
-        "Long Bows": 7, "Handwraps": 13, "Great Clubs": 12}
-    assert sum(len(r["affixes"]) for r in rows) == 5565
+        "Long Bows": 7, "Handwraps": 13, "Great Clubs": 12, "Dwarven War Axes": 12, "Kamas": 11,
+        "Small shields": 11, "Falchions": 11, "Bucklers": 10}
+    assert sum(len(r["affixes"]) for r in rows) == 5510
     bow_names = {name for name, receipt in hosts.items() if receipt["category"] == "Long Bows"}
     copies = Counter(r["name"] for r in owners if r["name"] in bow_names)
     assert copies == {name: 2 for name in bow_names}
     assert "Dampened Greatclub of the Scrag" not in hosts
-    assert all(receipt["category"] != "Dwarven War Axes" for receipt in hosts.values())
+    for name in ("Duergarcraft Small Shield", "Duergarcraft Buckler"):
+        item = next(r for r in owners if r["name"] == name)
+        restored = next(HM.resolve_structure([item]))
+        assert restored["slot"] == "Offhand"
+        receipt = json.loads(carriers.SHARD.read_text())["records"][name]
+        with TestCase().assertRaises(ValueError):
+            carriers.category_first_enhancement(dict(item, slot="Weapon"), receipt, hosts[name])
     assert "Legendary Null Blade" not in hosts
     shield = next(r for r in owners if r["name"] == "Adherence")
     restored = next(HM.resolve_structure([shield]))

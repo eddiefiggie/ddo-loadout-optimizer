@@ -364,3 +364,58 @@ Thorn Blade (level 25),/page/Item:Thorn_Blade_(level_25),Scimitars,671063,707099
 Thorn Blade (level 30),/page/Item:Thorn_Blade_(level_30),Scimitars,671063,707100,30,+15 Enhancement Bonus
 "Void, the Endless Cold","/page/Item:Void,_the_Endless_Cold",Long Bows,671066,635734,28,+15 Enhancement Bonus
 Webs of the Drow Penitent,/page/Item:Webs_of_the_Drow_Penitent,Cloth armor,512261,708330,11,+5 Enhancement Bonus
++1 Starter Kama,/page/Item:%2B1_Starter_Kama,Kamas,670928,672436,2,+1 Enhancement Bonus
+Axe of Famine,/page/Item:Axe_of_Famine,Dwarven War Axes,671067,628396,14,+5 Enhancement Bonus
+Buckler of the Demonic Soldier,/page/Item:Buckler_of_the_Demonic_Soldier,Bucklers,326874,628823,13,+5 Enhancement Bonus
+Buckler of the Fallen Age,/page/Item:Buckler_of_the_Fallen_Age,Bucklers,326874,628824,13,+5 Enhancement Bonus
+Buckler of the Golden Age,/page/Item:Buckler_of_the_Golden_Age,Bucklers,326874,678597,13,+5 Enhancement Bonus
+Claws of Phinorae,/page/Item:Claws_of_Phinorae,Dwarven War Axes,671067,683319,10,+5 Enhancement Bonus
+Duergarcraft Buckler,/page/Item:Duergarcraft_Buckler,Bucklers,326874,719252,11,+5 Enhancement Bonus
+Duergarcraft Small Shield,/page/Item:Duergarcraft_Small_Shield,Small shields,326877,719254,11,+5 Enhancement Bonus
+Echo of Heartcleaver,/page/Item:Echo_of_Heartcleaver,Dwarven War Axes,671067,714112,35,+16 Enhancement Bonus
+Epic Buckler of the Demonic Soldier,/page/Item:Epic_Buckler_of_the_Demonic_Soldier,Bucklers,326874,629887,28,+12 Enhancement Bonus
+Epic Shield of the Demonic Soldier,/page/Item:Epic_Shield_of_the_Demonic_Soldier,Small shields,326877,630410,28,+12 Enhancement Bonus
+Epic Weathered Targe,/page/Item:Epic_Weathered_Targe,Small shields,326877,630590,20,+6 Enhancement Bonus
+Kobold Admiral's Tiller,/page/Item:Kobold_Admiral%27s_Tiller,Bucklers,326874,631680,24,+7 Enhancement Bonus
+Legendary Buckler of the Fallen Age,/page/Item:Legendary_Buckler_of_the_Fallen_Age,Bucklers,326874,631900,33,+15 Enhancement Bonus
+Legendary Buckler of the Golden Age,/page/Item:Legendary_Buckler_of_the_Golden_Age,Bucklers,326874,678632,33,+15 Enhancement Bonus
+Legendary Claws of Phinorae,/page/Item:Legendary_Claws_of_Phinorae,Dwarven War Axes,671067,683321,34,+15 Enhancement Bonus
+Legendary Duergarcraft Buckler,/page/Item:Legendary_Duergarcraft_Buckler,Bucklers,326874,719248,35,+16 Enhancement Bonus
+Legendary Duergarcraft Small Shield,/page/Item:Legendary_Duergarcraft_Small_Shield,Small shields,326877,719249,35,+16 Enhancement Bonus
+Legendary Maiming Cleaver,/page/Item:Legendary_Maiming_Cleaver,Falchions,671064,632580,31,+15 Enhancement Bonus
+Legendary Small Shield of the Fallen Age,/page/Item:Legendary_Small_Shield_of_the_Fallen_Age,Small shields,326877,632951,33,+15 Enhancement Bonus
+Legendary Small Shield of the Golden Age,/page/Item:Legendary_Small_Shield_of_the_Golden_Age,Small shields,326877,678634,33,+15 Enhancement Bonus
+Legendary Sunken Blasphemy,/page/Item:Legendary_Sunken_Blasphemy,Kamas,670928,672469,29,+15 Enhancement Bonus
+Legendary Sunken Obscurity,/page/Item:Legendary_Sunken_Obscurity,Kamas,670928,672470,29,+15 Enhancement Bonus
+Legendary Sunken Radiance,/page/Item:Legendary_Sunken_Radiance,Kamas,670928,672471,29,+15 Enhancement Bonus
+Legendary Sunken Virtue,/page/Item:Legendary_Sunken_Virtue,Kamas,670928,672472,29,+15 Enhancement Bonus
+Legendary Weathered Targe,/page/Item:Legendary_Weathered_Targe,Small shields,326877,633177,30,+15 Enhancement Bonus
+Nicked Kama,/page/Item:Nicked_Kama,Kamas,670928,672476,2,+2 Enhancement Bonus
+Nightblade,/page/Item:Nightblade,Falchions,671064,633717,8,+4 Enhancement Bonus
+"Omen, Herald of the Fall","/page/Item:Omen,_Herald_of_the_Fall",Falchions,671064,679489,33,+15 Enhancement Bonus
+Prison Break (level 14),/page/Item:Prison_Break_(level_14),Dwarven War Axes,671067,649594,14,+4 Enhancement Bonus
+Prison Break (level 15),/page/Item:Prison_Break_(level_15),Dwarven War Axes,671067,649586,15,+5 Enhancement Bonus
+Prison Break (level 16),/page/Item:Prison_Break_(level_16),Dwarven War Axes,671067,649588,16,+5 Enhancement Bonus
+Prison Break (level 25),/page/Item:Prison_Break_(level_25),Dwarven War Axes,671067,649591,25,+6 Enhancement Bonus
+Prison Break (level 26),/page/Item:Prison_Break_(level_26),Dwarven War Axes,671067,649597,26,+7 Enhancement Bonus
+Prison Break (level 27),/page/Item:Prison_Break_(level_27),Dwarven War Axes,671067,649592,27,+7 Enhancement Bonus
+Rahl's Wrath,/page/Item:Rahl%27s_Wrath,Kamas,670928,672478,8,+4 Enhancement Bonus
+Shield of the Demonic Soldier,/page/Item:Shield_of_the_Demonic_Soldier,Small shields,326877,634640,13,+5 Enhancement Bonus
+Small Shield of the Fallen Age,/page/Item:Small_Shield_of_the_Fallen_Age,Small shields,326877,634874,13,+5 Enhancement Bonus
+Small Shield of the Golden Age,/page/Item:Small_Shield_of_the_Golden_Age,Small shields,326877,678598,13,+5 Enhancement Bonus
+Sunken Blasphemy,/page/Item:Sunken_Blasphemy,Kamas,670928,672482,15,+5 Enhancement Bonus
+Sunken Obscurity,/page/Item:Sunken_Obscurity,Kamas,670928,672483,15,+5 Enhancement Bonus
+Sunken Radiance,/page/Item:Sunken_Radiance,Kamas,670928,672484,15,+5 Enhancement Bonus
+Sunken Virtue,/page/Item:Sunken_Virtue,Kamas,670928,672485,15,+5 Enhancement Bonus
+Tail of Suulomades,/page/Item:Tail_of_Suulomades,Falchions,671064,635243,29,+15 Enhancement Bonus
+The Falling Darkness,/page/Item:The_Falling_Darkness,Bucklers,326874,635339,27,+8 Enhancement Bonus
+The Iron Tabernacle,/page/Item:The_Iron_Tabernacle,Dwarven War Axes,671067,699181,11,+5 Enhancement Bonus
+The Legendary Iron Tabernacle,/page/Item:The_Legendary_Iron_Tabernacle,Dwarven War Axes,671067,699983,35,+16 Enhancement Bonus
+Vampiric Cleaver,/page/Item:Vampiric_Cleaver,Falchions,671064,635690,12,+5 Enhancement Bonus
+Weathered Targe,/page/Item:Weathered_Targe,Small shields,326877,635789,10,+5 Enhancement Bonus
+Windlasher (level 12),/page/Item:Windlasher_(level_12),Falchions,671064,649867,12,+4 Enhancement Bonus
+Windlasher (level 13),/page/Item:Windlasher_(level_13),Falchions,671064,649866,13,+5 Enhancement Bonus
+Windlasher (level 14),/page/Item:Windlasher_(level_14),Falchions,671064,649870,14,+5 Enhancement Bonus
+Windlasher (level 23),/page/Item:Windlasher_(level_23),Falchions,671064,649877,23,+6 Enhancement Bonus
+Windlasher (level 24),/page/Item:Windlasher_(level_24),Falchions,671064,649879,24,+7 Enhancement Bonus
+Windlasher (level 25),/page/Item:Windlasher_(level_25),Falchions,671064,649883,25,+7 Enhancement Bonus
