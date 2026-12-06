@@ -11,7 +11,7 @@ def test_structural_owners_reproduce_the_entire_reviewed_roster():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owned = [item for item in raw if "structure_source" in item]
     linked = [item for item in raw if "url_source" in item]
-    assert len(owned) == 8205 and all(not {"ml", "slot", "type"}.intersection(r) for r in owned)
+    assert len(owned) == 8211 and all(not {"ml", "slot", "type"}.intersection(r) for r in owned)
     assert len(linked) == 1393 + 2251 + 2421 + 1397 + 107 + 64 + 51 and all("url" not in r for r in linked)
     restored = list(HM.resolve_quest_sources(HM.resolve_structure(raw)))
     assert len(restored) == 8222
@@ -206,7 +206,15 @@ def test_slave_lords_blank_menus_require_exact_dual_slot_receipts():
 
         assert pair[0]["crafting"][-1:] == ["Green Augment Slot"]
 
-    host = next(x for x in blanks if x.get("slot") == "Belt")
+    host = next(x for x in blanks if x["name"] == "Chains" and x["structure_source"] == "wiki_slavers_alternate")
+    for changes in ({"worn_slots": ["Necklace"]}, {"worn_slots": ["Necklace", "Boots"]},
+                    {"revid": 1}, {"ml": 28}, {"slot": "Belt"}):
+        bad = {"records": {"Chains": dict(records["Chains"], **changes)}}
+        try:
+            next(HM.resolve_structure([host], bad))
+        except ValueError:
+            continue
+        raise AssertionError(f"Changed alternate-slot receipt accepted: {changes}")
     with patch("src.slavers.STATION_SOCKET_CHOICES", ("Colorless", "Blue", "Yellow")):
         try:
             list(HM.resolve_structure([host]))

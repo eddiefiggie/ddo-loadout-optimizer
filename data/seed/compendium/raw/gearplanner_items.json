@@ -20056,13 +20056,11 @@
     },
     {
         "affixes": [],
-        "ml": 8,
         "name": "Chains",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "slavers_blank_source": "wiki",
-        "slot": "Belt",
-        "type": "Waist items",
+        "structure_source": "wiki_slavers_alternate",
         "url": "/page/Item:Chains"
     },
     {
@@ -65417,13 +65415,11 @@
     },
     {
         "affixes": [],
-        "ml": 8,
         "name": "Five Rings",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "slavers_blank_source": "wiki",
-        "slot": "Trinket",
-        "type": "Trinket items",
+        "structure_source": "wiki_slavers_alternate",
         "url_source": "wiki_receipt_path:0d2014b900bc70da46343e5903eed60e74f33bb403e6f6dedf656e251f60bea1"
     },
     {
@@ -95474,13 +95470,11 @@
     },
     {
         "affixes": [],
-        "ml": 28,
         "name": "Legendary Chains",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "slavers_blank_source": "wiki",
-        "slot": "Belt",
-        "type": "Waist items",
+        "structure_source": "wiki_slavers_alternate",
         "url": "/page/Item:Legendary_Chains"
     },
     {
@@ -108314,13 +108308,11 @@
     },
     {
         "affixes": [],
-        "ml": 28,
         "name": "Legendary Five Rings",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "slavers_blank_source": "wiki",
-        "slot": "Trinket",
-        "type": "Trinket items",
+        "structure_source": "wiki_slavers_alternate",
         "url_source": "wiki_receipt_path:7de058a948e7c4908a9bc25c0ca2c307c6b337c22e5ab4ae8bc07dd78ba1df29"
     },
     {
@@ -130045,13 +130037,11 @@
     },
     {
         "affixes": [],
-        "ml": 28,
         "name": "Legendary Shackles",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "slavers_blank_source": "wiki",
-        "slot": "Boots",
-        "type": "Feet items",
+        "structure_source": "wiki_slavers_alternate",
         "url": "/page/Item:Legendary_Shackles"
     },
     {
@@ -177522,13 +177512,11 @@
     },
     {
         "affixes": [],
-        "ml": 8,
         "name": "Shackles",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "slavers_blank_source": "wiki",
-        "slot": "Boots",
-        "type": "Feet items",
+        "structure_source": "wiki_slavers_alternate",
         "url": "/page/Item:Shackles"
     },
     {

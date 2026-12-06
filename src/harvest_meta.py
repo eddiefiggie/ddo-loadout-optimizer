@@ -356,7 +356,13 @@ def resolve_structure(items, shard=None, paths=None, artifact_roster=None, revis
                 shard = load()
             receipt = shard["records"].get(item["name"], {})
             fields = ("ml", "slot", "type")
-            if (item["structure_source"] != "wiki" or any(k in item for k in fields)
+            owner = item["structure_source"]
+            if owner == "wiki_slavers_alternate":
+                from src.slavers import alternate_blank_structure
+                if item.get("slavers_blank_source") != "wiki":
+                    raise ValueError(f"{item['name']}: missing Slave Lords blank receipt")
+                receipt = dict(receipt, **alternate_blank_structure(item["name"], receipt))
+            if (owner not in ("wiki", "wiki_slavers_alternate") or any(k in item for k in fields)
                     or not receipt.get("revid") or type(receipt.get("ml")) is not int
                     or not all(isinstance(receipt.get(k), str) and receipt[k] for k in ("slot", "type"))):
                 raise ValueError(f"{item['name']}: invalid or duplicate structural source")
