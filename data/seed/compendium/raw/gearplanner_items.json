@@ -25176,12 +25176,10 @@
                 "value": 1
             }
         ],
-        "ml": 24,
         "name": "Epic Cavalry Plate (legacy) (level 24)",
         "quest_source": "wiki",
-        "slot": "Armor",
-        "type": "Medium armor",
-        "url_source": "wiki_receipt_path:851c4cc8b37c4ccdc629f1345e4e9e8d6dda9abfd9f57cdd62ef76542e216bcb"
+        "url_source": "wiki_receipt_path:851c4cc8b37c4ccdc629f1345e4e9e8d6dda9abfd9f57cdd62ef76542e216bcb",
+        "structure_source": "wiki_equipment_category_708443"
     },
     {
         "affixes": [
@@ -46704,11 +46702,9 @@
                 "value": 1
             }
         ],
-        "ml": 1,
         "name": "Leaves of the Forest",
-        "slot": "Armor",
-        "type": "Medium armor",
-        "url_source": "wiki_receipt_path:dc61166c4fd2c700b3dcc3b819dda590a04b219ddf37209f1ed589726a9fbc5b"
+        "url_source": "wiki_receipt_path:dc61166c4fd2c700b3dcc3b819dda590a04b219ddf37209f1ed589726a9fbc5b",
+        "structure_source": "excluded_index_714483"
     },
     {
         "affixes": [
@@ -85333,12 +85329,10 @@
                 "value": 1
             }
         ],
-        "ml": 23,
         "name": "Restored Elfcraft Breastplate",
         "quest_source": "wiki",
-        "slot": "Armor",
-        "type": "Light armor",
-        "url_source": "wiki_receipt_path:e9996b80d70b2ce0c0feba344ec6a6ef60fe2c0be56c0fb472b70f8562b49ba4"
+        "url_source": "wiki_receipt_path:e9996b80d70b2ce0c0feba344ec6a6ef60fe2c0be56c0fb472b70f8562b49ba4",
+        "structure_source": "wiki_equipment_category_708256"
     },
     {
         "affixes": [],

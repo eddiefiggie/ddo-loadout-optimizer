@@ -11,7 +11,7 @@ def test_structural_owners_reproduce_the_entire_reviewed_roster():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owned = [item for item in raw if "structure_source" in item]
     linked = [item for item in raw if "url_source" in item]
-    assert len(owned) == 8219 and all(not {"ml", "slot", "type"}.intersection(r) for r in owned)
+    assert len(owned) == 8222 and all(not {"ml", "slot", "type"}.intersection(r) for r in owned)
     assert len(linked) == 1393 + 2251 + 2421 + 1397 + 107 + 64 + 51 + 52 + 42 + 40 + 35 + 35 + 32 + 30 + 3 + 47 + 53 + 30 + 9 + 33 + 17 + 32 + 19 + 21 + 8 and all("url" not in r for r in linked)
     restored = list(HM.resolve_quest_sources(HM.resolve_structure(raw)))
     assert len(restored) == 8222
@@ -1432,3 +1432,23 @@ def test_corrected_level_rejects_historical_level_and_wrong_url_receipt():
         except ValueError:
             continue
         raise AssertionError("accepted a duplicate level or a different item's receipt")
+
+def test_category_exceptions_require_exact_host_revision_and_excluded_index():
+    shard = HM.load()
+    name = "Restored Elfcraft Breastplate"
+    base = {"name": name, "structure_source": "wiki_equipment_category_708256"}
+    assert next(HM.resolve_structure([base], shard))["type"] == "Light armor"
+    index = {"name": "Leaves of the Forest", "structure_source": "excluded_index_714483"}
+    assert next(HM.resolve_structure([index], shard))["ml"] == 1
+    for item, data in (
+        (base, {"records": {name: dict(shard["records"][name], revid=1)}}),
+        (dict(base, name="Another Mithral Armor"), shard),
+        (dict(base, type="Light armor"), shard),
+        (index, dict(shard, excluded={})),
+        (index, dict(shard, records={**shard["records"], index["name"]: {"ml": 1}})),
+    ):
+        try:
+            list(HM.resolve_structure([item], data))
+        except ValueError:
+            continue
+        raise AssertionError("accepted conflicting armor or family index evidence")

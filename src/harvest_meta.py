@@ -338,6 +338,36 @@ def ordinary_bone_weapon_hosts():
     return by_identity
 
 
+# Exact exceptions from the two item infoboxes. The raw-roster export uses
+# the page's equipment category, while apply() consumes the base armor type.
+# Fields are item revision, level, base, proficiency, material, and category.
+_MITHRAL_ITEM_STRUCTURE = {
+    "Epic Cavalry Plate (legacy) (level 24)": (
+        708443, 24, "Heavy armor", "Medium Armor Proficiency", "Mithral", "Medium armor"),
+    "Restored Elfcraft Breastplate": (
+        708256, 23, "Medium armor", "Light Armor Proficiency", "Mithral", "Light armor"),
+}
+
+
+def _exception_structure(name, owner, receipt, shard):
+    if owner == "excluded_index_714483":
+        if (name != "Leaves of the Forest" or receipt or name not in shard.get("excluded", {})
+                or any(shard["records"].get(f"{name} (level {ml})", {}).get("ml") != ml
+                       for ml in (15, 16, 17, 22, 23, 24))):
+            raise ValueError(f"{name}: missing family-index exclusion or variant")
+        # Historical index-row serialization only. The index has no item ML.
+        return {"ml": 1, "slot": "Armor", "type": "Medium armor", "revid": 714483}
+    facts = _MITHRAL_ITEM_STRUCTURE.get(name)
+    if facts:
+        rev, ml, base, proficiency, material, category = facts
+        if (owner == f"wiki_equipment_category_{rev}" and material == "Mithral"
+                and proficiency == category.title() + " Proficiency"
+                and (receipt.get("revid"), receipt.get("ml"), receipt.get("slot"), receipt.get("type"))
+                    == (rev, ml, "Armor", base)):
+            return dict(receipt, type=category)
+    raise ValueError(f"{name}: unsupported item equipment category")
+
+
 def resolve_structure(items, shard=None, paths=None, artifact_roster=None, revision_paths=None, socket_lists=None):
     """Resolve only explicitly owned fields, preserving row order and duplicate hosts."""
     rune_arm_hosts = None
@@ -372,7 +402,9 @@ def resolve_structure(items, shard=None, paths=None, artifact_roster=None, revis
                 if item.get("slavers_blank_source") != "wiki":
                     raise ValueError(f"{item['name']}: missing Slave Lords blank receipt")
                 receipt = dict(receipt, **alternate_blank_structure(item["name"], receipt))
-            if (owner not in ("wiki", "wiki_slavers_alternate") or any(k in item for k in fields)
+            elif owner != "wiki":
+                receipt = _exception_structure(item["name"], owner, receipt, shard)
+            if (any(k in item for k in fields)
                     or not receipt.get("revid") or type(receipt.get("ml")) is not int
                     or not all(isinstance(receipt.get(k), str) and receipt[k] for k in ("slot", "type"))):
                 raise ValueError(f"{item['name']}: invalid or duplicate structural source")
