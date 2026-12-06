@@ -738,6 +738,85 @@ def activated_prefix_carrier(item, receipt, row):
     return "partial:item:activated:" + digest, output
 
 
+# Already-owned fixed grants in the observed prefix, keyed by the literal line.
+_PASSIVE_FIXED = {
+    "Insightful Assassinate +2": ("fixed_vorpal_insight", 508440, "Assassinate", "2", "Insight"),
+    "Insightful Assassinate +8": ("fixed_vorpal_insight", 508440, "Assassinate", "8", "Insight"),
+    "Magical Efficiency 10%": ("fixed_ranked_equipment", 674412, "Magical Efficiency", "10", "Enhancement"),
+    "Pierce Adamantine": ("fixed_accessory_families", 206372, "Pierce Adamantine", "Pierce Adamantine", "Bool"),
+    "Scorching Sun": ("fixed_accessory_families", 206372, "Scorching Sun", "Scorching Sun", "Bool"),
+    "Greater Dispelling Guard": ("fixed_accessory_families", 206372, "Greater Dispelling Guard", "Greater Dispelling Guard", "Bool"),
+}
+
+_PASSIVE_RETAINED = {
+    "+15 Orb Bonus": ("Orb Bonus", "Orb", "+15"),
+    "Lifeblood of the Undead Prince": ("Lifeblood of the Undead Prince", "Bool", 1),
+    "Arcane Augmentation IX": ("Arcane Augmentation", "Untyped", "9"),
+    "Efficient Metamagic - Embolden II": ("Efficient Metamagic - Embolden", "Enhancement", "2"),
+    "Extra Smites 2": ("Smite Evil Charges", "Untyped", "2"),
+    "Shadow Striker": ("Shadow Striker", "Bool", 1),
+}
+
+
+def passive_item_carrier(item, receipt, row):
+    name = item["name"]
+    if (not row or row["name"] != name or receipt.get("revid") != row["item_revision"] or receipt.get("unread")
+            or (row["type"], row["slot"]) not in (("Hand items", "Gloves"), ("Orbs", "Offhand"))
+            or any(key in item and row[key] != item[key] for key in ("ml", "url", "type", "slot"))):
+        raise ValueError(f"{name}: passive item receipt or identity changed")
+    tail = item["affixes"]
+    grants = receipt["affixes"]
+    output, coords = [], []
+    raw_index = typed = 0
+    for printed, line in enumerate(row["lines"]):
+        if row["lines"].count(line) != 1:
+            raise ValueError(f"{name}: duplicate passive item line")
+        if line in _PASSIVE_FIXED:
+            table, rev, effect, value, bonus = _PASSIVE_FIXED[line]
+            with SHARD.with_name(table + ".csv").open(newline="") as stream:
+                anchors = [r for r in csv.DictReader(stream) if r["catalog_name"] == name and r["effect"] == effect]
+            fields = ("item_path", "ml", "category", "slot", "item_revision", "position", "revision", "printed", "bonus_type", "copies")
+            expected = [row["url"], str(row["ml"]), row["type"], row["slot"], str(row["item_revision"]),
+                        str(printed), str(rev), value, bonus, "1"]
+            if (len(anchors) != 1 or [anchors[0][key] for key in fields] != expected
+                    or any(a["name"] == effect for a in tail)):
+                raise ValueError(f"{name}: changed separate owner at {printed}")
+            continue
+        if line in _PASSIVE_RETAINED:
+            stat, bonus, value = _PASSIVE_RETAINED[line]
+            raw = dict(name=stat, type=bonus, value=value)
+            if tail[raw_index:raw_index+1] != [raw] or tail.count(raw) != 1:
+                raise ValueError(f"{name}: changed retained occurrence at {printed}")
+            output.append(raw)
+            raw_index += 1
+            if line == "+15 Orb Bonus":
+                if grants[typed:typed+1] != [["Orb Bonus", "Orb", 15]]:
+                    raise ValueError(f"{name}: changed typed orb bonus")
+                typed += 1
+            continue
+        if typed >= len(grants):
+            raise ValueError(f"{name}: missing typed grant")
+        stat, bonus, value = grants[typed]
+        special_literal = {
+            ("Doublestrike", "Enhancement"): f"Doublestrike {value}%",
+            ("Mystic Diversion", "Quality"): f"Quality Mystic Diversion +{value}%",
+            ("Negative Amplification", "Profane"): f"Profane Negative Amplification +{value}",
+            ("Well Rounded", "Profane"): f"Profane Well Rounded +{value}",
+        }.get((stat, bonus))
+        if (type(value) is not int or sum(g[0] == stat for g in grants) != 1
+                or any(a["name"] == stat for a in tail)
+                or not (printed_numeric_matches(line, grants[typed]) or line == special_literal)):
+            raise ValueError(f"{name}: changed passive grant at {printed}")
+        coords.append([printed, typed, len(output)])
+        output.append(dict(name=stat, type=bonus, value=fmt(stat, value, bonus)))
+        typed += 1
+    if not coords or coords != row["coordinates"]:
+        raise ValueError(f"{name}: changed passive grant coordinates")
+    payload = [row, signature(name, receipt), len(tail)]
+    digest = hashlib.sha256(json.dumps(payload, sort_keys=True, separators=(",", ":")).encode()).hexdigest()
+    return "partial:item:passive:" + digest, output + tail[raw_index:]
+
+
 def carrier_affixes(item):
     name = item["name"]
     receipt = _records(SHARD, SHARD.stat().st_mtime_ns).get(name, {})
@@ -748,6 +827,10 @@ def carrier_affixes(item):
     if token.startswith("partial:"):
         if token.startswith(("partial:lines:", "partial:category:lines:")):
             expected, result = ordered_numeric_carrier(item, receipt, ordered_numeric_hosts().get(name))
+        elif token.startswith("partial:item:passive:"):
+            path = SHARD.with_name("passive_item_prefix_rows.json")
+            row = _records(path, path.stat().st_mtime_ns).get(name)
+            expected, result = passive_item_carrier(item, receipt, row)
         elif token.startswith("partial:item:activated:"):
             path = SHARD.with_name("activated_prefix_rows.json")
             row = _records(path, path.stat().st_mtime_ns).get(name)

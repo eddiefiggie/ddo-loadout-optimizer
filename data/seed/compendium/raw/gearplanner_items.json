@@ -3586,11 +3586,6 @@
     {
         "affixes": [
             {
-                "name": "Bluff",
-                "type": "Competence",
-                "value": "17"
-            },
-            {
                 "name": "Deception",
                 "type": "Sneak Attack",
                 "value": "5"
@@ -3611,15 +3606,11 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:f37418e81d92daec4099b32b7a3d38f5ae77fd5b47652668ddb109c5d413ac1c"
+        "url_source": "wiki_socket_path:f37418e81d92daec4099b32b7a3d38f5ae77fd5b47652668ddb109c5d413ac1c",
+        "affix_carrier_source": "partial:item:passive:1c08f75e7699799f275ce4065912af39bb72265724e3db3a365258d420ba02d6"
     },
     {
         "affixes": [
-            {
-                "name": "Bluff",
-                "type": "Competence",
-                "value": "20"
-            },
             {
                 "name": "Deception",
                 "type": "Sneak Attack",
@@ -3641,15 +3632,11 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:1a211bb9f9bb2ade460dc33c65577dc8d76d9399f8bbe6cd72e2397c2cc5c18e"
+        "url_source": "wiki_socket_path:1a211bb9f9bb2ade460dc33c65577dc8d76d9399f8bbe6cd72e2397c2cc5c18e",
+        "affix_carrier_source": "partial:item:passive:1c817a1cf11fb900232487d8411377b5d75444887450afa6f93044afe6b9ccee"
     },
     {
         "affixes": [
-            {
-                "name": "Bluff",
-                "type": "Competence",
-                "value": "20"
-            },
             {
                 "name": "Deception",
                 "type": "Sneak Attack",
@@ -3671,7 +3658,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:5d609e9f0ae61b97a464050c6f8489f101c1e97ef534f02f90887904cbcd8d53"
+        "url_source": "wiki_socket_path:5d609e9f0ae61b97a464050c6f8489f101c1e97ef534f02f90887904cbcd8d53",
+        "affix_carrier_source": "partial:item:passive:a7cde821b8cb8e3c50cb772003b30689014485de6f63d4fedce11ed994903981"
     },
     {
         "affixes": [],
@@ -6101,16 +6089,6 @@
     {
         "affixes": [
             {
-                "name": "Deception",
-                "type": "Insight",
-                "value": "1"
-            },
-            {
-                "name": "Improved Deception",
-                "type": "Enhancement",
-                "value": "10"
-            },
-            {
                 "name": "Blood Rage",
                 "type": "Bool",
                 "value": 1
@@ -6120,7 +6098,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:e0311bb37b244f7725b829510da1e388d4bb4257e603e67dd567df6304ec78f1"
     },
     {
         "affixes": [
@@ -6427,16 +6406,6 @@
                 "name": "Efficient Metamagic - Embolden",
                 "type": "Enhancement",
                 "value": "2"
-            },
-            {
-                "name": "Mystic Diversion",
-                "type": "Quality",
-                "value": "4"
-            },
-            {
-                "name": "Well Rounded",
-                "type": "Profane",
-                "value": "2"
             }
         ],
         "name": "Bluescale Guides",
@@ -6444,7 +6413,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:612d84a53dbe48dbfc3e40320530cb194c381d42368aadbdf42ef00c6bc4c9f8"
     },
     {
         "affixes": [
@@ -34467,24 +34437,9 @@
     {
         "affixes": [
             {
-                "name": "Spell Focus Mastery",
-                "type": "Quality",
-                "value": "2"
-            },
-            {
                 "name": "Arcane Augmentation",
                 "type": "Untyped",
                 "value": "9"
-            },
-            {
-                "name": "Spellcraft",
-                "type": "Quality",
-                "value": "5"
-            },
-            {
-                "name": "Wizardry",
-                "type": "Quality",
-                "value": "67"
             }
         ],
         "name": "Gauntlets of the Arcane Soldier",
@@ -34492,7 +34447,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:cd34f8cd1f879bdc99b028b2dc8d26f2174d33e55385c9c9b2eadb481f109b76"
+        "url_source": "wiki_socket_path:cd34f8cd1f879bdc99b028b2dc8d26f2174d33e55385c9c9b2eadb481f109b76",
+        "affix_carrier_source": "partial:item:passive:b9dae98bf4eb17fc34405cdd0a32db827217c977a7a99ba41d9b55be1eee6a98"
     },
     {
         "affixes": [],
@@ -44787,16 +44743,6 @@
     {
         "affixes": [
             {
-                "name": "Deception",
-                "type": "Insight",
-                "value": "6"
-            },
-            {
-                "name": "Improved Deception",
-                "type": "Enhancement",
-                "value": "22"
-            },
-            {
                 "name": "Bloodrage",
                 "type": "Bool",
                 "value": 1
@@ -44806,7 +44752,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:fb89b86c0ccad2f7b150ffc13a05a4a5a5285bb1ef77116514ae8648262e582f"
     },
     {
         "affixes": [],
@@ -71166,16 +71113,6 @@
     {
         "affixes": [
             {
-                "name": "Accuracy",
-                "type": "Insight",
-                "value": "10"
-            },
-            {
-                "name": "Doublestrike",
-                "type": "Enhancement",
-                "value": "15"
-            },
-            {
                 "name": "Action Boost Charges",
                 "type": "Enhancement",
                 "value": "3"
@@ -71186,7 +71123,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:f773b1eac4a81041040b9e88450bcac92da84bdf1b6876e7574473ceb50155ce"
     },
     {
         "affixes": [],
@@ -82193,16 +82131,6 @@
                 "name": "Smite Evil Charges",
                 "type": "Untyped",
                 "value": "2"
-            },
-            {
-                "name": "Deadly",
-                "type": "Competence",
-                "value": "10"
-            },
-            {
-                "name": "Use Magic Device",
-                "type": "Competence",
-                "value": "5"
             }
         ],
         "name": "Sanctified Gages",
@@ -82210,7 +82138,8 @@
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "upgrade_host_source": "60ba5359859cf69e36e5f7ba3f720147c1d293bfa3d1a54ae7b67d838e880b59",
-        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4",
+        "affix_carrier_source": "partial:item:passive:aa5bd68ff3cacf1bc15e437491c6fecd36de1cae6473cc7d252e0d7bd3eb2cd2"
     },
     {
         "affixes": [
@@ -93987,26 +93916,6 @@
                 "value": 1
             },
             {
-                "name": "Healing Amplification",
-                "type": "Competence",
-                "value": "53"
-            },
-            {
-                "name": "Repair Amplification",
-                "type": "Enhancement",
-                "value": "53"
-            },
-            {
-                "name": "Negative Amplification",
-                "type": "Profane",
-                "value": "53"
-            },
-            {
-                "name": "Constitution",
-                "type": "Enhancement",
-                "value": "13"
-            },
-            {
                 "name": "Energy Siphon",
                 "type": "Bool",
                 "value": 1
@@ -94022,7 +93931,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:05a38bbe95865cd1012b54064ec2725a6d2bbaa74e0d516215697e9ad8f40397"
     },
     {
         "affixes": [
@@ -95793,16 +95703,6 @@
                 "name": "Shadow Striker",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Power of the Frozen Thunderstorm",
-                "type": "Equipment",
-                "value": "169"
-            },
-            {
-                "name": "Enchantment Focus",
-                "type": "Insight",
-                "value": "7"
             }
         ],
         "hand_prefix_source": "07f61e2fcbded704c604a651295266a0616e19a3acaa63c3465daac5e60ed65d",
@@ -95811,7 +95711,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:a6cd5534a06d870e02892adc12c6ba5d0fbbd3e63eea1969518df32daf8b6c5a"
     },
     {
         "affixes": [],

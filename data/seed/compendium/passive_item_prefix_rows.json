@@ -1,0 +1,280 @@
+{
+  "records": {
+    "The Heart of the Prince": {
+      "name": "The Heart of the Prince",
+      "url": "/page/Item:The_Heart_of_the_Prince",
+      "ml": 29,
+      "slot": "Offhand",
+      "type": "Orbs",
+      "item_revision": 707886,
+      "lines": [
+        "+15 Orb Bonus",
+        "Lifeblood of the Undead Prince",
+        "Competence Healing Amplification +53",
+        "Repair Amplification +53",
+        "Profane Negative Amplification +53",
+        "Constitution +13"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ]
+    },
+    "Gauntlets of the Arcane Soldier": {
+      "name": "Gauntlets of the Arcane Soldier",
+      "url": "/page/Item:Gauntlets_of_the_Arcane_Soldier",
+      "ml": 26,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "item_revision": 694881,
+      "lines": [
+        "Quality Spell Focus Mastery +2",
+        "Arcane Augmentation IX",
+        "Quality Spellcraft +5",
+        "Quality Wizardry +67"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ]
+    },
+    "Backstabber's Gloves (level 23)": {
+      "name": "Backstabber's Gloves (level 23)",
+      "url": "/page/Item:Backstabber%27s_Gloves_(level_23)",
+      "ml": 23,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "item_revision": 677128,
+      "lines": [
+        "Bluff +17"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Backstabber's Gloves (level 24)": {
+      "name": "Backstabber's Gloves (level 24)",
+      "url": "/page/Item:Backstabber%27s_Gloves_(level_24)",
+      "ml": 24,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "item_revision": 677124,
+      "lines": [
+        "Bluff +20"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Backstabber's Gloves (level 25)": {
+      "name": "Backstabber's Gloves (level 25)",
+      "url": "/page/Item:Backstabber%27s_Gloves_(level_25)",
+      "ml": 25,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "item_revision": 677121,
+      "lines": [
+        "Bluff +20"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Blood-Stained Doctor's Gloves": {
+      "name": "Blood-Stained Doctor's Gloves",
+      "url": "/page/Item:Blood-Stained_Doctor%27s_Gloves",
+      "ml": 8,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "item_revision": 685039,
+      "lines": [
+        "Insightful Assassinate +2",
+        "Insightful Deception +1",
+        "Improved Deception +10"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          1
+        ]
+      ]
+    },
+    "Legendary Blood-Stained Doctor's Gloves": {
+      "name": "Legendary Blood-Stained Doctor's Gloves",
+      "url": "/page/Item:Legendary_Blood-Stained_Doctor%27s_Gloves",
+      "ml": 34,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "item_revision": 685273,
+      "lines": [
+        "Insightful Assassinate +8",
+        "Insightful Deception +6",
+        "Improved Deception +22"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          1
+        ]
+      ]
+    },
+    "Bluescale Guides": {
+      "name": "Bluescale Guides",
+      "url": "/page/Item:Bluescale_Guides",
+      "ml": 27,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "item_revision": 628648,
+      "lines": [
+        "Efficient Metamagic - Embolden II",
+        "Magical Efficiency 10%",
+        "Quality Mystic Diversion +4%",
+        "Profane Well Rounded +2"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          2
+        ]
+      ]
+    },
+    "Molten Adamantine Gauntlets": {
+      "name": "Molten Adamantine Gauntlets",
+      "url": "/page/Item:Molten_Adamantine_Gauntlets",
+      "ml": 29,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "item_revision": 633517,
+      "lines": [
+        "Pierce Adamantine",
+        "Insightful Accuracy +10",
+        "Doublestrike 15%"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          1
+        ]
+      ]
+    },
+    "Sanctified Gages": {
+      "name": "Sanctified Gages",
+      "url": "/page/Item:Sanctified_Gages",
+      "ml": 26,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "item_revision": 684824,
+      "lines": [
+        "Scorching Sun",
+        "Greater Dispelling Guard",
+        "Extra Smites 2",
+        "Deadly +10",
+        "Use Magic Device +5"
+      ],
+      "coordinates": [
+        [
+          3,
+          0,
+          1
+        ],
+        [
+          4,
+          1,
+          2
+        ]
+      ]
+    },
+    "The Volley's Aria": {
+      "name": "The Volley's Aria",
+      "url": "/page/Item:The_Volley%27s_Aria",
+      "ml": 35,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "item_revision": 715899,
+      "lines": [
+        "Shadow Striker",
+        "Power of the Frozen Thunderstorm +169",
+        "Insightful Enchantment Focus +7"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    }
+  }
+}

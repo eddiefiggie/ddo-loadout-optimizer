@@ -1648,7 +1648,7 @@ def test_category_first_enhancement_receipts_and_negative_controls():
         "Long Bows": 7, "Handwraps": 13, "Great Clubs": 12, "Dwarven War Axes": 12, "Kamas": 11,
         "Small shields": 11, "Falchions": 11, "Bucklers": 10,
         "Great Swords": 5, "Great Crossbows": 9, "Light Hammers": 8, "Throwing Daggers": 9, "Morningstars": 8, "Bastard Swords": 6, "Rapiers": 6, "Darts": 6}
-    assert sum(len(r["affixes"]) for r in rows) == 4652
+    assert sum(len(r["affixes"]) for r in rows) == 4630
     bow_names = {name for name, receipt in hosts.items() if receipt["category"] == "Long Bows"}
     copies = Counter(r["name"] for r in owners if r["name"] in bow_names)
     assert copies == {name: 2 for name in bow_names}
@@ -2080,3 +2080,28 @@ def test_individual_activations_preserve_separate_owners_and_base_charges():
         c.activated_prefix_carrier(items["Noxious Embers"], receipts["Noxious Embers"],
                                    dict(row, lines=[*row["lines"][:-1], "Spell Lore VI"]))
     assert "Drow Captain's Mask" not in rows and receipts["Drow Captain's Mask"]["revid"] == 702010
+
+
+def test_passive_item_coordinates_reject_source_drift_and_double_ownership():
+    from unittest import TestCase
+    from src import wiki_affix_carriers as c
+    rows = json.loads(c.SHARD.with_name("passive_item_prefix_rows.json").read_text())["records"]
+    receipts = json.loads(c.SHARD.read_text())["records"]
+    items = json.loads(Path(planner_items.RAW_PATH).read_text())
+    owners = [r for r in items if r.get("affix_carrier_source", "").startswith("partial:item:passive:")]
+    assert len(owners) == len(rows) == 11
+    assert sum(len(row["coordinates"]) for row in rows.values()) == 22
+    for item in owners:
+        n = item["name"]
+        row = rows[n]
+        _, rebuilt = c.carrier_affixes(item)
+        p, t, e = row["coordinates"][0]
+        for change in ({"item_revision": 0}, {"coordinates": [[p+1,t,e], *row["coordinates"][1:]]},
+                       {"coordinates": [[p,t,e+1], *row["coordinates"][1:]]},
+                       {"lines": ["Unknown occurrence", *row["lines"][1:]]}):
+            with TestCase().assertRaises(ValueError):
+                c.passive_item_carrier(item, receipts[n], dict(row, **change))
+        for change in ({"url": "/page/Item:Other"}, {"ml": -1}, {"slot": "Unknown"},
+                       {"affixes": [*item["affixes"], rebuilt[e]]}):
+            with TestCase().assertRaises(ValueError):
+                c.passive_item_carrier(dict(item, **change), receipts[n], row)
