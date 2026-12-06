@@ -29,7 +29,7 @@ def receipt_paths(directory, metadata):
         level = row.get("ml", row.get("minimum_level"))
         if not path.startswith("/page/Item:") or not re.fullmatch(r"[1-9][0-9]*", revision or ""):
             return
-        if level == "None" and (kind == "item" or table in ("trinket_identity_rows", "finger_identity_rows", "back_identity_rows")):
+        if level == "None" and (kind == "item" or table in ("trinket_identity_rows", "finger_identity_rows", "back_identity_rows", "head_identity_rows")):
             ml = 1
         elif re.fullmatch(r"[1-9][0-9]*", level or ""):
             ml = int(level)
@@ -77,6 +77,9 @@ def receipt_paths(directory, metadata):
     for table in ("back_identity_rows", "back_crafting_rows"):
         for row in rows(table):
             add(table, row, "Back items", "Cloak", "category", "206371")
+    for table in ("head_identity_rows", "head_crafting_rows"):
+        for row in rows(table):
+            add(table, row, "Head items", "Helm", "category", "206374")
     for row in rows("armor_ac"):
         category = row["armor_type"]
         add("armor_ac", row, category, "Armor", "category", ARMOR_REVISIONS[category])

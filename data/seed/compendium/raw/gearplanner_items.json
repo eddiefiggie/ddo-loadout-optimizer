@@ -1279,7 +1279,7 @@
         "name": "Admiral's Tricorne",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Admiral%27s_Tricorne"
+        "url_source": "wiki_receipt_path:240e743f4c986f2cfa357409ef17883aa174cd97b1120188f97a590d2b5c8476"
     },
     {
         "affixes": [
@@ -2461,7 +2461,7 @@
         "name": "Alchemist's Crown",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Alchemist%27s_Crown"
+        "url_source": "wiki_receipt_path:7d15321253ba9fd090897ceb962d045329b8def12151be6fe399b07bba6a2542"
     },
     {
         "affixes": [
@@ -8569,7 +8569,7 @@
         "name": "Battered Helm",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Battered_Helm"
+        "url_source": "wiki_receipt_path:ceefe9ff25db35b8c0a5812e12d20052df785a4266a6da6e69650a88ffc82f13"
     },
     {
         "affixes": [
@@ -14677,7 +14677,7 @@
         "name": "Braza's Hat",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Braza%27s_Hat"
+        "url_source": "wiki_receipt_path:7a78b06d572fa6cebbfb6a7a8cee8c2e8281001943974fe9fa04a5ca9db0e52e"
     },
     {
         "affixes": [
@@ -18370,7 +18370,7 @@
         "name": "Captain's Chapeau",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Captain%27s_Chapeau"
+        "url_source": "wiki_receipt_path:78e675fec4c80c802bcdffd98c401b688df036826dc0edfd416e5914fd26191c"
     },
     {
         "affixes": [
@@ -20403,7 +20403,7 @@
         "name": "Charming Festival Mask",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Charming_Festival_Mask"
+        "url_source": "wiki_receipt_path:e3fbeaf0de4f348260c65241b99427ba3613407a7c32524589f87b37e056cf24"
     },
     {
         "affixes": [
@@ -21388,7 +21388,7 @@
         "name": "Circlet of Persuasion",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Circlet_of_Persuasion"
+        "url_source": "wiki_receipt_path:1dbf3c58909e55a6c277adf67774e737f10d80d2e0a5ad5da471ab4f63897b33"
     },
     {
         "affixes": [
@@ -26784,7 +26784,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Corsair%27s_Cap"
+        "url_source": "wiki_receipt_path:ed49a5fc173ec6ae22a1893449641a6f2d67cfd263e3e261e3ad948e638e7849"
     },
     {
         "affixes": [
@@ -26833,7 +26833,7 @@
         "name": "Corsair's Skullcap",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Corsair%27s_Skullcap"
+        "url_source": "wiki_receipt_path:369aaf6477788b8a37a9c8214847175f739ba86efb80806eba56c1728c5dac86"
     },
     {
         "affixes": [
@@ -26943,9 +26943,7 @@
                 "value": "17"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Healing Amplification"
-        ],
+        "head_prefix_source": "8130401062d7daadbf1b7a8e8f0195e62d5d586e6e1720e6f82fcc041088bbd8",
         "name": "Cowl of the Drow Devotee",
         "quest_source": "wiki",
         "rare": true,
@@ -27138,7 +27136,7 @@
         "name": "Creation Forge Bassinet",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Creation_Forge_Bassinet"
+        "url_source": "wiki_receipt_path:c74e2a2b15328a27ecd0eb4ca6cfe4bc4a73374d4f62417643dca5a3efc41b34"
     },
     {
         "affixes": [
@@ -27984,9 +27982,7 @@
                 "value": "134"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
+        "head_prefix_source": "c40ec516a41b2dd0e0fb36bda20afcee54eaffd72ab16e1a26a8497436f3ec94",
         "name": "Crown of Ioun",
         "quest_source": "wiki",
         "rare": true,
@@ -30190,7 +30186,7 @@
         "name": "Darkstorm Helm",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Darkstorm_Helm"
+        "url_source": "wiki_receipt_path:0bb6ae31cbbd14415e5d338fa0ca1a5664d61675694edbfa20beaa93338f8364"
     },
     {
         "affixes": [
@@ -30813,7 +30809,7 @@
         "name": "Death's Smile",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Death%27s_Smile"
+        "url_source": "wiki_receipt_path:5c4b52d9ceaa59d9d57920610572d4f292371ff0aa0bb0e9536e63a4a5dabf6a"
     },
     {
         "affixes": [
@@ -31054,7 +31050,7 @@
         "name": "Decision",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Decision"
+        "url_source": "wiki_receipt_path:641f936cb2b1376c890d631eb710d034d96f65a7291051ab3ce6e955d8055f75"
     },
     {
         "affixes": [
@@ -32784,7 +32780,7 @@
         "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Deific_Diadem"
+        "url_source": "wiki_receipt_path:b023045bd6a258c70a56ae04d956b1286e507c18f766a3ceb64f97f53762c68f"
     },
     {
         "affixes": [
@@ -32864,7 +32860,7 @@
         "name": "Delver's Helm",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Delver%27s_Helm"
+        "url_source": "wiki_receipt_path:0563aa23a94d2198233062be13fa0288869320bd51cc1a34310fb441b23bf058"
     },
     {
         "affixes": [
@@ -36324,10 +36320,7 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "head_prefix_source": "e50a94b2def5161ca077bc7d782eebb19fbb9ab6976ee9df9c49de72e0c69eaf",
         "name": "Downcast Bowler",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -36375,10 +36368,7 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "head_prefix_source": "7451610f36c21fcc05c6479bb0a6e17b4a71e36bf9665e2fd39f7092b952b30e",
         "name": "Downcast Cap",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -36399,10 +36389,7 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "head_prefix_source": "bbcb0c46178817926e1ed47652fbfa86defc743dffe28f514e9a3d00dde05373",
         "name": "Downcast Cowl",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -36519,10 +36506,7 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "head_prefix_source": "6c445cbcbafe53ab4f1c17930302c1568e286fec089a2b3ad997a6055c242bd4",
         "name": "Downcast Helm",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -36633,10 +36617,7 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "head_prefix_source": "39b9174caf09d16286d08c12eef01e59bfa26f493b68afcb0d3152df5c27e824",
         "name": "Downcast Top Hat",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -37455,7 +37436,7 @@
         "name": "Dread Admiral's Tricorne",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Dread_Admiral%27s_Tricorne"
+        "url_source": "wiki_receipt_path:913e0d1e7570e55b821ceecf4e4375e27c18b1684a4b1c3c5d839c54e7e15d90"
     },
     {
         "affixes": [
@@ -39220,9 +39201,7 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Quality Ability Score"
-        ],
+        "head_prefix_source": "3914f059028bd299ecc82ce0c4746d9ad3921cf87e9e420437543e3ca8959361",
         "name": "Duergarcraft Cowl",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -39611,9 +39590,7 @@
                 "value": "7"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Quality Ability Score"
-        ],
+        "head_prefix_source": "91212ef97cabfebbd7be627288f3aba4420e53551131f1e030de18fb4a198832",
         "name": "Duergarcraft Helm",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -42213,7 +42190,7 @@
         "name": "Elemental Victory",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Elemental_Victory"
+        "url_source": "wiki_receipt_path:ed16d781fb3772177b35f143e17cbc9639225346c515d70cc1663830d61b89a2"
     },
     {
         "affixes": [
@@ -43320,7 +43297,7 @@
         "name": "Engraved Circlet",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Engraved_Circlet"
+        "url_source": "wiki_receipt_path:e5a1931b4cebc748cd0828348668360d7bda47786ff6218db910ad2d36d39052"
     },
     {
         "affixes": [
@@ -47401,7 +47378,7 @@
         "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Epic_Deific_Diadem"
+        "url_source": "wiki_receipt_path:deef6a145f2cd79c2fbe1290a81e496cc1c72b94036907c5c2ddfbaa786ff23b"
     },
     {
         "affixes": [
@@ -48528,7 +48505,7 @@
         "name": "Epic Elemental Victory",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Epic_Elemental_Victory"
+        "url_source": "wiki_receipt_path:d1279cefd7fb82ee8dcd3ddb360e8945d1d6908dbe73349d3d94378c7fa84dc4"
     },
     {
         "affixes": [
@@ -68659,7 +68636,7 @@
         "name": "Founder's Helm",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Founder%27s_Helm"
+        "url_source": "wiki_receipt_path:324b255b835b27cc83a7d5ccc8f2bf2c888f951c1d325a41ef97a8a437ace630"
     },
     {
         "affixes": [
@@ -68761,7 +68738,7 @@
         "name": "Freebooter's Bandana",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Freebooter%27s_Bandana"
+        "url_source": "wiki_receipt_path:044d8ce5f8f86512953aca18e91a30b0a5e21b08dab4105f2d308db47295a77e"
     },
     {
         "affixes": [
@@ -70011,7 +69988,7 @@
         "name": "Garzad's Helm",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Garzad%27s_Helm"
+        "url_source": "wiki_receipt_path:7c86fb11e07104b10b9336b1079faa32e47ba81d81b24e0bd79e41f594c124a8"
     },
     {
         "affixes": [
@@ -71151,7 +71128,7 @@
         "name": "Gilded Branches",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Gilded_Branches"
+        "url_source": "wiki_receipt_path:485eaf4700e63861f1ada2440b7520480b7d0cfcfd3fd235d0283f01ea6963ce"
     },
     {
         "affixes": [
@@ -74218,10 +74195,7 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "head_prefix_source": "83b30e8a38576a00cd509ae89f199d7464a450f3277b8bc00b429d9af088acab",
         "name": "Gravekeeper's Bowler",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -74267,10 +74241,7 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "head_prefix_source": "dabec1ab59091b7832204359f5c6d5636392aa697c01fc07d866e44e2e377c46",
         "name": "Gravekeeper's Cap",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -74291,10 +74262,7 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "head_prefix_source": "72a2363e9414472492230c9702a46bfd503d873273f092176241834fdcd5c4e5",
         "name": "Gravekeeper's Cowl",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -74431,10 +74399,7 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "head_prefix_source": "e991850c3654f38bc6b35a4066a419390bc77b0468db59002be00793a1a4ec12",
         "name": "Gravekeeper's Helm",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -74543,10 +74508,7 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "head_prefix_source": "f3ca98a753aa03ff56aafce3acd03aec57cc669bd3f90ca407df3ff2bf89476b",
         "name": "Gravekeeper's Top Hat",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -75015,9 +74977,7 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Quality Ability Score"
-        ],
+        "head_prefix_source": "b74d5168a0bb6b84fb5306c7b1aaed05838bf41dca41b97c7a0460bb95c18496",
         "name": "Great Forge Cowl",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -75075,9 +75035,7 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Quality Ability Score"
-        ],
+        "head_prefix_source": "699a667dc3235a1b462ae5e121f12490d822889a743cac196b9d8809d89eaa04",
         "name": "Great Forge Helm",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -77118,7 +77076,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Guardian%27s_Helmet_(level_19)"
+        "url_source": "wiki_receipt_path:227407a9d0431b16b48626c8487278f83c3c8d535e3d20d287f42ad9e8abc0d2"
     },
     {
         "affixes": [
@@ -80335,7 +80293,7 @@
         "name": "Hood of Unrest",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Hood_of_Unrest"
+        "url_source": "wiki_receipt_path:ec8a28808b23fbd8a3343036ab9ba14a4a5a8865bebe3a306066d86888dcf5b0"
     },
     {
         "affixes": [
@@ -85295,7 +85253,7 @@
         "name": "Knight's Helm",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Knight%27s_Helm"
+        "url_source": "wiki_receipt_path:a98cabc374d69fd34ac5b2db5382e33b6e77e30902ed3f37929b5ede22d3d680"
     },
     {
         "affixes": [
@@ -86157,10 +86115,7 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "head_prefix_source": "ea680c6852eba0694eca078a134ee623bab77ef6a9723c588076bf7dc0b08968",
         "name": "Lamordian Bowler",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -86210,10 +86165,7 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "head_prefix_source": "921d3514e5d45c59b845ad3cb5511fb2397558001d7e0f527cec05f179be7004",
         "name": "Lamordian Cap",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -86234,10 +86186,7 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "head_prefix_source": "1118cce61ddf76b8430e83681bee7a90720b4fbf9755f2a5f332aaba46fb2ce3",
         "name": "Lamordian Cowl",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -86358,10 +86307,7 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "head_prefix_source": "57b669aff0d1c42cfbb2a4791c24b13607aadc76e1acff7a08b5713b1ed10916",
         "name": "Lamordian Helm",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -86469,10 +86415,7 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "head_prefix_source": "9feb273e37a04093aac88e7b1ab6ad7cef00e0756d6e08357b04e72507cfaa1b",
         "name": "Lamordian Top Hat",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -97750,9 +97693,7 @@
                 "value": "41"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Healing Amplification"
-        ],
+        "head_prefix_source": "4130cf748ea641f815d3a16c59adf482a0aa9980f3641b2b61245361584fabde",
         "name": "Legendary Cowl of the Drow Devotee",
         "quest_source": "wiki",
         "rare": true,
@@ -98346,9 +98287,7 @@
                 "value": "332"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
+        "head_prefix_source": "08011da039db3f95105e92d2eb33e6419e3ccc062879c2504c6d44c71348ce2f",
         "name": "Legendary Crown of Ioun",
         "quest_source": "wiki",
         "rare": true,
@@ -102653,10 +102592,7 @@
                 "value": "18"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "head_prefix_source": "0fc6149e2f5326156790e5f76bcd28e77b7f3ca339e38e8b40bfb7f3d554c669",
         "name": "Legendary Downcast Bowler",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -102704,10 +102640,7 @@
                 "value": "18"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "head_prefix_source": "917192fbc17c6dc3109846403d7def1ec05def2902476d3da2dbdd709c4ed232",
         "name": "Legendary Downcast Cap",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -102728,10 +102661,7 @@
                 "value": "18"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "head_prefix_source": "3d53f0b14a11d0a541d004fdc90b85754d7a19fa92577d7f8bc2c6724bb2998a",
         "name": "Legendary Downcast Cowl",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -102848,10 +102778,7 @@
                 "value": "18"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "head_prefix_source": "d27dc72cb10a11ad8281d318332d70410fb6d9b5f8a3995e4f269021e6d0d8b3",
         "name": "Legendary Downcast Helm",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -102962,10 +102889,7 @@
                 "value": "18"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "head_prefix_source": "0d14c31d0cda5684cb27803d6d9692a399c63322293e7c27824e01e5c3b1ae1b",
         "name": "Legendary Downcast Top Hat",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -103779,9 +103703,7 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Quality Ability Score"
-        ],
+        "head_prefix_source": "13fba606cd84b899dd0d7aa4a2765b97e91fc8d13e00d919ae61e2ab763f3a4d",
         "name": "Legendary Duergarcraft Cowl",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -104170,9 +104092,7 @@
                 "value": "19"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Quality Ability Score"
-        ],
+        "head_prefix_source": "5ad65eb840fc1e77b8a0072201bbb5cb18b4be46f5da06346bd72758208bdd3e",
         "name": "Legendary Duergarcraft Helm",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -112051,10 +111971,7 @@
                 "value": "18"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "head_prefix_source": "00a32e7b37d381d37437e62fc93198a0e944d9b20e782a25ecfc1edcc7d41d36",
         "name": "Legendary Gravekeeper's Bowler",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -112100,10 +112017,7 @@
                 "value": "18"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "head_prefix_source": "bb981edda6ec4e11e3bdafa4cb4217076e4dcf5553065cb26201eb007d109b4c",
         "name": "Legendary Gravekeeper's Cap",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -112124,10 +112038,7 @@
                 "value": "18"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "head_prefix_source": "67e8a192cd978a97b343c701c1cde214d7bbbce08080a42ad10229627ec7338f",
         "name": "Legendary Gravekeeper's Cowl",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -112264,10 +112175,7 @@
                 "value": "18"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "head_prefix_source": "19e930693df805aa57438c53885480589d57092069220647d51eb08b11afc2e1",
         "name": "Legendary Gravekeeper's Helm",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -112376,10 +112284,7 @@
                 "value": "18"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "head_prefix_source": "7c3293652455ba0f1264feb4b87aeb681bb6214535598ea5ad04cea009d1b6cd",
         "name": "Legendary Gravekeeper's Top Hat",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -112649,9 +112554,7 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Quality Ability Score"
-        ],
+        "head_prefix_source": "7c297165cdeba90cabe5a7706b0177d53922cafbe1d1294a1937c9021553699e",
         "name": "Legendary Great Forge Cowl",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -112709,9 +112612,7 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Quality Ability Score"
-        ],
+        "head_prefix_source": "c5d4c433c74a8dd0d03ca785e5f9b4e6f457d7950c8594c2741b9593281dca2c",
         "name": "Legendary Great Forge Helm",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -118241,10 +118142,7 @@
                 "value": "18"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "head_prefix_source": "739cf9bc31afc0b8383b8cde66e7bcd188bc26a7d6cc4a1a4b21dbed97abf0b6",
         "name": "Legendary Lamordian Bowler",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -118289,10 +118187,7 @@
                 "value": "18"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "head_prefix_source": "085c76fe0aab00b397f78610ad030413b2c780152f6a00bc90e514cb85fc5e27",
         "name": "Legendary Lamordian Cap",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -118313,10 +118208,7 @@
                 "value": "18"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "head_prefix_source": "8a1944c9a3aa52b6da4298a923f2f370687ba5bbcce233ea47291deba83dee52",
         "name": "Legendary Lamordian Cowl",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -118427,10 +118319,7 @@
                 "value": "18"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "head_prefix_source": "3ad5c1e8f7bf73843f21bc717683e9ee8ca98c41d5881e320f19dc0c3c188d4f",
         "name": "Legendary Lamordian Helm",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -118533,10 +118422,7 @@
                 "value": "18"
             }
         ],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
+        "head_prefix_source": "5eb1b25347f1e177378323b2b6a1b90d5cc1cc4c61f0d78e2e39e7fbe27ff1ce",
         "name": "Legendary Lamordian Top Hat",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -130215,9 +130101,7 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
+        "head_prefix_source": "5ae66ac12367db2b7d7fbe50be619372ca5a00d64a58623907d4166a49fd21be",
         "name": "Legendary Shaped Duergarcraft Cowl",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -130243,9 +130127,7 @@
                 "value": "19"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
+        "head_prefix_source": "bfc8a1d8b0b875a4f7b2a09f5531fde986a2ac04679fc8fb2377d67ba91e4205",
         "name": "Legendary Shaped Duergarcraft Helm",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -130271,9 +130153,7 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Quality Ability Score"
-        ],
+        "head_prefix_source": "015a22fb5e033634525032b6a281dad4af94466657fa54fb149d83599c9e15b3",
         "name": "Legendary Shaped Great Forge Cowl",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -130299,9 +130179,7 @@
                 "value": "11"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
+        "head_prefix_source": "e3409587d86dd64c6e564c3eb5a981fa88f52e95745cb6984caa6501574d12fb",
         "name": "Legendary Shaped Great Forge Helm",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -145598,7 +145476,7 @@
         "name": "Lucky Hat",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Lucky_Hat"
+        "url_source": "wiki_receipt_path:99567ae819e97bb2ee5f3d92a57c90c0e8d82e0ab877efae51d09021d1e6796e"
     },
     {
         "affixes": [
@@ -149704,7 +149582,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Mask_of_Tragedy"
+        "url_source": "wiki_receipt_path:2302445a7f6a7b592e88f8ddff674ecda8c71c7d8a232551bcd7e1af01ca1b83"
     },
     {
         "affixes": [
@@ -149742,7 +149620,7 @@
         "name": "Mask of the Scourge",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Mask_of_the_Scourge"
+        "url_source": "wiki_receipt_path:13637c48826e8ce39bcaef6a371c7250a8bf4866828f91370d0d36c59a4edd17"
     },
     {
         "affixes": [
@@ -151530,7 +151408,7 @@
         "name": "Minor Circlet of Blasting",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Minor_Circlet_of_Blasting"
+        "url_source": "wiki_receipt_path:e45990f40b99c734c722ba90f19abfa9ccf885f82c37431b4ca1734285f361fd"
     },
     {
         "affixes": [
@@ -163933,7 +163811,7 @@
         "name": "Pirate's Bandana",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Pirate%27s_Bandana"
+        "url_source": "wiki_receipt_path:c72639d059b3dccdee50891027e81b592a3e970b94af99e383497feadbac625e"
     },
     {
         "affixes": [
@@ -164616,7 +164494,7 @@
         "name": "Pointed Crown",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Pointed_Crown"
+        "url_source": "wiki_receipt_path:549f4238b385a6ea2c610279246fd9a53224ee0a703768899b6517f72e0dcfa6"
     },
     {
         "affixes": [
@@ -166160,7 +166038,7 @@
         "pack": "Menace of the Underdark",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Purple_Dragon_Helm"
+        "url_source": "wiki_receipt_path:ac8e2bd0d076b2a43ae0f9c28e6da761450019f3a927670dcc330ff7d11ceb99"
     },
     {
         "affixes": [
@@ -166220,7 +166098,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Puzzle_Cap"
+        "url_source": "wiki_receipt_path:3ddf3a2d0931bc483c9511c51590cef549a76c6aa1c03238cdbc7acc2a823dbf"
     },
     {
         "affixes": [
@@ -173299,7 +173177,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Royal_Guard_Mask"
+        "url_source": "wiki_receipt_path:dda9c07f877755b192ef13a9e28fc300f847b584d3fb08e662a36427d66e27df"
     },
     {
         "affixes": [
@@ -174277,7 +174155,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Sage%27s_Skullcap_(level_19)"
+        "url_source": "wiki_receipt_path:2b76b7555a418f6b756ee293c3ab38024a1baaaf7e2a99b56f8ba41de0f34a69"
     },
     {
         "affixes": [
@@ -175326,7 +175204,7 @@
         "name": "Scallywag's Cap",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Scallywag%27s_Cap"
+        "url_source": "wiki_receipt_path:3feecf8a8c0d798bf1d8aabcb8fc1d5e5c31d187cf94747cd0bd3ce27414ad36"
     },
     {
         "affixes": [
@@ -175576,7 +175454,7 @@
         "name": "Scary Festival Mask",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Scary_Festival_Mask"
+        "url_source": "wiki_receipt_path:1c35b6075b25ed620b0f54f634b6c3295a669bed81cf03ccb31b926cf1bcac1b"
     },
     {
         "affixes": [
@@ -176414,7 +176292,7 @@
         "name": "Scoundrel's Feathered Hat",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Scoundrel%27s_Feathered_Hat"
+        "url_source": "wiki_receipt_path:eb1e3d12240af5337e75abbb28ac5edd4c166d67cc6c914914af554001f0a00d"
     },
     {
         "affixes": [
@@ -178909,9 +178787,7 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
+        "head_prefix_source": "59e78ea7b7e24702c6910edb0af9295803ddcdf1d6de27fc47fef3e295d2aae5",
         "name": "Shaped Duergarcraft Cowl",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -178937,9 +178813,7 @@
                 "value": "7"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
+        "head_prefix_source": "a1bc32c43e6d9c93593d1a5e49c336c8d464e6a4177df16a28580eb195d91ef0",
         "name": "Shaped Duergarcraft Helm",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -178965,9 +178839,7 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Quality Ability Score"
-        ],
+        "head_prefix_source": "b3dcf6943f03611b955177753e7062e6d0d21fe236d0707c652c082bf474c31f",
         "name": "Shaped Great Forge Cowl",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -178993,9 +178865,7 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
+        "head_prefix_source": "e1daeb9b0a9e71b4344df162d2efd123467a2a35aa55a5fc235bfd0fbbdac2b1",
         "name": "Shaped Great Forge Helm",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -183467,7 +183337,7 @@
         "name": "Silence of the Tasty Hams",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Silence_of_the_Tasty_Hams"
+        "url_source": "wiki_receipt_path:203a94575fc41ffb132dbff06af96ed10841b1b3aaa4924d2c002272ebf9f6e9"
     },
     {
         "affixes": [
@@ -184710,7 +184580,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Skirmisher%27s_Circlet_(level_19)"
+        "url_source": "wiki_receipt_path:b02122ce0df0fc062f8145fa82c171452d2d8b9055bcee5705e8ecf98123b641"
     },
     {
         "affixes": [
@@ -184941,7 +184811,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Skull_Fetish_Mask"
+        "url_source": "wiki_receipt_path:077f4e7bc8710b454b84b63d94d2557774a7f9fb622cc700c56d7761fe7555a3"
     },
     {
         "affixes": [
@@ -189176,7 +189046,7 @@
         "name": "Spooky Festival Mask",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Spooky_Festival_Mask"
+        "url_source": "wiki_receipt_path:0bd58f7b59834ece9f4bd37b2aa281ac7dad7dafd9fa75179e0bdca00b90acd3"
     },
     {
         "affixes": [
@@ -191747,7 +191617,7 @@
         "name": "Straw Hat",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Straw_Hat"
+        "url_source": "wiki_receipt_path:e07764e41c62a28e6527ca8ac435468198deb7d6a9cb845f7cd2a84232953a6e"
     },
     {
         "affixes": [],
@@ -192490,7 +192360,7 @@
         "name": "Swabby's Kerchief",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Swabby%27s_Kerchief"
+        "url_source": "wiki_receipt_path:9cdca2b957fdd23866dad8e9e67dc92a493c551c1b344bac936dca0d42ca28fa"
     },
     {
         "affixes": [
@@ -195147,7 +195017,7 @@
         "name": "Tainted Helm of Mystery",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Tainted_Helm_of_Mystery"
+        "url_source": "wiki_receipt_path:e5d90f45565454061d4fe322d4195d7e6eabe46f6bbc88dbc40976e66a23a708"
     },
     {
         "affixes": [
@@ -195300,7 +195170,7 @@
         "name": "Tattered Cowl",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Tattered_Cowl"
+        "url_source": "wiki_receipt_path:867510ec2bd8bd04398ebc594daffaa0bcc01a11a2846513b55a415e70afbfa2"
     },
     {
         "affixes": [
@@ -196052,7 +195922,7 @@
         "name": "The Admiral of Bling",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:The_Admiral_of_Bling"
+        "url_source": "wiki_receipt_path:1492e3c3e5cf1fe41bd1ed8b3246efed34c0945cf45a1cc657b2c20ec2f3fcce"
     },
     {
         "affixes": [
@@ -196106,12 +195976,7 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Miserable (Accessory)",
-            "Woeful (Accessory)"
-        ],
+        "head_prefix_source": "de64ad6f4db7f3727b444e172a4f667179b19318bd877e7c974706a81a673b37",
         "name": "The Anguished Mind",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -196380,7 +196245,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:The_Big_Top"
+        "url_source": "wiki_receipt_path:ceeaaddf7d463d415123d9a78616b1a7e5cde46de8d656ed176726d36063df3a"
     },
     {
         "affixes": [
@@ -197330,9 +197195,7 @@
                 "value": "16"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
+        "head_prefix_source": "677d0611b2b0a245dd75f2e65506401024f53ef3644e3c4fcbdbb81ef5fdf5a9",
         "name": "The Diadem of Rot",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -200079,11 +199942,7 @@
     {
         "affixes": [],
         "artifact_source": "wiki",
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Miserable (Accessory)"
-        ],
+        "head_prefix_source": "40bce79b4afb6f669ad8bb4f34633562c411b5643e08d99b44e0bcf2723edf3e",
         "name": "The Mask of the Killer",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -201437,9 +201296,7 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
+        "head_prefix_source": "a58c4493086f7841a97dc9de232a6f1ba07c5766958e373cc896cca11e2907ab",
         "name": "The Skull of the Horned King",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -205131,7 +204988,7 @@
         "name": "Totemic Lavalier",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Totemic_Lavalier"
+        "url_source": "wiki_receipt_path:ec914c8d41b1c1bd8e1c40532490ccc7a5d595e819595ac2e8292da88aec606b"
     },
     {
         "affixes": [
@@ -212239,7 +212096,7 @@
         "name": "Yarkuch's Helm",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Yarkuch%27s_Helm"
+        "url_source": "wiki_receipt_path:b0f4a3d08759f8dffe7a0911bc21671e8e6991f5b31c89b5184512083925f019"
     },
     {
         "affixes": [

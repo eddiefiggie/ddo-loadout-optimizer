@@ -1,0 +1,5 @@
+The rendered [Head items table](https://ddowiki.com/index.php?title=Category:Head_items&oldid=206374) contained 378 rows. The Item and ML columns supply the 75 literal path and level pairs in `head_identity_rows.csv`. A printed None uses the established ML1 export convention. The selection of these rows makes no claim about socket capacity.
+
+The Special Abilities column supplies 54 complete crafting prefixes in `head_crafting_rows.csv`. The 32 Lamordia hosts account for 67 labels and the 22 Nearly Complete hosts account for 22 labels. The source retains printed order. The existing resolver restores the historical export order and appends the independently owned socket tail.
+
+Silver Dragonscale Helmet and Legendary Alchemist's Crown corroborate existing three-choice menus. Dinosaur Bone Helmet corroborates the four accessory inserts followed by the empty set bonus slot. Alchemist's Crown at ML18 printed only “Nearly Finished (unlock additional powers)”, which leaves its choice menu unverified by this table.

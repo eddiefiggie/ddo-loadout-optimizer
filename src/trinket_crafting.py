@@ -9,6 +9,7 @@ from urllib.parse import unquote
 def host_prefixes(directory, table="trinket"):
     category, revision, slot = {
         "trinket": ("Trinket items", 353097, "Trinket"),
+        "head": ("Head items", 206374, "Helm"),
         "back": ("Back items", 206371, "Cloak"),
         "finger": ("Finger items", 650636, "Ring"),
     }[table]
