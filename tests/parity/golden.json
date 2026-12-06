@@ -1,6 +1,6 @@
 {
  "schema_note": "U8 forward golden guard — ratified post-overhaul accepted solves (perTarget, effective, chosen slot+variant). Regenerate with: node tests/parity/capture_golden.js",
- "generated": "2026-12-02",
+ "generated": "2026-12-06",
  "dataset": "web/data/items.json (9232 items)",
  "fixture_count": 24,
  "solves": {
@@ -9,12 +9,12 @@
    "perTarget": {
     "Strength": 18,
     "Constitution": 18,
-    "Physical Sheltering": 41
+    "Physical Sheltering": 29
    },
    "effective": {
     "Strength": 18,
     "Constitution": 18,
-    "Physical Sheltering": 41
+    "Physical Sheltering": 29
    },
    "chosen": [
     {
@@ -47,11 +47,11 @@
     },
     {
      "slot": "Helmet",
-     "variant": "Malicia's Crown (level 12)"
+     "variant": "Helm of Eternal Day"
     },
     {
      "slot": "Main Hand",
-     "variant": "Dice"
+     "variant": "Calamitous Bastard Sword"
     },
     {
      "slot": "Necklace",
@@ -59,7 +59,7 @@
     },
     {
      "slot": "Off Hand",
-     "variant": "Cataclysmic Buckler"
+     "variant": "Shield of the Scorpion"
     },
     {
      "slot": "Ring",
@@ -71,7 +71,7 @@
     },
     {
      "slot": "Trinket",
-     "variant": "Abyssal Compass"
+     "variant": "Eagle's Eye"
     }
    ]
   },

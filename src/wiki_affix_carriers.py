@@ -2,6 +2,7 @@
 import csv
 import hashlib
 import json
+import re
 from functools import lru_cache
 from pathlib import Path
 
@@ -10,7 +11,7 @@ from src.harvest_affixes import fmt, offhand_affixes, _OFFHAND_RECEIPTS
 SHARD = Path(__file__).resolve().parents[1] / "data/seed/compendium/wiki_item_affixes.json"
 
 
-@lru_cache(maxsize=1)
+@lru_cache(maxsize=2)
 def _records(path, timestamp):
     return json.loads(path.read_text())["records"]
 
@@ -91,6 +92,208 @@ def lore_rank_carrier(name, receipt, members, identity):
     return "lore:" + digest, [dict(name=s, type=b, value=fmt(s, v, b)) for s, b, v in values]
 
 
+PARTIAL_WEAPON_HOSTS = frozenset(("The Cleaving Claw", "The Reaper of Lives"))
+
+
+def first_weapon_enhancement(item, receipt):
+    """Own only the first literal and exported grant on these two pinned pages."""
+    from src.viktranium_weapon_hosts import UNIQUE_WEAPON_PAGES, unique_weapon_lines
+
+    name = item["name"]
+    if name not in PARTIAL_WEAPON_HOSTS:
+        raise ValueError(f"{name}: unsupported partial enhancement owner")
+    suffix = name.replace(" ", "_")
+    revision, category, effect, _ = UNIQUE_WEAPON_PAGES[suffix]
+    identity = ("/page/Item:" + suffix, 34, category, "Weapon")
+    for key, expected in zip(("url", "ml", "type", "slot"), identity):
+        if key in item and item[key] != expected:
+            raise ValueError(f"{name}: partial enhancement identity mismatch")
+    lines = unique_weapon_lines(suffix)
+    match = re.fullmatch(r"\+(\d+) Enhancement Bonus", lines[0])
+    if not match or sum("Enhancement Bonus" in line for line in lines) != 1:
+        raise ValueError(f"{name}: ambiguous enhancement occurrence")
+    stat, bonus = "Enhancement Bonus (Weapon)", "Enhancement"
+    value = int(match[1])
+    if (receipt.get("revid") != revision or receipt.get("unread")
+            or receipt.get("affixes") != [[stat, bonus, value]]):
+        raise ValueError(f"{name}: typed grant disagrees with literal weapon enhancement")
+    tail = item.get("affixes")
+    if not isinstance(tail, list) or len(tail) != 1 or not isinstance(tail[0], dict) or tail[0].get("name") != effect:
+        raise ValueError(f"{name}: missing or overlapping residual affix")
+    payload = [identity, revision, lines, signature(name, receipt), [0, 0]]
+    digest = hashlib.sha256(json.dumps(payload, separators=(",", ":")).encode()).hexdigest()
+    return "partial:0:0:" + digest, [dict(name=stat, type=bonus, value=fmt(stat, value, bonus)), *tail]
+
+
+CATEGORY_ENHANCEMENTS = {
+    "Light armor": 412487, "Medium armor": 412492, "Heavy armor": 535846,
+    "Docents": 412496, "Daggers": 671053,
+    "Short Swords": 706056, "Tower shields": 326878, "Quarterstaffs": 671052,
+    "Long Swords": 671061, "Mauls": 670924, "Large shields": 326875, "Clubs": 671051,
+    "Cloth armor": 512261, "Scimitars": 671063, "Long Bows": 671066,
+    "Handwraps": 670930, "Great Clubs": 670925,
+}
+
+
+# Printed syntax and bonus types on the thirteen ML27 category rows.
+_CELESTIAL_LINES = {
+    "Fortification +141%": ("Fortification", "Enhancement", 141),
+    "Distant Diversion +22%": ("Distant Diversion", "Enhancement", 22),
+    "Diversion +20%": ("Diversion", "Enhancement", 20),
+    "Speed XV": ("Speed", "Enhancement", 15),
+    "Quality Deadly +3": ("Deadly", "Quality", 3),
+    "Dodge +13%": ("Dodge", "Enhancement", 13),
+    "Quality Potency +23": ("Potency", "Quality", 23),
+    "Doublestrike 14%": ("Doublestrike", "Enhancement", 14),
+    "Quality Doublestrike 3%": ("Doublestrike", "Quality", 3),
+    "Quality Reflex Save +3": ("Reflex Save", "Quality", 3),
+    "Sheltering +33": ("Sheltering", "Enhancement", 33),
+    "Parrying +6": ("Parrying", "Insight", 6),
+}
+
+
+def celestial_tail(lines, grants, tail):
+    """Zip printed lines to typed grants, retaining the raw Blurry occurrence."""
+    if (lines[0] != "+14 Enhancement Bonus" or lines.count("Blurry") != 1
+            or len(grants) < len(lines) or not tail or tail[0].get("name") != "Blurry"):
+        raise ValueError("incomplete Celestial category or residual receipt")
+    result = []
+    owned = set()
+    for position, line in enumerate(lines[1:], 1):
+        expected = _CELESTIAL_LINES.get(line)
+        if line == "Blurry" and grants[position] == ["Blurry", "Bool", 1]:
+            result.append(tail[0])
+            continue
+        if (expected is None or tuple(grants[position]) != expected or expected[0] in owned
+                or sum(g[0] == expected[0] for g in grants) != 1):
+            raise ValueError("Celestial literal occurrence and typed grant disagree")
+        stat, bonus, value = expected
+        owned.add(stat)
+        result.append(dict(name=stat, type=bonus, value=fmt(stat, value, bonus)))
+    if any(a.get("name") in owned for a in tail):
+        raise ValueError("duplicate Celestial numeric ownership")
+    return result + tail[1:]
+
+
+def category_first_enhancement(item, receipt, row):
+    """Resolve the sole first-line enhancement in a verified rendered category row."""
+    name = item["name"]
+    if not row or row["item"] != name or CATEGORY_ENHANCEMENTS.get(row["category"]) != int(row["category_revision"]):
+        raise ValueError(f"{name}: invalid category enhancement receipt")
+    if row["category"] in ("Large shields", "Tower shields"):
+        slot = "Offhand"
+    elif row["category"] in ("Light armor", "Medium armor", "Heavy armor", "Cloth armor", "Docents"):
+        slot = "Armor"
+    else:
+        slot = "Weapon"
+    identity = (row["path"], int(row["ml"]), row["category"], slot)
+    for field, expected in zip(("url", "ml", "type", "slot"), identity):
+        if field in item and item[field] != expected:
+            raise ValueError(f"{name}: category enhancement identity mismatch")
+    match = re.fullmatch(r"\+([1-9]\d*) Enhancement Bonus", row["line"])
+    stat = "Enhancement Bonus (Weapon)" if slot == "Weapon" else "Enhancement Bonus (Armor)"
+    grants = receipt.get("affixes", [])
+    if (not match or receipt.get("unread") or receipt.get("revid") != int(row["item_revision"])
+            or not grants or grants[0] != [stat, "Enhancement", int(match[1])]
+            or sum(g[0] == stat for g in grants) != 1 or any(g[1] == "Implement" for g in grants)):
+        raise ValueError(f"{name}: typed first grant disagrees with category enhancement")
+    tail = item.get("affixes")
+    if not isinstance(tail, list) or any(not isinstance(a, dict) or a.get("name") == stat for a in tail):
+        raise ValueError(f"{name}: invalid or overlapping partial affix tail")
+    payload = [row, signature(name, receipt), [0, 0], len(tail)]
+    path = SHARD.with_name("celestial_category_lines.csv")
+    celestial = _printed_effects(path, path.stat().st_mtime_ns).get(name)
+    if celestial:
+        lines = celestial["lines"].split("|")
+        if row["ml"] != "27" or lines[0] != row["line"]:
+            raise ValueError(f"{name}: invalid Celestial identity or enhancement")
+        tail = celestial_tail(lines, grants, tail)
+        payload.append(lines)
+    digest = hashlib.sha256(json.dumps(payload, sort_keys=True, separators=(",", ":")).encode()).hexdigest()
+    grant = dict(name=stat, type="Enhancement", value=fmt(stat, int(match[1]), "Enhancement"))
+    return "partial:category:0:0:" + digest, [grant, *tail]
+
+
+@lru_cache(maxsize=1)
+def _category_rows(path, timestamp):
+    with path.open(newline="") as stream:
+        rows = list(csv.DictReader(stream))
+    hosts = {row["item"]: row for row in rows}
+    if len(hosts) != len(rows) or len({row["path"] for row in rows}) != len(rows):
+        raise ValueError("duplicate first enhancement receipt")
+    return hosts
+
+
+def category_enhancement_hosts():
+    path = SHARD.with_name("category_first_enhancements.csv")
+    return _category_rows(path, path.stat().st_mtime_ns)
+
+
+def printed_numeric_matches(line, grant):
+    """Compare the complete literal, including units, to the independently typed item grant."""
+    stat, bonus, value = grant
+    if type(value) is not int or bonus == "Bool":
+        return False
+    if (stat, bonus) == ("Elemental Resistance", "Competence"):
+        return line == f"Competence Elemental Resistance - {value}"
+    if (stat, bonus) == ("Armor Class", "Deflection"):
+        return line == f"Protection +{value}"
+    prefix = {"Insight": "Insightful ", "Quality": "Quality ", "Exceptional": "Exceptional "}.get(bonus, "")
+    if stat == "Parrying":
+        prefix = ""
+    label = {"Positive Spell Power": "Devotion", "Negative Spell Power": "Nullification",
+             "Electric Spell Power": "Magnetism", "Fire Spell Power": "Combustion",
+             "Force Spell Power": "Impulse"}.get(stat, stat)
+    if stat in ("Wizardry", "Evocation Focus", "Enchantment Focus", "Spell Penetration"):
+        rank = {2: "II", 3: "III", 5: "V", 10: "X"}.get(value)
+        if rank and line == f"{prefix}{label} {rank}":
+            return True
+    unit = "%" if stat in ("Cold Absorption", "Electric Absorption", "Fire Absorption") else ""
+    return line == f"{prefix}{label} +{value}{unit}"
+
+
+def ordered_numeric_hosts():
+    path = SHARD.with_name("ordered_numeric_category_rows.json")
+    return _records(path, path.stat().st_mtime_ns)
+
+
+def ordered_numeric_carrier(item, receipt, row):
+    name = item["name"]
+    if not row or row["name"] != name or CATEGORY_ENHANCEMENTS.get(row["type"]) != row["category_revision"]:
+        raise ValueError(f"{name}: missing numeric category receipt")
+    for field in ("url", "ml", "type", "slot"):
+        if field in item and item[field] != row[field]:
+            raise ValueError(f"{name}: numeric category identity mismatch")
+    if receipt.get("unread") or receipt.get("revid") != row["item_revision"]:
+        raise ValueError(f"{name}: invalid numeric item revision")
+    positions = row["positions"]
+    lines = row["lines"]
+    grants = receipt["affixes"]
+    tail = item["affixes"]
+    if not positions or positions != sorted(set(positions)) or not isinstance(tail, list):
+        raise ValueError(f"{name}: invalid numeric positions")
+    first = category_enhancement_hosts().get(name)
+    offset = int(first is not None)
+    output = list(tail)
+    for i in positions:
+        if type(i) is not int or not offset <= i < min(len(lines), len(grants)) or i-offset > len(output):
+            raise ValueError(f"{name}: numeric position out of range")
+        stat, bonus, value = grants[i]
+        if (lines.count(lines[i]) != 1 or sum(g[0] == stat for g in grants) != 1
+                or any(a.get("name") == stat for a in tail) or not printed_numeric_matches(lines[i], grants[i])):
+            raise ValueError(f"{name}: ambiguous numeric line or typed mismatch at {i}")
+        output.insert(i-offset, dict(name=stat, type=bonus, value=fmt(stat, value, bonus)))
+    first_token = None
+    if first:
+        if first["line"] != lines[0]:
+            raise ValueError(f"{name}: prior enhancement occurrence changed")
+        first_token, output = category_first_enhancement(dict(item, affixes=output), receipt, first)
+    payload = [row, signature(name, receipt), first_token, len(tail)]
+    digest = hashlib.sha256(json.dumps(payload, sort_keys=True, separators=(",", ":")).encode()).hexdigest()
+    prefix = "partial:category:lines:" if first else "partial:lines:"
+    return prefix + digest, output
+
+
 def carrier_affixes(item):
     name = item["name"]
     receipt = _records(SHARD, SHARD.stat().st_mtime_ns).get(name, {})
@@ -98,6 +301,16 @@ def carrier_affixes(item):
     token = item["affix_carrier_source"]
     if not isinstance(token, str):
         raise ValueError(f"{name}: invalid affix carrier signature")
+    if token.startswith("partial:"):
+        if token.startswith(("partial:lines:", "partial:category:lines:")):
+            expected, result = ordered_numeric_carrier(item, receipt, ordered_numeric_hosts().get(name))
+        elif token.startswith("partial:category:"):
+            expected, result = category_first_enhancement(item, receipt, category_enhancement_hosts().get(name))
+        else:
+            expected, result = first_weapon_enhancement(item, receipt)
+        if token != expected:
+            raise ValueError(f"{name}: changed partial enhancement positions or receipt")
+        return receipt["revid"], result
     if token.startswith("lore:"):
         host_path = SHARD.with_name("rank_lore_hosts.csv")
         host = _printed_effects(host_path, host_path.stat().st_mtime_ns).get(name)

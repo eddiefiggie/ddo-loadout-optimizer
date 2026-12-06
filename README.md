@@ -4,6 +4,8 @@
 
 🎮 **Play it now:** https://eddiefiggie.github.io/ddo-loadout-optimizer/ · **Code:** https://github.com/eddiefiggie/ddo-loadout-optimizer
 
+Build 12062026.4 sources the final 30 pack fields and 529 ordered affix placements. Browse and the solver exclude four heroic Cataclysmic shields available only in the Lamannia Test Dojo. Their catalog IDs remain available for saved builds.
+
 Build 12062026.3 sources 322 ordered affix placements, 295 pack fields and the Legendary Renegade Champion and Archivist set definitions. The roster corrects 159 acquisition fields. The served dataset changes only the two sets’ citations and the build ID.
 
 Build 12062026.2 sources the final 48 raw item links and the remaining structural fields, including eight Night Revels level corrections and the excluded Leaves of the Forest family index. Wiki receipts also supply ordered drop menus and quarterstaff insert declarations. All served items retain their exact bytes. The minimum-level overlay correction count falls from eight to zero.
@@ -124,7 +126,7 @@ Release 12012026.4 sources 126 rune arm charge tiers from the Wiki.
 
 Release 12012026.3 extends raid exclusion to Dinosaur Bone Cloak and Helmet following an internal audit. Thanks to [Jeronimo, forum post #426](https://forums.ddo.com/index.php?threads/ddo-loadout-optimizer-your-best-in-slot-gear-proven-by-math.29709/post-465260), for the original Dinosaur Bone Runearm reproduction.
 
-**Current build:** 12062026.3 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
+**Current build:** 12062026.4 — the live site's footer shows the deployed value. `tests/test_build_stamp.py` fails the build when this line drifts from `web/app.js`, so it cannot go stale silently.
 
 
 ---

@@ -1,0 +1,741 @@
+{
+  "records": {
+    "Stave of the Seer": {
+      "name": "Stave of the Seer",
+      "url": "/page/Item:Stave_of_the_Seer",
+      "ml": 8,
+      "type": "Quarterstaffs",
+      "slot": "Weapon",
+      "category_revision": 671052,
+      "item_revision": 635041,
+      "lines": [
+        "+4 Enhancement Bonus",
+        "Intelligence +5",
+        "Wisdom +5",
+        "Use Magic Device +5",
+        "True Seeing — 1 Charges",
+        "Orange Augment Slot",
+        "Red Augment Slot"
+      ],
+      "positions": [
+        1,
+        2,
+        3
+      ]
+    },
+    "Master Transmuter's Staff": {
+      "name": "Master Transmuter's Staff",
+      "url": "/page/Item:Master_Transmuter%27s_Staff",
+      "ml": 12,
+      "type": "Quarterstaffs",
+      "slot": "Weapon",
+      "category_revision": 671052,
+      "item_revision": 691215,
+      "lines": [
+        "Spellcasting Implement +12",
+        "+5 Enhancement Bonus",
+        "Intelligence +6",
+        "Transmutation Focus +4",
+        "Devotion +84",
+        "Potency +52",
+        "Concentration +14",
+        "Healing Lore +12%",
+        "Disintegrate — 3 Charges",
+        "Red Augment Slot"
+      ],
+      "positions": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    "Firestorm Conduit": {
+      "name": "Firestorm Conduit",
+      "url": "/page/Item:Firestorm_Conduit",
+      "ml": 15,
+      "type": "Quarterstaffs",
+      "slot": "Weapon",
+      "category_revision": 671052,
+      "item_revision": 689891,
+      "lines": [
+        "Spellcasting Implement +15",
+        "+5 Enhancement Bonus",
+        "Firestorm Lore +14%",
+        "Power of the Firestorm +94",
+        "Conjuration Focus +5",
+        "Evocation Focus +5",
+        "Arcane Augmentation IX",
+        "Quality Spell Focus Mastery +1",
+        "Red Augment Slot",
+        "Orange Augment Slot"
+      ],
+      "positions": [
+        3,
+        4,
+        5
+      ]
+    },
+    "Implement of the Deep Woods": {
+      "name": "Implement of the Deep Woods",
+      "url": "/page/Item:Implement_of_the_Deep_Woods",
+      "ml": 20,
+      "type": "Quarterstaffs",
+      "slot": "Weapon",
+      "category_revision": 671052,
+      "item_revision": 631529,
+      "lines": [
+        "Spellcasting Implement +18",
+        "+6 Enhancement Bonus",
+        "Devotion +90",
+        "Magnetism +90",
+        "Combustion +90",
+        "Fire Lore VI",
+        "Lightning Lore VI",
+        "Competence Elemental Resistance - 5",
+        "Restoration — 1 Charges (Recharged/Day:1)"
+      ],
+      "positions": [
+        2,
+        3,
+        4,
+        7
+      ]
+    },
+    "Staff of the Necromancer": {
+      "name": "Staff of the Necromancer",
+      "url": "/page/Item:Staff_of_the_Necromancer",
+      "ml": 21,
+      "type": "Quarterstaffs",
+      "slot": "Weapon",
+      "category_revision": 671052,
+      "item_revision": 693665,
+      "lines": [
+        "Spellcasting Implement +18",
+        "+6 Enhancement Bonus",
+        "Potency +68",
+        "Nullification +102",
+        "Spell Penetration III",
+        "Lesser Arcane Augmentation IX",
+        "Necromancy Focus III"
+      ],
+      "positions": [
+        2,
+        3,
+        4
+      ]
+    },
+    "Twilight, Element of Magic": {
+      "name": "Twilight, Element of Magic",
+      "url": "/page/Item:Twilight,_Element_of_Magic",
+      "ml": 23,
+      "type": "Quarterstaffs",
+      "slot": "Weapon",
+      "category_revision": 671052,
+      "item_revision": 635634,
+      "lines": [
+        "Spellcasting Implement +21",
+        "+7 Enhancement Bonus",
+        "Potency +80",
+        "Impulse +120",
+        "Evocation Focus III",
+        "Enchantment Focus III",
+        "Arcane Augmentation IX",
+        "Spell Lore VI",
+        "Attuned to Heroism"
+      ],
+      "positions": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "Legendary Firestorm Conduit": {
+      "name": "Legendary Firestorm Conduit",
+      "url": "/page/Item:Legendary_Firestorm_Conduit",
+      "ml": 29,
+      "type": "Quarterstaffs",
+      "slot": "Weapon",
+      "category_revision": 671052,
+      "item_revision": 688278,
+      "lines": [
+        "Spellcasting Implement +29",
+        "+15 Enhancement Bonus",
+        "Firestorm Lore +21%",
+        "Power of the Firestorm +142",
+        "Conjuration Focus +7",
+        "Evocation Focus +7",
+        "Arcane Augmentation IX",
+        "Quality Spell Focus Mastery +2",
+        "Red Augment Slot",
+        "Orange Augment Slot"
+      ],
+      "positions": [
+        3,
+        4,
+        5
+      ]
+    },
+    "Blightstaff": {
+      "name": "Blightstaff",
+      "url": "/page/Item:Blightstaff",
+      "ml": 29,
+      "type": "Quarterstaffs",
+      "slot": "Weapon",
+      "category_revision": 671052,
+      "item_revision": 688274,
+      "lines": [
+        "Spellcasting Implement +29",
+        "+15 Enhancement Bonus",
+        "Blighted Lore +22%",
+        "Power of the Blight +148",
+        "Spell Focus Mastery +7",
+        "Spell Penetration +9",
+        "Inflict Blight",
+        "Legendary Earthgrab Guard",
+        "Red Augment Slot",
+        "Purple Augment Slot",
+        "Orange Augment Slot"
+      ],
+      "positions": [
+        3,
+        4,
+        5
+      ]
+    },
+    "Arcane Armor": {
+      "name": "Arcane Armor",
+      "url": "/page/Item:Arcane_Armor",
+      "ml": 18,
+      "type": "Light armor",
+      "slot": "Armor",
+      "category_revision": 412487,
+      "item_revision": 708260,
+      "lines": [
+        "+6 Enhancement Bonus",
+        "Wizardry V",
+        "Exceptional Constitution +1",
+        "Exceptional Intelligence +1",
+        "Arcane Casting Dexterity",
+        "Green Augment Slot"
+      ],
+      "positions": [
+        1,
+        2,
+        3
+      ]
+    },
+    "Cook's Coat": {
+      "name": "Cook's Coat",
+      "url": "/page/Item:Cook%27s_Coat",
+      "ml": 18,
+      "type": "Light armor",
+      "slot": "Armor",
+      "category_revision": 412487,
+      "item_revision": 629125,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Fire Absorption +26%",
+        "Insightful Fire Resistance +16",
+        "Magical Sheltering +22",
+        "Physical Sheltering +22",
+        "Blue Augment Slot",
+        "Cooking By the Book"
+      ],
+      "positions": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "Epic Arcane Armor": {
+      "name": "Epic Arcane Armor",
+      "url": "/page/Item:Epic_Arcane_Armor",
+      "ml": 26,
+      "type": "Light armor",
+      "slot": "Armor",
+      "category_revision": 412487,
+      "item_revision": 665901,
+      "lines": [
+        "+10 Enhancement Bonus",
+        "Wizardry X",
+        "Insightful Constitution +3",
+        "Insightful Intelligence +3",
+        "Arcane Casting Dexterity",
+        "Green Augment Slot"
+      ],
+      "positions": [
+        1,
+        2,
+        3
+      ]
+    },
+    "Epic Silken Mail": {
+      "name": "Epic Silken Mail",
+      "url": "/page/Item:Epic_Silken_Mail",
+      "ml": 20,
+      "type": "Light armor",
+      "slot": "Armor",
+      "category_revision": 412487,
+      "item_revision": 683620,
+      "lines": [
+        "+6 Enhancement Bonus",
+        "Physical Sheltering +24",
+        "Hide +17",
+        "Move Silently +17",
+        "Axeblock X",
+        "Mithral",
+        "Colorless Augment Slot",
+        "Blue Augment Slot",
+        "Epic Vulkoor's Chosen"
+      ],
+      "positions": [
+        1,
+        2,
+        3
+      ]
+    },
+    "Epic Tourney Armor": {
+      "name": "Epic Tourney Armor",
+      "url": "/page/Item:Epic_Tourney_Armor",
+      "ml": 20,
+      "type": "Light armor",
+      "slot": "Armor",
+      "category_revision": 412487,
+      "item_revision": 630562,
+      "lines": [
+        "+6 Enhancement Bonus",
+        "Sheltering +24",
+        "Protection +8",
+        "Parrying +4",
+        "DR 15/Adamantine",
+        "Mithral",
+        "Greater Nimbleness",
+        "Colorless Augment Slot",
+        "Blue Augment Slot",
+        "Epic Menechtarun Scavenger"
+      ],
+      "positions": [
+        1,
+        2,
+        3
+      ]
+    },
+    "Legendary Cook's Coat": {
+      "name": "Legendary Cook's Coat",
+      "url": "/page/Item:Legendary_Cook%27s_Coat",
+      "ml": 32,
+      "type": "Light armor",
+      "slot": "Armor",
+      "category_revision": 412487,
+      "item_revision": 631981,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Fire Absorption +36%",
+        "Insightful Fire Resistance +26",
+        "Quality Magical Sheltering +8",
+        "Physical Sheltering +36",
+        "Green Augment Slot",
+        "Colorless Augment Slot",
+        "Legendary Cooking By the Book"
+      ],
+      "positions": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "Legendary Silken Mail": {
+      "name": "Legendary Silken Mail",
+      "url": "/page/Item:Legendary_Silken_Mail",
+      "ml": 30,
+      "type": "Light armor",
+      "slot": "Armor",
+      "category_revision": 412487,
+      "item_revision": 632929,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Physical Sheltering +34",
+        "Dexterity +13",
+        "Exceptional Nimble Skills Bonus +10",
+        "Axeblock X",
+        "Mithral",
+        "Legendary Vulkoor's Chosen",
+        "Colorless Augment Slot",
+        "Blue Augment Slot"
+      ],
+      "positions": [
+        1,
+        2,
+        3
+      ]
+    },
+    "Mythic Arcane Armor": {
+      "name": "Mythic Arcane Armor",
+      "url": "/page/Item:Mythic_Arcane_Armor",
+      "ml": 26,
+      "type": "Light armor",
+      "slot": "Armor",
+      "category_revision": 412487,
+      "item_revision": 708601,
+      "lines": [
+        "+10 Enhancement Bonus",
+        "Wizardry X",
+        "Insightful Constitution +4",
+        "Insightful Intelligence +4",
+        "Greater Arcane Casting Dexterity",
+        "Green Augment Slot"
+      ],
+      "positions": [
+        1,
+        2,
+        3
+      ]
+    },
+    "Silken Mail": {
+      "name": "Silken Mail",
+      "url": "/page/Item:Silken_Mail",
+      "ml": 10,
+      "type": "Light armor",
+      "slot": "Armor",
+      "category_revision": 412487,
+      "item_revision": 708318,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Physical Sheltering +14",
+        "Move Silently +12",
+        "Hide +12",
+        "Axeblock V",
+        "Mithral",
+        "Blue Augment Slot",
+        "Vulkoor's Chosen"
+      ],
+      "positions": [
+        1,
+        2,
+        3
+      ]
+    },
+    "Stinkpelt's Hide": {
+      "name": "Stinkpelt's Hide",
+      "url": "/page/Item:Stinkpelt%27s_Hide",
+      "ml": 10,
+      "type": "Light armor",
+      "slot": "Armor",
+      "category_revision": 412487,
+      "item_revision": 635054,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Constitution +6",
+        "Proof Against Poison +5",
+        "Poison Resistance +21",
+        "Reflex Save +6",
+        "Curse of Repulsiveness",
+        "Green Augment Slot",
+        "Colorless Augment Slot",
+        "Menechtarun Scavenger"
+      ],
+      "positions": [
+        1
+      ]
+    },
+    "Drow Priestess' Mantle": {
+      "name": "Drow Priestess' Mantle",
+      "url": "/page/Item:Drow_Priestess%27_Mantle",
+      "ml": 11,
+      "type": "Cloth armor",
+      "slot": "Armor",
+      "category_revision": 512261,
+      "item_revision": 708335,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Power of the Dark Restoration +80",
+        "Potency +49",
+        "Undying +80",
+        "Insightful Void Lore +8%",
+        "Nearly Complete: Ability Score",
+        "Blue Augment Slot",
+        "Sun Augment Slot"
+      ],
+      "positions": [
+        1,
+        2
+      ]
+    },
+    "Emissary's Vestments": {
+      "name": "Emissary's Vestments",
+      "url": "/page/Item:Emissary%27s_Vestments",
+      "ml": 10,
+      "type": "Cloth armor",
+      "slot": "Armor",
+      "category_revision": 512261,
+      "item_revision": 708648,
+      "lines": [
+        "+4 Enhancement Bonus",
+        "Physical Sheltering +14",
+        "Insightful Magical Sheltering +6",
+        "Quality Stunning +1",
+        "Fortification +77%",
+        "Green Augment Slot"
+      ],
+      "positions": [
+        1,
+        2
+      ]
+    },
+    "Epic Robe of Insight": {
+      "name": "Epic Robe of Insight",
+      "url": "/page/Item:Epic_Robe_of_Insight",
+      "ml": 28,
+      "type": "Cloth armor",
+      "slot": "Armor",
+      "category_revision": 512261,
+      "item_revision": 630345,
+      "lines": [
+        "+12 Enhancement Bonus",
+        "Insightful Charisma +4",
+        "Insightful Potency +10",
+        "Insightful Wizardry V",
+        "Quality Armor Bonus +4",
+        "Green Augment Slot"
+      ],
+      "positions": [
+        1,
+        2,
+        3
+      ]
+    },
+    "Legendary Drow Priestess' Mantle": {
+      "name": "Legendary Drow Priestess' Mantle",
+      "url": "/page/Item:Legendary_Drow_Priestess%27_Mantle",
+      "ml": 35,
+      "type": "Cloth armor",
+      "slot": "Armor",
+      "category_revision": 512261,
+      "item_revision": 718243,
+      "lines": [
+        "+16 Enhancement Bonus",
+        "Power of the Dark Restoration +163",
+        "Potency +114",
+        "Undying +300",
+        "Insightful Void Lore +14%",
+        "Nearly Complete: Ability Score",
+        "Green Augment Slot",
+        "Colorless Augment Slot",
+        "Sun Augment Slot"
+      ],
+      "positions": [
+        1,
+        2
+      ]
+    },
+    "Legendary Emissary's Vestments": {
+      "name": "Legendary Emissary's Vestments",
+      "url": "/page/Item:Legendary_Emissary%27s_Vestments",
+      "ml": 28,
+      "type": "Cloth armor",
+      "slot": "Armor",
+      "category_revision": 512261,
+      "item_revision": 654027,
+      "lines": [
+        "+14 Enhancement Bonus",
+        "Physical Sheltering +33",
+        "Insightful Magical Sheltering +16",
+        "Quality Stunning +3",
+        "Fortification +142%",
+        "Green Augment Slot"
+      ],
+      "positions": [
+        1,
+        2
+      ]
+    },
+    "Robe of Insight": {
+      "name": "Robe of Insight",
+      "url": "/page/Item:Robe_of_Insight",
+      "ml": 14,
+      "type": "Cloth armor",
+      "slot": "Armor",
+      "category_revision": 512261,
+      "item_revision": 708651,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Insightful Charisma +2",
+        "Insightful Potency +5",
+        "Insightful Wizardry II",
+        "Quality Armor Bonus +2",
+        "Green Augment Slot"
+      ],
+      "positions": [
+        1,
+        2,
+        3
+      ]
+    },
+    "Frozen Plate": {
+      "name": "Frozen Plate",
+      "url": "/page/Item:Frozen_Plate",
+      "ml": 6,
+      "type": "Heavy armor",
+      "slot": "Armor",
+      "category_revision": 535846,
+      "item_revision": 708371,
+      "lines": [
+        "+4 Enhancement Bonus",
+        "Physical Sheltering +10",
+        "Cold Absorption +17%",
+        "Cold Resistance +15",
+        "Ice Guard II"
+      ],
+      "positions": [
+        1,
+        2,
+        3
+      ]
+    },
+    "Legendary Scales of Demogorgon": {
+      "name": "Legendary Scales of Demogorgon",
+      "url": "/page/Item:Legendary_Scales_of_Demogorgon",
+      "ml": 35,
+      "type": "Heavy armor",
+      "slot": "Armor",
+      "category_revision": 535846,
+      "item_revision": 699722,
+      "lines": [
+        "+16 Enhancement Bonus",
+        "Electric Absorption +40%",
+        "Electric Resistance +59",
+        "Legendary Demonic Shield",
+        "Natural Armor +15",
+        "Smoke Screen +39%",
+        "Green Augment Slot",
+        "Colorless Augment Slot",
+        "Sun Augment Slot"
+      ],
+      "positions": [
+        1,
+        2
+      ]
+    },
+    "Scales of Demogorgon": {
+      "name": "Scales of Demogorgon",
+      "url": "/page/Item:Scales_of_Demogorgon",
+      "ml": 11,
+      "type": "Heavy armor",
+      "slot": "Armor",
+      "category_revision": 535846,
+      "item_revision": 699161,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Electric Absorption +22%",
+        "Electric Resistance +23",
+        "Legendary Demonic Shield",
+        "Natural Armor +6",
+        "Smoke Screen +21%",
+        "Blue Augment Slot",
+        "Sun Augment Slot"
+      ],
+      "positions": [
+        1,
+        2
+      ]
+    },
+    "Docent of Grace": {
+      "name": "Docent of Grace",
+      "url": "/page/Item:Docent_of_Grace",
+      "ml": 10,
+      "type": "Docents",
+      "slot": "Armor",
+      "category_revision": 412496,
+      "item_revision": 629553,
+      "lines": [
+        "+2 Enhancement Bonus",
+        "Dexterity +6",
+        "Balance +12",
+        "Tumble +12",
+        "Immunity to Slippery Surfaces",
+        "Construct Fortification (10%)"
+      ],
+      "positions": [
+        1,
+        2,
+        3
+      ]
+    },
+    "Epic Docent of Grace": {
+      "name": "Epic Docent of Grace",
+      "url": "/page/Item:Epic_Docent_of_Grace",
+      "ml": 20,
+      "type": "Docents",
+      "slot": "Armor",
+      "category_revision": 412496,
+      "item_revision": 629992,
+      "lines": [
+        "+6 Enhancement Bonus",
+        "Dexterity +9",
+        "Balance +17",
+        "Tumble +17",
+        "Freedom of Movement",
+        "Construct Fortification (10%)",
+        "Colorless Augment Slot",
+        "Blue Augment Slot"
+      ],
+      "positions": [
+        1,
+        2,
+        3
+      ]
+    },
+    "Legendary Docent of Grace": {
+      "name": "Legendary Docent of Grace",
+      "url": "/page/Item:Legendary_Docent_of_Grace",
+      "ml": 30,
+      "type": "Docents",
+      "slot": "Armor",
+      "category_revision": 412496,
+      "item_revision": 632116,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Dexterity +14",
+        "Balance +21",
+        "Tumble +21",
+        "Freedom of Movement",
+        "Construct Fortification (10%)",
+        "Colorless Augment Slot",
+        "Blue Augment Slot"
+      ],
+      "positions": [
+        1,
+        2,
+        3
+      ]
+    },
+    "Scepter of the Fleshweaver": {
+      "name": "Scepter of the Fleshweaver",
+      "url": "/page/Item:Scepter_of_the_Fleshweaver",
+      "ml": 10,
+      "type": "Clubs",
+      "slot": "Weapon",
+      "category_revision": 671051,
+      "item_revision": 689645,
+      "lines": [
+        "Spellcasting Implement +10",
+        "+4 Enhancement Bonus",
+        "Intelligence +6",
+        "Transmutation Focus +4",
+        "Devotion +77",
+        "Fragmented",
+        "Stone to Flesh — 3 Charges (Recharged/Day:3)"
+      ],
+      "positions": [
+        2,
+        3,
+        4
+      ]
+    }
+  }
+}

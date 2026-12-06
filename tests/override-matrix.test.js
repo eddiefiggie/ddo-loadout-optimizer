@@ -123,6 +123,7 @@ const REASON_TO_COLUMN = [
   [/alignment/, "alignment"],
   [/Include an Artifact/, "artifact"],
   [/acquisition filter/, "acquisition"],
+  [/only released on Lamannia/, "acquisition"],
   [/Set Augment/, "set-augment-gate"],
 ];
 function conflictReasonsFromCode() {
@@ -180,7 +181,10 @@ const refusedByGate = (v, q, re, slot) => {
 const MATRIX = {
   pin: {
     acquisition: { ruling: "refused", why: "acquisition exclusions apply to a pin and the wizard retains its saved identity",
-      assert: () => refusedByGate(V({ acquisition_routes: ["raid"] }), pinQ("X", "Ring", { excludeRaidGear: true }), /raid acquisition filter/) },
+      assert: () => {
+        refusedByGate(V({ acquisition_routes: ["raid"] }), pinQ("X", "Ring", { excludeRaidGear: true }), /raid acquisition filter/);
+        refusedByGate(V({ preview_only: true }), pinQ("X", "Ring"), /only released on Lamannia/);
+      } },
     "ml-cap": { ruling: "refused", why: "an item above the cap cannot be worn; the advisory says so and the pin is dropped for the solve, never erased",
       assert: () => refusedByGate(V({ ml: 34 }), pinQ("X", "Ring", { mlCap: 30 }), /above your ML 30 cap/) },
     "ml-floor": { ruling: "honored", why: "R8 — the floor hides outleveled gear; a pin is the more specific instruction",
