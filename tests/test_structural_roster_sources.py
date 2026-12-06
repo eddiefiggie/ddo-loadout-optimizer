@@ -12,7 +12,7 @@ def test_structural_owners_reproduce_the_entire_reviewed_roster():
     owned = [item for item in raw if "structure_source" in item]
     linked = [item for item in raw if "url_source" in item]
     assert len(owned) == 8211 and all(not {"ml", "slot", "type"}.intersection(r) for r in owned)
-    assert len(linked) == 1393 + 2251 + 2421 + 1397 + 107 + 64 + 51 + 52 + 42 + 40 + 35 + 35 + 32 + 30 + 3 and all("url" not in r for r in linked)
+    assert len(linked) == 1393 + 2251 + 2421 + 1397 + 107 + 64 + 51 + 52 + 42 + 40 + 35 + 35 + 32 + 30 + 3 + 42 and all("url" not in r for r in linked)
     restored = list(HM.resolve_quest_sources(HM.resolve_structure(raw)))
     assert len(restored) == 8222
     assert LH.seed_titles(raw) == LH.seed_titles(restored)
@@ -64,7 +64,7 @@ def test_item_link_and_pack_require_both_independent_sources():
     packs = [r for r in raw if "pack_source" in r]
     assert len(links) == 2251 and all("url" not in r for r in links)
     assert len(packs) == 3525 and all("pack" not in r for r in packs)
-    assert sum("url" in r for r in raw) == 269
+    assert sum("url" in r for r in raw) == 227
     assert sum("pack" in r for r in raw) == 325
     item = next(r for r in links if r["name"] == "Adamantine Knuckles (level 12)")
     shard = HM.load()
@@ -406,7 +406,7 @@ def test_retained_url_and_finishing_receipts_reject_drift():
     from src import nearly_finished, receipt_urls
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = [r for r in raw if str(r.get("url_source")).startswith("wiki_receipt_path:")]
-    assert len(owners) == 1888 and all("url" not in r for r in owners)
+    assert len(owners) == 1930 and all("url" not in r for r in owners)
     finish = [r for r in raw if "finish_source" in r]
     assert len(finish) == 43 and all("crafting" not in r for r in finish)
     host = next(r for r in finish if r["name"] == "Collective Sight")
@@ -918,3 +918,25 @@ def test_complete_offhand_receipts_require_the_reviewed_order_and_revision():
         except ValueError:
             return
         raise AssertionError("changed infobox/placement evidence accepted")
+
+
+def test_docent_and_club_receipts_preserve_domains_and_reject_duplicate_carriers():
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    for key, count, name, expected in (
+        ("docent_prefix_source", 10, "Downcast Docent", [
+            "Dolorous (Armor)", "Melancholic (Armor)", "Miserable (Accessory)", "Woeful (Accessory)"]),
+        ("club_prefix_source", 9, "Calamitous Club", [
+            "Dolorous (Weapon)", "Melancholic (Weapon)", "Miserable (Weapon)"]),
+    ):
+        owners = [r for r in raw if key in r]
+        assert len(owners) == count and all("crafting" not in r for r in owners)
+        host = next(r for r in owners if r["name"] == name)
+        resolved, = HM.resolve_structure([host])
+        assert resolved["crafting"][:len(expected)] == expected
+        other = next(r for r in owners if r["name"] != name)
+        for invalid in (dict(host, crafting=expected), {**host, key: other[key]}):
+            try:
+                list(HM.resolve_structure([invalid]))
+            except ValueError:
+                continue
+            raise AssertionError("duplicate prefix or mismatched host receipt accepted")

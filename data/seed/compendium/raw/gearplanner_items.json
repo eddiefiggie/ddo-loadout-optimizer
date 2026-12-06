@@ -6712,8 +6712,8 @@
         "name": "Blue Dragonscale Docent",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Blue_Dragonscale_Docent",
-        "affix_carrier_source": "numeric:a9c321ab835eb210c80ef51a282ddbc10a95c17a84bf135f77406f3ed02a2476"
+        "affix_carrier_source": "numeric:a9c321ab835eb210c80ef51a282ddbc10a95c17a84bf135f77406f3ed02a2476",
+        "url_source": "wiki_receipt_path:3fbc70cfd5ac0a1442de30a3e0f1d5c40cc765abe28c083455d8015c2518c5f5"
     },
     {
         "affixes": [],
@@ -7367,7 +7367,7 @@
         "name": "Bouquet of Flowers",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Bouquet_of_Flowers"
+        "url_source": "wiki_receipt_path:d69bceaec4819d52fdc6f2e4d7bbea15685083519da81a59c9c692d132430f8f"
     },
     {
         "affixes": [],
@@ -9551,18 +9551,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)"
-        ],
         "name": "Calamitous Club",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:add5b86734f06a06fc1b79b5733ac6b9902a5dbf7af461c3806189ad5b7bb388",
-        "affix_carrier_source": "numeric:9d873937001dab13060c0dab64883b917af53af864c7581ebf57796825fcc054"
+        "affix_carrier_source": "numeric:9d873937001dab13060c0dab64883b917af53af864c7581ebf57796825fcc054",
+        "club_prefix_source": "457c7a74f47e1dcb2aeba10829d483ffad6874e3373c4d5dbd3499676ad211ee"
     },
     {
         "affixes": [],
@@ -9997,18 +9993,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)"
-        ],
         "name": "Calamitous Sceptre",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:6827129821b62c8aee21700e576c2e60fc736fea9377fe4d06fe406ae4757051",
-        "affix_carrier_source": "numeric:37fa268e8c2a9427726b56de632095fd146a0aca077378d565a6f19bbfdc603c"
+        "affix_carrier_source": "numeric:37fa268e8c2a9427726b56de632095fd146a0aca077378d565a6f19bbfdc603c",
+        "club_prefix_source": "406c85f07a2fa5124cf9b16ddef2e4733e5fdde183dd7356b60594b3b67c4cab"
     },
     {
         "affixes": [],
@@ -13198,7 +13190,7 @@
         "name": "Club of the Holy Flame",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Club_of_the_Holy_Flame"
+        "url_source": "wiki_receipt_path:287b205f78e474e04ed93de23cc330cf18c86b7f23db793234374404bc819308"
     },
     {
         "affixes": [
@@ -13226,7 +13218,7 @@
         "name": "Club of the Holy Flame (starter)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Club_of_the_Holy_Flame_(starter)"
+        "url_source": "wiki_receipt_path:705531c90a9576cefd665daac1266e79fe19c90a230a4481189994f6db972ad6"
     },
     {
         "affixes": [],
@@ -14157,7 +14149,7 @@
         "name": "Cormyrian Docent",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Cormyrian_Docent"
+        "url_source": "wiki_receipt_path:0d8c0a1bcd2f0030659af5db2609264afa4a067fcc2ceebaa59a98ab0da6b4d1"
     },
     {
         "affixes": [
@@ -14267,8 +14259,8 @@
         "name": "Cormyrian Red Dragonscale Docent",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Cormyrian_Red_Dragonscale_Docent",
-        "affix_carrier_source": "numeric:ab864f2d7a938d111d173c03f4532fc91d7ee8870c8fb86baa1c909bef41b6ad"
+        "affix_carrier_source": "numeric:ab864f2d7a938d111d173c03f4532fc91d7ee8870c8fb86baa1c909bef41b6ad",
+        "url_source": "wiki_receipt_path:3b56212b70147e915b44cc4561fcbf95d731df5d773524a798dfab21d8903cf7"
     },
     {
         "affixes": [],
@@ -15342,7 +15334,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Crystalline_Scepter_(level_12)"
+        "url_source": "wiki_receipt_path:2a958467942db8cfc1cee895fa16e59dad7483e7e0fcd718eb11441f6b3b7336"
     },
     {
         "affixes": [
@@ -15376,7 +15368,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Crystalline_Scepter_(level_13)"
+        "url_source": "wiki_receipt_path:b034af07a9f33cb7bbc25125483f511fe6a0ef1cb8faba3f8a9869468293d915"
     },
     {
         "affixes": [
@@ -15410,7 +15402,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Crystalline_Scepter_(level_14)"
+        "url_source": "wiki_receipt_path:c727a4183164910d9b01c498ec7639075332e4b5ff8e87ec2032ebdbdf2ffab1"
     },
     {
         "affixes": [
@@ -19529,7 +19521,7 @@
         "name": "Docent of Shadow (level 12)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Docent_of_Shadow_(level_12)"
+        "url_source": "wiki_receipt_path:3e3a64bee342f174ffd5984c49108efbc199a0aa507d97718e67c131ff91e45f"
     },
     {
         "affixes": [
@@ -19580,7 +19572,7 @@
         "name": "Docent of Shadow (level 4)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Docent_of_Shadow_(level_4)"
+        "url_source": "wiki_receipt_path:e5cdaeb65072b824e1d72ae634a0d7166a0f0006051ebd4f6f46e9827ecf650c"
     },
     {
         "affixes": [
@@ -20094,12 +20086,6 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Armor)",
-            "Melancholic (Armor)",
-            "Miserable (Accessory)",
-            "Woeful (Accessory)"
-        ],
         "name": "Downcast Docent",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -20107,7 +20093,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:b2d4f99dfccf1422e61dce23f63b398a3583839d464266b0042ba97ed3b81b8f",
-        "affix_carrier_source": "numeric:3c25a30bd5e7e05537e008be6561ad11659cc01fe290b0c98663037bafe9a682"
+        "affix_carrier_source": "numeric:3c25a30bd5e7e05537e008be6561ad11659cc01fe290b0c98663037bafe9a682",
+        "docent_prefix_source": "1c71cf3839e68b81c6d37e17aa20772ca3b09c3db8c847962c26376259aeef59"
     },
     {
         "affixes": [],
@@ -20378,8 +20365,8 @@
         "name": "Dragoncrafted Docent",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Dragoncrafted_Docent",
-        "affix_carrier_source": "numeric:e5a6d3cc69bfb6297db83cd66ba0bab1f734fe5644c07702f683bfc83531937e"
+        "affix_carrier_source": "numeric:e5a6d3cc69bfb6297db83cd66ba0bab1f734fe5644c07702f683bfc83531937e",
+        "url_source": "wiki_receipt_path:a96583b9a951da1831fddf89b014084664ab5bca27cbbf7d5331a41c1368e4be"
     },
     {
         "affixes": [],
@@ -21714,16 +21701,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
         "name": "Duergarcraft Docent",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:32ed9f6660959a3a3537a15f777fb85242fb5b83a4ebe9a0cef81e5d9048b1d4",
-        "affix_carrier_source": "numeric:7b3a5aeb2d110212f12af38431ee049ae373c7dbc04c52721145ba4517573f5e"
+        "affix_carrier_source": "numeric:7b3a5aeb2d110212f12af38431ee049ae373c7dbc04c52721145ba4517573f5e",
+        "docent_prefix_source": "7b4c8d39fb9b6ad75c6302cccd5cd48c382bcbdf6646c1a47b3b9726f5f16a2c"
     },
     {
         "affixes": [],
@@ -23298,8 +23283,8 @@
         "name": "Elfcraft Docent",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Elfcraft_Docent",
-        "affix_carrier_source": "numeric:1a2e792a50556f68894a83caa2fa84d2e8ca8511854ec63097c21f7016f90a67"
+        "affix_carrier_source": "numeric:1a2e792a50556f68894a83caa2fa84d2e8ca8511854ec63097c21f7016f90a67",
+        "url_source": "wiki_receipt_path:aec0972839a72b7806f87f27ce1ac50b6bc181089230a75a3a84213c284e3883"
     },
     {
         "affixes": [],
@@ -23397,7 +23382,7 @@
         "name": "Elfcrafted Docent",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Elfcrafted_Docent"
+        "url_source": "wiki_receipt_path:5fb0ef9a4fe551fbc6294d990975518062591e968498244e0992ae700642e796"
     },
     {
         "affixes": [
@@ -29457,7 +29442,7 @@
         "name": "Epic Mournlode Docent",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Epic_Mournlode_Docent"
+        "url_source": "wiki_receipt_path:6eba447b1e9b3b1c8b20b716ceef84c5d03f60e7b281ed2363d4ec3f6f9423da"
     },
     {
         "affixes": [],
@@ -36650,8 +36635,8 @@
         "name": "Flameward",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Flameward",
-        "affix_carrier_source": "numeric:bfe0fc354d3959ce3930640498cd79427e8e7f2b0ffa903f1d9c976338b07358"
+        "affix_carrier_source": "numeric:bfe0fc354d3959ce3930640498cd79427e8e7f2b0ffa903f1d9c976338b07358",
+        "url_source": "wiki_receipt_path:01b20a8283618477faa131988b5e6cbe02ab36eaa2aa3073d533c8a3f1f6c5db"
     },
     {
         "affixes": [],
@@ -40479,18 +40464,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Armor)",
-            "Melancholic (Armor)",
-            "Miserable (Accessory)"
-        ],
         "name": "Gravekeeper's Docent",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:2f7f633d9d3dafa3d20ecbd7242d80dd4adb4a80919ea3ef0c00f1e38f2b49a7"
+        "affix_carrier_source": "numeric:2f7f633d9d3dafa3d20ecbd7242d80dd4adb4a80919ea3ef0c00f1e38f2b49a7",
+        "docent_prefix_source": "12c5d18d855f601ff71640aa8e170811210d4f909582f9d472da918f24b40ba5"
     },
     {
         "affixes": [],
@@ -40816,15 +40797,13 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
         "name": "Great Forge Docent",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:3dd8dfa275146386c344e017904ede9997ae6c22e251a5ae7bf4890cd8db1513",
-        "affix_carrier_source": "numeric:d9729ad01231d55739804323e108671c1614341fb0e816c371ef7c7d73e0b476"
+        "affix_carrier_source": "numeric:d9729ad01231d55739804323e108671c1614341fb0e816c371ef7c7d73e0b476",
+        "docent_prefix_source": "90dbfcf59cf05ee008f8c60b2b8e069b78bd50015cc2cf164546fefd1a0fdcaa"
     },
     {
         "affixes": [],
@@ -46952,17 +46931,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Armor)",
-            "Melancholic (Armor)"
-        ],
         "name": "Lamordian Docent",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:d6394cbb992cae6e82f4d560f1fa1f9997dfa3f4aeb2bec506dfca9e6270b018",
-        "affix_carrier_source": "numeric:314ed68fa683632e8dc666c9e279e8b883442a49a8531ba67aa76f3ca9fa3f57"
+        "affix_carrier_source": "numeric:314ed68fa683632e8dc666c9e279e8b883442a49a8531ba67aa76f3ca9fa3f57",
+        "docent_prefix_source": "f9e5bcbcae730e30036f42d3cd1ef0d6aba22b974f058721d5af812bd4a632d4"
     },
     {
         "affixes": [],
@@ -50317,19 +50293,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Calamitous Club",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:a5c2ed604b26e697f1fd58e51d33651f0a091075d241b939a3b1cadc727c5cd7",
-        "affix_carrier_source": "numeric:523a682c58e9cbfb966262fc33c2d8099d91e72bb223493d5740d3e3790da36b"
+        "affix_carrier_source": "numeric:523a682c58e9cbfb966262fc33c2d8099d91e72bb223493d5740d3e3790da36b",
+        "club_prefix_source": "cafaf189a9cc1a6908ba6e3e8bd8c7d59cd91c838415c96b4fad155d2fcae237"
     },
     {
         "affixes": [],
@@ -50792,19 +50763,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Calamitous Sceptre",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:a9e24c5c6c731672b99c99ba81d6bd3522817e7fc985a79519675f8cc28082f3",
-        "affix_carrier_source": "numeric:110d7f8323b7e54b4e6fe62ab22440be92e42bb5b294b6986be5792e9e072c16"
+        "affix_carrier_source": "numeric:110d7f8323b7e54b4e6fe62ab22440be92e42bb5b294b6986be5792e9e072c16",
+        "club_prefix_source": "479e908679ff63740c870f1dfe78bfec51c17b7819ac0e1a3cbea383950eca7a"
     },
     {
         "affixes": [],
@@ -51032,16 +50998,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Scale (Weapon)"
-        ],
         "name": "Legendary Captain's Spyglass",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "numeric:4951a7cc256cffebf42d463c3fcf3ddf6d31b954eb6cf8faf42cc53729732838"
+        "affix_carrier_source": "numeric:4951a7cc256cffebf42d463c3fcf3ddf6d31b954eb6cf8faf42cc53729732838",
+        "club_prefix_source": "76aabd33938ac07f40ae7f6dceabbf252a422ec39d4f36c4a395bb843ec60c1b"
     },
     {
         "affixes": [],
@@ -51093,35 +51057,25 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Cataclysmic Burning Sceptre",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:2e4f4a41c775f1c66695ef92baa4708186a2cd2337c4a4bd1d82b9f381a5a5d4",
-        "affix_carrier_source": "numeric:3b3d1028256842d3dd6802e18bb72ac0b421a413e565b2eedca389801576c616"
+        "affix_carrier_source": "numeric:3b3d1028256842d3dd6802e18bb72ac0b421a413e565b2eedca389801576c616",
+        "club_prefix_source": "bd19daea6730f8d603d62e7dc9f94275a8bb914356bbc907969c27fc82c24c39"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Cataclysmic Club",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:c9ece396378bd93696c3b56bcb2f281fa95d4b8cf2b007e5ec900a5698b94eb2",
-        "affix_carrier_source": "numeric:fdaca099ff659ed095f397bf801b36df65e2a424a9b6976485a6d318a16ffeb8"
+        "affix_carrier_source": "numeric:fdaca099ff659ed095f397bf801b36df65e2a424a9b6976485a6d318a16ffeb8",
+        "club_prefix_source": "b8076c82b36a6aa8452f4fc1a15839cefd0e7c5b441aefe912bcfcee818a8404"
     },
     {
         "affixes": [],
@@ -55193,12 +55147,6 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Armor)",
-            "Melancholic (Armor)",
-            "Miserable (Accessory)",
-            "Woeful (Accessory)"
-        ],
         "name": "Legendary Downcast Docent",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -55206,7 +55154,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:e27c78446141f346bb57403ad59f4a7c820d44fceaedd5d4014424ef1f4d426c",
-        "affix_carrier_source": "numeric:0e790abc11b5dee30b1dc34001a0bce4359126de6c9d2c6c671e8bdf64c73803"
+        "affix_carrier_source": "numeric:0e790abc11b5dee30b1dc34001a0bce4359126de6c9d2c6c671e8bdf64c73803",
+        "docent_prefix_source": "3ed854ed95c0b620204ac7b27d212853e5a4b89160f1499798a6e8406bcd788c"
     },
     {
         "affixes": [],
@@ -55823,16 +55772,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
         "name": "Legendary Duergarcraft Docent",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:22e8dad10614470357b5187a6984003c4d9e3d9d3efd760c1ff6f0a3a7b8b083",
-        "affix_carrier_source": "numeric:17eedc230677ae441e0709a29fe813a55e791e08ebdbbb349460f49fd941e4ae"
+        "affix_carrier_source": "numeric:17eedc230677ae441e0709a29fe813a55e791e08ebdbbb349460f49fd941e4ae",
+        "docent_prefix_source": "aa0cdc03e47d5ba3ae64f9e93f47d5b40de204842b3d90aec0ad3b6819e49245"
     },
     {
         "affixes": [],
@@ -59634,18 +59581,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Armor)",
-            "Melancholic (Armor)",
-            "Miserable (Accessory)"
-        ],
         "name": "Legendary Gravekeeper's Docent",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:abde020f66a552b6f448367d072f38a4f416ffe8dfa0c706740ead75cc7fe02e"
+        "affix_carrier_source": "numeric:abde020f66a552b6f448367d072f38a4f416ffe8dfa0c706740ead75cc7fe02e",
+        "docent_prefix_source": "f0c45f09f3de4f9d03e4f565e4f2501b47e335d34a9f694683a3034073007675"
     },
     {
         "affixes": [],
@@ -59867,15 +59810,13 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
         "name": "Legendary Great Forge Docent",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:bb3638299c0b40716ab0717c034c5ac7b91597435abf76429c8a0d95ec676fda",
-        "affix_carrier_source": "numeric:9158ecc59ae163cf39a9da0ec268d2d07e99e0a31c26486c0d8ff37b2fd15724"
+        "affix_carrier_source": "numeric:9158ecc59ae163cf39a9da0ec268d2d07e99e0a31c26486c0d8ff37b2fd15724",
+        "docent_prefix_source": "39a1e03bc6c11ccb802ab21a9a5a08348271dde5d0400028acb4a97293228ce0"
     },
     {
         "affixes": [],
@@ -62501,17 +62442,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Armor)",
-            "Melancholic (Armor)"
-        ],
         "name": "Legendary Lamordian Docent",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:6515c3ebd94d277372f199f1f272a0623229b80ae805d0f8098de6fedc4b0545"
+        "affix_carrier_source": "numeric:6515c3ebd94d277372f199f1f272a0623229b80ae805d0f8098de6fedc4b0545",
+        "docent_prefix_source": "663eb8c85e71976b33eb048d3f5a0a0ea2658411a7dfb32fff79a44793b94de7"
     },
     {
         "affixes": [],
@@ -74407,7 +74345,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Livewood_Core_(level_15)"
+        "url_source": "wiki_receipt_path:98fbe99378c5cb0fa00d537989ffbd2b70288ef63ab8b5174d6fd91896ce609c"
     },
     {
         "affixes": [
@@ -74436,7 +74374,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Livewood_Core_(level_16)"
+        "url_source": "wiki_receipt_path:7a10a845c4229778e9198fd53ad55bc27e399a2c59ad013fae3078b8c4ba3698"
     },
     {
         "affixes": [
@@ -74465,7 +74403,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Livewood_Core_(level_17)"
+        "url_source": "wiki_receipt_path:81c6aa835c3562673cd282c25b44f48cb0dc1962d485d76ab439bacf1148e813"
     },
     {
         "affixes": [
@@ -74504,7 +74442,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Livewood_Core_(level_22)"
+        "url_source": "wiki_receipt_path:1435ea54c4c54712dc9c66e0f60f25a8b39a43601aba5d14e017c1bee6133343"
     },
     {
         "affixes": [
@@ -74543,7 +74481,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Livewood_Core_(level_23)"
+        "url_source": "wiki_receipt_path:f3a775e8d7a2d22a9e4eb6cc0ac6fe631511b2ece3f5639be0aabb6fae8fd283"
     },
     {
         "affixes": [
@@ -74582,7 +74520,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Livewood_Core_(level_24)"
+        "url_source": "wiki_receipt_path:efd145fcd1a7513183c31b724ecc6fcb927de294bd832ef3c2767c05caa67b45"
     },
     {
         "affixes": [],
@@ -75953,7 +75891,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Madstone_Rod"
+        "url_source": "wiki_receipt_path:631b0da4e7fdb743967a40d111592fdbdf10b37917d25a08a0c3366baad2f107"
     },
     {
         "affixes": [],
@@ -79053,28 +78991,28 @@
         "name": "Mournlode Docent (level 12)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Mournlode_Docent_(level_12)"
+        "url_source": "wiki_receipt_path:9f6b161b8ab9bb6488df480e49ac37255687b64f8680494fa43b21b722dbf0f8"
     },
     {
         "affixes": [],
         "name": "Mournlode Docent (level 16)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Mournlode_Docent_(level_16)"
+        "url_source": "wiki_receipt_path:28b2e2d0d4713bb98ab7404a4f98f89d9805c105a02275b2bf72aad6b47694ae"
     },
     {
         "affixes": [],
         "name": "Mournlode Docent (level 4)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Mournlode_Docent_(level_4)"
+        "url_source": "wiki_receipt_path:5ab82786ddd4b847aa1ccca542d7a2747a304e5b770d3b93a185c5dd6a62380d"
     },
     {
         "affixes": [],
         "name": "Mournlode Docent (level 8)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Mournlode_Docent_(level_8)"
+        "url_source": "wiki_receipt_path:a84c56dea791975eade47f37fd42acbef986154347a030ac08fe0d0ff1a7c793"
     },
     {
         "affixes": [],
@@ -82458,7 +82396,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Pale_Rod"
+        "url_source": "wiki_receipt_path:65c51ece42d1fe690b0c11c7b477783616160082e4e5aae8fd99967007aafeb6"
     },
     {
         "affixes": [],
@@ -87041,8 +86979,8 @@
         "name": "Restored Elfcraft Docent",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Restored_Elfcraft_Docent",
-        "affix_carrier_source": "numeric:a261052c72061cab1bddd598a60d5996a8eb185c9e8f63ac2f110c6f5c487eb0"
+        "affix_carrier_source": "numeric:a261052c72061cab1bddd598a60d5996a8eb185c9e8f63ac2f110c6f5c487eb0",
+        "url_source": "wiki_receipt_path:7a5be7350a847cae5eb9dddf61e99e7587d6777355933798855ce1517d86edb8"
     },
     {
         "affixes": [],
@@ -89398,7 +89336,7 @@
         "name": "Rod of Enhanced Heal Critical Wounds",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Rod_of_Enhanced_Heal_Critical_Wounds"
+        "url_source": "wiki_receipt_path:3fe985fd8ae4edd4a5fae2826f47743801c62aa7201ab6f9cc4b6ecb9cab0b86"
     },
     {
         "affixes": [
@@ -89416,7 +89354,7 @@
         "name": "Rod of Greater Teleport",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Rod_of_Greater_Teleport"
+        "url_source": "wiki_receipt_path:54f23d26c5c81be71b4feda51ea83d7f23c0e28d66a9a6f5d0358cebdc697e2c"
     },
     {
         "affixes": [
@@ -89434,7 +89372,7 @@
         "name": "Rod of Heal Critical Wounds",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Rod_of_Heal_Critical_Wounds"
+        "url_source": "wiki_receipt_path:d9d0f6a932c8059da1756ef0ea1b75eae626d2bfa468d8a9cebd5b908d52bf31"
     },
     {
         "affixes": [
@@ -89452,7 +89390,7 @@
         "name": "Rod of Heal Light Wounds",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Rod_of_Heal_Light_Wounds"
+        "url_source": "wiki_receipt_path:238c048daecf6d7e6e0483a3adb9d0b0581606fbaed10ea4b5d47b77d08951eb"
     },
     {
         "affixes": [
@@ -89470,7 +89408,7 @@
         "name": "Rod of Heal Moderate Wounds",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Rod_of_Heal_Moderate_Wounds"
+        "url_source": "wiki_receipt_path:6f111723496eb854546e6e67e067bf9e0044a5545406b8b98c5c0286b03a66f5"
     },
     {
         "affixes": [
@@ -89488,7 +89426,7 @@
         "name": "Rod of Heal Serious Wounds",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Rod_of_Heal_Serious_Wounds"
+        "url_source": "wiki_receipt_path:f0e9aa7b736e1e3739f5e39a3ef5de84a5c6b10d89ff152d00ff3ba54538e697"
     },
     {
         "affixes": [
@@ -89546,7 +89484,7 @@
         "name": "Rod of Superior Healing",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Rod_of_Superior_Healing"
+        "url_source": "wiki_receipt_path:fd752e59f379b0024f3e3717e0301ebbad0634405333f14ff2a4897b22c841b5"
     },
     {
         "affixes": [
@@ -89564,7 +89502,7 @@
         "name": "Rod of Teleport",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Rod_of_Teleport"
+        "url_source": "wiki_receipt_path:5e19c45010687cb3e0c772a64c7f3c759d6ce3cee1372258b278252fbcb2b492"
     },
     {
         "affixes": [],
@@ -91231,8 +91169,8 @@
         "name": "Scepter of Siberys",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Scepter_of_Siberys",
-        "affix_carrier_source": "numeric:de27d9c466482a03135f1ac5fce32bb47bba3d0cccc65747608b41e237a36bd5"
+        "affix_carrier_source": "numeric:de27d9c466482a03135f1ac5fce32bb47bba3d0cccc65747608b41e237a36bd5",
+        "url_source": "wiki_receipt_path:d582c96ee2ccc24ccf8916be51ee43d8bc7c40717de4d035c09269ce4d16001c"
     },
     {
         "affixes": [
@@ -94474,7 +94412,7 @@
         "name": "Short Broom of Mystery",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Short_Broom_of_Mystery"
+        "url_source": "wiki_receipt_path:a0fe78f7ff05f9f43a29078430c3af58f282fc217bb053ee478e8a6532be71a6"
     },
     {
         "affixes": [],
@@ -96613,8 +96551,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Smoldering_Cudgel",
-        "affix_carrier_source": "numeric:25352cbf4774da5070569c52ef0cd8f5fa00868b11c28ea720b81550354c0eb9"
+        "affix_carrier_source": "numeric:25352cbf4774da5070569c52ef0cd8f5fa00868b11c28ea720b81550354c0eb9",
+        "url_source": "wiki_receipt_path:881d3b9f096e88236a19b8eb73c3bd8c12130cc8d09014a19baba7d856784277"
     },
     {
         "affixes": [],
@@ -99085,8 +99023,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Stone_Heart",
-        "affix_carrier_source": "numeric:6e8c3f9084dbc2bd69ee4696e837a25a69ff9606b09bd5c3e403e6c90e88bf22"
+        "affix_carrier_source": "numeric:6e8c3f9084dbc2bd69ee4696e837a25a69ff9606b09bd5c3e403e6c90e88bf22",
+        "url_source": "wiki_receipt_path:de8f83c0f08f0ba579657e77c0e7697ecc9d7e7faaf12d7ec966702e44b66dfe"
     },
     {
         "affixes": [],
@@ -104778,15 +104716,13 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Nearly Complete: Spell Focus"
-        ],
         "name": "The Shadow Lord's Arcana",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:e3807725e376543468b83d4456b173e0789f0427ec0454d6c629549068ebe4bf"
+        "url_source": "wiki_receipt_path:e3807725e376543468b83d4456b173e0789f0427ec0454d6c629549068ebe4bf",
+        "club_prefix_source": "8e76e85d8220c46b05b71eb1b3e5acc39c62aec261a1bdfce2fe69694b63ff9e"
     },
     {
         "affixes": [],
@@ -104939,18 +104875,13 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "The Slayer of the Living",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:a377b1706d1b99b738f8c6d0bbc6432431a84e42b9c21c735285d2b45ebd37fa"
+        "url_source": "wiki_receipt_path:a377b1706d1b99b738f8c6d0bbc6432431a84e42b9c21c735285d2b45ebd37fa",
+        "club_prefix_source": "2ff3b2c452dc4dc6e0e16594bdafaf38000f3a1db526dafa5e621c36ffb89b0c"
     },
     {
         "affixes": [
@@ -106774,7 +106705,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Titanic_Docent"
+        "url_source": "wiki_receipt_path:5510274717173630609f014a0fa99740c204073182a740299ab5fa11a25bbc7e"
     },
     {
         "affixes": [

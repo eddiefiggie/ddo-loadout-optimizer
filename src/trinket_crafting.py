@@ -11,6 +11,8 @@ def host_prefixes(directory, table="trinket"):
         "trinket": ("Trinket items", 353097, "Trinket"),
         "hand": ("Hand items", 206372, "Gloves"),
         "feet": ("Feet items", 206368, "Boots"),
+        "club": ("Clubs", 671051, "Weapon"),
+        "docent": ("Docents", 412496, "Armor"),
         "runearm": ("Rune Arms", 622595, "Offhand"),
         "quarterstaff": ("Quarterstaffs", 671052, "Weapon"),
         "waist": ("Waist items", 206367, "Belt"),
@@ -39,11 +41,21 @@ def host_prefixes(directory, table="trinket"):
 
     if table == "feet":
         menus[("Nearly Complete: Skill",)] = ("Nearly Complete: Skill",)
-    if table == "quarterstaff":
+    if table in ("quarterstaff", "club"):
         menus = {("Isle of Dread: Scale Slot (Weapon): Empty",): ("Scale (Weapon)",)}
         for size in (3, 4):
             printed = tuple(f"Lamordia: {mood} Slot (Weapon)" for mood in melancholy[:size])
             menus[printed] = tuple(f"{mood} (Weapon)" for mood in sorted(melancholy[:size]))
+
+    if table == "club":
+        menus[("Nearly Complete: Spell Focus",)] = ("Nearly Complete: Spell Focus",)
+    if table == "docent":
+        menus = {("Nearly Complete: Ability Score",): ("Nearly Complete: Ability Score",)}
+        domains = ("Armor", "Armor", "Accessory", "Accessory")
+        for size in (2, 3, 4):
+            pairs = list(zip(melancholy, domains))[:size]
+            printed = tuple(f"Lamordia: {mood} Slot ({domain})" for mood, domain in pairs)
+            menus[printed] = tuple(sorted(f"{mood} ({domain})" for mood, domain in pairs))
 
     if table == "runearm":
         weapon = ("Melancholic (Weapon)", "Dolorous (Weapon)")
