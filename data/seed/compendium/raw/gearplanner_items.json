@@ -24435,16 +24435,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Nearly Complete: Skill"
-        ],
         "name": "Envenomed Craft",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:534ee41cda091e9616837842285297c119dcf4f556a4724555f456345b44d5c9"
+        "affix_carrier_source": "numeric:534ee41cda091e9616837842285297c119dcf4f556a4724555f456345b44d5c9",
+        "runearm_prefix_source": "e48a9df78aab793ed61876bd6371af6856fae95d7ef874e4e25f76a0b93f907d"
     },
     {
         "affixes": [],
@@ -37279,15 +37277,13 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Skill"
-        ],
         "name": "Forge's Flame",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:654c4a89053886e942d5ca1fab60ba98a2dab8cf66a7e1165d56bf1435f984d5"
+        "url_source": "wiki_receipt_path:654c4a89053886e942d5ca1fab60ba98a2dab8cf66a7e1165d56bf1435f984d5",
+        "runearm_prefix_source": "88acba47fceb852e92bf36b5078edca32119462bbc193b027a1e9afeb2ba1074"
     },
     {
         "affixes": [
@@ -37735,11 +37731,6 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Armor)",
-            "Melancholic (Weapon)"
-        ],
         "name": "Frozen Contraption",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -37747,7 +37738,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:53ad1f689489e0319139effa5654efe0b95e02b7545e02fd8ae835b81e2a0c3f",
-        "affix_carrier_source": "numeric:cbbefb6d9eef9001adc35290aa5ff9c482392f27db9d486b244bf00e07249174"
+        "affix_carrier_source": "numeric:cbbefb6d9eef9001adc35290aa5ff9c482392f27db9d486b244bf00e07249174",
+        "runearm_prefix_source": "655d3b3b7a68b14498fad103a82799d1ca1d63baeac380f462d399e482d48c2b"
     },
     {
         "affixes": [],
@@ -57265,15 +57257,13 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Skill"
-        ],
         "name": "Legendary Envenomed Craft",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:3610988e8f6de71662829566c07877b0ffa884c0189ff0665338ca152e43d469"
+        "url_source": "wiki_receipt_path:3610988e8f6de71662829566c07877b0ffa884c0189ff0665338ca152e43d469",
+        "runearm_prefix_source": "8b67f3f019b2defd0d02f6e9c22a34188a1e1f4d25f812245001cffa693aac61"
     },
     {
         "affixes": [],
@@ -58774,15 +58764,13 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Skill"
-        ],
         "name": "Legendary Forge's Flame",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:e12c8687a5a38c7c5d39ce0ee394ec268975c2176cf92bdea3b306eec44a4b51"
+        "url_source": "wiki_receipt_path:e12c8687a5a38c7c5d39ce0ee394ec268975c2176cf92bdea3b306eec44a4b51",
+        "runearm_prefix_source": "8c3d8fe54f8fad9c5aea223a74c0de8625c5ca837930cf1bea15fe29523f8d08"
     },
     {
         "affixes": [],
@@ -59011,11 +58999,6 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Armor)",
-            "Melancholic (Weapon)"
-        ],
         "name": "Legendary Frozen Contraption",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -59023,7 +59006,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:1f2eb92a724bde74c46d8d58727b095ed2e50ef13a8bf91e912f0dea4ba54ed6",
-        "affix_carrier_source": "numeric:045077f2fe02a36ba8036c0643b209922592dc1b0ec4fd17c88a8060bdb96c9b"
+        "affix_carrier_source": "numeric:045077f2fe02a36ba8036c0643b209922592dc1b0ec4fd17c88a8060bdb96c9b",
+        "runearm_prefix_source": "c46d57ab431e5c85b93e85180a45f4c2ad3c11b21beb12222dc9a70e69a858fd"
     },
     {
         "affixes": [],
@@ -72498,17 +72482,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)"
-        ],
         "name": "Legendary Unbridled Power",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:8318d575c2ce68b12a6866197a58eb1eed9bfe1abb016090697639a27c6f7598",
-        "affix_carrier_source": "numeric:50f1c4256deacb9925d6f29b3f5675b3154f097b1cb11b1fe1f71f9bd815b5d2"
+        "affix_carrier_source": "numeric:50f1c4256deacb9925d6f29b3f5675b3154f097b1cb11b1fe1f71f9bd815b5d2",
+        "runearm_prefix_source": "cb57e48852e548c4f99ffd1709c411b44648f25c6ea6ae88b73c78815f1f1c55"
     },
     {
         "affixes": [],
@@ -108283,17 +108264,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)"
-        ],
         "name": "Unbridled Power",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:42c566474e9dd5f506e9516ed0a82bb66e9a8c181bdbc0a9f2031a557ab31eaf",
-        "affix_carrier_source": "numeric:1bf6608e45757845c9aea91b28bb452a86faea8d5f332ca96e1bcc8faae5309f"
+        "affix_carrier_source": "numeric:1bf6608e45757845c9aea91b28bb452a86faea8d5f332ca96e1bcc8faae5309f",
+        "runearm_prefix_source": "a8b220d133269e8a7123f2ea17f32fa81ce9fce8b9c259c689ee2d57e6977f88"
     },
     {
         "affixes": [],

@@ -857,3 +857,24 @@ def test_numeric_carrier_rejects_changed_receipt_fields_and_ambiguous_amount():
     ambiguous = read("4 or 6")
     assert ambiguous["unread"] and not ambiguous["affixes"]
     assert build([item], {}) == {}
+
+
+def test_rune_arm_prefixes_preserve_mixed_domains_and_hold_essence():
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    owners = [r for r in raw if "runearm_prefix_source" in r]
+    assert len(owners) == 8 and all("crafting" not in r for r in owners)
+    rows = {r["name"]: r for r in HM.resolve_structure(owners)}
+    assert rows["Frozen Contraption"]["crafting"] == [
+        "Dolorous (Weapon)", "Melancholic (Armor)", "Melancholic (Weapon)", "Green Augment Slot"]
+    assert rows["Legendary Envenomed Craft"]["crafting"] == [
+        "Nearly Complete: Skill", "Green Augment Slot", "Yellow Augment Slot"]
+    frozen = next(row for row in owners if row["name"] == "Frozen Contraption")
+    unbridled = next(row for row in owners if row["name"] == "Unbridled Power")
+    for changed in (dict(frozen, crafting=[]), dict(frozen, runearm_prefix_source=unbridled["runearm_prefix_source"])):
+        try:
+            list(HM.resolve_structure([changed]))
+        except ValueError:
+            continue
+        raise AssertionError("unverified rune arm prefix accepted")
+    labels = ["Essence Crafting: Rune Arm - " + s for s in ("Extra", "Prefix", "Suffix")]
+    assert sum(r.get("crafting") == labels for r in raw) == 39

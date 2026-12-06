@@ -11,6 +11,7 @@ def host_prefixes(directory, table="trinket"):
         "trinket": ("Trinket items", 353097, "Trinket"),
         "hand": ("Hand items", 206372, "Gloves"),
         "feet": ("Feet items", 206368, "Boots"),
+        "runearm": ("Rune Arms", 622595, "Offhand"),
         "quarterstaff": ("Quarterstaffs", 671052, "Weapon"),
         "waist": ("Waist items", 206367, "Belt"),
         "wrist": ("Wrist items", 206369, "Bracers"),
@@ -43,6 +44,13 @@ def host_prefixes(directory, table="trinket"):
         for size in (3, 4):
             printed = tuple(f"Lamordia: {mood} Slot (Weapon)" for mood in melancholy[:size])
             menus[printed] = tuple(f"{mood} (Weapon)" for mood in sorted(melancholy[:size]))
+
+    if table == "runearm":
+        weapon = ("Melancholic (Weapon)", "Dolorous (Weapon)")
+        menus = {("Nearly Complete: Skill",): ("Nearly Complete: Skill",)}
+        for labels in (weapon, (*weapon, "Melancholic (Armor)")):
+            printed = tuple("Lamordia: " + label.replace(" (", " Slot (") for label in labels)
+            menus[printed] = tuple(sorted(labels))
 
     hosts = {}
     with (Path(directory) / f"{table}_crafting_rows.csv").open(newline="", encoding="utf-8") as stream:
