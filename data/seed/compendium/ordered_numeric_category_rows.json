@@ -709,7 +709,8 @@
       "positions": [
         1,
         2,
-        3
+        3,
+        4
       ]
     },
     "Legendary Docent of Grace": {
@@ -733,7 +734,8 @@
       "positions": [
         1,
         2,
-        3
+        3,
+        4
       ]
     },
     "Scepter of the Fleshweaver": {
@@ -5007,6 +5009,10 @@
         "Resonance +111"
       ],
       "positions": [
+        0,
+        1,
+        2,
+        3,
         4,
         5
       ]
@@ -5119,6 +5125,10 @@
         "Resonance +146"
       ],
       "positions": [
+        0,
+        1,
+        2,
+        3,
         4,
         5
       ]
@@ -5231,6 +5241,8 @@
         "Lesser Maximize — 3 Charges"
       ],
       "positions": [
+        0,
+        1,
         2,
         3,
         4
@@ -5254,6 +5266,8 @@
         "Lesser Maximize — 3 Charges"
       ],
       "positions": [
+        0,
+        1,
         2,
         3,
         4
@@ -5277,6 +5291,8 @@
         "Lesser Maximize — 3 Charges"
       ],
       "positions": [
+        0,
+        1,
         2,
         3,
         4
@@ -5300,6 +5316,8 @@
         "Lesser Maximize — 3 Charges"
       ],
       "positions": [
+        0,
+        1,
         2,
         3,
         4
@@ -5323,6 +5341,8 @@
         "Lesser Maximize — 3 Charges"
       ],
       "positions": [
+        0,
+        1,
         2,
         3,
         4

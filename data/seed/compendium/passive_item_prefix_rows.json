@@ -2838,9 +2838,24 @@
       ],
       "coordinates": [
         [
+          1,
+          0,
+          1
+        ],
+        [
           2,
           1,
           2
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
         ],
         [
           5,
@@ -2871,9 +2886,24 @@
       ],
       "coordinates": [
         [
+          1,
+          0,
+          1
+        ],
+        [
           2,
           1,
           2
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
         ],
         [
           5,
@@ -3595,6 +3625,11 @@
       ],
       "coordinates": [
         [
+          1,
+          1,
+          1
+        ],
+        [
           2,
           2,
           2
@@ -3632,6 +3667,11 @@
         "Fire Resistance +54"
       ],
       "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
         [
           2,
           2,
@@ -3698,7 +3738,10 @@
         "+6 Enhancement Bonus",
         "Seeker +9",
         "Shatter +11",
-        "Sheltering +24"
+        "Sheltering +24",
+        "DR 15/Good",
+        "DR 15/Lawful",
+        "Taint of Evil"
       ],
       "coordinates": [
         [
@@ -3710,6 +3753,11 @@
           3,
           2,
           2
+        ],
+        [
+          6,
+          3,
+          5
         ]
       ],
       "ac_mdb_asf_percent": [
@@ -3730,7 +3778,10 @@
         "+15 Enhancement Bonus",
         "Seeker +14",
         "Shatter +16",
-        "Sheltering +36"
+        "Sheltering +36",
+        "DR 30/Lawful",
+        "DR 30/Good",
+        "Taint of Evil"
       ],
       "coordinates": [
         [
@@ -3742,6 +3793,11 @@
           3,
           2,
           2
+        ],
+        [
+          6,
+          3,
+          5
         ]
       ],
       "ac_mdb_asf_percent": [
@@ -4515,6 +4571,11 @@
           1,
           1,
           1
+        ],
+        [
+          2,
+          2,
+          2
         ],
         [
           3,
@@ -5516,13 +5577,19 @@
       "category_revision": 671053,
       "lines": [
         "+7 Enhancement Bonus",
-        "Greater Incorporeal Bane"
+        "Greater Incorporeal Bane",
+        "Improved Deception"
       ],
       "coordinates": [
         [
           1,
           1,
           1
+        ],
+        [
+          2,
+          2,
+          2
         ]
       ],
       "damage_bonus": 7
@@ -5663,13 +5730,19 @@
       "category_revision": 671053,
       "lines": [
         "+5 Enhancement Bonus",
-        "Archmagi"
+        "Archmagi",
+        "Spell Lore VI"
       ],
       "coordinates": [
         [
           1,
           1,
           1
+        ],
+        [
+          2,
+          2,
+          2
         ]
       ],
       "damage_bonus": 5
@@ -9924,6 +9997,964 @@
           2
         ]
       ]
+    },
+    "Ancient Vulkoorim Dagger": {
+      "name": "Ancient Vulkoorim Dagger",
+      "url": "/page/Item:Ancient_Vulkoorim_Dagger",
+      "ml": 10,
+      "slot": "Weapon",
+      "type": "Daggers",
+      "item_revision": 671177,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Poison Blast 3",
+        "Giant Slayer",
+        "Giant Bane 3"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ],
+      "category_revision": 671053,
+      "damage_bonus": 5
+    },
+    "Battleworn Breastplate": {
+      "name": "Battleworn Breastplate",
+      "url": "/page/Item:Battleworn_Breastplate",
+      "ml": 1,
+      "slot": "Armor",
+      "type": "Medium armor",
+      "item_revision": 708281,
+      "lines": [
+        "Masterwork"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Battleworn Chainshirt": {
+      "name": "Battleworn Chainshirt",
+      "url": "/page/Item:Battleworn_Chainshirt",
+      "ml": 1,
+      "slot": "Armor",
+      "type": "Light armor",
+      "item_revision": 708287,
+      "lines": [
+        "Masterwork"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Dull Dagger": {
+      "name": "Dull Dagger",
+      "url": "/page/Item:Dull_Dagger",
+      "ml": 29,
+      "slot": "Weapon",
+      "type": "Daggers",
+      "item_revision": 713099,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Keen"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "category_revision": 671053,
+      "damage_bonus": 15
+    },
+    "Elfcrafted Docent": {
+      "name": "Elfcrafted Docent",
+      "url": "/page/Item:Elfcrafted_Docent",
+      "ml": 10,
+      "slot": "Armor",
+      "type": "Docents",
+      "item_revision": 629756,
+      "lines": [
+        "+3 Enhancement Bonus",
+        "Evocation Focus +1"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "category_revision": 412496
+    },
+    "Epic Ancient Vulkoorim Dagger": {
+      "name": "Epic Ancient Vulkoorim Dagger",
+      "url": "/page/Item:Epic_Ancient_Vulkoorim_Dagger",
+      "ml": 20,
+      "slot": "Weapon",
+      "type": "Daggers",
+      "item_revision": 671174,
+      "lines": [
+        "+6 Enhancement Bonus",
+        "Poison Blast 4",
+        "Giant Slayer",
+        "Giant Bane 4"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ],
+      "category_revision": 671053,
+      "damage_bonus": 6
+    },
+    "Flamedagger": {
+      "name": "Flamedagger",
+      "url": "/page/Item:Flamedagger",
+      "ml": 4,
+      "slot": "Weapon",
+      "type": "Daggers",
+      "item_revision": 671107,
+      "lines": [
+        "+1 Enhancement Bonus",
+        "Flaming"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "category_revision": 671053,
+      "damage_bonus": 1
+    },
+    "Leaves of the Forest (level 22)": {
+      "name": "Leaves of the Forest (level 22)",
+      "url": "/page/Item:Leaves_of_the_Forest_(level_22)",
+      "ml": 22,
+      "slot": "Armor",
+      "type": "Medium armor",
+      "item_revision": 708488,
+      "lines": [
+        "+6 Enhancement Bonus",
+        "Fortification +100%",
+        "Insightful Constitution +3",
+        "Rough Hide +4",
+        "Exceptional Fortification (+25%)",
+        "Insightful Wisdom +2"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          4,
+          3,
+          4
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "category_revision": 412492
+    },
+    "Leaves of the Forest (level 23)": {
+      "name": "Leaves of the Forest (level 23)",
+      "url": "/page/Item:Leaves_of_the_Forest_(level_23)",
+      "ml": 23,
+      "slot": "Armor",
+      "type": "Medium armor",
+      "item_revision": 708489,
+      "lines": [
+        "+6 Enhancement Bonus",
+        "Fortification +100%",
+        "Insightful Constitution +3",
+        "Rough Hide +5",
+        "Exceptional Fortification (+25%)",
+        "Insightful Wisdom +3"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          4,
+          3,
+          4
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "category_revision": 412492
+    },
+    "Leaves of the Forest (level 24)": {
+      "name": "Leaves of the Forest (level 24)",
+      "url": "/page/Item:Leaves_of_the_Forest_(level_24)",
+      "ml": 24,
+      "slot": "Armor",
+      "type": "Medium armor",
+      "item_revision": 708493,
+      "lines": [
+        "+7 Enhancement Bonus",
+        "Fortification +100%",
+        "Insightful Constitution +3",
+        "Rough Hide +6",
+        "Exceptional Fortification (+50%)",
+        "Insightful Wisdom +3"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          4,
+          3,
+          4
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "category_revision": 412492
+    },
+    "Legendary Ancient Vulkoorim Dagger": {
+      "name": "Legendary Ancient Vulkoorim Dagger",
+      "url": "/page/Item:Legendary_Ancient_Vulkoorim_Dagger",
+      "ml": 30,
+      "slot": "Weapon",
+      "type": "Daggers",
+      "item_revision": 671229,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Poison Blast 6",
+        "Giant Slayer",
+        "Giant Bane 6"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ],
+      "category_revision": 671053,
+      "damage_bonus": 15
+    },
+    "Legendary The Dragon Dagger": {
+      "name": "Legendary The Dragon Dagger",
+      "url": "/page/Item:Legendary_The_Dragon_Dagger",
+      "ml": 34,
+      "slot": "Weapon",
+      "type": "Daggers",
+      "item_revision": 718182,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Reverberating 7",
+        "Screeching 16",
+        "Legendary Paralysis"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ]
+      ],
+      "category_revision": 671053,
+      "damage_bonus": 15
+    },
+    "Livewood Core (level 22)": {
+      "name": "Livewood Core (level 22)",
+      "url": "/page/Item:Livewood_Core_(level_22)",
+      "ml": 22,
+      "slot": "Armor",
+      "type": "Docents",
+      "item_revision": 653717,
+      "lines": [
+        "+6 Enhancement Bonus",
+        "Fortification +100%",
+        "Insightful Constitution +3",
+        "Rough Hide +4",
+        "Exceptional Fortification (+25%)",
+        "Insightful Wisdom +2"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          4,
+          3,
+          4
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "category_revision": 412496
+    },
+    "Livewood Core (level 23)": {
+      "name": "Livewood Core (level 23)",
+      "url": "/page/Item:Livewood_Core_(level_23)",
+      "ml": 23,
+      "slot": "Armor",
+      "type": "Docents",
+      "item_revision": 653719,
+      "lines": [
+        "+6 Enhancement Bonus",
+        "Fortification +100%",
+        "Insightful Constitution +3",
+        "Rough Hide +5",
+        "Exceptional Fortification (+25%)",
+        "Insightful Wisdom +3"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          4,
+          3,
+          4
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "category_revision": 412496
+    },
+    "Livewood Core (level 24)": {
+      "name": "Livewood Core (level 24)",
+      "url": "/page/Item:Livewood_Core_(level_24)",
+      "ml": 24,
+      "slot": "Armor",
+      "type": "Docents",
+      "item_revision": 653718,
+      "lines": [
+        "+7 Enhancement Bonus",
+        "Fortification +100%",
+        "Insightful Constitution +3",
+        "Rough Hide +6",
+        "Exceptional Fortification (+50%)",
+        "Insightful Wisdom +3"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          4,
+          3,
+          4
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ],
+      "category_revision": 412496
+    },
+    "The Dragon Dagger": {
+      "name": "The Dragon Dagger",
+      "url": "/page/Item:The_Dragon_Dagger",
+      "ml": 10,
+      "slot": "Weapon",
+      "type": "Daggers",
+      "item_revision": 718181,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Reverberating 3",
+        "Screeching 7"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "category_revision": 671053,
+      "damage_bonus": 5
+    },
+    "Cavalry Plate (legacy) (level 16)": {
+      "name": "Cavalry Plate (legacy) (level 16)",
+      "url": "/page/Item:Cavalry_Plate_(legacy)_(level_16)",
+      "ml": 16,
+      "slot": "Armor",
+      "type": "Medium armor",
+      "item_revision": 708410,
+      "lines": [
+        "+4 Enhancement Bonus"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Docent of Shadow (level 4)": {
+      "name": "Docent of Shadow (level 4)",
+      "url": "/page/Item:Docent_of_Shadow_(level_4)",
+      "ml": 4,
+      "slot": "Armor",
+      "type": "Docents",
+      "item_revision": 722708,
+      "lines": [
+        "Nullification +42"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Docent of the Claw": {
+      "name": "Docent of the Claw",
+      "url": "/page/Item:Docent_of_the_Claw",
+      "ml": 16,
+      "slot": "Armor",
+      "type": "Docents",
+      "item_revision": 629571,
+      "lines": [
+        "Nightshield — 1 Charges",
+        "+5 Enhancement Bonus"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          0
+        ]
+      ]
+    },
+    "Emerald Guard": {
+      "name": "Emerald Guard",
+      "url": "/page/Item:Emerald_Guard",
+      "ml": 16,
+      "slot": "Armor",
+      "type": "Medium armor",
+      "item_revision": 629779,
+      "lines": [
+        "Nightshield — 1 Charges",
+        "+5 Enhancement Bonus"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          0
+        ]
+      ]
+    },
+    "Epic Cavalry Plate (legacy) (level 20)": {
+      "name": "Epic Cavalry Plate (legacy) (level 20)",
+      "url": "/page/Item:Epic_Cavalry_Plate_(legacy)_(level_20)",
+      "ml": 20,
+      "slot": "Armor",
+      "type": "Medium armor",
+      "item_revision": 708416,
+      "lines": [
+        "+6 Enhancement Bonus"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Initiate's Docent": {
+      "name": "Initiate's Docent",
+      "url": "/page/Item:Initiate%27s_Docent",
+      "ml": 1,
+      "slot": "Armor",
+      "type": "Docents",
+      "item_revision": 631557,
+      "lines": [
+        "Repair +3"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Ironweave Tunic": {
+      "name": "Ironweave Tunic",
+      "url": "/page/Item:Ironweave_Tunic",
+      "ml": 6,
+      "slot": "Armor",
+      "type": "Light armor",
+      "item_revision": 708291,
+      "lines": [
+        "+3 Enhancement Bonus",
+        "DR 3/Bludgeoning",
+        "Reflex Save -2"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ]
+      ],
+      "category_revision": 412487
+    },
+    "Quorforged Docent of Battle": {
+      "name": "Quorforged Docent of Battle",
+      "url": "/page/Item:Quorforged_Docent_of_Battle",
+      "ml": 18,
+      "slot": "Armor",
+      "type": "Docents",
+      "item_revision": 634102,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Construct Fortification (10%)",
+        "Constitution +6",
+        "Improved False Life",
+        "Will Save -2"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          4,
+          2,
+          4
+        ]
+      ],
+      "category_revision": 412496
+    },
+    "Scales of Surety": {
+      "name": "Scales of Surety",
+      "url": "/page/Item:Scales_of_Surety",
+      "ml": 16,
+      "slot": "Armor",
+      "type": "Light armor",
+      "item_revision": 708313,
+      "lines": [
+        "Nightshield — 1 Charges",
+        "+5 Enhancement Bonus"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          0
+        ]
+      ]
+    },
+    "Duelist's Leathers (legacy) (level 12)": {
+      "name": "Duelist's Leathers (legacy) (level 12)",
+      "url": "/page/Item:Duelist%27s_Leathers_(legacy)_(level_12)",
+      "ml": 12,
+      "slot": "Armor",
+      "type": "Light armor",
+      "item_revision": 708561,
+      "lines": [
+        "Upgradeable - Tier 1",
+        "+3 Enhancement Bonus",
+        "Feat: Mobility",
+        "Balance +11",
+        "Superior Nimbleness",
+        "Dodge +4%"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          5,
+          2,
+          3
+        ]
+      ]
+    },
+    "Duelist's Leathers (legacy) (level 16)": {
+      "name": "Duelist's Leathers (legacy) (level 16)",
+      "url": "/page/Item:Duelist%27s_Leathers_(legacy)_(level_16)",
+      "ml": 16,
+      "slot": "Armor",
+      "type": "Light armor",
+      "item_revision": 708573,
+      "lines": [
+        "Upgradeable - Tier 1",
+        "+4 Enhancement Bonus",
+        "Feat: Mobility",
+        "Balance +13",
+        "Superior Nimbleness",
+        "Dodge +6%"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          5,
+          2,
+          3
+        ]
+      ]
+    },
+    "Duelist's Leathers (legacy) (level 8)": {
+      "name": "Duelist's Leathers (legacy) (level 8)",
+      "url": "/page/Item:Duelist%27s_Leathers_(legacy)_(level_8)",
+      "ml": 8,
+      "slot": "Armor",
+      "type": "Light armor",
+      "item_revision": 708551,
+      "lines": [
+        "Upgradeable - Tier 1",
+        "+2 Enhancement Bonus",
+        "Feat: Mobility",
+        "Balance +7"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          3,
+          1,
+          1
+        ]
+      ]
+    },
+    "Epic Duelist's Leathers (legacy) (level 20)": {
+      "name": "Epic Duelist's Leathers (legacy) (level 20)",
+      "url": "/page/Item:Epic_Duelist%27s_Leathers_(legacy)_(level_20)",
+      "ml": 20,
+      "slot": "Armor",
+      "type": "Light armor",
+      "item_revision": 708579,
+      "lines": [
+        "Upgradeable - Tier 1",
+        "+6 Enhancement Bonus",
+        "Feat: Mobility",
+        "Balance +15",
+        "Superior Nimbleness",
+        "Dodge +6%"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          5,
+          2,
+          3
+        ]
+      ]
+    },
+    "Epic Duelist's Leathers (legacy) (level 24)": {
+      "name": "Epic Duelist's Leathers (legacy) (level 24)",
+      "url": "/page/Item:Epic_Duelist%27s_Leathers_(legacy)_(level_24)",
+      "ml": 24,
+      "slot": "Armor",
+      "type": "Light armor",
+      "item_revision": 708597,
+      "lines": [
+        "Upgradeable - Tier 1",
+        "+6 Enhancement Bonus",
+        "Feat: Mobility",
+        "Balance +15",
+        "Epic Nimbleness",
+        "Dodge +8%"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          5,
+          2,
+          3
+        ]
+      ]
+    },
+    "Epic Ornamented Dagger (legacy) (level 20)": {
+      "name": "Epic Ornamented Dagger (legacy) (level 20)",
+      "url": "/page/Item:Epic_Ornamented_Dagger_(legacy)_(level_20)",
+      "ml": 20,
+      "slot": "Weapon",
+      "type": "Daggers",
+      "item_revision": 671181,
+      "lines": [
+        "Upgradeable - Tier 1",
+        "Spellcasting Implement +15",
+        "+5 Enhancement Bonus",
+        "Concentration +15",
+        "Potency +48"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          2
+        ],
+        [
+          4,
+          3,
+          3
+        ]
+      ]
+    },
+    "Epic Ornamented Dagger (legacy) (level 24)": {
+      "name": "Epic Ornamented Dagger (legacy) (level 24)",
+      "url": "/page/Item:Epic_Ornamented_Dagger_(legacy)_(level_24)",
+      "ml": 24,
+      "slot": "Weapon",
+      "type": "Daggers",
+      "item_revision": 671196,
+      "lines": [
+        "Upgradeable - Tier 1",
+        "Spellcasting Implement +18",
+        "+6 Enhancement Bonus",
+        "Concentration +17",
+        "Potency +72",
+        "Efficient Metamagic - Maximize II",
+        "Spell Lore VII"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          2
+        ],
+        [
+          4,
+          3,
+          3
+        ],
+        [
+          6,
+          4,
+          5
+        ]
+      ]
+    },
+    "Epic Blademark's Docent": {
+      "name": "Epic Blademark's Docent",
+      "url": "/page/Item:Epic_Blademark%27s_Docent",
+      "ml": 20,
+      "slot": "Armor",
+      "type": "Docents",
+      "item_revision": 629841,
+      "lines": [
+        "+6 Enhancement Bonus",
+        "DR 15/Epic",
+        "Life Shield",
+        "False Life +36"
+      ],
+      "coordinates": [
+        [
+          3,
+          1,
+          2
+        ]
+      ],
+      "category_revision": 412496
+    },
+    "Jinx's Vexation": {
+      "name": "Jinx's Vexation",
+      "url": "/page/Item:Jinx%27s_Vexation",
+      "ml": 10,
+      "slot": "Armor",
+      "type": "Medium armor",
+      "item_revision": 708385,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Mithral",
+        "Devotion +60"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          1
+        ]
+      ],
+      "category_revision": 412492
+    },
+    "Risk": {
+      "name": "Risk",
+      "url": "/page/Item:Risk",
+      "ml": 15,
+      "slot": "Weapon",
+      "type": "Daggers",
+      "item_revision": 671157,
+      "lines": [
+        "+3 Enhancement Bonus",
+        "Vicious",
+        "Heartseeker III"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ]
+      ],
+      "category_revision": 671053,
+      "damage_bonus": 3
     }
   }
 }

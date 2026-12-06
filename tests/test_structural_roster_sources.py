@@ -1648,7 +1648,7 @@ def test_category_first_enhancement_receipts_and_negative_controls():
         "Long Bows": 7, "Handwraps": 13, "Great Clubs": 12, "Dwarven War Axes": 12, "Kamas": 11,
         "Small shields": 11, "Falchions": 11, "Bucklers": 10,
         "Great Swords": 5, "Great Crossbows": 9, "Light Hammers": 8, "Throwing Daggers": 9, "Morningstars": 8, "Bastard Swords": 6, "Rapiers": 6, "Darts": 6}
-    assert sum(len(r["affixes"]) for r in rows) == 3689
+    assert sum(len(r["affixes"]) for r in rows) == 3559
     bow_names = {name for name, receipt in hosts.items() if receipt["category"] == "Long Bows"}
     copies = Counter(r["name"] for r in owners if r["name"] in bow_names)
     assert copies == {name: 2 for name in bow_names}
@@ -1716,16 +1716,16 @@ def test_celestial_numeric_literal_order_and_units():
         for changed in (wrong, [lines[0], "Fortification +141", *lines[2:]],
                         [lines[0], "Fortification +140%", *lines[2:]]):
             with raises(ValueError):
-                carriers.celestial_tail(changed, typed, item["affixes"])
+                carriers.celestial_tail(changed, typed, [dict(name="Blurry", type="Bool", value=1)])
         with raises(ValueError):
-            carriers.celestial_tail(lines, typed, item["affixes"] + [dict(name="Sheltering")])
+            carriers.celestial_tail(lines, typed, [dict(name="Blurry", type="Bool", value=1), dict(name="Sheltering")])
 
 
 def test_ordered_numeric_receipts_fail_closed():
     from unittest import TestCase
     from src import wiki_affix_carriers as carriers
     hosts = carriers.ordered_numeric_hosts()
-    assert len(hosts) == 248 and sum(len(row["positions"]) for row in hosts.values()) == 720
+    assert len(hosts) == 248 and sum(len(row["positions"]) for row in hosts.values()) == 740
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     item = next(r for r in raw if r["name"] == "Frozen Plate")
     name = item["name"]
@@ -1975,8 +1975,8 @@ def test_activated_first_line_keeps_charges_and_binds_all_three_coordinates():
     receipts = json.loads(c.SHARD.read_text())["records"]
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = [r for r in raw if r.get("affix_carrier_source", "").startswith("partial:item:activated:")]
-    assert {r["name"] for r in owners} == hosts.keys() and len(owners) == 97
-    assert sum(len(row["coordinates"]) for row in hosts.values()) == 292
+    assert {r["name"] for r in owners} == hosts.keys() and len(owners) == 99
+    assert sum(len(row["coordinates"]) for row in hosts.values()) == 299
     for item in owners:
         name = item["name"]
         row, receipt = hosts[name], receipts[name]
@@ -2092,8 +2092,8 @@ def test_passive_item_coordinates_reject_source_drift_and_double_ownership():
     owners = [r for r in items if r.get("affix_carrier_source", "").startswith(("partial:item:passive:", "partial:category:item:passive:"))]
     bow_counts = Counter(r["name"] for r in owners if rows[r["name"]]["type"] == "Long Bows")
     assert len(bow_counts) == 9 and set(bow_counts.values()) == {2}
-    assert len(owners) == 343 and len(rows) == 334
-    assert sum(len(row["coordinates"]) for row in rows.values()) == 807
+    assert len(owners) == 378 and len(rows) == 369
+    assert sum(len(row["coordinates"]) for row in rows.values()) == 896
     for item in owners:
         n = item["name"]
         row = rows[n]
@@ -2322,6 +2322,10 @@ def test_forest_armor_and_dagger_receipts_bind_qualifiers_and_fixed_occurrences(
         ("Docent of the Flames", 0, "Nightshield — 2 Charges"),
         ("Epic Slice", 3, "Destruction"),
         ("Slice", 1, "Heartseeker VI"),
+        ("Epic Duelist's Leathers (legacy) (level 20)", 0, "Upgradeable - Tier 2"),
+        ("Epic Ornamented Dagger (legacy) (level 24)", 6, "Spell Lore VIII"),
+        ("Epic Ancient Vulkoorim Dagger", 1, "Poison Blast 6"),
+        ("Livewood Core (level 24)", 4, "Exceptional Fortification (+25%)"),
     ):
         row = rows[name]
         lines = list(row["lines"])
