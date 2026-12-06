@@ -1052,8 +1052,9 @@ def test_orb_crafting_requires_matching_host_and_keeps_slavers_choice():
         except ValueError:
             continue
         raise AssertionError("incorrect orb prefix accepted")
-    held = [r for r in raw if r["name"] in ("Mutilator of Minds", "Legendary Mutilator of Minds")]
-    assert len(held) == 2 and all("Slaver's Set Bonus" in r["crafting"][0] for r in held)
+    named = [r for r in raw if r["name"] in ("Mutilator of Minds", "Legendary Mutilator of Minds")]
+    assert len(named) == 2 and all("slavers_set_source" in r and "crafting" not in r for r in named)
+    assert {r["crafting"][0] for r in HM.resolve_structure(named)} == {"Slaver's Set Bonus", "Legendary Slaver's Set Bonus"}
 
 
 def test_shield_category_menus_are_bound_to_exact_host_and_wiki_tail():
