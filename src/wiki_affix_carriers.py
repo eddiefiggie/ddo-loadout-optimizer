@@ -134,6 +134,8 @@ CATEGORY_ENHANCEMENTS = {
     "Handwraps": 670930, "Great Clubs": 670925,
     "Dwarven War Axes": 671067, "Kamas": 670928, "Small shields": 326877,
     "Falchions": 671064, "Bucklers": 326874,
+    "Great Swords": 671062, "Great Crossbows": 670931, "Light Hammers": 670922, "Throwing Daggers": 670936,
+    "Morningstars": 671055, "Bastard Swords": 670917, "Rapiers": 670919, "Darts": 671069,
 }
 
 

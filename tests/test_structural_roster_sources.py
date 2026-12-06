@@ -1646,12 +1646,18 @@ def test_category_first_enhancement_receipts_and_negative_controls():
         "Short Swords": 22, "Tower shields": 22, "Quarterstaffs": 20, "Long Swords": 19,
         "Mauls": 13, "Large shields": 18, "Clubs": 15, "Cloth armor": 16, "Scimitars": 15,
         "Long Bows": 7, "Handwraps": 13, "Great Clubs": 12, "Dwarven War Axes": 12, "Kamas": 11,
-        "Small shields": 11, "Falchions": 11, "Bucklers": 10}
-    assert sum(len(r["affixes"]) for r in rows) == 5031
+        "Small shields": 11, "Falchions": 11, "Bucklers": 10,
+        "Great Swords": 5, "Great Crossbows": 9, "Light Hammers": 8, "Throwing Daggers": 9, "Morningstars": 8, "Bastard Swords": 6, "Rapiers": 6, "Darts": 6}
+    assert sum(len(r["affixes"]) for r in rows) == 4974
     bow_names = {name for name, receipt in hosts.items() if receipt["category"] == "Long Bows"}
     copies = Counter(r["name"] for r in owners if r["name"] in bow_names)
     assert copies == {name: 2 for name in bow_names}
     assert "Dampened Greatclub of the Scrag" not in hosts
+    assert not any(name.startswith("Hunter's Slayer (level ") for name in hosts)
+    assert "Belashyrra's Cleansed Scepter" not in hosts
+    assert all(name not in hosts for name in ("Legendary Madness of the Demon Lords",
+               "Divinity, the Morninglord's Goal", "Sanctity, the Morninglord's Keep"))
+    assert "Great Axes" not in {entry["category"] for entry in hosts.values()}
     for name in ("Duergarcraft Small Shield", "Duergarcraft Buckler"):
         item = next(r for r in owners if r["name"] == name)
         restored = next(HM.resolve_structure([item]))
