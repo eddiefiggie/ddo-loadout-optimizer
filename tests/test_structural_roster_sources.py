@@ -1648,7 +1648,7 @@ def test_category_first_enhancement_receipts_and_negative_controls():
         "Long Bows": 7, "Handwraps": 13, "Great Clubs": 12, "Dwarven War Axes": 12, "Kamas": 11,
         "Small shields": 11, "Falchions": 11, "Bucklers": 10,
         "Great Swords": 5, "Great Crossbows": 9, "Light Hammers": 8, "Throwing Daggers": 9, "Morningstars": 8, "Bastard Swords": 6, "Rapiers": 6, "Darts": 6}
-    assert sum(len(r["affixes"]) for r in rows) == 3235
+    assert sum(len(r["affixes"]) for r in rows) == 3185
     bow_names = {name for name, receipt in hosts.items() if receipt["category"] == "Long Bows"}
     copies = Counter(r["name"] for r in owners if r["name"] in bow_names)
     assert copies == {name: 2 for name in bow_names}
@@ -1725,7 +1725,7 @@ def test_ordered_numeric_receipts_fail_closed():
     from unittest import TestCase
     from src import wiki_affix_carriers as carriers
     hosts = carriers.ordered_numeric_hosts()
-    assert len(hosts) == 248 and sum(len(row["positions"]) for row in hosts.values()) == 740
+    assert len(hosts) == 248 and sum(len(row["positions"]) for row in hosts.values()) == 755
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     item = next(r for r in raw if r["name"] == "Frozen Plate")
     name = item["name"]
@@ -1780,7 +1780,7 @@ def test_back_and_club_numeric_literals_keep_unit_bucket_and_ordinal():
     rows = carriers.ordered_numeric_hosts()
     assert "Silver Dragonscale Capelet" not in rows
     assert "Cloak of the Mimic (level 28)" not in rows
-    assert rows["Capelet of Cuisine"]["positions"] == [0, 1]
+    assert rows["Capelet of Cuisine"]["positions"] == [0, 1, 2]
 
 
 def test_rune_numeric_coordinates_require_independent_structural_receipts():
@@ -1881,7 +1881,7 @@ def test_held_upgrade_tiers_speed_and_shifted_nightshield_grants():
     for level in (20, 24):
         assert f"Epic Ornamented Dagger (legacy) (level {level})" not in rows
     assert rows["Epic Docent of Shadow (level 28)"]["positions"] == [0, 1]
-    assert 2 not in rows["Steel-Toed Steps"]["positions"]
+    assert rows["Steel-Toed Steps"]["positions"] == [0, 1, 2]
     assert 0 not in rows["Official Kobold Union Buckle"]["positions"]
 
 
@@ -1921,6 +1921,24 @@ def test_inserted_effect_coordinates_reject_changed_or_duplicate_evidence():
         lines[4] = lines[4].replace(qualifier, "Insightful")
         with TestCase().assertRaises(ValueError):
             c.ordered_numeric_carrier(raw[name], receipts[name], dict(row, lines=lines))
+
+
+def test_individual_speed_and_shadow_robe_receipts_reject_changed_coordinates():
+    from unittest import TestCase
+    from unittest.mock import patch
+    from src import wiki_affix_carriers as c
+    hosts = c.ordered_numeric_hosts()
+    receipts = json.loads(c.SHARD.read_text())["records"]
+    raw = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    name = "Steel-Toed Steps"
+    with patch.dict(c._FOOTWEAR_SPEED, {635049: (28, 15)}), TestCase().assertRaises(ValueError):
+        c.ordered_numeric_carrier(raw[name], receipts[name], hosts[name])
+    name = "Epic Robe of Shadow (level 28)"
+    row = hosts[name]
+    with TestCase().assertRaises(ValueError):
+        c.ordered_numeric_carrier(raw[name], receipts[name], dict(row, printed_positions=[1, 2, 3]))
+    with TestCase().assertRaises(ValueError):
+        c.ordered_numeric_carrier(dict(raw[name], affixes=[]), receipts[name], row)
 
 
 def test_individual_first_enhancements_pin_conditions_revision_damage_and_identity():
@@ -1977,7 +1995,7 @@ def test_activated_first_line_keeps_charges_and_binds_all_three_coordinates():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = [r for r in raw if r.get("affix_carrier_source", "").startswith("partial:item:activated:")]
     assert {r["name"] for r in owners} == hosts.keys() and len(owners) == 99
-    assert sum(len(row["coordinates"]) for row in hosts.values()) == 299
+    assert sum(len(row["coordinates"]) for row in hosts.values()) == 304
     for item in owners:
         name = item["name"]
         row, receipt = hosts[name], receipts[name]
@@ -2093,8 +2111,8 @@ def test_passive_item_coordinates_reject_source_drift_and_double_ownership():
     owners = [r for r in items if r.get("affix_carrier_source", "").startswith(("partial:item:passive:", "partial:category:item:passive:"))]
     bow_counts = Counter(r["name"] for r in owners if rows[r["name"]]["type"] == "Long Bows")
     assert len(bow_counts) == 9 and set(bow_counts.values()) == {2}
-    assert len(owners) == 495 and len(rows) == 486
-    assert sum(len(row["coordinates"]) for row in rows.values()) == 1211
+    assert len(owners) == 522 and len(rows) == 513
+    assert sum(len(row["coordinates"]) for row in rows.values()) == 1240
     for item in owners:
         n = item["name"]
         row = rows[n]

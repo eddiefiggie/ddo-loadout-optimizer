@@ -1414,8 +1414,8 @@
       "name": "Boots of Blessed Travels",
       "url": "/page/Item:Boots_of_Blessed_Travels",
       "ml": 26,
-      "slot": "Boots",
       "type": "Feet items",
+      "slot": "Boots",
       "item_revision": 628666,
       "lines": [
         "Dodge +13%",
@@ -1434,6 +1434,11 @@
           2,
           1,
           2
+        ],
+        [
+          3,
+          2,
+          3
         ],
         [
           4,
@@ -5366,19 +5371,27 @@
       "type": "Bucklers",
       "slot": "Offhand",
       "item_revision": 631680,
-      "category_revision": 326874,
       "lines": [
         "+7 Enhancement Bonus",
-        "Dodge +10%"
+        "Dodge +10%",
+        "Axeblock VII",
+        "Hammerblock VII",
+        "Guardbreaking"
       ],
       "coordinates": [
         [
           1,
           1,
           1
+        ],
+        [
+          4,
+          2,
+          4
         ]
       ],
-      "shield_bonus": 9
+      "shield_bonus": 9,
+      "category_revision": 326874
     },
     "Light and Darkness": {
       "name": "Light and Darkness",
@@ -14443,6 +14456,554 @@
         ]
       ],
       "category_revision": 670928
+    },
+    "Mantle of the Worldshaper": {
+      "name": "Mantle of the Worldshaper",
+      "url": "/page/Item:Mantle_of_the_Worldshaper",
+      "ml": 5,
+      "type": "Back items",
+      "slot": "Cloak",
+      "item_revision": 700356,
+      "lines": [
+        "Heroic Inspiration"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Chimera's Fang": {
+      "name": "Chimera's Fang",
+      "url": "/page/Item:Chimera%27s_Fang",
+      "ml": 5,
+      "type": "Bastard Swords",
+      "slot": "Weapon",
+      "item_revision": 628973,
+      "lines": [
+        "+2 Enhancement Bonus",
+        "Electrifying 2"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "category_revision": 670917
+    },
+    "Epic Spinal Tap": {
+      "name": "Epic Spinal Tap",
+      "url": "/page/Item:Epic_Spinal_Tap",
+      "ml": 26,
+      "type": "Bastard Swords",
+      "slot": "Weapon",
+      "item_revision": 700640,
+      "lines": [
+        "+7 Enhancement Bonus",
+        "Greater Human Bane"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "category_revision": 670917
+    },
+    "Buckler of the Fallen Age": {
+      "name": "Buckler of the Fallen Age",
+      "url": "/page/Item:Buckler_of_the_Fallen_Age",
+      "ml": 13,
+      "type": "Bucklers",
+      "slot": "Offhand",
+      "item_revision": 628824,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Shield Bashing +11%",
+        "Shield Spikes"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          1
+        ]
+      ],
+      "shield_bonus": 13,
+      "category_revision": 326874
+    },
+    "Duergarcraft Buckler": {
+      "name": "Duergarcraft Buckler",
+      "url": "/page/Item:Duergarcraft_Buckler",
+      "ml": 11,
+      "type": "Bucklers",
+      "slot": "Offhand",
+      "item_revision": 719252,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Shield Bashing +9%",
+        "Legendary Conditioning +5%",
+        "Guardbreaking"
+      ],
+      "coordinates": [
+        [
+          3,
+          1,
+          2
+        ]
+      ],
+      "shield_bonus": 13,
+      "category_revision": 326874
+    },
+    "Legendary Buckler of the Fallen Age": {
+      "name": "Legendary Buckler of the Fallen Age",
+      "url": "/page/Item:Legendary_Buckler_of_the_Fallen_Age",
+      "ml": 33,
+      "type": "Bucklers",
+      "slot": "Offhand",
+      "item_revision": 631900,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Shield Bashing +23%",
+        "Shield Spikes"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          1
+        ]
+      ],
+      "shield_bonus": 34,
+      "category_revision": 326874
+    },
+    "Legendary Duergarcraft Buckler": {
+      "name": "Legendary Duergarcraft Buckler",
+      "url": "/page/Item:Legendary_Duergarcraft_Buckler",
+      "ml": 35,
+      "type": "Bucklers",
+      "slot": "Offhand",
+      "item_revision": 719248,
+      "lines": [
+        "+16 Enhancement Bonus",
+        "Shield Bashing +24%",
+        "Legendary Conditioning +5%",
+        "Guardbreaking"
+      ],
+      "coordinates": [
+        [
+          3,
+          1,
+          2
+        ]
+      ],
+      "shield_bonus": 35,
+      "category_revision": 326874
+    },
+    "Epic Robe of Duality": {
+      "name": "Epic Robe of Duality",
+      "url": "/page/Item:Epic_Robe_of_Duality",
+      "ml": 23,
+      "type": "Cloth armor",
+      "slot": "Armor",
+      "item_revision": 708677,
+      "lines": [
+        "+6 Enhancement Bonus",
+        "Lesser Arcane Augmentation IX",
+        "False Life +41"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ]
+      ],
+      "category_revision": 512261
+    },
+    "Robe of Duality": {
+      "name": "Robe of Duality",
+      "url": "/page/Item:Robe_of_Duality",
+      "ml": 2,
+      "type": "Cloth armor",
+      "slot": "Armor",
+      "item_revision": 708624,
+      "lines": [
+        "+2 Enhancement Bonus",
+        "Arcane Augmentation I",
+        "False Life +7"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ]
+      ],
+      "category_revision": 512261
+    },
+    "Claws of Phinorae": {
+      "name": "Claws of Phinorae",
+      "url": "/page/Item:Claws_of_Phinorae",
+      "ml": 10,
+      "type": "Dwarven War Axes",
+      "slot": "Weapon",
+      "item_revision": 683319,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Acidic 3"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "category_revision": 671067
+    },
+    "Legendary Claws of Phinorae": {
+      "name": "Legendary Claws of Phinorae",
+      "url": "/page/Item:Legendary_Claws_of_Phinorae",
+      "ml": 34,
+      "type": "Dwarven War Axes",
+      "slot": "Weapon",
+      "item_revision": 683321,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Acidic 7"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "category_revision": 671067
+    },
+    "Nightblade": {
+      "name": "Nightblade",
+      "url": "/page/Item:Nightblade",
+      "ml": 8,
+      "type": "Falchions",
+      "slot": "Weapon",
+      "item_revision": 633717,
+      "lines": [
+        "+4 Enhancement Bonus",
+        "Keen"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "category_revision": 671064
+    },
+    "Windlasher (level 12)": {
+      "name": "Windlasher (level 12)",
+      "url": "/page/Item:Windlasher_(level_12)",
+      "ml": 12,
+      "type": "Falchions",
+      "slot": "Weapon",
+      "item_revision": 649867,
+      "lines": [
+        "+4 Enhancement Bonus",
+        "Screaming"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "category_revision": 671064
+    },
+    "Windlasher (level 13)": {
+      "name": "Windlasher (level 13)",
+      "url": "/page/Item:Windlasher_(level_13)",
+      "ml": 13,
+      "type": "Falchions",
+      "slot": "Weapon",
+      "item_revision": 649866,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Screaming"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "category_revision": 671064
+    },
+    "Windlasher (level 14)": {
+      "name": "Windlasher (level 14)",
+      "url": "/page/Item:Windlasher_(level_14)",
+      "ml": 14,
+      "type": "Falchions",
+      "slot": "Weapon",
+      "item_revision": 649870,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Shrieking 2"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "category_revision": 671064
+    },
+    "Windlasher (level 25)": {
+      "name": "Windlasher (level 25)",
+      "url": "/page/Item:Windlasher_(level_25)",
+      "ml": 25,
+      "type": "Falchions",
+      "slot": "Weapon",
+      "item_revision": 649883,
+      "lines": [
+        "+7 Enhancement Bonus",
+        "Wailing",
+        "Cacophony"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ]
+      ],
+      "category_revision": 671064
+    },
+    "Gloaming Philter": {
+      "name": "Gloaming Philter",
+      "url": "/page/Item:Gloaming_Philter",
+      "ml": 27,
+      "type": "Darts",
+      "slot": "Weapon",
+      "item_revision": 668211,
+      "lines": [
+        "Returning"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Axe of Famine": {
+      "name": "Axe of Famine",
+      "url": "/page/Item:Axe_of_Famine",
+      "ml": 14,
+      "type": "Dwarven War Axes",
+      "slot": "Weapon",
+      "item_revision": 628396,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Life-Devouring",
+        "Strength Sapping",
+        "Weakening",
+        "Incite +15%"
+      ],
+      "coordinates": [
+        [
+          4,
+          1,
+          3
+        ]
+      ],
+      "category_revision": 671067
+    },
+    "Jellysight": {
+      "name": "Jellysight",
+      "url": "/page/Item:Jellysight",
+      "ml": 11,
+      "type": "Eye items",
+      "slot": "Goggles",
+      "item_revision": 707455,
+      "lines": [
+        "Acid Intensity +12%",
+        "Acid Lore +12%",
+        "Eversight"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          1
+        ]
+      ]
+    },
+    "Legendary Jellysight": {
+      "name": "Legendary Jellysight",
+      "url": "/page/Item:Legendary_Jellysight",
+      "ml": 35,
+      "type": "Eye items",
+      "slot": "Goggles",
+      "item_revision": 707452,
+      "lines": [
+        "Acid Intensity +24%",
+        "Acid Lore +24%",
+        "Eversight"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          1
+        ]
+      ]
+    },
+    "Epic Golden Greaves": {
+      "name": "Epic Golden Greaves",
+      "url": "/page/Item:Epic_Golden_Greaves",
+      "ml": 20,
+      "type": "Feet items",
+      "slot": "Boots",
+      "item_revision": 630145,
+      "lines": [
+        "Speed +30%"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Golden Greaves": {
+      "name": "Golden Greaves",
+      "url": "/page/Item:Golden_Greaves",
+      "ml": 11,
+      "type": "Feet items",
+      "slot": "Boots",
+      "item_revision": 631196,
+      "lines": [
+        "Speed +21%"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Legendary Golden Greaves": {
+      "name": "Legendary Golden Greaves",
+      "url": "/page/Item:Legendary_Golden_Greaves",
+      "ml": 30,
+      "type": "Feet items",
+      "slot": "Boots",
+      "item_revision": 632353,
+      "lines": [
+        "Speed +30%"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Lightning Soles": {
+      "name": "Lightning Soles",
+      "url": "/page/Item:Lightning_Soles",
+      "ml": 11,
+      "type": "Feet items",
+      "slot": "Boots",
+      "item_revision": 707450,
+      "lines": [
+        "Lightning Intensity +12%",
+        "Lightning Lore +12%",
+        "Speed +21%"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          1
+        ]
+      ]
+    },
+    "Anger's Step": {
+      "name": "Anger's Step",
+      "url": "/page/Item:Anger%27s_Step",
+      "ml": 1,
+      "type": "Feet items",
+      "slot": "Boots",
+      "item_revision": 628265,
+      "lines": [
+        "Expeditious Retreat — 2 Charges",
+        "Anger's Wrath",
+        "Jump +3"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          1
+        ]
+      ]
+    },
+    "Goggles of the Berserker": {
+      "name": "Goggles of the Berserker",
+      "url": "/page/Item:Goggles_of_the_Berserker",
+      "ml": 13,
+      "type": "Eye items",
+      "slot": "Goggles",
+      "item_revision": 685187,
+      "lines": [
+        "Blood Rage",
+        "Relentless Fury",
+        "Lifesealed +22",
+        "Ghostly"
+      ],
+      "coordinates": [
+        [
+          3,
+          0,
+          1
+        ]
+      ]
+    },
+    "Legendary Goggles of the Berserker": {
+      "name": "Legendary Goggles of the Berserker",
+      "url": "/page/Item:Legendary_Goggles_of_the_Berserker",
+      "ml": 33,
+      "type": "Eye items",
+      "slot": "Goggles",
+      "item_revision": 685337,
+      "lines": [
+        "Enhanced Bloodrage",
+        "Relentless Fury",
+        "Lifesealed +37",
+        "Ghostly"
+      ],
+      "coordinates": [
+        [
+          3,
+          0,
+          1
+        ]
+      ]
     }
   }
 }

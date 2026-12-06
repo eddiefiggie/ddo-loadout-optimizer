@@ -506,7 +506,8 @@
       ],
       "positions": [
         1,
-        2
+        2,
+        3
       ]
     },
     "Epic Robe of Insight": {
@@ -573,7 +574,8 @@
       ],
       "positions": [
         1,
-        2
+        2,
+        3
       ]
     },
     "Robe of Insight": {
@@ -1379,7 +1381,8 @@
       ],
       "positions": [
         0,
-        1
+        1,
+        2
       ]
     },
     "Cloak of the Crownblade": {
@@ -1421,7 +1424,8 @@
       ],
       "positions": [
         0,
-        1
+        1,
+        2
       ]
     },
     "Defiled Reliquary Blessed Sceptre": {
@@ -1661,7 +1665,8 @@
       ],
       "positions": [
         0,
-        1
+        1,
+        2
       ]
     },
     "Legendary Cloak of the Crownblade": {
@@ -1703,7 +1708,8 @@
       ],
       "positions": [
         0,
-        1
+        1,
+        2
       ]
     },
     "Legendary Defiled Reliquary Blessed Sceptre": {
@@ -2027,7 +2033,8 @@
       ],
       "positions": [
         0,
-        1
+        1,
+        2
       ]
     },
     "Ghost-Waking Cloak (level 24)": {
@@ -2047,7 +2054,8 @@
       ],
       "positions": [
         0,
-        1
+        1,
+        2
       ]
     },
     "Ghost-Waking Cloak (level 25)": {
@@ -2067,7 +2075,8 @@
       ],
       "positions": [
         0,
-        1
+        1,
+        2
       ]
     },
     "Jeweled Cloak (level 13)": {
@@ -4967,6 +4976,7 @@
       ],
       "positions": [
         0,
+        1,
         2
       ]
     },
@@ -5104,7 +5114,8 @@
       ],
       "positions": [
         0,
-        1
+        1,
+        2
       ]
     },
     "Legendary Bejeweled Letter Opener": {
@@ -5220,7 +5231,8 @@
       ],
       "positions": [
         0,
-        1
+        1,
+        2
       ]
     },
     "Epic Ornamented Dagger (level 20)": {
@@ -5613,11 +5625,13 @@
       ],
       "positions": [
         0,
-        1
+        1,
+        2
       ],
       "printed_positions": [
         1,
-        2
+        2,
+        4
       ]
     },
     "Legendary Robe of Shadow (level 32)": {
@@ -5639,11 +5653,13 @@
       ],
       "positions": [
         0,
-        1
+        1,
+        2
       ],
       "printed_positions": [
         1,
-        2
+        2,
+        4
       ]
     },
     "Legendary Robe of Shadow (level 36)": {
@@ -5665,11 +5681,13 @@
       ],
       "positions": [
         0,
-        1
+        1,
+        2
       ],
       "printed_positions": [
         1,
-        2
+        2,
+        4
       ]
     },
     "Epic Death's Rampart": {
