@@ -29648,7 +29648,7 @@
         "quest_source": "wiki",
         "socket_source": "wiki_mythic",
         "structure_source": "wiki",
-        "url": "/page/Item:Daggertooth%27s_Belt_(level_24)"
+        "url_source": "wiki_receipt_path:f893d6eb41185580a305e4b606a6c0ca90535628b82161e76f350a4b0eb5040a"
     },
     {
         "affixes": [
@@ -29663,7 +29663,7 @@
         "quest_source": "wiki",
         "socket_source": "wiki_mythic",
         "structure_source": "wiki",
-        "url": "/page/Item:Daggertooth%27s_Belt_(level_25)"
+        "url_source": "wiki_receipt_path:406a018c6588262784501d39363b6549d63856bb2230ca192eea645e5d8dfa6f"
     },
     {
         "affixes": [
@@ -83866,7 +83866,7 @@
         "quest_source": "wiki",
         "socket_source": "wiki_origin_union",
         "structure_source": "wiki",
-        "url": "/page/Item:Jeweled_Cloak_(level_23)"
+        "url_source": "wiki_receipt_path:68e1e574df89988a763d5292bc030dd72771d07970dfa01f6d6f63fb9e2399c5"
     },
     {
         "affixes": [
@@ -156016,13 +156016,11 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "One of the following"
-        ],
         "name": "Nether Orb (level 17)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
+        "spell_roll_source": 690628,
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:d8d7b724d2e0bfbe0bf17c0f5cbd7a953505b6db173602bdb8f5b2788a9e6310"
     },
@@ -156044,13 +156042,11 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "One of the following"
-        ],
         "name": "Nether Orb (level 18)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
+        "spell_roll_source": 690639,
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:e1049506a700add8506a3efbd60f5b60146faa36e11a6d28668da5096e6a36b0"
     },
@@ -156072,13 +156068,11 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "One of the following"
-        ],
         "name": "Nether Orb (level 19)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
+        "spell_roll_source": 690629,
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:cad103754355343ab2318705e8f38420726f73b7c76437afa71c408cbb4f4222"
     },
@@ -156100,13 +156094,11 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "One of the following"
-        ],
         "name": "Nether Orb (level 26)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
+        "spell_roll_source": 690644,
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:3b324f41914e62e2f427fafc28b37a80dd969f3c7c8a977827c4e83426d994de"
     },
@@ -156128,13 +156120,11 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "One of the following"
-        ],
         "name": "Nether Orb (level 27)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
+        "spell_roll_source": 690627,
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:109dd999c9249bb0354220b3b4d470d3dc2cf8aeae909c524af8dc64690830f0"
     },
@@ -156156,13 +156146,11 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "One of the following"
-        ],
         "name": "Nether Orb (level 28)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
+        "spell_roll_source": 690638,
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:029ecb85566841c90a5eedc921d2681aad762cd33d74a1e35dc06982dd00ebc1"
     },
@@ -164535,13 +164523,11 @@
                 "value": "16"
             }
         ],
-        "crafting": [
-            "One of the following"
-        ],
         "name": "Prismatic Cloak, Blue (level 17)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
+        "spell_roll_source": 650090,
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:5be81f211ac64b5096adb6f090d1e546be31d5bd90c7aaa197c769629baf2a84"
     },
@@ -164553,13 +164539,11 @@
                 "value": "18"
             }
         ],
-        "crafting": [
-            "One of the following"
-        ],
         "name": "Prismatic Cloak, Blue (level 18)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
+        "spell_roll_source": 650097,
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:2b4d429fa7a10bcbdc60ce059f57f9038a68e5627547b6ae894869b6e0f9f267"
     },
@@ -164571,13 +164555,11 @@
                 "value": "20"
             }
         ],
-        "crafting": [
-            "One of the following"
-        ],
         "name": "Prismatic Cloak, Blue (level 19)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
+        "spell_roll_source": 650112,
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:76d7ffe7cfe502f807d985a8fc67b61ad48cf1761da0690a346a67dfb6c610f8"
     },
@@ -164589,13 +164571,11 @@
                 "value": "26"
             }
         ],
-        "crafting": [
-            "One of the following"
-        ],
         "name": "Prismatic Cloak, Blue (level 26)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
+        "spell_roll_source": 650100,
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:896a87e30e1c1d2f24e0c13bb8e5daa42d5067318cc2680cb3e11458dcaf4cad"
     },
@@ -164607,13 +164587,11 @@
                 "value": "28"
             }
         ],
-        "crafting": [
-            "One of the following"
-        ],
         "name": "Prismatic Cloak, Blue (level 27)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
+        "spell_roll_source": 664368,
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:05a23985e5d28cc6442e33d56f79dc7eaa88590614b4a2d4400d530db5387c47"
     },
@@ -164625,13 +164603,11 @@
                 "value": "30"
             }
         ],
-        "crafting": [
-            "One of the following"
-        ],
         "name": "Prismatic Cloak, Blue (level 28)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
+        "spell_roll_source": 664369,
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:c44b8176072a30d2e0e672d2d59d10c60f5658cc0805ac314efa4f5e541d5d87"
     },
@@ -164643,13 +164619,11 @@
                 "value": "16"
             }
         ],
-        "crafting": [
-            "One of the following"
-        ],
         "name": "Prismatic Cloak, Green (level 17)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
+        "spell_roll_source": 650117,
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:9070483fcaae4378fd683177357f08eec66d514dec2780703d9746614c4cc6db"
     },
@@ -164661,13 +164635,11 @@
                 "value": "18"
             }
         ],
-        "crafting": [
-            "One of the following"
-        ],
         "name": "Prismatic Cloak, Green (level 18)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
+        "spell_roll_source": 650121,
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:7129144bcceb2cbccdabcc5e938a05b84c3d9618c5c055342f5ad6607489b731"
     },
@@ -164679,13 +164651,11 @@
                 "value": "20"
             }
         ],
-        "crafting": [
-            "One of the following"
-        ],
         "name": "Prismatic Cloak, Green (level 19)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
+        "spell_roll_source": 650127,
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:f196eb8011d2c61aa7c4b0ac2fa6adf129496788dede91550a9f8c01a1bea8b0"
     },
@@ -164697,13 +164667,11 @@
                 "value": "26"
             }
         ],
-        "crafting": [
-            "One of the following"
-        ],
         "name": "Prismatic Cloak, Green (level 26)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
+        "spell_roll_source": 650120,
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:5b57a833afbf500c5b44e5a5dc97bafe0263ede3a503dcafa4ae85a2a51ef78d"
     },
@@ -164715,13 +164683,11 @@
                 "value": "28"
             }
         ],
-        "crafting": [
-            "One of the following"
-        ],
         "name": "Prismatic Cloak, Green (level 27)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
+        "spell_roll_source": 649182,
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:83155424a23259333f8ebbd53bd6daae228b1d8518ca714076af6f13cb72b7d5"
     },
@@ -164733,13 +164699,11 @@
                 "value": "30"
             }
         ],
-        "crafting": [
-            "One of the following"
-        ],
         "name": "Prismatic Cloak, Green (level 28)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
+        "spell_roll_source": 649195,
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:13c272018eae84718233d9cdc2adb1d25515a972e9865ac916d1596dd27bc0be"
     },
@@ -164751,13 +164715,11 @@
                 "value": "16"
             }
         ],
-        "crafting": [
-            "One of the following"
-        ],
         "name": "Prismatic Cloak, Grey (level 17)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
+        "spell_roll_source": 650119,
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:52e0569b70e2b7de14390b7290111972cc4903768391cdc0195bce94ceb38323"
     },
@@ -164769,13 +164731,11 @@
                 "value": "18"
             }
         ],
-        "crafting": [
-            "One of the following"
-        ],
         "name": "Prismatic Cloak, Grey (level 18)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
+        "spell_roll_source": 650118,
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:910a8bcef75681284135dc5f7b66d87348df461caf8332064386dbc1e55d7e61"
     },
@@ -164787,13 +164747,11 @@
                 "value": "20"
             }
         ],
-        "crafting": [
-            "One of the following"
-        ],
         "name": "Prismatic Cloak, Grey (level 19)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
+        "spell_roll_source": 650130,
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:541cd816b50b684a1b5320eea003535ee05eb8bec0ba36772fa9940ab3ff01ac"
     },
@@ -164805,13 +164763,11 @@
                 "value": "26"
             }
         ],
-        "crafting": [
-            "One of the following"
-        ],
         "name": "Prismatic Cloak, Grey (level 26)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
+        "spell_roll_source": 664361,
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:0f0d6d3325043083a0e515d8dabacd73d4a47bec1e159792c4fcc8791c469de5"
     },
@@ -164823,13 +164779,11 @@
                 "value": "28"
             }
         ],
-        "crafting": [
-            "One of the following"
-        ],
         "name": "Prismatic Cloak, Grey (level 27)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
+        "spell_roll_source": 664362,
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:4a0d1da880fdabc0baf22d9d67dab1cd06d14fb0ad089ab240574160fb2f1ca1"
     },
@@ -164841,13 +164795,11 @@
                 "value": "30"
             }
         ],
-        "crafting": [
-            "One of the following"
-        ],
         "name": "Prismatic Cloak, Grey (level 28)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
+        "spell_roll_source": 664366,
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:aed2405aabc25ee9d7d651289398e339dfbd1957d53c662d9a593535a1ad672f"
     },
@@ -164859,13 +164811,11 @@
                 "value": "16"
             }
         ],
-        "crafting": [
-            "One of the following"
-        ],
         "name": "Prismatic Cloak, Red (level 17)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
+        "spell_roll_source": 650143,
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:5947cfae982946ad90ae33819d06bc8390fef560e36124627977b09c05ac26f1"
     },
@@ -164877,13 +164827,11 @@
                 "value": "18"
             }
         ],
-        "crafting": [
-            "One of the following"
-        ],
         "name": "Prismatic Cloak, Red (level 18)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
+        "spell_roll_source": 650152,
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:9cb1cdf49507f79ee57d56d90738da99e5e319e46bb0b9b6ccca5aa90ac52e83"
     },
@@ -164895,13 +164843,11 @@
                 "value": "20"
             }
         ],
-        "crafting": [
-            "One of the following"
-        ],
         "name": "Prismatic Cloak, Red (level 19)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
+        "spell_roll_source": 650134,
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:f01fdfeec7ada7948c950394e7fc162e618e5e1944c88429f8c2b91d2ecfd40a"
     },
@@ -164913,13 +164859,11 @@
                 "value": "26"
             }
         ],
-        "crafting": [
-            "One of the following"
-        ],
         "name": "Prismatic Cloak, Red (level 26)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
+        "spell_roll_source": 650154,
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:7d60645bea0db7486148db2344afc7e4ad51a15a5d007c133787f938b919be4e"
     },
@@ -164931,13 +164875,11 @@
                 "value": "28"
             }
         ],
-        "crafting": [
-            "One of the following"
-        ],
         "name": "Prismatic Cloak, Red (level 27)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
+        "spell_roll_source": 650162,
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:eac185b2b116180a6e069712b380ed84b0f9ae7a548cd107cd839757c7c574a9"
     },
@@ -164949,13 +164891,11 @@
                 "value": "30"
             }
         ],
-        "crafting": [
-            "One of the following"
-        ],
         "name": "Prismatic Cloak, Red (level 28)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
+        "spell_roll_source": 650166,
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:a44bbcd147ebb74b5bb23bf93227da12205cdca0123f29a1bf4a067cf7032938"
     },
@@ -164967,13 +164907,11 @@
                 "value": "16"
             }
         ],
-        "crafting": [
-            "One of the following"
-        ],
         "name": "Prismatic Cloak, Violet (level 17)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
+        "spell_roll_source": 650139,
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:70db79793f887f8613814d28cf0abfc3d67ddd0c906371e54ebfb6cf70a0bd6e"
     },
@@ -164985,13 +164923,11 @@
                 "value": "18"
             }
         ],
-        "crafting": [
-            "One of the following"
-        ],
         "name": "Prismatic Cloak, Violet (level 18)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
+        "spell_roll_source": 650140,
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:a19413df744d4e11503d7988be0d2be4b7dd005ae964f5ed4db9461a2af0566f"
     },
@@ -165003,13 +164939,11 @@
                 "value": "20"
             }
         ],
-        "crafting": [
-            "One of the following"
-        ],
         "name": "Prismatic Cloak, Violet (level 19)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
+        "spell_roll_source": 650146,
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:a54d91d8447b8bd78fb1f291a4c13dff34eb3302c2fd7663dc729fc3d17741bd"
     },
@@ -165021,13 +164955,11 @@
                 "value": "26"
             }
         ],
-        "crafting": [
-            "One of the following"
-        ],
         "name": "Prismatic Cloak, Violet (level 26)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
+        "spell_roll_source": 650169,
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:774c73c401025974f4b3c7e990c60251a82207ad6bf5e895313d72ad608bc068"
     },
@@ -165039,13 +164971,11 @@
                 "value": "28"
             }
         ],
-        "crafting": [
-            "One of the following"
-        ],
         "name": "Prismatic Cloak, Violet (level 27)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
+        "spell_roll_source": 650144,
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:a9b3b83f0e63147910d134bb564e05e1d633a16c9200380864580a28bf201d2f"
     },
@@ -165057,13 +164987,11 @@
                 "value": "30"
             }
         ],
-        "crafting": [
-            "One of the following"
-        ],
         "name": "Prismatic Cloak, Violet (level 28)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
+        "spell_roll_source": 650147,
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:4db237d96a3cf66c2c6439e11441db12fd9581b838c1d856506db60099b3b2a1"
     },
@@ -177770,12 +177698,10 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "One of the following"
-        ],
         "name": "Shadowmail (level 16)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "spell_roll_source": 708483,
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:e1420fbb05070fdf90758f89900588ae278674a1400017e3ee5b34935a894192"
     },
@@ -177802,12 +177728,10 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "One of the following"
-        ],
         "name": "Shadowmail (level 17)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "spell_roll_source": 708485,
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:88e760a195a70e88d0d8088c590e09f377c98d6dde4605ceb6cb38a623eeb588"
     },
@@ -177834,12 +177758,10 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "One of the following"
-        ],
         "name": "Shadowmail (level 18)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "spell_roll_source": 708486,
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:015e561fb4fe2c5e0e5a8c47e045bdd075f61ad61b675b85d9695da9e49ac8d9"
     },
@@ -177866,12 +177788,10 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "One of the following"
-        ],
         "name": "Shadowmail (level 23)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "spell_roll_source": 708492,
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:bfad5d5f5cc6672c1b8d8b8c95efb4ecb22756be1adf5dbe5b0c0c4458ddbee1"
     },
@@ -177898,12 +177818,10 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "One of the following"
-        ],
         "name": "Shadowmail (level 24)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "spell_roll_source": 708494,
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:50b352a2a2818abd0a72681e00a892a875fe366cbfcea5cfc7412e8dd571cd26"
     },
@@ -177930,12 +177848,10 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "One of the following"
-        ],
         "name": "Shadowmail (level 25)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "spell_roll_source": 708495,
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:2da2d2183b3ea5d907bba2d3f8c639623b35d28b583c11eccd97900a6e21b3bf"
     },
@@ -210904,12 +210820,10 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "One of the following Spell Power bonuses"
-        ],
         "name": "Wizard's Ward (level 16)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "spell_roll_source": 690624,
         "structure_source": "wiki",
         "url": "/page/Item:Wizard%27s_Ward_(level_16)"
     },
@@ -210936,12 +210850,10 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "One of the following Spell Power bonuses"
-        ],
         "name": "Wizard's Ward (level 17)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "spell_roll_source": 690641,
         "structure_source": "wiki",
         "url": "/page/Item:Wizard%27s_Ward_(level_17)"
     },
@@ -210968,12 +210880,10 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "One of the following Spell Power bonuses"
-        ],
         "name": "Wizard's Ward (level 18)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "spell_roll_source": 690633,
         "structure_source": "wiki",
         "url": "/page/Item:Wizard%27s_Ward_(level_18)"
     },
@@ -211000,12 +210910,10 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "One of the following Spell Power bonuses"
-        ],
         "name": "Wizard's Ward (level 23)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "spell_roll_source": 690615,
         "structure_source": "wiki",
         "url": "/page/Item:Wizard%27s_Ward_(level_23)"
     },
@@ -211032,12 +210940,10 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "One of the following Spell Power bonuses"
-        ],
         "name": "Wizard's Ward (level 24)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "spell_roll_source": 690614,
         "structure_source": "wiki",
         "url": "/page/Item:Wizard%27s_Ward_(level_24)"
     },
@@ -211064,12 +210970,10 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "One of the following Spell Power bonuses"
-        ],
         "name": "Wizard's Ward (level 25)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "spell_roll_source": 690613,
         "structure_source": "wiki",
         "url": "/page/Item:Wizard%27s_Ward_(level_25)"
     },

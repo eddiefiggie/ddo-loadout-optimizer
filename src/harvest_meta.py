@@ -348,7 +348,7 @@ def resolve_structure(items, shard=None, paths=None, artifact_roster=None, revis
     socket_paths = None
     socket_tails = None
     for item in items:
-        if not any(k in item for k in ("structure_source", "affix_carrier_source", "url_source", "artifact_source", "socket_source", "seal_source", "finish_source", "trinket_prefix_source", "finger_prefix_source", "back_prefix_source", "head_prefix_source", "neck_prefix_source", "wrist_prefix_source", "waist_prefix_source", "hand_prefix_source", "feet_prefix_source", "quarterstaff_prefix_source", "bone_blank_source", "bone_weapon_source", "slavers_blank_source")):
+        if not any(k in item for k in ("structure_source", "affix_carrier_source", "spell_roll_source", "url_source", "artifact_source", "socket_source", "seal_source", "finish_source", "trinket_prefix_source", "finger_prefix_source", "back_prefix_source", "head_prefix_source", "neck_prefix_source", "wrist_prefix_source", "waist_prefix_source", "hand_prefix_source", "feet_prefix_source", "quarterstaff_prefix_source", "bone_blank_source", "bone_weapon_source", "slavers_blank_source")):
             yield item
             continue
         if "structure_source" in item:
@@ -409,6 +409,13 @@ def resolve_structure(items, shard=None, paths=None, artifact_roster=None, revis
                 raise ValueError(f"{key}: missing or duplicate category URL source")
             item = dict(item, url=paths[key])
             del item["url_source"]
+        if "spell_roll_source" in item:
+            from src.spell_rolls import host_label
+            if shard is None:
+                shard = load()
+            label = host_label(item, shard["records"].get(item["name"], {}))
+            item = dict(item, crafting=[label])
+            del item["spell_roll_source"]
         if "affix_carrier_source" in item:
             from src.wiki_affix_carriers import carrier_affixes
             if shard is None:

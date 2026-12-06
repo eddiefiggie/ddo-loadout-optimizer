@@ -12,7 +12,7 @@ def test_structural_owners_reproduce_the_entire_reviewed_roster():
     owned = [item for item in raw if "structure_source" in item]
     linked = [item for item in raw if "url_source" in item]
     assert len(owned) == 8211 and all(not {"ml", "slot", "type"}.intersection(r) for r in owned)
-    assert len(linked) == 1393 + 2251 + 2421 + 1397 + 107 + 64 + 51 + 52 + 42 + 40 + 35 + 35 + 32 + 30 and all("url" not in r for r in linked)
+    assert len(linked) == 1393 + 2251 + 2421 + 1397 + 107 + 64 + 51 + 52 + 42 + 40 + 35 + 35 + 32 + 30 + 3 and all("url" not in r for r in linked)
     restored = list(HM.resolve_quest_sources(HM.resolve_structure(raw)))
     assert len(restored) == 8222
     assert LH.seed_titles(raw) == LH.seed_titles(restored)
@@ -64,7 +64,7 @@ def test_item_link_and_pack_require_both_independent_sources():
     packs = [r for r in raw if "pack_source" in r]
     assert len(links) == 2251 and all("url" not in r for r in links)
     assert len(packs) == 3525 and all("pack" not in r for r in packs)
-    assert sum("url" in r for r in raw) == 272
+    assert sum("url" in r for r in raw) == 269
     assert sum("pack" in r for r in raw) == 325
     item = next(r for r in links if r["name"] == "Adamantine Knuckles (level 12)")
     shard = HM.load()
@@ -406,7 +406,7 @@ def test_retained_url_and_finishing_receipts_reject_drift():
     from src import nearly_finished, receipt_urls
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owners = [r for r in raw if str(r.get("url_source")).startswith("wiki_receipt_path:")]
-    assert len(owners) == 1885 and all("url" not in r for r in owners)
+    assert len(owners) == 1888 and all("url" not in r for r in owners)
     finish = [r for r in raw if "finish_source" in r]
     assert len(finish) == 43 and all("crafting" not in r for r in finish)
     host = next(r for r in finish if r["name"] == "Collective Sight")
@@ -767,3 +767,39 @@ def test_hand_and_feet_prefixes_reject_cross_host_ownership():
     for name, value in (("Legendary Sunken Slippers", 3), ("Sunken Slippers", 1)):
         assert {(r["stat"], r["bonus_type"], r["value"]) for r in host_menus()[name]} == {
             (stat, "Quality", value) for stat in ("Intelligence", "Wisdom", "Charisma")}
+
+
+def test_individual_conditional_item_paths_require_matching_revision():
+    from src.receipt_urls import receipt_paths
+    from src.acquisition_origins import SOCKET_RECEIPTS
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    name = "Daggertooth's Belt (level 24)"
+    item = next(r for r in raw if r["name"] == name)
+    receipt = SOCKET_RECEIPTS[name]
+    assert "url" not in item
+    assert next(HM.resolve_structure([item]))["url"] == receipt.path
+    meta = HM.load()["records"]
+    wrong = dict(meta, **{name: dict(meta[name], revid=receipt.revision + 1)})
+    key = (name, receipt.ml, receipt.category, receipt.slot)
+    assert item["url_source"] not in receipt_paths(Path(HM.SHARD_PATH).parent, wrong).get(key, {})
+
+
+def test_spell_roll_host_receipts_reconstruct_only_the_existing_menu():
+    from src import spell_rolls
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    owners = [row for row in raw if "spell_roll_source" in row]
+    assert len(owners) == 48 and all("crafting" not in row for row in owners)
+    catalog = {}
+    spell_rolls.apply(catalog)
+    for row in HM.resolve_structure(owners):
+        label = row["crafting"][0]
+        options = catalog[label][row["name"]]
+        assert len(options) == (14 if row["type"] == "Back items" else 5)
+    item = owners[0]
+    for changed in (dict(item, spell_roll_source=0), dict(item, crafting=[]),
+                    dict(item, augmentUpgrades={}), dict(item, socket_source="unverified")):
+        try:
+            list(HM.resolve_structure([changed]))
+        except ValueError:
+            continue
+        raise AssertionError("unverified or duplicate spell-roll host accepted")
