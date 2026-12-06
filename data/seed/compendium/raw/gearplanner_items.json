@@ -151,7 +151,7 @@
         "name": "+1 Starter Heavy Mace",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:%2B1_Starter_Heavy_Mace"
+        "url_source": "wiki_receipt_path:2e99d4ac55f05c85e0e6e97a0521f5d08af7331ad78b88f5de7d40a1ff50ea45"
     },
     {
         "affixes": [
@@ -16413,8 +16413,8 @@
         "name": "Dawnbreaker",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Dawnbreaker",
-        "affix_carrier_source": "numeric:17924b9ad46b5cd0f6c94d3025053744ccd72232875641793f13b73b58bc5dfb"
+        "affix_carrier_source": "numeric:17924b9ad46b5cd0f6c94d3025053744ccd72232875641793f13b73b58bc5dfb",
+        "url_source": "wiki_receipt_path:6a435430be7dae502d08d1eaa6495d2a93401f970fa388e87ab312d1fe866bd2"
     },
     {
         "affixes": [],
@@ -23357,7 +23357,7 @@
         "name": "Ember Heavy Mace",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Ember_Heavy_Mace"
+        "url_source": "wiki_receipt_path:23ead14c1ea21e42a1bfc7caf5721e4c949efed667945c4dffde87ec12048401"
     },
     {
         "affixes": [
@@ -35122,7 +35122,7 @@
             "Essence Crafting Tutorial"
         ],
         "structure_source": "wiki",
-        "url": "/page/Item:Fire_Touch_Heavy_Mace"
+        "url_source": "wiki_receipt_path:46d9d907eb23df53f19435a0a1123d7d60f892d8bc0e2850cdae89919430c1c2"
     },
     {
         "affixes": [],
@@ -36972,8 +36972,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Forgotten_Light_(level_16)",
-        "affix_carrier_source": "numeric:4873f77cd7187ac62aed0daf53e3acb31db722f9a76f00857591e2d3d9b18272"
+        "affix_carrier_source": "numeric:4873f77cd7187ac62aed0daf53e3acb31db722f9a76f00857591e2d3d9b18272",
+        "url_source": "wiki_receipt_path:1a4f55859321e5b8ee3da9463583f10422326b351b71f58ccbfd2f6ffcba8e99"
     },
     {
         "affixes": [],
@@ -36981,8 +36981,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Forgotten_Light_(level_17)",
-        "affix_carrier_source": "numeric:42edc24f3eb8f93af726d136cfc4814d3ba2da802793e7abd70e1ce28ead54c7"
+        "affix_carrier_source": "numeric:42edc24f3eb8f93af726d136cfc4814d3ba2da802793e7abd70e1ce28ead54c7",
+        "url_source": "wiki_receipt_path:3e8203197d4541636956c6c5ee25c9d4277b49c51d2ef49b44a36b5578cf02e4"
     },
     {
         "affixes": [],
@@ -66262,16 +66262,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Scale (Weapon)"
-        ],
         "name": "Legendary Rope and Pulley",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "numeric:6e9627da6b0db66b5716c9ce4b3958785bf5f27f36beae91e5769eb3d1b27929"
+        "affix_carrier_source": "numeric:6e9627da6b0db66b5716c9ce4b3958785bf5f27f36beae91e5769eb3d1b27929",
+        "heavymace_prefix_source": "6048d111cd2071630bc4646ec41c20c006b98f798de43bd266cf548fa14e2fc6"
     },
     {
         "affixes": [],
@@ -89148,7 +89146,7 @@
         "name": "Rusty Heavy Mace",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Rusty_Heavy_Mace"
+        "url_source": "wiki_receipt_path:1242257a94e5d550c41c496dbc495a991c1681da30918afc52167af5e425cc62"
     },
     {
         "affixes": [
@@ -97613,72 +97611,72 @@
         "name": "Star of Endless Night (level 12)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Star_of_Endless_Night_(level_12)",
-        "affix_carrier_source": "numeric:d99e8d1f457c2a791c5b2475996016aea989d67b1b09e185aa060c93fa740452"
+        "affix_carrier_source": "numeric:d99e8d1f457c2a791c5b2475996016aea989d67b1b09e185aa060c93fa740452",
+        "url_source": "wiki_receipt_path:373de254f9712c8fcdeb9a31e8dea3e65158946fcc342071a6bcee5ce2779769"
     },
     {
         "affixes": [],
         "name": "Star of Endless Night (level 16)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Star_of_Endless_Night_(level_16)",
-        "affix_carrier_source": "numeric:8638b2900d9ec87e985b12ef9ddf3326854c7584d30972a5ff6af2f2e3dcd67d"
+        "affix_carrier_source": "numeric:8638b2900d9ec87e985b12ef9ddf3326854c7584d30972a5ff6af2f2e3dcd67d",
+        "url_source": "wiki_receipt_path:46e89f1677ba41a34877047fc8cdb450743162fe692c37652343e2198ce45179"
     },
     {
         "affixes": [],
         "name": "Star of Endless Night (level 20)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Star_of_Endless_Night_(level_20)",
-        "affix_carrier_source": "numeric:2ab985d4ac2925a5d0ad71975a7bc4f8e2ea8d43474dae18351b93bdb7e0cfc8"
+        "affix_carrier_source": "numeric:2ab985d4ac2925a5d0ad71975a7bc4f8e2ea8d43474dae18351b93bdb7e0cfc8",
+        "url_source": "wiki_receipt_path:1577b6d68d4c2bce03989b35b9d43173d0b8fa15d06e6c1f30ba8f00a690e218"
     },
     {
         "affixes": [],
         "name": "Star of Endless Night (level 24)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Star_of_Endless_Night_(level_24)",
-        "affix_carrier_source": "numeric:8bdf3d3777ba903dc5d7231fe9e347284a0499a5d904fa2ca17d129210709556"
+        "affix_carrier_source": "numeric:8bdf3d3777ba903dc5d7231fe9e347284a0499a5d904fa2ca17d129210709556",
+        "url_source": "wiki_receipt_path:83ab369df8a7a763ea554e6cf16cdb8e1370302dc591518f11be9563f04ffb3d"
     },
     {
         "affixes": [],
         "name": "Star of Endless Night (level 28)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Star_of_Endless_Night_(level_28)",
-        "affix_carrier_source": "numeric:c85573cecfcc2f09aa5af6eb19de5b83d21a9f36c5e2b47c13c88fc4c160f7b2"
+        "affix_carrier_source": "numeric:c85573cecfcc2f09aa5af6eb19de5b83d21a9f36c5e2b47c13c88fc4c160f7b2",
+        "url_source": "wiki_receipt_path:feb814f8d4a86d4db76f1f5d94d6149431aca4373b00553189452643a2c3324b"
     },
     {
         "affixes": [],
         "name": "Star of Endless Night (level 32)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Star_of_Endless_Night_(level_32)",
-        "affix_carrier_source": "numeric:5d3c83ab20a70e75eb6ac3478b7fe42bf26b25d722482b72bb2614057b0e0637"
+        "affix_carrier_source": "numeric:5d3c83ab20a70e75eb6ac3478b7fe42bf26b25d722482b72bb2614057b0e0637",
+        "url_source": "wiki_receipt_path:24def99409387946a6fd5cff20a4fc702b52b322a42e85ec5dc621aa1b98c947"
     },
     {
         "affixes": [],
         "name": "Star of Endless Night (level 36)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Star_of_Endless_Night_(level_36)",
-        "affix_carrier_source": "numeric:80737605ee59f7df47a44d223f150ced5895c46a950bd878984645eda86b237d"
+        "affix_carrier_source": "numeric:80737605ee59f7df47a44d223f150ced5895c46a950bd878984645eda86b237d",
+        "url_source": "wiki_receipt_path:436dbdb83062e28df87d695c5275def9b4fd8cf52371b138801fef04b38ef3fc"
     },
     {
         "affixes": [],
         "name": "Star of Endless Night (level 4)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Star_of_Endless_Night_(level_4)",
-        "affix_carrier_source": "numeric:38aac115fb0bb2fbed0705d727e2c76d0e6eb7147b79198970cf5e324a16bdeb"
+        "affix_carrier_source": "numeric:38aac115fb0bb2fbed0705d727e2c76d0e6eb7147b79198970cf5e324a16bdeb",
+        "url_source": "wiki_receipt_path:583dcb8285d279950f571a646ef31f394adadcf0adc0ceacdee4d05fbab2a5b1"
     },
     {
         "affixes": [],
         "name": "Star of Endless Night (level 8)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Star_of_Endless_Night_(level_8)",
-        "affix_carrier_source": "numeric:dbdfeb9108e75c110cc56bf98271f7908c17e40f25579fc75017c4879530cf4b"
+        "affix_carrier_source": "numeric:dbdfeb9108e75c110cc56bf98271f7908c17e40f25579fc75017c4879530cf4b",
+        "url_source": "wiki_receipt_path:56622ac1616eba2fc593464d61997317f6623b1bbd2e6befe5f6aa915951eb47"
     },
     {
         "affixes": [],
@@ -107383,7 +107381,7 @@
         "name": "Valen's Mace",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Valen%27s_Mace"
+        "url_source": "wiki_receipt_path:4d52e74b6d734efb3e1c392cf436901eca11111e328f55acf615cbd0a5ea558a"
     },
     {
         "affixes": [],

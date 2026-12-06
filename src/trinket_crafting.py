@@ -21,6 +21,7 @@ def host_prefixes(directory, table="trinket"):
         "tower_shield": ("Tower shields", 326878, "Offhand"),
         "buckler": ("Bucklers", 326874, "Offhand"),
         "small_shield": ("Small shields", 326877, "Offhand"),
+        "heavymace": ("Heavy Maces", 671054, "Weapon"),
         "greataxe": ("Great Axes", 670965, "Weapon"),
         "orb": ("Orbs", 383631, "Offhand"),
         "eye": ("Eye items", 206373, "Goggles"),
@@ -68,7 +69,7 @@ def host_prefixes(directory, table="trinket"):
             printed = tuple(f"Lamordia: {mood} Slot (Weapon)" for mood in melancholy[:size])
             menus[printed] = tuple(f"{mood} (Weapon)" for mood in sorted(melancholy[:size]))
 
-    if table == "greataxe":
+    if table in ("greataxe", "heavymace"):
         menus = {("Isle of Dread: Scale Slot (Weapon): Empty",): ("Scale (Weapon)",)}
     if table == "club":
         menus[("Nearly Complete: Spell Focus",)] = ("Nearly Complete: Spell Focus",)
