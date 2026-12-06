@@ -736,6 +736,4852 @@
         3,
         4
       ]
+    },
+    "Ring of Lies": {
+      "name": "Ring of Lies",
+      "url": "/page/Item:Ring_of_Lies",
+      "ml": 13,
+      "printed_ml": "13",
+      "type": "Finger items",
+      "slot": "Ring",
+      "category_revision": 650636,
+      "item_revision": 722364,
+      "lines": [
+        "Charisma +6",
+        "Diplomacy +10",
+        "Bluff +10",
+        "Haggle +10",
+        "Perform +10",
+        "Deception"
+      ],
+      "positions": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "Ring of Alertness": {
+      "name": "Ring of Alertness",
+      "url": "/page/Item:Ring_of_Alertness",
+      "ml": 1,
+      "printed_ml": "None",
+      "type": "Finger items",
+      "slot": "Ring",
+      "category_revision": 650636,
+      "item_revision": 634225,
+      "lines": [
+        "Move Silently +3",
+        "Spot +1",
+        "Starter"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Epic Sacred Band": {
+      "name": "Epic Sacred Band",
+      "url": "/page/Item:Epic_Sacred_Band",
+      "ml": 20,
+      "printed_ml": "20",
+      "type": "Finger items",
+      "slot": "Ring",
+      "category_revision": 650636,
+      "item_revision": 630350,
+      "lines": [
+        "Wisdom +9",
+        "Heal +17",
+        "Devotion +111",
+        "Turning"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ]
+    },
+    "Signet of the Shining Sun": {
+      "name": "Signet of the Shining Sun",
+      "url": "/page/Item:Signet_of_the_Shining_Sun",
+      "ml": 20,
+      "printed_ml": "20",
+      "type": "Finger items",
+      "slot": "Ring",
+      "category_revision": 650636,
+      "item_revision": 634762,
+      "lines": [
+        "Charisma +7",
+        "Insightful Wisdom +2",
+        "Healing Lore VI"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Lantern Ring": {
+      "name": "Lantern Ring",
+      "url": "/page/Item:Lantern_Ring",
+      "ml": 26,
+      "printed_ml": "26",
+      "type": "Finger items",
+      "slot": "Ring",
+      "category_revision": 650636,
+      "item_revision": 693982,
+      "lines": [
+        "Radiance +144",
+        "Insightful Wisdom +2",
+        "Radiant Glory 2"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Ring of Prowess": {
+      "name": "Ring of Prowess",
+      "url": "/page/Item:Ring_of_Prowess",
+      "ml": 17,
+      "printed_ml": "17",
+      "type": "Finger items",
+      "slot": "Ring",
+      "category_revision": 650636,
+      "item_revision": 634253,
+      "lines": [
+        "Deadly +7",
+        "Accuracy +14",
+        "Melee Power +2",
+        "Ranged Power +2"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Legendary Ring of Prowess": {
+      "name": "Legendary Ring of Prowess",
+      "url": "/page/Item:Legendary_Ring_of_Prowess",
+      "ml": 28,
+      "printed_ml": "28",
+      "type": "Finger items",
+      "slot": "Ring",
+      "category_revision": 650636,
+      "item_revision": 632757,
+      "lines": [
+        "Deadly +10",
+        "Accuracy +20",
+        "Melee Power +8",
+        "Ranged Power +8"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Legendary Ring of Thelis": {
+      "name": "Legendary Ring of Thelis",
+      "url": "/page/Item:Legendary_Ring_of_Thelis",
+      "ml": 29,
+      "printed_ml": "29",
+      "type": "Finger items",
+      "slot": "Ring",
+      "category_revision": 650636,
+      "item_revision": 632761,
+      "lines": [
+        "Wizardry +283",
+        "Spell Resistance +40",
+        "Efficient Metamagic - Empower II",
+        "Magical Efficiency 10%"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Bound Elemental Ring of Flames": {
+      "name": "Bound Elemental Ring of Flames",
+      "url": "/page/Item:Bound_Elemental_Ring_of_Flames",
+      "ml": 29,
+      "printed_ml": "29",
+      "type": "Finger items",
+      "slot": "Ring",
+      "category_revision": 650636,
+      "item_revision": 628701,
+      "lines": [
+        "Fire Lore +22%",
+        "Combustion +148",
+        "Alchemical Fire Attunement",
+        "Arcane Augmentation IX"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Perfected Salt-Pearl Ring": {
+      "name": "Perfected Salt-Pearl Ring",
+      "url": "/page/Item:Perfected_Salt-Pearl_Ring",
+      "ml": 30,
+      "printed_ml": "30",
+      "type": "Finger items",
+      "slot": "Ring",
+      "category_revision": 650636,
+      "item_revision": 691050,
+      "lines": [
+        "Insightful Charisma +6",
+        "Sonic Lore +23%",
+        "Resonance +157",
+        "Enchantment Focus +11"
+      ],
+      "positions": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "Legendary Ring of Unbridled Might": {
+      "name": "Legendary Ring of Unbridled Might",
+      "url": "/page/Item:Legendary_Ring_of_Unbridled_Might",
+      "ml": 32,
+      "printed_ml": "32",
+      "type": "Finger items",
+      "slot": "Ring",
+      "category_revision": 650636,
+      "item_revision": 632762,
+      "lines": [
+        "Quality Strength +3",
+        "Insightful Shatter +7",
+        "Insightful Stunning +7",
+        "Insightful Accuracy +10"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Storm Signet": {
+      "name": "Storm Signet",
+      "url": "/page/Item:Storm_Signet",
+      "ml": 3,
+      "printed_ml": "3",
+      "type": "Finger items",
+      "slot": "Ring",
+      "category_revision": 650636,
+      "item_revision": 642566,
+      "lines": [
+        "Quality Magnetism +12",
+        "Electric Resistance +11",
+        "Electric Absorption +15%"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ]
+    },
+    "Legendary Storm Signet": {
+      "name": "Legendary Storm Signet",
+      "url": "/page/Item:Legendary_Storm_Signet",
+      "ml": 33,
+      "printed_ml": "33",
+      "type": "Finger items",
+      "slot": "Ring",
+      "category_revision": 650636,
+      "item_revision": 642564,
+      "lines": [
+        "Quality Magnetism +38",
+        "Electric Resistance +56",
+        "Electric Absorption +37%"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ]
+    },
+    "Ring of the Djinn (level 12)": {
+      "name": "Ring of the Djinn (level 12)",
+      "url": "/page/Item:Ring_of_the_Djinn_(level_12)",
+      "ml": 12,
+      "printed_ml": "12",
+      "type": "Finger items",
+      "slot": "Ring",
+      "category_revision": 650636,
+      "item_revision": 650184,
+      "lines": [
+        "Electric Absorption +20%",
+        "Electric Resistance +10",
+        "DR 3/Lawful"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Ring of the Djinn (level 13)": {
+      "name": "Ring of the Djinn (level 13)",
+      "url": "/page/Item:Ring_of_the_Djinn_(level_13)",
+      "ml": 13,
+      "printed_ml": "13",
+      "type": "Finger items",
+      "slot": "Ring",
+      "category_revision": 650636,
+      "item_revision": 650183,
+      "lines": [
+        "Electric Absorption +20%",
+        "Electric Resistance +20",
+        "DR 3/Lawful"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Ring of the Djinn (level 14)": {
+      "name": "Ring of the Djinn (level 14)",
+      "url": "/page/Item:Ring_of_the_Djinn_(level_14)",
+      "ml": 14,
+      "printed_ml": "14",
+      "type": "Finger items",
+      "slot": "Ring",
+      "category_revision": 650636,
+      "item_revision": 650190,
+      "lines": [
+        "Electric Absorption +20%",
+        "Electric Resistance +30",
+        "DR 5/Lawful"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Ring of the Djinn (level 23)": {
+      "name": "Ring of the Djinn (level 23)",
+      "url": "/page/Item:Ring_of_the_Djinn_(level_23)",
+      "ml": 23,
+      "printed_ml": "23",
+      "type": "Finger items",
+      "slot": "Ring",
+      "category_revision": 650636,
+      "item_revision": 650189,
+      "lines": [
+        "Electric Absorption +33%",
+        "Electric Resistance +40",
+        "DR 10/Lawful"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Ring of the Djinn (level 24)": {
+      "name": "Ring of the Djinn (level 24)",
+      "url": "/page/Item:Ring_of_the_Djinn_(level_24)",
+      "ml": 24,
+      "printed_ml": "24",
+      "type": "Finger items",
+      "slot": "Ring",
+      "category_revision": 650636,
+      "item_revision": 650191,
+      "lines": [
+        "Electric Absorption +33%",
+        "Electric Resistance +50",
+        "DR 10/Lawful"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Ring of the Djinn (level 25)": {
+      "name": "Ring of the Djinn (level 25)",
+      "url": "/page/Item:Ring_of_the_Djinn_(level_25)",
+      "ml": 25,
+      "printed_ml": "25",
+      "type": "Finger items",
+      "slot": "Ring",
+      "category_revision": 650636,
+      "item_revision": 649375,
+      "lines": [
+        "Electric Absorption +33%",
+        "Electric Resistance +50",
+        "DR 15/Lawful"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Arraetrikos' Bane (level 15)": {
+      "name": "Arraetrikos' Bane (level 15)",
+      "url": "/page/Item:Arraetrikos%27_Bane_(level_15)",
+      "ml": 15,
+      "printed_ml": "15",
+      "type": "Finger items",
+      "slot": "Ring",
+      "category_revision": 650636,
+      "item_revision": 628321,
+      "lines": [
+        "Fire Resistance +29",
+        "Insightful Enchantment Save +2",
+        "Insightful Proof Against Poison +2",
+        "Quality Proof Against Disease +1"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Arraetrikos' Bane (level 29)": {
+      "name": "Arraetrikos' Bane (level 29)",
+      "url": "/page/Item:Arraetrikos%27_Bane_(level_29)",
+      "ml": 29,
+      "printed_ml": "29",
+      "type": "Finger items",
+      "slot": "Ring",
+      "category_revision": 650636,
+      "item_revision": 628322,
+      "lines": [
+        "Fire Resistance +50",
+        "Insightful Enchantment Save +4",
+        "Insightful Proof Against Poison +4",
+        "Quality Proof Against Disease +2"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Accomplice": {
+      "name": "Accomplice",
+      "url": "/page/Item:Accomplice",
+      "ml": 9,
+      "printed_ml": "9",
+      "type": "Back items",
+      "slot": "Cloak",
+      "category_revision": 206371,
+      "item_revision": 628141,
+      "lines": [
+        "Move Silently +10",
+        "Hide +10",
+        "Curse of Repulsiveness",
+        "Green Augment Slot"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Drow Piwafwi": {
+      "name": "Drow Piwafwi",
+      "url": "/page/Item:Drow_Piwafwi",
+      "ml": 20,
+      "printed_ml": "20",
+      "type": "Back items",
+      "slot": "Cloak",
+      "category_revision": 206371,
+      "item_revision": 693731,
+      "lines": [
+        "Hide +15",
+        "Move Silently +15",
+        "Invisibility Guard",
+        "Sneak Attack Bonus +5"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Charune, Grand Burden of Fury": {
+      "name": "Charune, Grand Burden of Fury",
+      "url": "/page/Item:Charune,_Grand_Burden_of_Fury",
+      "ml": 29,
+      "printed_ml": "29",
+      "type": "Back items",
+      "slot": "Cloak",
+      "category_revision": 206371,
+      "item_revision": 628953,
+      "lines": [
+        "Strength +14",
+        "Quality Seeker +3",
+        "Armor-Piercing 22%",
+        "Raging Strength 3"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Pale Rod": {
+      "name": "Pale Rod",
+      "url": "/page/Item:Pale_Rod",
+      "ml": 20,
+      "printed_ml": "20",
+      "type": "Clubs",
+      "slot": "Weapon",
+      "category_revision": 671051,
+      "item_revision": 633869,
+      "lines": [
+        "Spellcasting Implement +18",
+        "+6 Enhancement Bonus",
+        "Nullification +90",
+        "Void Lore VI",
+        "Light Resistance +20"
+      ],
+      "positions": [
+        2,
+        4
+      ]
+    },
+    "Epic Boneshard Flute": {
+      "name": "Epic Boneshard Flute",
+      "url": "/page/Item:Epic_Boneshard_Flute",
+      "ml": 25,
+      "printed_ml": "25",
+      "type": "Clubs",
+      "slot": "Weapon",
+      "category_revision": 671051,
+      "item_revision": 708893,
+      "lines": [
+        "Spellcasting Implement +25",
+        "+8 Enhancement Bonus",
+        "Perform +19",
+        "Sonic Lore +19%",
+        "Resonance +128"
+      ],
+      "positions": [
+        2,
+        3,
+        4
+      ]
+    },
+    "Scepter of the Ogre Magi": {
+      "name": "Scepter of the Ogre Magi",
+      "url": "/page/Item:Scepter_of_the_Ogre_Magi",
+      "ml": 12,
+      "printed_ml": "12",
+      "type": "Clubs",
+      "slot": "Weapon",
+      "category_revision": 671051,
+      "item_revision": 634493,
+      "lines": [
+        "Spellcasting Implement +12",
+        "+5 Enhancement Bonus",
+        "Potency +52",
+        "Concentration +14",
+        "Healing Lore +12%",
+        "Fragmented"
+      ],
+      "positions": [
+        2,
+        3,
+        4
+      ]
+    },
+    "Sceptre of the Oozing Hunger": {
+      "name": "Sceptre of the Oozing Hunger",
+      "url": "/page/Item:Sceptre_of_the_Oozing_Hunger",
+      "ml": 11,
+      "printed_ml": "11",
+      "type": "Clubs",
+      "slot": "Weapon",
+      "category_revision": 671051,
+      "item_revision": 703490,
+      "lines": [
+        "Spellcasting Implement +11",
+        "+5 Enhancement Bonus",
+        "Potency +49",
+        "Blighted Lore +12%",
+        "Insightful Acid Intensity +7%",
+        "Acid Intensity +12%"
+      ],
+      "positions": [
+        2,
+        3
+      ]
+    },
+    "Legendary Sceptre of the Oozing Hunger": {
+      "name": "Legendary Sceptre of the Oozing Hunger",
+      "url": "/page/Item:Legendary_Sceptre_of_the_Oozing_Hunger",
+      "ml": 35,
+      "printed_ml": "35",
+      "type": "Clubs",
+      "slot": "Weapon",
+      "category_revision": 671051,
+      "item_revision": 703495,
+      "lines": [
+        "Spellcasting Implement +35",
+        "+16 Enhancement Bonus",
+        "Lingering Acidic Burn",
+        "Potency +49",
+        "Blighted Lore +25%",
+        "Insightful Acid Intensity +14%",
+        "Acid Intensity +25%"
+      ],
+      "positions": [
+        3,
+        4
+      ]
+    },
+    "Capelet of Cuisine": {
+      "name": "Capelet of Cuisine",
+      "url": "/page/Item:Capelet_of_Cuisine",
+      "ml": 18,
+      "printed_ml": "18",
+      "type": "Back items",
+      "slot": "Cloak",
+      "category_revision": 206371,
+      "item_revision": 628878,
+      "lines": [
+        "Constitution +9",
+        "Fortification +104%",
+        "Immunity to Fear",
+        "Quality Dexterity +2"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Cloak of the Crownblade": {
+      "name": "Cloak of the Crownblade",
+      "url": "/page/Item:Cloak_of_the_Crownblade",
+      "ml": 13,
+      "printed_ml": "13",
+      "type": "Back items",
+      "slot": "Cloak",
+      "category_revision": 206371,
+      "item_revision": 685088,
+      "lines": [
+        "Incite +69",
+        "Distant Incite +23",
+        "Mystic Incite +23",
+        "Natural Armor +7",
+        "Legendary Conditioning +15%"
+      ],
+      "positions": [
+        0,
+        2,
+        3
+      ]
+    },
+    "Slave Master's Cloak": {
+      "name": "Slave Master's Cloak",
+      "url": "/page/Item:Slave_Master%27s_Cloak",
+      "ml": 8,
+      "printed_ml": "8",
+      "type": "Back items",
+      "slot": "Cloak",
+      "category_revision": 206371,
+      "item_revision": 634866,
+      "lines": [
+        "Insightful False Life +8",
+        "Protection +4",
+        "Spearblock II",
+        "Insightful Resistance +1"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Defiled Reliquary Blessed Sceptre": {
+      "name": "Defiled Reliquary Blessed Sceptre",
+      "url": "/page/Item:Defiled_Reliquary_Blessed_Sceptre",
+      "ml": 18,
+      "printed_ml": "18",
+      "type": "Clubs",
+      "slot": "Weapon",
+      "category_revision": 671051,
+      "item_revision": 629387,
+      "lines": [
+        "Spellcasting Implement +18",
+        "+5 Enhancement Bonus",
+        "Devotion +104",
+        "Healing Lore +15%"
+      ],
+      "positions": [
+        2,
+        3
+      ]
+    },
+    "Defiled Reliquary Booming Sceptre": {
+      "name": "Defiled Reliquary Booming Sceptre",
+      "url": "/page/Item:Defiled_Reliquary_Booming_Sceptre",
+      "ml": 18,
+      "printed_ml": "18",
+      "type": "Clubs",
+      "slot": "Weapon",
+      "category_revision": 671051,
+      "item_revision": 629388,
+      "lines": [
+        "Spellcasting Implement +18",
+        "+5 Enhancement Bonus",
+        "Resonance +104",
+        "Sonic Lore +15%"
+      ],
+      "positions": [
+        2,
+        3
+      ]
+    },
+    "Defiled Reliquary Burning Sceptre": {
+      "name": "Defiled Reliquary Burning Sceptre",
+      "url": "/page/Item:Defiled_Reliquary_Burning_Sceptre",
+      "ml": 18,
+      "printed_ml": "18",
+      "type": "Clubs",
+      "slot": "Weapon",
+      "category_revision": 671051,
+      "item_revision": 629389,
+      "lines": [
+        "Spellcasting Implement +18",
+        "+5 Enhancement Bonus",
+        "Combustion +104",
+        "Fire Lore +15%"
+      ],
+      "positions": [
+        2,
+        3
+      ]
+    },
+    "Defiled Reliquary Caustic Sceptre": {
+      "name": "Defiled Reliquary Caustic Sceptre",
+      "url": "/page/Item:Defiled_Reliquary_Caustic_Sceptre",
+      "ml": 18,
+      "printed_ml": "18",
+      "type": "Clubs",
+      "slot": "Weapon",
+      "category_revision": 671051,
+      "item_revision": 629390,
+      "lines": [
+        "Spellcasting Implement +18",
+        "+5 Enhancement Bonus",
+        "Corrosion +104",
+        "Acid Lore +15%"
+      ],
+      "positions": [
+        2,
+        3
+      ]
+    },
+    "Defiled Reliquary Deathly Sceptre": {
+      "name": "Defiled Reliquary Deathly Sceptre",
+      "url": "/page/Item:Defiled_Reliquary_Deathly_Sceptre",
+      "ml": 18,
+      "printed_ml": "18",
+      "type": "Clubs",
+      "slot": "Weapon",
+      "category_revision": 671051,
+      "item_revision": 629394,
+      "lines": [
+        "Spellcasting Implement +18",
+        "+5 Enhancement Bonus",
+        "Nullification +104",
+        "Void Lore +15%"
+      ],
+      "positions": [
+        2,
+        3
+      ]
+    },
+    "Defiled Reliquary Freezing Sceptre": {
+      "name": "Defiled Reliquary Freezing Sceptre",
+      "url": "/page/Item:Defiled_Reliquary_Freezing_Sceptre",
+      "ml": 18,
+      "printed_ml": "18",
+      "type": "Clubs",
+      "slot": "Weapon",
+      "category_revision": 671051,
+      "item_revision": 629397,
+      "lines": [
+        "Spellcasting Implement +18",
+        "+5 Enhancement Bonus",
+        "Glaciation +104",
+        "Ice Lore +15%"
+      ],
+      "positions": [
+        2,
+        3
+      ]
+    },
+    "Defiled Reliquary Gleaming Sceptre": {
+      "name": "Defiled Reliquary Gleaming Sceptre",
+      "url": "/page/Item:Defiled_Reliquary_Gleaming_Sceptre",
+      "ml": 18,
+      "printed_ml": "18",
+      "type": "Clubs",
+      "slot": "Weapon",
+      "category_revision": 671051,
+      "item_revision": 629398,
+      "lines": [
+        "Spellcasting Implement +18",
+        "+5 Enhancement Bonus",
+        "Radiance +104",
+        "Radiance Lore +15%"
+      ],
+      "positions": [
+        2,
+        3
+      ]
+    },
+    "Defiled Reliquary Kinetic Sceptre": {
+      "name": "Defiled Reliquary Kinetic Sceptre",
+      "url": "/page/Item:Defiled_Reliquary_Kinetic_Sceptre",
+      "ml": 18,
+      "printed_ml": "18",
+      "type": "Clubs",
+      "slot": "Weapon",
+      "category_revision": 671051,
+      "item_revision": 629410,
+      "lines": [
+        "Spellcasting Implement +18",
+        "+5 Enhancement Bonus",
+        "Impulse +104",
+        "Kinetic Lore +15%"
+      ],
+      "positions": [
+        2,
+        3
+      ]
+    },
+    "Defiled Reliquary Mending Sceptre": {
+      "name": "Defiled Reliquary Mending Sceptre",
+      "url": "/page/Item:Defiled_Reliquary_Mending_Sceptre",
+      "ml": 18,
+      "printed_ml": "18",
+      "type": "Clubs",
+      "slot": "Weapon",
+      "category_revision": 671051,
+      "item_revision": 629420,
+      "lines": [
+        "Spellcasting Implement +18",
+        "+5 Enhancement Bonus",
+        "Reconstruction +104",
+        "Repair Lore +15%"
+      ],
+      "positions": [
+        2,
+        3
+      ]
+    },
+    "Defiled Reliquary Shocking Sceptre": {
+      "name": "Defiled Reliquary Shocking Sceptre",
+      "url": "/page/Item:Defiled_Reliquary_Shocking_Sceptre",
+      "ml": 18,
+      "printed_ml": "18",
+      "type": "Clubs",
+      "slot": "Weapon",
+      "category_revision": 671051,
+      "item_revision": 629427,
+      "lines": [
+        "Spellcasting Implement +18",
+        "+5 Enhancement Bonus",
+        "Magnetism +104",
+        "Lightning Lore +15%"
+      ],
+      "positions": [
+        2,
+        3
+      ]
+    },
+    "Legendary Capelet of Cuisine": {
+      "name": "Legendary Capelet of Cuisine",
+      "url": "/page/Item:Legendary_Capelet_of_Cuisine",
+      "ml": 32,
+      "printed_ml": "32",
+      "type": "Back items",
+      "slot": "Cloak",
+      "category_revision": 206371,
+      "item_revision": 631911,
+      "lines": [
+        "Constitution +14",
+        "Fortification +153%",
+        "Immunity to Fear",
+        "Quality Dexterity +3"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Legendary Cloak of the Crownblade": {
+      "name": "Legendary Cloak of the Crownblade",
+      "url": "/page/Item:Legendary_Cloak_of_the_Crownblade",
+      "ml": 33,
+      "printed_ml": "33",
+      "type": "Back items",
+      "slot": "Cloak",
+      "category_revision": 206371,
+      "item_revision": 685292,
+      "lines": [
+        "Incite +133",
+        "Distant Incite +44",
+        "Mystic Incite +44",
+        "Natural Armor +14",
+        "Legendary Conditioning +15%"
+      ],
+      "positions": [
+        0,
+        2,
+        3
+      ]
+    },
+    "Legendary Slave Master's Cloak": {
+      "name": "Legendary Slave Master's Cloak",
+      "url": "/page/Item:Legendary_Slave_Master%27s_Cloak",
+      "ml": 28,
+      "printed_ml": "28",
+      "type": "Back items",
+      "slot": "Cloak",
+      "category_revision": 206371,
+      "item_revision": 632948,
+      "lines": [
+        "Insightful False Life +24",
+        "Protection +10",
+        "Spearblock VIII",
+        "Insightful Resistance +4"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Legendary Defiled Reliquary Blessed Sceptre": {
+      "name": "Legendary Defiled Reliquary Blessed Sceptre",
+      "url": "/page/Item:Legendary_Defiled_Reliquary_Blessed_Sceptre",
+      "ml": 32,
+      "printed_ml": "32",
+      "type": "Clubs",
+      "slot": "Weapon",
+      "category_revision": 671051,
+      "item_revision": 632055,
+      "lines": [
+        "Spellcasting Implement +32",
+        "+15 Enhancement Bonus",
+        "Devotion +153",
+        "Healing Lore +22%"
+      ],
+      "positions": [
+        2,
+        3
+      ]
+    },
+    "Legendary Defiled Reliquary Booming Sceptre": {
+      "name": "Legendary Defiled Reliquary Booming Sceptre",
+      "url": "/page/Item:Legendary_Defiled_Reliquary_Booming_Sceptre",
+      "ml": 32,
+      "printed_ml": "32",
+      "type": "Clubs",
+      "slot": "Weapon",
+      "category_revision": 671051,
+      "item_revision": 632056,
+      "lines": [
+        "Spellcasting Implement +32",
+        "+15 Enhancement Bonus",
+        "Resonance +153",
+        "Sonic Lore +22%"
+      ],
+      "positions": [
+        2,
+        3
+      ]
+    },
+    "Legendary Defiled Reliquary Burning Sceptre": {
+      "name": "Legendary Defiled Reliquary Burning Sceptre",
+      "url": "/page/Item:Legendary_Defiled_Reliquary_Burning_Sceptre",
+      "ml": 32,
+      "printed_ml": "32",
+      "type": "Clubs",
+      "slot": "Weapon",
+      "category_revision": 671051,
+      "item_revision": 632057,
+      "lines": [
+        "Spellcasting Implement +32",
+        "+15 Enhancement Bonus",
+        "Combustion +153",
+        "Fire Lore +22%"
+      ],
+      "positions": [
+        2,
+        3
+      ]
+    },
+    "Legendary Defiled Reliquary Caustic Sceptre": {
+      "name": "Legendary Defiled Reliquary Caustic Sceptre",
+      "url": "/page/Item:Legendary_Defiled_Reliquary_Caustic_Sceptre",
+      "ml": 32,
+      "printed_ml": "32",
+      "type": "Clubs",
+      "slot": "Weapon",
+      "category_revision": 671051,
+      "item_revision": 632058,
+      "lines": [
+        "Spellcasting Implement +32",
+        "+15 Enhancement Bonus",
+        "Corrosion +153",
+        "Acid Lore +22%"
+      ],
+      "positions": [
+        2,
+        3
+      ]
+    },
+    "Legendary Defiled Reliquary Deathly Sceptre": {
+      "name": "Legendary Defiled Reliquary Deathly Sceptre",
+      "url": "/page/Item:Legendary_Defiled_Reliquary_Deathly_Sceptre",
+      "ml": 32,
+      "printed_ml": "32",
+      "type": "Clubs",
+      "slot": "Weapon",
+      "category_revision": 671051,
+      "item_revision": 632062,
+      "lines": [
+        "Spellcasting Implement +32",
+        "+15 Enhancement Bonus",
+        "Nullification +153",
+        "Void Lore +22%"
+      ],
+      "positions": [
+        2,
+        3
+      ]
+    },
+    "Legendary Defiled Reliquary Freezing Sceptre": {
+      "name": "Legendary Defiled Reliquary Freezing Sceptre",
+      "url": "/page/Item:Legendary_Defiled_Reliquary_Freezing_Sceptre",
+      "ml": 32,
+      "printed_ml": "32",
+      "type": "Clubs",
+      "slot": "Weapon",
+      "category_revision": 671051,
+      "item_revision": 632065,
+      "lines": [
+        "Spellcasting Implement +32",
+        "+15 Enhancement Bonus",
+        "Glaciation +153",
+        "Ice Lore +22%"
+      ],
+      "positions": [
+        2,
+        3
+      ]
+    },
+    "Legendary Defiled Reliquary Gleaming Sceptre": {
+      "name": "Legendary Defiled Reliquary Gleaming Sceptre",
+      "url": "/page/Item:Legendary_Defiled_Reliquary_Gleaming_Sceptre",
+      "ml": 32,
+      "printed_ml": "32",
+      "type": "Clubs",
+      "slot": "Weapon",
+      "category_revision": 671051,
+      "item_revision": 632066,
+      "lines": [
+        "Spellcasting Implement +32",
+        "+15 Enhancement Bonus",
+        "Radiance +153",
+        "Radiance Lore +22%"
+      ],
+      "positions": [
+        2,
+        3
+      ]
+    },
+    "Legendary Defiled Reliquary Kinetic Sceptre": {
+      "name": "Legendary Defiled Reliquary Kinetic Sceptre",
+      "url": "/page/Item:Legendary_Defiled_Reliquary_Kinetic_Sceptre",
+      "ml": 32,
+      "printed_ml": "32",
+      "type": "Clubs",
+      "slot": "Weapon",
+      "category_revision": 671051,
+      "item_revision": 632078,
+      "lines": [
+        "Spellcasting Implement +32",
+        "+15 Enhancement Bonus",
+        "Impulse +153",
+        "Kinetic Lore +22%"
+      ],
+      "positions": [
+        2,
+        3
+      ]
+    },
+    "Legendary Defiled Reliquary Mending Sceptre": {
+      "name": "Legendary Defiled Reliquary Mending Sceptre",
+      "url": "/page/Item:Legendary_Defiled_Reliquary_Mending_Sceptre",
+      "ml": 32,
+      "printed_ml": "32",
+      "type": "Clubs",
+      "slot": "Weapon",
+      "category_revision": 671051,
+      "item_revision": 632087,
+      "lines": [
+        "Spellcasting Implement +32",
+        "+15 Enhancement Bonus",
+        "Reconstruction +153",
+        "Repair Lore +22%"
+      ],
+      "positions": [
+        2,
+        3
+      ]
+    },
+    "Legendary Defiled Reliquary Shocking Sceptre": {
+      "name": "Legendary Defiled Reliquary Shocking Sceptre",
+      "url": "/page/Item:Legendary_Defiled_Reliquary_Shocking_Sceptre",
+      "ml": 32,
+      "printed_ml": "32",
+      "type": "Clubs",
+      "slot": "Weapon",
+      "category_revision": 671051,
+      "item_revision": 632094,
+      "lines": [
+        "Spellcasting Implement +32",
+        "+15 Enhancement Bonus",
+        "Magnetism +153",
+        "Lightning Lore +22%"
+      ],
+      "positions": [
+        2,
+        3
+      ]
+    },
+    "Epic Phiarlan Mirror Cloak": {
+      "name": "Epic Phiarlan Mirror Cloak",
+      "url": "/page/Item:Epic_Phiarlan_Mirror_Cloak",
+      "ml": 20,
+      "printed_ml": "20",
+      "type": "Back items",
+      "slot": "Cloak",
+      "category_revision": 206371,
+      "item_revision": 630272,
+      "lines": [
+        "Insightful Hide +8",
+        "Insightful Move Silently +8",
+        "Spell Resistance +28",
+        "Light Resistance +36"
+      ],
+      "positions": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "Legendary Phiarlan Mirror Cloak": {
+      "name": "Legendary Phiarlan Mirror Cloak",
+      "url": "/page/Item:Legendary_Phiarlan_Mirror_Cloak",
+      "ml": 30,
+      "printed_ml": "30",
+      "type": "Back items",
+      "slot": "Cloak",
+      "category_revision": 206371,
+      "item_revision": 632696,
+      "lines": [
+        "Insightful Hide +10",
+        "Insightful Move Silently +10",
+        "Spell Resistance +39",
+        "Light Resistance +51"
+      ],
+      "positions": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "Ghost-Waking Cloak (level 23)": {
+      "name": "Ghost-Waking Cloak (level 23)",
+      "url": "/page/Item:Ghost-Waking_Cloak_(level_23)",
+      "ml": 23,
+      "printed_ml": "23",
+      "type": "Back items",
+      "slot": "Cloak",
+      "category_revision": 206371,
+      "item_revision": 649171,
+      "lines": [
+        "Charisma +8",
+        "Resistance +6",
+        "Ghostly",
+        "DR 10/Evil"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Ghost-Waking Cloak (level 24)": {
+      "name": "Ghost-Waking Cloak (level 24)",
+      "url": "/page/Item:Ghost-Waking_Cloak_(level_24)",
+      "ml": 24,
+      "printed_ml": "24",
+      "type": "Back items",
+      "slot": "Cloak",
+      "category_revision": 206371,
+      "item_revision": 649173,
+      "lines": [
+        "Charisma +8",
+        "Resistance +7",
+        "Ghostly",
+        "DR 10/Evil"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Ghost-Waking Cloak (level 25)": {
+      "name": "Ghost-Waking Cloak (level 25)",
+      "url": "/page/Item:Ghost-Waking_Cloak_(level_25)",
+      "ml": 25,
+      "printed_ml": "25",
+      "type": "Back items",
+      "slot": "Cloak",
+      "category_revision": 206371,
+      "item_revision": 649162,
+      "lines": [
+        "Charisma +8",
+        "Resistance +7",
+        "Ghostly",
+        "DR 15/Evil"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Jeweled Cloak (level 13)": {
+      "name": "Jeweled Cloak (level 13)",
+      "url": "/page/Item:Jeweled_Cloak_(level_13)",
+      "ml": 13,
+      "printed_ml": "13",
+      "type": "Back items",
+      "slot": "Cloak",
+      "category_revision": 206371,
+      "item_revision": 650022,
+      "lines": [
+        "Competence Elemental Resistance - 5",
+        "Magnetism +72"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Jeweled Cloak (level 14)": {
+      "name": "Jeweled Cloak (level 14)",
+      "url": "/page/Item:Jeweled_Cloak_(level_14)",
+      "ml": 14,
+      "printed_ml": "14",
+      "type": "Back items",
+      "slot": "Cloak",
+      "category_revision": 206371,
+      "item_revision": 650017,
+      "lines": [
+        "Competence Elemental Resistance - 5",
+        "Magnetism +72"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Corruption of Nature (level 15)": {
+      "name": "Corruption of Nature (level 15)",
+      "url": "/page/Item:Corruption_of_Nature_(level_15)",
+      "ml": 15,
+      "type": "Rune Arms",
+      "slot": "Offhand",
+      "category_revision": 622595,
+      "item_revision": 664489,
+      "lines": [
+        [
+          "Maximum Charge Tier",
+          "IV"
+        ],
+        [
+          "Rune Arm Imbue",
+          "Acid III"
+        ],
+        "Acid Shot",
+        "Corrosion +78",
+        "Potency +52",
+        "Rough Hide +3"
+      ],
+      "positions": [
+        0,
+        1
+      ],
+      "printed_positions": [
+        3,
+        4
+      ]
+    },
+    "Corruption of Nature (level 16)": {
+      "name": "Corruption of Nature (level 16)",
+      "url": "/page/Item:Corruption_of_Nature_(level_16)",
+      "ml": 16,
+      "type": "Rune Arms",
+      "slot": "Offhand",
+      "category_revision": 622595,
+      "item_revision": 664490,
+      "lines": [
+        [
+          "Maximum Charge Tier",
+          "IV"
+        ],
+        [
+          "Rune Arm Imbue",
+          "Acid IV"
+        ],
+        "Acid Shot",
+        "Corrosion +84",
+        "Potency +56",
+        "Rough Hide +3"
+      ],
+      "positions": [
+        0,
+        1
+      ],
+      "printed_positions": [
+        3,
+        4
+      ]
+    },
+    "Corruption of Nature (level 17)": {
+      "name": "Corruption of Nature (level 17)",
+      "url": "/page/Item:Corruption_of_Nature_(level_17)",
+      "ml": 17,
+      "type": "Rune Arms",
+      "slot": "Offhand",
+      "category_revision": 622595,
+      "item_revision": 664491,
+      "lines": [
+        [
+          "Maximum Charge Tier",
+          "IV"
+        ],
+        [
+          "Rune Arm Imbue",
+          "Acid IV"
+        ],
+        "Acid Shot",
+        "Corrosion +84",
+        "Potency +56",
+        "Rough Hide +4"
+      ],
+      "positions": [
+        0,
+        1
+      ],
+      "printed_positions": [
+        3,
+        4
+      ]
+    },
+    "Corruption of Nature (level 22)": {
+      "name": "Corruption of Nature (level 22)",
+      "url": "/page/Item:Corruption_of_Nature_(level_22)",
+      "ml": 22,
+      "type": "Rune Arms",
+      "slot": "Offhand",
+      "category_revision": 622595,
+      "item_revision": 664488,
+      "lines": [
+        [
+          "Maximum Charge Tier",
+          "V"
+        ],
+        [
+          "Rune Arm Imbue",
+          "Acid IV"
+        ],
+        "Acid Shot",
+        "Corrosion +102",
+        "Potency +68",
+        "Rough Hide +4",
+        "Insightful Intelligence +3"
+      ],
+      "positions": [
+        0,
+        1
+      ],
+      "printed_positions": [
+        3,
+        4
+      ]
+    },
+    "Corruption of Nature (level 23)": {
+      "name": "Corruption of Nature (level 23)",
+      "url": "/page/Item:Corruption_of_Nature_(level_23)",
+      "ml": 23,
+      "type": "Rune Arms",
+      "slot": "Offhand",
+      "category_revision": 622595,
+      "item_revision": 664492,
+      "lines": [
+        [
+          "Maximum Charge Tier",
+          "V"
+        ],
+        [
+          "Rune Arm Imbue",
+          "Acid V"
+        ],
+        "Acid Shot",
+        "Corrosion +108",
+        "Potency +72",
+        "Rough Hide +5",
+        "Insightful Intelligence +3"
+      ],
+      "positions": [
+        0,
+        1
+      ],
+      "printed_positions": [
+        3,
+        4
+      ]
+    },
+    "Corruption of Nature (level 24)": {
+      "name": "Corruption of Nature (level 24)",
+      "url": "/page/Item:Corruption_of_Nature_(level_24)",
+      "ml": 24,
+      "type": "Rune Arms",
+      "slot": "Offhand",
+      "category_revision": 622595,
+      "item_revision": 629170,
+      "lines": [
+        [
+          "Maximum Charge Tier",
+          "V"
+        ],
+        [
+          "Rune Arm Imbue",
+          "Acid V"
+        ],
+        "Acid Shot",
+        "Corrosion +114",
+        "Potency +76",
+        "Rough Hide +6",
+        "Insightful Intelligence +3"
+      ],
+      "positions": [
+        0,
+        1
+      ],
+      "printed_positions": [
+        3,
+        4
+      ]
+    },
+    "Echoes of Night": {
+      "name": "Echoes of Night",
+      "url": "/page/Item:Echoes_of_Night",
+      "ml": 4,
+      "type": "Rune Arms",
+      "slot": "Offhand",
+      "category_revision": 622595,
+      "item_revision": 691101,
+      "lines": [
+        [
+          "Maximum Charge Tier",
+          "II"
+        ],
+        [
+          "Rune Arm Imbue",
+          "Sonic I"
+        ],
+        "Sonic Blast",
+        "Resonance +56",
+        "Sonic Lore +8%",
+        "Rune Arm Focus +2"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ],
+      "printed_positions": [
+        3,
+        4,
+        5
+      ]
+    },
+    "Glass Cannon": {
+      "name": "Glass Cannon",
+      "url": "/page/Item:Glass_Cannon",
+      "ml": 24,
+      "type": "Rune Arms",
+      "slot": "Offhand",
+      "category_revision": 622595,
+      "item_revision": 716589,
+      "lines": [
+        [
+          "Maximum Charge Tier",
+          "V"
+        ],
+        [
+          "Rune Arm Imbue",
+          "Bludgeon V, Fire V"
+        ],
+        "Exploding Cannon Shot",
+        "Impulse +125",
+        "Kinetic Lore +18%",
+        "Intelligence +11"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ],
+      "printed_positions": [
+        3,
+        4,
+        5
+      ]
+    },
+    "Legendary Echoes of Night": {
+      "name": "Legendary Echoes of Night",
+      "url": "/page/Item:Legendary_Echoes_of_Night",
+      "ml": 33,
+      "type": "Rune Arms",
+      "slot": "Offhand",
+      "category_revision": 622595,
+      "item_revision": 690528,
+      "lines": [
+        [
+          "Maximum Charge Tier",
+          "V"
+        ],
+        [
+          "Rune Arm Imbue",
+          "Sonic VI"
+        ],
+        "Sonic Blast",
+        "Resonance +156",
+        "Sonic Lore +23%",
+        "Rune Arm Focus +11"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ],
+      "printed_positions": [
+        3,
+        4,
+        5
+      ]
+    },
+    "Legendary Lucid Dreams": {
+      "name": "Legendary Lucid Dreams",
+      "url": "/page/Item:Legendary_Lucid_Dreams",
+      "ml": 29,
+      "type": "Rune Arms",
+      "slot": "Offhand",
+      "category_revision": 622595,
+      "item_revision": 632566,
+      "lines": [
+        [
+          "Maximum Charge Tier",
+          "V"
+        ],
+        [
+          "Rune Arm Imbue",
+          "Force VI"
+        ],
+        "Force Shot",
+        "Spell Lore +12",
+        "Potency +102"
+      ],
+      "positions": [
+        0,
+        1
+      ],
+      "printed_positions": [
+        3,
+        4
+      ]
+    },
+    "Legendary Prototype I: Siren Test": {
+      "name": "Legendary Prototype I: Siren Test",
+      "url": "/page/Item:Legendary_Prototype_I:_Siren_Test",
+      "ml": 32,
+      "type": "Rune Arms",
+      "slot": "Offhand",
+      "category_revision": 622595,
+      "item_revision": 690527,
+      "lines": [
+        [
+          "Maximum Charge Tier",
+          "V"
+        ],
+        [
+          "Rune Arm Imbue",
+          "Sonic VI"
+        ],
+        "Sonic Blast",
+        "Insightful Resonance +76",
+        "Sonic Lore +22%",
+        "Rune Arm Focus +10"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ],
+      "printed_positions": [
+        3,
+        4,
+        5
+      ]
+    },
+    "Legendary Prototype II: Cooling Mechanism": {
+      "name": "Legendary Prototype II: Cooling Mechanism",
+      "url": "/page/Item:Legendary_Prototype_II:_Cooling_Mechanism",
+      "ml": 32,
+      "type": "Rune Arms",
+      "slot": "Offhand",
+      "category_revision": 622595,
+      "item_revision": 690529,
+      "lines": [
+        [
+          "Maximum Charge Tier",
+          "V"
+        ],
+        [
+          "Rune Arm Imbue",
+          "Cold VI"
+        ],
+        "Cold Bolts",
+        "Insightful Glaciation +76",
+        "Ice Lore +22%",
+        "Rune Arm Focus +10"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ],
+      "printed_positions": [
+        3,
+        4,
+        5
+      ]
+    },
+    "Legendary Prototype III: Propulsion Module": {
+      "name": "Legendary Prototype III: Propulsion Module",
+      "url": "/page/Item:Legendary_Prototype_III:_Propulsion_Module",
+      "ml": 32,
+      "type": "Rune Arms",
+      "slot": "Offhand",
+      "category_revision": 622595,
+      "item_revision": 690530,
+      "lines": [
+        [
+          "Maximum Charge Tier",
+          "V"
+        ],
+        [
+          "Rune Arm Imbue",
+          "Fire VI"
+        ],
+        "Exploding Fire Shot",
+        "Insightful Combustion +76",
+        "Fire Lore +22%",
+        "Rune Arm Focus +10"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ],
+      "printed_positions": [
+        3,
+        4,
+        5
+      ]
+    },
+    "Legendary Prototype IV: Discharge System": {
+      "name": "Legendary Prototype IV: Discharge System",
+      "url": "/page/Item:Legendary_Prototype_IV:_Discharge_System",
+      "ml": 32,
+      "type": "Rune Arms",
+      "slot": "Offhand",
+      "category_revision": 622595,
+      "item_revision": 690531,
+      "lines": [
+        [
+          "Maximum Charge Tier",
+          "V"
+        ],
+        [
+          "Rune Arm Imbue",
+          "Electrical VI"
+        ],
+        "Electrical Blast",
+        "Insightful Magnetism +76",
+        "Lightning Lore +22%",
+        "Rune Arm Focus +10"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ],
+      "printed_positions": [
+        3,
+        4,
+        5
+      ]
+    },
+    "Legendary Prototype V: Byproduct Disposal": {
+      "name": "Legendary Prototype V: Byproduct Disposal",
+      "url": "/page/Item:Legendary_Prototype_V:_Byproduct_Disposal",
+      "ml": 32,
+      "type": "Rune Arms",
+      "slot": "Offhand",
+      "category_revision": 622595,
+      "item_revision": 690532,
+      "lines": [
+        [
+          "Maximum Charge Tier",
+          "V"
+        ],
+        [
+          "Rune Arm Imbue",
+          "Acid VI"
+        ],
+        "Acid Shot",
+        "Insightful Corrosion +76",
+        "Acid Lore +22%",
+        "Rune Arm Focus +10"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ],
+      "printed_positions": [
+        3,
+        4,
+        5
+      ]
+    },
+    "Legendary Prototype VI: Impact Redistributor": {
+      "name": "Legendary Prototype VI: Impact Redistributor",
+      "url": "/page/Item:Legendary_Prototype_VI:_Impact_Redistributor",
+      "ml": 32,
+      "type": "Rune Arms",
+      "slot": "Offhand",
+      "category_revision": 622595,
+      "item_revision": 690533,
+      "lines": [
+        [
+          "Maximum Charge Tier",
+          "V"
+        ],
+        [
+          "Rune Arm Imbue",
+          "Force VI"
+        ],
+        "Force Shot",
+        "Insightful Impulse +76",
+        "Kinetic Lore +22%",
+        "Rune Arm Focus +10"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ],
+      "printed_positions": [
+        3,
+        4,
+        5
+      ]
+    },
+    "Legendary Prototype VII: Flash Transferal": {
+      "name": "Legendary Prototype VII: Flash Transferal",
+      "url": "/page/Item:Legendary_Prototype_VII:_Flash_Transferal",
+      "ml": 32,
+      "type": "Rune Arms",
+      "slot": "Offhand",
+      "category_revision": 622595,
+      "item_revision": 690534,
+      "lines": [
+        [
+          "Maximum Charge Tier",
+          "V"
+        ],
+        [
+          "Rune Arm Imbue",
+          "Light VI"
+        ],
+        "Light Spirals",
+        "Insightful Radiance +76",
+        "Radiance Lore +22%",
+        "Rune Arm Focus +10"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ],
+      "printed_positions": [
+        3,
+        4,
+        5
+      ]
+    },
+    "Legendary Quarantine": {
+      "name": "Legendary Quarantine",
+      "url": "/page/Item:Legendary_Quarantine",
+      "ml": 29,
+      "type": "Rune Arms",
+      "slot": "Offhand",
+      "category_revision": 622595,
+      "item_revision": 690535,
+      "lines": [
+        [
+          "Maximum Charge Tier",
+          "V"
+        ],
+        [
+          "Rune Arm Imbue",
+          "Cold VI"
+        ],
+        "Cold Bolts",
+        "Glaciation +142",
+        "Evocation Focus +7",
+        "Natural Armor +13"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ],
+      "printed_positions": [
+        3,
+        4,
+        5
+      ]
+    },
+    "Legendary Rune Arm of Nature's Wrath": {
+      "name": "Legendary Rune Arm of Nature's Wrath",
+      "url": "/page/Item:Legendary_Rune_Arm_of_Nature%27s_Wrath",
+      "ml": 33,
+      "type": "Rune Arms",
+      "slot": "Offhand",
+      "category_revision": 622595,
+      "item_revision": 690542,
+      "lines": [
+        [
+          "Maximum Charge Tier",
+          "V"
+        ],
+        [
+          "Rune Arm Imbue",
+          "Force VI"
+        ],
+        "Bee Shot",
+        "Insightful Impulse +78",
+        "Kinetic Lore +23%",
+        "Rune Arm Focus +11"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ],
+      "printed_positions": [
+        3,
+        4,
+        5
+      ]
+    },
+    "Legendary Rune Arm of the Great Decay": {
+      "name": "Legendary Rune Arm of the Great Decay",
+      "url": "/page/Item:Legendary_Rune_Arm_of_the_Great_Decay",
+      "ml": 33,
+      "type": "Rune Arms",
+      "slot": "Offhand",
+      "category_revision": 622595,
+      "item_revision": 690543,
+      "lines": [
+        [
+          "Maximum Charge Tier",
+          "V"
+        ],
+        [
+          "Rune Arm Imbue",
+          "Acid VI"
+        ],
+        "Acid Shot",
+        "Insightful Corrosion +78",
+        "Acid Lore +23%",
+        "Rune Arm Focus +11"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ],
+      "printed_positions": [
+        3,
+        4,
+        5
+      ]
+    },
+    "Prototype I: Siren Test": {
+      "name": "Prototype I: Siren Test",
+      "url": "/page/Item:Prototype_I:_Siren_Test",
+      "ml": 18,
+      "type": "Rune Arms",
+      "slot": "Offhand",
+      "category_revision": 622595,
+      "item_revision": 690547,
+      "lines": [
+        [
+          "Maximum Charge Tier",
+          "V"
+        ],
+        [
+          "Rune Arm Imbue",
+          "Sonic IV"
+        ],
+        "Sonic Blast",
+        "Insightful Resonance +52",
+        "Sonic Lore +15%",
+        "Rune Arm Focus +5"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ],
+      "printed_positions": [
+        3,
+        4,
+        5
+      ]
+    },
+    "Prototype II: Cooling Mechanism": {
+      "name": "Prototype II: Cooling Mechanism",
+      "url": "/page/Item:Prototype_II:_Cooling_Mechanism",
+      "ml": 18,
+      "type": "Rune Arms",
+      "slot": "Offhand",
+      "category_revision": 622595,
+      "item_revision": 690548,
+      "lines": [
+        [
+          "Maximum Charge Tier",
+          "V"
+        ],
+        [
+          "Rune Arm Imbue",
+          "Cold IV"
+        ],
+        "Cold Bolts",
+        "Insightful Glaciation +52",
+        "Ice Lore +15%",
+        "Rune Arm Focus +5"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ],
+      "printed_positions": [
+        3,
+        4,
+        5
+      ]
+    },
+    "Prototype III: Propulsion Module": {
+      "name": "Prototype III: Propulsion Module",
+      "url": "/page/Item:Prototype_III:_Propulsion_Module",
+      "ml": 18,
+      "type": "Rune Arms",
+      "slot": "Offhand",
+      "category_revision": 622595,
+      "item_revision": 690549,
+      "lines": [
+        [
+          "Maximum Charge Tier",
+          "V"
+        ],
+        [
+          "Rune Arm Imbue",
+          "Fire IV"
+        ],
+        "Exploding Fire Shot",
+        "Insightful Combustion +52",
+        "Fire Lore +15%",
+        "Rune Arm Focus +5"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ],
+      "printed_positions": [
+        3,
+        4,
+        5
+      ]
+    },
+    "Prototype IV: Discharge System": {
+      "name": "Prototype IV: Discharge System",
+      "url": "/page/Item:Prototype_IV:_Discharge_System",
+      "ml": 18,
+      "type": "Rune Arms",
+      "slot": "Offhand",
+      "category_revision": 622595,
+      "item_revision": 690550,
+      "lines": [
+        [
+          "Maximum Charge Tier",
+          "V"
+        ],
+        [
+          "Rune Arm Imbue",
+          "Electrical IV"
+        ],
+        "Electrical Blast",
+        "Insightful Magnetism +52",
+        "Lightning Lore +15%",
+        "Rune Arm Focus +5"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ],
+      "printed_positions": [
+        3,
+        4,
+        5
+      ]
+    },
+    "Prototype V: Byproduct Disposal": {
+      "name": "Prototype V: Byproduct Disposal",
+      "url": "/page/Item:Prototype_V:_Byproduct_Disposal",
+      "ml": 18,
+      "type": "Rune Arms",
+      "slot": "Offhand",
+      "category_revision": 622595,
+      "item_revision": 690551,
+      "lines": [
+        [
+          "Maximum Charge Tier",
+          "V"
+        ],
+        [
+          "Rune Arm Imbue",
+          "Acid IV"
+        ],
+        "Acid Shot",
+        "Insightful Corrosion +52",
+        "Acid Lore +15%",
+        "Rune Arm Focus +5"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ],
+      "printed_positions": [
+        3,
+        4,
+        5
+      ]
+    },
+    "Prototype VI: Impact Redistributor": {
+      "name": "Prototype VI: Impact Redistributor",
+      "url": "/page/Item:Prototype_VI:_Impact_Redistributor",
+      "ml": 18,
+      "type": "Rune Arms",
+      "slot": "Offhand",
+      "category_revision": 622595,
+      "item_revision": 690552,
+      "lines": [
+        [
+          "Maximum Charge Tier",
+          "V"
+        ],
+        [
+          "Rune Arm Imbue",
+          "Force IV"
+        ],
+        "Force Shot",
+        "Insightful Impulse +52",
+        "Kinetic Lore +15%",
+        "Rune Arm Focus +5"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ],
+      "printed_positions": [
+        3,
+        4,
+        5
+      ]
+    },
+    "Prototype VII: Flash Transferal": {
+      "name": "Prototype VII: Flash Transferal",
+      "url": "/page/Item:Prototype_VII:_Flash_Transferal",
+      "ml": 18,
+      "type": "Rune Arms",
+      "slot": "Offhand",
+      "category_revision": 622595,
+      "item_revision": 690553,
+      "lines": [
+        [
+          "Maximum Charge Tier",
+          "V"
+        ],
+        [
+          "Rune Arm Imbue",
+          "Light IV"
+        ],
+        "Light Spirals",
+        "Insightful Radiance +52",
+        "Radiance Lore +15%",
+        "Rune Arm Focus +5"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ],
+      "printed_positions": [
+        3,
+        4,
+        5
+      ]
+    },
+    "Quarantine": {
+      "name": "Quarantine",
+      "url": "/page/Item:Quarantine",
+      "ml": 14,
+      "type": "Rune Arms",
+      "slot": "Offhand",
+      "category_revision": 622595,
+      "item_revision": 690554,
+      "lines": [
+        [
+          "Maximum Charge Tier",
+          "V"
+        ],
+        [
+          "Rune Arm Imbue",
+          "Cold IV"
+        ],
+        "Cold Bolts",
+        "Glaciation +90",
+        "Evocation Focus +4",
+        "Natural Armor +7"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ],
+      "printed_positions": [
+        3,
+        4,
+        5
+      ]
+    },
+    "Rune Arm of Nature's Wrath": {
+      "name": "Rune Arm of Nature's Wrath",
+      "url": "/page/Item:Rune_Arm_of_Nature%27s_Wrath",
+      "ml": 13,
+      "type": "Rune Arms",
+      "slot": "Offhand",
+      "category_revision": 622595,
+      "item_revision": 690561,
+      "lines": [
+        [
+          "Maximum Charge Tier",
+          "IV"
+        ],
+        [
+          "Rune Arm Imbue",
+          "Force IV"
+        ],
+        "Bee Shot",
+        "Insightful Impulse +43",
+        "Kinetic Lore +13%",
+        "Rune Arm Focus +4"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ],
+      "printed_positions": [
+        3,
+        4,
+        5
+      ]
+    },
+    "Rune Arm of the Great Decay": {
+      "name": "Rune Arm of the Great Decay",
+      "url": "/page/Item:Rune_Arm_of_the_Great_Decay",
+      "ml": 13,
+      "type": "Rune Arms",
+      "slot": "Offhand",
+      "category_revision": 622595,
+      "item_revision": 690562,
+      "lines": [
+        [
+          "Maximum Charge Tier",
+          "IV"
+        ],
+        [
+          "Rune Arm Imbue",
+          "Acid IV"
+        ],
+        "Acid Shot",
+        "Insightful Corrosion +43",
+        "Acid Lore +13%",
+        "Rune Arm Focus +4"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ],
+      "printed_positions": [
+        3,
+        4,
+        5
+      ]
+    },
+    "Sir Squilliam V, Esq.": {
+      "name": "Sir Squilliam V, Esq.",
+      "url": "/page/Item:Sir_Squilliam_V,_Esq.",
+      "ml": 30,
+      "type": "Rune Arms",
+      "slot": "Offhand",
+      "category_revision": 622595,
+      "item_revision": 634801,
+      "lines": [
+        [
+          "Maximum Charge Tier",
+          "V"
+        ],
+        [
+          "Rune Arm Imbue",
+          "Tidal Shot VI"
+        ],
+        "Salt Shot",
+        "Natural Armor +13",
+        "Cold Resistance +51",
+        "Spell Resistance +39"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ],
+      "printed_positions": [
+        3,
+        4,
+        5
+      ]
+    },
+    "St. Mu'Ray's Fire": {
+      "name": "St. Mu'Ray's Fire",
+      "url": "/page/Item:St._Mu%27Ray%27s_Fire",
+      "ml": 24,
+      "type": "Rune Arms",
+      "slot": "Offhand",
+      "category_revision": 622595,
+      "item_revision": 699676,
+      "lines": [
+        [
+          "Maximum Charge Tier",
+          "V"
+        ],
+        [
+          "Rune Arm Imbue",
+          "Electrical VI"
+        ],
+        "Electrical Storm",
+        "Magnetism +114",
+        "Inherent Electric Resistance - 10",
+        "Spell Lore VIII",
+        "Rune Arm Charge Rate: 25%",
+        "Lightning Lore VII"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ],
+      "printed_positions": [
+        3,
+        4,
+        5
+      ]
+    },
+    "The Dumpster Fire": {
+      "name": "The Dumpster Fire",
+      "url": "/page/Item:The_Dumpster_Fire",
+      "ml": 15,
+      "type": "Rune Arms",
+      "slot": "Offhand",
+      "category_revision": 622595,
+      "item_revision": 635332,
+      "lines": [
+        [
+          "Maximum Charge Tier",
+          "V"
+        ],
+        [
+          "Rune Arm Imbue",
+          "Bludgeon IV, Fire IV"
+        ],
+        "Trash Shot",
+        "Combustion +94",
+        "Fire Lore +14%",
+        "Shield +8"
+      ],
+      "positions": [
+        0,
+        1
+      ],
+      "printed_positions": [
+        3,
+        4
+      ]
+    },
+    "The Legendary Dumpster Fire": {
+      "name": "The Legendary Dumpster Fire",
+      "url": "/page/Item:The_Legendary_Dumpster_Fire",
+      "ml": 29,
+      "type": "Rune Arms",
+      "slot": "Offhand",
+      "category_revision": 622595,
+      "item_revision": 635373,
+      "lines": [
+        [
+          "Maximum Charge Tier",
+          "V"
+        ],
+        [
+          "Rune Arm Imbue",
+          "Bludgeon V, Fire V"
+        ],
+        "Trash Shot",
+        "Combustion +142",
+        "Fire Lore +21%",
+        "Shield +13"
+      ],
+      "positions": [
+        0,
+        1
+      ],
+      "printed_positions": [
+        3,
+        4
+      ]
+    },
+    "The Unspeakable Maw": {
+      "name": "The Unspeakable Maw",
+      "url": "/page/Item:The_Unspeakable_Maw",
+      "ml": 35,
+      "type": "Rune Arms",
+      "slot": "Offhand",
+      "category_revision": 622595,
+      "item_revision": 714122,
+      "lines": [
+        [
+          "Maximum Charge Tier",
+          "V"
+        ],
+        [
+          "Rune Arm Imbue",
+          "Acid VI"
+        ],
+        "Acid Shot",
+        "Acid Lore +25%",
+        "Insightful Spell Lore II",
+        "Insightful Rune Arm Focus +7"
+      ],
+      "positions": [
+        0,
+        2
+      ],
+      "printed_positions": [
+        3,
+        5
+      ]
+    },
+    "Lorrik's Necklace": {
+      "name": "Lorrik's Necklace",
+      "url": "/page/Item:Lorrik%27s_Necklace",
+      "ml": 13,
+      "printed_ml": "13",
+      "type": "Neck items",
+      "slot": "Necklace",
+      "category_revision": 206376,
+      "item_revision": 633293,
+      "lines": [
+        "Wisdom +6",
+        "Wizardry VI",
+        "Efficient Metamagic - Empower Healing II"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Beholder Optic Nerves": {
+      "name": "Beholder Optic Nerves",
+      "url": "/page/Item:Beholder_Optic_Nerves",
+      "ml": 7,
+      "printed_ml": "7",
+      "type": "Neck items",
+      "slot": "Necklace",
+      "category_revision": 206376,
+      "item_revision": 628508,
+      "lines": [
+        "Search +7",
+        "Spot +7"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Epic Elder's Focus": {
+      "name": "Epic Elder's Focus",
+      "url": "/page/Item:Epic_Elder%27s_Focus",
+      "ml": 20,
+      "printed_ml": "20",
+      "type": "Neck items",
+      "slot": "Necklace",
+      "category_revision": 206376,
+      "item_revision": 690949,
+      "lines": [
+        "Wizardry +195",
+        "Illusion Focus +6",
+        "Magical Sheltering +24"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ]
+    },
+    "Legendary Elder's Focus": {
+      "name": "Legendary Elder's Focus",
+      "url": "/page/Item:Legendary_Elder%27s_Focus",
+      "ml": 30,
+      "printed_ml": "30",
+      "type": "Neck items",
+      "slot": "Necklace",
+      "category_revision": 206376,
+      "item_revision": 689836,
+      "lines": [
+        "Wizardry +277",
+        "Illusion Focus +8",
+        "Magical Sheltering +34"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ]
+    },
+    "Epic Shaman's Beads": {
+      "name": "Epic Shaman's Beads",
+      "url": "/page/Item:Epic_Shaman%27s_Beads",
+      "ml": 20,
+      "printed_ml": "20",
+      "type": "Neck items",
+      "slot": "Necklace",
+      "category_revision": 206376,
+      "item_revision": 689830,
+      "lines": [
+        "Charisma +9",
+        "Evocation Focus +6",
+        "Shield +9"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Legendary Shaman's Beads": {
+      "name": "Legendary Shaman's Beads",
+      "url": "/page/Item:Legendary_Shaman%27s_Beads",
+      "ml": 30,
+      "printed_ml": "30",
+      "type": "Neck items",
+      "slot": "Necklace",
+      "category_revision": 206376,
+      "item_revision": 689840,
+      "lines": [
+        "Charisma +13",
+        "Evocation Focus +8",
+        "Shield +13"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "War Wizard's Amulet": {
+      "name": "War Wizard's Amulet",
+      "url": "/page/Item:War_Wizard%27s_Amulet",
+      "ml": 20,
+      "printed_ml": "20",
+      "type": "Neck items",
+      "slot": "Necklace",
+      "category_revision": 206376,
+      "item_revision": 690579,
+      "lines": [
+        "Protection +6",
+        "Spell Focus I",
+        "Greater Elemental Spell Power"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Symbol of the Shining Sun": {
+      "name": "Symbol of the Shining Sun",
+      "url": "/page/Item:Symbol_of_the_Shining_Sun",
+      "ml": 20,
+      "printed_ml": "20",
+      "type": "Neck items",
+      "slot": "Necklace",
+      "category_revision": 206376,
+      "item_revision": 635197,
+      "lines": [
+        "Wisdom +7",
+        "Insightful Charisma +2",
+        "Concentration +15"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ]
+    },
+    "Elyd Charm": {
+      "name": "Elyd Charm",
+      "url": "/page/Item:Elyd_Charm",
+      "ml": 28,
+      "printed_ml": "28",
+      "type": "Neck items",
+      "slot": "Necklace",
+      "category_revision": 206376,
+      "item_revision": 629763,
+      "lines": [
+        "Anthem",
+        "Charisma +13",
+        "Insightful Devotion +72"
+      ],
+      "positions": [
+        1,
+        2
+      ]
+    },
+    "Legendary Lorik's Necklace": {
+      "name": "Legendary Lorik's Necklace",
+      "url": "/page/Item:Legendary_Lorik%27s_Necklace",
+      "ml": 29,
+      "printed_ml": "29",
+      "type": "Neck items",
+      "slot": "Necklace",
+      "category_revision": 206376,
+      "item_revision": 632564,
+      "lines": [
+        "Insightful Wisdom +6",
+        "Wizardry +283",
+        "Efficient Metamagic - Empower Healing II",
+        "Exceptional Healing Amplification +14"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Legendary Adherent's Pendant": {
+      "name": "Legendary Adherent's Pendant",
+      "url": "/page/Item:Legendary_Adherent%27s_Pendant",
+      "ml": 30,
+      "printed_ml": "30",
+      "type": "Neck items",
+      "slot": "Necklace",
+      "category_revision": 206376,
+      "item_revision": 640313,
+      "lines": [
+        "Healing Lore +21%",
+        "Devotion +146",
+        "Wizardry +277"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ]
+    },
+    "Song-Chime Locket": {
+      "name": "Song-Chime Locket",
+      "url": "/page/Item:Song-Chime_Locket",
+      "ml": 18,
+      "printed_ml": "18",
+      "type": "Neck items",
+      "slot": "Necklace",
+      "category_revision": 206376,
+      "item_revision": 634902,
+      "lines": [
+        "Sonic Absorption +26%",
+        "Insightful Magical Sheltering +10",
+        "Will Save +8"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ]
+    },
+    "Legendary Song-Chime Locket": {
+      "name": "Legendary Song-Chime Locket",
+      "url": "/page/Item:Legendary_Song-Chime_Locket",
+      "ml": 32,
+      "printed_ml": "32",
+      "type": "Neck items",
+      "slot": "Necklace",
+      "category_revision": 206376,
+      "item_revision": 632962,
+      "lines": [
+        "Sonic Absorption +36%",
+        "Insightful Magical Sheltering +17",
+        "Will Save +12"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ]
+    },
+    "Pendant of the Red Abishai": {
+      "name": "Pendant of the Red Abishai",
+      "url": "/page/Item:Pendant_of_the_Red_Abishai",
+      "ml": 5,
+      "printed_ml": "5",
+      "type": "Neck items",
+      "slot": "Necklace",
+      "category_revision": 206376,
+      "item_revision": 633906,
+      "lines": [
+        "Fire Absorption +16%",
+        "Insightful Combat Mastery +2",
+        "Enhanced Ki +1"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Epic Pendant of the Red Abishai": {
+      "name": "Epic Pendant of the Red Abishai",
+      "url": "/page/Item:Epic_Pendant_of_the_Red_Abishai",
+      "ml": 20,
+      "printed_ml": "20",
+      "type": "Neck items",
+      "slot": "Necklace",
+      "category_revision": 206376,
+      "item_revision": 658854,
+      "lines": [
+        "Quality Wisdom +2",
+        "Fire Absorption +27%",
+        "Insightful Combat Mastery +4",
+        "Enhanced Ki +3"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ]
+    },
+    "Legendary Pendant of the Red Abishai": {
+      "name": "Legendary Pendant of the Red Abishai",
+      "url": "/page/Item:Legendary_Pendant_of_the_Red_Abishai",
+      "ml": 30,
+      "printed_ml": "30",
+      "type": "Neck items",
+      "slot": "Necklace",
+      "category_revision": 206376,
+      "item_revision": 632678,
+      "lines": [
+        "Quality Wisdom +3",
+        "Fire Absorption +36%",
+        "Insightful Combat Mastery +6",
+        "Enhanced Ki +4"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ]
+    },
+    "Breath of Vitality": {
+      "name": "Breath of Vitality",
+      "url": "/page/Item:Breath_of_Vitality",
+      "ml": 33,
+      "printed_ml": "33",
+      "type": "Neck items",
+      "slot": "Necklace",
+      "category_revision": 206376,
+      "item_revision": 685050,
+      "lines": [
+        "Quality Healing Lore +9%",
+        "Quality Devotion +40",
+        "Divine Augmentation IX"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Glabrezu Claw Pendant": {
+      "name": "Glabrezu Claw Pendant",
+      "url": "/page/Item:Glabrezu_Claw_Pendant",
+      "ml": 11,
+      "printed_ml": "11",
+      "type": "Neck items",
+      "slot": "Necklace",
+      "category_revision": 206376,
+      "item_revision": 707337,
+      "lines": [
+        "Quality Accuracy +2",
+        "Quality Seeker +1"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Legendary Glabrezu Claw Pendant": {
+      "name": "Legendary Glabrezu Claw Pendant",
+      "url": "/page/Item:Legendary_Glabrezu_Claw_Pendant",
+      "ml": 35,
+      "printed_ml": "35",
+      "type": "Neck items",
+      "slot": "Necklace",
+      "category_revision": 206376,
+      "item_revision": 707320,
+      "lines": [
+        "Quality Accuracy +5",
+        "Quality Seeker +3"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Bracers of the Sun Soul": {
+      "name": "Bracers of the Sun Soul",
+      "url": "/page/Item:Bracers_of_the_Sun_Soul",
+      "ml": 20,
+      "printed_ml": "20",
+      "type": "Wrist items",
+      "slot": "Bracers",
+      "category_revision": 206369,
+      "item_revision": 628741,
+      "lines": [
+        "Wisdom +7",
+        "Insightful Constitution +2",
+        "Parrying VIII"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ]
+    },
+    "Hallowed Castigators": {
+      "name": "Hallowed Castigators",
+      "url": "/page/Item:Hallowed_Castigators",
+      "ml": 15,
+      "printed_ml": "15",
+      "type": "Wrist items",
+      "slot": "Bracers",
+      "category_revision": 206369,
+      "item_revision": 631347,
+      "lines": [
+        "Devotion +94",
+        "Healing Lore +14%",
+        "Insightful Sheltering +10"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ]
+    },
+    "Legendary Hallowed Castigators": {
+      "name": "Legendary Hallowed Castigators",
+      "url": "/page/Item:Legendary_Hallowed_Castigators",
+      "ml": 29,
+      "printed_ml": "29",
+      "type": "Wrist items",
+      "slot": "Bracers",
+      "category_revision": 206369,
+      "item_revision": 632423,
+      "lines": [
+        "Devotion +142",
+        "Healing Lore +21%",
+        "Insightful Sheltering +17"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ]
+    },
+    "Brightlord, the Sigil of the Flame": {
+      "name": "Brightlord, the Sigil of the Flame",
+      "url": "/page/Item:Brightlord,_the_Sigil_of_the_Flame",
+      "ml": 29,
+      "printed_ml": "29",
+      "type": "Wrist items",
+      "slot": "Bracers",
+      "category_revision": 206369,
+      "item_revision": 628786,
+      "lines": [
+        "Charisma +14",
+        "Speed +30%",
+        "Armor-Piercing 22%",
+        "Extra Smites 3"
+      ],
+      "positions": [
+        0
+      ]
+    },
+    "Vambrace of the Summer Court": {
+      "name": "Vambrace of the Summer Court",
+      "url": "/page/Item:Vambrace_of_the_Summer_Court",
+      "ml": 5,
+      "printed_ml": "5",
+      "type": "Wrist items",
+      "slot": "Bracers",
+      "category_revision": 206369,
+      "item_revision": 635684,
+      "lines": [
+        "Insightful Seeker +1",
+        "Insightful Doublestrike 1%",
+        "Extra Smites 2",
+        "Charisma +4"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Goristro-Hide Bracers": {
+      "name": "Goristro-Hide Bracers",
+      "url": "/page/Item:Goristro-Hide_Bracers",
+      "ml": 11,
+      "printed_ml": "11",
+      "type": "Wrist items",
+      "slot": "Bracers",
+      "category_revision": 206369,
+      "item_revision": 707422,
+      "lines": [
+        "Insightful Incite +23",
+        "Quality Fortification +20%",
+        "Smoke Screen +21%"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Legendary Goristro-Hide Bracers": {
+      "name": "Legendary Goristro-Hide Bracers",
+      "url": "/page/Item:Legendary_Goristro-Hide_Bracers",
+      "ml": 35,
+      "printed_ml": "35",
+      "type": "Wrist items",
+      "slot": "Bracers",
+      "category_revision": 206369,
+      "item_revision": 707400,
+      "lines": [
+        "Insightful Incite +62",
+        "Quality Fortification +40%",
+        "Smoke Screen +39%"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Bracers of Twisting Shade (level 18)": {
+      "name": "Bracers of Twisting Shade (level 18)",
+      "url": "/page/Item:Bracers_of_Twisting_Shade_(level_18)",
+      "ml": 18,
+      "printed_ml": "18",
+      "type": "Wrist items",
+      "slot": "Bracers",
+      "category_revision": 206369,
+      "item_revision": 648909,
+      "lines": [
+        "Blurry",
+        "Disable Device +17",
+        "Search +17",
+        "Exceptional Seeker +3",
+        "Resistance +5"
+      ],
+      "positions": [
+        1,
+        2,
+        4
+      ]
+    },
+    "Bracers of Twisting Shade (level 23)": {
+      "name": "Bracers of Twisting Shade (level 23)",
+      "url": "/page/Item:Bracers_of_Twisting_Shade_(level_23)",
+      "ml": 23,
+      "printed_ml": "23",
+      "type": "Wrist items",
+      "slot": "Bracers",
+      "category_revision": 206369,
+      "item_revision": 648911,
+      "lines": [
+        "Blurry",
+        "Disable Device +17",
+        "Search +17",
+        "Exceptional Seeker +4",
+        "Resistance +6"
+      ],
+      "positions": [
+        1,
+        2,
+        4
+      ]
+    },
+    "Bracers of Twisting Shade (level 24)": {
+      "name": "Bracers of Twisting Shade (level 24)",
+      "url": "/page/Item:Bracers_of_Twisting_Shade_(level_24)",
+      "ml": 24,
+      "printed_ml": "24",
+      "type": "Wrist items",
+      "slot": "Bracers",
+      "category_revision": 206369,
+      "item_revision": 648910,
+      "lines": [
+        "Blurry",
+        "Disable Device +17",
+        "Search +17",
+        "Exceptional Seeker +4",
+        "Resistance +7"
+      ],
+      "positions": [
+        1,
+        2,
+        4
+      ]
+    },
+    "Bracers of Twisting Shade (level 25)": {
+      "name": "Bracers of Twisting Shade (level 25)",
+      "url": "/page/Item:Bracers_of_Twisting_Shade_(level_25)",
+      "ml": 25,
+      "printed_ml": "25",
+      "type": "Wrist items",
+      "slot": "Bracers",
+      "category_revision": 206369,
+      "item_revision": 648913,
+      "lines": [
+        "Blurry",
+        "Disable Device +20",
+        "Search +20",
+        "Exceptional Seeker +5",
+        "Resistance +7"
+      ],
+      "positions": [
+        1,
+        2,
+        4
+      ]
+    },
+    "Legendary The Cold of Night": {
+      "name": "Legendary The Cold of Night",
+      "url": "/page/Item:Legendary_The_Cold_of_Night",
+      "ml": 33,
+      "printed_ml": "33",
+      "type": "Orbs",
+      "slot": "Offhand",
+      "category_revision": 383631,
+      "item_revision": 633070,
+      "lines": [
+        "Spellcasting Implement +33",
+        "+15 Orb Bonus",
+        "Glaciation +156",
+        "Ice Lore +23%",
+        "Improved Cold Augmentation IX",
+        "Deathblock"
+      ],
+      "positions": [
+        1,
+        2,
+        3
+      ]
+    },
+    "The Butcher's Mind": {
+      "name": "The Butcher's Mind",
+      "url": "/page/Item:The_Butcher%27s_Mind",
+      "ml": 35,
+      "printed_ml": "35",
+      "type": "Orbs",
+      "slot": "Offhand",
+      "category_revision": 383631,
+      "item_revision": 714109,
+      "lines": [
+        "+16 Orb Bonus",
+        "Power of the Moonlit Haunt +169",
+        "Moonlit Haunt Lore +25%",
+        "Legendary Ash",
+        "Quality Kinetic Intensity +7%"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ]
+    },
+    "The Unspeakable Power": {
+      "name": "The Unspeakable Power",
+      "url": "/page/Item:The_Unspeakable_Power",
+      "ml": 35,
+      "printed_ml": "35",
+      "type": "Orbs",
+      "slot": "Offhand",
+      "category_revision": 383631,
+      "item_revision": 714110,
+      "lines": [
+        "+16 Orb Bonus",
+        "Necromancy Focus +14",
+        "Insightful Nullification +84",
+        "Legendary Ash",
+        "Quality Void Intensity +7%"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ]
+    },
+    "Seven Fingered Gloves": {
+      "name": "Seven Fingered Gloves",
+      "url": "/page/Item:Seven_Fingered_Gloves",
+      "ml": 9,
+      "printed_ml": "9",
+      "type": "Hand items",
+      "slot": "Gloves",
+      "category_revision": 206372,
+      "item_revision": 634554,
+      "lines": [
+        "Disable Device +11",
+        "Open Lock +11",
+        "Use Magic Device +5",
+        "Arcane Casting Dexterity"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ]
+    },
+    "Purple Dragon Gauntlets": {
+      "name": "Purple Dragon Gauntlets",
+      "url": "/page/Item:Purple_Dragon_Gauntlets",
+      "ml": 20,
+      "printed_ml": "20",
+      "type": "Hand items",
+      "slot": "Gloves",
+      "category_revision": 206372,
+      "item_revision": 634071,
+      "lines": [
+        "Strength +7",
+        "Insightful Constitution +2",
+        "Competence Healing Amplification +60"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ]
+    },
+    "Gilded Gloves of Sanctity": {
+      "name": "Gilded Gloves of Sanctity",
+      "url": "/page/Item:Gilded_Gloves_of_Sanctity",
+      "ml": 29,
+      "printed_ml": "29",
+      "type": "Hand items",
+      "slot": "Gloves",
+      "category_revision": 206372,
+      "item_revision": 690671,
+      "lines": [
+        "Wisdom +14",
+        "Exceptional Healing Amplification +15",
+        "Divine Augmentation IX",
+        "Quality Spell Focus Mastery +2"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Legendary Gloves of the Glacier": {
+      "name": "Legendary Gloves of the Glacier",
+      "url": "/page/Item:Legendary_Gloves_of_the_Glacier",
+      "ml": 29,
+      "printed_ml": "29",
+      "type": "Hand items",
+      "slot": "Gloves",
+      "category_revision": 206372,
+      "item_revision": 706158,
+      "lines": [
+        "Ice Lore +22%",
+        "Quality Glaciation +36",
+        "Efficient Metamagic - Maximize II"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Alaric's Grim Gauntlets": {
+      "name": "Alaric's Grim Gauntlets",
+      "url": "/page/Item:Alaric%27s_Grim_Gauntlets",
+      "ml": 31,
+      "printed_ml": "31",
+      "type": "Hand items",
+      "slot": "Gloves",
+      "category_revision": 206372,
+      "item_revision": 628179,
+      "lines": [
+        "Wisdom +14",
+        "Dark Restoration Lore +23%",
+        "Power of the Dark Restoration +155",
+        "Hallowed +14",
+        "Sacred +14"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ]
+    },
+    "The Fang of Xyzzy": {
+      "name": "The Fang of Xyzzy",
+      "url": "/page/Item:The_Fang_of_Xyzzy",
+      "ml": 29,
+      "printed_ml": "29",
+      "type": "Trinket items",
+      "slot": "Trinket",
+      "category_revision": 353097,
+      "item_revision": 635341,
+      "lines": [
+        "Quality Constitution +3",
+        "Natural Armor +14",
+        "Hound's Blood",
+        "Hound's Bones +23%"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "The Heart of Suulomades": {
+      "name": "The Heart of Suulomades",
+      "url": "/page/Item:The_Heart_of_Suulomades",
+      "ml": 29,
+      "printed_ml": "29",
+      "type": "Trinket items",
+      "slot": "Trinket",
+      "category_revision": 353097,
+      "item_revision": 678557,
+      "lines": [
+        "Quality Constitution +3",
+        "Resistance +11",
+        "Devil's Blood",
+        "Devil's Bones +23%"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "The Two-Headed Platinum Piece": {
+      "name": "The Two-Headed Platinum Piece",
+      "url": "/page/Item:The_Two-Headed_Platinum_Piece",
+      "ml": 29,
+      "printed_ml": "29",
+      "type": "Trinket items",
+      "slot": "Trinket",
+      "category_revision": 353097,
+      "item_revision": 635447,
+      "lines": [
+        "Intelligence +14",
+        "Improved Deception",
+        "Good Luck +5"
+      ],
+      "positions": [
+        0
+      ]
+    },
+    "Legendary Night Hag's Heartstone": {
+      "name": "Legendary Night Hag's Heartstone",
+      "url": "/page/Item:Legendary_Night_Hag%27s_Heartstone",
+      "ml": 31,
+      "printed_ml": "31",
+      "type": "Trinket items",
+      "slot": "Trinket",
+      "category_revision": 353097,
+      "item_revision": 691068,
+      "lines": [
+        "Insightful Spell Focus Mastery +3",
+        "Spell Penetration +9",
+        "Magical Efficiency 10%",
+        "Efficient Metamagic - Embolden II"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Purple Dragon Helm": {
+      "name": "Purple Dragon Helm",
+      "url": "/page/Item:Purple_Dragon_Helm",
+      "ml": 20,
+      "printed_ml": "20",
+      "type": "Head items",
+      "slot": "Helm",
+      "category_revision": 206374,
+      "item_revision": 634072,
+      "lines": [
+        "Constitution +7",
+        "Insightful Strength +2",
+        "Intimidate +15"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ]
+    },
+    "Epic Emerald Gaze": {
+      "name": "Epic Emerald Gaze",
+      "url": "/page/Item:Epic_Emerald_Gaze",
+      "ml": 27,
+      "printed_ml": "27",
+      "type": "Head items",
+      "slot": "Helm",
+      "category_revision": 206374,
+      "item_revision": 684800,
+      "lines": [
+        "Intimidate +20",
+        "Shatter +12",
+        "Insightful Will Save +2",
+        "Immunity to Fear",
+        "Strength +11",
+        "Tendon Slice 6%"
+      ],
+      "positions": [
+        0
+      ]
+    },
+    "Sworn Silver Helm": {
+      "name": "Sworn Silver Helm",
+      "url": "/page/Item:Sworn_Silver_Helm",
+      "ml": 21,
+      "printed_ml": "21",
+      "type": "Head items",
+      "slot": "Helm",
+      "category_revision": 206374,
+      "item_revision": 635172,
+      "lines": [
+        "Insightful Accuracy +7",
+        "Insightful Deadly +3",
+        "Sheltering +25",
+        "Protection from Evil +4"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ]
+    },
+    "Morion of the Undying": {
+      "name": "Morion of the Undying",
+      "url": "/page/Item:Morion_of_the_Undying",
+      "ml": 29,
+      "printed_ml": "29",
+      "type": "Head items",
+      "slot": "Helm",
+      "category_revision": 206374,
+      "item_revision": 691048,
+      "lines": [
+        "Wisdom +14",
+        "Exceptional Healing Amplification +15",
+        "Quality Devotion +38",
+        "Deific Focus III"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ]
+    },
+    "Feast of the Four Fighters Commemorative Cookbook": {
+      "name": "Feast of the Four Fighters Commemorative Cookbook",
+      "url": "/page/Item:Feast_of_the_Four_Fighters_Commemorative_Cookbook",
+      "ml": 18,
+      "printed_ml": "18",
+      "type": "Orbs",
+      "slot": "Offhand",
+      "category_revision": 383631,
+      "item_revision": 691080,
+      "lines": [
+        "Spellcasting Implement +18",
+        "+5 Orb Bonus",
+        "Insightful Combustion +52",
+        "Fire Lore +15%",
+        "Insightful Spell Focus Mastery +2",
+        "Equipped Healing Amplification +18"
+      ],
+      "positions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "Hallowsphere": {
+      "name": "Hallowsphere",
+      "url": "/page/Item:Hallowsphere",
+      "ml": 5,
+      "printed_ml": "5",
+      "type": "Orbs",
+      "slot": "Offhand",
+      "category_revision": 383631,
+      "item_revision": 631350,
+      "lines": [
+        "Spellcasting Implement +5",
+        "+2 Orb Bonus",
+        "Intelligence +4",
+        "Illusory Death 1",
+        "Insightful Nullification +29",
+        "Insightful Impulse +29"
+      ],
+      "positions": [
+        1,
+        2
+      ]
+    },
+    "Resplendant Fury": {
+      "name": "Resplendant Fury",
+      "url": "/page/Item:Resplendant_Fury",
+      "ml": 15,
+      "printed_ml": "15",
+      "type": "Orbs",
+      "slot": "Offhand",
+      "category_revision": 383631,
+      "item_revision": 634196,
+      "lines": [
+        "Spellcasting Implement +15",
+        "+5 Orb Bonus",
+        "Nearly Finished",
+        "Insightful Radiance +47",
+        "Insightful Radiance Lore +9%"
+      ],
+      "positions": [
+        1
+      ]
+    },
+    "Stygian Wrath": {
+      "name": "Stygian Wrath",
+      "url": "/page/Item:Stygian_Wrath",
+      "ml": 15,
+      "printed_ml": "15",
+      "type": "Orbs",
+      "slot": "Offhand",
+      "category_revision": 383631,
+      "item_revision": 635101,
+      "lines": [
+        "Spellcasting Implement +15",
+        "+5 Orb Bonus",
+        "Nearly Finished",
+        "Insightful Nullification +47",
+        "Insightful Void Lore +9%"
+      ],
+      "positions": [
+        1
+      ]
+    },
+    "The Mistfallen": {
+      "name": "The Mistfallen",
+      "url": "/page/Item:The_Mistfallen",
+      "ml": 10,
+      "printed_ml": "10",
+      "type": "Orbs",
+      "slot": "Offhand",
+      "category_revision": 383631,
+      "item_revision": 690667,
+      "lines": [
+        "+5 Orb Bonus",
+        "Insightful Mystic Diversion +4%",
+        "Insightful Spell Focus Mastery +1",
+        "Illusory Death 1"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ]
+    },
+    "Blooming Gauntlets": {
+      "name": "Blooming Gauntlets",
+      "url": "/page/Item:Blooming_Gauntlets",
+      "ml": 5,
+      "printed_ml": "5",
+      "type": "Hand items",
+      "slot": "Gloves",
+      "category_revision": 206372,
+      "item_revision": 689433,
+      "lines": [
+        "Conjuration Focus +3",
+        "Insightful Spell Penetration +2",
+        "Undying +50",
+        "Profane Lifeforce +12"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Epic Shard of Vollun": {
+      "name": "Epic Shard of Vollun",
+      "url": "/page/Item:Epic_Shard_of_Vollun",
+      "ml": 20,
+      "printed_ml": "20",
+      "type": "Trinket items",
+      "slot": "Trinket",
+      "category_revision": 353097,
+      "item_revision": 630403,
+      "lines": [
+        "Insightful Radiance +55",
+        "Insightful Combustion +55",
+        "Insightful Devotion +55",
+        "Wizardry +195"
+      ],
+      "positions": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "Library Card": {
+      "name": "Library Card",
+      "url": "/page/Item:Library_Card",
+      "ml": 18,
+      "printed_ml": "18",
+      "type": "Trinket items",
+      "slot": "Trinket",
+      "category_revision": 353097,
+      "item_revision": 691072,
+      "lines": [
+        "Linguistics 10%",
+        "Soundproof",
+        "Insightful Spell Focus Mastery +2",
+        "Insightful Combat Mastery +4",
+        "Rune Arm Charge Rate: 20%"
+      ],
+      "positions": [
+        0,
+        2,
+        3
+      ]
+    },
+    "Hat of the Head Chef": {
+      "name": "Hat of the Head Chef",
+      "url": "/page/Item:Hat_of_the_Head_Chef",
+      "ml": 18,
+      "printed_ml": "18",
+      "type": "Head items",
+      "slot": "Helm",
+      "category_revision": 206374,
+      "item_revision": 631375,
+      "lines": [
+        "Quality Fire Absorption +4%",
+        "Quality Constitution +2",
+        "Quality Magical Sheltering +5",
+        "Speed +28%"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ]
+    },
+    "Legendary Feast of the Four Fighters Commemorative Cookbook": {
+      "name": "Legendary Feast of the Four Fighters Commemorative Cookbook",
+      "url": "/page/Item:Legendary_Feast_of_the_Four_Fighters_Commemorative_Cookbook",
+      "ml": 32,
+      "printed_ml": "32",
+      "type": "Orbs",
+      "slot": "Offhand",
+      "category_revision": 383631,
+      "item_revision": 691081,
+      "lines": [
+        "Spellcasting Implement +32",
+        "+15 Orb Bonus",
+        "Insightful Combustion +76",
+        "Fire Lore +22%",
+        "Insightful Spell Focus Mastery +3",
+        "Equipped Healing Amplification +29"
+      ],
+      "positions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "Legendary Hallowsphere": {
+      "name": "Legendary Hallowsphere",
+      "url": "/page/Item:Legendary_Hallowsphere",
+      "ml": 29,
+      "printed_ml": "29",
+      "type": "Orbs",
+      "slot": "Offhand",
+      "category_revision": 383631,
+      "item_revision": 632425,
+      "lines": [
+        "Spellcasting Implement +29",
+        "+15 Orb Bonus",
+        "Intelligence +13",
+        "Illusory Death 3",
+        "Insightful Nullification +71",
+        "Insightful Impulse +71"
+      ],
+      "positions": [
+        1,
+        2
+      ]
+    },
+    "Legendary Resplendant Fury": {
+      "name": "Legendary Resplendant Fury",
+      "url": "/page/Item:Legendary_Resplendant_Fury",
+      "ml": 29,
+      "printed_ml": "29",
+      "type": "Orbs",
+      "slot": "Offhand",
+      "category_revision": 383631,
+      "item_revision": 632743,
+      "lines": [
+        "Spellcasting Implement +29",
+        "+15 Orb Bonus",
+        "Nearly Finished",
+        "Insightful Radiance +71",
+        "Insightful Radiance Lore +13%"
+      ],
+      "positions": [
+        1
+      ]
+    },
+    "Legendary Stygian Wrath": {
+      "name": "Legendary Stygian Wrath",
+      "url": "/page/Item:Legendary_Stygian_Wrath",
+      "ml": 29,
+      "printed_ml": "29",
+      "type": "Orbs",
+      "slot": "Offhand",
+      "category_revision": 383631,
+      "item_revision": 632998,
+      "lines": [
+        "Spellcasting Implement +29",
+        "+15 Orb Bonus",
+        "Nearly Finished",
+        "Insightful Nullification +71",
+        "Insightful Void Lore +13%"
+      ],
+      "positions": [
+        1
+      ]
+    },
+    "The Legendary Mistfallen": {
+      "name": "The Legendary Mistfallen",
+      "url": "/page/Item:The_Legendary_Mistfallen",
+      "ml": 29,
+      "printed_ml": "29",
+      "type": "Orbs",
+      "slot": "Offhand",
+      "category_revision": 383631,
+      "item_revision": 689876,
+      "lines": [
+        "+15 Orb Bonus",
+        "Insightful Mystic Diversion +9%",
+        "Insightful Spell Focus Mastery +3",
+        "Illusory Death 3"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ]
+    },
+    "Epic Blooming Gauntlets": {
+      "name": "Epic Blooming Gauntlets",
+      "url": "/page/Item:Epic_Blooming_Gauntlets",
+      "ml": 27,
+      "printed_ml": "27",
+      "type": "Hand items",
+      "slot": "Gloves",
+      "category_revision": 206372,
+      "item_revision": 689444,
+      "lines": [
+        "Conjuration Focus +7",
+        "Insightful Spell Penetration +4",
+        "Undying +195",
+        "Profane Lifeforce +41"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Legendary Shard of Vollun": {
+      "name": "Legendary Shard of Vollun",
+      "url": "/page/Item:Legendary_Shard_of_Vollun",
+      "ml": 30,
+      "printed_ml": "30",
+      "type": "Trinket items",
+      "slot": "Trinket",
+      "category_revision": 353097,
+      "item_revision": 632846,
+      "lines": [
+        "Insightful Radiance +73",
+        "Insightful Combustion +73",
+        "Insightful Devotion +73",
+        "Wizardry +277"
+      ],
+      "positions": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "Legendary Library Card": {
+      "name": "Legendary Library Card",
+      "url": "/page/Item:Legendary_Library_Card",
+      "ml": 32,
+      "printed_ml": "32",
+      "type": "Trinket items",
+      "slot": "Trinket",
+      "category_revision": 353097,
+      "item_revision": 691071,
+      "lines": [
+        "Linguistics 15%",
+        "Soundproof",
+        "Insightful Spell Focus Mastery +3",
+        "Insightful Combat Mastery +6",
+        "Rune Arm Charge Rate: 30%"
+      ],
+      "positions": [
+        0,
+        2,
+        3
+      ]
+    },
+    "Legendary Hat of the Head Chef": {
+      "name": "Legendary Hat of the Head Chef",
+      "url": "/page/Item:Legendary_Hat_of_the_Head_Chef",
+      "ml": 32,
+      "printed_ml": "32",
+      "type": "Head items",
+      "slot": "Helm",
+      "category_revision": 206374,
+      "item_revision": 632436,
+      "lines": [
+        "Quality Fire Absorption +6%",
+        "Quality Constitution +3",
+        "Quality Magical Sheltering +8",
+        "Speed +30%"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ]
+    },
+    "Gloves of Forgotten Craft (level 23)": {
+      "name": "Gloves of Forgotten Craft (level 23)",
+      "url": "/page/Item:Gloves_of_Forgotten_Craft_(level_23)",
+      "ml": 23,
+      "printed_ml": "23",
+      "type": "Hand items",
+      "slot": "Gloves",
+      "category_revision": 206372,
+      "item_revision": 649210,
+      "lines": [
+        "Disable Device +17",
+        "Dexterity +8",
+        "Attack Bonus +4"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Gloves of Forgotten Craft (level 24)": {
+      "name": "Gloves of Forgotten Craft (level 24)",
+      "url": "/page/Item:Gloves_of_Forgotten_Craft_(level_24)",
+      "ml": 24,
+      "printed_ml": "24",
+      "type": "Hand items",
+      "slot": "Gloves",
+      "category_revision": 206372,
+      "item_revision": 649354,
+      "lines": [
+        "Disable Device +20",
+        "Dexterity +8",
+        "Attack Bonus +4"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Gloves of Forgotten Craft (level 25)": {
+      "name": "Gloves of Forgotten Craft (level 25)",
+      "url": "/page/Item:Gloves_of_Forgotten_Craft_(level_25)",
+      "ml": 25,
+      "printed_ml": "25",
+      "type": "Hand items",
+      "slot": "Gloves",
+      "category_revision": 206372,
+      "item_revision": 649362,
+      "lines": [
+        "Disable Device +20",
+        "Dexterity +8",
+        "Attack Bonus +4"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Bramble-Casters": {
+      "name": "Bramble-Casters",
+      "url": "/page/Item:Bramble-Casters",
+      "ml": 11,
+      "printed_ml": "11",
+      "type": "Hand items",
+      "slot": "Gloves",
+      "category_revision": 206372,
+      "item_revision": 628747,
+      "lines": [
+        "Blighted Lore +12%",
+        "Power of the Blight +80",
+        "Spearblock V",
+        "Greater Thorn Guard"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Epic Bramble-Casters": {
+      "name": "Epic Bramble-Casters",
+      "url": "/page/Item:Epic_Bramble-Casters",
+      "ml": 20,
+      "printed_ml": "20",
+      "type": "Hand items",
+      "slot": "Gloves",
+      "category_revision": 206372,
+      "item_revision": 629870,
+      "lines": [
+        "Blighted Lore +16%",
+        "Power of the Blight +111",
+        "Spearblock V",
+        "Greater Thorn Guard"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Legendary Bramble-Casters": {
+      "name": "Legendary Bramble-Casters",
+      "url": "/page/Item:Legendary_Bramble-Casters",
+      "ml": 30,
+      "printed_ml": "30",
+      "type": "Hand items",
+      "slot": "Gloves",
+      "category_revision": 206372,
+      "item_revision": 631883,
+      "lines": [
+        "Blighted Lore +22%",
+        "Power of the Blight +151",
+        "Spearblock V",
+        "Greater Thorn Guard"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Pillar of Light": {
+      "name": "Pillar of Light",
+      "url": "/page/Item:Pillar_of_Light",
+      "ml": 2,
+      "printed_ml": "2",
+      "type": "Quarterstaffs",
+      "slot": "Weapon",
+      "category_revision": 671052,
+      "item_revision": 633965,
+      "lines": [
+        "Spellcasting Implement +2",
+        "+2 Enhancement Bonus",
+        "Silver Flame Lore +6%",
+        "Power of the Silver Flame +43",
+        "Holy 1"
+      ],
+      "positions": [
+        3
+      ]
+    },
+    "Epic Pillar of Light": {
+      "name": "Epic Pillar of Light",
+      "url": "/page/Item:Epic_Pillar_of_Light",
+      "ml": 23,
+      "printed_ml": "23",
+      "type": "Quarterstaffs",
+      "slot": "Weapon",
+      "category_revision": 671052,
+      "item_revision": 630275,
+      "lines": [
+        "Spellcasting Implement +23",
+        "+6 Enhancement Bonus",
+        "Silver Flame Lore +18%",
+        "Power of the Silver Flame +122",
+        "Holy 5",
+        "Hallowed +11",
+        "Sacred +11"
+      ],
+      "positions": [
+        3
+      ]
+    },
+    "Brine Shaman's Staff": {
+      "name": "Brine Shaman's Staff",
+      "url": "/page/Item:Brine_Shaman%27s_Staff",
+      "ml": 6,
+      "printed_ml": "6",
+      "type": "Quarterstaffs",
+      "slot": "Weapon",
+      "category_revision": 671052,
+      "item_revision": 628794,
+      "lines": [
+        "Spellcasting Implement +6",
+        "+2 Enhancement Bonus",
+        "Glaciation +48",
+        "Magnetism +48",
+        "Ice Lore I",
+        "Lightning Lore I",
+        "Tidal"
+      ],
+      "positions": [
+        2,
+        3
+      ]
+    },
+    "Staff of Fleshshaping": {
+      "name": "Staff of Fleshshaping",
+      "url": "/page/Item:Staff_of_Fleshshaping",
+      "ml": 14,
+      "printed_ml": "14",
+      "type": "Quarterstaffs",
+      "slot": "Weapon",
+      "category_revision": 671052,
+      "item_revision": 635010,
+      "lines": [
+        "Spellcasting Implement +15",
+        "+5 Enhancement Bonus",
+        "Devotion +72",
+        "Healing Lore V",
+        "Nullification +72",
+        "Void Lore V",
+        "Efficient Metamagic - Empower Healing II"
+      ],
+      "positions": [
+        2,
+        4
+      ]
+    },
+    "Epic Vulkoorim Dervish Robe": {
+      "name": "Epic Vulkoorim Dervish Robe",
+      "url": "/page/Item:Epic_Vulkoorim_Dervish_Robe",
+      "ml": 20,
+      "printed_ml": "20",
+      "type": "Cloth armor",
+      "slot": "Armor",
+      "category_revision": 512261,
+      "item_revision": 686654,
+      "lines": [
+        "Fortification +111%",
+        "Exceptional Universal Spell Power +15",
+        "Efficient Metamagic - Maximize II",
+        "Disintegration Guard"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "War Wizard's Robes": {
+      "name": "War Wizard's Robes",
+      "url": "/page/Item:War_Wizard%27s_Robes",
+      "ml": 20,
+      "printed_ml": "20",
+      "type": "Cloth armor",
+      "slot": "Armor",
+      "category_revision": 512261,
+      "item_revision": 708669,
+      "lines": [
+        "Resistance +6",
+        "Archmagi",
+        "Elemental Absorption +5%",
+        "Concentration +15"
+      ],
+      "positions": [
+        0,
+        3
+      ]
+    },
+    "Belt of Thoughtful Rememberance": {
+      "name": "Belt of Thoughtful Rememberance",
+      "url": "/page/Item:Belt_of_Thoughtful_Rememberance",
+      "ml": 13,
+      "printed_ml": "13",
+      "type": "Waist items",
+      "slot": "Belt",
+      "category_revision": 206367,
+      "item_revision": 628525,
+      "lines": [
+        "Constitution +5",
+        "Concentration +13",
+        "Negative Energy Absorption +20%"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Belt of the Sun Soul": {
+      "name": "Belt of the Sun Soul",
+      "url": "/page/Item:Belt_of_the_Sun_Soul",
+      "ml": 20,
+      "printed_ml": "20",
+      "type": "Waist items",
+      "slot": "Belt",
+      "category_revision": 206367,
+      "item_revision": 628550,
+      "lines": [
+        "Constitution +7",
+        "Insightful Wisdom +2",
+        "Concentration +15"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ]
+    },
+    "Madstone Boots": {
+      "name": "Madstone Boots",
+      "url": "/page/Item:Madstone_Boots",
+      "ml": 13,
+      "printed_ml": "13",
+      "type": "Feet items",
+      "slot": "Boots",
+      "category_revision": 206368,
+      "item_revision": 633358,
+      "lines": [
+        "Dexterity +4",
+        "Potency +48",
+        "Striding +20%",
+        "Madstone Rage — 1 Charges"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Many-Hooked Greaves": {
+      "name": "Many-Hooked Greaves",
+      "url": "/page/Item:Many-Hooked_Greaves",
+      "ml": 26,
+      "printed_ml": "26",
+      "type": "Feet items",
+      "slot": "Boots",
+      "category_revision": 206368,
+      "item_revision": 633425,
+      "lines": [
+        "Insightful Combat Mastery +5",
+        "Strength +13",
+        "Vertigo +15",
+        "Quality Vertigo +3"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Death's Deferral": {
+      "name": "Death's Deferral",
+      "url": "/page/Item:Death%27s_Deferral",
+      "ml": 33,
+      "printed_ml": "33",
+      "type": "Feet items",
+      "slot": "Boots",
+      "category_revision": 206368,
+      "item_revision": 685114,
+      "lines": [
+        "Insightful Accuracy +11",
+        "Quality Deadly +3",
+        "Undying +285"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Black Lace Blindfold": {
+      "name": "Black Lace Blindfold",
+      "url": "/page/Item:Black_Lace_Blindfold",
+      "ml": 7,
+      "printed_ml": "7",
+      "type": "Eye items",
+      "slot": "Goggles",
+      "category_revision": 206373,
+      "item_revision": 628572,
+      "lines": [
+        "Spot +9",
+        "Listen +9",
+        "Curse of Clumsiness"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Epic Black Lace Blindfold": {
+      "name": "Epic Black Lace Blindfold",
+      "url": "/page/Item:Epic_Black_Lace_Blindfold",
+      "ml": 25,
+      "printed_ml": "25",
+      "type": "Eye items",
+      "slot": "Goggles",
+      "category_revision": 206373,
+      "item_revision": 629839,
+      "lines": [
+        "Listen +19",
+        "Spot +19",
+        "Accuracy +18",
+        "Deadly +9",
+        "Curse of Clumsiness"
+      ],
+      "positions": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "Ir'Kesslan's Most Prescient Lens": {
+      "name": "Ir'Kesslan's Most Prescient Lens",
+      "url": "/page/Item:Ir%27Kesslan%27s_Most_Prescient_Lens",
+      "ml": 29,
+      "printed_ml": "29",
+      "type": "Eye items",
+      "slot": "Goggles",
+      "category_revision": 206373,
+      "item_revision": 636033,
+      "lines": [
+        "Dexterity +14",
+        "Dodge +14%",
+        "Parrying +6",
+        "Negative Energy Absorption +37%"
+      ],
+      "positions": [
+        0,
+        2
+      ]
+    },
+    "Brightgaze": {
+      "name": "Brightgaze",
+      "url": "/page/Item:Brightgaze",
+      "ml": 29,
+      "printed_ml": "29",
+      "type": "Eye items",
+      "slot": "Goggles",
+      "category_revision": 206373,
+      "item_revision": 691049,
+      "lines": [
+        "Charisma +14",
+        "Quality Spell Focus Mastery +2",
+        "Quality Potency +26",
+        "Radiant Glory 2"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ]
+    },
+    "Epic Bejeweled Letter Opener": {
+      "name": "Epic Bejeweled Letter Opener",
+      "url": "/page/Item:Epic_Bejeweled_Letter_Opener",
+      "ml": 20,
+      "printed_ml": "20",
+      "type": "Daggers",
+      "slot": "Weapon",
+      "category_revision": 671053,
+      "item_revision": 671180,
+      "lines": [
+        "Spellcasting Implement +20",
+        "+6 Enhancement Bonus",
+        "Keen",
+        "Sonic Blast 4",
+        "Devotion +111",
+        "Resonance +111"
+      ],
+      "positions": [
+        4,
+        5
+      ]
+    },
+    "Slave Master's Staff": {
+      "name": "Slave Master's Staff",
+      "url": "/page/Item:Slave_Master%27s_Staff",
+      "ml": 8,
+      "printed_ml": "8",
+      "type": "Quarterstaffs",
+      "slot": "Weapon",
+      "category_revision": 671052,
+      "item_revision": 690660,
+      "lines": [
+        "Spellcasting Implement +8",
+        "+3 Enhancement Bonus",
+        "Fire Lore +10%",
+        "Lightning Lore +10%",
+        "Insightful Evocation Focus +1",
+        "Wizardry +96",
+        "Elemental Resonance +70",
+        "Acid Lore +10%",
+        "Insightful Conjuration Focus +1"
+      ],
+      "positions": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "Glittering Waistwrap": {
+      "name": "Glittering Waistwrap",
+      "url": "/page/Item:Glittering_Waistwrap",
+      "ml": 15,
+      "printed_ml": "15",
+      "type": "Waist items",
+      "slot": "Belt",
+      "category_revision": 206367,
+      "item_revision": 631119,
+      "lines": [
+        "Charisma +8",
+        "Bluff +16",
+        "Anthem"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Official Kobold Union Buckle": {
+      "name": "Official Kobold Union Buckle",
+      "url": "/page/Item:Official_Kobold_Union_Buckle",
+      "ml": 3,
+      "printed_ml": "3",
+      "type": "Waist items",
+      "slot": "Belt",
+      "category_revision": 206367,
+      "item_revision": 685479,
+      "lines": [
+        "Speed +15%",
+        "Haggle +6",
+        "Tumble +6",
+        "Carrying Capacity +5"
+      ],
+      "positions": [
+        1,
+        2
+      ]
+    },
+    "Steel-Toed Steps": {
+      "name": "Steel-Toed Steps",
+      "url": "/page/Item:Steel-Toed_Steps",
+      "ml": 18,
+      "printed_ml": "18",
+      "type": "Feet items",
+      "slot": "Boots",
+      "category_revision": 206368,
+      "item_revision": 635049,
+      "lines": [
+        "Insightful Strength +4",
+        "Quality Combat Mastery +2",
+        "Speed +28%",
+        "Diehard"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Legendary Bejeweled Letter Opener": {
+      "name": "Legendary Bejeweled Letter Opener",
+      "url": "/page/Item:Legendary_Bejeweled_Letter_Opener",
+      "ml": 30,
+      "printed_ml": "30",
+      "type": "Daggers",
+      "slot": "Weapon",
+      "category_revision": 671053,
+      "item_revision": 671230,
+      "lines": [
+        "Spellcasting Implement +30",
+        "+15 Enhancement Bonus",
+        "Keen",
+        "Sonic Blast 6",
+        "Devotion +146",
+        "Resonance +146"
+      ],
+      "positions": [
+        4,
+        5
+      ]
+    },
+    "Legendary Slave Master's Staff": {
+      "name": "Legendary Slave Master's Staff",
+      "url": "/page/Item:Legendary_Slave_Master%27s_Staff",
+      "ml": 28,
+      "printed_ml": "28",
+      "type": "Quarterstaffs",
+      "slot": "Weapon",
+      "category_revision": 671052,
+      "item_revision": 690661,
+      "lines": [
+        "Spellcasting Implement +28",
+        "+14 Enhancement Bonus",
+        "Fire Lore +21%",
+        "Lightning Lore +21%",
+        "Insightful Evocation Focus +3",
+        "Wizardry +269",
+        "Elemental Resonance +142",
+        "Acid Lore +21%",
+        "Insightful Conjuration Focus +3"
+      ],
+      "positions": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "Legendary Glittering Waistwrap": {
+      "name": "Legendary Glittering Waistwrap",
+      "url": "/page/Item:Legendary_Glittering_Waistwrap",
+      "ml": 29,
+      "printed_ml": "29",
+      "type": "Waist items",
+      "slot": "Belt",
+      "category_revision": 206367,
+      "item_revision": 632337,
+      "lines": [
+        "Charisma +13",
+        "Bluff +20",
+        "Anthem"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Legendary Official Kobold Union Buckle": {
+      "name": "Legendary Official Kobold Union Buckle",
+      "url": "/page/Item:Legendary_Official_Kobold_Union_Buckle",
+      "ml": 33,
+      "printed_ml": "33",
+      "type": "Waist items",
+      "slot": "Belt",
+      "category_revision": 206367,
+      "item_revision": 685405,
+      "lines": [
+        "Speed +30%",
+        "Haggle +21",
+        "Tumble +21",
+        "Carrying Capacity +15"
+      ],
+      "positions": [
+        1,
+        2
+      ]
+    },
+    "Legendary Steel-Toed Steps": {
+      "name": "Legendary Steel-Toed Steps",
+      "url": "/page/Item:Legendary_Steel-Toed_Steps",
+      "ml": 32,
+      "printed_ml": "32",
+      "type": "Feet items",
+      "slot": "Boots",
+      "category_revision": 206368,
+      "item_revision": 632980,
+      "lines": [
+        "Insightful Strength +6",
+        "Quality Combat Mastery +3",
+        "Speed +30%",
+        "Diehard"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Epic Ornamented Dagger (level 20)": {
+      "name": "Epic Ornamented Dagger (level 20)",
+      "url": "/page/Item:Epic_Ornamented_Dagger_(level_20)",
+      "ml": 20,
+      "printed_ml": "20",
+      "type": "Daggers",
+      "slot": "Weapon",
+      "category_revision": 671053,
+      "item_revision": 718922,
+      "lines": [
+        "Spellcasting Implement +20",
+        "+6 Enhancement Bonus",
+        "Concentration +17",
+        "Potency +73",
+        "Spell Lore +8",
+        "Lesser Maximize — 3 Charges"
+      ],
+      "positions": [
+        2,
+        3,
+        4
+      ]
+    },
+    "Epic Ornamented Dagger (level 24)": {
+      "name": "Epic Ornamented Dagger (level 24)",
+      "url": "/page/Item:Epic_Ornamented_Dagger_(level_24)",
+      "ml": 24,
+      "printed_ml": "24",
+      "type": "Daggers",
+      "slot": "Weapon",
+      "category_revision": 671053,
+      "item_revision": 718927,
+      "lines": [
+        "Spellcasting Implement +24",
+        "+7 Enhancement Bonus",
+        "Concentration +18",
+        "Potency +84",
+        "Spell Lore +10",
+        "Lesser Maximize — 3 Charges"
+      ],
+      "positions": [
+        2,
+        3,
+        4
+      ]
+    },
+    "Epic Ornamented Dagger (level 28)": {
+      "name": "Epic Ornamented Dagger (level 28)",
+      "url": "/page/Item:Epic_Ornamented_Dagger_(level_28)",
+      "ml": 28,
+      "printed_ml": "28",
+      "type": "Daggers",
+      "slot": "Weapon",
+      "category_revision": 671053,
+      "item_revision": 716980,
+      "lines": [
+        "Spellcasting Implement +28",
+        "+12 Enhancement Bonus",
+        "Concentration +19",
+        "Potency +95",
+        "Spell Lore +11",
+        "Lesser Maximize — 3 Charges"
+      ],
+      "positions": [
+        2,
+        3,
+        4
+      ]
+    },
+    "Legendary Ornamented Dagger (level 32)": {
+      "name": "Legendary Ornamented Dagger (level 32)",
+      "url": "/page/Item:Legendary_Ornamented_Dagger_(level_32)",
+      "ml": 32,
+      "printed_ml": "32",
+      "type": "Daggers",
+      "slot": "Weapon",
+      "category_revision": 671053,
+      "item_revision": 718274,
+      "lines": [
+        "Spellcasting Implement +32",
+        "+15 Enhancement Bonus",
+        "Concentration +21",
+        "Potency +106",
+        "Spell Lore +12",
+        "Lesser Maximize — 3 Charges"
+      ],
+      "positions": [
+        2,
+        3,
+        4
+      ]
+    },
+    "Legendary Ornamented Dagger (level 36)": {
+      "name": "Legendary Ornamented Dagger (level 36)",
+      "url": "/page/Item:Legendary_Ornamented_Dagger_(level_36)",
+      "ml": 36,
+      "printed_ml": "36",
+      "type": "Daggers",
+      "slot": "Weapon",
+      "category_revision": 671053,
+      "item_revision": 716978,
+      "lines": [
+        "Spellcasting Implement +36",
+        "+15 Enhancement Bonus",
+        "Concentration +22",
+        "Potency +117",
+        "Spell Lore +14",
+        "Lesser Maximize — 3 Charges"
+      ],
+      "positions": [
+        2,
+        3,
+        4
+      ]
+    },
+    "Wall of Wood (level 15)": {
+      "name": "Wall of Wood (level 15)",
+      "url": "/page/Item:Wall_of_Wood_(level_15)",
+      "ml": 15,
+      "printed_ml": "15",
+      "type": "Large shields",
+      "slot": "Offhand",
+      "category_revision": 326875,
+      "item_revision": 635745,
+      "lines": [
+        "Spellcasting Implement +12",
+        "+4 Enhancement Bonus",
+        "Shield Bashing +10%",
+        "Natural Armor +5",
+        "Exceptional Healing Amplification +20",
+        "Devotion +78"
+      ],
+      "positions": [
+        2,
+        3,
+        4
+      ],
+      "printed_positions": [
+        3,
+        4,
+        5
+      ]
+    },
+    "Wall of Wood (level 16)": {
+      "name": "Wall of Wood (level 16)",
+      "url": "/page/Item:Wall_of_Wood_(level_16)",
+      "ml": 16,
+      "printed_ml": "16",
+      "type": "Large shields",
+      "slot": "Offhand",
+      "category_revision": 326875,
+      "item_revision": 635746,
+      "lines": [
+        "Spellcasting Implement +15",
+        "+5 Enhancement Bonus",
+        "Shield Bashing +10%",
+        "Natural Armor +5",
+        "Exceptional Healing Amplification +20",
+        "Devotion +78"
+      ],
+      "positions": [
+        2,
+        3,
+        4
+      ],
+      "printed_positions": [
+        3,
+        4,
+        5
+      ]
+    },
+    "Wall of Wood (level 17)": {
+      "name": "Wall of Wood (level 17)",
+      "url": "/page/Item:Wall_of_Wood_(level_17)",
+      "ml": 17,
+      "printed_ml": "17",
+      "type": "Large shields",
+      "slot": "Offhand",
+      "category_revision": 326875,
+      "item_revision": 635747,
+      "lines": [
+        "Spellcasting Implement +15",
+        "+5 Enhancement Bonus",
+        "Shield Bashing +10%",
+        "Natural Armor +5",
+        "Equipment Healing Amplification +40",
+        "Devotion +84"
+      ],
+      "positions": [
+        2,
+        3,
+        4
+      ],
+      "printed_positions": [
+        3,
+        4,
+        5
+      ]
+    },
+    "Wall of Wood (level 22)": {
+      "name": "Wall of Wood (level 22)",
+      "url": "/page/Item:Wall_of_Wood_(level_22)",
+      "ml": 22,
+      "printed_ml": "22",
+      "type": "Large shields",
+      "slot": "Offhand",
+      "category_revision": 326875,
+      "item_revision": 635748,
+      "lines": [
+        "Spellcasting Implement +18",
+        "+6 Enhancement Bonus",
+        "Shield Bashing +20%",
+        "Natural Armor +6",
+        "Equipment Healing Amplification +40",
+        "Devotion +102"
+      ],
+      "positions": [
+        2,
+        3,
+        4
+      ],
+      "printed_positions": [
+        3,
+        4,
+        5
+      ]
+    },
+    "Wall of Wood (level 23)": {
+      "name": "Wall of Wood (level 23)",
+      "url": "/page/Item:Wall_of_Wood_(level_23)",
+      "ml": 23,
+      "printed_ml": "23",
+      "type": "Large shields",
+      "slot": "Offhand",
+      "category_revision": 326875,
+      "item_revision": 635749,
+      "lines": [
+        "Spellcasting Implement +18",
+        "+6 Enhancement Bonus",
+        "Shield Bashing +20%",
+        "Natural Armor +6",
+        "Competence Healing Amplification +60",
+        "Devotion +108"
+      ],
+      "positions": [
+        2,
+        3,
+        4
+      ],
+      "printed_positions": [
+        3,
+        4,
+        5
+      ]
+    },
+    "Wall of Wood (level 24)": {
+      "name": "Wall of Wood (level 24)",
+      "url": "/page/Item:Wall_of_Wood_(level_24)",
+      "ml": 24,
+      "printed_ml": "24",
+      "type": "Large shields",
+      "slot": "Offhand",
+      "category_revision": 326875,
+      "item_revision": 635750,
+      "lines": [
+        "Spellcasting Implement +21",
+        "+7 Enhancement Bonus",
+        "Shield Bashing +20%",
+        "Natural Armor +6",
+        "Competence Healing Amplification +60",
+        "Devotion +114"
+      ],
+      "positions": [
+        2,
+        3,
+        4
+      ],
+      "printed_positions": [
+        3,
+        4,
+        5
+      ]
+    },
+    "Epic Docent of Shadow (level 28)": {
+      "name": "Epic Docent of Shadow (level 28)",
+      "url": "/page/Item:Epic_Docent_of_Shadow_(level_28)",
+      "ml": 28,
+      "printed_ml": "28",
+      "type": "Docents",
+      "slot": "Armor",
+      "category_revision": 412496,
+      "item_revision": 722202,
+      "lines": [
+        "Nightshield — 5 Charges",
+        "Nullification +139",
+        "Void Lore +20%",
+        "Superior False Life",
+        "Necromancy Focus +7",
+        "Boon of Undeath"
+      ],
+      "positions": [
+        0,
+        1
+      ],
+      "printed_positions": [
+        1,
+        2
+      ]
+    },
+    "Legendary Docent of Shadow (level 32)": {
+      "name": "Legendary Docent of Shadow (level 32)",
+      "url": "/page/Item:Legendary_Docent_of_Shadow_(level_32)",
+      "ml": 32,
+      "printed_ml": "32",
+      "type": "Docents",
+      "slot": "Armor",
+      "category_revision": 412496,
+      "item_revision": 722714,
+      "lines": [
+        "Nightshield — 5 Charges",
+        "Nullification +153",
+        "Void Lore +22%",
+        "Superior False Life",
+        "Necromancy Focus +10",
+        "Boon of Undeath"
+      ],
+      "positions": [
+        0,
+        1
+      ],
+      "printed_positions": [
+        1,
+        2
+      ]
+    },
+    "Legendary Docent of Shadow (level 36)": {
+      "name": "Legendary Docent of Shadow (level 36)",
+      "url": "/page/Item:Legendary_Docent_of_Shadow_(level_36)",
+      "ml": 36,
+      "printed_ml": "36",
+      "type": "Docents",
+      "slot": "Armor",
+      "category_revision": 412496,
+      "item_revision": 722204,
+      "lines": [
+        "Nightshield — 5 Charges",
+        "Nullification +166",
+        "Void Lore +24%",
+        "Superior False Life",
+        "Necromancy Focus +14",
+        "Boon of Undeath"
+      ],
+      "positions": [
+        0,
+        1
+      ],
+      "printed_positions": [
+        1,
+        2
+      ]
+    },
+    "Epic Robe of Shadow (level 28)": {
+      "name": "Epic Robe of Shadow (level 28)",
+      "url": "/page/Item:Epic_Robe_of_Shadow_(level_28)",
+      "ml": 28,
+      "printed_ml": "28",
+      "type": "Cloth armor",
+      "slot": "Armor",
+      "category_revision": 512261,
+      "item_revision": 722758,
+      "lines": [
+        "Nightshield — 5 Charges",
+        "Nullification +139",
+        "Void Lore +20%",
+        "Superior False Life",
+        "Necromancy Focus +7",
+        "Boon of Undeath"
+      ],
+      "positions": [
+        0,
+        1
+      ],
+      "printed_positions": [
+        1,
+        2
+      ]
+    },
+    "Legendary Robe of Shadow (level 32)": {
+      "name": "Legendary Robe of Shadow (level 32)",
+      "url": "/page/Item:Legendary_Robe_of_Shadow_(level_32)",
+      "ml": 32,
+      "printed_ml": "32",
+      "type": "Cloth armor",
+      "slot": "Armor",
+      "category_revision": 512261,
+      "item_revision": 722759,
+      "lines": [
+        "Nightshield — 5 Charges",
+        "Nullification +153",
+        "Void Lore +22%",
+        "Superior False Life",
+        "Necromancy Focus +10",
+        "Boon of Undeath"
+      ],
+      "positions": [
+        0,
+        1
+      ],
+      "printed_positions": [
+        1,
+        2
+      ]
+    },
+    "Legendary Robe of Shadow (level 36)": {
+      "name": "Legendary Robe of Shadow (level 36)",
+      "url": "/page/Item:Legendary_Robe_of_Shadow_(level_36)",
+      "ml": 36,
+      "printed_ml": "36",
+      "type": "Cloth armor",
+      "slot": "Armor",
+      "category_revision": 512261,
+      "item_revision": 722760,
+      "lines": [
+        "Nightshield — 5 Charges",
+        "Nullification +166",
+        "Void Lore +24%",
+        "Superior False Life",
+        "Necromancy Focus +14",
+        "Boon of Undeath"
+      ],
+      "positions": [
+        0,
+        1
+      ],
+      "printed_positions": [
+        1,
+        2
+      ]
+    },
+    "Epic Death's Rampart": {
+      "name": "Epic Death's Rampart",
+      "url": "/page/Item:Epic_Death%27s_Rampart",
+      "ml": 27,
+      "printed_ml": "27",
+      "type": "Heavy armor",
+      "slot": "Armor",
+      "category_revision": 535846,
+      "item_revision": 684797,
+      "lines": [
+        "Nightshield — 1 Charges",
+        "+11 Enhancement Bonus",
+        "Insightful Spell Save +1",
+        "Elemental Resistance +30",
+        "Competence Elemental Resistance - 10",
+        "Insightful Will Save +2",
+        "Insightful Fortitude Save +2"
+      ],
+      "positions": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "printed_positions": [
+        1,
+        2,
+        5,
+        6
+      ]
+    },
+    "Epic Chain of Conviction": {
+      "name": "Epic Chain of Conviction",
+      "url": "/page/Item:Epic_Chain_of_Conviction",
+      "ml": 27,
+      "printed_ml": "27",
+      "type": "Medium armor",
+      "slot": "Armor",
+      "category_revision": 412492,
+      "item_revision": 684804,
+      "lines": [
+        "Nightshield — 1 Charges",
+        "+11 Enhancement Bonus",
+        "Insightful Spell Save +1",
+        "Elemental Resistance +30",
+        "Competence Elemental Resistance - 10",
+        "Insightful Will Save +2",
+        "Insightful Fortitude Save +2"
+      ],
+      "positions": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "printed_positions": [
+        1,
+        2,
+        5,
+        6
+      ]
     }
   }
 }

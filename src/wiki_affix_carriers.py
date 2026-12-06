@@ -132,6 +132,10 @@ CATEGORY_ENHANCEMENTS = {
     "Long Swords": 671061, "Mauls": 670924, "Large shields": 326875, "Clubs": 671051,
     "Cloth armor": 512261, "Scimitars": 671063, "Long Bows": 671066,
     "Handwraps": 670930, "Great Clubs": 670925,
+    "Dwarven War Axes": 671067, "Kamas": 670928, "Small shields": 326877,
+    "Falchions": 671064, "Bucklers": 326874,
+    "Great Swords": 671062, "Great Crossbows": 670931, "Light Hammers": 670922, "Throwing Daggers": 670936,
+    "Morningstars": 671055, "Bastard Swords": 670917, "Rapiers": 670919, "Darts": 671069,
 }
 
 
@@ -180,7 +184,7 @@ def category_first_enhancement(item, receipt, row):
     name = item["name"]
     if not row or row["item"] != name or CATEGORY_ENHANCEMENTS.get(row["category"]) != int(row["category_revision"]):
         raise ValueError(f"{name}: invalid category enhancement receipt")
-    if row["category"] in ("Large shields", "Tower shields"):
+    if row["category"] in ("Large shields", "Tower shields", "Small shields", "Bucklers"):
         slot = "Offhand"
     elif row["category"] in ("Light armor", "Medium armor", "Heavy armor", "Cloth armor", "Docents"):
         slot = "Armor"
@@ -234,6 +238,41 @@ def printed_numeric_matches(line, grant):
     stat, bonus, value = grant
     if type(value) is not int or bonus == "Bool":
         return False
+    if (stat, bonus) in (("Fortification", "Quality"), ("Healing Lore", "Quality")):
+        return line == f"Quality {stat} +{value}%"
+    if (stat, bonus) == ("Orb Bonus", "Orb"):
+        return line == f"+{value} Orb Bonus"
+    if stat == "Healing Amplification" and bonus in ("Equipment", "Competence"):
+        qualifier = "Equipped" if bonus == "Equipment" else "Competence"
+        return line == f"{qualifier} Healing Amplification +{value}"
+    if (stat, bonus) == ("Mystic Diversion", "Insight"):
+        return line == f"Insightful Mystic Diversion +{value}%"
+    if (stat, bonus) == ("Linguistics", "Untyped"):
+        return line == f"Linguistics {value}%"
+    if (stat, bonus) == ("Doublestrike", "Insight"):
+        return line == f"Insightful Doublestrike {value}%"
+    if (stat, bonus, value) == ("Wizardry", "Enhancement", 6) and line == "Wizardry VI":
+        return True
+    if (stat, bonus, value) == ("Spell Focus", "Equipment", 1) and line == "Spell Focus I":
+        return True
+    if (stat, bonus) == ("Fortification", "Enhancement"):
+        return line == f"Fortification +{value}%"
+    if (stat, bonus) == ("Armor Class", "Natural"):
+        return line == f"Natural Armor +{value}"
+    if bonus == "Equipment" and stat in ("Cold Lore", "Negative Lore"):
+        label = {"Cold Lore": "Ice Lore", "Negative Lore": "Void Lore"}[stat]
+        return line == f"{label} +{value}%"
+    if bonus == "Equipment" and stat in (
+        "Sonic Lore", "Fire Lore", "Healing Lore", "Acid Lore", "Void Lore", "Ice Lore",
+        "Radiance Lore", "Kinetic Lore", "Repair Lore", "Lightning Lore", "Blighted Lore", "Moonlit Haunt Lore", "Dark Restoration Lore",
+    ):
+        return line == f"{stat} +{value}%"
+    if (stat, bonus) == ("Sonic Spell Power", "Insight"):
+        return line == f"Insightful Resonance +{value}"
+    if (stat, bonus, value) == ("Spell Lore", "Equipment", 8) and line == "Spell Lore VIII":
+        return True
+    if (stat, bonus) == ("Sonic Spell Power", "Equipment"):
+        return line == f"Resonance +{value}"
     if (stat, bonus) == ("Elemental Resistance", "Competence"):
         return line == f"Competence Elemental Resistance - {value}"
     if (stat, bonus) == ("Armor Class", "Deflection"):
@@ -241,14 +280,15 @@ def printed_numeric_matches(line, grant):
     prefix = {"Insight": "Insightful ", "Quality": "Quality ", "Exceptional": "Exceptional "}.get(bonus, "")
     if stat == "Parrying":
         prefix = ""
-    label = {"Positive Spell Power": "Devotion", "Negative Spell Power": "Nullification",
+    label = {"Acid Spell Power": "Corrosion", "Cold Spell Power": "Glaciation",
+             "Positive Spell Power": "Devotion", "Negative Spell Power": "Nullification",
              "Electric Spell Power": "Magnetism", "Fire Spell Power": "Combustion",
              "Force Spell Power": "Impulse"}.get(stat, stat)
     if stat in ("Wizardry", "Evocation Focus", "Enchantment Focus", "Spell Penetration"):
         rank = {2: "II", 3: "III", 5: "V", 10: "X"}.get(value)
         if rank and line == f"{prefix}{label} {rank}":
             return True
-    unit = "%" if stat in ("Cold Absorption", "Electric Absorption", "Fire Absorption") else ""
+    unit = "%" if stat in ("Cold Absorption", "Electric Absorption", "Fire Absorption", "Sonic Absorption") else ""
     return line == f"{prefix}{label} +{value}{unit}"
 
 
@@ -257,10 +297,124 @@ def ordered_numeric_hosts():
     return _records(path, path.stat().st_mtime_ns)
 
 
+@lru_cache(maxsize=2)
+def _rune_rows(path, timestamp, key):
+    with path.open(newline="") as stream:
+        records = list(csv.DictReader(stream))
+    indexed = {record[key]: record for record in records}
+    if len(indexed) != len(records):
+        raise ValueError(f"Duplicate rune-arm host in {path.name}")
+    return indexed
+
+
+def _verify_rune_coordinates(row):
+    def evidence(filename, key):
+        path = SHARD.with_name(filename)
+        return _rune_rows(path, path.stat().st_mtime_ns, key).get(row["url"])
+
+    tier = evidence("rune_arm_charge_tiers.csv", "path")
+    fixed = evidence("fixed_rune_arm_grants.csv", "item_path")
+    if not tier or not fixed:
+        raise ValueError("Missing structural rune-arm receipt")
+    ranks = {"1": "I", "2": "II", "3": "III", "4": "IV", "5": "V"}
+    if (fixed["catalog_name"] != row["name"] or fixed["slot"] != row["slot"]
+            or row["slot"] != "Offhand" or row["ml"] != int(fixed["ml"])
+            or row["ml"] != int(tier["minimum_level"]) or row["item_revision"] != int(fixed["item_revision"])
+            or [tier["legacy_affix_index"], fixed["imbue_position"], fixed["blast_position"]] != ["0", "0", "1"]
+            or tier["maximum_charge_tier"] not in ranks):
+        raise ValueError("Changed rune-arm structural identity or placement")
+    prefix = [["Maximum Charge Tier", ranks[tier["maximum_charge_tier"]]],
+              ["Rune Arm Imbue", fixed["imbue"]], fixed["blast"]]
+    if row["lines"][:3] != prefix:
+        raise ValueError("Changed printed rune-arm tier, imbue or shot")
+    printed = row.get("printed_positions")
+    if (not isinstance(printed, list) or any(type(i) is not int for i in printed)
+            or printed != [3 + i for i in row["positions"]]):
+        raise ValueError("Changed printed or exported rune-arm coordinate")
+    return printed
+
+
+# Exact legacy spellings. Electric Resistance 697608 and Inherent bonus
+# 619637 document the U14 conversion. Parrying 682746 documents rank VIII.
+def _legacy_category_grant(row, source, position, grant):
+    identity = tuple(row[key] for key in (
+        "name", "url", "ml", "type", "slot", "category_revision", "item_revision"))
+    occurrence = (identity, source, position, row["lines"][source], tuple(grant))
+    return occurrence in (
+        (("St. Mu'Ray's Fire", "/page/Item:St._Mu%27Ray%27s_Fire", 24,
+          "Rune Arms", "Offhand", 622595, 699676), 4, 1,
+         "Inherent Electric Resistance - 10", ("Electric Resistance", "Insight", 10)),
+        (("Bracers of the Sun Soul", "/page/Item:Bracers_of_the_Sun_Soul", 20,
+          "Wrist items", "Bracers", 206369, 628741), 2, 2,
+         "Parrying VIII", ("Parrying", "Insight", 8)),
+    )
+
+
+def _verify_inserted_effect_coordinates(row, grants):
+    ml = row["ml"]
+    shield = row["type"] == "Large shields"
+    if shield and ml in (15, 16, 17, 22, 23, 24):
+        name = f"Wall of Wood (level {ml})"
+        slot = "Offhand"
+        bash = f"Shield Bashing +{10 if ml < 20 else 20}%"
+        filename = "shield_bashing.csv"
+        expected = dict(position="2", printed_label=bash, tooltip_type="Enhancement",
+                        revision=str(row["category_revision"]))
+        anchor, literal = 2, bash
+        exported, printed = [2, 3, 4], [3, 4, 5]
+        amp = "Exceptional" if ml in (15, 16) else "Equipment" if ml in (17, 22) else "Competence"
+        channels = [("Armor Class", "Natural"), ("Healing Amplification", amp),
+                    ("Positive Spell Power", "Equipment")]
+    elif row["type"] in ("Docents", "Cloth armor") and ml in (28, 32, 36):
+        kind = "Docent" if row["type"] == "Docents" else "Robe"
+        name = f"{'Epic' if ml == 28 else 'Legendary'} {kind} of Shadow (level {ml})"
+        slot = "Armor"
+        filename = "fixed_activated_effects.csv"
+        expected = dict(effect="Nightshield clicky", printed="Nightshield", position="0",
+                        uses_per_day="5", copies="1", bonus_type="Bool", slot=slot,
+                        item_revision=str(row["item_revision"]))
+        anchor, literal = 0, "Nightshield — 5 Charges"
+        exported, printed = [0, 1], [1, 2]
+        channels = [("Negative Spell Power", "Equipment"), ("Negative Lore", "Equipment")]
+    elif ml == 27 and row["type"] in ("Heavy armor", "Medium armor"):
+        name = "Epic Death's Rampart" if row["type"] == "Heavy armor" else "Epic Chain of Conviction"
+        slot = "Armor"
+        filename = "fixed_activated_effects.csv"
+        expected = dict(effect="Nightshield clicky", printed="Nightshield", position="0",
+                        uses_per_day="1", copies="1", bonus_type="Bool", slot=slot,
+                        item_revision=str(row["item_revision"]))
+        anchor, literal = 0, "Nightshield — 1 Charges"
+        exported, printed = [0, 1, 4, 5], [1, 2, 5, 6]
+        channels = [("Enhancement Bonus (Armor)", "Enhancement"), ("Spell Save", "Insight"),
+                    ("Will Save", "Insight"), ("Fortitude Save", "Insight")]
+    else:
+        raise ValueError("Unsupported inserted effect coordinates")
+    if (row["name"] != name or row["url"] != "/page/Item:" + name.replace(" ", "_").replace("'", "%27")
+            or row["slot"] != slot or row["positions"] != exported
+            or row["printed_positions"] != printed or len(grants) <= exported[-1]
+            or len(row["lines"]) <= printed[-1] or row["lines"][anchor] != literal
+            or row["lines"].count(literal) != 1
+            or [tuple(grants[i][:2]) for i in exported] != channels):
+        raise ValueError(f"{name}: inserted effect identity, channel or coordinates changed")
+    with SHARD.with_name(filename).open(newline="") as stream:
+        matches = [r for r in csv.DictReader(stream) if r["item_path"] == row["url"]]
+    expected.update(catalog_name=name, category=row["type"], ml=str(ml))
+    if len(matches) != 1 or any(matches[0][k] != v for k, v in expected.items()):
+        raise ValueError(f"{name}: missing or conflicting inserted effect receipt")
+    return printed
+
+
 def ordered_numeric_carrier(item, receipt, row):
     name = item["name"]
-    if not row or row["name"] != name or CATEGORY_ENHANCEMENTS.get(row["type"]) != row["category_revision"]:
+    revisions = {**CATEGORY_ENHANCEMENTS, "Finger items": 650636, "Back items": 206371, "Rune Arms": 622595, "Neck items": 206376, "Wrist items": 206369,
+                 "Orbs": 383631, "Hand items": 206372, "Trinket items": 353097, "Head items": 206374,
+                 "Waist items": 206367, "Feet items": 206368, "Eye items": 206373}
+    if not row or row["name"] != name or revisions.get(row["type"]) != row["category_revision"]:
         raise ValueError(f"{name}: missing numeric category receipt")
+    if row["type"] == "Finger items":
+        no_requirement = (row["url"], row["ml"]) == ("/page/Item:Ring_of_Alertness", 1)
+        if row.get("printed_ml") != ("None" if no_requirement else str(row["ml"])):
+            raise ValueError(f"{name}: missing or changed printed level")
     for field in ("url", "ml", "type", "slot"):
         if field in item and item[field] != row[field]:
             raise ValueError(f"{name}: numeric category identity mismatch")
@@ -275,12 +429,22 @@ def ordered_numeric_carrier(item, receipt, row):
     first = category_enhancement_hosts().get(name)
     offset = int(first is not None)
     output = list(tail)
-    for i in positions:
-        if type(i) is not int or not offset <= i < min(len(lines), len(grants)) or i-offset > len(output):
+    printed = _verify_rune_coordinates(row) if row["type"] == "Rune Arms" else positions
+    if row["type"] != "Rune Arms" and "printed_positions" in row:
+        printed = _verify_inserted_effect_coordinates(row, grants)
+    for i, source in zip(positions, printed, strict=True):
+        if type(i) is not int or not offset <= i < len(grants) or source >= len(lines) or i-offset > len(output):
             raise ValueError(f"{name}: numeric position out of range")
         stat, bonus, value = grants[i]
-        if (lines.count(lines[i]) != 1 or sum(g[0] == stat for g in grants) != 1
-                or any(a.get("name") == stat for a in tail) or not printed_numeric_matches(lines[i], grants[i])):
+        raid_armor_enhancement = (row["type"] in ("Heavy armor", "Medium armor") and "printed_positions" in row
+                                and (source, i) == (1, 0) and lines[source] == "+11 Enhancement Bonus"
+                                and grants[i] == ["Enhancement Bonus (Armor)", "Enhancement", 11])
+        wall_equipment_amp = (row["type"] == "Large shields" and "printed_positions" in row
+                              and (source, i) == (4, 3) and lines[source] == "Equipment Healing Amplification +40"
+                              and grants[i] == ["Healing Amplification", "Equipment", 40])
+        if (lines.count(lines[source]) != 1 or sum(g[0] == stat for g in grants) != 1
+                or any(a.get("name") == stat for a in tail) or not (printed_numeric_matches(lines[source], grants[i])
+                        or raid_armor_enhancement or wall_equipment_amp or _legacy_category_grant(row, source, i, grants[i]))):
             raise ValueError(f"{name}: ambiguous numeric line or typed mismatch at {i}")
         output.insert(i-offset, dict(name=stat, type=bonus, value=fmt(stat, value, bonus)))
     first_token = None

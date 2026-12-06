@@ -364,3 +364,115 @@ Thorn Blade (level 25),/page/Item:Thorn_Blade_(level_25),Scimitars,671063,707099
 Thorn Blade (level 30),/page/Item:Thorn_Blade_(level_30),Scimitars,671063,707100,30,+15 Enhancement Bonus
 "Void, the Endless Cold","/page/Item:Void,_the_Endless_Cold",Long Bows,671066,635734,28,+15 Enhancement Bonus
 Webs of the Drow Penitent,/page/Item:Webs_of_the_Drow_Penitent,Cloth armor,512261,708330,11,+5 Enhancement Bonus
++1 Starter Kama,/page/Item:%2B1_Starter_Kama,Kamas,670928,672436,2,+1 Enhancement Bonus
+Axe of Famine,/page/Item:Axe_of_Famine,Dwarven War Axes,671067,628396,14,+5 Enhancement Bonus
+Buckler of the Demonic Soldier,/page/Item:Buckler_of_the_Demonic_Soldier,Bucklers,326874,628823,13,+5 Enhancement Bonus
+Buckler of the Fallen Age,/page/Item:Buckler_of_the_Fallen_Age,Bucklers,326874,628824,13,+5 Enhancement Bonus
+Buckler of the Golden Age,/page/Item:Buckler_of_the_Golden_Age,Bucklers,326874,678597,13,+5 Enhancement Bonus
+Claws of Phinorae,/page/Item:Claws_of_Phinorae,Dwarven War Axes,671067,683319,10,+5 Enhancement Bonus
+Duergarcraft Buckler,/page/Item:Duergarcraft_Buckler,Bucklers,326874,719252,11,+5 Enhancement Bonus
+Duergarcraft Small Shield,/page/Item:Duergarcraft_Small_Shield,Small shields,326877,719254,11,+5 Enhancement Bonus
+Echo of Heartcleaver,/page/Item:Echo_of_Heartcleaver,Dwarven War Axes,671067,714112,35,+16 Enhancement Bonus
+Epic Buckler of the Demonic Soldier,/page/Item:Epic_Buckler_of_the_Demonic_Soldier,Bucklers,326874,629887,28,+12 Enhancement Bonus
+Epic Shield of the Demonic Soldier,/page/Item:Epic_Shield_of_the_Demonic_Soldier,Small shields,326877,630410,28,+12 Enhancement Bonus
+Epic Weathered Targe,/page/Item:Epic_Weathered_Targe,Small shields,326877,630590,20,+6 Enhancement Bonus
+Kobold Admiral's Tiller,/page/Item:Kobold_Admiral%27s_Tiller,Bucklers,326874,631680,24,+7 Enhancement Bonus
+Legendary Buckler of the Fallen Age,/page/Item:Legendary_Buckler_of_the_Fallen_Age,Bucklers,326874,631900,33,+15 Enhancement Bonus
+Legendary Buckler of the Golden Age,/page/Item:Legendary_Buckler_of_the_Golden_Age,Bucklers,326874,678632,33,+15 Enhancement Bonus
+Legendary Claws of Phinorae,/page/Item:Legendary_Claws_of_Phinorae,Dwarven War Axes,671067,683321,34,+15 Enhancement Bonus
+Legendary Duergarcraft Buckler,/page/Item:Legendary_Duergarcraft_Buckler,Bucklers,326874,719248,35,+16 Enhancement Bonus
+Legendary Duergarcraft Small Shield,/page/Item:Legendary_Duergarcraft_Small_Shield,Small shields,326877,719249,35,+16 Enhancement Bonus
+Legendary Maiming Cleaver,/page/Item:Legendary_Maiming_Cleaver,Falchions,671064,632580,31,+15 Enhancement Bonus
+Legendary Small Shield of the Fallen Age,/page/Item:Legendary_Small_Shield_of_the_Fallen_Age,Small shields,326877,632951,33,+15 Enhancement Bonus
+Legendary Small Shield of the Golden Age,/page/Item:Legendary_Small_Shield_of_the_Golden_Age,Small shields,326877,678634,33,+15 Enhancement Bonus
+Legendary Sunken Blasphemy,/page/Item:Legendary_Sunken_Blasphemy,Kamas,670928,672469,29,+15 Enhancement Bonus
+Legendary Sunken Obscurity,/page/Item:Legendary_Sunken_Obscurity,Kamas,670928,672470,29,+15 Enhancement Bonus
+Legendary Sunken Radiance,/page/Item:Legendary_Sunken_Radiance,Kamas,670928,672471,29,+15 Enhancement Bonus
+Legendary Sunken Virtue,/page/Item:Legendary_Sunken_Virtue,Kamas,670928,672472,29,+15 Enhancement Bonus
+Legendary Weathered Targe,/page/Item:Legendary_Weathered_Targe,Small shields,326877,633177,30,+15 Enhancement Bonus
+Nicked Kama,/page/Item:Nicked_Kama,Kamas,670928,672476,2,+2 Enhancement Bonus
+Nightblade,/page/Item:Nightblade,Falchions,671064,633717,8,+4 Enhancement Bonus
+"Omen, Herald of the Fall","/page/Item:Omen,_Herald_of_the_Fall",Falchions,671064,679489,33,+15 Enhancement Bonus
+Prison Break (level 14),/page/Item:Prison_Break_(level_14),Dwarven War Axes,671067,649594,14,+4 Enhancement Bonus
+Prison Break (level 15),/page/Item:Prison_Break_(level_15),Dwarven War Axes,671067,649586,15,+5 Enhancement Bonus
+Prison Break (level 16),/page/Item:Prison_Break_(level_16),Dwarven War Axes,671067,649588,16,+5 Enhancement Bonus
+Prison Break (level 25),/page/Item:Prison_Break_(level_25),Dwarven War Axes,671067,649591,25,+6 Enhancement Bonus
+Prison Break (level 26),/page/Item:Prison_Break_(level_26),Dwarven War Axes,671067,649597,26,+7 Enhancement Bonus
+Prison Break (level 27),/page/Item:Prison_Break_(level_27),Dwarven War Axes,671067,649592,27,+7 Enhancement Bonus
+Rahl's Wrath,/page/Item:Rahl%27s_Wrath,Kamas,670928,672478,8,+4 Enhancement Bonus
+Shield of the Demonic Soldier,/page/Item:Shield_of_the_Demonic_Soldier,Small shields,326877,634640,13,+5 Enhancement Bonus
+Small Shield of the Fallen Age,/page/Item:Small_Shield_of_the_Fallen_Age,Small shields,326877,634874,13,+5 Enhancement Bonus
+Small Shield of the Golden Age,/page/Item:Small_Shield_of_the_Golden_Age,Small shields,326877,678598,13,+5 Enhancement Bonus
+Sunken Blasphemy,/page/Item:Sunken_Blasphemy,Kamas,670928,672482,15,+5 Enhancement Bonus
+Sunken Obscurity,/page/Item:Sunken_Obscurity,Kamas,670928,672483,15,+5 Enhancement Bonus
+Sunken Radiance,/page/Item:Sunken_Radiance,Kamas,670928,672484,15,+5 Enhancement Bonus
+Sunken Virtue,/page/Item:Sunken_Virtue,Kamas,670928,672485,15,+5 Enhancement Bonus
+Tail of Suulomades,/page/Item:Tail_of_Suulomades,Falchions,671064,635243,29,+15 Enhancement Bonus
+The Falling Darkness,/page/Item:The_Falling_Darkness,Bucklers,326874,635339,27,+8 Enhancement Bonus
+The Iron Tabernacle,/page/Item:The_Iron_Tabernacle,Dwarven War Axes,671067,699181,11,+5 Enhancement Bonus
+The Legendary Iron Tabernacle,/page/Item:The_Legendary_Iron_Tabernacle,Dwarven War Axes,671067,699983,35,+16 Enhancement Bonus
+Vampiric Cleaver,/page/Item:Vampiric_Cleaver,Falchions,671064,635690,12,+5 Enhancement Bonus
+Weathered Targe,/page/Item:Weathered_Targe,Small shields,326877,635789,10,+5 Enhancement Bonus
+Windlasher (level 12),/page/Item:Windlasher_(level_12),Falchions,671064,649867,12,+4 Enhancement Bonus
+Windlasher (level 13),/page/Item:Windlasher_(level_13),Falchions,671064,649866,13,+5 Enhancement Bonus
+Windlasher (level 14),/page/Item:Windlasher_(level_14),Falchions,671064,649870,14,+5 Enhancement Bonus
+Windlasher (level 23),/page/Item:Windlasher_(level_23),Falchions,671064,649877,23,+6 Enhancement Bonus
+Windlasher (level 24),/page/Item:Windlasher_(level_24),Falchions,671064,649879,24,+7 Enhancement Bonus
+Windlasher (level 25),/page/Item:Windlasher_(level_25),Falchions,671064,649883,25,+7 Enhancement Bonus
++1 Starter Greatsword,/page/Item:%2B1_Starter_Greatsword,Great Swords,671062,627666,2,+1 Enhancement Bonus
++1 Starter Rapier,/page/Item:%2B1_Starter_Rapier,Rapiers,670919,672635,2,+1 Enhancement Bonus
++5 Heirloom Spelltouched Dart,/page/Item:%2B5_Heirloom_Spelltouched_Dart,Darts,671069,668202,20,+5 Enhancement Bonus
+"Acrida, the Caustic Arbalest","/page/Item:Acrida,_the_Caustic_Arbalest",Great Crossbows,670931,666239,33,+15 Enhancement Bonus
+Ball o' Yarn,/page/Item:Ball_o%27_Yarn,Darts,671069,668179,4,+2 Enhancement Bonus
+Bloody Bite,/page/Item:Bloody_Bite,Rapiers,670919,672640,15,+3 Enhancement Bonus
+Brussel Sprout Beater,/page/Item:Brussel_Sprout_Beater,Light Hammers,670922,672542,25,+7 Enhancement Bonus
+Chimera's Fang,/page/Item:Chimera%27s_Fang,Bastard Swords,670917,628973,5,+2 Enhancement Bonus
+Divine Artillery,/page/Item:Divine_Artillery,Great Crossbows,670931,666220,13,+5 Enhancement Bonus
+Epic Chimera's Fang,/page/Item:Epic_Chimera%27s_Fang,Bastard Swords,670917,640346,20,+6 Enhancement Bonus
+Epic Divine Artillery,/page/Item:Epic_Divine_Artillery,Great Crossbows,670931,666232,28,+12 Enhancement Bonus
+Epic Leverage,/page/Item:Epic_Leverage,Great Crossbows,670931,700619,26,+7 Enhancement Bonus
+Epic Morningstar of the Heretic,/page/Item:Epic_Morningstar_of_the_Heretic,Morningstars,671055,630242,23,+6 Enhancement Bonus
+Epic Noxious Fang,/page/Item:Epic_Noxious_Fang,Throwing Daggers,670936,713339,20,+9 Enhancement Bonus
+Epic Spinal Tap,/page/Item:Epic_Spinal_Tap,Bastard Swords,670917,700640,26,+7 Enhancement Bonus
+"Fate, the Knower of All","/page/Item:Fate,_the_Knower_of_All",Throwing Daggers,670936,667678,28,+15 Enhancement Bonus
+First Light (level 10),/page/Item:First_Light_(level_10),Light Hammers,670922,672550,10,+4 Enhancement Bonus
+First Light (level 15),/page/Item:First_Light_(level_15),Light Hammers,670922,672551,15,+5 Enhancement Bonus
+First Light (level 20),/page/Item:First_Light_(level_20),Light Hammers,670922,672552,20,+6 Enhancement Bonus
+First Light (level 25),/page/Item:First_Light_(level_25),Light Hammers,670922,672553,25,+7 Enhancement Bonus
+First Light (level 30),/page/Item:First_Light_(level_30),Light Hammers,670922,672554,30,+14 Enhancement Bonus
+First Light (level 5),/page/Item:First_Light_(level_5),Light Hammers,670922,672555,5,+2 Enhancement Bonus
+Forgeblade,/page/Item:Forgeblade,Great Swords,671062,630979,15,+3 Enhancement Bonus
+Lamplighter,/page/Item:Lamplighter,Morningstars,671055,641211,29,+15 Enhancement Bonus
+Legendary Ball o' Yarn,/page/Item:Legendary_Ball_o%27_Yarn,Darts,671069,668225,32,+15 Enhancement Bonus
+Legendary Chimera's Fang,/page/Item:Legendary_Chimera%27s_Fang,Bastard Swords,670917,640319,30,+15 Enhancement Bonus
+Legendary Masthead,/page/Item:Legendary_Masthead,Great Crossbows,670931,666249,31,+15 Enhancement Bonus
+Legendary Savaran's Tooth,/page/Item:Legendary_Savaran%27s_Tooth,Rapiers,670919,683736,34,+15 Enhancement Bonus
+Legendary Splintermast,/page/Item:Legendary_Splintermast,Darts,671069,668219,30,+15 Enhancement Bonus
+Legendary Suncrusher,/page/Item:Legendary_Suncrusher,Morningstars,671055,641213,29,+15 Enhancement Bonus
+Legendary Twisted Missile,/page/Item:Legendary_Twisted_Missile,Darts,671069,668213,29,+15 Enhancement Bonus
+Legendary Warden's Hand Turret,/page/Item:Legendary_Warden%27s_Hand_Turret,Great Crossbows,670931,670766,34,+15 Enhancement Bonus
+Leverage,/page/Item:Leverage,Great Crossbows,670931,700630,7,+3 Enhancement Bonus
+Lynnabel's Bug Killer (level 10),/page/Item:Lynnabel%27s_Bug_Killer_(level_10),Throwing Daggers,670936,667654,10,+4 Enhancement Bonus
+Lynnabel's Bug Killer (level 15),/page/Item:Lynnabel%27s_Bug_Killer_(level_15),Throwing Daggers,670936,667663,15,+5 Enhancement Bonus
+Lynnabel's Bug Killer (level 20),/page/Item:Lynnabel%27s_Bug_Killer_(level_20),Throwing Daggers,670936,667669,20,+6 Enhancement Bonus
+Lynnabel's Bug Killer (level 25),/page/Item:Lynnabel%27s_Bug_Killer_(level_25),Throwing Daggers,670936,667675,25,+7 Enhancement Bonus
+Lynnabel's Bug Killer (level 30),/page/Item:Lynnabel%27s_Bug_Killer_(level_30),Throwing Daggers,670936,667687,30,+14 Enhancement Bonus
+Lynnabel's Bug Killer (level 5),/page/Item:Lynnabel%27s_Bug_Killer_(level_5),Throwing Daggers,670936,667648,5,+2 Enhancement Bonus
+Madness of the Demon Lords,/page/Item:Madness_of_the_Demon_Lords,Great Swords,671062,699487,11,+5 Enhancement Bonus
+Masthead,/page/Item:Masthead,Great Crossbows,670931,666207,7,+3 Enhancement Bonus
+Morningstar of the Heretic,/page/Item:Morningstar_of_the_Heretic,Morningstars,671055,633584,2,+2 Enhancement Bonus
+Savage Sword,/page/Item:Savage_Sword,Bastard Swords,670917,634465,4,+2 Enhancement Bonus
+Savaran's Tooth,/page/Item:Savaran%27s_Tooth,Rapiers,670919,683741,10,+5 Enhancement Bonus
+"Savior, the Breaker of Chains","/page/Item:Savior,_the_Breaker_of_Chains",Light Hammers,670922,672578,28,+15 Enhancement Bonus
+Shrieking Star,/page/Item:Shrieking_Star,Morningstars,671055,634732,8,+4 Enhancement Bonus
+"Skybreaker, Hand of the Stormreaver","/page/Item:Skybreaker,_Hand_of_the_Stormreaver",Great Swords,671062,634856,25,+7 Enhancement Bonus
+Spinal Tap,/page/Item:Spinal_Tap,Bastard Swords,670917,700633,7,+3 Enhancement Bonus
+Suncrusher,/page/Item:Suncrusher,Morningstars,671055,641214,15,+5 Enhancement Bonus
+Tenderizer,/page/Item:Tenderizer,Morningstars,671055,635265,14,+5 Enhancement Bonus
+Terror,/page/Item:Terror,Great Swords,671062,705514,18,+5 Enhancement Bonus
+The Butcher's Mouth,/page/Item:The_Butcher%27s_Mouth,Morningstars,671055,714115,35,+16 Enhancement Bonus
+The Immortal Sun Flask,/page/Item:The_Immortal_Sun_Flask,Darts,671069,713315,30,+15 Enhancement Bonus
+The Wide Open Sky,/page/Item:The_Wide_Open_Sky,Throwing Daggers,670936,667680,29,+15 Enhancement Bonus
+Turbulent Epee,/page/Item:Turbulent_Epee,Rapiers,670919,672709,14,+5 Enhancement Bonus
+Tyrzza's Bane,/page/Item:Tyrzza%27s_Bane,Rapiers,670919,672710,10,+5 Enhancement Bonus
+"Volley, Arbalest of the Damned","/page/Item:Volley,_Arbalest_of_the_Damned",Great Crossbows,670931,666233,28,+15 Enhancement Bonus

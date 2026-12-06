@@ -1645,13 +1645,26 @@ def test_category_first_enhancement_receipts_and_negative_controls():
         "Light armor": 48, "Medium armor": 34, "Heavy armor": 26, "Docents": 34, "Daggers": 31,
         "Short Swords": 22, "Tower shields": 22, "Quarterstaffs": 20, "Long Swords": 19,
         "Mauls": 13, "Large shields": 18, "Clubs": 15, "Cloth armor": 16, "Scimitars": 15,
-        "Long Bows": 7, "Handwraps": 13, "Great Clubs": 12}
-    assert sum(len(r["affixes"]) for r in rows) == 5565
+        "Long Bows": 7, "Handwraps": 13, "Great Clubs": 12, "Dwarven War Axes": 12, "Kamas": 11,
+        "Small shields": 11, "Falchions": 11, "Bucklers": 10,
+        "Great Swords": 5, "Great Crossbows": 9, "Light Hammers": 8, "Throwing Daggers": 9, "Morningstars": 8, "Bastard Swords": 6, "Rapiers": 6, "Darts": 6}
+    assert sum(len(r["affixes"]) for r in rows) == 4936
     bow_names = {name for name, receipt in hosts.items() if receipt["category"] == "Long Bows"}
     copies = Counter(r["name"] for r in owners if r["name"] in bow_names)
     assert copies == {name: 2 for name in bow_names}
     assert "Dampened Greatclub of the Scrag" not in hosts
-    assert all(receipt["category"] != "Dwarven War Axes" for receipt in hosts.values())
+    assert not any(name.startswith("Hunter's Slayer (level ") for name in hosts)
+    assert "Belashyrra's Cleansed Scepter" not in hosts
+    assert all(name not in hosts for name in ("Legendary Madness of the Demon Lords",
+               "Divinity, the Morninglord's Goal", "Sanctity, the Morninglord's Keep"))
+    assert "Great Axes" not in {entry["category"] for entry in hosts.values()}
+    for name in ("Duergarcraft Small Shield", "Duergarcraft Buckler"):
+        item = next(r for r in owners if r["name"] == name)
+        restored = next(HM.resolve_structure([item]))
+        assert restored["slot"] == "Offhand"
+        receipt = json.loads(carriers.SHARD.read_text())["records"][name]
+        with TestCase().assertRaises(ValueError):
+            carriers.category_first_enhancement(dict(item, slot="Weapon"), receipt, hosts[name])
     assert "Legendary Null Blade" not in hosts
     shield = next(r for r in owners if r["name"] == "Adherence")
     restored = next(HM.resolve_structure([shield]))
@@ -1712,7 +1725,7 @@ def test_ordered_numeric_receipts_fail_closed():
     from unittest import TestCase
     from src import wiki_affix_carriers as carriers
     hosts = carriers.ordered_numeric_hosts()
-    assert len(hosts) == 31 and sum(len(row["positions"]) for row in hosts.values()) == 91
+    assert len(hosts) == 242 and sum(len(row["positions"]) for row in hosts.values()) == 608
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     item = next(r for r in raw if r["name"] == "Frozen Plate")
     name = item["name"]
@@ -1735,3 +1748,176 @@ def test_ordered_numeric_receipts_fail_closed():
         next(HM.resolve_structure([{k: v for k, v in item.items() if k != "affix_carrier_source"}]))
     assert hosts["Stinkpelt's Hide"]["positions"] == [1]
     assert hosts["Scales of Demogorgon"]["positions"] == [1, 2]
+
+
+def test_finger_numeric_positions_require_printed_level_unit_and_revision():
+    from unittest import TestCase
+    from src import wiki_affix_carriers as carriers
+    rows = carriers.ordered_numeric_hosts()
+    owned = [row for row in rows.values() if row["type"] == "Finger items"]
+    assert len(owned) == 21 and sum(len(row["positions"]) for row in owned) == 50
+    assert all(name not in rows for name in ("Deathwarden", "Clouded Dreams"))
+    items = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    grants = json.loads(carriers.SHARD.read_text())["records"]
+    for name, changes in (
+        ("Ring of Alertness", {"printed_ml": "???"}),
+        ("Ring of Alertness", {"printed_ml": "1"}),
+        ("Storm Signet", {"printed_ml": "None"}),
+        ("Storm Signet", {"category_revision": 622595}),
+        ("Bound Elemental Ring of Flames", {"lines": ["Fire Lore +22", "Combustion +148"]}),
+    ):
+        with TestCase().assertRaises(ValueError):
+            carriers.ordered_numeric_carrier(items[name], grants[name], dict(rows[name], **changes))
+
+
+def test_back_and_club_numeric_literals_keep_unit_bucket_and_ordinal():
+    from src import wiki_affix_carriers as carriers
+    check = carriers.printed_numeric_matches
+    assert check("Ice Lore +15%", ["Cold Lore", "Equipment", 15])
+    assert not check("Ice Lore +15", ["Cold Lore", "Equipment", 15])
+    assert not check("Void Lore +15%", ["Cold Lore", "Equipment", 15])
+    assert not check("Natural Armor +7", ["Armor Class", "Deflection", 7])
+    rows = carriers.ordered_numeric_hosts()
+    assert "Silver Dragonscale Capelet" not in rows
+    assert "Cloak of the Mimic (level 28)" not in rows
+    assert rows["Capelet of Cuisine"]["positions"] == [0, 1]
+
+
+def test_rune_numeric_coordinates_require_independent_structural_receipts():
+    from unittest import TestCase
+    from unittest.mock import patch
+    from src import wiki_affix_carriers as carriers
+    hosts = carriers.ordered_numeric_hosts()
+    rune = [r for r in hosts.values() if r["type"] == "Rune Arms"]
+    assert len(rune) == 35 and sum(len(r["positions"]) for r in rune) == 95
+    raw = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    assert 1 not in hosts["The Unspeakable Maw"]["positions"]
+    name = "Glass Cannon"
+    row = hosts[name]
+    item = raw[name]
+    receipt = json.loads(carriers.SHARD.read_text())["records"][name]
+    raises = TestCase().assertRaises
+    for index, changed in enumerate((["Maximum Charge Tier", "IV"],
+                                     ["Rune Arm Imbue", "Fire V, Bludgeon V"], "Force Shot")):
+        lines = list(row["lines"])
+        lines[index] = changed
+        with raises(ValueError):
+            carriers.ordered_numeric_carrier(item, receipt, dict(row, lines=lines))
+    for change in ({"category_revision": 0}, {"item_revision": 1}, {"ml": 23}, {"url": "/page/Item:Other"},
+                   {"slot": "Weapon"}, {"type": "Clubs"}, {"positions": [0, 0]}, {"positions": [1]},
+                   {"printed_positions": [2, 3, 4]}):
+        with raises(ValueError):
+            carriers.ordered_numeric_carrier(item, receipt, dict(row, **change))
+    with raises(ValueError):
+        carriers.ordered_numeric_carrier(dict(item, affixes=[{"name": "Intelligence"}]), receipt, row)
+    with patch.object(carriers, "_rune_rows", return_value={}), raises(ValueError):
+        carriers.ordered_numeric_carrier(item, receipt, row)
+
+
+def test_neck_wrist_literal_qualifiers_units_and_held_ranks():
+    from src import wiki_affix_carriers as carriers
+    matches = carriers.printed_numeric_matches
+    assert matches("Quality Fortification +40%", ["Fortification", "Quality", 40])
+    assert not matches("Fortification +40%", ["Fortification", "Quality", 40])
+    assert not matches("Quality Fortification +40", ["Fortification", "Quality", 40])
+    rows = carriers.ordered_numeric_hosts()
+    assert rows["Bracers of the Sun Soul"]["positions"] == [0, 1, 2]
+    assert 1 not in rows["Brightlord, the Sigil of the Flame"]["positions"]
+    assert "Epic Jidz-Tet'ka" not in rows
+
+
+def test_direct_siren_and_st_muray_receipts_preserve_channel_and_rank():
+    from src import wiki_affix_carriers as carriers
+    rows = carriers.ordered_numeric_hosts()
+    for name, rev, value in (("Prototype I: Siren Test", 690547, 52),
+                             ("Legendary Prototype I: Siren Test", 690527, 76)):
+        row = rows[name]
+        assert row["item_revision"] == rev and row["positions"][0] == 0 and row["printed_positions"][0] == 3
+        line = row["lines"][3]
+        assert carriers.printed_numeric_matches(line, ["Sonic Spell Power", "Insight", value])
+        assert not carriers.printed_numeric_matches(line, ["Sonic Spell Power", "Equipment", value])
+    row = rows["St. Mu'Ray's Fire"]
+    assert row["item_revision"] == 699676 and list(zip(row["positions"], row["printed_positions"])) == [(0, 3), (1, 4), (2, 5)]
+    assert not carriers.printed_numeric_matches(row["lines"][5], ["Spell Lore", "Equipment", 18])
+    assert not carriers.printed_numeric_matches("Insightful Spell Lore II", ["Spell Lore", "Insight", 2])
+
+
+def test_orb_and_accessory_literal_positions_and_qualifiers():
+    from src import wiki_affix_carriers as carriers
+    rows = carriers.ordered_numeric_hosts()
+    assert rows["Resplendant Fury"]["positions"] == [1]
+    assert 3 not in rows["Legendary Hat of the Head Chef"]["positions"]
+    assert 1 not in rows["The Two-Headed Platinum Piece"]["positions"]
+    assert not carriers.printed_numeric_matches("+5 Orb Bonus", ["Orb Bonus", "Enhancement", 5])
+    assert not carriers.printed_numeric_matches("Competence Healing Amplification +18",
+                                               ["Healing Amplification", "Equipment", 18])
+    assert not carriers.printed_numeric_matches("Linguistics 15", ["Linguistics", "Untyped", 15])
+
+
+def test_legacy_category_grants_require_exact_identity_spelling_and_coordinates():
+    from src import wiki_affix_carriers as c
+    for name, printed, exported, grant, changed in (
+        ("St. Mu'Ray's Fire", 4, 1, ["Electric Resistance", "Insight", 10],
+         ["Insightful Electric Resistance - 10", "Inherent Electric Resistance - 5"]),
+        ("Bracers of the Sun Soul", 2, 2, ["Parrying", "Insight", 8], ["Parrying VII"]),
+    ):
+        row = c.ordered_numeric_hosts()[name]
+        assert c._legacy_category_grant(row, printed, exported, grant)
+        for key in ("name", "url", "ml", "type", "slot", "item_revision", "category_revision"):
+            assert not c._legacy_category_grant(dict(row, **{key: None}), printed, exported, grant)
+        for line in changed:
+            lines = row["lines"].copy()
+            lines[printed] = line
+            assert not c._legacy_category_grant(dict(row, lines=lines), printed, exported, grant)
+        assert not c._legacy_category_grant(row, printed, exported + 1, grant)
+        assert not c._legacy_category_grant(row, printed - 1, exported, grant)
+        assert not c._legacy_category_grant(row, printed, exported, [grant[0], "Equipment", grant[2]])
+        assert not c._legacy_category_grant(row, printed, exported, [*grant[:2], grant[2] + 1])
+
+
+def test_held_upgrade_tiers_speed_and_shifted_nightshield_grants():
+    from src import wiki_affix_carriers as carriers
+    rows = carriers.ordered_numeric_hosts()
+    for level in (20, 24):
+        assert f"Epic Ornamented Dagger (legacy) (level {level})" not in rows
+    assert rows["Epic Docent of Shadow (level 28)"]["positions"] == [0, 1]
+    assert 2 not in rows["Steel-Toed Steps"]["positions"]
+    assert 0 not in rows["Official Kobold Union Buckle"]["positions"]
+
+
+def test_inserted_effect_coordinates_reject_changed_or_duplicate_evidence():
+    from unittest import TestCase
+    from copy import deepcopy
+    from src import wiki_affix_carriers as c
+    hosts = c.ordered_numeric_hosts()
+    receipts = json.loads(c.SHARD.read_text())["records"]
+    raw = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    for name, anchor, wrong in (
+        ("Wall of Wood (level 17)", 2, "Shield Bashing +20%"),
+        ("Epic Docent of Shadow (level 28)", 0, "Nightshield — 1 Charges"),
+    ):
+        row, receipt = hosts[name], receipts[name]
+        first = row["positions"][0]
+        for field, value in (("url", "/page/Item:Other"), ("slot", "Weapon"),
+                             ("positions", [first, first]), ("printed_positions", row["positions"])):
+            with TestCase().assertRaises(ValueError):
+                c.ordered_numeric_carrier(raw[name], receipt, dict(row, **{field: value}))
+        for lines in (row["lines"] + [row["lines"][anchor]],
+                      row["lines"][:anchor] + [wrong] + row["lines"][anchor + 1:]):
+            with TestCase().assertRaises(ValueError):
+                c.ordered_numeric_carrier(raw[name], receipt, dict(row, lines=lines))
+        changed = deepcopy(receipt)
+        changed["affixes"][first + 1][1] = "Insight"
+        with TestCase().assertRaises(ValueError):
+            c.ordered_numeric_carrier(raw[name], changed, row)
+        with TestCase().assertRaises(ValueError):
+            c.ordered_numeric_carrier(dict(raw[name], affixes=[{"name": receipt["affixes"][first][0]}]), receipt, row)
+    for ml, qualifier in ((15, "Exceptional"), (16, "Exceptional"), (17, "Equipment"),
+                          (22, "Equipment"), (23, "Competence"), (24, "Competence")):
+        name = f"Wall of Wood (level {ml})"
+        row = hosts[name]
+        assert receipts[name]["affixes"][3][1] == qualifier
+        lines = list(row["lines"])
+        lines[4] = lines[4].replace(qualifier, "Insightful")
+        with TestCase().assertRaises(ValueError):
+            c.ordered_numeric_carrier(raw[name], receipts[name], dict(row, lines=lines))
