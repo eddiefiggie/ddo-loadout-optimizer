@@ -1358,17 +1358,30 @@
       "name": "Strange Tidings",
       "url": "/page/Item:Strange_Tidings",
       "ml": 26,
-      "slot": "Ring",
       "type": "Finger items",
+      "slot": "Ring",
       "item_revision": 681159,
       "lines": [
-        "Dexterity +13"
+        "Dexterity +13",
+        "Deception VIII",
+        "Use Magic Device +5",
+        "Diversion +20%"
       ],
       "coordinates": [
         [
           0,
           0,
           0
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
         ]
       ]
     },
@@ -11631,6 +11644,1304 @@
           3,
           3,
           3
+        ]
+      ]
+    },
+    "+5 Heirloom Spelltouched Dart": {
+      "name": "+5 Heirloom Spelltouched Dart",
+      "url": "/page/Item:%2B5_Heirloom_Spelltouched_Dart",
+      "ml": 20,
+      "type": "Darts",
+      "slot": "Weapon",
+      "item_revision": 668202,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Returning",
+        "Flaming"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "category_revision": 671069
+    },
+    "Epic Chimera's Fang": {
+      "name": "Epic Chimera's Fang",
+      "url": "/page/Item:Epic_Chimera%27s_Fang",
+      "ml": 20,
+      "type": "Bastard Swords",
+      "slot": "Weapon",
+      "item_revision": 640346,
+      "lines": [
+        "+6 Enhancement Bonus",
+        "Keen",
+        "Destruction",
+        "Shocking Blast 4"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          2
+        ]
+      ],
+      "category_revision": 670917
+    },
+    "Epic Leverage": {
+      "name": "Epic Leverage",
+      "url": "/page/Item:Epic_Leverage",
+      "ml": 26,
+      "type": "Great Crossbows",
+      "slot": "Weapon",
+      "item_revision": 700619,
+      "lines": [
+        "+7 Enhancement Bonus",
+        "Greater Human Bane",
+        "Heartseeker VI",
+        "Frostbite"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ]
+      ],
+      "category_revision": 670931
+    },
+    "Epic Spectre Deflector (level 20)": {
+      "name": "Epic Spectre Deflector (level 20)",
+      "url": "/page/Item:Epic_Spectre_Deflector_(level_20)",
+      "ml": 20,
+      "type": "Bucklers",
+      "slot": "Offhand",
+      "item_revision": 722696,
+      "lines": [
+        "+6 Enhancement Bonus",
+        "Protection from Evil",
+        "Ghostbane 4",
+        "Ghostly"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ],
+      "shield_bonus": 8
+    },
+    "Epic Spectre Deflector (level 24)": {
+      "name": "Epic Spectre Deflector (level 24)",
+      "url": "/page/Item:Epic_Spectre_Deflector_(level_24)",
+      "ml": 24,
+      "type": "Bucklers",
+      "slot": "Offhand",
+      "item_revision": 722697,
+      "lines": [
+        "+7 Enhancement Bonus",
+        "Protection from Evil",
+        "Ghostbane 5",
+        "Ghostly"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ],
+      "shield_bonus": 9
+    },
+    "Epic Spectre Deflector (level 28)": {
+      "name": "Epic Spectre Deflector (level 28)",
+      "url": "/page/Item:Epic_Spectre_Deflector_(level_28)",
+      "ml": 28,
+      "type": "Bucklers",
+      "slot": "Offhand",
+      "item_revision": 722698,
+      "lines": [
+        "+12 Enhancement Bonus",
+        "Protection from Evil",
+        "Ghostbane 6",
+        "Ghostly"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ],
+      "shield_bonus": 14
+    },
+    "Greatclub of the Scrag": {
+      "name": "Greatclub of the Scrag",
+      "url": "/page/Item:Greatclub_of_the_Scrag",
+      "ml": 7,
+      "type": "Great Clubs",
+      "slot": "Weapon",
+      "item_revision": 713466,
+      "lines": [
+        "+3 Enhancement Bonus",
+        "Anarchic 2",
+        "Chilling 2"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "category_revision": 670925
+    },
+    "Legendary Chimera's Fang": {
+      "name": "Legendary Chimera's Fang",
+      "url": "/page/Item:Legendary_Chimera%27s_Fang",
+      "ml": 30,
+      "type": "Bastard Swords",
+      "slot": "Weapon",
+      "item_revision": 640319,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Keen",
+        "Improved Destruction",
+        "Shocking Blast 6"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          2
+        ]
+      ],
+      "category_revision": 670917
+    },
+    "Legendary Spectre Deflector (level 32)": {
+      "name": "Legendary Spectre Deflector (level 32)",
+      "url": "/page/Item:Legendary_Spectre_Deflector_(level_32)",
+      "ml": 32,
+      "type": "Bucklers",
+      "slot": "Offhand",
+      "item_revision": 722690,
+      "lines": [
+        "+13 Enhancement Bonus",
+        "Protection from Evil +6",
+        "Ghostbane 6",
+        "Ghostly"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          3
+        ],
+        [
+          3,
+          2,
+          4
+        ]
+      ],
+      "shield_bonus": 15
+    },
+    "Legendary Spectre Deflector (level 36)": {
+      "name": "Legendary Spectre Deflector (level 36)",
+      "url": "/page/Item:Legendary_Spectre_Deflector_(level_36)",
+      "ml": 36,
+      "type": "Bucklers",
+      "slot": "Offhand",
+      "item_revision": 722691,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Protection from Evil +7",
+        "Ghostbane 7",
+        "Ghostly"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          3
+        ],
+        [
+          3,
+          2,
+          4
+        ]
+      ],
+      "shield_bonus": 17
+    },
+    "Legendary Warden's Hand Turret": {
+      "name": "Legendary Warden's Hand Turret",
+      "url": "/page/Item:Legendary_Warden%27s_Hand_Turret",
+      "ml": 34,
+      "type": "Great Crossbows",
+      "slot": "Weapon",
+      "item_revision": 670766,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Legendary Paralysis"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "category_revision": 670931
+    },
+    "Leverage": {
+      "name": "Leverage",
+      "url": "/page/Item:Leverage",
+      "ml": 7,
+      "type": "Great Crossbows",
+      "slot": "Weapon",
+      "item_revision": 700630,
+      "lines": [
+        "+3 Enhancement Bonus",
+        "Lesser Human Bane",
+        "Heartseeker I",
+        "Frostbite"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ]
+      ],
+      "category_revision": 670931
+    },
+    "Omen, Herald of the Fall": {
+      "name": "Omen, Herald of the Fall",
+      "url": "/page/Item:Omen,_Herald_of_the_Fall",
+      "ml": 33,
+      "type": "Falchions",
+      "slot": "Weapon",
+      "item_revision": 679489,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Flamescale"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "category_revision": 671064
+    },
+    "Spectre Deflector (level 12)": {
+      "name": "Spectre Deflector (level 12)",
+      "url": "/page/Item:Spectre_Deflector_(level_12)",
+      "ml": 12,
+      "type": "Bucklers",
+      "slot": "Offhand",
+      "item_revision": 722694,
+      "lines": [
+        "+4 Enhancement Bonus",
+        "Protection from Evil",
+        "Ghostbane 3",
+        "Ghostly"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ],
+      "shield_bonus": 5
+    },
+    "Spectre Deflector (level 16)": {
+      "name": "Spectre Deflector (level 16)",
+      "url": "/page/Item:Spectre_Deflector_(level_16)",
+      "ml": 16,
+      "type": "Bucklers",
+      "slot": "Offhand",
+      "item_revision": 722695,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Protection from Evil",
+        "Ghostbane 4",
+        "Ghostly"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ],
+      "shield_bonus": 7
+    },
+    "Spectre Deflector (level 4)": {
+      "name": "Spectre Deflector (level 4)",
+      "url": "/page/Item:Spectre_Deflector_(level_4)",
+      "ml": 4,
+      "type": "Bucklers",
+      "slot": "Offhand",
+      "item_revision": 722692,
+      "lines": [
+        "+2 Enhancement Bonus",
+        "Protection from Evil",
+        "Ghostbane 2"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ],
+      "shield_bonus": 3
+    },
+    "Spectre Deflector (level 8)": {
+      "name": "Spectre Deflector (level 8)",
+      "url": "/page/Item:Spectre_Deflector_(level_8)",
+      "ml": 8,
+      "type": "Bucklers",
+      "slot": "Offhand",
+      "item_revision": 722693,
+      "lines": [
+        "+3 Enhancement Bonus",
+        "Protection from Evil",
+        "Ghostbane 2"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ],
+      "shield_bonus": 4
+    },
+    "Spinal Tap": {
+      "name": "Spinal Tap",
+      "url": "/page/Item:Spinal_Tap",
+      "ml": 7,
+      "type": "Bastard Swords",
+      "slot": "Weapon",
+      "item_revision": 700633,
+      "lines": [
+        "+3 Enhancement Bonus",
+        "Lesser Human Bane",
+        "Hemorrhaging"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "category_revision": 670917
+    },
+    "The Iron Tabernacle": {
+      "name": "The Iron Tabernacle",
+      "url": "/page/Item:The_Iron_Tabernacle",
+      "ml": 11,
+      "type": "Dwarven War Axes",
+      "slot": "Weapon",
+      "item_revision": 699181,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Coruscating 3",
+        "Blazing 7",
+        "Sunburst 45",
+        "Limb Chopper"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ],
+      "category_revision": 671067
+    },
+    "The Legendary Iron Tabernacle": {
+      "name": "The Legendary Iron Tabernacle",
+      "url": "/page/Item:The_Legendary_Iron_Tabernacle",
+      "ml": 35,
+      "type": "Dwarven War Axes",
+      "slot": "Weapon",
+      "item_revision": 699983,
+      "lines": [
+        "+16 Enhancement Bonus",
+        "Coruscating 7",
+        "Blazing 16",
+        "Sunburst 117",
+        "Limb Chopper"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ],
+      "category_revision": 671067
+    },
+    "Volley, Arbalest of the Damned": {
+      "name": "Volley, Arbalest of the Damned",
+      "url": "/page/Item:Volley,_Arbalest_of_the_Damned",
+      "ml": 28,
+      "type": "Great Crossbows",
+      "slot": "Weapon",
+      "item_revision": 666233,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Identity Crisis"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "category_revision": 670931
+    },
+    "Windlasher (level 23)": {
+      "name": "Windlasher (level 23)",
+      "url": "/page/Item:Windlasher_(level_23)",
+      "ml": 23,
+      "type": "Falchions",
+      "slot": "Weapon",
+      "item_revision": 649877,
+      "lines": [
+        "+6 Enhancement Bonus",
+        "Shrieking 2",
+        "Cacophony"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "category_revision": 671064
+    },
+    "Windlasher (level 24)": {
+      "name": "Windlasher (level 24)",
+      "url": "/page/Item:Windlasher_(level_24)",
+      "ml": 24,
+      "type": "Falchions",
+      "slot": "Weapon",
+      "item_revision": 649879,
+      "lines": [
+        "+7 Enhancement Bonus",
+        "Shrieking 2",
+        "Cacophony"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "category_revision": 671064
+    },
+    "Ball o' Yarn": {
+      "name": "Ball o' Yarn",
+      "url": "/page/Item:Ball_o%27_Yarn",
+      "ml": 4,
+      "type": "Darts",
+      "slot": "Weapon",
+      "item_revision": 668179,
+      "category_revision": 671069,
+      "lines": [
+        "+2 Enhancement Bonus",
+        "Slowburst",
+        "Entangling Yarn",
+        "Impactful 2",
+        "Bludgeoning 2",
+        "Returning"
+      ],
+      "coordinates": [
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          4,
+          2,
+          3
+        ],
+        [
+          5,
+          3,
+          4
+        ]
+      ]
+    },
+    "Legendary Ball o' Yarn": {
+      "name": "Legendary Ball o' Yarn",
+      "url": "/page/Item:Legendary_Ball_o%27_Yarn",
+      "ml": 32,
+      "type": "Darts",
+      "slot": "Weapon",
+      "item_revision": 668225,
+      "category_revision": 671069,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Legendary Slowburst",
+        "Legendary Entangling Yarn",
+        "Impactful 6",
+        "Bludgeoning 6",
+        "Returning"
+      ],
+      "coordinates": [
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          4,
+          2,
+          3
+        ],
+        [
+          5,
+          3,
+          4
+        ]
+      ]
+    },
+    "Legendary Maiming Cleaver": {
+      "name": "Legendary Maiming Cleaver",
+      "url": "/page/Item:Legendary_Maiming_Cleaver",
+      "ml": 31,
+      "type": "Falchions",
+      "slot": "Weapon",
+      "item_revision": 632580,
+      "category_revision": 671064,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Bleeding 6",
+        "Humanoid Bane 6",
+        "Feeding 30"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          2
+        ]
+      ]
+    },
+    "Legendary Masthead": {
+      "name": "Legendary Masthead",
+      "url": "/page/Item:Legendary_Masthead",
+      "ml": 31,
+      "type": "Great Crossbows",
+      "slot": "Weapon",
+      "item_revision": 666249,
+      "category_revision": 670931,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Legendary Cursespewing",
+        "Aligned",
+        "Ghost Touch"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ]
+    },
+    "Legendary Splintermast": {
+      "name": "Legendary Splintermast",
+      "url": "/page/Item:Legendary_Splintermast",
+      "ml": 30,
+      "type": "Darts",
+      "slot": "Weapon",
+      "item_revision": 668219,
+      "category_revision": 671069,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Bleeding 6",
+        "Tidal 6",
+        "Crushing Tsunami",
+        "Ghostbane 6",
+        "Concentrated Corrosive Salt",
+        "Returning"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          4,
+          2,
+          3
+        ],
+        [
+          5,
+          3,
+          4
+        ],
+        [
+          6,
+          4,
+          5
+        ]
+      ]
+    },
+    "Masthead": {
+      "name": "Masthead",
+      "url": "/page/Item:Masthead",
+      "ml": 7,
+      "type": "Great Crossbows",
+      "slot": "Weapon",
+      "item_revision": 666207,
+      "category_revision": 670931,
+      "lines": [
+        "+3 Enhancement Bonus",
+        "Cursespewing",
+        "Aligned",
+        "Ghost Touch"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ]
+    },
+    "Tail of Suulomades": {
+      "name": "Tail of Suulomades",
+      "url": "/page/Item:Tail_of_Suulomades",
+      "ml": 29,
+      "type": "Falchions",
+      "slot": "Weapon",
+      "item_revision": 635243,
+      "category_revision": 671064,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Harnessed Lightning",
+        "Keen"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "The Immortal Sun Flask": {
+      "name": "The Immortal Sun Flask",
+      "url": "/page/Item:The_Immortal_Sun_Flask",
+      "ml": 30,
+      "type": "Darts",
+      "slot": "Weapon",
+      "item_revision": 713315,
+      "category_revision": 671069,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Brilliance of the Shattered Sun",
+        "Ghostbane 6",
+        "Flaming Blast 6",
+        "Good Blast 6",
+        "Returning"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ]
+    },
+    "Vampiric Cleaver": {
+      "name": "Vampiric Cleaver",
+      "url": "/page/Item:Vampiric_Cleaver",
+      "ml": 12,
+      "type": "Falchions",
+      "slot": "Weapon",
+      "item_revision": 635690,
+      "category_revision": 671064,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Bleeding 3",
+        "Humanoid Bane 3",
+        "Bodyfeeder"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          2
+        ]
+      ]
+    },
+    "Drysvayla's Axe": {
+      "name": "Drysvayla's Axe",
+      "url": "/page/Item:Drysvayla%27s_Axe",
+      "ml": 10,
+      "type": "Great Axes",
+      "slot": "Weapon",
+      "item_revision": 683312,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Poisonous 3",
+        "Toxic 7",
+        "Limb Chopper"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ]
+      ]
+    },
+    "Duskbone Ring": {
+      "name": "Duskbone Ring",
+      "url": "/page/Item:Duskbone_Ring",
+      "ml": 5,
+      "type": "Finger items",
+      "slot": "Ring",
+      "item_revision": 629682,
+      "lines": [
+        "Vertigo +4",
+        "Ethereal",
+        "Profane Lifeforce +12"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          1
+        ]
+      ]
+    },
+    "Ember Great Axe": {
+      "name": "Ember Great Axe",
+      "url": "/page/Item:Ember_Great_Axe",
+      "ml": 1,
+      "type": "Great Axes",
+      "slot": "Weapon",
+      "item_revision": 629765,
+      "lines": [
+        "Masterwork",
+        "Fire Touch"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "Epic Buckler of the Demonic Soldier": {
+      "name": "Epic Buckler of the Demonic Soldier",
+      "url": "/page/Item:Epic_Buckler_of_the_Demonic_Soldier",
+      "ml": 28,
+      "type": "Bucklers",
+      "slot": "Offhand",
+      "item_revision": 629887,
+      "lines": [
+        "+12 Enhancement Bonus",
+        "Dazing VII",
+        "Impact",
+        "Quality Magical Sheltering +2"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ],
+      "category_revision": 326874,
+      "shield_bonus": 17
+    },
+    "Epic Greatclub of the Scrag": {
+      "name": "Epic Greatclub of the Scrag",
+      "url": "/page/Item:Epic_Greatclub_of_the_Scrag",
+      "ml": 20,
+      "type": "Great Clubs",
+      "slot": "Weapon",
+      "item_revision": 640436,
+      "lines": [
+        "+6 Enhancement Bonus",
+        "Greater Regeneration",
+        "Anarchic Burst 4",
+        "Icy Blast 4",
+        "Impact"
+      ],
+      "coordinates": [
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          4,
+          2,
+          3
+        ]
+      ],
+      "category_revision": 670925
+    },
+    "Epic Ring of the Mire": {
+      "name": "Epic Ring of the Mire",
+      "url": "/page/Item:Epic_Ring_of_the_Mire",
+      "ml": 20,
+      "type": "Finger items",
+      "slot": "Ring",
+      "item_revision": 630337,
+      "lines": [
+        "Spearblock X",
+        "Resistance +8",
+        "Feather Falling"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "Epic Unkor's Cleaver": {
+      "name": "Epic Unkor's Cleaver",
+      "url": "/page/Item:Epic_Unkor%27s_Cleaver",
+      "ml": 20,
+      "type": "Battle Axes",
+      "slot": "Weapon",
+      "item_revision": 645951,
+      "lines": [
+        "+6 Enhancement Bonus",
+        "Keen"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "Illusionist's Garb": {
+      "name": "Illusionist's Garb",
+      "url": "/page/Item:Illusionist%27s_Garb",
+      "ml": 4,
+      "type": "Cloth armor",
+      "slot": "Armor",
+      "item_revision": 708627,
+      "lines": [
+        "+3 Enhancement Bonus",
+        "Hypnotic Pattern — 5 Charges",
+        "Intelligence +3",
+        "Will Save +4"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ],
+      "category_revision": 512261
+    },
+    "Legendary Drysvayla's Axe": {
+      "name": "Legendary Drysvayla's Axe",
+      "url": "/page/Item:Legendary_Drysvayla%27s_Axe",
+      "ml": 34,
+      "type": "Great Axes",
+      "slot": "Weapon",
+      "item_revision": 683313,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Poisonous 7",
+        "Toxic 16",
+        "Limb Chopper"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ]
+      ]
+    },
+    "Legendary Duskbone Ring": {
+      "name": "Legendary Duskbone Ring",
+      "url": "/page/Item:Legendary_Duskbone_Ring",
+      "ml": 29,
+      "type": "Finger items",
+      "slot": "Ring",
+      "item_revision": 632143,
+      "lines": [
+        "Vertigo +15",
+        "Ghostly",
+        "Profane Lifeforce +44"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          1
+        ]
+      ]
+    },
+    "Legendary Unkor's Cleaver": {
+      "name": "Legendary Unkor's Cleaver",
+      "url": "/page/Item:Legendary_Unkor%27s_Cleaver",
+      "ml": 30,
+      "type": "Battle Axes",
+      "slot": "Weapon",
+      "item_revision": 645952,
+      "lines": [
+        "Jerky — 3 Charges",
+        "+15 Enhancement Bonus",
+        "Keen"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "Legendary Vulkoorim Dervish Robe": {
+      "name": "Legendary Vulkoorim Dervish Robe",
+      "url": "/page/Item:Legendary_Vulkoorim_Dervish_Robe",
+      "ml": 30,
+      "type": "Cloth armor",
+      "slot": "Armor",
+      "item_revision": 633155,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Fortification +146%",
+        "Exceptional Universal Spell Power +15"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "category_revision": 512261
+    },
+    "Ring of the Mire": {
+      "name": "Ring of the Mire",
+      "url": "/page/Item:Ring_of_the_Mire",
+      "ml": 7,
+      "type": "Finger items",
+      "slot": "Ring",
+      "item_revision": 634298,
+      "lines": [
+        "Spearblock III",
+        "Feather Falling",
+        "Fortitude Save +5"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "Untold, Crack in the Sky": {
+      "name": "Untold, Crack in the Sky",
+      "url": "/page/Item:Untold,_Crack_in_the_Sky",
+      "ml": 29,
+      "type": "Battle Axes",
+      "slot": "Weapon",
+      "item_revision": 635677,
+      "lines": [
+        "+15 Enhancement Bonus"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
         ]
       ]
     }

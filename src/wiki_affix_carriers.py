@@ -262,7 +262,7 @@ def category_first_enhancement(item, receipt, row):
             689822: ("Spell Focus Mastery", "Insight", 2),
             694882: ("Spell Focus Mastery", "Quality", 2),
             628772: ("Angelic Grace", "Bool", 1), 687029: ("Angelic Grace", "Bool", 1),
-            647833: ("Angelic Grace", "Bool", 1),
+            647833: ("Angelic Grace", "Bool", 1), 633848: ("Angelic Grace", "Bool", 1),
         }
         revision = receipt["revid"]
         if revision in individual:
@@ -1198,6 +1198,30 @@ def _dazing_rank_receipt():
 # Direct item tooltips establish the rank of each hit or critical-hit proc.
 # The legacy Bool grant records its presence. Rank and trigger stay in the receipt.
 _SERIES_WEAPON_LINES = {
+    668179: ('Darts', 4, 'Slowburst', 'Entangling Yarn', 'Impactful 2', 'Bludgeoning 2', 'Returning'),
+    668225: ('Darts', 32, 'Legendary Slowburst', 'Legendary Entangling Yarn', 'Impactful 6', 'Bludgeoning 6', 'Returning'),
+    713315: ('Darts', 30, 'Brilliance of the Shattered Sun', 'Ghostbane 6', 'Flaming Blast 6', 'Good Blast 6', 'Returning'),
+    666207: ('Great Crossbows', 7, 'Cursespewing', 'Aligned', 'Ghost Touch'),
+    666249: ('Great Crossbows', 31, 'Legendary Cursespewing', 'Aligned', 'Ghost Touch'),
+    635243: ('Falchions', 29, 'Harnessed Lightning', 'Keen'),
+    640436: ('Great Clubs', 20, 'Greater Regeneration', 'Anarchic Burst 4', 'Icy Blast 4', 'Impact'),
+    635690: ('Falchions', 12, 'Bleeding 3', 'Humanoid Bane 3', 'Bodyfeeder'),
+    632580: ('Falchions', 31, 'Bleeding 6', 'Humanoid Bane 6', 'Feeding 30'),
+    668219: ('Darts', 30, 'Bleeding 6', 'Tidal 6', 'Crushing Tsunami', 'Ghostbane 6', 'Concentrated Corrosive Salt', 'Returning'),
+    668202: ('Darts', 20, 'Returning', 'Flaming'),
+    700633: ('Bastard Swords', 7, 'Lesser Human Bane', 'Hemorrhaging'),
+    700619: ('Great Crossbows', 26, 'Greater Human Bane', 'Heartseeker VI', 'Frostbite'),
+    700630: ('Great Crossbows', 7, 'Lesser Human Bane', 'Heartseeker I', 'Frostbite'),
+    670766: ('Great Crossbows', 34, 'Legendary Paralysis'),
+    666233: ('Great Crossbows', 28, 'Identity Crisis'),
+    679489: ('Falchions', 33, 'Flamescale'),
+    649877: ('Falchions', 23, 'Shrieking 2', 'Cacophony'),
+    649879: ('Falchions', 24, 'Shrieking 2', 'Cacophony'),
+    699181: ('Dwarven War Axes', 11, 'Coruscating 3', 'Blazing 7', 'Sunburst 45', 'Limb Chopper'),
+    699983: ('Dwarven War Axes', 35, 'Coruscating 7', 'Blazing 16', 'Sunburst 117', 'Limb Chopper'),
+    713466: ('Great Clubs', 7, 'Anarchic 2', 'Chilling 2'),
+    640346: ('Bastard Swords', 20, 'Keen', 'Destruction', 'Shocking Blast 4'),
+    640319: ('Bastard Swords', 30, 'Keen', 'Improved Destruction', 'Shocking Blast 6'),
     672555: ('Light Hammers', 5, 'Negative Energy Absorption +16%', 'Negative Resistance +14', 'Blazing 5', 'Coruscating 2'),
     672550: ('Light Hammers', 10, 'Negative Energy Absorption +20%', 'Negative Resistance +21', 'Blazing 7', 'Coruscating 3'),
     672551: ('Light Hammers', 15, 'Negative Energy Absorption +24%', 'Negative Resistance +29', 'Blazing 9', 'Coruscating 4'),
@@ -1222,14 +1246,34 @@ _SERIES_WEAPON_LINES = {
 }
 
 
+# Shield Bonus comes from the infobox and precedes the first enchantment in the export.
+# Each tuple binds the minimum level, shield AC, enhancement and Ghostbane rank.
+_SPECTRE_BUCKLERS = {
+    722692: (4, 3, 2, 2), 722693: (8, 4, 3, 2), 722694: (12, 5, 4, 3),
+    722695: (16, 7, 5, 4), 722696: (20, 8, 6, 4), 722697: (24, 9, 7, 5),
+    722698: (28, 14, 12, 6), 722690: (32, 15, 13, 6), 722691: (36, 17, 15, 7),
+}
+
+
+_INDIVIDUAL_WEAPON_PREFIXES = {
+    683312: ("Great Axes", 10, "+5 Enhancement Bonus", "Poisonous 3", "Toxic 7", "Limb Chopper"),
+    683313: ("Great Axes", 34, "+15 Enhancement Bonus", "Poisonous 7", "Toxic 16", "Limb Chopper"),
+    629765: ("Great Axes", 1, "Masterwork", "Fire Touch"),
+    645951: ("Battle Axes", 20, "+6 Enhancement Bonus", "Keen"),
+    645952: ("Battle Axes", 30, "Jerky — 3 Charges", "+15 Enhancement Bonus", "Keen"),
+    635677: ("Battle Axes", 29, "+15 Enhancement Bonus"),
+}
+
+
 def passive_item_carrier(item, receipt, row):
     name = item["name"]
     first_implement = _FIRST_IMPLEMENT.get(row["item_revision"]) if row else None
     implement_domain = first_implement and (row["type"], row["slot"]) == (
         first_implement[0], "Offhand" if first_implement[0] == "Orbs" else "Weapon")
     series = _SERIES_WEAPON_LINES.get(row["item_revision"]) if row else None
+    direct_weapon = _INDIVIDUAL_WEAPON_PREFIXES.get(row["item_revision"]) if row else None
     if (not row or row["name"] != name or receipt.get("revid") != row["item_revision"] or receipt.get("unread")
-            or not series and not implement_domain and (row["type"], row["slot"]) not in (("Long Bows", "Weapon"), ("Hand items", "Gloves"), ("Orbs", "Offhand"), ("Neck items", "Necklace"), ("Head items", "Helm"), ("Trinket items", "Trinket"), ("Feet items", "Boots"), ("Finger items", "Ring"), ("Quarterstaffs", "Weapon"), ("Eye items", "Goggles"), ("Docents", "Armor"), ("Cloth armor", "Armor"), ("Clubs", "Weapon"), ("Kamas", "Weapon"), ("Rune Arms", "Offhand"), ("Waist items", "Belt"), ("Wrist items", "Bracers"), ("Back items", "Cloak"), ("Light armor", "Armor"), ("Medium armor", "Armor"), ("Heavy armor", "Armor"), ("Small shields", "Offhand"), ("Large shields", "Offhand"), ("Tower shields", "Offhand"), ("Bucklers", "Offhand"), ("Daggers", "Weapon"), ("Mauls", "Weapon"), ("Long Swords", "Weapon"))
+            or not direct_weapon and not series and not implement_domain and (row["type"], row["slot"]) not in (("Long Bows", "Weapon"), ("Hand items", "Gloves"), ("Orbs", "Offhand"), ("Neck items", "Necklace"), ("Head items", "Helm"), ("Trinket items", "Trinket"), ("Feet items", "Boots"), ("Finger items", "Ring"), ("Quarterstaffs", "Weapon"), ("Eye items", "Goggles"), ("Docents", "Armor"), ("Cloth armor", "Armor"), ("Clubs", "Weapon"), ("Kamas", "Weapon"), ("Rune Arms", "Offhand"), ("Waist items", "Belt"), ("Wrist items", "Bracers"), ("Back items", "Cloak"), ("Light armor", "Armor"), ("Medium armor", "Armor"), ("Heavy armor", "Armor"), ("Small shields", "Offhand"), ("Large shields", "Offhand"), ("Tower shields", "Offhand"), ("Bucklers", "Offhand"), ("Daggers", "Weapon"), ("Mauls", "Weapon"), ("Long Swords", "Weapon"))
             or any(key in item and row[key] != item[key] for key in ("ml", "url", "type", "slot"))):
         raise ValueError(f"{name}: passive item receipt or identity changed")
     tail = item["affixes"]
@@ -1246,12 +1290,50 @@ def passive_item_carrier(item, receipt, row):
                 or row["lines"][1:] != labels or name not in category_enhancement_hosts()):
             raise ValueError(f"{name}: changed item series, level, rank or order")
         for label in labels:
-            if label.startswith("Negative Energy Absorption +"):
+            if label in ("Slowburst", "Legendary Slowburst", "Brilliance of the Shattered Sun",
+                         "Cursespewing", "Legendary Cursespewing", "Harnessed Lightning",
+                         "Greater Regeneration", "Crushing Tsunami"):
+                retained[label] = (label, "Bool", 1)
+            elif label in ("Sunburst 45", "Sunburst 117"):
+                retained[label] = ("Sunburst", None, label.split()[1])
+            elif label.startswith("Negative Energy Absorption +"):
                 retained[label] = ("Negative Energy Absorption", "Enhancement", label.split("+")[1][:-1])
+            elif label in ("Heartseeker I", "Heartseeker VI"):
+                ranked[label] = ["Heartseeker", "Bool", 1]
             elif label.startswith("Negative Resistance +"):
                 ranked[label] = ["Negative Resistance", "Enhancement", int(label.split("+")[1])]
             else:
                 ranked[label] = [re.sub(r" [0-9]+$", "", label), "Bool", 1]
+    if direct_weapon:
+        domain, level, *lines = direct_weapon
+        if ((row["type"], row["slot"], row["ml"]) != (domain, "Weapon", level)
+                or row["lines"] != lines):
+            raise ValueError(f"{name}: changed individual weapon prefix")
+        if revision in (683312, 683313):
+            individual_first_grant(item, receipt)
+        for line in lines:
+            if line.endswith(" Enhancement Bonus"):
+                ranked[line] = ["Enhancement Bonus (Weapon)", "Enhancement", int(line.split()[0])]
+            elif line == "Jerky — 3 Charges":
+                retained[line] = ("Jerky clicky", "Bool", 1)
+            else:
+                ranked[line] = [re.sub(r" [0-9]+$", "", line), "Bool", 1]
+    if revision in (629682, 632143):
+        line = "Ethereal" if revision == 629682 else "Ghostly"
+        ranked[line] = [line, "Bool", 1]
+    if revision in (630337, 634298):
+        rank, value = ("X", "10") if revision == 630337 else ("III", "3")
+        retained[f"Spearblock {rank}"] = ("Spearblock", "Untyped", value)
+        ranked["Feather Falling"] = ["Feather Falling", "Bool", 1]
+    if revision == 708627:
+        retained["Hypnotic Pattern — 5 Charges"] = ("Hypnotic Pattern clicky", "Bool", 1)
+    if revision == 629887:
+        retained["Dazing VII"] = ("Dazing", "Enhancement", "12")
+    if revision == 633155:
+        ranked["Exceptional Universal Spell Power +15"] = ["Universal Spell Power", "Exceptional", 15]
+    if revision == 681159:
+        retained["Deception VIII"] = ("Deception", None, "8")
+        ranked["Diversion +20%"] = ["Diversion", "Enhancement", 20]
     forest_fortification = {
         653714: (3, 10), 653715: (3, 10), 653716: (4, 25),
         708481: (3, 10), 708482: (3, 10), 708484: (4, 25),
@@ -1415,7 +1497,34 @@ def passive_item_carrier(item, receipt, row):
     category_token = None
     shield = row["type"] in ("Small shields", "Large shields", "Tower shields", "Bucklers")
     category_weapon = category_row and row["type"] in ("Quarterstaffs", "Daggers", "Mauls", "Long Swords", "Clubs")
-    if shield:
+    spectre = _SPECTRE_BUCKLERS.get(revision)
+    if spectre:
+        level, armor, enhancement, rank = spectre
+        prefix = "Legendary " if level >= 32 else "Epic " if level >= 20 else ""
+        title = f"{prefix}Spectre Deflector (level {level})"
+        protection = {32: 6, 36: 7}.get(level)
+        protection_line = f"Protection from Evil +{protection}" if protection else "Protection from Evil"
+        lines = [f"+{enhancement} Enhancement Bonus", protection_line, f"Ghostbane {rank}"]
+        if level >= 12:
+            lines.append("Ghostly")
+        if (name != title or row["url"] != "/page/Item:" + title.replace(" ", "_")
+                or (row["ml"], row["type"], row["slot"]) != (level, "Bucklers", "Offhand")
+                or row.get("shield_bonus") != armor or row["lines"] != lines
+                or any(a["name"] == "Armor Class" for a in tail)):
+            raise ValueError(f"{name}: changed Spectre Deflector shield or enchantments")
+        output.append(dict(name="Armor Class", type="Shield", value=str(armor)))
+        ranked[lines[0]] = ["Enhancement Bonus (Armor)", "Enhancement", enhancement]
+        ranked[lines[2]] = ["Ghostbane", "Bool", 1]
+        if protection:
+            retained[protection_line] = ("Protection from Evil", "Deflection", str(protection))
+        else:
+            with SHARD.with_name("fixed_armor_shield_labels.csv").open(newline="") as stream:
+                owners = [r for r in csv.DictReader(stream) if r["item_path"] == row["url"] and r["printed"] == protection_line]
+            if (len(owners) != 1 or owners[0]["item_revision"] != str(revision)
+                    or (owners[0]["effect"], owners[0]["bonus_type"], owners[0]["position"], owners[0]["copies"])
+                    != (protection_line, "Bool", "2", "1") or any(a["name"] == protection_line for a in tail)):
+                raise ValueError(f"{name}: changed Protection from Evil ownership")
+    elif shield:
         with SHARD.with_name("shield_bonuses.csv").open(newline="") as stream:
             bonuses = [r for r in csv.DictReader(stream) if r["item_path"] == row["url"]]
         if (not category_row or len(bonuses) != 1 or bonuses[0]["shield_type"] != row["type"]
@@ -1579,6 +1688,8 @@ def passive_item_carrier(item, receipt, row):
     for printed, line in enumerate(row["lines"]):
         if row["lines"].count(line) != 1:
             raise ValueError(f"{name}: duplicate passive item line")
+        if spectre and printed == 1 and not protection:
+            continue
         if category_row and printed == 0:
             continue
         if nightshield_armor and printed == 0:
@@ -1614,6 +1725,11 @@ def passive_item_carrier(item, receipt, row):
                 raise ValueError(f"{name}: changed independent Vampirism occurrence")
             continue
         fixed = _PASSIVE_FIXED.get(line)
+        if revision in (629682, 632143) and printed == 0:
+            amount = "4" if revision == 629682 else "15"
+            if line != "Vertigo +" + amount:
+                raise ValueError(f"{name}: changed Vertigo occurrence")
+            fixed = ("fixed_sensory_defense", 396078, "Vertigo", amount, "Enhancement")
         if (row["item_revision"], line) in ((679864, "Paralyzing"), (679865, "Improved Paralyzing")):
             fixed = ("fixed_category_procs", 671052, line, line, "Bool")
         if (row["item_revision"], line) == (640376, "Demonic Might"):
@@ -1627,6 +1743,19 @@ def passive_item_carrier(item, receipt, row):
             }.get((row["item_revision"], line))
             if bow_fixed:
                 fixed = (bow_fixed, 671066, line, line, "Bool")
+        if revision in (668179, 668225) and printed == 2:
+            fixed = ("fixed_named_effect_families", 671069, line, line, "Bool")
+        if revision == 640436 and line == "Anarchic Burst 4":
+            fixed = ("fixed_category_procs", 670925, "Anarchic Burst", "Anarchic Burst 4", "Bool")
+        if revision in (668219, 632580, 635690) and printed == 1:
+            with SHARD.with_name("ranked_bleeding.csv").open(newline="") as stream:
+                owners = [r for r in csv.DictReader(stream) if r["item_path"] == row["url"]]
+            if (len(owners) != 1 or owners[0]["item_revision"] != str(revision)
+                    or owners[0]["position"] != "1" or owners[0]["effect"] != "Bleeding"
+                    or owners[0]["revision"] != "723746" or owners[0]["copies"] != "1"
+                    or line != "Bleeding " + owners[0]["printed"] or any(a["name"] == "Bleeding" for a in tail)):
+                raise ValueError(f"{name}: changed Bleeding occurrence")
+            continue
         if (dream or row["item_revision"] in (678601, 678635)) and line == "Nullmagic Guard":
             fixed = ("fixed_guard_immunities", row["item_revision"], line, line, "Bool")
         if (name, row["item_revision"], line) == ("Lightning Coil", 722368, "Lightning Lore +21%"):
@@ -1671,12 +1800,12 @@ def passive_item_carrier(item, receipt, row):
             continue
         if shield and line == "Superior Stability":
             fixed = ("fixed_armor_shield_labels", row["category_revision"], line, line, "Bool")
-        if revision == 671208 and printed == 3:
+        if (revision == 671208 and printed == 3) or (revision in (640346, 640319) and printed == 2):
             with SHARD.with_name("fixed_destruction.csv").open(newline="") as stream:
                 anchors = [r for r in csv.DictReader(stream) if r["item_path"] == row["url"]]
             fields = ("category", "ml", "effect", "catalog_name", "position", "copies")
-            if (line != "Improved Destruction" or len(anchors) != 1
-                    or [anchors[0][k] for k in fields] != ["Daggers", "28", line, name, "3", "1"]
+            if (line != ("Destruction" if revision == 640346 else "Improved Destruction") or len(anchors) != 1
+                    or [anchors[0][k] for k in fields] != [row["type"].replace(" ", "_"), str(row["ml"]), line, name, str(printed), "1"]
                     or any(a["name"] == line for a in tail)):
                 raise ValueError(f"{name}: changed Improved Destruction position")
             continue

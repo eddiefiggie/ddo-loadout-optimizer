@@ -1648,7 +1648,7 @@ def test_category_first_enhancement_receipts_and_negative_controls():
         "Long Bows": 7, "Handwraps": 13, "Great Clubs": 12, "Dwarven War Axes": 12, "Kamas": 11,
         "Small shields": 11, "Falchions": 11, "Bucklers": 10,
         "Great Swords": 5, "Great Crossbows": 9, "Light Hammers": 8, "Throwing Daggers": 9, "Morningstars": 8, "Bastard Swords": 6, "Rapiers": 6, "Darts": 6}
-    assert sum(len(r["affixes"]) for r in rows) == 3496
+    assert sum(len(r["affixes"]) for r in rows) == 3377
     bow_names = {name for name, receipt in hosts.items() if receipt["category"] == "Long Bows"}
     copies = Counter(r["name"] for r in owners if r["name"] in bow_names)
     assert copies == {name: 2 for name in bow_names}
@@ -1929,7 +1929,8 @@ def test_individual_first_enhancements_pin_conditions_revision_damage_and_identi
     from src import wiki_affix_carriers as c
     receipts = json.loads(c.SHARD.read_text())["records"]
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
-    owners = [r for r in raw if r.get("affix_carrier_source", "").startswith("partial:item:first:")]
+    owners = [r for r in raw if r["name"] in c.ITEM_FIRST_GRANTS]
+    assert all(r["affix_carrier_source"].startswith(("partial:item:first:", "partial:item:passive:")) for r in owners)
     assert len(owners) == len(c.ITEM_FIRST_GRANTS) == 8
     for row in owners:
         name = row["name"]
@@ -2092,8 +2093,8 @@ def test_passive_item_coordinates_reject_source_drift_and_double_ownership():
     owners = [r for r in items if r.get("affix_carrier_source", "").startswith(("partial:item:passive:", "partial:category:item:passive:"))]
     bow_counts = Counter(r["name"] for r in owners if rows[r["name"]]["type"] == "Long Bows")
     assert len(bow_counts) == 9 and set(bow_counts.values()) == {2}
-    assert len(owners) == 399 and len(rows) == 390
-    assert sum(len(row["coordinates"]) for row in rows.values()) == 959
+    assert len(owners) == 445 and len(rows) == 436
+    assert sum(len(row["coordinates"]) for row in rows.values()) == 1069
     for item in owners:
         n = item["name"]
         row = rows[n]
@@ -2112,6 +2113,13 @@ def test_passive_item_coordinates_reject_source_drift_and_double_ownership():
             if field in row:
                 with TestCase().assertRaises(ValueError):
                     c.passive_item_carrier(item, receipts[n], dict(row, **{field: 0}))
+        if "Spectre Deflector" in n:
+            with TestCase().assertRaises(ValueError):
+                c.passive_item_carrier(dict(item, affixes=[rebuilt[0], *item["affixes"]]), receipts[n], row)
+            lines = row["lines"].copy()
+            lines[2] = "Ghostbane 99"
+            with TestCase().assertRaises(ValueError):
+                c.passive_item_carrier(item, receipts[n], dict(row, lines=lines))
         if n in ("Sign of Xoriat", "Epic Adherent's Pendant", "Adherent's Pendant"):
             with TestCase().assertRaises(ValueError):
                 c.passive_item_carrier(item, receipts[n], dict(row, lines=[row["lines"][0].replace("UMD:", "Level:"), *row["lines"][1:]]))
