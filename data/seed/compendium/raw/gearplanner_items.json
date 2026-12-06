@@ -71192,263 +71192,223 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Legendary Lost Purpose"
-        ],
         "name": "Legendary University Archer's Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:0098be1c60be6b4512474bb5d97bbe999eb4abead56bab5d119d2205136d098d"
+        "affix_carrier_source": "numeric:0098be1c60be6b4512474bb5d97bbe999eb4abead56bab5d119d2205136d098d",
+        "lost_purpose_source": "d46ac26d8e7ac76b30d5662f2265c3f48b83ea25c38440b5145c34181a56e551"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Legendary Lost Purpose"
-        ],
         "name": "Legendary University Bulwark's Coat",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:3c6c8aa44ec5a9d1641d47c4a1d8332a50832af9b742cdae7e69e471c7216b07",
-        "affix_carrier_source": "numeric:8b29b612d29c8f4ad93830b50c738d387fdef96c93f1c6c12751c2addfc6f304"
+        "affix_carrier_source": "numeric:8b29b612d29c8f4ad93830b50c738d387fdef96c93f1c6c12751c2addfc6f304",
+        "lost_purpose_source": "3cc602857012a495c930809bf2457597e3f3fc9de2d02fec9e0fbd9bf94b3561"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Legendary Lost Purpose"
-        ],
         "name": "Legendary University Bulwark's Docent",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:7e37d20797bdbd8af549bec89b37df8f5e1a8a1b25095f3dd4beb579c87a1336",
-        "affix_carrier_source": "numeric:db13254345a32cdd786f309f2f1e040a585b31e0c598dca7e726c5d45b9f67ed"
+        "affix_carrier_source": "numeric:db13254345a32cdd786f309f2f1e040a585b31e0c598dca7e726c5d45b9f67ed",
+        "lost_purpose_source": "d1633cea4171d2bb8fe54b9af0eb3235454363811748218381a88c3e1be4e842"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Legendary Lost Purpose"
-        ],
         "name": "Legendary University Bulwark's Outfit",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:8340ef5d96c772b43a0ed5ba15e8745dfab950369ee31b853ca52c1b251a9262",
-        "affix_carrier_source": "numeric:e3d119da5e18f8fab4d26a8e0300e171148c0647798330bf4a7efcf359f76cd0"
+        "affix_carrier_source": "numeric:e3d119da5e18f8fab4d26a8e0300e171148c0647798330bf4a7efcf359f76cd0",
+        "lost_purpose_source": "eda7985599254acd5724b7d5711a5c8a62cd25f59ad6948245d6b239903df700"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Legendary Lost Purpose"
-        ],
         "name": "Legendary University Bulwark's Platemail",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:0b77886463f3f556419bf05d680189d2f37489e81dbcfeefdb51463fe55a4307",
-        "affix_carrier_source": "numeric:2e6025742d367251e6ab3aca8f875554e0aeefb25ec73a37a79f4383ff64e10b"
+        "affix_carrier_source": "numeric:2e6025742d367251e6ab3aca8f875554e0aeefb25ec73a37a79f4383ff64e10b",
+        "lost_purpose_source": "2593435d852326999225d3d4d3c8d8baa69f7f8d7f880a57dc6b97145fe15cda"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Legendary Lost Purpose"
-        ],
         "name": "Legendary University Bulwark's Reinforced Shirt",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:641d0db9564f0a459b7dad2dc16d06db35d1cdd2c9c24bd4f00cf650d494da7c",
-        "affix_carrier_source": "numeric:ea9615e5778f1223ced3bb7bc7606ebd3456c9ecce4ec4ce8bd692529519e4f2"
+        "affix_carrier_source": "numeric:ea9615e5778f1223ced3bb7bc7606ebd3456c9ecce4ec4ce8bd692529519e4f2",
+        "lost_purpose_source": "0555d43c47d973149ace190098e62bd12aa362af3edb4c09579dc6286af0fe4a"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Legendary Lost Purpose"
-        ],
         "name": "Legendary University Bulwark's Robe",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:24040ec1556ebc1cfc29634995edbb1f39d11ae1adee3febd049cd4c7918097f",
-        "affix_carrier_source": "numeric:a10fad6082ad781d5b1c1b3f712db6d90316bb163a6ffbe479515ee3c76bccc8"
+        "affix_carrier_source": "numeric:a10fad6082ad781d5b1c1b3f712db6d90316bb163a6ffbe479515ee3c76bccc8",
+        "lost_purpose_source": "0eee7f3323962b2ae36dd8015d7eb6fce54d04a8478c6ac0bac512717eba1ec7"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Legendary Lost Purpose"
-        ],
         "name": "Legendary University Champion's Helm",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:5661faa9490bb056d891042fbd47964ee7699f629d3e8df24c81396614729aa8",
-        "affix_carrier_source": "numeric:12a4cd5a3650c6163c58600a9978055b0b3c43f6bf366f081b0bbb8957d396a8"
+        "affix_carrier_source": "numeric:12a4cd5a3650c6163c58600a9978055b0b3c43f6bf366f081b0bbb8957d396a8",
+        "lost_purpose_source": "1805f00bc43c799ec6c676a17231902747e88d059495590bf0a094b3503e7b7d"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Legendary Lost Purpose"
-        ],
         "name": "Legendary University Defender's Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:37e005cb7ed2b9a3b6051b4391c3130548e5155bc2bd87e26225e15fb07bffe7"
+        "affix_carrier_source": "numeric:37e005cb7ed2b9a3b6051b4391c3130548e5155bc2bd87e26225e15fb07bffe7",
+        "lost_purpose_source": "2db6712ca2f09ed0189beea4a4518625d4227a8110e8091a4509c6b44a761130"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Legendary Lost Purpose"
-        ],
         "name": "Legendary University Duelist's Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:d5ccfe398d52d80c3ce3e2addb0c6de0f2913cbf42c418528594c9c964ebd7fc",
-        "affix_carrier_source": "numeric:2dad41e9b08d16179d260bf3dd2066878e4aa8edfda99d6d4e0677c91912b808"
+        "affix_carrier_source": "numeric:2dad41e9b08d16179d260bf3dd2066878e4aa8edfda99d6d4e0677c91912b808",
+        "lost_purpose_source": "46544bdea18b78b3f7fdd865c5ba36ceca984bd24e9085b93af89499445ddc02"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Legendary Lost Purpose"
-        ],
         "name": "Legendary University Investigator's Hat",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:73917517e4223eeeda2771463721a88ce24ba3bed1f3633744936e57707179d3"
+        "affix_carrier_source": "numeric:73917517e4223eeeda2771463721a88ce24ba3bed1f3633744936e57707179d3",
+        "lost_purpose_source": "7c3d736d9e0daef4741568dedc587a9049bce02a6a106ee7509e52d5c47ad732"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Legendary Lost Purpose"
-        ],
         "name": "Legendary University Mage's Hat",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:f8b279b697ab7763497f2c315f78e048c188a4647f226d2b73552cfe9b7683d8",
-        "affix_carrier_source": "numeric:255b8f4eb1fa571e75709660827823893a7bcba866e96897e6916b7cc9070b01"
+        "affix_carrier_source": "numeric:255b8f4eb1fa571e75709660827823893a7bcba866e96897e6916b7cc9070b01",
+        "lost_purpose_source": "571a23af38da9fa6fcf1136ec11bd9951c76061b6185a361d5453e6041da8c97"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Legendary Lost Purpose"
-        ],
         "name": "Legendary University Researcher's Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:fad26d4f98a80c2aab37efbacc73ed19063502fde4021fd0e3171b004fc4f131"
+        "affix_carrier_source": "numeric:fad26d4f98a80c2aab37efbacc73ed19063502fde4021fd0e3171b004fc4f131",
+        "lost_purpose_source": "a62ebc62839fd958bd3d2e51acb044e896eb27761d08b129e527b99320adf763"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Legendary Lost Purpose"
-        ],
         "name": "Legendary University Sentry's Helm",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:05cfeb87f196da8d2cdf6895467d6c07865ce3686bbe3f1b25ee7f1010f6a301"
+        "affix_carrier_source": "numeric:05cfeb87f196da8d2cdf6895467d6c07865ce3686bbe3f1b25ee7f1010f6a301",
+        "lost_purpose_source": "b56e8dc74933b3d6c3832f8418ee6cc794c3cda8778e238db7e949be281faa93"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Legendary Lost Purpose"
-        ],
         "name": "Legendary University Spellshield's Coat",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:ce55be79af1973e97ebafeba7df982e0dd33f287ebd540f53ee7c2dddd4a913a",
-        "affix_carrier_source": "numeric:04778ee56e40340847f6c6161e9fd61cfa434b226e7e38d99de6094d94ff419e"
+        "affix_carrier_source": "numeric:04778ee56e40340847f6c6161e9fd61cfa434b226e7e38d99de6094d94ff419e",
+        "lost_purpose_source": "73ce0d2bd7f89c7bbec3ab2d73c5c8bd3ccefab11961809af5030dcf9297fb78"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Legendary Lost Purpose"
-        ],
         "name": "Legendary University Spellshield's Docent",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:8272c95523be49c6f2d6000065da8411e221c9904dd37240889c4fd1bfeca1fa",
-        "affix_carrier_source": "numeric:92a519d96dbcbbb89ef3e3ac5f21a7a9c2993e582a8591c8eae4907b0f89ea68"
+        "affix_carrier_source": "numeric:92a519d96dbcbbb89ef3e3ac5f21a7a9c2993e582a8591c8eae4907b0f89ea68",
+        "lost_purpose_source": "de865a83d28dc883ea80c8431e87290059f1f86bb02b2e58105118a537decd24"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Legendary Lost Purpose"
-        ],
         "name": "Legendary University Spellshield's Outfit",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:78d55998d530ca2fb9f872f2a81bb65446db15e5060208f995ac601c650c37c6",
-        "affix_carrier_source": "numeric:b0564e84604162a1cc42dc27866d80833be4d0611b11f579a2221c688268b457"
+        "affix_carrier_source": "numeric:b0564e84604162a1cc42dc27866d80833be4d0611b11f579a2221c688268b457",
+        "lost_purpose_source": "402a1fed382e58e673e83bad49694672bdead0c677e21354952ed8c613bbe5ea"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Legendary Lost Purpose"
-        ],
         "name": "Legendary University Spellshield's Platemail",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:110ec97057bb7ff1672440cadde106c0e6de433c526b573b2852440de13731d9",
-        "affix_carrier_source": "numeric:c8974754c8a3026753746535c5539caac25c6a03a10e707ecf54717ff58f570d"
+        "affix_carrier_source": "numeric:c8974754c8a3026753746535c5539caac25c6a03a10e707ecf54717ff58f570d",
+        "lost_purpose_source": "eefed74116c567e51b54f01c4010fb9a21fa1195d3ba67879e9b7dc9c694b573"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Legendary Lost Purpose"
-        ],
         "name": "Legendary University Spellshield's Reinforced Shirt",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:1bb48cd65219085e79a9263969f02811d37e6256faf8cb5bdeafe2ceb5d6831a",
-        "affix_carrier_source": "numeric:40a97e0272d51b4babfbf72e1e0e91d1a715ace44c7028767519217088890172"
+        "affix_carrier_source": "numeric:40a97e0272d51b4babfbf72e1e0e91d1a715ace44c7028767519217088890172",
+        "lost_purpose_source": "dc0ac7fb60bd327aad39bab4cfa5aa0f5defa71abbd8c3a0ecf4a7fbf4070eab"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Legendary Lost Purpose"
-        ],
         "name": "Legendary University Spellshield's Robe",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:566c862b6ff3afa99d9171bf20c8fc06134b1adae8aa2f990f90f439db307f13",
-        "affix_carrier_source": "numeric:67b4b39365ecc368a41eec950a6efbb468d0cfd157f2718fa1b02c42c91acdd1"
+        "affix_carrier_source": "numeric:67b4b39365ecc368a41eec950a6efbb468d0cfd157f2718fa1b02c42c91acdd1",
+        "lost_purpose_source": "72293632b14503a9aa73c23b0a45632950a6baffd6951af2a1e1b20496deb42e"
     },
     {
         "affixes": [
@@ -81145,16 +81105,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Legendary Lost Purpose"
-        ],
         "name": "Page Regalia: Blasphemer's Manuscript",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:5e319cec7c9c36d4b573ef0355d90db13b053c4f6cdc24e6645b8d8fbb7706ad"
+        "affix_carrier_source": "numeric:5e319cec7c9c36d4b573ef0355d90db13b053c4f6cdc24e6645b8d8fbb7706ad",
+        "lost_purpose_source": "fe04ce67289eb984b507e9b0164a900b82ac895e76fc768a8ab07469eb309d0b"
     },
     {
         "affixes": [
@@ -81179,15 +81137,13 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Legendary Lost Purpose"
-        ],
         "name": "Page Regalia: Divinity's Hand",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:aad42435ce847b5067dcca4adc19b445ea29a9d23820ebd11ca480df43cd49d6"
+        "url_source": "wiki_receipt_path:aad42435ce847b5067dcca4adc19b445ea29a9d23820ebd11ca480df43cd49d6",
+        "lost_purpose_source": "45c7e90be0d6ef3637e0cb2b22611272c5bd144ea8cf2702e3c5d79598976358"
     },
     {
         "affixes": [
@@ -81207,15 +81163,13 @@
                 "value": "11"
             }
         ],
-        "crafting": [
-            "Legendary Lost Purpose"
-        ],
         "name": "Page Regalia: Exiled Tactica",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "lost_purpose_source": "85398f00c27ac7647998aa3e1dad3bec3c4e1dd7b39cde8acb9db1bc35c85988"
     },
     {
         "affixes": [
@@ -81235,15 +81189,13 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Legendary Lost Purpose"
-        ],
         "name": "Page Regalia: Unsanctioned Arcana",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "lost_purpose_source": "3087118a43d54417894954fbbf272770c5dc52a6a073468e85c73cf726c3c014"
     },
     {
         "affixes": [],
@@ -106832,263 +106784,223 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Lost Purpose"
-        ],
         "name": "University Archer's Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:1ba5c4379dfeb039ce2093b8b92534337bb19cef6f20c682dddf11b4c41751c6"
+        "affix_carrier_source": "numeric:1ba5c4379dfeb039ce2093b8b92534337bb19cef6f20c682dddf11b4c41751c6",
+        "lost_purpose_source": "74c230c573e8186b620b0e223bb3d4561c80b04248d9f956509b26fdaff25771"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Lost Purpose"
-        ],
         "name": "University Bulwark's Coat",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:3c2a96a9d1b7aebb83f2f747323f94044b09f73452d6c45522c9190f90ad5bc6",
-        "affix_carrier_source": "numeric:1abccb5001f25b3e9b17a6477c2a568bd651514ffc0791a540672aba0a93ae72"
+        "affix_carrier_source": "numeric:1abccb5001f25b3e9b17a6477c2a568bd651514ffc0791a540672aba0a93ae72",
+        "lost_purpose_source": "3a025309bed565f26c2b912971340077f2ec16587ffbf9d6afb2f2a4fba07bd2"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Lost Purpose"
-        ],
         "name": "University Bulwark's Docent",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:b4580af093523d01ca7a2d771edd4af6768886ada412166ea1627fc434c76345",
-        "affix_carrier_source": "numeric:6cf9ce1e34867ea5437a8defdabd8295364297066713230f9db5e9f9e7c2ae76"
+        "affix_carrier_source": "numeric:6cf9ce1e34867ea5437a8defdabd8295364297066713230f9db5e9f9e7c2ae76",
+        "lost_purpose_source": "ebbb055836bd67b415a934c43dd7244773b8103015322a7513561002e8e750df"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Lost Purpose"
-        ],
         "name": "University Bulwark's Outfit",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:1105a4e49f093ab3aa6ce33758fb86097297bc219ca86d02354375275bda9e02",
-        "affix_carrier_source": "numeric:395d2c21dc6dbaa4a3f65e90da445e66173f4f4a1ba4035b62c2308cb072b5e6"
+        "affix_carrier_source": "numeric:395d2c21dc6dbaa4a3f65e90da445e66173f4f4a1ba4035b62c2308cb072b5e6",
+        "lost_purpose_source": "3f0a1354c5510954c13430d5671acc078770b0a384da6a65fb92c2faaa0079be"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Lost Purpose"
-        ],
         "name": "University Bulwark's Platemail",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:9aac027eb068901392b51303b38847ddb9daa0723b2ec77e7ada725706bace91",
-        "affix_carrier_source": "numeric:c1912d9152ea4f2d9c3be98728b7068982ebd357199501c38a718f0e83408481"
+        "affix_carrier_source": "numeric:c1912d9152ea4f2d9c3be98728b7068982ebd357199501c38a718f0e83408481",
+        "lost_purpose_source": "a063f0be37989ea8c2cc752fd2e068b582e3874d92460eafddd737d5f437c653"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Lost Purpose"
-        ],
         "name": "University Bulwark's Reinforced Shirt",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:301e77681cc2a85b5d288a46876646f45ab60689e02700a4ac662d2986f5b67b",
-        "affix_carrier_source": "numeric:261be16e14186f42606616741712eaff888a5ed3d58a66d757c01680055a208d"
+        "affix_carrier_source": "numeric:261be16e14186f42606616741712eaff888a5ed3d58a66d757c01680055a208d",
+        "lost_purpose_source": "088ab936827b88e636fddcca59fce9c9c65fffa19110dccfdabdd410c4611912"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Lost Purpose"
-        ],
         "name": "University Bulwark's Robe",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:f9682b290076a8235e5d66c1b1993b5820781ae61d4b7212d7b998c92816834e",
-        "affix_carrier_source": "numeric:f228ac5e45c10c877b35b6605e7b9cfd4fdd0614d738b893486dcb1739fdd66d"
+        "affix_carrier_source": "numeric:f228ac5e45c10c877b35b6605e7b9cfd4fdd0614d738b893486dcb1739fdd66d",
+        "lost_purpose_source": "24f8de1afa462838df62262f5ff9cd17e943acb6c826a7dcadd423f39249535f"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Lost Purpose"
-        ],
         "name": "University Champion's Helm",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:c8673dd2f1536ae1c6d856e5a36d97f2e3868489d7683d9e02b5042d3faafd2e",
-        "affix_carrier_source": "numeric:f85ee87e393159735329bb60972836d4126341cba81f62a604073e5388714454"
+        "affix_carrier_source": "numeric:f85ee87e393159735329bb60972836d4126341cba81f62a604073e5388714454",
+        "lost_purpose_source": "b64cf1ed970be9abdaaa9e698f7e919f3f9ae4860a1ac2c99407b827fbe0d3d7"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Lost Purpose"
-        ],
         "name": "University Defender's Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:a76073de6a899b6fc1c976dbc2045b170c906487c9c1d90b94fc74d261544de6"
+        "affix_carrier_source": "numeric:a76073de6a899b6fc1c976dbc2045b170c906487c9c1d90b94fc74d261544de6",
+        "lost_purpose_source": "ce7dd7584dc229895b0660e511629fde0eca9b951be1c28aa2ecc78a80fb03dc"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Lost Purpose"
-        ],
         "name": "University Duelist's Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:02c0f30994fe107f200d5695794f3ea9460fa03f71ad46bcc91e51d084ef6b69",
-        "affix_carrier_source": "numeric:74dbc59a3ec9a6d146a00f7c5dd74a1fa74945524991d7ad3f065b1bf793493b"
+        "affix_carrier_source": "numeric:74dbc59a3ec9a6d146a00f7c5dd74a1fa74945524991d7ad3f065b1bf793493b",
+        "lost_purpose_source": "b00eabbe64cff459e0c611f7c0aef842f7361449b64919d52e1207ef212f41d6"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Lost Purpose"
-        ],
         "name": "University Investigator's Hat",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:ade74c9e1224bcf9f400be5033058f6a79a057712025a45f7acd3ceb04eea9a8"
+        "affix_carrier_source": "numeric:ade74c9e1224bcf9f400be5033058f6a79a057712025a45f7acd3ceb04eea9a8",
+        "lost_purpose_source": "57c936c629903675a3b9cacf763ac1602c4b0b1f5eb0213afd562b019aa98f08"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Lost Purpose"
-        ],
         "name": "University Mage's Hat",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:3c7e5f9d25381c98034244e1c7f13de57a5e04d5a7be75b40d115cf3e095f866",
-        "affix_carrier_source": "numeric:f617a19c43d1336f3b56e601eda387c18c21a6ff62ba71608782646c399ae4ac"
+        "affix_carrier_source": "numeric:f617a19c43d1336f3b56e601eda387c18c21a6ff62ba71608782646c399ae4ac",
+        "lost_purpose_source": "368ba1f199dbb9aac87c1758167aa6b6d5d58dd1685075e3356149337ff01c43"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Lost Purpose"
-        ],
         "name": "University Researcher's Cloak",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:f0932db226df204b66bfa6ddd04b7dd1287f3cdf872211acd41dc632b7eb6717"
+        "affix_carrier_source": "numeric:f0932db226df204b66bfa6ddd04b7dd1287f3cdf872211acd41dc632b7eb6717",
+        "lost_purpose_source": "32074fbffef6e69c9295319f1016272b2c71adb5a61fa9469c0757c60702d8d3"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Lost Purpose"
-        ],
         "name": "University Sentry's Helm",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:42a5d9c354e35a60cd04edafcb966a760b975961e0ca3d32265478caba1f1207"
+        "affix_carrier_source": "numeric:42a5d9c354e35a60cd04edafcb966a760b975961e0ca3d32265478caba1f1207",
+        "lost_purpose_source": "8265af2baddfd8b7b54060d080ffbf46404b78b8f35fc8a6c0d43a97ae63d788"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Lost Purpose"
-        ],
         "name": "University Spellshield's Coat",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:3395251533380e9a87837a0e9f7f1c7035a9afd4363a0b1960b387c0cf10b6aa",
-        "affix_carrier_source": "numeric:1ac08d11a2c985732dc90f181cbbf26ed7268272fb6d40a20169e2c1d16fcc01"
+        "affix_carrier_source": "numeric:1ac08d11a2c985732dc90f181cbbf26ed7268272fb6d40a20169e2c1d16fcc01",
+        "lost_purpose_source": "107a2ff986e3edb2ebc008d9d004171ffae69abff7fdb4bd8dfa6237a2754d6f"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Lost Purpose"
-        ],
         "name": "University Spellshield's Docent",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:4fece2be598e6d9c179a8d5073bef90b05d0737b02611f8e7dbe3c6b484dd105",
-        "affix_carrier_source": "numeric:291a8e3e5cc340fc96565a55304a421c601dddbac34f8056d68b04226c4669f5"
+        "affix_carrier_source": "numeric:291a8e3e5cc340fc96565a55304a421c601dddbac34f8056d68b04226c4669f5",
+        "lost_purpose_source": "04f90b13ee8f1d19653bbe3cd6a85ae801d6218b5bbf4abc98f5df0674ae4b36"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Lost Purpose"
-        ],
         "name": "University Spellshield's Outfit",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:8ff3cae071d59b12494e7ed227dc61c703af5bbe6acbd7fab8393cd1604219c5",
-        "affix_carrier_source": "numeric:76c7429f19d2f497d86d40dc84af4d732a1894d6e519aa985f4e280c33d2ffff"
+        "affix_carrier_source": "numeric:76c7429f19d2f497d86d40dc84af4d732a1894d6e519aa985f4e280c33d2ffff",
+        "lost_purpose_source": "685ddb708b37bb00c78a54f673ea8ff1cdf7c99402270a671f3dc2daf8de5a2e"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Lost Purpose"
-        ],
         "name": "University Spellshield's Platemail",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:0f91eab35e71cb5b03c7336ecf98c7a3366f5c13dc7f4a8dcd1b059fff95e38d",
-        "affix_carrier_source": "numeric:2324b0f5716dbb62f6ba2b5af256dd39a5fcfd9b597751630c769d192cfda7b6"
+        "affix_carrier_source": "numeric:2324b0f5716dbb62f6ba2b5af256dd39a5fcfd9b597751630c769d192cfda7b6",
+        "lost_purpose_source": "7a2ccb258ea7d4b4d6895367d25f2774407fb24c4146d1198e84d1421e672cf3"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Lost Purpose"
-        ],
         "name": "University Spellshield's Reinforced Shirt",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:68db4b847f212d02ad8245be0be3355ec7d78368d4defd424deca362ffd5e6dc",
-        "affix_carrier_source": "numeric:a72e8a81a5a147ff54a27c27946abbce63e92f17dbc04f628f8c5e7b5f89abd5"
+        "affix_carrier_source": "numeric:a72e8a81a5a147ff54a27c27946abbce63e92f17dbc04f628f8c5e7b5f89abd5",
+        "lost_purpose_source": "de70d121f28b011b76cf73d949726d8ddd2d9bfe5bd4cf80aa4a82bf96e86355"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Lost Purpose"
-        ],
         "name": "University Spellshield's Robe",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:14846b51cf8ee46f11a84745a0eb9735c2fbcf1b7c0f962f8688e0143e5496c4",
-        "affix_carrier_source": "numeric:215f40d1f573b0cab9f9f79b74fa7bb29632ee94f374f5bad2096c50b8b6d96c"
+        "affix_carrier_source": "numeric:215f40d1f573b0cab9f9f79b74fa7bb29632ee94f374f5bad2096c50b8b6d96c",
+        "lost_purpose_source": "1d8b91e495e525d00d4eab92f4d65ce827ce31b351c196f42f6ff5f0cd801d74"
     },
     {
         "affixes": [],

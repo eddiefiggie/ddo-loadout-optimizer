@@ -1124,3 +1124,28 @@ def test_lgs_exact_blank_ownership_and_rejected_mismatches():
         except ValueError:
             continue
         raise AssertionError(f"unexpected Legendary Green Steel receipt match for {change}")
+
+
+def test_lost_purpose_requires_exact_station_host_and_tier():
+    from collections import Counter
+    from src.lost_purpose_hosts import host_receipts, restore_host
+
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    hosts = host_receipts(Path(HM.SHARD_PATH).parent)
+    owned = [record for record in raw if "lost_purpose_source" in record]
+    assert len(hosts) == len(owned) == 44
+    assert all("crafting" not in record for record in owned)
+    items = list(HM.resolve_structure(owned))
+    assert {item["url"] for item in items} == set(hosts)
+    assert Counter((item["ml"], item["crafting"][0]) for item in items) == {
+        (18, "Lost Purpose"): 20, (32, "Legendary Lost Purpose"): 24}
+    item = dict(items[0], lost_purpose_source=owned[0]["lost_purpose_source"])
+    del item["crafting"]
+    for change in ({"ml": 1}, {"type": "Orbs"}, {"slot": "Weapon"}, {"url": "/page/Item:Other"},
+                   {"name": "Other"}, {"lost_purpose_source": owned[1]["lost_purpose_source"]},
+                   {"crafting": ["Lost Purpose"]}):
+        try:
+            restore_host(dict(item, **change), hosts)
+        except ValueError:
+            continue
+        raise AssertionError(f"unexpected Lost Purpose receipt match for {change}")
