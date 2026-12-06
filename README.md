@@ -4,6 +4,8 @@
 
 🎮 **Play it now:** https://eddiefiggie.github.io/ddo-loadout-optimizer/ · **Code:** https://github.com/eddiefiggie/ddo-loadout-optimizer
 
+Build 12052026.15 sources 130 item links, 282 crafting declarations and 43 affix placements from DDO Wiki receipts. The ordered roster and exported dataset reproduce build 12052026.14 byte for byte.
+
 Build 12052026.14 reconstructs 20,066 affix placements, 48 crafting declarations and three item links from revision-pinned DDO Wiki receipts. The ordered catalog and exported values are byte-identical to build 12052026.13.
 
 Build 12052026.13 sources 266 item links, 293 crafting declarations, 25 affix placements and six alternate-slot structural records from DDO Wiki receipts. The ordered catalog is preserved.

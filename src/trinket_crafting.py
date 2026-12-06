@@ -14,6 +14,8 @@ def host_prefixes(directory, table="trinket"):
         "longbow": ("Long Bows", 671066, "Weapon"),
         "shortsword": ("Short Swords", 706056, "Weapon"),
         "scimitar": ("Scimitars", 671063, "Weapon"),
+        "eye": ("Eye items", 206373, "Goggles"),
+        "cloth": ("Cloth armor", 512261, "Armor"),
         "club": ("Clubs", 671051, "Weapon"),
         "docent": ("Docents", 412496, "Armor"),
         "runearm": ("Rune Arms", 622595, "Offhand"),
@@ -42,7 +44,9 @@ def host_prefixes(directory, table="trinket"):
         labels = (f"Nearly Complete: {pool}",)
         menus[labels] = labels
 
-    if table == "feet":
+    if table == "eye":
+        menus = {k: v for k, v in menus.items() if k[0].startswith("Lamordia:") or k == ("Nearly Complete: Spell Focus",)}
+    if table in ("feet", "eye"):
         menus[("Nearly Complete: Skill",)] = ("Nearly Complete: Skill",)
     if table in ("quarterstaff", "club", "longbow", "shortsword", "scimitar"):
         menus = {("Isle of Dread: Scale Slot (Weapon): Empty",): ("Scale (Weapon)",)}
@@ -54,7 +58,7 @@ def host_prefixes(directory, table="trinket"):
 
     if table == "club":
         menus[("Nearly Complete: Spell Focus",)] = ("Nearly Complete: Spell Focus",)
-    if table == "docent":
+    if table in ("docent", "cloth"):
         menus = {("Nearly Complete: Ability Score",): ("Nearly Complete: Ability Score",)}
         domains = ("Armor", "Armor", "Accessory", "Accessory")
         for size in (2, 3, 4):

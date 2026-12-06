@@ -29,7 +29,7 @@ def receipt_paths(directory, metadata):
         level = row.get("ml", row.get("minimum_level"))
         if not path.startswith("/page/Item:") or not re.fullmatch(r"[1-9][0-9]*", revision or ""):
             return
-        if level == "None" and (kind == "item" or table in ("trinket_identity_rows", "finger_identity_rows", "back_identity_rows", "head_identity_rows", "neck_identity_rows", "wrist_identity_rows", "hand_identity_rows", "feet_identity_rows", "waist_identity_rows")):
+        if level == "None" and (kind == "item" or table in ("trinket_identity_rows", "finger_identity_rows", "back_identity_rows", "head_identity_rows", "neck_identity_rows", "wrist_identity_rows", "hand_identity_rows", "feet_identity_rows", "waist_identity_rows", "eye_identity_rows")):
             ml = 1
         elif re.fullmatch(r"[1-9][0-9]*", level or ""):
             ml = int(level)
@@ -89,6 +89,12 @@ def receipt_paths(directory, metadata):
     for table in ("waist_identity_rows", "waist_crafting_rows"):
         for row in rows(table):
             add(table, row, "Waist items", "Belt", "category", "206367")
+    for table, category, slot, revision in (
+        ("eye_identity_rows", "Eye items", "Goggles", "206373"),
+        ("cloth_identity_rows", "Cloth armor", "Armor", "512261"),
+    ):
+        for row in rows(table):
+            add(table, row, category, slot, "category", revision)
     for table, category, revision in (
         ("longbow_identity_rows", "Long Bows", "671066"),
         ("shortsword_identity_rows", "Short Swords", "706056"),

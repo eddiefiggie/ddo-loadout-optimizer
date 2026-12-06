@@ -1061,17 +1061,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
         "name": "Agony's Eyes",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:f42309bced1bed95ddf958ea3ddae2f557000b10a40c1afac5f4465f39ce73bc",
-        "affix_carrier_source": "numeric:909c9b538c64a203e6fff0bd0edd3c336698c0371155726edfd262e03a3e03ab"
+        "affix_carrier_source": "numeric:909c9b538c64a203e6fff0bd0edd3c336698c0371155726edfd262e03a3e03ab",
+        "eye_prefix_source": "57d3b4e514bd372ce6b7f88092c19b2d751223604fda3f7a9946a629e40abc74"
     },
     {
         "affixes": [],
@@ -1180,7 +1177,7 @@
         "name": "Alchemical Apprentice's Robe",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Alchemical_Apprentice%27s_Robe"
+        "url_source": "wiki_receipt_path:9840f92b457a0c2aa2e354b095d5a3bde44d880830091c36fe0de0884ab70236"
     },
     {
         "affixes": [],
@@ -2138,7 +2135,7 @@
         "name": "Apprentice's Robe",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Apprentice%27s_Robe"
+        "url_source": "wiki_receipt_path:4b10991d299f897942ae5af90ad06421f9f29fafb9230723e74e312481901046"
     },
     {
         "affixes": [],
@@ -6219,7 +6216,7 @@
         "name": "Blessed Goggles",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Blessed_Goggles"
+        "url_source": "wiki_receipt_path:59df253b5faae13db124a544deb577066d9a96b6f406709fe1d5c3b53c9767c4"
     },
     {
         "affixes": [],
@@ -14107,7 +14104,7 @@
         "name": "Cormyrian Breeches",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Cormyrian_Breeches"
+        "url_source": "wiki_receipt_path:58f81050f67218dbd897294f90faf211253fd496719912b6adbd46bcd0e6a5ce"
     },
     {
         "affixes": [
@@ -14265,7 +14262,7 @@
         "name": "Cormyrian Robes",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Cormyrian_Robes"
+        "url_source": "wiki_receipt_path:b7a11097602afe00e2eb2eb66aa1cd93b8bf98d4880249e50d122a68525a813e"
     },
     {
         "affixes": [
@@ -14821,8 +14818,8 @@
         "name": "Creation Forge Lenses",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Creation_Forge_Lenses",
-        "affix_carrier_source": "numeric:79a00f323dd15cde7c69b7f1904188e6983a2ce8af35c079bf80f75bd8e9bc61"
+        "affix_carrier_source": "numeric:79a00f323dd15cde7c69b7f1904188e6983a2ce8af35c079bf80f75bd8e9bc61",
+        "url_source": "wiki_receipt_path:6fc0651540b943634048ae586ac535a03bfc9e8c3825c2ec344089800c2a9884"
     },
     {
         "affixes": [],
@@ -19226,7 +19223,7 @@
         "name": "Disciple's Robe",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Disciple%27s_Robe"
+        "url_source": "wiki_receipt_path:0368fff7e187884eec2d66a9e02b35e13aa76662698c143a592e3475d462751e"
     },
     {
         "affixes": [
@@ -20031,12 +20028,6 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Armor)",
-            "Melancholic (Armor)",
-            "Miserable (Accessory)",
-            "Woeful (Accessory)"
-        ],
         "name": "Downcast Brawler's Garb",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -20044,7 +20035,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:870b68959bdd9bdec778a720b6300de093f5165a70ba12b164c805e052de5bc7",
-        "affix_carrier_source": "numeric:ffdc531eb045098f80fc11501038e4cf83f918a9b51d35d2d230743b6de50ab5"
+        "affix_carrier_source": "numeric:ffdc531eb045098f80fc11501038e4cf83f918a9b51d35d2d230743b6de50ab5",
+        "cloth_prefix_source": "ffc2c732fa01603ffe5c0b6dbd89ae4c5c5bf190df8302676296132e7daf9728"
     },
     {
         "affixes": [],
@@ -20154,12 +20146,6 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Armor)",
-            "Melancholic (Armor)",
-            "Miserable (Accessory)",
-            "Woeful (Accessory)"
-        ],
         "name": "Downcast Robe",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -20167,7 +20153,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:904a2326a9ffb8dd2c00bb7111c9cfe9fee0bd4622c350fa2052e190e3aef003",
-        "affix_carrier_source": "numeric:f2bfea6f4b8338e5ff5d198d2f642414d9aef8b2d9b7edc8507cc2b4c091b988"
+        "affix_carrier_source": "numeric:f2bfea6f4b8338e5ff5d198d2f642414d9aef8b2d9b7edc8507cc2b4c091b988",
+        "cloth_prefix_source": "5f66f5a21dda0b318b52b18b275860d364d52749323a3c90a886e1b611b8ab31"
     },
     {
         "affixes": [],
@@ -20882,16 +20869,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Nearly Complete: Skill"
-        ],
         "name": "Drider's Vision",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:64f1b63e78deabf1b6c21f68ac86b74a80b2074f4943bc9aba5e7fcf29e2aca6"
+        "affix_carrier_source": "numeric:64f1b63e78deabf1b6c21f68ac86b74a80b2074f4943bc9aba5e7fcf29e2aca6",
+        "eye_prefix_source": "e72ad5e18baac367a82332f5f7a1514e7c9eac058182248a286504ce40ce3a9e"
     },
     {
         "affixes": [
@@ -21133,15 +21118,13 @@
                 "value": "80"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
         "name": "Drow Priestess' Mantle",
         "quest_source": "wiki",
         "rare": true,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "cloth_prefix_source": "a1af6053bca78e203abe571b8e6ed9e5e6cf9c4869c743c1523016c1b9fcca73"
     },
     {
         "affixes": [
@@ -21987,16 +21970,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
         "name": "Duergarcraft Outfit",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:c56d0111ac318fb7bed44eda426841a6ff79d8656a843f71189c11bdaa53f48d",
-        "affix_carrier_source": "numeric:f33118895e096896ede4fd5feef933da7f39f63c363d003a3f7436cb8e449478"
+        "affix_carrier_source": "numeric:f33118895e096896ede4fd5feef933da7f39f63c363d003a3f7436cb8e449478",
+        "cloth_prefix_source": "dcc68f42d80ba49405fa11ccd07f9a3446c2d08b7f47ea3479a4a8d8b8c6c944"
     },
     {
         "affixes": [],
@@ -22053,16 +22034,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
         "name": "Duergarcraft Robe",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:f48eab7a76b3060440bfb466aed2adb784a44c3fa82a87bfc5464f8ee6ef8826",
-        "affix_carrier_source": "numeric:699e4cf117e57a11ef6070bd3c28cf38c2ac816848995629bfb8b70660653109"
+        "affix_carrier_source": "numeric:699e4cf117e57a11ef6070bd3c28cf38c2ac816848995629bfb8b70660653109",
+        "cloth_prefix_source": "0dbe0bbe8d1ba6025bac842a22de71833651c564a51c07258c7a19a8841b8316"
     },
     {
         "affixes": [],
@@ -29321,8 +29300,8 @@
         "name": "Epic Mentau's Goggles",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Epic_Mentau%27s_Goggles",
-        "affix_carrier_source": "numeric:d3f503b1cb42e8f79cfe290b8a53418f0cd8f2362fdc7247e43d362b163646b2"
+        "affix_carrier_source": "numeric:d3f503b1cb42e8f79cfe290b8a53418f0cd8f2362fdc7247e43d362b163646b2",
+        "url_source": "wiki_receipt_path:5515d09463f279d24f0fca57896d63deb3bc982e38d1ef2db1d6d64ebb7c7f60"
     },
     {
         "affixes": [
@@ -34041,7 +34020,7 @@
         "name": "Eyes of Charming",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Eyes_of_Charming"
+        "url_source": "wiki_receipt_path:8699fdcefb670d98ff69d120120f74aad14913296751717d0a334d014ebeb9a5"
     },
     {
         "affixes": [],
@@ -39881,7 +39860,7 @@
         "name": "Goggles of Insight",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Goggles_of_Insight"
+        "url_source": "wiki_receipt_path:eb8aa59c02bc0d7cfb303b71ae291ce9b1f098f8e39268bca30b9ec947c37fc4"
     },
     {
         "affixes": [
@@ -39987,11 +39966,6 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Miserable (Accessory)"
-        ],
         "name": "Goggles of the Frozen Night",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -39999,7 +39973,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:85dc3564533a61ad0f24ac0f5a7a4b1cd7f728f93cbe265a4b2c87c9b7c1ee22",
-        "affix_carrier_source": "numeric:1faab8e689913a329f3a90a8041eb1e56ce924af3c716691033423ccfe55645b"
+        "affix_carrier_source": "numeric:1faab8e689913a329f3a90a8041eb1e56ce924af3c716691033423ccfe55645b",
+        "eye_prefix_source": "b8ae7c71252df92bb523643bd2ab73358dede60a481a4f890e548f2fe0c1749d"
     },
     {
         "affixes": [
@@ -40411,18 +40386,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Armor)",
-            "Melancholic (Armor)",
-            "Miserable (Accessory)"
-        ],
         "name": "Gravekeeper's Brawler Garb",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:f44d953a5221d150dc29c4ecbdc27063a407c54fa2245530d1765d3bb9b2ce4e"
+        "affix_carrier_source": "numeric:f44d953a5221d150dc29c4ecbdc27063a407c54fa2245530d1765d3bb9b2ce4e",
+        "cloth_prefix_source": "233e379fa649b7a19fe9d48d12ba73daa6e13bf79942d4c9e99a33f3e5b5b20c"
     },
     {
         "affixes": [],
@@ -40540,18 +40511,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Armor)",
-            "Melancholic (Armor)",
-            "Miserable (Accessory)"
-        ],
         "name": "Gravekeeper's Robe",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:4bca4e6ecb428362e200ebf32633d955b38de0a5c185492af19b393bf113fe1e"
+        "affix_carrier_source": "numeric:4bca4e6ecb428362e200ebf32633d955b38de0a5c185492af19b393bf113fe1e",
+        "cloth_prefix_source": "726b517ca3024c05ff2904295dda6955660f487f29541f2328bb555763ba4ef2"
     },
     {
         "affixes": [],
@@ -40802,15 +40769,13 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
         "name": "Great Forge Outfit",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:28f75c7d520e4f0d636e750eb7d0304d4cb1fb0f99b04e30938d8fb47082b6f9",
-        "affix_carrier_source": "numeric:f4c6b3b90dfd5c892c46045ab5273c87f96ec98f92a4fb7c02e621be314416fc"
+        "affix_carrier_source": "numeric:f4c6b3b90dfd5c892c46045ab5273c87f96ec98f92a4fb7c02e621be314416fc",
+        "cloth_prefix_source": "6eae2fe003a045ef879dcddf2648e71b0e0360c9f796a65740cce25b3a1dac46"
     },
     {
         "affixes": [],
@@ -40826,15 +40791,13 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
         "name": "Great Forge Robe",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:f3cbeb9edf247f6e4b4356b05913d9085f3bf88aa41057555182d52aebb10f30",
-        "affix_carrier_source": "numeric:b43a3fe320d3534ef9314123dff6abd8e6be8f353e860b6fb745cd80c99b1505"
+        "affix_carrier_source": "numeric:b43a3fe320d3534ef9314123dff6abd8e6be8f353e860b6fb745cd80c99b1505",
+        "cloth_prefix_source": "90992a936ab9dadf994a9a6e65e94a91d652f96de395949c7f70cddab3bd2eb6"
     },
     {
         "affixes": [],
@@ -45056,7 +45019,7 @@
         "name": "Intricate Lenses",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Intricate_Lenses"
+        "url_source": "wiki_receipt_path:fd60a13c0828e33a1dbf923389f1936d1cdcb9334193b67628d7567e47c26513"
     },
     {
         "affixes": [],
@@ -45610,15 +45573,13 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Nearly Complete: Spell Focus"
-        ],
         "name": "Jellysight",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "eye_prefix_source": "fba938ab258e40152e882f22828153e52b606c955751b1303a03b2a3fb4e1ed5"
     },
     {
         "affixes": [],
@@ -46879,17 +46840,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Armor)",
-            "Melancholic (Armor)"
-        ],
         "name": "Lamordian Brawler's Garb",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:33897110635f0804742662eb5b8cddab44804b897fbec67426de97515e594b28",
-        "affix_carrier_source": "numeric:1fb5e20fdfa8554d6723494fd4deb6f9ba82b944384f2dc88918cd40ed603393"
+        "affix_carrier_source": "numeric:1fb5e20fdfa8554d6723494fd4deb6f9ba82b944384f2dc88918cd40ed603393",
+        "cloth_prefix_source": "e91d87beb24e91eebdc8306b0b66f10d37a53e517e83bbcabdeb6f310e7828ad"
     },
     {
         "affixes": [],
@@ -46995,17 +46953,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Armor)",
-            "Melancholic (Armor)"
-        ],
         "name": "Lamordian Robe",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:185fecb5e5fc66dc5df483e5a77086dd15ad7f0ee277d96e40374752c5038266",
-        "affix_carrier_source": "numeric:68a7b2df99acec209d702bb2b49d8c4de1b77f0509301166e7f209230f3971c8"
+        "affix_carrier_source": "numeric:68a7b2df99acec209d702bb2b49d8c4de1b77f0509301166e7f209230f3971c8",
+        "cloth_prefix_source": "c433797a90c116ecc853a83d9af78242c0ff3c3e3b6d2867e2c75d6572a4a8d6"
     },
     {
         "affixes": [],
@@ -47240,8 +47195,8 @@
         "name": "Lawrence's Robe of Trivial Knowledge",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Lawrence%27s_Robe_of_Trivial_Knowledge",
-        "affix_carrier_source": "numeric:e2274e078ebdfbfa1d47de026967a1869e522a1606f9a578f89deef1eb420dc7"
+        "affix_carrier_source": "numeric:e2274e078ebdfbfa1d47de026967a1869e522a1606f9a578f89deef1eb420dc7",
+        "url_source": "wiki_receipt_path:77185097cc77c2c5366bd5f55956fc1fd80d8911d1f8634b16e5588677202c08"
     },
     {
         "affixes": [],
@@ -47821,17 +47776,13 @@
     {
         "affixes": [],
         "artifact_source": "wiki",
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Miserable (Accessory)"
-        ],
         "name": "Legendary Agony's Eyes",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "eye_prefix_source": "75fc3529110c0e5913d92570c0dcfe6c2f897ec00142b8440b98db2ac88c6f3d"
     },
     {
         "affixes": [],
@@ -55050,12 +55001,6 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Armor)",
-            "Melancholic (Armor)",
-            "Miserable (Accessory)",
-            "Woeful (Accessory)"
-        ],
         "name": "Legendary Downcast Brawler's Garb",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -55063,7 +55008,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:cdcdd52890b54383faca8a2d399005a5b71b65027fb56aa2d08de36a14d70a2d",
-        "affix_carrier_source": "numeric:7edab427d785306be494bb695270e6eac6bd0dd20b7c1634143b38ef130a08a5"
+        "affix_carrier_source": "numeric:7edab427d785306be494bb695270e6eac6bd0dd20b7c1634143b38ef130a08a5",
+        "cloth_prefix_source": "32390ce8e9d65925f4a0d8e6f04c70259b0941d811e5473c0b281b7efabb6130"
     },
     {
         "affixes": [],
@@ -55173,12 +55119,6 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Armor)",
-            "Melancholic (Armor)",
-            "Miserable (Accessory)",
-            "Woeful (Accessory)"
-        ],
         "name": "Legendary Downcast Robe",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -55186,7 +55126,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:873c591e89534edd729f29a4976d6f5d638ac0cc7a5c0a484d6646b9f160aab5",
-        "affix_carrier_source": "numeric:6c6e46f9b606a6d5e5b8e616a1c3e4ab446b20cd967db7247e257cbf1fac12c7"
+        "affix_carrier_source": "numeric:6c6e46f9b606a6d5e5b8e616a1c3e4ab446b20cd967db7247e257cbf1fac12c7",
+        "cloth_prefix_source": "168d627265d947e5f1731664acdd0a8b705995b7b548f4bf083b5672aa5e9cf4"
     },
     {
         "affixes": [],
@@ -55336,16 +55277,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Nearly Complete: Skill"
-        ],
         "name": "Legendary Drider's Vision",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:2d60ac1993f5ef770f3fec61f10c82c7a31e8018da2f82a5213a742ea437a566"
+        "affix_carrier_source": "numeric:2d60ac1993f5ef770f3fec61f10c82c7a31e8018da2f82a5213a742ea437a566",
+        "eye_prefix_source": "321139ed929fbd568c0e8743543efafae409a0027e5ee960518f40513a1e6480"
     },
     {
         "affixes": [],
@@ -55439,15 +55378,13 @@
                 "value": "300"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
         "name": "Legendary Drow Priestess' Mantle",
         "quest_source": "wiki",
         "rare": true,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "cloth_prefix_source": "5af001f1b96551b20624e76126b61d34265232fe832e47141c1b508f20bbe25d"
     },
     {
         "affixes": [],
@@ -55996,16 +55933,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
         "name": "Legendary Duergarcraft Outfit",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:69dc63a179b0845f70e3b77a47d6ff6983bc3576c8b62231e4e03e3b9c5bf772",
-        "affix_carrier_source": "numeric:12c0d2ed30734e74e5f5fd44e96e0bea35bba85a421c1ed4b21bfac5a74a8be2"
+        "affix_carrier_source": "numeric:12c0d2ed30734e74e5f5fd44e96e0bea35bba85a421c1ed4b21bfac5a74a8be2",
+        "cloth_prefix_source": "4569472d12073db597d67b13e8611405a658254683993de29f343748e4761aa0"
     },
     {
         "affixes": [],
@@ -56062,16 +55997,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
         "name": "Legendary Duergarcraft Robe",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:fbb02974424e514a6401fa947fc1c5124a451ffb43afb779d9781847f5852f72",
-        "affix_carrier_source": "numeric:93c7f64eb456ee71fb8c2b4a210066b372f77bfc94bb9a4252425694f89d7594"
+        "affix_carrier_source": "numeric:93c7f64eb456ee71fb8c2b4a210066b372f77bfc94bb9a4252425694f89d7594",
+        "cloth_prefix_source": "4716b60e635b87cc037d37e21756213eee2412c63055c05d65b56b3225e1ddd4"
     },
     {
         "affixes": [],
@@ -59288,11 +59221,6 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Miserable (Accessory)"
-        ],
         "name": "Legendary Goggles of the Frozen Night",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -59300,7 +59228,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:f14aa5d24c15eac06265ce5b9137a6a4bd73db6e94da6f4571505e048878357b",
-        "affix_carrier_source": "numeric:e031af8a349822010cad49571a5ca22ec7e1c193c8e319b4aaba56d62fdc8017"
+        "affix_carrier_source": "numeric:e031af8a349822010cad49571a5ca22ec7e1c193c8e319b4aaba56d62fdc8017",
+        "eye_prefix_source": "f8b4b6d412ade96499e509a499b45b3bf21c5129587f88ac1e7dbaa85f8f47e7"
     },
     {
         "affixes": [],
@@ -59486,18 +59415,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Armor)",
-            "Melancholic (Armor)",
-            "Miserable (Accessory)"
-        ],
         "name": "Legendary Gravekeeper's Brawler Garb",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:12c109a9ddc4347929eecdda8c89161c853a14fd6187bbb6439c693c63375d8a"
+        "affix_carrier_source": "numeric:12c109a9ddc4347929eecdda8c89161c853a14fd6187bbb6439c693c63375d8a",
+        "cloth_prefix_source": "b63888b6a77240f42e02da2948596564ff1475b4479ac59fc8ca25acedeb56bb"
     },
     {
         "affixes": [],
@@ -59615,18 +59540,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Armor)",
-            "Melancholic (Armor)",
-            "Miserable (Accessory)"
-        ],
         "name": "Legendary Gravekeeper's Robe",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:b2fd690ef612eee4241d72d48dbfee1667136b8b5b296d2ca6b5966b75ca35d9"
+        "affix_carrier_source": "numeric:b2fd690ef612eee4241d72d48dbfee1667136b8b5b296d2ca6b5966b75ca35d9",
+        "cloth_prefix_source": "a2a967aea9cd6034208b8c609b28bd069d0f2f8f49dca0aa89c407457d19e42b"
     },
     {
         "affixes": [],
@@ -59773,15 +59694,13 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
         "name": "Legendary Great Forge Outfit",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:72ac7585f5188f250f16be36f4788eeb0e5f07c01f4edbfa4151f0a4559cd4de",
-        "affix_carrier_source": "numeric:56964520925c1a5d12a0571eedcae688e84250fccb67bbbab20c4dbd82307e93"
+        "affix_carrier_source": "numeric:56964520925c1a5d12a0571eedcae688e84250fccb67bbbab20c4dbd82307e93",
+        "cloth_prefix_source": "34c75511264c83089a65f1b4344557dfda9f527009f63d7b6e36ea0ba1853f37"
     },
     {
         "affixes": [],
@@ -59797,15 +59716,13 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
         "name": "Legendary Great Forge Robe",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:cacd704675091150c6d701bc0a74e942c9613c5d13340c019acabf70a5310d3a",
-        "affix_carrier_source": "numeric:7bd75df4ef2b738e1b749fce9c10d7281cd5ee5a97e43b810e3165c64861fee9"
+        "affix_carrier_source": "numeric:7bd75df4ef2b738e1b749fce9c10d7281cd5ee5a97e43b810e3165c64861fee9",
+        "cloth_prefix_source": "dfb3cb89b7965482caf4b41b8289642abf09bece4cc972edde51b2bbb5718b69"
     },
     {
         "affixes": [],
@@ -61945,15 +61862,13 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Nearly Complete: Spell Focus"
-        ],
         "name": "Legendary Jellysight",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "eye_prefix_source": "030967009a28bd8822adfd726faf70dc684baabfd6a1c6a0ff7dd072efa141d2"
     },
     {
         "affixes": [],
@@ -62348,17 +62263,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Armor)",
-            "Melancholic (Armor)"
-        ],
         "name": "Legendary Lamordian Brawler's Garb",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:690cbd1a860698250e231ae6ae854d5d8563d7faa3f16b1e3ef2ccf663f234f2"
+        "affix_carrier_source": "numeric:690cbd1a860698250e231ae6ae854d5d8563d7faa3f16b1e3ef2ccf663f234f2",
+        "cloth_prefix_source": "72f07b5a80c1b5eb55121f3c36189ac6a08740d2590d2cb4e4ae7b555ba78f6a"
     },
     {
         "affixes": [],
@@ -62464,17 +62376,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Armor)",
-            "Melancholic (Armor)"
-        ],
         "name": "Legendary Lamordian Robe",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:49a924fcafb8f76d95952cacfe0faf96ce73e6d775cab9c58f4fa3d0fcdcc8a4"
+        "affix_carrier_source": "numeric:49a924fcafb8f76d95952cacfe0faf96ce73e6d775cab9c58f4fa3d0fcdcc8a4",
+        "cloth_prefix_source": "e7d8c4ce479f8ed560bad47b5ac5c785af9a6926285d95e7f98c857e11ec154b"
     },
     {
         "affixes": [],
@@ -64036,17 +63945,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
         "name": "Legendary Mining Lenses",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:f7769e6bfadc7a4a23160f0dc47639c716b3ce536a10a2f31c5e6eac5b194655",
-        "affix_carrier_source": "numeric:d96374565fdc0358a2f4fec6dad4d51bcb3ba70bd75419694a3026bcbccf9608"
+        "affix_carrier_source": "numeric:d96374565fdc0358a2f4fec6dad4d51bcb3ba70bd75419694a3026bcbccf9608",
+        "eye_prefix_source": "2a4cce1df7ef5eb46c217aee189678268126189b651d165928b32c04433d98c4"
     },
     {
         "affixes": [],
@@ -67649,17 +67555,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
         "name": "Legendary Scientist's Sights",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:0a59d60f9e54fcb71e8aced24213ab281006de4e1e3b3a64885170d032bbf5cb",
-        "affix_carrier_source": "numeric:90951bfb67da9ebe3003734b8cd16bd65ab2e532614daef925c05e66a828add9"
+        "affix_carrier_source": "numeric:90951bfb67da9ebe3003734b8cd16bd65ab2e532614daef925c05e66a828add9",
+        "eye_prefix_source": "bd0f1361c844890cb9cc00197554097f5aad65de07e528ffe2dcd62250b9374b"
     },
     {
         "affixes": [],
@@ -72604,17 +72507,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
         "name": "Legendary Viktra's Experiment",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:bbf28488eea454aa2f19d7fc8c3722077f8dec41d4746fccce4874cc76008f2d",
-        "affix_carrier_source": "numeric:34525d01863a02c6af19c4ab05969127d73295c3a6a53c62c5945c228b181b85"
+        "affix_carrier_source": "numeric:34525d01863a02c6af19c4ab05969127d73295c3a6a53c62c5945c228b181b85",
+        "eye_prefix_source": "6b9e0a30c2178bea89d321138342c1da1f64452c278f73cb12726083d2b98268"
     },
     {
         "affixes": [],
@@ -73019,15 +72919,13 @@
                 "value": "39"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
         "name": "Legendary Webs of the Drow Penitent",
         "quest_source": "wiki",
         "rare": true,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "cloth_prefix_source": "f0a3994dc1ca327086963c46a45f20598a6445698670c324bd944bc2b074996d"
     },
     {
         "affixes": [],
@@ -73345,7 +73243,7 @@
         "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Lenses_of_Doom"
+        "url_source": "wiki_receipt_path:dc1b6df048ce58684aa957ee2cb11930c08922e4c9e22c09ca5feb62e9de190d"
     },
     {
         "affixes": [],
@@ -75964,8 +75862,8 @@
         "name": "Magewright's Spectacles",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Magewright%27s_Spectacles",
-        "affix_carrier_source": "numeric:fce519e260b12eb5c9ac7fea9a98b69fcdf8d76118bb979b5747d7ae568f2909"
+        "affix_carrier_source": "numeric:fce519e260b12eb5c9ac7fea9a98b69fcdf8d76118bb979b5747d7ae568f2909",
+        "url_source": "wiki_receipt_path:da8ec531c2e5b48a50e4d716d5c9efcc129f8ec86961603da7418c2d2d4d8b03"
     },
     {
         "affixes": [],
@@ -76196,7 +76094,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Malchor%27s_Undersun_Goggles"
+        "url_source": "wiki_receipt_path:63314967ab3a3e3db7a29c34532913287e3ec287d9eacd3a3f093dec6023bb39"
     },
     {
         "affixes": [],
@@ -77706,17 +77604,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
         "name": "Mining Lenses",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:8db720e846ad778e7a2556922d90c2928269bfd760136057091cacdd39a3d89e",
-        "affix_carrier_source": "numeric:0653ee01ec3b72e28f0ad2b92dcd3048bf8d9c5d508d14c1be90c2727990ae55"
+        "affix_carrier_source": "numeric:0653ee01ec3b72e28f0ad2b92dcd3048bf8d9c5d508d14c1be90c2727990ae55",
+        "eye_prefix_source": "d19f455f3d9f045fc84dabe3e64a25b9807602fdfe1b9e57e6eaf5d750a63e9e"
     },
     {
         "affixes": [
@@ -81805,8 +81700,8 @@
         "name": "Ornate Goggles",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Ornate_Goggles",
-        "affix_carrier_source": "numeric:b6900e33f9d4dded99c467e48b60737816643e8cdf653a28fd399a1c26649b94"
+        "affix_carrier_source": "numeric:b6900e33f9d4dded99c467e48b60737816643e8cdf653a28fd399a1c26649b94",
+        "url_source": "wiki_receipt_path:1533d14054f2b0be7800adbcc78a86416d743819ed51198d47b70747a985d68d"
     },
     {
         "affixes": [],
@@ -86585,7 +86480,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Regalia_of_the_Phoenix"
+        "url_source": "wiki_receipt_path:0746c82f4c6329f6fe3533c1e879cd9981c4e6d67b67e424d8dbcf89aa9dc05c"
     },
     {
         "affixes": [],
@@ -87058,7 +86953,7 @@
         "name": "Reveler's Regalia",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Reveler%27s_Regalia"
+        "url_source": "wiki_receipt_path:3716ea04fcbe0608445223e3091612e0c1f1315cf8ca8efdd392a02e03d7efe3"
     },
     {
         "affixes": [],
@@ -88469,7 +88364,7 @@
         "name": "Robe of Arcane Power",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Robe_of_Arcane_Power"
+        "url_source": "wiki_receipt_path:ed069bce93de33c9bbcc7190ebb36c454a719fe8b95a23587af6604516744212"
     },
     {
         "affixes": [],
@@ -88976,7 +88871,7 @@
         "name": "Robe of Shadow (level 4)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Robe_of_Shadow_(level_4)"
+        "url_source": "wiki_receipt_path:195ea7400dea1fd6a53aede71cfddfc3abfa9b6b256431258cfc9260ba967c1a"
     },
     {
         "affixes": [
@@ -89476,7 +89371,7 @@
         "name": "Rose Colored Goggles",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Rose_Colored_Goggles"
+        "url_source": "wiki_receipt_path:e2cb061c45c56fc0d45171c0f51f19a66dbf35db9db2a39592d3fefb22ee4777"
     },
     {
         "affixes": [
@@ -90267,8 +90162,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Sage%27s_Spectacles_(level_15)",
-        "affix_carrier_source": "numeric:01874fed829889c8469d98af73b56376900db20c67e5a62f0416a0ba6a82bde3"
+        "affix_carrier_source": "numeric:01874fed829889c8469d98af73b56376900db20c67e5a62f0416a0ba6a82bde3",
+        "url_source": "wiki_receipt_path:eb73996413919b0d5c2158734d9d55b846d2a6db306629853635d4a920740208"
     },
     {
         "affixes": [
@@ -91318,17 +91213,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
         "name": "Scientist's Sights",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:49ca5598d9a7f55b316cb68d3b1d747ec2a02059cc552c8b371a3df67fb57540",
-        "affix_carrier_source": "numeric:037f6569083ba270c54aff397f666ca47d94069dea95e09b7b8a7af1c91320af"
+        "affix_carrier_source": "numeric:037f6569083ba270c54aff397f666ca47d94069dea95e09b7b8a7af1c91320af",
+        "eye_prefix_source": "a912c2ce26ae2da16a2bbb60fdec81cfcb4e46a8e289e554faac75b664756e37"
     },
     {
         "affixes": [],
@@ -92156,8 +92048,8 @@
         "name": "Shaded Lenses",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Shaded_Lenses",
-        "affix_carrier_source": "numeric:50963a9fcc73a3140eead7950d2c75f4ef82fe9a124908b4da7ab4beabea7729"
+        "affix_carrier_source": "numeric:50963a9fcc73a3140eead7950d2c75f4ef82fe9a124908b4da7ab4beabea7729",
+        "url_source": "wiki_receipt_path:3cfe46560e8c46b07564effa832bacba7855f4ff2c21bb39812134c6300febd2"
     },
     {
         "affixes": [
@@ -92281,8 +92173,8 @@
         "name": "Shadow Sight",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Shadow_Sight",
-        "affix_carrier_source": "numeric:93770956b17d9fbced5b0e16ce5151e28a212bb96db4f6d52fe1b2dc8d408639"
+        "affix_carrier_source": "numeric:93770956b17d9fbced5b0e16ce5151e28a212bb96db4f6d52fe1b2dc8d408639",
+        "url_source": "wiki_receipt_path:6c0f08781a49122fa5f1d6e9c58941a398c237e3ddba8b162c9bbf0351ef423a"
     },
     {
         "affixes": [],
@@ -93242,7 +93134,7 @@
         "name": "Shen's Robe",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Shen%27s_Robe"
+        "url_source": "wiki_receipt_path:dccf99ae93cc99a3f5c2b2774caf2edc8e8bcd56353ebca1036a122c6a2d267e"
     },
     {
         "affixes": [],
@@ -98524,7 +98416,7 @@
         "name": "Starter Rags",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Starter_Rags"
+        "url_source": "wiki_receipt_path:60219318632c2c1bb16c973f395c45952182b7146fd5c9463974a32c8e892832"
     },
     {
         "affixes": [
@@ -104593,18 +104485,13 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Miserable (Accessory)",
-            "Woeful (Accessory)"
-        ],
         "name": "The Ruined Vision",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:f80031484ffc4ae2de201c935f286de66459e6ee19bc80d4cd169fbd394409da"
+        "url_source": "wiki_receipt_path:f80031484ffc4ae2de201c935f286de66459e6ee19bc80d4cd169fbd394409da",
+        "eye_prefix_source": "caa1db840cb4b9023ac08e2ac1b13d58cfedddffe147e4bdb9b9ac1a54a9cbe5"
     },
     {
         "affixes": [],
@@ -107151,8 +107038,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Trapblast_Goggles",
-        "affix_carrier_source": "numeric:67b8972ce3c2079f6391b1ee6f9fc2c4be7d7a4a4c750c48c1102777f102a9ab"
+        "affix_carrier_source": "numeric:67b8972ce3c2079f6391b1ee6f9fc2c4be7d7a4a4c750c48c1102777f102a9ab",
+        "url_source": "wiki_receipt_path:ac82bea3edb34c895a4ad01acd2b329a9d82a9662f025498923026735bfc647c"
     },
     {
         "affixes": [],
@@ -108640,17 +108527,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
         "name": "Viktra's Experiment",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:747a13d5d73f5dcca9cdd6a6517ee640a627329c1f94c4ebf0f0bd1c9d8d4df3",
-        "affix_carrier_source": "numeric:efa44c2596797efecca9c926395bd3cbebc27f048f39b70e627f3b0cbe7d118d"
+        "affix_carrier_source": "numeric:efa44c2596797efecca9c926395bd3cbebc27f048f39b70e627f3b0cbe7d118d",
+        "eye_prefix_source": "16de9f28447a24048dd125e5b6a5b0e523465c7ff2a3d351305afc220ac39fee"
     },
     {
         "affixes": [
@@ -108798,7 +108682,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Visor_of_Concentration"
+        "url_source": "wiki_receipt_path:193e41d57056ae806ece7dbfedf60afc351acb3fdcd5b2fd9eddeb723c9f603f"
     },
     {
         "affixes": [],
@@ -109435,7 +109319,7 @@
         "pack": "Menace of the Underdark",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:War_Wizard%27s_Robes"
+        "url_source": "wiki_receipt_path:fe019f0c0a42ba04503d706735d4b185714e7340eb8e477b4d3107e93288c789"
     },
     {
         "affixes": [],
@@ -109757,15 +109641,13 @@
                 "value": "15"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
         "name": "Webs of the Drow Penitent",
         "quest_source": "wiki",
         "rare": true,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "cloth_prefix_source": "0f1afdd3e18032914d4a03f51e69e4d1e0e9de1498d08bfd7b9a8da66b79ada6"
     },
     {
         "affixes": [],
@@ -110687,7 +110569,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Wolfinson%27s_Monocular_Enhancer"
+        "url_source": "wiki_receipt_path:1a8f994d9a66de35bd552527f098d2aa90f7f2e91b188b80696a9229be646b20"
     },
     {
         "affixes": [],
