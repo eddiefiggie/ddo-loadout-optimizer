@@ -1648,7 +1648,7 @@ def test_category_first_enhancement_receipts_and_negative_controls():
         "Long Bows": 7, "Handwraps": 13, "Great Clubs": 12, "Dwarven War Axes": 12, "Kamas": 11,
         "Small shields": 11, "Falchions": 11, "Bucklers": 10,
         "Great Swords": 5, "Great Crossbows": 9, "Light Hammers": 8, "Throwing Daggers": 9, "Morningstars": 8, "Bastard Swords": 6, "Rapiers": 6, "Darts": 6}
-    assert sum(len(r["affixes"]) for r in rows) == 3972
+    assert sum(len(r["affixes"]) for r in rows) == 3905
     bow_names = {name for name, receipt in hosts.items() if receipt["category"] == "Long Bows"}
     copies = Counter(r["name"] for r in owners if r["name"] in bow_names)
     assert copies == {name: 2 for name in bow_names}
@@ -2092,8 +2092,8 @@ def test_passive_item_coordinates_reject_source_drift_and_double_ownership():
     owners = [r for r in items if r.get("affix_carrier_source", "").startswith(("partial:item:passive:", "partial:category:item:passive:"))]
     bow_counts = Counter(r["name"] for r in owners if rows[r["name"]]["type"] == "Long Bows")
     assert len(bow_counts) == 9 and set(bow_counts.values()) == {2}
-    assert len(owners) == 290 and len(rows) == 281
-    assert sum(len(row["coordinates"]) for row in rows.values()) == 639
+    assert len(owners) == 309 and len(rows) == 300
+    assert sum(len(row["coordinates"]) for row in rows.values()) == 706
     for item in owners:
         n = item["name"]
         row = rows[n]
@@ -2235,6 +2235,26 @@ def test_longbow_receipts_reject_changed_ranks_and_conditional_effects():
         ("Dampened Shatterbow", 4, "Move Silently +5"),
         ("Ember Longbow", 0, "+1 Enhancement Bonus"),
         ("The Faceless Lord's Reach", 2, "Revel in Blood (Slashing)"),
+    ):
+        row = rows[name]
+        lines = list(row["lines"])
+        lines[index] = wrong
+        with TestCase().assertRaises(ValueError):
+            c.passive_item_carrier(items[name], receipts[name], dict(row, lines=lines))
+
+def test_sword_effect_ranks_and_on_hit_vs_critical_order():
+    from unittest import TestCase
+    from src import wiki_affix_carriers as c
+
+    rows = json.loads(c.SHARD.with_name("passive_item_prefix_rows.json").read_text())["records"]
+    receipts = json.loads(c.SHARD.read_text())["records"]
+    items = {r["name"]: r for r in json.loads(Path(planner_items.RAW_PATH).read_text())}
+    for name, index, wrong in (
+        ("Frozen Sword Fish", 3, "Freezing 10"),
+        ("Legendary Fried Sword Fish", 4, "Flaming"),
+        ("Drysvayla's Razor", 2, "Toxic 16"),
+        ("Echo of the Artblade", 2, "Nullmagic Strike"),
+        ("Ember Longsword", 0, "+1 Enhancement Bonus"),
     ):
         row = rows[name]
         lines = list(row["lines"])

@@ -7385,13 +7385,32 @@
       "type": "Long Swords",
       "item_revision": 634178,
       "lines": [
-        "Spellcasting Implement +33"
+        "Spellcasting Implement +33",
+        "+15 Enhancement Bonus",
+        "Felling the Oak",
+        "Legendary Radiance",
+        "Quality Devotion +40"
       ],
       "coordinates": [
         [
           0,
           0,
           0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          4,
+          3,
+          4
         ]
       ]
     },
@@ -8163,6 +8182,670 @@
         ]
       ],
       "category_revision": 671066
+    },
+    "+1 Starter Longsword": {
+      "name": "+1 Starter Longsword",
+      "url": "/page/Item:%2B1_Starter_Longsword",
+      "ml": 2,
+      "slot": "Weapon",
+      "type": "Long Swords",
+      "item_revision": 627675,
+      "lines": [
+        "+1 Enhancement Bonus",
+        "Flaming"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "category_revision": 671061,
+      "damage_bonus": 1
+    },
+    "Ember Longsword": {
+      "name": "Ember Longsword",
+      "url": "/page/Item:Ember_Longsword",
+      "ml": 1,
+      "slot": "Weapon",
+      "type": "Long Swords",
+      "item_revision": 629768,
+      "lines": [
+        "Masterwork",
+        "Fire Touch"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "Retribution": {
+      "name": "Retribution",
+      "url": "/page/Item:Retribution",
+      "ml": 8,
+      "slot": "Weapon",
+      "type": "Long Swords",
+      "item_revision": 634214,
+      "lines": [
+        "+4 Enhancement Bonus",
+        "Holy"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "category_revision": 671061,
+      "damage_bonus": 4
+    },
+    "Burning Blade of Estelar": {
+      "name": "Burning Blade of Estelar",
+      "url": "/page/Item:Burning_Blade_of_Estelar",
+      "ml": 10,
+      "slot": "Weapon",
+      "type": "Long Swords",
+      "item_revision": 682900,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Fiery 3",
+        "Flaming 6"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "category_revision": 671061,
+      "damage_bonus": 5
+    },
+    "Drysvayla's Razor": {
+      "name": "Drysvayla's Razor",
+      "url": "/page/Item:Drysvayla%27s_Razor",
+      "ml": 10,
+      "slot": "Weapon",
+      "type": "Long Swords",
+      "item_revision": 683734,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Poisonous 3",
+        "Toxic 6"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "category_revision": 671061,
+      "damage_bonus": 5
+    },
+    "Legendary Burning Blade of Estelar": {
+      "name": "Legendary Burning Blade of Estelar",
+      "url": "/page/Item:Legendary_Burning_Blade_of_Estelar",
+      "ml": 34,
+      "slot": "Weapon",
+      "type": "Long Swords",
+      "item_revision": 683341,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Fiery 7",
+        "Flaming 16"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "category_revision": 671061,
+      "damage_bonus": 15
+    },
+    "Legendary Drysvayla's Razor": {
+      "name": "Legendary Drysvayla's Razor",
+      "url": "/page/Item:Legendary_Drysvayla%27s_Razor",
+      "ml": 34,
+      "slot": "Weapon",
+      "type": "Long Swords",
+      "item_revision": 683735,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Poisonous 7",
+        "Toxic 16"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "category_revision": 671061,
+      "damage_bonus": 15
+    },
+    "Sword Fish": {
+      "name": "Sword Fish",
+      "url": "/page/Item:Sword_Fish",
+      "ml": 18,
+      "slot": "Weapon",
+      "type": "Long Swords",
+      "item_revision": 635150,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Armor-Piercing 14%",
+        "Corrosive Salt",
+        "Slashing 4",
+        "Gashing 10"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          4,
+          4,
+          4
+        ]
+      ],
+      "category_revision": 671061,
+      "damage_bonus": 5
+    },
+    "Fried Sword Fish": {
+      "name": "Fried Sword Fish",
+      "url": "/page/Item:Fried_Sword_Fish",
+      "ml": 18,
+      "slot": "Weapon",
+      "type": "Long Swords",
+      "item_revision": 719229,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Armor-Piercing 14%",
+        "Corrosive Salt",
+        "Fiery 4",
+        "Flaming 10"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          4,
+          4,
+          4
+        ]
+      ],
+      "category_revision": 671061,
+      "damage_bonus": 5
+    },
+    "Frozen Sword Fish": {
+      "name": "Frozen Sword Fish",
+      "url": "/page/Item:Frozen_Sword_Fish",
+      "ml": 18,
+      "slot": "Weapon",
+      "type": "Long Swords",
+      "item_revision": 719230,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Armor-Piercing 14%",
+        "Corrosive Salt",
+        "Chilling 4",
+        "Freezing 10"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          4,
+          4,
+          4
+        ]
+      ],
+      "category_revision": 671061,
+      "damage_bonus": 5
+    },
+    "Legendary Sword Fish": {
+      "name": "Legendary Sword Fish",
+      "url": "/page/Item:Legendary_Sword_Fish",
+      "ml": 32,
+      "slot": "Weapon",
+      "type": "Long Swords",
+      "item_revision": 633013,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Armor-Piercing 22%",
+        "Concentrated Corrosive Salt",
+        "Slashing 6",
+        "Gashing 15"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          4,
+          4,
+          4
+        ]
+      ],
+      "category_revision": 671061,
+      "damage_bonus": 15
+    },
+    "Legendary Fried Sword Fish": {
+      "name": "Legendary Fried Sword Fish",
+      "url": "/page/Item:Legendary_Fried_Sword_Fish",
+      "ml": 32,
+      "slot": "Weapon",
+      "type": "Long Swords",
+      "item_revision": 719228,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Armor-Piercing 22%",
+        "Concentrated Corrosive Salt",
+        "Fiery 6",
+        "Flaming 15"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          4,
+          4,
+          4
+        ]
+      ],
+      "category_revision": 671061,
+      "damage_bonus": 15
+    },
+    "Legendary Frozen Sword Fish": {
+      "name": "Legendary Frozen Sword Fish",
+      "url": "/page/Item:Legendary_Frozen_Sword_Fish",
+      "ml": 32,
+      "slot": "Weapon",
+      "type": "Long Swords",
+      "item_revision": 719227,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Armor-Piercing 22%",
+        "Concentrated Corrosive Salt",
+        "Chilling 6",
+        "Freezing 15"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          4,
+          4,
+          4
+        ]
+      ],
+      "category_revision": 671061,
+      "damage_bonus": 15
+    },
+    "Echo of the Crownblade": {
+      "name": "Echo of the Crownblade",
+      "url": "/page/Item:Echo_of_the_Crownblade",
+      "ml": 13,
+      "slot": "Weapon",
+      "type": "Long Swords",
+      "item_revision": 678602,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Exceptional Alluring Skills Bonus +7",
+        "Felling the Oak",
+        "Coruscating 4",
+        "Electrifying 4",
+        "Blazing 8"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          4,
+          4,
+          4
+        ],
+        [
+          5,
+          5,
+          5
+        ]
+      ],
+      "category_revision": 671061,
+      "damage_bonus": 5
+    },
+    "Echo of the Warblade": {
+      "name": "Echo of the Warblade",
+      "url": "/page/Item:Echo_of_the_Warblade",
+      "ml": 13,
+      "slot": "Weapon",
+      "type": "Long Swords",
+      "item_revision": 678603,
+      "lines": [
+        "+5 Enhancement Bonus",
+        "Legendary Accuracy +2",
+        "Slashing 4",
+        "Gashing 8",
+        "Fiery 4"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          4,
+          4,
+          4
+        ]
+      ],
+      "category_revision": 671061,
+      "damage_bonus": 5
+    },
+    "Echo of the Artblade": {
+      "name": "Echo of the Artblade",
+      "url": "/page/Item:Echo_of_the_Artblade",
+      "ml": 13,
+      "slot": "Weapon",
+      "type": "Long Swords",
+      "item_revision": 678601,
+      "lines": [
+        "Spellcasting Implement +13",
+        "+5 Enhancement Bonus",
+        "Nullmagic Guard",
+        "Eversight",
+        "Greater Arcane Casting Dexterity",
+        "Quality Potency +14",
+        "Sacred Spell Focus Mastery +1"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          2
+        ],
+        [
+          5,
+          3,
+          4
+        ],
+        [
+          6,
+          4,
+          5
+        ]
+      ]
+    },
+    "Legendary Echo of the Crownblade": {
+      "name": "Legendary Echo of the Crownblade",
+      "url": "/page/Item:Legendary_Echo_of_the_Crownblade",
+      "ml": 33,
+      "slot": "Weapon",
+      "type": "Long Swords",
+      "item_revision": 678636,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Exceptional Alluring Skills Bonus +11",
+        "Felling the Oak",
+        "Coruscating 7",
+        "Electrifying 7",
+        "Blazing 16"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          4,
+          4,
+          4
+        ],
+        [
+          5,
+          5,
+          5
+        ]
+      ],
+      "category_revision": 671061,
+      "damage_bonus": 15
+    },
+    "Legendary Echo of the Warblade": {
+      "name": "Legendary Echo of the Warblade",
+      "url": "/page/Item:Legendary_Echo_of_the_Warblade",
+      "ml": 33,
+      "slot": "Weapon",
+      "type": "Long Swords",
+      "item_revision": 678637,
+      "lines": [
+        "+15 Enhancement Bonus",
+        "Legendary Accuracy +5",
+        "Slashing 7",
+        "Gashing 16",
+        "Dripping with Magma"
+      ],
+      "coordinates": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          4,
+          4,
+          4
+        ]
+      ],
+      "category_revision": 671061,
+      "damage_bonus": 15
+    },
+    "Legendary Echo of the Artblade": {
+      "name": "Legendary Echo of the Artblade",
+      "url": "/page/Item:Legendary_Echo_of_the_Artblade",
+      "ml": 33,
+      "slot": "Weapon",
+      "type": "Long Swords",
+      "item_revision": 678635,
+      "lines": [
+        "Spellcasting Implement +33",
+        "+15 Enhancement Bonus",
+        "Nullmagic Guard",
+        "Eversight",
+        "Greater Arcane Casting Dexterity",
+        "Quality Potency +27",
+        "Sacred Spell Focus Mastery +3"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          2
+        ],
+        [
+          5,
+          3,
+          4
+        ],
+        [
+          6,
+          4,
+          5
+        ]
+      ]
     }
   }
 }

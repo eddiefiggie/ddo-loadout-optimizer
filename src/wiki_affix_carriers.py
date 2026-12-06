@@ -985,6 +985,7 @@ _ITEM_PREFIXES = {
 
 # Unconditional first-line implements observed on these individual item pages.
 _FIRST_IMPLEMENT = {
+    678601: ("Long Swords", 13), 678635: ("Long Swords", 33),
     640343: ("Long Bows", 20), 720054: ("Long Bows", 30),
     649948: ("War Hammers", 15), 649254: ("War Hammers", 21),
     629663: ("Clubs", 21), 633431: ("Clubs", 32), 665376: ("Clubs", 34),
@@ -1082,6 +1083,41 @@ def passive_item_carrier(item, receipt, row):
             ranked["Move Silently -5"] = ["Move Silently", "Penalty", -5]
         if revision == 718141:
             retained["Legendary Slime"] = ("Legendary Slime", "Bool", 1)
+    sword_presence_labels = {}
+    if row["type"] == "Long Swords":
+        revision = row["item_revision"]
+        rank_labels = {
+            682900: ("Fiery 3", "Flaming 6"), 683341: ("Fiery 7", "Flaming 16"),
+            683734: ("Poisonous 3", "Toxic 6"), 683735: ("Poisonous 7", "Toxic 16"),
+            635150: ("Slashing 4", "Gashing 10"), 633013: ("Slashing 6", "Gashing 15"),
+            719229: ("Fiery 4", "Flaming 10"), 719228: ("Fiery 6", "Flaming 15"),
+            719230: ("Chilling 4", "Freezing 10"), 719227: ("Chilling 6", "Freezing 15"),
+            678602: ("Coruscating 4", "Electrifying 4", "Blazing 8"),
+            678636: ("Coruscating 7", "Electrifying 7", "Blazing 16"),
+            678603: ("Slashing 4", "Gashing 8", "Fiery 4"), 678637: ("Slashing 7", "Gashing 16"),
+            629768: ("Masterwork", "Fire Touch"), 678601: ("Eversight",), 678635: ("Eversight",),
+            634178: ("Felling the Oak",),
+        }
+        fish_piercing = {635150: 14, 719229: 14, 719230: 14, 633013: 22, 719228: 22, 719227: 22}.get(revision)
+        if fish_piercing:
+            ranked[f"Armor-Piercing {fish_piercing}%"] = ["Armor-Piercing", "Enhancement", fish_piercing]
+        for label in rank_labels.get(revision, ()):
+            stat = re.sub(r" [0-9]+$", "", label)
+            sword_presence_labels[stat] = label
+            ranked[label] = [stat, "Bool", 1]
+        if revision in (678601, 678635, 634178):
+            amount = 5 if revision == 678601 else 15
+            ranked[f"+{amount} Enhancement Bonus"] = ["Enhancement Bonus (Weapon)", "Enhancement", amount]
+            if revision == 634178:
+                retained["Legendary Radiance"] = ("Legendary Radiance", "Bool", 1)
+            else:
+                retained["Greater Arcane Casting Dexterity"] = ("Arcane Casting Dexterity", "Untyped", "15")
+        if revision in (678602, 678636):
+            amount = 7 if revision == 678602 else 11
+            ranked[f"Exceptional Alluring Skills Bonus +{amount}"] = ["Alluring Skills Bonus", "Exceptional", amount]
+        if revision in (678603, 678637):
+            amount = 2 if revision == 678603 else 5
+            ranked[f"Legendary Accuracy +{amount}"] = ["Accuracy", "Legendary", amount]
     category_row = category_enhancement_hosts().get(name)
     category_token = None
     shield = row["type"] in ("Small shields", "Large shields", "Tower shields", "Bucklers")
@@ -1235,7 +1271,7 @@ def passive_item_carrier(item, receipt, row):
             }.get((row["item_revision"], line))
             if bow_fixed:
                 fixed = (bow_fixed, 671066, line, line, "Bool")
-        if dream and line == "Nullmagic Guard":
+        if (dream or row["item_revision"] in (678601, 678635)) and line == "Nullmagic Guard":
             fixed = ("fixed_guard_immunities", row["item_revision"], line, line, "Bool")
         if (name, row["item_revision"], line) == ("Lightning Coil", 722368, "Lightning Lore +21%"):
             fixed = ("fixed_equipment_lore", 722368, "Lightning Lore", "21", "Equipment")
@@ -1355,6 +1391,8 @@ def passive_item_carrier(item, receipt, row):
             expected_types = ("Insight", "Quality", "Equipment")
             if printed >= len(expected_types) or bonus != expected_types[printed]:
                 raise ValueError(f"{name}: changed ring bonus type at {printed}")
+        if stat in sword_presence_labels and line != sword_presence_labels[stat]:
+            raise ValueError(f"{name}: changed printed sword effect rank at {printed}")
         special_literal = {
             ("Armor-Piercing", "Legendary"): f"Legendary Armor-Piercing {value}%",
             ("Armor-Piercing", "Insight"): f"Insightful Armor-Piercing {value}%",
