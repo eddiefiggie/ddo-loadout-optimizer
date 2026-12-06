@@ -1233,6 +1233,288 @@
         ]
       ],
       "effect_revision": 682735
+    },
+    "Baphomet's Reign": {
+      "name": "Baphomet's Reign",
+      "url": "/page/Item:Baphomet%27s_Reign",
+      "ml": 35,
+      "slot": "Ring",
+      "type": "Finger items",
+      "item_revision": 700300,
+      "lines": [
+        "Legendary Conditioning +15%",
+        "Legendary Deadly +3",
+        "Unstoppable Staggering Blow",
+        "Quality Sheltering +11"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          2
+        ]
+      ]
+    },
+    "Black Pearl Ring": {
+      "name": "Black Pearl Ring",
+      "url": "/page/Item:Black_Pearl_Ring",
+      "ml": 29,
+      "slot": "Ring",
+      "type": "Finger items",
+      "item_revision": 628574,
+      "lines": [
+        "Wisdom +14",
+        "Frozen Depths Lore +22%",
+        "Power of the Frozen Depths +154"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "Legendary Deathwarden": {
+      "name": "Legendary Deathwarden",
+      "url": "/page/Item:Legendary_Deathwarden",
+      "ml": 29,
+      "slot": "Ring",
+      "type": "Finger items",
+      "item_revision": 632042,
+      "lines": [
+        "Deathblock",
+        "Healing Lore +21%",
+        "Efficient Metamagic - Empower Healing II",
+        "Exceptional Devotion +15"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          3,
+          1,
+          2
+        ]
+      ]
+    },
+    "Ring of Thelis": {
+      "name": "Ring of Thelis",
+      "url": "/page/Item:Ring_of_Thelis",
+      "ml": 13,
+      "slot": "Ring",
+      "type": "Finger items",
+      "item_revision": 634268,
+      "lines": [
+        "Efficient Metamagic - Empower II",
+        "Wizardry VII",
+        "Spell Resistance +22"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "Strange Tidings": {
+      "name": "Strange Tidings",
+      "url": "/page/Item:Strange_Tidings",
+      "ml": 26,
+      "slot": "Ring",
+      "type": "Finger items",
+      "item_revision": 681159,
+      "lines": [
+        "Dexterity +13"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Tumbleweed": {
+      "name": "Tumbleweed",
+      "url": "/page/Item:Tumbleweed",
+      "ml": 13,
+      "slot": "Ring",
+      "type": "Finger items",
+      "item_revision": 635625,
+      "lines": [
+        "Attack Bonus +2",
+        "Dexterity +6",
+        "Tumble +10"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "Boots of Blessed Travels": {
+      "name": "Boots of Blessed Travels",
+      "url": "/page/Item:Boots_of_Blessed_Travels",
+      "ml": 26,
+      "slot": "Boots",
+      "type": "Feet items",
+      "item_revision": 628666,
+      "lines": [
+        "Dodge +13%",
+        "Quality Armor Mastery +2",
+        "Speed XV",
+        "Freedom of Movement",
+        "Insightful Reflex Save +5"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ],
+      "effect_revision": 682815
+    },
+    "Bugkickers": {
+      "name": "Bugkickers",
+      "url": "/page/Item:Bugkickers",
+      "ml": 4,
+      "slot": "Boots",
+      "type": "Feet items",
+      "item_revision": 685052,
+      "lines": [
+        "Enhanced Ki +1",
+        "Deadly +3",
+        "Crippling",
+        "Combat Mastery +3"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ]
+    },
+    "Legendary Bugkickers": {
+      "name": "Legendary Bugkickers",
+      "url": "/page/Item:Legendary_Bugkickers",
+      "ml": 33,
+      "slot": "Boots",
+      "type": "Feet items",
+      "item_revision": 703079,
+      "lines": [
+        "Enhanced Ki +5",
+        "Deadly +12",
+        "Crippling",
+        "Combat Mastery +12"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ]
+    },
+    "Knife Toed Boots": {
+      "name": "Knife Toed Boots",
+      "url": "/page/Item:Knife_Toed_Boots",
+      "ml": 13,
+      "slot": "Boots",
+      "type": "Feet items",
+      "item_revision": 631667,
+      "lines": [
+        "Thorn Guard +4",
+        "Armor-Piercing 12%",
+        "Quality Seeker +1",
+        "Quality Strength +1"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          2
+        ]
+      ]
+    },
+    "Legendary Knife Toed Boots": {
+      "name": "Legendary Knife Toed Boots",
+      "url": "/page/Item:Legendary_Knife_Toed_Boots",
+      "ml": 28,
+      "slot": "Boots",
+      "type": "Feet items",
+      "item_revision": 632514,
+      "lines": [
+        "Thorn Guard +6",
+        "Armor-Piercing 20%",
+        "Quality Strength +3",
+        "Quality Seeker +3"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          2
+        ]
+      ]
     }
   }
 }

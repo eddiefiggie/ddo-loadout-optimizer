@@ -3860,16 +3860,6 @@
                 "value": "15"
             },
             {
-                "name": "Deadly",
-                "type": "Legendary",
-                "value": "3"
-            },
-            {
-                "name": "Sheltering",
-                "type": "Quality",
-                "value": "11"
-            },
-            {
                 "name": "Mind Drain",
                 "type": "Bool",
                 "value": 1
@@ -3881,7 +3871,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:f4f367b3c9bc3c2d843eaafc4d98807f200ce8a69ead6dc525119f63f46b0e23"
     },
     {
         "affixes": [
@@ -5629,19 +5620,9 @@
     {
         "affixes": [
             {
-                "name": "Wisdom",
-                "type": "Enhancement",
-                "value": "14"
-            },
-            {
                 "name": "Frozen Depths Lore",
                 "type": "Equipment",
                 "value": "22"
-            },
-            {
-                "name": "Power of the Frozen Depths",
-                "type": "Equipment",
-                "value": "154"
             },
             {
                 "name": "Negative Energy Absorption clicky",
@@ -5655,7 +5636,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:f22dfd152cb595c874b66c62a82027bd8e263ea7b5d3699c15a56d2d96e5baf5"
     },
     {
         "affixes": [],
@@ -6642,29 +6624,14 @@
     {
         "affixes": [
             {
-                "name": "Dodge",
-                "type": "Enhancement",
-                "value": "13"
-            },
-            {
                 "name": "Armor Mastery",
                 "type": "Quality",
                 "value": "2"
             },
             {
-                "name": "Speed",
-                "type": "Enhancement",
-                "value": "15"
-            },
-            {
                 "name": "Freedom of Movement",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Reflex Save",
-                "type": "Insight",
-                "value": "5"
             }
         ],
         "name": "Boots of Blessed Travels",
@@ -6672,7 +6639,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:d536f482aa0c2e9a7da542734ae992251b3cfcd1e4cab3378321929429e9ebf9"
+        "url_source": "wiki_socket_path:d536f482aa0c2e9a7da542734ae992251b3cfcd1e4cab3378321929429e9ebf9",
+        "affix_carrier_source": "partial:item:passive:87870a6e6afc0983d121e47d448cb0c3795a71315ca441e5d32a962053a077ec"
     },
     {
         "affixes": [],
@@ -8475,26 +8443,17 @@
                 "value": "1"
             },
             {
-                "name": "Deadly",
-                "type": "Competence",
-                "value": "3"
-            },
-            {
                 "name": "Crippling",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Combat Mastery",
-                "type": "Enhancement",
-                "value": "3"
             }
         ],
         "name": "Bugkickers",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:7daddd41f210481e234b47fb0fbb591f6a6f1d28d4c6adeda71c65e8e7878501"
+        "url_source": "wiki_receipt_path:7daddd41f210481e234b47fb0fbb591f6a6f1d28d4c6adeda71c65e8e7878501",
+        "affix_carrier_source": "partial:item:passive:326dc46ee782c85947faf835f9f79181e7a600525609c63eeff07995762164b0"
     },
     {
         "affixes": [],
@@ -41994,23 +41953,14 @@
             {
                 "name": "Thorn Guard",
                 "value": "4"
-            },
-            {
-                "name": "Seeker",
-                "type": "Quality",
-                "value": "1"
-            },
-            {
-                "name": "Strength",
-                "type": "Quality",
-                "value": "1"
             }
         ],
         "name": "Knife Toed Boots",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:07350e148427f5f26302de39949ca840afab21e30a1c8073d38800dcb3661a62"
     },
     {
         "affixes": [],
@@ -45440,26 +45390,17 @@
                 "value": "5"
             },
             {
-                "name": "Deadly",
-                "type": "Competence",
-                "value": "12"
-            },
-            {
                 "name": "Crippling",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Combat Mastery",
-                "type": "Enhancement",
-                "value": "12"
             }
         ],
         "name": "Legendary Bugkickers",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:dff95f5c142cf1c1483dd2c5d48b9a85c68cb52e62bb8a4565c7cb2c7d6a2c49"
+        "url_source": "wiki_receipt_path:dff95f5c142cf1c1483dd2c5d48b9a85c68cb52e62bb8a4565c7cb2c7d6a2c49",
+        "affix_carrier_source": "partial:item:passive:32274c061f0ea81f78bdb37acff5a2184340982daf695921dc511a709ca36119"
     },
     {
         "affixes": [],
@@ -48433,19 +48374,9 @@
     {
         "affixes": [
             {
-                "name": "Healing Lore",
-                "type": "Equipment",
-                "value": "21"
-            },
-            {
                 "name": "Efficient Metamagic - Empower Healing",
                 "type": "Enhancement",
                 "value": "2"
-            },
-            {
-                "name": "Positive Spell Power",
-                "type": "Exceptional",
-                "value": "15"
             }
         ],
         "name": "Legendary Deathwarden",
@@ -48453,7 +48384,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:0bbcf88324aeff6847d24155d658461410bc1e55e9b15893ecde6323288971a1"
     },
     {
         "affixes": [],
@@ -56185,23 +56117,14 @@
             {
                 "name": "Thorn Guard",
                 "value": "6"
-            },
-            {
-                "name": "Strength",
-                "type": "Quality",
-                "value": "3"
-            },
-            {
-                "name": "Seeker",
-                "type": "Quality",
-                "value": "3"
             }
         ],
         "name": "Legendary Knife Toed Boots",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:3c32fdc544a22d9ceb9d509086bb84c00792aa5474372b671cf0dd32baff35b3"
     },
     {
         "affixes": [],
@@ -79568,23 +79491,14 @@
                 "name": "Efficient Metamagic - Empower",
                 "type": "Enhancement",
                 "value": "2"
-            },
-            {
-                "name": "Wizardry",
-                "type": "Enhancement",
-                "value": "7"
-            },
-            {
-                "name": "Spell Resistance",
-                "type": "Enhancement",
-                "value": "22"
             }
         ],
         "name": "Ring of Thelis",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:b7475dee5908d1ce8b3e6cc3073a612105136dd585d85bda893fe94d7b3a0a37"
+        "url_source": "wiki_receipt_path:b7475dee5908d1ce8b3e6cc3073a612105136dd585d85bda893fe94d7b3a0a37",
+        "affix_carrier_source": "partial:item:passive:2ee97c25cbcf36eab5d9dcb22661499ffc380a37d7db4950d7cb2142ae202c9a"
     },
     {
         "affixes": [
@@ -89975,11 +89889,6 @@
     {
         "affixes": [
             {
-                "name": "Dexterity",
-                "type": "Enhancement",
-                "value": "13"
-            },
-            {
                 "name": "Deception",
                 "value": "8"
             },
@@ -89999,7 +89908,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:9ebfb94b1eb6bf649f4718ad0cd246a0b027765f8206d9935927b5ac93081df4"
+        "url_source": "wiki_receipt_path:9ebfb94b1eb6bf649f4718ad0cd246a0b027765f8206d9935927b5ac93081df4",
+        "affix_carrier_source": "partial:item:passive:b8c57c37fee4dded4157567a5a2a353f3ac01b3017376149ea45e912463a7784"
     },
     {
         "affixes": [],
@@ -97564,23 +97474,14 @@
                 "name": "Accuracy",
                 "type": "Competence",
                 "value": "2"
-            },
-            {
-                "name": "Dexterity",
-                "type": "Enhancement",
-                "value": "6"
-            },
-            {
-                "name": "Tumble",
-                "type": "Competence",
-                "value": "10"
             }
         ],
         "name": "Tumbleweed",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:e0ff494549d6726856f8526ac3d2aaa6fcfd287be40852f355c670ae6d87331d"
+        "url_source": "wiki_receipt_path:e0ff494549d6726856f8526ac3d2aaa6fcfd287be40852f355c670ae6d87331d",
+        "affix_carrier_source": "partial:item:passive:89fab4e308ec40452aca2974142c8a7fab6e982b93e3a14ab4581e7cbba5f075"
     },
     {
         "affixes": [],

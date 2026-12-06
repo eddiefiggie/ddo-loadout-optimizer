@@ -740,6 +740,10 @@ def activated_prefix_carrier(item, receipt, row):
 
 # Already-owned fixed grants in the observed prefix, keyed by the literal line.
 _PASSIVE_FIXED = {
+    "Deathblock": ("defensive_effects", 695513, "Deathblock", "29", None),
+    "Unstoppable Staggering Blow": ("fixed_accessory_families", 650636, "Unstoppable Staggering Blow", "Unstoppable Staggering Blow", "Bool"),
+    "Armor-Piercing 12%": ("fixed_enhancement_combat", 399204, "Armor-Piercing", "12", "Enhancement"),
+    "Armor-Piercing 20%": ("fixed_enhancement_combat", 399208, "Armor-Piercing", "20", "Enhancement"),
     "Hallowed +2": ("fixed_wards_lore", 408649, "Hallowed", "2", "Enhancement"),
     "Stunning +15": ("fixed_enhancement_combat", 395891, "Stunning", "15", "Enhancement"),
     "Superior Reinforced Fists": ("fixed_accessory_families", 353097, "Superior Reinforced Fists", "Superior Reinforced Fists", "Bool"),
@@ -776,6 +780,17 @@ _NETHER_LEVELS = {16: 649299, 17: 649309, 18: 649290, 23: 649253, 24: 649313, 25
 # Literal preceding lines at these exact item revisions. Some historical
 # structural entries have no type field. Keep their original representation.
 _ITEM_PREFIXES = {
+    ("Baphomet's Reign", 700300): {"Legendary Conditioning +15%": ("False Life (%)", "Legendary", "15")},
+    ("Black Pearl Ring", 628574): {"Frozen Depths Lore +22%": ("Frozen Depths Lore", "Equipment", "22")},
+    ("Legendary Deathwarden", 632042): {"Efficient Metamagic - Empower Healing II": ("Efficient Metamagic - Empower Healing", "Enhancement", "2")},
+    ("Ring of Thelis", 634268): {"Efficient Metamagic - Empower II": ("Efficient Metamagic - Empower", "Enhancement", "2")},
+    ("Tumbleweed", 635625): {"Attack Bonus +2": ("Accuracy", "Competence", "2")},
+    ("Boots of Blessed Travels", 628666): {"Quality Armor Mastery +2": ("Armor Mastery", "Quality", "2"),
+                                           "Freedom of Movement": ("Freedom of Movement", "Bool", 1)},
+    ("Bugkickers", 685052): {"Enhanced Ki +1": ("Ki", "Untyped", "1"), "Crippling": ("Crippling", "Bool", 1)},
+    ("Legendary Bugkickers", 703079): {"Enhanced Ki +5": ("Ki", "Untyped", "5"), "Crippling": ("Crippling", "Bool", 1)},
+    ("Knife Toed Boots", 631667): {"Thorn Guard +4": ("Thorn Guard", None, "4")},
+    ("Legendary Knife Toed Boots", 632514): {"Thorn Guard +6": ("Thorn Guard", None, "6")},
     ("Epic Headman's Hood", 630153): {"Blood Rage": ("Blood Rage", "Bool", 1)},
     ("Helm of the Artblade", 685230): {"Power of Creeping Dust +87": ("Power of Creeping Dust", "Equipment", "87")},
     ("Legendary Helm of the Artblade", 685368): {"Power of Creeping Dust +156": ("Power of Creeping Dust", "Equipment", "156")},
@@ -803,7 +818,7 @@ _ITEM_PREFIXES = {
 def passive_item_carrier(item, receipt, row):
     name = item["name"]
     if (not row or row["name"] != name or receipt.get("revid") != row["item_revision"] or receipt.get("unread")
-            or (row["type"], row["slot"]) not in (("Hand items", "Gloves"), ("Orbs", "Offhand"), ("Neck items", "Necklace"), ("Head items", "Helm"), ("Trinket items", "Trinket"))
+            or (row["type"], row["slot"]) not in (("Hand items", "Gloves"), ("Orbs", "Offhand"), ("Neck items", "Necklace"), ("Head items", "Helm"), ("Trinket items", "Trinket"), ("Feet items", "Boots"), ("Finger items", "Ring"))
             or any(key in item and row[key] != item[key] for key in ("ml", "url", "type", "slot"))):
         raise ValueError(f"{name}: passive item receipt or identity changed")
     tail = item["affixes"]
@@ -840,6 +855,12 @@ def passive_item_carrier(item, receipt, row):
             raise ValueError(f"{name}: changed casting dexterity membership")
         retained["Diversion 20% (Insight)"] = ("Diversion 20% (Insight)", "Bool", 1)
         retained[label] = ("Arcane Casting Dexterity", "Untyped", "5" if lesser else "10")
+    elif (name, row["item_revision"]) == ("Boots of Blessed Travels", 628666):
+        if row.get("effect_revision") != 682815:
+            raise ValueError(f"{name}: missing Speed rank receipt")
+        ranked["Speed XV"] = ["Speed", "Enhancement", 15]
+    elif (name, row["item_revision"]) == ("Ring of Thelis", 634268):
+        ranked["Wizardry VII"] = ["Wizardry", "Enhancement", 7]
     elif name == "Seraphim":
         if (row["item_revision"] != 693998 or row.get("effect_revision") != 682735
                 or row["lines"][:2] != ["Sacred", "Hallowed +2"]):
@@ -859,7 +880,7 @@ def passive_item_carrier(item, receipt, row):
             fields = ("item_path", "ml", "category", "slot", "item_revision", "position", "revision", "printed", "bonus_type", "copies")
             expected = [row["url"], str(row["ml"]), row["type"], row["slot"], str(row["item_revision"]),
                         str(printed), str(rev), value, bonus, "1"]
-            if (len(anchors) != 1 or [anchors[0][key] for key in fields] != expected
+            if (len(anchors) != 1 or [anchors[0].get(key) for key in fields] != expected
                     or any(a["name"] == effect for a in tail
                            if not (name == "Legendary Corroded Iron Figurine" and line == "Stunning +15"
                                    and a == dict(name="Stunning", type="Insight", value="6")))):
@@ -874,7 +895,9 @@ def passive_item_carrier(item, receipt, row):
                 raise ValueError(f"{name}: changed retained occurrence at {printed}")
             output.append(raw)
             raw_index += 1
-            if name == "Epic Locus of Vol" and line in ("Fearsome", "Taint of Evil", "Manslayer"):
+            if ((name == "Epic Locus of Vol" and line in ("Fearsome", "Taint of Evil", "Manslayer"))
+                    or (name == "Boots of Blessed Travels" and line == "Freedom of Movement")
+                    or (name in ("Bugkickers", "Legendary Bugkickers") and line == "Crippling")):
                 if grants[typed:typed+1] != [[stat, bonus, value]]:
                     raise ValueError(f"{name}: changed typed presence")
                 typed += 1
@@ -887,6 +910,8 @@ def passive_item_carrier(item, receipt, row):
             raise ValueError(f"{name}: missing typed grant")
         stat, bonus, value = grants[typed]
         special_literal = {
+            ("Deadly", "Legendary"): f"Legendary Deadly +{value}",
+            ("Dodge", "Enhancement"): f"Dodge +{value}%",
             ("Doublestrike", "Enhancement"): f"Doublestrike {value}%",
             ("Mystic Diversion", "Quality"): f"Quality Mystic Diversion +{value}%",
             ("Fortification", "Insight"): f"Insightful Fortification +{value}%",
