@@ -793,10 +793,23 @@ _NETHER_LEVELS = {16: 649299, 17: 649309, 18: 649290, 23: 649253, 24: 649313, 25
 
 # Literal preceding lines at these exact item revisions. Some historical
 # structural entries have no type field. Keep their original representation.
-_TYPED_ACCESSORY_REVISIONS = {685489, 685411, 634406, 632804, 635065, 632983}
+_TYPED_ACCESSORY_REVISIONS = {685489, 685411, 634406, 632804, 635065, 632983, 628619, 633078, 633891,
+                             707241, 707248, 690556, 690557, 690558, 690559, 690560,
+                             690516, 690518, 690517, 690519, 690520,
+                             690537, 690538, 690539, 690540, 690541}
 
 
 _ITEM_PREFIXES = {
+    ("Manual of Stealthy Pilfering", 633424): {"Good Luck +2": ("Good Luck", "Luck", "2")},
+    ("Legendary Storna's Pendant", 685433): {
+        "Sacred +14": ("Turn Undead", "Enhancement", "14"),
+        "Insightful Faith": ("Faith", "Bool", 1),
+    },
+    ("Blood of Blossoms", 628619): {"Enhanced Ki +3": ("Ki", "Untyped", "3")},
+    ("Helm of Eternal Day", 685227): {"Undying +90": ("Undying", "Enhancement", "90")},
+    ("Legendary Helm of Eternal Day", 685365): {"Undying +270": ("Undying", "Enhancement", "270")},
+    ("Legendary Thorn Boots", 633078): {"Rough Hide +5": ("Armor Class", "Primal Natural", "5")},
+    ("Pendant of Bottled Moonlight", 633891): {"Enchanting Death 3": ("Enchanting Death", None, "3")},
     ("Stone Shoes", 635065): {"Weighty Asset": ("Weighty Asset", "Bool", 1)},
     ("Legendary Stone Shoes", 632983): {"Weighty Asset": ("Weighty Asset", "Bool", 1)},
     ('Piledriver', 633964): {'Curse of Clumsiness': ('Curse of Clumsiness', 'Bool', 1)},
@@ -1014,7 +1027,7 @@ def passive_item_carrier(item, receipt, row):
         if row.get("required_trait") != "Artificer Rune Arm Use":
             raise ValueError(f"{name}: changed rune-arm trait")
         _verify_rune_fields(row, row.get("rune_fields"))
-    if name == "Tattered Scrolls of the Broken One" and row.get("effect_revision") != 682735:
+    if name in ("Tattered Scrolls of the Broken One", "Legendary Storna's Pendant") and row.get("effect_revision") != 682735:
         raise ValueError(f"{name}: missing Sacred source")
     shadow = row["type"] in ("Docents", "Cloth armor") and not heartstone and not category_row
     if shadow:
@@ -1090,6 +1103,14 @@ def passive_item_carrier(item, receipt, row):
                 raise ValueError(f"{name}: duplicate activation owner")
             continue
         fixed = _PASSIVE_FIXED.get(line)
+        if (name, row["item_revision"], line) == ("Deathwarden", 629365, "Deathblock"):
+            fixed = ("defensive_effects", 695513, line, "10", None)
+        if (name, row["item_revision"], line) == ("Clouded Dreams", 690597, "Exceptional Universal Spell Lore +5%"):
+            fixed = ("fixed_wards_lore", 495960, "Universal Spell Lore", "5", "Exceptional")
+        if (name, row["item_revision"], line) == ("Legendary Thorn Boots", 633078, "Bloody Thorns"):
+            fixed = ("fixed_named_effect_families", 206368, line, line, "Bool")
+        if (name, row["item_revision"], line) == ("Pendant of Bottled Moonlight", 633891, "Overwhelming Despair"):
+            fixed = ("fixed_named_effect_families", 206376, line, line, "Bool")
         if name == f"Cloak of the Mimic (level {row['ml']})":
             if (row["type"] != "Back items" or row.get("category_revision") != 206371
                     or row["lines"][:2] != ["Sticky Goo Guard", "Deathblock"]):
@@ -1182,6 +1203,10 @@ def passive_item_carrier(item, receipt, row):
         if typed >= len(grants):
             raise ValueError(f"{name}: missing typed grant")
         stat, bonus, value = grants[typed]
+        if name.endswith(" Abishai") and "Ring of the " in name:
+            expected_types = ("Insight", "Quality", "Equipment")
+            if printed >= len(expected_types) or bonus != expected_types[printed]:
+                raise ValueError(f"{name}: changed ring bonus type at {printed}")
         special_literal = {
             ("Armor-Piercing", "Legendary"): f"Legendary Armor-Piercing {value}%",
             ("Armor-Piercing", "Insight"): f"Insightful Armor-Piercing {value}%",
@@ -1204,6 +1229,8 @@ def passive_item_carrier(item, receipt, row):
             ("Negative Amplification", "Profane"): f"Profane Negative Amplification +{value}",
             ("Well Rounded", "Profane"): f"Profane Well Rounded +{value}",
         }.get((stat, bonus))
+        if name == "Manual of Stealthy Pilfering" and bonus == "Exceptional" and stat in ("Dexterity Skills", "Intelligence Skills"):
+            special_literal = f"{stat} - Exceptional Bonus +{value}"
         pack = row["item_revision"] in (685489, 685411)
         literal_presence = ((shield or category_weapon or pack) and bonus == "Bool" and value == 1 and line == stat)
         if shield and (stat, bonus) == ("Diversion", "Insight"):
