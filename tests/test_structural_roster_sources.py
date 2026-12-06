@@ -1149,3 +1149,48 @@ def test_lost_purpose_requires_exact_station_host_and_tier():
         except ValueError:
             continue
         raise AssertionError(f"unexpected Lost Purpose receipt match for {change}")
+
+
+def test_upgrade_host_evidence_rejects_wrong_revision_domain_order_and_duplicate_input():
+    from src.upgrade_hosts import receipts, restore
+    from collections import Counter
+
+    directory = Path(HM.SHARD_PATH).parent
+    hosts = receipts(directory)
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    owned = [r for r in raw if "upgrade_host_source" in r]
+    resolved = list(HM.resolve_structure(owned))
+    assert len(hosts) == 32 and {i["url"] for i in resolved} == set(hosts)
+    assert Counter(tuple(tuple(v) for v in i["augmentUpgrades"].values()) for i in resolved) == {
+        (("Yellow", "Blue"), ("Green",)): 28,
+        (("Yellow", "Blue", "Red"), ("Green", "Orange", "Purple")): 4}
+    assert all(i["crafting"] == ["Upgradeable - Primary Augment", "Upgradeable - Secondary Augment"]
+               for i in resolved)
+    item = dict(resolved[0], upgrade_host_source=owned[0]["upgrade_host_source"])
+    del item["crafting"], item["augmentUpgrades"]
+    metadata = HM.load()["records"][item["name"]]
+    for change, meta in (({"ml": 1}, metadata), ({"slot": "Weapon"}, metadata),
+                         ({"url": "/page/Item:Other"}, metadata), ({"augmentUpgrades": {}}, metadata),
+                         ({"crafting": []}, metadata), ({"upgrade_host_source": owned[1]["upgrade_host_source"]}, metadata),
+                         ({}, dict(metadata, revid=1))):
+        try:
+            restore(dict(item, **change), hosts, meta)
+        except ValueError:
+            continue
+        raise AssertionError(f"unexpected upgradeable host receipt match for {change}")
+    import tempfile
+    source = directory / "upgradeable_augment_hosts.csv"
+    original = source.read_text()
+    with tempfile.TemporaryDirectory() as temporary:
+        copy = Path(temporary) / source.name
+        circle = next(i for i in resolved if i["name"] == "Circle of Malevolence")
+        owner = next(i for i in owned if i["name"] == circle["name"])
+        candidate = dict(circle, upgrade_host_source=owner["upgrade_host_source"])
+        del candidate["crafting"], candidate["augmentUpgrades"]
+        for old, new in (("731239", "731238"), ("Yellow|Blue", "Blue|Yellow")):
+            copy.write_text(original.replace(old, new, 1))
+            try:
+                restore(candidate, receipts(temporary), HM.load()["records"][circle["name"]])
+            except ValueError:
+                continue
+            raise AssertionError(f"accepted altered upgrade evidence: {new}")

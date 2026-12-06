@@ -11830,24 +11830,12 @@
                 "value": "120"
             }
         ],
-        "augmentUpgrades": {
-            "Upgradeable - Primary Augment": [
-                "Yellow",
-                "Blue"
-            ],
-            "Upgradeable - Secondary Augment": [
-                "Green"
-            ]
-        },
-        "crafting": [
-            "Upgradeable - Primary Augment",
-            "Upgradeable - Secondary Augment"
-        ],
         "name": "Circle of Malevolence",
         "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:a0254eddaa31ae9495d8fb92dd3fd37d5244c89702ba7497bcbb7912efc5e959"
+        "url_source": "wiki_receipt_path:a0254eddaa31ae9495d8fb92dd3fd37d5244c89702ba7497bcbb7912efc5e959",
+        "upgrade_host_source": "79fc530e5b5004ce9aebe2bd843aed8698371e383bceae1c021c286dfeaf2316"
     },
     {
         "affix_carrier_source": "b4c9996dd8b9df9cca8ec6a946abcd09e2d594f26c9e776d95366d93e4eaefdf",
@@ -23664,27 +23652,12 @@
     },
     {
         "affixes": [],
-        "augmentUpgrades": {
-            "Upgradeable - Primary Augment": [
-                "Yellow",
-                "Blue",
-                "Red"
-            ],
-            "Upgradeable - Secondary Augment": [
-                "Green",
-                "Orange",
-                "Purple"
-            ]
-        },
-        "crafting": [
-            "Upgradeable - Primary Augment",
-            "Upgradeable - Secondary Augment"
-        ],
         "name": "Emerald Twilight",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:43521032fbc9947f474a1b2b86c24f227e961fa7e3160622700ad8675d817a2e"
+        "affix_carrier_source": "numeric:43521032fbc9947f474a1b2b86c24f227e961fa7e3160622700ad8675d817a2e",
+        "upgrade_host_source": "bf3488ec13f4985ff0b441e2514d9828aeab7f9114fce8844a924ecb1fbcf82f"
     },
     {
         "affixes": [
@@ -24388,23 +24361,11 @@
                 "value": "11"
             }
         ],
-        "augmentUpgrades": {
-            "Upgradeable - Primary Augment": [
-                "Yellow",
-                "Blue"
-            ],
-            "Upgradeable - Secondary Augment": [
-                "Green"
-            ]
-        },
-        "crafting": [
-            "Upgradeable - Primary Augment",
-            "Upgradeable - Secondary Augment"
-        ],
         "name": "Epic Belt of Thoughtful Rememberance",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "upgrade_host_source": "c63081978efc0ffe026b9421df3a914a8feeda3f541a5cd917c77226aa5920c1"
     },
     {
         "affixes": [],
@@ -24710,24 +24671,12 @@
     },
     {
         "affixes": [],
-        "augmentUpgrades": {
-            "Upgradeable - Primary Augment": [
-                "Yellow",
-                "Blue"
-            ],
-            "Upgradeable - Secondary Augment": [
-                "Green"
-            ]
-        },
-        "crafting": [
-            "Upgradeable - Primary Augment",
-            "Upgradeable - Secondary Augment"
-        ],
         "name": "Epic Boots of the Innocent",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:f9ce5a39c78340609690054a2862dc2d27598c72d39951a47e4fc31db0691371"
+        "affix_carrier_source": "numeric:f9ce5a39c78340609690054a2862dc2d27598c72d39951a47e4fc31db0691371",
+        "upgrade_host_source": "75ee196958f512e549f519a2326187cfc7c0d1654c247a2d3855bd8f44c45187"
     },
     {
         "affixes": [],
@@ -25416,23 +25365,11 @@
                 "value": "2"
             }
         ],
-        "augmentUpgrades": {
-            "Upgradeable - Primary Augment": [
-                "Yellow",
-                "Blue"
-            ],
-            "Upgradeable - Secondary Augment": [
-                "Green"
-            ]
-        },
-        "crafting": [
-            "Upgradeable - Primary Augment",
-            "Upgradeable - Secondary Augment"
-        ],
         "name": "Epic Chain of Conviction",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "upgrade_host_source": "492179aa9543563745328fb39189cec2583027dc0c436ce5ede69c927f49f7f0"
     },
     {
         "affixes": [
@@ -25533,24 +25470,12 @@
     },
     {
         "affixes": [],
-        "augmentUpgrades": {
-            "Upgradeable - Primary Augment": [
-                "Yellow",
-                "Blue"
-            ],
-            "Upgradeable - Secondary Augment": [
-                "Green"
-            ]
-        },
-        "crafting": [
-            "Upgradeable - Primary Augment",
-            "Upgradeable - Secondary Augment"
-        ],
         "name": "Epic Chord of Reprisals",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:50474f1dccfb08e603609387853e6929c14e557c95ed2555ff572a6ecc6359b2",
-        "affix_carrier_source": "numeric:025d403510f14e0a6462276f112b009f6195bf3de9d91640f0209d5dfe814545"
+        "affix_carrier_source": "numeric:025d403510f14e0a6462276f112b009f6195bf3de9d91640f0209d5dfe814545",
+        "upgrade_host_source": "ce8a7eccba9fbe816a1815062c0ff1ca4dff413b65a74e5d6badc49725c04a27"
     },
     {
         "affixes": [],
@@ -25581,23 +25506,11 @@
                 "value": 1
             }
         ],
-        "augmentUpgrades": {
-            "Upgradeable - Primary Augment": [
-                "Yellow",
-                "Blue"
-            ],
-            "Upgradeable - Secondary Augment": [
-                "Green"
-            ]
-        },
-        "crafting": [
-            "Upgradeable - Primary Augment",
-            "Upgradeable - Secondary Augment"
-        ],
         "name": "Epic Cloak of Ice",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "upgrade_host_source": "ab7045ad4d539cdcfce7453e4ca186265ff4ab74e61c1651709a675d985c82ba"
     },
     {
         "affixes": [
@@ -26152,23 +26065,11 @@
                 "value": "2"
             }
         ],
-        "augmentUpgrades": {
-            "Upgradeable - Primary Augment": [
-                "Yellow",
-                "Blue"
-            ],
-            "Upgradeable - Secondary Augment": [
-                "Green"
-            ]
-        },
-        "crafting": [
-            "Upgradeable - Primary Augment",
-            "Upgradeable - Secondary Augment"
-        ],
         "name": "Epic Death's Rampart",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "upgrade_host_source": "31350e4dabee9c3cd91d39f65a253a4585dc92270f66314de5d626d26d445efa"
     },
     {
         "affixes": [
@@ -26198,24 +26099,12 @@
                 "value": "13"
             }
         ],
-        "augmentUpgrades": {
-            "Upgradeable - Primary Augment": [
-                "Yellow",
-                "Blue"
-            ],
-            "Upgradeable - Secondary Augment": [
-                "Green"
-            ]
-        },
-        "crafting": [
-            "Upgradeable - Primary Augment",
-            "Upgradeable - Secondary Augment"
-        ],
         "name": "Epic Deific Diadem",
         "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:deef6a145f2cd79c2fbe1290a81e496cc1c72b94036907c5c2ddfbaa786ff23b"
+        "url_source": "wiki_receipt_path:deef6a145f2cd79c2fbe1290a81e496cc1c72b94036907c5c2ddfbaa786ff23b",
+        "upgrade_host_source": "34a4c1a06881f5f84f6f8d4404e23d867cabf7e61db24fd0529052bb27c0f799"
     },
     {
         "affixes": [],
@@ -26941,44 +26830,20 @@
                 "value": "6"
             }
         ],
-        "augmentUpgrades": {
-            "Upgradeable - Primary Augment": [
-                "Yellow",
-                "Blue"
-            ],
-            "Upgradeable - Secondary Augment": [
-                "Green"
-            ]
-        },
-        "crafting": [
-            "Upgradeable - Primary Augment",
-            "Upgradeable - Secondary Augment"
-        ],
         "name": "Epic Emerald Gaze",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "upgrade_host_source": "94f813d66186bfa1d7901b12c6beb3d38c27070f8c028fbf3095b8a165a1ebee"
     },
     {
         "affixes": [],
-        "augmentUpgrades": {
-            "Upgradeable - Primary Augment": [
-                "Yellow",
-                "Blue"
-            ],
-            "Upgradeable - Secondary Augment": [
-                "Green"
-            ]
-        },
-        "crafting": [
-            "Upgradeable - Primary Augment",
-            "Upgradeable - Secondary Augment"
-        ],
         "name": "Epic Emerald Guard",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "numeric:c97e43011e2d164f75af8456d91d337d3b3e6b7f50d1bd036b1d12b3bb8120cf"
+        "affix_carrier_source": "numeric:c97e43011e2d164f75af8456d91d337d3b3e6b7f50d1bd036b1d12b3bb8120cf",
+        "upgrade_host_source": "9f1c797a9895355176a72ff73e59070fbc45ef93096c9c5bb6a2cf8902c43c5e"
     },
     {
         "affixes": [
@@ -27047,24 +26912,12 @@
     },
     {
         "affixes": [],
-        "augmentUpgrades": {
-            "Upgradeable - Primary Augment": [
-                "Yellow",
-                "Blue"
-            ],
-            "Upgradeable - Secondary Augment": [
-                "Green"
-            ]
-        },
-        "crafting": [
-            "Upgradeable - Primary Augment",
-            "Upgradeable - Secondary Augment"
-        ],
         "name": "Epic Ethereal Bracers",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:bad2810a74a5f704a7fb923a6688ef5a758139871d4069d981c000bf114afcbc"
+        "affix_carrier_source": "numeric:bad2810a74a5f704a7fb923a6688ef5a758139871d4069d981c000bf114afcbc",
+        "upgrade_host_source": "c8c47532ad060f4fcffcb9e6bf640a8ea65bb9e87155e6d7b0bee7475f68da6a"
     },
     {
         "affixes": [],
@@ -27477,23 +27330,11 @@
                 "value": "1"
             }
         ],
-        "augmentUpgrades": {
-            "Upgradeable - Primary Augment": [
-                "Yellow",
-                "Blue"
-            ],
-            "Upgradeable - Secondary Augment": [
-                "Green"
-            ]
-        },
-        "crafting": [
-            "Upgradeable - Primary Augment",
-            "Upgradeable - Secondary Augment"
-        ],
         "name": "Epic Eye of the Beholder",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:c1d9d09547a33adc3ff00cedf83a0a99b1127ab4339471d215dd08726a8336b7"
+        "url_source": "wiki_receipt_path:c1d9d09547a33adc3ff00cedf83a0a99b1127ab4339471d215dd08726a8336b7",
+        "upgrade_host_source": "e24b5cb7a595bd37b673a7329e37b1f11cab156e5b7a5a373019a6b40a8a9b98"
     },
     {
         "affixes": [
@@ -27513,23 +27354,11 @@
                 "value": "11"
             }
         ],
-        "augmentUpgrades": {
-            "Upgradeable - Primary Augment": [
-                "Yellow",
-                "Blue"
-            ],
-            "Upgradeable - Secondary Augment": [
-                "Green"
-            ]
-        },
-        "crafting": [
-            "Upgradeable - Primary Augment",
-            "Upgradeable - Secondary Augment"
-        ],
         "name": "Epic Fanged Gloves",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "upgrade_host_source": "c5e0d1ebdde900e48eb732743be37d417625d0561adb6f696e6df9ea5c99d7a4"
     },
     {
         "affixes": [],
@@ -27700,24 +27529,12 @@
     },
     {
         "affixes": [],
-        "augmentUpgrades": {
-            "Upgradeable - Primary Augment": [
-                "Yellow",
-                "Blue"
-            ],
-            "Upgradeable - Secondary Augment": [
-                "Green"
-            ]
-        },
-        "crafting": [
-            "Upgradeable - Primary Augment",
-            "Upgradeable - Secondary Augment"
-        ],
         "name": "Epic Glimpse of the Soul",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:c1fffc00eedd61d8fc388cf13d7036ccbdb84e588a6e8c6f4f9c90079a7c881f"
+        "affix_carrier_source": "numeric:c1fffc00eedd61d8fc388cf13d7036ccbdb84e588a6e8c6f4f9c90079a7c881f",
+        "upgrade_host_source": "b41ec2f0fdae104c92b8ba1e0ad2da7e6ec90903c481af83c3171864d532029c"
     },
     {
         "affixes": [],
@@ -28342,24 +28159,12 @@
     },
     {
         "affixes": [],
-        "augmentUpgrades": {
-            "Upgradeable - Primary Augment": [
-                "Yellow",
-                "Blue"
-            ],
-            "Upgradeable - Secondary Augment": [
-                "Green"
-            ]
-        },
-        "crafting": [
-            "Upgradeable - Primary Augment",
-            "Upgradeable - Secondary Augment"
-        ],
         "name": "Epic Inferno Bracers",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:42235a688d827c5b889bce7286c3bd6385d190472e6f5b57b80183543e8b618f",
-        "affix_carrier_source": "numeric:2999da187c99711697be6e23486175fd5272b58f7410a8cd3b77e31a39a8a9d2"
+        "affix_carrier_source": "numeric:2999da187c99711697be6e23486175fd5272b58f7410a8cd3b77e31a39a8a9d2",
+        "upgrade_host_source": "2f9b30af716a276fb9928f5c52fcb1d1ef2c475ec4cdd060e6b3b4b0cae6e2d6"
     },
     {
         "affixes": [
@@ -28773,24 +28578,12 @@
                 "value": "4"
             }
         ],
-        "augmentUpgrades": {
-            "Upgradeable - Primary Augment": [
-                "Yellow",
-                "Blue"
-            ],
-            "Upgradeable - Secondary Augment": [
-                "Green"
-            ]
-        },
-        "crafting": [
-            "Upgradeable - Primary Augment",
-            "Upgradeable - Secondary Augment"
-        ],
         "name": "Epic Litany of the Dead",
         "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "upgrade_host_source": "432be55d50e22dec839e574e913963a2a5fe0a8c333c2b58492008b4764a890f"
     },
     {
         "affixes": [],
@@ -28874,23 +28667,11 @@
                 "value": "20"
             }
         ],
-        "augmentUpgrades": {
-            "Upgradeable - Primary Augment": [
-                "Yellow",
-                "Blue"
-            ],
-            "Upgradeable - Secondary Augment": [
-                "Green"
-            ]
-        },
-        "crafting": [
-            "Upgradeable - Primary Augment",
-            "Upgradeable - Secondary Augment"
-        ],
         "name": "Epic Locus of Vol",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:e976c8ea19a253495c9a9c1b4af16cdf50f29c5d56ea04f7c6cc1cd14e4d0bf4"
+        "url_source": "wiki_receipt_path:e976c8ea19a253495c9a9c1b4af16cdf50f29c5d56ea04f7c6cc1cd14e4d0bf4",
+        "upgrade_host_source": "99711a44937a38d40cd8e6beef1a0e6d7cc5002bd912c96f81524cb4e10321eb"
     },
     {
         "affixes": [],
@@ -29095,24 +28876,12 @@
     },
     {
         "affixes": [],
-        "augmentUpgrades": {
-            "Upgradeable - Primary Augment": [
-                "Yellow",
-                "Blue"
-            ],
-            "Upgradeable - Secondary Augment": [
-                "Green"
-            ]
-        },
-        "crafting": [
-            "Upgradeable - Primary Augment",
-            "Upgradeable - Secondary Augment"
-        ],
         "name": "Epic Mentau's Goggles",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "affix_carrier_source": "numeric:d3f503b1cb42e8f79cfe290b8a53418f0cd8f2362fdc7247e43d362b163646b2",
-        "url_source": "wiki_receipt_path:5515d09463f279d24f0fca57896d63deb3bc982e38d1ef2db1d6d64ebb7c7f60"
+        "url_source": "wiki_receipt_path:5515d09463f279d24f0fca57896d63deb3bc982e38d1ef2db1d6d64ebb7c7f60",
+        "upgrade_host_source": "fc6a7c39a20b4edfac5bf30e8f5e95bcf8826b757d42c25718935303d72f1fab"
     },
     {
         "affixes": [
@@ -29144,24 +28913,12 @@
     },
     {
         "affixes": [],
-        "augmentUpgrades": {
-            "Upgradeable - Primary Augment": [
-                "Yellow",
-                "Blue"
-            ],
-            "Upgradeable - Secondary Augment": [
-                "Green"
-            ]
-        },
-        "crafting": [
-            "Upgradeable - Primary Augment",
-            "Upgradeable - Secondary Augment"
-        ],
         "name": "Epic Minos Legens",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "numeric:d264e8b84078b71ada62c9b68dd4e5e638c09dfbdb618983e2c12214f2c085a7"
+        "affix_carrier_source": "numeric:d264e8b84078b71ada62c9b68dd4e5e638c09dfbdb618983e2c12214f2c085a7",
+        "upgrade_host_source": "3985669bdaeea6484f1db1e119065adda906afad9880d107966a09a5ce470757"
     },
     {
         "affixes": [],
@@ -29269,24 +29026,12 @@
     },
     {
         "affixes": [],
-        "augmentUpgrades": {
-            "Upgradeable - Primary Augment": [
-                "Yellow",
-                "Blue"
-            ],
-            "Upgradeable - Secondary Augment": [
-                "Green"
-            ]
-        },
-        "crafting": [
-            "Upgradeable - Primary Augment",
-            "Upgradeable - Secondary Augment"
-        ],
         "name": "Epic Muffled Veneer",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:4ecf0b9dd9dc4765e937721c17a35e0fe55fe336e3758bedee00adccaacbe304"
+        "affix_carrier_source": "numeric:4ecf0b9dd9dc4765e937721c17a35e0fe55fe336e3758bedee00adccaacbe304",
+        "upgrade_host_source": "a22fb7d45c70ef07ddabebe7acc07ba5a1aaccb60ad185277f385e70ef310ef7"
     },
     {
         "affixes": [],
@@ -29351,24 +29096,12 @@
                 "value": "12"
             }
         ],
-        "augmentUpgrades": {
-            "Upgradeable - Primary Augment": [
-                "Yellow",
-                "Blue"
-            ],
-            "Upgradeable - Secondary Augment": [
-                "Green"
-            ]
-        },
-        "crafting": [
-            "Upgradeable - Primary Augment",
-            "Upgradeable - Secondary Augment"
-        ],
         "name": "Epic Noxious Embers",
         "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:4406f591445ac874cb18a6c27c021a312fd3ce608bacc38308870d1ac1015d08"
+        "url_source": "wiki_receipt_path:4406f591445ac874cb18a6c27c021a312fd3ce608bacc38308870d1ac1015d08",
+        "upgrade_host_source": "4ebf170a3ce6c03b01bf11f3bfe47bae4c50df96f2ce541d037cca29787ece5d"
     },
     {
         "affixes": [
@@ -29854,25 +29587,13 @@
     },
     {
         "affixes": [],
-        "augmentUpgrades": {
-            "Upgradeable - Primary Augment": [
-                "Yellow",
-                "Blue"
-            ],
-            "Upgradeable - Secondary Augment": [
-                "Green"
-            ]
-        },
-        "crafting": [
-            "Upgradeable - Primary Augment",
-            "Upgradeable - Secondary Augment"
-        ],
         "name": "Epic Purging the Pantheon",
         "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:47e0496875c4b2d4787d885db53af85f126c89fc77598307e65f9b2ea75f23d5"
+        "affix_carrier_source": "numeric:47e0496875c4b2d4787d885db53af85f126c89fc77598307e65f9b2ea75f23d5",
+        "upgrade_host_source": "61becc483e4574e48b5a53f70b058df9889d526926c52853277451844651a9b9"
     },
     {
         "affixes": [
@@ -30273,23 +29994,11 @@
     },
     {
         "affixes": [],
-        "augmentUpgrades": {
-            "Upgradeable - Primary Augment": [
-                "Yellow",
-                "Blue"
-            ],
-            "Upgradeable - Secondary Augment": [
-                "Green"
-            ]
-        },
-        "crafting": [
-            "Upgradeable - Primary Augment",
-            "Upgradeable - Secondary Augment"
-        ],
         "name": "Epic Ring of Unknown Origins",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "upgrade_host_source": "c996601e112f3702ac3356560395d679d4b879dd8958ad4b6beea5bb09d4bb7b"
     },
     {
         "affixes": [],
@@ -30976,24 +30685,12 @@
     },
     {
         "affixes": [],
-        "augmentUpgrades": {
-            "Upgradeable - Primary Augment": [
-                "Yellow",
-                "Blue"
-            ],
-            "Upgradeable - Secondary Augment": [
-                "Green"
-            ]
-        },
-        "crafting": [
-            "Upgradeable - Primary Augment",
-            "Upgradeable - Secondary Augment"
-        ],
         "name": "Epic Scales of Surety",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "numeric:9cebe4d198dc2f732c94802b72840ecac7ac8aa8b9d4cbc69a88df360b72ea20"
+        "affix_carrier_source": "numeric:9cebe4d198dc2f732c94802b72840ecac7ac8aa8b9d4cbc69a88df360b72ea20",
+        "upgrade_host_source": "b1fda2bbdd0ea57cd91f7c53f487e7c99a6111af0d9ce35ed50d7b0f44c0774c"
     },
     {
         "affixes": [],
@@ -31183,23 +30880,11 @@
                 "value": 1
             }
         ],
-        "augmentUpgrades": {
-            "Upgradeable - Primary Augment": [
-                "Yellow",
-                "Blue"
-            ],
-            "Upgradeable - Secondary Augment": [
-                "Green"
-            ]
-        },
-        "crafting": [
-            "Upgradeable - Primary Augment",
-            "Upgradeable - Secondary Augment"
-        ],
         "name": "Epic Seraphim",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "upgrade_host_source": "aa376c4d94c85235e092c63e0a14152b665d3de648e49e1dcca557a1ab94ea80"
     },
     {
         "affixes": [],
@@ -46232,24 +45917,12 @@
                 "value": 1
             }
         ],
-        "augmentUpgrades": {
-            "Upgradeable - Primary Augment": [
-                "Yellow",
-                "Blue"
-            ],
-            "Upgradeable - Secondary Augment": [
-                "Green"
-            ]
-        },
-        "crafting": [
-            "Upgradeable - Primary Augment",
-            "Upgradeable - Secondary Augment"
-        ],
         "name": "Knives Eternal",
         "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:8d16df7772da217ed41bba4d90f4f94e589e7371283620f8a3c9ce17b7b1545b"
+        "url_source": "wiki_receipt_path:8d16df7772da217ed41bba4d90f4f94e589e7371283620f8a3c9ce17b7b1545b",
+        "upgrade_host_source": "579c3be578e384b746a19c951dafbae53b5f0bcb6e125e6086a987ff3f57e3e3"
     },
     {
         "affixes": [
@@ -89385,24 +89058,12 @@
                 "value": "5"
             }
         ],
-        "augmentUpgrades": {
-            "Upgradeable - Primary Augment": [
-                "Yellow",
-                "Blue"
-            ],
-            "Upgradeable - Secondary Augment": [
-                "Green"
-            ]
-        },
-        "crafting": [
-            "Upgradeable - Primary Augment",
-            "Upgradeable - Secondary Augment"
-        ],
         "name": "Sanctified Gages",
         "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "upgrade_host_source": "60ba5359859cf69e36e5f7ba3f720147c1d293bfa3d1a54ae7b67d838e880b59"
     },
     {
         "affixes": [
@@ -93421,25 +93082,13 @@
     },
     {
         "affixes": [],
-        "augmentUpgrades": {
-            "Upgradeable - Primary Augment": [
-                "Yellow",
-                "Blue"
-            ],
-            "Upgradeable - Secondary Augment": [
-                "Green"
-            ]
-        },
-        "crafting": [
-            "Upgradeable - Primary Augment",
-            "Upgradeable - Secondary Augment"
-        ],
         "name": "Shroud of Ardent",
         "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:a476cab5a3aeceec89bd324e3140f0f492a101c71deb66a2738cd48fa14cf050"
+        "affix_carrier_source": "numeric:a476cab5a3aeceec89bd324e3140f0f492a101c71deb66a2738cd48fa14cf050",
+        "upgrade_host_source": "c9598d0547f2b70740bc4a940134ea14d2a8bc3d185496a9936116585935c07e"
     },
     {
         "affixes": [
@@ -94287,27 +93936,12 @@
     },
     {
         "affixes": [],
-        "augmentUpgrades": {
-            "Upgradeable - Primary Augment": [
-                "Yellow",
-                "Blue",
-                "Red"
-            ],
-            "Upgradeable - Secondary Augment": [
-                "Green",
-                "Orange",
-                "Purple"
-            ]
-        },
-        "crafting": [
-            "Upgradeable - Primary Augment",
-            "Upgradeable - Secondary Augment"
-        ],
         "name": "Silver Lining",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:cc8116038c45065b601049b51752e2c53647fa43fae437b383a27b67ad592d66"
+        "affix_carrier_source": "numeric:cc8116038c45065b601049b51752e2c53647fa43fae437b383a27b67ad592d66",
+        "upgrade_host_source": "ec8bd4552d426a64817d3450ee23dbf8d10e791cf63dac72ea3dd3af9e4e0814"
     },
     {
         "affixes": [],
@@ -101885,26 +101519,11 @@
                 "value": "7"
             }
         ],
-        "augmentUpgrades": {
-            "Upgradeable - Primary Augment": [
-                "Yellow",
-                "Blue",
-                "Red"
-            ],
-            "Upgradeable - Secondary Augment": [
-                "Green",
-                "Orange",
-                "Purple"
-            ]
-        },
-        "crafting": [
-            "Upgradeable - Primary Augment",
-            "Upgradeable - Secondary Augment"
-        ],
         "name": "The Falling Darkness",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:280065aeda667bc34b4c174c7ff53d4d115b59f9834fe2359e620b0a84c589cb"
+        "url_source": "wiki_receipt_path:280065aeda667bc34b4c174c7ff53d4d115b59f9834fe2359e620b0a84c589cb",
+        "upgrade_host_source": "3abe202c1090b15ab50633b1b0cf5cd3ae012e022217dc5dad9ce690aac31db6"
     },
     {
         "affixes": [],
@@ -103498,27 +103117,12 @@
     },
     {
         "affixes": [],
-        "augmentUpgrades": {
-            "Upgradeable - Primary Augment": [
-                "Yellow",
-                "Blue",
-                "Red"
-            ],
-            "Upgradeable - Secondary Augment": [
-                "Green",
-                "Orange",
-                "Purple"
-            ]
-        },
-        "crafting": [
-            "Upgradeable - Primary Augment",
-            "Upgradeable - Secondary Augment"
-        ],
         "name": "The Rising Light",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:19b5edcb1cf30d18149362b649a566777d005d6bbd77bcb8736c87be72bce20d",
-        "affix_carrier_source": "numeric:e77b7efc0c25427897e34b79b005a06475ffd3371c544c7352e0e2cbc0cfa2bf"
+        "affix_carrier_source": "numeric:e77b7efc0c25427897e34b79b005a06475ffd3371c544c7352e0e2cbc0cfa2bf",
+        "upgrade_host_source": "65fc93c77dd459f88062617e783b2223b58efba669ea848dc8d3fd932f7a75b7"
     },
     {
         "affixes": [],
