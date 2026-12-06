@@ -22930,12 +22930,9 @@
                 "value": "10"
             }
         ],
-        "crafting": [
-            "Green Augment Slot",
-            "Yellow Augment Slot"
-        ],
         "name": "Cloak of Troll's Resistance",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Cloak_of_Troll%27s_Resistance"
     },
@@ -174906,12 +174903,10 @@
                 "value": "+3"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Rusted Shirt",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Rusted_Shirt"
     },
@@ -211856,12 +211851,10 @@
                 "value": "+3"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Wighthide Armor",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Wighthide_Armor"
     },
