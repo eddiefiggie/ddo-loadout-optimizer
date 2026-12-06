@@ -1352,8 +1352,8 @@ def test_ordered_host_receipts_bind_whole_options_printed_order_and_revision():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     hosts = o.host_receipts()
     owned = [r for r in raw if "ordered_roll_source" in r]
-    assert len(owned) == len(hosts) == 34
-    assert sum(len(entry[2]) for entry in hosts.values()) == 35
+    assert len(owned) == len(hosts) == 47
+    assert sum(len(entry[2]) for entry in hosts.values()) == 53
     assert all("crafting" not in r for r in owned)
     item = next(i for i in HM.resolve_structure(owned) if i["name"].startswith("Drow Dagger"))
     key, token, (label,) = hosts[item["url"]]
@@ -1368,6 +1368,10 @@ def test_ordered_host_receipts_bind_whole_options_printed_order_and_revision():
             continue
         raise AssertionError("accepted conflicting ordered host")
     catalog = crafting_catalog.load_catalog()
+    assert hosts["/page/Item:The_Changestone"][2] == ["One of the following"] * 4
+    sets = catalog["One of the following"]["Sphere of Souls"]
+    assert [row["set"] for row in sets] == [
+        "Eminence of Autumn", "Eminence of Spring", "Eminence of Summer", "Eminence of Winter"]
     for mode in ("missing", "duplicate", "split", "value", "type"):
         changed = deepcopy(catalog[label][item["name"]])
         if mode == "missing":

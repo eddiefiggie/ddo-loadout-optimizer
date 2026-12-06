@@ -88476,14 +88476,12 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "One of the following"
-        ],
         "name": "Sacrificial Dagger",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:a1216f84bab70a24c777b4c33e74a228292c5c0b9289cef9f9ec639c77558417"
+        "url_source": "wiki_receipt_path:a1216f84bab70a24c777b4c33e74a228292c5c0b9289cef9f9ec639c77558417",
+        "ordered_roll_source": "6449dbdfed3f56607eed12c223d9c50f1854093778fc9ec0f69984dbe235320c"
     },
     {
         "affixes": [
@@ -90042,27 +90040,22 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "One of the following"
-        ],
         "name": "Seal of House Avithoul",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:2ae4a91816e55b747a29ab76fe99212e03f781a91fc6a028b67f9c54685b19a6"
+        "url_source": "wiki_receipt_path:2ae4a91816e55b747a29ab76fe99212e03f781a91fc6a028b67f9c54685b19a6",
+        "ordered_roll_source": "8aec8ab94ab3b237e7371b7dbe712faafb8bf231001d5dabf2eec39b2603eb4c"
     },
     {
         "affixes": [],
-        "crafting": [
-            "One of the following",
-            "One of the following"
-        ],
         "name": "Seal of House Dun'Robar",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:d8618193d193018926daa5568ff8913a34bb919d99deb295c8c7b0345fd0e2ca",
-        "affix_carrier_source": "numeric:ddd05563a14542dec7972423451e667456845b8a7f0b49df25f22b24ecdaae31"
+        "affix_carrier_source": "numeric:ddd05563a14542dec7972423451e667456845b8a7f0b49df25f22b24ecdaae31",
+        "ordered_roll_source": "ebe800364fd8efa54ef88eebb3d7bf66901753cdfe65de1ac428cda315a10466"
     },
     {
         "affixes": [],
@@ -94276,81 +94269,69 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "One of the following bonuses"
-        ],
         "name": "Skullduggery Kit (level 14)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:88abea05fae73a5dc38cb5733b1f5b7d18bbe2cadaec4fe1672841066966f9b7",
-        "affix_carrier_source": "numeric:7ef16b7bafb6a37f5288153839f23e3cdfa78f4d2435351fa65261187441d475"
+        "affix_carrier_source": "numeric:7ef16b7bafb6a37f5288153839f23e3cdfa78f4d2435351fa65261187441d475",
+        "ordered_roll_source": "cbd00ee7519153b140a79aef0b660bf1df82990d4e0cda7003f82514efb6e479"
     },
     {
         "affixes": [],
-        "crafting": [
-            "One of the following bonuses"
-        ],
         "name": "Skullduggery Kit (level 15)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:522c64b1897ba9905f10aab777e8f79eefb3d7f798ae9267003f6499010df80c",
-        "affix_carrier_source": "numeric:54bfefac3ae4ed11a16ec90cfee17b1590bc9c212d3ecfffac8828963d8e0c56"
+        "affix_carrier_source": "numeric:54bfefac3ae4ed11a16ec90cfee17b1590bc9c212d3ecfffac8828963d8e0c56",
+        "ordered_roll_source": "7a56266a5d0c09c7525838c683251310e62d515bc31f53d30b3afe07cc78323c"
     },
     {
         "affixes": [],
-        "crafting": [
-            "One of the following bonuses"
-        ],
         "name": "Skullduggery Kit (level 16)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:ef16d8b19d8152945edffed328d989afea59084b4b4939e41c6d2fc973a9f907",
-        "affix_carrier_source": "numeric:b1118933d54e3bdfe0f2576a4a742516f0c8c39ddb5c182453cf53c95014ee8e"
+        "affix_carrier_source": "numeric:b1118933d54e3bdfe0f2576a4a742516f0c8c39ddb5c182453cf53c95014ee8e",
+        "ordered_roll_source": "5f825c0b4b04923839428c97013b314486a1627e5026adfc35b4bb530c489c55"
     },
     {
         "affixes": [],
-        "crafting": [
-            "One of the following bonuses"
-        ],
         "name": "Skullduggery Kit (level 25)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:3f8a5459d2679bac15c87f2c6f758a20fa0ace0853f544b1ff1301a437b8feeb",
-        "affix_carrier_source": "numeric:12d95b01a039b11429c07cdfb70b748580a4eaf3866cd63b393b91423141c58b"
+        "affix_carrier_source": "numeric:12d95b01a039b11429c07cdfb70b748580a4eaf3866cd63b393b91423141c58b",
+        "ordered_roll_source": "7ea2451798348ab63615abbfce251cce8a203c4f470b0fbf90dd0bfde211186d"
     },
     {
         "affixes": [],
-        "crafting": [
-            "One of the following bonuses"
-        ],
         "name": "Skullduggery Kit (level 26)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:856461563d8c18292b0d3767c73eae345dbb12c61c9fd57401061cae129b47ef",
-        "affix_carrier_source": "numeric:004ea16cbcd06e41147e6620ceedc5cf3834232c2a9674b4d237fe5e9f902d8f"
+        "affix_carrier_source": "numeric:004ea16cbcd06e41147e6620ceedc5cf3834232c2a9674b4d237fe5e9f902d8f",
+        "ordered_roll_source": "b505e7a46e78c0a2808b9b91c85b116c2cf8f5d97da7aa18c9bdcc70905b09d9"
     },
     {
         "affixes": [],
-        "crafting": [
-            "One of the following bonuses"
-        ],
         "name": "Skullduggery Kit (level 27)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:637c3fbb2ed7de71bbe56fb438665bd62c130c703afc85a1504f284f3103215c",
-        "affix_carrier_source": "numeric:d91517300fd0a6a3d75e6ca095833ae0514011e4f7b6c7dd82f1524b30360351"
+        "affix_carrier_source": "numeric:d91517300fd0a6a3d75e6ca095833ae0514011e4f7b6c7dd82f1524b30360351",
+        "ordered_roll_source": "4c4ad8b24627f53f9da02cc7302b5e55614409053fc4b26ac759c74285da5e9f"
     },
     {
         "affixes": [],
@@ -95893,16 +95874,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "One of the following"
-        ],
         "name": "Sphere of Souls",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:88a1d3883e435e5df04512470a3c77256bf3c8aa45583b4b8f860a889bf140c9",
-        "affix_carrier_source": "numeric:82820eb2af36e534273e82dc2b1dcc0bce6c3da3c97fea20320810f59d3845ec"
+        "affix_carrier_source": "numeric:82820eb2af36e534273e82dc2b1dcc0bce6c3da3c97fea20320810f59d3845ec",
+        "ordered_roll_source": "7a55db4fe5e0d795ca51a207c0a92716cc880a8fc4329350e08856196386b0f0"
     },
     {
         "affixes": [],
@@ -96757,16 +96736,13 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "One of the following",
-            "One of the following"
-        ],
         "name": "Star of Day",
         "pack": "Menace of the Underdark",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "affix_carrier_source": "numeric:133db587f162aed2997810213954225c96aa61850bf0f27f61eb389a275ee592",
-        "url_source": "wiki_receipt_path:394b19a63fe63d5524b81306ee73651628231245ba9ccea8f28f5b62fa6743ec"
+        "url_source": "wiki_receipt_path:394b19a63fe63d5524b81306ee73651628231245ba9ccea8f28f5b62fa6743ec",
+        "ordered_roll_source": "1fa78e1ff41618aa3b663b6b22936d600456442cc9158f02f953f32bb977d102"
     },
     {
         "affixes": [],
@@ -97320,15 +97296,13 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "One of the following"
-        ],
         "name": "Stone Heart",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "affix_carrier_source": "numeric:6e8c3f9084dbc2bd69ee4696e837a25a69ff9606b09bd5c3e403e6c90e88bf22",
-        "url_source": "wiki_receipt_path:de8f83c0f08f0ba579657e77c0e7697ecc9d7e7faaf12d7ec966702e44b66dfe"
+        "url_source": "wiki_receipt_path:de8f83c0f08f0ba579657e77c0e7697ecc9d7e7faaf12d7ec966702e44b66dfe",
+        "ordered_roll_source": "75493a6cdf490d72ec235842d06165a2e71293db579a8538e0dcf679d113036a"
     },
     {
         "affixes": [],
@@ -100599,18 +100573,13 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "One of the following",
-            "One of the following",
-            "One of the following",
-            "One of the following"
-        ],
         "name": "The Changestone",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "ordered_roll_source": "875dcab3968e95d862ba2732d8b30e1b975ec7b863124ce7d0e0445d50e7f55c"
     },
     {
         "affixes": [],

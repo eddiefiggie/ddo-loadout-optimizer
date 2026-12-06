@@ -33,7 +33,20 @@
     ["/page/Item:Prisoner%27s_Manacles_(level_27)", 27, "Wrist items", "Bracers", 649607, ["epic_manacles"]],
     ["/page/Item:Prison_Break_(level_14)", 14, "Dwarven War Axes", "Weapon", 649594, ["prison"]],
     ["/page/Item:Prison_Break_(level_15)", 15, "Dwarven War Axes", "Weapon", 649586, ["prison"]],
-    ["/page/Item:Prison_Break_(level_16)", 16, "Dwarven War Axes", "Weapon", 649588, ["prison"]]
+    ["/page/Item:Prison_Break_(level_16)", 16, "Dwarven War Axes", "Weapon", 649588, ["prison"]],
+    ["/page/Item:Sacrificial_Dagger", 20, "Daggers", "Weapon", 671182, ["sacrifice"]],
+    ["/page/Item:Star_of_Day", 20, "Short Swords", "Weapon", 672891, ["star.first", "star.second"]],
+    ["/page/Item:Seal_of_House_Avithoul", 21, "Finger items", "Ring", 677131, ["avithoul"]],
+    ["/page/Item:Seal_of_House_Dun%27Robar", 21, "Finger items", "Ring", 634539, ["dun.first", "weapon"]],
+    ["/page/Item:Stone_Heart", 22, "Docents", "Armor", 635063, ["stone"]],
+    ["/page/Item:Sphere_of_Souls", 29, "Docents", "Armor", 634976, ["sphere"]],
+    ["/page/Item:The_Changestone", 29, "Trinket items", "Trinket", 635308, ["change.first", "change.second", "change.third", "change.fourth"]],
+    ["/page/Item:Skullduggery_Kit_(level_14)", 14, "Waist items", "Belt", 649585, ["kit"]],
+    ["/page/Item:Skullduggery_Kit_(level_15)", 15, "Waist items", "Belt", 649580, ["kit"]],
+    ["/page/Item:Skullduggery_Kit_(level_16)", 16, "Waist items", "Belt", 649788, ["kit"]],
+    ["/page/Item:Skullduggery_Kit_(level_25)", 25, "Waist items", "Belt", 649805, ["epicKit"]],
+    ["/page/Item:Skullduggery_Kit_(level_26)", 26, "Waist items", "Belt", 649196, ["epicKit"]],
+    ["/page/Item:Skullduggery_Kit_(level_27)", 27, "Waist items", "Belt", 649200, ["epicKit"]]
   ],
   "layouts": {
     "weapon": {
@@ -196,6 +209,148 @@
         {"printed": "Shocking Burst", "typed": {"affixes": [{"name": "Shocking Burst", "type": "Bool", "value": 1}]}},
         {"printed": "Shock II", "typed": {"affixes": [{"name": "Shock", "type": "Bool", "value": 1}]}},
         {"printed": "Shrieking I", "typed": {"affixes": [{"name": "Shrieking", "type": "Bool", "value": 1}]}}
+      ]
+    },
+    "sacrifice": {
+      "marker": "One of the following",
+      "options": [
+        {"printed": "Constitution Poison Virulent", "typed": {"affixes": [{"name": "Constitution Poison, Virulent", "type": "Bool", "value": 1}]}},
+        {"printed": "Dexterity Poison Virulent", "typed": {"affixes": [{"name": "Dexterity Poison, Virulent", "type": "Bool", "value": 1}]}},
+        {"printed": "Strength Poison Virulent", "typed": {"affixes": [{"name": "Strength Poison, Virulent", "type": "Bool", "value": 1}]}}
+      ]
+    },
+    "star.first": {
+      "marker": "One of the following",
+      "catalog_menu": "One of the following effects",
+      "options": [
+        {"printed": "Fiery Detonation", "typed": {"affixes": [{"name": "Fiery Detonation", "type": "Bool", "value": "1"}], "effect_detail": "Confirmed natural 20: 15d6 area fire damage, DC 39 for half."}},
+        {"printed": "Radiance", "typed": {"affixes": [{"name": "Radiance (enchantment)", "type": "Bool", "value": "1"}], "effect_detail": "On critical hit: +4d6 light damage and blinds."}}
+      ]
+    },
+    "star.second": {
+      "marker": "One of the following",
+      "options": [
+        {"printed": "Disruption", "typed": {"affixes": [{"name": "Disruption", "type": "Bool", "value": 1}]}},
+        {"printed": "Flaming Burst", "typed": {"affixes": [{"name": "Flaming Burst", "type": "Bool", "value": 1}]}},
+        {"printed": "Greater Good", "typed": {"affixes": [{"name": "Greater Good", "type": "Bool", "value": 1}]}},
+        {"printed": "Holy Burst", "typed": {"affixes": [{"name": "Holy Burst", "type": "Bool", "value": 1}]}}
+      ]
+    },
+    "avithoul": {
+      "marker": "One of the following",
+      "options": [
+        {"printed": "Dexterity +7", "typed": {"affixes": [{"name": "Dexterity", "type": "Enhancement", "value": "7"}]}},
+        {"printed": "Insightful Dexterity +2", "typed": {"affixes": [{"name": "Dexterity", "type": "Insight", "value": "2"}]}},
+        {"printed": "Wisdom +7", "typed": {"affixes": [{"name": "Wisdom", "type": "Enhancement", "value": "7"}]}},
+        {"printed": "Insightful Wisdom +2", "typed": {"affixes": [{"name": "Wisdom", "type": "Insight", "value": "2"}]}}
+      ]
+    },
+    "dun.first": {
+      "marker": "One of the following",
+      "catalog_menu": "One of the following ability bonuses",
+      "options": [
+        {"printed": "Constitution +7", "typed": {"affixes": [{"name": "Constitution", "type": "Enhancement", "value": "7"}]}},
+        {"printed": "Insightful Constitution +2", "typed": {"affixes": [{"name": "Constitution", "type": "Insight", "value": "2"}]}},
+        {"printed": "Strength +7", "typed": {"affixes": [{"name": "Strength", "type": "Enhancement", "value": "7"}]}},
+        {"printed": "Insightful Strength +2", "typed": {"affixes": [{"name": "Strength", "type": "Insight", "value": "2"}]}}
+      ]
+    },
+    "stone": {
+      "marker": "One of the following",
+      "options": [
+        {"printed": "Strength +8", "typed": {"affixes": [{"name": "Strength", "type": "Enhancement", "value": "8"}]}},
+        {"printed": "Dexterity +8", "typed": {"affixes": [{"name": "Dexterity", "type": "Enhancement", "value": "8"}]}},
+        {"printed": "Constitution +8", "typed": {"affixes": [{"name": "Constitution", "type": "Enhancement", "value": "8"}]}},
+        {"printed": "Intelligence +8", "typed": {"affixes": [{"name": "Intelligence", "type": "Enhancement", "value": "8"}]}},
+        {"printed": "Wisdom +8", "typed": {"affixes": [{"name": "Wisdom", "type": "Enhancement", "value": "8"}]}},
+        {"printed": "Charisma +8", "typed": {"affixes": [{"name": "Charisma", "type": "Enhancement", "value": "8"}]}}
+      ]
+    },
+    "sphere": {
+      "marker": "One of the following",
+      "options": [
+        {"printed": "Eminence of Autumn", "typed": {"name": "Eminence of Autumn", "set": "Eminence of Autumn"}},
+        {"printed": "Eminence of Spring", "typed": {"name": "Eminence of Spring", "set": "Eminence of Spring"}},
+        {"printed": "Eminence of Summer", "typed": {"name": "Eminence of Summer", "set": "Eminence of Summer"}},
+        {"printed": "Eminence of Winter", "typed": {"name": "Eminence of Winter", "set": "Eminence of Winter"}}
+      ]
+    },
+    "change.first": {
+      "marker": "One of the following",
+      "catalog_menu": "One of the following ability bonuses",
+      "options": [
+        {"printed": "Strength +13", "typed": {"affixes": [{"name": "Strength", "type": "Enhancement", "value": "13"}]}},
+        {"printed": "Dexterity +13", "typed": {"affixes": [{"name": "Dexterity", "type": "Enhancement", "value": "13"}]}},
+        {"printed": "Constitution +13", "typed": {"affixes": [{"name": "Constitution", "type": "Enhancement", "value": "13"}]}},
+        {"printed": "Intelligence +13", "typed": {"affixes": [{"name": "Intelligence", "type": "Enhancement", "value": "13"}]}},
+        {"printed": "Wisdom +13", "typed": {"affixes": [{"name": "Wisdom", "type": "Enhancement", "value": "13"}]}},
+        {"printed": "Charisma +13", "typed": {"affixes": [{"name": "Charisma", "type": "Enhancement", "value": "13"}]}}
+      ]
+    },
+    "change.second": {
+      "marker": "One of the following",
+      "catalog_menu": "One of the following bonuses",
+      "options": [
+        {"printed": "Doublestrike +15%", "typed": {"affixes": [{"name": "Doublestrike", "type": "Enhancement", "value": "15%"}]}},
+        {"printed": "Doubleshot +8%", "typed": {"affixes": [{"name": "Doubleshot", "type": "Enhancement", "value": "8%"}]}},
+        {"printed": "Accuracy +21", "typed": {"affixes": [{"name": "Accuracy", "type": "Competence", "value": "21"}]}}
+      ]
+    },
+    "change.third": {
+      "marker": "One of the following",
+      "catalog_menu": "One of the following effects",
+      "options": [
+        {"printed": "Seeker +13", "typed": {"affixes": [{"name": "Seeker", "type": "Enhancement", "value": "13"}]}},
+        {"printed": "Deadly +11", "typed": {"affixes": [{"name": "Deadly", "type": "Competence", "value": "11"}]}},
+        {"printed": "Deception +11", "typed": {"roll_name": "Deception", "affixes": [{"name": "Deception", "type": "Enhancement", "value": "11"}, {"name": "Sneak Attack Damage", "type": "Enhancement", "value": "17"}]}}
+      ]
+    },
+    "change.fourth": {
+      "marker": "One of the following",
+      "options": [
+        {"printed": "Speed 30%", "typed": {"roll_name": "Speed", "affixes": [{"name": "Movement Speed", "type": "Enhancement", "value": "30%"}, {"name": "Melee Alacrity", "type": "Enhancement", "value": "15%"}, {"name": "Ranged Alacrity", "type": "Enhancement", "value": "15%"}]}},
+        {"printed": "Insightful Deadly +5", "typed": {"affixes": [{"name": "Deadly", "type": "Insight", "value": "5"}]}},
+        {"printed": "Insightful Accuracy +10", "typed": {"affixes": [{"name": "Accuracy", "type": "Insight", "value": "10"}]}}
+      ]
+    },
+    "kit": {
+      "marker": "One of the following bonuses",
+      "options": [
+        {"printed": "Dodge +6%", "typed": {"affixes": [{"name": "Dodge", "type": "Enhancement", "value": "6%"}]}},
+        {"printed": "Hit Points +30", "typed": {"affixes": [{"name": "False Life", "type": "Enhancement", "value": "30"}]}},
+        {"printed": "Protection +6", "typed": {"affixes": [{"name": "Armor Class", "type": "Deflection", "value": "6"}]}},
+        {"printed": "Seeker +6", "typed": {"affixes": [{"name": "Seeker", "type": "Enhancement", "value": "6"}]}},
+        {"printed": "Speed VI", "typed": {"roll_name": "Speed", "affixes": [{"name": "Movement Speed", "type": "Enhancement", "value": "30%"}, {"name": "Melee Alacrity", "type": "Enhancement", "value": "6%"}, {"name": "Ranged Alacrity", "type": "Enhancement", "value": "6%"}]}},
+        {"printed": "Balance +13", "typed": {"affixes": [{"name": "Balance", "type": "Competence", "value": "13"}]}},
+        {"printed": "Disable Device +13", "typed": {"affixes": [{"name": "Disable Device", "type": "Competence", "value": "13"}]}},
+        {"printed": "Hide +13", "typed": {"affixes": [{"name": "Hide", "type": "Competence", "value": "13"}]}},
+        {"printed": "Jump +13", "typed": {"affixes": [{"name": "Jump", "type": "Competence", "value": "13"}]}},
+        {"printed": "Move Silently +13", "typed": {"affixes": [{"name": "Move Silently", "type": "Competence", "value": "13"}]}},
+        {"printed": "Open Lock +13", "typed": {"affixes": [{"name": "Open Lock", "type": "Competence", "value": "13"}]}},
+        {"printed": "Perform +13", "typed": {"affixes": [{"name": "Perform", "type": "Competence", "value": "13"}]}},
+        {"printed": "Repair +13", "typed": {"affixes": [{"name": "Repair", "type": "Competence", "value": "13"}]}},
+        {"printed": "Swim +13", "typed": {"affixes": [{"name": "Swim", "type": "Competence", "value": "13"}]}},
+        {"printed": "Tumble +13", "typed": {"affixes": [{"name": "Tumble", "type": "Competence", "value": "13"}]}}
+      ]
+    },
+    "epicKit": {
+      "marker": "One of the following bonuses",
+      "options": [
+        {"printed": "Dodge +10%", "typed": {"affixes": [{"name": "Dodge", "type": "Enhancement", "value": "10%"}]}},
+        {"printed": "Hit Points +50", "typed": {"affixes": [{"name": "False Life", "type": "Enhancement", "value": "50"}]}},
+        {"printed": "Protection +10", "typed": {"affixes": [{"name": "Armor Class", "type": "Deflection", "value": "10"}]}},
+        {"printed": "Seeker +10", "typed": {"affixes": [{"name": "Seeker", "type": "Enhancement", "value": "10"}]}},
+        {"printed": "Speed X", "typed": {"roll_name": "Speed", "affixes": [{"name": "Movement Speed", "type": "Enhancement", "value": "30%"}, {"name": "Melee Alacrity", "type": "Enhancement", "value": "10%"}, {"name": "Ranged Alacrity", "type": "Enhancement", "value": "10%"}]}},
+        {"printed": "Balance +20", "typed": {"affixes": [{"name": "Balance", "type": "Competence", "value": "20"}]}},
+        {"printed": "Disable Device +20", "typed": {"affixes": [{"name": "Disable Device", "type": "Competence", "value": "20"}]}},
+        {"printed": "Hide +20", "typed": {"affixes": [{"name": "Hide", "type": "Competence", "value": "20"}]}},
+        {"printed": "Jump +20", "typed": {"affixes": [{"name": "Jump", "type": "Competence", "value": "20"}]}},
+        {"printed": "Move Silently +20", "typed": {"affixes": [{"name": "Move Silently", "type": "Competence", "value": "20"}]}},
+        {"printed": "Open Lock +20", "typed": {"affixes": [{"name": "Open Lock", "type": "Competence", "value": "20"}]}},
+        {"printed": "Perform +20", "typed": {"affixes": [{"name": "Perform", "type": "Competence", "value": "20"}]}},
+        {"printed": "Repair +20", "typed": {"affixes": [{"name": "Repair", "type": "Competence", "value": "20"}]}},
+        {"printed": "Swim +20", "typed": {"affixes": [{"name": "Swim", "type": "Competence", "value": "20"}]}},
+        {"printed": "Tumble +20", "typed": {"affixes": [{"name": "Tumble", "type": "Competence", "value": "20"}]}}
       ]
     }
   }

@@ -21,6 +21,8 @@ def canonical_options(layout):
         raise ValueError("duplicate typed alternative")
     # Existing family order: canonical stat (or compound name), Enhancement before
     # Insight for ability pairs. Compounds move as a whole, including effect detail.
+    if all("set" in row for row in typed):
+        return typed
     return sorted(typed, key=lambda row: (row.get("roll_name") or row["affixes"][0]["name"],
                                           row["affixes"][0].get("type", "")))
 
@@ -35,9 +37,10 @@ def host_receipts():
         name = unquote(path[11:]).replace("_", " ")
         layouts = [table["layouts"][key] for key in keys]
         markers = [layout["marker"] for layout in layouts]
-        if path in hosts or len(set(markers)) != len(markers):
+        menus = [layout.get("catalog_menu", layout["marker"]) for layout in layouts]
+        if path in hosts or len(set(menus)) != len(menus):
             raise ValueError(f"{path}: duplicate receipt")
-        for marker, layout in zip(markers, layouts):
+        for marker, layout in zip(menus, layouts):
             if canonical_options(layout) != catalog[marker].get(name):
                 raise ValueError(f"{path}: typed alternatives differ")
         hosts[path] = ((name, ml, category, slot, rev), signature([row, layouts]), markers)
