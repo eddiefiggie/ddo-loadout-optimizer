@@ -512,7 +512,8 @@ def activated_prefix_carrier(item, receipt, row):
     if individual:
         domains = {("Finger items", "Ring"), ("Cloth armor", "Armor"), ("Docents", "Armor"),
                    ("Neck items", "Necklace"), ("Wrist items", "Bracers"), ("Hand items", "Gloves"),
-                   ("Waist items", "Belt")}
+                   ("Waist items", "Belt"), ("Light armor", "Armor"), ("Medium armor", "Armor"),
+                   ("Quarterstaffs", "Weapon"), ("Clubs", "Weapon"), ("Back items", "Cloak"), ("Orbs", "Offhand")}
         if (row["type"], row["slot"]) not in domains or "category_revision" in row:
             raise ValueError(f"{name}: invalid individual item domain")
     elif categories.get((row["type"], row["slot"])) != row["category_revision"]:
@@ -535,13 +536,44 @@ def activated_prefix_carrier(item, receipt, row):
                      or tail[1:2] != [dict(name=retained, type="Bool", value=1)]):
         raise ValueError(f"{name}: changed retained fixed effect")
     expected_coords = [[i+1, i, i+1] for i in range(start, len(lines)-1)]
-    if individual and lines[1].endswith(" Enhancement Bonus"):
+    if individual and grants and grants[0][0].startswith("Enhancement Bonus ("):
         value = grants[0][2]
-        if (row["slot"] != "Armor" or grants[0] != ["Enhancement Bonus (Armor)", "Enhancement", value]
+        if (row["slot"] not in ("Armor", "Weapon") or grants[0] != [f"Enhancement Bonus ({row['slot']})", "Enhancement", value]
                 or lines[1] != f"+{value} Enhancement Bonus"
                 or tail[1:2] != [dict(name=grants[0][0], type="Enhancement", value=f"+{value}")]):
             raise ValueError(f"{name}: changed retained armor enhancement")
         expected_coords = expected_coords[1:]
+    if individual and lines[1].startswith("Spellcasting Implement"):
+        ml = row["ml"]
+        if (row["slot"] not in ("Weapon", "Offhand") or lines[1] != f"Spellcasting Implement +{ml}"
+                or grants[0] != ["Universal Spell Power", "Implement", ml]
+                or tail[1:2] != [dict(name="Universal Spell Power", type="Implement", value=str(ml))]):
+            raise ValueError(f"{name}: changed retained Implement")
+        expected_coords = expected_coords[1:]
+        if row["slot"] == "Weapon":
+            if (lines[2] != "+15 Enhancement Bonus" or grants[1] != ["Enhancement Bonus (Weapon)", "Enhancement", 15]
+                    or tail[2:3] != [dict(name=grants[1][0], type="Enhancement", value="+15")]):
+                raise ValueError(f"{name}: changed retained weapon enhancement")
+            expected_coords = expected_coords[1:]
+    if name == "Echo of The Tome of Strahd":
+        if (lines[4] != "Insightful Spell Lore V" or grants[3] != ["Spell Lore", "Insight", 5]
+                or tail[2:3] != [dict(name="Spell Lore", type="Insight", value="5")]):
+            raise ValueError(f"{name}: changed retained Lore rank")
+        expected_coords.remove([4, 3, 4])
+    armor_sources = {"Legendary Smuggler's Gear": ("Haste Guard", "Haste Guard", 4, "Bool", "fixed_guard_procs.csv", 697802),
+                     "Legendary Stinkpelt's Hide": ("Proof Against Poison", "11", 3, "Enhancement", "fixed_sensory_defense.csv", 527640)}
+    if name in armor_sources:
+        effect, value, pos, bonus, filename, revision = armor_sources[name]
+        with SHARD.with_name(filename).open(newline="") as stream:
+            anchors = [r for r in csv.DictReader(stream) if r["catalog_name"] == name and r["effect"] == effect]
+        fields = ("item_path", "item_revision", "category", "slot", "ml", "position", "printed", "bonus_type", "revision", "copies")
+        expected = [row["url"], str(row["item_revision"]), row["type"], row["slot"], str(row["ml"]), str(pos),
+                    value, bonus, str(revision), "1"]
+        literal = value if bonus == "Bool" else f"{effect} +{value}"
+        if (len(anchors) != 1 or [anchors[0][key] for key in fields] != expected or lines[pos] != literal
+                or any(a["name"] == effect for a in tail)):
+            raise ValueError(f"{name}: changed intervening armor effect")
+        expected_coords = [[i, i-1-int(i>pos), i-int(i>pos)] for i in range(2, len(lines)) if i != pos]
     if name == "Belt of Braided Beards":
         fixed = "Lesser Displacement"
         if lines[3] != fixed or grants[2] != [fixed, "Bool", 1] or tail[1:2] != [dict(name=fixed, type="Bool", value=1)]:

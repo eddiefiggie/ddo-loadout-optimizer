@@ -20677,24 +20677,9 @@
                 "value": "28"
             },
             {
-                "name": "Orb Bonus",
-                "type": "Orb",
-                "value": "+15"
-            },
-            {
-                "name": "Intelligence",
-                "type": "Enhancement",
-                "value": "13"
-            },
-            {
                 "name": "Spell Lore",
                 "type": "Insight",
                 "value": "5"
-            },
-            {
-                "name": "Spellcraft",
-                "type": "Competence",
-                "value": "20"
             },
             {
                 "name": "Taint of Evil",
@@ -20707,7 +20692,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:9a051ac667f63acad79a2135b285f85aac9753b4d89f874f9fcc3f4f284ee8f6"
+        "url_source": "wiki_socket_path:9a051ac667f63acad79a2135b285f85aac9753b4d89f874f9fcc3f4f284ee8f6",
+        "affix_carrier_source": "partial:item:activated:a33ccc0224732a9a37dea97b682f4d459e0067b505474994321d39161e9312fd"
     },
     {
         "affixes": [
@@ -57999,21 +57985,6 @@
                 "name": "Camouflage clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Intelligence",
-                "type": "Insight",
-                "value": "6"
-            },
-            {
-                "name": "Nimble Skills Bonus",
-                "type": "Exceptional",
-                "value": "10"
-            },
-            {
-                "name": "Hide",
-                "type": "Competence",
-                "value": "20"
             }
         ],
         "name": "Legendary Marshreed Cloak",
@@ -58021,7 +57992,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:activated:42546063265bde4343ee7281211cc1f47f284244efd3aa7ee23ba6084450e0ea"
     },
     {
         "affixes": [],
@@ -58070,43 +58042,14 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Intelligence",
-                "type": "Enhancement",
-                "value": "14"
-            },
-            {
-                "name": "Transmutation Focus",
-                "type": "Equipment",
-                "value": "9"
-            },
-            {
-                "name": "Positive Spell Power",
-                "type": "Equipment",
-                "value": "149"
-            },
-            {
-                "name": "Potency",
-                "type": "Equipment",
-                "value": "103"
-            },
-            {
-                "name": "Concentration",
-                "type": "Competence",
-                "value": "21"
-            },
-            {
-                "name": "Healing Lore",
-                "type": "Equipment",
-                "value": "22"
             }
         ],
         "name": "Legendary Master Transmuter's Staff",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:e9312a5d851aeb2568e28a23241af90313eb89683c95558c11cdb0543c7eb656"
+        "url_source": "wiki_receipt_path:e9312a5d851aeb2568e28a23241af90313eb89683c95558c11cdb0543c7eb656",
+        "affix_carrier_source": "partial:item:activated:2efe7b4924804892b40838e05a541e636bf03013de879a6f46c5597ce020bb5d"
     },
     {
         "affixes": [],
@@ -61499,28 +61442,14 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Intelligence",
-                "type": "Enhancement",
-                "value": "14"
-            },
-            {
-                "name": "Transmutation Focus",
-                "type": "Equipment",
-                "value": "9"
-            },
-            {
-                "name": "Positive Spell Power",
-                "type": "Equipment",
-                "value": "149"
             }
         ],
         "name": "Legendary Scepter of the Fleshweaver",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:activated:3926ac8d45e313aab0ea9c83ca3177f20a12574f6ccc2d378ffd3909c8a645eb"
     },
     {
         "affixes": [
@@ -61538,21 +61467,6 @@
                 "name": "Enhancement Bonus (Weapon)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Potency",
-                "type": "Equipment",
-                "value": "103"
-            },
-            {
-                "name": "Concentration",
-                "type": "Competence",
-                "value": "21"
-            },
-            {
-                "name": "Healing Lore",
-                "type": "Equipment",
-                "value": "22"
             }
         ],
         "name": "Legendary Scepter of the Ogre Magi",
@@ -61560,7 +61474,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:activated:74f1d37a828b3756944de114f63ecb6e687e3dffdeb62751d4874c2b413002e8"
     },
     {
         "affixes": [
@@ -63203,21 +63118,6 @@
                 "name": "Enhancement Bonus (Armor)",
                 "type": "Enhancement",
                 "value": "+15"
-            },
-            {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "146"
-            },
-            {
-                "name": "Physical Sheltering",
-                "type": "Enhancement",
-                "value": "34"
-            },
-            {
-                "name": "Reflex Save",
-                "type": "Resistance",
-                "value": "12"
             }
         ],
         "name": "Legendary Smuggler's Gear",
@@ -63225,7 +63125,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:activated:9016f206726059ad38c008c1cdc584e7fa82bf6e4bee167b6c1413b468059b5e"
     },
     {
         "affixes": [],
@@ -63591,16 +63492,6 @@
                 "value": "+15"
             },
             {
-                "name": "Spell Focus Mastery",
-                "type": "Equipment",
-                "value": "7"
-            },
-            {
-                "name": "Wizardry",
-                "type": "Enhancement",
-                "value": "291"
-            },
-            {
                 "name": "Arcane Augmentation",
                 "type": "Untyped",
                 "value": "9"
@@ -63630,7 +63521,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:activated:7a508ce02f1436db449d3bbf807a3307eeb00bc412ca3155bf02451664c06c4a"
     },
     {
         "affixes": [],
@@ -63783,21 +63675,6 @@
                 "value": "+15"
             },
             {
-                "name": "Constitution",
-                "type": "Enhancement",
-                "value": "13"
-            },
-            {
-                "name": "Poison Resistance",
-                "type": "Enhancement",
-                "value": "51"
-            },
-            {
-                "name": "Reflex Save",
-                "type": "Resistance",
-                "value": "12"
-            },
-            {
                 "name": "Curse of Repulsiveness",
                 "type": "Bool",
                 "value": 1
@@ -63806,7 +63683,8 @@
         "name": "Legendary Stinkpelt's Hide",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:activated:fd8ebaf5e3820d18d82ae7604c690ff625841a3c4a1e9a2480ad76261b2eb305"
     },
     {
         "affixes": [],
@@ -70303,16 +70181,6 @@
                 "name": "Camouflage clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Intelligence",
-                "type": "Insight",
-                "value": "1"
-            },
-            {
-                "name": "Hide",
-                "type": "Competence",
-                "value": "6"
             }
         ],
         "name": "Marshreed Cloak",
@@ -70320,7 +70188,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:activated:e367e45b10e8b9e0b81abd000416ccaa21af40fbe46c706c9769af73add3416c"
     },
     {
         "affixes": [],
@@ -99414,16 +99283,6 @@
                 "name": "Power Drain clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Dexterity",
-                "type": "Enhancement",
-                "value": "6"
-            },
-            {
-                "name": "Use Magic Device",
-                "type": "Competence",
-                "value": "3"
             }
         ],
         "name": "Vile Blasphemy",
@@ -99431,7 +99290,8 @@
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:968267e1441e930ee47801bc0470574e2f7e933b5bef68a81d4e134f52c0c1ee",
         "fixed_raid_source": "177f6a1596d4a18dd77ca9a1b538dfda4aac1e8806229708dd5ca12874fd545c",
-        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4",
+        "affix_carrier_source": "partial:item:activated:2c8e67a12da26fc20e8fbd39d8c8d6f5eefcf8e2134739a053e543c4526af224"
     },
     {
         "affixes": [

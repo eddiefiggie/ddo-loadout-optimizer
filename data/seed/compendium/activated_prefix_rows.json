@@ -1916,6 +1916,349 @@
           4
         ]
       ]
+    },
+    "Legendary Master Transmuter's Staff": {
+      "name": "Legendary Master Transmuter's Staff",
+      "url": "/page/Item:Legendary_Master_Transmuter%27s_Staff",
+      "ml": 31,
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "item_revision": 688279,
+      "source_kind": "individual item",
+      "activation": "Disintegrate — 3 Charges",
+      "lines": [
+        "Disintegrate — 3 Charges",
+        "Spellcasting Implement +31",
+        "+15 Enhancement Bonus",
+        "Intelligence +14",
+        "Transmutation Focus +9",
+        "Devotion +149",
+        "Potency +103",
+        "Concentration +21",
+        "Healing Lore +22%"
+      ],
+      "coordinates": [
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ],
+        [
+          5,
+          4,
+          5
+        ],
+        [
+          6,
+          5,
+          6
+        ],
+        [
+          7,
+          6,
+          7
+        ],
+        [
+          8,
+          7,
+          8
+        ]
+      ]
+    },
+    "Legendary Staff of Arcane Power": {
+      "name": "Legendary Staff of Arcane Power",
+      "url": "/page/Item:Legendary_Staff_of_Arcane_Power",
+      "ml": 30,
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "item_revision": 720050,
+      "source_kind": "individual item",
+      "activation": "Staff of Arcane Power: Spell Selection — 50 Charges (Recharged/Day:5)",
+      "lines": [
+        "Staff of Arcane Power: Spell Selection — 50 Charges (Recharged/Day:5)",
+        "+15 Enhancement Bonus",
+        "Spell Focus Mastery +7",
+        "Wizardry +291"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ]
+    },
+    "Legendary Scepter of the Fleshweaver": {
+      "name": "Legendary Scepter of the Fleshweaver",
+      "url": "/page/Item:Legendary_Scepter_of_the_Fleshweaver",
+      "ml": 31,
+      "slot": "Weapon",
+      "type": "Clubs",
+      "item_revision": 689643,
+      "source_kind": "individual item",
+      "activation": "Stone to Flesh — 5 Charges",
+      "lines": [
+        "Stone to Flesh — 5 Charges",
+        "Spellcasting Implement +31",
+        "+15 Enhancement Bonus",
+        "Intelligence +14",
+        "Transmutation Focus +9",
+        "Devotion +149"
+      ],
+      "coordinates": [
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ]
+    },
+    "Legendary Scepter of the Ogre Magi": {
+      "name": "Legendary Scepter of the Ogre Magi",
+      "url": "/page/Item:Legendary_Scepter_of_the_Ogre_Magi",
+      "ml": 31,
+      "slot": "Weapon",
+      "type": "Clubs",
+      "item_revision": 632827,
+      "source_kind": "individual item",
+      "activation": "Cone of Cold — 3 Charges (Recharged/Day:3)",
+      "lines": [
+        "Cone of Cold — 3 Charges (Recharged/Day:3)",
+        "Spellcasting Implement +31",
+        "+15 Enhancement Bonus",
+        "Potency +103",
+        "Concentration +21",
+        "Healing Lore +22%"
+      ],
+      "coordinates": [
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ]
+    },
+    "Echo of The Tome of Strahd": {
+      "name": "Echo of The Tome of Strahd",
+      "url": "/page/Item:Echo_of_The_Tome_of_Strahd",
+      "ml": 28,
+      "slot": "Offhand",
+      "type": "Orbs",
+      "item_revision": 629702,
+      "source_kind": "individual item",
+      "activation": "Dark Discorporation — 3 Charges (Recharged/Day:3)",
+      "lines": [
+        "Dark Discorporation — 3 Charges (Recharged/Day:3)",
+        "Spellcasting Implement +28",
+        "+15 Orb Bonus",
+        "Intelligence +13",
+        "Insightful Spell Lore V",
+        "Spellcraft +20"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          5,
+          4,
+          5
+        ]
+      ]
+    },
+    "Legendary Marshreed Cloak": {
+      "name": "Legendary Marshreed Cloak",
+      "url": "/page/Item:Legendary_Marshreed_Cloak",
+      "ml": 30,
+      "slot": "Cloak",
+      "type": "Back items",
+      "item_revision": 632597,
+      "source_kind": "individual item",
+      "activation": "Camouflage — 3 Charges (Recharged/Day:3)",
+      "lines": [
+        "Camouflage — 3 Charges (Recharged/Day:3)",
+        "Insightful Intelligence +6",
+        "Exceptional Nimble Skills Bonus +10",
+        "Hide +20"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ]
+    },
+    "Marshreed Cloak": {
+      "name": "Marshreed Cloak",
+      "url": "/page/Item:Marshreed_Cloak",
+      "ml": 3,
+      "slot": "Cloak",
+      "type": "Back items",
+      "item_revision": 633433,
+      "source_kind": "individual item",
+      "activation": "Camouflage — 3 Charges (Recharged/Day:3)",
+      "lines": [
+        "Camouflage — 3 Charges (Recharged/Day:3)",
+        "Insightful Intelligence +1",
+        "Hide +6"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "Legendary Smuggler's Gear": {
+      "name": "Legendary Smuggler's Gear",
+      "url": "/page/Item:Legendary_Smuggler%27s_Gear",
+      "ml": 30,
+      "slot": "Armor",
+      "type": "Light armor",
+      "item_revision": 632955,
+      "source_kind": "individual item",
+      "activation": "Displacement — 3 Charges (Recharged/Day:3)",
+      "lines": [
+        "Displacement — 3 Charges (Recharged/Day:3)",
+        "+15 Enhancement Bonus",
+        "Fortification +146%",
+        "Physical Sheltering +34",
+        "Haste Guard",
+        "Reflex Save +12"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          5,
+          3,
+          4
+        ]
+      ]
+    },
+    "Legendary Stinkpelt's Hide": {
+      "name": "Legendary Stinkpelt's Hide",
+      "url": "/page/Item:Legendary_Stinkpelt%27s_Hide",
+      "ml": 30,
+      "slot": "Armor",
+      "type": "Medium armor",
+      "item_revision": 632982,
+      "source_kind": "individual item",
+      "activation": "Cloudkill — 2 Charges (Recharged/Day:2)",
+      "lines": [
+        "Cloudkill — 2 Charges (Recharged/Day:2)",
+        "+15 Enhancement Bonus",
+        "Constitution +13",
+        "Proof Against Poison +11",
+        "Poison Resistance +51",
+        "Reflex Save +12"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          4,
+          2,
+          3
+        ],
+        [
+          5,
+          3,
+          4
+        ]
+      ]
+    },
+    "Vile Blasphemy": {
+      "name": "Vile Blasphemy",
+      "url": "/page/Item:Vile_Blasphemy",
+      "ml": 13,
+      "slot": "Gloves",
+      "type": "Hand items",
+      "item_revision": 635720,
+      "source_kind": "individual item",
+      "activation": "Power Drain — 1 Charges",
+      "lines": [
+        "Power Drain — 1 Charges",
+        "Dexterity +6",
+        "Use Magic Device +3"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ]
     }
   }
 }
