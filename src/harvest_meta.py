@@ -348,7 +348,7 @@ def resolve_structure(items, shard=None, paths=None, artifact_roster=None, revis
     socket_paths = None
     socket_tails = None
     for item in items:
-        if not any(k in item for k in ("structure_source", "url_source", "artifact_source", "socket_source", "seal_source", "finish_source", "trinket_prefix_source", "finger_prefix_source", "back_prefix_source", "bone_blank_source", "bone_weapon_source", "slavers_blank_source")):
+        if not any(k in item for k in ("structure_source", "affix_carrier_source", "url_source", "artifact_source", "socket_source", "seal_source", "finish_source", "trinket_prefix_source", "finger_prefix_source", "back_prefix_source", "bone_blank_source", "bone_weapon_source", "slavers_blank_source")):
             yield item
             continue
         if "structure_source" in item:
@@ -409,6 +409,19 @@ def resolve_structure(items, shard=None, paths=None, artifact_roster=None, revis
                 raise ValueError(f"{key}: missing or duplicate category URL source")
             item = dict(item, url=paths[key])
             del item["url_source"]
+        if "affix_carrier_source" in item:
+            from src.wiki_affix_carriers import carrier_affixes
+            if shard is None:
+                shard = load()
+            meta = shard["records"].get(item["name"], {})
+            revision, affixes = carrier_affixes(item)
+            path = item.get("url", "")
+            if (meta.get("revid") != revision or not path.startswith("/page/Item:")
+                    or unquote(path[11:]).replace("_", " ") != item["name"]
+                    or any(meta.get(k) != item.get(k) for k in ("ml", "slot", "type"))):
+                raise ValueError(f"{item['name']}: incorrect affix carrier identity")
+            item = dict(item, affixes=affixes)
+            del item["affix_carrier_source"]
         if "artifact_source" in item:
             if artifact_roster is None:
                 from src.harvest_affixes import _artifact_capacities

@@ -598,3 +598,35 @@ def test_back_category_receipts_and_level_holds():
             qualifier = {"Enhancement": "", "Insight": "Insightful ", "Quality": "Quality "}[option["bonus_type"]]
             labels.append(f"{qualifier}{option['stat']} +{option['value']}")
         assert sorted(labels) == sorted(receipt["printed_choices"].split("|"))
+
+
+def test_revisioned_affix_carriers_preserve_frozen_vocabulary_and_reject_drift():
+    from unittest.mock import patch
+    from src import vocabulary as vocab, wiki_affix_carriers as carriers
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    owners = [r for r in raw if "affix_carrier_source" in r]
+    assert len(owners) == 23 and all(r["affixes"] == [] for r in owners)
+    resolved = list(HM.resolve_structure(owners))
+    assert sum(len(r["affixes"]) for r in resolved) == 25
+    # Digests measured on sealed .12 before deleting the placements.
+    population = vocab.generate_registries()
+    for field, expected in {
+        "affix_names": "c3bcad1932bfe010f749363cc48d7315595699150a8f2d91bccedcefe874a80f",
+        "bonus_types": "f0de7fa23d3e66c718ab8480cd4ef3ab79f3eded6215ae3d0bfb4cbe30fdc19f",
+    }.items():
+        assert hashlib.sha256(json.dumps(population[field]).encode()).hexdigest() == expected
+    host = next(r for r in owners if r["name"] == "Toothpick")
+
+    def rejected(row):
+        try:
+            next(HM.resolve_structure([row]))
+        except ValueError:
+            return
+        raise AssertionError("invalid affix carrier accepted")
+
+    rejected(dict(host, affixes=[{"name": "Keen", "type": "Bool", "value": 1}]))
+    rejected(dict(host, affix_carrier_source=owners[0]["affix_carrier_source"]))
+    receipt = carriers._records(carriers.SHARD, carriers.SHARD.stat().st_mtime_ns)["Toothpick"]
+    for change in ({"revid": 1}, {"unread": ["conditional"]}, {"affixes": receipt["affixes"][::-1]}):
+        with patch.object(carriers, "_records", return_value={"Toothpick": dict(receipt, **change)}):
+            rejected(host)

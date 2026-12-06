@@ -12443,13 +12443,8 @@
         "url_source": "wiki_receipt_path:18397b0d6f11cc60844f2bbfcdb6985186592fc70611e6a7f7de70208b77699e"
     },
     {
-        "affixes": [
-            {
-                "name": "Ethereal",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affix_carrier_source": "f4f3d7ab34c93bf696c68d38c2b7f091ba59e03b93f5d89fe54b34010d5df091",
+        "affixes": [],
         "name": "Book of Spirits",
         "quest_source": "wiki",
         "socket_source": "wiki",
@@ -12999,13 +12994,8 @@
         "url_source": "wiki_socket_path:e45e2f38cd5713766b9bc6162ab666ff7be4b116068b69d7ce8cb6f432a4bfac"
     },
     {
-        "affixes": [
-            {
-                "name": "Smoke Screen",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affix_carrier_source": "7460ab6e4571c4a757ed53997bf7f431c3f70124733cb69c07b4bcb728328706",
+        "affixes": [],
         "name": "Bottle of Smoke",
         "quest_source": "wiki",
         "socket_source": "wiki",
@@ -21393,13 +21383,8 @@
         "url_source": "wiki_receipt_path:a0254eddaa31ae9495d8fb92dd3fd37d5244c89702ba7497bcbb7912efc5e959"
     },
     {
-        "affixes": [
-            {
-                "name": "Persuasion",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affix_carrier_source": "b4c9996dd8b9df9cca8ec6a946abcd09e2d594f26c9e776d95366d93e4eaefdf",
+        "affixes": [],
         "name": "Circlet of Persuasion",
         "quest_source": "wiki",
         "structure_source": "wiki",
@@ -42486,13 +42471,8 @@
         "url_source": "wiki_receipt_path:00e7e7d2d0272f1f1fd918cb61c7a1da88104a738b9338c83099832973eba450"
     },
     {
-        "affixes": [
-            {
-                "name": "Strength of Purpose",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affix_carrier_source": "a2a4d58a6d17ac2ae00867e292c29d3efa1639c1b22e81a91370ead4d9324a00",
+        "affixes": [],
         "crafting": [
             "Dolorous (Accessory)",
             "Melancholic (Accessory)"
@@ -60263,13 +60243,8 @@
         "url_source": "wiki_item_revision"
     },
     {
-        "affixes": [
-            {
-                "name": "Heroic Inspiration",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affix_carrier_source": "769d1511279bbf325643c22ea44a25c4f2be1f065d0b5ecd797dca338be8bd80",
+        "affixes": [],
         "artifact_source": "wiki",
         "name": "Epic Voice of the Master",
         "pack_source": "wiki_quests",
@@ -64420,13 +64395,8 @@
         "url_source": "wiki_receipt_path:55cda701964862bbb9f89fcb4df950f6bf85050a8c3e343e85f4920e9d8758d6"
     },
     {
-        "affixes": [
-            {
-                "name": "Fire Touch",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affix_carrier_source": "5a1ea931e43082538ba5e1260e3127086ba20232452bde289300f51741fa8e19",
+        "affixes": [],
         "crafting": [
             "Essence Crafting: Melee - Extra",
             "Essence Crafting: Melee - Prefix",
@@ -105758,13 +105728,8 @@
         "url_source": "wiki_receipt_path:d318a4a10c08a567c93b87df97ef3cdef19e1702b92e127b0a49913cee4b564b"
     },
     {
-        "affixes": [
-            {
-                "name": "Strength of Purpose",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affix_carrier_source": "eb6be3af39e728daadfbaf8b45406699b1422513b90688f2cfa47fec3aab2661",
+        "affixes": [],
         "crafting": [
             "Dolorous (Accessory)",
             "Melancholic (Accessory)"
@@ -106365,13 +106330,8 @@
         "url_source": "wiki"
     },
     {
-        "affixes": [
-            {
-                "name": "Jet Propulsion",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affix_carrier_source": "b1baed581987ce3ddd58659c65cdb8ab64f50b5ba1919bba15fdb23207f12d20",
+        "affixes": [],
         "artifact_source": "wiki",
         "crafting": [
             "Dolorous (Accessory)",
@@ -110702,18 +110662,8 @@
         "url_source": "wiki"
     },
     {
-        "affixes": [
-            {
-                "name": "Strength of Purpose",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Freedom of Movement",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affix_carrier_source": "e8971552add7ed6f42c31946f329316ef0cffabd84bfdaf7d5ea56d375706358",
+        "affixes": [],
         "crafting": [
             "Nearly Complete: Ability Score"
         ],
@@ -143048,13 +142998,8 @@
         "url_source": "wiki_item_revision"
     },
     {
-        "affixes": [
-            {
-                "name": "Pirate Cleverness",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affix_carrier_source": "fbba89275a55794e45b9f4a9cc99083fdc8128f74415ef3fcab9be4e88159e59",
+        "affixes": [],
         "name": "Lesser Cunning Trinket",
         "quest_source": "wiki",
         "structure_source": "wiki",
@@ -143127,13 +143072,8 @@
         "url": "/page/Item:Lesser_Pendant_of_Travel"
     },
     {
-        "affixes": [
-            {
-                "name": "Pirate Vitality",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affix_carrier_source": "65e3ee6b7cac0f15090431fe89ecb88145dd6e46140d4a301290ee7fb2328429",
+        "affixes": [],
         "name": "Lesser Stalwart Trinket",
         "quest_source": "wiki",
         "structure_source": "wiki",
@@ -143262,13 +143202,8 @@
         "url_source": "wiki_socket_path:c12d5a5c96f06d1e018bcf1181b5809b56f4b50ed2250b903d84a1a5a6cb1ebd"
     },
     {
-        "affixes": [
-            {
-                "name": "Lesser Monstrous Humanoid Bane",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affix_carrier_source": "61b729413599af44a7dfec4b41f6bd15723382daebe641b64e4715caf4097b35",
+        "affixes": [],
         "name": "Lhorne's Blade",
         "quest_source": "wiki",
         "structure_source": "wiki",
@@ -149231,13 +149166,8 @@
         "url_source": "wiki"
     },
     {
-        "affixes": [
-            {
-                "name": "Feather Falling",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affix_carrier_source": "5a3b7cba09f35b4317a9259ded4eb3963405f9e7f54075d98225cd9c2f4939b9",
+        "affixes": [],
         "name": "Mantle of Gentle Descent",
         "quest_source": "wiki",
         "socket_source": "wiki",
@@ -152380,13 +152310,8 @@
         "url": "/page/Item:Moldy_Quarterstaff"
     },
     {
-        "affixes": [
-            {
-                "name": "Lesser Monstrous Humanoid Bane",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affix_carrier_source": "6d11607b7b386706ab786444b6f9db6ae42858356d34bcd18aa607af80911ae6",
+        "affixes": [],
         "name": "Molin's Great Axe",
         "quest_source": "wiki",
         "structure_source": "wiki",
@@ -159527,13 +159452,8 @@
         "url_source": "wiki"
     },
     {
-        "affixes": [
-            {
-                "name": "Keen",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affix_carrier_source": "361804ee0b15195d5dfef4048094284e7698c947e8537793c1049ccb913cbeb7",
+        "affixes": [],
         "name": "Oladren's Great Crossbow",
         "quest_source": "wiki",
         "structure_source": "wiki",
@@ -169711,13 +169631,8 @@
         "url_source": "wiki"
     },
     {
-        "affixes": [
-            {
-                "name": "Feather Falling",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affix_carrier_source": "2188a5514c1870d8f57566d95489f90919209c97c8cd5e4a781fd58a79d1e399",
+        "affixes": [],
         "name": "Ring of Feathers",
         "quest_source": "wiki",
         "structure_source": "wiki",
@@ -174275,13 +174190,8 @@
         "url_source": "wiki_socket_path:e85f55317d8e57b7948b002d5a9810e089a7b2bd033d1fc04d599d538dbdb87d"
     },
     {
-        "affixes": [
-            {
-                "name": "Archmagi",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affix_carrier_source": "b9f6416efa2bf8593cb5aa352292cc82236306b5fb0f4e27bba3c7c72572562d",
+        "affixes": [],
         "name": "Sage's Sash (level 15)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -188655,13 +188565,8 @@
         "url": "/page/Item:Spellworker%27s_Gloves"
     },
     {
-        "affixes": [
-            {
-                "name": "Holy",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affix_carrier_source": "dd7f943db674be19c0b89d5ab08f470b928544ed30095bfb59208883e990bae9",
+        "affixes": [],
         "name": "Sphere of Silver Flame Essence",
         "quest_source": "wiki",
         "structure_source": "wiki",
@@ -192059,13 +191964,8 @@
         "url_source": "wiki_socket_path:367e2a97280e8fa2bf92fb1731a94c777c59cb2fb3ef850171e727ca2092a117"
     },
     {
-        "affixes": [
-            {
-                "name": "Ghost Touch",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affix_carrier_source": "404b9b51b4652015656dbf041c548cf0776ea5bd462478cd445b383d1dc042af",
+        "affixes": [],
         "name": "Sun Flask",
         "structure_source": "wiki",
         "url": "/page/Item:Sun_Flask"
@@ -202364,13 +202264,8 @@
         "url_source": "wiki_socket_path:a664e543b946fac5a2a9115535fe66c079c099ee204b03a8edf4ca359fe070d6"
     },
     {
-        "affixes": [
-            {
-                "name": "Lesser Monstrous Humanoid Bane",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affix_carrier_source": "3c3c33c5690542e456877d4572332b7bbd84ede56e52be05239c0d5ff74741b8",
+        "affixes": [],
         "name": "Thera's Rapier",
         "quest_source": "wiki",
         "structure_source": "wiki",
@@ -204878,18 +204773,8 @@
         "url_source": "wiki_item_revision"
     },
     {
-        "affixes": [
-            {
-                "name": "Greater Giant Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Masterwork",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affix_carrier_source": "3dddb5d964134bdbeafbd25d454145745b87d352acac0996bdfba7e02da10e3d",
+        "affixes": [],
         "name": "Toothpick",
         "pack": "Reaver's Reach",
         "quest_source": "wiki",
@@ -207778,13 +207663,8 @@
         "url_source": "wiki_socket_path:8b74dd6a9b3001b92d6640f0b0e2ab73fc248a8afebc7249509683241d6854aa"
     },
     {
-        "affixes": [
-            {
-                "name": "Lesser Monstrous Humanoid Bane",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affix_carrier_source": "9e0b0a514fba4b2852cabdf06352e3fd020d8068aad3e8bf65b87ad3f3395566",
+        "affixes": [],
         "name": "Valen's Mace",
         "quest_source": "wiki",
         "structure_source": "wiki",
@@ -208842,13 +208722,8 @@
         "url_source": "wiki_receipt_path:62bea6c0d17f016e6aaca6987b24e8b8547dd2371e8e5b006e8e943a9bd9439d"
     },
     {
-        "affixes": [
-            {
-                "name": "Heroic Inspiration",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affix_carrier_source": "995284d070cdf4cc9c110a050a79c3fd41d6b447d37e742ea61a6112dcc8ede4",
+        "affixes": [],
         "name": "Voice of the Master",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
