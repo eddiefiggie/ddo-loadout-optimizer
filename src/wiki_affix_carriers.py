@@ -1085,6 +1085,13 @@ def passive_item_carrier(item, receipt, row):
                 raise ValueError(f"{name}: duplicate activation owner")
             continue
         fixed = _PASSIVE_FIXED.get(line)
+        if name == "Boots of the Woodsman" and line == "Striding +30%":
+            fixed = ("fixed_speed_riposte", 628684, "Speed", "30", "Enhancement")
+        if name in ("Epic Jidz-Tet'ka", "Legendary Jidz-Tet'ka", "Perfected Jidz-Tet'ka") and printed == 0:
+            armor = re.fullmatch(r"Armor Bonus \+(\d+)", line)
+            if not armor:
+                raise ValueError(f"{name}: changed armor bonus label")
+            fixed = ("fixed_ac_and_tier_labels", row["item_revision"], "Armor Class", armor[1], "Armor")
         if shield and line.startswith("Shield Bashing "):
             with SHARD.with_name("shield_bashing.csv").open(newline="") as stream:
                 bash = [r for r in csv.DictReader(stream) if r["item_path"] == row["url"]]
@@ -1190,7 +1197,7 @@ def passive_item_carrier(item, receipt, row):
         if shield and (stat, bonus) == ("Incite", "Insight"):
             special_literal = f"Insightful Incite +{value}"
         # Shield receipts can print the same stat twice with distinct explicit bonus types.
-        if shield:
+        if shield or name == "Perfected Jidz-Tet'ka":
             ambiguous = sum(g[:2] == [stat, bonus] for g in grants) != 1
             collision = any((a["name"], a.get("type")) == (stat, bonus) for a in tail)
         else:

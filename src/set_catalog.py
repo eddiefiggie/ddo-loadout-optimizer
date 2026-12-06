@@ -192,17 +192,19 @@ def catalog_from_raw(raw: dict, *, require_complete=False) -> dict:
                                     require_complete=require_complete, wiki_owned=wiki)
     out = {}
     for name, definition in wiki.items():
+        flagged = []
         if "non_scoring_effects" in definition:
-            if "piece_bonuses" in definition or not definition["non_scoring_effects"]:
+            if not definition["non_scoring_effects"]:
                 raise ValueError(f"Invalid flag-only Wiki definition for {name}")
-            flagged = []
             for effect in definition["non_scoring_effects"]:
                 affix = {"name": effect["text"], "type": "Bool", "value": 1}
                 _, reason = _clause(affix)
                 flagged.append({"threshold": effect["pieces"], "affix": affix, "reason": reason})
-            out[name] = {"set_bonus": None, "flagged": flagged}
-        else:
-            out[name] = {"set_bonus": {"set": name, "type": "set", **definition}, "flagged": []}
+        entry = None
+        if "piece_bonuses" in definition:
+            scoring = {k: v for k, v in definition.items() if k != "non_scoring_effects"}
+            entry = {"set": name, "type": "set", **scoring}
+        out[name] = {"set_bonus": entry, "flagged": flagged}
     for name, tiers in raw.items():
         ckey = canonical(name)
         if ckey in wiki:

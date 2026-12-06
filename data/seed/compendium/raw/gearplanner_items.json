@@ -6750,16 +6750,6 @@
     {
         "affixes": [
             {
-                "name": "Dexterity",
-                "type": "Insight",
-                "value": "2"
-            },
-            {
-                "name": "Move Silently",
-                "type": "Competence",
-                "value": "15"
-            },
-            {
                 "name": "Woodsman's Guile",
                 "type": "Bool",
                 "value": 1
@@ -6769,7 +6759,8 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "reward_pack_source": "8a459b370cdde62e8746032a367de595f9fe70f981a7d27a85b3a2f35d404277"
+        "reward_pack_source": "8a459b370cdde62e8746032a367de595f9fe70f981a7d27a85b3a2f35d404277",
+        "affix_carrier_source": "partial:item:passive:12978c787c02b27d437927420935d79d91154a247465a5e58ab99a377dc99599"
     },
     {
         "affixes": [
@@ -25485,21 +25476,6 @@
     {
         "affixes": [
             {
-                "name": "Wisdom",
-                "type": "Exceptional",
-                "value": "1"
-            },
-            {
-                "name": "Will Save",
-                "type": "Resistance",
-                "value": "9"
-            },
-            {
-                "name": "Physical Sheltering",
-                "type": "Enhancement",
-                "value": "24"
-            },
-            {
                 "name": "Tet-zik, The Enlightened Change",
                 "type": "Bool",
                 "value": 1
@@ -25509,7 +25485,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:4041c65ad8282d08430f2f4c6bc2cc334da64ecdaec3476a3bffa4d0d3f12df6"
     },
     {
         "affixes": [],
@@ -55068,21 +55045,6 @@
     {
         "affixes": [
             {
-                "name": "Wisdom",
-                "type": "Exceptional",
-                "value": "1"
-            },
-            {
-                "name": "Will Save",
-                "type": "Resistance",
-                "value": "12"
-            },
-            {
-                "name": "Physical Sheltering",
-                "type": "Enhancement",
-                "value": "34"
-            },
-            {
                 "name": "Legendary Tet-zik, The Enlightened Change",
                 "type": "Bool",
                 "value": 1
@@ -55091,7 +55053,8 @@
         "name": "Legendary Jidz-Tet'ka",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:94d9f56394a8333f3229614a687bd10628023933dfa99cf196768f00d3b0ce5c"
     },
     {
         "affixes": [],
@@ -74263,26 +74226,6 @@
     {
         "affixes": [
             {
-                "name": "Wisdom",
-                "type": "Enhancement",
-                "value": "14"
-            },
-            {
-                "name": "Resistance",
-                "type": "Insight",
-                "value": "5"
-            },
-            {
-                "name": "Sheltering",
-                "type": "Insight",
-                "value": "19"
-            },
-            {
-                "name": "Wisdom",
-                "type": "Exceptional",
-                "value": "2"
-            },
-            {
                 "name": "Legendary Tet-zik, The Enlightened Change",
                 "type": "Bool",
                 "value": 1
@@ -74293,7 +74236,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:0612e510d7ec424d5134704feddc4496143d3064d2967d122bb6e1db0125287f"
     },
     {
         "affixes": [],

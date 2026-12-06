@@ -5616,6 +5616,130 @@
         ]
       ],
       "damage_bonus": 15
+    },
+    "Epic Jidz-Tet'ka": {
+      "name": "Epic Jidz-Tet'ka",
+      "url": "/page/Item:Epic_Jidz-Tet%27ka",
+      "ml": 20,
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "item_revision": 696587,
+      "lines": [
+        "Armor Bonus +9",
+        "Exceptional Wisdom +1",
+        "Will Save +9",
+        "Physical Sheltering +24"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          2
+        ]
+      ]
+    },
+    "Legendary Jidz-Tet'ka": {
+      "name": "Legendary Jidz-Tet'ka",
+      "url": "/page/Item:Legendary_Jidz-Tet%27ka",
+      "ml": 30,
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "item_revision": 632500,
+      "lines": [
+        "Armor Bonus +13",
+        "Exceptional Wisdom +1",
+        "Will Save +12",
+        "Physical Sheltering +34"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          2
+        ]
+      ]
+    },
+    "Perfected Jidz-Tet'ka": {
+      "name": "Perfected Jidz-Tet'ka",
+      "url": "/page/Item:Perfected_Jidz-Tet%27ka",
+      "ml": 30,
+      "slot": "Bracers",
+      "type": "Wrist items",
+      "item_revision": 633923,
+      "lines": [
+        "Armor Bonus +14",
+        "Wisdom +14",
+        "Insightful Resistance +5",
+        "Insightful Sheltering +19",
+        "Exceptional Wisdom +2"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          2
+        ],
+        [
+          4,
+          3,
+          3
+        ]
+      ]
+    },
+    "Boots of the Woodsman": {
+      "name": "Boots of the Woodsman",
+      "url": "/page/Item:Boots_of_the_Woodsman",
+      "ml": 20,
+      "slot": "Boots",
+      "type": "Feet items",
+      "item_revision": 628684,
+      "lines": [
+        "Striding +30%",
+        "Insightful Dexterity +2",
+        "Move Silently +15"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          1
+        ]
+      ]
     }
   }
 }

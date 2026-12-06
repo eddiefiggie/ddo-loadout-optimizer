@@ -38,18 +38,6 @@
             "threshold": 2
         }
     ],
-    "Archmage": [
-        {
-            "affixes": [
-                {
-                    "name": "Universal Spell Lore",
-                    "type": "Artifact",
-                    "value": "1"
-                }
-            ],
-            "threshold": 2
-        }
-    ],
     "Assassin": [
         {
             "affixes": [
@@ -305,18 +293,6 @@
             "threshold": 2
         }
     ],
-    "Dragonmark Heir": [
-        {
-            "affixes": [
-                {
-                    "name": "Greater Dragonmark Charges",
-                    "type": "Untyped",
-                    "value": "2"
-                }
-            ],
-            "threshold": 2
-        }
-    ],
     "Epic Divine Blessing": [
         {
             "affixes": [
@@ -439,18 +415,6 @@
                     "name": "You gain On Vorpal: You apply a Vulkoorim Constitution Poison",
                     "type": "Bool",
                     "value": 1
-                }
-            ],
-            "threshold": 2
-        }
-    ],
-    "Exorcist of the Silver Flame": [
-        {
-            "affixes": [
-                {
-                    "name": "Turn Undead Charge",
-                    "type": "Untyped",
-                    "value": "3"
                 }
             ],
             "threshold": 2
@@ -802,28 +766,6 @@
             "threshold": 2
         }
     ],
-    "Mountainskin Set": [
-        {
-            "affixes": [
-                {
-                    "name": "Acid Spell Power",
-                    "type": "Artifact",
-                    "value": "30"
-                },
-                {
-                    "name": "Acid Lore",
-                    "type": "Artifact",
-                    "value": "6"
-                },
-                {
-                    "name": "When struck, you will occasionally have the Stoneskin spell cast on you.",
-                    "type": "Bool",
-                    "value": 1
-                }
-            ],
-            "threshold": 2
-        }
-    ],
     "Nimble Hand": [
         {
             "affixes": [
@@ -1117,18 +1059,6 @@
                     "name": "Deception",
                     "type": "Quality",
                     "value": "1"
-                }
-            ],
-            "threshold": 2
-        }
-    ],
-    "Spell Singer": [
-        {
-            "affixes": [
-                {
-                    "name": "Bard Song Charge",
-                    "type": "Untyped",
-                    "value": "2"
                 }
             ],
             "threshold": 2

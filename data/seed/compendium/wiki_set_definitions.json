@@ -1480,5 +1480,46 @@
     "piece_bonuses": {
       "2 Pieces": "+36 Equipment bonus to Devotion"
     }
+  },
+  "Mountainskin": {
+    "source": "DDO Wiki: Bracers of the Mountain 628739 and Cloak of the Mountain 689051",
+    "wiki_url": "https://ddowiki.com/index.php?oldid=628739",
+    "piece_bonuses": {
+      "2 Pieces": "+30 Artifact bonus to Corrosion; +6 Artifact bonus to Acid Lore"
+    },
+    "non_scoring_effects": [
+      {
+        "pieces": 2,
+        "text": "When struck, you will occasionally have the Stoneskin spell cast on you."
+      }
+    ]
+  },
+  "Archmage": {
+    "source": "DDO Wiki: Rahkir's Ring 634111 and Rahkir's Sash 668589",
+    "wiki_url": "https://ddowiki.com/index.php?oldid=634111",
+    "piece_bonuses": {
+      "2 Pieces": "+1 Artifact bonus to Universal Spell Lore"
+    }
+  },
+  "Dragonmark Heir": {
+    "source": "DDO Wiki: Dragonmarked Necklace 629613 and Dragonmarked Ring 629614",
+    "wiki_url": "https://ddowiki.com/index.php?oldid=629613",
+    "piece_bonuses": {
+      "2 Pieces": "+2 bonus to Greater Dragonmark Charges"
+    }
+  },
+  "Exorcist of the Silver Flame": {
+    "source": "DDO Wiki: Amara's Band 628238 and Amara's Belt 628239",
+    "wiki_url": "https://ddowiki.com/index.php?oldid=628238",
+    "piece_bonuses": {
+      "2 Pieces": "+3 bonus to Turn Undead Charge"
+    }
+  },
+  "Spell Singer": {
+    "source": "DDO Wiki: Shiona's Pendant 634703 and Shiona's Seal 634704",
+    "wiki_url": "https://ddowiki.com/index.php?oldid=634703",
+    "piece_bonuses": {
+      "2 Pieces": "+2 bonus to Bard Song Charge"
+    }
   }
 }
