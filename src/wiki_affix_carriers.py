@@ -513,7 +513,7 @@ def activated_prefix_carrier(item, receipt, row):
     if any(key in item and item[key] != row[key] for key in ("url", "ml", "slot", "type")):
         raise ValueError(f"{name}: activated host identity changed")
     lines = row["lines"]
-    activation = re.fullmatch(r"(Jerky|Rage|Call Lightning Storm|Crushing Despair) — [1-9] Charges(?: \(Recharged/Day:[1-9]\))?", row["activation"])
+    activation = re.fullmatch(r"([^—]+) — ([1-9][0-9]*) Charges(?: \(Recharged/Day:[1-9][0-9]*\))?", row["activation"])
     if not activation or not lines or lines[0] != row["activation"]:
         raise ValueError(f"{name}: incorrect printed activation")
     clicky = dict(name=activation[1] + " clicky", type="Bool", value=1)
@@ -522,13 +522,71 @@ def activated_prefix_carrier(item, receipt, row):
         raise ValueError(f"{name}: invalid retained activation")
     grants = receipt["affixes"]
     coords = row["coordinates"]
-    if not coords or coords != [[i+1, i, i+1] for i in range(len(lines)-1)] or len(coords) > len(grants):
+    retained = {"Epic Dusk Heart": "Dusk", "The Legendary Magic Conch": "Soundproof"}.get(name)
+    start = int(retained is not None)
+    if retained and (lines[1:2] != [retained] or grants[:1] != [[retained, "Bool", 1]]
+                     or tail[1:2] != [dict(name=retained, type="Bool", value=1)]):
+        raise ValueError(f"{name}: changed retained fixed effect")
+    expected_coords = [[i+1, i, i+1] for i in range(start, len(lines)-1)]
+    eye_positions = {"Epic Dragon's Eye": 2, "Legendary Dragon's Eye": 2, "Perfected Dragon's Eye": 4}
+    if name in eye_positions:
+        pos = eye_positions[name]
+        # The builder independently restores Magical Efficiency at this printed position.
+        with SHARD.with_name("fixed_ranked_equipment.csv").open(newline="") as stream:
+            anchors = [r for r in csv.DictReader(stream) if r["catalog_name"] == name and r["effect"] == "Magical Efficiency"]
+        expected_anchor = [row["url"], str(row["item_revision"]), str(row["ml"]), row["slot"], row["type"],
+                           "674412", str(pos), "10", "Enhancement", "1"]
+        fields = ("item_path", "item_revision", "ml", "slot", "category", "revision", "position", "printed", "bonus_type", "copies")
+        if (len(anchors) != 1 or [anchors[0][key] for key in fields] != expected_anchor
+                or lines[pos:pos+1] != ["Magical Efficiency 10%"] or any(a["name"] == "Magical Efficiency" for a in tail)):
+            raise ValueError(f"{name}: changed Magical Efficiency occurrence")
+        expected_coords = [[i, i-1-int(i>pos), i-int(i>pos)] for i in range(1, len(lines)) if i != pos]
+    restored_effects = []
+    if name == "Perfected Darkstorm Helm":
+        restored_effects = [(1, "Alchemical Air Attunement", "fixed_alchemical_attunements.csv", 206374, 1),
+                            (2, "Legendary Electric Storm", "fixed_accessory_families.csv", 206374, 1)]
+        expected_coords = [[3, 0, 1], [4, 1, 2], [5, 2, 3], [6, 3, 4]]
+    elif name == "Perfected Helm of the Red Dragon":
+        restored_effects = [(2, "Legendary Magma Surge Guard", "fixed_guard_immunities.csv", 633922, 2)]
+        if (lines[3:4] != ["Improved Fire Augmentation IX"]
+                or tail[1:2] != [dict(name="Improved Fire Augmentation", type="Untyped", value="9")]):
+            raise ValueError(f"{name}: changed retained augmentation")
+        expected_coords = [[1, 0, 1], [4, 1, 3], [5, 2, 4], [6, 3, 5]]
+    elif name == "Mindfury Symbiont":
+        # Keep the legacy rank in its original carrier. Its value is outside this transfer.
+        if (lines[2:3] != ["Spell Lore VI"] or grants[1:2] != [["Spell Lore", "Equipment", 6]]
+                or tail[1:2] != [dict(name="Spell Lore", type="Equipment", value="6")]):
+            raise ValueError(f"{name}: changed retained Spell Lore occurrence")
+        expected_coords = [[1, 0, 1], [3, 2, 3], [4, 3, 4]]
+    elif name == "Epic Deific Diadem":
+        if lines[1:2] != ["Deific Focus II"] or tail[1:2] != [dict(name="Deific Focus", type="Sacred", value="2")]:
+            raise ValueError(f"{name}: changed retained Deific Focus")
+        expected_coords = [[2, 0, 2], [3, 1, 3], [4, 2, 4]]
+    for printed, effect, filename, revision, position in restored_effects:
+        with SHARD.with_name(filename).open(newline="") as stream:
+            anchors = [r for r in csv.DictReader(stream) if r["catalog_name"] == name and r["effect"] == effect]
+        fields = ("printed", "bonus_type", "item_path", "item_revision", "ml", "slot", "category", "revision", "position", "copies")
+        expected = [effect, "Bool", row["url"], str(row["item_revision"]), str(row["ml"]), row["slot"],
+                    row["type"], str(revision), str(position), "1"]
+        if (len(anchors) != 1 or [anchors[0][key] for key in fields] != expected or lines[printed] != effect
+                or any(a["name"] == effect for a in tail)):
+            raise ValueError(f"{name}: changed independent {effect} occurrence")
+    if not coords or coords != expected_coords or coords[-1][1] >= len(grants):
         raise ValueError(f"{name}: incorrect activation coordinates")
     output = list(tail)
     for printed, typed, exported in coords:
         stat, bonus, value = grants[typed]
         if (lines.count(lines[printed]) != 1 or sum(g[0] == stat for g in grants) != 1
-                or any(a["name"] == stat for a in tail) or not printed_numeric_matches(lines[printed], grants[typed])):
+                or any(a["name"] == stat for a in tail) or not (
+                    printed_numeric_matches(lines[printed], grants[typed])
+                    or stat == "Dodge" and bonus == "Enhancement" and lines[printed] == f"Dodge +{value}%"
+                    or name in eye_positions and (stat, bonus, value, lines[printed]) ==
+                       ("Universal Spell Lore", "Exceptional", 5, "Exceptional Universal Spell Lore +5%")
+                    or name == "Perfected Helm of the Red Dragon" and (stat, bonus, value, lines[printed]) ==
+                       ("Armor-Piercing", "Insight", 11, "Insightful Armor-Piercing 11%")
+                    or name == "Mindfury Symbiont" and stat in ("Constitution", "Fortitude Save")
+                       and bonus == "Penalty" and value == -2 and lines[printed] == f"{stat} -2"
+                    or stat == "Listen" and bonus == "Penalty" and value == -7 and lines[printed] == "Listen -7")):
             raise ValueError(f"{name}: ambiguous or changed grant at {printed}")
         output.insert(exported, dict(name=stat, type=bonus, value=fmt(stat, value, bonus)))
     payload = [row, signature(name, receipt), len(tail)]

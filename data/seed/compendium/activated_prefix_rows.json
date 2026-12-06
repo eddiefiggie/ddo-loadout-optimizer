@@ -422,6 +422,737 @@
           4
         ]
       ]
+    },
+    "Doctor Lifestone's Hunting Horn": {
+      "name": "Doctor Lifestone's Hunting Horn",
+      "url": "/page/Item:Doctor_Lifestone%27s_Hunting_Horn",
+      "ml": 31,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "item_revision": 720046,
+      "category_revision": 353097,
+      "activation": "Summon Legendary Dinosaur — 1 Charges (Recharged/Day:1)",
+      "lines": [
+        "Summon Legendary Dinosaur — 1 Charges (Recharged/Day:1)",
+        "Constitution +14",
+        "Sheltering +37",
+        "Deception +12"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ]
+    },
+    "Epic Dragon's Eye": {
+      "name": "Epic Dragon's Eye",
+      "url": "/page/Item:Epic_Dragon%27s_Eye",
+      "ml": 20,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "item_revision": 630002,
+      "category_revision": 353097,
+      "activation": "Greater Efficacy — 3 Charges (Recharged/Day:3)",
+      "lines": [
+        "Greater Efficacy — 3 Charges (Recharged/Day:3)",
+        "Wizardry +195",
+        "Magical Efficiency 10%",
+        "Exceptional Universal Spell Power +15",
+        "Exceptional Universal Spell Lore +5%"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          4,
+          2,
+          3
+        ]
+      ]
+    },
+    "Epic Dusk Heart": {
+      "name": "Epic Dusk Heart",
+      "url": "/page/Item:Epic_Dusk_Heart",
+      "ml": 20,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "item_revision": 630010,
+      "category_revision": 353097,
+      "activation": "Death Ward, Mass — 3 Charges",
+      "lines": [
+        "Death Ward, Mass — 3 Charges",
+        "Dusk",
+        "False Life +36",
+        "Dodge +9%",
+        "Protection +8"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ]
+    },
+    "Epic Wooden Prayer Beads": {
+      "name": "Epic Wooden Prayer Beads",
+      "url": "/page/Item:Epic_Wooden_Prayer_Beads",
+      "ml": 23,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "item_revision": 630597,
+      "category_revision": 353097,
+      "activation": "Protection from Elements, Mass — 3 Charges (Recharged/Day:3)",
+      "lines": [
+        "Protection from Elements, Mass — 3 Charges (Recharged/Day:3)",
+        "Competence Healing Amplification +43",
+        "Wizardry +220",
+        "Physical Sheltering +27"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ]
+    },
+    "Legendary Dragon's Eye": {
+      "name": "Legendary Dragon's Eye",
+      "url": "/page/Item:Legendary_Dragon%27s_Eye",
+      "ml": 30,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "item_revision": 632130,
+      "category_revision": 353097,
+      "activation": "Greater Efficacy — 5 Charges (Recharged/Day:5)",
+      "lines": [
+        "Greater Efficacy — 5 Charges (Recharged/Day:5)",
+        "Wizardry +291",
+        "Magical Efficiency 10%",
+        "Exceptional Universal Spell Power +15",
+        "Exceptional Universal Spell Lore +5%"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          2
+        ],
+        [
+          4,
+          2,
+          3
+        ]
+      ]
+    },
+    "Mindfury Symbiont": {
+      "name": "Mindfury Symbiont",
+      "url": "/page/Item:Mindfury_Symbiont",
+      "ml": 15,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "item_revision": 690580,
+      "category_revision": 353097,
+      "activation": "Greater Efficacy — 3 Charges (Recharged/Day:3)",
+      "lines": [
+        "Greater Efficacy — 3 Charges (Recharged/Day:3)",
+        "Spell Focus I",
+        "Spell Lore VI",
+        "Constitution -2",
+        "Fortitude Save -2"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ]
+    },
+    "Perfected Dragon's Eye": {
+      "name": "Perfected Dragon's Eye",
+      "url": "/page/Item:Perfected_Dragon%27s_Eye",
+      "ml": 30,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "item_revision": 633919,
+      "category_revision": 353097,
+      "activation": "Superior Efficacy — 5 Charges (Recharged/Day:5)",
+      "lines": [
+        "Superior Efficacy — 5 Charges (Recharged/Day:5)",
+        "Quality Intelligence +3",
+        "Quality Wisdom +3",
+        "Quality Charisma +3",
+        "Magical Efficiency 10%",
+        "Exceptional Universal Spell Power +15",
+        "Exceptional Universal Spell Lore +5%"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          5,
+          3,
+          4
+        ],
+        [
+          6,
+          4,
+          5
+        ]
+      ]
+    },
+    "Storm in a Bottle": {
+      "name": "Storm in a Bottle",
+      "url": "/page/Item:Storm_in_a_Bottle",
+      "ml": 28,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "item_revision": 635080,
+      "category_revision": 353097,
+      "activation": "Stormrage — 10 Charges (Recharged/Day:10)",
+      "lines": [
+        "Stormrage — 10 Charges (Recharged/Day:10)",
+        "Elemental Resistance +45",
+        "Reflex Save +12",
+        "Dodge +13%"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ]
+    },
+    "The Legendary Magic Conch": {
+      "name": "The Legendary Magic Conch",
+      "url": "/page/Item:The_Legendary_Magic_Conch",
+      "ml": 29,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "item_revision": 635380,
+      "category_revision": 353097,
+      "activation": "Horn of Thunder — 3 Charges (Recharged/Day:3)",
+      "lines": [
+        "Horn of Thunder — 3 Charges (Recharged/Day:3)",
+        "Soundproof",
+        "Sonic Lore +21%",
+        "Resonance +142",
+        "Sonic Resistance +50"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ]
+    },
+    "Treasure Hunter's Spyglass (level 4)": {
+      "name": "Treasure Hunter's Spyglass (level 4)",
+      "url": "/page/Item:Treasure_Hunter%27s_Spyglass_(level_4)",
+      "ml": 4,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "item_revision": 718905,
+      "category_revision": 353097,
+      "activation": "Detect Secret Doors — 1 Charges",
+      "lines": [
+        "Detect Secret Doors — 1 Charges",
+        "Intelligence +3",
+        "Exceptional Astute Skills Bonus +3",
+        "Exceptional Prudent Skills Bonus +3"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ]
+    },
+    "Treasure Hunter's Spyglass (level 8)": {
+      "name": "Treasure Hunter's Spyglass (level 8)",
+      "url": "/page/Item:Treasure_Hunter%27s_Spyglass_(level_8)",
+      "ml": 8,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "item_revision": 718912,
+      "category_revision": 353097,
+      "activation": "Detect Secret Doors — 1 Charges",
+      "lines": [
+        "Detect Secret Doors — 1 Charges",
+        "Intelligence +5",
+        "Exceptional Astute Skills Bonus +5",
+        "Exceptional Prudent Skills Bonus +5"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ]
+    },
+    "Xachosian Eardweller": {
+      "name": "Xachosian Eardweller",
+      "url": "/page/Item:Xachosian_Eardweller",
+      "ml": 18,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "item_revision": 690598,
+      "category_revision": 353097,
+      "activation": "Xachosian Spell Frenzy — 3 Charges (Recharged/Day:1)",
+      "lines": [
+        "Xachosian Spell Frenzy — 3 Charges (Recharged/Day:1)",
+        "Intelligence +6",
+        "Spell Penetration III",
+        "Enchantment Focus II",
+        "Listen -7"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ]
+    },
+    "Epic Big Top": {
+      "name": "Epic Big Top",
+      "url": "/page/Item:Epic_Big_Top",
+      "ml": 20,
+      "slot": "Helm",
+      "type": "Head items",
+      "item_revision": 629838,
+      "category_revision": 206374,
+      "activation": "Otto's Irresistible Dance — 3 Charges",
+      "lines": [
+        "Otto's Irresistible Dance — 3 Charges",
+        "Charisma +9",
+        "Dodge +9%",
+        "Perform +17",
+        "Use Magic Device +3"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ]
+    },
+    "Legendary Big Top": {
+      "name": "Legendary Big Top",
+      "url": "/page/Item:Legendary_Big_Top",
+      "ml": 30,
+      "slot": "Helm",
+      "type": "Head items",
+      "item_revision": 631822,
+      "category_revision": 206374,
+      "activation": "Otto's Irresistible Dance — 3 Charges (Recharged/Day:3)",
+      "lines": [
+        "Otto's Irresistible Dance — 3 Charges (Recharged/Day:3)",
+        "Charisma +13",
+        "Dodge +13%",
+        "Exceptional Alluring Skills Bonus +10",
+        "Use Magic Device +5"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ]
+    },
+    "Helm of Frost": {
+      "name": "Helm of Frost",
+      "url": "/page/Item:Helm_of_Frost",
+      "ml": 5,
+      "slot": "Helm",
+      "type": "Head items",
+      "item_revision": 631413,
+      "category_revision": 206374,
+      "activation": "Frost Lance — 3 Charges",
+      "lines": [
+        "Frost Lance — 3 Charges",
+        "Glaciation +59",
+        "Charisma +4",
+        "Magical Sheltering +9",
+        "Cold Resistance +14"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ]
+    },
+    "Epic Helm of Frost": {
+      "name": "Epic Helm of Frost",
+      "url": "/page/Item:Epic_Helm_of_Frost",
+      "ml": 20,
+      "slot": "Helm",
+      "type": "Head items",
+      "item_revision": 630157,
+      "category_revision": 206374,
+      "activation": "Polar Ray — 5 Charges",
+      "lines": [
+        "Polar Ray — 5 Charges",
+        "Glaciation +111",
+        "Charisma +9",
+        "Magical Sheltering +24",
+        "Cold Resistance +36"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ]
+    },
+    "Legendary Helm of Frost": {
+      "name": "Legendary Helm of Frost",
+      "url": "/page/Item:Legendary_Helm_of_Frost",
+      "ml": 30,
+      "slot": "Helm",
+      "type": "Head items",
+      "item_revision": 720060,
+      "category_revision": 206374,
+      "activation": "Polar Ray — 5 Charges (Recharged/Day:5)",
+      "lines": [
+        "Polar Ray — 5 Charges (Recharged/Day:5)",
+        "Glaciation +151",
+        "Charisma +14",
+        "Magical Sheltering +36",
+        "Cold Resistance +54"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          4
+        ]
+      ]
+    },
+    "Epic Deific Diadem": {
+      "name": "Epic Deific Diadem",
+      "url": "/page/Item:Epic_Deific_Diadem",
+      "ml": 26,
+      "slot": "Helm",
+      "type": "Head items",
+      "item_revision": 690645,
+      "category_revision": 206374,
+      "activation": "Lesser Heighten — 5 Charges",
+      "lines": [
+        "Lesser Heighten — 5 Charges",
+        "Deific Focus II",
+        "Intelligence +13",
+        "Wisdom +13",
+        "Charisma +13"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          2
+        ],
+        [
+          3,
+          1,
+          3
+        ],
+        [
+          4,
+          2,
+          4
+        ]
+      ]
+    },
+    "Perfected Darkstorm Helm": {
+      "name": "Perfected Darkstorm Helm",
+      "url": "/page/Item:Perfected_Darkstorm_Helm",
+      "ml": 30,
+      "slot": "Helm",
+      "type": "Head items",
+      "item_revision": 633918,
+      "category_revision": 206374,
+      "activation": "Call Lightning Storm — 3 Charges (Recharged/Day:3)",
+      "lines": [
+        "Call Lightning Storm — 3 Charges (Recharged/Day:3)",
+        "Alchemical Air Attunement",
+        "Legendary Electric Storm",
+        "Lightning Lore +23%",
+        "Void Lore +23%",
+        "Magnetism +157",
+        "Nullification +157"
+      ],
+      "coordinates": [
+        [
+          3,
+          0,
+          1
+        ],
+        [
+          4,
+          1,
+          2
+        ],
+        [
+          5,
+          2,
+          3
+        ],
+        [
+          6,
+          3,
+          4
+        ]
+      ]
+    },
+    "Perfected Helm of the Red Dragon": {
+      "name": "Perfected Helm of the Red Dragon",
+      "url": "/page/Item:Perfected_Helm_of_the_Red_Dragon",
+      "ml": 30,
+      "slot": "Helm",
+      "type": "Head items",
+      "item_revision": 633922,
+      "category_revision": 206374,
+      "activation": "Fire Shield (fire version) — 3 Charges (Recharged/Day:3)",
+      "lines": [
+        "Fire Shield (fire version) — 3 Charges (Recharged/Day:3)",
+        "Strength +14",
+        "Legendary Magma Surge Guard",
+        "Improved Fire Augmentation IX",
+        "Fortification +157%",
+        "Insightful Combat Mastery +6",
+        "Insightful Armor-Piercing 11%"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          4,
+          1,
+          3
+        ],
+        [
+          5,
+          2,
+          4
+        ],
+        [
+          6,
+          3,
+          5
+        ]
+      ]
     }
   }
 }
