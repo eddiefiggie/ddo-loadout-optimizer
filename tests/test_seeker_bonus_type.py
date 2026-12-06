@@ -11,8 +11,8 @@ player's combat log agreed. So upstream's `Exceptional` is the label, `Insight`
 is the applied type, and `affix_type_corrections.json` carries 18 entries.
 Ruling: `docs/wiki-evidence/seeker-bonus-type.md`.
 
-Two populations are guarded here, deliberately. The RAW dump tables pin what
-upstream carries (the corrections' `from` side — if upstream re-types, the
+Two populations are guarded here. The pre-correction tables pin the input labels
+on the reconstructed roster (the corrections' `from` side — if upstream re-types, the
 correction goes stale and the build must say so). The BUILT dataset assertion
 pins what the solver reads (the `to` side — a correction that silently stops
 applying would leave the raw guard green and the over-stack back).
@@ -77,8 +77,8 @@ ENHANCEMENT_DEFAULT = {"Burrowing Claws": "6"}
 
 
 def _seeker_by_item():
-    with open(RAW, encoding="utf-8") as fh:
-        records = json.load(fh)
+    from src.harvest_meta import load_structural_roster
+    records = load_structural_roster(RAW)
     out = {}
     for rec in records:
         hits = [a for a in (rec.get("affixes") or []) if a.get("name") == "Seeker"]

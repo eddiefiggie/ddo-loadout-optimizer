@@ -98,6 +98,10 @@ def receipt_paths(directory, metadata):
     for table in ("feet_identity_rows", "feet_crafting_rows"):
         for row in rows(table):
             add(table, row, "Feet items", "Boots", "category", "206368")
+    from src.acquisition_origins import SOCKET_RECEIPTS
+    for name, receipt in SOCKET_RECEIPTS.items():
+        row = {"item_path": receipt.path, "ml": str(receipt.ml), "catalog_name": name}
+        add("conditional_item_pages", row, receipt.category, receipt.slot, "item", str(receipt.revision))
     for row in rows("armor_ac"):
         category = row["armor_type"]
         add("armor_ac", row, category, "Armor", "category", ARMOR_REVISIONS[category])

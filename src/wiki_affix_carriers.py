@@ -1,8 +1,10 @@
-"""Reconstruct explicitly owned ordered Boolean affixes from exact item revisions."""
+"""Reconstruct explicitly owned ordered affixes from exact item revisions."""
 import hashlib
 import json
 from functools import lru_cache
 from pathlib import Path
+
+from src.harvest_affixes import fmt
 
 SHARD = Path(__file__).resolve().parents[1] / "data/seed/compendium/wiki_item_affixes.json"
 
@@ -21,8 +23,20 @@ def carrier_affixes(item):
     name = item["name"]
     receipt = _records(SHARD, SHARD.stat().st_mtime_ns).get(name, {})
     values = receipt.get("affixes")
+    token = item["affix_carrier_source"]
+    if not isinstance(token, str):
+        raise ValueError(f"{name}: invalid affix carrier signature")
+    numeric = token.startswith("numeric:")
+    expected = token.removeprefix("numeric:")
     if (item.get("affixes") != [] or not receipt.get("revid") or receipt.get("unread")
-            or not values or any(len(a) != 3 or a[1] != "Bool" or type(a[2]) is not int or a[2] != 1 for a in values)
-            or signature(name, receipt) != item["affix_carrier_source"]):
+            or not values or signature(name, receipt) != expected):
         raise ValueError(f"{name}: missing, changed or duplicate affix carrier")
-    return receipt["revid"], [dict(name=n, type=t, value=v) for n,t,v in values]
+    output = []
+    for stat, bonus, value in values:
+        if bonus == "Bool":
+            if type(value) is not int or value != 1:
+                raise ValueError(f"{name}: invalid presence value")
+        elif not numeric or type(value) not in (int, float):
+            raise ValueError(f"{name}: unsupported affix value")
+        output.append(dict(name=stat, type=bonus, value=fmt(stat, value, bonus)))
+    return receipt["revid"], output

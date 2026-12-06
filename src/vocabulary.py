@@ -823,6 +823,13 @@ def lint_affix_names(names, distinct_pairs=None):
 
 # --------------------------------------------------- U6.5 co-occurrence distinctness detector
 
+def _item_affixes(item):
+    if "affix_carrier_source" in item:
+        from src.wiki_affix_carriers import carrier_affixes
+        return carrier_affixes(item)[1]
+    return item.get("affixes") or []
+
+
 def _item_affix_names_by_item(items):
     """Yield ``(item_name, sorted_unique_affix_names)`` for each item. Affix names are read
     directly (any ``{"name": …}`` in ``affixes``), INCLUDING type-less names like
@@ -831,7 +838,7 @@ def _item_affix_names_by_item(items):
     for it in item_list or []:
         if not isinstance(it, dict):
             continue
-        names = {a["name"] for a in (it.get("affixes") or [])
+        names = {a["name"] for a in _item_affixes(it)
                  if isinstance(a, dict) and isinstance(a.get("name"), str)}
         yield it.get("name"), sorted(names)
 
@@ -895,7 +902,7 @@ def evidence_bundle(items=None, names=None, distinct_pairs=None):
         if not isinstance(it, dict):
             continue
         on_item = set()
-        for a in it.get("affixes") or []:
+        for a in _item_affixes(it):
             if not isinstance(a, dict) or not isinstance(a.get("name"), str):
                 continue
             nm = a["name"]
