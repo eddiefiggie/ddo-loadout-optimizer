@@ -1646,7 +1646,7 @@ def test_category_first_enhancement_receipts_and_negative_controls():
         "Short Swords": 22, "Tower shields": 22, "Quarterstaffs": 20, "Long Swords": 19,
         "Mauls": 13, "Large shields": 18, "Clubs": 15, "Cloth armor": 16, "Scimitars": 15,
         "Long Bows": 7, "Handwraps": 13, "Great Clubs": 12}
-    assert sum(len(r["affixes"]) for r in rows) == 5720
+    assert sum(len(r["affixes"]) for r in rows) == 5656
     bow_names = {name for name, receipt in hosts.items() if receipt["category"] == "Long Bows"}
     copies = Counter(r["name"] for r in owners if r["name"] in bow_names)
     assert copies == {name: 2 for name in bow_names}
@@ -1679,3 +1679,30 @@ def test_category_first_enhancement_receipts_and_negative_controls():
             carriers.carrier_affixes(dict(sample, **patch))
     with raises(ValueError):
         next(HM.resolve_structure([{k: v for k, v in sample.items() if k != "affix_carrier_source"}]))
+
+
+def test_celestial_numeric_literal_order_and_units():
+    from unittest import TestCase
+    from src import wiki_affix_carriers as carriers
+    import csv
+    rows = {r["item"]: r["lines"].split("|") for r in csv.DictReader(
+        carriers.SHARD.with_name("celestial_category_lines.csv").read_text().splitlines())}
+    assert len(rows) == 13 and sum(len(lines) - 2 for lines in rows.values()) == 64
+    records = json.loads(carriers.SHARD.read_text())["records"]
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    raises = TestCase().assertRaises
+    for name, pos, other in (("Breastplate of the Celestial Sage", 6, 5),
+                              ("Platemail of the Celestial Avenger", 3, 4)):
+        item = next(r for r in raw if r["name"] == name)
+        lines = rows[name]
+        typed = records[name]["affixes"]
+        assert lines[pos] == "Parrying +6"
+        assert next(HM.resolve_structure([item]))["affixes"][pos]["name"] == "Parrying"
+        wrong = list(lines)
+        wrong[pos], wrong[other] = wrong[other], wrong[pos]
+        for changed in (wrong, [lines[0], "Fortification +141", *lines[2:]],
+                        [lines[0], "Fortification +140%", *lines[2:]]):
+            with raises(ValueError):
+                carriers.celestial_tail(changed, typed, item["affixes"])
+        with raises(ValueError):
+            carriers.celestial_tail(lines, typed, item["affixes"] + [dict(name="Sheltering")])

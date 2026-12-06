@@ -8055,31 +8055,6 @@
     {
         "affixes": [
             {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "141"
-            },
-            {
-                "name": "Speed",
-                "type": "Enhancement",
-                "value": "15"
-            },
-            {
-                "name": "Doublestrike",
-                "type": "Enhancement",
-                "value": "14"
-            },
-            {
-                "name": "Sheltering",
-                "type": "Enhancement",
-                "value": "33"
-            },
-            {
-                "name": "Parrying",
-                "type": "Insight",
-                "value": "6"
-            },
-            {
                 "name": "Blurry",
                 "type": "Bool",
                 "value": 1
@@ -8106,39 +8081,14 @@
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:317f75251b5c0ab1a6536c8133aa5c28e502233f1e4de1c85afe1e6c6ddde99d",
         "pack_source": "wiki_access:209ff08a9d7636321e1fd544488a5522a5ac52fdd9afa28dee84ba8022c1ac0b",
-        "affix_carrier_source": "partial:category:0:0:6615893dcdfaf2eb70c404b87a2f9448cd1484026ba99e4b9aa816f51bdbff24"
+        "affix_carrier_source": "partial:category:0:0:6e716a3ce238abff337dc2a59082624afbf022b860954c2e1dab92ca142fb8c9"
     },
     {
         "affixes": [
             {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "141"
-            },
-            {
-                "name": "Reflex Save",
-                "type": "Quality",
-                "value": "3"
-            },
-            {
-                "name": "Potency",
-                "type": "Quality",
-                "value": "23"
-            },
-            {
-                "name": "Sheltering",
-                "type": "Enhancement",
-                "value": "33"
-            },
-            {
                 "name": "Blurry",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Parrying",
-                "type": "Insight",
-                "value": "6"
             },
             {
                 "name": "Negative Energy Absorption",
@@ -8162,7 +8112,7 @@
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:a8508fa93b513ec17d9afa1353ffc6b0f250fd4437233c15265071daeff47f77",
         "pack_source": "wiki_access:cbe94a9a2acdb0909a6cf735a5aba8f276dd8d713e749e26f98986813985a820",
-        "affix_carrier_source": "partial:category:0:0:3662719972b0ee6958a665e31adfcce2b29e8bc4c09c171cd8ffc9678ae6489f"
+        "affix_carrier_source": "partial:category:0:0:5f8f563f5b002d974325a197694dc4b3a8f8e03205d685a1de2837ac1dd5b9aa"
     },
     {
         "affixes": [
@@ -18580,31 +18530,6 @@
     {
         "affixes": [
             {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "141"
-            },
-            {
-                "name": "Speed",
-                "type": "Enhancement",
-                "value": "15"
-            },
-            {
-                "name": "Doublestrike",
-                "type": "Enhancement",
-                "value": "14"
-            },
-            {
-                "name": "Sheltering",
-                "type": "Enhancement",
-                "value": "33"
-            },
-            {
-                "name": "Parrying",
-                "type": "Insight",
-                "value": "6"
-            },
-            {
                 "name": "Blurry",
                 "type": "Bool",
                 "value": 1
@@ -18631,35 +18556,10 @@
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:c0619cbffcb4cf44edecff02ca429aea1a381fa8a42fe3d1bb4baad72eb1e454",
         "pack_source": "wiki_access:2f96b023deb349520668ee6ae1a9356713ea42966e4297440d2b05f66097a164",
-        "affix_carrier_source": "partial:category:0:0:88599038bb26d1c25f2322b6a6fd0c3b304447dc46a9cc7145514265e1e34832"
+        "affix_carrier_source": "partial:category:0:0:bcaa90953a2a0084b0fa9e661e8976cf3c6bdfe4ba94a7dbc67769341dd53fa9"
     },
     {
         "affixes": [
-            {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "141"
-            },
-            {
-                "name": "Dodge",
-                "type": "Enhancement",
-                "value": "13"
-            },
-            {
-                "name": "Potency",
-                "type": "Quality",
-                "value": "23"
-            },
-            {
-                "name": "Sheltering",
-                "type": "Enhancement",
-                "value": "33"
-            },
-            {
-                "name": "Parrying",
-                "type": "Insight",
-                "value": "6"
-            },
             {
                 "name": "Blurry",
                 "type": "Bool",
@@ -18687,7 +18587,7 @@
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:26939b1736228f5f0fa33757b8a2852783edfcd708167bd9f96a86dbcc8647ec",
         "pack_source": "wiki_access:7e81f76cbfab02cc88cce575f20fd3ce655ee895403c5fec525c00ce6ce861f5",
-        "affix_carrier_source": "partial:category:0:0:632b09757945a0aad0c16ceac67a82c41e914264199b263c6f61fa44e5a25a96"
+        "affix_carrier_source": "partial:category:0:0:958835b839a7a9647b911a394e7e5ee420a9c8fe869bae3df1adc031b04044cd"
     },
     {
         "affixes": [
@@ -44889,31 +44789,6 @@
     {
         "affixes": [
             {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "141"
-            },
-            {
-                "name": "Distant Diversion",
-                "type": "Enhancement",
-                "value": "22"
-            },
-            {
-                "name": "Speed",
-                "type": "Enhancement",
-                "value": "15"
-            },
-            {
-                "name": "Sheltering",
-                "type": "Enhancement",
-                "value": "33"
-            },
-            {
-                "name": "Parrying",
-                "type": "Insight",
-                "value": "6"
-            },
-            {
                 "name": "Blurry",
                 "type": "Bool",
                 "value": 1
@@ -44935,35 +44810,10 @@
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:d3f55f93eba3a3382aee73eb1591ffe048de14e0d7ffede41a2d163270b5f273",
         "pack_source": "wiki_access:286da0936b2dfe884c58864b4bfa1bd3b54ede866e7dfa11f95addaeeaef035f",
-        "affix_carrier_source": "partial:category:0:0:f19589959e369390a0c32e853dbe4de8fd8ea729ea9ef5f7fd97f846d2d62398"
+        "affix_carrier_source": "partial:category:0:0:830f9c66c34ac7249fcca97acf6777e6c2916896b2d40e755e2346bb25ba3cb6"
     },
     {
         "affixes": [
-            {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "141"
-            },
-            {
-                "name": "Diversion",
-                "type": "Enhancement",
-                "value": "20"
-            },
-            {
-                "name": "Deadly",
-                "type": "Quality",
-                "value": "3"
-            },
-            {
-                "name": "Sheltering",
-                "type": "Enhancement",
-                "value": "33"
-            },
-            {
-                "name": "Parrying",
-                "type": "Insight",
-                "value": "6"
-            },
             {
                 "name": "Blurry",
                 "type": "Bool",
@@ -44986,35 +44836,10 @@
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:9abf85c9d8c44a6dfd56adafbf22f215a0e9708a558eb651ee587c1c871b3e58",
         "pack_source": "wiki_access:20c1d1113cc89d9a77cc31f214fc143a86b73efb8fa7aa028f6884d83951c992",
-        "affix_carrier_source": "partial:category:0:0:f2992879aea7ff99973b06b165d8efa472b84f48c45192ca680dd1f74fc79989"
+        "affix_carrier_source": "partial:category:0:0:d35e29734fbf68da4c74e0a5622fda1cd044eec8f3470bad4a0f42eb3e94c5a5"
     },
     {
         "affixes": [
-            {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "141"
-            },
-            {
-                "name": "Dodge",
-                "type": "Enhancement",
-                "value": "13"
-            },
-            {
-                "name": "Potency",
-                "type": "Quality",
-                "value": "23"
-            },
-            {
-                "name": "Sheltering",
-                "type": "Enhancement",
-                "value": "33"
-            },
-            {
-                "name": "Parrying",
-                "type": "Insight",
-                "value": "6"
-            },
             {
                 "name": "Blurry",
                 "type": "Bool",
@@ -45042,7 +44867,7 @@
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:53036983f4f130304c66b62fd3fd9cf9e8f26e9c608690a71720280710c01db4",
         "pack_source": "wiki_access:d3cdf3254017f4f1c4f89a2a79a6e70eb8cbfbba3c8ea35ca1dd5b51b168e475",
-        "affix_carrier_source": "partial:category:0:0:555a08514fa3262202e9d30ad921edbd4e4021cff329c9261a8230fa5b0df787"
+        "affix_carrier_source": "partial:category:0:0:161b5d8f348be4e45422966ff4d13e625bae7f25d48aa56972252267b9d45b8b"
     },
     {
         "affixes": [],
@@ -78303,31 +78128,6 @@
     {
         "affixes": [
             {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "141"
-            },
-            {
-                "name": "Diversion",
-                "type": "Enhancement",
-                "value": "20"
-            },
-            {
-                "name": "Doublestrike",
-                "type": "Enhancement",
-                "value": "14"
-            },
-            {
-                "name": "Sheltering",
-                "type": "Enhancement",
-                "value": "33"
-            },
-            {
-                "name": "Parrying",
-                "type": "Insight",
-                "value": "6"
-            },
-            {
                 "name": "Blurry",
                 "type": "Bool",
                 "value": 1
@@ -78349,35 +78149,10 @@
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:70850f55ce93df6d30f104d5fa3e66a0d8eef7d45deba35610c4aef366bb8cf5",
         "pack_source": "wiki_access:f762bcb37ba08ea3c9eaa8b0e78da7d67ed60712a88650917b6177a47135e266",
-        "affix_carrier_source": "partial:category:0:0:8c285ccc01a6988f6f747e8a439a84788710d62ec551da828f8acd32281af7c8"
+        "affix_carrier_source": "partial:category:0:0:bc67db74a7c94909e8cc958336e4c0c3329fcd60d9b02a14548076907b5aad16"
     },
     {
         "affixes": [
-            {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "141"
-            },
-            {
-                "name": "Doublestrike",
-                "type": "Quality",
-                "value": "3"
-            },
-            {
-                "name": "Deadly",
-                "type": "Quality",
-                "value": "3"
-            },
-            {
-                "name": "Sheltering",
-                "type": "Enhancement",
-                "value": "33"
-            },
-            {
-                "name": "Parrying",
-                "type": "Insight",
-                "value": "6"
-            },
             {
                 "name": "Blurry",
                 "type": "Bool",
@@ -78405,7 +78180,7 @@
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:78d33deca20b521a9bbbb83557cf4c73b822bc705c03006496cfcfaba12e0b70",
         "pack_source": "wiki_access:d62d8d239ab579edc2fc8eddf83e4d7785850107b5eebb394245b128c6357f5b",
-        "affix_carrier_source": "partial:category:0:0:c62a53090f51aa59413e65330ae91c6c3c1797dcec423151b72fa7903ac3a361"
+        "affix_carrier_source": "partial:category:0:0:df5abf67e786c2eaaac494b464845429dec2420fa2cd5f9e820fb4808bd484b5"
     },
     {
         "affixes": [],
@@ -80336,26 +80111,6 @@
     {
         "affixes": [
             {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "141"
-            },
-            {
-                "name": "Doublestrike",
-                "type": "Quality",
-                "value": "3"
-            },
-            {
-                "name": "Parrying",
-                "type": "Insight",
-                "value": "6"
-            },
-            {
-                "name": "Sheltering",
-                "type": "Enhancement",
-                "value": "33"
-            },
-            {
                 "name": "Blurry",
                 "type": "Bool",
                 "value": 1
@@ -80382,35 +80137,10 @@
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:0b5c2ccb9e72fd3c2703d4848d87ab68f18f01d79790b8fb71115b110793c13b",
         "pack_source": "wiki_access:119d597c8fdbf397d4e7050aa9e246153620f3b31d18f12e47b2583206fe42d9",
-        "affix_carrier_source": "partial:category:0:0:229a5ed3f16e6b5b2e5e390b7c41c4d5a6fceabd72fb48c7e1fdf26798feaaf2"
+        "affix_carrier_source": "partial:category:0:0:1baf49518b0a2dc1f224b3505be176dfa2b1ce65208d55714126782ac1a55498"
     },
     {
         "affixes": [
-            {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "141"
-            },
-            {
-                "name": "Reflex Save",
-                "type": "Quality",
-                "value": "3"
-            },
-            {
-                "name": "Potency",
-                "type": "Quality",
-                "value": "23"
-            },
-            {
-                "name": "Sheltering",
-                "type": "Enhancement",
-                "value": "33"
-            },
-            {
-                "name": "Parrying",
-                "type": "Insight",
-                "value": "6"
-            },
             {
                 "name": "Blurry",
                 "type": "Bool",
@@ -80438,7 +80168,7 @@
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:76138497314c34700c813d7fd4e04c04bdd4c4fa757bb5490ba9e7cd5b0deb97",
         "pack_source": "wiki_access:6d837d33c50b540eae9417bfac008ac4cb54cfb38ddb9322b720de6efda39ebd",
-        "affix_carrier_source": "partial:category:0:0:3afde911900aa4158b77c33ebe71e651e540aec2931a538e8d3ffa050b5288bb"
+        "affix_carrier_source": "partial:category:0:0:ca45e7a8f8da0f98daa58573bd6d7383f69759a134c519f6b9b1e2e3c2695065"
     },
     {
         "affixes": [],
@@ -86559,31 +86289,6 @@
     {
         "affixes": [
             {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "141"
-            },
-            {
-                "name": "Speed",
-                "type": "Enhancement",
-                "value": "15"
-            },
-            {
-                "name": "Doublestrike",
-                "type": "Enhancement",
-                "value": "14"
-            },
-            {
-                "name": "Sheltering",
-                "type": "Enhancement",
-                "value": "33"
-            },
-            {
-                "name": "Parrying",
-                "type": "Insight",
-                "value": "6"
-            },
-            {
                 "name": "Blurry",
                 "type": "Bool",
                 "value": 1
@@ -86605,35 +86310,10 @@
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:35073271d070b9d7c1e351f4502f912460311bedbee2f29e890492b0df2c196b",
         "pack_source": "wiki_access:25b048167325cdae130aa694c2297d9d27e020353339fdf57e6bc7d3968afd6e",
-        "affix_carrier_source": "partial:category:0:0:58f84f61647db70dae8c4c5134b58a5b302d70fec925b274236d38817f7d8691"
+        "affix_carrier_source": "partial:category:0:0:844e8222a3dd9701eb464c8ca7f0a6ee6abfb65a55fdfc158c9b2892c7c0f445"
     },
     {
         "affixes": [
-            {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "141"
-            },
-            {
-                "name": "Reflex Save",
-                "type": "Quality",
-                "value": "3"
-            },
-            {
-                "name": "Potency",
-                "type": "Quality",
-                "value": "23"
-            },
-            {
-                "name": "Sheltering",
-                "type": "Enhancement",
-                "value": "33"
-            },
-            {
-                "name": "Parrying",
-                "type": "Insight",
-                "value": "6"
-            },
             {
                 "name": "Blurry",
                 "type": "Bool",
@@ -86656,7 +86336,7 @@
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:ac959a815ceca947870321a103623f2ac99c093c810c5f886f1d8825301481ed",
         "pack_source": "wiki_access:17ba4abe7683f34f30740b9d8e5a258ab21087b17d252d71f1a309f996b016bd",
-        "affix_carrier_source": "partial:category:0:0:d5404c792a8d24353284e8b2083b33d4e52d0065770b45b00db32f7327ffcba5"
+        "affix_carrier_source": "partial:category:0:0:bdd56515893f91a02d9981fa0ebc58be2dbc73da29460e3b88f0bf2a388a583c"
     },
     {
         "affixes": [],

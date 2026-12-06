@@ -135,6 +135,46 @@ CATEGORY_ENHANCEMENTS = {
 }
 
 
+# Printed syntax and bonus types on the thirteen ML27 category rows.
+_CELESTIAL_LINES = {
+    "Fortification +141%": ("Fortification", "Enhancement", 141),
+    "Distant Diversion +22%": ("Distant Diversion", "Enhancement", 22),
+    "Diversion +20%": ("Diversion", "Enhancement", 20),
+    "Speed XV": ("Speed", "Enhancement", 15),
+    "Quality Deadly +3": ("Deadly", "Quality", 3),
+    "Dodge +13%": ("Dodge", "Enhancement", 13),
+    "Quality Potency +23": ("Potency", "Quality", 23),
+    "Doublestrike 14%": ("Doublestrike", "Enhancement", 14),
+    "Quality Doublestrike 3%": ("Doublestrike", "Quality", 3),
+    "Quality Reflex Save +3": ("Reflex Save", "Quality", 3),
+    "Sheltering +33": ("Sheltering", "Enhancement", 33),
+    "Parrying +6": ("Parrying", "Insight", 6),
+}
+
+
+def celestial_tail(lines, grants, tail):
+    """Zip printed lines to typed grants, retaining the raw Blurry occurrence."""
+    if (lines[0] != "+14 Enhancement Bonus" or lines.count("Blurry") != 1
+            or len(grants) < len(lines) or not tail or tail[0].get("name") != "Blurry"):
+        raise ValueError("incomplete Celestial category or residual receipt")
+    result = []
+    owned = set()
+    for position, line in enumerate(lines[1:], 1):
+        expected = _CELESTIAL_LINES.get(line)
+        if line == "Blurry" and grants[position] == ["Blurry", "Bool", 1]:
+            result.append(tail[0])
+            continue
+        if (expected is None or tuple(grants[position]) != expected or expected[0] in owned
+                or sum(g[0] == expected[0] for g in grants) != 1):
+            raise ValueError("Celestial literal occurrence and typed grant disagree")
+        stat, bonus, value = expected
+        owned.add(stat)
+        result.append(dict(name=stat, type=bonus, value=fmt(stat, value, bonus)))
+    if any(a.get("name") in owned for a in tail):
+        raise ValueError("duplicate Celestial numeric ownership")
+    return result + tail[1:]
+
+
 def category_first_enhancement(item, receipt, row):
     """Resolve the sole first-line enhancement in a verified rendered category row."""
     name = item["name"]
@@ -161,6 +201,14 @@ def category_first_enhancement(item, receipt, row):
     if not isinstance(tail, list) or any(not isinstance(a, dict) or a.get("name") == stat for a in tail):
         raise ValueError(f"{name}: invalid or overlapping partial affix tail")
     payload = [row, signature(name, receipt), [0, 0], len(tail)]
+    path = SHARD.with_name("celestial_category_lines.csv")
+    celestial = _printed_effects(path, path.stat().st_mtime_ns).get(name)
+    if celestial:
+        lines = celestial["lines"].split("|")
+        if row["ml"] != "27" or lines[0] != row["line"]:
+            raise ValueError(f"{name}: invalid Celestial identity or enhancement")
+        tail = celestial_tail(lines, grants, tail)
+        payload.append(lines)
     digest = hashlib.sha256(json.dumps(payload, sort_keys=True, separators=(",", ":")).encode()).hexdigest()
     grant = dict(name=stat, type="Enhancement", value=fmt(stat, int(match[1]), "Enhancement"))
     return "partial:category:0:0:" + digest, [grant, *tail]

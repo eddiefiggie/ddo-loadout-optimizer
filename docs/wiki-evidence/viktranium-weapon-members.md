@@ -43,3 +43,11 @@ seven Long Bows has two frozen roster positions sharing the same Wiki host.
 The Great Clubs category independently confirms the first line on all nine
 Crystallized Eternity variants. The Dampened Greatclub row has different order.
 The Dwarven War Axes observation lacked a confirmed category revision.
+
+At 10:00 UTC the five armor tables supplied 64 additional numeric placements
+on 13 exact ML27 Celestial hosts. The ordered literal prefixes in
+celestial_category_lines.csv join to the category and item revisions in
+category_first_enhancements.csv. Blurry remains raw, including the occurrence
+before Parrying on Breastplate of the Celestial Sage. Sheltering (595036),
+Parrying (682746) and Speed (682815) each remain a single existing carrier
+grant. Their derived effects are not additional placements.
