@@ -338,16 +338,6 @@
     {
         "affixes": [
             {
-                "name": "Returning",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Flaming",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Steam",
                 "type": "Bool",
                 "value": 1
@@ -362,7 +352,7 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:3748461dd3e868caa9b667ab0afc309a21518e97a81feacb4672b87e8d723d2f",
-        "affix_carrier_source": "partial:category:0:0:36d757c97c64b8e9a296fd50a04f5b4de01506aca176cc0ce1075b3212cf15bc"
+        "affix_carrier_source": "partial:category:item:passive:a5750056d69a8e02998b754733fc1fd5a028f1f6d8504a7045cee1e471fe0144"
     },
     {
         "affixes": [
@@ -428,26 +418,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
-                "name": "Fiery",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Toxic",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Disintegrate",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Vampirism",
                 "type": "Bool",
                 "value": 1
@@ -458,7 +428,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:4a7c70930e7508e0ae8fb254cad7950dbf2d855caf8bcbcc8402677b3249b42d"
+        "url_source": "wiki_socket_path:4a7c70930e7508e0ae8fb254cad7950dbf2d855caf8bcbcc8402677b3249b42d",
+        "affix_carrier_source": "partial:item:passive:06756ca289f9507c7a82f2bfdd22349080e131ee04d7aad225ecbf267f2d84e7"
     },
     {
         "affixes": [],
@@ -1737,17 +1708,7 @@
     {
         "affixes": [
             {
-                "name": "Poison Blast",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Giant Slayer",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Giant Bane",
                 "type": "Bool",
                 "value": 1
             }
@@ -1758,7 +1719,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:category:0:0:b77321d414c95c8b060def258518a5fce3302ad7aac61385d3fc8ddf5c85bb23"
+        "affix_carrier_source": "partial:category:item:passive:cd2d01127daa178e0bcfba4d302bb4f344dd2fb0966220bd860887a928499f0f"
     },
     {
         "affixes": [],
@@ -3258,41 +3219,17 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
-                "name": "Electrifying",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Jolting",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Limb Chopper",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Dragon's Edge",
                 "type": "Enhancement",
                 "value": "3"
-            },
-            {
-                "name": "Returning",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Axe of Savaran",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:ff1e6fabb4e8939074546774aee76163eb4465fe48773e9517d5c6d23d41b656"
+        "url_source": "wiki_socket_path:ff1e6fabb4e8939074546774aee76163eb4465fe48773e9517d5c6d23d41b656",
+        "affix_carrier_source": "partial:item:passive:d11d8cb64d4c1c23ab0a08fdeec6c873881c785a51567d6afec14406efb9b46e"
     },
     {
         "affixes": [
@@ -3561,21 +3498,6 @@
                 "name": "Slowburst",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Impactful",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Bludgeoning",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Returning",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Ball o' Yarn",
@@ -3583,7 +3505,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:72eeb537c72ea266e4551443129ef06b058018d8d06d70c448c5358284019ea5"
+        "affix_carrier_source": "partial:category:item:passive:61314b6cf4d572dd6015f6b3956d3299771f9bb1b57737e06986976fb3b4740b"
     },
     {
         "affixes": [],
@@ -4668,11 +4590,6 @@
     {
         "affixes": [
             {
-                "name": "Masterwork",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Starter",
                 "type": "Bool",
                 "value": 1
@@ -4681,7 +4598,8 @@
         "name": "Battleworn Breastplate",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:5dcda6464ada8fe294cf18a4a5ca01b4597804b6a484b1f7d4469244564c4435"
+        "url_source": "wiki_receipt_path:5dcda6464ada8fe294cf18a4a5ca01b4597804b6a484b1f7d4469244564c4435",
+        "affix_carrier_source": "partial:item:passive:eecc0799db5884d6c7b482390fc4736a927d40a907954ac8ec6f69cd61578f50"
     },
     {
         "affixes": [
@@ -4704,11 +4622,6 @@
     {
         "affixes": [
             {
-                "name": "Masterwork",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Starter",
                 "type": "Bool",
                 "value": 1
@@ -4717,7 +4630,8 @@
         "name": "Battleworn Chainshirt",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:945cfdc72751d882bfc59c4e718143c378eb464990f0932f51658e67360dc666"
+        "url_source": "wiki_receipt_path:945cfdc72751d882bfc59c4e718143c378eb464990f0932f51658e67360dc666",
+        "affix_carrier_source": "partial:item:passive:e88ac3f52ff050d9abb9f81981092c739a12281ce84d01facf44277cd0996da8"
     },
     {
         "affixes": [],
@@ -7521,22 +7435,12 @@
     {
         "affixes": [
             {
-                "name": "Blurry",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Negative Energy Absorption",
                 "type": "Enhancement",
                 "value": "27"
             },
             {
                 "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Angelic Grace",
                 "type": "Bool",
                 "value": 1
             }
@@ -7547,15 +7451,10 @@
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:317f75251b5c0ab1a6536c8133aa5c28e502233f1e4de1c85afe1e6c6ddde99d",
         "pack_source": "wiki_access:209ff08a9d7636321e1fd544488a5522a5ac52fdd9afa28dee84ba8022c1ac0b",
-        "affix_carrier_source": "partial:category:0:0:6e716a3ce238abff337dc2a59082624afbf022b860954c2e1dab92ca142fb8c9"
+        "affix_carrier_source": "partial:category:0:0:eda56f449cc56f9e6d6a9921f4e400b4fe77893fa5e80c4a832dbc04aefb0042"
     },
     {
         "affixes": [
-            {
-                "name": "Blurry",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Negative Energy Absorption",
                 "type": "Enhancement",
@@ -7563,11 +7462,6 @@
             },
             {
                 "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Angelic Grace",
                 "type": "Bool",
                 "value": 1
             }
@@ -7578,7 +7472,7 @@
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:a8508fa93b513ec17d9afa1353ffc6b0f250fd4437233c15265071daeff47f77",
         "pack_source": "wiki_access:cbe94a9a2acdb0909a6cf735a5aba8f276dd8d713e749e26f98986813985a820",
-        "affix_carrier_source": "partial:category:0:0:5f8f563f5b002d974325a197694dc4b3a8f8e03205d685a1de2837ac1dd5b9aa"
+        "affix_carrier_source": "partial:category:0:0:f6c46c14fae491f8f148ca380df9d64fa01789ee3f0aff62e070f5e097612cde"
     },
     {
         "affixes": [
@@ -8044,21 +7938,6 @@
     {
         "affixes": [
             {
-                "name": "Ooze Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Bludgeoning",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Smashing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Everbright",
                 "type": "Bool",
                 "value": 1
@@ -8069,7 +7948,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:cc0a82a07b4e13853338ae9fe3c4a302037e7751856922ed756eb19d3623b8e3"
+        "affix_carrier_source": "partial:category:item:passive:f6b603d74fa19dd7df6272f1ecb4c60c503adeb6a34ed7f5e942a45cb453f870"
     },
     {
         "affixes": [],
@@ -9503,11 +9382,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+4"
-            },
-            {
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "30"
@@ -9526,7 +9400,8 @@
         "name": "Cavalry Plate (legacy) (level 16)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:a0202d2ea61324b18f7d329b39adb6d71ccbf6a60c20708d92a2ba17fc789b9e"
     },
     {
         "affixes": [
@@ -13985,21 +13860,6 @@
     {
         "affixes": [
             {
-                "name": "Returning",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+10"
-            },
-            {
-                "name": "Aligned",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Knee Cracker",
                 "type": "Bool",
                 "value": 1
@@ -14019,7 +13879,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:a9a73d581bf3807201e65c5057c54b618aad8d29b7a75179fe522c1a36aa6feb"
+        "url_source": "wiki_socket_path:a9a73d581bf3807201e65c5057c54b618aad8d29b7a75179fe522c1a36aa6feb",
+        "affix_carrier_source": "partial:item:passive:9fbc14cde8528e4d9dbadfc61e1f592e86572e1cfc715279eab6d4fae006f48f"
     },
     {
         "affixes": [],
@@ -14317,32 +14178,7 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
-                "name": "Unholy",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Crushing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Disintegrate",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Vampirism",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Returning",
                 "type": "Bool",
                 "value": 1
             }
@@ -14352,7 +14188,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:4da368af9c401d86f0f6fab08c376e081eb84e44d479df5ed7c6fa409fadc3cb"
+        "url_source": "wiki_socket_path:4da368af9c401d86f0f6fab08c376e081eb84e44d479df5ed7c6fa409fadc3cb",
+        "affix_carrier_source": "partial:item:passive:f9c932c444caea49f84af536d9966cc40937fe422361f28dff98abe7c2ffc681"
     },
     {
         "affixes": [],
@@ -14510,16 +14347,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+12"
-            },
-            {
-                "name": "Returning",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Deadly",
                 "type": "Competence",
                 "value": "11"
@@ -14540,7 +14367,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:3e2b380b4dbe6dfb78781990ff804cf0814612efe23611356f6ce8bb217e4e2e"
+        "url_source": "wiki_socket_path:3e2b380b4dbe6dfb78781990ff804cf0814612efe23611356f6ce8bb217e4e2e",
+        "affix_carrier_source": "partial:item:passive:66f56b6a788f1606e1aa4fe2bf61522be23d2303feafc940fa99a52f773edb8e"
     },
     {
         "affixes": [
@@ -17091,11 +16919,6 @@
     {
         "affixes": [
             {
-                "name": "Negative Spell Power",
-                "type": "Equipment",
-                "value": "42"
-            },
-            {
                 "name": "Negative Lore",
                 "type": "Equipment",
                 "value": "2"
@@ -17109,7 +16932,8 @@
         "name": "Docent of Shadow (level 4)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:e5cdaeb65072b824e1d72ae634a0d7166a0f0006051ebd4f6f46e9827ecf650c"
+        "url_source": "wiki_receipt_path:e5cdaeb65072b824e1d72ae634a0d7166a0f0006051ebd4f6f46e9827ecf650c",
+        "affix_carrier_source": "partial:item:passive:22d81d207dfb975e79feb824840aa32c5f67b0d1a448bdda3e4e60ccda94d36c"
     },
     {
         "affixes": [
@@ -17175,22 +16999,12 @@
     {
         "affixes": [
             {
-                "name": "Blurry",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Negative Energy Absorption",
                 "type": "Enhancement",
                 "value": "27"
             },
             {
                 "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Angelic Grace",
                 "type": "Bool",
                 "value": 1
             }
@@ -17201,15 +17015,10 @@
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:c0619cbffcb4cf44edecff02ca429aea1a381fa8a42fe3d1bb4baad72eb1e454",
         "pack_source": "wiki_access:2f96b023deb349520668ee6ae1a9356713ea42966e4297440d2b05f66097a164",
-        "affix_carrier_source": "partial:category:0:0:bcaa90953a2a0084b0fa9e661e8976cf3c6bdfe4ba94a7dbc67769341dd53fa9"
+        "affix_carrier_source": "partial:category:0:0:f499aa2fc67be999d889da82a6c7d9ac549a9d8375854384ef4c2ad48a2cdd98"
     },
     {
         "affixes": [
-            {
-                "name": "Blurry",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Negative Energy Absorption",
                 "type": "Enhancement",
@@ -17219,11 +17028,6 @@
                 "name": "Deathblock",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Spell Focus Mastery",
-                "type": "Quality",
-                "value": "2"
             }
         ],
         "name": "Docent of the Celestial Sage",
@@ -17232,15 +17036,10 @@
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:26939b1736228f5f0fa33757b8a2852783edfcd708167bd9f96a86dbcc8647ec",
         "pack_source": "wiki_access:7e81f76cbfab02cc88cce575f20fd3ce655ee895403c5fec525c00ce6ce861f5",
-        "affix_carrier_source": "partial:category:0:0:958835b839a7a9647b911a394e7e5ee420a9c8fe869bae3df1adc031b04044cd"
+        "affix_carrier_source": "partial:category:0:0:77163640c53a8275e9a68094d23f3fa2a8feade3d0022456b1ed5c0cbe08f7a0"
     },
     {
         "affixes": [
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
             {
                 "name": "Fortification",
                 "type": "Insight",
@@ -17256,7 +17055,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:e155c8b9527b513f1c6ebb2edf17bafed963624c3f56b87879d5f166f115cf4e"
     },
     {
         "affixes": [],
@@ -17297,26 +17097,17 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
                 "name": "Fortification",
                 "type": "Insight",
                 "value": "10"
-            },
-            {
-                "name": "Spell Resistance",
-                "type": "Enhancement",
-                "value": "30"
             }
         ],
         "name": "Docent of the Flames",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:0dc72bf02bab368d1a7aef88aff49f926fdfca5804c29ec29b1dd04cdb04c2b2"
     },
     {
         "affixes": [],
@@ -18635,21 +18426,6 @@
     {
         "affixes": [
             {
-                "name": "Poisonous",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Toxic",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Limb Chopper",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Dragon's Edge",
                 "type": "Enhancement",
                 "value": "3"
@@ -18660,7 +18436,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:fefb4f3f96df1af2d3b82289332c9064ceaf883056e489bb64bcdde19b832d8b",
-        "affix_carrier_source": "partial:item:first:26f58a37776c5de347d9f7d20f5921dcb0fe600514bc880033cfa1e99fc7ceb8"
+        "affix_carrier_source": "partial:item:passive:a4044717336d46577667822eecaee4c4a46f82f792281b02bc62ae1495d7eb3b"
     },
     {
         "affixes": [
@@ -18720,24 +18496,9 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+3"
-            },
-            {
-                "name": "Balance",
-                "type": "Competence",
-                "value": "11"
-            },
-            {
                 "name": "Superior Nimbleness",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Dodge",
-                "type": "Enhancement",
-                "value": "4"
             },
             {
                 "name": "Accuracy",
@@ -18748,29 +18509,15 @@
         "name": "Duelist's Leathers (legacy) (level 12)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:7c6ffcae8e18fd9625d22eea51cdf23b89dc97ab13069217b66ca47ac0941b31"
     },
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+4"
-            },
-            {
-                "name": "Balance",
-                "type": "Competence",
-                "value": "13"
-            },
-            {
                 "name": "Superior Nimbleness",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Dodge",
-                "type": "Enhancement",
-                "value": "6"
             },
             {
                 "name": "Accuracy",
@@ -18781,7 +18528,8 @@
         "name": "Duelist's Leathers (legacy) (level 16)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:e1d0c2a37658e6238878b8f48074faacccbf5a2b03de6cc6bb2d3a3c18a30666"
     },
     {
         "affixes": [],
@@ -18794,16 +18542,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+2"
-            },
-            {
-                "name": "Balance",
-                "type": "Competence",
-                "value": "7"
-            },
-            {
                 "name": "Greater Nimbleness",
                 "type": "Bool",
                 "value": 1
@@ -18812,7 +18550,8 @@
         "name": "Duelist's Leathers (legacy) (level 8)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:62b1fa9424d84465d9b7910006a2e3d584a630660d9bebd0d7f7145195b9235e"
     },
     {
         "affixes": [],
@@ -19133,21 +18872,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
-                "name": "Slashing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Gashing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Banishing",
                 "type": "Bool",
                 "value": 1
@@ -19158,7 +18882,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:c5db7b3ca022181313694977737956567a18ecc817fee6ee68b369e72fde57bb"
+        "url_source": "wiki_socket_path:c5db7b3ca022181313694977737956567a18ecc817fee6ee68b369e72fde57bb",
+        "affix_carrier_source": "partial:item:passive:2b35f7885dbf531ea082704fff54871aade8902e8077c9e3757af2fd4a1c7fbc"
     },
     {
         "affixes": [],
@@ -19495,11 +19220,6 @@
     {
         "affixes": [
             {
-                "name": "Keen",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "If equipped on a character with Follower of the Blood of Vol",
                 "type": "Bool",
                 "value": 1
@@ -19510,7 +19230,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:a5d0ced41aa2fd7dcc20d970648fe3ad5b63e6d054b82ec18ea2f6a4e4ee937c"
+        "affix_carrier_source": "partial:category:item:passive:135a2eb58feaab2cbe8cd77b6a707d15367521f6ec7dd7d3e64d56e7558c71b7"
     },
     {
         "affixes": [],
@@ -19584,16 +19304,6 @@
     {
         "affixes": [
             {
-                "name": "Ethereal",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "False Life",
-                "type": "Profane",
-                "value": "12"
-            },
-            {
                 "name": "Hardened Exterior",
                 "type": "Profane",
                 "value": "2"
@@ -19604,7 +19314,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:af4c05ad22a73ed05839427ec6048444d32867579d7fc3b67068d94941598284"
     },
     {
         "affixes": [],
@@ -19885,27 +19596,7 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+3"
-            },
-            {
                 "name": "Whelming Shockwave",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Blunt Trauma",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Lesser Boneshatter",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Giant Bane",
                 "type": "Bool",
                 "value": 1
             }
@@ -19914,7 +19605,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:9caeeac78379a1877fbb88b381127f7309c52c33d95a06366a8d53d98bfdabb6"
+        "url_source": "wiki_socket_path:9caeeac78379a1877fbb88b381127f7309c52c33d95a06366a8d53d98bfdabb6",
+        "affix_carrier_source": "partial:item:passive:37a4841889e3858d9e10b792e2cb564b00eea45248ce1d0ac93c8a79263ab757"
     },
     {
         "affixes": [
@@ -20432,11 +20124,6 @@
     {
         "affixes": [
             {
-                "name": "Evocation Focus",
-                "type": "Equipment",
-                "value": "1"
-            },
-            {
                 "name": "Arcane Lore",
                 "type": "Bool",
                 "value": 1
@@ -20451,7 +20138,7 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:5fb0ef9a4fe551fbc6294d990975518062591e968498244e0992ae700642e796",
-        "affix_carrier_source": "partial:category:0:0:e3916d6dfd3d7c00dcf168a2c81c42894476de42650cf23d5ea1c7408ad4cd40"
+        "affix_carrier_source": "partial:category:item:passive:d39bf777b0e833a9a28da503108f262dad11480925fb1e4496e7a00c616cccc9"
     },
     {
         "affixes": [
@@ -20579,16 +20266,6 @@
     {
         "affixes": [
             {
-                "name": "Masterwork",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Fire Touch",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Starter",
                 "type": "Bool",
                 "value": 1
@@ -20597,7 +20274,8 @@
         "name": "Ember Great Axe",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:d18947de99ac0bca8e2830026b69216ba23870ec3df66d7f057d26c8622fc934"
+        "url_source": "wiki_receipt_path:d18947de99ac0bca8e2830026b69216ba23870ec3df66d7f057d26c8622fc934",
+        "affix_carrier_source": "partial:item:passive:ad113337f80b03ea35ba3af9164306cfc34fb4bff2443ab774007ef7410177f5"
     },
     {
         "affixes": [
@@ -20858,11 +20536,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
                 "name": "Accuracy",
                 "type": "Competence",
                 "value": "2"
@@ -20872,7 +20545,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:4a99484b1e45db8fefd1fdef8288cbd0c9c07cb3a50c9c7c485213a331942e21"
     },
     {
         "affixes": [],
@@ -21152,21 +20826,6 @@
             {
                 "name": "Required Trait: Chaotic (UMD",
                 "value": "0"
-            },
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
-                "name": "Physical Sheltering",
-                "type": "Enhancement",
-                "value": "19"
-            },
-            {
-                "name": "Physical Sheltering",
-                "type": "Quality",
-                "value": "4"
             }
         ],
         "name": "Entropic Heartstone",
@@ -21174,7 +20833,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:1a611879bb5c5a742874ae376d8ae6b6b137c3ec3ddc45b45bc584637d9ae357",
-        "affix_carrier_source": "partial:item:passive:72e454efbbc02fb3fdf7413806b82a61f7049f063ad7ecadf8f6f190e1300a4a"
+        "affix_carrier_source": "partial:item:passive:ee85c2c947b201eef1e3a949224facf737d8327c4f48b55a2e3e664b02d4a960"
     },
     {
         "affixes": [],
@@ -21281,17 +20940,7 @@
     {
         "affixes": [
             {
-                "name": "Poison Blast",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Giant Slayer",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Giant Bane",
                 "type": "Bool",
                 "value": 1
             }
@@ -21301,7 +20950,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:category:0:0:45790e3dd64df547b7e5ec9ddd3263382594df252057ae1d3109fd85f205e8f0"
+        "affix_carrier_source": "partial:category:item:passive:f30b6c75cb881fdb0d49efd3483e9220ac3e70f9e0fd4e20104c1faba794a914"
     },
     {
         "affixes": [],
@@ -21360,11 +21009,6 @@
     {
         "affixes": [
             {
-                "name": "Improved Deception",
-                "type": "Enhancement",
-                "value": "5"
-            },
-            {
                 "name": "Greater Dispelling",
                 "type": "Bool",
                 "value": 1
@@ -21375,7 +21019,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:e8350c6b786a8c3aef987e07dc7a5743bd67e2ce098577ac5bd03d73e8ea624e"
+        "affix_carrier_source": "partial:category:item:passive:8977a3d9a3e036f4c7a2a6fec91bf51b1e76c9c88e18bf7f250e7ce1859f2c70"
     },
     {
         "affixes": [],
@@ -21408,26 +21052,6 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "20"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+6"
-            },
-            {
-                "name": "Keen",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Sonic Blast",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Efficient Metamagic - Empower Healing",
                 "type": "Enhancement",
                 "value": "2"
@@ -21438,7 +21062,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:lines:f70026bda67bc430ac91641e47817eaf51403691024c2504baf4a897ee748dc1"
+        "affix_carrier_source": "partial:lines:da103e9a7711f291880ccce1463a63cd22f11c4ea24fd741e73a44ffeeb81eb7"
     },
     {
         "affixes": [],
@@ -21591,11 +21215,6 @@
                 "value": "15"
             },
             {
-                "name": "False Life",
-                "type": "Enhancement",
-                "value": "36"
-            },
-            {
                 "name": "Fortification",
                 "type": "Insight",
                 "value": "10"
@@ -21605,7 +21224,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:5961e7010f1970b1251bc8f5337b263035ca14140ac15f058c1edfa05756f5cf"
+        "affix_carrier_source": "partial:category:item:passive:0359681bc8b7475ff537b8fbe119989dcb98bf731631236eb54a9c3f8bf393cc"
     },
     {
         "affixes": [],
@@ -21972,16 +21591,6 @@
                 "value": "12"
             },
             {
-                "name": "Impact",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Magical Sheltering",
-                "type": "Quality",
-                "value": "2"
-            },
-            {
                 "name": "Melee Power",
                 "type": "Enhancement",
                 "value": "6"
@@ -21993,7 +21602,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:9fbac28055dd3e0e15d957eaba4397d04f135e2165aac55ed31791c2f44f37e1",
-        "affix_carrier_source": "partial:category:0:0:29459b3a909c93b33abeb769fecae1cbc7306f4c4ae4d34184ed46538f2f638b"
+        "affix_carrier_source": "partial:category:item:passive:98d8e614ed215d3cf00b89733c33a278c0cbd478f3352d395f6bc8afed16ceaa"
     },
     {
         "affixes": [],
@@ -22146,11 +21755,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+6"
-            },
-            {
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "30"
@@ -22169,7 +21773,8 @@
         "name": "Epic Cavalry Plate (legacy) (level 20)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:9274d552298933ebc26943d45b811ee96a927d11e33c3072d76be4be4021b2ce"
     },
     {
         "affixes": [
@@ -22345,16 +21950,6 @@
     {
         "affixes": [
             {
-                "name": "Keen",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Shocking Blast",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Greater Chimera's Ferocity",
                 "type": "Bool",
                 "value": 1
@@ -22365,7 +21960,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:f3fc190e655f80ab07fa464904f29dedce0d3f99f6345c1dc8fb85b87a6fbd0c"
+        "affix_carrier_source": "partial:category:item:passive:5d508adc316d280e96517c4d35088e268da50663fd6c90466f8c2d16b0f10aa9"
     },
     {
         "affixes": [],
@@ -22630,24 +22225,9 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
-                "name": "Entropic",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Maiming",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Armor-Piercing",
-                "type": "Enhancement",
-                "value": "19"
             }
         ],
         "name": "Epic Crisis Claw",
@@ -22655,7 +22235,8 @@
         "rare": true,
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:6e66d90b8fb55704a755d98f44096c6d1413d23400f0b581b364901665000318"
+        "url_source": "wiki_socket_path:6e66d90b8fb55704a755d98f44096c6d1413d23400f0b581b364901665000318",
+        "affix_carrier_source": "partial:item:passive:9e16e10e6abf9abb1af2c07bc3cf2255dac56878e30b5eea963759fee47fd819"
     },
     {
         "affixes": [],
@@ -23111,11 +22692,6 @@
     {
         "affixes": [
             {
-                "name": "Freedom of Movement",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fortification",
                 "type": "Insight",
                 "value": "10"
@@ -23125,7 +22701,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:3ad92e82a668a7fc7a02251d1c2b3c274c66294176ae8ec08acfd7fe9dbc94eb",
-        "affix_carrier_source": "partial:category:lines:7f5080523b72b3d5a7a9d94e67c6235d4ea6b8b3ff02acf3c856f055a55eab51"
+        "affix_carrier_source": "partial:category:lines:499b3b7dbb705374dc52600fe9189e4745472cfff029afecf8860f829422b3e3"
     },
     {
         "affixes": [
@@ -23263,24 +22839,9 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+6"
-            },
-            {
-                "name": "Balance",
-                "type": "Competence",
-                "value": "15"
-            },
-            {
                 "name": "Superior Nimbleness",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Dodge",
-                "type": "Enhancement",
-                "value": "6"
             },
             {
                 "name": "Accuracy",
@@ -23291,29 +22852,15 @@
         "name": "Epic Duelist's Leathers (legacy) (level 20)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:3915210bbb1efcc8d1da448a5fc202f88c535e72b24ee7dad952f806654f83fa"
     },
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+6"
-            },
-            {
-                "name": "Balance",
-                "type": "Competence",
-                "value": "15"
-            },
-            {
                 "name": "Epic Nimbleness",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Dodge",
-                "type": "Enhancement",
-                "value": "8"
             },
             {
                 "name": "Accuracy",
@@ -23324,7 +22871,8 @@
         "name": "Epic Duelist's Leathers (legacy) (level 24)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:48195358ab9319f4ba151f9ab6ad6e713a3cc73a8684a035f5aea18e9f62d658"
     },
     {
         "affixes": [],
@@ -24351,16 +23899,6 @@
                 "name": "Greater Regeneration",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Icy Blast",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Impact",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Epic Greatclub of the Scrag",
@@ -24368,7 +23906,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:8edfd670ac63fcb4ee459b6a9e91b1b791dd414a571e87863be6723cd416d007"
+        "affix_carrier_source": "partial:category:item:passive:35faa6b7eae7e2fd531ceb548cba5c8d619df14187cdf0f899d7dc3687b6c0a0"
     },
     {
         "affixes": [],
@@ -24460,21 +23998,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+6"
-            },
-            {
-                "name": "Flamebitten",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Flaming Blast",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Scorching Ray clicky",
                 "type": "Bool",
                 "value": 1
@@ -24484,7 +24007,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:dfd22ca29de3bc6f1a6d83c3ad4dbc2730e2fb4e313658c866506ccd2067573a"
     },
     {
         "affixes": [],
@@ -24969,21 +24493,6 @@
     {
         "affixes": [
             {
-                "name": "Greater Human Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Heartseeker",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Frostbite",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Deception",
                 "type": "Insight",
                 "value": "6"
@@ -24994,7 +24503,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:3e404122afa24eb0244e6b550d04841738364dc9b66217d3728a9b95a3ddb16b",
-        "affix_carrier_source": "partial:category:0:0:42141928e615ec4ad73b12a4d5c86708cbe32cfc2db4d6158078acba1222f14c"
+        "affix_carrier_source": "partial:category:item:passive:9089174e049318ca184f3e1090c7d509fc45a83e63291dffe752ce9981a75406"
     },
     {
         "affixes": [],
@@ -25172,18 +24681,13 @@
                 "name": "DR",
                 "type": "Lawful",
                 "value": "15"
-            },
-            {
-                "name": "Taint of Evil",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Epic Marilith Chain",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:category:item:passive:0a5580e6caace3ea455d224c862143c84e9c0e50c14fee74b9c6600a741f6aa3"
+        "affix_carrier_source": "partial:category:item:passive:e0b8d5fcca8426f467335ae490e0aa5456abf55c5ff88db5037afff6647813bc"
     },
     {
         "affixes": [
@@ -25529,11 +25033,6 @@
     {
         "affixes": [
             {
-                "name": "Poisonous",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fortitude Save",
                 "type": "Resistance",
                 "value": "9"
@@ -25554,7 +25053,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:755543b1b5f5b09c606f3aeddc240ffbd1935ff0cf41b6106ab2a999ff1cee9e"
+        "affix_carrier_source": "partial:category:item:passive:1a837062bb03a717e6309e92dbb3ef4965ce05fa1c5dc1ce07de4b3d16604d41"
     },
     {
         "affixes": [],
@@ -25569,26 +25068,6 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "15"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
-                "name": "Concentration",
-                "type": "Competence",
-                "value": "15"
-            },
-            {
-                "name": "Potency",
-                "type": "Equipment",
-                "value": "48"
-            },
-            {
                 "name": "Efficient Metamagic - Maximize",
                 "type": "Enhancement",
                 "value": "2"
@@ -25602,39 +25081,15 @@
         "name": "Epic Ornamented Dagger (legacy) (level 20)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:86eb7e058fe01a525accdcca75bfebbc0b5e093cbb00dee2facb4f5c7ab396bd"
     },
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "18"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+6"
-            },
-            {
-                "name": "Concentration",
-                "type": "Competence",
-                "value": "17"
-            },
-            {
-                "name": "Potency",
-                "type": "Equipment",
-                "value": "72"
-            },
-            {
                 "name": "Efficient Metamagic - Maximize",
                 "type": "Enhancement",
                 "value": "2"
-            },
-            {
-                "name": "Spell Lore",
-                "type": "Equipment",
-                "value": "7"
             },
             {
                 "name": "Lesser Maximize clicky",
@@ -25645,20 +25100,11 @@
         "name": "Epic Ornamented Dagger (legacy) (level 24)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:970765d7669199fc9262b87f8d4c8a3b868786b009865852588dce2f2bde0d62"
     },
     {
         "affixes": [
-            {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "20"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+6"
-            },
             {
                 "name": "Lesser Maximize clicky",
                 "type": "Bool",
@@ -25670,20 +25116,10 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:69959ed049e5439bb96e9cacde0323573c6583ecc9810b71ece807ccbe09f941",
-        "affix_carrier_source": "partial:lines:83906b931e526878b8e1ab67a9d94da82c475e7037a17adc7b3230fbe5a6a0b2"
+        "affix_carrier_source": "partial:lines:7ed11b8664adf6afbeefb03f34f0fa5f2bbfbd07e06f62cd5a4eb2a77f7ab9b2"
     },
     {
         "affixes": [
-            {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "24"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+7"
-            },
             {
                 "name": "Lesser Maximize clicky",
                 "type": "Bool",
@@ -25695,20 +25131,10 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:220c4171a5a83c3431cc2d5475a38b67f698c795cdc671889e1824593458a457",
-        "affix_carrier_source": "partial:lines:b06fb30f96bfc0c9a529324fb86191198c666b5dde668105814bee7289b8cdcd"
+        "affix_carrier_source": "partial:lines:6bfb6961a59f9260e000edf956b6557205ea4d9f1b4f60dda7f356d15b345ec1"
     },
     {
         "affixes": [
-            {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "28"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+12"
-            },
             {
                 "name": "Lesser Maximize clicky",
                 "type": "Bool",
@@ -25720,7 +25146,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:7d4d9b641466e0d4ddbf7c280c880fc4bb4731ed7c208d23e01e82479cd1eb82",
-        "affix_carrier_source": "partial:lines:537f36fb52f11741ff8ca653f7460c36eee6dfc3eaff5e7682d7f57db83df53b"
+        "affix_carrier_source": "partial:lines:859e88c421eb5640688f8572c55972a1b9a991a01dd077d8b308c6866a939299"
     },
     {
         "affixes": [],
@@ -25942,11 +25368,6 @@
     {
         "affixes": [
             {
-                "name": "Roar",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Accuracy",
                 "type": "Competence",
                 "value": "15"
@@ -25961,73 +25382,35 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:8d3809a7350061f461ba813c2aa8731b1efff676c44221a35170e7ab0ce85304"
+        "affix_carrier_source": "partial:category:item:passive:e952503fa440a4208a2a439b2c94efbe6f2711b271184fad633dcff4842a9498"
     },
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
                 "name": "Stunning",
                 "type": "Enhancement",
                 "value": "8"
-            },
-            {
-                "name": "Greater Animal Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Unbalancing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Staggering Blow",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Epic Ratkiller (legacy) (level 20)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:3442281213dcc663ab6bb3ac473fbc24760b93dd6f7617a9fa8829e0282f88be"
     },
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+6"
-            },
-            {
                 "name": "Stunning",
                 "type": "Enhancement",
                 "value": "12"
-            },
-            {
-                "name": "Greater Animal Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Unbalancing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Staggering Blow",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Epic Ratkiller (legacy) (level 24)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:7367eee56afab01875e2e9af8406f69bbab2f3aa262f22f52da0582b91ace8b3"
     },
     {
         "affixes": [],
@@ -26107,11 +25490,6 @@
     {
         "affixes": [
             {
-                "name": "Eternal Fire",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fortification",
                 "type": "Insight",
                 "value": "10"
@@ -26123,7 +25501,7 @@
         "structure_source": "wiki",
         "url_source": "wiki",
         "pack_source": "wiki_quests_export:Vault of Night",
-        "affix_carrier_source": "partial:category:item:passive:9eaca861723cb607b56ce0f33a43c3d24977d198409d64462244348bbe20175e"
+        "affix_carrier_source": "partial:category:item:passive:b196bd54e73799083b75b5b6a38fefaa3880b8bbcb4ddea33560877071059ba3"
     },
     {
         "affixes": [],
@@ -26371,23 +25749,14 @@
                 "name": "Spearblock",
                 "type": "Untyped",
                 "value": "10"
-            },
-            {
-                "name": "Resistance",
-                "type": "Resistance",
-                "value": "8"
-            },
-            {
-                "name": "Feather Falling",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Epic Ring of the Mire",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:b9e0b2bab728c5c5b1d08dab86591f5c0ece5540b45b714a15da168b4e2ad863"
     },
     {
         "affixes": [
@@ -26890,21 +26259,6 @@
     {
         "affixes": [
             {
-                "name": "Holy",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Solar",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Impact",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Greater Reinforced Fists",
                 "type": "Bool",
                 "value": 1
@@ -26915,7 +26269,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:4c42dfed405c9dc542019af163ab5509a96ddf8e07bd67de739c09cc18846fb9",
-        "affix_carrier_source": "partial:category:0:0:523ea4eee3f0323a29a0defb399e538c9b671965083a4bee2c18b77aed1a0e45"
+        "affix_carrier_source": "partial:category:item:passive:bfe380f32aca6c87e88570ef9e374ed2875b80ddda3b38024defd7a733785cfd"
     },
     {
         "affixes": [],
@@ -27356,21 +26710,6 @@
     {
         "affixes": [
             {
-                "name": "Heartseeker",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Seeker",
-                "type": "Insight",
-                "value": "6"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+12"
-            },
-            {
                 "name": "Epic Slice 'n Dice Set",
                 "type": "Bool",
                 "value": 1
@@ -27381,7 +26720,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:52875cc42947620e766217bfb39b242b5a547920307f72eab88897e53565bce3"
     },
     {
         "affixes": [],
@@ -27496,91 +26836,31 @@
         "affix_carrier_source": "numeric:4b8600c910a9d241662dea9d81a41ed7ee2563126999e70a1942079105b4a7c9"
     },
     {
-        "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Shield",
-                "value": "8"
-            },
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+6"
-            },
-            {
-                "name": "Ghostbane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Ghostly",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Epic Spectre Deflector (level 20)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:3fc647a05504e71a3ab660a0f930e66839bf114014e39073be11aa04286e5a8f"
     },
     {
-        "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Shield",
-                "value": "9"
-            },
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+7"
-            },
-            {
-                "name": "Ghostbane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Ghostly",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Epic Spectre Deflector (level 24)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:05f0bc9ee22371d4eb53c59be0497047274a44a28bbbd94d153e16cd795006ad"
     },
     {
-        "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Shield",
-                "value": "14"
-            },
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+12"
-            },
-            {
-                "name": "Ghostbane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Ghostly",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Epic Spectre Deflector (level 28)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:7c199d306181168d2c9a017d6bcc8805d9eda0cc713b130b1806572d0199f562"
     },
     {
         "affixes": [],
@@ -28474,16 +27754,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+6"
-            },
-            {
-                "name": "Keen",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fracturing",
                 "type": "Bool",
                 "value": 1
@@ -28503,7 +27773,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:da450934af86e3e1bc423dcefb969b12ac1bd4045bc828d657f2852f585335b7"
     },
     {
         "affixes": [],
@@ -30753,21 +30024,6 @@
                 "name": "Negative Energy Absorption",
                 "type": "Enhancement",
                 "value": "20"
-            },
-            {
-                "name": "Negative Resistance",
-                "type": "Enhancement",
-                "value": "21"
-            },
-            {
-                "name": "Blazing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Coruscating",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "First Light (level 10)",
@@ -30775,7 +30031,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:ee680d8d12c9adb1e9dd859b87512ca2ac18f4dd8d4328f57dbfc0649da3b79f",
-        "affix_carrier_source": "partial:category:0:0:4379321c5ad11e22cf0703fa16659402730bdbf33fcad3d1e3893b02a86d0969"
+        "affix_carrier_source": "partial:category:item:passive:9a1de97c01370e9db25edf173569e3d46d459cd4a811598ab0d53a9b94f2754d"
     },
     {
         "affixes": [
@@ -30783,21 +30039,6 @@
                 "name": "Negative Energy Absorption",
                 "type": "Enhancement",
                 "value": "24"
-            },
-            {
-                "name": "Negative Resistance",
-                "type": "Enhancement",
-                "value": "29"
-            },
-            {
-                "name": "Blazing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Coruscating",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "First Light (level 15)",
@@ -30805,7 +30046,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:25c78fe35bbe33b2eed69e032343011a1355b6c76cc413614984f93fe1df1d8a",
-        "affix_carrier_source": "partial:category:0:0:aa5e9e1b7d7b272ed8d36062f538115a1eddcb825dcdad427d09c603b704d2fc"
+        "affix_carrier_source": "partial:category:item:passive:01fca2d5b7a202cc390e03589e7f14d92287f1be2db9ad1e61b926c25b1f895d"
     },
     {
         "affixes": [
@@ -30813,21 +30054,6 @@
                 "name": "Negative Energy Absorption",
                 "type": "Enhancement",
                 "value": "27"
-            },
-            {
-                "name": "Negative Resistance",
-                "type": "Enhancement",
-                "value": "36"
-            },
-            {
-                "name": "Blazing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Coruscating",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "First Light (level 20)",
@@ -30835,7 +30061,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:0cdae52677c9e5ba6c876160ae248d425dddd95f941434da220a42729bd593b1",
-        "affix_carrier_source": "partial:category:0:0:4af97d3d4e9d23cd8acdd24f6455e6ecb99162fe727d793402a61ed689a4ba16"
+        "affix_carrier_source": "partial:category:item:passive:db4e2ee9ddd40992367f584b49a2e909da45503b3575b1033d665f123193a212"
     },
     {
         "affixes": [
@@ -30843,21 +30069,6 @@
                 "name": "Negative Energy Absorption",
                 "type": "Enhancement",
                 "value": "31"
-            },
-            {
-                "name": "Negative Resistance",
-                "type": "Enhancement",
-                "value": "44"
-            },
-            {
-                "name": "Blazing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Coruscating",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "First Light (level 25)",
@@ -30865,7 +30076,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:e62be75316e05b9910a9a77be5e0a375c92af2503415716fc385487ad6058832",
-        "affix_carrier_source": "partial:category:0:0:c61ef5a6a2a028572d1d7363da552678f0c3997a7408b40e0b202eeafc3f87ee"
+        "affix_carrier_source": "partial:category:item:passive:55c9733aed8d6811ae0d754589ff92dba781044f8c6afac3749df83244d4d57a"
     },
     {
         "affixes": [
@@ -30873,21 +30084,6 @@
                 "name": "Negative Energy Absorption",
                 "type": "Enhancement",
                 "value": "35"
-            },
-            {
-                "name": "Negative Resistance",
-                "type": "Enhancement",
-                "value": "51"
-            },
-            {
-                "name": "Blazing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Coruscating",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "First Light (level 30)",
@@ -30895,7 +30091,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:fb753d6f790e3322a7450e4484e8a966da335126949c75ba11d06b587bdf3145",
-        "affix_carrier_source": "partial:category:0:0:9239c6215c1c81bc274533265a5a8fe744c51a2e263bb79d5e4ed961f0b73b9d"
+        "affix_carrier_source": "partial:category:item:passive:0d5141d727537792726e41546be0095806ea72b57395136028ed6bf0752a0a80"
     },
     {
         "affixes": [
@@ -30903,21 +30099,6 @@
                 "name": "Negative Energy Absorption",
                 "type": "Enhancement",
                 "value": "16"
-            },
-            {
-                "name": "Negative Resistance",
-                "type": "Enhancement",
-                "value": "14"
-            },
-            {
-                "name": "Blazing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Coruscating",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "First Light (level 5)",
@@ -30925,7 +30106,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:782fac154a65faaabd62ef1a47a3d5bf5a1d88176090a02d6741a6ec470b580c",
-        "affix_carrier_source": "partial:category:0:0:54e8996aa9c5d8f9559b5ea47dde7730a889aefbdafa5eeb9e6c6cb21ff97e6d"
+        "affix_carrier_source": "partial:category:item:passive:306c22c4e3d634b669a6f228f361911c8816be6e551662cd99aa860fad62e16e"
     },
     {
         "affixes": [],
@@ -30991,21 +30172,6 @@
     {
         "affixes": [
             {
-                "name": "Flameblade",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Fiery",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Flaming Blast",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Incineration",
                 "type": "Bool",
                 "value": 1
@@ -31014,25 +30180,10 @@
         "name": "Flame Blade (level 10)",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:359bc1237d9898cbd0a0d5348d3a1416d3aed2f563009e1e613eefa3d6bc7509",
-        "affix_carrier_source": "partial:category:0:0:712728a50b37c75f56a87ec12a658136a7723a550c14d36b0f2aa768684cdcab"
+        "affix_carrier_source": "partial:category:item:passive:55dc96375743c9e409bc5a608a24abed1bddbc5fe5f78490ee6e8e56b2a7ebcb"
     },
     {
         "affixes": [
-            {
-                "name": "Flameblade",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Fiery",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Flaming Blast",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Incineration",
                 "type": "Bool",
@@ -31047,25 +30198,10 @@
         "name": "Flame Blade (level 15)",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:c11bb40da27227cc1304e60111ea673d0707014d57da7b92f2f89ef5c4c36581",
-        "affix_carrier_source": "partial:category:0:0:42c708234f5e2a9a536439dafad2646c4ed1be1602c8077ed5a20eaeb49ec790"
+        "affix_carrier_source": "partial:category:item:passive:8275c4df3fbc65d4edac41950280d69507be29e4a6cd2ee5b59d79e2f5aaa045"
     },
     {
         "affixes": [
-            {
-                "name": "Flameblade",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Fiery",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Flaming Blast",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Overwhelming Incineration",
                 "type": "Bool",
@@ -31080,25 +30216,10 @@
         "name": "Flame Blade (level 20)",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:3c91364b7fa05721b4f694a077c421a4c68619373c6ec6906b466f36638e45b3",
-        "affix_carrier_source": "partial:category:0:0:75a3a245a1f081c66550d537d29e6dd838f111798908a8f3800de859bc1157bc"
+        "affix_carrier_source": "partial:category:item:passive:3aa328dd631ccd8771bb21e9c654a94f1455c4225427cc04a2156486702b35c3"
     },
     {
         "affixes": [
-            {
-                "name": "Flameblade",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Fiery",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Flaming Blast",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Overwhelming Incineration",
                 "type": "Bool",
@@ -31113,25 +30234,10 @@
         "name": "Flame Blade (level 25)",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:9b35f7a274bedf71d8570093fc538cce427555e60574bb9f4520fd1be7144912",
-        "affix_carrier_source": "partial:category:0:0:7b110ffbce7944688624831d79169bdf5bb43f3ce8f07668d21e8b7109e342eb"
+        "affix_carrier_source": "partial:category:item:passive:ce8e5e613f4a63dfc6c47ae1e0836fa7668a77a761aef34a2950ba5ad012f8b4"
     },
     {
         "affixes": [
-            {
-                "name": "Flameblade",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Fiery",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Flaming Blast",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Overwhelming Incineration",
                 "type": "Bool",
@@ -31146,7 +30252,7 @@
         "name": "Flame Blade (level 30)",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:fafede536583a0aa6d9c37106efb6a3ec57525f7fd1429daa0593112cfbc6948",
-        "affix_carrier_source": "partial:category:0:0:8e4770bb1e8d8dc86766cf19f2d41ac117988caaf7d31f846b0386fda119dcff"
+        "affix_carrier_source": "partial:category:item:passive:1371a51c88a7e53e995a9e631f74ab62839e25915520f3109a1b80bbbf660b00"
     },
     {
         "affixes": [],
@@ -31223,11 +30329,6 @@
     {
         "affixes": [
             {
-                "name": "Flaming",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Burning Hands clicky",
                 "type": "Bool",
                 "value": 1
@@ -31237,7 +30338,7 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:7721f012a5ce721e8bb5404f5eea7386b5d74e829cb06ded42be82315cdc3c13",
-        "affix_carrier_source": "partial:category:0:0:55dbc7a9e1ad867b312aa9a820abf8276242c5e5676d0a582383d60e7c44a4dc"
+        "affix_carrier_source": "partial:category:item:passive:3cbb4f7805cd30672e669c0082262aa0682f4f2c648015bf1555f166bb64ebd3"
     },
     {
         "affixes": [],
@@ -34872,11 +33973,6 @@
                 "name": "Gorgon Breath clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+4"
             }
         ],
         "name": "Gorgon Docent",
@@ -34884,7 +33980,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:activated:02e690c6cadf5c83198f555bf3b4fcf382b15e83848000eda3898d07d5f8a64c"
+        "affix_carrier_source": "partial:item:activated:c016f1c1c6944ac6aecb033d1b803d25f17b3fab1ff38367cdcd1b600b1d1747"
     },
     {
         "affixes": [
@@ -35560,16 +34656,6 @@
     {
         "affixes": [
             {
-                "name": "Anarchic",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Chilling",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Regeneration",
                 "type": "Bool",
                 "value": 1
@@ -35579,7 +34665,7 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:1c7b884709356a0b14c8ca2f1d6b39c0c0e53632dfece216e342ed2e7cc2f239",
-        "affix_carrier_source": "partial:category:0:0:e09d037f8a3b38d2d0ef76d624caca99a6eb11905acb8559eddfb071b7e30648"
+        "affix_carrier_source": "partial:category:item:passive:a241000cd8c87c22a507569887d1e16b9cb23ffe083ed87f8a76e3c42b3739dc"
     },
     {
         "affixes": [],
@@ -37523,24 +36609,9 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
                 "name": "Maiming",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Impact",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Doublestrike",
-                "type": "Enhancement",
-                "value": "15"
             }
         ],
         "name": "Hellstroke Heavy Mace",
@@ -37548,7 +36619,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:1ddf137ae1e2528c18b0ea52db8820ef9fc97d42c634921039b682c123829d4f"
     },
     {
         "affixes": [],
@@ -38306,16 +37378,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+7"
-            },
-            {
-                "name": "Keen",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Bane of the Unnatural",
                 "type": "Bool",
                 "value": 1
@@ -38325,20 +37387,11 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:9735e40baa49f4282fe50c261ea8b1ab226dccbaf2981f55dd2625b61368f14e"
+        "url_source": "wiki_socket_path:9735e40baa49f4282fe50c261ea8b1ab226dccbaf2981f55dd2625b61368f14e",
+        "affix_carrier_source": "partial:item:passive:0ea6481fa27e435f3f20d5032fa23bdae5c68394348c6c0c078091122fe5d6cf"
     },
     {
         "affixes": [
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+8"
-            },
-            {
-                "name": "Keen",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Greater Bane of the Unnatural",
                 "type": "Bool",
@@ -38349,20 +37402,11 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:bcb2bb3a0bb9dd2899290bf79290327a1891cbc0976ead8668584efee56e2f81"
+        "url_source": "wiki_socket_path:bcb2bb3a0bb9dd2899290bf79290327a1891cbc0976ead8668584efee56e2f81",
+        "affix_carrier_source": "partial:item:passive:08edae5fefc47e741071a1bcceb89d961f33808f343a385c9b73fcd14be3ce4a"
     },
     {
         "affixes": [
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+8"
-            },
-            {
-                "name": "Keen",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Greater Bane of the Unnatural",
                 "type": "Bool",
@@ -38373,7 +37417,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:be5c4b146f29ce9fe57459d09c2136ca58a2762a5725bad51273db9f81fdec86"
+        "url_source": "wiki_socket_path:be5c4b146f29ce9fe57459d09c2136ca58a2762a5725bad51273db9f81fdec86",
+        "affix_carrier_source": "partial:item:passive:f0d2e13c4394a1ed8310c9e9f6f9b512fa04b5d9cb3ecaf75c768c34c64cd50f"
     },
     {
         "affixes": [],
@@ -38682,16 +37727,6 @@
                 "name": "Hypnotic Pattern clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Intelligence",
-                "type": "Enhancement",
-                "value": "3"
-            },
-            {
-                "name": "Will Save",
-                "type": "Resistance",
-                "value": "4"
             }
         ],
         "name": "Illusionist's Garb",
@@ -38699,7 +37734,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:ec44114e002338b9a08d6f5ee98b564636a1afbdc8363984d94cc4744263c6ff",
-        "affix_carrier_source": "partial:category:0:0:47169b5c6f5f4fc1f05bc2b5e47eb11208e0c3e250c6fe9c8c15e74d199db823"
+        "affix_carrier_source": "partial:category:item:passive:00ace1e2cb85ce953990bca7e05e96239b1737ca90b65c06fb4a73c35b4ad895"
     },
     {
         "affixes": [],
@@ -39095,11 +38130,6 @@
     {
         "affixes": [
             {
-                "name": "Repair",
-                "type": "Competence",
-                "value": "3"
-            },
-            {
                 "name": "Starter",
                 "type": "Bool",
                 "value": 1
@@ -39108,7 +38138,8 @@
         "name": "Initiate's Docent",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:db612341aa7320db93db20ec9bd762add0c4acd81b8e049fc5c1a7df4f1584d0"
+        "url_source": "wiki_receipt_path:db612341aa7320db93db20ec9bd762add0c4acd81b8e049fc5c1a7df4f1584d0",
+        "affix_carrier_source": "partial:item:passive:790c623db781d2f0559ea2dbb5cb5ce25ca47153b7787781a9ae870bc34a5e58"
     },
     {
         "affixes": [],
@@ -39446,11 +38477,6 @@
                 "name": "DR",
                 "type": "Bludgeoning",
                 "value": "3"
-            },
-            {
-                "name": "Reflex Save",
-                "type": "Penalty",
-                "value": "-2"
             }
         ],
         "name": "Ironweave Tunic",
@@ -39458,7 +38484,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:1e5ccbe9b8826a356434bfa0a9144c76105aacf1821977e9cc1078ec67fb0b4d",
-        "affix_carrier_source": "partial:category:0:0:5b1d868ef7c995473f12eff85b76ca36b319851fea0e91f3ce6bb76eba780be2"
+        "affix_carrier_source": "partial:category:item:passive:84bf785726190070a3fdc17ac510639014aa611f426be2fddee00abc9efd84de"
     },
     {
         "affixes": [],
@@ -39550,21 +38576,6 @@
     {
         "affixes": [
             {
-                "name": "Spiked",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+4"
-            },
-            {
-                "name": "Bleed",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Constitution Poison, Lesser",
                 "type": "Bool",
                 "value": 1
@@ -39574,25 +38585,11 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:1ef37632138cda265818b17a3a53ac2c61a36595a916de9789125a880396226b"
     },
     {
         "affixes": [
-            {
-                "name": "Spiked",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
-                "name": "Bleed",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Constitution Poison, Lesser",
                 "type": "Bool",
@@ -39603,25 +38600,11 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:af8bec9f95a5eacaa29b2ee497cb82a77c21364490a2f34fd0af8d69e94b3225"
     },
     {
         "affixes": [
-            {
-                "name": "Spiked",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
-                "name": "Hemorrhaging",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Constitution Poison, Greater",
                 "type": "Bool",
@@ -39632,7 +38615,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:2a486a56f57dc8be8c82d49b7f66994ad8d58424559d5cb86f644321a06ae052"
     },
     {
         "affixes": [],
@@ -39914,11 +38898,6 @@
     {
         "affixes": [
             {
-                "name": "Positive Spell Power",
-                "type": "Equipment",
-                "value": "60"
-            },
-            {
                 "name": "Will Save",
                 "type": "Penalty",
                 "value": "-3"
@@ -39930,7 +38909,7 @@
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "pack_source": "wiki_quests_export:The Necropolis, Part 3",
-        "affix_carrier_source": "partial:category:0:0:c5aa204574782720162e4114bdaed4c14c08de91763ef9ddb662cc5d977b84b4"
+        "affix_carrier_source": "partial:category:item:passive:86fe1a6a539834141b2cdce2dde8bcc4471ae43476a5a787d8e0c2b0f6f47cab"
     },
     {
         "affixes": [
@@ -41230,11 +40209,6 @@
     {
         "affixes": [
             {
-                "name": "Blurry",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Negative Energy Absorption",
                 "type": "Enhancement",
                 "value": "27"
@@ -41251,15 +40225,10 @@
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:d3f55f93eba3a3382aee73eb1591ffe048de14e0d7ffede41a2d163270b5f273",
         "pack_source": "wiki_access:286da0936b2dfe884c58864b4bfa1bd3b54ede866e7dfa11f95addaeeaef035f",
-        "affix_carrier_source": "partial:category:0:0:830f9c66c34ac7249fcca97acf6777e6c2916896b2d40e755e2346bb25ba3cb6"
+        "affix_carrier_source": "partial:category:0:0:7a14f87085b69bd0df54f572e8889cde10d2691541572b14092cbc06c9e7ae0a"
     },
     {
         "affixes": [
-            {
-                "name": "Blurry",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Negative Energy Absorption",
                 "type": "Enhancement",
@@ -41277,15 +40246,10 @@
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:9abf85c9d8c44a6dfd56adafbf22f215a0e9708a558eb651ee587c1c871b3e58",
         "pack_source": "wiki_access:20c1d1113cc89d9a77cc31f214fc143a86b73efb8fa7aa028f6884d83951c992",
-        "affix_carrier_source": "partial:category:0:0:d35e29734fbf68da4c74e0a5622fda1cd044eec8f3470bad4a0f42eb3e94c5a5"
+        "affix_carrier_source": "partial:category:0:0:36ba58c5fa793d56f28d3dc1b6753fe331bf8b2695131246adb0939408e1a40c"
     },
     {
         "affixes": [
-            {
-                "name": "Blurry",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Negative Energy Absorption",
                 "type": "Enhancement",
@@ -41295,11 +40259,6 @@
                 "name": "Deathblock",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Spell Focus Mastery",
-                "type": "Insight",
-                "value": "2"
             }
         ],
         "name": "Leathers of the Celestial Sage",
@@ -41308,7 +40267,7 @@
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:53036983f4f130304c66b62fd3fd9cf9e8f26e9c608690a71720280710c01db4",
         "pack_source": "wiki_access:d3cdf3254017f4f1c4f89a2a79a6e70eb8cbfbba3c8ea35ca1dd5b51b168e475",
-        "affix_carrier_source": "partial:category:0:0:161b5d8f348be4e45422966ff4d13e625bae7f25d48aa56972252267b9d45b8b"
+        "affix_carrier_source": "partial:category:0:0:3930baccac1f731f3cf86303782f46c8320200e8eb58fc4bfacabe90179db0f8"
     },
     {
         "affixes": [],
@@ -41337,16 +40296,6 @@
                 "name": "Armor Class",
                 "type": "Primal Natural",
                 "value": "3"
-            },
-            {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "100"
-            },
-            {
-                "name": "Fortification",
-                "type": "Insight",
-                "value": "10"
             }
         ],
         "name": "Leaves of the Forest (level 15)",
@@ -41354,7 +40303,7 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:c14b013c4a340f3b79880cfebfeaf777e9bdc388523eabbbe01363c39476fe66",
-        "affix_carrier_source": "partial:category:0:0:e7c2b7ed7b0da5f52bebc27db8d96c4b17b784cbe8ae9d97b7bd64cc41de3507"
+        "affix_carrier_source": "partial:category:item:passive:61591de5d8b88680a7933fd9842cef840aeb997be4369565e8f85c42278f1856"
     },
     {
         "affixes": [
@@ -41362,16 +40311,6 @@
                 "name": "Armor Class",
                 "type": "Primal Natural",
                 "value": "3"
-            },
-            {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "100"
-            },
-            {
-                "name": "Fortification",
-                "type": "Insight",
-                "value": "10"
             }
         ],
         "name": "Leaves of the Forest (level 16)",
@@ -41379,7 +40318,7 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:64f2b00e3ea10bfc72d93859e4b555237a8f96da795eebd5d70479a39fa3c323",
-        "affix_carrier_source": "partial:category:0:0:3f0661b4b47ee18d1a541143e0f4c4365fc88ff0c3d257d60287fc16c9292c66"
+        "affix_carrier_source": "partial:category:item:passive:45c42848d2b92b92c3295499d98be1281bb152c07997e476081ea8ec3d8370f0"
     },
     {
         "affixes": [
@@ -41387,16 +40326,6 @@
                 "name": "Armor Class",
                 "type": "Primal Natural",
                 "value": "4"
-            },
-            {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "100"
-            },
-            {
-                "name": "Fortification",
-                "type": "Insight",
-                "value": "25"
             }
         ],
         "name": "Leaves of the Forest (level 17)",
@@ -41404,34 +40333,14 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:ea60b89e535ffba0bdc735acb601743923946d322a044f7b3e3e3355d09c2c01",
-        "affix_carrier_source": "partial:category:0:0:a5869327c153754e45468e96114f4fe1fba4da3500738a9fdc91f2f0c0c22095"
+        "affix_carrier_source": "partial:category:item:passive:3d9bedec8630ab8484ceead4c9d8e434bcb57c1e9b741c4b09d8d13e9c89348c"
     },
     {
         "affixes": [
             {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "100"
-            },
-            {
-                "name": "Constitution",
-                "type": "Insight",
-                "value": "3"
-            },
-            {
                 "name": "Armor Class",
                 "type": "Primal Natural",
                 "value": "4"
-            },
-            {
-                "name": "Fortification",
-                "type": "Insight",
-                "value": "25"
-            },
-            {
-                "name": "Wisdom",
-                "type": "Insight",
-                "value": "2"
             }
         ],
         "name": "Leaves of the Forest (level 22)",
@@ -41439,34 +40348,14 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:c41240bd5806febc80bebeb8bca80120469ee92969de0708e7e1a3c1c3733e87",
-        "affix_carrier_source": "partial:category:0:0:91683007b330e645327134a4271647f14258f23c31f4067769b8f68d61deaba1"
+        "affix_carrier_source": "partial:category:item:passive:7cf2851410f3dc38bffb9033318d4a2c50df7cc2a9ec3ccfd797ae2843fa945d"
     },
     {
         "affixes": [
             {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "100"
-            },
-            {
-                "name": "Constitution",
-                "type": "Insight",
-                "value": "3"
-            },
-            {
                 "name": "Armor Class",
                 "type": "Primal Natural",
                 "value": "5"
-            },
-            {
-                "name": "Fortification",
-                "type": "Insight",
-                "value": "25"
-            },
-            {
-                "name": "Wisdom",
-                "type": "Insight",
-                "value": "3"
             }
         ],
         "name": "Leaves of the Forest (level 23)",
@@ -41474,34 +40363,14 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:219f1715695c308232e16ac58fc94fb44168be643b63adba89e3858a40d850ab",
-        "affix_carrier_source": "partial:category:0:0:33f3e8109bd3d8d9ecffb279f54f29441746972dd17e5048b9b4fff12dc3a9a4"
+        "affix_carrier_source": "partial:category:item:passive:b918ca5055996c59b1f92c6ddbcec7af852d2cc175f156995f01fc36f6cee70a"
     },
     {
         "affixes": [
             {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "100"
-            },
-            {
-                "name": "Constitution",
-                "type": "Insight",
-                "value": "3"
-            },
-            {
                 "name": "Armor Class",
                 "type": "Primal Natural",
                 "value": "6"
-            },
-            {
-                "name": "Fortification",
-                "type": "Insight",
-                "value": "50"
-            },
-            {
-                "name": "Wisdom",
-                "type": "Insight",
-                "value": "3"
             }
         ],
         "name": "Leaves of the Forest (level 24)",
@@ -41509,7 +40378,7 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:2f7129acc5a66fca7fee5b0e1dbe546c99b1714170bee65727c447532696fc46",
-        "affix_carrier_source": "partial:category:0:0:b923432c45f311cb4bc790659344c585d79f527f5f8090a9afa02fc5bb230f55"
+        "affix_carrier_source": "partial:category:item:passive:311b6877ee0edc622c1d419209bd434417171b40d0d407050912fb60b41d7f73"
     },
     {
         "affixes": [],
@@ -41938,17 +40807,7 @@
     {
         "affixes": [
             {
-                "name": "Poison Blast",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Giant Slayer",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Giant Bane",
                 "type": "Bool",
                 "value": 1
             }
@@ -41958,7 +40817,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:category:0:0:dce4defc9320cca6ad6fd2b3736d13973732b03d25cfdf1ae63dd0d114a322c7"
+        "affix_carrier_source": "partial:category:item:passive:0342c22554ecc3bad41efbd154f3274e1893af77f5004d950424329cc003290c"
     },
     {
         "affixes": [],
@@ -42140,41 +40999,17 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
-                "name": "Electrifying",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Jolting",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Limb Chopper",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Dragon's Edge",
                 "type": "Enhancement",
                 "value": "7"
-            },
-            {
-                "name": "Returning",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Legendary Axe of Savaran",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:995359784fe6e7e61c29c4fe64f97a38cb67b6334f3834aa0e0c1da52c111a06"
+        "url_source": "wiki_socket_path:995359784fe6e7e61c29c4fe64f97a38cb67b6334f3834aa0e0c1da52c111a06",
+        "affix_carrier_source": "partial:item:passive:b7fad65856234e6aa90a37b0547eeec057bfa2d56ef58603f8ca24b0e6671c66"
     },
     {
         "affixes": [],
@@ -42239,21 +41074,6 @@
                 "name": "Legendary Slowburst",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Impactful",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Bludgeoning",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Returning",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Legendary Ball o' Yarn",
@@ -42261,7 +41081,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:73644120e8d9159824ead74d51adbcf3280b6caf7a15e554a917810646754aeb"
+        "affix_carrier_source": "partial:category:item:passive:31f98d984e5b964ca6d0f1c954099617d05ba9b4397fac802914b209fc076537"
     },
     {
         "affixes": [],
@@ -42535,16 +41355,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
-                "name": "Reverberating",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Sovereign Disruption",
                 "type": "Bool",
                 "value": 1
@@ -42564,7 +41374,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:4c65efb5de33de15309e755187ae06fabe528c6e07d5dc9ee97dc7ebec831df6"
     },
     {
         "affixes": [],
@@ -42580,26 +41391,6 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "30"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
-                "name": "Keen",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Sonic Blast",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Efficient Metamagic - Empower Healing",
                 "type": "Enhancement",
                 "value": "2"
@@ -42610,7 +41401,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:lines:9dcda5f8d082f7aee71c071c121d5ca11ce28c0081633a20e603a6955dc62b53"
+        "affix_carrier_source": "partial:lines:49f39d0603b87a9bb63abc5d906260b706ad6e8ab8cfe05946139719a86394f3"
     },
     {
         "affixes": [],
@@ -42888,11 +41679,6 @@
     {
         "affixes": [
             {
-                "name": "Angelic Grace",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fortification",
                 "type": "Insight",
                 "value": "10"
@@ -42902,7 +41688,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:item:passive:7aa7085c6bb60235035a998188e36224f605250d33bc8f1f92f7eac9150e1fef"
+        "affix_carrier_source": "partial:category:item:passive:f003d51a86911875a4653cbeadc8d40b5bb312a17f00fe9f64f72aedf8572083"
     },
     {
         "affixes": [],
@@ -45280,16 +44066,6 @@
     {
         "affixes": [
             {
-                "name": "Keen",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Shocking Blast",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Legendary Chimera's Ferocity",
                 "type": "Bool",
                 "value": 1
@@ -45300,7 +44076,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:3ef95918361325096692ed8b61faadebe25319de66546c257a9976f789b1ca81"
+        "affix_carrier_source": "partial:category:item:passive:4dd620ac18d79bbf184f39f7ca4d684536c36cb411907b1ec378cde2cedac309"
     },
     {
         "affixes": [],
@@ -47484,11 +46260,6 @@
                 "name": "Summon Monster IX clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+15"
             }
         ],
         "name": "Legendary Diabolist's Docent",
@@ -47496,7 +46267,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:item:activated:c1574b5bdce4044577fd33d196d7e85f40b2a507cf5e33995f3d054f076b2667"
+        "affix_carrier_source": "partial:item:activated:62b829ea492e09326dab729059abd5bbcd5b64b9a20105341a0004309fa09f71"
     },
     {
         "affixes": [],
@@ -47570,11 +46341,6 @@
     {
         "affixes": [
             {
-                "name": "Freedom of Movement",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fortification",
                 "type": "Insight",
                 "value": "10"
@@ -47584,7 +46350,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:7ce10606df025c89322e2770c6fa65c37ba3620012b7c21a1707af685cede017",
-        "affix_carrier_source": "partial:category:lines:fc93283988f99d7e1c8589113145ef5102111a6dfae13b2569860ca575408aaf"
+        "affix_carrier_source": "partial:category:lines:b1dee38500078e0f0d5fbefd0d83baaca93bf706bb8f8450ea695a490bad8e06"
     },
     {
         "affixes": [],
@@ -48152,21 +46918,6 @@
     {
         "affixes": [
             {
-                "name": "Poisonous",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Toxic",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Limb Chopper",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Dragon's Edge",
                 "type": "Enhancement",
                 "value": "7"
@@ -48177,7 +46928,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:1eeedd70edf5f74699a60fbd50b2720d73331ec803dddeacce92521bce7ac322",
-        "affix_carrier_source": "partial:item:first:02141a1df47393f091170823c70530435d019d3ef53686d4032b2d5efaef43ef"
+        "affix_carrier_source": "partial:item:passive:72a6473e7962b88b728618edf7a92d3e81ea1a301218cb984190facd3b54bd08"
     },
     {
         "affixes": [
@@ -48878,16 +47629,6 @@
     {
         "affixes": [
             {
-                "name": "Ghostly",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "False Life",
-                "type": "Profane",
-                "value": "44"
-            },
-            {
                 "name": "Hardened Exterior",
                 "type": "Profane",
                 "value": "2"
@@ -48898,7 +47639,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:c63d2cd0756f7082b7d1bd360f9024e95b6ad4d136afc8b782d6a9a7aaa37069"
     },
     {
         "affixes": [],
@@ -49013,27 +47755,7 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
                 "name": "Legendary Whelming Shockwave",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Blunt Trauma",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Bonesplitter",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Giant Bane",
                 "type": "Bool",
                 "value": 1
             }
@@ -49042,7 +47764,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:d1883eedd7166b5afae57fd351638f493ec6341010f01000e00335293a68453e"
+        "url_source": "wiki_socket_path:d1883eedd7166b5afae57fd351638f493ec6341010f01000e00335293a68453e",
+        "affix_carrier_source": "partial:item:passive:43095b289c62264d35c664cabb2a9f70a32c90440f78ee5c60fa3145f2576e33"
     },
     {
         "affixes": [
@@ -49256,21 +47979,6 @@
             {
                 "name": "Required Trait: Chaotic (UMD",
                 "value": "0"
-            },
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+13"
-            },
-            {
-                "name": "Physical Sheltering",
-                "type": "Enhancement",
-                "value": "33"
-            },
-            {
-                "name": "Physical Sheltering",
-                "type": "Quality",
-                "value": "8"
             }
         ],
         "name": "Legendary Entropic Heartstone",
@@ -49278,25 +47986,10 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:01a14815cc06a48808167595c86cd7326000e6e7a7d61525b36af9e143b19d50",
-        "affix_carrier_source": "partial:item:passive:a86857f5e18fb78d3a490ee6bd5a41e5a71e0909f0b00280902c9aea1cdbd0de"
+        "affix_carrier_source": "partial:item:passive:871d00fa83293dac026f66b8ca1bac7731ec7104607326006d9570cd0f2a8934"
     },
     {
         "affixes": [
-            {
-                "name": "Poison Blast",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Legendary Paralysis",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Armor-Piercing",
-                "type": "Enhancement",
-                "value": "21"
-            },
             {
                 "name": "Enervation",
                 "type": "Bool",
@@ -49308,7 +48001,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:f5998bb30aa78399c3853f462d2e0e41f669ab7dc76d0fceadf2864b8187572d"
+        "affix_carrier_source": "partial:category:item:passive:2dda65b7edc9143d54e72b3d024ab8861bd85855f3745c4d8d86976f91079eb3"
     },
     {
         "affixes": [],
@@ -51540,11 +50233,6 @@
                 "name": "Gorgon Breath clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+15"
             }
         ],
         "name": "Legendary Gorgon Docent",
@@ -51552,7 +50240,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:item:activated:c9c68d29fe9a5d782c17c618eae0ffc90066bc1cc2af740dffbadebc211c9132"
+        "affix_carrier_source": "partial:item:activated:ad4fb59f3ec7079a84f64f1d56c5c02205ab6fea5343d0021b27bab355a2c50c"
     },
     {
         "affixes": [
@@ -52960,21 +51648,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
-                "name": "Flamebitten",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Flaming Blast",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Scorching Ray clicky",
                 "type": "Bool",
                 "value": 1
@@ -52984,7 +51657,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:d5406b3c67e2da060e26defaba03c0e478dc8a8c9d0d95f0c85124161899b61b"
     },
     {
         "affixes": [],
@@ -55007,16 +53681,6 @@
     {
         "affixes": [
             {
-                "name": "Humanoid Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Feeding",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Maiming",
                 "type": "Bool",
                 "value": 1
@@ -55027,7 +53691,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:13195d933e44934607bb7eac88b18dbf2cafe9aaab5d66235ebd95975c2630af"
+        "affix_carrier_source": "partial:category:item:passive:c6eff0848f2ea573ae3f16cdfc98071e9ed785481ceaf5807850312fe1d1b3b1"
     },
     {
         "affixes": [],
@@ -55193,18 +53857,13 @@
                 "name": "DR",
                 "type": "Good",
                 "value": "30"
-            },
-            {
-                "name": "Taint of Evil",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Legendary Marilith Chain",
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:category:item:passive:6b7867f30ecf4c5f5ea1fec3efa6957d37d5e70601145b0d22fba4879688366c"
+        "affix_carrier_source": "partial:category:item:passive:b0b5ca2c2c36eb8ce9854ba62225432bc5b7d732a07439a9eb44322f1db61d1e"
     },
     {
         "affixes": [],
@@ -55305,16 +53964,6 @@
                 "name": "Legendary Cursespewing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Aligned",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Ghost Touch",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Legendary Masthead",
@@ -55324,7 +53973,7 @@
         "structure_source": "wiki",
         "url_source": "wiki",
         "named_scale_source": 666249,
-        "affix_carrier_source": "partial:category:0:0:c5afdcbef1457055c98bade15b0744d278b222fbb09adc3ef0807de6fda43ac5"
+        "affix_carrier_source": "partial:category:item:passive:639518af6402ef481336ba84527909aefdcba8eacdd394f301420e489d89673d"
     },
     {
         "affixes": [],
@@ -55488,22 +54137,7 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
-                "name": "Improved Deception",
-                "type": "Enhancement",
-                "value": "20"
-            },
-            {
                 "name": "Utter Disintegration",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Legendary Paralysis",
                 "type": "Bool",
                 "value": 1
             },
@@ -55516,7 +54150,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:f5c04186ca00e10e6e842d0585cacdc91a8cc55f5f6fe7982467c6bb9c001ece"
     },
     {
         "affixes": [],
@@ -56074,16 +54709,6 @@
     {
         "affixes": [
             {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "32"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
                 "name": "Lesser Maximize clicky",
                 "type": "Bool",
                 "value": 1
@@ -56094,20 +54719,10 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:b7a5cdbe705ccaa518df17db0aef16e264c2f941f8f51a2bd760e3cf5d7ef91d",
-        "affix_carrier_source": "partial:lines:92cbd36720b426d777aa8723219d2605a7d6d51490f42f88b70a27bbdf5827ed"
+        "affix_carrier_source": "partial:lines:602fa59d54bb56bcdde8aeba1ef7d11d836b90e7f4385421fd85a367befa6434"
     },
     {
         "affixes": [
-            {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "36"
-            },
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
             {
                 "name": "Lesser Maximize clicky",
                 "type": "Bool",
@@ -56119,7 +54734,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:c63b4d8c2b481504a8ab8558ff7ce151622e084346ae113898256f73474dfcad",
-        "affix_carrier_source": "partial:lines:a653a8280f2ee3c9faf3e54dd8b6fb73540f19d95d792618a0190e4dd9a659ca"
+        "affix_carrier_source": "partial:lines:37974e7589a5183b19164e51a4f40bd4b1bc047c1a16769ea5f711dcb6125822"
     },
     {
         "affixes": [],
@@ -57111,11 +55726,6 @@
     {
         "affixes": [
             {
-                "name": "Roar",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Accuracy",
                 "type": "Competence",
                 "value": "21"
@@ -57131,7 +55741,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:3574a11ed22fd5d1c11a58cbff05e7245a30b6884fd401ef1476f2dfa0f608ed"
+        "affix_carrier_source": "partial:category:item:passive:dfea28d3da0f1ba8a1c3b700948088d55d16855d2901ffb8f688f668d6a0b12a"
     },
     {
         "affixes": [],
@@ -57261,11 +55871,6 @@
     {
         "affixes": [
             {
-                "name": "Dripping with Magma",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fortification",
                 "type": "Insight",
                 "value": "10"
@@ -57276,7 +55881,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:category:item:passive:e29459c871192a256c09e3b0e7612d94ff1a2e8ce95e8ca34ad24a1b72a26db6"
+        "affix_carrier_source": "partial:category:item:passive:96c37b3b5d4fc68e7216c5925aa402b82cc4ae60697364640be82c344c2a86a5"
     },
     {
         "affixes": [],
@@ -57360,27 +55965,7 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
-                "name": "Force Blast",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Impactful",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Sovereign Vorpal",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Entropic",
                 "type": "Bool",
                 "value": 1
             }
@@ -57391,7 +55976,8 @@
         "rare": true,
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:55542895fbd038f2e932954d3df6ad8456639682d9fc8ad4afb10aa97da08b8c"
+        "url_source": "wiki_socket_path:55542895fbd038f2e932954d3df6ad8456639682d9fc8ad4afb10aa97da08b8c",
+        "affix_carrier_source": "partial:item:passive:7c1e6882919bc6bdfb5ea1144c21b7a0ad70a286b41e5e7a3c2aae490deea7e3"
     },
     {
         "affixes": [],
@@ -58351,21 +56937,6 @@
     {
         "affixes": [
             {
-                "name": "Electrifying",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Jolting",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Heartseeker",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Dragon's Edge",
                 "type": "Enhancement",
                 "value": "7"
@@ -58376,7 +56947,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:3840f7cbdc872462bfb52b9d97c16baaf5068e77995bc20a43a88cd53a5f0459",
-        "affix_carrier_source": "partial:category:0:0:b6e7d43e73d9a94d3803dfccc5c4e4a1bb8548208a54db50e000a2e4e1afde72"
+        "affix_carrier_source": "partial:category:item:passive:7bcd5773d83442c9c4507a03d646a6560b0d1a41c76a89d322b0fd3ae3d0ed97"
     },
     {
         "affixes": [],
@@ -60107,11 +58678,6 @@
                 "name": "Displacement clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+15"
             }
         ],
         "name": "Legendary Smuggler's Gear",
@@ -60120,7 +58686,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:item:activated:9016f206726059ad38c008c1cdc584e7fa82bf6e4bee167b6c1413b468059b5e"
+        "affix_carrier_source": "partial:item:activated:530d8db8884419dd94a75991da9f210a4b286ba3a779c47aefedfde0543e5744"
     },
     {
         "affixes": [],
@@ -60303,70 +58869,32 @@
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Shield",
-                "value": "15"
-            },
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+13"
-            },
-            {
                 "name": "Protection from Evil",
                 "type": "Deflection",
                 "value": "6"
-            },
-            {
-                "name": "Ghostbane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Ghostly",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Legendary Spectre Deflector (level 32)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:a961fd4247e5fa8c95233a42ee2a1ea2692ea52525ed29adb71ea2c0162d753e"
     },
     {
         "affixes": [
             {
-                "name": "Armor Class",
-                "type": "Shield",
-                "value": "17"
-            },
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
                 "name": "Protection from Evil",
                 "type": "Deflection",
                 "value": "7"
-            },
-            {
-                "name": "Ghostbane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Ghostly",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Legendary Spectre Deflector (level 36)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:6ccd861bfd22cb7cad25f9d87c2c7b6c6836ba1056060504eb496f3e04c05fc8"
     },
     {
         "affixes": [],
@@ -60409,27 +58937,7 @@
     {
         "affixes": [
             {
-                "name": "Tidal",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Crushing Tsunami",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Ghostbane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Concentrated Corrosive Salt",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Returning",
                 "type": "Bool",
                 "value": 1
             }
@@ -60440,7 +58948,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:87e6cbeb751ddb5a198b725db8ec32ce13590d42314822266e24e9d1d756d55d"
+        "affix_carrier_source": "partial:category:item:passive:36369a8d95749fede20b470a4af0629a550ae5bd0abbfa56404bd5b5d6f12e8e"
     },
     {
         "affixes": [],
@@ -60620,11 +59128,6 @@
                 "value": 1
             },
             {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
                 "name": "Curse of Repulsiveness",
                 "type": "Bool",
                 "value": 1
@@ -60634,7 +59137,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:item:activated:fd8ebaf5e3820d18d82ae7604c690ff625841a3c4a1e9a2480ad76261b2eb305"
+        "affix_carrier_source": "partial:item:activated:cec88092d19b799e47d275ffddb1ef6eccb7344afc0175e844ad3f1e36ca2f30"
     },
     {
         "affixes": [],
@@ -60934,21 +59437,6 @@
     {
         "affixes": [
             {
-                "name": "Fiery",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Coruscating",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Aligned",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Sovereign Smiting",
                 "type": "Bool",
                 "value": 1
@@ -60960,7 +59448,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:d2d301f5033982c8f6c87570c1595d032f66d1fa5b0b0a662b50bff5fece486e",
-        "affix_carrier_source": "partial:category:0:0:420979029aa1400aa5e11da20ed96a9eac4d947de6caab9cbbad1f99a6b144e5"
+        "affix_carrier_source": "partial:category:item:passive:d52ae8388033f1cd77ac8305836b9bf59f67aa9cade6152b989cabd199b26f79"
     },
     {
         "affixes": [
@@ -61000,16 +59488,6 @@
     {
         "affixes": [
             {
-                "name": "Negativity",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Keen",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Improved Deception",
                 "type": "Enhancement",
                 "value": "5"
@@ -61025,7 +59503,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:7254de909ffdbde90372fe96e2e9d85e46e5aaed10b26743b24aa16bf9c2239b"
+        "affix_carrier_source": "partial:category:item:passive:216398fff9c5f9d76f5171bc584bdd2e572955b108275b114c540da5f4d254a2"
     },
     {
         "affixes": [
@@ -61070,21 +59548,6 @@
     {
         "affixes": [
             {
-                "name": "Holy",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Keen",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Axiomatic",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Legendary Inevitable Balance",
                 "type": "Bool",
                 "value": 1
@@ -61095,7 +59558,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:af3b7359efa8d1346fa8ccc483b46956e51e899894977cf84ca45db959fc62ac",
-        "affix_carrier_source": "partial:category:0:0:b5bee2caaaeb08451a8ecb66390cfbbbb209dce4a991963a6c7b32e4007de93e"
+        "affix_carrier_source": "partial:category:item:passive:b1ed510779f368baf7c909ff854f4366bef7d06e13f4beb0fb470c31122fecb6"
     },
     {
         "affixes": [],
@@ -61859,21 +60322,6 @@
     {
         "affixes": [
             {
-                "name": "Reverberating",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Screeching",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Legendary Paralysis",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Dragon's Edge",
                 "type": "Enhancement",
                 "value": "7"
@@ -61884,7 +60332,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:91e8d6ecdd5fb004a587e031a7e7a5f5b98268e0d6d87365850c44b0ac280744",
-        "affix_carrier_source": "partial:category:0:0:f08acdf45e897147d15ee30eb91b1e9d313f8744616ad1899fa18b61f75fbfb2"
+        "affix_carrier_source": "partial:category:item:passive:0c31d274c59aaaea5c89570a7926f43bdb3a582d3f0cbeb54f3ce0f3f7722b28"
     },
     {
         "affixes": [],
@@ -62781,16 +61229,6 @@
                 "value": 1
             },
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
-                "name": "Keen",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Fracturing",
                 "type": "Bool",
                 "value": 1
@@ -62805,7 +61243,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:38de061b62065260b1d303becd180e075b5314e21e8a987c5563550250c695b5"
     },
     {
         "affixes": [],
@@ -63021,16 +61460,6 @@
     {
         "affixes": [
             {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "146"
-            },
-            {
-                "name": "Universal Spell Power",
-                "type": "Exceptional",
-                "value": "15"
-            },
-            {
                 "name": "Efficient Metamagic - Maximize",
                 "type": "Enhancement",
                 "value": "2"
@@ -63045,7 +61474,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:category:0:0:3d109986e459dd2d9c65c242fb9c84f56ceccd7bf8c67dec0f94bbf36a6a74dd"
+        "affix_carrier_source": "partial:category:item:passive:431fc1f200032bdac838d66ee3bb097f83514d62d1ee11c89c8992ac6d8d9e10"
     },
     {
         "affixes": [],
@@ -63164,11 +61593,6 @@
     {
         "affixes": [
             {
-                "name": "Legendary Paralysis",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Legendary Manslayer",
                 "type": "Bool",
                 "value": 1
@@ -63189,7 +61613,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:f79a5ca0d45fc45be9df5a0279e93a476a1502082066bfc2e0df30dc9833dfda",
-        "affix_carrier_source": "partial:category:0:0:2e86a088fc832c79782c960af97d6406114d8fcc2bee4215ee35d766f94a5ccd"
+        "affix_carrier_source": "partial:category:item:passive:bb2766c2d900bdaa7bd7b5e610b744fb1d084bc43633c7583acde2d7615a0857"
     },
     {
         "affixes": [],
@@ -63440,21 +61864,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
-                "name": "Chilling",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Freezing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Dragon's Edge",
                 "type": "Enhancement",
                 "value": "7"
@@ -63464,7 +61873,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:951644b7b2a67a27238b546efe47b46b2b4583f6dd5d4da1dc8a21d1309eeb96"
     },
     {
         "affixes": [],
@@ -63811,21 +62221,6 @@
     {
         "affixes": [
             {
-                "name": "Lesser Human Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Heartseeker",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Frostbite",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Deception",
                 "type": "Insight",
                 "value": "2"
@@ -63836,7 +62231,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:33fb440c883ea02b13dd20f58ee1bc81972bad438ad8142dc828b6e0e735076d",
-        "affix_carrier_source": "partial:category:0:0:20c496ebf33c1df8e0ad05fb77e239637b57449b5a693f9a3dcd584c79812c45"
+        "affix_carrier_source": "partial:category:item:passive:513c977e3543db6994a640ca40761e5b0280d956894e430af65e88dab39d0ff9"
     },
     {
         "affixes": [],
@@ -64453,16 +62848,6 @@
                 "name": "Armor Class",
                 "type": "Primal Natural",
                 "value": "3"
-            },
-            {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "100"
-            },
-            {
-                "name": "Fortification",
-                "type": "Insight",
-                "value": "10"
             }
         ],
         "name": "Livewood Core (level 15)",
@@ -64470,7 +62855,7 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:98fbe99378c5cb0fa00d537989ffbd2b70288ef63ab8b5174d6fd91896ce609c",
-        "affix_carrier_source": "partial:category:0:0:2d36f43b556b96157565e632b6d37cdaafc63becc5634272fffe107189aa852a"
+        "affix_carrier_source": "partial:category:item:passive:507b1361633c7947d5db726da4634f8544159791e622df54eec545ab6f4a1d23"
     },
     {
         "affixes": [
@@ -64478,16 +62863,6 @@
                 "name": "Armor Class",
                 "type": "Primal Natural",
                 "value": "3"
-            },
-            {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "100"
-            },
-            {
-                "name": "Fortification",
-                "type": "Insight",
-                "value": "10"
             }
         ],
         "name": "Livewood Core (level 16)",
@@ -64495,7 +62870,7 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:7a10a845c4229778e9198fd53ad55bc27e399a2c59ad013fae3078b8c4ba3698",
-        "affix_carrier_source": "partial:category:0:0:f39dcc2c8ea55456ea930fe34981b2e74c0d8bc70ca41fcfac2fbf4024820822"
+        "affix_carrier_source": "partial:category:item:passive:0a99317b9624815a5423a4ec13f05db59ea06b85feb414ba5a4fdf11b36ad4ba"
     },
     {
         "affixes": [
@@ -64503,16 +62878,6 @@
                 "name": "Armor Class",
                 "type": "Primal Natural",
                 "value": "4"
-            },
-            {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "100"
-            },
-            {
-                "name": "Fortification",
-                "type": "Insight",
-                "value": "25"
             }
         ],
         "name": "Livewood Core (level 17)",
@@ -64520,34 +62885,14 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:81c6aa835c3562673cd282c25b44f48cb0dc1962d485d76ab439bacf1148e813",
-        "affix_carrier_source": "partial:category:0:0:3af926029083a91b13d67129289d0eacd1dd52f5a4592af35fcb71b6c2133275"
+        "affix_carrier_source": "partial:category:item:passive:e0d113af47297884f2ba7da2e0c9d51a0b1b0d96109660d381936df7dd21d4e3"
     },
     {
         "affixes": [
             {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "100"
-            },
-            {
-                "name": "Constitution",
-                "type": "Insight",
-                "value": "3"
-            },
-            {
                 "name": "Armor Class",
                 "type": "Primal Natural",
                 "value": "4"
-            },
-            {
-                "name": "Fortification",
-                "type": "Insight",
-                "value": "25"
-            },
-            {
-                "name": "Wisdom",
-                "type": "Insight",
-                "value": "2"
             }
         ],
         "name": "Livewood Core (level 22)",
@@ -64555,34 +62900,14 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:1435ea54c4c54712dc9c66e0f60f25a8b39a43601aba5d14e017c1bee6133343",
-        "affix_carrier_source": "partial:category:0:0:33d1087e67f2b93c06deaf7b66b8c3486486dec3e80ba150ca03261425c2bc70"
+        "affix_carrier_source": "partial:category:item:passive:4b7384c046fc32f856d552a3db934b1f22ea1f6710ef9934e303337ed4e35196"
     },
     {
         "affixes": [
             {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "100"
-            },
-            {
-                "name": "Constitution",
-                "type": "Insight",
-                "value": "3"
-            },
-            {
                 "name": "Armor Class",
                 "type": "Primal Natural",
                 "value": "5"
-            },
-            {
-                "name": "Fortification",
-                "type": "Insight",
-                "value": "25"
-            },
-            {
-                "name": "Wisdom",
-                "type": "Insight",
-                "value": "3"
             }
         ],
         "name": "Livewood Core (level 23)",
@@ -64590,34 +62915,14 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:f3a775e8d7a2d22a9e4eb6cc0ac6fe631511b2ece3f5639be0aabb6fae8fd283",
-        "affix_carrier_source": "partial:category:0:0:ef7085a66ff376e7f1411fa85ed69cdf2260bda76a5b77d8668bba0896fa9b98"
+        "affix_carrier_source": "partial:category:item:passive:4dcf50f873f0c3a055426f387c368b7e67e6f2d11f9a34b0ab2b624e67bd18b4"
     },
     {
         "affixes": [
             {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "100"
-            },
-            {
-                "name": "Constitution",
-                "type": "Insight",
-                "value": "3"
-            },
-            {
                 "name": "Armor Class",
                 "type": "Primal Natural",
                 "value": "6"
-            },
-            {
-                "name": "Fortification",
-                "type": "Insight",
-                "value": "50"
-            },
-            {
-                "name": "Wisdom",
-                "type": "Insight",
-                "value": "3"
             }
         ],
         "name": "Livewood Core (level 24)",
@@ -64625,7 +62930,7 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:efd145fcd1a7513183c31b724ecc6fcb927de294bd832ef3c2767c05caa67b45",
-        "affix_carrier_source": "partial:category:0:0:f4597dfb4abaa8e264ba220c8cca9fc3ff903ef123195ef4387e787b10b22f18"
+        "affix_carrier_source": "partial:category:item:passive:a2a1079633b4680558fcaf7d3df1d20e9861df4d6f43e80b835d380421f8e13d"
     },
     {
         "affixes": [],
@@ -66950,16 +65255,6 @@
                 "name": "Cursespewing",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Aligned",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Ghost Touch",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Masthead",
@@ -66968,7 +65263,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:category:0:0:efff410cfe2ae732e1e67f33f8b6f1641f2a3a5f397fd83874c423baac52a318"
+        "affix_carrier_source": "partial:category:item:passive:c8f8405bd45e18b4691d7f7dd4c1b2671e1b3ea597e0e40fa95e6e386b5588ba"
     },
     {
         "affixes": [],
@@ -69587,11 +67882,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+7"
-            },
-            {
                 "name": "Hemorrhaging",
                 "type": "Bool",
                 "value": 1
@@ -69611,7 +67901,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:2aa83bf86efd7a1ee4e96b380b353c3d02e4b038b110e85cb5160f0b82138421"
     },
     {
         "affixes": [],
@@ -70738,16 +69029,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
-                "name": "Dripping with Magma",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Touched by Wild Magic",
                 "type": "Bool",
                 "value": 1
@@ -70769,7 +69050,8 @@
         "seal_source": 601290,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:3701019485324269c1e8631463a4b6779ce9a15c4252bdba31152a8f5a54aaa0"
+        "url_source": "wiki_receipt_path:3701019485324269c1e8631463a4b6779ce9a15c4252bdba31152a8f5a54aaa0",
+        "affix_carrier_source": "partial:item:passive:5479087dcedcab9a26a0c56cca98d50c3571897869e1eeb8f56a76e8a66bb8c8"
     },
     {
         "affixes": [
@@ -71077,11 +69359,6 @@
     {
         "affixes": [
             {
-                "name": "Flamescale",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Wrath of the Zealot",
                 "type": "Bool",
                 "value": 1
@@ -71099,7 +69376,7 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:a881d2d6e5d7f77d87aa620b626f0b11611af8d0129097fba79fbc3716dd2425",
-        "affix_carrier_source": "partial:category:0:0:530c5ecce33927768f70dceae7fb981575256518e1c698c5b1565e94ea767e85"
+        "affix_carrier_source": "partial:category:item:passive:154ecae5e77f3d2098802c2a30979e3a2529fd493b3f6f4d54f1840b38f6841f"
     },
     {
         "affixes": [
@@ -71439,22 +69716,12 @@
     {
         "affixes": [
             {
-                "name": "Blurry",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Negative Energy Absorption",
                 "type": "Enhancement",
                 "value": "27"
             },
             {
                 "name": "Deathblock",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Angelic Grace",
                 "type": "Bool",
                 "value": 1
             }
@@ -71465,7 +69732,7 @@
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:78d33deca20b521a9bbbb83557cf4c73b822bc705c03006496cfcfaba12e0b70",
         "pack_source": "wiki_access:d62d8d239ab579edc2fc8eddf83e4d7785850107b5eebb394245b128c6357f5b",
-        "affix_carrier_source": "partial:category:0:0:df5abf67e786c2eaaac494b464845429dec2420fa2cd5f9e820fb4808bd484b5"
+        "affix_carrier_source": "partial:category:0:0:fd86d876940dcc0a6c075ec086e72bd0564869b32123dca6f910b4c2e2b3b987"
     },
     {
         "affixes": [],
@@ -72783,22 +71050,7 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
                 "name": "Sun Burst",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Righteous",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Coruscating",
                 "type": "Bool",
                 "value": 1
             }
@@ -72807,7 +71059,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:fd153631d9078281bc08b4cdf7de779783afd97c3948151485b82ffb57ba437a"
+        "url_source": "wiki_socket_path:fd153631d9078281bc08b4cdf7de779783afd97c3948151485b82ffb57ba437a",
+        "affix_carrier_source": "partial:item:passive:736bc99ae89210eaa82050c062e3f5c4782c5ed2798e9d6918ae373b6a72ea74"
     },
     {
         "affixes": [],
@@ -73328,11 +71581,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
                 "name": "Deception",
                 "type": "Sneak Attack",
                 "value": "3"
@@ -73347,7 +71595,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:506c1846da5bc7bbd6b336085e55fd187ac940898d77b51a73ef238b252fb25a"
     },
     {
         "affixes": [],
@@ -74469,19 +72718,9 @@
                 "value": "10"
             },
             {
-                "name": "Constitution",
-                "type": "Enhancement",
-                "value": "6"
-            },
-            {
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "20"
-            },
-            {
-                "name": "Will Save",
-                "type": "Penalty",
-                "value": "-2"
             }
         ],
         "name": "Quorforged Docent of Battle",
@@ -74489,7 +72728,7 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:f03d8ef04d633f30b35bccb2404c6d242513bdf115201cc3b87b451778ab0392"
+        "affix_carrier_source": "partial:category:item:passive:a63ff8b98cea98fa9af62f133624e247bd13467a5e71aaf90eb7a91314fdde12"
     },
     {
         "affixes": [],
@@ -74828,63 +73067,30 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+3"
-            },
-            {
                 "name": "Stunning",
                 "type": "Enhancement",
                 "value": "6"
-            },
-            {
-                "name": "Animal Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Unbalancing",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Ratkiller (legacy) (level 12)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:4ffc414f91dc1050f28edc4b8a7f6481c2c37cd78a323f17e228be1ed702d01e"
     },
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+4"
-            },
-            {
                 "name": "Stunning",
                 "type": "Enhancement",
                 "value": "8"
-            },
-            {
-                "name": "Greater Animal Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Unbalancing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Staggering Blow",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Ratkiller (legacy) (level 16)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:3b4d0ae7aed4a15cf8e5fbc40adc6d82f4e843a0220474b10df3f16c782e6df5"
     },
     {
         "affixes": [
@@ -76697,23 +74903,14 @@
                 "name": "Spearblock",
                 "type": "Untyped",
                 "value": "3"
-            },
-            {
-                "name": "Feather Falling",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Fortitude Save",
-                "type": "Resistance",
-                "value": "5"
             }
         ],
         "name": "Ring of the Mire",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:848500ce8bfb067979d1bfa3257e251f8d85d40e0da3241df4e07fd85c047f5a"
+        "url_source": "wiki_receipt_path:848500ce8bfb067979d1bfa3257e251f8d85d40e0da3241df4e07fd85c047f5a",
+        "affix_carrier_source": "partial:item:passive:b9413574d1f21a4fcb20d84cae444f5a9c21398cd04f840ddd5d17fbc75b4cfa"
     },
     {
         "affixes": [],
@@ -76891,18 +75088,13 @@
                 "name": "Vicious",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Heartseeker",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "Risk",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "partial:category:0:0:e0651a01b6f6c820aa1f7248c3b25cf2600057a22a14d7b7af830659404075ab"
+        "affix_carrier_source": "partial:category:item:passive:1f44271a85a92a17d9238edeab8c3eb8906f955b0ffb8f1477cdb3c15dadb719"
     },
     {
         "affixes": [],
@@ -78366,11 +76558,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
                 "name": "Improved Deception",
                 "type": "Enhancement",
                 "value": "5"
@@ -78396,7 +76583,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:30a01201e00e02d54da76f29976607c8479aeebd18efa33047da47ef1128e4db"
     },
     {
         "affixes": [],
@@ -78618,21 +76806,6 @@
     {
         "affixes": [
             {
-                "name": "Electrifying",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Jolting",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Heartseeker",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Dragon's Edge",
                 "type": "Enhancement",
                 "value": "3"
@@ -78643,25 +76816,10 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:0538b455e88680e058bedcab66a2f70b042f90daeeb6409c29f21573ae04a3a4",
-        "affix_carrier_source": "partial:category:0:0:bba9b71088db5c5905b8fce136720f4982df600ca2231758561d5f46955c8532"
+        "affix_carrier_source": "partial:category:item:passive:2ebbab66239d8264ffa2a2ed50cb5e7b7dd173ac38e05b85606ecfb61f5395a6"
     },
     {
         "affixes": [
-            {
-                "name": "Impactful",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Bludgeoning",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Reverberating",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Memory of Chains Broken",
                 "type": "Bool",
@@ -78674,7 +76832,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:a379ae338153f068a167ab2b5c0e597f660fce1d6bc5fda666f53fc77b76e1b0",
-        "affix_carrier_source": "partial:category:0:0:722d5c4f288e61ab17c83b854a6ebc3c47907aa1ffca0618388b0d1f36d2f299"
+        "affix_carrier_source": "partial:category:item:passive:8bb9076d7ab5dc90962f684c6738fc033d5a98cc57376872304043cf4d178b00"
     },
     {
         "affixes": [],
@@ -78709,11 +76867,6 @@
     {
         "affixes": [
             {
-                "name": "Blurry",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Negative Energy Absorption",
                 "type": "Enhancement",
                 "value": "27"
@@ -78730,15 +76883,10 @@
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:35073271d070b9d7c1e351f4502f912460311bedbee2f29e890492b0df2c196b",
         "pack_source": "wiki_access:25b048167325cdae130aa694c2297d9d27e020353339fdf57e6bc7d3968afd6e",
-        "affix_carrier_source": "partial:category:0:0:844e8222a3dd9701eb464c8ca7f0a6ee6abfb65a55fdfc158c9b2892c7c0f445"
+        "affix_carrier_source": "partial:category:0:0:90aa61fd23bdbbc717d0e3507adcbeeb584b3c4a6551d2e74ffa6c9e726e1210"
     },
     {
         "affixes": [
-            {
-                "name": "Blurry",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Negative Energy Absorption",
                 "type": "Enhancement",
@@ -78756,7 +76904,7 @@
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:ac959a815ceca947870321a103623f2ac99c093c810c5f886f1d8825301481ed",
         "pack_source": "wiki_access:17ba4abe7683f34f30740b9d8e5a258ab21087b17d252d71f1a309f996b016bd",
-        "affix_carrier_source": "partial:category:0:0:bdd56515893f91a02d9981fa0ebc58be2dbc73da29460e3b88f0bf2a388a583c"
+        "affix_carrier_source": "partial:category:0:0:f7ced59dc7e7859e549540901bcf80a4253e781a07564867368f1d13c85b4c97"
     },
     {
         "affixes": [],
@@ -78802,11 +76950,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
                 "name": "Accuracy",
                 "type": "Competence",
                 "value": "2"
@@ -78816,7 +76959,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:31abdb1dca1d1560ad47417e01d5d0cc2204fa72cf5025c063f8385bb41be5c1"
     },
     {
         "affixes": [
@@ -78824,18 +76968,14 @@
                 "name": "Scare clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+2"
             }
         ],
         "name": "Scales of the Ancestors",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:ed3e539710844dba5abbac89a9f9f403096493146284c7e3a20fc6ee7a107d9d"
+        "url_source": "wiki_socket_path:ed3e539710844dba5abbac89a9f9f403096493146284c7e3a20fc6ee7a107d9d",
+        "affix_carrier_source": "partial:item:activated:651bfbea6420e3748b539055d9e7cd14c13d06af63197c1cd7c91d4ab8ebe331"
     },
     {
         "affixes": [],
@@ -80116,21 +78256,6 @@
     {
         "affixes": [
             {
-                "name": "Shadowblade",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Impactful",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Force Blast",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Nightmares",
                 "type": "Bool",
                 "value": 1
@@ -80139,25 +78264,10 @@
         "name": "Shadowblade (level 10)",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:dd7dca44cdb1d08a169e089b9005106876cad66e862be8cea5080d2746a3a790",
-        "affix_carrier_source": "partial:category:0:0:57ea1f135cb4ef532021b1f20b76a7d21902ab5f35f5960058b25044b982111e"
+        "affix_carrier_source": "partial:category:item:passive:e0c569f59b93c3742ca7de6e80020f6455e27d789d2cb2cff6ec71bb9dc1326f"
     },
     {
         "affixes": [
-            {
-                "name": "Shadowblade",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Impactful",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Force Blast",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Greater Nightmares",
                 "type": "Bool",
@@ -80167,25 +78277,10 @@
         "name": "Shadowblade (level 15)",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:a4d166c94d6fac153d3d19de93d85d14393b503e87c0b8abb284e3f0b2677922",
-        "affix_carrier_source": "partial:category:0:0:50f94a7f2eaff09a5e5724146a944cc87a4e6d917398d9e8e07da1a2f06fc672"
+        "affix_carrier_source": "partial:category:item:passive:679aadabbb8510c6abe2426308839e5fc378a4c711fad18840269277a8675197"
     },
     {
         "affixes": [
-            {
-                "name": "Shadowblade",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Impactful",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Force Blast",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Improved Nightmares",
                 "type": "Bool",
@@ -80195,25 +78290,10 @@
         "name": "Shadowblade (level 20)",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:05ae4c95bb20e69c0c7155e3b97576675a5d5310a158432675e1794e15cc1a88",
-        "affix_carrier_source": "partial:category:0:0:9504107904fe73de5f282ee45408ddf64bfdcc5f1d506163638ca458bf6f6230"
+        "affix_carrier_source": "partial:category:item:passive:ff7c8860e629d66ad4f76fe1da09f5068e424ebb5afba3de3eb08694a53e8620"
     },
     {
         "affixes": [
-            {
-                "name": "Shadowblade",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Impactful",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Force Blast",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Superior Nightmares",
                 "type": "Bool",
@@ -80223,25 +78303,10 @@
         "name": "Shadowblade (level 25)",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:23bb1eff41dbc9f17256d9f96414437337a0cff89a64fb878e049a55657ad598",
-        "affix_carrier_source": "partial:category:0:0:fd0fe1b3b583e492115cc5b6e19605c6a063f087f7d79e3926a1ec0dc7550175"
+        "affix_carrier_source": "partial:category:item:passive:b17fdaac3a37b6f2516f4b3dd0e70dee4a00dd7b0a41b2d73605e8b9731a52b9"
     },
     {
         "affixes": [
-            {
-                "name": "Shadowblade",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Impactful",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Force Blast",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Sovereign Nightmares",
                 "type": "Bool",
@@ -80251,7 +78316,7 @@
         "name": "Shadowblade (level 30)",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:8063e96daec82de9df95bed8e2ebd1dccd6dc13b9d3a7671b0b31b53fb97359d",
-        "affix_carrier_source": "partial:category:0:0:416a47e23f80a79a9274d0f36188e19af3158e256a9d3c38c5b4049176ce1d06"
+        "affix_carrier_source": "partial:category:item:passive:3364626c707eafcb80a1bf1f7387abf2a04dc3de36262ab842b624145c43d69f"
     },
     {
         "affixes": [],
@@ -83196,11 +81261,6 @@
     {
         "affixes": [
             {
-                "name": "Spell Lore",
-                "type": "Equipment",
-                "value": "6"
-            },
-            {
                 "name": "Efficient Metamagic - Extend",
                 "type": "Enhancement",
                 "value": "1"
@@ -83216,7 +81276,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:1a1cf03741de39b4c5a4ccef92e81ca8c565949044f83562f9fd47828dc37b10",
-        "affix_carrier_source": "partial:category:item:passive:2d1e93471c097f6a63ca477dd6f1f93e0ecca825c852c8a1f05db04214e40e06"
+        "affix_carrier_source": "partial:category:item:passive:5720f5ecfa042f29e241f3e31dc707ee71ea46abcb9431f8b1d2d10f3ffbc2b1"
     },
     {
         "affixes": [
@@ -83582,16 +81642,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+6"
-            },
-            {
-                "name": "Nightshade Venom",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Poison Burst",
                 "type": "Bool",
                 "value": 1
@@ -83616,20 +81666,11 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:567febd104b7e8b93fbe4add1487a8132cedc3adf3a4e5f9a800b112ab8cee4e"
+        "url_source": "wiki_receipt_path:567febd104b7e8b93fbe4add1487a8132cedc3adf3a4e5f9a800b112ab8cee4e",
+        "affix_carrier_source": "partial:item:passive:aa481aff79eb11dd7d2cb1efd4eaa6a7ac00017c69f783b5e6085c33a9114353"
     },
     {
         "affixes": [
-            {
-                "name": "Phlebotomizing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Heartseeker",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Seeker",
                 "type": "Exceptional",
@@ -83651,7 +81692,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:3e0596bbad0302632f8b29301e37d79f43e9cbf18b16c291adbe9b7ced116e44"
+        "url_source": "wiki_socket_path:3e0596bbad0302632f8b29301e37d79f43e9cbf18b16c291adbe9b7ced116e44",
+        "affix_carrier_source": "partial:item:passive:f5a3e19e49932740a50d6d7510e9a157ac7f90beeab4bef85d5fd110ba11824f"
     },
     {
         "affixes": [],
@@ -84647,110 +82689,40 @@
         "affix_carrier_source": "numeric:2213e8334b7544d99ebe3ef7473445319bb0945efb884be36d7c0ea83e0d137e"
     },
     {
-        "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Shield",
-                "value": "5"
-            },
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+4"
-            },
-            {
-                "name": "Ghostbane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Ghostly",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Spectre Deflector (level 12)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:3081e60618251f14784c47fa7f805b1fad1d7b0ae3d4da3e6f3216698016fb75"
     },
     {
-        "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Shield",
-                "value": "7"
-            },
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
-                "name": "Ghostbane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Ghostly",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Spectre Deflector (level 16)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:1f6f81de866abd237721266509aea3bb3aec9da301d5b08fa705cff9dbd75d0a"
     },
     {
-        "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Shield",
-                "value": "3"
-            },
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+2"
-            },
-            {
-                "name": "Ghostbane",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Spectre Deflector (level 4)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:2ef4132f0f7c2c12587bdc216db765aa214a2f5f726004235cc874084af5e5da"
     },
     {
-        "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Shield",
-                "value": "4"
-            },
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+3"
-            },
-            {
-                "name": "Ghostbane",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Spectre Deflector (level 8)",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:9903bd262273d6fd13be140dd317b5a1630882055adadb621c791b53ca3f561f"
     },
     {
         "affixes": [],
@@ -85000,16 +82972,6 @@
     {
         "affixes": [
             {
-                "name": "Lesser Human Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Hemorrhaging",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Puncturing",
                 "type": "Bool",
                 "value": 1
@@ -85020,7 +82982,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:0300f4a276c872d8297aad99df624e4302ff6770f1e83768a1e65cdbbd81cd01"
+        "affix_carrier_source": "partial:category:item:passive:2e23f47ae9bec7ed5b59c8ff60977cd8ce40c1204499a10cb6f178012f847761"
     },
     {
         "affixes": [],
@@ -85052,11 +83014,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
                 "name": "Keen",
                 "type": "Bool",
                 "value": 1
@@ -85082,7 +83039,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:e78db3898d6b0acc6948f007a535f35d8168844f70bc987c54ec238a02efc49f"
     },
     {
         "affixes": [],
@@ -86351,16 +84309,6 @@
             {
                 "name": "Deception",
                 "value": "8"
-            },
-            {
-                "name": "Use Magic Device",
-                "type": "Competence",
-                "value": "5"
-            },
-            {
-                "name": "Diversion",
-                "type": "Enhancement",
-                "value": "20"
             }
         ],
         "name": "Strange Tidings",
@@ -86369,7 +84317,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:9ebfb94b1eb6bf649f4718ad0cd246a0b027765f8206d9935927b5ac93081df4",
-        "affix_carrier_source": "partial:item:passive:b8c57c37fee4dded4157567a5a2a353f3ac01b3017376149ea45e912463a7784"
+        "affix_carrier_source": "partial:item:passive:f39bf2d5fe84cd9300ef05f0a1ea70b1e361c81ee12dc27f3ffb7a02ea2767a9"
     },
     {
         "affixes": [],
@@ -86540,21 +84488,6 @@
     {
         "affixes": [
             {
-                "name": "Fiery",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Coruscating",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Aligned",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Smiting",
                 "type": "Bool",
                 "value": 1
@@ -86566,7 +84499,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:af6a62542dd645fd70f580c48980b6ece08cbb1eb6807038afeddac533445f49",
-        "affix_carrier_source": "partial:category:0:0:cc253717cc87d1068cbfb099fade15caa3d7ad384f95bbd4213f7e60d088793e"
+        "affix_carrier_source": "partial:category:item:passive:68f34101259ade6f508f766742586ee2ad30502f5dffd8466b58f8c8ca2bb1a9"
     },
     {
         "affixes": [
@@ -86606,16 +84539,6 @@
     {
         "affixes": [
             {
-                "name": "Negativity",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Keen",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Improved Deception",
                 "type": "Enhancement",
                 "value": "5"
@@ -86631,7 +84554,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:e0d06966ce0092fc16e77e64367217a7e85586230cb148d7cc106682123962b3"
+        "affix_carrier_source": "partial:category:item:passive:dcada330247f2acf2dc3a92c300703f656cb57aac6c50ef29efb3697c00f47fc"
     },
     {
         "affixes": [
@@ -86671,21 +84594,6 @@
     {
         "affixes": [
             {
-                "name": "Holy",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Keen",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Axiomatic",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Inevitable Balance",
                 "type": "Bool",
                 "value": 1
@@ -86696,7 +84604,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:cbe915163e16e6708c95eaa1beaac1374050d0f9a28b8912905a73505fb3c901",
-        "affix_carrier_source": "partial:category:0:0:19bda09cdf0d4416d5f40836fba8c7f96ac4874322e7cb1842d355f03a43ba94"
+        "affix_carrier_source": "partial:category:item:passive:d84096549fbffaf0e996b703343e2f08b565d86eadaabd665a8749c9ed01af63"
     },
     {
         "affixes": [],
@@ -87930,11 +85838,6 @@
                 "value": 1
             },
             {
-                "name": "Keen",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Aligned",
                 "type": "Bool",
                 "value": 1
@@ -87945,7 +85848,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:4c1ad8abcd33dc0dbaae567929cb127ce4b7e8267af1903bda4873947bd6a98c",
-        "affix_carrier_source": "partial:category:0:0:e703c8b159789171725ae256b737e48f66ef8c9b3b349bc25f156b7d10d84a0a"
+        "affix_carrier_source": "partial:category:item:passive:3dd894464a3c486491b3dc40380f7fdea830f3d4167b772437f663ce6cf4b489"
     },
     {
         "affixes": [],
@@ -89338,16 +87241,6 @@
     {
         "affixes": [
             {
-                "name": "Reverberating",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Screeching",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Dragon's Edge",
                 "type": "Enhancement",
                 "value": "3"
@@ -89358,7 +87251,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:240aacc9a415707c2d7185613b4e88c4e70adcd692986387189373b9526865be"
+        "affix_carrier_source": "partial:category:item:passive:511f571dfa325ce5a1199f133a3c6005541e9e0833049882de4ad2fe78e5eaac"
     },
     {
         "affixes": [],
@@ -89747,11 +87640,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
                 "name": "Mind Tear",
                 "type": "Bool",
                 "value": 1
@@ -89775,7 +87663,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:a00b0a6a95ad297443b3d33693a514a6fbeea1baa925cb6010a14cf712fa41f9"
+        "url_source": "wiki_receipt_path:a00b0a6a95ad297443b3d33693a514a6fbeea1baa925cb6010a14cf712fa41f9",
+        "affix_carrier_source": "partial:item:passive:ce19c412e8983ec6715d395820dc98e733d597b26fca8611ca59d6501675c49e"
     },
     {
         "affixes": [],
@@ -89968,26 +87857,6 @@
                 "name": "Brilliance of the Shattered Sun",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Ghostbane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Flaming Blast",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Good Blast",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Returning",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "The Immortal Sun Flask",
@@ -89995,7 +87864,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:1c37f1912ba5549b201971c0127806140a01458235b87961fd56ac1e4c7ea86c",
-        "affix_carrier_source": "partial:category:0:0:a63819c92ae42cf865d4c834d47325ab621d6c80aa74105dce5f4a38029435e6"
+        "affix_carrier_source": "partial:category:item:passive:2808fe01f8a26660e351e66a99003ca17d564a2d6ab7cc405d633ace9e497070"
     },
     {
         "affixes": [
@@ -90065,23 +87934,8 @@
     {
         "affixes": [
             {
-                "name": "Coruscating",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Blazing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Sunburst",
                 "value": "45"
-            },
-            {
-                "name": "Limb Chopper",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "The Iron Tabernacle",
@@ -90090,7 +87944,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:afd84bb5a09f08c8d577f66f7e05736928ed7bc14aa998d1b149fe214a39d1c4",
-        "affix_carrier_source": "partial:category:0:0:59b313e02a37a7aae5388d337f64d60eb520c489febb74a07b1f1eef3baedb13"
+        "affix_carrier_source": "partial:category:item:passive:7a3de28ad395ed6c50c5b3b27ff2e76b3fe3ad9048b4c9186c06da2b763ebf26"
     },
     {
         "affixes": [],
@@ -90105,11 +87959,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
             {
                 "name": "Keen",
                 "type": "Bool",
@@ -90134,7 +87983,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:0f72f811009d10d7719f3e74ffe96a34fb6cd7e161da0c8efa75aab47ecceaf0"
+        "url_source": "wiki_receipt_path:0f72f811009d10d7719f3e74ffe96a34fb6cd7e161da0c8efa75aab47ecceaf0",
+        "affix_carrier_source": "partial:item:passive:fd1bd0cbdc1ba1e593747fce3736758738a87ec7e9554b06d2ce36cd13d2f24a"
     },
     {
         "affixes": [],
@@ -90269,23 +88119,8 @@
     {
         "affixes": [
             {
-                "name": "Coruscating",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Blazing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Sunburst",
                 "value": "117"
-            },
-            {
-                "name": "Limb Chopper",
-                "type": "Bool",
-                "value": 1
             }
         ],
         "name": "The Legendary Iron Tabernacle",
@@ -90294,7 +88129,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:1fa23d8e460a1df9c7639030e7a0918e8015e46420471ccf5276ef3ffb7c4e2a",
-        "affix_carrier_source": "partial:category:0:0:648ea90517957f1b56eba109e8e5ebbf64b4d62d1235502d0032eca2b0a4dbd9"
+        "affix_carrier_source": "partial:category:item:passive:e03e1ac7d6c539fa4cd4072b52b0468e844a006b8fd0b15295487a52fe397ff4"
     },
     {
         "affixes": [],
@@ -90889,24 +88724,9 @@
     {
         "affixes": [
             {
-                "name": "Armor-Piercing",
-                "type": "Legendary",
-                "value": "6"
-            },
-            {
                 "name": "False Life (%)",
                 "type": "Legendary",
                 "value": "10"
-            },
-            {
-                "name": "Seeker",
-                "type": "Enhancement",
-                "value": "15"
-            },
-            {
-                "name": "Well Rounded",
-                "type": "Profane",
-                "value": "3"
             }
         ],
         "name": "The Prince of Demons",
@@ -90916,7 +88736,7 @@
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:2d0a7b5699ba931013678dff39ff0b6b478547e9515b8f2b589ff4cbb01b086a",
         "medium_prefix_source": "1695b2973d77c842f7b12048d1339d2ec51faa487db7e546f3b2f2b57c36abab",
-        "affix_carrier_source": "partial:category:0:0:3c0f2e5948884560f1d464e04dcf3ec153bc2611f7fde3d4668a7364158d73ae"
+        "affix_carrier_source": "partial:category:item:passive:8db58fd3f19d400251a70e6343af14b356d97493165d16e0e973983e828d34b5"
     },
     {
         "affixes": [],
@@ -91801,21 +89621,6 @@
     {
         "affixes": [
             {
-                "name": "Thornblade",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Acidic",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Poison Blast",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Critical Wounding",
                 "type": "Bool",
                 "value": 1
@@ -91824,25 +89629,10 @@
         "name": "Thorn Blade (level 10)",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:dbed43c4a7a14dd930ccfb558b9a022b492ea9cc51e5f9cb8818fc291d156378",
-        "affix_carrier_source": "partial:category:0:0:c0c6c08f7223be618e7fb913a39d2dae13288a60a50a9da359bf4083af5777cb"
+        "affix_carrier_source": "partial:category:item:passive:0bd5634082cc8fb32ced8fcd46b9316aaeca026e58b5c7d3bb46225e4bee0d4a"
     },
     {
         "affixes": [
-            {
-                "name": "Thornblade",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Acidic",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Poison Blast",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Critical Wounding",
                 "type": "Bool",
@@ -91857,25 +89647,10 @@
         "name": "Thorn Blade (level 15)",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:3c08da157cb5716c886da570cab7d3b7ec78a1bdfa849a22b97d2616458a9024",
-        "affix_carrier_source": "partial:category:0:0:27010c79a6d7615ba8a1b860a510e631024b7050880bb0dbcf440bb0e602ebf5"
+        "affix_carrier_source": "partial:category:item:passive:524b728deb802566d337f5bf5b63c41fc5517123224eb1fd3c13663b3938f776"
     },
     {
         "affixes": [
-            {
-                "name": "Thornblade",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Acidic",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Poison Blast",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Critical Wounding",
                 "type": "Bool",
@@ -91885,25 +89660,10 @@
         "name": "Thorn Blade (level 20)",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:c930339fbc3329a11f04a1e7d05f8cb27af4c9d688935228776b61392fbf1b9d",
-        "affix_carrier_source": "partial:category:0:0:0e8c44133ec297402995f0f9eb41941cedbe5f34d57b412d6054724738558311"
+        "affix_carrier_source": "partial:category:item:passive:ab251157f1cfb122672c3e12b3f9b56dc1a08eae93a96cfd8d15602f3344dd04"
     },
     {
         "affixes": [
-            {
-                "name": "Thornblade",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Acidic",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Poison Blast",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Critical Wounding",
                 "type": "Bool",
@@ -91918,25 +89678,10 @@
         "name": "Thorn Blade (level 25)",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:9115a5ac4191406e07be03cb2827d0c7c6302619f9d5e073ba1eda60d3b8c745",
-        "affix_carrier_source": "partial:category:0:0:fd7d8e670a36798a107adc899e2f5365ce4a802a1fafd962ad7be93b369d8965"
+        "affix_carrier_source": "partial:category:item:passive:1696b8fba11907564065ddb08988eded879144dba4219fda4125f62b681ffc05"
     },
     {
         "affixes": [
-            {
-                "name": "Thornblade",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Acidic",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Poison Blast",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Critical Wounding",
                 "type": "Bool",
@@ -91951,7 +89696,7 @@
         "name": "Thorn Blade (level 30)",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:0ad40dc65e068c6a0da65a0be52e4ee1f252a62e580408cb6b510718de94d7c2",
-        "affix_carrier_source": "partial:category:0:0:fa17f60e757a7ee03ae3153409fdc38a2331570d2919ec89929fe8a9a8b53d06"
+        "affix_carrier_source": "partial:category:item:passive:88438c2d35871c7e4d225e136d8839816752617703419d11053b7d09e80b611c"
     },
     {
         "affixes": [],
@@ -92905,18 +90650,14 @@
                 "name": "Titan Shield clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+5"
             }
         ],
         "name": "Titanic Docent",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:5510274717173630609f014a0fa99740c204073182a740299ab5fa11a25bbc7e"
+        "url_source": "wiki_receipt_path:5510274717173630609f014a0fa99740c204073182a740299ab5fa11a25bbc7e",
+        "affix_carrier_source": "partial:item:activated:78e00fc780ee5a7581f2b7493ff738b4e0e7418c28c6cd21273c447a224819bc"
     },
     {
         "affixes": [
@@ -94243,11 +91984,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
                 "name": "Greater Electric Storm",
                 "type": "Bool",
                 "value": 1
@@ -94266,7 +92002,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:918160c96d373ff60a87546ab8fb60314c0e8fbce0d8b603b5e42085e06b910e"
     },
     {
         "affixes": [],
@@ -94358,16 +92095,6 @@
     {
         "affixes": [
             {
-                "name": "Humanoid Bane",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Bodyfeeder",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Vampirism",
                 "type": "Bool",
                 "value": 1
@@ -94378,7 +92105,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:9506a9cdf8661f85bb8c7c52c7baec5d7bb0b33cd30748a03552e3b793309855"
+        "affix_carrier_source": "partial:category:item:passive:0d04f79708e02a847b9a6471b9afa13d8b702ad70bec8cbbf742ea62d2cb321a"
     },
     {
         "affixes": [],
@@ -94401,21 +92128,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
-                "name": "Sonic Blast",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Reverberating",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Vampirism",
                 "type": "Bool",
                 "value": 1
@@ -94425,7 +92137,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:6e2eb82c42801fe9d99ced8242b443edbee46f4127f698adaf4842429de20bb4"
+        "url_source": "wiki_socket_path:6e2eb82c42801fe9d99ced8242b443edbee46f4127f698adaf4842429de20bb4",
+        "affix_carrier_source": "partial:item:passive:3c939ebff36a81b4fc59c11b67586cb2805173f8bf7629075d7902c78e102cf7"
     },
     {
         "affixes": [],
@@ -94908,11 +92621,6 @@
     {
         "affixes": [
             {
-                "name": "Identity Crisis",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Nightmares",
                 "type": "Bool",
                 "value": 1
@@ -94929,7 +92637,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:e25978f727bf39aedb4f42b8aa754b67327980cc68dcbfe4391c0828e78e76ac"
+        "affix_carrier_source": "partial:category:item:passive:5c5b584047d57874d40637023167eb46e544e3e70f881658258cb837a312d3e3"
     },
     {
         "affixes": [
@@ -95630,16 +93338,6 @@
     {
         "affixes": [
             {
-                "name": "Blurry",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Ethereal",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "False Life",
                 "type": "Enhancement",
                 "value": "20"
@@ -95655,20 +93353,10 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:541561be4d794f92a8690e289606632dc42cca6856b65a96ef490e94f93b1ed9"
+        "affix_carrier_source": "partial:category:item:passive:0c54fbc908fb5e8fb3aa8916f5734142c49bac50b8aa2ba8d05dd131394fd0c4"
     },
     {
         "affixes": [
-            {
-                "name": "Blurry",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Ethereal",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "False Life",
                 "type": "Enhancement",
@@ -95685,20 +93373,10 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:a8f5044177dca1f6711dd37516936c684fe90414ff7b608bdd2df3ab701124eb"
+        "affix_carrier_source": "partial:category:item:passive:66b39f9ac41604cf38bf546e9ca1eb89c2c075a1e3b294f50b0f49b223b174f4"
     },
     {
         "affixes": [
-            {
-                "name": "Blurry",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Ethereal",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "False Life",
                 "type": "Enhancement",
@@ -95715,20 +93393,10 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:66ef1dd6ebad9687272e38f1c22871b7143f78f5d622d7acb0d695fca11273a2"
+        "affix_carrier_source": "partial:category:item:passive:4f1fe2ebd2a1c2a03862f2ef5dc525210bb81dba278b8a558acf88e1122b9437"
     },
     {
         "affixes": [
-            {
-                "name": "Blurry",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Ghostly",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "False Life",
                 "type": "Enhancement",
@@ -95745,20 +93413,10 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:91b873ebde05a593665235f5afa4aee65bd667998ddd6c57a8ab6913e3fe747f"
+        "affix_carrier_source": "partial:category:item:passive:234ce2c21f874d00414e6ca4a14124df19c6a2d93a8718035ce74b233745fbe2"
     },
     {
         "affixes": [
-            {
-                "name": "Blurry",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Ghostly",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "False Life",
                 "type": "Enhancement",
@@ -95775,20 +93433,10 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:8e9da9bc10169089fd7ddc6276b0c41718efbe2c7093f57c59d50ed17f5d6bd0"
+        "affix_carrier_source": "partial:category:item:passive:dc45a22f0418f665271f66e2c9091c4188e58ead2009c4803c319dee91f4cb26"
     },
     {
         "affixes": [
-            {
-                "name": "Blurry",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Ghostly",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "False Life",
                 "type": "Enhancement",
@@ -95805,7 +93453,7 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "partial:category:0:0:9b974307e183374a3ad70b77870bbd575c31149ac451ab0f68a8055e1e64a86b"
+        "affix_carrier_source": "partial:category:item:passive:217eaafd9b9e1ca35fb92f89a33ddc0cbbd618c4aff0b3660a8f6c0d726edc1d"
     },
     {
         "affixes": [
@@ -96126,16 +93774,6 @@
     {
         "affixes": [
             {
-                "name": "Shrieking",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Cacophony",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Weapon Focus: Falchion",
                 "type": "Bool",
                 "value": 1
@@ -96147,20 +93785,10 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:2e97fb2b9d900bd08627b570b56ad3e398ac1544c4c69f9e2671346a499b27ea",
-        "affix_carrier_source": "partial:category:0:0:90fd136d61330691963c83e2c884695b5e6f88be9ba93e19f818fa8c219efbb4"
+        "affix_carrier_source": "partial:category:item:passive:e8d0a39525a1e8239eab187393d67b4f99cb04998b60b13e74bc3ed13f7c87b6"
     },
     {
         "affixes": [
-            {
-                "name": "Shrieking",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Cacophony",
-                "type": "Bool",
-                "value": 1
-            },
             {
                 "name": "Weapon Focus: Falchion",
                 "type": "Bool",
@@ -96173,7 +93801,7 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:1f008996ed72064a93fece20846844bd0d9390fbd0573e895a0d366489b157ee",
-        "affix_carrier_source": "partial:category:0:0:3d00e5345301ecc54ccc829e513aa136d454f05bc040cd3a36679253e13c3638"
+        "affix_carrier_source": "partial:category:item:passive:cc3ea98546e9b6f32fa0ea6e654c6a6b7977b7baecce635f6834fcd568a6dd94"
     },
     {
         "affixes": [
@@ -96214,21 +93842,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
-                "name": "Chilling",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Freezing",
-                "type": "Bool",
-                "value": 1
-            },
-            {
                 "name": "Dragon's Edge",
                 "type": "Enhancement",
                 "value": "3"
@@ -96238,7 +93851,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:ecf33dda2b6fd22fac4653d92f94b2620a3e5ea1c31aa965b91afc5037b0a271"
+        "url_source": "wiki_socket_path:ecf33dda2b6fd22fac4653d92f94b2620a3e5ea1c31aa965b91afc5037b0a271",
+        "affix_carrier_source": "partial:item:passive:283c91debc3f7765c9c2c880c8e1c250275c0550c1f3c1cacf3b7373e2d7b935"
     },
     {
         "affixes": [],

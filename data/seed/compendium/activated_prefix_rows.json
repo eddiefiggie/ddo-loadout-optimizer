@@ -1712,6 +1712,11 @@
       ],
       "coordinates": [
         [
+          1,
+          0,
+          1
+        ],
+        [
           2,
           1,
           2
@@ -2217,6 +2222,11 @@
       ],
       "coordinates": [
         [
+          1,
+          0,
+          1
+        ],
+        [
           2,
           1,
           2
@@ -2251,6 +2261,11 @@
         "Reflex Save +12"
       ],
       "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
         [
           2,
           1,
@@ -3141,6 +3156,11 @@
       "activation": "Gorgon Breath — 3 Charges",
       "coordinates": [
         [
+          1,
+          0,
+          1
+        ],
+        [
           2,
           1,
           2
@@ -3168,6 +3188,11 @@
       ],
       "activation": "Gorgon Breath — 3 Charges",
       "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
         [
           2,
           1,
@@ -3251,6 +3276,48 @@
         "Hide +10"
       ],
       "activation": "Regrowth — 1 Charges",
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ]
+      ]
+    },
+    "Scales of the Ancestors": {
+      "name": "Scales of the Ancestors",
+      "url": "/page/Item:Scales_of_the_Ancestors",
+      "ml": 2,
+      "slot": "Armor",
+      "type": "Medium armor",
+      "item_revision": 708477,
+      "source_kind": "individual item",
+      "lines": [
+        "Scare — 3 Charges",
+        "+2 Enhancement Bonus"
+      ],
+      "activation": "Scare — 3 Charges",
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ]
+      ]
+    },
+    "Titanic Docent": {
+      "name": "Titanic Docent",
+      "url": "/page/Item:Titanic_Docent",
+      "ml": 10,
+      "slot": "Armor",
+      "type": "Docents",
+      "item_revision": 635554,
+      "source_kind": "individual item",
+      "lines": [
+        "Titan Shield — 1 Charges",
+        "+5 Enhancement Bonus"
+      ],
+      "activation": "Titan Shield — 1 Charges",
       "coordinates": [
         [
           1,
