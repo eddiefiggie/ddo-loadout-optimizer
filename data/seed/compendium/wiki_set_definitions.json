@@ -1459,5 +1459,12 @@
     "piece_bonuses": {
       "3 Pieces": "+1 Artifact bonus to Critical Multiplier on a 19-20; +3 Artifact bonus to Rune Arm DCs; +30 Artifact bonus to Repair Amplification"
     }
+  },
+  "Archivist": {
+    "source": "DDO Wiki: Named item sets, revision 739434; Power, revision 608588",
+    "wiki_url": "https://ddowiki.com/index.php?title=Named_item_sets&oldid=739434",
+    "piece_bonuses": {
+      "2 Pieces": "+20 bonus to Power"
+    }
   }
 }

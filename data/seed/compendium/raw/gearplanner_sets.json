@@ -50,18 +50,6 @@
             "threshold": 2
         }
     ],
-    "Archivist": [
-        {
-            "affixes": [
-                {
-                    "name": "Power",
-                    "type": "Enhancement",
-                    "value": "20"
-                }
-            ],
-            "threshold": 2
-        }
-    ],
     "Archmage": [
         {
             "affixes": [

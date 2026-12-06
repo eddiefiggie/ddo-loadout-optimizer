@@ -18598,17 +18598,12 @@
         "affix_carrier_source": "numeric:24d90b5f30bad68f90dbc2ed191f11787d171f995051b93fa76c972234c335a8"
     },
     {
-        "affixes": [
-            {
-                "name": "Power",
-                "type": "Enhancement",
-                "value": "1"
-            }
-        ],
+        "affixes": [],
         "name": "Discarded Ring",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:b326db10f7c9b1e4f0985680c301d2a45083e0584b5e4ee031e59d2d2a044c4c"
+        "url_source": "wiki_receipt_path:b326db10f7c9b1e4f0985680c301d2a45083e0584b5e4ee031e59d2d2a044c4c",
+        "affix_carrier_source": "printed:1589e190f84e9521a854eb6f49569b5f9f28ab6555ffd33c46e5c4a077e51019"
     },
     {
         "affixes": [],
@@ -80555,134 +80550,84 @@
         "affix_carrier_source": "numeric:23052336f17b28a695f182e12923b0c95c2a7a46d633e1ee5022dc77f720dd39"
     },
     {
-        "affixes": [
-            {
-                "name": "Power",
-                "type": "Enhancement",
-                "value": "1"
-            }
-        ],
+        "affixes": [],
         "name": "Pearl of Power I",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:a6b3fac796d3eaf5111da158aafc373d9f65d89d048c99f1005f716a5ae874f6"
+        "url_source": "wiki_receipt_path:a6b3fac796d3eaf5111da158aafc373d9f65d89d048c99f1005f716a5ae874f6",
+        "affix_carrier_source": "printed:baf0fadfecbb6a43b8278e1c9a2c5d0b89edd3c343d7a9e8709288b0cff096af"
     },
     {
-        "affixes": [
-            {
-                "name": "Power",
-                "type": "Enhancement",
-                "value": "2"
-            }
-        ],
+        "affixes": [],
         "name": "Pearl of Power II",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:64773a6e8f280bba19d49daea0d3a99dae14e2c029267ea3357c26643f14c0a9"
+        "url_source": "wiki_receipt_path:64773a6e8f280bba19d49daea0d3a99dae14e2c029267ea3357c26643f14c0a9",
+        "affix_carrier_source": "printed:40bf8234aa2d1c6d71cb36f44cb5796d950e08d136126e8a90176974e5195fbb"
     },
     {
-        "affixes": [
-            {
-                "name": "Power",
-                "type": "Enhancement",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "name": "Pearl of Power III",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:2c45c16a0890af5981cf5444597584efe96abe317376f04143f09d443f9c4456"
+        "url_source": "wiki_receipt_path:2c45c16a0890af5981cf5444597584efe96abe317376f04143f09d443f9c4456",
+        "affix_carrier_source": "printed:3d4801c77dc95b7b99c61ece6323fda411f56fa9c5a6037f63c9ae9abb6ad4b8"
     },
     {
-        "affixes": [
-            {
-                "name": "Power",
-                "type": "Enhancement",
-                "value": "4"
-            }
-        ],
+        "affixes": [],
         "name": "Pearl of Power IV",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:4022be15a72d9aecce79ef9fee3115169ebbccf4dcfaed272d5ee9203268f5ef"
+        "url_source": "wiki_receipt_path:4022be15a72d9aecce79ef9fee3115169ebbccf4dcfaed272d5ee9203268f5ef",
+        "affix_carrier_source": "printed:f48f3c3f6b57d04c65f39991bb794f4adf86ba622000acb89708767aa2356f99"
     },
     {
-        "affixes": [
-            {
-                "name": "Power",
-                "type": "Enhancement",
-                "value": "9"
-            }
-        ],
+        "affixes": [],
         "name": "Pearl of Power IX",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:05c227cdabdc32a423ab36683f2982535a237ae6d61c85fca4c7f76ee4c6af6d"
+        "url_source": "wiki_receipt_path:05c227cdabdc32a423ab36683f2982535a237ae6d61c85fca4c7f76ee4c6af6d",
+        "affix_carrier_source": "printed:8d1018beb3590ea552fa0406631b499a9b25f79235e20d9827838cf245faaa52"
     },
     {
-        "affixes": [
-            {
-                "name": "Power",
-                "type": "Enhancement",
-                "value": "5"
-            }
-        ],
+        "affixes": [],
         "name": "Pearl of Power V",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:3be9267d1ec7994dce04e912440e9654f8aa0768beddd64b37573a450a11e1fd"
+        "url_source": "wiki_receipt_path:3be9267d1ec7994dce04e912440e9654f8aa0768beddd64b37573a450a11e1fd",
+        "affix_carrier_source": "printed:397deb3c8e182549efb288d8701da3d05a216683a13d20935e92de6da8029060"
     },
     {
-        "affixes": [
-            {
-                "name": "Power",
-                "type": "Enhancement",
-                "value": "6"
-            }
-        ],
+        "affixes": [],
         "name": "Pearl of Power VI",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:73ea323d0a847e167d8ea7692807d5b3ecd72bfb801d07c77c4e20c8b98023c1"
+        "url_source": "wiki_receipt_path:73ea323d0a847e167d8ea7692807d5b3ecd72bfb801d07c77c4e20c8b98023c1",
+        "affix_carrier_source": "printed:9110d62e1598a2f00b93289440d513a2059510dd34110aebced0516c041a24fb"
     },
     {
-        "affixes": [
-            {
-                "name": "Power",
-                "type": "Enhancement",
-                "value": "7"
-            }
-        ],
+        "affixes": [],
         "name": "Pearl of Power VII",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:23ac6a03eda29ce0911922527a34ccb865471f59cbf59c74ac16152f742d1936"
+        "url_source": "wiki_receipt_path:23ac6a03eda29ce0911922527a34ccb865471f59cbf59c74ac16152f742d1936",
+        "affix_carrier_source": "printed:8f5fd92eda70211ed06233d72d8d5d4d061128c911fd81e6b1744e5a87c5a4c8"
     },
     {
-        "affixes": [
-            {
-                "name": "Power",
-                "type": "Enhancement",
-                "value": "8"
-            }
-        ],
+        "affixes": [],
         "name": "Pearl of Power VIII",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:ba63dfdd9f0ea640638e4d91495e0a1dcfe635190a8994a489ef9da52970ef7e"
+        "url_source": "wiki_receipt_path:ba63dfdd9f0ea640638e4d91495e0a1dcfe635190a8994a489ef9da52970ef7e",
+        "affix_carrier_source": "printed:dfa241151213d2631cbca12abd33a22ae3c1cac19d6b548db837f6bb7fd4c2c3"
     },
     {
-        "affixes": [
-            {
-                "name": "Power",
-                "type": "Enhancement",
-                "value": "10"
-            }
-        ],
+        "affixes": [],
         "name": "Pearl of Power X",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:44a82a85140b012be6c44f7e210fe588ee97e76579094de2434c02ca5bee3dc7"
+        "url_source": "wiki_receipt_path:44a82a85140b012be6c44f7e210fe588ee97e76579094de2434c02ca5bee3dc7",
+        "affix_carrier_source": "printed:ad6890516aa6c8bca844e9236c1c71135ae8c19a687b0831d7c05110b45f35f4"
     },
     {
         "affixes": [],
@@ -106186,17 +106131,12 @@
         "url_source": "wiki_receipt_path:39bb4a08ce25bb618dc1c472b614913a89949cc42c2fb379705a22396f5e5b94"
     },
     {
-        "affixes": [
-            {
-                "name": "Power",
-                "type": "Enhancement",
-                "value": "3"
-            }
-        ],
+        "affixes": [],
         "name": "Vibrant Purple Ioun Stone",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "printed:57cb598c1d9152ed8b89652f314e22a89c37141295f1a76f2470310c5e79d688"
     },
     {
         "affixes": [],

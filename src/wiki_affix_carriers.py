@@ -38,7 +38,14 @@ def printed_carrier(name, receipt):
         raise ValueError(f"{name}: missing printed effect or changed item revision")
     values = [list(grant) for grant in receipt["affixes"]]
     effect = row["printed_effect"]
-    if effect == "Rough Hide":
+    if effect == "Power":
+        # Power rev608588 grants 10 maximum SP per rank. Item carriers
+        # serialize that rank; set definitions serialize its point value.
+        ranks = ("I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X")
+        if values or row["printed_value"] not in ranks:
+            raise ValueError(f"{name}: unexpected Power carrier or rank")
+        values = [["Power", "Enhancement", ranks.index(row["printed_value"]) + 1]]
+    elif effect == "Rough Hide":
         if len(values) != 4 or values[-1][:2] != ["Fortification", "Insight"]:
             raise ValueError(f"{name}: unexpected Rough Hide carrier")
         values.insert(3, ["Armor Class", "Primal Natural", int(row["printed_value"])])

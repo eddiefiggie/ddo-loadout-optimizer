@@ -1469,17 +1469,18 @@ def test_pack_export_spelling_requires_matching_quest_pack():
         raise AssertionError("accepted conflicting pack source")
 
 
-def test_printed_lore_and_rough_hide_carriers_reject_source_drift():
+def test_printed_lore_rough_hide_and_power_carriers_reject_source_drift():
     from unittest.mock import patch
     from src import wiki_affix_carriers as carriers
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     hosts = [r for r in raw if r.get("affix_carrier_source", "").startswith("printed:")]
-    assert len(hosts) == 21
-    assert sum(len(r["affixes"]) for r in HM.resolve_structure(hosts)) == 117
+    assert len(hosts) == 33
+    assert sum(len(r["affixes"]) for r in HM.resolve_structure(hosts)) == 129
     for host in hosts:
         name = host["name"]
         receipt = carriers._records(carriers.SHARD, carriers.SHARD.stat().st_mtime_ns)[name]
-        for altered in (dict(receipt, revid=0), dict(receipt, affixes=receipt["affixes"][::-1]),
+        changed = receipt["affixes"][::-1] or [["Power", "Enhancement", 1]]
+        for altered in (dict(receipt, revid=0), dict(receipt, affixes=changed),
                         dict(receipt, unread=True)):
             with patch.object(carriers, "_records", return_value={name: altered}):
                 try:
