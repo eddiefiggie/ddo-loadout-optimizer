@@ -216,3 +216,17 @@ def test_wiki_flag_only_sets_keep_every_effect_as_a_non_scoring_threshold():
         assert [(flag["threshold"], flag["affix"]) for flag in catalog[name]["flagged"]] == [
             (effect["pieces"], {"name": effect["text"], "type": "Bool", "value": 1}) for effect in effects]
         assert name not in SC.load_raw()
+
+
+def test_korthos_receipts_preserve_corrected_two_piece_channels():
+    cat = _catalog()
+    for name, expected, revisions in (
+        ("Arcane Mind", "+24 Equipment bonus to Potency", ("628287", "628288")),
+        ("Devoted Heart", "+36 Equipment bonus to Devotion", ("629456", "629457")),
+    ):
+        entry = cat[name]["set_bonus"]
+        assert entry["piece_bonuses"] == {"2 Pieces": expected}
+        assert "Universal Spell Power" not in str(entry["piece_bonuses"])
+        assert "required_items" not in entry
+        assert entry["wiki_url"].endswith("oldid=739434")
+        assert all(rev in entry["source"] for rev in revisions)

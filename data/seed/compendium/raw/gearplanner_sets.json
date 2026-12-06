@@ -38,18 +38,6 @@
             "threshold": 2
         }
     ],
-    "Arcane Mind": [
-        {
-            "affixes": [
-                {
-                    "name": "Potency",
-                    "type": "Equipment",
-                    "value": "24"
-                }
-            ],
-            "threshold": 2
-        }
-    ],
     "Archmage": [
         {
             "affixes": [
@@ -248,18 +236,6 @@
                     "name": "If have Defender of Siberys III Enhancement: +2 AC (stacking)",
                     "type": "Bool",
                     "value": 1
-                }
-            ],
-            "threshold": 2
-        }
-    ],
-    "Devoted Heart": [
-        {
-            "affixes": [
-                {
-                    "name": "Positive Spell Power",
-                    "type": "Equipment",
-                    "value": "36"
                 }
             ],
             "threshold": 2
