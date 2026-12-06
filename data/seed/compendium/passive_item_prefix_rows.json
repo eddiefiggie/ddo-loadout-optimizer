@@ -903,6 +903,336 @@
           0
         ]
       ]
+    },
+    "Epic Headman's Hood": {
+      "name": "Epic Headman's Hood",
+      "url": "/page/Item:Epic_Headman%27s_Hood",
+      "ml": 25,
+      "slot": "Helm",
+      "type": "Head items",
+      "item_revision": 630153,
+      "lines": [
+        "Blood Rage",
+        "Intimidate +19",
+        "Incite +107"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "Helm of the Artblade": {
+      "name": "Helm of the Artblade",
+      "url": "/page/Item:Helm_of_the_Artblade",
+      "ml": 13,
+      "slot": "Helm",
+      "type": "Head items",
+      "item_revision": 685230,
+      "lines": [
+        "Power of Creeping Dust +87",
+        "Magical Sheltering +17",
+        "Insightful Physical Sheltering +8"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "Legendary Helm of the Artblade": {
+      "name": "Legendary Helm of the Artblade",
+      "url": "/page/Item:Legendary_Helm_of_the_Artblade",
+      "ml": 33,
+      "slot": "Helm",
+      "type": "Head items",
+      "item_revision": 685368,
+      "lines": [
+        "Power of Creeping Dust +156",
+        "Magical Sheltering +37",
+        "Insightful Physical Sheltering +18"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "Plume of Adherence": {
+      "name": "Plume of Adherence",
+      "url": "/page/Item:Plume_of_Adherence",
+      "ml": 15,
+      "slot": "Helm",
+      "type": "Head items",
+      "item_revision": 633996,
+      "lines": [
+        "Efficient Metamagic - Maximize I",
+        "Magnetism +78",
+        "Combustion +78"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "Wallwatch Circlet": {
+      "name": "Wallwatch Circlet",
+      "url": "/page/Item:Wallwatch_Circlet",
+      "ml": 15,
+      "slot": "Helm",
+      "type": "Head items",
+      "item_revision": 635751,
+      "lines": [
+        "Tendon Slice +6",
+        "Accuracy +12",
+        "Reflex Save +7"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "Legendary Wallwatch Circlet": {
+      "name": "Legendary Wallwatch Circlet",
+      "url": "/page/Item:Legendary_Wallwatch_Circlet",
+      "ml": 29,
+      "slot": "Helm",
+      "type": "Head items",
+      "item_revision": 633161,
+      "lines": [
+        "Tendon Slice +10",
+        "Accuracy +20",
+        "Reflex Save +11"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "Purple Chiton Pouch": {
+      "name": "Purple Chiton Pouch",
+      "url": "/page/Item:Purple_Chiton_Pouch",
+      "ml": 11,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "item_revision": 707336,
+      "lines": [
+        "Power in Pact +1",
+        "Insightful Magical Sheltering +7",
+        "Profane Lifeforce +20"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "Legendary Purple Chiton Pouch": {
+      "name": "Legendary Purple Chiton Pouch",
+      "url": "/page/Item:Legendary_Purple_Chiton_Pouch",
+      "ml": 35,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "item_revision": 707321,
+      "lines": [
+        "Power in Pact +3",
+        "Insightful Magical Sheltering +19",
+        "Profane Lifeforce +52"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "Shard of Xoriat": {
+      "name": "Shard of Xoriat",
+      "url": "/page/Item:Shard_of_Xoriat",
+      "ml": 15,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "item_revision": 634625,
+      "lines": [
+        "Exceptional Charisma +1",
+        "Summon Xoriat Horror — 3 Charges",
+        "Enchantment Focus +2"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "Demogorgon's Reign": {
+      "name": "Demogorgon's Reign",
+      "url": "/page/Item:Demogorgon%27s_Reign",
+      "ml": 35,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "item_revision": 703543,
+      "lines": [
+        "Insightful Fortification +87%",
+        "Insightful Spell Lore V",
+        "Curse Absorption - 10 Charges (Recharged/Day: 10)",
+        "Quality Potency +30"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          1,
+          2
+        ]
+      ]
+    },
+    "Legendary Fragment of a Flayed Mind": {
+      "name": "Legendary Fragment of a Flayed Mind",
+      "url": "/page/Item:Legendary_Fragment_of_a_Flayed_Mind",
+      "ml": 32,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "item_revision": 632301,
+      "lines": [
+        "Quality Wisdom +3",
+        "Superior Reinforced Fists",
+        "Enhanced Ki +4",
+        "Concentration +21"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          1,
+          2
+        ]
+      ]
+    },
+    "Legendary Corroded Iron Figurine": {
+      "name": "Legendary Corroded Iron Figurine",
+      "url": "/page/Item:Legendary_Corroded_Iron_Figurine",
+      "ml": 29,
+      "slot": "Trinket",
+      "type": "Trinket items",
+      "item_revision": 691883,
+      "lines": [
+        "Stunning +15",
+        "Insightful Stunning +6",
+        "Insightful Sheltering +17",
+        "Protection +10"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          2
+        ]
+      ]
+    },
+    "Seraphim": {
+      "name": "Seraphim",
+      "url": "/page/Item:Seraphim",
+      "ml": 11,
+      "slot": "Helm",
+      "type": "Head items",
+      "item_revision": 693998,
+      "lines": [
+        "Sacred",
+        "Hallowed +2",
+        "Abjuration Focus +1",
+        "Devotion +66"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          2
+        ]
+      ],
+      "effect_revision": 682735
     }
   }
 }

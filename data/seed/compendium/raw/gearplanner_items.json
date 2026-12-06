@@ -16180,19 +16180,9 @@
     {
         "affixes": [
             {
-                "name": "Fortification",
-                "type": "Insight",
-                "value": "87"
-            },
-            {
                 "name": "Curse Absorption clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Potency",
-                "type": "Quality",
-                "value": "30"
             }
         ],
         "artifact_source": "wiki",
@@ -16201,7 +16191,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:6e8f5438d727d40babca595eb0868dc461a6f8d3b3f62c6f0461d71d34bf6db1"
     },
     {
         "affixes": [],
@@ -25461,16 +25452,6 @@
                 "name": "Blood Rage",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Intimidate",
-                "type": "Competence",
-                "value": "19"
-            },
-            {
-                "name": "Incite",
-                "type": "Enhancement",
-                "value": "107"
             }
         ],
         "name": "Epic Headman's Hood",
@@ -25478,7 +25459,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:ff0fe049d72281305142ca32b877a425283876d0be837897718295b06724af67"
     },
     {
         "affixes": [],
@@ -39146,16 +39128,6 @@
                 "value": "87"
             },
             {
-                "name": "Magical Sheltering",
-                "type": "Enhancement",
-                "value": "17"
-            },
-            {
-                "name": "Physical Sheltering",
-                "type": "Insight",
-                "value": "8"
-            },
-            {
                 "name": "Efficient Metamagic - Maximize",
                 "type": "Enhancement",
                 "value": "1"
@@ -39167,7 +39139,8 @@
         "rare": true,
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:35bc122f70498cad02de9a01e12db8e4b5c2e37401296132b520c2030c7a3598"
+        "url_source": "wiki_receipt_path:35bc122f70498cad02de9a01e12db8e4b5c2e37401296132b520c2030c7a3598",
+        "affix_carrier_source": "partial:item:passive:fa0cc921817959e069ada7350516bd33d99674e211b3f8beb5dfd523cbdb3128"
     },
     {
         "affixes": [],
@@ -47671,23 +47644,14 @@
                 "name": "Stunning",
                 "type": "Insight",
                 "value": "6"
-            },
-            {
-                "name": "Sheltering",
-                "type": "Insight",
-                "value": "17"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Deflection",
-                "value": "10"
             }
         ],
         "name": "Legendary Corroded Iron Figurine",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:ce7e4f34cf9c995a61c5f12862ed0ea162928af88d88a5ac271c32a7dfcf2435"
     },
     {
         "affixes": [],
@@ -52942,26 +52906,17 @@
     {
         "affixes": [
             {
-                "name": "Wisdom",
-                "type": "Quality",
-                "value": "3"
-            },
-            {
                 "name": "Ki",
                 "type": "Untyped",
                 "value": "4"
-            },
-            {
-                "name": "Concentration",
-                "type": "Competence",
-                "value": "21"
             }
         ],
         "name": "Legendary Fragment of a Flayed Mind",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:fc080d5ec0d3906ac07a023f521afbafbb72372dba61a5e58e49a5a3a241a312"
     },
     {
         "affixes": [],
@@ -55333,16 +55288,6 @@
                 "value": "156"
             },
             {
-                "name": "Magical Sheltering",
-                "type": "Enhancement",
-                "value": "37"
-            },
-            {
-                "name": "Physical Sheltering",
-                "type": "Insight",
-                "value": "18"
-            },
-            {
                 "name": "Efficient Metamagic - Maximize",
                 "type": "Enhancement",
                 "value": "2"
@@ -55354,7 +55299,8 @@
         "rare": true,
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:8c5c9ba43a1bf6dbeb3bf8ffa65b2f692cbf518387225e84064caa4b18aba4ca"
+        "url_source": "wiki_receipt_path:8c5c9ba43a1bf6dbeb3bf8ffa65b2f692cbf518387225e84064caa4b18aba4ca",
+        "affix_carrier_source": "partial:item:passive:bb268f65af368eed4e51b40c0bfe9bf7cdd4d8d82e75762e68a4f9692986eb32"
     },
     {
         "affixes": [],
@@ -59506,16 +59452,6 @@
                 "name": "Power in Pact",
                 "type": "Enhancement",
                 "value": "3"
-            },
-            {
-                "name": "Magical Sheltering",
-                "type": "Insight",
-                "value": "19"
-            },
-            {
-                "name": "False Life",
-                "type": "Profane",
-                "value": "52"
             }
         ],
         "name": "Legendary Purple Chiton Pouch",
@@ -59524,7 +59460,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "trinket_prefix_source": "f97c36632cc2f379beaedade300dc539e6ece5c5f8617fc1d433bdace5534a10",
-        "url_source": "wiki_receipt_path:77c7e4c5569fa4d0c904fcc36577f0f0144427ad518d541fd43dba96e2ec2b4e"
+        "url_source": "wiki_receipt_path:77c7e4c5569fa4d0c904fcc36577f0f0144427ad518d541fd43dba96e2ec2b4e",
+        "affix_carrier_source": "partial:item:passive:a8dcdff5114a740fb0b1b7ea6011eeefd28c022107e50914e3a7b06b8f05222a"
     },
     {
         "affixes": [],
@@ -65927,16 +65864,6 @@
                 "name": "Tendon Slice",
                 "type": "Untyped",
                 "value": "10"
-            },
-            {
-                "name": "Accuracy",
-                "type": "Competence",
-                "value": "20"
-            },
-            {
-                "name": "Reflex Save",
-                "type": "Resistance",
-                "value": "11"
             }
         ],
         "name": "Legendary Wallwatch Circlet",
@@ -65944,7 +65871,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:67e2b7b4b3d180e02e035b5c0c6fdd3e1ecb5606b15e408953b6cc61f8b8014a"
     },
     {
         "affixes": [],
@@ -76478,23 +76406,14 @@
                 "name": "Efficient Metamagic - Maximize",
                 "type": "Enhancement",
                 "value": "1"
-            },
-            {
-                "name": "Electric Spell Power",
-                "type": "Equipment",
-                "value": "78"
-            },
-            {
-                "name": "Fire Spell Power",
-                "type": "Equipment",
-                "value": "78"
             }
         ],
         "name": "Plume of Adherence",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:070afb6b0dd0d161d5acbaae2d16a5934c613be80b7f60f450603f6ad9532f6c"
+        "url_source": "wiki_socket_path:070afb6b0dd0d161d5acbaae2d16a5934c613be80b7f60f450603f6ad9532f6c",
+        "affix_carrier_source": "partial:item:passive:a06381829a6b35f4d6874170d9096e8e8e6cf19add0c00edcf258243c4b5d0e1"
     },
     {
         "affixes": [],
@@ -77395,16 +77314,6 @@
                 "name": "Power in Pact",
                 "type": "Enhancement",
                 "value": "1"
-            },
-            {
-                "name": "Magical Sheltering",
-                "type": "Insight",
-                "value": "7"
-            },
-            {
-                "name": "False Life",
-                "type": "Profane",
-                "value": "20"
             }
         ],
         "name": "Purple Chiton Pouch",
@@ -77413,7 +77322,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "trinket_prefix_source": "33722d3a2a45919e845a9579f95ad0019d5ee737a798e273837e31d52bb39433",
-        "url_source": "wiki_receipt_path:9048a5d93e255f8562eac5e2885d4846f1de87628c8ce8f98ff38d4a5b8e0541"
+        "url_source": "wiki_receipt_path:9048a5d93e255f8562eac5e2885d4846f1de87628c8ce8f98ff38d4a5b8e0541",
+        "affix_carrier_source": "partial:item:passive:8f7912453ac972f9c640645b07025a7e9585e79934d1f83abd472d2bf745023f"
     },
     {
         "affixes": [
@@ -83019,22 +82929,13 @@
                 "name": "Sacred",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Abjuration Focus",
-                "type": "Equipment",
-                "value": "1"
-            },
-            {
-                "name": "Positive Spell Power",
-                "type": "Equipment",
-                "value": "66"
             }
         ],
         "name": "Seraphim",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:item:passive:cc44e080d308a42e98addfe39b3d8aa6211d5cff917016ec7d8e9ec9a3baca93"
     },
     {
         "affixes": [],
@@ -84347,26 +84248,17 @@
     {
         "affixes": [
             {
-                "name": "Charisma",
-                "type": "Exceptional",
-                "value": "1"
-            },
-            {
                 "name": "Summon Xoriat Horror clicky",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Enchantment Focus",
-                "type": "Equipment",
-                "value": "2"
             }
         ],
         "name": "Shard of Xoriat",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:2bf952a462850f0631c81875f56e5555bceceb6196dbdddeba7640f70890f97b"
+        "url_source": "wiki_receipt_path:2bf952a462850f0631c81875f56e5555bceceb6196dbdddeba7640f70890f97b",
+        "affix_carrier_source": "partial:item:passive:8aee411fb5fb8fabd94b0afb5fd18e639353491e5e80cca0727bd11a981db7cf"
     },
     {
         "affixes": [],
@@ -99224,16 +99116,6 @@
                 "name": "Tendon Slice",
                 "type": "Untyped",
                 "value": "6"
-            },
-            {
-                "name": "Accuracy",
-                "type": "Competence",
-                "value": "12"
-            },
-            {
-                "name": "Reflex Save",
-                "type": "Resistance",
-                "value": "7"
             }
         ],
         "name": "Wallwatch Circlet",
@@ -99241,7 +99123,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:item:passive:f6262571b9dfa5b3a50ec4dc19380d3c7782a3e6f643dc23c1000fd65ad97004"
     },
     {
         "affixes": [

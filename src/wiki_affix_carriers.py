@@ -740,6 +740,10 @@ def activated_prefix_carrier(item, receipt, row):
 
 # Already-owned fixed grants in the observed prefix, keyed by the literal line.
 _PASSIVE_FIXED = {
+    "Hallowed +2": ("fixed_wards_lore", 408649, "Hallowed", "2", "Enhancement"),
+    "Stunning +15": ("fixed_enhancement_combat", 395891, "Stunning", "15", "Enhancement"),
+    "Superior Reinforced Fists": ("fixed_accessory_families", 353097, "Superior Reinforced Fists", "Superior Reinforced Fists", "Bool"),
+    "Insightful Spell Lore V": ("fixed_wards_lore", 395131, "Spell Lore", "5", "Insight"),
     "Healing Lore +12%": ("fixed_wards_lore", 628161, "Healing Lore", "12", "Equipment"),
     "Hallowed +10": ("fixed_wards_lore", 408649, "Hallowed", "10", "Enhancement"),
     "Insightful Assassinate +2": ("fixed_vorpal_insight", 508440, "Assassinate", "2", "Insight"),
@@ -771,7 +775,19 @@ _NETHER_LEVELS = {16: 649299, 17: 649309, 18: 649290, 23: 649253, 24: 649313, 25
 
 # Literal preceding lines at these exact item revisions. Some historical
 # structural entries have no type field. Keep their original representation.
-_NECK_PREFIXES = {
+_ITEM_PREFIXES = {
+    ("Epic Headman's Hood", 630153): {"Blood Rage": ("Blood Rage", "Bool", 1)},
+    ("Helm of the Artblade", 685230): {"Power of Creeping Dust +87": ("Power of Creeping Dust", "Equipment", "87")},
+    ("Legendary Helm of the Artblade", 685368): {"Power of Creeping Dust +156": ("Power of Creeping Dust", "Equipment", "156")},
+    ("Plume of Adherence", 633996): {"Efficient Metamagic - Maximize I": ("Efficient Metamagic - Maximize", "Enhancement", "1")},
+    ("Wallwatch Circlet", 635751): {"Tendon Slice +6": ("Tendon Slice", "Untyped", "6")},
+    ("Legendary Wallwatch Circlet", 633161): {"Tendon Slice +10": ("Tendon Slice", "Untyped", "10")},
+    ("Purple Chiton Pouch", 707336): {"Power in Pact +1": ("Power in Pact", "Enhancement", "1")},
+    ("Legendary Purple Chiton Pouch", 707321): {"Power in Pact +3": ("Power in Pact", "Enhancement", "3")},
+    ("Shard of Xoriat", 634625): {"Summon Xoriat Horror — 3 Charges": ("Summon Xoriat Horror clicky", "Bool", 1)},
+    ("Demogorgon's Reign", 703543): {"Curse Absorption - 10 Charges (Recharged/Day: 10)": ("Curse Absorption clicky", "Bool", 1)},
+    ("Legendary Fragment of a Flayed Mind", 632301): {"Enhanced Ki +4": ("Ki", "Untyped", "4")},
+    ("Legendary Corroded Iron Figurine", 691883): {"Insightful Stunning +6": ("Stunning", "Insight", "6")},
     ("Adherent's Pendant", 628161): {"Required Class: Paladin (UMD: 0)": ("Required Class: Paladin (UMD", None, "0")},
     ("Epic Adherent's Pendant", 629817): {"Required Class: Paladin (UMD: 16)": ("Required Class: Paladin (UMD", None, "16")},
     ("Sign of Xoriat", 634749): {"Required Trait: Chaotic (UMD: 20)": ("Required Trait: Chaotic (UMD", None, "20"),
@@ -787,7 +803,7 @@ _NECK_PREFIXES = {
 def passive_item_carrier(item, receipt, row):
     name = item["name"]
     if (not row or row["name"] != name or receipt.get("revid") != row["item_revision"] or receipt.get("unread")
-            or (row["type"], row["slot"]) not in (("Hand items", "Gloves"), ("Orbs", "Offhand"), ("Neck items", "Necklace"))
+            or (row["type"], row["slot"]) not in (("Hand items", "Gloves"), ("Orbs", "Offhand"), ("Neck items", "Necklace"), ("Head items", "Helm"), ("Trinket items", "Trinket"))
             or any(key in item and row[key] != item[key] for key in ("ml", "url", "type", "slot"))):
         raise ValueError(f"{name}: passive item receipt or identity changed")
     tail = item["affixes"]
@@ -795,7 +811,7 @@ def passive_item_carrier(item, receipt, row):
     output, coords = [], []
     raw_index = typed = 0
     retained = dict(_PASSIVE_RETAINED)
-    retained.update(_NECK_PREFIXES.get((name, row["item_revision"]), {}))
+    retained.update(_ITEM_PREFIXES.get((name, row["item_revision"]), {}))
     ranked = {}
     if name in _ORB_SHIELDS:
         revision, ml, shield = _ORB_SHIELDS[name]
@@ -824,6 +840,11 @@ def passive_item_carrier(item, receipt, row):
             raise ValueError(f"{name}: changed casting dexterity membership")
         retained["Diversion 20% (Insight)"] = ("Diversion 20% (Insight)", "Bool", 1)
         retained[label] = ("Arcane Casting Dexterity", "Untyped", "5" if lesser else "10")
+    elif name == "Seraphim":
+        if (row["item_revision"] != 693998 or row.get("effect_revision") != 682735
+                or row["lines"][:2] != ["Sacred", "Hallowed +2"]):
+            raise ValueError(f"{name}: changed unranked Sacred or Hallowed occurrence")
+        retained["Sacred"] = ("Sacred", "Bool", 1)
     elif name == "Hallowed Gauntlets":
         if row.get("effect_revision") != 682735 or row["lines"][:2] != ["Hallowed +10", "Sacred +10"]:
             raise ValueError(f"{name}: changed Sacred occurrence")
@@ -839,7 +860,9 @@ def passive_item_carrier(item, receipt, row):
             expected = [row["url"], str(row["ml"]), row["type"], row["slot"], str(row["item_revision"]),
                         str(printed), str(rev), value, bonus, "1"]
             if (len(anchors) != 1 or [anchors[0][key] for key in fields] != expected
-                    or any(a["name"] == effect for a in tail)):
+                    or any(a["name"] == effect for a in tail
+                           if not (name == "Legendary Corroded Iron Figurine" and line == "Stunning +15"
+                                   and a == dict(name="Stunning", type="Insight", value="6")))):
                 raise ValueError(f"{name}: changed separate owner at {printed}")
             continue
         if line in retained:
@@ -866,6 +889,8 @@ def passive_item_carrier(item, receipt, row):
         special_literal = {
             ("Doublestrike", "Enhancement"): f"Doublestrike {value}%",
             ("Mystic Diversion", "Quality"): f"Quality Mystic Diversion +{value}%",
+            ("Fortification", "Insight"): f"Insightful Fortification +{value}%",
+            ("False Life", "Profane"): f"Profane Lifeforce +{value}",
             ("False Life", "Vitality"): f"Vitality +{value}",
             ("Will Save", "Penalty"): f"Will Save {value}",
             ("Negative Amplification", "Profane"): f"Profane Negative Amplification +{value}",
