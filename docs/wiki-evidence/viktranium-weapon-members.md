@@ -8,29 +8,17 @@ The Heavy (revision 535846), Medium (412492) and Light (412487) armor tables est
 
 The Orbs table (revision 383631) also establishes 16 Weapon-domain mood labels and six Nearly Complete prefixes. The two Slaver’s set labels on Mutilator of Minds and its Legendary counterpart remain raw.
 
+Large shields (326875), Tower shields (326878), Bucklers (326874) and Small shields (326877) establish the complete Weapon-domain prefixes for 14 additional hosts and corroborate four Legendary Cataclysmic shield pages. All four Dinosaur Bone layouts already have independent mixed-domain blank receipts.
+
 This snapshot lists residual catalog labels in export order. Each row still needs independent confirmation of its complete printed menu and domains. An exact typed category row can establish this directly. Membership alone needs a station rule that uniquely determines the entire menu for every listed member.
 
 | Equipment type | Literal item path | ML | Labels | Remaining catalog prefix |
 |---|---|---:|---:|---|
-| Bucklers | /page/Item:Cataclysmic_Buckler | 8 | 4 | Dolorous (Weapon) / Melancholic (Weapon) / Miserable (Weapon) / Woeful (Weapon) |
-| Bucklers | /page/Item:Frostforged_Buckler | 8 | 2 | Dolorous (Weapon) / Melancholic (Weapon) |
-| Bucklers | /page/Item:Legendary_Frostforged_Buckler | 34 | 2 | Dolorous (Weapon) / Melancholic (Weapon) |
 | Heavy Picks | /page/Item:The_Bloody_End | 34 | 4 | Dolorous (Weapon) / Melancholic (Weapon) / Miserable (Weapon) / Woeful (Weapon) |
 | Kamas | /page/Item:The_Cleaving_Claw | 34 | 4 | Dolorous (Weapon) / Melancholic (Weapon) / Miserable (Weapon) / Woeful (Weapon) |
-| Large shields | /page/Item:Cataclysmic_Large_Shield | 8 | 4 | Dolorous (Weapon) / Melancholic (Weapon) / Miserable (Weapon) / Woeful (Weapon) |
-| Large shields | /page/Item:Frostforged_Large_Shield | 8 | 2 | Dolorous (Weapon) / Melancholic (Weapon) |
-| Large shields | /page/Item:Legendary_Frostforged_Large_Shield | 34 | 2 | Dolorous (Weapon) / Melancholic (Weapon) |
-| Large shields | /page/Item:The_Vengeance_Manifest | 34 | 2 | Dolorous (Weapon) / Melancholic (Weapon) |
 | Light Crossbows | /page/Item:The_Slaughtering_Shot | 34 | 4 | Dolorous (Weapon) / Melancholic (Weapon) / Miserable (Weapon) / Woeful (Weapon) |
 | Light Picks | /page/Item:The_Piercing_Pain | 34 | 4 | Dolorous (Weapon) / Melancholic (Weapon) / Miserable (Weapon) / Woeful (Weapon) |
 | Mauls | /page/Item:The_Shattering_Death | 34 | 4 | Dolorous (Weapon) / Melancholic (Weapon) / Miserable (Weapon) / Woeful (Weapon) |
 | Sickles | /page/Item:The_Reaper_of_Lives | 34 | 4 | Dolorous (Weapon) / Melancholic (Weapon) / Miserable (Weapon) / Woeful (Weapon) |
-| Small shields | /page/Item:Cataclysmic_Small_Shield | 8 | 4 | Dolorous (Weapon) / Melancholic (Weapon) / Miserable (Weapon) / Woeful (Weapon) |
-| Small shields | /page/Item:Frostforged_Small_Shield | 8 | 2 | Dolorous (Weapon) / Melancholic (Weapon) |
-| Small shields | /page/Item:Legendary_Frostforged_Small_Shield | 34 | 2 | Dolorous (Weapon) / Melancholic (Weapon) |
-| Tower shields | /page/Item:Cataclysmic_Tower_Shield | 8 | 4 | Dolorous (Weapon) / Melancholic (Weapon) / Miserable (Weapon) / Woeful (Weapon) |
-| Tower shields | /page/Item:Frostforged_Tower_Shield | 8 | 2 | Dolorous (Weapon) / Melancholic (Weapon) |
-| Tower shields | /page/Item:Legendary_Frostforged_Tower_Shield | 34 | 2 | Dolorous (Weapon) / Melancholic (Weapon) |
-| Tower shields | /page/Item:The_Heart%27s_Walls | 34 | 2 | Dolorous (Weapon) / Melancholic (Weapon) |
 
 The Orb category also confirms the membership and magnitudes of eight already item-sourced Nearly Finished menus. The catalog exports Charisma, Intelligence, Wisdom. The category prints that order for heroic Resplendant Fury and Stygian Wrath only. It prints Intelligence, Wisdom, Charisma on the other six. These observations do not replace the item-page menus. The ML31 Dinosaur Bone Orb already has an independent mixed Weapon/Armor blank receipt.

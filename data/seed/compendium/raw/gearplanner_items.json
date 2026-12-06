@@ -10435,63 +10435,43 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Cataclysmic Buckler",
         "pack": "Lamordia",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:9b79cb9d2da89276f1f090cd5016facb5efb7a863ac9f970f2ed3ff6605800a8",
-        "affix_carrier_source": "numeric:56b16dd0400c22f890bf1b46d5d41684f585745704f89ecce2b8350c9c200b14"
+        "affix_carrier_source": "numeric:56b16dd0400c22f890bf1b46d5d41684f585745704f89ecce2b8350c9c200b14",
+        "buckler_prefix_source": "e682aa4ce8e884d5cf9f54e1e1bc3aecef219e62bc8ab3ecdd312b98ed259058"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Cataclysmic Large Shield",
         "pack": "Lamordia",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:b67f4eb32aaab90372030a4980f35ad31d305676feeeea1ae01dcfd20360b160",
-        "affix_carrier_source": "numeric:2cb801be19e0fd0254b2d1fba84e37784a743cdae67a638753e281e472a2efd2"
+        "affix_carrier_source": "numeric:2cb801be19e0fd0254b2d1fba84e37784a743cdae67a638753e281e472a2efd2",
+        "large_shield_prefix_source": "3b4aa4bc42f4d67615c5c9fdd7eb4368085572f3f6191324fbac3b8ec8881443"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Cataclysmic Small Shield",
         "pack": "Lamordia",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:29bd3b899e67660b9ce8dfdd066287b8725f665c56dfa328cc0283ffaa3edec4",
-        "affix_carrier_source": "numeric:f79b1f284e34274b0bae8f5d161870e2022b859927356f35c8a34e6aeff8ae25"
+        "affix_carrier_source": "numeric:f79b1f284e34274b0bae8f5d161870e2022b859927356f35c8a34e6aeff8ae25",
+        "small_shield_prefix_source": "61af52c6a579033d88c170ddda33c2678e10ef576d862bb7cc95e7dce160430c"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Cataclysmic Tower Shield",
         "pack": "Lamordia",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:531cd84f9c240e9ae33adf3b9cfdfe5fd773e59f403e4ad02c1e34cf85b4eb2f",
-        "affix_carrier_source": "numeric:7f13ff00e840f9d0976940470734b7c0f31f525e629b2531848008c124cc0629"
+        "affix_carrier_source": "numeric:7f13ff00e840f9d0976940470734b7c0f31f525e629b2531848008c124cc0629",
+        "tower_shield_prefix_source": "93419b9cf67b1fe9c2eeb6ac2a78b288c059b254fe2a125dfca0ee104e5253f9"
     },
     {
         "affixes": [],
@@ -37305,59 +37285,47 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)"
-        ],
         "name": "Frostforged Buckler",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:2efb6fdcb0d9148dc354bd865b9d099bffda0247a0b4bc350bc96dae68d5b421",
-        "affix_carrier_source": "numeric:a14ffa79ea6cfff6c7a8b1267b6d17b04e229b36dda72fcd976febc8ae5529b3"
+        "affix_carrier_source": "numeric:a14ffa79ea6cfff6c7a8b1267b6d17b04e229b36dda72fcd976febc8ae5529b3",
+        "buckler_prefix_source": "5a4c3867e803974d803fa810432ae674ef83f9834378927357a4a06c1cb14a40"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)"
-        ],
         "name": "Frostforged Large Shield",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:9a01fbe502a2fff061d3bed4a5f3451b89f4fe2e9e4dd9633cb21eb4a4412dc2",
-        "affix_carrier_source": "numeric:887fa1e5fba2f870cf55d4dd0f7945d1354835d9d1de4ddf458c731d30fe6bbc"
+        "affix_carrier_source": "numeric:887fa1e5fba2f870cf55d4dd0f7945d1354835d9d1de4ddf458c731d30fe6bbc",
+        "large_shield_prefix_source": "ecc789352e8417410083a253cdff8fc7762374ea2078a2f4591509424eb0d920"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)"
-        ],
         "name": "Frostforged Small Shield",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:e042cd232b0ecbf710d46f49c84f23cd45f3179fae7d5d3e35132f25a8c8f5ed",
-        "affix_carrier_source": "numeric:bb16f0cb6979bcbe43c4f026b8ddbe2a2ce4207abdf8e91543ede105a2f829b0"
+        "affix_carrier_source": "numeric:bb16f0cb6979bcbe43c4f026b8ddbe2a2ce4207abdf8e91543ede105a2f829b0",
+        "small_shield_prefix_source": "0b1e4f0957f1145c16243c9f85f74f93cc7d6c7460ad2d977c848d222a114a69"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)"
-        ],
         "name": "Frostforged Tower Shield",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:6f646358699ec3b0853bd833d647f4a052095b8933cb256edaa650dba9b8a4d6",
-        "affix_carrier_source": "numeric:0b97bb36c5ba7a1eb0166f009aacba2b8dd0559d0d3693413d19af6e9b7497e3"
+        "affix_carrier_source": "numeric:0b97bb36c5ba7a1eb0166f009aacba2b8dd0559d0d3693413d19af6e9b7497e3",
+        "tower_shield_prefix_source": "520f482ca1c25b1920491eb9f586b6eb6c7b6ccbdbfdec896f19112455414efe"
     },
     {
         "affixes": [],
@@ -57947,59 +57915,47 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)"
-        ],
         "name": "Legendary Frostforged Buckler",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:c5a960aa774a6835181e1562e7bd5bc43fe15781ff5355255d9db8596b89e2dc",
-        "affix_carrier_source": "numeric:d614df045751d84cd288d2b1d6949954c9fe082eccf4a98d0d760255d8d7f0ab"
+        "affix_carrier_source": "numeric:d614df045751d84cd288d2b1d6949954c9fe082eccf4a98d0d760255d8d7f0ab",
+        "buckler_prefix_source": "cef80e8227366ec651a1f28405728cab448ae8462aa6ad5c079421fbc1b89937"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)"
-        ],
         "name": "Legendary Frostforged Large Shield",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:0a35f3c4ba425a0aaf02e2622d2a79b1e3ab25a76742c8f2c07efd5fd2bea37c",
-        "affix_carrier_source": "numeric:09ec682dd9b76592c9094d18204ee3f0b6750c85c5fe07e91da9fef4f2009418"
+        "affix_carrier_source": "numeric:09ec682dd9b76592c9094d18204ee3f0b6750c85c5fe07e91da9fef4f2009418",
+        "large_shield_prefix_source": "4ceaed7b6ccc42518f9a26d19ed6c5b64ab3da9bec6a636cebd378dda2a08b1e"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)"
-        ],
         "name": "Legendary Frostforged Small Shield",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:290ee5917fbede7fa0fcec35a36ed7ec4b703e63af09a18ab82941ab5ceb3b26",
-        "affix_carrier_source": "numeric:f7ecd492a380438d8e1ff533bb406d4c40bd94fb7ce9ecb49290b7a10228274e"
+        "affix_carrier_source": "numeric:f7ecd492a380438d8e1ff533bb406d4c40bd94fb7ce9ecb49290b7a10228274e",
+        "small_shield_prefix_source": "c90bfd6891a06fcb802addcc243d983c9fbee29e61671e302229b5b67dd9c8dc"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)"
-        ],
         "name": "Legendary Frostforged Tower Shield",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:628b744cc97927e171109d3109eb94ff03065eceee4bdf869db2b522635c04b6",
-        "affix_carrier_source": "numeric:3313998bb32dc64bdc83af3ca99e5d7e36900fd32f2f0a12d5f9c97575658ef6"
+        "affix_carrier_source": "numeric:3313998bb32dc64bdc83af3ca99e5d7e36900fd32f2f0a12d5f9c97575658ef6",
+        "tower_shield_prefix_source": "9eb39c337f48f71dce20e0b71cd44a461c6cbf22830f286607b4ea367af5c5a1"
     },
     {
         "affixes": [],
@@ -102520,16 +102476,13 @@
                 "value": "20"
             }
         ],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)"
-        ],
         "name": "The Heart's Walls",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "tower_shield_prefix_source": "fe50ec40f82574eee5ea23a2f408ed70623dfd4359b3607ad12a9cb934470d81"
     },
     {
         "affixes": [],
@@ -104435,17 +104388,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)"
-        ],
         "name": "The Vengeance Manifest",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:93371e212bcefd60ee457a43600dd1e6d33f01dfed8ed45da75f747934cc5bc5"
+        "affix_carrier_source": "numeric:93371e212bcefd60ee457a43600dd1e6d33f01dfed8ed45da75f747934cc5bc5",
+        "large_shield_prefix_source": "923473a7bf5dd1e07cd739925beadc62accdef0af5647be5457b18aaf2bbb5da"
     },
     {
         "affixes": [

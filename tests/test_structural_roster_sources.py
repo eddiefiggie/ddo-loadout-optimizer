@@ -1054,3 +1054,17 @@ def test_orb_crafting_requires_matching_host_and_keeps_slavers_choice():
         raise AssertionError("incorrect orb prefix accepted")
     held = [r for r in raw if r["name"] in ("Mutilator of Minds", "Legendary Mutilator of Minds")]
     assert len(held) == 2 and all("Slaver's Set Bonus" in r["crafting"][0] for r in held)
+
+
+def test_shield_category_menus_are_bound_to_exact_host_and_wiki_tail():
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    for table, count in (("large_shield", 4), ("tower_shield", 4), ("buckler", 3), ("small_shield", 3)):
+        marker = table + "_prefix_source"
+        hosts = [r for r in raw if marker in r]
+        assert len(hosts) == count and all("crafting" not in r for r in hosts)
+        for changed in (dict(hosts[0], crafting=[]), {**hosts[0], marker: hosts[1][marker]}):
+            try:
+                list(HM.resolve_structure([changed]))
+            except ValueError:
+                continue
+            raise AssertionError("invalid category shield crafting receipt accepted")
