@@ -369,7 +369,7 @@
         "name": "+1 Starter Shortbow",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:%2B1_Starter_Shortbow"
+        "url_source": "wiki_receipt_path:cafe1fc9a01ee3acc502d7076ba5a621a05d77ad84254d81516347efb24c2786"
     },
     {
         "affixes": [
@@ -5127,8 +5127,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Battleworn_Sword",
-        "affix_carrier_source": "numeric:2c516ad0d42260aefb302a313a36a60c13854e520f05214a6bd25fb4d3415c24"
+        "affix_carrier_source": "numeric:2c516ad0d42260aefb302a313a36a60c13854e520f05214a6bd25fb4d3415c24",
+        "url_source": "wiki_receipt_path:2e24ac5fc34bf20eb0a3e09a71599508414c6d4635484f1fc3776987dbedba52"
     },
     {
         "affixes": [],
@@ -5745,8 +5745,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Bereavement",
-        "affix_carrier_source": "numeric:2c7c239d2ed48d614ee87ff46d9ac7272133f141d4b0d4d9b3ae527673b7c272"
+        "affix_carrier_source": "numeric:2c7c239d2ed48d614ee87ff46d9ac7272133f141d4b0d4d9b3ae527673b7c272",
+        "url_source": "wiki_receipt_path:9ee101a12d641bdf734293273ae01aa88b7dcf8e45704e2bf8dcbf832312526e"
     },
     {
         "affixes": [
@@ -22165,7 +22165,7 @@
         "name": "Dwarven Thrower",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Dwarven_Thrower"
+        "url_source": "wiki_receipt_path:215e1fd295ef8b437e0eff6705cba5c819b97e811dc52de983e43672d8187799"
     },
     {
         "affixes": [],
@@ -23412,7 +23412,7 @@
         "name": "Ember Repeating Light Crossbow",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Ember_Repeating_Light_Crossbow"
+        "url_source": "wiki_receipt_path:607f2abdaf6458d900a6982c02eb645f34b2977ca36584feccaec3954ba83831"
     },
     {
         "affixes": [
@@ -23435,7 +23435,7 @@
         "name": "Ember Shortbow",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Ember_Shortbow"
+        "url_source": "wiki_receipt_path:0aade9230271ad4d40c0fd2bf086726737a684c4e7c9b09cdef9c72ebc830511"
     },
     {
         "affixes": [
@@ -23458,7 +23458,7 @@
         "name": "Ember Sickle",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Ember_Sickle"
+        "url_source": "wiki_receipt_path:c6d651c00632f731eb76b211264bed441a9b6be1b176699fe223f8d4b6c7105f"
     },
     {
         "affixes": [],
@@ -32800,8 +32800,8 @@
         "name": "Epic Wraps of Endless Light (level 20)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Epic_Wraps_of_Endless_Light_(level_20)",
-        "affix_carrier_source": "numeric:960372f614d02b3bc461cd2b5bbdf6c853b0c12bdb2a78a0dadbea8f00a9fb3e"
+        "affix_carrier_source": "numeric:960372f614d02b3bc461cd2b5bbdf6c853b0c12bdb2a78a0dadbea8f00a9fb3e",
+        "url_source": "wiki_receipt_path:8452d94817c5f05a4263c95eabd0c92317719d42900f6185bb9490a84ee4528e"
     },
     {
         "affixes": [],
@@ -34640,7 +34640,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Filthy_Kukri"
+        "url_source": "wiki_receipt_path:9328782c6b4a57ebd41709cf4beb4ed46ac8318ef511fb02aed0fff5646d1408"
     },
     {
         "affixes": [],
@@ -37479,8 +37479,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Gerard_Dryden%27s_Mace",
-        "affix_carrier_source": "numeric:b13a51bb0a24ceb81abb55d3e4d810135ab6e5dc0c8c66c4e49b650980b5ba6a"
+        "affix_carrier_source": "numeric:b13a51bb0a24ceb81abb55d3e4d810135ab6e5dc0c8c66c4e49b650980b5ba6a",
+        "url_source": "wiki_receipt_path:937e9ea0ea42542215f4f4682b590dd19a50bb0ed3edcc0425fd2b5a2de61e98"
     },
     {
         "affixes": [],
@@ -40304,7 +40304,7 @@
         "name": "Greatclub of the Scrag",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Greatclub_of_the_Scrag"
+        "url_source": "wiki_receipt_path:1c7b884709356a0b14c8ca2f1d6b39c0c0e53632dfece216e342ed2e7cc2f239"
     },
     {
         "affixes": [],
@@ -43904,7 +43904,7 @@
         "name": "Incandescent Band",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Incandescent_Band"
+        "url_source": "wiki_receipt_path:88c955c3d84c9042553049f30de890ce98d0ad9fbfd9bd5f89c29f9776a1d94f"
     },
     {
         "affixes": [],
@@ -76526,7 +76526,7 @@
         "name": "Moldy Light Crossbow",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Moldy_Light_Crossbow"
+        "url_source": "wiki_receipt_path:2a3c7c1f879acf257c0d87d968f698e008ad89dd2df562dd1d994fb3501ebae6"
     },
     {
         "affixes": [
@@ -77980,8 +77980,8 @@
         "name": "Mystic Force",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Mystic_Force",
-        "affix_carrier_source": "numeric:0b9639a5c1baefa3d61cf965730cd2709c8edb2d90ea3f1f8206723b6a6dd659"
+        "affix_carrier_source": "numeric:0b9639a5c1baefa3d61cf965730cd2709c8edb2d90ea3f1f8206723b6a6dd659",
+        "url_source": "wiki_receipt_path:534c6e43520126f0f0fd28af12babe2d7306299857730946c16946fb3432e2c9"
     },
     {
         "affixes": [],
@@ -85475,8 +85475,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Returning_Axe_of_Embers",
-        "affix_carrier_source": "numeric:2c85aca77ebffec40245df65068e4d25d110db331b852a2ca0d91239d0ab308f"
+        "affix_carrier_source": "numeric:2c85aca77ebffec40245df65068e4d25d110db331b852a2ca0d91239d0ab308f",
+        "url_source": "wiki_receipt_path:47c869faf450be49ffd6c69995a59a7293f963a7c32e67338dcd9370d6b3409f"
     },
     {
         "affixes": [],
@@ -90700,8 +90700,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Shadow_Star",
-        "affix_carrier_source": "numeric:99f82cc3e1961f22cd7269a5cc62aa0eb0e2174dfa133a555781c095d140f233"
+        "affix_carrier_source": "numeric:99f82cc3e1961f22cd7269a5cc62aa0eb0e2174dfa133a555781c095d140f233",
+        "url_source": "wiki_receipt_path:d28b75596b1a7cf042f5d891b6a40687c0c751403c6ee8e9eae0c4020b2aa2aa"
     },
     {
         "affixes": [],
@@ -94349,8 +94349,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Skullsmasher_(historic)",
-        "affix_carrier_source": "numeric:01feff1af7261b5e8e0d1bd886368a055f43a668f01f052ecb28afe033798f73"
+        "affix_carrier_source": "numeric:01feff1af7261b5e8e0d1bd886368a055f43a668f01f052ecb28afe033798f73",
+        "url_source": "wiki_receipt_path:a9501d1f5b1533e22704e8176d4a8dc0df1200fb69b819aadadbb40ac54f9603"
     },
     {
         "affixes": [],
@@ -94665,7 +94665,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Slaver%27s_Hand_Crossbow"
+        "url_source": "wiki_receipt_path:567febd104b7e8b93fbe4add1487a8132cedc3adf3a4e5f9a800b112ab8cee4e"
     },
     {
         "affixes": [
@@ -95439,8 +95439,8 @@
         "name": "Spectral Great Crossbow (level 4)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Spectral_Great_Crossbow_(level_4)",
-        "affix_carrier_source": "numeric:d4fe976cb98555e9916015b64dfe239d8b732551581d786f96e726eeda2af36f"
+        "affix_carrier_source": "numeric:d4fe976cb98555e9916015b64dfe239d8b732551581d786f96e726eeda2af36f",
+        "url_source": "wiki_receipt_path:1a2f57d155e8bdf1340870ac8cf17053879334d0372eb66725cdb31919a4177a"
     },
     {
         "affixes": [],
@@ -95655,8 +95655,8 @@
         "name": "Spectral Throwing Dagger (level 4)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Spectral_Throwing_Dagger_(level_4)",
-        "affix_carrier_source": "numeric:f7f866e7cfefef3da72944d9b8db62c351c56006daed157acc81fa0d217adce0"
+        "affix_carrier_source": "numeric:f7f866e7cfefef3da72944d9b8db62c351c56006daed157acc81fa0d217adce0",
+        "url_source": "wiki_receipt_path:4ade12cc073413d173cce069fd37a7d05f993b2c473d09b0f8cea358952e5be1"
     },
     {
         "affixes": [],
@@ -95711,8 +95711,8 @@
         "name": "Spectral Warhammer (level 4)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Spectral_Warhammer_(level_4)",
-        "affix_carrier_source": "numeric:0f143a44fcb59e0d088fbdf525f5fa04381b32412ba972c80a19a0080ad126b7"
+        "affix_carrier_source": "numeric:0f143a44fcb59e0d088fbdf525f5fa04381b32412ba972c80a19a0080ad126b7",
+        "url_source": "wiki_receipt_path:30ff250a558324b3fa943f75a6d2c2979ee049b8dfff767a9bcacf0a748b0dc3"
     },
     {
         "affixes": [],

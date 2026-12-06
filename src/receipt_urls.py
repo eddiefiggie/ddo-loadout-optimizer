@@ -51,6 +51,15 @@ def receipt_paths(directory, metadata):
             raise ValueError(f"{key}: conflicting literal item links")
         entries["wiki_receipt_path:" + signature] = path
 
+    # A new item-page observation and the older typed metadata harvest each
+    # retain their own revision. Both observed paths participate in ownership.
+    for row in rows("individual_url_checks"):
+        canonical = row["canonical_path"]
+        if not canonical.startswith("/page/Item:") or not row["revision"].isdecimal():
+            raise ValueError("invalid individual item-page receipt")
+        source = f"individual_url_checks:{canonical}:{row['revision']}"
+        add(source, row, row["category"], row["slot"], "item", row["metadata_revision"])
+
     for table in ("weapon_blank_properties", "ranked_weapon_families", "weapon_proc_rosters",
                   "fixed_rune_arm_grants", "cannith_weapon_tooltips"):
         for row in rows(table):
