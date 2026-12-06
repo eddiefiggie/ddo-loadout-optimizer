@@ -7215,6 +7215,453 @@
           4
         ]
       ]
+    },
+    "Drowned Priest's Torch": {
+      "name": "Drowned Priest's Torch",
+      "url": "/page/Item:Drowned_Priest%27s_Torch",
+      "ml": 24,
+      "slot": "Weapon",
+      "type": "Clubs",
+      "item_revision": 629663,
+      "lines": [
+        "Spellcasting Implement +21",
+        "+7 Enhancement Bonus",
+        "Combustion +114"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ]
+    },
+    "Marro, the Bone of Demons": {
+      "name": "Marro, the Bone of Demons",
+      "url": "/page/Item:Marro,_the_Bone_of_Demons",
+      "ml": 32,
+      "slot": "Weapon",
+      "type": "Clubs",
+      "item_revision": 633431,
+      "lines": [
+        "Spellcasting Implement +32",
+        "+15 Enhancement Bonus",
+        "Power of the Firestorm +158"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ]
+    },
+    "The Slayer of the Living": {
+      "name": "The Slayer of the Living",
+      "url": "/page/Item:The_Slayer_of_the_Living",
+      "ml": 34,
+      "slot": "Weapon",
+      "type": "Clubs",
+      "item_revision": 665376,
+      "lines": [
+        "Spellcasting Implement +34",
+        "+15 Enhancement Bonus",
+        "Potency +116"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ]
+    },
+    "+1 Starter Heavy Mace": {
+      "name": "+1 Starter Heavy Mace",
+      "url": "/page/Item:%2B1_Starter_Heavy_Mace",
+      "ml": 2,
+      "slot": "Weapon",
+      "type": "Heavy Maces",
+      "item_revision": 627668,
+      "lines": [
+        "Spellcasting Implement +3",
+        "+1 Enhancement Bonus",
+        "Devotion +30"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ]
+    },
+    "+1 Starter Quarterstaff": {
+      "name": "+1 Starter Quarterstaff",
+      "url": "/page/Item:%2B1_Starter_Quarterstaff",
+      "ml": 2,
+      "slot": "Weapon",
+      "type": "Quarterstaffs",
+      "item_revision": 627676,
+      "lines": [
+        "Spellcasting Implement +3",
+        "+1 Enhancement Bonus",
+        "Potency +20"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ]
+    },
+    "The Wicked Pull": {
+      "name": "The Wicked Pull",
+      "url": "/page/Item:The_Wicked_Pull",
+      "ml": 11,
+      "slot": "Weapon",
+      "type": "Great Clubs",
+      "item_revision": 699661,
+      "lines": [
+        "Spellcasting Implement +11"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Legendary The Wicked Pull": {
+      "name": "Legendary The Wicked Pull",
+      "url": "/page/Item:Legendary_The_Wicked_Pull",
+      "ml": 35,
+      "slot": "Weapon",
+      "type": "Great Clubs",
+      "item_revision": 700286,
+      "lines": [
+        "Spellcasting Implement +35"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Reflection of the Crownblade": {
+      "name": "Reflection of the Crownblade",
+      "url": "/page/Item:Reflection_of_the_Crownblade",
+      "ml": 33,
+      "slot": "Weapon",
+      "type": "Long Swords",
+      "item_revision": 634178,
+      "lines": [
+        "Spellcasting Implement +33"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "The Shadow Lord's Arcana": {
+      "name": "The Shadow Lord's Arcana",
+      "url": "/page/Item:The_Shadow_Lord%27s_Arcana",
+      "ml": 35,
+      "slot": "Weapon",
+      "type": "Clubs",
+      "item_revision": 714344,
+      "lines": [
+        "Spellcasting Implement +35",
+        "+16 Enhancement Bonus",
+        "Legendary Negation",
+        "Conjuration Focus +14"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ]
+    },
+    "Thorn Boots": {
+      "name": "Thorn Boots",
+      "url": "/page/Item:Thorn_Boots",
+      "ml": 5,
+      "slot": "Boots",
+      "type": "Feet items",
+      "item_revision": 635466,
+      "lines": [
+        "Bloody Thorns",
+        "Wisdom +4",
+        "Rough Hide +3",
+        "Natural Armor +4"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          3,
+          1,
+          2
+        ]
+      ]
+    },
+    "Vizeran's Band": {
+      "name": "Vizeran's Band",
+      "url": "/page/Item:Vizeran%27s_Band",
+      "ml": 11,
+      "slot": "Ring",
+      "type": "Finger items",
+      "item_revision": 707244,
+      "lines": [
+        "Evocation Focus +4",
+        "Insightful Evocation Focus +2"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "Storna's Pendant": {
+      "name": "Storna's Pendant",
+      "url": "/page/Item:Storna%27s_Pendant",
+      "ml": 4,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "item_revision": 685535,
+      "lines": [
+        "Sacred +3",
+        "Insightful Faith",
+        "Physical Sheltering +8",
+        "Insightful Fortification +28%"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          2
+        ],
+        [
+          3,
+          1,
+          3
+        ]
+      ],
+      "effect_revision": 682735
+    },
+    "Visions of Precision": {
+      "name": "Visions of Precision",
+      "url": "/page/Item:Visions_of_Precision",
+      "ml": 26,
+      "slot": "Goggles",
+      "type": "Eye items",
+      "item_revision": 635728,
+      "lines": [
+        "Wisdom +13"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "Antithesis": {
+      "name": "Antithesis",
+      "url": "/page/Item:Antithesis",
+      "ml": 12,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "item_revision": 708653,
+      "lines": [
+        "Armor Bonus +6",
+        "Protection +4",
+        "Resistance +4"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          1
+        ]
+      ]
+    },
+    "Vulkoorim Dervish Robe": {
+      "name": "Vulkoorim Dervish Robe",
+      "url": "/page/Item:Vulkoorim_Dervish_Robe",
+      "ml": 10,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "item_revision": 686684,
+      "lines": [
+        "Armor Bonus +6",
+        "Fortification +77%",
+        "Exceptional Universal Spell Power +15"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          1
+        ]
+      ]
+    },
+    "Shroud of the Abbot": {
+      "name": "Shroud of the Abbot",
+      "url": "/page/Item:Shroud_of_the_Abbot",
+      "ml": 14,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "item_revision": 708661,
+      "lines": [
+        "Armor Bonus +4",
+        "Natural Armor +4"
+      ],
+      "coordinates": [
+        [
+          1,
+          0,
+          0
+        ]
+      ]
+    },
+    "Robe of the Magi": {
+      "name": "Robe of the Magi",
+      "url": "/page/Item:Robe_of_the_Magi",
+      "ml": 14,
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "item_revision": 708657,
+      "lines": [
+        "Required Class: Wizard, Sorcerer, Bard (UMD: 0)",
+        "Armor Bonus +7",
+        "Spell Resistance +25",
+        "Spell Penetration II"
+      ],
+      "coordinates": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          2
+        ]
+      ]
+    },
+    "Club of the Holy Flame (starter)": {
+      "name": "Club of the Holy Flame (starter)",
+      "url": "/page/Item:Club_of_the_Holy_Flame_(starter)",
+      "ml": 10,
+      "slot": "Weapon",
+      "type": "Clubs",
+      "item_revision": 640746,
+      "lines": [
+        "-1 Enhancement Bonus",
+        "Starter",
+        "Greater Good",
+        "Potency +44"
+      ],
+      "coordinates": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          1,
+          3
+        ]
+      ]
+    },
+    "The Unbreakable Divinity": {
+      "name": "The Unbreakable Divinity",
+      "url": "/page/Item:The_Unbreakable_Divinity",
+      "ml": 35,
+      "slot": "Necklace",
+      "type": "Neck items",
+      "item_revision": 715900,
+      "lines": [
+        "Extra Smites 3",
+        "Temperance of Spirit",
+        "Quality Deadly +4",
+        "Legendary Deadly +3"
+      ],
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ]
     }
   }
 }

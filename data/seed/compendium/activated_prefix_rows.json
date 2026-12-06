@@ -3034,6 +3034,160 @@
           2
         ]
       ]
+    },
+    "Shen's Robe": {
+      "name": "Shen's Robe",
+      "url": "/page/Item:Shen%27s_Robe",
+      "slot": "Armor",
+      "type": "Cloth armor",
+      "ml": 1,
+      "item_revision": 708615,
+      "source_kind": "individual item",
+      "lines": [
+        "Solid Fog — 3 Charges",
+        "Hide +15",
+        "Jump +15"
+      ],
+      "activation": "Solid Fog — 3 Charges",
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "Lenses of Doom": {
+      "name": "Lenses of Doom",
+      "url": "/page/Item:Lenses_of_Doom",
+      "slot": "Goggles",
+      "type": "Eye items",
+      "ml": 13,
+      "item_revision": 633201,
+      "source_kind": "individual item",
+      "lines": [
+        "Boneshatter — 3 Charges",
+        "Spot +11",
+        "Search +11"
+      ],
+      "activation": "Boneshatter — 3 Charges",
+      "coordinates": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "Gorgon Docent": {
+      "name": "Gorgon Docent",
+      "url": "/page/Item:Gorgon_Docent",
+      "slot": "Armor",
+      "type": "Docents",
+      "ml": 8,
+      "item_revision": 631203,
+      "source_kind": "individual item",
+      "lines": [
+        "Gorgon Breath — 3 Charges",
+        "+4 Enhancement Bonus",
+        "Constitution +5",
+        "Physical Sheltering +12"
+      ],
+      "activation": "Gorgon Breath — 3 Charges",
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ]
+    },
+    "Legendary Gorgon Docent": {
+      "name": "Legendary Gorgon Docent",
+      "url": "/page/Item:Legendary_Gorgon_Docent",
+      "slot": "Armor",
+      "type": "Docents",
+      "ml": 31,
+      "item_revision": 632356,
+      "source_kind": "individual item",
+      "lines": [
+        "Gorgon Breath — 3 Charges",
+        "+15 Enhancement Bonus",
+        "Constitution +14",
+        "Physical Sheltering +35"
+      ],
+      "activation": "Gorgon Breath — 3 Charges",
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ],
+        [
+          3,
+          2,
+          3
+        ]
+      ]
+    },
+    "Gorgon Armor": {
+      "name": "Gorgon Armor",
+      "url": "/page/Item:Gorgon_Armor",
+      "slot": "Armor",
+      "type": "Heavy armor",
+      "ml": 8,
+      "item_revision": 708380,
+      "source_kind": "individual item",
+      "lines": [
+        "Gorgon Breath — 3 Charges",
+        "+5 Enhancement Bonus",
+        "Constitution +5"
+      ],
+      "activation": "Gorgon Breath — 3 Charges",
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    },
+    "Legendary Gorgon Armor": {
+      "name": "Legendary Gorgon Armor",
+      "url": "/page/Item:Legendary_Gorgon_Armor",
+      "slot": "Armor",
+      "type": "Heavy armor",
+      "ml": 31,
+      "item_revision": 708430,
+      "source_kind": "individual item",
+      "lines": [
+        "Gorgon Breath — 3 Charges",
+        "+15 Enhancement Bonus",
+        "Constitution +14"
+      ],
+      "activation": "Gorgon Breath — 3 Charges",
+      "coordinates": [
+        [
+          2,
+          1,
+          2
+        ]
+      ]
     }
   }
 }

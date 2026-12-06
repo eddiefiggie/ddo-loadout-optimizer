@@ -579,7 +579,7 @@ def activated_prefix_carrier(item, receipt, row):
     if individual:
         domains = {("Trinket items", "Trinket"), ("Head items", "Helm"), ("Finger items", "Ring"), ("Cloth armor", "Armor"), ("Docents", "Armor"),
                    ("Neck items", "Necklace"), ("Wrist items", "Bracers"), ("Hand items", "Gloves"),
-                   ("Waist items", "Belt"), ("Light armor", "Armor"), ("Medium armor", "Armor"),
+                   ("Waist items", "Belt"), ("Eye items", "Goggles"), ("Heavy armor", "Armor"), ("Light armor", "Armor"), ("Medium armor", "Armor"),
                    ("Quarterstaffs", "Weapon"), ("Clubs", "Weapon"), ("Back items", "Cloak"), ("Orbs", "Offhand")}
         if (row["type"], row["slot"]) not in domains or "category_revision" in row:
             raise ValueError(f"{name}: invalid individual item domain")
@@ -793,13 +793,28 @@ _NETHER_LEVELS = {16: 649299, 17: 649309, 18: 649290, 23: 649253, 24: 649313, 25
 
 # Literal preceding lines at these exact item revisions. Some historical
 # structural entries have no type field. Keep their original representation.
-_TYPED_ACCESSORY_REVISIONS = {685489, 685411, 634406, 632804, 635065, 632983, 681172, 633536, 701975, 701999, 689074, 628877, 631910, 635851, 628619, 633078, 633891,
+_TYPED_ACCESSORY_REVISIONS = {685489, 685411, 634406, 632804, 635065, 632983, 681172, 635466, 715900, 707244, 635728, 633536, 701975, 701999, 689074, 628877, 631910, 635851, 628619, 633078, 633891,
                              707241, 707248, 690556, 690557, 690558, 690559, 690560,
                              690516, 690518, 690517, 690519, 690520,
                              690537, 690538, 690539, 690540, 690541}
 
 
 _ITEM_PREFIXES = {
+    ("Club of the Holy Flame (starter)", 640746): {
+        "Starter": ("Starter", "Bool", 1), "Greater Good": ("Greater Good", "Bool", 1),
+    },
+    ("The Unbreakable Divinity", 715900): {"Extra Smites 3": ("Smite Evil Charges", "Untyped", "3"), "Temperance of Spirit": ("Temperance of Spirit", "Bool", 1)},
+    ("Robe of the Magi", 708657): {
+        "Required Class: Wizard, Sorcerer, Bard (UMD: 0)": ("Class Required: Wizard, Sorcerer, Bard (UMD", None, "0"),
+    },
+    ("Drowned Priest's Torch", 629663): {'+7 Enhancement Bonus': ('Enhancement Bonus (Weapon)', 'Enhancement', '+7')},
+    ('Marro, the Bone of Demons', 633431): {'+15 Enhancement Bonus': ('Enhancement Bonus (Weapon)', 'Enhancement', '+15')},
+    ('The Slayer of the Living', 665376): {'+15 Enhancement Bonus': ('Enhancement Bonus (Weapon)', 'Enhancement', '+15')},
+    ('+1 Starter Heavy Mace', 627668): {'+1 Enhancement Bonus': ('Enhancement Bonus (Weapon)', 'Enhancement', '+1')},
+    ('+1 Starter Quarterstaff', 627676): {'+1 Enhancement Bonus': ('Enhancement Bonus (Weapon)', 'Enhancement', '+1')},
+    ("The Shadow Lord's Arcana", 714344): {'+16 Enhancement Bonus': ('Enhancement Bonus (Weapon)', 'Enhancement', '+16'), 'Legendary Negation': ('Legendary Negation', 'Bool', 1)},
+    ("Storna's Pendant", 685535): {'Sacred +3': ('Turn Undead', 'Enhancement', '3'), 'Insightful Faith': ('Faith', 'Bool', 1)},
+    ('Thorn Boots', 635466): {'Rough Hide +3': ('Armor Class', 'Primal Natural', '3')},
     ("Mori's Focus", 633536): {
         "+15 Enhancement Bonus": ("Enhancement Bonus (Weapon)", "Enhancement", "+15"),
         "Soul Tear": ("Soul Tear", "Bool", 1),
@@ -966,6 +981,9 @@ _ITEM_PREFIXES = {
 
 # Unconditional first-line implements observed on these individual item pages.
 _FIRST_IMPLEMENT = {
+    629663: ("Clubs", 21), 633431: ("Clubs", 32), 665376: ("Clubs", 34),
+    714344: ("Clubs", 35), 627668: ("Heavy Maces", 3), 627676: ("Quarterstaffs", 3),
+    699661: ("Great Clubs", 11), 700286: ("Great Clubs", 35), 634178: ("Long Swords", 33),
     693680: ("Great Clubs", 15), 666294: ("Heavy Crossbows", 30),
     631308: ("Heavy Picks", 29), 672535: ("Kukris", 29),
     722368: ("Light Maces", 28), 633536: ("Light Maces", 29),
@@ -1070,9 +1088,10 @@ def passive_item_carrier(item, receipt, row):
         if row.get("required_trait") != "Artificer Rune Arm Use":
             raise ValueError(f"{name}: changed rune-arm trait")
         _verify_rune_fields(row, row.get("rune_fields"))
-    if name in ("Tattered Scrolls of the Broken One", "Legendary Storna's Pendant") and row.get("effect_revision") != 682735:
+    if name in ("Tattered Scrolls of the Broken One", "Legendary Storna's Pendant", "Storna's Pendant") and row.get("effect_revision") != 682735:
         raise ValueError(f"{name}: missing Sacred source")
-    shadow = row["type"] in ("Docents", "Cloth armor") and not heartstone and not category_row
+    cloth_bonus = row["item_revision"] in (708653, 708657, 708661, 686684)
+    shadow = not cloth_bonus and row["type"] in ("Docents", "Cloth armor") and not heartstone and not category_row
     if shadow:
         retained.update(shadow_retained_prefix(row, grants))
         rank = {12: "I", 16: "I", 20: "II", 24: "III"}[row["ml"]]
@@ -1083,7 +1102,10 @@ def passive_item_carrier(item, receipt, row):
                 or grants[:1] != [["Universal Spell Power", "Implement", value]]):
             raise ValueError(f"{name}: changed first implement")
         ranked[row["lines"][0]] = ["Universal Spell Power", "Implement", value]
-    if not category_weapon and not first_implement and row["type"] in ("Quarterstaffs", "Clubs", "Kamas"):
+    holy_starter = (name, row["item_revision"]) == ("Club of the Holy Flame (starter)", 640746)
+    if holy_starter:
+        ranked["-1 Enhancement Bonus"] = ["Enhancement Bonus (Weapon)", "Penalty", -1]
+    if not category_weapon and not first_implement and not holy_starter and row["type"] in ("Quarterstaffs", "Clubs", "Kamas"):
         implement, enhancement = _WEAPON_PREFIX.get(row["item_revision"], (None, None))
         literal = f"+{enhancement} Enhancement Bonus"
         if (row.get("damage_bonus") != enhancement or implement is None
@@ -1151,6 +1173,15 @@ def passive_item_carrier(item, receipt, row):
             if any(a["name"] == "Nightshield clicky" for a in tail):
                 raise ValueError(f"{name}: duplicate activation owner")
             continue
+        if cloth_bonus and line.startswith("Armor Bonus "):
+            with SHARD.with_name("cloth_armor_ac.csv").open(newline="") as stream:
+                anchors = [r for r in csv.DictReader(stream) if r["item_path"] == row["url"]]
+            if (row["type"] != "Cloth armor" or len(anchors) != 1
+                    or anchors[0]["minimum_level"] != str(row["ml"])
+                    or anchors[0]["named_index"] != str(printed + 1) or anchors[0]["named_bonus"] != line
+                    or line != "Armor Bonus +" + anchors[0]["armor_class"]):
+                raise ValueError(f"{name}: changed separately sourced cloth armor bonus")
+            continue
         fixed = _PASSIVE_FIXED.get(line)
         if (name, row["item_revision"], line) == ("Lightning Coil", 722368, "Lightning Lore +21%"):
             fixed = ("fixed_equipment_lore", 722368, "Lightning Lore", "21", "Equipment")
@@ -1160,7 +1191,7 @@ def passive_item_carrier(item, receipt, row):
             fixed = ("defensive_effects", 695513, line, "10", None)
         if (name, row["item_revision"], line) == ("Clouded Dreams", 690597, "Exceptional Universal Spell Lore +5%"):
             fixed = ("fixed_wards_lore", 495960, "Universal Spell Lore", "5", "Exceptional")
-        if (name, row["item_revision"], line) == ("Legendary Thorn Boots", 633078, "Bloody Thorns"):
+        if (name, row["item_revision"]) in (("Legendary Thorn Boots", 633078), ("Thorn Boots", 635466)) and line == "Bloody Thorns":
             fixed = ("fixed_named_effect_families", 206368, line, line, "Bool")
         if (name, row["item_revision"], line) == ("Pendant of Bottled Moonlight", 633891, "Overwhelming Despair"):
             fixed = ("fixed_named_effect_families", 206376, line, line, "Bool")
@@ -1230,7 +1261,8 @@ def passive_item_carrier(item, receipt, row):
                 raise ValueError(f"{name}: changed retained occurrence at {printed}")
             output.append(raw)
             raw_index += 1
-            if ((name in ("Cape of the Roc", "Legendary Cape of the Roc") and line == "Feather Falling")
+            if ((name == "The Unbreakable Divinity" and line == "Temperance of Spirit")
+                    or (name in ("Cape of the Roc", "Legendary Cape of the Roc") and line == "Feather Falling")
                     or (name == "Epic Locus of Vol" and line in ("Fearsome", "Taint of Evil", "Manslayer"))
                     or (name == "Boots of Blessed Travels" and line == "Freedom of Movement")
                     or (name in ("Bugkickers", "Legendary Bugkickers") and line == "Crippling")):
