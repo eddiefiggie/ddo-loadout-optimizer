@@ -12,7 +12,7 @@ def test_structural_owners_reproduce_the_entire_reviewed_roster():
     owned = [item for item in raw if "structure_source" in item]
     linked = [item for item in raw if "url_source" in item]
     assert len(owned) == 8205 and all(not {"ml", "slot", "type"}.intersection(r) for r in owned)
-    assert len(linked) == 1393 + 2251 + 2421 and all("url" not in r for r in linked)
+    assert len(linked) == 1393 + 2251 + 2421 + 1397 and all("url" not in r for r in linked)
     restored = list(HM.resolve_quest_sources(HM.resolve_structure(raw)))
     assert len(restored) == 8222
     assert LH.seed_titles(raw) == LH.seed_titles(restored)
@@ -64,7 +64,7 @@ def test_item_link_and_pack_require_both_independent_sources():
     packs = [r for r in raw if "pack_source" in r]
     assert len(links) == 2251 and all("url" not in r for r in links)
     assert len(packs) == 3525 and all("pack" not in r for r in packs)
-    assert sum("url" in r for r in raw) == 2157
+    assert sum("url" in r for r in raw) == 760
     assert sum("pack" in r for r in raw) == 325
     item = next(r for r in links if r["name"] == "Adamantine Knuckles (level 12)")
     shard = HM.load()
@@ -274,7 +274,7 @@ def test_export_policy_keeps_magewright_prefix_and_thirteen_positions():
     names = {"Legendary Magewright's Cloak", "Thirteen", "Legendary Thirteen"}
     hosts = {r["name"]: r for r in raw if r["name"] in names}
     cloak = hosts["Legendary Magewright's Cloak"]
-    assert cloak["crafting"] == ["Nearly Finished"]
+    assert "crafting" not in cloak and cloak["finish_source"] == 689657
     assert next(HM.resolve_structure([cloak]))["crafting"] == [
         "Nearly Finished", "Yellow Augment Slot", "Blue Augment Slot"]
     for name in ("Thirteen", "Legendary Thirteen"):
@@ -389,3 +389,48 @@ def test_seal_prefix_requires_independent_host_list_and_exact_socket_tail():
             assert "conflicting Seal" in str(exc)
         else:
             raise AssertionError("contradictory Seal membership accepted")
+
+
+def test_retained_url_and_finishing_receipts_reject_drift():
+    from unittest.mock import patch
+    from src import nearly_finished, receipt_urls
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    owners = [r for r in raw if str(r.get("url_source")).startswith("wiki_receipt_path:")]
+    assert len(owners) == 1397 and all("url" not in r for r in owners)
+    finish = [r for r in raw if "finish_source" in r]
+    assert len(finish) == 43 and all("crafting" not in r for r in finish)
+    host = next(r for r in finish if r["name"] == "Collective Sight")
+    assert next(HM.resolve_structure([host]))["crafting"][:2] == ["Almost There", "Nearly Finished"]
+
+    def rejected(row):
+        try:
+            next(HM.resolve_structure([row]))
+        except ValueError:
+            return
+        raise AssertionError("unverified ownership accepted")
+
+    rejected(dict(host, finish_source=1))
+    rejected(dict(host, crafting=["Nearly Finished"]))
+    with patch.object(nearly_finished, "host_menus", return_value={}):
+        rejected(host)
+    partial = nearly_finished.host_menus()
+    partial[host["name"]] = [o for o in partial[host["name"]] if o["pool"] == "Nearly Finished"]
+    with patch.object(nearly_finished, "host_menus", return_value=partial):
+        rejected(host)
+    row = owners[0]
+    rejected(dict(row, url="/page/Item:Fallback"))
+    rejected(dict(row, url_source="wiki_receipt_path:" + "0"*64))
+    with patch.object(receipt_urls, "receipt_paths", return_value={}):
+        rejected(row)
+
+
+def test_retained_tooltip_url_requires_its_metadata_revision_and_equipment_identity():
+    from src.receipt_urls import receipt_paths
+    directory = Path(HM.SHARD_PATH).parent
+    records = HM.load()["records"]
+    key = ("Acid Rune Arm", 5, "Rune Arms", "Offhand")
+    index = receipt_paths(directory, records)
+    original = next(iter(index[key]))
+    for change in ({"revid": 1}, {"ml": 6}, {"slot": "Weapon"}, {"type": "Clubs"}):
+        altered = {**records, key[0]: {**records[key[0]], **change}}
+        assert original not in receipt_paths(directory, altered).get(key, {})

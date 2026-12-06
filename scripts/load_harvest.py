@@ -45,7 +45,7 @@ class HarvestError(ValueError):
 def item_title(row):
     """Wiki-owned category URLs were matched to this exact decoded item title."""
     owner = row.get("url_source", "")
-    if owner in ("wiki", "wiki_item_revision") or str(owner).startswith("wiki_socket_path:"):
+    if owner in ("wiki", "wiki_item_revision") or str(owner).startswith(("wiki_socket_path:", "wiki_receipt_path:")):
         return "Item:" + row["name"]
     url = str(row.get("url") or "")
     if "/page/" in url:

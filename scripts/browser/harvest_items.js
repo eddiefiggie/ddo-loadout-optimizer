@@ -67,7 +67,7 @@
       for (const t of raw) set.add(String(t));
     } else {
       for (const r of raw) {
-        if (["wiki", "wiki_item_revision"].includes(r.url_source) || String(r.url_source).startsWith("wiki_socket_path:")) {
+        if (["wiki", "wiki_item_revision"].includes(r.url_source) || /^(wiki_socket_path|wiki_receipt_path):/.test(r.url_source)) {
           set.add("Item:" + r.name);
           continue;
         }

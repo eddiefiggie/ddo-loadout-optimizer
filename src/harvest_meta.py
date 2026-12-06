@@ -311,10 +311,12 @@ def owned_socket_item_paths():
 
 def resolve_structure(items, shard=None, paths=None, artifact_roster=None, revision_paths=None, socket_lists=None):
     """Resolve only explicitly owned fields, preserving row order and duplicate hosts."""
+    finish_menus = None
+    retained_paths = None
     socket_paths = None
     socket_tails = None
     for item in items:
-        if not any(k in item for k in ("structure_source", "url_source", "artifact_source", "socket_source", "seal_source", "slavers_blank_source")):
+        if not any(k in item for k in ("structure_source", "url_source", "artifact_source", "socket_source", "seal_source", "finish_source", "slavers_blank_source")):
             yield item
             continue
         if "structure_source" in item:
@@ -339,6 +341,18 @@ def resolve_structure(items, shard=None, paths=None, artifact_roster=None, revis
                     any(item[f] != metadata.get(f) for f in ("ml", "type", "slot"))):
                 raise ValueError(f"{key}: missing or duplicate revisioned item URL")
             item = dict(item, url=revision_paths[key])
+            del item["url_source"]
+        elif str(item.get("url_source", "")).startswith("wiki_receipt_path:"):
+            if retained_paths is None:
+                from src.receipt_urls import receipt_paths
+                if shard is None:
+                    shard = load()
+                retained_paths = receipt_paths(os.path.dirname(SHARD_PATH), shard["records"])
+            key = (item["name"], item["ml"], item["type"], item["slot"])
+            path = retained_paths.get(key, {}).get(item["url_source"])
+            if "url" in item or path is None:
+                raise ValueError(f"{key}: missing, changed or duplicate retained item URL")
+            item = dict(item, url=path)
             del item["url_source"]
         elif str(item.get("url_source", "")).startswith("wiki_socket_path:"):
             if socket_paths is None:
@@ -366,6 +380,28 @@ def resolve_structure(items, shard=None, paths=None, artifact_roster=None, revis
                 raise ValueError(f"{identity}: missing or duplicate Minor Artifact listing")
             item = dict(item, artifact=True)
             del item["artifact_source"]
+        if "finish_source" in item:
+            from src.nearly_finished import host_menus
+            if finish_menus is None:
+                finish_menus = host_menus()
+            if shard is None:
+                shard = load()
+            meta = shard["records"].get(item["name"], {})
+            revision = meta.get("revid")
+            options = finish_menus.get(item["name"], [])
+            pools = {option["pool"] for option in options}
+            dual_menu = item["name"] in ("Collective Sight", "Legendary Collective Sight")
+            expected_pools = {"Almost There", "Nearly Finished"} if dual_menu else {"Nearly Finished"}
+            if ("crafting" in item or item.get("socket_source") != "wiki_tail"
+                    or any(item[k] != meta.get(k) for k in ("ml", "type", "slot"))
+                    or not revision or item["finish_source"] != revision
+                    or pools != expected_pools
+                    or any(option["wiki_url"] != f"https://ddowiki.com/index.php?oldid={revision}"
+                           for option in options)):
+                raise ValueError(f"{item['name']}: invalid host-specific finishing receipt")
+            # Existing export puts Almost There before Nearly Finished on the two dual-menu hosts.
+            item = dict(item, crafting=sorted(pools))
+            del item["finish_source"]
         if "seal_source" in item:
             from src.seal import owned_host_label
             # The exact path, title, level, category and slot are also checked
