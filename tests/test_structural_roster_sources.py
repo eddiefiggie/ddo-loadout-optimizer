@@ -1647,7 +1647,7 @@ def test_category_first_enhancement_receipts_and_negative_controls():
         "Mauls": 13, "Large shields": 18, "Clubs": 15, "Cloth armor": 16, "Scimitars": 15,
         "Long Bows": 7, "Handwraps": 13, "Great Clubs": 12, "Dwarven War Axes": 12, "Kamas": 11,
         "Small shields": 11, "Falchions": 11, "Bucklers": 10}
-    assert sum(len(r["affixes"]) for r in rows) == 5102
+    assert sum(len(r["affixes"]) for r in rows) == 5031
     bow_names = {name for name, receipt in hosts.items() if receipt["category"] == "Long Bows"}
     copies = Counter(r["name"] for r in owners if r["name"] in bow_names)
     assert copies == {name: 2 for name in bow_names}
@@ -1719,7 +1719,7 @@ def test_ordered_numeric_receipts_fail_closed():
     from unittest import TestCase
     from src import wiki_affix_carriers as carriers
     hosts = carriers.ordered_numeric_hosts()
-    assert len(hosts) == 198 and sum(len(row["positions"]) for row in hosts.values()) == 499
+    assert len(hosts) == 228 and sum(len(row["positions"]) for row in hosts.values()) == 570
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     item = next(r for r in raw if r["name"] == "Frozen Plate")
     name = item["name"]
@@ -1867,3 +1867,13 @@ def test_legacy_category_grants_require_exact_identity_spelling_and_coordinates(
         assert not c._legacy_category_grant(row, printed - 1, exported, grant)
         assert not c._legacy_category_grant(row, printed, exported, [grant[0], "Equipment", grant[2]])
         assert not c._legacy_category_grant(row, printed, exported, [*grant[:2], grant[2] + 1])
+
+
+def test_held_upgrade_tiers_speed_and_shifted_nightshield_grants():
+    from src import wiki_affix_carriers as carriers
+    rows = carriers.ordered_numeric_hosts()
+    for level in (20, 24):
+        assert f"Epic Ornamented Dagger (legacy) (level {level})" not in rows
+    assert "Epic Docent of Shadow (level 28)" not in rows
+    assert 2 not in rows["Steel-Toed Steps"]["positions"]
+    assert 0 not in rows["Official Kobold Union Buckle"]["positions"]

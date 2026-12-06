@@ -351,7 +351,8 @@ def _legacy_category_grant(row, source, position, grant):
 def ordered_numeric_carrier(item, receipt, row):
     name = item["name"]
     revisions = {**CATEGORY_ENHANCEMENTS, "Finger items": 650636, "Back items": 206371, "Rune Arms": 622595, "Neck items": 206376, "Wrist items": 206369,
-                 "Orbs": 383631, "Hand items": 206372, "Trinket items": 353097, "Head items": 206374}
+                 "Orbs": 383631, "Hand items": 206372, "Trinket items": 353097, "Head items": 206374,
+                 "Waist items": 206367, "Feet items": 206368, "Eye items": 206373}
     if not row or row["name"] != name or revisions.get(row["type"]) != row["category_revision"]:
         raise ValueError(f"{name}: missing numeric category receipt")
     if row["type"] == "Finger items":

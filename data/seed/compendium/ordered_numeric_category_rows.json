@@ -4556,6 +4556,646 @@
         0,
         1
       ]
+    },
+    "Pillar of Light": {
+      "name": "Pillar of Light",
+      "url": "/page/Item:Pillar_of_Light",
+      "ml": 2,
+      "printed_ml": "2",
+      "type": "Quarterstaffs",
+      "slot": "Weapon",
+      "category_revision": 671052,
+      "item_revision": 633965,
+      "lines": [
+        "Spellcasting Implement +2",
+        "+2 Enhancement Bonus",
+        "Silver Flame Lore +6%",
+        "Power of the Silver Flame +43",
+        "Holy 1"
+      ],
+      "positions": [
+        3
+      ]
+    },
+    "Epic Pillar of Light": {
+      "name": "Epic Pillar of Light",
+      "url": "/page/Item:Epic_Pillar_of_Light",
+      "ml": 23,
+      "printed_ml": "23",
+      "type": "Quarterstaffs",
+      "slot": "Weapon",
+      "category_revision": 671052,
+      "item_revision": 630275,
+      "lines": [
+        "Spellcasting Implement +23",
+        "+6 Enhancement Bonus",
+        "Silver Flame Lore +18%",
+        "Power of the Silver Flame +122",
+        "Holy 5",
+        "Hallowed +11",
+        "Sacred +11"
+      ],
+      "positions": [
+        3
+      ]
+    },
+    "Brine Shaman's Staff": {
+      "name": "Brine Shaman's Staff",
+      "url": "/page/Item:Brine_Shaman%27s_Staff",
+      "ml": 6,
+      "printed_ml": "6",
+      "type": "Quarterstaffs",
+      "slot": "Weapon",
+      "category_revision": 671052,
+      "item_revision": 628794,
+      "lines": [
+        "Spellcasting Implement +6",
+        "+2 Enhancement Bonus",
+        "Glaciation +48",
+        "Magnetism +48",
+        "Ice Lore I",
+        "Lightning Lore I",
+        "Tidal"
+      ],
+      "positions": [
+        2,
+        3
+      ]
+    },
+    "Staff of Fleshshaping": {
+      "name": "Staff of Fleshshaping",
+      "url": "/page/Item:Staff_of_Fleshshaping",
+      "ml": 14,
+      "printed_ml": "14",
+      "type": "Quarterstaffs",
+      "slot": "Weapon",
+      "category_revision": 671052,
+      "item_revision": 635010,
+      "lines": [
+        "Spellcasting Implement +15",
+        "+5 Enhancement Bonus",
+        "Devotion +72",
+        "Healing Lore V",
+        "Nullification +72",
+        "Void Lore V",
+        "Efficient Metamagic - Empower Healing II"
+      ],
+      "positions": [
+        2,
+        4
+      ]
+    },
+    "Epic Vulkoorim Dervish Robe": {
+      "name": "Epic Vulkoorim Dervish Robe",
+      "url": "/page/Item:Epic_Vulkoorim_Dervish_Robe",
+      "ml": 20,
+      "printed_ml": "20",
+      "type": "Cloth armor",
+      "slot": "Armor",
+      "category_revision": 512261,
+      "item_revision": 686654,
+      "lines": [
+        "Fortification +111%",
+        "Exceptional Universal Spell Power +15",
+        "Efficient Metamagic - Maximize II",
+        "Disintegration Guard"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "War Wizard's Robes": {
+      "name": "War Wizard's Robes",
+      "url": "/page/Item:War_Wizard%27s_Robes",
+      "ml": 20,
+      "printed_ml": "20",
+      "type": "Cloth armor",
+      "slot": "Armor",
+      "category_revision": 512261,
+      "item_revision": 708669,
+      "lines": [
+        "Resistance +6",
+        "Archmagi",
+        "Elemental Absorption +5%",
+        "Concentration +15"
+      ],
+      "positions": [
+        0,
+        3
+      ]
+    },
+    "Belt of Thoughtful Rememberance": {
+      "name": "Belt of Thoughtful Rememberance",
+      "url": "/page/Item:Belt_of_Thoughtful_Rememberance",
+      "ml": 13,
+      "printed_ml": "13",
+      "type": "Waist items",
+      "slot": "Belt",
+      "category_revision": 206367,
+      "item_revision": 628525,
+      "lines": [
+        "Constitution +5",
+        "Concentration +13",
+        "Negative Energy Absorption +20%"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Belt of the Sun Soul": {
+      "name": "Belt of the Sun Soul",
+      "url": "/page/Item:Belt_of_the_Sun_Soul",
+      "ml": 20,
+      "printed_ml": "20",
+      "type": "Waist items",
+      "slot": "Belt",
+      "category_revision": 206367,
+      "item_revision": 628550,
+      "lines": [
+        "Constitution +7",
+        "Insightful Wisdom +2",
+        "Concentration +15"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ]
+    },
+    "Madstone Boots": {
+      "name": "Madstone Boots",
+      "url": "/page/Item:Madstone_Boots",
+      "ml": 13,
+      "printed_ml": "13",
+      "type": "Feet items",
+      "slot": "Boots",
+      "category_revision": 206368,
+      "item_revision": 633358,
+      "lines": [
+        "Dexterity +4",
+        "Potency +48",
+        "Striding +20%",
+        "Madstone Rage — 1 Charges"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Many-Hooked Greaves": {
+      "name": "Many-Hooked Greaves",
+      "url": "/page/Item:Many-Hooked_Greaves",
+      "ml": 26,
+      "printed_ml": "26",
+      "type": "Feet items",
+      "slot": "Boots",
+      "category_revision": 206368,
+      "item_revision": 633425,
+      "lines": [
+        "Insightful Combat Mastery +5",
+        "Strength +13",
+        "Vertigo +15",
+        "Quality Vertigo +3"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Death's Deferral": {
+      "name": "Death's Deferral",
+      "url": "/page/Item:Death%27s_Deferral",
+      "ml": 33,
+      "printed_ml": "33",
+      "type": "Feet items",
+      "slot": "Boots",
+      "category_revision": 206368,
+      "item_revision": 685114,
+      "lines": [
+        "Insightful Accuracy +11",
+        "Quality Deadly +3",
+        "Undying +285"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Black Lace Blindfold": {
+      "name": "Black Lace Blindfold",
+      "url": "/page/Item:Black_Lace_Blindfold",
+      "ml": 7,
+      "printed_ml": "7",
+      "type": "Eye items",
+      "slot": "Goggles",
+      "category_revision": 206373,
+      "item_revision": 628572,
+      "lines": [
+        "Spot +9",
+        "Listen +9",
+        "Curse of Clumsiness"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Epic Black Lace Blindfold": {
+      "name": "Epic Black Lace Blindfold",
+      "url": "/page/Item:Epic_Black_Lace_Blindfold",
+      "ml": 25,
+      "printed_ml": "25",
+      "type": "Eye items",
+      "slot": "Goggles",
+      "category_revision": 206373,
+      "item_revision": 629839,
+      "lines": [
+        "Listen +19",
+        "Spot +19",
+        "Accuracy +18",
+        "Deadly +9",
+        "Curse of Clumsiness"
+      ],
+      "positions": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "Ir'Kesslan's Most Prescient Lens": {
+      "name": "Ir'Kesslan's Most Prescient Lens",
+      "url": "/page/Item:Ir%27Kesslan%27s_Most_Prescient_Lens",
+      "ml": 29,
+      "printed_ml": "29",
+      "type": "Eye items",
+      "slot": "Goggles",
+      "category_revision": 206373,
+      "item_revision": 636033,
+      "lines": [
+        "Dexterity +14",
+        "Dodge +14%",
+        "Parrying +6",
+        "Negative Energy Absorption +37%"
+      ],
+      "positions": [
+        0,
+        2
+      ]
+    },
+    "Brightgaze": {
+      "name": "Brightgaze",
+      "url": "/page/Item:Brightgaze",
+      "ml": 29,
+      "printed_ml": "29",
+      "type": "Eye items",
+      "slot": "Goggles",
+      "category_revision": 206373,
+      "item_revision": 691049,
+      "lines": [
+        "Charisma +14",
+        "Quality Spell Focus Mastery +2",
+        "Quality Potency +26",
+        "Radiant Glory 2"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ]
+    },
+    "Epic Bejeweled Letter Opener": {
+      "name": "Epic Bejeweled Letter Opener",
+      "url": "/page/Item:Epic_Bejeweled_Letter_Opener",
+      "ml": 20,
+      "printed_ml": "20",
+      "type": "Daggers",
+      "slot": "Weapon",
+      "category_revision": 671053,
+      "item_revision": 671180,
+      "lines": [
+        "Spellcasting Implement +20",
+        "+6 Enhancement Bonus",
+        "Keen",
+        "Sonic Blast 4",
+        "Devotion +111",
+        "Resonance +111"
+      ],
+      "positions": [
+        4,
+        5
+      ]
+    },
+    "Slave Master's Staff": {
+      "name": "Slave Master's Staff",
+      "url": "/page/Item:Slave_Master%27s_Staff",
+      "ml": 8,
+      "printed_ml": "8",
+      "type": "Quarterstaffs",
+      "slot": "Weapon",
+      "category_revision": 671052,
+      "item_revision": 690660,
+      "lines": [
+        "Spellcasting Implement +8",
+        "+3 Enhancement Bonus",
+        "Fire Lore +10%",
+        "Lightning Lore +10%",
+        "Insightful Evocation Focus +1",
+        "Wizardry +96",
+        "Elemental Resonance +70",
+        "Acid Lore +10%",
+        "Insightful Conjuration Focus +1"
+      ],
+      "positions": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "Glittering Waistwrap": {
+      "name": "Glittering Waistwrap",
+      "url": "/page/Item:Glittering_Waistwrap",
+      "ml": 15,
+      "printed_ml": "15",
+      "type": "Waist items",
+      "slot": "Belt",
+      "category_revision": 206367,
+      "item_revision": 631119,
+      "lines": [
+        "Charisma +8",
+        "Bluff +16",
+        "Anthem"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Official Kobold Union Buckle": {
+      "name": "Official Kobold Union Buckle",
+      "url": "/page/Item:Official_Kobold_Union_Buckle",
+      "ml": 3,
+      "printed_ml": "3",
+      "type": "Waist items",
+      "slot": "Belt",
+      "category_revision": 206367,
+      "item_revision": 685479,
+      "lines": [
+        "Speed +15%",
+        "Haggle +6",
+        "Tumble +6",
+        "Carrying Capacity +5"
+      ],
+      "positions": [
+        1,
+        2
+      ]
+    },
+    "Steel-Toed Steps": {
+      "name": "Steel-Toed Steps",
+      "url": "/page/Item:Steel-Toed_Steps",
+      "ml": 18,
+      "printed_ml": "18",
+      "type": "Feet items",
+      "slot": "Boots",
+      "category_revision": 206368,
+      "item_revision": 635049,
+      "lines": [
+        "Insightful Strength +4",
+        "Quality Combat Mastery +2",
+        "Speed +28%",
+        "Diehard"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Legendary Bejeweled Letter Opener": {
+      "name": "Legendary Bejeweled Letter Opener",
+      "url": "/page/Item:Legendary_Bejeweled_Letter_Opener",
+      "ml": 30,
+      "printed_ml": "30",
+      "type": "Daggers",
+      "slot": "Weapon",
+      "category_revision": 671053,
+      "item_revision": 671230,
+      "lines": [
+        "Spellcasting Implement +30",
+        "+15 Enhancement Bonus",
+        "Keen",
+        "Sonic Blast 6",
+        "Devotion +146",
+        "Resonance +146"
+      ],
+      "positions": [
+        4,
+        5
+      ]
+    },
+    "Legendary Slave Master's Staff": {
+      "name": "Legendary Slave Master's Staff",
+      "url": "/page/Item:Legendary_Slave_Master%27s_Staff",
+      "ml": 28,
+      "printed_ml": "28",
+      "type": "Quarterstaffs",
+      "slot": "Weapon",
+      "category_revision": 671052,
+      "item_revision": 690661,
+      "lines": [
+        "Spellcasting Implement +28",
+        "+14 Enhancement Bonus",
+        "Fire Lore +21%",
+        "Lightning Lore +21%",
+        "Insightful Evocation Focus +3",
+        "Wizardry +269",
+        "Elemental Resonance +142",
+        "Acid Lore +21%",
+        "Insightful Conjuration Focus +3"
+      ],
+      "positions": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "Legendary Glittering Waistwrap": {
+      "name": "Legendary Glittering Waistwrap",
+      "url": "/page/Item:Legendary_Glittering_Waistwrap",
+      "ml": 29,
+      "printed_ml": "29",
+      "type": "Waist items",
+      "slot": "Belt",
+      "category_revision": 206367,
+      "item_revision": 632337,
+      "lines": [
+        "Charisma +13",
+        "Bluff +20",
+        "Anthem"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Legendary Official Kobold Union Buckle": {
+      "name": "Legendary Official Kobold Union Buckle",
+      "url": "/page/Item:Legendary_Official_Kobold_Union_Buckle",
+      "ml": 33,
+      "printed_ml": "33",
+      "type": "Waist items",
+      "slot": "Belt",
+      "category_revision": 206367,
+      "item_revision": 685405,
+      "lines": [
+        "Speed +30%",
+        "Haggle +21",
+        "Tumble +21",
+        "Carrying Capacity +15"
+      ],
+      "positions": [
+        1,
+        2
+      ]
+    },
+    "Legendary Steel-Toed Steps": {
+      "name": "Legendary Steel-Toed Steps",
+      "url": "/page/Item:Legendary_Steel-Toed_Steps",
+      "ml": 32,
+      "printed_ml": "32",
+      "type": "Feet items",
+      "slot": "Boots",
+      "category_revision": 206368,
+      "item_revision": 632980,
+      "lines": [
+        "Insightful Strength +6",
+        "Quality Combat Mastery +3",
+        "Speed +30%",
+        "Diehard"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Epic Ornamented Dagger (level 20)": {
+      "name": "Epic Ornamented Dagger (level 20)",
+      "url": "/page/Item:Epic_Ornamented_Dagger_(level_20)",
+      "ml": 20,
+      "printed_ml": "20",
+      "type": "Daggers",
+      "slot": "Weapon",
+      "category_revision": 671053,
+      "item_revision": 718922,
+      "lines": [
+        "Spellcasting Implement +20",
+        "+6 Enhancement Bonus",
+        "Concentration +17",
+        "Potency +73",
+        "Spell Lore +8",
+        "Lesser Maximize — 3 Charges"
+      ],
+      "positions": [
+        2,
+        3,
+        4
+      ]
+    },
+    "Epic Ornamented Dagger (level 24)": {
+      "name": "Epic Ornamented Dagger (level 24)",
+      "url": "/page/Item:Epic_Ornamented_Dagger_(level_24)",
+      "ml": 24,
+      "printed_ml": "24",
+      "type": "Daggers",
+      "slot": "Weapon",
+      "category_revision": 671053,
+      "item_revision": 718927,
+      "lines": [
+        "Spellcasting Implement +24",
+        "+7 Enhancement Bonus",
+        "Concentration +18",
+        "Potency +84",
+        "Spell Lore +10",
+        "Lesser Maximize — 3 Charges"
+      ],
+      "positions": [
+        2,
+        3,
+        4
+      ]
+    },
+    "Epic Ornamented Dagger (level 28)": {
+      "name": "Epic Ornamented Dagger (level 28)",
+      "url": "/page/Item:Epic_Ornamented_Dagger_(level_28)",
+      "ml": 28,
+      "printed_ml": "28",
+      "type": "Daggers",
+      "slot": "Weapon",
+      "category_revision": 671053,
+      "item_revision": 716980,
+      "lines": [
+        "Spellcasting Implement +28",
+        "+12 Enhancement Bonus",
+        "Concentration +19",
+        "Potency +95",
+        "Spell Lore +11",
+        "Lesser Maximize — 3 Charges"
+      ],
+      "positions": [
+        2,
+        3,
+        4
+      ]
+    },
+    "Legendary Ornamented Dagger (level 32)": {
+      "name": "Legendary Ornamented Dagger (level 32)",
+      "url": "/page/Item:Legendary_Ornamented_Dagger_(level_32)",
+      "ml": 32,
+      "printed_ml": "32",
+      "type": "Daggers",
+      "slot": "Weapon",
+      "category_revision": 671053,
+      "item_revision": 718274,
+      "lines": [
+        "Spellcasting Implement +32",
+        "+15 Enhancement Bonus",
+        "Concentration +21",
+        "Potency +106",
+        "Spell Lore +12",
+        "Lesser Maximize — 3 Charges"
+      ],
+      "positions": [
+        2,
+        3,
+        4
+      ]
+    },
+    "Legendary Ornamented Dagger (level 36)": {
+      "name": "Legendary Ornamented Dagger (level 36)",
+      "url": "/page/Item:Legendary_Ornamented_Dagger_(level_36)",
+      "ml": 36,
+      "printed_ml": "36",
+      "type": "Daggers",
+      "slot": "Weapon",
+      "category_revision": 671053,
+      "item_revision": 716978,
+      "lines": [
+        "Spellcasting Implement +36",
+        "+15 Enhancement Bonus",
+        "Concentration +22",
+        "Potency +117",
+        "Spell Lore +14",
+        "Lesser Maximize — 3 Charges"
+      ],
+      "positions": [
+        2,
+        3,
+        4
+      ]
     }
   }
 }

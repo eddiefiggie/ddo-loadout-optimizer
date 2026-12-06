@@ -5253,16 +5253,6 @@
     {
         "affixes": [
             {
-                "name": "Constitution",
-                "type": "Enhancement",
-                "value": "5"
-            },
-            {
-                "name": "Concentration",
-                "type": "Competence",
-                "value": "13"
-            },
-            {
                 "name": "Negative Energy Absorption",
                 "type": "Enhancement",
                 "value": "20"
@@ -5273,7 +5263,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:3bf79c50a8089ceac1745c3a0bd3b715421282f5c139d19ad9f2c057ef9573bf",
-        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4",
+        "affix_carrier_source": "partial:lines:25c70ab24e05794d62439d8d9ff2d11b6983ab8929b7d6e9934fd783e325c082"
     },
     {
         "affixes": [],
@@ -5496,21 +5487,6 @@
     {
         "affixes": [
             {
-                "name": "Constitution",
-                "type": "Enhancement",
-                "value": "7"
-            },
-            {
-                "name": "Wisdom",
-                "type": "Insight",
-                "value": "2"
-            },
-            {
-                "name": "Concentration",
-                "type": "Competence",
-                "value": "15"
-            },
-            {
                 "name": "Way of the Sun Soul",
                 "type": "Bool",
                 "value": 1
@@ -5520,7 +5496,8 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:8953f7d4745e30ca23506f87789297120b0ad618712e87d1301d207990bb2227",
-        "reward_pack_source": "b878bf5c76694d17de45c6f42a24bbf3dc1e4665bf45a241e3ab35e59078f462"
+        "reward_pack_source": "b878bf5c76694d17de45c6f42a24bbf3dc1e4665bf45a241e3ab35e59078f462",
+        "affix_carrier_source": "partial:lines:dce9df4486722e83555d9a5236fca6e417b0f817cf3f76e1317718061f0d085e"
     },
     {
         "affixes": [],
@@ -5708,16 +5685,6 @@
     {
         "affixes": [
             {
-                "name": "Spot",
-                "type": "Competence",
-                "value": "9"
-            },
-            {
-                "name": "Listen",
-                "type": "Competence",
-                "value": "9"
-            },
-            {
                 "name": "Curse of Clumsiness",
                 "type": "Bool",
                 "value": 1
@@ -5728,7 +5695,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:325723c186f694409b2bebd79642313e643e44f9520f557efb1c5f4e2204c70d"
+        "url_source": "wiki_socket_path:325723c186f694409b2bebd79642313e643e44f9520f557efb1c5f4e2204c70d",
+        "affix_carrier_source": "partial:lines:d19a60ce821cba1bd56224f8f17e2ec0071efb5260083aadfdab92263fcaf710"
     },
     {
         "affixes": [],
@@ -8062,21 +8030,6 @@
     {
         "affixes": [
             {
-                "name": "Charisma",
-                "type": "Enhancement",
-                "value": "14"
-            },
-            {
-                "name": "Spell Focus Mastery",
-                "type": "Quality",
-                "value": "2"
-            },
-            {
-                "name": "Potency",
-                "type": "Quality",
-                "value": "26"
-            },
-            {
                 "name": "Radiant Glory",
                 "value": "2"
             }
@@ -8086,7 +8039,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:f202326ded389afba79bb577c55de45bb7e8865a13bb631310046dc5f5109b2f"
+        "url_source": "wiki_receipt_path:f202326ded389afba79bb577c55de45bb7e8865a13bb631310046dc5f5109b2f",
+        "affix_carrier_source": "partial:lines:f4e2f9a37088a2a4ebd31bb1c85f7d8985f621df7dcb5ada3bada9c78cab6e16"
     },
     {
         "affixes": [
@@ -8194,16 +8148,6 @@
                 "value": "+2"
             },
             {
-                "name": "Cold Spell Power",
-                "type": "Equipment",
-                "value": "48"
-            },
-            {
-                "name": "Electric Spell Power",
-                "type": "Equipment",
-                "value": "48"
-            },
-            {
                 "name": "Cold Lore",
                 "type": "Equipment",
                 "value": "1"
@@ -8227,7 +8171,8 @@
         "name": "Brine Shaman's Staff",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:0cd1abf89dcd7877d2e58d8b44cb60a43ce5bdeeb32671e7daef5686d0ac88f6"
+        "url_source": "wiki_receipt_path:0cd1abf89dcd7877d2e58d8b44cb60a43ce5bdeeb32671e7daef5686d0ac88f6",
+        "affix_carrier_source": "partial:lines:7ebcd4e922e4a08a652ae2d8d6ccb27df53720e85e4f26af29b092a9e87f3e44"
     },
     {
         "affixes": [
@@ -15294,16 +15239,6 @@
     {
         "affixes": [
             {
-                "name": "Accuracy",
-                "type": "Insight",
-                "value": "11"
-            },
-            {
-                "name": "Deadly",
-                "type": "Quality",
-                "value": "3"
-            },
-            {
                 "name": "Undying",
                 "type": "Enhancement",
                 "value": "285"
@@ -15315,7 +15250,8 @@
         "seal_source": 601291,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:e312171d39f61ffd8e2585b411993a87bb67c3aab0f3bb83049081d3827b85e1"
+        "url_source": "wiki_receipt_path:e312171d39f61ffd8e2585b411993a87bb67c3aab0f3bb83049081d3827b85e1",
+        "affix_carrier_source": "partial:lines:c80d983bd9feaa79a2f8a6015e7833aec59964cac7a6becfcc6786e8f27b7a43"
     },
     {
         "affixes": [
@@ -22698,16 +22634,6 @@
                 "value": 1
             },
             {
-                "name": "Positive Spell Power",
-                "type": "Equipment",
-                "value": "111"
-            },
-            {
-                "name": "Sonic Spell Power",
-                "type": "Equipment",
-                "value": "111"
-            },
-            {
                 "name": "Efficient Metamagic - Empower Healing",
                 "type": "Enhancement",
                 "value": "2"
@@ -22717,7 +22643,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:lines:f70026bda67bc430ac91641e47817eaf51403691024c2504baf4a897ee748dc1"
     },
     {
         "affixes": [],
@@ -22858,26 +22785,6 @@
     {
         "affixes": [
             {
-                "name": "Listen",
-                "type": "Competence",
-                "value": "19"
-            },
-            {
-                "name": "Spot",
-                "type": "Competence",
-                "value": "19"
-            },
-            {
-                "name": "Accuracy",
-                "type": "Competence",
-                "value": "18"
-            },
-            {
-                "name": "Deadly",
-                "type": "Competence",
-                "value": "9"
-            },
-            {
                 "name": "Curse of Clumsiness",
                 "type": "Bool",
                 "value": 1
@@ -22888,7 +22795,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:8c29a581450b06c3a7c041148ed0b1d34f3297dc9a8f8dd3f5b8cd4022b44a39"
+        "url_source": "wiki_socket_path:8c29a581450b06c3a7c041148ed0b1d34f3297dc9a8f8dd3f5b8cd4022b44a39",
+        "affix_carrier_source": "partial:lines:27d5b74ffad0be56f931e399dca04f9e5c27f03daee842d6909355757d4801ab"
     },
     {
         "affixes": [],
@@ -27433,21 +27341,6 @@
                 "value": "+6"
             },
             {
-                "name": "Concentration",
-                "type": "Competence",
-                "value": "17"
-            },
-            {
-                "name": "Potency",
-                "type": "Equipment",
-                "value": "73"
-            },
-            {
-                "name": "Spell Lore",
-                "type": "Equipment",
-                "value": "8"
-            },
-            {
                 "name": "Lesser Maximize clicky",
                 "type": "Bool",
                 "value": 1
@@ -27457,7 +27350,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:69959ed049e5439bb96e9cacde0323573c6583ecc9810b71ece807ccbe09f941"
+        "url_source": "wiki_socket_path:69959ed049e5439bb96e9cacde0323573c6583ecc9810b71ece807ccbe09f941",
+        "affix_carrier_source": "partial:lines:83906b931e526878b8e1ab67a9d94da82c475e7037a17adc7b3230fbe5a6a0b2"
     },
     {
         "affixes": [
@@ -27472,21 +27366,6 @@
                 "value": "+7"
             },
             {
-                "name": "Concentration",
-                "type": "Competence",
-                "value": "18"
-            },
-            {
-                "name": "Potency",
-                "type": "Equipment",
-                "value": "84"
-            },
-            {
-                "name": "Spell Lore",
-                "type": "Equipment",
-                "value": "10"
-            },
-            {
                 "name": "Lesser Maximize clicky",
                 "type": "Bool",
                 "value": 1
@@ -27496,7 +27375,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:220c4171a5a83c3431cc2d5475a38b67f698c795cdc671889e1824593458a457"
+        "url_source": "wiki_socket_path:220c4171a5a83c3431cc2d5475a38b67f698c795cdc671889e1824593458a457",
+        "affix_carrier_source": "partial:lines:b06fb30f96bfc0c9a529324fb86191198c666b5dde668105814bee7289b8cdcd"
     },
     {
         "affixes": [
@@ -27511,21 +27391,6 @@
                 "value": "+12"
             },
             {
-                "name": "Concentration",
-                "type": "Competence",
-                "value": "19"
-            },
-            {
-                "name": "Potency",
-                "type": "Equipment",
-                "value": "95"
-            },
-            {
-                "name": "Spell Lore",
-                "type": "Equipment",
-                "value": "11"
-            },
-            {
                 "name": "Lesser Maximize clicky",
                 "type": "Bool",
                 "value": 1
@@ -27535,7 +27400,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:7d4d9b641466e0d4ddbf7c280c880fc4bb4731ed7c208d23e01e82479cd1eb82"
+        "url_source": "wiki_socket_path:7d4d9b641466e0d4ddbf7c280c880fc4bb4731ed7c208d23e01e82479cd1eb82",
+        "affix_carrier_source": "partial:lines:537f36fb52f11741ff8ca653f7460c36eee6dfc3eaff5e7682d7f57db83df53b"
     },
     {
         "affixes": [],
@@ -27657,11 +27523,6 @@
                 "value": "18"
             },
             {
-                "name": "Power of the Silver Flame",
-                "type": "Equipment",
-                "value": "122"
-            },
-            {
                 "name": "Holy",
                 "type": "Bool",
                 "value": 1
@@ -27682,7 +27543,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:lines:f9340a3f65b3351c302bde8b6eabec74d479dcf16cc63cc5a35d4f82961d5464"
     },
     {
         "affixes": [],
@@ -30668,16 +30530,6 @@
     {
         "affixes": [
             {
-                "name": "Fortification",
-                "type": "Enhancement",
-                "value": "111"
-            },
-            {
-                "name": "Universal Spell Power",
-                "type": "Exceptional",
-                "value": "15"
-            },
-            {
                 "name": "Efficient Metamagic - Maximize",
                 "type": "Enhancement",
                 "value": "2"
@@ -30687,7 +30539,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:lines:9289d552c96a8b672751496a51a31d362c4ca9030755775ee52efc8df23803b6"
     },
     {
         "affixes": [],
@@ -36222,16 +36075,6 @@
     {
         "affixes": [
             {
-                "name": "Charisma",
-                "type": "Enhancement",
-                "value": "8"
-            },
-            {
-                "name": "Bluff",
-                "type": "Competence",
-                "value": "16"
-            },
-            {
                 "name": "Anthem",
                 "type": "Bool",
                 "value": 1
@@ -36247,7 +36090,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:0da6886b9a8d119ee4bc1aab01e42a2bf9bc2a335f9b05fe8bbcfd2cb8e2f867"
+        "url_source": "wiki_socket_path:0da6886b9a8d119ee4bc1aab01e42a2bf9bc2a335f9b05fe8bbcfd2cb8e2f867",
+        "affix_carrier_source": "partial:lines:7f18e7feff23d56d5e6a30c3097af212f6eed3064188865db6a77592b64d0f23"
     },
     {
         "affixes": [
@@ -41809,19 +41653,9 @@
     {
         "affixes": [
             {
-                "name": "Dexterity",
-                "type": "Enhancement",
-                "value": "14"
-            },
-            {
                 "name": "Dodge",
                 "type": "Enhancement",
                 "value": "14"
-            },
-            {
-                "name": "Parrying",
-                "type": "Insight",
-                "value": "6"
             },
             {
                 "name": "Negative Energy Absorption",
@@ -41838,7 +41672,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:e7767e36cee6070fc360bf26b7cb3570e4a38bc67a8a526556a2044550cc6221",
-        "reward_pack_source": "2346ddd5ca9886139b4891e105753a76ca423c01af4d7b23b8593a644d9b6e44"
+        "reward_pack_source": "2346ddd5ca9886139b4891e105753a76ca423c01af4d7b23b8593a644d9b6e44",
+        "affix_carrier_source": "partial:lines:3603b00300a6179fd733e8c79b99ee4d2f9ad64971893e8b560613c24a062854"
     },
     {
         "affixes": [],
@@ -45228,16 +45063,6 @@
                 "value": 1
             },
             {
-                "name": "Positive Spell Power",
-                "type": "Equipment",
-                "value": "146"
-            },
-            {
-                "name": "Sonic Spell Power",
-                "type": "Equipment",
-                "value": "146"
-            },
-            {
                 "name": "Efficient Metamagic - Empower Healing",
                 "type": "Enhancement",
                 "value": "2"
@@ -45247,7 +45072,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:lines:9dcda5f8d082f7aee71c071c121d5ca11ce28c0081633a20e603a6955dc62b53"
     },
     {
         "affixes": [],
@@ -54720,16 +54546,6 @@
     {
         "affixes": [
             {
-                "name": "Charisma",
-                "type": "Enhancement",
-                "value": "13"
-            },
-            {
-                "name": "Bluff",
-                "type": "Competence",
-                "value": "20"
-            },
-            {
                 "name": "Anthem",
                 "type": "Bool",
                 "value": 1
@@ -54745,7 +54561,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:8f22047f82ce6a28ea63c4575167b775622e9614b980ac40153c4d491e7b8b8c"
+        "url_source": "wiki_socket_path:8f22047f82ce6a28ea63c4575167b775622e9614b980ac40153c4d491e7b8b8c",
+        "affix_carrier_source": "partial:lines:e11f675a8192806f165951e27c1d50d1a54af57b58fb5375d0205f8d0508a13d"
     },
     {
         "affixes": [],
@@ -59805,16 +59622,6 @@
                 "value": "30"
             },
             {
-                "name": "Haggle",
-                "type": "Competence",
-                "value": "21"
-            },
-            {
-                "name": "Tumble",
-                "type": "Competence",
-                "value": "21"
-            },
-            {
                 "name": "Carrying Capacity",
                 "type": "Enhancement",
                 "value": "15"
@@ -59824,7 +59631,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:393ba498f223e174149f1fa78df185a8cf703e124697851eaf8e54429b7296a5"
+        "url_source": "wiki_receipt_path:393ba498f223e174149f1fa78df185a8cf703e124697851eaf8e54429b7296a5",
+        "affix_carrier_source": "partial:lines:a3c6e5098753222a9f726acdb5994f9a2dedc1e24613aa0ea0b989991d119d82"
     },
     {
         "affixes": [],
@@ -59888,21 +59696,6 @@
                 "value": "+15"
             },
             {
-                "name": "Concentration",
-                "type": "Competence",
-                "value": "21"
-            },
-            {
-                "name": "Potency",
-                "type": "Equipment",
-                "value": "106"
-            },
-            {
-                "name": "Spell Lore",
-                "type": "Equipment",
-                "value": "12"
-            },
-            {
                 "name": "Lesser Maximize clicky",
                 "type": "Bool",
                 "value": 1
@@ -59912,7 +59705,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:b7a5cdbe705ccaa518df17db0aef16e264c2f941f8f51a2bd760e3cf5d7ef91d"
+        "url_source": "wiki_socket_path:b7a5cdbe705ccaa518df17db0aef16e264c2f941f8f51a2bd760e3cf5d7ef91d",
+        "affix_carrier_source": "partial:lines:92cbd36720b426d777aa8723219d2605a7d6d51490f42f88b70a27bbdf5827ed"
     },
     {
         "affixes": [
@@ -59927,21 +59721,6 @@
                 "value": "+15"
             },
             {
-                "name": "Concentration",
-                "type": "Competence",
-                "value": "22"
-            },
-            {
-                "name": "Potency",
-                "type": "Equipment",
-                "value": "117"
-            },
-            {
-                "name": "Spell Lore",
-                "type": "Equipment",
-                "value": "14"
-            },
-            {
                 "name": "Lesser Maximize clicky",
                 "type": "Bool",
                 "value": 1
@@ -59951,7 +59730,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:c63b4d8c2b481504a8ab8558ff7ce151622e084346ae113898256f73474dfcad"
+        "url_source": "wiki_socket_path:c63b4d8c2b481504a8ab8558ff7ce151622e084346ae113898256f73474dfcad",
+        "affix_carrier_source": "partial:lines:a653a8280f2ee3c9faf3e54dd8b6fb73540f19d95d792618a0190e4dd9a659ca"
     },
     {
         "affixes": [],
@@ -64162,26 +63942,6 @@
                 "value": "+14"
             },
             {
-                "name": "Fire Lore",
-                "type": "Equipment",
-                "value": "21"
-            },
-            {
-                "name": "Lightning Lore",
-                "type": "Equipment",
-                "value": "21"
-            },
-            {
-                "name": "Evocation Focus",
-                "type": "Insight",
-                "value": "3"
-            },
-            {
-                "name": "Wizardry",
-                "type": "Enhancement",
-                "value": "269"
-            },
-            {
                 "name": "Elemental Resonance",
                 "type": "Equipment",
                 "value": "142"
@@ -64203,7 +63963,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:100df9f9c96af063cbe9da45d7adf88ce65e8531d6bced1aae5617a0a6a19582",
-        "slavers_set_source": "62f1657fe5dd838e614a58bd9f56a5ddb8ab8b67ab70760c0143855e9279f54e"
+        "slavers_set_source": "62f1657fe5dd838e614a58bd9f56a5ddb8ab8b67ab70760c0143855e9279f54e",
+        "affix_carrier_source": "partial:lines:dbdc4c9b75253a643e034e5c976f9bcb30985e8d3c036f6027010dc0af267a50"
     },
     {
         "affixes": [],
@@ -64853,16 +64614,6 @@
     {
         "affixes": [
             {
-                "name": "Strength",
-                "type": "Insight",
-                "value": "6"
-            },
-            {
-                "name": "Combat Mastery",
-                "type": "Quality",
-                "value": "3"
-            },
-            {
                 "name": "Speed",
                 "type": "Enhancement",
                 "value": "30"
@@ -64878,7 +64629,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:lines:d8eb4da30c04801cb511ee4a52e42e3d556ff90e65a8c48ca1685cc48a380d99"
     },
     {
         "affixes": [],
@@ -70448,16 +70200,6 @@
     {
         "affixes": [
             {
-                "name": "Dexterity",
-                "type": "Enhancement",
-                "value": "4"
-            },
-            {
-                "name": "Potency",
-                "type": "Equipment",
-                "value": "48"
-            },
-            {
                 "name": "Madstone Rage clicky",
                 "type": "Bool",
                 "value": 1
@@ -70468,7 +70210,8 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "fixed_raid_source": "6d1f982685879d7038295b9cde08cdf6b2914e6baa03d30310cc64ea906d3e06"
+        "fixed_raid_source": "6d1f982685879d7038295b9cde08cdf6b2914e6baa03d30310cc64ea906d3e06",
+        "affix_carrier_source": "partial:lines:fe90edbd8f4622293b2a3e2860da87e6608464622ed98ecfbb6676a1939ee52a"
     },
     {
         "affixes": [
@@ -71340,16 +71083,6 @@
     {
         "affixes": [
             {
-                "name": "Combat Mastery",
-                "type": "Insight",
-                "value": "5"
-            },
-            {
-                "name": "Strength",
-                "type": "Enhancement",
-                "value": "13"
-            },
-            {
                 "name": "Vertigo",
                 "type": "Quality",
                 "value": "3"
@@ -71360,7 +71093,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:lines:90cf7f6dd6f77cf1136c0ade1c5e7ea485b3f2020580a643a45e68aab2d22d4f"
     },
     {
         "affixes": [],
@@ -75934,16 +75668,6 @@
                 "value": "15"
             },
             {
-                "name": "Haggle",
-                "type": "Competence",
-                "value": "6"
-            },
-            {
-                "name": "Tumble",
-                "type": "Competence",
-                "value": "6"
-            },
-            {
                 "name": "Carrying Capacity",
                 "type": "Enhancement",
                 "value": "5"
@@ -75953,7 +75677,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:32ea1b9d6b18dafd96850929607ed2b77a16b8a88247c170a7ffe25a17f66290"
+        "url_source": "wiki_receipt_path:32ea1b9d6b18dafd96850929607ed2b77a16b8a88247c170a7ffe25a17f66290",
+        "affix_carrier_source": "partial:lines:7ba3915e79ce530c1e63ae717a16067545c68fe6ae699ad2e1bc1e19eeed493a"
     },
     {
         "affixes": [
@@ -78056,11 +77781,6 @@
                 "value": "6"
             },
             {
-                "name": "Power of the Silver Flame",
-                "type": "Equipment",
-                "value": "43"
-            },
-            {
                 "name": "Holy",
                 "type": "Bool",
                 "value": 1
@@ -78076,7 +77796,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:ef95675433a071e03b84695d2aabdc476f3987d07548b19170b7b81cac47b799"
+        "url_source": "wiki_socket_path:ef95675433a071e03b84695d2aabdc476f3987d07548b19170b7b81cac47b799",
+        "affix_carrier_source": "partial:lines:d744863e43001c8c18d567de22697a82cea92ba18bbeb75c0d437fb338c2f170"
     },
     {
         "affixes": [],
@@ -89159,26 +88880,6 @@
                 "value": "+3"
             },
             {
-                "name": "Fire Lore",
-                "type": "Equipment",
-                "value": "10"
-            },
-            {
-                "name": "Lightning Lore",
-                "type": "Equipment",
-                "value": "10"
-            },
-            {
-                "name": "Evocation Focus",
-                "type": "Insight",
-                "value": "1"
-            },
-            {
-                "name": "Wizardry",
-                "type": "Enhancement",
-                "value": "96"
-            },
-            {
                 "name": "Elemental Resonance",
                 "type": "Equipment",
                 "value": "70"
@@ -89200,7 +88901,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:aba523f663c8ba00b61a42137f7d70245105f1e63eb45d5a790b0ee99ce3b4b7",
-        "slavers_set_source": "365662ff00c95ae8d27cf25cce0de14dc6a2da59d90141a6af06865ad7a0d9ac"
+        "slavers_set_source": "365662ff00c95ae8d27cf25cce0de14dc6a2da59d90141a6af06865ad7a0d9ac",
+        "affix_carrier_source": "partial:lines:436b9a1ce9a6e84e8a68e88a57ea01fb386856f981901e40deccf57bc61b4d92"
     },
     {
         "affixes": [],
@@ -90909,19 +90611,9 @@
                 "value": "+5"
             },
             {
-                "name": "Positive Spell Power",
-                "type": "Equipment",
-                "value": "72"
-            },
-            {
                 "name": "Healing Lore",
                 "type": "Equipment",
                 "value": "5"
-            },
-            {
-                "name": "Negative Spell Power",
-                "type": "Equipment",
-                "value": "72"
             },
             {
                 "name": "Negative Lore",
@@ -90938,7 +90630,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:08569cbf2fe0a2e17fcba1e1a9b70e8cb0f89a33699de36ce76695193aca8fc8"
+        "url_source": "wiki_receipt_path:08569cbf2fe0a2e17fcba1e1a9b70e8cb0f89a33699de36ce76695193aca8fc8",
+        "affix_carrier_source": "partial:lines:404d6854b1d734e78e0d07de4a00601aeb753b303f7d7014b4af83c526225c7d"
     },
     {
         "affixes": [],
@@ -91559,16 +91252,6 @@
     {
         "affixes": [
             {
-                "name": "Strength",
-                "type": "Insight",
-                "value": "4"
-            },
-            {
-                "name": "Combat Mastery",
-                "type": "Quality",
-                "value": "2"
-            },
-            {
                 "name": "Speed",
                 "type": "Enhancement",
                 "value": "28"
@@ -91584,7 +91267,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:lines:afc25022dcd41b99dfde0b397b1e90eb40eebdeefb54710fa47eb32bc3e13265"
     },
     {
         "affixes": [],
@@ -101652,11 +101336,6 @@
     {
         "affixes": [
             {
-                "name": "Resistance",
-                "type": "Resistance",
-                "value": "6"
-            },
-            {
                 "name": "Archmagi",
                 "type": "Bool",
                 "value": 1
@@ -101665,11 +101344,6 @@
                 "name": "Elemental Absorption",
                 "type": "Enhancement",
                 "value": "5"
-            },
-            {
-                "name": "Concentration",
-                "type": "Competence",
-                "value": "15"
             },
             {
                 "name": "Battle Arcanist",
@@ -101681,7 +101355,8 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:fe019f0c0a42ba04503d706735d4b185714e7340eb8e477b4d3107e93288c789",
-        "reward_pack_source": "8b087b9311d78f21715eb457a56a6305c623d651060ae1e29d24adad32b87952"
+        "reward_pack_source": "8b087b9311d78f21715eb457a56a6305c623d651060ae1e29d24adad32b87952",
+        "affix_carrier_source": "partial:lines:c2348c5d2b259c996b7fab22c85ba29d494685b07a23de82536e8bef6da99d3b"
     },
     {
         "affixes": [],
