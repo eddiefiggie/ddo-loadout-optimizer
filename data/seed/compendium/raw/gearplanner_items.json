@@ -11811,11 +11811,9 @@
                 "value": "25"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Bloodknuckle's Loincloth Waistband",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Bloodknuckle%27s_Loincloth_Waistband"
     },
@@ -15905,11 +15903,9 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Bronkarz's Cloak",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Bronkarz%27s_Cloak"
     },
@@ -16745,11 +16741,9 @@
                 "value": "4"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Bulwark Helm",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Bulwark_Helm"
     },
@@ -21339,11 +21333,9 @@
                 "value": "19"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Chillring",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Chillring"
     },
@@ -22289,11 +22281,9 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Cloak of Attraction",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Cloak_of_Attraction"
     },
@@ -41372,11 +41362,9 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Duskpalm",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Duskpalm"
     },
@@ -66512,11 +66500,9 @@
                 "value": "19"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Flamering",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Flamering"
     },
@@ -73661,11 +73647,9 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Gloves of the Scoundrel",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Gloves_of_the_Scoundrel"
     },
@@ -74078,11 +74062,9 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Goggles of Unbroken Sight",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision"
     },
@@ -74831,11 +74813,9 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Blue Augment Slot"
-        ],
         "name": "Granite Grippers",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Granite_Grippers"
     },
@@ -77488,11 +77468,9 @@
                 "value": "3"
             }
         ],
-        "crafting": [
-            "Yellow Augment Slot"
-        ],
         "name": "Grundok's Boots",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Grundok%27s_Boots"
     },
@@ -79041,11 +79019,9 @@
                 "value": "1"
             }
         ],
-        "crafting": [
-            "Green Augment Slot"
-        ],
         "name": "Hardy Boots",
         "quest_source": "wiki",
+        "socket_source": "wiki",
         "structure_source": "wiki",
         "url": "/page/Item:Hardy_Boots"
     },

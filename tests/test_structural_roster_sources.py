@@ -106,9 +106,9 @@ def test_item_link_and_pack_require_both_independent_sources():
 def test_fixed_socket_hosts_require_exact_complete_evidence():
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     owned = [r for r in raw if r.get("socket_source") == "wiki"]
-    assert len(owned) == 5312 and all("crafting" not in r for r in owned)
+    assert len(owned) == 5324 and all("crafting" not in r for r in owned)
     lists = HM.fixed_host_sockets()
-    assert len(lists) == 5217
+    assert len(lists) == 5229
     alias = ("/page/Item:Legendary_Alchemical_Battleaxe", "Legendary Alchemical Battleaxe", 29, "Battle Axes", "Weapon")
     assert lists[alias] == ["Red Augment Slot"]
     assert next(v for k, v in lists.items() if k[1] == "Legendary Sight of the Sleepwalker") == ["Blue Augment Slot"]
@@ -235,8 +235,18 @@ def test_socket_export_policy_requires_original_receipt_and_valid_positions():
         def load(source, order):
             (Path(tmp) / "fixed_host_sockets.csv").write_text(
                 "item_path,ml,category,slot,ordered_colors,source_kind,revision,status\n" + source + "\n")
-            (Path(tmp) / "socket_export_order.csv").write_text("item_path,receipt_sha256,positions\n" + order + "\n")
+            (Path(tmp) / "socket_export_order.csv").write_text("item_path,receipt_sha256,positions\n" + (order + "\n" if order else ""))
             return HM.fixed_host_sockets()
+        item = receipt.replace(",category,", ",item,").replace("owned export", "owned")
+        none_key = (path, key[1], 1, key[3], key[4])
+        assert load(item.replace(",5,", ",None,"), "")[none_key] == ["Yellow Augment Slot", "Green Augment Slot"]
+        for invalid_ml in ("", "???", "unknown", "null"):
+            try:
+                load(item.replace(",5,", f",{invalid_ml},"), "")
+            except ValueError as exc:
+                assert "minimum level" in str(exc)
+            else:
+                raise AssertionError(f"Accepted unverified minimum level {invalid_ml!r}")
         assert load(receipt, policy)[key] == ["Green Augment Slot", "Yellow Augment Slot"]
         for source, order in [
             ("", policy), (receipt, ""), (receipt, policy + "\n" + policy),
