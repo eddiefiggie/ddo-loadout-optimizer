@@ -3720,6 +3720,839 @@
         2,
         4
       ]
+    },
+    "Legendary The Cold of Night": {
+      "name": "Legendary The Cold of Night",
+      "url": "/page/Item:Legendary_The_Cold_of_Night",
+      "ml": 33,
+      "printed_ml": "33",
+      "type": "Orbs",
+      "slot": "Offhand",
+      "category_revision": 383631,
+      "item_revision": 633070,
+      "lines": [
+        "Spellcasting Implement +33",
+        "+15 Orb Bonus",
+        "Glaciation +156",
+        "Ice Lore +23%",
+        "Improved Cold Augmentation IX",
+        "Deathblock"
+      ],
+      "positions": [
+        1,
+        2,
+        3
+      ]
+    },
+    "The Butcher's Mind": {
+      "name": "The Butcher's Mind",
+      "url": "/page/Item:The_Butcher%27s_Mind",
+      "ml": 35,
+      "printed_ml": "35",
+      "type": "Orbs",
+      "slot": "Offhand",
+      "category_revision": 383631,
+      "item_revision": 714109,
+      "lines": [
+        "+16 Orb Bonus",
+        "Power of the Moonlit Haunt +169",
+        "Moonlit Haunt Lore +25%",
+        "Legendary Ash",
+        "Quality Kinetic Intensity +7%"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ]
+    },
+    "The Unspeakable Power": {
+      "name": "The Unspeakable Power",
+      "url": "/page/Item:The_Unspeakable_Power",
+      "ml": 35,
+      "printed_ml": "35",
+      "type": "Orbs",
+      "slot": "Offhand",
+      "category_revision": 383631,
+      "item_revision": 714110,
+      "lines": [
+        "+16 Orb Bonus",
+        "Necromancy Focus +14",
+        "Insightful Nullification +84",
+        "Legendary Ash",
+        "Quality Void Intensity +7%"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ]
+    },
+    "Seven Fingered Gloves": {
+      "name": "Seven Fingered Gloves",
+      "url": "/page/Item:Seven_Fingered_Gloves",
+      "ml": 9,
+      "printed_ml": "9",
+      "type": "Hand items",
+      "slot": "Gloves",
+      "category_revision": 206372,
+      "item_revision": 634554,
+      "lines": [
+        "Disable Device +11",
+        "Open Lock +11",
+        "Use Magic Device +5",
+        "Arcane Casting Dexterity"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ]
+    },
+    "Purple Dragon Gauntlets": {
+      "name": "Purple Dragon Gauntlets",
+      "url": "/page/Item:Purple_Dragon_Gauntlets",
+      "ml": 20,
+      "printed_ml": "20",
+      "type": "Hand items",
+      "slot": "Gloves",
+      "category_revision": 206372,
+      "item_revision": 634071,
+      "lines": [
+        "Strength +7",
+        "Insightful Constitution +2",
+        "Competence Healing Amplification +60"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ]
+    },
+    "Gilded Gloves of Sanctity": {
+      "name": "Gilded Gloves of Sanctity",
+      "url": "/page/Item:Gilded_Gloves_of_Sanctity",
+      "ml": 29,
+      "printed_ml": "29",
+      "type": "Hand items",
+      "slot": "Gloves",
+      "category_revision": 206372,
+      "item_revision": 690671,
+      "lines": [
+        "Wisdom +14",
+        "Exceptional Healing Amplification +15",
+        "Divine Augmentation IX",
+        "Quality Spell Focus Mastery +2"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Legendary Gloves of the Glacier": {
+      "name": "Legendary Gloves of the Glacier",
+      "url": "/page/Item:Legendary_Gloves_of_the_Glacier",
+      "ml": 29,
+      "printed_ml": "29",
+      "type": "Hand items",
+      "slot": "Gloves",
+      "category_revision": 206372,
+      "item_revision": 706158,
+      "lines": [
+        "Ice Lore +22%",
+        "Quality Glaciation +36",
+        "Efficient Metamagic - Maximize II"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Alaric's Grim Gauntlets": {
+      "name": "Alaric's Grim Gauntlets",
+      "url": "/page/Item:Alaric%27s_Grim_Gauntlets",
+      "ml": 31,
+      "printed_ml": "31",
+      "type": "Hand items",
+      "slot": "Gloves",
+      "category_revision": 206372,
+      "item_revision": 628179,
+      "lines": [
+        "Wisdom +14",
+        "Dark Restoration Lore +23%",
+        "Power of the Dark Restoration +155",
+        "Hallowed +14",
+        "Sacred +14"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ]
+    },
+    "The Fang of Xyzzy": {
+      "name": "The Fang of Xyzzy",
+      "url": "/page/Item:The_Fang_of_Xyzzy",
+      "ml": 29,
+      "printed_ml": "29",
+      "type": "Trinket items",
+      "slot": "Trinket",
+      "category_revision": 353097,
+      "item_revision": 635341,
+      "lines": [
+        "Quality Constitution +3",
+        "Natural Armor +14",
+        "Hound's Blood",
+        "Hound's Bones +23%"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "The Heart of Suulomades": {
+      "name": "The Heart of Suulomades",
+      "url": "/page/Item:The_Heart_of_Suulomades",
+      "ml": 29,
+      "printed_ml": "29",
+      "type": "Trinket items",
+      "slot": "Trinket",
+      "category_revision": 353097,
+      "item_revision": 678557,
+      "lines": [
+        "Quality Constitution +3",
+        "Resistance +11",
+        "Devil's Blood",
+        "Devil's Bones +23%"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "The Two-Headed Platinum Piece": {
+      "name": "The Two-Headed Platinum Piece",
+      "url": "/page/Item:The_Two-Headed_Platinum_Piece",
+      "ml": 29,
+      "printed_ml": "29",
+      "type": "Trinket items",
+      "slot": "Trinket",
+      "category_revision": 353097,
+      "item_revision": 635447,
+      "lines": [
+        "Intelligence +14",
+        "Improved Deception",
+        "Good Luck +5"
+      ],
+      "positions": [
+        0
+      ]
+    },
+    "Legendary Night Hag's Heartstone": {
+      "name": "Legendary Night Hag's Heartstone",
+      "url": "/page/Item:Legendary_Night_Hag%27s_Heartstone",
+      "ml": 31,
+      "printed_ml": "31",
+      "type": "Trinket items",
+      "slot": "Trinket",
+      "category_revision": 353097,
+      "item_revision": 691068,
+      "lines": [
+        "Insightful Spell Focus Mastery +3",
+        "Spell Penetration +9",
+        "Magical Efficiency 10%",
+        "Efficient Metamagic - Embolden II"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Purple Dragon Helm": {
+      "name": "Purple Dragon Helm",
+      "url": "/page/Item:Purple_Dragon_Helm",
+      "ml": 20,
+      "printed_ml": "20",
+      "type": "Head items",
+      "slot": "Helm",
+      "category_revision": 206374,
+      "item_revision": 634072,
+      "lines": [
+        "Constitution +7",
+        "Insightful Strength +2",
+        "Intimidate +15"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ]
+    },
+    "Epic Emerald Gaze": {
+      "name": "Epic Emerald Gaze",
+      "url": "/page/Item:Epic_Emerald_Gaze",
+      "ml": 27,
+      "printed_ml": "27",
+      "type": "Head items",
+      "slot": "Helm",
+      "category_revision": 206374,
+      "item_revision": 684800,
+      "lines": [
+        "Intimidate +20",
+        "Shatter +12",
+        "Insightful Will Save +2",
+        "Immunity to Fear",
+        "Strength +11",
+        "Tendon Slice 6%"
+      ],
+      "positions": [
+        0
+      ]
+    },
+    "Sworn Silver Helm": {
+      "name": "Sworn Silver Helm",
+      "url": "/page/Item:Sworn_Silver_Helm",
+      "ml": 21,
+      "printed_ml": "21",
+      "type": "Head items",
+      "slot": "Helm",
+      "category_revision": 206374,
+      "item_revision": 635172,
+      "lines": [
+        "Insightful Accuracy +7",
+        "Insightful Deadly +3",
+        "Sheltering +25",
+        "Protection from Evil +4"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ]
+    },
+    "Morion of the Undying": {
+      "name": "Morion of the Undying",
+      "url": "/page/Item:Morion_of_the_Undying",
+      "ml": 29,
+      "printed_ml": "29",
+      "type": "Head items",
+      "slot": "Helm",
+      "category_revision": 206374,
+      "item_revision": 691048,
+      "lines": [
+        "Wisdom +14",
+        "Exceptional Healing Amplification +15",
+        "Quality Devotion +38",
+        "Deific Focus III"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ]
+    },
+    "Feast of the Four Fighters Commemorative Cookbook": {
+      "name": "Feast of the Four Fighters Commemorative Cookbook",
+      "url": "/page/Item:Feast_of_the_Four_Fighters_Commemorative_Cookbook",
+      "ml": 18,
+      "printed_ml": "18",
+      "type": "Orbs",
+      "slot": "Offhand",
+      "category_revision": 383631,
+      "item_revision": 691080,
+      "lines": [
+        "Spellcasting Implement +18",
+        "+5 Orb Bonus",
+        "Insightful Combustion +52",
+        "Fire Lore +15%",
+        "Insightful Spell Focus Mastery +2",
+        "Equipped Healing Amplification +18"
+      ],
+      "positions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "Hallowsphere": {
+      "name": "Hallowsphere",
+      "url": "/page/Item:Hallowsphere",
+      "ml": 5,
+      "printed_ml": "5",
+      "type": "Orbs",
+      "slot": "Offhand",
+      "category_revision": 383631,
+      "item_revision": 631350,
+      "lines": [
+        "Spellcasting Implement +5",
+        "+2 Orb Bonus",
+        "Intelligence +4",
+        "Illusory Death 1",
+        "Insightful Nullification +29",
+        "Insightful Impulse +29"
+      ],
+      "positions": [
+        1,
+        2
+      ]
+    },
+    "Resplendant Fury": {
+      "name": "Resplendant Fury",
+      "url": "/page/Item:Resplendant_Fury",
+      "ml": 15,
+      "printed_ml": "15",
+      "type": "Orbs",
+      "slot": "Offhand",
+      "category_revision": 383631,
+      "item_revision": 634196,
+      "lines": [
+        "Spellcasting Implement +15",
+        "+5 Orb Bonus",
+        "Nearly Finished",
+        "Insightful Radiance +47",
+        "Insightful Radiance Lore +9%"
+      ],
+      "positions": [
+        1
+      ]
+    },
+    "Stygian Wrath": {
+      "name": "Stygian Wrath",
+      "url": "/page/Item:Stygian_Wrath",
+      "ml": 15,
+      "printed_ml": "15",
+      "type": "Orbs",
+      "slot": "Offhand",
+      "category_revision": 383631,
+      "item_revision": 635101,
+      "lines": [
+        "Spellcasting Implement +15",
+        "+5 Orb Bonus",
+        "Nearly Finished",
+        "Insightful Nullification +47",
+        "Insightful Void Lore +9%"
+      ],
+      "positions": [
+        1
+      ]
+    },
+    "The Mistfallen": {
+      "name": "The Mistfallen",
+      "url": "/page/Item:The_Mistfallen",
+      "ml": 10,
+      "printed_ml": "10",
+      "type": "Orbs",
+      "slot": "Offhand",
+      "category_revision": 383631,
+      "item_revision": 690667,
+      "lines": [
+        "+5 Orb Bonus",
+        "Insightful Mystic Diversion +4%",
+        "Insightful Spell Focus Mastery +1",
+        "Illusory Death 1"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ]
+    },
+    "Blooming Gauntlets": {
+      "name": "Blooming Gauntlets",
+      "url": "/page/Item:Blooming_Gauntlets",
+      "ml": 5,
+      "printed_ml": "5",
+      "type": "Hand items",
+      "slot": "Gloves",
+      "category_revision": 206372,
+      "item_revision": 689433,
+      "lines": [
+        "Conjuration Focus +3",
+        "Insightful Spell Penetration +2",
+        "Undying +50",
+        "Profane Lifeforce +12"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Epic Shard of Vollun": {
+      "name": "Epic Shard of Vollun",
+      "url": "/page/Item:Epic_Shard_of_Vollun",
+      "ml": 20,
+      "printed_ml": "20",
+      "type": "Trinket items",
+      "slot": "Trinket",
+      "category_revision": 353097,
+      "item_revision": 630403,
+      "lines": [
+        "Insightful Radiance +55",
+        "Insightful Combustion +55",
+        "Insightful Devotion +55",
+        "Wizardry +195"
+      ],
+      "positions": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "Library Card": {
+      "name": "Library Card",
+      "url": "/page/Item:Library_Card",
+      "ml": 18,
+      "printed_ml": "18",
+      "type": "Trinket items",
+      "slot": "Trinket",
+      "category_revision": 353097,
+      "item_revision": 691072,
+      "lines": [
+        "Linguistics 10%",
+        "Soundproof",
+        "Insightful Spell Focus Mastery +2",
+        "Insightful Combat Mastery +4",
+        "Rune Arm Charge Rate: 20%"
+      ],
+      "positions": [
+        0,
+        2,
+        3
+      ]
+    },
+    "Hat of the Head Chef": {
+      "name": "Hat of the Head Chef",
+      "url": "/page/Item:Hat_of_the_Head_Chef",
+      "ml": 18,
+      "printed_ml": "18",
+      "type": "Head items",
+      "slot": "Helm",
+      "category_revision": 206374,
+      "item_revision": 631375,
+      "lines": [
+        "Quality Fire Absorption +4%",
+        "Quality Constitution +2",
+        "Quality Magical Sheltering +5",
+        "Speed +28%"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ]
+    },
+    "Legendary Feast of the Four Fighters Commemorative Cookbook": {
+      "name": "Legendary Feast of the Four Fighters Commemorative Cookbook",
+      "url": "/page/Item:Legendary_Feast_of_the_Four_Fighters_Commemorative_Cookbook",
+      "ml": 32,
+      "printed_ml": "32",
+      "type": "Orbs",
+      "slot": "Offhand",
+      "category_revision": 383631,
+      "item_revision": 691081,
+      "lines": [
+        "Spellcasting Implement +32",
+        "+15 Orb Bonus",
+        "Insightful Combustion +76",
+        "Fire Lore +22%",
+        "Insightful Spell Focus Mastery +3",
+        "Equipped Healing Amplification +29"
+      ],
+      "positions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "Legendary Hallowsphere": {
+      "name": "Legendary Hallowsphere",
+      "url": "/page/Item:Legendary_Hallowsphere",
+      "ml": 29,
+      "printed_ml": "29",
+      "type": "Orbs",
+      "slot": "Offhand",
+      "category_revision": 383631,
+      "item_revision": 632425,
+      "lines": [
+        "Spellcasting Implement +29",
+        "+15 Orb Bonus",
+        "Intelligence +13",
+        "Illusory Death 3",
+        "Insightful Nullification +71",
+        "Insightful Impulse +71"
+      ],
+      "positions": [
+        1,
+        2
+      ]
+    },
+    "Legendary Resplendant Fury": {
+      "name": "Legendary Resplendant Fury",
+      "url": "/page/Item:Legendary_Resplendant_Fury",
+      "ml": 29,
+      "printed_ml": "29",
+      "type": "Orbs",
+      "slot": "Offhand",
+      "category_revision": 383631,
+      "item_revision": 632743,
+      "lines": [
+        "Spellcasting Implement +29",
+        "+15 Orb Bonus",
+        "Nearly Finished",
+        "Insightful Radiance +71",
+        "Insightful Radiance Lore +13%"
+      ],
+      "positions": [
+        1
+      ]
+    },
+    "Legendary Stygian Wrath": {
+      "name": "Legendary Stygian Wrath",
+      "url": "/page/Item:Legendary_Stygian_Wrath",
+      "ml": 29,
+      "printed_ml": "29",
+      "type": "Orbs",
+      "slot": "Offhand",
+      "category_revision": 383631,
+      "item_revision": 632998,
+      "lines": [
+        "Spellcasting Implement +29",
+        "+15 Orb Bonus",
+        "Nearly Finished",
+        "Insightful Nullification +71",
+        "Insightful Void Lore +13%"
+      ],
+      "positions": [
+        1
+      ]
+    },
+    "The Legendary Mistfallen": {
+      "name": "The Legendary Mistfallen",
+      "url": "/page/Item:The_Legendary_Mistfallen",
+      "ml": 29,
+      "printed_ml": "29",
+      "type": "Orbs",
+      "slot": "Offhand",
+      "category_revision": 383631,
+      "item_revision": 689876,
+      "lines": [
+        "+15 Orb Bonus",
+        "Insightful Mystic Diversion +9%",
+        "Insightful Spell Focus Mastery +3",
+        "Illusory Death 3"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ]
+    },
+    "Epic Blooming Gauntlets": {
+      "name": "Epic Blooming Gauntlets",
+      "url": "/page/Item:Epic_Blooming_Gauntlets",
+      "ml": 27,
+      "printed_ml": "27",
+      "type": "Hand items",
+      "slot": "Gloves",
+      "category_revision": 206372,
+      "item_revision": 689444,
+      "lines": [
+        "Conjuration Focus +7",
+        "Insightful Spell Penetration +4",
+        "Undying +195",
+        "Profane Lifeforce +41"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Legendary Shard of Vollun": {
+      "name": "Legendary Shard of Vollun",
+      "url": "/page/Item:Legendary_Shard_of_Vollun",
+      "ml": 30,
+      "printed_ml": "30",
+      "type": "Trinket items",
+      "slot": "Trinket",
+      "category_revision": 353097,
+      "item_revision": 632846,
+      "lines": [
+        "Insightful Radiance +73",
+        "Insightful Combustion +73",
+        "Insightful Devotion +73",
+        "Wizardry +277"
+      ],
+      "positions": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "Legendary Library Card": {
+      "name": "Legendary Library Card",
+      "url": "/page/Item:Legendary_Library_Card",
+      "ml": 32,
+      "printed_ml": "32",
+      "type": "Trinket items",
+      "slot": "Trinket",
+      "category_revision": 353097,
+      "item_revision": 691071,
+      "lines": [
+        "Linguistics 15%",
+        "Soundproof",
+        "Insightful Spell Focus Mastery +3",
+        "Insightful Combat Mastery +6",
+        "Rune Arm Charge Rate: 30%"
+      ],
+      "positions": [
+        0,
+        2,
+        3
+      ]
+    },
+    "Legendary Hat of the Head Chef": {
+      "name": "Legendary Hat of the Head Chef",
+      "url": "/page/Item:Legendary_Hat_of_the_Head_Chef",
+      "ml": 32,
+      "printed_ml": "32",
+      "type": "Head items",
+      "slot": "Helm",
+      "category_revision": 206374,
+      "item_revision": 632436,
+      "lines": [
+        "Quality Fire Absorption +6%",
+        "Quality Constitution +3",
+        "Quality Magical Sheltering +8",
+        "Speed +30%"
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ]
+    },
+    "Gloves of Forgotten Craft (level 23)": {
+      "name": "Gloves of Forgotten Craft (level 23)",
+      "url": "/page/Item:Gloves_of_Forgotten_Craft_(level_23)",
+      "ml": 23,
+      "printed_ml": "23",
+      "type": "Hand items",
+      "slot": "Gloves",
+      "category_revision": 206372,
+      "item_revision": 649210,
+      "lines": [
+        "Disable Device +17",
+        "Dexterity +8",
+        "Attack Bonus +4"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Gloves of Forgotten Craft (level 24)": {
+      "name": "Gloves of Forgotten Craft (level 24)",
+      "url": "/page/Item:Gloves_of_Forgotten_Craft_(level_24)",
+      "ml": 24,
+      "printed_ml": "24",
+      "type": "Hand items",
+      "slot": "Gloves",
+      "category_revision": 206372,
+      "item_revision": 649354,
+      "lines": [
+        "Disable Device +20",
+        "Dexterity +8",
+        "Attack Bonus +4"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Gloves of Forgotten Craft (level 25)": {
+      "name": "Gloves of Forgotten Craft (level 25)",
+      "url": "/page/Item:Gloves_of_Forgotten_Craft_(level_25)",
+      "ml": 25,
+      "printed_ml": "25",
+      "type": "Hand items",
+      "slot": "Gloves",
+      "category_revision": 206372,
+      "item_revision": 649362,
+      "lines": [
+        "Disable Device +20",
+        "Dexterity +8",
+        "Attack Bonus +4"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Bramble-Casters": {
+      "name": "Bramble-Casters",
+      "url": "/page/Item:Bramble-Casters",
+      "ml": 11,
+      "printed_ml": "11",
+      "type": "Hand items",
+      "slot": "Gloves",
+      "category_revision": 206372,
+      "item_revision": 628747,
+      "lines": [
+        "Blighted Lore +12%",
+        "Power of the Blight +80",
+        "Spearblock V",
+        "Greater Thorn Guard"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Epic Bramble-Casters": {
+      "name": "Epic Bramble-Casters",
+      "url": "/page/Item:Epic_Bramble-Casters",
+      "ml": 20,
+      "printed_ml": "20",
+      "type": "Hand items",
+      "slot": "Gloves",
+      "category_revision": 206372,
+      "item_revision": 629870,
+      "lines": [
+        "Blighted Lore +16%",
+        "Power of the Blight +111",
+        "Spearblock V",
+        "Greater Thorn Guard"
+      ],
+      "positions": [
+        0,
+        1
+      ]
+    },
+    "Legendary Bramble-Casters": {
+      "name": "Legendary Bramble-Casters",
+      "url": "/page/Item:Legendary_Bramble-Casters",
+      "ml": 30,
+      "printed_ml": "30",
+      "type": "Hand items",
+      "slot": "Gloves",
+      "category_revision": 206372,
+      "item_revision": 631883,
+      "lines": [
+        "Blighted Lore +22%",
+        "Power of the Blight +151",
+        "Spearblock V",
+        "Greater Thorn Guard"
+      ],
+      "positions": [
+        0,
+        1
+      ]
     }
   }
 }

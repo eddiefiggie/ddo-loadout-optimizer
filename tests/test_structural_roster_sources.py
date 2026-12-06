@@ -1647,7 +1647,7 @@ def test_category_first_enhancement_receipts_and_negative_controls():
         "Mauls": 13, "Large shields": 18, "Clubs": 15, "Cloth armor": 16, "Scimitars": 15,
         "Long Bows": 7, "Handwraps": 13, "Great Clubs": 12, "Dwarven War Axes": 12, "Kamas": 11,
         "Small shields": 11, "Falchions": 11, "Bucklers": 10}
-    assert sum(len(r["affixes"]) for r in rows) == 5203
+    assert sum(len(r["affixes"]) for r in rows) == 5104
     bow_names = {name for name, receipt in hosts.items() if receipt["category"] == "Long Bows"}
     copies = Counter(r["name"] for r in owners if r["name"] in bow_names)
     assert copies == {name: 2 for name in bow_names}
@@ -1719,7 +1719,7 @@ def test_ordered_numeric_receipts_fail_closed():
     from unittest import TestCase
     from src import wiki_affix_carriers as carriers
     hosts = carriers.ordered_numeric_hosts()
-    assert len(hosts) == 158 and sum(len(row["positions"]) for row in hosts.values()) == 398
+    assert len(hosts) == 198 and sum(len(row["positions"]) for row in hosts.values()) == 497
     raw = json.loads(Path(planner_items.RAW_PATH).read_text())
     item = next(r for r in raw if r["name"] == "Frozen Plate")
     name = item["name"]
@@ -1835,3 +1835,15 @@ def test_direct_siren_and_st_muray_receipts_preserve_channel_and_rank():
     assert row["item_revision"] == 699676 and list(zip(row["positions"], row["printed_positions"])) == [(0, 3), (2, 5)]
     assert not carriers.printed_numeric_matches(row["lines"][5], ["Spell Lore", "Equipment", 18])
     assert not carriers.printed_numeric_matches("Insightful Spell Lore II", ["Spell Lore", "Insight", 2])
+
+
+def test_orb_and_accessory_literal_positions_and_qualifiers():
+    from src import wiki_affix_carriers as carriers
+    rows = carriers.ordered_numeric_hosts()
+    assert rows["Resplendant Fury"]["positions"] == [1]
+    assert 3 not in rows["Legendary Hat of the Head Chef"]["positions"]
+    assert 1 not in rows["The Two-Headed Platinum Piece"]["positions"]
+    assert not carriers.printed_numeric_matches("+5 Orb Bonus", ["Orb Bonus", "Enhancement", 5])
+    assert not carriers.printed_numeric_matches("Competence Healing Amplification +18",
+                                               ["Healing Amplification", "Equipment", 18])
+    assert not carriers.printed_numeric_matches("Linguistics 15", ["Linguistics", "Untyped", 15])

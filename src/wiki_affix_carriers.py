@@ -238,6 +238,15 @@ def printed_numeric_matches(line, grant):
         return False
     if (stat, bonus) in (("Fortification", "Quality"), ("Healing Lore", "Quality")):
         return line == f"Quality {stat} +{value}%"
+    if (stat, bonus) == ("Orb Bonus", "Orb"):
+        return line == f"+{value} Orb Bonus"
+    if stat == "Healing Amplification" and bonus in ("Equipment", "Competence"):
+        qualifier = "Equipped" if bonus == "Equipment" else "Competence"
+        return line == f"{qualifier} Healing Amplification +{value}"
+    if (stat, bonus) == ("Mystic Diversion", "Insight"):
+        return line == f"Insightful Mystic Diversion +{value}%"
+    if (stat, bonus) == ("Linguistics", "Untyped"):
+        return line == f"Linguistics {value}%"
     if (stat, bonus) == ("Doublestrike", "Insight"):
         return line == f"Insightful Doublestrike {value}%"
     if (stat, bonus, value) == ("Wizardry", "Enhancement", 6) and line == "Wizardry VI":
@@ -253,7 +262,7 @@ def printed_numeric_matches(line, grant):
         return line == f"{label} +{value}%"
     if bonus == "Equipment" and stat in (
         "Sonic Lore", "Fire Lore", "Healing Lore", "Acid Lore", "Void Lore", "Ice Lore",
-        "Radiance Lore", "Kinetic Lore", "Repair Lore", "Lightning Lore", "Blighted Lore",
+        "Radiance Lore", "Kinetic Lore", "Repair Lore", "Lightning Lore", "Blighted Lore", "Moonlit Haunt Lore", "Dark Restoration Lore",
     ):
         return line == f"{stat} +{value}%"
     if (stat, bonus) == ("Sonic Spell Power", "Insight"):
@@ -325,7 +334,8 @@ def _verify_rune_coordinates(row):
 
 def ordered_numeric_carrier(item, receipt, row):
     name = item["name"]
-    revisions = {**CATEGORY_ENHANCEMENTS, "Finger items": 650636, "Back items": 206371, "Rune Arms": 622595, "Neck items": 206376, "Wrist items": 206369}
+    revisions = {**CATEGORY_ENHANCEMENTS, "Finger items": 650636, "Back items": 206371, "Rune Arms": 622595, "Neck items": 206376, "Wrist items": 206369,
+                 "Orbs": 383631, "Hand items": 206372, "Trinket items": 353097, "Head items": 206374}
     if not row or row["name"] != name or revisions.get(row["type"]) != row["category_revision"]:
         raise ValueError(f"{name}: missing numeric category receipt")
     if row["type"] == "Finger items":

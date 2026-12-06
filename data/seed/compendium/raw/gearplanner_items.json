@@ -1038,21 +1038,6 @@
     {
         "affixes": [
             {
-                "name": "Wisdom",
-                "type": "Enhancement",
-                "value": "14"
-            },
-            {
-                "name": "Dark Restoration Lore",
-                "type": "Equipment",
-                "value": "23"
-            },
-            {
-                "name": "Power of the Dark Restoration",
-                "type": "Equipment",
-                "value": "155"
-            },
-            {
                 "name": "Turn Undead",
                 "type": "Enhancement",
                 "value": "14"
@@ -1063,7 +1048,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:lines:7b8befe6085fef4f5f87286c4b33e8e40606448f560cbef83e46338f7639b67d"
     },
     {
         "affixes": [
@@ -6444,16 +6430,6 @@
     {
         "affixes": [
             {
-                "name": "Conjuration Focus",
-                "type": "Equipment",
-                "value": "3"
-            },
-            {
-                "name": "Spell Penetration",
-                "type": "Insight",
-                "value": "2"
-            },
-            {
                 "name": "Undying",
                 "type": "Enhancement",
                 "value": "50"
@@ -6468,7 +6444,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:00f09ea6b69219152f22a98a1bc0fb2925e203690464a9ebee687521dd7a350c"
+        "url_source": "wiki_receipt_path:00f09ea6b69219152f22a98a1bc0fb2925e203690464a9ebee687521dd7a350c",
+        "affix_carrier_source": "partial:lines:8aab76b85d19f39687aac9d1f9f6fece27aeae7f0e213df375669af52d32a47f"
     },
     {
         "affixes": [],
@@ -7652,16 +7629,6 @@
     {
         "affixes": [
             {
-                "name": "Blighted Lore",
-                "type": "Equipment",
-                "value": "12"
-            },
-            {
-                "name": "Power of the Blight",
-                "type": "Equipment",
-                "value": "80"
-            },
-            {
                 "name": "Spearblock",
                 "type": "Untyped",
                 "value": "5"
@@ -7671,7 +7638,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:lines:4f01f9d425a199eb925df15d56ea33a7e0269e465622648808242b49097559be"
     },
     {
         "affixes": [],
@@ -22999,16 +22967,6 @@
     {
         "affixes": [
             {
-                "name": "Conjuration Focus",
-                "type": "Equipment",
-                "value": "7"
-            },
-            {
-                "name": "Spell Penetration",
-                "type": "Insight",
-                "value": "4"
-            },
-            {
                 "name": "Undying",
                 "type": "Enhancement",
                 "value": "195"
@@ -23023,7 +22981,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:dff7aa6ad5c48c933a5a608c260069269876cb96a49ae4f783850ea360d0db57"
+        "url_source": "wiki_receipt_path:dff7aa6ad5c48c933a5a608c260069269876cb96a49ae4f783850ea360d0db57",
+        "affix_carrier_source": "partial:lines:cbe406b9f11e82a8ed494f5a4af648049ce3613d0651c0784a8ffc9e95657541"
     },
     {
         "affixes": [],
@@ -23246,16 +23205,6 @@
     {
         "affixes": [
             {
-                "name": "Blighted Lore",
-                "type": "Equipment",
-                "value": "16"
-            },
-            {
-                "name": "Power of the Blight",
-                "type": "Equipment",
-                "value": "111"
-            },
-            {
                 "name": "Spearblock",
                 "type": "Untyped",
                 "value": "5"
@@ -23264,7 +23213,8 @@
         "name": "Epic Bramble-Casters",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:lines:81a275a2c23764691d7874966de8c7e07d1f548ce70ba171464b25c38eaec2ec"
     },
     {
         "affixes": [],
@@ -25152,11 +25102,6 @@
     {
         "affixes": [
             {
-                "name": "Intimidate",
-                "type": "Competence",
-                "value": "20"
-            },
-            {
                 "name": "Will Save",
                 "type": "Insight",
                 "value": "2"
@@ -25176,7 +25121,8 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "upgrade_host_source": "94f813d66186bfa1d7901b12c6beb3d38c27070f8c028fbf3095b8a165a1ebee"
+        "upgrade_host_source": "94f813d66186bfa1d7901b12c6beb3d38c27070f8c028fbf3095b8a165a1ebee",
+        "affix_carrier_source": "partial:lines:b5070a1d910733735db949add364832ab4934dded1726ade528df02487b87a01"
     },
     {
         "affixes": [],
@@ -29099,26 +29045,6 @@
     {
         "affixes": [
             {
-                "name": "Radiance",
-                "type": "Insight",
-                "value": "55"
-            },
-            {
-                "name": "Fire Spell Power",
-                "type": "Insight",
-                "value": "55"
-            },
-            {
-                "name": "Positive Spell Power",
-                "type": "Insight",
-                "value": "55"
-            },
-            {
-                "name": "Wizardry",
-                "type": "Enhancement",
-                "value": "195"
-            },
-            {
                 "name": "Radiance Guard",
                 "type": "Bool",
                 "value": 1
@@ -29127,7 +29053,8 @@
         "name": "Epic Shard of Vollun",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:lines:8b52f4706e519e8198bab7ae15f1cd354dc970155310e72d35e4ed10ee32a9e9"
     },
     {
         "affixes": [],
@@ -31944,31 +31871,6 @@
                 "value": "18"
             },
             {
-                "name": "Orb Bonus",
-                "type": "Orb",
-                "value": "+5"
-            },
-            {
-                "name": "Fire Spell Power",
-                "type": "Insight",
-                "value": "52"
-            },
-            {
-                "name": "Fire Lore",
-                "type": "Equipment",
-                "value": "15"
-            },
-            {
-                "name": "Spell Focus Mastery",
-                "type": "Insight",
-                "value": "2"
-            },
-            {
-                "name": "Healing Amplification",
-                "type": "Equipment",
-                "value": "18"
-            },
-            {
                 "name": "Cooking By the Book",
                 "type": "Bool",
                 "value": 1
@@ -31978,7 +31880,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:2c540ae9b3d6330276ade60faf9ae91bd099a16c97dfd36da5e088e71896f61d"
+        "url_source": "wiki_socket_path:2c540ae9b3d6330276ade60faf9ae91bd099a16c97dfd36da5e088e71896f61d",
+        "affix_carrier_source": "partial:lines:25f181a47f185fc20e6413fe55390ce8523f969e15b9f371f727eff68591be3c"
     },
     {
         "affixes": [
@@ -35886,16 +35789,6 @@
     {
         "affixes": [
             {
-                "name": "Wisdom",
-                "type": "Enhancement",
-                "value": "14"
-            },
-            {
-                "name": "Healing Amplification",
-                "type": "Exceptional",
-                "value": "15"
-            },
-            {
                 "name": "Divine Augmentation",
                 "type": "Untyped",
                 "value": "9"
@@ -35911,7 +35804,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:a0edf21e5143e264ae2a5d7b72fcd20c562b388f8f6db6dac36d7b19a1230d45"
+        "url_source": "wiki_receipt_path:a0edf21e5143e264ae2a5d7b72fcd20c562b388f8f6db6dac36d7b19a1230d45",
+        "affix_carrier_source": "partial:lines:80900fe5204de9607e838157f4d99ce43c61dec3ac48f62c724a132a0f8584db"
     },
     {
         "affixes": [],
@@ -36632,16 +36526,6 @@
     {
         "affixes": [
             {
-                "name": "Disable Device",
-                "type": "Competence",
-                "value": "17"
-            },
-            {
-                "name": "Dexterity",
-                "type": "Enhancement",
-                "value": "8"
-            },
-            {
                 "name": "Accuracy",
                 "type": "Competence",
                 "value": "4"
@@ -36651,20 +36535,11 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:d815928e3f12f75fbbf8524f37867e9839716addb0614cd39f3c822867b7b2d7"
+        "url_source": "wiki_socket_path:d815928e3f12f75fbbf8524f37867e9839716addb0614cd39f3c822867b7b2d7",
+        "affix_carrier_source": "partial:lines:171b9d83eb58613d2c7d3defbecb294fca4e838ab9611d86dd19409ea83eec5c"
     },
     {
         "affixes": [
-            {
-                "name": "Disable Device",
-                "type": "Competence",
-                "value": "20"
-            },
-            {
-                "name": "Dexterity",
-                "type": "Enhancement",
-                "value": "8"
-            },
             {
                 "name": "Accuracy",
                 "type": "Competence",
@@ -36675,20 +36550,11 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:9324c1535686ebea0af2a2939c9fea124aa2a779c53fb1c05b80893b2265b654"
+        "url_source": "wiki_socket_path:9324c1535686ebea0af2a2939c9fea124aa2a779c53fb1c05b80893b2265b654",
+        "affix_carrier_source": "partial:lines:5380d8c2b9f8087a75261a79265685b30ea6886c3dddc197283522e7ae7bee05"
     },
     {
         "affixes": [
-            {
-                "name": "Disable Device",
-                "type": "Competence",
-                "value": "20"
-            },
-            {
-                "name": "Dexterity",
-                "type": "Enhancement",
-                "value": "8"
-            },
             {
                 "name": "Accuracy",
                 "type": "Competence",
@@ -36699,7 +36565,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:3514d3174cb39f5fc40bba1dbca9586282a0d2914e5ef6c2fd448d1bc143f351"
+        "url_source": "wiki_socket_path:3514d3174cb39f5fc40bba1dbca9586282a0d2914e5ef6c2fd448d1bc143f351",
+        "affix_carrier_source": "partial:lines:066ce4092ce86b88eeb79a58d8ab08043e909086ac07379239b84d60cdfe441f"
     },
     {
         "affixes": [],
@@ -39345,16 +39212,6 @@
                 "value": "5"
             },
             {
-                "name": "Orb Bonus",
-                "type": "Orb",
-                "value": "+2"
-            },
-            {
-                "name": "Intelligence",
-                "type": "Enhancement",
-                "value": "4"
-            },
-            {
                 "name": "Illusory Death",
                 "value": "1"
             },
@@ -39379,7 +39236,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:lines:a6ae495be565910f11939ef6a41e61fd620b9da2a8e26abd9e433b54b8ebfa80"
     },
     {
         "affixes": [
@@ -39744,21 +39602,6 @@
     {
         "affixes": [
             {
-                "name": "Fire Absorption",
-                "type": "Quality",
-                "value": "4"
-            },
-            {
-                "name": "Constitution",
-                "type": "Quality",
-                "value": "2"
-            },
-            {
-                "name": "Magical Sheltering",
-                "type": "Quality",
-                "value": "5"
-            },
-            {
                 "name": "Speed",
                 "type": "Enhancement",
                 "value": "28"
@@ -39773,7 +39616,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:ad0ada58da2b33297e484b69ee6454144124a77c2d771e23405ba75ceaf8f2f3"
+        "url_source": "wiki_socket_path:ad0ada58da2b33297e484b69ee6454144124a77c2d771e23405ba75ceaf8f2f3",
+        "affix_carrier_source": "partial:lines:edd5a7a6302e84367240b0a76b948a9a63a558b68b96c0abbc71b5c957c48304"
     },
     {
         "affixes": [],
@@ -46390,16 +46234,6 @@
     {
         "affixes": [
             {
-                "name": "Blighted Lore",
-                "type": "Equipment",
-                "value": "22"
-            },
-            {
-                "name": "Power of the Blight",
-                "type": "Equipment",
-                "value": "151"
-            },
-            {
                 "name": "Spearblock",
                 "type": "Untyped",
                 "value": "5"
@@ -46408,7 +46242,8 @@
         "name": "Legendary Bramble-Casters",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:lines:a3d0bed8351d1a775d43d469c058f399e9c026aedb23af9888cb6c80da767353"
     },
     {
         "affixes": [],
@@ -53111,31 +52946,6 @@
                 "value": "32"
             },
             {
-                "name": "Orb Bonus",
-                "type": "Orb",
-                "value": "+15"
-            },
-            {
-                "name": "Fire Spell Power",
-                "type": "Insight",
-                "value": "76"
-            },
-            {
-                "name": "Fire Lore",
-                "type": "Equipment",
-                "value": "22"
-            },
-            {
-                "name": "Spell Focus Mastery",
-                "type": "Insight",
-                "value": "3"
-            },
-            {
-                "name": "Healing Amplification",
-                "type": "Equipment",
-                "value": "29"
-            },
-            {
                 "name": "Legendary Cooking By the Book",
                 "type": "Bool",
                 "value": 1
@@ -53145,7 +52955,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:10d86a6a65bb1a902e107cc697ad3f8d5b39c0bf7e1f207597d8c3a6dfdc0d0a"
+        "url_source": "wiki_receipt_path:10d86a6a65bb1a902e107cc697ad3f8d5b39c0bf7e1f207597d8c3a6dfdc0d0a",
+        "affix_carrier_source": "partial:lines:939bc368cb6b45385fd8c4559aa9c0e1b332913562ee32960cfe4c173a29ca67"
     },
     {
         "affixes": [],
@@ -54970,16 +54781,6 @@
     {
         "affixes": [
             {
-                "name": "Cold Lore",
-                "type": "Equipment",
-                "value": "22"
-            },
-            {
-                "name": "Cold Spell Power",
-                "type": "Quality",
-                "value": "36"
-            },
-            {
                 "name": "Efficient Metamagic - Maximize",
                 "type": "Enhancement",
                 "value": "2"
@@ -54994,7 +54795,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:lines:ca7237789e64ced6237a1eda4b2667a452cbf381eb69ef3ac217c462064c81f6"
     },
     {
         "affixes": [],
@@ -56271,16 +56073,6 @@
                 "value": "29"
             },
             {
-                "name": "Orb Bonus",
-                "type": "Orb",
-                "value": "+15"
-            },
-            {
-                "name": "Intelligence",
-                "type": "Enhancement",
-                "value": "13"
-            },
-            {
                 "name": "Illusory Death",
                 "value": "3"
             },
@@ -56305,7 +56097,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:lines:8ec9026b40ae33d7f59cdfabece69ebb00939f5dc0324bf62fadf330b4e9b35d"
     },
     {
         "affixes": [
@@ -56448,21 +56241,6 @@
     {
         "affixes": [
             {
-                "name": "Fire Absorption",
-                "type": "Quality",
-                "value": "6"
-            },
-            {
-                "name": "Constitution",
-                "type": "Quality",
-                "value": "3"
-            },
-            {
-                "name": "Magical Sheltering",
-                "type": "Quality",
-                "value": "8"
-            },
-            {
                 "name": "Speed",
                 "type": "Enhancement",
                 "value": "30"
@@ -56477,7 +56255,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:0c0e3691829bb1c487063593e63ed31716ec5bae2d3bd5e69b0fd0921de96a47"
+        "url_source": "wiki_socket_path:0c0e3691829bb1c487063593e63ed31716ec5bae2d3bd5e69b0fd0921de96a47",
+        "affix_carrier_source": "partial:lines:1b38b7a96c91365838c528801cfa18561a4fd4acaadad9e09f996dca899cd8bf"
     },
     {
         "affixes": [
@@ -58205,24 +57984,9 @@
     {
         "affixes": [
             {
-                "name": "Linguistics",
-                "type": "Untyped",
-                "value": "15"
-            },
-            {
                 "name": "Soundproof",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Spell Focus Mastery",
-                "type": "Insight",
-                "value": "3"
-            },
-            {
-                "name": "Combat Mastery",
-                "type": "Insight",
-                "value": "6"
             },
             {
                 "name": "Rune Arm Charge Rate",
@@ -58235,7 +57999,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:lines:96a3718597d9d89f10588c3c034ae99d2651833561a6af46b0db64cd04816fc6"
     },
     {
         "affixes": [],
@@ -59929,16 +59694,6 @@
     {
         "affixes": [
             {
-                "name": "Spell Focus Mastery",
-                "type": "Insight",
-                "value": "3"
-            },
-            {
-                "name": "Spell Penetration",
-                "type": "Equipment",
-                "value": "9"
-            },
-            {
                 "name": "Efficient Metamagic - Embolden",
                 "type": "Enhancement",
                 "value": "2"
@@ -59950,7 +59705,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:lines:59f559f533d49c097df8c71132b517e61167e9f1ba17b21a109717e4ae1c6ef9"
     },
     {
         "affixes": [],
@@ -61562,11 +61318,6 @@
                 "value": "29"
             },
             {
-                "name": "Orb Bonus",
-                "type": "Orb",
-                "value": "+15"
-            },
-            {
                 "name": "Radiance",
                 "type": "Insight",
                 "value": "71"
@@ -61583,7 +61334,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:lines:9713f83a9349bc3439502ac4a416a817ed33e6d58d59650e17f995759d8e5c14"
     },
     {
         "affixes": [
@@ -63195,26 +62947,6 @@
     {
         "affixes": [
             {
-                "name": "Radiance",
-                "type": "Insight",
-                "value": "73"
-            },
-            {
-                "name": "Fire Spell Power",
-                "type": "Insight",
-                "value": "73"
-            },
-            {
-                "name": "Positive Spell Power",
-                "type": "Insight",
-                "value": "73"
-            },
-            {
-                "name": "Wizardry",
-                "type": "Enhancement",
-                "value": "277"
-            },
-            {
                 "name": "Radiance Guard",
                 "type": "Bool",
                 "value": 1
@@ -63223,7 +62955,8 @@
         "name": "Legendary Shard of Vollun",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:lines:2c5ce8afae3b4c4fa7c32e755e2f86e3769b528cd0a97256201ddee8fb8c34d2"
     },
     {
         "affixes": [],
@@ -65482,11 +65215,6 @@
                 "value": "29"
             },
             {
-                "name": "Orb Bonus",
-                "type": "Orb",
-                "value": "+15"
-            },
-            {
                 "name": "Negative Spell Power",
                 "type": "Insight",
                 "value": "71"
@@ -65508,7 +65236,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:f8fdbdf27bf59f1804e88162ac086ac7562987767453470770510dcb8b71eff0"
+        "url_source": "wiki_receipt_path:f8fdbdf27bf59f1804e88162ac086ac7562987767453470770510dcb8b71eff0",
+        "affix_carrier_source": "partial:lines:d704220783a3487658fc559fad5951c390ac5683562854fd6061c8b96bcc0f82"
     },
     {
         "affixes": [],
@@ -66463,21 +66192,6 @@
                 "value": "33"
             },
             {
-                "name": "Orb Bonus",
-                "type": "Orb",
-                "value": "+15"
-            },
-            {
-                "name": "Cold Spell Power",
-                "type": "Equipment",
-                "value": "156"
-            },
-            {
-                "name": "Cold Lore",
-                "type": "Equipment",
-                "value": "23"
-            },
-            {
                 "name": "Improved Cold Augmentation",
                 "value": "9"
             }
@@ -66486,7 +66200,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:lines:b869e35f14d366a0ceb15e02d841f61933f7ac8f5595ca400c5318c0a2bc2747"
     },
     {
         "affixes": [
@@ -68676,24 +68391,9 @@
     {
         "affixes": [
             {
-                "name": "Linguistics",
-                "type": "Untyped",
-                "value": "10"
-            },
-            {
                 "name": "Soundproof",
                 "type": "Bool",
                 "value": 1
-            },
-            {
-                "name": "Spell Focus Mastery",
-                "type": "Insight",
-                "value": "2"
-            },
-            {
-                "name": "Combat Mastery",
-                "type": "Insight",
-                "value": "4"
             },
             {
                 "name": "Rune Arm Charge Rate",
@@ -68706,7 +68406,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:lines:a4c04f0d7a1120757ad507fecd326eea9b0b3c107c60617d1ab44c2846317e8e"
     },
     {
         "affixes": [],
@@ -73249,21 +72950,6 @@
     {
         "affixes": [
             {
-                "name": "Wisdom",
-                "type": "Enhancement",
-                "value": "14"
-            },
-            {
-                "name": "Healing Amplification",
-                "type": "Exceptional",
-                "value": "15"
-            },
-            {
-                "name": "Positive Spell Power",
-                "type": "Quality",
-                "value": "38"
-            },
-            {
                 "name": "Deific Focus",
                 "type": "Sacred",
                 "value": "3"
@@ -73274,7 +72960,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:2a1285b7e31bee7e78d06944e08a8bf15453c1e29edfc1a846b9da4674c53ec4"
+        "url_source": "wiki_receipt_path:2a1285b7e31bee7e78d06944e08a8bf15453c1e29edfc1a846b9da4674c53ec4",
+        "affix_carrier_source": "partial:lines:6d64ec838110cd32842a01515c1b39681214ecfc46ec23155fd54c1b162293ef"
     },
     {
         "affixes": [],
@@ -79721,21 +79408,6 @@
     {
         "affixes": [
             {
-                "name": "Strength",
-                "type": "Enhancement",
-                "value": "7"
-            },
-            {
-                "name": "Constitution",
-                "type": "Insight",
-                "value": "2"
-            },
-            {
-                "name": "Healing Amplification",
-                "type": "Competence",
-                "value": "60"
-            },
-            {
                 "name": "Knight's Loyalty",
                 "type": "Bool",
                 "value": 1
@@ -79745,25 +79417,11 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:1b7250c8a875fa06818a7110dd3af617ef763be7d74d831aa388e91433c22644",
-        "reward_pack_source": "663dea7dcb016506a8f282c0f501c6b1088494615e84f02c04fef2d5f0dd9e7c"
+        "reward_pack_source": "663dea7dcb016506a8f282c0f501c6b1088494615e84f02c04fef2d5f0dd9e7c",
+        "affix_carrier_source": "partial:lines:65f75b2afede8d5daee0c338c3ed4e3f27f7316ee0532b5ab56b4dd351a0c70b"
     },
     {
         "affixes": [
-            {
-                "name": "Constitution",
-                "type": "Enhancement",
-                "value": "7"
-            },
-            {
-                "name": "Strength",
-                "type": "Insight",
-                "value": "2"
-            },
-            {
-                "name": "Intimidate",
-                "type": "Competence",
-                "value": "15"
-            },
             {
                 "name": "Knight's Loyalty",
                 "type": "Bool",
@@ -79774,7 +79432,8 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:ac8e2bd0d076b2a43ae0f9c28e6da761450019f3a927670dcc330ff7d11ceb99",
-        "reward_pack_source": "5b6985d2de0d0895f651072a79823a43e2eae8714457051946e9264c37529df4"
+        "reward_pack_source": "5b6985d2de0d0895f651072a79823a43e2eae8714457051946e9264c37529df4",
+        "affix_carrier_source": "partial:lines:d53d0be3c139c2b353addb7dfd5d27fd89322568851b0185737f59ad89078fd8"
     },
     {
         "affixes": [
@@ -81153,11 +80812,6 @@
                 "value": "15"
             },
             {
-                "name": "Orb Bonus",
-                "type": "Orb",
-                "value": "+5"
-            },
-            {
                 "name": "Radiance",
                 "type": "Insight",
                 "value": "47"
@@ -81174,7 +80828,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:lines:828b208470489913982d071b60d67f2ca40629ad1aba798c2f23b2f29721a640"
     },
     {
         "affixes": [
@@ -85473,21 +85128,6 @@
     {
         "affixes": [
             {
-                "name": "Disable Device",
-                "type": "Competence",
-                "value": "11"
-            },
-            {
-                "name": "Open Lock",
-                "type": "Competence",
-                "value": "11"
-            },
-            {
-                "name": "Use Magic Device",
-                "type": "Competence",
-                "value": "5"
-            },
-            {
                 "name": "Arcane Casting Dexterity",
                 "type": "Untyped",
                 "value": "10"
@@ -85497,7 +85137,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:9ef02deba14396f108dc6b1bde66c21ef7727ecac6c671aeb1a04d1334252e72"
+        "url_source": "wiki_receipt_path:9ef02deba14396f108dc6b1bde66c21ef7727ecac6c671aeb1a04d1334252e72",
+        "affix_carrier_source": "partial:lines:a61c3eb8e14a7693c408c31f5a7ebb0a7bdca053a1a43d323d73ba5ab69d13c1"
     },
     {
         "affixes": [],
@@ -92673,11 +92314,6 @@
                 "value": "15"
             },
             {
-                "name": "Orb Bonus",
-                "type": "Orb",
-                "value": "+5"
-            },
-            {
                 "name": "Negative Spell Power",
                 "type": "Insight",
                 "value": "47"
@@ -92699,7 +92335,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:6771b1c266aba6e7d83e31d5df26f77207c793b4cc98be092f3185b5f94164dc"
+        "url_source": "wiki_receipt_path:6771b1c266aba6e7d83e31d5df26f77207c793b4cc98be092f3185b5f94164dc",
+        "affix_carrier_source": "partial:lines:b0a210c0b7b274997ac5b7f1c5667fe05bf354bb89fc62a2fae60f347349a04e"
     },
     {
         "affixes": [],
@@ -93497,21 +93134,6 @@
     {
         "affixes": [
             {
-                "name": "Accuracy",
-                "type": "Insight",
-                "value": "7"
-            },
-            {
-                "name": "Deadly",
-                "type": "Insight",
-                "value": "3"
-            },
-            {
-                "name": "Sheltering",
-                "type": "Enhancement",
-                "value": "25"
-            },
-            {
                 "name": "Protection from Evil",
                 "type": "Deflection",
                 "value": "4"
@@ -93521,7 +93143,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:8f9496081795e166b70455d0bf304da82321d1dae0ca09883f06e3534824d6c9"
+        "url_source": "wiki_socket_path:8f9496081795e166b70455d0bf304da82321d1dae0ca09883f06e3534824d6c9",
+        "affix_carrier_source": "partial:lines:e1343d864836f96fec315e52945b3ec3c4d7ae786eaeb1cc8b77f0e416978901"
     },
     {
         "affixes": [],
@@ -95247,21 +94870,6 @@
     {
         "affixes": [
             {
-                "name": "Orb Bonus",
-                "type": "Orb",
-                "value": "+16"
-            },
-            {
-                "name": "Power of the Moonlit Haunt",
-                "type": "Equipment",
-                "value": "169"
-            },
-            {
-                "name": "Moonlit Haunt Lore",
-                "type": "Equipment",
-                "value": "25"
-            },
-            {
                 "name": "Legendary Ash",
                 "type": "Bool",
                 "value": 1
@@ -95273,7 +94881,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "orb_prefix_source": "5825c3456d2e8ed25408bd07fda4408871f4ed2564b60d1cc8b1987925ec3e3e"
+        "orb_prefix_source": "5825c3456d2e8ed25408bd07fda4408871f4ed2564b60d1cc8b1987925ec3e3e",
+        "affix_carrier_source": "partial:lines:dfa1481c2a961f423775555ef28faac149a2c52a16443fd0ad53d2228f6cbc55"
     },
     {
         "affixes": [
@@ -95998,16 +95607,6 @@
     {
         "affixes": [
             {
-                "name": "Constitution",
-                "type": "Quality",
-                "value": "3"
-            },
-            {
-                "name": "Armor Class",
-                "type": "Natural",
-                "value": "14"
-            },
-            {
                 "name": "Hound's Bones",
                 "type": "Enhancement",
                 "value": "23"
@@ -96018,7 +95617,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:lines:fd74207913a438c721b1548a45859a7356f889fda26f2505e0abaa65fa52b76d"
     },
     {
         "affixes": [],
@@ -96208,16 +95808,6 @@
     {
         "affixes": [
             {
-                "name": "Constitution",
-                "type": "Quality",
-                "value": "3"
-            },
-            {
-                "name": "Resistance",
-                "type": "Resistance",
-                "value": "11"
-            },
-            {
                 "name": "Devil's Bones",
                 "type": "Enhancement",
                 "value": "23"
@@ -96228,7 +95818,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:lines:456dca24154653c0c67d35e52e5a727c6e38f2139d722f2e936e80ddc4e42de0"
     },
     {
         "affixes": [
@@ -96824,21 +96415,6 @@
     {
         "affixes": [
             {
-                "name": "Orb Bonus",
-                "type": "Orb",
-                "value": "+15"
-            },
-            {
-                "name": "Mystic Diversion",
-                "type": "Insight",
-                "value": "9"
-            },
-            {
-                "name": "Spell Focus Mastery",
-                "type": "Insight",
-                "value": "3"
-            },
-            {
                 "name": "Illusory Death",
                 "value": "3"
             },
@@ -96853,7 +96429,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:lines:462f49dc072c2e40a2e79b2b2133b1074c8c344adbf2cb4a0986cf546817a62c"
     },
     {
         "affixes": [],
@@ -97099,21 +96676,6 @@
     {
         "affixes": [
             {
-                "name": "Orb Bonus",
-                "type": "Orb",
-                "value": "+5"
-            },
-            {
-                "name": "Mystic Diversion",
-                "type": "Insight",
-                "value": "4"
-            },
-            {
-                "name": "Spell Focus Mastery",
-                "type": "Insight",
-                "value": "1"
-            },
-            {
                 "name": "Illusory Death",
                 "value": "1"
             },
@@ -97128,7 +96690,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:lines:b0fbdf662dd89c546335ee8083b4a6496c1dc633d57b47d4561d567dfc74224f"
     },
     {
         "affixes": [],
@@ -97984,11 +97547,6 @@
     {
         "affixes": [
             {
-                "name": "Intelligence",
-                "type": "Enhancement",
-                "value": "14"
-            },
-            {
                 "name": "Improved Deception",
                 "type": "Enhancement",
                 "value": "5"
@@ -98005,7 +97563,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:lines:3022abf9eeea49a4804664ddda72b2ec375a53af23e2ccce534212e491d61771"
     },
     {
         "affixes": [],
@@ -98077,21 +97636,6 @@
     {
         "affixes": [
             {
-                "name": "Orb Bonus",
-                "type": "Orb",
-                "value": "+16"
-            },
-            {
-                "name": "Necromancy Focus",
-                "type": "Equipment",
-                "value": "14"
-            },
-            {
-                "name": "Negative Spell Power",
-                "type": "Insight",
-                "value": "84"
-            },
-            {
                 "name": "Legendary Ash",
                 "type": "Bool",
                 "value": 1
@@ -98103,7 +97647,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "orb_prefix_source": "80626fe9858eda25cf09b81d527449e5514b05eae3426832d5514f44f87f7819"
+        "orb_prefix_source": "80626fe9858eda25cf09b81d527449e5514b05eae3426832d5514f44f87f7819",
+        "affix_carrier_source": "partial:lines:5abdc0bcc6d2cba859754e85325e4fa5205c0349ba36a2a4ac62541d0f7b8af6"
     },
     {
         "affixes": [],
