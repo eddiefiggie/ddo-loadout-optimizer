@@ -1642,8 +1642,15 @@ def test_category_first_enhancement_receipts_and_negative_controls():
     hosts = carriers.category_enhancement_hosts()
     assert set(hosts) == {r["name"] for r in owners}
     assert Counter(row["category"] for row in hosts.values()) == {
-        "Light armor": 48, "Medium armor": 34, "Heavy armor": 26, "Docents": 34, "Daggers": 31}
-    assert sum(len(r["affixes"]) for r in rows) == 5919
+        "Light armor": 48, "Medium armor": 34, "Heavy armor": 26, "Docents": 34, "Daggers": 31,
+        "Short Swords": 22, "Tower shields": 22, "Quarterstaffs": 20, "Long Swords": 19,
+        "Mauls": 13, "Large shields": 18, "Clubs": 15}
+    assert sum(len(r["affixes"]) for r in rows) == 5790
+    assert "Legendary Null Blade" not in hosts
+    shield = next(r for r in owners if r["name"] == "Adherence")
+    restored = next(HM.resolve_structure([shield]))
+    assert restored["slot"] == "Offhand"
+    assert restored["affixes"][0] == {"name": "Enhancement Bonus (Armor)", "type": "Enhancement", "value": "+5"}
     sample = owners[0]
     name = sample["name"]
     evidence = hosts[name]

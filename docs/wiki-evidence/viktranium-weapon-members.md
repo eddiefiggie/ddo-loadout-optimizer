@@ -31,3 +31,9 @@ category revision and item metadata revision are distinct. Sixteen rows with
 tiered upgrades or a leading Nightshield or Stoneskin remain outside this
 cohort. The digest binds the observed row, typed receipt, offsets and remaining
 carrier length. No subsequent enchantment is owned by this receipt.
+
+The 09:55 UTC capture added 129 first grants from seven weapon and shield
+tables. The typed shield enhancement exports as an armor enhancement on the
+Offhand slot. Six legacy Ratkiller tier rows remain held. Legendary Null
+Blade's first enchantment and typed receipt read +5, while its damage row
+reads +16. That host remains outside this source transfer.

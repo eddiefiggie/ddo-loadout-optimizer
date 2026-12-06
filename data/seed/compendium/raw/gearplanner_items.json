@@ -148,11 +148,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+1"
-            },
-            {
                 "name": "Starter",
                 "type": "Bool",
                 "value": 1
@@ -160,15 +155,11 @@
         ],
         "name": "+1 Starter Heavy Steel Shield",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:ff352aa9ffec1915169d5a37b882ccc701fa77c53d8046067a202442753928de"
+        "url_source": "wiki_receipt_path:ff352aa9ffec1915169d5a37b882ccc701fa77c53d8046067a202442753928de",
+        "affix_carrier_source": "partial:category:0:0:2feab08d1586eb4a11a41fda8ea5ae4cb46bd7598e3c10d07329fcbd0621a2ce"
     },
     {
         "affixes": [
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+1"
-            },
             {
                 "name": "Starter",
                 "type": "Bool",
@@ -177,7 +168,8 @@
         ],
         "name": "+1 Starter Heavy Wooden Shield",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:6924c1055eb78a94925b67210473ea036d166133f044712b76912ac347658b5b"
+        "url_source": "wiki_receipt_path:6924c1055eb78a94925b67210473ea036d166133f044712b76912ac347658b5b",
+        "affix_carrier_source": "partial:category:0:0:1bc0b3bf0471c0eae9e20ac56ddc843d99b626664c93729ac9bc4cac7b53f73c"
     },
     {
         "affixes": [
@@ -251,11 +243,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+1"
-            },
-            {
                 "name": "Flaming",
                 "type": "Bool",
                 "value": 1
@@ -269,7 +256,8 @@
         "name": "+1 Starter Longsword",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:76874ac620e3fa0862c80a62c1fb7b066d81ee97f8d299646833485c5c6e4aba"
+        "url_source": "wiki_receipt_path:76874ac620e3fa0862c80a62c1fb7b066d81ee97f8d299646833485c5c6e4aba",
+        "affix_carrier_source": "partial:category:0:0:22f5fee9d81976374dafc333ae7d68aaa43982598e1341dff4d84848b99c3d34"
     },
     {
         "affixes": [
@@ -366,11 +354,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+1"
-            },
-            {
                 "name": "Flaming",
                 "type": "Bool",
                 "value": 1
@@ -384,7 +367,8 @@
         "name": "+1 Starter Shortsword",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:e76c3597c1546db30494b752b3d746bd3145731e0986264bd412851b9a48ca50"
+        "url_source": "wiki_receipt_path:e76c3597c1546db30494b752b3d746bd3145731e0986264bd412851b9a48ca50",
+        "affix_carrier_source": "partial:category:0:0:fe3166c95c306b07a0f4154a2ef00b24c16c9f0e63c3ff5739fdf4d64c329901"
     },
     {
         "affixes": [],
@@ -824,11 +808,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
                 "name": "DR",
                 "type": "-",
                 "value": "5"
@@ -843,7 +822,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:f8b0a9123148bc465f783e99b6f922b5875e0bd26f089e0fdadfd860f966c2e0"
+        "url_source": "wiki_socket_path:f8b0a9123148bc465f783e99b6f922b5875e0bd26f089e0fdadfd860f966c2e0",
+        "affix_carrier_source": "partial:category:0:0:d1597fb8115ff2dcd41e7e2a55f7fd334534631e6cae8c8526b5d554dcedfbe6"
     },
     {
         "affixes": [
@@ -2507,11 +2487,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+3"
-            },
-            {
                 "name": "Armor Class",
                 "type": "Deflection",
                 "value": "3"
@@ -2526,7 +2501,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:8dc01060bdb6f31962e5e69b983ae0706352f3eefc0dfcab509f4697680426fb"
+        "url_source": "wiki_socket_path:8dc01060bdb6f31962e5e69b983ae0706352f3eefc0dfcab509f4697680426fb",
+        "affix_carrier_source": "partial:category:0:0:9fdca5bc022a59f93a5d603b7c34fa711c6c6a3aa0a256bfe3c8e0a2fe888555"
     },
     {
         "affixes": [],
@@ -4641,11 +4617,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+4"
-            },
-            {
                 "name": "DR",
                 "type": "Piercing",
                 "value": "5"
@@ -4660,15 +4631,11 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:category:0:0:93a30d8f01b17095c79706953e598a973db1398843e7015b9229ff58931fa352"
     },
     {
         "affixes": [
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
             {
                 "name": "DR",
                 "type": "Piercing",
@@ -4684,15 +4651,11 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:category:0:0:1e1192d3a79544d639843bcef2c31cd217baf35f84f077604b36ac78de80eaa2"
     },
     {
         "affixes": [
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
             {
                 "name": "DR",
                 "type": "Piercing",
@@ -4708,15 +4671,11 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:category:0:0:961de1aa9824da8ac1ad73b9954edf97055cfeed33e2a13c36b7a9059a4ec899"
     },
     {
         "affixes": [
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+6"
-            },
             {
                 "name": "DR",
                 "type": "Piercing",
@@ -4732,15 +4691,11 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:category:0:0:fe9b364aeb1ad708df6530630990e2686f95ffe2fc0f6cc20268591a1773e6a6"
     },
     {
         "affixes": [
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+7"
-            },
             {
                 "name": "DR",
                 "type": "Piercing",
@@ -4756,15 +4711,11 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:category:0:0:cc61e3216f830960a09d10b762481de3e143e774f238541673c8e84e43f7edcf"
     },
     {
         "affixes": [
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+7"
-            },
             {
                 "name": "DR",
                 "type": "Piercing",
@@ -4780,7 +4731,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:category:0:0:aac77099403eecfd9e985d49ee56962bf314d1ab4ab815b2a7bd3dc6aaba5657"
     },
     {
         "affixes": [],
@@ -5070,11 +5022,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+1"
-            },
-            {
                 "name": "Darkwood",
                 "type": "Bool",
                 "value": 1
@@ -5083,7 +5030,8 @@
         "name": "Battleworn Shield of Cyre",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:category:0:0:e48e3c621164e07c703bde9b997bf3a505a89cbd39c15c528e93b8cabe99fe0d"
     },
     {
         "affixes": [],
@@ -6861,11 +6809,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+2"
-            },
-            {
                 "name": "Perform",
                 "type": "Competence",
                 "value": "8"
@@ -6881,7 +6824,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:a690709af09bfb4b867cea9575b5f8a8d161b7ed49fc2d0c429616c35d300da0"
+        "url_source": "wiki_socket_path:a690709af09bfb4b867cea9575b5f8a8d161b7ed49fc2d0c429616c35d300da0",
+        "affix_carrier_source": "partial:category:0:0:20480605d0b7723a8a58da08aa9caa80ce22c2af5d6a7bf5e33c1f6cfb2b21d1"
     },
     {
         "affixes": [],
@@ -7970,11 +7914,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+3"
-            },
-            {
                 "name": "Deception",
                 "type": "Sneak Attack",
                 "value": "5"
@@ -7984,7 +7923,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:4eb940fafee70f9d797ac095d91cd5a7a0bcce367c297a5fb271a220195da10b"
+        "url_source": "wiki_receipt_path:4eb940fafee70f9d797ac095d91cd5a7a0bcce367c297a5fb271a220195da10b",
+        "affix_carrier_source": "partial:category:0:0:041690009c807c1ce6e5021f9451779bacaaecc6fd5e8602dc2c5d4c00953bec"
     },
     {
         "affixes": [],
@@ -8307,11 +8247,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
                 "name": "Screaming",
                 "type": "Bool",
                 "value": 1
@@ -8327,7 +8262,8 @@
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
         "fixed_raid_source": "164fb208cb2fdd9eb884bd522164b68b41d72b7922db4929a49a882ddc06c965",
-        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4",
+        "affix_carrier_source": "partial:category:0:0:f4046e2bf3893d40b6cf2beb920357335107daebd613cb7c6d303b73e719b0c0"
     },
     {
         "affixes": [],
@@ -8571,11 +8507,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+7"
-            },
-            {
                 "name": "Ooze Bane",
                 "type": "Bool",
                 "value": 1
@@ -8600,7 +8531,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:category:0:0:575991e16110116170d8ec10e5712754ea8fe64c69b920e224409b456b51f7e1"
     },
     {
         "affixes": [
@@ -9152,11 +9084,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
                 "name": "Fiery",
                 "type": "Bool",
                 "value": 1
@@ -9176,7 +9103,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:65f70b5f148eea8e2673d311b82401d27b8b0ded8d90c6df80818274415964ac"
+        "url_source": "wiki_socket_path:65f70b5f148eea8e2673d311b82401d27b8b0ded8d90c6df80818274415964ac",
+        "affix_carrier_source": "partial:category:0:0:04b9d467f558d4008a9884eb740386e8c6af4dc4ccf1ccb6691771b1515d17cc"
     },
     {
         "affixes": [],
@@ -10151,11 +10079,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
                 "name": "Negative Energy Absorption",
                 "type": "Enhancement",
                 "value": "20"
@@ -10166,7 +10089,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4",
+        "affix_carrier_source": "partial:category:0:0:8351525c2e5afebcf7866e748a476701c2a17c2fcee6d63c2564f4f9a6cfaf01"
     },
     {
         "affixes": [],
@@ -10515,11 +10439,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+7"
-            },
-            {
                 "name": "Radiance (enchantment)",
                 "type": "Bool",
                 "value": 1
@@ -10539,7 +10458,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:category:0:0:e044f499a658ffc5f6dbc75fc108a53f9e8459d4f1b1787b7f37f967fd27fcf5"
     },
     {
         "affixes": [],
@@ -11233,11 +11153,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+2"
-            },
-            {
                 "name": "Bleed",
                 "type": "Bool",
                 "value": 1
@@ -11252,7 +11167,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:72d5aac5cccc0b510bac1a03164a4d0607702e579d66ab8d607ab28781bdaa66"
+        "url_source": "wiki_socket_path:72d5aac5cccc0b510bac1a03164a4d0607702e579d66ab8d607ab28781bdaa66",
+        "affix_carrier_source": "partial:category:0:0:6e3f1af93ecb68e25733cc93f6ae10963cf926aac25e2440329d5f1be5ad3ad3"
     },
     {
         "affixes": [],
@@ -14060,11 +13976,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+3"
-            },
-            {
                 "name": "Lesser Elemental Bane",
                 "type": "Bool",
                 "value": 1
@@ -14079,7 +13990,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:3668f987dfbfba22fc79435b13cae9e17803fa6886bdcfb1273366dc2097588f"
+        "url_source": "wiki_socket_path:3668f987dfbfba22fc79435b13cae9e17803fa6886bdcfb1273366dc2097588f",
+        "affix_carrier_source": "partial:category:0:0:9b7c1cacd7e7d3d7b5694e4eead1a9f340e7bae833225074d733ec0b03cfc2e7"
     },
     {
         "affixes": [],
@@ -15849,11 +15761,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
                 "name": "Negative Energy Absorption clicky",
                 "type": "Bool",
                 "value": 1
@@ -15863,7 +15770,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:category:0:0:b546135b22921c99c836dbb5339b90e1d6933942ea943affac3bca9bca600df6"
     },
     {
         "affixes": [
@@ -20201,11 +20109,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+6"
-            },
-            {
                 "name": "Maiming",
                 "type": "Bool",
                 "value": 1
@@ -20216,7 +20119,8 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:2b5d4c6b2515e2c56cf5de0b2607d78dc4334fb0b4c9a6ffb66af257ae3c59ab",
-        "ordered_roll_source": "94bb7b4b39584928fe602fe620dd40d37bf00a26e5e9d4083a2f0393dc26fcbe"
+        "ordered_roll_source": "94bb7b4b39584928fe602fe620dd40d37bf00a26e5e9d4083a2f0393dc26fcbe",
+        "affix_carrier_source": "partial:category:0:0:253682048b48547de22aa8d5b068b2df2c2c9eca8f875837453bb6229c7b41b7"
     },
     {
         "affixes": [],
@@ -20377,11 +20281,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
                 "name": "Poisonous",
                 "type": "Bool",
                 "value": 1
@@ -20401,7 +20300,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:11f9788e161540a0ddfad5d723820492bdb181c870f5d7c7827f872b519d07c2"
+        "url_source": "wiki_socket_path:11f9788e161540a0ddfad5d723820492bdb181c870f5d7c7827f872b519d07c2",
+        "affix_carrier_source": "partial:category:0:0:e7710ceb13d8c840fe0a4c61666ca00e0a55c7115b2b41cd1a03ecf9e4ac667d"
     },
     {
         "affixes": [
@@ -20907,11 +20807,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
                 "name": "False Life (%)",
                 "type": "Legendary",
                 "value": "15"
@@ -20932,7 +20827,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:c07847b231c7513d4fbd42016657db51f5575572916d54f4fc4d214fb9a90ba3"
+        "url_source": "wiki_socket_path:c07847b231c7513d4fbd42016657db51f5575572916d54f4fc4d214fb9a90ba3",
+        "affix_carrier_source": "partial:category:0:0:cb222503a8e080b828e35682eef122563ba34578cd4ba4c14ed9eeb1353b39b8"
     },
     {
         "affixes": [],
@@ -21231,11 +21127,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
                 "name": "Incite",
                 "type": "Insight",
                 "value": "23"
@@ -21261,7 +21152,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:7bb277790a350cf96fb48818d9d9444bac44bdba6edeb1723eae03ba89233986"
+        "url_source": "wiki_socket_path:7bb277790a350cf96fb48818d9d9444bac44bdba6edeb1723eae03ba89233986",
+        "affix_carrier_source": "partial:category:0:0:072066fca5195733be5eae0eece60bedd9ab02f281366b3b86425d7442f13142"
     },
     {
         "affixes": [],
@@ -21773,11 +21665,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
                 "name": "Alluring Skills Bonus",
                 "type": "Exceptional",
                 "value": "7"
@@ -21814,7 +21701,8 @@
         "rare": true,
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:55d965a4dcaf2b7f83752232baaaa0d853d874c3eb75c9dc32f04cbb08165b9a"
+        "url_source": "wiki_socket_path:55d965a4dcaf2b7f83752232baaaa0d853d874c3eb75c9dc32f04cbb08165b9a",
+        "affix_carrier_source": "partial:category:0:0:dc075f63c757ccd49f8cbad7f163c64f5ac572e7c57b9ec347be2fc3268b242a"
     },
     {
         "affixes": [],
@@ -21879,11 +21767,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
                 "name": "Accuracy",
                 "type": "Legendary",
                 "value": "2"
@@ -21915,7 +21798,8 @@
         "rare": true,
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:f2b355059a6b316b777d612a9c1c9e7665fb60e70667e4775d37866f232c761d"
+        "url_source": "wiki_socket_path:f2b355059a6b316b777d612a9c1c9e7665fb60e70667e4775d37866f232c761d",
+        "affix_carrier_source": "partial:category:0:0:e19ba98f06872ab3b3319a3993ef1cb03fbd754db9a995ca9bfb500c7d9e0d94"
     },
     {
         "affixes": [
@@ -23226,11 +23110,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
                 "name": "Poison Blast",
                 "type": "Bool",
                 "value": 1
@@ -23244,7 +23123,8 @@
         "name": "Envenomed Blade",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:category:0:0:04a2d9a3286a604262a1f64873a0ee4d44b312ad50bb79b4adfe331f98addc32"
     },
     {
         "affixes": [],
@@ -24905,11 +24785,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+7"
-            },
-            {
                 "name": "Greater Elemental Bane",
                 "type": "Bool",
                 "value": 1
@@ -24924,7 +24799,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:c58a7f6abf01b6a85a59b78e6abec37a52081f62e3e43620953f02a95127dfec"
+        "url_source": "wiki_socket_path:c58a7f6abf01b6a85a59b78e6abec37a52081f62e3e43620953f02a95127dfec",
+        "affix_carrier_source": "partial:category:0:0:1eca2d1805474ef50938653b933dcabdd5660e84dfa992899822f7b13eead7b6"
     },
     {
         "affixes": [],
@@ -26015,11 +25891,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+6"
-            },
-            {
                 "name": "Poison Blast",
                 "type": "Bool",
                 "value": 1
@@ -26039,7 +25910,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:category:0:0:911b9c43303d77cccb4fefd5f18ef030f15b44e7e09e5a9707cf4fa02e86cc94"
     },
     {
         "affixes": [],
@@ -26897,11 +26769,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+6"
-            },
-            {
                 "name": "Heal",
                 "type": "Competence",
                 "value": "17"
@@ -26921,7 +26788,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:category:0:0:a8b285032fc85e4fd40c84d6fc9bd281cd29b1b86cfd1e14078272dc6f6308c4"
     },
     {
         "affixes": [
@@ -30502,11 +30370,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+6"
-            },
-            {
                 "name": "Epic Trap the Soul",
                 "type": "Bool",
                 "value": 1
@@ -30526,7 +30389,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:category:0:0:6fb96ade875d6ff3f6210526786c697b763d6da18ed8a0a5266c605e65633392"
     },
     {
         "affixes": [],
@@ -30706,11 +30570,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+6"
-            },
-            {
                 "name": "Spell Focus Mastery",
                 "type": "Equipment",
                 "value": "5"
@@ -30755,7 +30614,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:category:0:0:dad7b488587305d97e206eafbb0eb1207b753fa97a99d2d05ebf7852962650b2"
     },
     {
         "affixes": [],
@@ -30787,11 +30647,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+6"
-            },
-            {
                 "name": "Large Scorpion Poison",
                 "type": "Bool",
                 "value": 1
@@ -30801,7 +30656,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:category:0:0:33fa6cd287047e306b7d264aa2c501cc53665d893aa9919a4f817f9c308c2096"
     },
     {
         "affixes": [
@@ -30850,11 +30706,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+10"
-            },
-            {
                 "name": "Spearblock",
                 "type": "Untyped",
                 "value": "7"
@@ -30875,7 +30726,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:category:0:0:7ecb4fa1268a206070aadc643013e42b260f53dfc6fbfa95035b6bb996330b6e"
     },
     {
         "affixes": [
@@ -32865,11 +32717,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
                 "name": "Archmagi",
                 "type": "Bool",
                 "value": 1
@@ -32884,7 +32731,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:category:0:0:0ec113880c7475f0ba3694f5b6c858e56dbd74543444ef9912ab0bb37536b1b9"
     },
     {
         "affixes": [
@@ -33655,11 +33503,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
                 "name": "False Life (%)",
                 "type": "Legendary",
                 "value": "20"
@@ -33675,7 +33518,8 @@
         "rare": true,
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:category:0:0:569bb684012197963abdf51f436b2c9ed466294ad476eff9e9d7b60413d91d2f"
     },
     {
         "affixes": [
@@ -33723,11 +33567,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
                 "name": "Flamescale",
                 "type": "Bool",
                 "value": 1
@@ -33744,7 +33583,8 @@
         "seal_source": 601290,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:category:0:0:d436e64b31e236334cee7b87526be9773422649547d8afe05d0926127ca0fe77"
     },
     {
         "affixes": [],
@@ -35802,11 +35642,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
                 "name": "Armor-Piercing",
                 "type": "Enhancement",
                 "value": "14"
@@ -35836,7 +35671,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:156638d4040fbaf5962277e9dd81db341aa38ccd1783e3a6dcb02ae26b93d99e"
+        "url_source": "wiki_socket_path:156638d4040fbaf5962277e9dd81db341aa38ccd1783e3a6dcb02ae26b93d99e",
+        "affix_carrier_source": "partial:category:0:0:5c66c73abf2ae330b9449d505da37f5d48d62ce92846b53df72816af54583450"
     },
     {
         "affixes": [],
@@ -36046,11 +35882,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
                 "name": "Armor-Piercing",
                 "type": "Enhancement",
                 "value": "14"
@@ -36080,7 +35911,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:ded664d12fb03d4b020bebaba982644a944d3a037ccc019b0e643684bf2e6c49"
+        "url_source": "wiki_socket_path:ded664d12fb03d4b020bebaba982644a944d3a037ccc019b0e643684bf2e6c49",
+        "affix_carrier_source": "partial:category:0:0:f4d827b3eaac04daab78dae75efaba85d7a2d78009befb6907defbe9eccaf511"
     },
     {
         "affixes": [],
@@ -36650,11 +36482,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+4"
-            },
-            {
                 "name": "Dazing",
                 "type": "Enhancement",
                 "value": "10"
@@ -36675,15 +36502,11 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:f0f5461564f174dd8bd7d5dd0f85b5ff1eb23b225a4779901c7fd22628dbcd97"
+        "url_source": "wiki_socket_path:f0f5461564f174dd8bd7d5dd0f85b5ff1eb23b225a4779901c7fd22628dbcd97",
+        "affix_carrier_source": "partial:category:0:0:6f2f1d746ac5e4ce680b5ace531eb7cde7a8bbf63ff1b06e4eb6f62b2b2e3df1"
     },
     {
         "affixes": [
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+4"
-            },
             {
                 "name": "Dazing",
                 "type": "Enhancement",
@@ -36705,15 +36528,11 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:42310180cbf74fa78e37bc04c7231ad27d8b1dd7dcea11a94174eeca6fb5e1f4"
+        "url_source": "wiki_socket_path:42310180cbf74fa78e37bc04c7231ad27d8b1dd7dcea11a94174eeca6fb5e1f4",
+        "affix_carrier_source": "partial:category:0:0:35a1cb87fafc3009aa24292b5326aed4f69b39a180130fa6efa4abf3236dfe67"
     },
     {
         "affixes": [
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+4"
-            },
             {
                 "name": "Dazing",
                 "type": "Enhancement",
@@ -36735,15 +36554,11 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:5f0647c24f087b65be71e0b45cc775bdb76443727d2f16c7cc8bed2b34f789e7"
+        "url_source": "wiki_socket_path:5f0647c24f087b65be71e0b45cc775bdb76443727d2f16c7cc8bed2b34f789e7",
+        "affix_carrier_source": "partial:category:0:0:4933d9bcbfd040286f0d246be55e832aedf91449499fee1762242ba72cb232e9"
     },
     {
         "affixes": [
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+4"
-            },
             {
                 "name": "Dazing",
                 "type": "Enhancement",
@@ -36765,15 +36580,11 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:d469bf424ed9aa88fce5b8fc540ebd0aee5b0be24c660fbafcc21a9663af5536"
+        "url_source": "wiki_socket_path:d469bf424ed9aa88fce5b8fc540ebd0aee5b0be24c660fbafcc21a9663af5536",
+        "affix_carrier_source": "partial:category:0:0:0c6d83ad2e8748db052f428b00b0fc9e2b3b7599855f17053e88eaa748fdfda6"
     },
     {
         "affixes": [
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+4"
-            },
             {
                 "name": "Dazing",
                 "type": "Enhancement",
@@ -36795,15 +36606,11 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:c02aeec8cddd7ecf65491db0b9aa9f26378a473172034035c912baf0fe6e24c4"
+        "url_source": "wiki_socket_path:c02aeec8cddd7ecf65491db0b9aa9f26378a473172034035c912baf0fe6e24c4",
+        "affix_carrier_source": "partial:category:0:0:0915f5796e3af601a0e5e8791e7b9e4ccf8bd1028b87af746b9cbb072e9c74f2"
     },
     {
         "affixes": [
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
             {
                 "name": "Dazing",
                 "type": "Enhancement",
@@ -36825,7 +36632,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:43df34b73626a12dcc461cf9d3f4ad1395a97a35ee24f5a75fc264f487aa79e2"
+        "url_source": "wiki_socket_path:43df34b73626a12dcc461cf9d3f4ad1395a97a35ee24f5a75fc264f487aa79e2",
+        "affix_carrier_source": "partial:category:0:0:ad322ff03867e358ad26f1b2a4dd544cf39d2eae1b47faf71c71156feaf3bc34"
     },
     {
         "affixes": [],
@@ -37671,11 +37479,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+1"
-            },
-            {
                 "name": "Turn Undead",
                 "type": "Enhancement",
                 "value": "1"
@@ -37685,7 +37488,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:category:0:0:06dd9e9adabb70cd1cfdf0a76ec55115a1f2a83d4c78a6374cbbbf434653db06"
     },
     {
         "affixes": [],
@@ -40048,11 +39852,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+3"
-            },
-            {
                 "name": "Spearblock",
                 "type": "Untyped",
                 "value": "3"
@@ -40062,7 +39861,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:0293e77fa99292000399183eca37df73e0d5836493436035a0cdc469d5a07e43"
+        "url_source": "wiki_socket_path:0293e77fa99292000399183eca37df73e0d5836493436035a0cdc469d5a07e43",
+        "affix_carrier_source": "partial:category:0:0:f240e338923be920e923e42809481471888c7078e6485b5fd0a916a2fa01abfb"
     },
     {
         "affixes": [],
@@ -40390,11 +40190,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
                 "name": "Choked by Mother Night",
                 "type": "Bool",
                 "value": 1
@@ -40415,7 +40210,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:cf238613c7ebee9eeac4bbd196445ed2ae5cc91191e9a3b3ab373ce9d62ebd82"
+        "url_source": "wiki_socket_path:cf238613c7ebee9eeac4bbd196445ed2ae5cc91191e9a3b3ab373ce9d62ebd82",
+        "affix_carrier_source": "partial:category:0:0:065a19ba190cb78eb3a9b5d9ddfa0f96a3732d457cb143623bc108617aa735c1"
     },
     {
         "affixes": [],
@@ -40564,11 +40360,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+4"
-            },
-            {
                 "name": "Heal",
                 "type": "Competence",
                 "value": "12"
@@ -40588,7 +40379,8 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "pack_source": "wiki_quests_export:Vault of Night"
+        "pack_source": "wiki_quests_export:Vault of Night",
+        "affix_carrier_source": "partial:category:0:0:ecbd682fd67a667682830a06a238bde0c567997bacf288d4022b3a405f0c6d11"
     },
     {
         "affixes": [
@@ -45134,11 +44926,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
                 "name": "Incite",
                 "type": "Insight",
                 "value": "27"
@@ -45159,15 +44946,11 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:d5c8cf334f6c56e55a1ebe151d378ad8d12791efed8bef21a41d02124396ae1b"
+        "url_source": "wiki_socket_path:d5c8cf334f6c56e55a1ebe151d378ad8d12791efed8bef21a41d02124396ae1b",
+        "affix_carrier_source": "partial:category:0:0:0121be478059ab5668db291e22abdc10aa3594e8940226d343fad1a0b8396142"
     },
     {
         "affixes": [
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
             {
                 "name": "False Life (%)",
                 "type": "Legendary",
@@ -45190,7 +44973,8 @@
         "rare": true,
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:790b7bc6b35ebe46b8d69a04bf0079fe299a28998756485a44bc29057460150c"
+        "url_source": "wiki_socket_path:790b7bc6b35ebe46b8d69a04bf0079fe299a28998756485a44bc29057460150c",
+        "affix_carrier_source": "partial:category:0:0:b661c3f40b2b5ba5ebac070110501e3b7881e0ebfd35250869932b14174d7741"
     },
     {
         "affixes": [],
@@ -48110,11 +47894,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
                 "name": "Fiery",
                 "type": "Bool",
                 "value": 1
@@ -48134,7 +47913,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:category:0:0:e31602ac5534c57f79a380c470c84c7345e0f309e59dc1d12a4ebe2d0d5712ab"
     },
     {
         "affixes": [],
@@ -50717,11 +50497,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
                 "name": "Legendary Paralysis",
                 "type": "Bool",
                 "value": 1
@@ -50746,7 +50521,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:bd4090461a91ac578e5ed7352be3152bf19ee542c7395293d06f7534760ba0c5"
+        "url_source": "wiki_socket_path:bd4090461a91ac578e5ed7352be3152bf19ee542c7395293d06f7534760ba0c5",
+        "affix_carrier_source": "partial:category:0:0:51696888b8625bdbfd8cf82e62b092ef8aabf7d431c26c8e8ac7485b0b4cf275"
     },
     {
         "affixes": [],
@@ -53047,11 +52823,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
                 "name": "Poisonous",
                 "type": "Bool",
                 "value": 1
@@ -53071,7 +52842,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:category:0:0:d11bf490cd281bb5e67e38671c590a9a54f831bcb519e1e6f909675ee5b2a80c"
     },
     {
         "affixes": [],
@@ -53390,11 +53162,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+16"
-            },
-            {
                 "name": "False Life (%)",
                 "type": "Legendary",
                 "value": "15"
@@ -53415,7 +53182,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:aff6ffa025247c7f5b906aa5e3bfdce326e497ba8a88f7cbb911f9c7b50223e2"
+        "url_source": "wiki_receipt_path:aff6ffa025247c7f5b906aa5e3bfdce326e497ba8a88f7cbb911f9c7b50223e2",
+        "affix_carrier_source": "partial:category:0:0:5aa18e608ff461db59593586d4535036ab7ad030baee0dd7d02b1d6e5fed1c15"
     },
     {
         "affixes": [],
@@ -53714,11 +53482,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+16"
-            },
-            {
                 "name": "Incite",
                 "type": "Insight",
                 "value": "62"
@@ -53744,7 +53507,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:737b89be9bee93f51d78d31e0125832ad4658502d24e24e26a10605620ba3567"
+        "url_source": "wiki_receipt_path:737b89be9bee93f51d78d31e0125832ad4658502d24e24e26a10605620ba3567",
+        "affix_carrier_source": "partial:category:0:0:51801dcc90abfa4939b1821ac2ae3578bb560b053f79f44ed961c6014ea0f646"
     },
     {
         "affixes": [],
@@ -54055,11 +53819,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
                 "name": "Alluring Skills Bonus",
                 "type": "Exceptional",
                 "value": "11"
@@ -54096,15 +53855,11 @@
         "rare": true,
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:20a411c644d7ebdc2b9cf6ccc44375f190b48c0dd57db47e27bbd2c9cd1d6f70"
+        "url_source": "wiki_socket_path:20a411c644d7ebdc2b9cf6ccc44375f190b48c0dd57db47e27bbd2c9cd1d6f70",
+        "affix_carrier_source": "partial:category:0:0:9e8f5a95dcb23473125deabb61e7af03b30979b14dd4eb926de954b8da4ffd7d"
     },
     {
         "affixes": [
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
             {
                 "name": "Accuracy",
                 "type": "Legendary",
@@ -54137,7 +53892,8 @@
         "rare": true,
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:564239812faf9fb052538d4e4a00225c6ab11c251a89144225662559ac732bca"
+        "url_source": "wiki_socket_path:564239812faf9fb052538d4e4a00225c6ab11c251a89144225662559ac732bca",
+        "affix_carrier_source": "partial:category:0:0:9aea93168e3ab98b188d0529d62c5939d39d7e0f6a6676e8baa16e97913ce613"
     },
     {
         "affixes": [
@@ -54393,11 +54149,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
                 "name": "Poison Blast",
                 "type": "Bool",
                 "value": 1
@@ -54422,7 +54173,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:category:0:0:f5998bb30aa78399c3853f462d2e0e41f669ab7dc76d0fceadf2864b8187572d"
     },
     {
         "affixes": [],
@@ -55196,11 +54948,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+16"
-            },
-            {
                 "name": "False Life (%)",
                 "type": "Legendary",
                 "value": "20"
@@ -55216,7 +54963,8 @@
         "rare": true,
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:category:0:0:8eaba79d233d9eb82fa7b6ecdb75dcf3a6594a681f6a6fc3aaa371dd63871bac"
     },
     {
         "affixes": [],
@@ -56041,11 +55789,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
                 "name": "Armor-Piercing",
                 "type": "Enhancement",
                 "value": "22"
@@ -56075,7 +55818,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:5e120975768ecbb6d2ef2fda5afa6b7d5cb5596e284a35eec5a033542a88f749"
+        "url_source": "wiki_socket_path:5e120975768ecbb6d2ef2fda5afa6b7d5cb5596e284a35eec5a033542a88f749",
+        "affix_carrier_source": "partial:category:0:0:b3d6a0b9bab6397e6e3a56fba5d7748d5647a6b5d406d6bd1f45f4feb2545c96"
     },
     {
         "affixes": [],
@@ -56196,11 +55940,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
                 "name": "Armor-Piercing",
                 "type": "Enhancement",
                 "value": "22"
@@ -56230,7 +55969,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:212cbf6e957c45ea31a55732f80430b40b71f2614c013408ae0f4e7ba786a63e"
+        "url_source": "wiki_socket_path:212cbf6e957c45ea31a55732f80430b40b71f2614c013408ae0f4e7ba786a63e",
+        "affix_carrier_source": "partial:category:0:0:fca33865ce93b0bc7ebea95b1ff3cd07e791f1028cf66ae8252d30d048c5d099"
     },
     {
         "affixes": [],
@@ -59751,11 +59491,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
                 "name": "Incite",
                 "type": "Insight",
                 "value": "59"
@@ -59776,15 +59511,11 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:96bd7171918ef27c4b007ed039b9b147c66a3aff046aead49e25f34a0d28ded1"
+        "url_source": "wiki_receipt_path:96bd7171918ef27c4b007ed039b9b147c66a3aff046aead49e25f34a0d28ded1",
+        "affix_carrier_source": "partial:category:0:0:d2f2d887b8e2eae54d81778c84fdaff676a203ce8c506a07d2cc960af448240f"
     },
     {
         "affixes": [
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
             {
                 "name": "False Life (%)",
                 "type": "Legendary",
@@ -59807,7 +59538,8 @@
         "rare": true,
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:88044390e6c2d24c5a3397bb0267d0a1b251a24633eaf9b270c86379afc04ecc"
+        "url_source": "wiki_receipt_path:88044390e6c2d24c5a3397bb0267d0a1b251a24633eaf9b270c86379afc04ecc",
+        "affix_carrier_source": "partial:category:0:0:7ba9e5f92d8109746c780c6d9c31f8d154227b9d21f32321ff7daffd2cc593e9"
     },
     {
         "affixes": [],
@@ -61482,11 +61214,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+16"
-            },
-            {
                 "name": "Acidic",
                 "type": "Bool",
                 "value": 1
@@ -61511,7 +61238,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:b72edb3d598c07587e8391e9620f8c0a1a13627cd16b88844e2133a377621f89"
+        "url_source": "wiki_socket_path:b72edb3d598c07587e8391e9620f8c0a1a13627cd16b88844e2133a377621f89",
+        "affix_carrier_source": "partial:category:0:0:f105f02f53025905a5965091d2928a330e99b54f3c114e891e9dc8d06d3024aa"
     },
     {
         "affixes": [],
@@ -65198,11 +64926,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
                 "name": "Parrying",
                 "type": "Insight",
                 "value": "6"
@@ -65222,7 +64945,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:category:0:0:8317f55c3e059cbd635844a48a2c472c772c297ee839ba75ddd08abdd6fcf772"
     },
     {
         "affixes": [],
@@ -66685,11 +66409,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
                 "name": "Legendary Trap the Soul",
                 "type": "Bool",
                 "value": 1
@@ -66719,7 +66438,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:5e460c0d644923eff40700911388089b47f2fea24bc2e026a965d5c76e12b98a"
+        "url_source": "wiki_socket_path:5e460c0d644923eff40700911388089b47f2fea24bc2e026a965d5c76e12b98a",
+        "affix_carrier_source": "partial:category:0:0:44285471ba7bc55e5a2d2d5436b5fea6f2d1684eb03639dceabb198382442195"
     },
     {
         "affixes": [
@@ -67288,11 +67008,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+13"
-            },
-            {
                 "name": "Percussive Maintenance",
                 "type": "Bool",
                 "value": 1
@@ -67307,7 +67022,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:category:0:0:2dd5367335702f39ec4c3482a169132068a0904f7eee4b129a4f47650ad947d3"
     },
     {
         "affixes": [
@@ -67791,11 +67507,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
                 "name": "Armor-Piercing",
                 "type": "Enhancement",
                 "value": "22"
@@ -67825,7 +67536,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:5a841ad1eabf2184c25c89bc87ea503522c86d72c0ffdfbb5f83ff6059511909"
+        "url_source": "wiki_socket_path:5a841ad1eabf2184c25c89bc87ea503522c86d72c0ffdfbb5f83ff6059511909",
+        "affix_carrier_source": "partial:category:0:0:cd8906db165d438a1c3e33a9fff43f79544e99dd3aac9477d8364d7309339484"
     },
     {
         "affixes": [],
@@ -69022,11 +68734,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
                 "name": "Incite",
                 "type": "Insight",
                 "value": "59"
@@ -69052,15 +68759,11 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:0507c68650a8cdc6cb66da0736a22542b2b155a0a3bc582191b343aea93ba287"
+        "url_source": "wiki_receipt_path:0507c68650a8cdc6cb66da0736a22542b2b155a0a3bc582191b343aea93ba287",
+        "affix_carrier_source": "partial:category:0:0:e5cbf02db6cbe34f4cf68b187bb3a58a18097aa13d09e78433376c3d0b0c83d6"
     },
     {
         "affixes": [
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
             {
                 "name": "False Life (%)",
                 "type": "Legendary",
@@ -69088,7 +68791,8 @@
         "rare": true,
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:726df44daa6a236a335c9042da48e28f306b495af3df052211449f5b6c965167"
+        "url_source": "wiki_receipt_path:726df44daa6a236a335c9042da48e28f306b495af3df052211449f5b6c965167",
+        "affix_carrier_source": "partial:category:0:0:d31ba8d1efeafac39c5cacedd1c40a2c025f9d5e52619e10451aae197a15dd1a"
     },
     {
         "affixes": [],
@@ -71053,11 +70757,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
                 "name": "Armor Class",
                 "type": "Deflection",
                 "value": "4"
@@ -71077,7 +70776,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:category:0:0:7dc062e2553e20ab72948f48a0d5cb03762c2971e09ff3e32ccbc4593071b8bd"
     },
     {
         "affixes": [
@@ -71787,11 +71487,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
                 "name": "Panacea clicky",
                 "type": "Bool",
                 "value": 1
@@ -71801,7 +71496,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:category:0:0:9e99c65caeba0eab8465753c11df8712b4b687abff0318c80652eb3bc8cc1426"
     },
     {
         "affixes": [],
@@ -72841,11 +72537,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+1"
-            },
-            {
                 "name": "Dispel Madstone Effects clicky",
                 "type": "Bool",
                 "value": 1
@@ -72855,7 +72546,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:631b0da4e7fdb743967a40d111592fdbdf10b37917d25a08a0c3366baad2f107"
+        "url_source": "wiki_receipt_path:631b0da4e7fdb743967a40d111592fdbdf10b37917d25a08a0c3366baad2f107",
+        "affix_carrier_source": "partial:category:0:0:c65f8e4d89268a785cb2ac936758792fd456e9cc315aac3e6e844d1838d8f47c"
     },
     {
         "affixes": [],
@@ -74151,11 +73843,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+2"
-            },
-            {
                 "name": "Force",
                 "type": "Bool",
                 "value": 1
@@ -74165,7 +73852,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:0b91f0f63e93a427f8c17bfa1847f1d02a1be561ec1d08b11d2dcd8876e5b3df"
+        "url_source": "wiki_socket_path:0b91f0f63e93a427f8c17bfa1847f1d02a1be561ec1d08b11d2dcd8876e5b3df",
+        "affix_carrier_source": "partial:category:0:0:f275dd026b03bf62ce3ecf147e09bb9f51a4cb0f56585f1e6be8289aa80f50f4"
     },
     {
         "affixes": [],
@@ -74377,11 +74065,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+2"
-            },
-            {
                 "name": "Melf's Acid Arrow clicky",
                 "type": "Bool",
                 "value": 1
@@ -74391,7 +74074,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:5ed61316c50615337c22fc6d7b1856aa724c0588e7a2e7191aa7c60a35cca901"
+        "url_source": "wiki_socket_path:5ed61316c50615337c22fc6d7b1856aa724c0588e7a2e7191aa7c60a35cca901",
+        "affix_carrier_source": "partial:category:0:0:238deca1ea7249940a4004cf5a1bd92005c405a53a1129d55c6b25ab23ed7270"
     },
     {
         "affixes": [],
@@ -76343,11 +76027,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
                 "name": "Acidic",
                 "type": "Bool",
                 "value": 1
@@ -76372,7 +76051,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:eeeecb5573b7d104166f8c64c3cdf80bb8c5d80c3bd29fd2d0a8f6debbca0575"
+        "url_source": "wiki_socket_path:eeeecb5573b7d104166f8c64c3cdf80bb8c5d80c3bd29fd2d0a8f6debbca0575",
+        "affix_carrier_source": "partial:category:0:0:9e7bb2697b7bb3155e0d1d7ab07ca306764a87b859923265e73e270cb4c662ee"
     },
     {
         "affixes": [
@@ -76567,11 +76247,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+10"
-            },
-            {
                 "name": "Seeker",
                 "type": "Enhancement",
                 "value": "10"
@@ -76597,7 +76272,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:category:0:0:a53a0c5a141b60ec916e33f4c60d69c1da7ed58a39a42f763c153563f1b84718"
     },
     {
         "affixes": [],
@@ -76611,11 +76287,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
             {
                 "name": "Greater Aberration Bane",
                 "type": "Bool",
@@ -76641,7 +76312,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:c219a1fd8cf29874fe8f7750d2e155afb4fe052668ded1b690045f5eca60a699"
+        "url_source": "wiki_receipt_path:c219a1fd8cf29874fe8f7750d2e155afb4fe052668ded1b690045f5eca60a699",
+        "affix_carrier_source": "partial:category:0:0:2e7370f94ddd44b49e3a9f4ffab77ee6df6df6c7493c2b10b2b33cbad1b256ec"
     },
     {
         "affixes": [],
@@ -79317,11 +78989,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
                 "name": "False Life (%)",
                 "type": "Legendary",
                 "value": "15"
@@ -79338,7 +79005,8 @@
         "seal_source": 601290,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:category:0:0:2b81575a1aa5953b2732dbbdfb58932ec36a5139083b4cbe355aae1621941bf4"
     },
     {
         "affixes": [],
@@ -80584,11 +80252,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+4"
-            },
-            {
                 "name": "Strength",
                 "type": "Enhancement",
                 "value": "2"
@@ -80608,7 +80271,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:4ae2b4a41ebc11d2f4f769678328fc4c9474d236ef2067aa0c1e49b2fe7dd932"
+        "url_source": "wiki_socket_path:4ae2b4a41ebc11d2f4f769678328fc4c9474d236ef2067aa0c1e49b2fe7dd932",
+        "affix_carrier_source": "partial:category:0:0:645e45b5621a7434bd66054d24523b20e7a7990be91e9c6cc7785f7626366416"
     },
     {
         "affixes": [
@@ -82214,11 +81878,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+8"
-            },
-            {
                 "name": "Constitution",
                 "type": "Enhancement",
                 "value": "10"
@@ -82237,7 +81896,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:category:0:0:29dde70af619af7a81354d48b8a034486d753b0e756fff21492f985aa2a6bc4f"
     },
     {
         "affixes": [],
@@ -82654,11 +82314,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
                 "name": "Strength",
                 "type": "Enhancement",
                 "value": "6"
@@ -82685,7 +82340,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:category:0:0:874cb5706efa0ee83cce2c8c0e6ff306f5366aeac7d3d59927f804e2a8cb1add"
     },
     {
         "affixes": [
@@ -83039,11 +82695,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
                 "name": "Hemorrhaging",
                 "type": "Bool",
                 "value": 1
@@ -83063,7 +82714,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:fe066deab32671c2b8cc878a6d4d3f7c8648a78ca4008b0fe31b6a8932e72330"
+        "url_source": "wiki_socket_path:fe066deab32671c2b8cc878a6d4d3f7c8648a78ca4008b0fe31b6a8932e72330",
+        "affix_carrier_source": "partial:category:0:0:13f0656783beabbc29ca33fcb6e92ebc31869c7ca8eb034a5b10cd8ae29dc96a"
     },
     {
         "affixes": [],
@@ -83084,11 +82736,6 @@
     },
     {
         "affixes": [
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+7"
-            },
             {
                 "name": "Rebellion",
                 "type": "Bool",
@@ -83115,7 +82762,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:category:0:0:f70250f468c69e34b0171ea3b9b319bd4dbb2d5952a0afc1391d000e3ae86487"
     },
     {
         "affixes": [],
@@ -83268,11 +82916,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
                 "name": "Spell Lore",
                 "type": "Equipment",
                 "value": "13"
@@ -83298,7 +82941,8 @@
         "seal_source": 601290,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:1d694d4f61f4a0eea3900f700fb214bad223970dc574a96bb037b1721d4c1fd8"
+        "url_source": "wiki_receipt_path:1d694d4f61f4a0eea3900f700fb214bad223970dc574a96bb037b1721d4c1fd8",
+        "affix_carrier_source": "partial:category:0:0:ed3d7eeee335cf2de58abc0ffc3421c144a0ff83ac021a946549540c059e880f"
     },
     {
         "affixes": [
@@ -83343,11 +82987,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
                 "name": "Legendary Mineral",
                 "type": "Bool",
                 "value": 1
@@ -83368,7 +83007,8 @@
         "seal_source": 601290,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:category:0:0:b15795f1f3d98385c883481cc9e30bc7e8b00612ecbaa25b37d142320e28a13d"
     },
     {
         "affixes": [],
@@ -83820,11 +83460,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+4"
-            },
-            {
                 "name": "Holy",
                 "type": "Bool",
                 "value": 1
@@ -83839,7 +83474,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:category:0:0:50460b05fe1dd86e285035a9083da82d2001c57232af963dda3f5cd6206fb5b6"
     },
     {
         "affixes": [],
@@ -85862,11 +85498,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+3"
-            },
-            {
                 "name": "Heal Critical Wounds clicky",
                 "type": "Bool",
                 "value": 1
@@ -85875,15 +85506,11 @@
         "name": "Rod of Enhanced Heal Critical Wounds",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:3fe985fd8ae4edd4a5fae2826f47743801c62aa7201ab6f9cc4b6ecb9cab0b86"
+        "url_source": "wiki_receipt_path:3fe985fd8ae4edd4a5fae2826f47743801c62aa7201ab6f9cc4b6ecb9cab0b86",
+        "affix_carrier_source": "partial:category:0:0:04947f69a4b40c415581b6d5afeeadb7bbb7941834b66a3e98886e8c417be4d5"
     },
     {
         "affixes": [
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+2"
-            },
             {
                 "name": "Greater Teleport clicky",
                 "type": "Bool",
@@ -85893,15 +85520,11 @@
         "name": "Rod of Greater Teleport",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:54f23d26c5c81be71b4feda51ea83d7f23c0e28d66a9a6f5d0358cebdc697e2c"
+        "url_source": "wiki_receipt_path:54f23d26c5c81be71b4feda51ea83d7f23c0e28d66a9a6f5d0358cebdc697e2c",
+        "affix_carrier_source": "partial:category:0:0:11c424bb2be06bff6caab6422f31733336c5cc6d0a9e0307a2ce473deb2bd2fc"
     },
     {
         "affixes": [
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+3"
-            },
             {
                 "name": "Heal Critical Wounds clicky",
                 "type": "Bool",
@@ -85911,15 +85534,11 @@
         "name": "Rod of Heal Critical Wounds",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:d9d0f6a932c8059da1756ef0ea1b75eae626d2bfa468d8a9cebd5b908d52bf31"
+        "url_source": "wiki_receipt_path:d9d0f6a932c8059da1756ef0ea1b75eae626d2bfa468d8a9cebd5b908d52bf31",
+        "affix_carrier_source": "partial:category:0:0:0890de9efcefd0a1d143b43fddb066e3612eed430d5d1efbb18b27d6ffb12ef1"
     },
     {
         "affixes": [
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+1"
-            },
             {
                 "name": "Heal Light Wounds clicky",
                 "type": "Bool",
@@ -85929,15 +85548,11 @@
         "name": "Rod of Heal Light Wounds",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:238c048daecf6d7e6e0483a3adb9d0b0581606fbaed10ea4b5d47b77d08951eb"
+        "url_source": "wiki_receipt_path:238c048daecf6d7e6e0483a3adb9d0b0581606fbaed10ea4b5d47b77d08951eb",
+        "affix_carrier_source": "partial:category:0:0:b443856803fb4bca149154720bc72210eb9e12e3ab9b5d64d2ac9079507cb103"
     },
     {
         "affixes": [
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+1"
-            },
             {
                 "name": "Heal Moderate Wounds clicky",
                 "type": "Bool",
@@ -85947,15 +85562,11 @@
         "name": "Rod of Heal Moderate Wounds",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:6f111723496eb854546e6e67e067bf9e0044a5545406b8b98c5c0286b03a66f5"
+        "url_source": "wiki_receipt_path:6f111723496eb854546e6e67e067bf9e0044a5545406b8b98c5c0286b03a66f5",
+        "affix_carrier_source": "partial:category:0:0:84552f458d9d065580f7e4c36dad61b1e3a2fd11b600d4c89d702a8f0ce25f2e"
     },
     {
         "affixes": [
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+2"
-            },
             {
                 "name": "Heal Serious Wounds clicky",
                 "type": "Bool",
@@ -85965,7 +85576,8 @@
         "name": "Rod of Heal Serious Wounds",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:f0e9aa7b736e1e3739f5e39a3ef5de84a5c6b10d89ff152d00ff3ba54538e697"
+        "url_source": "wiki_receipt_path:f0e9aa7b736e1e3739f5e39a3ef5de84a5c6b10d89ff152d00ff3ba54538e697",
+        "affix_carrier_source": "partial:category:0:0:8d40275d14d6bc2c9d34bce63e6ae827bb322d1950429762bccdce4d62d6e693"
     },
     {
         "affixes": [],
@@ -85980,11 +85592,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+3"
-            },
-            {
                 "name": "Superior Healing clicky",
                 "type": "Bool",
                 "value": 1
@@ -85993,15 +85600,11 @@
         "name": "Rod of Superior Healing",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:fd752e59f379b0024f3e3717e0301ebbad0634405333f14ff2a4897b22c841b5"
+        "url_source": "wiki_receipt_path:fd752e59f379b0024f3e3717e0301ebbad0634405333f14ff2a4897b22c841b5",
+        "affix_carrier_source": "partial:category:0:0:954eed5da5b085b502dd131c606c95bcfca54fe9788e3f54e85f667d6f903761"
     },
     {
         "affixes": [
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+1"
-            },
             {
                 "name": "Teleport clicky",
                 "type": "Bool",
@@ -86011,7 +85614,8 @@
         "name": "Rod of Teleport",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:5e19c45010687cb3e0c772a64c7f3c759d6ce3cee1372258b278252fbcb2b492"
+        "url_source": "wiki_receipt_path:5e19c45010687cb3e0c772a64c7f3c759d6ce3cee1372258b278252fbcb2b492",
+        "affix_carrier_source": "partial:category:0:0:8382215838687e07d40df06800d190b4b65a0939cdf12e03ca334f3478f8df66"
     },
     {
         "affixes": [],
@@ -86397,11 +86001,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
                 "name": "Anti-Magic Runes",
                 "type": "Bool",
                 "value": 1
@@ -86412,7 +86011,8 @@
         "socket_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_socket_path:7063103a5722e7f5e10b39de1f1238ec5d11f1f88f37e7ade933e1fe306d2c88",
-        "pack_source": "wiki_quests_export:The Necropolis, Part 4"
+        "pack_source": "wiki_quests_export:The Necropolis, Part 4",
+        "affix_carrier_source": "partial:category:0:0:09b32d1ae59703692cd5e609807d5b3d247b8f611bb4a242417825cb10a54f75"
     },
     {
         "affixes": [],
@@ -87845,11 +87445,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+2"
-            },
-            {
                 "name": "Summon Monster II clicky",
                 "type": "Bool",
                 "value": 1
@@ -87860,7 +87455,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:99534b8ce0c0248737ac521de5128745d88118b1a6797a930a718f7bfc0aae1f"
+        "url_source": "wiki_socket_path:99534b8ce0c0248737ac521de5128745d88118b1a6797a930a718f7bfc0aae1f",
+        "affix_carrier_source": "partial:category:0:0:09662682b070f7390040773f44c21d28e65551e1f0bb48e45a3d8c5ea066dc9e"
     },
     {
         "affixes": [
@@ -88752,11 +88348,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+4"
-            },
-            {
                 "name": "Shadowblade",
                 "type": "Bool",
                 "value": 1
@@ -88779,15 +88370,11 @@
         ],
         "name": "Shadowblade (level 10)",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:dd7dca44cdb1d08a169e089b9005106876cad66e862be8cea5080d2746a3a790"
+        "url_source": "wiki_receipt_path:dd7dca44cdb1d08a169e089b9005106876cad66e862be8cea5080d2746a3a790",
+        "affix_carrier_source": "partial:category:0:0:57ea1f135cb4ef532021b1f20b76a7d21902ab5f35f5960058b25044b982111e"
     },
     {
         "affixes": [
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+6"
-            },
             {
                 "name": "Shadowblade",
                 "type": "Bool",
@@ -88811,15 +88398,11 @@
         ],
         "name": "Shadowblade (level 15)",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:a4d166c94d6fac153d3d19de93d85d14393b503e87c0b8abb284e3f0b2677922"
+        "url_source": "wiki_receipt_path:a4d166c94d6fac153d3d19de93d85d14393b503e87c0b8abb284e3f0b2677922",
+        "affix_carrier_source": "partial:category:0:0:50f94a7f2eaff09a5e5724146a944cc87a4e6d917398d9e8e07da1a2f06fc672"
     },
     {
         "affixes": [
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+8"
-            },
             {
                 "name": "Shadowblade",
                 "type": "Bool",
@@ -88843,15 +88426,11 @@
         ],
         "name": "Shadowblade (level 20)",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:05ae4c95bb20e69c0c7155e3b97576675a5d5310a158432675e1794e15cc1a88"
+        "url_source": "wiki_receipt_path:05ae4c95bb20e69c0c7155e3b97576675a5d5310a158432675e1794e15cc1a88",
+        "affix_carrier_source": "partial:category:0:0:9504107904fe73de5f282ee45408ddf64bfdcc5f1d506163638ca458bf6f6230"
     },
     {
         "affixes": [
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+10"
-            },
             {
                 "name": "Shadowblade",
                 "type": "Bool",
@@ -88875,15 +88454,11 @@
         ],
         "name": "Shadowblade (level 25)",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:23bb1eff41dbc9f17256d9f96414437337a0cff89a64fb878e049a55657ad598"
+        "url_source": "wiki_receipt_path:23bb1eff41dbc9f17256d9f96414437337a0cff89a64fb878e049a55657ad598",
+        "affix_carrier_source": "partial:category:0:0:fd0fe1b3b583e492115cc5b6e19605c6a063f087f7d79e3926a1ec0dc7550175"
     },
     {
         "affixes": [
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
             {
                 "name": "Shadowblade",
                 "type": "Bool",
@@ -88907,7 +88482,8 @@
         ],
         "name": "Shadowblade (level 30)",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:8063e96daec82de9df95bed8e2ebd1dccd6dc13b9d3a7671b0b31b53fb97359d"
+        "url_source": "wiki_receipt_path:8063e96daec82de9df95bed8e2ebd1dccd6dc13b9d3a7671b0b31b53fb97359d",
+        "affix_carrier_source": "partial:category:0:0:416a47e23f80a79a9274d0f36188e19af3158e256a9d3c38c5b4049176ce1d06"
     },
     {
         "affixes": [],
@@ -89790,11 +89366,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
                 "name": "Parrying",
                 "type": "Insight",
                 "value": "2"
@@ -89813,7 +89384,8 @@
         "name": "Shield of Reflecting",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:category:0:0:0b08c8ab7f3349a95af3c416ed65e0816aeb9646b9892b4aae6410abcc42aa08"
     },
     {
         "affixes": [],
@@ -92952,11 +92524,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
                 "name": "The Falling Star",
                 "type": "Bool",
                 "value": 1
@@ -92971,7 +92538,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:category:0:0:888fd86fe8758a404e9a1eb9f211d31ad867383e9e8bf427294347bb2fc1562f"
     },
     {
         "affixes": [
@@ -94103,11 +93671,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
                 "name": "Spell Focus Mastery",
                 "type": "Equipment",
                 "value": "3"
@@ -94132,7 +93695,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:category:0:0:a2478e13bb6be6780a9c38bd2f480f06fc8482777d77f26be5c7fe683728706f"
     },
     {
         "affixes": [
@@ -94681,11 +94245,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+4"
-            },
-            {
                 "name": "Intelligence",
                 "type": "Enhancement",
                 "value": "5"
@@ -94711,7 +94270,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:6abd2f3e4c5b2cf89e601cae54d4e92511252d40507e73efdcdfb9c5f4e58653"
+        "url_source": "wiki_socket_path:6abd2f3e4c5b2cf89e601cae54d4e92511252d40507e73efdcdfb9c5f4e58653",
+        "affix_carrier_source": "partial:category:0:0:2f77bb9462e60f403a1b73d121ddf682bf76e833f5a203e701a4c13a2823dc05"
     },
     {
         "affixes": [],
@@ -94895,11 +94455,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
                 "name": "Large Scorpion Poison",
                 "type": "Bool",
                 "value": 1
@@ -94909,7 +94464,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki"
+        "url_source": "wiki",
+        "affix_carrier_source": "partial:category:0:0:d3225117eb2db21286d5a35460cea13ed368f7464817dcd5d1f67f28d60b1715"
     },
     {
         "affixes": [
@@ -95121,11 +94677,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+6"
-            },
-            {
                 "name": "Spearblock",
                 "type": "Untyped",
                 "value": "5"
@@ -95146,7 +94697,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:category:0:0:764ea865708bed54fb02c96e68d6c0e5d48571cbf83e7840da757204985ab010"
     },
     {
         "affixes": [],
@@ -95248,11 +94800,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
                 "name": "Percussive Maintenance",
                 "type": "Bool",
                 "value": 1
@@ -95267,7 +94814,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:category:0:0:6a552393e97feb7830aa9a01e8ba4a5081c03bd380a06ea597774c1094aaee65"
     },
     {
         "affixes": [],
@@ -95679,11 +95227,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+2"
-            },
-            {
                 "name": "+2 vs Evil",
                 "type": "Bool",
                 "value": 1
@@ -95698,7 +95241,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:367e2a97280e8fa2bf92fb1731a94c777c59cb2fb3ef850171e727ca2092a117"
+        "url_source": "wiki_socket_path:367e2a97280e8fa2bf92fb1731a94c777c59cb2fb3ef850171e727ca2092a117",
+        "affix_carrier_source": "partial:category:0:0:c6310c8181385d7c9769d90e0d6d1555c6bcac719e03d77e692b088d383665ef"
     },
     {
         "affix_carrier_source": "404b9b51b4652015656dbf041c548cf0776ea5bd462478cd445b383d1dc042af",
@@ -96215,11 +95759,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
                 "name": "Armor-Piercing",
                 "type": "Enhancement",
                 "value": "14"
@@ -96249,15 +95788,11 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:06988d6039c7469444006a02a99c0366cfe59a71ec78341470830c753074bebc"
+        "url_source": "wiki_socket_path:06988d6039c7469444006a02a99c0366cfe59a71ec78341470830c753074bebc",
+        "affix_carrier_source": "partial:category:0:0:142472c5eefd54097ea6f10113e57a8c7960eed51b982d11d427d4ebc9b6118a"
     },
     {
         "affixes": [
-            {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+1"
-            },
             {
                 "name": "Acid Touch",
                 "type": "Bool",
@@ -96267,7 +95802,8 @@
         "name": "Sword of Pain",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:6bb4d5446ee46ba63547c48e373939339e60c86e06b300450db54dd3039b8590"
+        "url_source": "wiki_receipt_path:6bb4d5446ee46ba63547c48e373939339e60c86e06b300450db54dd3039b8590",
+        "affix_carrier_source": "partial:category:0:0:bae71bd58f9737ec7714cf5bbd4e524ae9b3e74b1c5c93bd118f61e183929451"
     },
     {
         "affixes": [],
@@ -98512,11 +98048,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+2"
-            },
-            {
                 "name": "Sheltering",
                 "type": "Enhancement",
                 "value": "8"
@@ -98531,7 +98062,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:category:0:0:5df066f7f9ae09a159ae793b9379001cf15ae23dd26d62bfdf96fb5f69256557"
     },
     {
         "affixes": [],
@@ -99049,11 +98581,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+16"
-            },
-            {
                 "name": "Legendary Slime",
                 "type": "Bool",
                 "value": 1
@@ -99079,7 +98606,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:2dc2f910bd3e83f4ba53beb989641dda6baac7e0bbddd93639b17ee882ce6d31"
+        "url_source": "wiki_socket_path:2dc2f910bd3e83f4ba53beb989641dda6baac7e0bbddd93639b17ee882ce6d31",
+        "affix_carrier_source": "partial:category:0:0:c8f5871c5199b61f00d16bbb7462001bbb322b0ed9b21a5aa7243506d88c18fc"
     },
     {
         "affixes": [],
@@ -99303,11 +98831,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
                 "name": "False Life (%)",
                 "type": "Legendary",
                 "value": "20"
@@ -99319,7 +98842,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "tower_shield_prefix_source": "fe50ec40f82574eee5ea23a2f408ed70623dfd4359b3607ad12a9cb934470d81"
+        "tower_shield_prefix_source": "fe50ec40f82574eee5ea23a2f408ed70623dfd4359b3607ad12a9cb934470d81",
+        "affix_carrier_source": "partial:category:0:0:f86858837f43724b89d1fb39363331fd54b8e5ccfc87eb9fb93e4992c069eed0"
     },
     {
         "affixes": [],
@@ -99930,11 +99454,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
                 "name": "Improved Shattermantle",
                 "type": "Bool",
                 "value": 1
@@ -99958,7 +99477,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:1a3d752a807d443ca2ecff9caaa8995656eaea281bf51ee83d4d6eee24d39b35"
+        "url_source": "wiki_socket_path:1a3d752a807d443ca2ecff9caaa8995656eaea281bf51ee83d4d6eee24d39b35",
+        "affix_carrier_source": "partial:category:0:0:620578f879a7b7d1f44cecc8c84757c482b2aa490403f985856c57edf8ab28dc"
     },
     {
         "affixes": [],
@@ -100795,11 +100315,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+16"
-            },
-            {
                 "name": "Legendary Slime",
                 "type": "Bool",
                 "value": 1
@@ -100825,7 +100340,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:ad3e3ecec12f81505bd7bd138a58c67852421b700a75cdae8e33866f906b88a7"
+        "url_source": "wiki_socket_path:ad3e3ecec12f81505bd7bd138a58c67852421b700a75cdae8e33866f906b88a7",
+        "affix_carrier_source": "partial:category:0:0:cd5705aa2c00d664d57a95624f3707a8d48bcaea3799dfa6c411ef89efd6aa30"
     },
     {
         "affixes": [],
@@ -101306,11 +100822,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+3"
-            },
-            {
                 "name": "Shattermantle",
                 "type": "Bool",
                 "value": 1
@@ -101325,7 +100836,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:59ec9e4a8351081c23e3ad12e3c512af527dc9293ea5352785cfedb0197f698f"
+        "url_source": "wiki_socket_path:59ec9e4a8351081c23e3ad12e3c512af527dc9293ea5352785cfedb0197f698f",
+        "affix_carrier_source": "partial:category:0:0:f2ab2106fdc0ab50617e19bfeed2aeb8f7895211026a69e20d1e946e19e43ef6"
     },
     {
         "affixes": [],
@@ -102445,11 +101957,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+2"
-            },
-            {
                 "name": "Keen",
                 "type": "Bool",
                 "value": 1
@@ -102464,7 +101971,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:category:0:0:d59f720bba59f4a7f6d7379738ad1500e11c26e4d0a428bb6af7b9dd56a04486"
     },
     {
         "affixes": [],
@@ -102871,11 +102379,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+3"
-            },
-            {
                 "name": "Summon Monster III clicky",
                 "type": "Bool",
                 "value": 1
@@ -102885,7 +102388,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:4497140d7546883bb4bbf2e7f1be8dac635f41606733e7a4d91475d8c3850177"
+        "url_source": "wiki_receipt_path:4497140d7546883bb4bbf2e7f1be8dac635f41606733e7a4d91475d8c3850177",
+        "affix_carrier_source": "partial:category:0:0:9c7ee6eab943f151d07fbc50533bf519a019c277fc4fa35a66388f6b181763d8"
     },
     {
         "affixes": [],
@@ -102950,11 +102454,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
                 "name": "Incite",
                 "type": "Insight",
                 "value": "27"
@@ -102980,15 +102479,11 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:471cf99ae919b69afe8b47a7030731056a3982b377bd77fe7593758a33f5f4c3"
+        "url_source": "wiki_socket_path:471cf99ae919b69afe8b47a7030731056a3982b377bd77fe7593758a33f5f4c3",
+        "affix_carrier_source": "partial:category:0:0:64544bf31743be326aabcd62ee6a02cae69d1479b79739db479c57fb3f594ece"
     },
     {
         "affixes": [
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
             {
                 "name": "False Life (%)",
                 "type": "Legendary",
@@ -103016,7 +102511,8 @@
         "rare": true,
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:50d00e80203bd830dfd28b73b0ca8c3e091f289380357cb7ed5919bdd0f1c137"
+        "url_source": "wiki_socket_path:50d00e80203bd830dfd28b73b0ca8c3e091f289380357cb7ed5919bdd0f1c137",
+        "affix_carrier_source": "partial:category:0:0:5a9d1184d9ba0504c67654d62eaaa3de42ec6ad93918fc4e49f0394d7f29c7cd"
     },
     {
         "affixes": [],
@@ -103311,11 +102807,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
                 "name": "Deception",
                 "type": "Sneak Attack",
                 "value": "3"
@@ -103331,7 +102822,8 @@
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "fixed_raid_source": "043c16cb463aba14dff10fa06d4dc855fa74c7b39592f2ddd8c249250bd262b0"
+        "fixed_raid_source": "043c16cb463aba14dff10fa06d4dc855fa74c7b39592f2ddd8c249250bd262b0",
+        "affix_carrier_source": "partial:category:0:0:201b4e37ea1f991f48b6ef7c061cd849910bcf867b06b697e1560ca1cd96e423"
     },
     {
         "affixes": [],
@@ -103730,11 +103222,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+13"
-            },
-            {
                 "name": "Physical Sheltering",
                 "type": "Enhancement",
                 "value": "33"
@@ -103754,7 +103241,8 @@
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:category:0:0:1d962fff3306ee67fe2306c94502956151f2d3b90a2c9262b300ddc3e7eaaf79"
     },
     {
         "affixes": [],
@@ -105487,11 +104975,6 @@
     {
         "affixes": [
             {
-                "name": "Enhancement Bonus (Weapon)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
                 "name": "Wisdom",
                 "type": "Exceptional",
                 "value": "1"
@@ -105506,7 +104989,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "affix_carrier_source": "partial:category:0:0:11137c8eecb754fe950554a7540c3439755f9f41d653de55e075c8ac89f762d4"
     },
     {
         "affixes": [],

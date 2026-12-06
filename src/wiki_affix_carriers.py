@@ -128,6 +128,8 @@ def first_weapon_enhancement(item, receipt):
 CATEGORY_ENHANCEMENTS = {
     "Light armor": 412487, "Medium armor": 412492, "Heavy armor": 535846,
     "Docents": 412496, "Daggers": 671053,
+    "Short Swords": 706056, "Tower shields": 326878, "Quarterstaffs": 671052,
+    "Long Swords": 671061, "Mauls": 670924, "Large shields": 326875, "Clubs": 671051,
 }
 
 
@@ -136,13 +138,18 @@ def category_first_enhancement(item, receipt, row):
     name = item["name"]
     if not row or row["item"] != name or CATEGORY_ENHANCEMENTS.get(row["category"]) != int(row["category_revision"]):
         raise ValueError(f"{name}: invalid category enhancement receipt")
-    slot = "Weapon" if row["category"] == "Daggers" else "Armor"
+    if row["category"] in ("Large shields", "Tower shields"):
+        slot = "Offhand"
+    elif row["category"] in ("Light armor", "Medium armor", "Heavy armor", "Docents"):
+        slot = "Armor"
+    else:
+        slot = "Weapon"
     identity = (row["path"], int(row["ml"]), row["category"], slot)
     for field, expected in zip(("url", "ml", "type", "slot"), identity):
         if field in item and item[field] != expected:
             raise ValueError(f"{name}: category enhancement identity mismatch")
     match = re.fullmatch(r"\+([1-9]\d*) Enhancement Bonus", row["line"])
-    stat = f"Enhancement Bonus ({slot})"
+    stat = "Enhancement Bonus (Weapon)" if slot == "Weapon" else "Enhancement Bonus (Armor)"
     grants = receipt.get("affixes", [])
     if (not match or receipt.get("unread") or receipt.get("revid") != int(row["item_revision"])
             or not grants or grants[0] != [stat, "Enhancement", int(match[1])]
