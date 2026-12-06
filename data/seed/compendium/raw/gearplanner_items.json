@@ -5812,53 +5812,13 @@
         "url_source": "wiki_item_revision"
     },
     {
-        "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Shield",
-                "value": "11"
-            },
-            {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "15"
-            },
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
-                "name": "Proof Against Poison",
-                "type": "Enhancement",
-                "value": "6"
-            },
-            {
-                "name": "Proof Against Disease",
-                "type": "Enhancement",
-                "value": "6"
-            },
-            {
-                "name": "Fire Absorption",
-                "type": "Enhancement",
-                "value": "20"
-            },
-            {
-                "name": "Efficient Metamagic - Empower Healing",
-                "type": "Enhancement",
-                "value": "1"
-            },
-            {
-                "name": "Positive Spell Power",
-                "type": "Equipment",
-                "value": "72"
-            }
-        ],
+        "affixes": [],
         "name": "Bijio",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:66f141d42a35152b39275fe84d5c24d9ce1f1a43ca37c39b224e6bf97a0ce258"
+        "url_source": "wiki_socket_path:66f141d42a35152b39275fe84d5c24d9ce1f1a43ca37c39b224e6bf97a0ce258",
+        "affix_carrier_source": "offhand:2358262bea991da89ff21fff9ffcc9bb2d6c14b38ed8b5eec1b490ef1ff03714"
     },
     {
         "affixes": [],
@@ -15573,49 +15533,14 @@
         "url_source": "wiki_socket_path:f015b977abcce70849d03a5f803f02f5ff70e8a02dfedd305cbf555fa830f251"
     },
     {
-        "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Shield",
-                "value": "12"
-            },
-            {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "15"
-            },
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
-                "name": "Arcane Casting Dexterity",
-                "type": "Untyped",
-                "value": "5"
-            },
-            {
-                "name": "Potency",
-                "type": "Equipment",
-                "value": "60"
-            },
-            {
-                "name": "Magical Sheltering",
-                "type": "Insight",
-                "value": "9"
-            },
-            {
-                "name": "Magical Sheltering",
-                "type": "Quality",
-                "value": "4"
-            }
-        ],
+        "affixes": [],
         "name": "Crystalline Ward",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:6db1021c27e87bc0eb4b01718e570edf31c7d8ea462bc0cb6b6932f9b756848b"
+        "url_source": "wiki_socket_path:6db1021c27e87bc0eb4b01718e570edf31c7d8ea462bc0cb6b6932f9b756848b",
+        "affix_carrier_source": "offhand:f4d9f1fe92f1c064d815cd4a006ed88e9ec07d124062541d80a07f2de06cf6b4"
     },
     {
         "affixes": [],
@@ -16331,48 +16256,13 @@
         "url_source": "wiki_receipt_path:406a018c6588262784501d39363b6549d63856bb2230ca192eea645e5d8dfa6f"
     },
     {
-        "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Shield",
-                "value": "8"
-            },
-            {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "12"
-            },
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+4"
-            },
-            {
-                "name": "Sacred",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Positive Spell Power",
-                "type": "Equipment",
-                "value": "60"
-            },
-            {
-                "name": "Radiance",
-                "type": "Equipment",
-                "value": "60"
-            },
-            {
-                "name": "Lesser Turning",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Dalorent's Seal",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:4fbe07afc89d9ed1ae0f1632796e1a4338d94a25b6265bbfe39c230b90382562"
+        "url_source": "wiki_socket_path:4fbe07afc89d9ed1ae0f1632796e1a4338d94a25b6265bbfe39c230b90382562",
+        "affix_carrier_source": "offhand:6c29ceddf0ac639bd493d99241af95accd58b79a643be99f639274a474f775dc"
     },
     {
         "affixes": [],
@@ -53483,49 +53373,14 @@
         "affix_carrier_source": "numeric:2a90d7e835d8e54bfca7592cba82368aa12d86099b64020c09092709d777df3e"
     },
     {
-        "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Shield",
-                "value": "27"
-            },
-            {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "29"
-            },
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
-                "name": "Arcane Casting Dexterity",
-                "type": "Untyped",
-                "value": "10"
-            },
-            {
-                "name": "Potency",
-                "type": "Equipment",
-                "value": "98"
-            },
-            {
-                "name": "Magical Sheltering",
-                "type": "Insight",
-                "value": "16"
-            },
-            {
-                "name": "Magical Sheltering",
-                "type": "Quality",
-                "value": "8"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Crystalline Ward",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:041f0fe7b840842ac2a78f1ad7f3b4612b02477b70091f43ba67d9c5867152dc"
+        "url_source": "wiki_socket_path:041f0fe7b840842ac2a78f1ad7f3b4612b02477b70091f43ba67d9c5867152dc",
+        "affix_carrier_source": "offhand:7091cb1e081b3394f186d862709af3f4454211529556c394f02869be0c8d1bdb"
     },
     {
         "affixes": [],
@@ -93755,44 +93610,14 @@
         "url_source": "wiki_item_revision"
     },
     {
-        "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Shield",
-                "value": "10"
-            },
-            {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "15"
-            },
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
-                "name": "Positive Spell Power",
-                "type": "Equipment",
-                "value": "66"
-            },
-            {
-                "name": "Healing Amplification",
-                "type": "Exceptional",
-                "value": "20"
-            },
-            {
-                "name": "Healers Bounty",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Shield of Tireless Aid",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:78ba89857fd9727894e51d8aade52b0de4dc55be1d26d1c6c51df4bdd9cb48f4"
+        "url_source": "wiki_socket_path:78ba89857fd9727894e51d8aade52b0de4dc55be1d26d1c6c51df4bdd9cb48f4",
+        "affix_carrier_source": "offhand:2aa368b5f7f31601492328ebfd9092dbe4e4e90746f197ac409d1f396054c91f"
     },
     {
         "affixes": [
@@ -97889,43 +97714,13 @@
         "affix_carrier_source": "numeric:82820eb2af36e534273e82dc2b1dcc0bce6c3da3c97fea20320810f59d3845ec"
     },
     {
-        "affixes": [
-            {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "28"
-            },
-            {
-                "name": "Enhancement Bonus",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
-                "name": "Paragon Cerulean Wave",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Frozen Storm Lore",
-                "type": "Equipment",
-                "value": "21"
-            },
-            {
-                "name": "Power of the Frozen Storm",
-                "type": "Equipment",
-                "value": "145"
-            },
-            {
-                "name": "Cold Resistance",
-                "type": "Enhancement",
-                "value": "51"
-            }
-        ],
+        "affixes": [],
         "name": "Sphere of Waves",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:0e02c6ed1dff9490da6e6a30d3265a7b300a7694b367a552c957a01d4855b6d2"
+        "url_source": "wiki_receipt_path:0e02c6ed1dff9490da6e6a30d3265a7b300a7694b367a552c957a01d4855b6d2",
+        "affix_carrier_source": "offhand:2bd06cd2d19c7fff4a0047c34fabdbaca66cfd9f10901dd57646e917d30ed044"
     },
     {
         "affixes": [
@@ -106744,23 +106539,13 @@
         "affix_carrier_source": "numeric:2a2ac10d3938a79d696a01dd64de32b9d9b067d3dcec35eaf8707dfe5e1454b5"
     },
     {
-        "affixes": [
-            {
-                "name": "Enhancement Bonus",
-                "type": "Enhancement",
-                "value": "+9"
-            },
-            {
-                "name": "Thunder-Forged",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Thunder-Forged Orb",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:847279b8e9e514f218647c53d119703b4caf31527fab98e7ca16e8d44b0fd6aa"
+        "url_source": "wiki_socket_path:847279b8e9e514f218647c53d119703b4caf31527fab98e7ca16e8d44b0fd6aa",
+        "affix_carrier_source": "offhand:2b4a8e39b9ca169e53ee75541d6f867b091b89ac1935636f67156b90b5b0bda0"
     },
     {
         "affixes": [],

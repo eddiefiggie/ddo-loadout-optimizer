@@ -91,6 +91,22 @@ def fmt(name, value, btype=None):
     return str(value)
 
 
+def offhand_affixes(host, h):
+    revision, shield_ac, insertions = _OFFHAND_RECEIPTS[host]
+    if h.get("revid") != revision:
+        raise ValueError(f"Recheck offhand enchantments for {host}: revision changed")
+    complete = [("Armor Class", "Shield", shield_ac)] if shield_ac is not None else []
+    for name, kind, value in h["affixes"]:
+        if name == "Enhancement Bonus (Weapon)":
+            name = "Enhancement Bonus (Armor)" if shield_ac is not None else "Enhancement Bonus"
+        complete.append((name, kind, value))
+    for index, name, kind, value in insertions:
+        complete.insert(index, (name, kind, value))
+    affixes = [{"name": n, "type": t, "value": f"+{v}" if n == "Enhancement Bonus" else fmt(n, v, t)}
+               for n, t, v in complete]
+    return affixes
+
+
 def _merge(gp, ours, stats):
     """Match an item's harvested affixes against gear-planner's as ONE set, in three
     passes, so two legitimate affixes of one name (Quality 2 and Exceptional 2) are
@@ -601,18 +617,7 @@ def apply(raw_items, shard: dict, switched=SWITCHED):
             stats["complete_records"] = stats.get("complete_records", 0) + 1
             continue
         if it["name"] in _OFFHAND_RECEIPTS:
-            revision, shield_ac, insertions = _OFFHAND_RECEIPTS[it["name"]]
-            if h.get("revid") != revision:
-                raise ValueError(f"Recheck offhand enchantments for {it['name']}: revision changed")
-            complete = [("Armor Class", "Shield", shield_ac)] if shield_ac is not None else []
-            for name, kind, value in h["affixes"]:
-                if name == "Enhancement Bonus (Weapon)":
-                    name = "Enhancement Bonus (Armor)" if shield_ac is not None else "Enhancement Bonus"
-                complete.append((name, kind, value))
-            for index, name, kind, value in insertions:
-                complete.insert(index, (name, kind, value))
-            affixes = [{"name": n, "type": t, "value": f"+{v}" if n == "Enhancement Bonus" else fmt(n, v, t)}
-                       for n, t, v in complete]
+            affixes = offhand_affixes(it["name"], h)
             out.append(dict(it, affixes=affixes))
             stats["complete_records"] = stats.get("complete_records", 0) + 1
             continue

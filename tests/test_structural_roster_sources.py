@@ -609,7 +609,7 @@ def test_revisioned_affix_carriers_preserve_frozen_vocabulary_and_reject_drift()
     numeric = [r for r in owners if r["affix_carrier_source"].startswith("numeric:")]
     assert len(numeric) == 6103
     assert sum(len(r["affixes"]) for r in HM.resolve_structure(numeric)) == 20066
-    owners = [r for r in owners if not r["affix_carrier_source"].startswith("numeric:")]
+    owners = [r for r in owners if ":" not in r["affix_carrier_source"]]
     assert len(owners) == 23
     resolved = list(HM.resolve_structure(owners))
     assert sum(len(r["affixes"]) for r in resolved) == 25
@@ -878,3 +878,28 @@ def test_rune_arm_prefixes_preserve_mixed_domains_and_hold_essence():
         raise AssertionError("unverified rune arm prefix accepted")
     labels = ["Essence Crafting: Rune Arm - " + s for s in ("Extra", "Prefix", "Suffix")]
     assert sum(r.get("crafting") == labels for r in raw) == 39
+
+
+def test_complete_offhand_receipts_require_the_reviewed_order_and_revision():
+    from unittest.mock import patch
+    from src import wiki_affix_carriers as c
+    raw = json.loads(Path(planner_items.RAW_PATH).read_text())
+    owned = [r for r in raw if r.get("affix_carrier_source", "").startswith("offhand:")]
+    assert len(owned) == 7 and all(r["affixes"] == [] for r in owned)
+    records = list(HM.resolve_structure(owned))
+    assert sum(len(r["affixes"]) for r in records) == 43
+    host = next(r for r in owned if r["name"] == "Bijio")
+    receipt = c._records(c.SHARD, c.SHARD.stat().st_mtime_ns)["Bijio"]
+    for change in (dict(revid=1), dict(affixes=receipt["affixes"][::-1]), dict(unread=["conditional"])):
+        with patch.object(c, "_records", return_value={"Bijio":dict(receipt, **change)}):
+            try:
+                c.carrier_affixes(host)
+            except ValueError:
+                continue
+            raise AssertionError("offhand revision, order or qualification drift accepted")
+    with patch.dict(c._OFFHAND_RECEIPTS, {"Bijio": (receipt["revid"], 99, [])}):
+        try:
+            c.carrier_affixes(host)
+        except ValueError:
+            return
+        raise AssertionError("changed infobox/placement evidence accepted")
