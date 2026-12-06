@@ -54,7 +54,7 @@
         "name": "+1 Starter Docent",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:%2B1_Starter_Docent"
+        "url_source": "wiki_receipt_path:4bdcd9374d61282e2d82eab0e3ee5505b138bb974a1bde004a9990e11b63dcff"
     },
     {
         "affixes": [
@@ -17929,7 +17929,7 @@
         "name": "Delighter's Docent",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Delighter%27s_Docent"
+        "url_source": "wiki_receipt_path:d707780ecf38621c58cb9147fa9cc7ce51cfc9f9816afcc6b0600c21719322be"
     },
     {
         "affixes": [],
@@ -44943,7 +44943,7 @@
         "name": "Initiate's Docent",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Initiate%27s_Docent"
+        "url_source": "wiki_receipt_path:db612341aa7320db93db20ec9bd762add0c4acd81b8e049fc5c1a7df4f1584d0"
     },
     {
         "affixes": [],
@@ -74905,7 +74905,7 @@
         "name": "Lousy Chain Docent?",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Lousy_Chain_Docent%3F"
+        "url_source": "wiki_receipt_path:6bac5058f0174100f89811d5b5ef32ea6517ed565f8943ed201b4922fd5bda0c"
     },
     {
         "affixes": [
@@ -109742,8 +109742,8 @@
         "name": "Wayfinder's Scepter",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Wayfinder%27s_Scepter",
-        "affix_carrier_source": "numeric:6134be5f1945c6c62c855f00fb7da6fa08db7f180e03783c3e13a3c5c5fdd869"
+        "affix_carrier_source": "numeric:6134be5f1945c6c62c855f00fb7da6fa08db7f180e03783c3e13a3c5c5fdd869",
+        "url_source": "wiki_receipt_path:3d260ae7389c9ef174540bde881678588d64e9003f2ffa64608981c933fe998f"
     },
     {
         "affixes": [],
