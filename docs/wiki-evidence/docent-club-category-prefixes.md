@@ -1,0 +1,3 @@
+The December 6 04:46 UTC Chrome captures used the Item, Enchantments and ML columns of Docents (revision 412496, 210 rendered rows) and Clubs (revision 671051, 237 rendered rows). The identity CSVs retain the literal links and printed levels that matched open URL carriers. Membership in that subset makes no assertion about socket capacity.
+
+The crafting CSVs retain the complete printed lines. Existing item anchors from the same category revision identify crafting hosts whose titles contain apostrophes. Docents mix Armor and Accessory domains. The export sorts the legacy crafting labels and appends the separately owned socket tail. Dinosaur Bone Docent, Dinosaur Bone Club and Attuned Bone Club already have independently sourced blank layouts.

@@ -4,7 +4,7 @@ import json
 from functools import lru_cache
 from pathlib import Path
 
-from src.harvest_affixes import fmt
+from src.harvest_affixes import fmt, offhand_affixes, _OFFHAND_RECEIPTS
 
 SHARD = Path(__file__).resolve().parents[1] / "data/seed/compendium/wiki_item_affixes.json"
 
@@ -19,6 +19,11 @@ def signature(name, receipt):
     return hashlib.sha256(json.dumps(fields, separators=(",", ":")).encode()).hexdigest()
 
 
+def offhand_signature(name, receipt, result):
+    payload = [signature(name, receipt), result]
+    return "offhand:" + hashlib.sha256(json.dumps(payload, separators=(",", ":")).encode()).hexdigest()
+
+
 def carrier_affixes(item):
     name = item["name"]
     receipt = _records(SHARD, SHARD.stat().st_mtime_ns).get(name, {})
@@ -26,6 +31,14 @@ def carrier_affixes(item):
     token = item["affix_carrier_source"]
     if not isinstance(token, str):
         raise ValueError(f"{name}: invalid affix carrier signature")
+    if token.startswith("offhand:"):
+        if (name not in _OFFHAND_RECEIPTS or item.get("affixes") != [] or receipt.get("unread")
+                or not receipt.get("revid") or not values):
+            raise ValueError(f"{name}: missing or duplicate offhand receipt")
+        result = offhand_affixes(name, receipt)
+        if token != offhand_signature(name, receipt, result):
+            raise ValueError(f"{name}: changed offhand receipt")
+        return receipt["revid"], result
     numeric = token.startswith("numeric:")
     expected = token.removeprefix("numeric:")
     if (item.get("affixes") != [] or not receipt.get("revid") or receipt.get("unread")

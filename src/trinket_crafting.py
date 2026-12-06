@@ -11,6 +11,14 @@ def host_prefixes(directory, table="trinket"):
         "trinket": ("Trinket items", 353097, "Trinket"),
         "hand": ("Hand items", 206372, "Gloves"),
         "feet": ("Feet items", 206368, "Boots"),
+        "longbow": ("Long Bows", 671066, "Weapon"),
+        "shortsword": ("Short Swords", 706056, "Weapon"),
+        "scimitar": ("Scimitars", 671063, "Weapon"),
+        "eye": ("Eye items", 206373, "Goggles"),
+        "cloth": ("Cloth armor", 512261, "Armor"),
+        "club": ("Clubs", 671051, "Weapon"),
+        "docent": ("Docents", 412496, "Armor"),
+        "runearm": ("Rune Arms", 622595, "Offhand"),
         "quarterstaff": ("Quarterstaffs", 671052, "Weapon"),
         "waist": ("Waist items", 206367, "Belt"),
         "wrist": ("Wrist items", 206369, "Bracers"),
@@ -36,13 +44,34 @@ def host_prefixes(directory, table="trinket"):
         labels = (f"Nearly Complete: {pool}",)
         menus[labels] = labels
 
-    if table == "feet":
+    if table == "eye":
+        menus = {k: v for k, v in menus.items() if k[0].startswith("Lamordia:") or k == ("Nearly Complete: Spell Focus",)}
+    if table in ("feet", "eye"):
         menus[("Nearly Complete: Skill",)] = ("Nearly Complete: Skill",)
-    if table == "quarterstaff":
+    if table in ("quarterstaff", "club", "longbow", "shortsword", "scimitar"):
         menus = {("Isle of Dread: Scale Slot (Weapon): Empty",): ("Scale (Weapon)",)}
+        if table in ("longbow", "shortsword"):
+            menus = {}
         for size in (3, 4):
             printed = tuple(f"Lamordia: {mood} Slot (Weapon)" for mood in melancholy[:size])
             menus[printed] = tuple(f"{mood} (Weapon)" for mood in sorted(melancholy[:size]))
+
+    if table == "club":
+        menus[("Nearly Complete: Spell Focus",)] = ("Nearly Complete: Spell Focus",)
+    if table in ("docent", "cloth"):
+        menus = {("Nearly Complete: Ability Score",): ("Nearly Complete: Ability Score",)}
+        domains = ("Armor", "Armor", "Accessory", "Accessory")
+        for size in (2, 3, 4):
+            pairs = list(zip(melancholy, domains))[:size]
+            printed = tuple(f"Lamordia: {mood} Slot ({domain})" for mood, domain in pairs)
+            menus[printed] = tuple(sorted(f"{mood} ({domain})" for mood, domain in pairs))
+
+    if table == "runearm":
+        weapon = ("Melancholic (Weapon)", "Dolorous (Weapon)")
+        menus = {("Nearly Complete: Skill",): ("Nearly Complete: Skill",)}
+        for labels in (weapon, (*weapon, "Melancholic (Armor)")):
+            printed = tuple("Lamordia: " + label.replace(" (", " Slot (") for label in labels)
+            menus[printed] = tuple(sorted(labels))
 
     hosts = {}
     with (Path(directory) / f"{table}_crafting_rows.csv").open(newline="", encoding="utf-8") as stream:

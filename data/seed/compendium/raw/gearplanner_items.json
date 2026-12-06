@@ -54,7 +54,7 @@
         "name": "+1 Starter Docent",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:%2B1_Starter_Docent"
+        "url_source": "wiki_receipt_path:4bdcd9374d61282e2d82eab0e3ee5505b138bb974a1bde004a9990e11b63dcff"
     },
     {
         "affixes": [
@@ -231,7 +231,7 @@
         "name": "+1 Starter Longbow",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:%2B1_Starter_Longbow"
+        "url_source": "wiki_receipt_path:5ddcd0118749d26e5ac1ed3607e2a8f0d081aa5abbe318ae39bad7b42d9fb974"
     },
     {
         "affixes": [
@@ -254,7 +254,7 @@
         "name": "+1 Starter Longbow",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:%2B1_Starter_Longbow"
+        "url_source": "wiki_receipt_path:5ddcd0118749d26e5ac1ed3607e2a8f0d081aa5abbe318ae39bad7b42d9fb974"
     },
     {
         "affixes": [
@@ -351,7 +351,7 @@
         "name": "+1 Starter Scimitar",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:%2B1_Starter_Scimitar"
+        "url_source": "wiki_receipt_path:cc07c6d047ec61ceee98ea1c0c3e4948b026f96809f771e25eb80d7c7e573e5d"
     },
     {
         "affixes": [
@@ -392,7 +392,7 @@
         "name": "+1 Starter Shortsword",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:%2B1_Starter_Shortsword"
+        "url_source": "wiki_receipt_path:e76c3597c1546db30494b752b3d746bd3145731e0986264bd412851b9a48ca50"
     },
     {
         "affixes": [],
@@ -618,14 +618,13 @@
     {
         "affixes": [],
         "crafting": [
-            "Essence Crafting: Rune Arm - Extra",
-            "Essence Crafting: Rune Arm - Prefix",
-            "Essence Crafting: Rune Arm - Suffix"
+            "Essence Crafting: Rune Arm - Extra"
         ],
         "name": "Acid Rune Arm",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:7e6f60401564ea3d98d73bf140cb66f46c56fd1190c3197d7a1601ff27cdadcb"
+        "url_source": "wiki_receipt_path:7e6f60401564ea3d98d73bf140cb66f46c56fd1190c3197d7a1601ff27cdadcb",
+        "rune_arm_essence_source": "154d0ba31afc998d17e3628890d7df03914c664364a7be48e56f1c0233108b6d"
     },
     {
         "affixes": [
@@ -1062,17 +1061,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
         "name": "Agony's Eyes",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:f42309bced1bed95ddf958ea3ddae2f557000b10a40c1afac5f4465f39ce73bc",
-        "affix_carrier_source": "numeric:909c9b538c64a203e6fff0bd0edd3c336698c0371155726edfd262e03a3e03ab"
+        "affix_carrier_source": "numeric:909c9b538c64a203e6fff0bd0edd3c336698c0371155726edfd262e03a3e03ab",
+        "eye_prefix_source": "57d3b4e514bd372ce6b7f88092c19b2d751223604fda3f7a9946a629e40abc74"
     },
     {
         "affixes": [],
@@ -1181,7 +1177,7 @@
         "name": "Alchemical Apprentice's Robe",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Alchemical_Apprentice%27s_Robe"
+        "url_source": "wiki_receipt_path:9840f92b457a0c2aa2e354b095d5a3bde44d880830091c36fe0de0884ab70236"
     },
     {
         "affixes": [],
@@ -2010,15 +2006,11 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Essence Crafting: Rune Arm - Extra",
-            "Essence Crafting: Rune Arm - Prefix",
-            "Essence Crafting: Rune Arm - Suffix"
-        ],
         "name": "Animus",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:c58b268401f625e2c091d0513c9b6ea87d779b405cc7350fca13d08e1a6ecb51"
+        "url_source": "wiki_receipt_path:c58b268401f625e2c091d0513c9b6ea87d779b405cc7350fca13d08e1a6ecb51",
+        "rune_arm_essence_source": "3d5044a631e5ef338c5e778cb6f6cb841e6d8319072e942b871471fa9a456df9"
     },
     {
         "affixes": [],
@@ -2143,7 +2135,7 @@
         "name": "Apprentice's Robe",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Apprentice%27s_Robe"
+        "url_source": "wiki_receipt_path:4b10991d299f897942ae5af90ad06421f9f29fafb9230723e74e312481901046"
     },
     {
         "affixes": [],
@@ -2390,16 +2382,12 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Essence Crafting: Rune Arm - Extra",
-            "Essence Crafting: Rune Arm - Prefix",
-            "Essence Crafting: Rune Arm - Suffix"
-        ],
         "name": "Arcing Sky (level 13)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:ac07cbcdc2390b7c30bbd2dca6ef6170f2f9b7a3ce7404c151d8e98bebbda958"
+        "url_source": "wiki_receipt_path:ac07cbcdc2390b7c30bbd2dca6ef6170f2f9b7a3ce7404c151d8e98bebbda958",
+        "rune_arm_essence_source": "422d690ea1442326d0975de5aa6e4394b75e29fc699644624a585661fed3afed"
     },
     {
         "affixes": [],
@@ -5812,53 +5800,13 @@
         "url_source": "wiki_item_revision"
     },
     {
-        "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Shield",
-                "value": "11"
-            },
-            {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "15"
-            },
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
-                "name": "Proof Against Poison",
-                "type": "Enhancement",
-                "value": "6"
-            },
-            {
-                "name": "Proof Against Disease",
-                "type": "Enhancement",
-                "value": "6"
-            },
-            {
-                "name": "Fire Absorption",
-                "type": "Enhancement",
-                "value": "20"
-            },
-            {
-                "name": "Efficient Metamagic - Empower Healing",
-                "type": "Enhancement",
-                "value": "1"
-            },
-            {
-                "name": "Positive Spell Power",
-                "type": "Equipment",
-                "value": "72"
-            }
-        ],
+        "affixes": [],
         "name": "Bijio",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:66f141d42a35152b39275fe84d5c24d9ce1f1a43ca37c39b224e6bf97a0ce258"
+        "url_source": "wiki_socket_path:66f141d42a35152b39275fe84d5c24d9ce1f1a43ca37c39b224e6bf97a0ce258",
+        "affix_carrier_source": "offhand:2358262bea991da89ff21fff9ffcc9bb2d6c14b38ed8b5eec1b490ef1ff03714"
     },
     {
         "affixes": [],
@@ -6268,7 +6216,7 @@
         "name": "Blessed Goggles",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Blessed_Goggles"
+        "url_source": "wiki_receipt_path:59df253b5faae13db124a544deb577066d9a96b6f406709fe1d5c3b53c9767c4"
     },
     {
         "affixes": [],
@@ -6761,8 +6709,8 @@
         "name": "Blue Dragonscale Docent",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Blue_Dragonscale_Docent",
-        "affix_carrier_source": "numeric:a9c321ab835eb210c80ef51a282ddbc10a95c17a84bf135f77406f3ed02a2476"
+        "affix_carrier_source": "numeric:a9c321ab835eb210c80ef51a282ddbc10a95c17a84bf135f77406f3ed02a2476",
+        "url_source": "wiki_receipt_path:3fbc70cfd5ac0a1442de30a3e0f1d5c40cc765abe28c083455d8015c2518c5f5"
     },
     {
         "affixes": [],
@@ -7416,7 +7364,7 @@
         "name": "Bouquet of Flowers",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Bouquet_of_Flowers"
+        "url_source": "wiki_receipt_path:d69bceaec4819d52fdc6f2e4d7bbea15685083519da81a59c9c692d132430f8f"
     },
     {
         "affixes": [],
@@ -8090,7 +8038,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Bravo%27s_Sword"
+        "url_source": "wiki_receipt_path:4eb940fafee70f9d797ac095d91cd5a7a0bcce367c297a5fb271a220195da10b"
     },
     {
         "affixes": [],
@@ -9600,18 +9548,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)"
-        ],
         "name": "Calamitous Club",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:add5b86734f06a06fc1b79b5733ac6b9902a5dbf7af461c3806189ad5b7bb388",
-        "affix_carrier_source": "numeric:9d873937001dab13060c0dab64883b917af53af864c7581ebf57796825fcc054"
+        "affix_carrier_source": "numeric:9d873937001dab13060c0dab64883b917af53af864c7581ebf57796825fcc054",
+        "club_prefix_source": "457c7a74f47e1dcb2aeba10829d483ffad6874e3373c4d5dbd3499676ad211ee"
     },
     {
         "affixes": [],
@@ -9915,33 +9859,25 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)"
-        ],
         "name": "Calamitous Longbow",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:b4f04cd13d7565cc1939899e2d270a7eb7ecf645b9884c775df2df2fe40762b5",
-        "affix_carrier_source": "numeric:61011fda2dc87d204e056d73899057253a9b2f4826c14ad58fdbf0e40af44c75"
+        "affix_carrier_source": "numeric:61011fda2dc87d204e056d73899057253a9b2f4826c14ad58fdbf0e40af44c75",
+        "longbow_prefix_source": "753e6af9cd360ebe1a3e3c02bd5be4d55afac9889819b39b5d4718de481f3b1b"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)"
-        ],
         "name": "Calamitous Longbow",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:b4f04cd13d7565cc1939899e2d270a7eb7ecf645b9884c775df2df2fe40762b5",
-        "affix_carrier_source": "numeric:61011fda2dc87d204e056d73899057253a9b2f4826c14ad58fdbf0e40af44c75"
+        "affix_carrier_source": "numeric:61011fda2dc87d204e056d73899057253a9b2f4826c14ad58fdbf0e40af44c75",
+        "longbow_prefix_source": "753e6af9cd360ebe1a3e3c02bd5be4d55afac9889819b39b5d4718de481f3b1b"
     },
     {
         "affixes": [],
@@ -10046,33 +9982,25 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)"
-        ],
         "name": "Calamitous Sceptre",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:6827129821b62c8aee21700e576c2e60fc736fea9377fe4d06fe406ae4757051",
-        "affix_carrier_source": "numeric:37fa268e8c2a9427726b56de632095fd146a0aca077378d565a6f19bbfdc603c"
+        "affix_carrier_source": "numeric:37fa268e8c2a9427726b56de632095fd146a0aca077378d565a6f19bbfdc603c",
+        "club_prefix_source": "406c85f07a2fa5124cf9b16ddef2e4733e5fdde183dd7356b60594b3b67c4cab"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)"
-        ],
         "name": "Calamitous Scimitar",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:58a73acdb615a7e40c0ffaf6d893184e8fecf721aee7e739a2a8ad301bbb9a9d",
-        "affix_carrier_source": "numeric:895e430c5fed88dd330530133a5348fce6cf6da74068827f3d5a0e85277df372"
+        "affix_carrier_source": "numeric:895e430c5fed88dd330530133a5348fce6cf6da74068827f3d5a0e85277df372",
+        "scimitar_prefix_source": "749dc37a0b00af0a043a955bafa5df9e7eaa7687f0a2bbd68f6bdbc17ba0c56b"
     },
     {
         "affixes": [],
@@ -10091,18 +10019,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)"
-        ],
         "name": "Calamitous Shortsword",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:403b5af0466dbca937f068ea37d0ef799608174d2972da8a4cd15196113bf3e7",
-        "affix_carrier_source": "numeric:a6740d9193f0ff2d0d62f845b3ec80b8c3f0539f9c1138cbe03df917558360eb"
+        "affix_carrier_source": "numeric:a6740d9193f0ff2d0d62f845b3ec80b8c3f0539f9c1138cbe03df917558360eb",
+        "shortsword_prefix_source": "3b1e398286aee56b843df3474d013133469d654401ea4c6071e123c013aad395"
     },
     {
         "affixes": [],
@@ -10462,16 +10386,15 @@
     {
         "affixes": [],
         "crafting": [
-            "Essence Crafting: Rune Arm - Extra",
-            "Essence Crafting: Rune Arm - Prefix",
-            "Essence Crafting: Rune Arm - Suffix"
+            "Essence Crafting: Rune Arm - Extra"
         ],
         "name": "Candlelight",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:99100ea7a3a13687d01886347f1d363ef683e862d39b0288406219bbda3a4d46",
-        "affix_carrier_source": "numeric:cec85304b969da99fc2ec12f2514f18b549edb297c13bb43b31100df12d47905"
+        "affix_carrier_source": "numeric:cec85304b969da99fc2ec12f2514f18b549edb297c13bb43b31100df12d47905",
+        "rune_arm_essence_source": "2f33194e2fb6dffb049c374148d32e80901875469fa56d04a2a53aa357cbaf6c"
     },
     {
         "affixes": [],
@@ -11800,16 +11723,12 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Essence Crafting: Rune Arm - Extra",
-            "Essence Crafting: Rune Arm - Prefix",
-            "Essence Crafting: Rune Arm - Suffix"
-        ],
         "name": "Chill of Winter (level 13)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "rune_arm_essence_source": "0155e623591a6e68fc67c2d89b3f893798bd1ef073e11e0d0603a71271692619"
     },
     {
         "affixes": [],
@@ -11871,15 +11790,14 @@
             }
         ],
         "crafting": [
-            "Essence Crafting: Rune Arm - Extra",
-            "Essence Crafting: Rune Arm - Prefix",
-            "Essence Crafting: Rune Arm - Suffix"
+            "Essence Crafting: Rune Arm - Extra"
         ],
         "name": "Chimera's Breath",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:610d56b437091026c883e7df787a78e00558a286ff2b75fae68325a8cb6a49b1"
+        "url_source": "wiki_receipt_path:610d56b437091026c883e7df787a78e00558a286ff2b75fae68325a8cb6a49b1",
+        "rune_arm_essence_source": "755d532b3bba07c71b1500171d528f27683d6708bc0b763540f88a41561527d8"
     },
     {
         "affixes": [
@@ -11976,14 +11894,13 @@
     {
         "affixes": [],
         "crafting": [
-            "Essence Crafting: Rune Arm - Extra",
-            "Essence Crafting: Rune Arm - Prefix",
-            "Essence Crafting: Rune Arm - Suffix"
+            "Essence Crafting: Rune Arm - Extra"
         ],
         "name": "Chulchannad's Claw",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:3c9d6d49279fc333907e8ecfd35aade7770a4d93b4830d1c5276921268764a6a"
+        "url_source": "wiki_receipt_path:3c9d6d49279fc333907e8ecfd35aade7770a4d93b4830d1c5276921268764a6a",
+        "rune_arm_essence_source": "5e9a4eba0ad5ef3ee031c366fc24b8ae4a8cfc8c9c88cb0b7559fa60f9903fcd"
     },
     {
         "affixes": [],
@@ -13254,7 +13171,7 @@
         "name": "Club of the Holy Flame",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Club_of_the_Holy_Flame"
+        "url_source": "wiki_receipt_path:287b205f78e474e04ed93de23cc330cf18c86b7f23db793234374404bc819308"
     },
     {
         "affixes": [
@@ -13282,7 +13199,7 @@
         "name": "Club of the Holy Flame (starter)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Club_of_the_Holy_Flame_(starter)"
+        "url_source": "wiki_receipt_path:705531c90a9576cefd665daac1266e79fe19c90a230a4481189994f6db972ad6"
     },
     {
         "affixes": [],
@@ -14187,7 +14104,7 @@
         "name": "Cormyrian Breeches",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Cormyrian_Breeches"
+        "url_source": "wiki_receipt_path:58f81050f67218dbd897294f90faf211253fd496719912b6adbd46bcd0e6a5ce"
     },
     {
         "affixes": [
@@ -14213,7 +14130,7 @@
         "name": "Cormyrian Docent",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Cormyrian_Docent"
+        "url_source": "wiki_receipt_path:0d8c0a1bcd2f0030659af5db2609264afa4a067fcc2ceebaa59a98ab0da6b4d1"
     },
     {
         "affixes": [
@@ -14323,8 +14240,8 @@
         "name": "Cormyrian Red Dragonscale Docent",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Cormyrian_Red_Dragonscale_Docent",
-        "affix_carrier_source": "numeric:ab864f2d7a938d111d173c03f4532fc91d7ee8870c8fb86baa1c909bef41b6ad"
+        "affix_carrier_source": "numeric:ab864f2d7a938d111d173c03f4532fc91d7ee8870c8fb86baa1c909bef41b6ad",
+        "url_source": "wiki_receipt_path:3b56212b70147e915b44cc4561fcbf95d731df5d773524a798dfab21d8903cf7"
     },
     {
         "affixes": [],
@@ -14345,7 +14262,7 @@
         "name": "Cormyrian Robes",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Cormyrian_Robes"
+        "url_source": "wiki_receipt_path:b7a11097602afe00e2eb2eb66aa1cd93b8bf98d4880249e50d122a68525a813e"
     },
     {
         "affixes": [
@@ -14377,15 +14294,14 @@
             }
         ],
         "crafting": [
-            "Essence Crafting: Rune Arm - Extra",
-            "Essence Crafting: Rune Arm - Prefix",
-            "Essence Crafting: Rune Arm - Suffix"
+            "Essence Crafting: Rune Arm - Extra"
         ],
         "name": "Coronach",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "rune_arm_essence_source": "748d29fa8d0b305dea227dfaac4483d4fe5a00b7a55ea8a8cc163f87a10ac9be"
     },
     {
         "affixes": [
@@ -14396,13 +14312,12 @@
             }
         ],
         "crafting": [
-            "Essence Crafting: Rune Arm - Extra",
-            "Essence Crafting: Rune Arm - Prefix",
-            "Essence Crafting: Rune Arm - Suffix"
+            "Essence Crafting: Rune Arm - Extra"
         ],
         "name": "Coronach (historic)",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "rune_arm_essence_source": "de0585ce51445cb1dc23d48903c23ec70ee7578da6bc92cd609b23a9c2d7b85c"
     },
     {
         "affixes": [],
@@ -14903,8 +14818,8 @@
         "name": "Creation Forge Lenses",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Creation_Forge_Lenses",
-        "affix_carrier_source": "numeric:79a00f323dd15cde7c69b7f1904188e6983a2ce8af35c079bf80f75bd8e9bc61"
+        "affix_carrier_source": "numeric:79a00f323dd15cde7c69b7f1904188e6983a2ce8af35c079bf80f75bd8e9bc61",
+        "url_source": "wiki_receipt_path:6fc0651540b943634048ae586ac535a03bfc9e8c3825c2ec344089800c2a9884"
     },
     {
         "affixes": [],
@@ -15400,7 +15315,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Crystalline_Scepter_(level_12)"
+        "url_source": "wiki_receipt_path:2a958467942db8cfc1cee895fa16e59dad7483e7e0fcd718eb11441f6b3b7336"
     },
     {
         "affixes": [
@@ -15434,7 +15349,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Crystalline_Scepter_(level_13)"
+        "url_source": "wiki_receipt_path:b034af07a9f33cb7bbc25125483f511fe6a0ef1cb8faba3f8a9869468293d915"
     },
     {
         "affixes": [
@@ -15468,7 +15383,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Crystalline_Scepter_(level_14)"
+        "url_source": "wiki_receipt_path:c727a4183164910d9b01c498ec7639075332e4b5ff8e87ec2032ebdbdf2ffab1"
     },
     {
         "affixes": [
@@ -15573,49 +15488,14 @@
         "url_source": "wiki_socket_path:f015b977abcce70849d03a5f803f02f5ff70e8a02dfedd305cbf555fa830f251"
     },
     {
-        "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Shield",
-                "value": "12"
-            },
-            {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "15"
-            },
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
-                "name": "Arcane Casting Dexterity",
-                "type": "Untyped",
-                "value": "5"
-            },
-            {
-                "name": "Potency",
-                "type": "Equipment",
-                "value": "60"
-            },
-            {
-                "name": "Magical Sheltering",
-                "type": "Insight",
-                "value": "9"
-            },
-            {
-                "name": "Magical Sheltering",
-                "type": "Quality",
-                "value": "4"
-            }
-        ],
+        "affixes": [],
         "name": "Crystalline Ward",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:6db1021c27e87bc0eb4b01718e570edf31c7d8ea462bc0cb6b6932f9b756848b"
+        "url_source": "wiki_socket_path:6db1021c27e87bc0eb4b01718e570edf31c7d8ea462bc0cb6b6932f9b756848b",
+        "affix_carrier_source": "offhand:f4d9f1fe92f1c064d815cd4a006ed88e9ec07d124062541d80a07f2de06cf6b4"
     },
     {
         "affixes": [],
@@ -16331,48 +16211,13 @@
         "url_source": "wiki_receipt_path:406a018c6588262784501d39363b6549d63856bb2230ca192eea645e5d8dfa6f"
     },
     {
-        "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Shield",
-                "value": "8"
-            },
-            {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "12"
-            },
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+4"
-            },
-            {
-                "name": "Sacred",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Positive Spell Power",
-                "type": "Equipment",
-                "value": "60"
-            },
-            {
-                "name": "Radiance",
-                "type": "Equipment",
-                "value": "60"
-            },
-            {
-                "name": "Lesser Turning",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Dalorent's Seal",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:4fbe07afc89d9ed1ae0f1632796e1a4338d94a25b6265bbfe39c230b90382562"
+        "url_source": "wiki_socket_path:4fbe07afc89d9ed1ae0f1632796e1a4338d94a25b6265bbfe39c230b90382562",
+        "affix_carrier_source": "offhand:6c29ceddf0ac639bd493d99241af95accd58b79a643be99f639274a474f775dc"
     },
     {
         "affixes": [],
@@ -16448,7 +16293,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Dampened_Shatterbow"
+        "url_source": "wiki_receipt_path:696d9b1afa1ba0abf251abed81a3eb7186f46fbf508cdbb2e76e12e5507ac80f"
     },
     {
         "affixes": [
@@ -16482,7 +16327,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Dampened_Shatterbow"
+        "url_source": "wiki_receipt_path:696d9b1afa1ba0abf251abed81a3eb7186f46fbf508cdbb2e76e12e5507ac80f"
     },
     {
         "affixes": [],
@@ -18065,7 +17910,7 @@
         "name": "Delighter's Docent",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Delighter%27s_Docent"
+        "url_source": "wiki_receipt_path:d707780ecf38621c58cb9147fa9cc7ce51cfc9f9816afcc6b0600c21719322be"
     },
     {
         "affixes": [],
@@ -19378,7 +19223,7 @@
         "name": "Disciple's Robe",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Disciple%27s_Robe"
+        "url_source": "wiki_receipt_path:0368fff7e187884eec2d66a9e02b35e13aa76662698c143a592e3475d462751e"
     },
     {
         "affixes": [
@@ -19657,7 +19502,7 @@
         "name": "Docent of Shadow (level 12)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Docent_of_Shadow_(level_12)"
+        "url_source": "wiki_receipt_path:3e3a64bee342f174ffd5984c49108efbc199a0aa507d97718e67c131ff91e45f"
     },
     {
         "affixes": [
@@ -19708,7 +19553,7 @@
         "name": "Docent of Shadow (level 4)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Docent_of_Shadow_(level_4)"
+        "url_source": "wiki_receipt_path:e5cdaeb65072b824e1d72ae634a0d7166a0f0006051ebd4f6f46e9827ecf650c"
     },
     {
         "affixes": [
@@ -20183,12 +20028,6 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Armor)",
-            "Melancholic (Armor)",
-            "Miserable (Accessory)",
-            "Woeful (Accessory)"
-        ],
         "name": "Downcast Brawler's Garb",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -20196,7 +20035,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:870b68959bdd9bdec778a720b6300de093f5165a70ba12b164c805e052de5bc7",
-        "affix_carrier_source": "numeric:ffdc531eb045098f80fc11501038e4cf83f918a9b51d35d2d230743b6de50ab5"
+        "affix_carrier_source": "numeric:ffdc531eb045098f80fc11501038e4cf83f918a9b51d35d2d230743b6de50ab5",
+        "cloth_prefix_source": "ffc2c732fa01603ffe5c0b6dbd89ae4c5c5bf190df8302676296132e7daf9728"
     },
     {
         "affixes": [],
@@ -20222,12 +20062,6 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Armor)",
-            "Melancholic (Armor)",
-            "Miserable (Accessory)",
-            "Woeful (Accessory)"
-        ],
         "name": "Downcast Docent",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -20235,7 +20069,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:b2d4f99dfccf1422e61dce23f63b398a3583839d464266b0042ba97ed3b81b8f",
-        "affix_carrier_source": "numeric:3c25a30bd5e7e05537e008be6561ad11659cc01fe290b0c98663037bafe9a682"
+        "affix_carrier_source": "numeric:3c25a30bd5e7e05537e008be6561ad11659cc01fe290b0c98663037bafe9a682",
+        "docent_prefix_source": "1c71cf3839e68b81c6d37e17aa20772ca3b09c3db8c847962c26376259aeef59"
     },
     {
         "affixes": [],
@@ -20311,12 +20146,6 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Armor)",
-            "Melancholic (Armor)",
-            "Miserable (Accessory)",
-            "Woeful (Accessory)"
-        ],
         "name": "Downcast Robe",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -20324,7 +20153,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:904a2326a9ffb8dd2c00bb7111c9cfe9fee0bd4622c350fa2052e190e3aef003",
-        "affix_carrier_source": "numeric:f2bfea6f4b8338e5ff5d198d2f642414d9aef8b2d9b7edc8507cc2b4c091b988"
+        "affix_carrier_source": "numeric:f2bfea6f4b8338e5ff5d198d2f642414d9aef8b2d9b7edc8507cc2b4c091b988",
+        "cloth_prefix_source": "5f66f5a21dda0b318b52b18b275860d364d52749323a3c90a886e1b611b8ab31"
     },
     {
         "affixes": [],
@@ -20506,8 +20336,8 @@
         "name": "Dragoncrafted Docent",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Dragoncrafted_Docent",
-        "affix_carrier_source": "numeric:e5a6d3cc69bfb6297db83cd66ba0bab1f734fe5644c07702f683bfc83531937e"
+        "affix_carrier_source": "numeric:e5a6d3cc69bfb6297db83cd66ba0bab1f734fe5644c07702f683bfc83531937e",
+        "url_source": "wiki_receipt_path:a96583b9a951da1831fddf89b014084664ab5bca27cbbf7d5331a41c1368e4be"
     },
     {
         "affixes": [],
@@ -21039,16 +20869,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Nearly Complete: Skill"
-        ],
         "name": "Drider's Vision",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:64f1b63e78deabf1b6c21f68ac86b74a80b2074f4943bc9aba5e7fcf29e2aca6"
+        "affix_carrier_source": "numeric:64f1b63e78deabf1b6c21f68ac86b74a80b2074f4943bc9aba5e7fcf29e2aca6",
+        "eye_prefix_source": "e72ad5e18baac367a82332f5f7a1514e7c9eac058182248a286504ce40ce3a9e"
     },
     {
         "affixes": [
@@ -21290,15 +21118,13 @@
                 "value": "80"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
         "name": "Drow Priestess' Mantle",
         "quest_source": "wiki",
         "rare": true,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "cloth_prefix_source": "a1af6053bca78e203abe571b8e6ed9e5e6cf9c4869c743c1523016c1b9fcca73"
     },
     {
         "affixes": [
@@ -21842,16 +21668,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
         "name": "Duergarcraft Docent",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:32ed9f6660959a3a3537a15f777fb85242fb5b83a4ebe9a0cef81e5d9048b1d4",
-        "affix_carrier_source": "numeric:7b3a5aeb2d110212f12af38431ee049ae373c7dbc04c52721145ba4517573f5e"
+        "affix_carrier_source": "numeric:7b3a5aeb2d110212f12af38431ee049ae373c7dbc04c52721145ba4517573f5e",
+        "docent_prefix_source": "7b4c8d39fb9b6ad75c6302cccd5cd48c382bcbdf6646c1a47b3b9726f5f16a2c"
     },
     {
         "affixes": [],
@@ -22146,16 +21970,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
         "name": "Duergarcraft Outfit",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:c56d0111ac318fb7bed44eda426841a6ff79d8656a843f71189c11bdaa53f48d",
-        "affix_carrier_source": "numeric:f33118895e096896ede4fd5feef933da7f39f63c363d003a3f7436cb8e449478"
+        "affix_carrier_source": "numeric:f33118895e096896ede4fd5feef933da7f39f63c363d003a3f7436cb8e449478",
+        "cloth_prefix_source": "dcc68f42d80ba49405fa11ccd07f9a3446c2d08b7f47ea3479a4a8d8b8c6c944"
     },
     {
         "affixes": [],
@@ -22212,16 +22034,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
         "name": "Duergarcraft Robe",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:f48eab7a76b3060440bfb466aed2adb784a44c3fa82a87bfc5464f8ee6ef8826",
-        "affix_carrier_source": "numeric:699e4cf117e57a11ef6070bd3c28cf38c2ac816848995629bfb8b70660653109"
+        "affix_carrier_source": "numeric:699e4cf117e57a11ef6070bd3c28cf38c2ac816848995629bfb8b70660653109",
+        "cloth_prefix_source": "0dbe0bbe8d1ba6025bac842a22de71833651c564a51c07258c7a19a8841b8316"
     },
     {
         "affixes": [],
@@ -23203,8 +23023,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Elemental_Fury_(level_17)",
-        "affix_carrier_source": "numeric:f0c9119451e439f372052e64579f8e2233ad9a1e3dbd99f4190fcc51351854b8"
+        "affix_carrier_source": "numeric:f0c9119451e439f372052e64579f8e2233ad9a1e3dbd99f4190fcc51351854b8",
+        "url_source": "wiki_receipt_path:83d4b2f2c0c1577e7a0d9a2dc3a717e4e1fd39aa817e78d3e43b1cac0b5c133f"
     },
     {
         "affixes": [],
@@ -23212,8 +23032,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Elemental_Fury_(level_18)",
-        "affix_carrier_source": "numeric:ca5903c79da6f62c40fb0cc22bbe94adc2b93544dca437a46890700e2a67cb93"
+        "affix_carrier_source": "numeric:ca5903c79da6f62c40fb0cc22bbe94adc2b93544dca437a46890700e2a67cb93",
+        "url_source": "wiki_receipt_path:b68f8d4d3c85d349723493a25eab9548746922f16b7addfbff232f8fac40bcd3"
     },
     {
         "affixes": [],
@@ -23221,8 +23041,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Elemental_Fury_(level_19)",
-        "affix_carrier_source": "numeric:b9064767a801fda635dd2386222192317810b6a484effe59f6e8578b9383e547"
+        "affix_carrier_source": "numeric:b9064767a801fda635dd2386222192317810b6a484effe59f6e8578b9383e547",
+        "url_source": "wiki_receipt_path:9d624bab584bc9f8c7e7ec6b2ee8734bcddadc0fda00a2e2ef554e1e72fe5c83"
     },
     {
         "affixes": [],
@@ -23230,8 +23050,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Elemental_Fury_(level_26)",
-        "affix_carrier_source": "numeric:42ddaf882caec9500d85eb551290284a102d3c5b644b3431f952f1f1a8c19344"
+        "affix_carrier_source": "numeric:42ddaf882caec9500d85eb551290284a102d3c5b644b3431f952f1f1a8c19344",
+        "url_source": "wiki_receipt_path:1f75b663cf4ced5c7ef0bb2c896d87ee5420093bf7687ebd41e3575b7e361a0b"
     },
     {
         "affixes": [],
@@ -23239,8 +23059,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Elemental_Fury_(level_27)",
-        "affix_carrier_source": "numeric:b57498cb474f2f30a51c477bff200d43afd0b203747f8801a39631656cdab73f"
+        "affix_carrier_source": "numeric:b57498cb474f2f30a51c477bff200d43afd0b203747f8801a39631656cdab73f",
+        "url_source": "wiki_receipt_path:fb756e9ef3b6c8328881322cdaa203ca7f0abb8bdf6272d0fc61e5dc2b849c6e"
     },
     {
         "affixes": [],
@@ -23248,8 +23068,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Elemental_Fury_(level_28)",
-        "affix_carrier_source": "numeric:fbd65d60c6b0402dd3da76aa03f20a6596378e99d21e3d56282337bbf6998f79"
+        "affix_carrier_source": "numeric:fbd65d60c6b0402dd3da76aa03f20a6596378e99d21e3d56282337bbf6998f79",
+        "url_source": "wiki_receipt_path:81673ca87a070af556fb8a94ad6c78a6ee24603b1dd6ade26bdafed115cf6f39"
     },
     {
         "affixes": [],
@@ -23426,8 +23246,8 @@
         "name": "Elfcraft Docent",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Elfcraft_Docent",
-        "affix_carrier_source": "numeric:1a2e792a50556f68894a83caa2fa84d2e8ca8511854ec63097c21f7016f90a67"
+        "affix_carrier_source": "numeric:1a2e792a50556f68894a83caa2fa84d2e8ca8511854ec63097c21f7016f90a67",
+        "url_source": "wiki_receipt_path:aec0972839a72b7806f87f27ce1ac50b6bc181089230a75a3a84213c284e3883"
     },
     {
         "affixes": [],
@@ -23525,7 +23345,7 @@
         "name": "Elfcrafted Docent",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Elfcrafted_Docent"
+        "url_source": "wiki_receipt_path:5fb0ef9a4fe551fbc6294d990975518062591e968498244e0992ae700642e796"
     },
     {
         "affixes": [
@@ -23749,7 +23569,7 @@
         "name": "Ember Longbow",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Ember_Longbow"
+        "url_source": "wiki_receipt_path:49356ae0b20135fed527b9ebea57df97fd20212bfcd1e86c9d4cbfe1e3f15c04"
     },
     {
         "affixes": [
@@ -23772,7 +23592,7 @@
         "name": "Ember Longbow",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Ember_Longbow"
+        "url_source": "wiki_receipt_path:49356ae0b20135fed527b9ebea57df97fd20212bfcd1e86c9d4cbfe1e3f15c04"
     },
     {
         "affixes": [
@@ -24435,16 +24255,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Nearly Complete: Skill"
-        ],
         "name": "Envenomed Craft",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:534ee41cda091e9616837842285297c119dcf4f556a4724555f456345b44d5c9"
+        "affix_carrier_source": "numeric:534ee41cda091e9616837842285297c119dcf4f556a4724555f456345b44d5c9",
+        "runearm_prefix_source": "e48a9df78aab793ed61876bd6371af6856fae95d7ef874e4e25f76a0b93f907d"
     },
     {
         "affixes": [],
@@ -29482,8 +29300,8 @@
         "name": "Epic Mentau's Goggles",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Epic_Mentau%27s_Goggles",
-        "affix_carrier_source": "numeric:d3f503b1cb42e8f79cfe290b8a53418f0cd8f2362fdc7247e43d362b163646b2"
+        "affix_carrier_source": "numeric:d3f503b1cb42e8f79cfe290b8a53418f0cd8f2362fdc7247e43d362b163646b2",
+        "url_source": "wiki_receipt_path:5515d09463f279d24f0fca57896d63deb3bc982e38d1ef2db1d6d64ebb7c7f60"
     },
     {
         "affixes": [
@@ -29587,7 +29405,7 @@
         "name": "Epic Mournlode Docent",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Epic_Mournlode_Docent"
+        "url_source": "wiki_receipt_path:6eba447b1e9b3b1c8b20b716ceef84c5d03f60e7b281ed2363d4ec3f6f9423da"
     },
     {
         "affixes": [],
@@ -34202,7 +34020,7 @@
         "name": "Eyes of Charming",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Eyes_of_Charming"
+        "url_source": "wiki_receipt_path:8699fdcefb670d98ff69d120120f74aad14913296751717d0a334d014ebeb9a5"
     },
     {
         "affixes": [],
@@ -35466,20 +35284,19 @@
         "name": "Fintan's Bite",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Fintan%27s_Bite",
-        "affix_carrier_source": "numeric:12d5aac27963aaeaeb0aca7a647488edd0bd79d41ef62d8cd91eef96dc46b5ae"
+        "affix_carrier_source": "numeric:12d5aac27963aaeaeb0aca7a647488edd0bd79d41ef62d8cd91eef96dc46b5ae",
+        "url_source": "wiki_receipt_path:47b3475ba8889459702658eaf043570c21ceafba5afdc904254841ca6730f39c"
     },
     {
         "affixes": [],
         "crafting": [
-            "Essence Crafting: Rune Arm - Extra",
-            "Essence Crafting: Rune Arm - Prefix",
-            "Essence Crafting: Rune Arm - Suffix"
+            "Essence Crafting: Rune Arm - Extra"
         ],
         "name": "Fire Rune Arm",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:55cda701964862bbb9f89fcb4df950f6bf85050a8c3e343e85f4920e9d8758d6"
+        "url_source": "wiki_receipt_path:55cda701964862bbb9f89fcb4df950f6bf85050a8c3e343e85f4920e9d8758d6",
+        "rune_arm_essence_source": "f2ddd62ebfdd4ea9f637aa64e970a5f3c6f6162c353f65c302874f7bdb87bcc0"
     },
     {
         "affix_carrier_source": "5a1ea931e43082538ba5e1260e3127086ba20232452bde289300f51741fa8e19",
@@ -36063,8 +35880,8 @@
         "affixes": [],
         "name": "Flame Blade (level 1)",
         "structure_source": "wiki",
-        "url": "/page/Item:Flame_Blade_(level_1)",
-        "affix_carrier_source": "numeric:288f0e32dd06208cd2ffb82d9f64f90bb8b3fff772f0dcd2c3bfca7a96c56e26"
+        "affix_carrier_source": "numeric:288f0e32dd06208cd2ffb82d9f64f90bb8b3fff772f0dcd2c3bfca7a96c56e26",
+        "url_source": "wiki_receipt_path:ec5f78dcaea95be8c87fc31272dd09730c35f015949a7db5c8999063105ab5af"
     },
     {
         "affixes": [
@@ -36096,7 +35913,7 @@
         ],
         "name": "Flame Blade (level 10)",
         "structure_source": "wiki",
-        "url": "/page/Item:Flame_Blade_(level_10)"
+        "url_source": "wiki_receipt_path:359bc1237d9898cbd0a0d5348d3a1416d3aed2f563009e1e613eefa3d6bc7509"
     },
     {
         "affixes": [
@@ -36133,7 +35950,7 @@
         ],
         "name": "Flame Blade (level 15)",
         "structure_source": "wiki",
-        "url": "/page/Item:Flame_Blade_(level_15)"
+        "url_source": "wiki_receipt_path:c11bb40da27227cc1304e60111ea673d0707014d57da7b92f2f89ef5c4c36581"
     },
     {
         "affixes": [
@@ -36170,7 +35987,7 @@
         ],
         "name": "Flame Blade (level 20)",
         "structure_source": "wiki",
-        "url": "/page/Item:Flame_Blade_(level_20)"
+        "url_source": "wiki_receipt_path:3c91364b7fa05721b4f694a077c421a4c68619373c6ec6906b466f36638e45b3"
     },
     {
         "affixes": [
@@ -36207,7 +36024,7 @@
         ],
         "name": "Flame Blade (level 25)",
         "structure_source": "wiki",
-        "url": "/page/Item:Flame_Blade_(level_25)"
+        "url_source": "wiki_receipt_path:9b35f7a274bedf71d8570093fc538cce427555e60574bb9f4520fd1be7144912"
     },
     {
         "affixes": [
@@ -36244,14 +36061,14 @@
         ],
         "name": "Flame Blade (level 30)",
         "structure_source": "wiki",
-        "url": "/page/Item:Flame_Blade_(level_30)"
+        "url_source": "wiki_receipt_path:fafede536583a0aa6d9c37106efb6a3ec57525f7fd1429daa0593112cfbc6948"
     },
     {
         "affixes": [],
         "name": "Flame Blade (level 5)",
         "structure_source": "wiki",
-        "url": "/page/Item:Flame_Blade_(level_5)",
-        "affix_carrier_source": "numeric:732c3114dc86407796798ae00c5a2f81e94566b3ce812df215d0523b3e111246"
+        "affix_carrier_source": "numeric:732c3114dc86407796798ae00c5a2f81e94566b3ce812df215d0523b3e111246",
+        "url_source": "wiki_receipt_path:2c21cf05649b294027531a3be193e43b386e2b36984a8df7ccb16621719369d6"
     },
     {
         "affixes": [
@@ -36305,14 +36122,13 @@
     {
         "affixes": [],
         "crafting": [
-            "Essence Crafting: Rune Arm - Extra",
-            "Essence Crafting: Rune Arm - Prefix",
-            "Essence Crafting: Rune Arm - Suffix"
+            "Essence Crafting: Rune Arm - Extra"
         ],
         "name": "Flame Warden",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:563a5a05daf6164073876cc6ab861bd504e81f1d3ada9bcf99980d24397dcc9e"
+        "url_source": "wiki_receipt_path:563a5a05daf6164073876cc6ab861bd504e81f1d3ada9bcf99980d24397dcc9e",
+        "rune_arm_essence_source": "a570ff8649645aeeb7ec98c8f44a247130f3219b3a175555e93a98fbb0d06944"
     },
     {
         "affixes": [
@@ -36782,8 +36598,8 @@
         "name": "Flameward",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Flameward",
-        "affix_carrier_source": "numeric:bfe0fc354d3959ce3930640498cd79427e8e7f2b0ffa903f1d9c976338b07358"
+        "affix_carrier_source": "numeric:bfe0fc354d3959ce3930640498cd79427e8e7f2b0ffa903f1d9c976338b07358",
+        "url_source": "wiki_receipt_path:01b20a8283618477faa131988b5e6cbe02ab36eaa2aa3073d533c8a3f1f6c5db"
     },
     {
         "affixes": [],
@@ -37045,15 +36861,14 @@
     {
         "affixes": [],
         "crafting": [
-            "Essence Crafting: Rune Arm - Extra",
-            "Essence Crafting: Rune Arm - Prefix",
-            "Essence Crafting: Rune Arm - Suffix"
+            "Essence Crafting: Rune Arm - Extra"
         ],
         "name": "Flicker",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:5424e199c7c623250fffed26c19c110fc1eb335b345267861867e390bf2c6268"
+        "url_source": "wiki_receipt_path:5424e199c7c623250fffed26c19c110fc1eb335b345267861867e390bf2c6268",
+        "rune_arm_essence_source": "df6ae6c8f3e946b9c6321b4df0585dd0d6bcc4769b903e35eaa6dfd50b2a027b"
     },
     {
         "affixes": [],
@@ -37189,14 +37004,13 @@
     {
         "affixes": [],
         "crafting": [
-            "Essence Crafting: Rune Arm - Extra",
-            "Essence Crafting: Rune Arm - Prefix",
-            "Essence Crafting: Rune Arm - Suffix"
+            "Essence Crafting: Rune Arm - Extra"
         ],
         "name": "Force Rune Arm",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:c2bb328d03d8a053012c8070c89c33c19c7709c4c4d95020992cea61ac350321"
+        "url_source": "wiki_receipt_path:c2bb328d03d8a053012c8070c89c33c19c7709c4c4d95020992cea61ac350321",
+        "rune_arm_essence_source": "dd53535578c88231cea364958abc9b0bf1f2f0980f5e125bc81b3f593252dfb3"
     },
     {
         "affixes": [],
@@ -37279,15 +37093,13 @@
                 "value": "2"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Skill"
-        ],
         "name": "Forge's Flame",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:654c4a89053886e942d5ca1fab60ba98a2dab8cf66a7e1165d56bf1435f984d5"
+        "url_source": "wiki_receipt_path:654c4a89053886e942d5ca1fab60ba98a2dab8cf66a7e1165d56bf1435f984d5",
+        "runearm_prefix_source": "88acba47fceb852e92bf36b5078edca32119462bbc193b027a1e9afeb2ba1074"
     },
     {
         "affixes": [
@@ -37735,11 +37547,6 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Armor)",
-            "Melancholic (Weapon)"
-        ],
         "name": "Frozen Contraption",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -37747,7 +37554,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:53ad1f689489e0319139effa5654efe0b95e02b7545e02fd8ae835b81e2a0c3f",
-        "affix_carrier_source": "numeric:cbbefb6d9eef9001adc35290aa5ff9c482392f27db9d486b244bf00e07249174"
+        "affix_carrier_source": "numeric:cbbefb6d9eef9001adc35290aa5ff9c482392f27db9d486b244bf00e07249174",
+        "runearm_prefix_source": "655d3b3b7a68b14498fad103a82799d1ca1d63baeac380f462d399e482d48c2b"
     },
     {
         "affixes": [],
@@ -39488,16 +39296,12 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Essence Crafting: Rune Arm - Extra",
-            "Essence Crafting: Rune Arm - Prefix",
-            "Essence Crafting: Rune Arm - Suffix"
-        ],
         "name": "Glorious Obscenity",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:d31ec4e2854b9502300c7c633724e6aeed70c1c173d517ef967567c898ff9fc2"
+        "url_source": "wiki_receipt_path:d31ec4e2854b9502300c7c633724e6aeed70c1c173d517ef967567c898ff9fc2",
+        "rune_arm_essence_source": "22d61a0e4c8b9ce55e32fa5e845bff77f297b9c7b479b818e3c9d3e807f4abab"
     },
     {
         "affixes": [
@@ -40056,7 +39860,7 @@
         "name": "Goggles of Insight",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Goggles_of_Insight"
+        "url_source": "wiki_receipt_path:eb8aa59c02bc0d7cfb303b71ae291ce9b1f098f8e39268bca30b9ec947c37fc4"
     },
     {
         "affixes": [
@@ -40162,11 +39966,6 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Miserable (Accessory)"
-        ],
         "name": "Goggles of the Frozen Night",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -40174,7 +39973,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:85dc3564533a61ad0f24ac0f5a7a4b1cd7f728f93cbe265a4b2c87c9b7c1ee22",
-        "affix_carrier_source": "numeric:1faab8e689913a329f3a90a8041eb1e56ce924af3c716691033423ccfe55645b"
+        "affix_carrier_source": "numeric:1faab8e689913a329f3a90a8041eb1e56ce924af3c716691033423ccfe55645b",
+        "eye_prefix_source": "b8ae7c71252df92bb523643bd2ab73358dede60a481a4f890e548f2fe0c1749d"
     },
     {
         "affixes": [
@@ -40586,18 +40386,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Armor)",
-            "Melancholic (Armor)",
-            "Miserable (Accessory)"
-        ],
         "name": "Gravekeeper's Brawler Garb",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:f44d953a5221d150dc29c4ecbdc27063a407c54fa2245530d1765d3bb9b2ce4e"
+        "affix_carrier_source": "numeric:f44d953a5221d150dc29c4ecbdc27063a407c54fa2245530d1765d3bb9b2ce4e",
+        "cloth_prefix_source": "233e379fa649b7a19fe9d48d12ba73daa6e13bf79942d4c9e99a33f3e5b5b20c"
     },
     {
         "affixes": [],
@@ -40623,18 +40419,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Armor)",
-            "Melancholic (Armor)",
-            "Miserable (Accessory)"
-        ],
         "name": "Gravekeeper's Docent",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:2f7f633d9d3dafa3d20ecbd7242d80dd4adb4a80919ea3ef0c00f1e38f2b49a7"
+        "affix_carrier_source": "numeric:2f7f633d9d3dafa3d20ecbd7242d80dd4adb4a80919ea3ef0c00f1e38f2b49a7",
+        "docent_prefix_source": "12c5d18d855f601ff71640aa8e170811210d4f909582f9d472da918f24b40ba5"
     },
     {
         "affixes": [],
@@ -40719,18 +40511,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Armor)",
-            "Melancholic (Armor)",
-            "Miserable (Accessory)"
-        ],
         "name": "Gravekeeper's Robe",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:4bca4e6ecb428362e200ebf32633d955b38de0a5c185492af19b393bf113fe1e"
+        "affix_carrier_source": "numeric:4bca4e6ecb428362e200ebf32633d955b38de0a5c185492af19b393bf113fe1e",
+        "cloth_prefix_source": "726b517ca3024c05ff2904295dda6955660f487f29541f2328bb555763ba4ef2"
     },
     {
         "affixes": [],
@@ -40960,15 +40748,13 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
         "name": "Great Forge Docent",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:3dd8dfa275146386c344e017904ede9997ae6c22e251a5ae7bf4890cd8db1513",
-        "affix_carrier_source": "numeric:d9729ad01231d55739804323e108671c1614341fb0e816c371ef7c7d73e0b476"
+        "affix_carrier_source": "numeric:d9729ad01231d55739804323e108671c1614341fb0e816c371ef7c7d73e0b476",
+        "docent_prefix_source": "90dbfcf59cf05ee008f8c60b2b8e069b78bd50015cc2cf164546fefd1a0fdcaa"
     },
     {
         "affixes": [],
@@ -40983,15 +40769,13 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
         "name": "Great Forge Outfit",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:28f75c7d520e4f0d636e750eb7d0304d4cb1fb0f99b04e30938d8fb47082b6f9",
-        "affix_carrier_source": "numeric:f4c6b3b90dfd5c892c46045ab5273c87f96ec98f92a4fb7c02e621be314416fc"
+        "affix_carrier_source": "numeric:f4c6b3b90dfd5c892c46045ab5273c87f96ec98f92a4fb7c02e621be314416fc",
+        "cloth_prefix_source": "6eae2fe003a045ef879dcddf2648e71b0e0360c9f796a65740cce25b3a1dac46"
     },
     {
         "affixes": [],
@@ -41007,15 +40791,13 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
         "name": "Great Forge Robe",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:f3cbeb9edf247f6e4b4356b05913d9085f3bf88aa41057555182d52aebb10f30",
-        "affix_carrier_source": "numeric:b43a3fe320d3534ef9314123dff6abd8e6be8f353e860b6fb745cd80c99b1505"
+        "affix_carrier_source": "numeric:b43a3fe320d3534ef9314123dff6abd8e6be8f353e860b6fb745cd80c99b1505",
+        "cloth_prefix_source": "90992a936ab9dadf994a9a6e65e94a91d652f96de395949c7f70cddab3bd2eb6"
     },
     {
         "affixes": [],
@@ -41156,15 +40938,11 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Essence Crafting: Rune Arm - Extra",
-            "Essence Crafting: Rune Arm - Prefix",
-            "Essence Crafting: Rune Arm - Suffix"
-        ],
         "name": "Greater Acid Rune Arm",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:58befa9b74469510e6b542056225d3723526af209de32ec2d78b6456d711dddb"
+        "url_source": "wiki_receipt_path:58befa9b74469510e6b542056225d3723526af209de32ec2d78b6456d711dddb",
+        "rune_arm_essence_source": "692f7259bf0c0d9ccfd128bc6cb275245232498c5e58d48fd4fd5bb7722dfcee"
     },
     {
         "affixes": [
@@ -41227,51 +41005,35 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Essence Crafting: Rune Arm - Extra",
-            "Essence Crafting: Rune Arm - Prefix",
-            "Essence Crafting: Rune Arm - Suffix"
-        ],
         "name": "Greater Fire Rune Arm",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:bce829192e5eb0adb30d55f666d15c048b2182797718c3b9e149ab92de8cf26d"
+        "url_source": "wiki_receipt_path:bce829192e5eb0adb30d55f666d15c048b2182797718c3b9e149ab92de8cf26d",
+        "rune_arm_essence_source": "d395dc6109766b693ff2fea3fb1ed67e97c2caed56200f32251e96439b60dc5e"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Essence Crafting: Rune Arm - Extra",
-            "Essence Crafting: Rune Arm - Prefix",
-            "Essence Crafting: Rune Arm - Suffix"
-        ],
         "name": "Greater Force Rune Arm",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:2d47c94a7b939ec78c1f9322b93f66fa65107eff6fb0f28c61ee5b35f7eda816"
+        "url_source": "wiki_receipt_path:2d47c94a7b939ec78c1f9322b93f66fa65107eff6fb0f28c61ee5b35f7eda816",
+        "rune_arm_essence_source": "066cc7fe607a57afed701c344332026289f143d8dc33d28f2cd10df6deb516af"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Essence Crafting: Rune Arm - Extra",
-            "Essence Crafting: Rune Arm - Prefix",
-            "Essence Crafting: Rune Arm - Suffix"
-        ],
         "name": "Greater Ice Rune Arm",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:a072b300e71f32777db02e0bc81abcd1ea6af14c9a062b96e0cf824a7504c58d"
+        "url_source": "wiki_receipt_path:a072b300e71f32777db02e0bc81abcd1ea6af14c9a062b96e0cf824a7504c58d",
+        "rune_arm_essence_source": "c59fed961f53ab1962997b6970d4874b2231ff8e47077044ce8919f8cf419429"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Essence Crafting: Rune Arm - Extra",
-            "Essence Crafting: Rune Arm - Prefix",
-            "Essence Crafting: Rune Arm - Suffix"
-        ],
         "name": "Greater Lightning Rune Arm",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:db0d8c67d696b4c3f2175e137c26dde83843fba40672e6bd2542f5120998df12"
+        "url_source": "wiki_receipt_path:db0d8c67d696b4c3f2175e137c26dde83843fba40672e6bd2542f5120998df12",
+        "rune_arm_essence_source": "e69b0c39818d6b7cda4edbe26d579710d1ef18efd8763e1b889f7872e447ed16"
     },
     {
         "affixes": [
@@ -41298,15 +41060,11 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Essence Crafting: Rune Arm - Extra",
-            "Essence Crafting: Rune Arm - Prefix",
-            "Essence Crafting: Rune Arm - Suffix"
-        ],
         "name": "Greater Radiant Rune Arm",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:ac577df6c69ac342e3cafaeb8986ac19d6e437626a449646cee7bc537a26213c"
+        "url_source": "wiki_receipt_path:ac577df6c69ac342e3cafaeb8986ac19d6e437626a449646cee7bc537a26213c",
+        "rune_arm_essence_source": "80a9cccec22831695e33fa318034241c6bced4a7ba457f320e5235c164917e5b"
     },
     {
         "affixes": [],
@@ -42809,15 +42567,14 @@
             }
         ],
         "crafting": [
-            "Essence Crafting: Rune Arm - Extra",
-            "Essence Crafting: Rune Arm - Prefix",
-            "Essence Crafting: Rune Arm - Suffix"
+            "Essence Crafting: Rune Arm - Extra"
         ],
         "name": "Hand of the Tombs",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:ad70bea9b39a8ad5debf93660565dff5d21e0ede977d600add6675b68479c932"
+        "url_source": "wiki_receipt_path:ad70bea9b39a8ad5debf93660565dff5d21e0ede977d600add6675b68479c932",
+        "rune_arm_essence_source": "5b92c2914a91d1357adaa6d33d43e1c55e18907bfef3e67052510f1a6cd84cd0"
     },
     {
         "affixes": [],
@@ -44332,14 +44089,13 @@
     {
         "affixes": [],
         "crafting": [
-            "Essence Crafting: Rune Arm - Extra",
-            "Essence Crafting: Rune Arm - Prefix",
-            "Essence Crafting: Rune Arm - Suffix"
+            "Essence Crafting: Rune Arm - Extra"
         ],
         "name": "Ice Rune Arm",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:7cf5062a0df0bd9423a38e07530377e3a3a795d8b747dd9870980833a6bad698"
+        "url_source": "wiki_receipt_path:7cf5062a0df0bd9423a38e07530377e3a3a795d8b747dd9870980833a6bad698",
+        "rune_arm_essence_source": "2642b576d8671edc725811047f3a3440db231d7364867825aa29d04f86498d88"
     },
     {
         "affixes": [
@@ -45134,7 +44890,7 @@
         "name": "Initiate's Docent",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Initiate%27s_Docent"
+        "url_source": "wiki_receipt_path:db612341aa7320db93db20ec9bd762add0c4acd81b8e049fc5c1a7df4f1584d0"
     },
     {
         "affixes": [],
@@ -45263,7 +45019,7 @@
         "name": "Intricate Lenses",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Intricate_Lenses"
+        "url_source": "wiki_receipt_path:fd60a13c0828e33a1dbf923389f1936d1cdcb9334193b67628d7567e47c26513"
     },
     {
         "affixes": [],
@@ -45817,15 +45573,13 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Nearly Complete: Spell Focus"
-        ],
         "name": "Jellysight",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "eye_prefix_source": "fba938ab258e40152e882f22828153e52b606c955751b1303a03b2a3fb4e1ed5"
     },
     {
         "affixes": [],
@@ -46452,14 +46206,13 @@
     {
         "affixes": [],
         "crafting": [
-            "Essence Crafting: Rune Arm - Extra",
-            "Essence Crafting: Rune Arm - Prefix",
-            "Essence Crafting: Rune Arm - Suffix"
+            "Essence Crafting: Rune Arm - Extra"
         ],
         "name": "Khyber's Fury",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:782027d658af48cfddda9667c296ee743fe2686dfbbffa753a11af213be2a4e6"
+        "url_source": "wiki_receipt_path:782027d658af48cfddda9667c296ee743fe2686dfbbffa753a11af213be2a4e6",
+        "rune_arm_essence_source": "37f0b82efbadfdf06371d696f9391b7244f1d6a5e951971c0b4ad691850adae9"
     },
     {
         "affixes": [],
@@ -47087,17 +46840,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Armor)",
-            "Melancholic (Armor)"
-        ],
         "name": "Lamordian Brawler's Garb",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:33897110635f0804742662eb5b8cddab44804b897fbec67426de97515e594b28",
-        "affix_carrier_source": "numeric:1fb5e20fdfa8554d6723494fd4deb6f9ba82b944384f2dc88918cd40ed603393"
+        "affix_carrier_source": "numeric:1fb5e20fdfa8554d6723494fd4deb6f9ba82b944384f2dc88918cd40ed603393",
+        "cloth_prefix_source": "e91d87beb24e91eebdc8306b0b66f10d37a53e517e83bbcabdeb6f310e7828ad"
     },
     {
         "affixes": [],
@@ -47123,17 +46873,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Armor)",
-            "Melancholic (Armor)"
-        ],
         "name": "Lamordian Docent",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:d6394cbb992cae6e82f4d560f1fa1f9997dfa3f4aeb2bec506dfca9e6270b018",
-        "affix_carrier_source": "numeric:314ed68fa683632e8dc666c9e279e8b883442a49a8531ba67aa76f3ca9fa3f57"
+        "affix_carrier_source": "numeric:314ed68fa683632e8dc666c9e279e8b883442a49a8531ba67aa76f3ca9fa3f57",
+        "docent_prefix_source": "f9e5bcbcae730e30036f42d3cd1ef0d6aba22b974f058721d5af812bd4a632d4"
     },
     {
         "affixes": [],
@@ -47206,17 +46953,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Armor)",
-            "Melancholic (Armor)"
-        ],
         "name": "Lamordian Robe",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:185fecb5e5fc66dc5df483e5a77086dd15ad7f0ee277d96e40374752c5038266",
-        "affix_carrier_source": "numeric:68a7b2df99acec209d702bb2b49d8c4de1b77f0509301166e7f209230f3971c8"
+        "affix_carrier_source": "numeric:68a7b2df99acec209d702bb2b49d8c4de1b77f0509301166e7f209230f3971c8",
+        "cloth_prefix_source": "c433797a90c116ecc853a83d9af78242c0ff3c3e3b6d2867e2c75d6572a4a8d6"
     },
     {
         "affixes": [],
@@ -47451,8 +47195,8 @@
         "name": "Lawrence's Robe of Trivial Knowledge",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Lawrence%27s_Robe_of_Trivial_Knowledge",
-        "affix_carrier_source": "numeric:e2274e078ebdfbfa1d47de026967a1869e522a1606f9a578f89deef1eb420dc7"
+        "affix_carrier_source": "numeric:e2274e078ebdfbfa1d47de026967a1869e522a1606f9a578f89deef1eb420dc7",
+        "url_source": "wiki_receipt_path:77185097cc77c2c5366bd5f55956fc1fd80d8911d1f8634b16e5588677202c08"
     },
     {
         "affixes": [],
@@ -48032,17 +47776,13 @@
     {
         "affixes": [],
         "artifact_source": "wiki",
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Miserable (Accessory)"
-        ],
         "name": "Legendary Agony's Eyes",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "eye_prefix_source": "75fc3529110c0e5913d92570c0dcfe6c2f897ec00142b8440b98db2ac88c6f3d"
     },
     {
         "affixes": [],
@@ -50488,19 +50228,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Calamitous Club",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:a5c2ed604b26e697f1fd58e51d33651f0a091075d241b939a3b1cadc727c5cd7",
-        "affix_carrier_source": "numeric:523a682c58e9cbfb966262fc33c2d8099d91e72bb223493d5740d3e3790da36b"
+        "affix_carrier_source": "numeric:523a682c58e9cbfb966262fc33c2d8099d91e72bb223493d5740d3e3790da36b",
+        "club_prefix_source": "cafaf189a9cc1a6908ba6e3e8bd8c7d59cd91c838415c96b4fad155d2fcae237"
     },
     {
         "affixes": [],
@@ -50824,35 +50559,25 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Calamitous Longbow",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:ad61bd0da6721ec2ae628e6773e354361a710bfc783ed963b8e721836ea4a2b9",
-        "affix_carrier_source": "numeric:d05f8fdab5f5ad7ba3331a54dad42342fb58902a54f9217af475b0455ff2b013"
+        "affix_carrier_source": "numeric:d05f8fdab5f5ad7ba3331a54dad42342fb58902a54f9217af475b0455ff2b013",
+        "longbow_prefix_source": "32892b6e99995661f58dc5bde4d512a4c5d8d0257b4cce325bf1e10fb487cca7"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Calamitous Longbow",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:ad61bd0da6721ec2ae628e6773e354361a710bfc783ed963b8e721836ea4a2b9",
-        "affix_carrier_source": "numeric:d05f8fdab5f5ad7ba3331a54dad42342fb58902a54f9217af475b0455ff2b013"
+        "affix_carrier_source": "numeric:d05f8fdab5f5ad7ba3331a54dad42342fb58902a54f9217af475b0455ff2b013",
+        "longbow_prefix_source": "32892b6e99995661f58dc5bde4d512a4c5d8d0257b4cce325bf1e10fb487cca7"
     },
     {
         "affixes": [],
@@ -50963,35 +50688,25 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Calamitous Sceptre",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:a9e24c5c6c731672b99c99ba81d6bd3522817e7fc985a79519675f8cc28082f3",
-        "affix_carrier_source": "numeric:110d7f8323b7e54b4e6fe62ab22440be92e42bb5b294b6986be5792e9e072c16"
+        "affix_carrier_source": "numeric:110d7f8323b7e54b4e6fe62ab22440be92e42bb5b294b6986be5792e9e072c16",
+        "club_prefix_source": "479e908679ff63740c870f1dfe78bfec51c17b7819ac0e1a3cbea383950eca7a"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Calamitous Scimitar",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:81df7d4ded6209e34d2b9297cc4c3dd2d054377798db2c008f4ced7944338d8f",
-        "affix_carrier_source": "numeric:e47b42cedcbd211aeb0cbccb658fbf58181793094ab11c1a61d2b6981254397a"
+        "affix_carrier_source": "numeric:e47b42cedcbd211aeb0cbccb658fbf58181793094ab11c1a61d2b6981254397a",
+        "scimitar_prefix_source": "c939925dc3d5d018b474844b38d4812cda6ba6834d217ff837071a5b372ec44a"
     },
     {
         "affixes": [],
@@ -51011,19 +50726,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Calamitous Shortsword",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:efbd829c97b2559a8461e88786b510e9f2b1a4c2bf35993983e1f17e253846d1",
-        "affix_carrier_source": "numeric:3c985acb5e8c776d91ee443e3ab5a4b72127f7af419f48ce11fea19e1e2ce31c"
+        "affix_carrier_source": "numeric:3c985acb5e8c776d91ee443e3ab5a4b72127f7af419f48ce11fea19e1e2ce31c",
+        "shortsword_prefix_source": "9b921401f73aac473bf837d042aa3e9127c0da91ba4e21976899b2100a9b4bcb"
     },
     {
         "affixes": [],
@@ -51203,16 +50913,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Scale (Weapon)"
-        ],
         "name": "Legendary Captain's Spyglass",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "numeric:4951a7cc256cffebf42d463c3fcf3ddf6d31b954eb6cf8faf42cc53729732838"
+        "affix_carrier_source": "numeric:4951a7cc256cffebf42d463c3fcf3ddf6d31b954eb6cf8faf42cc53729732838",
+        "club_prefix_source": "76aabd33938ac07f40ae7f6dceabbf252a422ec39d4f36c4a395bb843ec60c1b"
     },
     {
         "affixes": [],
@@ -51264,35 +50972,25 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Cataclysmic Burning Sceptre",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:2e4f4a41c775f1c66695ef92baa4708186a2cd2337c4a4bd1d82b9f381a5a5d4",
-        "affix_carrier_source": "numeric:3b3d1028256842d3dd6802e18bb72ac0b421a413e565b2eedca389801576c616"
+        "affix_carrier_source": "numeric:3b3d1028256842d3dd6802e18bb72ac0b421a413e565b2eedca389801576c616",
+        "club_prefix_source": "bd19daea6730f8d603d62e7dc9f94275a8bb914356bbc907969c27fc82c24c39"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Cataclysmic Club",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:c9ece396378bd93696c3b56bcb2f281fa95d4b8cf2b007e5ec900a5698b94eb2",
-        "affix_carrier_source": "numeric:fdaca099ff659ed095f397bf801b36df65e2a424a9b6976485a6d318a16ffeb8"
+        "affix_carrier_source": "numeric:fdaca099ff659ed095f397bf801b36df65e2a424a9b6976485a6d318a16ffeb8",
+        "club_prefix_source": "b8076c82b36a6aa8452f4fc1a15839cefd0e7c5b441aefe912bcfcee818a8404"
     },
     {
         "affixes": [],
@@ -51632,35 +51330,25 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Cataclysmic Longbow",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:04dcc86cfa3a26006886af61241babebfcd47fe13bdc617f80c82be7d3a916f6",
-        "affix_carrier_source": "numeric:216c049b9b95b782b8d7359c57fec2a8ac6def34aa006208b92b17e9f45785bb"
+        "affix_carrier_source": "numeric:216c049b9b95b782b8d7359c57fec2a8ac6def34aa006208b92b17e9f45785bb",
+        "longbow_prefix_source": "431c241670c88769539b8ac23fed2c6aafb4420b01d2324436957e88a068762b"
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Cataclysmic Longbow",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:04dcc86cfa3a26006886af61241babebfcd47fe13bdc617f80c82be7d3a916f6",
-        "affix_carrier_source": "numeric:216c049b9b95b782b8d7359c57fec2a8ac6def34aa006208b92b17e9f45785bb"
+        "affix_carrier_source": "numeric:216c049b9b95b782b8d7359c57fec2a8ac6def34aa006208b92b17e9f45785bb",
+        "longbow_prefix_source": "431c241670c88769539b8ac23fed2c6aafb4420b01d2324436957e88a068762b"
     },
     {
         "affixes": [],
@@ -51771,19 +51459,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Cataclysmic Scimitar",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:db4676b5014e3ad74139eefc85b5f9227d51476778e7369683fd8be740813691",
-        "affix_carrier_source": "numeric:8fe4a903a940e928035facdc59d56c838fbb71bc59e3f0cbd82d71414e3afaca"
+        "affix_carrier_source": "numeric:8fe4a903a940e928035facdc59d56c838fbb71bc59e3f0cbd82d71414e3afaca",
+        "scimitar_prefix_source": "ef64bf37201ad5fd7701e00dfbc8ebbc3123a22874a089f4a2117f6999ad8bba"
     },
     {
         "affixes": [],
@@ -51803,19 +51486,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "Legendary Cataclysmic Shortsword",
         "pack": "Lamordia",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:de6d5c059463ae3b93a30ce89d9392cdd3c9da221383c0697a0d60c277b22209",
-        "affix_carrier_source": "numeric:ee982e9f493885555c83b032b20100acb6f64171e7467444dfbc45e136168a1f"
+        "affix_carrier_source": "numeric:ee982e9f493885555c83b032b20100acb6f64171e7467444dfbc45e136168a1f",
+        "shortsword_prefix_source": "b64ba163dde46eb6d456fdd8f564c5a1402e8e142a9d2fea09635aa8b54764b6"
     },
     {
         "affixes": [],
@@ -52845,16 +52523,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Scale (Weapon)"
-        ],
         "name": "Legendary Commodore Alaina's Cutlass",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "numeric:ebb5d673e875721c6d8fb1d758edddc1192f239f769945c094045fdb63cc2c08"
+        "affix_carrier_source": "numeric:ebb5d673e875721c6d8fb1d758edddc1192f239f769945c094045fdb63cc2c08",
+        "scimitar_prefix_source": "a7a58a7ea1331907fa5ecbb1bd727ddaf8983723153cacd4ad73fbc028c6b2db"
     },
     {
         "affixes": [],
@@ -53491,49 +53167,14 @@
         "affix_carrier_source": "numeric:2a90d7e835d8e54bfca7592cba82368aa12d86099b64020c09092709d777df3e"
     },
     {
-        "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Shield",
-                "value": "27"
-            },
-            {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "29"
-            },
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
-                "name": "Arcane Casting Dexterity",
-                "type": "Untyped",
-                "value": "10"
-            },
-            {
-                "name": "Potency",
-                "type": "Equipment",
-                "value": "98"
-            },
-            {
-                "name": "Magical Sheltering",
-                "type": "Insight",
-                "value": "16"
-            },
-            {
-                "name": "Magical Sheltering",
-                "type": "Quality",
-                "value": "8"
-            }
-        ],
+        "affixes": [],
         "name": "Legendary Crystalline Ward",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:041f0fe7b840842ac2a78f1ad7f3b4612b02477b70091f43ba67d9c5867152dc"
+        "url_source": "wiki_socket_path:041f0fe7b840842ac2a78f1ad7f3b4612b02477b70091f43ba67d9c5867152dc",
+        "affix_carrier_source": "offhand:7091cb1e081b3394f186d862709af3f4454211529556c394f02869be0c8d1bdb"
     },
     {
         "affixes": [],
@@ -55360,12 +55001,6 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Armor)",
-            "Melancholic (Armor)",
-            "Miserable (Accessory)",
-            "Woeful (Accessory)"
-        ],
         "name": "Legendary Downcast Brawler's Garb",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -55373,7 +55008,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:cdcdd52890b54383faca8a2d399005a5b71b65027fb56aa2d08de36a14d70a2d",
-        "affix_carrier_source": "numeric:7edab427d785306be494bb695270e6eac6bd0dd20b7c1634143b38ef130a08a5"
+        "affix_carrier_source": "numeric:7edab427d785306be494bb695270e6eac6bd0dd20b7c1634143b38ef130a08a5",
+        "cloth_prefix_source": "32390ce8e9d65925f4a0d8e6f04c70259b0941d811e5473c0b281b7efabb6130"
     },
     {
         "affixes": [],
@@ -55399,12 +55035,6 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Armor)",
-            "Melancholic (Armor)",
-            "Miserable (Accessory)",
-            "Woeful (Accessory)"
-        ],
         "name": "Legendary Downcast Docent",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -55412,7 +55042,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:e27c78446141f346bb57403ad59f4a7c820d44fceaedd5d4014424ef1f4d426c",
-        "affix_carrier_source": "numeric:0e790abc11b5dee30b1dc34001a0bce4359126de6c9d2c6c671e8bdf64c73803"
+        "affix_carrier_source": "numeric:0e790abc11b5dee30b1dc34001a0bce4359126de6c9d2c6c671e8bdf64c73803",
+        "docent_prefix_source": "3ed854ed95c0b620204ac7b27d212853e5a4b89160f1499798a6e8406bcd788c"
     },
     {
         "affixes": [],
@@ -55488,12 +55119,6 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Armor)",
-            "Melancholic (Armor)",
-            "Miserable (Accessory)",
-            "Woeful (Accessory)"
-        ],
         "name": "Legendary Downcast Robe",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -55501,7 +55126,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:873c591e89534edd729f29a4976d6f5d638ac0cc7a5c0a484d6646b9f160aab5",
-        "affix_carrier_source": "numeric:6c6e46f9b606a6d5e5b8e616a1c3e4ab446b20cd967db7247e257cbf1fac12c7"
+        "affix_carrier_source": "numeric:6c6e46f9b606a6d5e5b8e616a1c3e4ab446b20cd967db7247e257cbf1fac12c7",
+        "cloth_prefix_source": "168d627265d947e5f1731664acdd0a8b705995b7b548f4bf083b5672aa5e9cf4"
     },
     {
         "affixes": [],
@@ -55651,16 +55277,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Nearly Complete: Skill"
-        ],
         "name": "Legendary Drider's Vision",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:2d60ac1993f5ef770f3fec61f10c82c7a31e8018da2f82a5213a742ea437a566"
+        "affix_carrier_source": "numeric:2d60ac1993f5ef770f3fec61f10c82c7a31e8018da2f82a5213a742ea437a566",
+        "eye_prefix_source": "321139ed929fbd568c0e8743543efafae409a0027e5ee960518f40513a1e6480"
     },
     {
         "affixes": [],
@@ -55754,15 +55378,13 @@
                 "value": "300"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
         "name": "Legendary Drow Priestess' Mantle",
         "quest_source": "wiki",
         "rare": true,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "cloth_prefix_source": "5af001f1b96551b20624e76126b61d34265232fe832e47141c1b508f20bbe25d"
     },
     {
         "affixes": [],
@@ -56029,16 +55651,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
         "name": "Legendary Duergarcraft Docent",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:22e8dad10614470357b5187a6984003c4d9e3d9d3efd760c1ff6f0a3a7b8b083",
-        "affix_carrier_source": "numeric:17eedc230677ae441e0709a29fe813a55e791e08ebdbbb349460f49fd941e4ae"
+        "affix_carrier_source": "numeric:17eedc230677ae441e0709a29fe813a55e791e08ebdbbb349460f49fd941e4ae",
+        "docent_prefix_source": "aa0cdc03e47d5ba3ae64f9e93f47d5b40de204842b3d90aec0ad3b6819e49245"
     },
     {
         "affixes": [],
@@ -56313,16 +55933,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
         "name": "Legendary Duergarcraft Outfit",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:69dc63a179b0845f70e3b77a47d6ff6983bc3576c8b62231e4e03e3b9c5bf772",
-        "affix_carrier_source": "numeric:12c0d2ed30734e74e5f5fd44e96e0bea35bba85a421c1ed4b21bfac5a74a8be2"
+        "affix_carrier_source": "numeric:12c0d2ed30734e74e5f5fd44e96e0bea35bba85a421c1ed4b21bfac5a74a8be2",
+        "cloth_prefix_source": "4569472d12073db597d67b13e8611405a658254683993de29f343748e4761aa0"
     },
     {
         "affixes": [],
@@ -56379,16 +55997,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
         "name": "Legendary Duergarcraft Robe",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:fbb02974424e514a6401fa947fc1c5124a451ffb43afb779d9781847f5852f72",
-        "affix_carrier_source": "numeric:93c7f64eb456ee71fb8c2b4a210066b372f77bfc94bb9a4252425694f89d7594"
+        "affix_carrier_source": "numeric:93c7f64eb456ee71fb8c2b4a210066b372f77bfc94bb9a4252425694f89d7594",
+        "cloth_prefix_source": "4716b60e635b87cc037d37e21756213eee2412c63055c05d65b56b3225e1ddd4"
     },
     {
         "affixes": [],
@@ -57265,15 +56881,13 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Skill"
-        ],
         "name": "Legendary Envenomed Craft",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:3610988e8f6de71662829566c07877b0ffa884c0189ff0665338ca152e43d469"
+        "url_source": "wiki_receipt_path:3610988e8f6de71662829566c07877b0ffa884c0189ff0665338ca152e43d469",
+        "runearm_prefix_source": "8b67f3f019b2defd0d02f6e9c22a34188a1e1f4d25f812245001cffa693aac61"
     },
     {
         "affixes": [],
@@ -58774,15 +58388,13 @@
                 "value": "6"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Skill"
-        ],
         "name": "Legendary Forge's Flame",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:e12c8687a5a38c7c5d39ce0ee394ec268975c2176cf92bdea3b306eec44a4b51"
+        "url_source": "wiki_receipt_path:e12c8687a5a38c7c5d39ce0ee394ec268975c2176cf92bdea3b306eec44a4b51",
+        "runearm_prefix_source": "8c3d8fe54f8fad9c5aea223a74c0de8625c5ca837930cf1bea15fe29523f8d08"
     },
     {
         "affixes": [],
@@ -59011,11 +58623,6 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Armor)",
-            "Melancholic (Weapon)"
-        ],
         "name": "Legendary Frozen Contraption",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -59023,7 +58630,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:1f2eb92a724bde74c46d8d58727b095ed2e50ef13a8bf91e912f0dea4ba54ed6",
-        "affix_carrier_source": "numeric:045077f2fe02a36ba8036c0643b209922592dc1b0ec4fd17c88a8060bdb96c9b"
+        "affix_carrier_source": "numeric:045077f2fe02a36ba8036c0643b209922592dc1b0ec4fd17c88a8060bdb96c9b",
+        "runearm_prefix_source": "c46d57ab431e5c85b93e85180a45f4c2ad3c11b21beb12222dc9a70e69a858fd"
     },
     {
         "affixes": [],
@@ -59613,11 +59221,6 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Miserable (Accessory)"
-        ],
         "name": "Legendary Goggles of the Frozen Night",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
@@ -59625,7 +59228,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:f14aa5d24c15eac06265ce5b9137a6a4bd73db6e94da6f4571505e048878357b",
-        "affix_carrier_source": "numeric:e031af8a349822010cad49571a5ca22ec7e1c193c8e319b4aaba56d62fdc8017"
+        "affix_carrier_source": "numeric:e031af8a349822010cad49571a5ca22ec7e1c193c8e319b4aaba56d62fdc8017",
+        "eye_prefix_source": "f8b4b6d412ade96499e509a499b45b3bf21c5129587f88ac1e7dbaa85f8f47e7"
     },
     {
         "affixes": [],
@@ -59811,18 +59415,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Armor)",
-            "Melancholic (Armor)",
-            "Miserable (Accessory)"
-        ],
         "name": "Legendary Gravekeeper's Brawler Garb",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:12c109a9ddc4347929eecdda8c89161c853a14fd6187bbb6439c693c63375d8a"
+        "affix_carrier_source": "numeric:12c109a9ddc4347929eecdda8c89161c853a14fd6187bbb6439c693c63375d8a",
+        "cloth_prefix_source": "b63888b6a77240f42e02da2948596564ff1475b4479ac59fc8ca25acedeb56bb"
     },
     {
         "affixes": [],
@@ -59848,18 +59448,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Armor)",
-            "Melancholic (Armor)",
-            "Miserable (Accessory)"
-        ],
         "name": "Legendary Gravekeeper's Docent",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:abde020f66a552b6f448367d072f38a4f416ffe8dfa0c706740ead75cc7fe02e"
+        "affix_carrier_source": "numeric:abde020f66a552b6f448367d072f38a4f416ffe8dfa0c706740ead75cc7fe02e",
+        "docent_prefix_source": "f0c45f09f3de4f9d03e4f565e4f2501b47e335d34a9f694683a3034073007675"
     },
     {
         "affixes": [],
@@ -59944,18 +59540,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Armor)",
-            "Melancholic (Armor)",
-            "Miserable (Accessory)"
-        ],
         "name": "Legendary Gravekeeper's Robe",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:b2fd690ef612eee4241d72d48dbfee1667136b8b5b296d2ca6b5966b75ca35d9"
+        "affix_carrier_source": "numeric:b2fd690ef612eee4241d72d48dbfee1667136b8b5b296d2ca6b5966b75ca35d9",
+        "cloth_prefix_source": "a2a967aea9cd6034208b8c609b28bd069d0f2f8f49dca0aa89c407457d19e42b"
     },
     {
         "affixes": [],
@@ -60081,15 +59673,13 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
         "name": "Legendary Great Forge Docent",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:bb3638299c0b40716ab0717c034c5ac7b91597435abf76429c8a0d95ec676fda",
-        "affix_carrier_source": "numeric:9158ecc59ae163cf39a9da0ec268d2d07e99e0a31c26486c0d8ff37b2fd15724"
+        "affix_carrier_source": "numeric:9158ecc59ae163cf39a9da0ec268d2d07e99e0a31c26486c0d8ff37b2fd15724",
+        "docent_prefix_source": "39a1e03bc6c11ccb802ab21a9a5a08348271dde5d0400028acb4a97293228ce0"
     },
     {
         "affixes": [],
@@ -60104,15 +59694,13 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
         "name": "Legendary Great Forge Outfit",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:72ac7585f5188f250f16be36f4788eeb0e5f07c01f4edbfa4151f0a4559cd4de",
-        "affix_carrier_source": "numeric:56964520925c1a5d12a0571eedcae688e84250fccb67bbbab20c4dbd82307e93"
+        "affix_carrier_source": "numeric:56964520925c1a5d12a0571eedcae688e84250fccb67bbbab20c4dbd82307e93",
+        "cloth_prefix_source": "34c75511264c83089a65f1b4344557dfda9f527009f63d7b6e36ea0ba1853f37"
     },
     {
         "affixes": [],
@@ -60128,15 +59716,13 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
         "name": "Legendary Great Forge Robe",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:cacd704675091150c6d701bc0a74e942c9613c5d13340c019acabf70a5310d3a",
-        "affix_carrier_source": "numeric:7bd75df4ef2b738e1b749fce9c10d7281cd5ee5a97e43b810e3165c64861fee9"
+        "affix_carrier_source": "numeric:7bd75df4ef2b738e1b749fce9c10d7281cd5ee5a97e43b810e3165c64861fee9",
+        "cloth_prefix_source": "dfb3cb89b7965482caf4b41b8289642abf09bece4cc972edde51b2bbb5718b69"
     },
     {
         "affixes": [],
@@ -62276,15 +61862,13 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Nearly Complete: Spell Focus"
-        ],
         "name": "Legendary Jellysight",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "eye_prefix_source": "030967009a28bd8822adfd726faf70dc684baabfd6a1c6a0ff7dd072efa141d2"
     },
     {
         "affixes": [],
@@ -62679,17 +62263,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Armor)",
-            "Melancholic (Armor)"
-        ],
         "name": "Legendary Lamordian Brawler's Garb",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:690cbd1a860698250e231ae6ae854d5d8563d7faa3f16b1e3ef2ccf663f234f2"
+        "affix_carrier_source": "numeric:690cbd1a860698250e231ae6ae854d5d8563d7faa3f16b1e3ef2ccf663f234f2",
+        "cloth_prefix_source": "72f07b5a80c1b5eb55121f3c36189ac6a08740d2590d2cb4e4ae7b555ba78f6a"
     },
     {
         "affixes": [],
@@ -62715,17 +62296,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Armor)",
-            "Melancholic (Armor)"
-        ],
         "name": "Legendary Lamordian Docent",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:6515c3ebd94d277372f199f1f272a0623229b80ae805d0f8098de6fedc4b0545"
+        "affix_carrier_source": "numeric:6515c3ebd94d277372f199f1f272a0623229b80ae805d0f8098de6fedc4b0545",
+        "docent_prefix_source": "663eb8c85e71976b33eb048d3f5a0a0ea2658411a7dfb32fff79a44793b94de7"
     },
     {
         "affixes": [],
@@ -62798,17 +62376,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Armor)",
-            "Melancholic (Armor)"
-        ],
         "name": "Legendary Lamordian Robe",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_item_revision",
-        "affix_carrier_source": "numeric:49a924fcafb8f76d95952cacfe0faf96ce73e6d775cab9c58f4fa3d0fcdcc8a4"
+        "affix_carrier_source": "numeric:49a924fcafb8f76d95952cacfe0faf96ce73e6d775cab9c58f4fa3d0fcdcc8a4",
+        "cloth_prefix_source": "e7d8c4ce479f8ed560bad47b5ac5c785af9a6926285d95e7f98c857e11ec154b"
     },
     {
         "affixes": [],
@@ -64370,17 +63945,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
         "name": "Legendary Mining Lenses",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:f7769e6bfadc7a4a23160f0dc47639c716b3ce536a10a2f31c5e6eac5b194655",
-        "affix_carrier_source": "numeric:d96374565fdc0358a2f4fec6dad4d51bcb3ba70bd75419694a3026bcbccf9608"
+        "affix_carrier_source": "numeric:d96374565fdc0358a2f4fec6dad4d51bcb3ba70bd75419694a3026bcbccf9608",
+        "eye_prefix_source": "2a4cce1df7ef5eb46c217aee189678268126189b651d165928b32c04433d98c4"
     },
     {
         "affixes": [],
@@ -67983,17 +67555,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
         "name": "Legendary Scientist's Sights",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:0a59d60f9e54fcb71e8aced24213ab281006de4e1e3b3a64885170d032bbf5cb",
-        "affix_carrier_source": "numeric:90951bfb67da9ebe3003734b8cd16bd65ab2e532614daef925c05e66a828add9"
+        "affix_carrier_source": "numeric:90951bfb67da9ebe3003734b8cd16bd65ab2e532614daef925c05e66a828add9",
+        "eye_prefix_source": "bd0f1361c844890cb9cc00197554097f5aad65de07e528ffe2dcd62250b9374b"
     },
     {
         "affixes": [],
@@ -72498,17 +72067,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)"
-        ],
         "name": "Legendary Unbridled Power",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:8318d575c2ce68b12a6866197a58eb1eed9bfe1abb016090697639a27c6f7598",
-        "affix_carrier_source": "numeric:50f1c4256deacb9925d6f29b3f5675b3154f097b1cb11b1fe1f71f9bd815b5d2"
+        "affix_carrier_source": "numeric:50f1c4256deacb9925d6f29b3f5675b3154f097b1cb11b1fe1f71f9bd815b5d2",
+        "runearm_prefix_source": "cb57e48852e548c4f99ffd1709c411b44648f25c6ea6ae88b73c78815f1f1c55"
     },
     {
         "affixes": [],
@@ -72941,17 +72507,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
         "name": "Legendary Viktra's Experiment",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:bbf28488eea454aa2f19d7fc8c3722077f8dec41d4746fccce4874cc76008f2d",
-        "affix_carrier_source": "numeric:34525d01863a02c6af19c4ab05969127d73295c3a6a53c62c5945c228b181b85"
+        "affix_carrier_source": "numeric:34525d01863a02c6af19c4ab05969127d73295c3a6a53c62c5945c228b181b85",
+        "eye_prefix_source": "6b9e0a30c2178bea89d321138342c1da1f64452c278f73cb12726083d2b98268"
     },
     {
         "affixes": [],
@@ -73356,15 +72919,13 @@
                 "value": "39"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
         "name": "Legendary Webs of the Drow Penitent",
         "quest_source": "wiki",
         "rare": true,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "cloth_prefix_source": "f0a3994dc1ca327086963c46a45f20598a6445698670c324bd944bc2b074996d"
     },
     {
         "affixes": [],
@@ -73682,7 +73243,7 @@
         "pack": "The Necropolis Part 4",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Lenses_of_Doom"
+        "url_source": "wiki_receipt_path:dc1b6df048ce58684aa957ee2cb11930c08922e4c9e22c09ca5feb62e9de190d"
     },
     {
         "affixes": [],
@@ -74390,14 +73951,13 @@
     {
         "affixes": [],
         "crafting": [
-            "Essence Crafting: Rune Arm - Extra",
-            "Essence Crafting: Rune Arm - Prefix",
-            "Essence Crafting: Rune Arm - Suffix"
+            "Essence Crafting: Rune Arm - Extra"
         ],
         "name": "Lightning Rune Arm",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:e965e62b914ba47d384f80b9f49729b130544e23b828ffcbd7e3bfafa5fc4238"
+        "url_source": "wiki_receipt_path:e965e62b914ba47d384f80b9f49729b130544e23b828ffcbd7e3bfafa5fc4238",
+        "rune_arm_essence_source": "8923ebc7ce30a92be697e33e4f303650a00ee4bb9a5931be1a3b27a412436ccb"
     },
     {
         "affixes": [
@@ -74625,7 +74185,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Livewood_Core_(level_15)"
+        "url_source": "wiki_receipt_path:98fbe99378c5cb0fa00d537989ffbd2b70288ef63ab8b5174d6fd91896ce609c"
     },
     {
         "affixes": [
@@ -74654,7 +74214,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Livewood_Core_(level_16)"
+        "url_source": "wiki_receipt_path:7a10a845c4229778e9198fd53ad55bc27e399a2c59ad013fae3078b8c4ba3698"
     },
     {
         "affixes": [
@@ -74683,7 +74243,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Livewood_Core_(level_17)"
+        "url_source": "wiki_receipt_path:81c6aa835c3562673cd282c25b44f48cb0dc1962d485d76ab439bacf1148e813"
     },
     {
         "affixes": [
@@ -74722,7 +74282,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Livewood_Core_(level_22)"
+        "url_source": "wiki_receipt_path:1435ea54c4c54712dc9c66e0f60f25a8b39a43601aba5d14e017c1bee6133343"
     },
     {
         "affixes": [
@@ -74761,7 +74321,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Livewood_Core_(level_23)"
+        "url_source": "wiki_receipt_path:f3a775e8d7a2d22a9e4eb6cc0ac6fe631511b2ece3f5639be0aabb6fae8fd283"
     },
     {
         "affixes": [
@@ -74800,7 +74360,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Livewood_Core_(level_24)"
+        "url_source": "wiki_receipt_path:efd145fcd1a7513183c31b724ecc6fcb927de294bd832ef3c2767c05caa67b45"
     },
     {
         "affixes": [],
@@ -75185,7 +74745,7 @@
         "name": "Lousy Chain Docent?",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Lousy_Chain_Docent%3F"
+        "url_source": "wiki_receipt_path:6bac5058f0174100f89811d5b5ef32ea6517ed565f8943ed201b4922fd5bda0c"
     },
     {
         "affixes": [
@@ -75211,16 +74771,12 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Essence Crafting: Rune Arm - Extra",
-            "Essence Crafting: Rune Arm - Prefix",
-            "Essence Crafting: Rune Arm - Suffix"
-        ],
         "name": "Lucid Dreams",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "rune_arm_essence_source": "ec2da4c8ba2f99975c0a50715a1e90f689b47e6634340e2a68c6776a890c3938"
     },
     {
         "affixes": [],
@@ -76175,7 +75731,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Madstone_Rod"
+        "url_source": "wiki_receipt_path:631b0da4e7fdb743967a40d111592fdbdf10b37917d25a08a0c3366baad2f107"
     },
     {
         "affixes": [],
@@ -76306,8 +75862,8 @@
         "name": "Magewright's Spectacles",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Magewright%27s_Spectacles",
-        "affix_carrier_source": "numeric:fce519e260b12eb5c9ac7fea9a98b69fcdf8d76118bb979b5747d7ae568f2909"
+        "affix_carrier_source": "numeric:fce519e260b12eb5c9ac7fea9a98b69fcdf8d76118bb979b5747d7ae568f2909",
+        "url_source": "wiki_receipt_path:da8ec531c2e5b48a50e4d716d5c9efcc129f8ec86961603da7418c2d2d4d8b03"
     },
     {
         "affixes": [],
@@ -76538,7 +76094,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Malchor%27s_Undersun_Goggles"
+        "url_source": "wiki_receipt_path:63314967ab3a3e3db7a29c34532913287e3ec287d9eacd3a3f093dec6023bb39"
     },
     {
         "affixes": [],
@@ -78048,17 +77604,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
         "name": "Mining Lenses",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:8db720e846ad778e7a2556922d90c2928269bfd760136057091cacdd39a3d89e",
-        "affix_carrier_source": "numeric:0653ee01ec3b72e28f0ad2b92dcd3048bf8d9c5d508d14c1be90c2727990ae55"
+        "affix_carrier_source": "numeric:0653ee01ec3b72e28f0ad2b92dcd3048bf8d9c5d508d14c1be90c2727990ae55",
+        "eye_prefix_source": "d19f455f3d9f045fc84dabe3e64a25b9807602fdfe1b9e57e6eaf5d750a63e9e"
     },
     {
         "affixes": [
@@ -78397,7 +77950,7 @@
         "name": "Moldy Longbow",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Moldy_Longbow"
+        "url_source": "wiki_receipt_path:c2da6a8404ed941dc6e0267b17f974598b7e9ae86a0ac1df3ff2149de946f4d7"
     },
     {
         "affixes": [
@@ -78410,7 +77963,7 @@
         "name": "Moldy Longbow",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Moldy_Longbow"
+        "url_source": "wiki_receipt_path:c2da6a8404ed941dc6e0267b17f974598b7e9ae86a0ac1df3ff2149de946f4d7"
     },
     {
         "affixes": [
@@ -79275,28 +78828,28 @@
         "name": "Mournlode Docent (level 12)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Mournlode_Docent_(level_12)"
+        "url_source": "wiki_receipt_path:9f6b161b8ab9bb6488df480e49ac37255687b64f8680494fa43b21b722dbf0f8"
     },
     {
         "affixes": [],
         "name": "Mournlode Docent (level 16)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Mournlode_Docent_(level_16)"
+        "url_source": "wiki_receipt_path:28b2e2d0d4713bb98ab7404a4f98f89d9805c105a02275b2bf72aad6b47694ae"
     },
     {
         "affixes": [],
         "name": "Mournlode Docent (level 4)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Mournlode_Docent_(level_4)"
+        "url_source": "wiki_receipt_path:5ab82786ddd4b847aa1ccca542d7a2747a304e5b770d3b93a185c5dd6a62380d"
     },
     {
         "affixes": [],
         "name": "Mournlode Docent (level 8)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Mournlode_Docent_(level_8)"
+        "url_source": "wiki_receipt_path:a84c56dea791975eade47f37fd42acbef986154347a030ac08fe0d0ff1a7c793"
     },
     {
         "affixes": [],
@@ -80606,8 +80159,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Nicked_Longbow",
-        "affix_carrier_source": "numeric:ff2e03414f806e3a6b0d92446f0602c0e455b0159e9b6553c773a4b6d8e4b114"
+        "affix_carrier_source": "numeric:ff2e03414f806e3a6b0d92446f0602c0e455b0159e9b6553c773a4b6d8e4b114",
+        "url_source": "wiki_receipt_path:b7c5d00db855f7efef201a25873974e13c7a7a85a634497684d83b4c5afbda2d"
     },
     {
         "affixes": [],
@@ -80615,8 +80168,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Nicked_Longbow",
-        "affix_carrier_source": "numeric:ff2e03414f806e3a6b0d92446f0602c0e455b0159e9b6553c773a4b6d8e4b114"
+        "affix_carrier_source": "numeric:ff2e03414f806e3a6b0d92446f0602c0e455b0159e9b6553c773a4b6d8e4b114",
+        "url_source": "wiki_receipt_path:b7c5d00db855f7efef201a25873974e13c7a7a85a634497684d83b4c5afbda2d"
     },
     {
         "affixes": [],
@@ -80660,8 +80213,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Nicked_Scimitar",
-        "affix_carrier_source": "numeric:c0fcc36f611b66f455abed99332e31d6f375df6189a96b62047ed229b797d341"
+        "affix_carrier_source": "numeric:c0fcc36f611b66f455abed99332e31d6f375df6189a96b62047ed229b797d341",
+        "url_source": "wiki_receipt_path:98e357f2d2180bd36401e87464c45dda9aa2dcf67c64f5616258492237f135e9"
     },
     {
         "affixes": [],
@@ -80669,8 +80222,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Nicked_Shortsword",
-        "affix_carrier_source": "numeric:e6bb06428720817af1d235eccfa99812671540e18005213667030fcd4ae2ff58"
+        "affix_carrier_source": "numeric:e6bb06428720817af1d235eccfa99812671540e18005213667030fcd4ae2ff58",
+        "url_source": "wiki_receipt_path:089bd099c869b06ba738e6cec40344f7a1911eac16ce213121eb4ac71457bd70"
     },
     {
         "affixes": [],
@@ -81803,9 +81356,7 @@
     {
         "affixes": [],
         "crafting": [
-            "Essence Crafting: Rune Arm - Extra",
-            "Essence Crafting: Rune Arm - Prefix",
-            "Essence Crafting: Rune Arm - Suffix"
+            "Essence Crafting: Rune Arm - Extra"
         ],
         "name": "Ol' Ironsides",
         "pack_source": "wiki_quests",
@@ -81813,7 +81364,8 @@
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki",
-        "affix_carrier_source": "numeric:827638ff5b4522e97f39a9f14a27a2873b76b17023f999aed010d7b2ad6e5b50"
+        "affix_carrier_source": "numeric:827638ff5b4522e97f39a9f14a27a2873b76b17023f999aed010d7b2ad6e5b50",
+        "rune_arm_essence_source": "002ef3b546cc4dba68e13bbce7038a2e11c1ad3340d7047c58fda6308143748b"
     },
     {
         "affixes": [],
@@ -82148,8 +81700,8 @@
         "name": "Ornate Goggles",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Ornate_Goggles",
-        "affix_carrier_source": "numeric:b6900e33f9d4dded99c467e48b60737816643e8cdf653a28fd399a1c26649b94"
+        "affix_carrier_source": "numeric:b6900e33f9d4dded99c467e48b60737816643e8cdf653a28fd399a1c26649b94",
+        "url_source": "wiki_receipt_path:1533d14054f2b0be7800adbcc78a86416d743819ed51198d47b70747a985d68d"
     },
     {
         "affixes": [],
@@ -82681,7 +82233,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Pale_Rod"
+        "url_source": "wiki_receipt_path:65c51ece42d1fe690b0c11c7b477783616160082e4e5aae8fd99967007aafeb6"
     },
     {
         "affixes": [],
@@ -86102,14 +85654,13 @@
     {
         "affixes": [],
         "crafting": [
-            "Essence Crafting: Rune Arm - Extra",
-            "Essence Crafting: Rune Arm - Prefix",
-            "Essence Crafting: Rune Arm - Suffix"
+            "Essence Crafting: Rune Arm - Extra"
         ],
         "name": "Radiant Rune Arm",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:74c967f795b03d5c1cf66c60fe5c5a96598e2d07cc7d35e0ece1c8717d851579"
+        "url_source": "wiki_receipt_path:74c967f795b03d5c1cf66c60fe5c5a96598e2d07cc7d35e0ece1c8717d851579",
+        "rune_arm_essence_source": "70726bdfaf093ab49e41959b722da26dc69b85336129daa8b3793ca7b45ee6ba"
     },
     {
         "affixes": [],
@@ -86632,14 +86183,13 @@
     {
         "affixes": [],
         "crafting": [
-            "Essence Crafting: Rune Arm - Extra",
-            "Essence Crafting: Rune Arm - Prefix",
-            "Essence Crafting: Rune Arm - Suffix"
+            "Essence Crafting: Rune Arm - Extra"
         ],
         "name": "Recoyle",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:2ca645ee9111e83d0357d82a2faf9b63c0ed42feb58b82c9ab7fa914ed26e244"
+        "url_source": "wiki_receipt_path:2ca645ee9111e83d0357d82a2faf9b63c0ed42feb58b82c9ab7fa914ed26e244",
+        "rune_arm_essence_source": "5323498ad6c6c96e44d569f4c62379e4051b987302e5215b58460ada207d1941"
     },
     {
         "affixes": [],
@@ -86930,7 +86480,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Regalia_of_the_Phoenix"
+        "url_source": "wiki_receipt_path:0746c82f4c6329f6fe3533c1e879cd9981c4e6d67b67e424d8dbcf89aa9dc05c"
     },
     {
         "affixes": [],
@@ -87266,8 +86816,8 @@
         "name": "Restored Elfcraft Docent",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Restored_Elfcraft_Docent",
-        "affix_carrier_source": "numeric:a261052c72061cab1bddd598a60d5996a8eb185c9e8f63ac2f110c6f5c487eb0"
+        "affix_carrier_source": "numeric:a261052c72061cab1bddd598a60d5996a8eb185c9e8f63ac2f110c6f5c487eb0",
+        "url_source": "wiki_receipt_path:7a5be7350a847cae5eb9dddf61e99e7587d6777355933798855ce1517d86edb8"
     },
     {
         "affixes": [],
@@ -87403,7 +86953,7 @@
         "name": "Reveler's Regalia",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Reveler%27s_Regalia"
+        "url_source": "wiki_receipt_path:3716ea04fcbe0608445223e3091612e0c1f1315cf8ca8efdd392a02e03d7efe3"
     },
     {
         "affixes": [],
@@ -88692,8 +88242,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Roadwatch_Bow_(level_16)",
-        "affix_carrier_source": "numeric:416a3ff9087d349b320f41dc2c7253b890e2942ff88159b68be94fe495893fd6"
+        "affix_carrier_source": "numeric:416a3ff9087d349b320f41dc2c7253b890e2942ff88159b68be94fe495893fd6",
+        "url_source": "wiki_receipt_path:4f466f77a1698b1c65d63ac54ea15f5ddbe77864988abd4a3f11fc39a47b8519"
     },
     {
         "affixes": [],
@@ -88701,8 +88251,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Roadwatch_Bow_(level_16)",
-        "affix_carrier_source": "numeric:416a3ff9087d349b320f41dc2c7253b890e2942ff88159b68be94fe495893fd6"
+        "affix_carrier_source": "numeric:416a3ff9087d349b320f41dc2c7253b890e2942ff88159b68be94fe495893fd6",
+        "url_source": "wiki_receipt_path:4f466f77a1698b1c65d63ac54ea15f5ddbe77864988abd4a3f11fc39a47b8519"
     },
     {
         "affixes": [],
@@ -88710,8 +88260,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Roadwatch_Bow_(level_17)",
-        "affix_carrier_source": "numeric:982e7f3fa9d33d6b448a92a4f343f5b51e86c121a496578cff60dc759f66371f"
+        "affix_carrier_source": "numeric:982e7f3fa9d33d6b448a92a4f343f5b51e86c121a496578cff60dc759f66371f",
+        "url_source": "wiki_receipt_path:febf16c83edac182d3c05173cb43a67fcf6e9ce12323bd5ddf28824b9bc1e72e"
     },
     {
         "affixes": [],
@@ -88719,8 +88269,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Roadwatch_Bow_(level_17)",
-        "affix_carrier_source": "numeric:982e7f3fa9d33d6b448a92a4f343f5b51e86c121a496578cff60dc759f66371f"
+        "affix_carrier_source": "numeric:982e7f3fa9d33d6b448a92a4f343f5b51e86c121a496578cff60dc759f66371f",
+        "url_source": "wiki_receipt_path:febf16c83edac182d3c05173cb43a67fcf6e9ce12323bd5ddf28824b9bc1e72e"
     },
     {
         "affixes": [],
@@ -88814,7 +88364,7 @@
         "name": "Robe of Arcane Power",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Robe_of_Arcane_Power"
+        "url_source": "wiki_receipt_path:ed069bce93de33c9bbcc7190ebb36c454a719fe8b95a23587af6604516744212"
     },
     {
         "affixes": [],
@@ -89321,7 +88871,7 @@
         "name": "Robe of Shadow (level 4)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Robe_of_Shadow_(level_4)"
+        "url_source": "wiki_receipt_path:195ea7400dea1fd6a53aede71cfddfc3abfa9b6b256431258cfc9260ba967c1a"
     },
     {
         "affixes": [
@@ -89623,7 +89173,7 @@
         "name": "Rod of Enhanced Heal Critical Wounds",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Rod_of_Enhanced_Heal_Critical_Wounds"
+        "url_source": "wiki_receipt_path:3fe985fd8ae4edd4a5fae2826f47743801c62aa7201ab6f9cc4b6ecb9cab0b86"
     },
     {
         "affixes": [
@@ -89641,7 +89191,7 @@
         "name": "Rod of Greater Teleport",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Rod_of_Greater_Teleport"
+        "url_source": "wiki_receipt_path:54f23d26c5c81be71b4feda51ea83d7f23c0e28d66a9a6f5d0358cebdc697e2c"
     },
     {
         "affixes": [
@@ -89659,7 +89209,7 @@
         "name": "Rod of Heal Critical Wounds",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Rod_of_Heal_Critical_Wounds"
+        "url_source": "wiki_receipt_path:d9d0f6a932c8059da1756ef0ea1b75eae626d2bfa468d8a9cebd5b908d52bf31"
     },
     {
         "affixes": [
@@ -89677,7 +89227,7 @@
         "name": "Rod of Heal Light Wounds",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Rod_of_Heal_Light_Wounds"
+        "url_source": "wiki_receipt_path:238c048daecf6d7e6e0483a3adb9d0b0581606fbaed10ea4b5d47b77d08951eb"
     },
     {
         "affixes": [
@@ -89695,7 +89245,7 @@
         "name": "Rod of Heal Moderate Wounds",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Rod_of_Heal_Moderate_Wounds"
+        "url_source": "wiki_receipt_path:6f111723496eb854546e6e67e067bf9e0044a5545406b8b98c5c0286b03a66f5"
     },
     {
         "affixes": [
@@ -89713,7 +89263,7 @@
         "name": "Rod of Heal Serious Wounds",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Rod_of_Heal_Serious_Wounds"
+        "url_source": "wiki_receipt_path:f0e9aa7b736e1e3739f5e39a3ef5de84a5c6b10d89ff152d00ff3ba54538e697"
     },
     {
         "affixes": [
@@ -89771,7 +89321,7 @@
         "name": "Rod of Superior Healing",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Rod_of_Superior_Healing"
+        "url_source": "wiki_receipt_path:fd752e59f379b0024f3e3717e0301ebbad0634405333f14ff2a4897b22c841b5"
     },
     {
         "affixes": [
@@ -89789,7 +89339,7 @@
         "name": "Rod of Teleport",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Rod_of_Teleport"
+        "url_source": "wiki_receipt_path:5e19c45010687cb3e0c772a64c7f3c759d6ce3cee1372258b278252fbcb2b492"
     },
     {
         "affixes": [],
@@ -89821,7 +89371,7 @@
         "name": "Rose Colored Goggles",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Rose_Colored_Goggles"
+        "url_source": "wiki_receipt_path:e2cb061c45c56fc0d45171c0f51f19a66dbf35db9db2a39592d3fefb22ee4777"
     },
     {
         "affixes": [
@@ -90612,8 +90162,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Sage%27s_Spectacles_(level_15)",
-        "affix_carrier_source": "numeric:01874fed829889c8469d98af73b56376900db20c67e5a62f0416a0ba6a82bde3"
+        "affix_carrier_source": "numeric:01874fed829889c8469d98af73b56376900db20c67e5a62f0416a0ba6a82bde3",
+        "url_source": "wiki_receipt_path:eb73996413919b0d5c2158734d9d55b846d2a6db306629853635d4a920740208"
     },
     {
         "affixes": [
@@ -91456,8 +91006,8 @@
         "name": "Scepter of Siberys",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Scepter_of_Siberys",
-        "affix_carrier_source": "numeric:de27d9c466482a03135f1ac5fce32bb47bba3d0cccc65747608b41e237a36bd5"
+        "affix_carrier_source": "numeric:de27d9c466482a03135f1ac5fce32bb47bba3d0cccc65747608b41e237a36bd5",
+        "url_source": "wiki_receipt_path:d582c96ee2ccc24ccf8916be51ee43d8bc7c40717de4d035c09269ce4d16001c"
     },
     {
         "affixes": [
@@ -91663,17 +91213,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
         "name": "Scientist's Sights",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:49ca5598d9a7f55b316cb68d3b1d747ec2a02059cc552c8b371a3df67fb57540",
-        "affix_carrier_source": "numeric:037f6569083ba270c54aff397f666ca47d94069dea95e09b7b8a7af1c91320af"
+        "affix_carrier_source": "numeric:037f6569083ba270c54aff397f666ca47d94069dea95e09b7b8a7af1c91320af",
+        "eye_prefix_source": "a912c2ce26ae2da16a2bbb60fdec81cfcb4e46a8e289e554faac75b664756e37"
     },
     {
         "affixes": [],
@@ -92501,8 +92048,8 @@
         "name": "Shaded Lenses",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Shaded_Lenses",
-        "affix_carrier_source": "numeric:50963a9fcc73a3140eead7950d2c75f4ef82fe9a124908b4da7ab4beabea7729"
+        "affix_carrier_source": "numeric:50963a9fcc73a3140eead7950d2c75f4ef82fe9a124908b4da7ab4beabea7729",
+        "url_source": "wiki_receipt_path:3cfe46560e8c46b07564effa832bacba7855f4ff2c21bb39812134c6300febd2"
     },
     {
         "affixes": [
@@ -92626,8 +92173,8 @@
         "name": "Shadow Sight",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Shadow_Sight",
-        "affix_carrier_source": "numeric:93770956b17d9fbced5b0e16ce5151e28a212bb96db4f6d52fe1b2dc8d408639"
+        "affix_carrier_source": "numeric:93770956b17d9fbced5b0e16ce5151e28a212bb96db4f6d52fe1b2dc8d408639",
+        "url_source": "wiki_receipt_path:6c0f08781a49122fa5f1d6e9c58941a398c237e3ddba8b162c9bbf0351ef423a"
     },
     {
         "affixes": [],
@@ -92680,8 +92227,8 @@
         "affixes": [],
         "name": "Shadowblade (level 1)",
         "structure_source": "wiki",
-        "url": "/page/Item:Shadowblade_(level_1)",
-        "affix_carrier_source": "numeric:abc2bdf32dc711a19ee79d3f859b8e90e29ce6f1ad487b4b2c25f3e4153fed63"
+        "affix_carrier_source": "numeric:abc2bdf32dc711a19ee79d3f859b8e90e29ce6f1ad487b4b2c25f3e4153fed63",
+        "url_source": "wiki_receipt_path:07d632b3eb81a73ec37858594d86c414f67aed9d62a578f0c6803ef837a7be74"
     },
     {
         "affixes": [
@@ -92713,7 +92260,7 @@
         ],
         "name": "Shadowblade (level 10)",
         "structure_source": "wiki",
-        "url": "/page/Item:Shadowblade_(level_10)"
+        "url_source": "wiki_receipt_path:dd7dca44cdb1d08a169e089b9005106876cad66e862be8cea5080d2746a3a790"
     },
     {
         "affixes": [
@@ -92745,7 +92292,7 @@
         ],
         "name": "Shadowblade (level 15)",
         "structure_source": "wiki",
-        "url": "/page/Item:Shadowblade_(level_15)"
+        "url_source": "wiki_receipt_path:a4d166c94d6fac153d3d19de93d85d14393b503e87c0b8abb284e3f0b2677922"
     },
     {
         "affixes": [
@@ -92777,7 +92324,7 @@
         ],
         "name": "Shadowblade (level 20)",
         "structure_source": "wiki",
-        "url": "/page/Item:Shadowblade_(level_20)"
+        "url_source": "wiki_receipt_path:05ae4c95bb20e69c0c7155e3b97576675a5d5310a158432675e1794e15cc1a88"
     },
     {
         "affixes": [
@@ -92809,7 +92356,7 @@
         ],
         "name": "Shadowblade (level 25)",
         "structure_source": "wiki",
-        "url": "/page/Item:Shadowblade_(level_25)"
+        "url_source": "wiki_receipt_path:23bb1eff41dbc9f17256d9f96414437337a0cff89a64fb878e049a55657ad598"
     },
     {
         "affixes": [
@@ -92841,14 +92388,14 @@
         ],
         "name": "Shadowblade (level 30)",
         "structure_source": "wiki",
-        "url": "/page/Item:Shadowblade_(level_30)"
+        "url_source": "wiki_receipt_path:8063e96daec82de9df95bed8e2ebd1dccd6dc13b9d3a7671b0b31b53fb97359d"
     },
     {
         "affixes": [],
         "name": "Shadowblade (level 5)",
         "structure_source": "wiki",
-        "url": "/page/Item:Shadowblade_(level_5)",
-        "affix_carrier_source": "numeric:ffa83a52d98b08a74611334ebe0be9dea4243a1f1412f0083f685b7e9b84ca23"
+        "affix_carrier_source": "numeric:ffa83a52d98b08a74611334ebe0be9dea4243a1f1412f0083f685b7e9b84ca23",
+        "url_source": "wiki_receipt_path:0339f120d615dad8f739a9f0559908ac0fcec93404f09cde45359240ebb9b66b"
     },
     {
         "affixes": [],
@@ -93555,16 +93102,16 @@
         "name": "Shatterbow",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Shatterbow",
-        "affix_carrier_source": "numeric:9829e7b99f590beaaba479304caeb769396c60df04fea5ce8d0e91eb2d5d59fd"
+        "affix_carrier_source": "numeric:9829e7b99f590beaaba479304caeb769396c60df04fea5ce8d0e91eb2d5d59fd",
+        "url_source": "wiki_receipt_path:966252922876aa8cce68e8ce0b02b9de3f36649401bead79250c366cbabf255f"
     },
     {
         "affixes": [],
         "name": "Shatterbow",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Shatterbow",
-        "affix_carrier_source": "numeric:9829e7b99f590beaaba479304caeb769396c60df04fea5ce8d0e91eb2d5d59fd"
+        "affix_carrier_source": "numeric:9829e7b99f590beaaba479304caeb769396c60df04fea5ce8d0e91eb2d5d59fd",
+        "url_source": "wiki_receipt_path:966252922876aa8cce68e8ce0b02b9de3f36649401bead79250c366cbabf255f"
     },
     {
         "affixes": [
@@ -93587,7 +93134,7 @@
         "name": "Shen's Robe",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Shen%27s_Robe"
+        "url_source": "wiki_receipt_path:dccf99ae93cc99a3f5c2b2774caf2edc8e8bcd56353ebca1036a122c6a2d267e"
     },
     {
         "affixes": [],
@@ -93774,44 +93321,14 @@
         "url_source": "wiki_item_revision"
     },
     {
-        "affixes": [
-            {
-                "name": "Armor Class",
-                "type": "Shield",
-                "value": "10"
-            },
-            {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "15"
-            },
-            {
-                "name": "Enhancement Bonus (Armor)",
-                "type": "Enhancement",
-                "value": "+5"
-            },
-            {
-                "name": "Positive Spell Power",
-                "type": "Equipment",
-                "value": "66"
-            },
-            {
-                "name": "Healing Amplification",
-                "type": "Exceptional",
-                "value": "20"
-            },
-            {
-                "name": "Healers Bounty",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Shield of Tireless Aid",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:78ba89857fd9727894e51d8aade52b0de4dc55be1d26d1c6c51df4bdd9cb48f4"
+        "url_source": "wiki_socket_path:78ba89857fd9727894e51d8aade52b0de4dc55be1d26d1c6c51df4bdd9cb48f4",
+        "affix_carrier_source": "offhand:2aa368b5f7f31601492328ebfd9092dbe4e4e90746f197ac409d1f396054c91f"
     },
     {
         "affixes": [
@@ -94729,7 +94246,7 @@
         "name": "Short Broom of Mystery",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Short_Broom_of_Mystery"
+        "url_source": "wiki_receipt_path:a0fe78f7ff05f9f43a29078430c3af58f282fc217bb053ee478e8a6532be71a6"
     },
     {
         "affixes": [],
@@ -96868,8 +96385,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Smoldering_Cudgel",
-        "affix_carrier_source": "numeric:25352cbf4774da5070569c52ef0cd8f5fa00868b11c28ea720b81550354c0eb9"
+        "affix_carrier_source": "numeric:25352cbf4774da5070569c52ef0cd8f5fa00868b11c28ea720b81550354c0eb9",
+        "url_source": "wiki_receipt_path:881d3b9f096e88236a19b8eb73c3bd8c12130cc8d09014a19baba7d856784277"
     },
     {
         "affixes": [],
@@ -97589,16 +97106,16 @@
         "name": "Spectral Longbow (level 4)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Spectral_Longbow_(level_4)",
-        "affix_carrier_source": "numeric:36d4f57b27c68dcd238fdb228620d7122636d42de50e20c2b139dafdaed0bc58"
+        "affix_carrier_source": "numeric:36d4f57b27c68dcd238fdb228620d7122636d42de50e20c2b139dafdaed0bc58",
+        "url_source": "wiki_receipt_path:63546d9a62096b599ef11f45b3e43c31f354a123ae7110877d58185cfcef5ce2"
     },
     {
         "affixes": [],
         "name": "Spectral Longbow (level 4)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Spectral_Longbow_(level_4)",
-        "affix_carrier_source": "numeric:36d4f57b27c68dcd238fdb228620d7122636d42de50e20c2b139dafdaed0bc58"
+        "affix_carrier_source": "numeric:36d4f57b27c68dcd238fdb228620d7122636d42de50e20c2b139dafdaed0bc58",
+        "url_source": "wiki_receipt_path:63546d9a62096b599ef11f45b3e43c31f354a123ae7110877d58185cfcef5ce2"
     },
     {
         "affixes": [],
@@ -97908,43 +97425,13 @@
         "affix_carrier_source": "numeric:82820eb2af36e534273e82dc2b1dcc0bce6c3da3c97fea20320810f59d3845ec"
     },
     {
-        "affixes": [
-            {
-                "name": "Universal Spell Power",
-                "type": "Implement",
-                "value": "28"
-            },
-            {
-                "name": "Enhancement Bonus",
-                "type": "Enhancement",
-                "value": "+15"
-            },
-            {
-                "name": "Paragon Cerulean Wave",
-                "type": "Bool",
-                "value": 1
-            },
-            {
-                "name": "Frozen Storm Lore",
-                "type": "Equipment",
-                "value": "21"
-            },
-            {
-                "name": "Power of the Frozen Storm",
-                "type": "Equipment",
-                "value": "145"
-            },
-            {
-                "name": "Cold Resistance",
-                "type": "Enhancement",
-                "value": "51"
-            }
-        ],
+        "affixes": [],
         "name": "Sphere of Waves",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:0e02c6ed1dff9490da6e6a30d3265a7b300a7694b367a552c957a01d4855b6d2"
+        "url_source": "wiki_receipt_path:0e02c6ed1dff9490da6e6a30d3265a7b300a7694b367a552c957a01d4855b6d2",
+        "affix_carrier_source": "offhand:2bd06cd2d19c7fff4a0047c34fabdbaca66cfd9f10901dd57646e917d30ed044"
     },
     {
         "affixes": [
@@ -98808,8 +98295,8 @@
         "pack": "Menace of the Underdark",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Star_of_Day",
-        "affix_carrier_source": "numeric:133db587f162aed2997810213954225c96aa61850bf0f27f61eb389a275ee592"
+        "affix_carrier_source": "numeric:133db587f162aed2997810213954225c96aa61850bf0f27f61eb389a275ee592",
+        "url_source": "wiki_receipt_path:394b19a63fe63d5524b81306ee73651628231245ba9ccea8f28f5b62fa6743ec"
     },
     {
         "affixes": [],
@@ -98929,7 +98416,7 @@
         "name": "Starter Rags",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Starter_Rags"
+        "url_source": "wiki_receipt_path:60219318632c2c1bb16c973f395c45952182b7146fd5c9463974a32c8e892832"
     },
     {
         "affixes": [
@@ -99370,8 +98857,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Stone_Heart",
-        "affix_carrier_source": "numeric:6e8c3f9084dbc2bd69ee4696e837a25a69ff9606b09bd5c3e403e6c90e88bf22"
+        "affix_carrier_source": "numeric:6e8c3f9084dbc2bd69ee4696e837a25a69ff9606b09bd5c3e403e6c90e88bf22",
+        "url_source": "wiki_receipt_path:de8f83c0f08f0ba579657e77c0e7697ecc9d7e7faaf12d7ec966702e44b66dfe"
     },
     {
         "affixes": [],
@@ -99879,14 +99366,13 @@
     {
         "affixes": [],
         "crafting": [
-            "Essence Crafting: Rune Arm - Extra",
-            "Essence Crafting: Rune Arm - Prefix",
-            "Essence Crafting: Rune Arm - Suffix"
+            "Essence Crafting: Rune Arm - Extra"
         ],
         "name": "Strinati's Hand Cannon",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:284cb915e8ed007f6f0c4afd0a2623ccd1b299fafb5c56971c245861aeb5b525"
+        "url_source": "wiki_receipt_path:284cb915e8ed007f6f0c4afd0a2623ccd1b299fafb5c56971c245861aeb5b525",
+        "rune_arm_essence_source": "0e6922fda018524803d341529314a8db55ad5882153828a0e4018e2fd18f1afb"
     },
     {
         "affixes": [],
@@ -100572,7 +100058,7 @@
         "name": "Sword of Pain",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Sword_of_Pain"
+        "url_source": "wiki_receipt_path:6bb4d5446ee46ba63547c48e373939339e60c86e06b300450db54dd3039b8590"
     },
     {
         "affixes": [],
@@ -102920,14 +102406,13 @@
     {
         "affixes": [],
         "crafting": [
-            "Essence Crafting: Rune Arm - Extra",
-            "Essence Crafting: Rune Arm - Prefix",
-            "Essence Crafting: Rune Arm - Suffix"
+            "Essence Crafting: Rune Arm - Extra"
         ],
         "name": "The Devourer's Hunger",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:4f1f86dc5b5eb5e2a0e0468bcd145dbc73efcac99839c6ad6f8342ff9491d459"
+        "url_source": "wiki_receipt_path:4f1f86dc5b5eb5e2a0e0468bcd145dbc73efcac99839c6ad6f8342ff9491d459",
+        "rune_arm_essence_source": "6c428198ef2d69839cd60534ba7af3988a302a9317310de0e533a9e51da53fae"
     },
     {
         "affixes": [],
@@ -103014,15 +102499,14 @@
             }
         ],
         "crafting": [
-            "Essence Crafting: Rune Arm - Extra",
-            "Essence Crafting: Rune Arm - Prefix",
-            "Essence Crafting: Rune Arm - Suffix"
+            "Essence Crafting: Rune Arm - Extra"
         ],
         "name": "The Disciplinator",
         "pack": "The Vault of Night",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:0b245c7adcd5dde7f53c8974cc169dd92f6cd34f5c2fb044384fe3aa4046daba"
+        "url_source": "wiki_receipt_path:0b245c7adcd5dde7f53c8974cc169dd92f6cd34f5c2fb044384fe3aa4046daba",
+        "rune_arm_essence_source": "912e7ac479d5a2f30f583bca8d636eda4bed4250b2732d350a19bd054bc9adfd"
     },
     {
         "affixes": [
@@ -104801,15 +104285,14 @@
     {
         "affixes": [],
         "crafting": [
-            "Essence Crafting: Rune Arm - Extra",
-            "Essence Crafting: Rune Arm - Prefix",
-            "Essence Crafting: Rune Arm - Suffix"
+            "Essence Crafting: Rune Arm - Extra"
         ],
         "name": "The Pea Shooter",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:eeda4ca411ccbda0fc65c88d5c59aff6bc6c04d8759da39c94114e80932b8d66"
+        "url_source": "wiki_receipt_path:eeda4ca411ccbda0fc65c88d5c59aff6bc6c04d8759da39c94114e80932b8d66",
+        "rune_arm_essence_source": "91ef7d68e1e78840ec5d7a657adbf3d8aa71db0c62c3e78cfa18e9a28c1c5cf2"
     },
     {
         "affixes": [],
@@ -105002,18 +104485,13 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)",
-            "Miserable (Accessory)",
-            "Woeful (Accessory)"
-        ],
         "name": "The Ruined Vision",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:f80031484ffc4ae2de201c935f286de66459e6ee19bc80d4cd169fbd394409da"
+        "url_source": "wiki_receipt_path:f80031484ffc4ae2de201c935f286de66459e6ee19bc80d4cd169fbd394409da",
+        "eye_prefix_source": "caa1db840cb4b9023ac08e2ac1b13d58cfedddffe147e4bdb9b9ac1a54a9cbe5"
     },
     {
         "affixes": [],
@@ -105067,15 +104545,13 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Nearly Complete: Spell Focus"
-        ],
         "name": "The Shadow Lord's Arcana",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:e3807725e376543468b83d4456b173e0789f0427ec0454d6c629549068ebe4bf"
+        "url_source": "wiki_receipt_path:e3807725e376543468b83d4456b173e0789f0427ec0454d6c629549068ebe4bf",
+        "club_prefix_source": "8e76e85d8220c46b05b71eb1b3e5acc39c62aec261a1bdfce2fe69694b63ff9e"
     },
     {
         "affixes": [],
@@ -105228,18 +104704,13 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)",
-            "Miserable (Weapon)",
-            "Woeful (Weapon)"
-        ],
         "name": "The Slayer of the Living",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:a377b1706d1b99b738f8c6d0bbc6432431a84e42b9c21c735285d2b45ebd37fa"
+        "url_source": "wiki_receipt_path:a377b1706d1b99b738f8c6d0bbc6432431a84e42b9c21c735285d2b45ebd37fa",
+        "club_prefix_source": "2ff3b2c452dc4dc6e0e16594bdafaf38000f3a1db526dafa5e621c36ffb89b0c"
     },
     {
         "affixes": [
@@ -105410,16 +104881,12 @@
                 "value": "5"
             }
         ],
-        "crafting": [
-            "Essence Crafting: Rune Arm - Extra",
-            "Essence Crafting: Rune Arm - Prefix",
-            "Essence Crafting: Rune Arm - Suffix"
-        ],
         "name": "The Turmoil Within (level 13)",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:f8014022c244999decf9cb60f09b8b497e83a43255cb5e10dda7d93db72952e6"
+        "url_source": "wiki_receipt_path:f8014022c244999decf9cb60f09b8b497e83a43255cb5e10dda7d93db72952e6",
+        "rune_arm_essence_source": "d9b6352bdb060a6eb8ff89f2354e8ef3ec6b53d8d07bd7932f1e1bfce85a885f"
     },
     {
         "affixes": [
@@ -105913,8 +105380,8 @@
         "affixes": [],
         "name": "Thorn Blade (level 1)",
         "structure_source": "wiki",
-        "url": "/page/Item:Thorn_Blade_(level_1)",
-        "affix_carrier_source": "numeric:541537bbac5a9d8f6205e825bb67e5b6d3314fa15da558bee5c85dd14f3f372d"
+        "affix_carrier_source": "numeric:541537bbac5a9d8f6205e825bb67e5b6d3314fa15da558bee5c85dd14f3f372d",
+        "url_source": "wiki_receipt_path:6ba45b19282c98f8105149f33200182f7b0af07d4adc137bc9e63ca7fa5783d7"
     },
     {
         "affixes": [
@@ -105946,7 +105413,7 @@
         ],
         "name": "Thorn Blade (level 10)",
         "structure_source": "wiki",
-        "url": "/page/Item:Thorn_Blade_(level_10)"
+        "url_source": "wiki_receipt_path:dbed43c4a7a14dd930ccfb558b9a022b492ea9cc51e5f9cb8818fc291d156378"
     },
     {
         "affixes": [
@@ -105983,7 +105450,7 @@
         ],
         "name": "Thorn Blade (level 15)",
         "structure_source": "wiki",
-        "url": "/page/Item:Thorn_Blade_(level_15)"
+        "url_source": "wiki_receipt_path:3c08da157cb5716c886da570cab7d3b7ec78a1bdfa849a22b97d2616458a9024"
     },
     {
         "affixes": [
@@ -106015,7 +105482,7 @@
         ],
         "name": "Thorn Blade (level 20)",
         "structure_source": "wiki",
-        "url": "/page/Item:Thorn_Blade_(level_20)"
+        "url_source": "wiki_receipt_path:c930339fbc3329a11f04a1e7d05f8cb27af4c9d688935228776b61392fbf1b9d"
     },
     {
         "affixes": [
@@ -106052,7 +105519,7 @@
         ],
         "name": "Thorn Blade (level 25)",
         "structure_source": "wiki",
-        "url": "/page/Item:Thorn_Blade_(level_25)"
+        "url_source": "wiki_receipt_path:9115a5ac4191406e07be03cb2827d0c7c6302619f9d5e073ba1eda60d3b8c745"
     },
     {
         "affixes": [
@@ -106089,14 +105556,14 @@
         ],
         "name": "Thorn Blade (level 30)",
         "structure_source": "wiki",
-        "url": "/page/Item:Thorn_Blade_(level_30)"
+        "url_source": "wiki_receipt_path:0ad40dc65e068c6a0da65a0be52e4ee1f252a62e580408cb6b510718de94d7c2"
     },
     {
         "affixes": [],
         "name": "Thorn Blade (level 5)",
         "structure_source": "wiki",
-        "url": "/page/Item:Thorn_Blade_(level_5)",
-        "affix_carrier_source": "numeric:d41dc83be28b188b8d6193171a3790d6b69efd91e8258d78826af1e7e85df29c"
+        "affix_carrier_source": "numeric:d41dc83be28b188b8d6193171a3790d6b69efd91e8258d78826af1e7e85df29c",
+        "url_source": "wiki_receipt_path:6e436ebb40b0280a718a472819842cd261dc9d41437051fe3dbfe5c9d320fe23"
     },
     {
         "affixes": [
@@ -106144,26 +105611,24 @@
     {
         "affixes": [],
         "crafting": [
-            "Essence Crafting: Rune Arm - Extra",
-            "Essence Crafting: Rune Arm - Prefix",
-            "Essence Crafting: Rune Arm - Suffix"
+            "Essence Crafting: Rune Arm - Extra"
         ],
         "name": "Thought Spike",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:836d9a844c639c372a7556daf72035f14b209d22ead089d1284304e6ba19a837"
+        "url_source": "wiki_receipt_path:836d9a844c639c372a7556daf72035f14b209d22ead089d1284304e6ba19a837",
+        "rune_arm_essence_source": "88650bbe2a7c7d0da1457e70d249aaa0d744215d9a5a176787f18b8350759807"
     },
     {
         "affixes": [],
         "crafting": [
-            "Essence Crafting: Rune Arm - Extra",
-            "Essence Crafting: Rune Arm - Prefix",
-            "Essence Crafting: Rune Arm - Suffix"
+            "Essence Crafting: Rune Arm - Extra"
         ],
         "name": "Thought Spike (starter)",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:ad389f9c672309f361e779a23523abae8e53b223e0941c65e1ff0a1d9f373420"
+        "url_source": "wiki_receipt_path:ad389f9c672309f361e779a23523abae8e53b223e0941c65e1ff0a1d9f373420",
+        "rune_arm_essence_source": "d14604db5326faebfb200ffefd03872ddeb38884908c068aee1959e064ab3a56"
     },
     {
         "affixes": [],
@@ -106763,23 +106228,13 @@
         "affix_carrier_source": "numeric:2a2ac10d3938a79d696a01dd64de32b9d9b067d3dcec35eaf8707dfe5e1454b5"
     },
     {
-        "affixes": [
-            {
-                "name": "Enhancement Bonus",
-                "type": "Enhancement",
-                "value": "+9"
-            },
-            {
-                "name": "Thunder-Forged",
-                "type": "Bool",
-                "value": 1
-            }
-        ],
+        "affixes": [],
         "name": "Thunder-Forged Orb",
         "quest_source": "wiki",
         "socket_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_socket_path:847279b8e9e514f218647c53d119703b4caf31527fab98e7ca16e8d44b0fd6aa"
+        "url_source": "wiki_socket_path:847279b8e9e514f218647c53d119703b4caf31527fab98e7ca16e8d44b0fd6aa",
+        "affix_carrier_source": "offhand:2b4a8e39b9ca169e53ee75541d6f867b091b89ac1935636f67156b90b5b0bda0"
     },
     {
         "affixes": [],
@@ -107021,15 +106476,11 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Essence Crafting: Rune Arm - Extra",
-            "Essence Crafting: Rune Arm - Prefix",
-            "Essence Crafting: Rune Arm - Suffix"
-        ],
         "name": "Tira's Splendor",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:8631ea43a28111ed250696be940ffb9a6ab59c66659df6f75ab42b976a569ef0"
+        "url_source": "wiki_receipt_path:8631ea43a28111ed250696be940ffb9a6ab59c66659df6f75ab42b976a569ef0",
+        "rune_arm_essence_source": "c5a2ac74d9bc9dfb8ac8b4523d09d0f8d2ec1845324ed8edefad72548bfd826b"
     },
     {
         "affixes": [],
@@ -107044,16 +106495,12 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Essence Crafting: Rune Arm - Extra",
-            "Essence Crafting: Rune Arm - Prefix",
-            "Essence Crafting: Rune Arm - Suffix"
-        ],
         "name": "Titan's Fist",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:c99db09f689a0326222c00d376245d6e8773565125f519dd5a5241f33aac4c90"
+        "url_source": "wiki_receipt_path:c99db09f689a0326222c00d376245d6e8773565125f519dd5a5241f33aac4c90",
+        "rune_arm_essence_source": "68366c3d94d11ce133a5c76ad0903d7fedb9ce0dd3912a085db2d9d34cf708eb"
     },
     {
         "affixes": [
@@ -107087,7 +106534,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Titanic_Docent"
+        "url_source": "wiki_receipt_path:5510274717173630609f014a0fa99740c204073182a740299ab5fa11a25bbc7e"
     },
     {
         "affixes": [
@@ -107414,16 +106861,12 @@
                 "value": 1
             }
         ],
-        "crafting": [
-            "Essence Crafting: Rune Arm - Extra",
-            "Essence Crafting: Rune Arm - Prefix",
-            "Essence Crafting: Rune Arm - Suffix"
-        ],
         "name": "Toven's Hammer",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:c58ef600610451d30b2c18030b4a21add931ff776908e5fb872064ad3bc64a29"
+        "url_source": "wiki_receipt_path:c58ef600610451d30b2c18030b4a21add931ff776908e5fb872064ad3bc64a29",
+        "rune_arm_essence_source": "1c070dce0726a809596b79f8f85bd35ffcf9a755c05e7bfd17c1672afd31fb34"
     },
     {
         "affixes": [],
@@ -107595,8 +107038,8 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Trapblast_Goggles",
-        "affix_carrier_source": "numeric:67b8972ce3c2079f6391b1ee6f9fc2c4be7d7a4a4c750c48c1102777f102a9ab"
+        "affix_carrier_source": "numeric:67b8972ce3c2079f6391b1ee6f9fc2c4be7d7a4a4c750c48c1102777f102a9ab",
+        "url_source": "wiki_receipt_path:ac82bea3edb34c895a4ad01acd2b329a9d82a9662f025498923026735bfc647c"
     },
     {
         "affixes": [],
@@ -107909,16 +107352,12 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Essence Crafting: Rune Arm - Extra",
-            "Essence Crafting: Rune Arm - Prefix",
-            "Essence Crafting: Rune Arm - Suffix"
-        ],
         "name": "Trial by Fire",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url_source": "wiki_receipt_path:7dae65797b4378816b0837fac2fb6bb061eba4e4cdf28fe6ef512af5f4c16642"
+        "url_source": "wiki_receipt_path:7dae65797b4378816b0837fac2fb6bb061eba4e4cdf28fe6ef512af5f4c16642",
+        "rune_arm_essence_source": "a8d50582479b514157f4a9c066828efa323197318477998e025a252682d8cd17"
     },
     {
         "affixes": [],
@@ -108283,17 +107722,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Weapon)",
-            "Melancholic (Weapon)"
-        ],
         "name": "Unbridled Power",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:42c566474e9dd5f506e9516ed0a82bb66e9a8c181bdbc0a9f2031a557ab31eaf",
-        "affix_carrier_source": "numeric:1bf6608e45757845c9aea91b28bb452a86faea8d5f332ca96e1bcc8faae5309f"
+        "affix_carrier_source": "numeric:1bf6608e45757845c9aea91b28bb452a86faea8d5f332ca96e1bcc8faae5309f",
+        "runearm_prefix_source": "a8b220d133269e8a7123f2ea17f32fa81ce9fce8b9c259c689ee2d57e6977f88"
     },
     {
         "affixes": [],
@@ -109091,17 +108527,14 @@
     },
     {
         "affixes": [],
-        "crafting": [
-            "Dolorous (Accessory)",
-            "Melancholic (Accessory)"
-        ],
         "name": "Viktra's Experiment",
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
         "url_source": "wiki_receipt_path:747a13d5d73f5dcca9cdd6a6517ee640a627329c1f94c4ebf0f0bd1c9d8d4df3",
-        "affix_carrier_source": "numeric:efa44c2596797efecca9c926395bd3cbebc27f048f39b70e627f3b0cbe7d118d"
+        "affix_carrier_source": "numeric:efa44c2596797efecca9c926395bd3cbebc27f048f39b70e627f3b0cbe7d118d",
+        "eye_prefix_source": "16de9f28447a24048dd125e5b6a5b0e523465c7ff2a3d351305afc220ac39fee"
     },
     {
         "affixes": [
@@ -109249,7 +108682,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Visor_of_Concentration"
+        "url_source": "wiki_receipt_path:193e41d57056ae806ece7dbfedf60afc351acb3fdcd5b2fd9eddeb723c9f603f"
     },
     {
         "affixes": [],
@@ -109886,7 +109319,7 @@
         "pack": "Menace of the Underdark",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:War_Wizard%27s_Robes"
+        "url_source": "wiki_receipt_path:fe019f0c0a42ba04503d706735d4b185714e7340eb8e477b4d3107e93288c789"
     },
     {
         "affixes": [],
@@ -110135,8 +109568,8 @@
         "name": "Wayfinder's Scepter",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Wayfinder%27s_Scepter",
-        "affix_carrier_source": "numeric:6134be5f1945c6c62c855f00fb7da6fa08db7f180e03783c3e13a3c5c5fdd869"
+        "affix_carrier_source": "numeric:6134be5f1945c6c62c855f00fb7da6fa08db7f180e03783c3e13a3c5c5fdd869",
+        "url_source": "wiki_receipt_path:3d260ae7389c9ef174540bde881678588d64e9003f2ffa64608981c933fe998f"
     },
     {
         "affixes": [],
@@ -110208,15 +109641,13 @@
                 "value": "15"
             }
         ],
-        "crafting": [
-            "Nearly Complete: Ability Score"
-        ],
         "name": "Webs of the Drow Penitent",
         "quest_source": "wiki",
         "rare": true,
         "socket_source": "wiki_tail",
         "structure_source": "wiki",
-        "url_source": "wiki_item_revision"
+        "url_source": "wiki_item_revision",
+        "cloth_prefix_source": "0f1afdd3e18032914d4a03f51e69e4d1e0e9de1498d08bfd7b9a8da66b79ada6"
     },
     {
         "affixes": [],
@@ -111138,7 +110569,7 @@
         "pack_source": "wiki_quests",
         "quest_source": "wiki",
         "structure_source": "wiki",
-        "url": "/page/Item:Wolfinson%27s_Monocular_Enhancer"
+        "url_source": "wiki_receipt_path:1a8f994d9a66de35bd552527f098d2aa90f7f2e91b188b80696a9229be646b20"
     },
     {
         "affixes": [],

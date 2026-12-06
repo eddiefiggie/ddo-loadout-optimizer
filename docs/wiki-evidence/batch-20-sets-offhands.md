@@ -40,3 +40,5 @@ Shield AC and enhancement are independent fields. Orbs receive no inferred shiel
 - [Shield of Tireless Aid](https://ddowiki.com/index.php?oldid=653027)
 - [Sphere of Waves](https://ddowiki.com/index.php?oldid=634977)
 - [Thunder-Forged Orb](https://ddowiki.com/index.php?oldid=635532)
+
+The December 6 carrier audit reconstructed all 43 pre-overlay placements on seven of these hosts from the same individual revision receipts and the ordered Wiki enchantment shard. The source marker pins both the original enchantment sequence and the completed offhand list. Dethek Runestone belongs to the separate unread-template cohort and retains its raw carrier.
